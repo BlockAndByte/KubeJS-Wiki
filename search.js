@@ -8,6 +8,22 @@ const folders = [
   ["client", "Client scripts"],
   ["verification", "Verification tools"],
 ];
+const recipeGroups = [
+  ["Add recipes", new Set([
+    "add-shaped-recipe", "add-shapeless-recipe", "add-smelting-recipe", "add-blasting-recipe",
+    "add-smoking-recipe", "add-campfire-recipe", "add-stonecutting-recipe", "add-smithing-recipe",
+    "add-custom-recipe",
+  ])],
+  ["Change recipes", new Set([
+    "remove-recipe", "replace-recipe-input", "replace-recipe-output", "set-cooking-experience",
+    "set-cooking-time",
+  ])],
+  ["Find recipes and helpers", new Set([
+    "contains-recipe", "count-recipes", "find-recipe-ids", "find-recipes", "for-each-recipe",
+    "look-up-recipe-helper", "use-namespaced-recipe-helper",
+  ])],
+  ["Edit item tags", new Set(["add-item-tag-entries", "remove-item-tag-entry"])],
+];
 const formerSections = {
   "script-types": "index.html",
   "startup-registry": "startup/add-item.html",
@@ -35,16 +51,52 @@ function pageLink(path, title) {
   return link;
 }
 
+function disclosure(key, title, open, openStates) {
+  const details = document.createElement("details");
+  details.dataset.menu = key;
+  details.open = openStates.get(key) ?? open;
+
+  const summary = document.createElement("summary");
+  summary.textContent = title;
+
+  const children = document.createElement("div");
+  children.className = "nav-children";
+  details.append(summary, children);
+  return { details, children };
+}
+
 function renderSidebar() {
+  const openStates = new Map([...sidebar.querySelectorAll("details")].map((menu) => [
+    menu.dataset.menu, menu.open,
+  ]));
   sidebar.replaceChildren();
+
   for (const [folder, title] of folders) {
-    const heading = document.createElement("h2");
-    heading.append(pageLink(folder + "/index.html", title));
-    sidebar.append(heading);
-    if (!currentPage.startsWith(folder + "/")) continue;
-    for (const page of pages.filter((entry) => entry.folder === folder && !entry.path.endsWith("/index.html"))) {
-      sidebar.append(pageLink(page.path, page.title));
+    const active = currentPage.startsWith(folder + "/");
+    const expanded = active || (currentPage === "index.html" && folder === "server");
+    const menu = disclosure(folder, title, expanded, openStates);
+    if (active) menu.details.classList.add("current-folder");
+    menu.children.append(pageLink(folder + "/index.html", "Overview"));
+
+    const entries = pages.filter((page) => page.folder === folder && !page.path.endsWith("/index.html"));
+    const grouped = new Set();
+    if (folder === "server") {
+      for (const [label, slugs] of recipeGroups) {
+        const members = entries.filter(({ path }) => slugs.has(path.split("/").at(-1).replace(/\.html$/, "")));
+        if (!members.length) continue;
+        const group = disclosure(label, label, members.some(({ path }) => path === currentPage), openStates);
+        for (const page of members) {
+          group.children.append(pageLink(page.path, page.title));
+          grouped.add(page.path);
+        }
+        menu.children.append(group.details);
+      }
     }
+
+    for (const { path, title: pageTitle } of entries) {
+      if (!grouped.has(path)) menu.children.append(pageLink(path, pageTitle));
+    }
+    sidebar.append(menu.details);
   }
 }
 

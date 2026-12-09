@@ -79,3 +79,50 @@ main > h2 { margin-top: 1.75rem; }
 .issues { background: #fbe9e8; border-inline-start-color: #a33b39; color: #7e2426; }
 .issues code { background: #f4d7d6; color: inherit; }
 .live-result { background: var(--white); border: 1px solid var(--line); }
+
+/* Expandable documentation navigation. */
+:root { --nav-background: #eef2eb; --nav-active: #dbece1; }
+body { background: var(--white); }
+.layout { grid-template-columns: 17rem minmax(0, 1fr); gap: clamp(1.75rem, 4vw, 3.5rem); }
+aside { background: var(--nav-background); border: 1px solid var(--line); border-radius: .5rem; }
+nav { padding: 1rem; border: 0; }
+nav > p { margin: .6rem 0 0; }
+#sidebar { margin-top: 1rem; }
+#sidebar details + details { margin-top: .15rem; }
+#sidebar summary {
+  display: flex;
+  align-items: baseline;
+  gap: .55rem;
+  padding: .38rem .55rem;
+  border-radius: .25rem;
+  cursor: pointer;
+  font-weight: 650;
+  line-height: 1.35;
+  list-style: none;
+}
+#sidebar summary::-webkit-details-marker { display: none; }
+#sidebar summary::before { content: "▸"; color: var(--green); }
+#sidebar details[open] > summary::before { content: "▾"; }
+#sidebar summary:hover, #sidebar a:hover { background: #e1e9df; }
+#sidebar summary:focus-visible { outline: 3px solid #24785c; outline-offset: -2px; }
+#sidebar .current-folder > summary { color: var(--green); }
+#sidebar .nav-children { margin-inline-start: .85rem; padding-inline-start: .4rem; border-inline-start: 1px solid #ccdbcf; }
+#sidebar .nav-children a { padding: .32rem .5rem; border-radius: .25rem; font-size: .875rem; line-height: 1.35; }
+#sidebar .nav-children summary { font-size: .875rem; }
+#sidebar a[aria-current="page"] { background: var(--nav-active); text-decoration: none; }
+@media (min-width: 741px) {
+  .layout { max-width: none; margin-inline: 0; padding: 0 1.25rem 4rem 0; }
+  aside {
+    top: 0;
+    min-height: calc(100dvh - 3.75rem);
+    max-height: 100dvh;
+    border-block: 0;
+    border-inline-start: 0;
+    border-radius: 0;
+  }
+  main { padding-top: 2.75rem; }
+}
+@media (max-width: 740px) {
+  .layout { grid-template-columns: minmax(0, 1fr); }
+  aside { max-height: 24rem; overflow: auto; }
+}
