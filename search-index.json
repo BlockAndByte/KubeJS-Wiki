@@ -8,7 +8,7 @@
   {
     "path": "server/index.html",
     "title": "Server scripts",
-    "text": "Put these scripts in kubejs/server_scripts/ inside your Minecraft instance. Runs server-side logic. The verified examples add crafting recipes and handle block entity ticks. Verified functions Add a shaped recipe Add a shapeless recipe Handle a block entity tick Remove a recipe Replace a recipe input Add items to a tag Remove an item from a tag",
+    "text": "Put these scripts in kubejs/server_scripts/ inside your Minecraft instance. Runs server-side logic. The verified examples add crafting recipes and handle block entity ticks. Verified functions Add a shaped recipe Add a shapeless recipe Handle a block entity tick Remove a recipe Replace a recipe input Add items to a tag Remove an item from a tag Replace a recipe output Add a furnace smelting recipe Add a blasting recipe Add a smoking recipe Add a campfire cooking recipe Add a stonecutting recipe Add a recipe from JSON Check whether a recipe exists Count matching recipes Find matching recipe objects Find matching recipe IDs Run a callback for matching recipes",
     "folder": "server"
   },
   {
@@ -118,5 +118,77 @@
     "title": "Change an item stack size",
     "text": "Use ItemEvents.modification in a startup script. Select the item with event.modify and assign item.maxStackSize in the callback. ItemEvents.modification(event => {\n    event.modify('minecraft:feather', item => {\n        item.maxStackSize = 16\n    })\n}) A feather stack reported a maximum size of 16. A stick stack still reported 64.",
     "folder": "startup"
+  },
+  {
+    "path": "server/replace-recipe-output.html",
+    "title": "Replace a recipe output",
+    "text": "Use  event.replaceOutput(filter, oldOutput, newOutput)  to change the result of an existing recipe. ServerEvents.recipes(event => {\n    event.replaceOutput({ id: 'minecraft:wooden_pickaxe' }, 'minecraft:wooden_pickaxe', 'minecraft:wooden_hoe')\n}) The wooden pickaxe grid still matched the original recipe ID and produced one wooden hoe.",
+    "folder": "server"
+  },
+  {
+    "path": "server/add-smelting-recipe.html",
+    "title": "Add a furnace smelting recipe",
+    "text": "Use  event.smelting . Add a furnace recipe by passing the output first and the ingredient second. ServerEvents.recipes(event => {\n    event.smelting('minecraft:charcoal', 'minecraft:stick').id('kubeai_test:smelt_stick')\n}) The registered furnace recipe accepted a stick, rejected a feather, and assembled one charcoal.",
+    "folder": "server"
+  },
+  {
+    "path": "server/add-blasting-recipe.html",
+    "title": "Add a blasting recipe",
+    "text": "Use  event.blasting . Add a blast furnace recipe by passing the output first and the ingredient second. ServerEvents.recipes(event => {\n    event.blasting('minecraft:charcoal', 'minecraft:stick').id('kubeai_test:blast_stick')\n}) The registered blasting recipe accepted a stick, rejected a feather, and assembled one charcoal.",
+    "folder": "server"
+  },
+  {
+    "path": "server/add-smoking-recipe.html",
+    "title": "Add a smoking recipe",
+    "text": "Use  event.smoking . Add a smoker recipe by passing the output first and the ingredient second. ServerEvents.recipes(event => {\n    event.smoking('minecraft:baked_potato', 'minecraft:carrot').id('kubeai_test:smoke_carrot')\n}) The registered smoking recipe accepted a carrot, rejected a feather, and assembled one baked potato.",
+    "folder": "server"
+  },
+  {
+    "path": "server/add-campfire-recipe.html",
+    "title": "Add a campfire cooking recipe",
+    "text": "Use  event.campfireCooking . Add a campfire recipe by passing the output first and the ingredient second. ServerEvents.recipes(event => {\n    event.campfireCooking('minecraft:red_dye', 'minecraft:beetroot').id('kubeai_test:campfire_beetroot')\n}) The registered campfire recipe accepted beetroot, rejected a feather, and assembled one red dye.",
+    "folder": "server"
+  },
+  {
+    "path": "server/add-stonecutting-recipe.html",
+    "title": "Add a stonecutting recipe",
+    "text": "Use  event.stonecutting . Add a stonecutter recipe by passing the output first and the ingredient second. ServerEvents.recipes(event => {\n    event.stonecutting('minecraft:stone_bricks', 'minecraft:cobblestone').id('kubeai_test:cut_cobblestone')\n}) The registered stonecutting recipe accepted cobblestone, rejected a feather, and assembled one stone bricks item.",
+    "folder": "server"
+  },
+  {
+    "path": "server/add-custom-recipe.html",
+    "title": "Add a recipe from JSON",
+    "text": "Use  event.custom  with a recipe definition that matches the target serializer. This example uses the Minecraft 26.1.2 furnace smelting format. ServerEvents.recipes(event => {\n    event.custom({\n        type: 'minecraft:smelting',\n        category: 'misc',\n        ingredient: 'minecraft:feather',\n        result: { id: 'minecraft:paper' },\n        experience: 0.25,\n        cookingtime: 60\n    }).id('kubeai_test:custom_smelting')\n}) The furnace recipe accepted a feather and assembled one paper. Its loaded configuration preserved 60 ticks and 0.25 experience.",
+    "folder": "server"
+  },
+  {
+    "path": "server/contains-recipe.html",
+    "title": "Check whether a recipe exists",
+    "text": " event.containsRecipe(filter)  returns a boolean for the supplied filter. ServerEvents.recipes(event => {\n    const exists = event.containsRecipe({ id: 'minecraft:glass' })\n    const missing = event.containsRecipe({ id: 'kubeai_test:missing_recipe' })\n}) The glass recipe returned true. The missing recipe ID returned false.",
+    "folder": "server"
+  },
+  {
+    "path": "server/count-recipes.html",
+    "title": "Count matching recipes",
+    "text": " event.countRecipes(filter)  returns the number of recipes matched by the filter. ServerEvents.recipes(event => {\n    const count = event.countRecipes({ id: 'minecraft:glass' })\n    const missingCount = event.countRecipes({ id: 'kubeai_test:missing_recipe' })\n}) The exact glass recipe ID matched once. The missing ID gave a count of zero.",
+    "folder": "server"
+  },
+  {
+    "path": "server/find-recipes.html",
+    "title": "Find matching recipe objects",
+    "text": " event.findRecipes(filter)  returns a Java collection of recipe objects. In this build,  size() ,  isEmpty() , and iteration through  iterator()  are available from JavaScript. ServerEvents.recipes(event => {\n    const matches = event.findRecipes({ id: 'minecraft:glass' })\n    if (matches.size() === 1) {\n        const id = matches.iterator().next().getId()\n    }\n}) The one matching object returned the string minecraft:glass from getId(). The missing ID returned an empty collection.",
+    "folder": "server"
+  },
+  {
+    "path": "server/find-recipe-ids.html",
+    "title": "Find matching recipe IDs",
+    "text": " event.findRecipeIds(filter)  returns a Java collection of identifiers. Use  String()  to get a comparable text ID. ServerEvents.recipes(event => {\n    const ids = event.findRecipeIds({ id: 'minecraft:glass' })\n    if (ids.size() === 1) {\n        const id = String(ids.iterator().next())\n    }\n}) The one identifier converted to minecraft:glass. The missing ID returned an empty collection.",
+    "folder": "server"
+  },
+  {
+    "path": "server/for-each-recipe.html",
+    "title": "Run a callback for matching recipes",
+    "text": " event.forEachRecipe(filter, callback)  passes a matching recipe object to the callback. ServerEvents.recipes(event => {\n    let visits = 0\n    event.forEachRecipe({ id: 'minecraft:glass' }, recipe => {\n        if (recipe.getId() === 'minecraft:glass') visits++\n    })\n}) The callback ran once for the glass recipe and never ran for the missing ID.",
+    "folder": "server"
   }
 ]

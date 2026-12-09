@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tested KubeJS script examples and runtime verification notes from Block &amp; Byte.">
+  <title>Add a smoking recipe · Block &amp; Byte</title>
+  <link rel="stylesheet" href="../styles.css?v=4">
+  <script defer src="../search.js?v=4"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to documentation</a>
+  <header class="site-header">
+    <a class="brand" href="../index.html"><span>Block &amp; Byte</span> <strong>KubeJS Wiki</strong></a>
+    <a href="https://github.com/BlockAndByte/KubeJS-Wiki">GitHub repository</a>
+  </header>
+  <div class="layout" id="top">
+    <aside>
+      <nav aria-label="Documentation">
+        <div class="version-picker">
+          <label for="version">Version</label>
+          <select id="version" name="version" aria-describedby="version-stack">
+            <option value="26.1.2-8.0.8" selected>KubeJS 26.1.2-8.0.8</option>
+          </select>
+          <p id="version-stack">Minecraft 26.1.2 · NeoForge 26.1.2.130 · Rhino 2101.2.8-build.91</p>
+        </div>
+        <form role="search" id="search-form">
+          <label for="search">Search this wiki</label>
+          <input id="search" type="search" placeholder="Try recipes or reload" aria-controls="results">
+        </form>
+        <div id="results" aria-live="polite" hidden></div>
+        <div id="sidebar"></div>
+        <p><a href="../index.html">Script folders</a></p>
+      </nav>
+    </aside>
+    <main id="content">
+      <h1>Add a smoking recipe</h1>
+      <p class="file-location">Folder <a href="../server/index.html"><code>kubejs/server_scripts/</code></a></p>
+      <p>Use <code>event.smoking</code>. Add a smoker recipe by passing the output first and the ingredient second.</p>
+      <pre><code>ServerEvents.recipes(event =&gt; {
+    event.smoking('minecraft:baked_potato', 'minecraft:carrot').id('kubeai_test:smoke_carrot')
+})</code></pre>
+      <p class="check"><strong>GameTest:</strong> The registered smoking recipe accepted a carrot, rejected a feather, and assembled one baked potato.</p>
+      <p><a href="https://github.com/kube-mods/KubeJS/blob/a69cb26/src/main/java/dev/latvian/mods/kubejs/recipe/RecipesKubeEvent.java">KubeJS 26.1.2-8.0.8 source</a></p>
+      <footer>Block &amp; Byte · Tested KubeJS documentation</footer>
+    </main>
+  </div>
+</body>
+</html>

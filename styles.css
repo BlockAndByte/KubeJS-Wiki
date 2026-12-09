@@ -61,3 +61,7 @@ footer { border-top: 1px solid var(--line); margin-top: 2rem; padding-top: 1.25r
 nav h2 a { color: var(--muted); }
 nav a[aria-current="page"] { font-weight: 700; text-decoration: underline; }
 main > h2 { margin-top: 1.75rem; }
+
+@media (min-width: 741px) {
+  aside { max-height: calc(100vh - 3rem); overflow: auto; }
+}
