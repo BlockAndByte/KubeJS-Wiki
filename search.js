@@ -12,16 +12,20 @@ const recipeGroups = [
   ["Add recipes", new Set([
     "add-shaped-recipe", "add-shapeless-recipe", "add-smelting-recipe", "add-blasting-recipe",
     "add-smoking-recipe", "add-campfire-recipe", "add-stonecutting-recipe", "add-smithing-recipe",
-    "add-custom-recipe",
+    "add-custom-recipe", "use-an-item-tag-in-a-recipe",
   ])],
   ["Change recipes", new Set([
     "remove-recipe", "replace-recipe-input", "replace-recipe-output", "set-cooking-experience",
-    "set-cooking-time",
+    "set-cooking-time", "return-an-item-from-crafting", "keep-a-crafting-ingredient",
+    "consume-a-crafting-ingredient", "damage-a-crafting-ingredient",
+    "modify-a-crafting-result", "customize-a-crafting-remainder", "set-a-recipe-field", "merge-recipe-json",
   ])],
   ["Find recipes and helpers", new Set([
     "contains-recipe", "count-recipes", "find-recipe-ids", "find-recipes", "for-each-recipe",
     "look-up-recipe-helper", "use-namespaced-recipe-helper",
   ])],
+  ["Filter recipes", new Set(["filter-recipes-by-type", "filter-recipes-by-input", "filter-recipes-by-output",
+    "filter-recipe-ids-by-pattern", "match-any-recipe-filter", "exclude-recipe-matches"])],
   ["Edit item tags", new Set(["add-item-tag-entries", "remove-item-tag-entry"])],
 ];
 const formerSections = {
@@ -117,13 +121,38 @@ function renderResults() {
   for (const { path, title } of matches) results.append(pageLink(path, title));
 }
 
+function renderPageDetails() {
+  const panel = document.querySelector("#page-details");
+  if (!panel) return;
+
+  const heading = document.createElement("h2");
+  heading.textContent = "On this page";
+  panel.append(heading);
+  for (const title of document.querySelectorAll("main h2")) {
+    const label = title.textContent.trim();
+    title.id ||= label.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+    const link = document.createElement("a");
+    link.href = "#" + title.id;
+    link.textContent = label;
+    panel.append(link);
+  }
+
+  const source = document.createElement("a");
+  source.className = "page-source";
+  source.href = new URL(currentPage, "https://github.com/BlockAndByte/KubeJS-Wiki/blob/main/");
+  source.textContent = "View on GitHub";
+  panel.append(source);
+  panel.hidden = false;
+}
+
+renderPageDetails();
 renderSidebar();
 search.addEventListener("input", renderResults);
 document.querySelector("#search-form").addEventListener("submit", (event) => {
   event.preventDefault();
   results.querySelector("a")?.focus();
 });
-fetch(new URL("search-index.json?v=8", root))
+fetch(new URL("search-index.json?v=16", root))
   .then((response) => {
     if (!response.ok) throw new Error("Search index unavailable");
     return response.json();

@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Tested KubeJS script examples and runtime verification notes from Block &amp; Byte.">
   <title>Reload server resources · Block &amp; Byte</title>
-  <link rel="stylesheet" href="../styles.css?v=7">
-  <script defer src="../search.js?v=9"></script>
+  <link rel="stylesheet" href="../styles.css?v=9">
+  <script defer src="../search.js?v=18"></script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to documentation</a>
@@ -29,6 +29,7 @@
           <input id="search" type="search" placeholder="Try recipes or reload" aria-controls="results">
         </form>
         <div id="results" aria-live="polite" hidden></div>
+        <h2 class="nav-title">Wiki navigation</h2>
         <div id="sidebar"></div>
         <p><a href="../index.html">Script folders</a></p>
       </nav>
@@ -39,8 +40,9 @@
       <p>Use the loopback address reported in the game log. The tested instance used <code>127.0.0.1:61423</code>. The authenticated checks used the instance's configured bearer token.</p>
         <pre><code>POST /api/reload/server</code></pre><section class="effect"><h2>What it does</h2><p>Requests a server resource reload in the running world.</p></section>
       <section class="live-result"><h2>Live test result</h2><p>Authenticated HTTP 204. The game log subsequently confirmed server resource and recipe reload completion.</p></section>
-      <footer>Block &amp; Byte · Tested KubeJS documentation</footer>
+      <footer>Block &amp; Byte · <a href="../credits.html">Minecraft asset credits</a></footer>
     </main>
+    <div id="page-details" class="page-details" hidden></div>
   </div>
 </body>
 </html>

@@ -5,8 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Tested KubeJS script examples and runtime verification notes from Block &amp; Byte.">
   <title>Add a shaped recipe · Block &amp; Byte</title>
-  <link rel="stylesheet" href="../styles.css?v=7">
-  <script defer src="../search.js?v=9"></script>
+  <link rel="stylesheet" href="../styles.css?v=9">
+  <script defer src="../search.js?v=18"></script>
+  <script defer src="../recipe-diagrams.js?v=2"></script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to documentation</a>
@@ -29,6 +30,7 @@
           <input id="search" type="search" placeholder="Try recipes or reload" aria-controls="results">
         </form>
         <div id="results" aria-live="polite" hidden></div>
+        <h2 class="nav-title">Wiki navigation</h2>
         <div id="sidebar"></div>
         <p><a href="../index.html">Script folders</a></p>
       </nav>
@@ -36,16 +38,29 @@
     <main id="content">
       <h1>Add a shaped recipe</h1>
       <p class="file-location">Folder <a href="../server/index.html"><code>kubejs/server_scripts/</code></a></p>
-      <p>Use <code>event.shaped</code> in a server script. Pattern rows run top to bottom, with each symbol mapped to an ingredient.</p>
-        <pre><code>ServerEvents.recipes(event =&gt; {
-    event.shaped('minecraft:diamond_hoe', ['S', 'F'], {
-        S: 'minecraft:stick',
-        F: 'minecraft:feather'
-    }).id('example:shaped_diamond_hoe')
+      <p>Use <code>event.shaped</code> to recreate the vanilla diamond pickaxe and diamond chestplate. The script keeps their existing recipe IDs.</p>
+      <pre><code>ServerEvents.recipes(event =&gt; {
+    const pickaxe = 'minecraft:diamond_pickaxe'
+    event.remove({ id: pickaxe })
+    event.shaped('minecraft:diamond_pickaxe', ['XXX', ' S ', ' S '], {
+        X: '#minecraft:diamond_tool_materials',
+        S: 'minecraft:stick'
+    }).id(pickaxe)
+
+    const chestplate = 'minecraft:diamond_chestplate'
+    event.remove({ id: chestplate })
+    event.shaped('minecraft:diamond_chestplate', ['D D', 'DDD', 'DDD'], {
+        D: 'minecraft:diamond'
+    }).id(chestplate)
 })</code></pre>
-      <section class="effect"><h2>What it does</h2><p>Crafts one diamond hoe from a stick above a feather. The ingredient order is fixed. A feather above a stick does not match.</p></section>
-      <footer>Block &amp; Byte · Tested KubeJS documentation</footer>
+      <section class="recipe-visuals"><h2>Recipe preview</h2>
+        <div data-recipe="diamond_pickaxe"></div>
+        <div data-recipe="diamond_chestplate"></div>
+      </section>
+      <section class="effect"><h2>What it does</h2><p>Crafts one diamond pickaxe from three diamonds and two sticks, or one diamond chestplate from eight diamonds. The chestplate pattern leaves the top-center slot empty.</p></section>
+      <footer>Block &amp; Byte · <a href="../credits.html">Minecraft asset credits</a></footer>
     </main>
+    <div id="page-details" class="page-details" hidden></div>
   </div>
 </body>
 </html>

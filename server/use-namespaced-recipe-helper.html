@@ -5,8 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Tested KubeJS script examples and runtime verification notes from Block &amp; Byte.">
   <title>Use a namespaced recipe helper · Block &amp; Byte</title>
-  <link rel="stylesheet" href="../styles.css?v=7">
-  <script defer src="../search.js?v=9"></script>
+  <link rel="stylesheet" href="../styles.css?v=9">
+  <script defer src="../search.js?v=18"></script>
+  <script defer src="../recipe-diagrams.js?v=2"></script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to documentation</a>
@@ -29,6 +30,7 @@
           <input id="search" type="search" placeholder="Try recipes or reload" aria-controls="results">
         </form>
         <div id="results" aria-live="polite" hidden></div>
+        <h2 class="nav-title">Wiki navigation</h2>
         <div id="sidebar"></div>
         <p><a href="../index.html">Script folders</a></p>
       </nav>
@@ -36,14 +38,20 @@
     <main id="content">
       <h1>Use a namespaced recipe helper</h1>
       <p class="file-location">Folder <a href="../server/index.html"><code>kubejs/server_scripts/</code></a></p>
-      <p>Call <code>event.recipes.minecraft.smelting</code> to add a furnace recipe through the Minecraft namespace.</p>
+      <p>Use <code>event.recipes.minecraft.smelting</code> with the vanilla smooth stone recipe. The script removes the existing entry and registers it again under the same vanilla recipe ID.</p>
       <pre><code>ServerEvents.recipes(event =&gt; {
-    event.recipes.minecraft.smelting('minecraft:diamond_hoe', 'minecraft:flint')
-        .id('example:namespaced_smelting')
+    const id = 'minecraft:smooth_stone'
+    event.remove({ id })
+    event.recipes.minecraft.smelting('minecraft:smooth_stone', 'minecraft:stone')
+        .xp(0.1).cookingTime(200).id(id)
 })</code></pre>
-      <section class="effect"><h2>What it does</h2><p>Adds a furnace recipe that turns flint into one diamond hoe, using the Minecraft recipe namespace.</p></section>
-      <footer>Block &amp; Byte · Tested KubeJS documentation</footer>
+      <section class="recipe-visuals"><h2>Recipe preview</h2>
+        <div data-recipe="smooth_stone"></div>
+      </section>
+      <section class="effect"><h2>What it does</h2><p>Smelts one stone into one smooth stone.</p></section>
+      <footer>Block &amp; Byte · <a href="../credits.html">Minecraft asset credits</a></footer>
     </main>
+    <div id="page-details" class="page-details" hidden></div>
   </div>
 </body>
 </html>

@@ -5,8 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Tested KubeJS script examples and runtime verification notes from Block &amp; Byte.">
   <title>Look up a recipe helper · Block &amp; Byte</title>
-  <link rel="stylesheet" href="../styles.css?v=7">
-  <script defer src="../search.js?v=9"></script>
+  <link rel="stylesheet" href="../styles.css?v=9">
+  <script defer src="../search.js?v=18"></script>
+  <script defer src="../recipe-diagrams.js?v=2"></script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to documentation</a>
@@ -29,6 +30,7 @@
           <input id="search" type="search" placeholder="Try recipes or reload" aria-controls="results">
         </form>
         <div id="results" aria-live="polite" hidden></div>
+        <h2 class="nav-title">Wiki navigation</h2>
         <div id="sidebar"></div>
         <p><a href="../index.html">Script folders</a></p>
       </nav>
@@ -36,14 +38,20 @@
     <main id="content">
       <h1>Look up a recipe helper</h1>
       <p class="file-location">Folder <a href="../server/index.html"><code>kubejs/server_scripts/</code></a></p>
-      <p>Use <code>event.getRecipeFunction(typeId)</code> to retrieve a recipe helper by its full type ID, then call it with the recipe arguments.</p>
+      <p>Use <code>event.getRecipeFunction</code> to look up the helper used for the vanilla stone recipe. The script removes the existing entry and registers it again under the same vanilla recipe ID.</p>
       <pre><code>ServerEvents.recipes(event =&gt; {
+    const id = 'minecraft:stone'
+    event.remove({ id })
     const smelt = event.getRecipeFunction('minecraft:smelting')
-    smelt('minecraft:diamond_hoe', 'minecraft:gravel').id('example:looked_up_smelting')
+    smelt('minecraft:stone', 'minecraft:cobblestone').xp(0.1).cookingTime(200).id(id)
 })</code></pre>
-      <section class="effect"><h2>What it does</h2><p>Looks up the smelting helper by type ID and uses it to turn gravel into one diamond hoe.</p></section>
-      <footer>Block &amp; Byte · Tested KubeJS documentation</footer>
+      <section class="recipe-visuals"><h2>Recipe preview</h2>
+        <div data-recipe="stone"></div>
+      </section>
+      <section class="effect"><h2>What it does</h2><p>Smelts one cobblestone into one stone.</p></section>
+      <footer>Block &amp; Byte · <a href="../credits.html">Minecraft asset credits</a></footer>
     </main>
+    <div id="page-details" class="page-details" hidden></div>
   </div>
 </body>
 </html>

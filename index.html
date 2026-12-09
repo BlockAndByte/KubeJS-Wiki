@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Tested KubeJS script examples and runtime verification notes from Block &amp; Byte.">
   <title>KubeJS Wiki · Block &amp; Byte</title>
-  <link rel="stylesheet" href="styles.css?v=7">
-  <script defer src="search.js?v=9"></script>
+  <link rel="stylesheet" href="styles.css?v=9">
+  <script defer src="search.js?v=18"></script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to documentation</a>
@@ -29,6 +29,7 @@
           <input id="search" type="search" placeholder="Try recipes or reload" aria-controls="results">
         </form>
         <div id="results" aria-live="polite" hidden></div>
+        <h2 class="nav-title">Wiki navigation</h2>
         <div id="sidebar"></div>
         <p><a href="index.html">Script folders</a></p>
       </nav>
@@ -36,9 +37,19 @@
     <main id="content">
       <h1>KubeJS Wiki</h1>
 
-      <p class="intro">Start by choosing where your script belongs. Each function has its own page with a tested example and its result.</p><section><h2>Script folders</h2><table><thead><tr><th scope="col">Folder</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row"><a href="startup/index.html"><code>kubejs/startup_scripts/</code></a></th><td>Registers or modifies content during startup. The verified examples create an item and a ticking block entity.</td></tr><tr><th scope="row"><a href="server/index.html"><code>kubejs/server_scripts/</code></a></th><td>Runs server-side logic. The verified examples add crafting recipes and handle block entity ticks.</td></tr><tr><th scope="row"><a href="client/index.html"><code>kubejs/client_scripts/</code></a></th><td>Runs on the Minecraft client. The verified example writes a message to the client log.</td></tr></tbody></table></section><p><a href="verification/index.html">Verify a change in Minecraft</a></p>
-      <footer>Block &amp; Byte · Tested KubeJS documentation</footer>
+      <p class="intro">Verified KubeJS examples for Minecraft 26.1.2 on NeoForge.</p>
+      <section class="browse-section">
+        <h2>Browse the wiki</h2>
+        <ul class="topic-list">
+          <li><a href="startup/index.html"><strong>Startup scripts</strong><code>kubejs/startup_scripts/</code><span>Register items and blocks, or change item properties.</span></a></li>
+          <li><a href="server/index.html"><strong>Server scripts</strong><code>kubejs/server_scripts/</code><span>Add or change recipes, edit tags, and handle block entity ticks.</span></a></li>
+          <li><a href="client/index.html"><strong>Client scripts</strong><code>kubejs/client_scripts/</code><span>Run scripts on the client and write to its log.</span></a></li>
+          <li><a href="verification/index.html"><strong>Verification tools</strong><span>Check the running game through the local web API or run headless GameTests.</span></a></li>
+        </ul>
+      </section>
+      <footer>Block &amp; Byte · <a href="credits.html">Minecraft asset credits</a></footer>
     </main>
+    <div id="page-details" class="page-details" hidden></div>
   </div>
 </body>
 </html>

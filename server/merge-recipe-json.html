@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tested KubeJS script examples and runtime verification notes from Block &amp; Byte.">
+  <title>Merge recipe JSON · Block &amp; Byte</title>
+  <link rel="stylesheet" href="../styles.css?v=9">
+  <script defer src="../search.js?v=18"></script>
+  <script defer src="../recipe-diagrams.js?v=2"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to documentation</a>
+  <header class="site-header">
+    <a class="brand" href="../index.html"><span>Block &amp; Byte</span> <strong>KubeJS Wiki</strong></a>
+    <a href="https://github.com/BlockAndByte/KubeJS-Wiki">GitHub repository</a>
+  </header>
+  <div class="layout" id="top">
+    <aside>
+      <nav aria-label="Documentation">
+        <div class="version-picker">
+          <label for="version">Version</label>
+          <select id="version" name="version" aria-describedby="version-stack">
+            <option value="26.1.2-8.0.8" selected>KubeJS 26.1.2-8.0.8</option>
+          </select>
+          <p id="version-stack">Minecraft 26.1.2 · NeoForge 26.1.2.130 · Rhino 2101.2.8-build.91</p>
+        </div>
+        <form role="search" id="search-form">
+          <label for="search">Search this wiki</label>
+          <input id="search" type="search" placeholder="Try recipes or reload" aria-controls="results">
+        </form>
+        <div id="results" aria-live="polite" hidden></div>
+        <h2 class="nav-title">Wiki navigation</h2>
+        <div id="sidebar"></div>
+        <p><a href="../index.html">Script folders</a></p>
+      </nav>
+    </aside>
+    <main id="content">
+      <h1>Merge recipe JSON</h1>
+      <p class="file-location">Folder <a href="index.html"><code>kubejs/server_scripts/</code></a></p>
+      <p>Use <code>recipe.merge(fields)</code> to replace top-level fields in the recipe JSON. The keys must match the recipe serializer. This example targets the furnace recipe by its exact ID.</p>
+      <pre><code>ServerEvents.recipes(event =&gt; {
+    event.forEachRecipe({ id: 'minecraft:dried_kelp_from_smelting' }, recipe =&gt; {
+        recipe.merge({ cookingtime: 80, experience: 0.5 })
+    })
+})</code></pre>
+      <section class="recipe-visuals"><h2>Recipe preview</h2>
+        <div data-recipe="merge-recipe-json"></div>
+      </section>
+      <section class="effect"><h2>What it does</h2><p>The vanilla furnace recipe still turns kelp into one dried kelp. Cooking takes 80 ticks and awards 0.5 experience.</p></section>
+      <footer>Block &amp; Byte · <a href="../credits.html">Minecraft asset credits</a></footer>
+    </main>
+    <div id="page-details" class="page-details" hidden></div>
+  </div>
+</body>
+</html>

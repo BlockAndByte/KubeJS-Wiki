@@ -1,0 +1,643 @@
+{
+  "diamond_pickaxe": {
+    "name": "Diamond pickaxe",
+    "station": "Crafting table",
+    "kind": "crafting_shaped",
+    "slots": [
+      {
+        "sprite": "diamond",
+        "name": "Diamond",
+        "tag": "minecraft:diamond_tool_materials"
+      },
+      {
+        "sprite": "diamond",
+        "name": "Diamond",
+        "tag": "minecraft:diamond_tool_materials"
+      },
+      {
+        "sprite": "diamond",
+        "name": "Diamond",
+        "tag": "minecraft:diamond_tool_materials"
+      },
+      null,
+      {
+        "sprite": "stick",
+        "name": "Stick",
+        "tag": null
+      },
+      null,
+      null,
+      {
+        "sprite": "stick",
+        "name": "Stick",
+        "tag": null
+      },
+      null
+    ],
+    "result": {
+      "sprite": "diamond_pickaxe",
+      "name": "Diamond pickaxe",
+      "tag": null,
+      "count": 1
+    },
+    "ticks": null,
+    "experience": null
+  },
+  "diamond_chestplate": {
+    "name": "Diamond chestplate",
+    "station": "Crafting table",
+    "kind": "crafting_shaped",
+    "slots": [
+      {
+        "sprite": "diamond",
+        "name": "Diamond",
+        "tag": null
+      },
+      null,
+      {
+        "sprite": "diamond",
+        "name": "Diamond",
+        "tag": null
+      },
+      {
+        "sprite": "diamond",
+        "name": "Diamond",
+        "tag": null
+      },
+      {
+        "sprite": "diamond",
+        "name": "Diamond",
+        "tag": null
+      },
+      {
+        "sprite": "diamond",
+        "name": "Diamond",
+        "tag": null
+      },
+      {
+        "sprite": "diamond",
+        "name": "Diamond",
+        "tag": null
+      },
+      {
+        "sprite": "diamond",
+        "name": "Diamond",
+        "tag": null
+      },
+      {
+        "sprite": "diamond",
+        "name": "Diamond",
+        "tag": null
+      }
+    ],
+    "result": {
+      "sprite": "diamond_chestplate",
+      "name": "Diamond chestplate",
+      "tag": null,
+      "count": 1
+    },
+    "ticks": null,
+    "experience": null
+  },
+  "birch_planks": {
+    "name": "Birch planks",
+    "station": "Crafting table",
+    "kind": "crafting_shapeless",
+    "slots": [
+      {
+        "sprite": "birch_log",
+        "name": "Birch log",
+        "tag": "minecraft:birch_logs"
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "result": {
+      "sprite": "birch_planks",
+      "name": "Birch planks",
+      "tag": null,
+      "count": 4
+    },
+    "ticks": null,
+    "experience": null
+  },
+  "oak_planks": {
+    "name": "Oak planks",
+    "station": "Crafting table",
+    "kind": "crafting_shapeless",
+    "slots": [
+      {
+        "sprite": "oak_log",
+        "name": "Oak log",
+        "tag": "minecraft:oak_logs"
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "result": {
+      "sprite": "oak_planks",
+      "name": "Oak planks",
+      "tag": null,
+      "count": 4
+    },
+    "ticks": null,
+    "experience": null
+  },
+  "glass": {
+    "name": "Glass",
+    "station": "Furnace",
+    "kind": "smelting",
+    "slots": [
+      {
+        "sprite": "sand",
+        "name": "Sand",
+        "tag": "minecraft:smelts_to_glass"
+      }
+    ],
+    "result": {
+      "sprite": "glass",
+      "name": "Glass",
+      "tag": null,
+      "count": 1
+    },
+    "ticks": 200,
+    "experience": 0.1
+  },
+  "iron_ingot_from_blasting_raw_iron": {
+    "name": "Iron ingot",
+    "station": "Blast furnace",
+    "kind": "blasting",
+    "slots": [
+      {
+        "sprite": "raw_iron",
+        "name": "Raw iron",
+        "tag": null
+      }
+    ],
+    "result": {
+      "sprite": "iron_ingot",
+      "name": "Iron ingot",
+      "tag": null,
+      "count": 1
+    },
+    "ticks": 100,
+    "experience": 0.7
+  },
+  "baked_potato_from_smoking": {
+    "name": "Baked potato",
+    "station": "Smoker",
+    "kind": "smoking",
+    "slots": [
+      {
+        "sprite": "potato",
+        "name": "Potato",
+        "tag": null
+      }
+    ],
+    "result": {
+      "sprite": "baked_potato",
+      "name": "Baked potato",
+      "tag": null,
+      "count": 1
+    },
+    "ticks": 100,
+    "experience": 0.35
+  },
+  "baked_potato_from_campfire_cooking": {
+    "name": "Baked potato",
+    "station": "Campfire",
+    "kind": "campfire_cooking",
+    "slots": [
+      {
+        "sprite": "potato",
+        "name": "Potato",
+        "tag": null
+      }
+    ],
+    "result": {
+      "sprite": "baked_potato",
+      "name": "Baked potato",
+      "tag": null,
+      "count": 1
+    },
+    "ticks": 600,
+    "experience": 0.35
+  },
+  "stone_bricks_from_stone_stonecutting": {
+    "name": "Stone bricks",
+    "station": "Stonecutter",
+    "kind": "stonecutting",
+    "slots": [
+      {
+        "sprite": "stone",
+        "name": "Stone",
+        "tag": null
+      }
+    ],
+    "result": {
+      "sprite": "stone_bricks",
+      "name": "Stone bricks",
+      "tag": null,
+      "count": 1
+    },
+    "ticks": null,
+    "experience": null
+  },
+  "netherite_hoe_smithing": {
+    "name": "Netherite hoe",
+    "station": "Smithing table",
+    "kind": "smithing_transform",
+    "slots": [
+      {
+        "sprite": "netherite_upgrade_smithing_template",
+        "name": "Netherite upgrade smithing template",
+        "tag": null,
+        "role": "Template"
+      },
+      {
+        "sprite": "diamond_hoe",
+        "name": "Diamond hoe",
+        "tag": null,
+        "role": "Base"
+      },
+      {
+        "sprite": "netherite_ingot",
+        "name": "Netherite ingot",
+        "tag": "minecraft:netherite_tool_materials",
+        "role": "Addition"
+      }
+    ],
+    "result": {
+      "sprite": "netherite_hoe",
+      "name": "Netherite hoe",
+      "tag": null,
+      "count": 1
+    },
+    "ticks": null,
+    "experience": null
+  },
+  "green_dye": {
+    "name": "Green dye",
+    "station": "Furnace",
+    "kind": "smelting",
+    "slots": [
+      {
+        "sprite": "cactus",
+        "name": "Cactus",
+        "tag": null
+      }
+    ],
+    "result": {
+      "sprite": "green_dye",
+      "name": "Green dye",
+      "tag": null,
+      "count": 1
+    },
+    "ticks": 200,
+    "experience": 1.0
+  },
+  "smooth_stone": {
+    "name": "Smooth stone",
+    "station": "Furnace",
+    "kind": "smelting",
+    "slots": [
+      {
+        "sprite": "stone",
+        "name": "Stone",
+        "tag": null
+      }
+    ],
+    "result": {
+      "sprite": "smooth_stone",
+      "name": "Smooth stone",
+      "tag": null,
+      "count": 1
+    },
+    "ticks": 200,
+    "experience": 0.1
+  },
+  "stone": {
+    "name": "Stone",
+    "station": "Furnace",
+    "kind": "smelting",
+    "slots": [
+      {
+        "sprite": "cobblestone",
+        "name": "Cobblestone",
+        "tag": null
+      }
+    ],
+    "result": {
+      "sprite": "stone",
+      "name": "Stone",
+      "tag": null,
+      "count": 1
+    },
+    "ticks": 200,
+    "experience": 0.1
+  },
+  "iron_ingot_from_smelting_raw_iron": {
+    "name": "Iron ingot",
+    "station": "Furnace",
+    "kind": "smelting",
+    "slots": [
+      {
+        "sprite": "raw_iron",
+        "name": "Raw iron",
+        "tag": null
+      }
+    ],
+    "result": {
+      "sprite": "iron_ingot",
+      "name": "Iron ingot",
+      "tag": null,
+      "count": 1
+    },
+    "ticks": 200,
+    "experience": 0.7
+  },
+  "gold_ingot_from_smelting_raw_gold": {
+    "name": "Gold ingot",
+    "station": "Furnace",
+    "kind": "smelting",
+    "slots": [
+      {
+        "sprite": "raw_gold",
+        "name": "Raw gold",
+        "tag": null
+      }
+    ],
+    "result": {
+      "sprite": "gold_ingot",
+      "name": "Gold ingot",
+      "tag": null,
+      "count": 1
+    },
+    "ticks": 200,
+    "experience": 1.0
+  },
+  "paper_bamboo": {
+    "name": "Paper with bamboo",
+    "station": "Crafting table",
+    "kind": "crafting_shaped",
+    "slots": [
+      {
+        "sprite": "bamboo",
+        "name": "Bamboo",
+        "tag": null
+      },
+      {
+        "sprite": "bamboo",
+        "name": "Bamboo",
+        "tag": null
+      },
+      {
+        "sprite": "bamboo",
+        "name": "Bamboo",
+        "tag": null
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "result": {
+      "sprite": "paper",
+      "name": "Paper",
+      "tag": null,
+      "count": 3
+    },
+    "ticks": null,
+    "experience": null
+  },
+  "wooden_pickaxe_diamond_hoe": {
+    "name": "Pickaxe pattern with diamond hoe output",
+    "station": "Crafting table",
+    "kind": "crafting_shaped",
+    "slots": [
+      {
+        "sprite": "oak_planks",
+        "name": "Oak planks",
+        "tag": "minecraft:wooden_tool_materials"
+      },
+      {
+        "sprite": "oak_planks",
+        "name": "Oak planks",
+        "tag": "minecraft:wooden_tool_materials"
+      },
+      {
+        "sprite": "oak_planks",
+        "name": "Oak planks",
+        "tag": "minecraft:wooden_tool_materials"
+      },
+      null,
+      {
+        "sprite": "stick",
+        "name": "Stick",
+        "tag": null
+      },
+      null,
+      null,
+      {
+        "sprite": "stick",
+        "name": "Stick",
+        "tag": null
+      },
+      null
+    ],
+    "result": {
+      "sprite": "diamond_hoe",
+      "name": "Diamond hoe",
+      "tag": null,
+      "count": 1
+    },
+    "ticks": null,
+    "experience": null
+  },
+  "mushroom_stew": {
+    "name": "Mushroom stew",
+    "station": "Crafting table",
+    "kind": "crafting_shapeless",
+    "slots": [
+      {
+        "sprite": "brown_mushroom",
+        "name": "Brown mushroom",
+        "tag": null
+      },
+      {
+        "sprite": "red_mushroom",
+        "name": "Red mushroom",
+        "tag": null
+      },
+      {
+        "sprite": "bowl",
+        "name": "Bowl",
+        "tag": null
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "result": {
+      "sprite": "mushroom_stew",
+      "name": "Mushroom stew",
+      "tag": null,
+      "count": 1
+    },
+    "ticks": null,
+    "experience": null
+  },
+  "cake_bucket_remainder": {
+    "name": "Cake",
+    "station": "Crafting table",
+    "kind": "crafting_shaped",
+    "slots": [
+      {
+        "sprite": "milk_bucket",
+        "name": "Milk bucket",
+        "tag": null
+      },
+      {
+        "sprite": "milk_bucket",
+        "name": "Milk bucket",
+        "tag": null
+      },
+      {
+        "sprite": "milk_bucket",
+        "name": "Milk bucket",
+        "tag": null
+      },
+      {
+        "sprite": "sugar",
+        "name": "Sugar",
+        "tag": null
+      },
+      {
+        "sprite": "egg",
+        "name": "Egg",
+        "tag": "minecraft:eggs"
+      },
+      {
+        "sprite": "sugar",
+        "name": "Sugar",
+        "tag": null
+      },
+      {
+        "sprite": "wheat",
+        "name": "Wheat",
+        "tag": null
+      },
+      {
+        "sprite": "wheat",
+        "name": "Wheat",
+        "tag": null
+      },
+      {
+        "sprite": "wheat",
+        "name": "Wheat",
+        "tag": null
+      }
+    ],
+    "result": {
+      "sprite": "cake",
+      "name": "Cake",
+      "tag": null,
+      "count": 1
+    },
+    "ticks": null,
+    "experience": null
+  },
+  "double_mushroom_stew": {
+    "name": "Mushroom stew",
+    "station": "Crafting table",
+    "kind": "crafting_shapeless",
+    "slots": [
+      {
+        "sprite": "brown_mushroom",
+        "name": "Brown mushroom",
+        "tag": null
+      },
+      {
+        "sprite": "red_mushroom",
+        "name": "Red mushroom",
+        "tag": null
+      },
+      {
+        "sprite": "bowl",
+        "name": "Bowl",
+        "tag": null
+      },
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "result": {
+      "sprite": "mushroom_stew",
+      "name": "Mushroom stew",
+      "tag": null,
+      "count": 2
+    },
+    "ticks": null,
+    "experience": null
+  },
+  "set-a-recipe-field": {
+    "name": "Baked potato",
+    "station": "Furnace",
+    "kind": "smelting",
+    "slots": [
+      {
+        "sprite": "potato",
+        "name": "Potato",
+        "tag": null
+      }
+    ],
+    "result": {
+      "sprite": "baked_potato",
+      "name": "Baked potato",
+      "tag": null,
+      "count": 1
+    },
+    "ticks": 100,
+    "experience": 0.35
+  },
+  "merge-recipe-json": {
+    "name": "Dried kelp",
+    "station": "Furnace",
+    "kind": "smelting",
+    "slots": [
+      {
+        "sprite": "kelp",
+        "name": "Kelp",
+        "tag": null
+      }
+    ],
+    "result": {
+      "sprite": "dried_kelp",
+      "name": "Dried kelp",
+      "tag": null,
+      "count": 1
+    },
+    "ticks": 80,
+    "experience": 0.5
+  }
+}

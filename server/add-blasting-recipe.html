@@ -5,8 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Tested KubeJS script examples and runtime verification notes from Block &amp; Byte.">
   <title>Add a blasting recipe · Block &amp; Byte</title>
-  <link rel="stylesheet" href="../styles.css?v=7">
-  <script defer src="../search.js?v=9"></script>
+  <link rel="stylesheet" href="../styles.css?v=9">
+  <script defer src="../search.js?v=18"></script>
+  <script defer src="../recipe-diagrams.js?v=2"></script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to documentation</a>
@@ -29,6 +30,7 @@
           <input id="search" type="search" placeholder="Try recipes or reload" aria-controls="results">
         </form>
         <div id="results" aria-live="polite" hidden></div>
+        <h2 class="nav-title">Wiki navigation</h2>
         <div id="sidebar"></div>
         <p><a href="../index.html">Script folders</a></p>
       </nav>
@@ -36,13 +38,19 @@
     <main id="content">
       <h1>Add a blasting recipe</h1>
       <p class="file-location">Folder <a href="../server/index.html"><code>kubejs/server_scripts/</code></a></p>
-      <p>Use <code>event.blasting</code>. Add a blast furnace recipe by passing the output first and the ingredient second.</p>
+      <p>Use <code>event.blasting</code> with the vanilla raw iron recipe. The script removes the existing entry and registers it again under the same vanilla recipe ID.</p>
       <pre><code>ServerEvents.recipes(event =&gt; {
-    event.blasting('minecraft:diamond_hoe', 'minecraft:stick').id('example:blast_stick')
+    const id = 'minecraft:iron_ingot_from_blasting_raw_iron'
+    event.remove({ id })
+    event.blasting('minecraft:iron_ingot', 'minecraft:raw_iron').xp(0.7).cookingTime(100).id(id)
 })</code></pre>
-      <section class="effect"><h2>What it does</h2><p>Adds a blast furnace recipe that turns a stick into one diamond hoe.</p></section>
-      <footer>Block &amp; Byte · Tested KubeJS documentation</footer>
+      <section class="recipe-visuals"><h2>Recipe preview</h2>
+        <div data-recipe="iron_ingot_from_blasting_raw_iron"></div>
+      </section>
+      <section class="effect"><h2>What it does</h2><p>Processes raw iron in a blast furnace for 100 ticks and produces one iron ingot.</p></section>
+      <footer>Block &amp; Byte · <a href="../credits.html">Minecraft asset credits</a></footer>
     </main>
+    <div id="page-details" class="page-details" hidden></div>
   </div>
 </body>
 </html>

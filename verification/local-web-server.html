@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tested KubeJS script examples and runtime verification notes from Block &amp; Byte.">
+  <title>Use the KubeJS local web server · Block &amp; Byte</title>
+  <link rel="stylesheet" href="../styles.css?v=9">
+  <script defer src="../search.js?v=18"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to documentation</a>
+  <header class="site-header">
+    <a class="brand" href="../index.html"><span>Block &amp; Byte</span> <strong>KubeJS Wiki</strong></a>
+    <a href="https://github.com/BlockAndByte/KubeJS-Wiki">GitHub repository</a>
+  </header>
+  <div class="layout" id="top">
+    <aside>
+      <nav aria-label="Documentation">
+        <div class="version-picker">
+          <label for="version">Version</label>
+          <select id="version" name="version" aria-describedby="version-stack">
+            <option value="26.1.2-8.0.8" selected>KubeJS 26.1.2-8.0.8</option>
+          </select>
+          <p id="version-stack">Minecraft 26.1.2 · NeoForge 26.1.2.130 · Rhino 2101.2.8-build.91</p>
+        </div>
+        <form role="search" id="search-form">
+          <label for="search">Search this wiki</label>
+          <input id="search" type="search" placeholder="Try recipes or reload" aria-controls="results">
+        </form>
+        <div id="results" aria-live="polite" hidden></div>
+        <h2 class="nav-title">Wiki navigation</h2>
+        <div id="sidebar"></div>
+        <p><a href="../index.html">Script folders</a></p>
+      </nav>
+    </aside>
+    <main id="content">
+      <h1>Use the KubeJS local web server</h1>
+      <p class="file-location"><a href="../verification/index.html">Verification tools</a></p>
+      <p>KubeJS exposes registry IDs, resolved tags, script diagnostics, and a server reload request over local HTTP.</p>
+<section><h2>Set up the connection</h2><ol>
+<li>Open the instance's <code>minecraft</code> directory and check <code>kubejs/config/web_server.json</code>. Leave <code>public_address</code> blank to bind to localhost. Keep the configured <code>auth</code> token private.</li>
+<li>Launch the game. Find the current address in the <code>Started the local web server</code> line in <code>logs/latest.log</code>. The server may pick another port when its preferred port is busy.</li>
+<li>Load a world, then run this PowerShell example from the instance's <code>minecraft</code> directory.</li>
+</ol><pre><code>$root = (Get-Location).Path
+$config = Get-Content (Join-Path $root 'kubejs/config/web_server.json') -Raw | ConvertFrom-Json
+$log = Join-Path $root 'logs/latest.log'
+$launch = Select-String -LiteralPath $log -Pattern 'Started the local web server at http://localhost:(\d+)' | Select-Object -Last 1
+if (-not $config.enabled -or -not $config.auth -or -not $launch) {
+    throw 'Launch the instance with the authenticated KubeJS web server enabled.'
+}
+$port = $launch.Matches[0].Groups[1].Value
+$base = "http://127.0.0.1:$port"
+$headers = @{ Authorization = "Bearer $($config.auth)" }
+Invoke-RestMethod "$base/api/registries/minecraft/item/keys"
+Invoke-RestMethod "$base/api/console/server/errors" -Headers $headers</code></pre></section>
+<section><h2>Reload server resources</h2><p>Use the same PowerShell session after the setup above. Wait for resource and recipe reload completion in <code>logs/latest.log</code> before checking script errors.</p><pre><code>Invoke-WebRequest "$base/api/reload/server" -Method Post -Headers $headers</code></pre>
+<p>Once the log confirms completion, check the errors:</p>
+<pre><code>Invoke-RestMethod "$base/api/console/server/errors" -Headers $headers</code></pre>
+<p>The endpoint invokes the fixed Minecraft <code>/reload</code> command.</p></section><section class="effect"><h2>What it does</h2><p>Reads the running instance over localhost. The root page lists the endpoints registered by the installed build.</p></section>
+<section class="live-result"><h2>Live test result</h2><p>KubeAI returned the item registry and planks tag with HTTP 200. The authenticated reload returned HTTP 204. The game log confirmed completion, and the authenticated error endpoint returned an empty array.</p></section>
+<p>See also <a href="list-items.html">list registered items</a>, <a href="check-tag.html">read a tag</a>, <a href="read-errors.html">read server errors</a>, and <a href="reload-server.html">reload server resources</a>.</p>
+      <footer>Block &amp; Byte · <a href="../credits.html">Minecraft asset credits</a></footer>
+    </main>
+    <div id="page-details" class="page-details" hidden></div>
+  </div>
+</body>
+</html>

@@ -5,8 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Tested KubeJS script examples and runtime verification notes from Block &amp; Byte.">
   <title>Set cooking time · Block &amp; Byte</title>
-  <link rel="stylesheet" href="../styles.css?v=7">
-  <script defer src="../search.js?v=9"></script>
+  <link rel="stylesheet" href="../styles.css?v=9">
+  <script defer src="../search.js?v=18"></script>
+  <script defer src="../recipe-diagrams.js?v=2"></script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to documentation</a>
@@ -29,6 +30,7 @@
           <input id="search" type="search" placeholder="Try recipes or reload" aria-controls="results">
         </form>
         <div id="results" aria-live="polite" hidden></div>
+        <h2 class="nav-title">Wiki navigation</h2>
         <div id="sidebar"></div>
         <p><a href="../index.html">Script folders</a></p>
       </nav>
@@ -36,14 +38,19 @@
     <main id="content">
       <h1>Set cooking time</h1>
       <p class="file-location">Folder <a href="../server/index.html"><code>kubejs/server_scripts/</code></a></p>
-      <p>Chain <code>.cookingTime(ticks)</code> on the cooking recipe to set its duration in ticks.</p>
+      <p>Use <code>.cookingTime(200)</code> to set the vanilla raw gold furnace recipe’s duration. The script removes the existing entry and registers it again under the same vanilla recipe ID.</p>
       <pre><code>ServerEvents.recipes(event =&gt; {
-    event.smelting('minecraft:diamond_hoe', 'minecraft:clay_ball').xp(0.5).cookingTime(80)
-        .id('example:cooking_time')
+    const id = 'minecraft:gold_ingot_from_smelting_raw_gold'
+    event.remove({ id })
+    event.smelting('minecraft:gold_ingot', 'minecraft:raw_gold').xp(1.0).cookingTime(200).id(id)
 })</code></pre>
-      <section class="effect"><h2>What it does</h2><p>Sets the recipe duration to 80 ticks for smelting a clay ball into one diamond hoe.</p></section>
-      <footer>Block &amp; Byte · Tested KubeJS documentation</footer>
+      <section class="recipe-visuals"><h2>Recipe preview</h2>
+        <div data-recipe="gold_ingot_from_smelting_raw_gold"></div>
+      </section>
+      <section class="effect"><h2>What it does</h2><p>Smelts raw gold into a gold ingot in 200 ticks.</p></section>
+      <footer>Block &amp; Byte · <a href="../credits.html">Minecraft asset credits</a></footer>
     </main>
+    <div id="page-details" class="page-details" hidden></div>
   </div>
 </body>
 </html>

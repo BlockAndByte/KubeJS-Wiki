@@ -5,8 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Tested KubeJS script examples and runtime verification notes from Block &amp; Byte.">
   <title>Add a shapeless recipe · Block &amp; Byte</title>
-  <link rel="stylesheet" href="../styles.css?v=7">
-  <script defer src="../search.js?v=9"></script>
+  <link rel="stylesheet" href="../styles.css?v=9">
+  <script defer src="../search.js?v=18"></script>
+  <script defer src="../recipe-diagrams.js?v=2"></script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to documentation</a>
@@ -29,6 +30,7 @@
           <input id="search" type="search" placeholder="Try recipes or reload" aria-controls="results">
         </form>
         <div id="results" aria-live="polite" hidden></div>
+        <h2 class="nav-title">Wiki navigation</h2>
         <div id="sidebar"></div>
         <p><a href="../index.html">Script folders</a></p>
       </nav>
@@ -36,14 +38,43 @@
     <main id="content">
       <h1>Add a shapeless recipe</h1>
       <p class="file-location">Folder <a href="../server/index.html"><code>kubejs/server_scripts/</code></a></p>
-      <p>Put this in a server script. <code>event.shapeless</code> takes the output and ingredients, while <code>.id()</code> gives the recipe a stable ID.</p>
-        <pre><code>ServerEvents.recipes(event =&gt; {
-    event.shapeless('minecraft:diamond_hoe', ['minecraft:stick'])
-        .id('example:stick_to_diamond_hoe')
+      <p>Use <code>event.shapeless</code> to recreate two vanilla recipes. Birch planks use one ingredient slot. Mushroom stew uses three separate slots, which can be arranged in any order. Each script preserves the original recipe ID.</p>
+      <h2>Birch planks</h2>
+      <pre><code>ServerEvents.recipes(event =&gt; {
+    const id = 'minecraft:birch_planks'
+    event.remove({ id })
+    event.shapeless('4x minecraft:birch_planks', ['#minecraft:birch_logs']).group('planks').id(id)
 })</code></pre>
-      <section class="effect"><h2>What it does</h2><p>Crafts one diamond hoe from a stick placed anywhere in the crafting grid.</p></section>
-      <footer>Block &amp; Byte · Tested KubeJS documentation</footer>
+      <section class="recipe-visuals"><h3>Recipe preview</h3>
+        <div data-recipe="birch_planks"></div>
+      </section>
+      <section class="effect"><h3>What it does</h3><p>Crafts four birch planks from any item in the birch logs tag.</p></section>
+      <h2>Mushroom stew</h2>
+      <pre><code>ServerEvents.recipes(event =&gt; {
+    const id = 'minecraft:mushroom_stew'
+    event.remove({ id })
+    event.shapeless('minecraft:mushroom_stew', [
+        'minecraft:brown_mushroom',
+        'minecraft:red_mushroom',
+        'minecraft:bowl'
+    ]).id(id)
+})</code></pre>
+      <section class="recipe-visuals"><h3>Recipe preview</h3>
+        <div data-recipe="mushroom_stew"></div>
+      </section>
+      <section class="effect"><h3>What it does</h3><p>Crafts one mushroom stew from one brown mushroom, one red mushroom, and one bowl.</p></section>
+      <h2>Change what crafting produces or leaves behind</h2>
+      <ul>
+        <li><a href="return-an-item-from-crafting.html">Return an item</a></li>
+        <li><a href="keep-a-crafting-ingredient.html">Keep an ingredient</a></li>
+        <li><a href="consume-a-crafting-ingredient.html">Consume an ingredient</a></li>
+        <li><a href="damage-a-crafting-ingredient.html">Damage a tool</a></li>
+        <li><a href="modify-a-crafting-result.html">Modify a crafting result</a></li>
+        <li><a href="customize-a-crafting-remainder.html">Customize a crafting remainder</a></li>
+      </ul>
+      <footer>Block &amp; Byte · <a href="../credits.html">Minecraft asset credits</a></footer>
     </main>
+    <div id="page-details" class="page-details" hidden></div>
   </div>
 </body>
 </html>

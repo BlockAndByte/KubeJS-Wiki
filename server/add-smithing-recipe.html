@@ -5,8 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Tested KubeJS script examples and runtime verification notes from Block &amp; Byte.">
   <title>Add a smithing transform · Block &amp; Byte</title>
-  <link rel="stylesheet" href="../styles.css?v=7">
-  <script defer src="../search.js?v=9"></script>
+  <link rel="stylesheet" href="../styles.css?v=9">
+  <script defer src="../search.js?v=18"></script>
+  <script defer src="../recipe-diagrams.js?v=2"></script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to documentation</a>
@@ -29,6 +30,7 @@
           <input id="search" type="search" placeholder="Try recipes or reload" aria-controls="results">
         </form>
         <div id="results" aria-live="polite" hidden></div>
+        <h2 class="nav-title">Wiki navigation</h2>
         <div id="sidebar"></div>
         <p><a href="../index.html">Script folders</a></p>
       </nav>
@@ -36,16 +38,20 @@
     <main id="content">
       <h1>Add a smithing transform</h1>
       <p class="file-location">Folder <a href="../server/index.html"><code>kubejs/server_scripts/</code></a></p>
-      <p>Use <code>event.smithing(output, template, base, addition)</code> to specify a template. The three-argument form <code>event.smithing(output, base, addition)</code> uses the netherite upgrade template.</p>
+      <p>Use <code>event.smithing</code> with the vanilla netherite hoe upgrade. The script removes the existing entry and registers it again under the same vanilla recipe ID.</p>
       <pre><code>ServerEvents.recipes(event =&gt; {
-    event.smithing('minecraft:diamond_hoe', 'minecraft:netherite_upgrade_smithing_template',
-        'minecraft:diamond_pickaxe', 'minecraft:netherite_ingot').id('example:smith_explicit')
-    event.smithing('minecraft:diamond_hoe', 'minecraft:diamond_axe', 'minecraft:netherite_ingot')
-        .id('example:smith_default')
+    const id = 'minecraft:netherite_hoe_smithing'
+    event.remove({ id })
+    event.smithing('minecraft:netherite_hoe', 'minecraft:netherite_upgrade_smithing_template',
+        'minecraft:diamond_hoe', '#minecraft:netherite_tool_materials').id(id)
 })</code></pre>
-      <section class="effect"><h2>What it does</h2><p>Adds two smithing recipes that turn a diamond pickaxe or diamond axe into one diamond hoe with a netherite ingot and the netherite upgrade template. Both recipes use the netherite upgrade template.</p></section>
-      <footer>Block &amp; Byte · Tested KubeJS documentation</footer>
+      <section class="recipe-visuals"><h2>Recipe preview</h2>
+        <div data-recipe="netherite_hoe_smithing"></div>
+      </section>
+      <section class="effect"><h2>What it does</h2><p>Upgrades a diamond hoe to a netherite hoe using the vanilla template and upgrade material.</p></section>
+      <footer>Block &amp; Byte · <a href="../credits.html">Minecraft asset credits</a></footer>
     </main>
+    <div id="page-details" class="page-details" hidden></div>
   </div>
 </body>
 </html>
