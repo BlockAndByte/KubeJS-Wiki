@@ -6,7 +6,7 @@
   <meta name="description" content="Tested KubeJS script examples and runtime verification notes from Block &amp; Byte.">
   <title>Handle a block entity tick · Block &amp; Byte</title>
   <link rel="stylesheet" href="../styles.css?v=4">
-  <script defer src="../search.js?v=4"></script>
+  <script defer src="../search.js?v=5"></script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to documentation</a>
@@ -37,10 +37,10 @@
       <h1>Handle a block entity tick</h1>
       <p class="file-location">Folder <a href="../server/index.html"><code>kubejs/server_scripts/</code></a></p>
       <p>First <a href="../startup/register-block-entity.html">register the ticking block entity</a>.</p><p>Listen for the same block ID in a server script. The verified callback reads the event's block and entity, then writes a boolean marker to its data.</p>
-        <pre><code>BlockEvents.blockEntityTick('kjs_audit:be_probe_01', event =&gt; {
-    event.getBlock().getEntity().data.putBoolean('kubeai_callback_seen', true)
+        <pre><code>BlockEvents.blockEntityTick('example:ticking_block', event =&gt; {
+    event.getBlock().getEntity().data.putBoolean('callback_seen', true)
 })</code></pre>
-        <p class="check"><strong>GameTest and negative control:</strong> the block entity advanced its cycle and the callback set the marker. Removing the listener left the ticker active and failed the marker assertion.</p>
+        <section class="issues"><h2>Issues</h2><p>The block entity can tick without the listener. Removing the listener left the ticker running and prevented the callback from setting its marker.</p></section>
       <footer>Block &amp; Byte · Tested KubeJS documentation</footer>
     </main>
   </div>

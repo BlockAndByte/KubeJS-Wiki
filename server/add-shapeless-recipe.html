@@ -6,7 +6,7 @@
   <meta name="description" content="Tested KubeJS script examples and runtime verification notes from Block &amp; Byte.">
   <title>Add a shapeless recipe · Block &amp; Byte</title>
   <link rel="stylesheet" href="../styles.css?v=4">
-  <script defer src="../search.js?v=4"></script>
+  <script defer src="../search.js?v=5"></script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to documentation</a>
@@ -36,12 +36,11 @@
     <main id="content">
       <h1>Add a shapeless recipe</h1>
       <p class="file-location">Folder <a href="../server/index.html"><code>kubejs/server_scripts/</code></a></p>
-      <p>Put this in a server script. <a href="../startup/add-item.html">Register the token in a startup script</a> first. <code>event.shapeless</code> takes the output and ingredients, while <code>.id()</code> gives the recipe a stable ID.</p>
+      <p>Put this in a server script. <code>event.shapeless</code> takes the output and ingredients, while <code>.id()</code> gives the recipe a stable ID.</p>
         <pre><code>ServerEvents.recipes(event =&gt; {
-    event.shapeless('kubejs:gametest_token', ['minecraft:stick'])
-        .id('kubeai_test:craft_token')
+    event.shapeless('minecraft:paper', ['minecraft:stick'])
+        .id('example:stick_to_paper')
 })</code></pre>
-        <p class="check"><strong>GameTest:</strong> one stick matched the recipe and produced exactly one token.</p>
       <footer>Block &amp; Byte · Tested KubeJS documentation</footer>
     </main>
   </div>

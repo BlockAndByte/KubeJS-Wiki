@@ -6,7 +6,7 @@
   <meta name="description" content="Tested KubeJS script examples and runtime verification notes from Block &amp; Byte.">
   <title>Count matching recipes · Block &amp; Byte</title>
   <link rel="stylesheet" href="../styles.css?v=4">
-  <script defer src="../search.js?v=4"></script>
+  <script defer src="../search.js?v=5"></script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to documentation</a>
@@ -39,10 +39,9 @@
       <p><code>event.countRecipes(filter)</code> returns the number of recipes matched by the filter.</p>
       <pre><code>ServerEvents.recipes(event =&gt; {
     const count = event.countRecipes({ id: 'minecraft:glass' })
-    const missingCount = event.countRecipes({ id: 'kubeai_test:missing_recipe' })
+    const missingCount = event.countRecipes({ id: 'example:missing_recipe' })
 })</code></pre>
-      <p class="check"><strong>GameTest:</strong> The exact glass recipe ID matched once. The missing ID gave a count of zero.</p>
-      <p><a href="https://github.com/kube-mods/KubeJS/blob/a69cb26/src/main/java/dev/latvian/mods/kubejs/recipe/RecipesKubeEvent.java">KubeJS 26.1.2-8.0.8 source</a></p>
+      <section class="issues"><h2>Issues</h2><p>An unmatched ID returns <code>0</code>.</p></section>
       <footer>Block &amp; Byte · Tested KubeJS documentation</footer>
     </main>
   </div>

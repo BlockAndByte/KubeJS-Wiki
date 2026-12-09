@@ -2,193 +2,223 @@
   {
     "path": "startup/index.html",
     "title": "Startup scripts",
-    "text": "Put these scripts in kubejs/startup_scripts/ inside your Minecraft instance. Registers or modifies content during startup. The verified examples create an item and a ticking block entity. Verified functions Add an item Register a ticking block entity Change an item stack size",
+    "text": "Startup scripts Put these scripts in kubejs/startup_scripts/ inside your Minecraft instance. Registers or modifies content during startup. The verified examples create an item and a ticking block entity. Verified functions Add an item Register a ticking block entity Change an item stack size",
     "folder": "startup"
   },
   {
     "path": "server/index.html",
     "title": "Server scripts",
-    "text": "Put these scripts in kubejs/server_scripts/ inside your Minecraft instance. Runs server-side logic. The verified examples add crafting recipes and handle block entity ticks. Verified functions Add a shaped recipe Add a shapeless recipe Handle a block entity tick Remove a recipe Replace a recipe input Add items to a tag Remove an item from a tag Replace a recipe output Add a furnace smelting recipe Add a blasting recipe Add a smoking recipe Add a campfire cooking recipe Add a stonecutting recipe Add a recipe from JSON Check whether a recipe exists Count matching recipes Find matching recipe objects Find matching recipe IDs Run a callback for matching recipes",
+    "text": "Server scripts Put these scripts in kubejs/server_scripts/ inside your Minecraft instance. Runs server-side logic. The verified examples add crafting recipes and handle block entity ticks. Verified functions Add a shaped recipe Add a shapeless recipe Handle a block entity tick Remove a recipe Replace a recipe input Add items to a tag Remove an item from a tag Replace a recipe output Add a furnace smelting recipe Add a blasting recipe Add a smoking recipe Add a campfire cooking recipe Add a stonecutting recipe Add a recipe from JSON Check whether a recipe exists Count matching recipes Find matching recipe objects Find matching recipe IDs Run a callback for matching recipes Add a smithing transform Use a namespaced recipe helper Look up a recipe helper Set cooking experience Set cooking time",
     "folder": "server"
   },
   {
     "path": "client/index.html",
     "title": "Client scripts",
-    "text": "Put these scripts in kubejs/client_scripts/ inside your Minecraft instance. Runs on the Minecraft client. The verified example writes a message to the client log. Verified functions Log a client message",
+    "text": "Client scripts Put these scripts in kubejs/client_scripts/ inside your Minecraft instance. Runs on the Minecraft client. The verified example writes a message to the client log. Verified functions Log a client message",
     "folder": "client"
   },
   {
     "path": "startup/add-item.html",
     "title": "Add an item",
-    "text": "StartupEvents.registry('item', …) supplies a registration event. Call event.create with a namespaced ID in a startup script. StartupEvents.registry('item', event => { event.create('kubejs:gametest_token') }) GameTest: the item registry contained kubejs:gametest_token after startup.",
+    "text": "Add an item Folder kubejs/startup_scripts/ StartupEvents.registry('item', …) supplies a registration event. Call event.create with a namespaced ID in a startup script. StartupEvents.registry('item', event => { event.create('example:token') }) GameTest: the item appeared in the item registry under the ID supplied to event.create.",
     "folder": "startup"
   },
   {
     "path": "startup/register-block-entity.html",
     "title": "Register a ticking block entity",
-    "text": "Register a block entity in a startup script. The fixture enables server ticking at a frequency of 20 ticks. StartupEvents.registry('block', event => { event.create('kjs_audit:be_probe_01').blockEntity(info => { info.serverTicking() info.tickFrequency(20) }) }) GameTest: the registered block created a block entity and its tick cycle advanced. Handle its ticks in a server script .",
+    "text": "Register a ticking block entity Folder kubejs/startup_scripts/ Register a block entity in a startup script. The fixture enables server ticking at a frequency of 20 ticks. StartupEvents.registry('block', event => { event.create('example:ticking_block').blockEntity(info => { info.serverTicking() info.tickFrequency(20) }) }) GameTest: the registered block created a block entity and its tick cycle advanced. Handle its ticks in a server script .",
     "folder": "startup"
   },
   {
     "path": "server/handle-block-entity-tick.html",
     "title": "Handle a block entity tick",
-    "text": "First register the ticking block entity . Listen for the same block ID in a server script. The verified callback reads the event's block and entity, then writes a boolean marker to its data. BlockEvents.blockEntityTick('kjs_audit:be_probe_01', event => { event.getBlock().getEntity().data.putBoolean('kubeai_callback_seen', true) }) GameTest and negative control: the block entity advanced its cycle and the callback set the marker. Removing the listener left the ticker active and failed the marker assertion.",
+    "text": "Handle a block entity tick Folder kubejs/server_scripts/ First register the ticking block entity . Listen for the same block ID in a server script. The verified callback reads the event's block and entity, then writes a boolean marker to its data. BlockEvents.blockEntityTick('example:ticking_block', event => { event.getBlock().getEntity().data.putBoolean('callback_seen', true) }) Issues The block entity can tick without the listener. Removing the listener left the ticker running and prevented the callback from setting its marker.",
     "folder": "server"
   },
   {
     "path": "server/add-shapeless-recipe.html",
     "title": "Add a shapeless recipe",
-    "text": "Put this in a server script. Register the token in a startup script first. event.shapeless takes the output and ingredients, while .id() gives the recipe a stable ID. ServerEvents.recipes(event => { event.shapeless('kubejs:gametest_token', ['minecraft:stick']) .id('kubeai_test:craft_token') }) GameTest: one stick matched the recipe and produced exactly one token.",
+    "text": "Add a shapeless recipe Folder kubejs/server_scripts/ Put this in a server script. event.shapeless takes the output and ingredients, while .id() gives the recipe a stable ID. ServerEvents.recipes(event => { event.shapeless('minecraft:paper', ['minecraft:stick']) .id('example:stick_to_paper') })",
     "folder": "server"
   },
   {
     "path": "server/add-shaped-recipe.html",
     "title": "Add a shaped recipe",
-    "text": "Use event.shaped in a server script. Pattern rows run top to bottom, with each symbol mapped to an ingredient. ServerEvents.recipes(event => { event.shaped('2x minecraft:paper', ['S', 'F'], { S: 'minecraft:stick', F: 'minecraft:feather' }).id('kubeai_test:shaped_paper') }) Live reload and GameTest: the live script loaded without errors. The test verified that a stick above a feather produced two paper and that reversing the pattern failed to match.",
+    "text": "Add a shaped recipe Folder kubejs/server_scripts/ Use event.shaped in a server script. Pattern rows run top to bottom, with each symbol mapped to an ingredient. ServerEvents.recipes(event => { event.shaped('2x minecraft:paper', ['S', 'F'], { S: 'minecraft:stick', F: 'minecraft:feather' }).id('example:shaped_paper') }) Issues The reversed pattern fails. In this example the stick goes above the feather.",
     "folder": "server"
   },
   {
     "path": "client/log-message.html",
     "title": "Log a client message",
-    "text": "Use console.info() to write a message from a client script. console.info('Hello, World! (Loaded client example script)') Live launch: the Prism client loaded client_scripts/main.js and printed this message.",
+    "text": "Log a client message Folder kubejs/client_scripts/ Use console.info() to write a message from a client script. console.info('Hello, World! (Loaded client example script)') Live launch: the Prism client loaded client_scripts/main.js and printed this message.",
     "folder": "client"
   },
   {
     "path": "verification/index.html",
     "title": "Verification tools",
-    "text": "Check live state in the Prism instance or run gameplay assertions in the headless harness. List registered items Read a tag Reload server resources Read server script errors Run headless GameTests",
+    "text": "Verification tools Check live state in the Prism instance or run gameplay assertions in the headless harness. List registered items Read a tag Reload server resources Read server script errors Run headless GameTests",
     "folder": "verification"
   },
   {
     "path": "verification/list-items.html",
     "title": "List registered items",
-    "text": "Use the loopback address reported in the game log. The tested instance used 127.0.0.1:61423 . The authenticated checks used the instance's configured bearer token. GET /api/registries/minecraft/item/keys Live result: HTTP 200. The result contained minecraft:stick .",
+    "text": "List registered items Verification tools Use the loopback address reported in the game log. The tested instance used 127.0.0.1:61423 . The authenticated checks used the instance's configured bearer token. GET /api/registries/minecraft/item/keys Live result: HTTP 200. The result contained minecraft:stick .",
     "folder": "verification"
   },
   {
     "path": "verification/check-tag.html",
     "title": "Read a tag",
-    "text": "Use the loopback address reported in the game log. The tested instance used 127.0.0.1:61423 . The authenticated checks used the instance's configured bearer token. GET /api/tags/minecraft/item/values/minecraft/planks Live result: HTTP 200. The result contained minecraft:oak_planks .",
+    "text": "Read a tag Verification tools Use the loopback address reported in the game log. The tested instance used 127.0.0.1:61423 . The authenticated checks used the instance's configured bearer token. GET /api/tags/minecraft/item/values/minecraft/planks Live result: HTTP 200. The result contained minecraft:oak_planks .",
     "folder": "verification"
   },
   {
     "path": "verification/reload-server.html",
     "title": "Reload server resources",
-    "text": "Use the loopback address reported in the game log. The tested instance used 127.0.0.1:61423 . The authenticated checks used the instance's configured bearer token. POST /api/reload/server Live result: Authenticated HTTP 204. The game log subsequently confirmed server resource and recipe reload completion.",
+    "text": "Reload server resources Verification tools Use the loopback address reported in the game log. The tested instance used 127.0.0.1:61423 . The authenticated checks used the instance's configured bearer token. POST /api/reload/server Live result: Authenticated HTTP 204. The game log subsequently confirmed server resource and recipe reload completion.",
     "folder": "verification"
   },
   {
     "path": "verification/read-errors.html",
     "title": "Read server script errors",
-    "text": "Use the loopback address reported in the game log. The tested instance used 127.0.0.1:61423 . The authenticated checks used the instance's configured bearer token. GET /api/console/server/errors Live result: Authenticated HTTP 200. The server returned [] after reload.",
+    "text": "Read server script errors Verification tools Use the loopback address reported in the game log. The tested instance used 127.0.0.1:61423 . The authenticated checks used the instance's configured bearer token. GET /api/console/server/errors Live result: Authenticated HTTP 200. The server returned [] after reload.",
     "folder": "verification"
   },
   {
     "path": "verification/gametest.html",
     "title": "Run headless GameTests",
-    "text": "The verified runGameTestServer setup used NeoForge ModDevGradle and Java 25 for Minecraft. The headless server ran independently of the Prism world. Its passing suite included startup registration, shapeless crafting, shaped crafting, block entity dispatch, and Minecraft's built-in sanity test. Assert the resulting game state. A clean reload proves a script loaded. A recipe assertion proves the grid and output behaved as intended.",
+    "text": "Run headless GameTests Verification tools The verified runGameTestServer setup used NeoForge ModDevGradle and Java 25 for Minecraft. The headless server ran independently of the Prism world. Its passing suite included startup registration, shapeless crafting, shaped crafting, block entity dispatch, and Minecraft's built-in sanity test. Assert the resulting game state. A clean reload proves a script loaded. A recipe assertion proves the grid and output behaved as intended.",
     "folder": "verification"
   },
   {
     "path": "server/remove-recipe.html",
     "title": "Remove a recipe",
-    "text": "Remove one recipe by ID with event.remove({ id: ... }) . This example removes the wooden shovel recipe. ServerEvents.recipes(event => {\n    event.remove({ id: 'minecraft:wooden_shovel' })\n}) The recipe manager no longer contained the wooden shovel recipe. The wooden pickaxe recipe was still present.",
+    "text": "Remove a recipe Folder kubejs/server_scripts/ Remove one recipe by ID with event.remove({ id: ... }) . This example removes the wooden shovel recipe. ServerEvents.recipes(event => { event.remove({ id: 'minecraft:wooden_shovel' }) }) Issues An exact ID filter leaves other recipes available. This example removes the wooden shovel recipe and leaves the wooden pickaxe recipe.",
     "folder": "server"
   },
   {
     "path": "server/replace-recipe-input.html",
     "title": "Replace a recipe input",
-    "text": "Use event.replaceInput(filter, oldInput, newInput) to change the ingredient in a matching recipe. This example keeps the vanilla paper recipe ID and changes its ingredient. ServerEvents.recipes(event => {\n    event.replaceInput({ id: 'minecraft:paper' }, 'minecraft:sugar_cane', 'minecraft:bamboo')\n}) Three bamboo in a row matched and produced three paper. The original three sugar cane failed to match.",
+    "text": "Replace a recipe input Folder kubejs/server_scripts/ Use event.replaceInput(filter, oldInput, newInput) to change the ingredient in a matching recipe. This example keeps the vanilla paper recipe ID and changes its ingredient. ServerEvents.recipes(event => { event.replaceInput({ id: 'minecraft:paper' }, 'minecraft:sugar_cane', 'minecraft:bamboo') }) Issues The removed ingredient no longer matches. Use bamboo in the vanilla paper pattern after applying this example.",
     "folder": "server"
   },
   {
     "path": "server/add-item-tag-entries.html",
     "title": "Add items to a tag",
-    "text": "Use ServerEvents.tags('item', ...) and pass the tag ID and a list of item IDs to event.add . ServerEvents.tags('item', event => {\n    event.add('kubeai_test:plant_fibers', ['minecraft:sugar_cane', 'minecraft:bamboo'])\n}) The loaded tag contained bamboo and sugar cane. Sticks were absent.",
+    "text": "Add items to a tag Folder kubejs/server_scripts/ Use ServerEvents.tags('item', ...) and pass the tag ID and a list of item IDs to event.add . ServerEvents.tags('item', event => { event.add('example:plant_fibers', ['minecraft:sugar_cane', 'minecraft:bamboo']) }) Live reload and GameTest: The loaded tag contained bamboo and sugar cane. Sticks were absent.",
     "folder": "server"
   },
   {
     "path": "server/remove-item-tag-entry.html",
     "title": "Remove an item from a tag",
-    "text": "Pass an item tag ID and the item to event.remove . This example changes the vanilla planks tag, which may affect recipes that use that tag. ServerEvents.tags('item', event => {\n    event.remove('minecraft:planks', 'minecraft:birch_planks')\n}) Birch planks were absent from the loaded planks tag. Oak planks were still present.",
+    "text": "Remove an item from a tag Folder kubejs/server_scripts/ Pass an item tag ID and the item to event.remove . This example changes the vanilla planks tag, which may affect recipes that use that tag. ServerEvents.tags('item', event => { event.remove('minecraft:planks', 'minecraft:birch_planks') }) Live reload and GameTest: Birch planks were absent from the loaded planks tag. Oak planks were still present.",
     "folder": "server"
   },
   {
     "path": "startup/change-item-stack-size.html",
     "title": "Change an item stack size",
-    "text": "Use ItemEvents.modification in a startup script. Select the item with event.modify and assign item.maxStackSize in the callback. ItemEvents.modification(event => {\n    event.modify('minecraft:feather', item => {\n        item.maxStackSize = 16\n    })\n}) A feather stack reported a maximum size of 16. A stick stack still reported 64.",
+    "text": "Change an item stack size Folder kubejs/startup_scripts/ Use ItemEvents.modification in a startup script. Select the item with event.modify and assign item.maxStackSize in the callback. ItemEvents.modification(event => { event.modify('minecraft:feather', item => { item.maxStackSize = 16 }) }) GameTest: A feather stack reported a maximum size of 16. A stick stack still reported 64.",
     "folder": "startup"
   },
   {
     "path": "server/replace-recipe-output.html",
     "title": "Replace a recipe output",
-    "text": "Use  event.replaceOutput(filter, oldOutput, newOutput)  to change the result of an existing recipe. ServerEvents.recipes(event => {\n    event.replaceOutput({ id: 'minecraft:wooden_pickaxe' }, 'minecraft:wooden_pickaxe', 'minecraft:wooden_hoe')\n}) The wooden pickaxe grid still matched the original recipe ID and produced one wooden hoe.",
+    "text": "Replace a recipe output Folder kubejs/server_scripts/ Use event.replaceOutput(filter, oldOutput, newOutput) to change the result of an existing recipe. ServerEvents.recipes(event => { event.replaceOutput({ id: 'minecraft:wooden_pickaxe' }, 'minecraft:wooden_pickaxe', 'minecraft:wooden_hoe') })",
     "folder": "server"
   },
   {
     "path": "server/add-smelting-recipe.html",
     "title": "Add a furnace smelting recipe",
-    "text": "Use  event.smelting . Add a furnace recipe by passing the output first and the ingredient second. ServerEvents.recipes(event => {\n    event.smelting('minecraft:charcoal', 'minecraft:stick').id('kubeai_test:smelt_stick')\n}) The registered furnace recipe accepted a stick, rejected a feather, and assembled one charcoal.",
+    "text": "Add a furnace smelting recipe Folder kubejs/server_scripts/ Use event.smelting . Add a furnace recipe by passing the output first and the ingredient second. ServerEvents.recipes(event => { event.smelting('minecraft:charcoal', 'minecraft:stick').id('example:smelt_stick') })",
     "folder": "server"
   },
   {
     "path": "server/add-blasting-recipe.html",
     "title": "Add a blasting recipe",
-    "text": "Use  event.blasting . Add a blast furnace recipe by passing the output first and the ingredient second. ServerEvents.recipes(event => {\n    event.blasting('minecraft:charcoal', 'minecraft:stick').id('kubeai_test:blast_stick')\n}) The registered blasting recipe accepted a stick, rejected a feather, and assembled one charcoal.",
+    "text": "Add a blasting recipe Folder kubejs/server_scripts/ Use event.blasting . Add a blast furnace recipe by passing the output first and the ingredient second. ServerEvents.recipes(event => { event.blasting('minecraft:charcoal', 'minecraft:stick').id('example:blast_stick') })",
     "folder": "server"
   },
   {
     "path": "server/add-smoking-recipe.html",
     "title": "Add a smoking recipe",
-    "text": "Use  event.smoking . Add a smoker recipe by passing the output first and the ingredient second. ServerEvents.recipes(event => {\n    event.smoking('minecraft:baked_potato', 'minecraft:carrot').id('kubeai_test:smoke_carrot')\n}) The registered smoking recipe accepted a carrot, rejected a feather, and assembled one baked potato.",
+    "text": "Add a smoking recipe Folder kubejs/server_scripts/ Use event.smoking . Add a smoker recipe by passing the output first and the ingredient second. ServerEvents.recipes(event => { event.smoking('minecraft:baked_potato', 'minecraft:carrot').id('example:smoke_carrot') })",
     "folder": "server"
   },
   {
     "path": "server/add-campfire-recipe.html",
     "title": "Add a campfire cooking recipe",
-    "text": "Use  event.campfireCooking . Add a campfire recipe by passing the output first and the ingredient second. ServerEvents.recipes(event => {\n    event.campfireCooking('minecraft:red_dye', 'minecraft:beetroot').id('kubeai_test:campfire_beetroot')\n}) The registered campfire recipe accepted beetroot, rejected a feather, and assembled one red dye.",
+    "text": "Add a campfire cooking recipe Folder kubejs/server_scripts/ Use event.campfireCooking . Add a campfire recipe by passing the output first and the ingredient second. ServerEvents.recipes(event => { event.campfireCooking('minecraft:red_dye', 'minecraft:beetroot').id('example:campfire_beetroot') })",
     "folder": "server"
   },
   {
     "path": "server/add-stonecutting-recipe.html",
     "title": "Add a stonecutting recipe",
-    "text": "Use  event.stonecutting . Add a stonecutter recipe by passing the output first and the ingredient second. ServerEvents.recipes(event => {\n    event.stonecutting('minecraft:stone_bricks', 'minecraft:cobblestone').id('kubeai_test:cut_cobblestone')\n}) The registered stonecutting recipe accepted cobblestone, rejected a feather, and assembled one stone bricks item.",
+    "text": "Add a stonecutting recipe Folder kubejs/server_scripts/ Use event.stonecutting . Add a stonecutter recipe by passing the output first and the ingredient second. ServerEvents.recipes(event => { event.stonecutting('minecraft:stone_bricks', 'minecraft:cobblestone').id('example:cut_cobblestone') })",
     "folder": "server"
   },
   {
     "path": "server/add-custom-recipe.html",
     "title": "Add a recipe from JSON",
-    "text": "Use  event.custom  with a recipe definition that matches the target serializer. This example uses the Minecraft 26.1.2 furnace smelting format. ServerEvents.recipes(event => {\n    event.custom({\n        type: 'minecraft:smelting',\n        category: 'misc',\n        ingredient: 'minecraft:feather',\n        result: { id: 'minecraft:paper' },\n        experience: 0.25,\n        cookingtime: 60\n    }).id('kubeai_test:custom_smelting')\n}) The furnace recipe accepted a feather and assembled one paper. Its loaded configuration preserved 60 ticks and 0.25 experience.",
+    "text": "Add a recipe from JSON Folder kubejs/server_scripts/ Use event.custom with a recipe definition that matches the target serializer. This example uses the Minecraft 26.1.2 furnace smelting format. ServerEvents.recipes(event => { event.custom({ type: 'minecraft:smelting', category: 'misc', ingredient: 'minecraft:feather', result: { id: 'minecraft:paper' }, experience: 0.25, cookingtime: 60 }).id('example:custom_smelting') })",
     "folder": "server"
   },
   {
     "path": "server/contains-recipe.html",
     "title": "Check whether a recipe exists",
-    "text": " event.containsRecipe(filter)  returns a boolean for the supplied filter. ServerEvents.recipes(event => {\n    const exists = event.containsRecipe({ id: 'minecraft:glass' })\n    const missing = event.containsRecipe({ id: 'kubeai_test:missing_recipe' })\n}) The glass recipe returned true. The missing recipe ID returned false.",
+    "text": "Check whether a recipe exists Folder kubejs/server_scripts/ event.containsRecipe(filter) returns a boolean for the supplied filter. ServerEvents.recipes(event => { const exists = event.containsRecipe({ id: 'minecraft:glass' }) const missing = event.containsRecipe({ id: 'example:missing_recipe' }) }) Issues An unmatched ID returns false .",
     "folder": "server"
   },
   {
     "path": "server/count-recipes.html",
     "title": "Count matching recipes",
-    "text": " event.countRecipes(filter)  returns the number of recipes matched by the filter. ServerEvents.recipes(event => {\n    const count = event.countRecipes({ id: 'minecraft:glass' })\n    const missingCount = event.countRecipes({ id: 'kubeai_test:missing_recipe' })\n}) The exact glass recipe ID matched once. The missing ID gave a count of zero.",
+    "text": "Count matching recipes Folder kubejs/server_scripts/ event.countRecipes(filter) returns the number of recipes matched by the filter. ServerEvents.recipes(event => { const count = event.countRecipes({ id: 'minecraft:glass' }) const missingCount = event.countRecipes({ id: 'example:missing_recipe' }) }) Issues An unmatched ID returns 0 .",
     "folder": "server"
   },
   {
     "path": "server/find-recipes.html",
     "title": "Find matching recipe objects",
-    "text": " event.findRecipes(filter)  returns a Java collection of recipe objects. In this build,  size() ,  isEmpty() , and iteration through  iterator()  are available from JavaScript. ServerEvents.recipes(event => {\n    const matches = event.findRecipes({ id: 'minecraft:glass' })\n    if (matches.size() === 1) {\n        const id = matches.iterator().next().getId()\n    }\n}) The one matching object returned the string minecraft:glass from getId(). The missing ID returned an empty collection.",
+    "text": "Find matching recipe objects Folder kubejs/server_scripts/ event.findRecipes(filter) returns a Java collection of recipe objects. In this build, size() , isEmpty() , and iteration through iterator() are available from JavaScript. ServerEvents.recipes(event => { const matches = event.findRecipes({ id: 'minecraft:glass' }) if (matches.size() === 1) { const id = matches.iterator().next().getId() } }) Issues An unmatched ID returns an empty collection.",
     "folder": "server"
   },
   {
     "path": "server/find-recipe-ids.html",
     "title": "Find matching recipe IDs",
-    "text": " event.findRecipeIds(filter)  returns a Java collection of identifiers. Use  String()  to get a comparable text ID. ServerEvents.recipes(event => {\n    const ids = event.findRecipeIds({ id: 'minecraft:glass' })\n    if (ids.size() === 1) {\n        const id = String(ids.iterator().next())\n    }\n}) The one identifier converted to minecraft:glass. The missing ID returned an empty collection.",
+    "text": "Find matching recipe IDs Folder kubejs/server_scripts/ event.findRecipeIds(filter) returns a Java collection of identifiers. Use String() to get a comparable text ID. ServerEvents.recipes(event => { const ids = event.findRecipeIds({ id: 'minecraft:glass' }) if (ids.size() === 1) { const id = String(ids.iterator().next()) } }) Issues An unmatched ID returns an empty collection.",
     "folder": "server"
   },
   {
     "path": "server/for-each-recipe.html",
     "title": "Run a callback for matching recipes",
-    "text": " event.forEachRecipe(filter, callback)  passes a matching recipe object to the callback. ServerEvents.recipes(event => {\n    let visits = 0\n    event.forEachRecipe({ id: 'minecraft:glass' }, recipe => {\n        if (recipe.getId() === 'minecraft:glass') visits++\n    })\n}) The callback ran once for the glass recipe and never ran for the missing ID.",
+    "text": "Run a callback for matching recipes Folder kubejs/server_scripts/ event.forEachRecipe(filter, callback) passes a matching recipe object to the callback. ServerEvents.recipes(event => { let visits = 0 event.forEachRecipe({ id: 'minecraft:glass' }, recipe => { if (recipe.getId() === 'minecraft:glass') visits++ }) }) Issues The callback does not run when the filter finds no recipes.",
+    "folder": "server"
+  },
+  {
+    "path": "server/add-smithing-recipe.html",
+    "title": "Add a smithing transform",
+    "text": "Add a smithing transform Folder kubejs/server_scripts/ Use event.smithing(output, template, base, addition) to specify a template. The three-argument form event.smithing(output, base, addition) uses the netherite upgrade template. ServerEvents.recipes(event => { event.smithing('minecraft:netherite_axe', 'minecraft:netherite_upgrade_smithing_template', 'minecraft:diamond_pickaxe', 'minecraft:netherite_ingot').id('example:smith_explicit') event.smithing('minecraft:netherite_sword', 'minecraft:diamond_axe', 'minecraft:netherite_ingot') .id('example:smith_default') }) Issues Both forms rejected the Sentry armor trim template. Use the netherite upgrade template for these examples.",
+    "folder": "server"
+  },
+  {
+    "path": "server/use-namespaced-recipe-helper.html",
+    "title": "Use a namespaced recipe helper",
+    "text": "Use a namespaced recipe helper Folder kubejs/server_scripts/ Call event.recipes.minecraft.smelting to add a furnace recipe through the Minecraft namespace. ServerEvents.recipes(event => { event.recipes.minecraft.smelting('minecraft:clay_ball', 'minecraft:flint') .id('example:namespaced_smelting') })",
+    "folder": "server"
+  },
+  {
+    "path": "server/look-up-recipe-helper.html",
+    "title": "Look up a recipe helper",
+    "text": "Look up a recipe helper Folder kubejs/server_scripts/ Use event.getRecipeFunction(typeId) to retrieve a recipe helper by its full type ID, then call it with the recipe arguments. ServerEvents.recipes(event => { const smelt = event.getRecipeFunction('minecraft:smelting') smelt('minecraft:brick', 'minecraft:gravel').id('example:looked_up_smelting') })",
+    "folder": "server"
+  },
+  {
+    "path": "server/set-cooking-experience.html",
+    "title": "Set cooking experience",
+    "text": "Set cooking experience Folder kubejs/server_scripts/ Chain .xp(amount) on the cooking recipe to set the experience it yields. ServerEvents.recipes(event => { event.smelting('minecraft:terracotta', 'minecraft:clay_ball').xp(0.5).cookingTime(80) .id('example:configure_smelting') })",
+    "folder": "server"
+  },
+  {
+    "path": "server/set-cooking-time.html",
+    "title": "Set cooking time",
+    "text": "Set cooking time Folder kubejs/server_scripts/ Chain .cookingTime(ticks) on the cooking recipe to set its duration in ticks. ServerEvents.recipes(event => { event.smelting('minecraft:terracotta', 'minecraft:clay_ball').xp(0.5).cookingTime(80) .id('example:configure_smelting') })",
     "folder": "server"
   }
 ]

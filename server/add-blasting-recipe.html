@@ -6,7 +6,7 @@
   <meta name="description" content="Tested KubeJS script examples and runtime verification notes from Block &amp; Byte.">
   <title>Add a blasting recipe · Block &amp; Byte</title>
   <link rel="stylesheet" href="../styles.css?v=4">
-  <script defer src="../search.js?v=4"></script>
+  <script defer src="../search.js?v=5"></script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to documentation</a>
@@ -38,10 +38,8 @@
       <p class="file-location">Folder <a href="../server/index.html"><code>kubejs/server_scripts/</code></a></p>
       <p>Use <code>event.blasting</code>. Add a blast furnace recipe by passing the output first and the ingredient second.</p>
       <pre><code>ServerEvents.recipes(event =&gt; {
-    event.blasting('minecraft:charcoal', 'minecraft:stick').id('kubeai_test:blast_stick')
+    event.blasting('minecraft:charcoal', 'minecraft:stick').id('example:blast_stick')
 })</code></pre>
-      <p class="check"><strong>GameTest:</strong> The registered blasting recipe accepted a stick, rejected a feather, and assembled one charcoal.</p>
-      <p><a href="https://github.com/kube-mods/KubeJS/blob/a69cb26/src/main/java/dev/latvian/mods/kubejs/recipe/RecipesKubeEvent.java">KubeJS 26.1.2-8.0.8 source</a></p>
       <footer>Block &amp; Byte · Tested KubeJS documentation</footer>
     </main>
   </div>
