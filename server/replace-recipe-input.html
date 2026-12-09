@@ -6,7 +6,7 @@
   <meta name="description" content="Tested KubeJS script examples and runtime verification notes from Block &amp; Byte.">
   <title>Replace a recipe input · Block &amp; Byte</title>
   <link rel="stylesheet" href="../styles.css?v=5">
-  <script defer src="../search.js?v=7"></script>
+  <script defer src="../search.js?v=8"></script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to documentation</a>
@@ -40,8 +40,7 @@
       <pre><code>ServerEvents.recipes(event =&gt; {
     event.replaceInput({ id: 'minecraft:paper' }, 'minecraft:sugar_cane', 'minecraft:bamboo')
 })</code></pre>
-      <section class="effect"><h2>What it does</h2><p>Changes the vanilla paper recipe to use three bamboo in a row. It still produces three paper.</p></section>
-      <section class="issues"><h2>Issues</h2><p>The removed ingredient no longer matches. Use bamboo in the vanilla paper pattern after applying this example.</p></section>
+      <section class="effect"><h2>What it does</h2><p>Changes the vanilla paper recipe to use three bamboo in a row. It still produces three paper. The original sugar cane no longer matches this recipe.</p></section>
       <footer>Block &amp; Byte · Tested KubeJS documentation</footer>
     </main>
   </div>

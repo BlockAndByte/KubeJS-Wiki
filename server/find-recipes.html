@@ -6,7 +6,7 @@
   <meta name="description" content="Tested KubeJS script examples and runtime verification notes from Block &amp; Byte.">
   <title>Find matching recipe objects · Block &amp; Byte</title>
   <link rel="stylesheet" href="../styles.css?v=5">
-  <script defer src="../search.js?v=7"></script>
+  <script defer src="../search.js?v=8"></script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to documentation</a>
@@ -41,8 +41,7 @@
     const matches = event.findRecipes({ id: 'minecraft:glass' })
     if (!matches.isEmpty()) console.info(matches.iterator().next().getId())
 })</code></pre>
-      <section class="effect"><h2>What it does</h2><p>Writes the matching recipe object’s ID to the server log.</p></section>
-      <section class="issues"><h2>Issues</h2><p>An unmatched ID returns an empty collection.</p></section>
+      <section class="effect"><h2>What it does</h2><p>Writes the matching recipe object’s ID to the server log. An unmatched filter returns an empty collection.</p></section>
       <footer>Block &amp; Byte · Tested KubeJS documentation</footer>
     </main>
   </div>

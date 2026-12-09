@@ -32,7 +32,7 @@
   {
     "path": "server/handle-block-entity-tick.html",
     "title": "Handle a block entity tick",
-    "text": "Handle a block entity tick Folder kubejs/server_scripts/ First register the ticking block entity . Listen for the same block ID in a server script. The verified callback reads the event's block and entity, then writes a boolean marker to its data. BlockEvents.blockEntityTick('example:ticking_block', event => { event.getBlock().getEntity().data.putBoolean('callback_seen', true) }) What it does Writes a boolean marker to the custom block entity each time its registered callback runs. Issues The block entity can tick without the listener. Removing the listener left the ticker running and prevented the callback from setting its marker.",
+    "text": "Handle a block entity tick Folder kubejs/server_scripts/ First register the ticking block entity . Listen for the same block ID in a server script. The verified callback reads the event's block and entity, then writes a boolean marker to its data. BlockEvents.blockEntityTick('example:ticking_block', event => { event.getBlock().getEntity().data.putBoolean('callback_seen', true) }) What it does Writes a boolean marker to the custom block entity each time its registered callback runs. The listener writes the marker. The startup script enables ticking independently.",
     "folder": "server"
   },
   {
@@ -44,7 +44,7 @@
   {
     "path": "server/add-shaped-recipe.html",
     "title": "Add a shaped recipe",
-    "text": "Add a shaped recipe Folder kubejs/server_scripts/ Use event.shaped in a server script. Pattern rows run top to bottom, with each symbol mapped to an ingredient. ServerEvents.recipes(event => { event.shaped('minecraft:diamond_hoe', ['S', 'F'], { S: 'minecraft:stick', F: 'minecraft:feather' }).id('example:shaped_diamond_hoe') }) What it does Crafts one diamond hoe from a stick above a feather. Issues The reversed pattern fails. In this example the stick goes above the feather.",
+    "text": "Add a shaped recipe Folder kubejs/server_scripts/ Use event.shaped in a server script. Pattern rows run top to bottom, with each symbol mapped to an ingredient. ServerEvents.recipes(event => { event.shaped('minecraft:diamond_hoe', ['S', 'F'], { S: 'minecraft:stick', F: 'minecraft:feather' }).id('example:shaped_diamond_hoe') }) What it does Crafts one diamond hoe from a stick above a feather. The ingredient order is fixed. A feather above a stick does not match.",
     "folder": "server"
   },
   {
@@ -92,13 +92,13 @@
   {
     "path": "server/remove-recipe.html",
     "title": "Remove a recipe",
-    "text": "Remove a recipe Folder kubejs/server_scripts/ Remove one recipe by ID with event.remove({ id: ... }) . This example removes the wooden shovel recipe. ServerEvents.recipes(event => { event.remove({ id: 'minecraft:wooden_shovel' }) }) What it does Removes the vanilla wooden shovel recipe by ID. The wooden pickaxe recipe is still available. Issues An exact ID filter leaves other recipes available. This example removes the wooden shovel recipe and leaves the wooden pickaxe recipe.",
+    "text": "Remove a recipe Folder kubejs/server_scripts/ Remove one recipe by ID with event.remove({ id: ... }) . This example removes the wooden shovel recipe. ServerEvents.recipes(event => { event.remove({ id: 'minecraft:wooden_shovel' }) }) What it does Removes the vanilla wooden shovel recipe by ID. The wooden pickaxe recipe is still available.",
     "folder": "server"
   },
   {
     "path": "server/replace-recipe-input.html",
     "title": "Replace a recipe input",
-    "text": "Replace a recipe input Folder kubejs/server_scripts/ Use event.replaceInput(filter, oldInput, newInput) to change the ingredient in a matching recipe. This example keeps the vanilla paper recipe ID and changes its ingredient. ServerEvents.recipes(event => { event.replaceInput({ id: 'minecraft:paper' }, 'minecraft:sugar_cane', 'minecraft:bamboo') }) What it does Changes the vanilla paper recipe to use three bamboo in a row. It still produces three paper. Issues The removed ingredient no longer matches. Use bamboo in the vanilla paper pattern after applying this example.",
+    "text": "Replace a recipe input Folder kubejs/server_scripts/ Use event.replaceInput(filter, oldInput, newInput) to change the ingredient in a matching recipe. This example keeps the vanilla paper recipe ID and changes its ingredient. ServerEvents.recipes(event => { event.replaceInput({ id: 'minecraft:paper' }, 'minecraft:sugar_cane', 'minecraft:bamboo') }) What it does Changes the vanilla paper recipe to use three bamboo in a row. It still produces three paper. The original sugar cane no longer matches this recipe.",
     "folder": "server"
   },
   {
@@ -164,37 +164,37 @@
   {
     "path": "server/contains-recipe.html",
     "title": "Check whether a recipe exists",
-    "text": "Check whether a recipe exists Folder kubejs/server_scripts/ event.containsRecipe(filter) returns a boolean for the supplied filter. ServerEvents.recipes(event => { console.info(event.containsRecipe({ id: 'minecraft:glass' })) }) What it does Writes whether the vanilla glass recipe exists to the server log. Issues An unmatched ID returns false .",
+    "text": "Check whether a recipe exists Folder kubejs/server_scripts/ event.containsRecipe(filter) returns a boolean for the supplied filter. ServerEvents.recipes(event => { console.info(event.containsRecipe({ id: 'minecraft:glass' })) }) What it does Writes whether the vanilla glass recipe exists to the server log. If the ID is absent, the result is false .",
     "folder": "server"
   },
   {
     "path": "server/count-recipes.html",
     "title": "Count matching recipes",
-    "text": "Count matching recipes Folder kubejs/server_scripts/ event.countRecipes(filter) returns the number of recipes matched by the filter. ServerEvents.recipes(event => { console.info(event.countRecipes({ id: 'minecraft:glass' })) }) What it does Writes the number of recipes matching the vanilla glass recipe ID to the server log. Issues An unmatched ID returns 0 .",
+    "text": "Count matching recipes Folder kubejs/server_scripts/ event.countRecipes(filter) returns the number of recipes matched by the filter. ServerEvents.recipes(event => { console.info(event.countRecipes({ id: 'minecraft:glass' })) }) What it does Writes the number of recipes matching the vanilla glass recipe ID to the server log. An unmatched filter has a count of 0 .",
     "folder": "server"
   },
   {
     "path": "server/find-recipes.html",
     "title": "Find matching recipe objects",
-    "text": "Find matching recipe objects Folder kubejs/server_scripts/ event.findRecipes(filter) returns a Java collection of recipe objects. In this build, size() , isEmpty() , and iteration through iterator() are available from JavaScript. ServerEvents.recipes(event => { const matches = event.findRecipes({ id: 'minecraft:glass' }) if (!matches.isEmpty()) console.info(matches.iterator().next().getId()) }) What it does Writes the matching recipe object’s ID to the server log. Issues An unmatched ID returns an empty collection.",
+    "text": "Find matching recipe objects Folder kubejs/server_scripts/ event.findRecipes(filter) returns a Java collection of recipe objects. In this build, size() , isEmpty() , and iteration through iterator() are available from JavaScript. ServerEvents.recipes(event => { const matches = event.findRecipes({ id: 'minecraft:glass' }) if (!matches.isEmpty()) console.info(matches.iterator().next().getId()) }) What it does Writes the matching recipe object’s ID to the server log. An unmatched filter returns an empty collection.",
     "folder": "server"
   },
   {
     "path": "server/find-recipe-ids.html",
     "title": "Find matching recipe IDs",
-    "text": "Find matching recipe IDs Folder kubejs/server_scripts/ event.findRecipeIds(filter) returns a Java collection of identifiers. Use String() to get a comparable text ID. ServerEvents.recipes(event => { const ids = event.findRecipeIds({ id: 'minecraft:glass' }) if (!ids.isEmpty()) console.info(String(ids.iterator().next())) }) What it does Writes the matching recipe ID to the server log as text. Issues An unmatched ID returns an empty collection.",
+    "text": "Find matching recipe IDs Folder kubejs/server_scripts/ event.findRecipeIds(filter) returns a Java collection of identifiers. Use String() to get a comparable text ID. ServerEvents.recipes(event => { const ids = event.findRecipeIds({ id: 'minecraft:glass' }) if (!ids.isEmpty()) console.info(String(ids.iterator().next())) }) What it does Writes the matching recipe ID to the server log as text. An unmatched filter returns an empty collection.",
     "folder": "server"
   },
   {
     "path": "server/for-each-recipe.html",
     "title": "Run a callback for matching recipes",
-    "text": "Run a callback for matching recipes Folder kubejs/server_scripts/ event.forEachRecipe(filter, callback) passes a matching recipe object to the callback. ServerEvents.recipes(event => { event.forEachRecipe({ id: 'minecraft:glass' }, recipe => { console.info(recipe.getId()) }) }) What it does Writes the recipe ID to the server log once per matching recipe. Issues The callback does not run when the filter finds no recipes.",
+    "text": "Run a callback for matching recipes Folder kubejs/server_scripts/ event.forEachRecipe(filter, callback) passes a matching recipe object to the callback. ServerEvents.recipes(event => { event.forEachRecipe({ id: 'minecraft:glass' }, recipe => { console.info(recipe.getId()) }) }) What it does Writes the recipe ID to the server log once per matching recipe. It runs once per match, so an unmatched filter makes no callback calls.",
     "folder": "server"
   },
   {
     "path": "server/add-smithing-recipe.html",
     "title": "Add a smithing transform",
-    "text": "Add a smithing transform Folder kubejs/server_scripts/ Use event.smithing(output, template, base, addition) to specify a template. The three-argument form event.smithing(output, base, addition) uses the netherite upgrade template. ServerEvents.recipes(event => { event.smithing('minecraft:diamond_hoe', 'minecraft:netherite_upgrade_smithing_template', 'minecraft:diamond_pickaxe', 'minecraft:netherite_ingot').id('example:smith_explicit') event.smithing('minecraft:diamond_hoe', 'minecraft:diamond_axe', 'minecraft:netherite_ingot') .id('example:smith_default') }) What it does Adds two smithing recipes that turn a diamond pickaxe or diamond axe into one diamond hoe with a netherite ingot and the netherite upgrade template. Issues Both forms rejected the Sentry armor trim template. Use the netherite upgrade template for these examples.",
+    "text": "Add a smithing transform Folder kubejs/server_scripts/ Use event.smithing(output, template, base, addition) to specify a template. The three-argument form event.smithing(output, base, addition) uses the netherite upgrade template. ServerEvents.recipes(event => { event.smithing('minecraft:diamond_hoe', 'minecraft:netherite_upgrade_smithing_template', 'minecraft:diamond_pickaxe', 'minecraft:netherite_ingot').id('example:smith_explicit') event.smithing('minecraft:diamond_hoe', 'minecraft:diamond_axe', 'minecraft:netherite_ingot') .id('example:smith_default') }) What it does Adds two smithing recipes that turn a diamond pickaxe or diamond axe into one diamond hoe with a netherite ingot and the netherite upgrade template. Both recipes use the netherite upgrade template.",
     "folder": "server"
   },
   {
