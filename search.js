@@ -7,6 +7,7 @@ const folders = [
   ["server", "Server scripts"],
   ["client", "Client scripts"],
   ["verification", "Verification tools"],
+  ["addons", "Addons"],
 ];
 const recipeGroups = [
   ["Add recipes", new Set([
@@ -152,7 +153,7 @@ document.querySelector("#search-form").addEventListener("submit", (event) => {
   event.preventDefault();
   results.querySelector("a")?.focus();
 });
-fetch(new URL("search-index.json?v=16", root))
+fetch(new URL("search-index.json?v=17", root))
   .then((response) => {
     if (!response.ok) throw new Error("Search index unavailable");
     return response.json();

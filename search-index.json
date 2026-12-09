@@ -340,5 +340,125 @@
     "title": "Merge recipe JSON",
     "text": "Merge recipe JSON recipe.merge({ cookingtime: 80, experience: 0.5 }) The vanilla furnace recipe still turns kelp into one dried kelp. Cooking takes 80 ticks and awards 0.5 experience.",
     "folder": "server"
+  },
+  {
+    "path": "addons/index.html",
+    "folder": "addons",
+    "title": "Addons",
+    "text": "\n       Addons \n       Use this section to check optional mods and find integration examples verified for the selected Minecraft, loader, and KubeJS versions. \n       Check installed mods \n         Check whether a mod is loaded    Register a Java addon binding   \n       Installed addons \n         EntityJS    FilesJS    KeyBindJS    KubeJEI    KubeCurios    KubeJS CSV    LootJS   \n       Source repositories for core and dependencies \n         KubeJS   26.1.2-8.0.8    Rhino   2101.2.8-build.91    Better Advanced Tooltips   2601.1.0-build.11    Curios API   15.0.0+26.1.2    GeckoLib   5.5.3    Just Enough Items   29.54.0.123    MezzConfig   0.7.1   \n       Test environment \n       The headless suite loads Better Advanced Tooltips 2601.1.0-build.11 alongside KubeJS and Rhino. The mod-detection example verifies that its mod ID resolves at runtime. Feature-specific examples require their own tests. \n       Block &amp; Byte ·  Minecraft asset credits  \n    "
+  },
+  {
+    "path": "addons/check-whether-a-mod-is-loaded.html",
+    "folder": "addons",
+    "title": "Check whether a mod is loaded",
+    "text": "Check whether a mod is loaded        Folder   kubejs/server_scripts/   \n       Use  Platform.isLoaded(modId)  to guard script code that depends on an optional mod. Pass its loader mod ID.  ServerEvents.recipes(event => {\n    if (Platform.isLoaded('betteradvancedtooltips')) {\n        console.info('Better Advanced Tooltips is loaded')\n    }\n}) Runs the guarded code when Better Advanced Tooltips is loaded. A missing mod ID returns false."
+  },
+  {
+    "path": "startup/register-a-light-emitting-block.html",
+    "folder": "startup",
+    "title": "Register a light-emitting block",
+    "text": "Register a light-emitting block        Use the block registry and set light emission with  .lightLevel() . The builder accepts a fraction from 0 to 1. Call  .noItem()  to omit the corresponding inventory item.  StartupEvents.registry('block', event => {\n    event.create('kubejs:audit_light').lightLevel(0.6).noItem()\n}) Registers a block that emits light at level 9 and has no inventory item. In a test world, place it with <code>/setblock ~ ~ ~1 kubejs:audit_light</code>."
+  },
+  {
+    "path": "server/generate-a-recipe-from-data.html",
+    "folder": "server",
+    "title": "Generate a recipe from data",
+    "text": "Generate a recipe from data        Use  ServerEvents.generateData  and  event.json()  to generate a recipe resource. This example uses the vanilla coal-and-stick torch pattern under its own recipe ID.  ServerEvents.generateData('after_mods', event => {\n    event.json('kubejs:recipe/generated_torch', {\n        type: 'minecraft:crafting_shaped',\n        pattern: ['C', 'S'],\n        key: { C: 'minecraft:coal', S: 'minecraft:stick' },\n        result: { id: 'minecraft:torch', count: 4 }\n    })\n}) Adds a recipe that crafts four torches from coal above a stick."
+  },
+  {
+    "path": "server/set-a-furnace-fuel.html",
+    "folder": "server",
+    "title": "Set a furnace fuel",
+    "text": "Set a furnace fuel        Use  event.setFurnaceFuel()  during server data generation to add a fuel entry.  ServerEvents.generateData('after_mods', event => {\n    event.setFurnaceFuel('minecraft:feather', '5s')\n}) Adds feathers to the NeoForge furnace fuel data map with a burn time of 100 game ticks."
+  },
+  {
+    "path": "server/set-a-compostable-item.html",
+    "folder": "server",
+    "title": "Set a compostable item",
+    "text": "Set a compostable item        Use  event.setCompostable()  during server data generation. The second argument is the chance as a fraction.  ServerEvents.generateData('after_mods', event => {\n    event.setCompostable('minecraft:feather', 0.5, true)\n}) Adds feathers to the NeoForge compostables data map with a 50% chance."
+  },
+  {
+    "path": "server/handle-an-entity-spawn.html",
+    "folder": "server",
+    "title": "Handle an entity spawn",
+    "text": "Handle an entity spawn EntityEvents.spawned('minecraft:pig', event => {\n    event.entity.addTag('kubejs_spawn_verified')\n}) Adds a command tag to spawned pigs. Cows are unaffected."
+  },
+  {
+    "path": "server/handle-a-crafted-item.html",
+    "folder": "server",
+    "title": "Handle a crafted item",
+    "text": "Handle a crafted item ItemEvents.crafted('minecraft:torch', event => {\n    event.player.addTag('kubejs_crafted_verified')\n}) Adds a command tag to the player when the crafted output is a torch."
+  },
+  {
+    "path": "server/add-a-smithing-trim.html",
+    "folder": "server",
+    "title": "Add a smithing trim",
+    "text": "Add a smithing trim ServerEvents.recipes(event => {\n    const id = 'minecraft:sentry_armor_trim_smithing_template_smithing_trim'\n    event.remove({ id })\n    event.custom({\n        type: 'minecraft:smithing_trim',\n        addition: '#minecraft:trim_materials',\n        base: '#minecraft:trimmable_armor',\n        pattern: 'minecraft:sentry',\n        template: 'minecraft:sentry_armor_trim_smithing_template'\n    }).id(id)\n}) Recreates the vanilla Sentry trim recipe under its original ID. A Sentry template, diamond chestplate, and gold ingot produce a trimmed diamond chestplate."
+  },
+  {
+    "folder": "addons",
+    "path": "addons/entityjs.html",
+    "title": "EntityJS",
+    "text": "       Installed version  26.1.2-2.4.6  on Minecraft 26.1.2 NeoForge. \n       Requires GeckoLib. \n       Folder  kubejs/startup_scripts/  \n        StartupEvents.registry('entity_type', event =&gt; {\n    event.create('kubejs:audit_cow', 'minecraft:cow')\n})  \n        What it does  Registers a new entity type. The headless test creates an instance and checks that it is a cow.  \n        Source repository  ·  All addons  "
+  },
+  {
+    "folder": "addons",
+    "path": "addons/filesjs.html",
+    "title": "FilesJS",
+    "text": "\n       FilesJS \n       Installed version  1.1.0  on Minecraft 26.1.2 NeoForge. \n       The example uses dedicated files inside the instance. \n       Folder  kubejs/server_scripts/  \n        ServerEvents.loaded(event =&gt; {\n    const dir = 'kubejs/addon_example'\n    const path = dir + '/materials.txt'\n    FilesJS.ensureDirectoryExists(dir)\n    FilesJS.writeLines(path, ['minecraft:torch', 'minecraft:stick'])\n    FilesJS.appendLine(path, 'minecraft:coal')\n    if (FilesJS.exists(path)) console.info(FilesJS.readLines(path))\n})  \n        What it does  Creates the example directory, writes two lines, appends a third, and reads them back. Each server start rewrites the example file.  \n        Source repository  ·  All addons  \n       Block &amp; Byte ·  Minecraft asset credits  \n    "
+  },
+  {
+    "folder": "addons",
+    "path": "addons/keybindjs.html",
+    "title": "KeyBindJS",
+    "text": "       Installed version  2601-1.0.0  on Minecraft 26.1.2 NeoForge. \n       The dedicated server reports that the addon’s KubeJS plugin is client-only and skips it. Client key dispatch still needs verification. \n\n        Source repository  ·  All addons  "
+  },
+  {
+    "folder": "addons",
+    "path": "addons/kubejei.html",
+    "title": "KubeJEI",
+    "text": "       Installed version  26.1.2-2.0.0  on Minecraft 26.1.2 NeoForge. \n       Requires Just Enough Items. The installed build loads on the GameTest server. JEI callbacks and categories need a JEI client session to verify their behavior. \n\n        Source repository  ·  All addons  "
+  },
+  {
+    "folder": "addons",
+    "path": "addons/kubecurios.html",
+    "title": "KubeCurios",
+    "text": "       Installed version  1.3.4  on Minecraft 26.1.2 NeoForge. \n       Requires Curios API. \n       Folder  kubejs/startup_scripts/  \n        StartupEvents.registry('item', event =&gt; {\n    event.create('kubejs:audit_ring', 'kubecurios:curio').slot('ring')\n})  \n        What it does  Registers a scripted Curios item with a ring slot declaration. The headless test checks the registered item class.  \n        Source repository  ·  All addons  "
+  },
+  {
+    "folder": "addons",
+    "path": "addons/kubejs-csv.html",
+    "title": "KubeJS CSV",
+    "text": "\n       KubeJS CSV \n       Installed version  26.1.2-1.0.0  on Minecraft 26.1.2 NeoForge. \n       The CsvIO binding is available to server scripts. \n       Folder  kubejs/server_scripts/  \n        ServerEvents.loaded(event =&gt; {\n    const rows = CsvIO.parse('item,count\\nminecraft:torch,4\\n')\n    console.info(rows.get(0).get('item'))\n    console.info(CsvIO.toString([{ item: 'minecraft:torch', count: 4 }]))\n})  \n        What it does  Parses a header and one item row, then serializes a row containing the same values.  \n        Source repository  ·  All addons  \n       Block &amp; Byte ·  Minecraft asset credits  \n    "
+  },
+  {
+    "folder": "addons",
+    "path": "addons/lootjs.html",
+    "title": "LootJS",
+    "text": "       Installed version  26.1.2-4.0.0  on Minecraft 26.1.2 NeoForge. \n       Use the loot table event in server scripts. \n       Folder  kubejs/server_scripts/  \n        LootJS.lootTables(event =&gt; {\n    const table = event.getLootTable('minecraft:chests/spawn_bonus_chest')\n    table.clear()\n    table.createPool(pool =&gt; {\n        pool.rolls(1)\n        pool.addEntry(LootEntry.of('minecraft:diamond_hoe'))\n    })\n})  \n        What it does  Replaces the bonus chest loot with one diamond hoe. The test rolls the loaded table and checks the exact stack.  \n        Source repository  ·  All addons  "
+  },
+  {
+    "folder": "addons",
+    "path": "addons/register-a-java-binding.html",
+    "title": "Register a Java addon binding",
+    "text": "       In a NeoForge mod with a KubeJS dependency, list the plugin class in  src/main/resources/kubejs.plugins.txt . The test mod uses the line  kubeai.test.TestKubePlugin . \n        package kubeai.test;\n\nimport dev.latvian.mods.kubejs.plugin.KubeJSPlugin;\nimport dev.latvian.mods.kubejs.script.BindingRegistry;\n\npublic final class TestKubePlugin implements KubeJSPlugin {\n    @Override\n    public void registerBindings(BindingRegistry bindings) {\n        bindings.add(\"KubeAiAddonValue\", \"addon-ready\");\n    }\n}  \n        What it does  Makes  KubeAiAddonValue  available to KubeJS scripts. The headless test checks that a server script reads the string  addon-ready .  "
+  },
+  {
+    "folder": "server",
+    "title": "Schedule a server callback",
+    "path": "server/schedule-a-server-callback.html",
+    "text": "Schedule a server callback ServerEvents.loaded(event => {\n    const data = event.server.persistentData\n    setTimeout(() => data.putInt('torch_timer', 1), '2t')\n}) Writes a server persistent-data marker after two ticks. A cancelled timer leaves its marker unset."
+  },
+  {
+    "folder": "server",
+    "title": "Schedule a repeating server callback",
+    "path": "server/schedule-a-repeating-server-callback.html",
+    "text": "Schedule a repeating server callback ServerEvents.loaded(event => {\n    const data = event.server.persistentData\n    let pulses = 0\n    const handle = setInterval(() => {\n        pulses++\n        data.putInt('torch_pulses', pulses)\n        if (pulses === 3) clearInterval(handle)\n    }, '2t')\n}) Runs every two game ticks and stops after writing a count of three."
+  },
+  {
+    "folder": "server",
+    "title": "Listen to a NeoForge event",
+    "path": "server/listen-to-a-neoforge-event.html",
+    "text": "Listen to a NeoForge event const $Smelted = Java.loadClass('net.neoforged.neoforge.event.entity.player.PlayerEvent$ItemSmeltedEvent')\n\nNativeEvents.onEvent($Smelted, event => {\n    event.entity.addTag('smelted_an_item')\n}) Tags the player when NeoForge posts an item-smelted event. The headless test posts the event for a baked potato and checks the player tag."
   }
 ]
