@@ -17,13 +17,19 @@
   <div class="layout" id="top">
     <aside>
       <nav aria-label="Documentation">
+        <div class="version-picker">
+          <label for="version">Version</label>
+          <select id="version" name="version" aria-describedby="version-stack">
+            <option value="26.1.2-8.0.8" selected>KubeJS 26.1.2-8.0.8</option>
+          </select>
+          <p id="version-stack">Minecraft 26.1.2 · NeoForge 26.1.2.130 · Rhino 2101.2.8-build.91</p>
+        </div>
         <form role="search" id="search-form">
           <label for="search">Search this wiki</label>
           <input id="search" type="search" placeholder="Try recipes or reload" aria-controls="results">
         </form>
         <div id="results" aria-live="polite" hidden></div>
         <h2>Start here</h2>
-        <a href="#versions">Tested versions</a>
         <a href="#script-types">Script types</a>
         <h2>Script reference</h2>
         <a href="#startup-registry">Register an item</a>
@@ -38,16 +44,6 @@
     <main id="content">
       <h1>KubeJS Wiki</h1>
       <p class="intro">Script examples tested in Minecraft, with the versions and checks that produced each result.</p>
-      <section id="versions" data-doc>
-        <h2>Tested versions</h2>
-        <dl class="versions">
-          <div><dt>Minecraft</dt><dd>26.1.2</dd></div>
-          <div><dt>NeoForge</dt><dd>26.1.2.130</dd></div>
-          <div><dt>KubeJS</dt><dd>26.1.2-8.0.8</dd></div>
-          <div><dt>Rhino</dt><dd>2101.2.8-build.91</dd></div>
-        </dl>
-        <p>Live checks ran in the KubeAI PrismLauncher instance. Gameplay assertions ran in an isolated NeoForge dedicated GameTest instance using the same KubeJS build.</p>
-      </section>
       <section id="script-types" data-doc>
         <h2>Script types</h2>
         <table>
