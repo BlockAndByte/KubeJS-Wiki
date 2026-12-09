@@ -1,0 +1,92 @@
+[
+  {
+    "path": "startup/index.html",
+    "title": "Startup scripts",
+    "text": "Put these scripts in kubejs/startup_scripts/ inside your Minecraft instance. Registers or modifies content during startup. The verified examples create an item and a ticking block entity. Verified functions Add an item Register a ticking block entity",
+    "folder": "startup"
+  },
+  {
+    "path": "server/index.html",
+    "title": "Server scripts",
+    "text": "Put these scripts in kubejs/server_scripts/ inside your Minecraft instance. Runs server-side logic. The verified examples add crafting recipes and handle block entity ticks. Verified functions Add a shaped recipe Add a shapeless recipe Handle a block entity tick",
+    "folder": "server"
+  },
+  {
+    "path": "client/index.html",
+    "title": "Client scripts",
+    "text": "Put these scripts in kubejs/client_scripts/ inside your Minecraft instance. Runs on the Minecraft client. The verified example writes a message to the client log. Verified functions Log a client message",
+    "folder": "client"
+  },
+  {
+    "path": "startup/add-item.html",
+    "title": "Add an item",
+    "text": "StartupEvents.registry('item', …) supplies a registration event. Call event.create with a namespaced ID in a startup script. StartupEvents.registry('item', event => { event.create('kubejs:gametest_token') }) GameTest: the item registry contained kubejs:gametest_token after startup.",
+    "folder": "startup"
+  },
+  {
+    "path": "startup/register-block-entity.html",
+    "title": "Register a ticking block entity",
+    "text": "Register a block entity in a startup script. The fixture enables server ticking at a frequency of 20 ticks. StartupEvents.registry('block', event => { event.create('kjs_audit:be_probe_01').blockEntity(info => { info.serverTicking() info.tickFrequency(20) }) }) GameTest: the registered block created a block entity and its tick cycle advanced. Handle its ticks in a server script .",
+    "folder": "startup"
+  },
+  {
+    "path": "server/handle-block-entity-tick.html",
+    "title": "Handle a block entity tick",
+    "text": "First register the ticking block entity . Listen for the same block ID in a server script. The verified callback reads the event's block and entity, then writes a boolean marker to its data. BlockEvents.blockEntityTick('kjs_audit:be_probe_01', event => { event.getBlock().getEntity().data.putBoolean('kubeai_callback_seen', true) }) GameTest and negative control: the block entity advanced its cycle and the callback set the marker. Removing the listener left the ticker active and failed the marker assertion.",
+    "folder": "server"
+  },
+  {
+    "path": "server/add-shapeless-recipe.html",
+    "title": "Add a shapeless recipe",
+    "text": "Put this in a server script. Register the token in a startup script first. event.shapeless takes the output and ingredients, while .id() gives the recipe a stable ID. ServerEvents.recipes(event => { event.shapeless('kubejs:gametest_token', ['minecraft:stick']) .id('kubeai_test:craft_token') }) GameTest: one stick matched the recipe and produced exactly one token.",
+    "folder": "server"
+  },
+  {
+    "path": "server/add-shaped-recipe.html",
+    "title": "Add a shaped recipe",
+    "text": "Use event.shaped in a server script. Pattern rows run top to bottom, with each symbol mapped to an ingredient. ServerEvents.recipes(event => { event.shaped('2x minecraft:paper', ['S', 'F'], { S: 'minecraft:stick', F: 'minecraft:feather' }).id('kubeai_test:shaped_paper') }) Live reload and GameTest: the live script loaded without errors. The test verified that a stick above a feather produced two paper and that reversing the pattern failed to match.",
+    "folder": "server"
+  },
+  {
+    "path": "client/log-message.html",
+    "title": "Log a client message",
+    "text": "Use console.info() to write a message from a client script. console.info('Hello, World! (Loaded client example script)') Live launch: the Prism client loaded client_scripts/main.js and printed this message.",
+    "folder": "client"
+  },
+  {
+    "path": "verification/index.html",
+    "title": "Verification tools",
+    "text": "Check live state in the Prism instance or run gameplay assertions in the headless harness. List registered items Read a tag Reload server resources Read server script errors Run headless GameTests",
+    "folder": "verification"
+  },
+  {
+    "path": "verification/list-items.html",
+    "title": "List registered items",
+    "text": "Use the loopback address reported in the game log. The tested instance used 127.0.0.1:61423 . The authenticated checks used the instance's configured bearer token. GET /api/registries/minecraft/item/keys Live result: HTTP 200. The result contained minecraft:stick .",
+    "folder": "verification"
+  },
+  {
+    "path": "verification/check-tag.html",
+    "title": "Read a tag",
+    "text": "Use the loopback address reported in the game log. The tested instance used 127.0.0.1:61423 . The authenticated checks used the instance's configured bearer token. GET /api/tags/minecraft/item/values/minecraft/planks Live result: HTTP 200. The result contained minecraft:oak_planks .",
+    "folder": "verification"
+  },
+  {
+    "path": "verification/reload-server.html",
+    "title": "Reload server resources",
+    "text": "Use the loopback address reported in the game log. The tested instance used 127.0.0.1:61423 . The authenticated checks used the instance's configured bearer token. POST /api/reload/server Live result: Authenticated HTTP 204. The game log subsequently confirmed server resource and recipe reload completion.",
+    "folder": "verification"
+  },
+  {
+    "path": "verification/read-errors.html",
+    "title": "Read server script errors",
+    "text": "Use the loopback address reported in the game log. The tested instance used 127.0.0.1:61423 . The authenticated checks used the instance's configured bearer token. GET /api/console/server/errors Live result: Authenticated HTTP 200. The server returned [] after reload.",
+    "folder": "verification"
+  },
+  {
+    "path": "verification/gametest.html",
+    "title": "Run headless GameTests",
+    "text": "The verified runGameTestServer setup used NeoForge ModDevGradle and Java 25 for Minecraft. The headless server ran independently of the Prism world. Its passing suite included startup registration, shapeless crafting, shaped crafting, block entity dispatch, and Minecraft's built-in sanity test. Assert the resulting game state. A clean reload proves a script loaded. A recipe assertion proves the grid and output behaved as intended.",
+    "folder": "verification"
+  }
+]

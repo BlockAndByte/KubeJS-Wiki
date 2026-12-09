@@ -5,13 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Tested KubeJS script examples and runtime verification notes from Block &amp; Byte.">
   <title>KubeJS Wiki · Block &amp; Byte</title>
-  <link rel="stylesheet" href="styles.css?v=2">
-  <script defer src="search.js"></script>
+  <link rel="stylesheet" href="styles.css?v=3">
+  <script defer src="search.js?v=2"></script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to documentation</a>
   <header class="site-header">
-    <a class="brand" href="#top"><span>Block &amp; Byte</span> <strong>KubeJS Wiki</strong></a>
+    <a class="brand" href="index.html"><span>Block &amp; Byte</span> <strong>KubeJS Wiki</strong></a>
     <a href="https://github.com/BlockAndByte/KubeJS-Wiki">GitHub repository</a>
   </header>
   <div class="layout" id="top">
@@ -29,93 +29,14 @@
           <input id="search" type="search" placeholder="Try recipes or reload" aria-controls="results">
         </form>
         <div id="results" aria-live="polite" hidden></div>
-        <h2>Start here</h2>
-        <a href="#script-types">Script types</a>
-        <h2>Script reference</h2>
-        <a href="#startup-registry">Register an item</a>
-        <a href="#shapeless">Shapeless recipe</a>
-        <a href="#shaped">Shaped recipe</a>
-        <a href="#block-entity">Block entity tick</a>
-        <h2>Verification</h2>
-        <a href="#web-api">Local web API</a>
-        <a href="#gametest">Headless GameTests</a>
+        <div id="sidebar"></div>
+        <p><a href="index.html">Script folders</a></p>
       </nav>
     </aside>
     <main id="content">
       <h1>KubeJS Wiki</h1>
-      <p class="intro">Script examples tested in Minecraft, with the versions and checks that produced each result.</p>
-      <section id="script-types" data-doc>
-        <h2>Script types</h2>
-        <table>
-          <thead><tr><th scope="col">Folder under <code>kubejs/</code></th><th scope="col">Observed behavior</th></tr></thead>
-          <tbody>
-            <tr><th scope="row"><code>startup_scripts/</code></th><td>Loaded at launch. Item and block registrations from the fixture appear in the headless server.</td></tr>
-            <tr><th scope="row"><code>server_scripts/</code></th><td>Loaded on world startup and on the tested server resource reload. Recipe and block entity tick examples are below.</td></tr>
-            <tr><th scope="row"><code>client_scripts/</code></th><td>The example <code>main.js</code> loaded on the Prism client and emitted its startup log message.</td></tr>
-          </tbody>
-        </table>
-      </section>
-      <section id="startup-registry" data-doc>
-        <h2>Register an item</h2>
-        <p><code>StartupEvents.registry('item', …)</code> supplies a registration event. Call <code>event.create</code> with a namespaced ID in a startup script.</p>
-        <pre><code>StartupEvents.registry('item', event =&gt; {
-    event.create('kubejs:gametest_token')
-})</code></pre>
-        <p class="check"><strong>GameTest:</strong> the item registry contained <code>kubejs:gametest_token</code> after startup.</p>
-      </section>
-      <section id="shapeless" data-doc>
-        <h2>Shapeless recipe</h2>
-        <p>Put this in a server script. Register the token in a startup script first. <code>event.shapeless</code> takes the output and ingredients, while <code>.id()</code> gives the recipe a stable ID.</p>
-        <pre><code>ServerEvents.recipes(event =&gt; {
-    event.shapeless('kubejs:gametest_token', ['minecraft:stick'])
-        .id('kubeai_test:craft_token')
-})</code></pre>
-        <p class="check"><strong>GameTest:</strong> one stick matched the recipe and produced exactly one token.</p>
-      </section>
-      <section id="shaped" data-doc>
-        <h2>Shaped recipe</h2>
-        <p>Use <code>event.shaped</code> in a server script. Pattern rows run top to bottom, with each symbol mapped to an ingredient.</p>
-        <pre><code>ServerEvents.recipes(event =&gt; {
-    event.shaped('2x minecraft:paper', ['S', 'F'], {
-        S: 'minecraft:stick',
-        F: 'minecraft:feather'
-    }).id('kubeai_test:shaped_paper')
-})</code></pre>
-        <p class="check"><strong>Live reload and GameTest:</strong> the live script loaded without errors. The test verified that a stick above a feather produced two paper and that reversing the pattern failed to match.</p>
-      </section>
-      <section id="block-entity" data-doc>
-        <h2>Block entity tick</h2>
-        <p>Register a block entity in a startup script. The fixture enables server ticking at a frequency of 20 ticks.</p>
-        <pre><code>StartupEvents.registry('block', event =&gt; {
-    event.create('kjs_audit:be_probe_01').blockEntity(info =&gt; {
-        info.serverTicking()
-        info.tickFrequency(20)
-    })
-})</code></pre>
-        <p>Listen for the same block ID in a server script. The verified callback reads the event's block and entity, then writes a boolean marker to its data.</p>
-        <pre><code>BlockEvents.blockEntityTick('kjs_audit:be_probe_01', event =&gt; {
-    event.getBlock().getEntity().data.putBoolean('kubeai_callback_seen', true)
-})</code></pre>
-        <p class="check"><strong>GameTest and negative control:</strong> the block entity advanced its cycle and the callback set the marker. Removing the listener left the ticker active and failed the marker assertion.</p>
-      </section>
-      <section id="web-api" data-doc>
-        <h2>Local web API and reload</h2>
-        <p>Use the loopback address reported in the game log. The tested instance used <code>127.0.0.1:61423</code>. The authenticated checks used the instance's configured bearer token.</p>
-        <table>
-          <thead><tr><th scope="col">Request</th><th scope="col">Observed result</th></tr></thead>
-          <tbody>
-            <tr><th scope="row"><code>GET /api/registries/minecraft/item/keys</code></th><td>HTTP 200. The result contained <code>minecraft:stick</code>.</td></tr>
-            <tr><th scope="row"><code>GET /api/tags/minecraft/item/values/minecraft/planks</code></th><td>HTTP 200. The result contained <code>minecraft:oak_planks</code>.</td></tr>
-            <tr><th scope="row"><code>POST /api/reload/server</code></th><td>Authenticated HTTP 204. The game log subsequently confirmed server resource and recipe reload completion.</td></tr>
-            <tr><th scope="row"><code>GET /api/console/server/errors</code></th><td>Authenticated HTTP 200. The server returned <code>[]</code> after reload.</td></tr>
-          </tbody>
-        </table>
-      </section>
-      <section id="gametest" data-doc>
-        <h2>Headless GameTests</h2>
-        <p>The verified <code>runGameTestServer</code> setup used NeoForge ModDevGradle and Java 25 for Minecraft. The headless server ran independently of the Prism world. Its passing suite included startup registration, shapeless crafting, shaped crafting, block entity dispatch, and Minecraft's built-in sanity test.</p>
-        <p>Assert the resulting game state. A clean reload proves a script loaded. A recipe assertion proves the grid and output behaved as intended.</p>
-      </section>
+
+      <p class="intro">Start by choosing where your script belongs. Each function has its own page with a tested example and its result.</p><section><h2>Script folders</h2><table><thead><tr><th scope="col">Folder</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row"><a href="startup/index.html"><code>kubejs/startup_scripts/</code></a></th><td>Registers or modifies content during startup. The verified examples create an item and a ticking block entity.</td></tr><tr><th scope="row"><a href="server/index.html"><code>kubejs/server_scripts/</code></a></th><td>Runs server-side logic. The verified examples add crafting recipes and handle block entity ticks.</td></tr><tr><th scope="row"><a href="client/index.html"><code>kubejs/client_scripts/</code></a></th><td>Runs on the Minecraft client. The verified example writes a message to the client log.</td></tr></tbody></table></section><p><a href="verification/index.html">Verify a change in Minecraft</a></p>
       <footer>Block &amp; Byte · Tested KubeJS documentation</footer>
     </main>
   </div>
