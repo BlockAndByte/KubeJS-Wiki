@@ -2,13 +2,13 @@
   {
     "path": "startup/index.html",
     "title": "Startup scripts",
-    "text": "Put these scripts in kubejs/startup_scripts/ inside your Minecraft instance. Registers or modifies content during startup. The verified examples create an item and a ticking block entity. Verified functions Add an item Register a ticking block entity",
+    "text": "Put these scripts in kubejs/startup_scripts/ inside your Minecraft instance. Registers or modifies content during startup. The verified examples create an item and a ticking block entity. Verified functions Add an item Register a ticking block entity Change an item stack size",
     "folder": "startup"
   },
   {
     "path": "server/index.html",
     "title": "Server scripts",
-    "text": "Put these scripts in kubejs/server_scripts/ inside your Minecraft instance. Runs server-side logic. The verified examples add crafting recipes and handle block entity ticks. Verified functions Add a shaped recipe Add a shapeless recipe Handle a block entity tick",
+    "text": "Put these scripts in kubejs/server_scripts/ inside your Minecraft instance. Runs server-side logic. The verified examples add crafting recipes and handle block entity ticks. Verified functions Add a shaped recipe Add a shapeless recipe Handle a block entity tick Remove a recipe Replace a recipe input Add items to a tag Remove an item from a tag",
     "folder": "server"
   },
   {
@@ -88,5 +88,35 @@
     "title": "Run headless GameTests",
     "text": "The verified runGameTestServer setup used NeoForge ModDevGradle and Java 25 for Minecraft. The headless server ran independently of the Prism world. Its passing suite included startup registration, shapeless crafting, shaped crafting, block entity dispatch, and Minecraft's built-in sanity test. Assert the resulting game state. A clean reload proves a script loaded. A recipe assertion proves the grid and output behaved as intended.",
     "folder": "verification"
+  },
+  {
+    "path": "server/remove-recipe.html",
+    "title": "Remove a recipe",
+    "text": "Remove one recipe by ID with event.remove({ id: ... }) . This example removes the wooden shovel recipe. ServerEvents.recipes(event => {\n    event.remove({ id: 'minecraft:wooden_shovel' })\n}) The recipe manager no longer contained the wooden shovel recipe. The wooden pickaxe recipe was still present.",
+    "folder": "server"
+  },
+  {
+    "path": "server/replace-recipe-input.html",
+    "title": "Replace a recipe input",
+    "text": "Use event.replaceInput(filter, oldInput, newInput) to change the ingredient in a matching recipe. This example keeps the vanilla paper recipe ID and changes its ingredient. ServerEvents.recipes(event => {\n    event.replaceInput({ id: 'minecraft:paper' }, 'minecraft:sugar_cane', 'minecraft:bamboo')\n}) Three bamboo in a row matched and produced three paper. The original three sugar cane failed to match.",
+    "folder": "server"
+  },
+  {
+    "path": "server/add-item-tag-entries.html",
+    "title": "Add items to a tag",
+    "text": "Use ServerEvents.tags('item', ...) and pass the tag ID and a list of item IDs to event.add . ServerEvents.tags('item', event => {\n    event.add('kubeai_test:plant_fibers', ['minecraft:sugar_cane', 'minecraft:bamboo'])\n}) The loaded tag contained bamboo and sugar cane. Sticks were absent.",
+    "folder": "server"
+  },
+  {
+    "path": "server/remove-item-tag-entry.html",
+    "title": "Remove an item from a tag",
+    "text": "Pass an item tag ID and the item to event.remove . This example changes the vanilla planks tag, which may affect recipes that use that tag. ServerEvents.tags('item', event => {\n    event.remove('minecraft:planks', 'minecraft:birch_planks')\n}) Birch planks were absent from the loaded planks tag. Oak planks were still present.",
+    "folder": "server"
+  },
+  {
+    "path": "startup/change-item-stack-size.html",
+    "title": "Change an item stack size",
+    "text": "Use ItemEvents.modification in a startup script. Select the item with event.modify and assign item.maxStackSize in the callback. ItemEvents.modification(event => {\n    event.modify('minecraft:feather', item => {\n        item.maxStackSize = 16\n    })\n}) A feather stack reported a maximum size of 16. A stick stack still reported 64.",
+    "folder": "startup"
   }
 ]

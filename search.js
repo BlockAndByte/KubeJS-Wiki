@@ -71,7 +71,7 @@ document.querySelector("#search-form").addEventListener("submit", (event) => {
   event.preventDefault();
   results.querySelector("a")?.focus();
 });
-fetch(new URL("search-index.json", root))
+fetch(new URL("search-index.json?v=3", root))
   .then((response) => {
     if (!response.ok) throw new Error("Search index unavailable");
     return response.json();
