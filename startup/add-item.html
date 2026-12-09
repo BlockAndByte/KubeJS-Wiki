@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Tested KubeJS script examples and runtime verification notes from Block &amp; Byte.">
   <title>Add an item · Block &amp; Byte</title>
-  <link rel="stylesheet" href="../styles.css?v=4">
-  <script defer src="../search.js?v=5"></script>
+  <link rel="stylesheet" href="../styles.css?v=5">
+  <script defer src="../search.js?v=7"></script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to documentation</a>
@@ -40,7 +40,8 @@
         <pre><code>StartupEvents.registry('item', event =&gt; {
     event.create('example:token')
 })</code></pre>
-        <p class="check"><strong>GameTest:</strong> the item appeared in the item registry under the ID supplied to <code>event.create</code>.</p>
+
+      <section class="effect"><h2>What it does</h2><p>Registers one new item, <code>example:token</code>, at startup.</p></section>
       <footer>Block &amp; Byte · Tested KubeJS documentation</footer>
     </main>
   </div>

@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Tested KubeJS script examples and runtime verification notes from Block &amp; Byte.">
   <title>Count matching recipes · Block &amp; Byte</title>
-  <link rel="stylesheet" href="../styles.css?v=4">
-  <script defer src="../search.js?v=5"></script>
+  <link rel="stylesheet" href="../styles.css?v=5">
+  <script defer src="../search.js?v=7"></script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to documentation</a>
@@ -38,9 +38,9 @@
       <p class="file-location">Folder <a href="../server/index.html"><code>kubejs/server_scripts/</code></a></p>
       <p><code>event.countRecipes(filter)</code> returns the number of recipes matched by the filter.</p>
       <pre><code>ServerEvents.recipes(event =&gt; {
-    const count = event.countRecipes({ id: 'minecraft:glass' })
-    const missingCount = event.countRecipes({ id: 'example:missing_recipe' })
+    console.info(event.countRecipes({ id: 'minecraft:glass' }))
 })</code></pre>
+      <section class="effect"><h2>What it does</h2><p>Writes the number of recipes matching the vanilla glass recipe ID to the server log.</p></section>
       <section class="issues"><h2>Issues</h2><p>An unmatched ID returns <code>0</code>.</p></section>
       <footer>Block &amp; Byte · Tested KubeJS documentation</footer>
     </main>

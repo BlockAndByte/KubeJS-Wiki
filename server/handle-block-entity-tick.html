@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Tested KubeJS script examples and runtime verification notes from Block &amp; Byte.">
   <title>Handle a block entity tick · Block &amp; Byte</title>
-  <link rel="stylesheet" href="../styles.css?v=4">
-  <script defer src="../search.js?v=5"></script>
+  <link rel="stylesheet" href="../styles.css?v=5">
+  <script defer src="../search.js?v=7"></script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to documentation</a>
@@ -40,7 +40,8 @@
         <pre><code>BlockEvents.blockEntityTick('example:ticking_block', event =&gt; {
     event.getBlock().getEntity().data.putBoolean('callback_seen', true)
 })</code></pre>
-        <section class="issues"><h2>Issues</h2><p>The block entity can tick without the listener. Removing the listener left the ticker running and prevented the callback from setting its marker.</p></section>
+        <section class="effect"><h2>What it does</h2><p>Writes a boolean marker to the custom block entity each time its registered callback runs.</p></section>
+      <section class="issues"><h2>Issues</h2><p>The block entity can tick without the listener. Removing the listener left the ticker running and prevented the callback from setting its marker.</p></section>
       <footer>Block &amp; Byte · Tested KubeJS documentation</footer>
     </main>
   </div>

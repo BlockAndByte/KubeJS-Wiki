@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Tested KubeJS script examples and runtime verification notes from Block &amp; Byte.">
   <title>Add a smithing transform · Block &amp; Byte</title>
-  <link rel="stylesheet" href="../styles.css?v=4">
-  <script defer src="../search.js?v=5"></script>
+  <link rel="stylesheet" href="../styles.css?v=5">
+  <script defer src="../search.js?v=7"></script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to documentation</a>
@@ -38,11 +38,12 @@
       <p class="file-location">Folder <a href="../server/index.html"><code>kubejs/server_scripts/</code></a></p>
       <p>Use <code>event.smithing(output, template, base, addition)</code> to specify a template. The three-argument form <code>event.smithing(output, base, addition)</code> uses the netherite upgrade template.</p>
       <pre><code>ServerEvents.recipes(event =&gt; {
-    event.smithing('minecraft:netherite_axe', 'minecraft:netherite_upgrade_smithing_template',
+    event.smithing('minecraft:diamond_hoe', 'minecraft:netherite_upgrade_smithing_template',
         'minecraft:diamond_pickaxe', 'minecraft:netherite_ingot').id('example:smith_explicit')
-    event.smithing('minecraft:netherite_sword', 'minecraft:diamond_axe', 'minecraft:netherite_ingot')
+    event.smithing('minecraft:diamond_hoe', 'minecraft:diamond_axe', 'minecraft:netherite_ingot')
         .id('example:smith_default')
 })</code></pre>
+      <section class="effect"><h2>What it does</h2><p>Adds two smithing recipes that turn a diamond pickaxe or diamond axe into one diamond hoe with a netherite ingot and the netherite upgrade template.</p></section>
       <section class="issues"><h2>Issues</h2><p>Both forms rejected the Sentry armor trim template. Use the netherite upgrade template for these examples.</p></section>
       <footer>Block &amp; Byte · Tested KubeJS documentation</footer>
     </main>

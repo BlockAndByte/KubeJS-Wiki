@@ -65,3 +65,17 @@ main > h2 { margin-top: 1.75rem; }
 @media (min-width: 741px) {
   aside { max-height: calc(100vh - 3rem); overflow: auto; }
 }
+
+.effect, .issues, .live-result {
+  margin-block: 1.4rem;
+  padding: .9rem 1rem;
+  border: 0;
+  border-inline-start: 3px solid var(--green);
+  border-radius: .25rem;
+  background: #e8f3eb;
+}
+.effect h2, .issues h2, .live-result h2 { font-size: 1.25rem; margin: 0 0 .35rem; }
+.effect p, .issues p, .live-result p { margin: 0; }
+.issues { background: #fbe9e8; border-inline-start-color: #a33b39; color: #7e2426; }
+.issues code { background: #f4d7d6; color: inherit; }
+.live-result { background: var(--white); border: 1px solid var(--line); }

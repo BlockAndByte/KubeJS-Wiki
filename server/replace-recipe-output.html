@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Tested KubeJS script examples and runtime verification notes from Block &amp; Byte.">
   <title>Replace a recipe output · Block &amp; Byte</title>
-  <link rel="stylesheet" href="../styles.css?v=4">
-  <script defer src="../search.js?v=5"></script>
+  <link rel="stylesheet" href="../styles.css?v=5">
+  <script defer src="../search.js?v=7"></script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to documentation</a>
@@ -38,8 +38,9 @@
       <p class="file-location">Folder <a href="../server/index.html"><code>kubejs/server_scripts/</code></a></p>
       <p>Use <code>event.replaceOutput(filter, oldOutput, newOutput)</code> to change the result of an existing recipe.</p>
       <pre><code>ServerEvents.recipes(event =&gt; {
-    event.replaceOutput({ id: 'minecraft:wooden_pickaxe' }, 'minecraft:wooden_pickaxe', 'minecraft:wooden_hoe')
+    event.replaceOutput({ id: 'minecraft:wooden_pickaxe' }, 'minecraft:wooden_pickaxe', 'minecraft:diamond_hoe')
 })</code></pre>
+      <section class="effect"><h2>What it does</h2><p>Keeps the vanilla wooden pickaxe recipe ID and ingredients, and changes the result to one diamond hoe.</p></section>
       <footer>Block &amp; Byte · Tested KubeJS documentation</footer>
     </main>
   </div>

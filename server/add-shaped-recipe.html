@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Tested KubeJS script examples and runtime verification notes from Block &amp; Byte.">
   <title>Add a shaped recipe · Block &amp; Byte</title>
-  <link rel="stylesheet" href="../styles.css?v=4">
-  <script defer src="../search.js?v=5"></script>
+  <link rel="stylesheet" href="../styles.css?v=5">
+  <script defer src="../search.js?v=7"></script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to documentation</a>
@@ -38,11 +38,12 @@
       <p class="file-location">Folder <a href="../server/index.html"><code>kubejs/server_scripts/</code></a></p>
       <p>Use <code>event.shaped</code> in a server script. Pattern rows run top to bottom, with each symbol mapped to an ingredient.</p>
         <pre><code>ServerEvents.recipes(event =&gt; {
-    event.shaped('2x minecraft:paper', ['S', 'F'], {
+    event.shaped('minecraft:diamond_hoe', ['S', 'F'], {
         S: 'minecraft:stick',
         F: 'minecraft:feather'
-    }).id('example:shaped_paper')
+    }).id('example:shaped_diamond_hoe')
 })</code></pre>
+      <section class="effect"><h2>What it does</h2><p>Crafts one diamond hoe from a stick above a feather.</p></section>
       <section class="issues"><h2>Issues</h2><p>The reversed pattern fails. In this example the stick goes above the feather.</p></section>
       <footer>Block &amp; Byte · Tested KubeJS documentation</footer>
     </main>
