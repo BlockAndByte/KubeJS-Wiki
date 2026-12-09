@@ -34,6 +34,14 @@
         <h2>Copy, move, and rename files</h2>
       <p>The headless test uses <code>copy(source, destination)</code>, <code>move(source, destination)</code>, and <code>renameFile(source, destination)</code> on test files. Supply the complete instance-relative path for each argument, including the destination directory when renaming.</p>
       <p><code>compareFiles(a, b)</code> and <code>getFileMD5(path)</code> matched for the source and its copy. <code>delete(path)</code> removed the test file.</p>
+      <h2>Read and append text</h2>
+      <pre><code>ServerEvents.loaded(event =&gt; {
+    const path = 'kubejs/addon-example.txt'
+    FilesJS.writeFile(path, 'torch')
+    FilesJS.appendFile(path, ' and coal')
+    if (!FilesJS.isFileEmpty(path)) console.info(FilesJS.readFile(path))
+})</code></pre>
+      <p>The example rewrites its own text file and reads back <code>torch and coal</code>. Use <code>readLastLines(path, count)</code> to read the final lines of a file.</p>
       <p><a href="../index.html">Script folders</a></p>
       </nav>
     </aside>

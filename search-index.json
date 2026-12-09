@@ -405,7 +405,7 @@
     "folder": "addons",
     "path": "addons/filesjs.html",
     "title": "FilesJS",
-    "text": "\n       FilesJS \n       Installed version  1.1.0  on Minecraft 26.1.2 NeoForge. \n       The example uses dedicated files inside the instance. \n       Folder  kubejs/server_scripts/  \n        ServerEvents.loaded(event =&gt; {\n    const dir = 'kubejs/addon_example'\n    const path = dir + '/materials.txt'\n    FilesJS.ensureDirectoryExists(dir)\n    FilesJS.writeLines(path, ['minecraft:torch', 'minecraft:stick'])\n    FilesJS.appendLine(path, 'minecraft:coal')\n    if (FilesJS.exists(path)) console.info(FilesJS.readLines(path))\n})  \n        What it does  Creates the example directory, writes two lines, appends a third, and reads them back. Each server start rewrites the example file.  \n        Source repository  ·  All addons  \n       Block &amp; Byte ·  Minecraft asset credits  \n    "
+    "text": "\n       FilesJS \n       Installed version  1.1.0  on Minecraft 26.1.2 NeoForge. \n       The example uses dedicated files inside the instance. \n       Folder  kubejs/server_scripts/  \n        ServerEvents.loaded(event =&gt; {\n    const dir = 'kubejs/addon_example'\n    const path = dir + '/materials.txt'\n    FilesJS.ensureDirectoryExists(dir)\n    FilesJS.writeLines(path, ['minecraft:torch', 'minecraft:stick'])\n    FilesJS.appendLine(path, 'minecraft:coal')\n    if (FilesJS.exists(path)) console.info(FilesJS.readLines(path))\n})  \n        What it does  Creates the example directory, writes two lines, appends a third, and reads them back. Each server start rewrites the example file.  \n        Source repository  ·  All addons  \n       Block &amp; Byte ·  Minecraft asset credits  \n     writeFile appendFile readFile isFileEmpty readLastLines"
   },
   {
     "folder": "addons",
@@ -435,7 +435,7 @@
     "folder": "addons",
     "path": "addons/lootjs.html",
     "title": "LootJS",
-    "text": "       Installed version  26.1.2-4.0.0  on Minecraft 26.1.2 NeoForge. \n       Use the loot table event in server scripts. \n       Folder  kubejs/server_scripts/  \n        LootJS.lootTables(event =&gt; {\n    const table = event.getLootTable('minecraft:chests/spawn_bonus_chest')\n    table.clear()\n    table.createPool(pool =&gt; {\n        pool.rolls(1)\n        pool.addEntry(LootEntry.of('minecraft:diamond_hoe'))\n    })\n})  \n        What it does  Replaces the bonus chest loot with one diamond hoe. The test rolls the loaded table and checks the exact stack.  \n        Source repository  ·  All addons  "
+    "text": "       Installed version  26.1.2-4.0.0  on Minecraft 26.1.2 NeoForge. \n       Use the loot table event in server scripts. \n       Folder  kubejs/server_scripts/  \n        LootJS.lootTables(event =&gt; {\n    const table = event.getLootTable('minecraft:chests/spawn_bonus_chest')\n    table.clear()\n    table.createPool(pool =&gt; {\n        pool.rolls(1)\n        pool.addEntry(LootEntry.of('minecraft:diamond_hoe'))\n    })\n})  \n        What it does  Replaces the bonus chest loot with one diamond hoe. The test rolls the loaded table and checks the exact stack.  \n        Source repository  ·  All addons   modifiers addTableModifier containsLoot addLoot conditional loot"
   },
   {
     "folder": "addons",

@@ -31,7 +31,14 @@
         <div id="results" aria-live="polite" hidden></div>
         <h2 class="nav-title">Wiki navigation</h2>
         <div id="sidebar"></div>
-        <p><a href="../index.html">Script folders</a></p>
+        <h2>Add loot conditionally</h2>
+      <pre><code>LootJS.modifiers(event =&gt; {
+    event.addTableModifier('minecraft:chests/spawn_bonus_chest')
+        .containsLoot('minecraft:diamond_hoe')
+        .addLoot('minecraft:torch')
+})</code></pre>
+      <p>This adds one torch when the bonus chest roll contains a diamond hoe. The table example above supplies the hoe for testing. The raw table roll still produces only the hoe.</p>
+      <p><a href="../index.html">Script folders</a></p>
       </nav>
     </aside>
     <main id="content">
