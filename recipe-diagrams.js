@@ -48,12 +48,6 @@ function renderRecipe(mount, recipe) {
   output.classList.add("recipe-output");
   panel.append(inputs, output);
 
-  if (layout === "campfire") {
-    const arrow = recipeElement("span", "recipe-arrow");
-    arrow.setAttribute("aria-hidden", "true");
-    panel.append(arrow);
-  }
-
   if (layout === "stonecutter") {
     const choices = recipeElement("div", "recipe-choices");
     const selected = recipeSlot({ ...recipe.result, count: 1 });

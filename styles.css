@@ -347,32 +347,35 @@ thead { background: #293833; }
 }
 
 .recipe-window[data-layout="campfire"] {
-  --input-x: 29;
-  --input-y: 18;
-  --output-x: 96;
-  --output-y: 18;
-  width: calc(140 * var(--pixel));
-  height: calc(54 * var(--pixel));
-  background: #e8e4db;
-  box-shadow: inset 0 0 0 var(--pixel) #81796c;
+  --input-y: 35;
+  background-image: url("assets/gui/furnace.png");
 }
 
-.recipe-window[data-layout="campfire"] .recipe-slot {
-  outline: var(--pixel) solid #81796c;
-  background: #d3ccbc;
-}
-
-.recipe-arrow {
+/* Clear the furnace controls, then reuse the 18px input frame at output height. */
+.recipe-window[data-layout="campfire"]::before,
+.recipe-window[data-layout="campfire"]::after {
+  content: "";
   position: absolute;
-  left: calc(60 * var(--pixel));
-  top: calc(19 * var(--pixel));
-  width: calc(22 * var(--pixel));
-  height: calc(14 * var(--pixel));
-  background: #655f55;
-  clip-path: polygon(0 29%, 55% 29%, 55% 0, 64% 0, 64% 14%, 73% 14%, 73% 29%,
-    82% 29%, 82% 43%, 91% 43%, 91% 50%, 100% 50%, 100% 57%,
-    91% 57%, 91% 64%, 82% 64%, 82% 79%, 73% 79%, 73% 93%,
-    64% 93%, 64% 100%, 55% 100%, 55% 71%, 0 71%);
+  left: calc(55 * var(--pixel));
+  width: calc(18 * var(--pixel));
+}
+
+.recipe-window[data-layout="campfire"]::before {
+  top: calc(16 * var(--pixel));
+  height: calc(54 * var(--pixel));
+  background: #c6c6c6;
+}
+
+.recipe-window[data-layout="campfire"]::after {
+  top: calc(34 * var(--pixel));
+  height: calc(18 * var(--pixel));
+  background: url("assets/gui/furnace.png") no-repeat
+    calc(-55 * var(--pixel)) calc(-16 * var(--pixel)) /
+    calc(176 * var(--pixel)) calc(81 * var(--pixel));
+}
+
+.recipe-window[data-layout="campfire"] .recipe-inputs {
+  z-index: 1;
 }
 
 .recipe-details {
