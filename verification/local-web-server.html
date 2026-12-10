@@ -37,7 +37,8 @@
     <main id="content">
       <h1>Use the KubeJS local web server</h1>
       <p class="file-location"><a href="../verification/index.html">Verification tools</a></p>
-      <p>KubeJS exposes registry IDs, resolved tags, script diagnostics, and a server reload request over local HTTP.</p>
+      <p>KubeJS exposes registry IDs, resolved tags, local files, and script diagnostics. It also accepts reload requests.</p>
+      <p><a href="#routes">Jump to accepted requests</a></p>
 <section><h2>Set up the connection</h2><ol>
 <li>Open the instance's <code>minecraft</code> directory and check <code>kubejs/config/web_server.json</code>. Leave <code>public_address</code> blank to bind to localhost. Keep the configured <code>auth</code> token private.</li>
 <li>Launch the game. Find the current address in the <code>Started the local web server</code> line in <code>logs/latest.log</code>. The server may pick another port when its preferred port is busy.</li>
@@ -54,6 +55,50 @@ $base = "http://127.0.0.1:$port"
 $headers = @{ Authorization = "Bearer $($config.auth)" }
 Invoke-RestMethod "$base/api/registries/minecraft/item/keys"
 Invoke-RestMethod "$base/api/console/server/errors" -Headers $headers</code></pre></section>
+<section id="routes">
+<h2>Accepted requests</h2>
+<p>These are the built-in routes registered by KubeJS 26.1.2-8.0.8, verified against the installed JAR. Addons can register additional routes. Open <code>/</code> on your running instance to see its registered routes.</p>
+<p><code>GET</code> reads data, <code>POST</code> requests an action, and <code>WS</code> opens a WebSocket to receive events. Replace parameters in braces with your values. For registry and tag lookups, write an ID like <code>minecraft:item</code> as <code>minecraft/item</code>. Load a world to query its loaded registries and resolved tags.</p>
+<h3>Without authentication</h3>
+<table>
+  <thead><tr><th scope="col">Method</th><th scope="col">Path</th><th scope="col">What it does</th></tr></thead>
+  <tbody>
+    <tr><td><code>GET</code></td><td><code>/<wbr></code></td><td>Opens the web server homepage and lists routes registered in the running instance.</td></tr>
+    <tr><td><code>GET</code></td><td><code>/<wbr>api</code></td><td>Returns API capability IDs and their version numbers as JSON.</td></tr>
+    <tr><td><code>GET</code></td><td><code>/<wbr>api/<wbr>mods</code></td><td>Lists loaded mods with their IDs, names, and versions.</td></tr>
+    <tr><td><code>GET</code></td><td><code>/<wbr>api/<wbr>mods/<wbr>{id}/<wbr>icon</code></td><td>Returns the specified mod’s icon when it provides one.</td></tr>
+    <tr><td><code>GET</code></td><td><code>/<wbr>api/<wbr>assets.zip</code></td><td>Downloads a ZIP of assets assembled by KubeJS.</td></tr>
+    <tr><td><code>GET</code></td><td><code>/<wbr>api/<wbr>registries</code></td><td>Lists available registry IDs.</td></tr>
+    <tr><td><code>GET</code></td><td><code>/<wbr>api/<wbr>registries/<wbr>{namespace}/<wbr>{path}/<wbr>keys</code></td><td>Lists entry IDs in the specified registry.</td></tr>
+    <tr><td><code>GET</code></td><td><code>/<wbr>api/<wbr>registries/<wbr>{namespace}/<wbr>{path}/<wbr>match/<wbr>{regex}</code></td><td>Lists entry IDs containing a match for the supplied regular expression. URL-encode the expression as a path segment.</td></tr>
+    <tr><td><code>GET</code></td><td><code>/<wbr>api/<wbr>tags/<wbr>{namespace}/<wbr>{path}</code></td><td>Lists tag IDs in the specified registry.</td></tr>
+    <tr><td><code>GET</code></td><td><code>/<wbr>api/<wbr>tags/<wbr>{namespace}/<wbr>{path}/<wbr>values/<wbr>{tag-namespace}/<wbr>{tag-path}</code></td><td>Lists the resolved entries in the specified tag.</td></tr>
+    <tr><td><code>GET</code></td><td><code>/<wbr>api/<wbr>tags/<wbr>{namespace}/<wbr>{path}/<wbr>keys/<wbr>{value-namespace}/<wbr>{value-path}</code></td><td>Lists the tags that contain the specified registry entry.</td></tr>
+    <tr><td><code>WS</code></td><td><code>/<wbr>api/<wbr>updates</code></td><td>Receives update events broadcast by KubeJS.</td></tr>
+  </tbody>
+</table>
+<h3>With authentication</h3>
+<p>Send <code>Authorization: Bearer &lt;token&gt;</code> on these requests, including the WebSocket connection handshake. Replace <code>{type}</code> with <code>startup</code>, <code>server</code>, or <code>client</code>. Client routes are registered by the Minecraft client.</p>
+<table>
+  <thead><tr><th scope="col">Method</th><th scope="col">Path</th><th scope="col">What it does</th></tr></thead>
+  <tbody>
+    <tr><td><code>GET</code></td><td><code>/<wbr>api/<wbr>browse</code></td><td>Lists the available browse roots.</td></tr>
+    <tr><td><code>GET</code></td><td><code>/<wbr>api/<wbr>browse/<wbr>{directory}</code></td><td>Lists files under the selected root.</td></tr>
+    <tr><td><code>GET</code></td><td><code>/<wbr>api/<wbr>browse/<wbr>{directory}/<wbr>&lt;file&gt;</code></td><td>Reads a file by its path relative to the selected root.</td></tr>
+    <tr><td><code>GET</code></td><td><code>/<wbr>api/<wbr>console/<wbr>{type}/<wbr>errors</code></td><td>Returns the collected errors for the selected script type.</td></tr>
+    <tr><td><code>GET</code></td><td><code>/<wbr>api/<wbr>console/<wbr>{type}/<wbr>warnings</code></td><td>Returns the collected warnings for the selected script type.</td></tr>
+    <tr><td><code>WS</code></td><td><code>/<wbr>api/<wbr>console/<wbr>{type}/<wbr>stream</code></td><td>Receives console messages for the selected script type.</td></tr>
+    <tr><td><code>POST</code></td><td><code>/<wbr>api/<wbr>console/<wbr>{type}/<wbr>info</code></td><td>Writes the plain-text request body to the selected console at info level.</td></tr>
+    <tr><td><code>POST</code></td><td><code>/<wbr>api/<wbr>console/<wbr>{type}/<wbr>warn</code></td><td>Writes the plain-text request body to the selected console at warning level.</td></tr>
+    <tr><td><code>POST</code></td><td><code>/<wbr>api/<wbr>console/<wbr>{type}/<wbr>error</code></td><td>Writes the plain-text request body to the selected console at error level.</td></tr>
+    <tr><td><code>POST</code></td><td><code>/<wbr>api/<wbr>reload/<wbr>startup</code></td><td>Reloads startup scripts. Restart Minecraft to apply changes that require registration during startup.</td></tr>
+    <tr><td><code>POST</code></td><td><code>/<wbr>api/<wbr>reload/<wbr>server</code></td><td>Requests Minecraft’s fixed <code>/reload</code> command. Requires a running Minecraft server, such as an open single-player world.</td></tr>
+    <tr><td><code>POST</code></td><td><code>/<wbr>api/<wbr>reload/<wbr>client</code></td><td>Reloads client scripts. Available in the Minecraft client.</td></tr>
+  </tbody>
+</table>
+<p>The browse roots are <code>assets</code>, <code>data</code>, <code>startup_scripts</code>, <code>client_scripts</code>, <code>server_scripts</code>, and <code>logs</code>. Use <code>GET /api/browse</code> to discover the roots on your instance.</p>
+<p>The console POST routes record messages. To run an arbitrary Minecraft command, use the in-game command interface or the Minecraft server console.</p>
+</section>
 <section><h2>Reload server resources</h2><p>Use the same PowerShell session after the setup above. Wait for resource and recipe reload completion in <code>logs/latest.log</code> before checking script errors.</p><pre><code>Invoke-WebRequest "$base/api/reload/server" -Method Post -Headers $headers</code></pre>
 <p>Once the log confirms completion, check the errors:</p>
 <pre><code>Invoke-RestMethod "$base/api/console/server/errors" -Headers $headers</code></pre>
