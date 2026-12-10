@@ -219,75 +219,160 @@ thead { background: #293833; }
   font-weight: 650;
 }
 
+.recipe-figure {
+  container-type: inline-size;
+}
+
 .recipe-window {
-  display: grid;
-  grid-template-columns: minmax(0, 3fr) auto minmax(0, 1.1fr);
-  align-items: center;
-  gap: clamp(.25rem, 2vw, .9rem);
-  box-sizing: border-box;
-  width: min(100%, 18rem);
-  padding: clamp(.35rem, 2vw, .8rem);
-  border: 1px solid #657482;
-  border-radius: .5rem;
-  color: #f2f5f8;
-  background: #242d36;
+  --pixel: min(2px, 100cqi / 176);
+  --input-x: 56;
+  --input-y: 17;
+  --output-x: 116;
+  --output-y: 35;
+  position: relative;
+  width: calc(176 * var(--pixel));
+  height: calc(81 * var(--pixel));
+  background-size: 100% 100%;
+  image-rendering: pixelated;
+}
+
+/* Item origins in 26.1.2's menu classes, relative to the container texture. */
+.recipe-window[data-layout="crafting_table"] {
+  --input-x: 30;
+  --input-y: 17;
+  --output-x: 124;
+  --output-y: 35;
+  background-image: url("assets/gui/crafting_table.png");
+}
+
+.recipe-window[data-layout="furnace"] {
+  background-image: url("assets/gui/furnace.png");
+}
+
+.recipe-window[data-layout="blast_furnace"] {
+  background-image: url("assets/gui/blast_furnace.png");
+}
+
+.recipe-window[data-layout="smoker"] {
+  background-image: url("assets/gui/smoker.png");
+}
+
+.recipe-window[data-layout="smithing"] {
+  --input-x: 8;
+  --input-y: 48;
+  --output-x: 98;
+  --output-y: 48;
+  background-image: url("assets/gui/smithing.png");
+}
+
+.recipe-window[data-layout="stonecutter"] {
+  --input-x: 20;
+  --input-y: 33;
+  --output-x: 143;
+  --output-y: 33;
+  background-image: url("assets/gui/stonecutter.png");
 }
 
 .recipe-inputs {
+  position: absolute;
+  left: calc(var(--input-x) * var(--pixel));
+  top: calc(var(--input-y) * var(--pixel));
   display: grid;
-  justify-self: center;
-  width: min(100%, 3.5rem);
+  grid-auto-columns: calc(18 * var(--pixel));
+  grid-auto-rows: calc(18 * var(--pixel));
 }
 
-.recipe-grid,
-.recipe-smithing {
-  width: 100%;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: .2rem;
+.recipe-window[data-layout="crafting_table"] .recipe-inputs {
+  grid-template-columns: repeat(3, calc(18 * var(--pixel)));
+}
+
+.recipe-window[data-layout="smithing"] .recipe-inputs {
+  grid-auto-flow: column;
 }
 
 .recipe-slot {
   position: relative;
-  display: grid;
-  place-items: center;
-  aspect-ratio: 1;
-  border: 1px solid #aab4be;
-  border-radius: .2rem;
-  background: #546371;
+  width: calc(16 * var(--pixel));
+  height: calc(16 * var(--pixel));
 }
 
 .recipe-window .recipe-sprite {
-  width: 76%;
-  height: 76%;
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  border: 0;
+  border-radius: 0;
   object-fit: contain;
-  image-rendering: crisp-edges;
   image-rendering: pixelated;
+}
+
+.recipe-output {
+  position: absolute;
+  left: calc(var(--output-x) * var(--pixel));
+  top: calc(var(--output-y) * var(--pixel));
 }
 
 .recipe-count {
   position: absolute;
-  right: .12rem;
-  bottom: .06rem;
-  font: bold .8rem monospace;
+  right: 0;
+  bottom: 0;
+  font: bold calc(8 * var(--pixel))/1 monospace;
   color: white;
-  text-shadow: 1px 1px black;
+  text-shadow: var(--pixel) var(--pixel) #383838;
 }
 
-.recipe-role {
-  display: block;
-  margin-top: .2rem;
-  text-align: center;
-  font-size: .65rem;
-  overflow-wrap: anywhere;
+/* StonecutterScreen draws the selected tile at (52, 15) and its item at (52, 16). */
+.recipe-choices {
+  position: absolute;
+  left: calc(52 * var(--pixel));
+  top: calc(15 * var(--pixel));
+  width: calc(16 * var(--pixel));
+  height: calc(18 * var(--pixel));
+  background: url("assets/gui/stonecutter-recipe_selected.png") center / 100% 100%;
+}
+
+.recipe-choices .recipe-slot {
+  top: var(--pixel);
+}
+
+.recipe-choices::after {
+  content: "";
+  position: absolute;
+  left: calc(67 * var(--pixel));
+  top: 0;
+  width: calc(12 * var(--pixel));
+  height: calc(15 * var(--pixel));
+  background: url("assets/gui/stonecutter-scroller_disabled.png") center / 100% 100%;
+}
+
+.recipe-window[data-layout="campfire"] {
+  --input-x: 29;
+  --input-y: 18;
+  --output-x: 96;
+  --output-y: 18;
+  width: calc(140 * var(--pixel));
+  height: calc(54 * var(--pixel));
+  background: #e8e4db;
+  box-shadow: inset 0 0 0 var(--pixel) #81796c;
+}
+
+.recipe-window[data-layout="campfire"] .recipe-slot {
+  outline: var(--pixel) solid #81796c;
+  background: #d3ccbc;
 }
 
 .recipe-arrow {
-  color: #e3efff;
-  font-size: 1.2rem;
-}
-
-.recipe-window[data-cooking] .recipe-arrow {
-  color: #ffd099;
+  position: absolute;
+  left: calc(60 * var(--pixel));
+  top: calc(19 * var(--pixel));
+  width: calc(22 * var(--pixel));
+  height: calc(14 * var(--pixel));
+  background: #655f55;
+  clip-path: polygon(0 29%, 55% 29%, 55% 0, 64% 0, 64% 14%, 73% 14%, 73% 29%,
+    82% 29%, 82% 43%, 91% 43%, 91% 50%, 100% 50%, 100% 57%,
+    91% 57%, 91% 64%, 82% 64%, 82% 79%, 73% 79%, 73% 93%,
+    64% 93%, 64% 100%, 55% 100%, 55% 71%, 0 71%);
 }
 
 .recipe-details {

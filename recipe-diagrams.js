@@ -10,15 +10,18 @@ function recipeElement(tag, className, text) {
 
 function recipeSlot(item) {
   const slot = recipeElement("div", "recipe-slot");
-  if (!item) return slot;
+  if (!item) {
+    slot.setAttribute("aria-hidden", "true");
+    return slot;
+  }
 
   const image = recipeElement("img", "recipe-sprite");
-  image.src = new URL("assets/items/" + item.sprite + ".png", recipeRoot);
+  image.src = new URL("assets/items/" + item.sprite + ".png?v=2", recipeRoot);
   image.alt = item.name;
-  slot.title = item.name;
+  slot.title = item.role ? item.role + ": " + item.name : item.name;
   slot.append(image);
   if (item.count > 1) {
-    slot.append(recipeElement("span", "recipe-count", "×" + item.count));
+    slot.append(recipeElement("span", "recipe-count", String(item.count)));
   }
   return slot;
 }
@@ -28,27 +31,43 @@ function renderRecipe(mount, recipe) {
   const caption = recipeElement("figcaption", "recipe-caption",
     recipe.station + " · " + recipe.name);
   const crafting = recipe.kind.startsWith("crafting_");
-  const smithing = recipe.kind === "smithing_transform";
+  const textures = {
+    smelting: "furnace",
+    blasting: "blast_furnace",
+    smoking: "smoker",
+    smithing_transform: "smithing",
+    stonecutting: "stonecutter",
+  };
+  const layout = crafting ? "crafting_table" : textures[recipe.kind] ?? "campfire";
   const panel = recipeElement("div", "recipe-window");
-  const inputs = recipeElement("div", "recipe-inputs" +
-    (crafting ? " recipe-grid" : "") + (smithing ? " recipe-smithing" : ""));
+  panel.dataset.layout = layout;
+  const inputs = recipeElement("div", "recipe-inputs");
+  inputs.append(...recipe.slots.map(recipeSlot));
 
-  for (const item of recipe.slots) {
-    const cell = recipeElement("div", "recipe-cell");
-    cell.append(recipeSlot(item));
-    if (item?.role) cell.append(recipeElement("span", "recipe-role", item.role));
-    inputs.append(cell);
+  const output = recipeSlot({ ...recipe.result, role: "Result" });
+  output.classList.add("recipe-output");
+  panel.append(inputs, output);
+
+  if (layout === "campfire") {
+    const arrow = recipeElement("span", "recipe-arrow");
+    arrow.setAttribute("aria-hidden", "true");
+    panel.append(arrow);
   }
 
-  const arrow = recipeElement("span", "recipe-arrow", "→");
-  arrow.setAttribute("aria-hidden", "true");
-  const output = recipeElement("div", "recipe-cell recipe-output");
-  output.append(recipeSlot(recipe.result), recipeElement("span", "recipe-role", "Result"));
-  panel.append(inputs, arrow, output);
-  if (recipe.ticks !== null) panel.dataset.cooking = "true";
+  if (layout === "stonecutter") {
+    const choices = recipeElement("div", "recipe-choices");
+    const selected = recipeSlot({ ...recipe.result, count: 1 });
+    choices.setAttribute("aria-hidden", "true");
+    choices.append(selected);
+    panel.append(choices);
+  }
 
   const details = [];
   if (recipe.kind === "crafting_shapeless") details.push("Ingredients can go in any order.");
+  if (layout === "campfire") details.push("Place the ingredient directly on the campfire.");
+  if (layout === "smithing") {
+    details.push(recipe.slots.map(item => item.role + " — " + item.name).join(" · "));
+  }
   if (recipe.ticks !== null) details.push(recipe.ticks + " ticks · " + recipe.experience + " XP");
   const tags = new Map(recipe.slots.filter(item => item?.tag).map(item => [item.tag, item.name]));
   for (const [tag, name] of tags) details.push(name + " represents #" + tag + ".");
