@@ -1,0 +1,23 @@
+---
+layout: wiki
+title: "Scale base movement speed"
+section: Server scripts
+---
+
+**Folder** [`kubejs/server_scripts/`](index.md)
+
+```javascript
+ServerEvents.loaded(event => {
+  const level = event.server.overworld()
+  const mob = level.getBlock(0, 0, 0).createEntity('minecraft:chicken')
+  const speed = mob.getAttribute('minecraft:movement_speed')
+  speed.setBaseValue(0.25)
+  const Modifier = Java.loadClass('net.minecraft.world.entity.ai.attributes.AttributeModifier')
+  speed.addTransientModifier(new Modifier('kubejs:example_speed', 0.5, 'add_multiplied_base'))
+  console.info('entity-speed-scale ' + (speed.getValue()))
+})
+```
+
+## What it does
+
+This example uses an unspawned chicken. The base multiplier adds 50% of 0.25. The resulting speed is 0.375.

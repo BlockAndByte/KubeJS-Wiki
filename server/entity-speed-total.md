@@ -1,0 +1,23 @@
+---
+layout: wiki
+title: "Scale total movement speed"
+section: Server scripts
+---
+
+**Folder** [`kubejs/server_scripts/`](index.md)
+
+```javascript
+ServerEvents.loaded(event => {
+  const level = event.server.overworld()
+  const mob = level.getBlock(0, 0, 0).createEntity('minecraft:chicken')
+  const speed = mob.getAttribute('minecraft:movement_speed')
+  speed.setBaseValue(0.25)
+  const Modifier = Java.loadClass('net.minecraft.world.entity.ai.attributes.AttributeModifier')
+  speed.addTransientModifier(new Modifier('kubejs:example_speed', 0.5, 'add_multiplied_total'))
+  console.info('entity-speed-total ' + (speed.getValue()))
+})
+```
+
+## What it does
+
+This example uses an unspawned chicken. A total multiplier of 0.5 takes the speed from 0.25 to 0.375.

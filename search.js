@@ -43,7 +43,7 @@ const serverGroups = [
     "change-incoming-entity-damage", "handle-an-entity-death", "handle-an-entity-spawn",
     "handle-entity-damage", "handle-entity-drops",
   ])],
-  ["Entity helpers", new Set(["entity-create", "entity-distance", "entity-motion", "entity-name", "entity-nbt", "entity-persistent", "entity-position", "entity-rotate", "entity-team", "entity-teleport", "entity-types"])],
+  ["Entity helpers", new Set(["entity-create", "entity-distance", "entity-effect-active", "entity-effect-amplifier", "entity-effect-applicable", "entity-effect-clear", "entity-effect-list", "entity-effect-map", "entity-effect-simple", "entity-effect-timed", "entity-effect-visible", "entity-gear", "entity-health-limit", "entity-motion", "entity-name", "entity-nbt", "entity-offhand-swing", "entity-persistent", "entity-position", "entity-rotate", "entity-script-type", "entity-speed-add", "entity-speed-base", "entity-speed-scale", "entity-speed-total", "entity-swing", "entity-team", "entity-teleport", "entity-teleport-level", "entity-types", "entity-undead"])],
   ["Filter recipes", new Set(["filter-recipes-by-type", "filter-recipes-by-input", "filter-recipes-by-output",
     "filter-recipe-ids-by-pattern", "match-any-recipe-filter", "exclude-recipe-matches"])],
   ["Find recipes and helpers", new Set([
@@ -89,7 +89,7 @@ const serverGroups = [
   ["Scheduling", new Set([
     "run-code-on-a-tick-interval", "schedule-a-repeating-server-callback", "schedule-a-server-callback",
   ])],
-  ["Server helpers", new Set(["server-entities", "server-entity", "server-level", "server-players", "server-snapshots"])],
+  ["Server helpers", new Set(["server-advancement-children", "server-advancement-description", "server-advancement-display", "server-advancement-icon", "server-advancement-parent", "server-advancement-text", "server-advancement-title", "server-entities", "server-entity", "server-level", "server-players", "server-snapshots", "server-task-again", "server-task-delay", "server-task-repeat-ticks", "server-task-repeat-time", "server-task-ticks", "server-task-time"])],
   ["Specialized recipes", new Set([
     "recipe-black-banner-duplicate",
     "recipe-black-bundle",
