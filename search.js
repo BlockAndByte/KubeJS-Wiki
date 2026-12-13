@@ -76,7 +76,7 @@ const serverGroups = [
     "logout", "stage-added", "stage-removed",
     "advancement", "inventory-open", "inventory-close", "chest-open", "chest-close", "login", "clone", "respawn", "inventory-slot", "player-tick", "decorate-chat", "chat",
   ])],
-  ["Player helpers", new Set(["player-attribute", "player-equipment", "player-food", "player-grid", "player-hands", "player-held", "player-inventory", "player-level", "player-profile", "player-ray", "player-sight", "player-slot", "player-speed-read", "player-stage", "player-stats", "player-type", "player-xp"])],
+  ["Player helpers", new Set(["player-attribute", "player-cmd", "player-cmd-silent", "player-cooldown", "player-cursor", "player-equipment", "player-exhaustion", "player-experience", "player-flight", "player-food", "player-give", "player-give-hand", "player-glide", "player-grid", "player-hands", "player-held", "player-inventory", "player-level", "player-levels", "player-listener", "player-meal", "player-menu", "player-message", "player-profile", "player-ray", "player-set-level", "player-set-points", "player-sight", "player-slot", "player-spawn-check", "player-speed-read", "player-stage", "player-stat-add", "player-stats", "player-tell", "player-toast", "player-toast-data", "player-type", "player-update", "player-wear-equip", "player-wear-held", "player-xp", "player-xp-mix"])],
   ["Player statistics", new Set(["stat-blocks", "stat-damage", "stat-items", "stat-jump", "stat-mobs", "stat-timers"])],
   ["Recipe registration", new Set([
     "override-a-special-recipe-flag", "register-a-recipe-mapping", "register-a-recipe-schema",

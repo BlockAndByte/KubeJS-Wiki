@@ -1,0 +1,23 @@
+---
+layout: wiki
+title: "Give an item in hand"
+section: Server scripts
+---
+
+**Folder** [`kubejs/server_scripts/`](index.md)
+
+Right-click an iron block with your main hand. Read the result in the server log.
+
+```javascript
+BlockEvents.rightClicked('minecraft:iron_block', event => {
+  if (event.getHand().name() !== 'MAIN_HAND') return
+  const player = event.player
+  if (!player.getMainHandItem().isEmpty()) return
+  player.giveInHand(Item.of('minecraft:diamond_hoe'))
+  console.info('player-give-hand ' + (player.getMainHandItem().id))
+})
+```
+
+## What it does
+
+Puts a diamond hoe in the main hand when it is empty. The check reads the equipped item back.

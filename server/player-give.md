@@ -1,0 +1,23 @@
+---
+layout: wiki
+title: "Give a diamond hoe"
+section: Server scripts
+---
+
+**Folder** [`kubejs/server_scripts/`](index.md)
+
+Right-click a diamond block with your main hand. Read the result in the server log.
+
+```javascript
+BlockEvents.rightClicked('minecraft:diamond_block', event => {
+  if (event.getHand().name() !== 'MAIN_HAND') return
+  const player = event.player
+  if (!player.getInventory().isEmpty()) return
+  player.give(Item.of('minecraft:diamond_hoe'))
+  console.info('player-give ' + (player.getInventory().count('minecraft:diamond_hoe')))
+})
+```
+
+## What it does
+
+Starts only when the player inventory is empty. It adds a diamond hoe and checks the resulting count. The test player received one hoe.

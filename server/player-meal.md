@@ -1,0 +1,29 @@
+---
+layout: wiki
+title: "Add food and saturation"
+section: Server scripts
+---
+
+**Folder** [`kubejs/server_scripts/`](index.md)
+
+Right-click a hay block with your main hand. Read the result in the server log.
+
+```javascript
+BlockEvents.rightClicked('minecraft:hay_block', event => {
+  if (event.getHand().name() !== 'MAIN_HAND') return
+  const player = event.player
+  const food = player.getFoodLevel()
+  const saturation = player.getSaturation()
+  player.setFoodLevel(10)
+  player.setSaturation(1)
+  player.addFood(3, 0.5)
+  const result = [player.getFoodLevel(), player.getSaturation()].join(' / ')
+  player.setFoodLevel(food)
+  player.setSaturation(saturation)
+  console.info('player-meal ' + (result))
+})
+```
+
+## What it does
+
+Saves hunger and saturation, sets them to 10 and 1, then adds three food points with a saturation modifier of 0.5. The result was 13 food and 4 saturation. The script restores both starting values.
