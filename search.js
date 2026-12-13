@@ -29,6 +29,7 @@ const serverGroups = [
     "generate-a-loot-table", "generate-a-recipe-from-data", "generate-an-advancement",
     "register-a-configured-feature",
   ])],
+  ["Data helpers", new Set(["data-compost", "data-item", "data-map", "data-types"])],
   ["Data maps", new Set([
     "set-a-biome-villager-type", "set-a-copper-oxidation-target", "set-a-copper-waxing-target",
     "set-a-parrot-imitation", "set-a-raid-hero-gift", "set-a-vibration-frequency",
@@ -62,6 +63,7 @@ const serverGroups = [
     "handle-an-item-right-click",
   ])],
   ["Item stacks", new Set(["stack-amount", "stack-arrays", "stack-block", "stack-components", "stack-copy", "stack-count", "stack-damage", "stack-enchant", "stack-exists", "stack-first", "stack-identity", "stack-ingredient", "stack-lore", "stack-name", "stack-sized", "stack-speed", "stack-types"])],
+  ["JSON helpers", new Set(["json-build", "json-copy", "json-hash", "json-number", "json-parse"])],
   ["Level and server events", new Set([
     "receive-player-data", "before-explosion", "after-explosion",
     "on-level-load", "on-level-save", "on-level-tick", "on-level-unload", "on-server-unload",
@@ -82,6 +84,7 @@ const serverGroups = [
   ["Recipe viewer", new Set([
     "add-viewer-entry", "remove-viewer-entry", "remove-viewer-entry-completely", "group-viewer-entries", "viewer-information", "viewer-subtypes", "remove-viewer-category", "remove-viewer-recipes",
   ])],
+  ["Registries", new Set(["reg-access", "reg-entry", "reg-holders", "reg-key", "reg-random", "reg-sample", "reg-size", "reg-tag", "reg-values"])],
   ["Scheduling", new Set([
     "run-code-on-a-tick-interval", "schedule-a-repeating-server-callback", "schedule-a-server-callback",
   ])],
@@ -109,7 +112,7 @@ const serverGroups = [
     "modify-a-crafting-result", "customize-a-crafting-remainder", "set-a-recipe-field", "merge-recipe-json",
   ])],
   ["Strings", new Set(["string-case", "string-check", "string-event", "string-number"])],
-  ["Text components", new Set(["text-colors", "text-join", "text-literal", "text-lore", "text-special", "text-tag", "text-translatable", "text-translate", "text-warn"])],
+  ["Text components", new Set(["text-color", "text-color-map", "text-colors", "text-join", "text-literal", "text-lore", "text-rgba", "text-special", "text-tag", "text-translatable", "text-translate", "text-warn"])],
   ["Utilities", new Set(["util-async", "util-count", "util-expire", "util-finish", "util-lazy", "util-list", "util-random", "util-regex", "util-registry", "util-reset", "util-stat", "util-tab", "util-time", "util-uuid"])],
   ["World blocks", new Set(["world-barrel", "world-center", "world-create", "world-dimension", "world-drops", "world-entity-data", "world-filter", "world-light", "world-neighbors", "world-offset", "world-players", "world-replace", "world-slots", "world-state", "world-states"])],
 ];
