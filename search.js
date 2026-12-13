@@ -30,8 +30,24 @@ const folders = [
   ["verification", "Verification tools"],
   ["addons", "Addons"],
 ];
+// Keep Modifiers directly below Specialized recipes. Pages within each group sort by title.
 const recipeGroups = [
-  ["Specialized crafting", new Set([
+  ["Add recipes", new Set([
+    "add-shaped-recipe", "add-shapeless-recipe", "add-smelting-recipe", "add-blasting-recipe",
+    "add-smoking-recipe", "add-campfire-recipe", "add-stonecutting-recipe", "add-smithing-recipe",
+    "add-a-smithing-trim", "add-custom-recipe", "use-an-item-tag-in-a-recipe",
+  ])],
+  ["Change recipes", new Set([
+    "remove-recipe", "replace-recipe-input", "replace-recipe-output",
+  ])],
+  ["Edit item tags", new Set(["add-item-tag-entries", "remove-item-tag-entry"])],
+  ["Filter recipes", new Set(["filter-recipes-by-type", "filter-recipes-by-input", "filter-recipes-by-output",
+    "filter-recipe-ids-by-pattern", "match-any-recipe-filter", "exclude-recipe-matches"])],
+  ["Find recipes and helpers", new Set([
+    "contains-recipe", "count-recipes", "find-recipe-ids", "find-recipes", "for-each-recipe",
+    "look-up-recipe-helper", "use-namespaced-recipe-helper",
+  ])],
+  ["Specialized recipes", new Set([
     "recipe-black-banner-duplicate",
     "recipe-black-bundle",
     "recipe-book-cloning",
@@ -45,15 +61,7 @@ const recipeGroups = [
     "recipe-shield-decoration",
     "recipe-tipped-arrow",
   ])],
-  ["Add recipes", new Set([
-    "add-shaped-recipe", "add-shapeless-recipe", "add-smelting-recipe", "add-blasting-recipe",
-    "add-smoking-recipe", "add-campfire-recipe", "add-stonecutting-recipe", "add-smithing-recipe",
-    "add-a-smithing-trim", "add-custom-recipe", "use-an-item-tag-in-a-recipe",
-  ])],
-  ["Change recipes", new Set([
-    "remove-recipe", "replace-recipe-input", "replace-recipe-output",
-  ])],
-  ["Modifies", new Set([
+  ["Modifiers", new Set([
     "recipe-modifier-guide", "disable-recipe-mirroring", "hide-recipe-notifications",
     "set-a-recipe-id", "group-recipes", "set-a-recipe-category", "change-recipe-ingredients",
     "set-cooking-experience",
@@ -61,13 +69,6 @@ const recipeGroups = [
     "consume-a-crafting-ingredient", "damage-a-crafting-ingredient",
     "modify-a-crafting-result", "customize-a-crafting-remainder", "set-a-recipe-field", "merge-recipe-json",
   ])],
-  ["Find recipes and helpers", new Set([
-    "contains-recipe", "count-recipes", "find-recipe-ids", "find-recipes", "for-each-recipe",
-    "look-up-recipe-helper", "use-namespaced-recipe-helper",
-  ])],
-  ["Filter recipes", new Set(["filter-recipes-by-type", "filter-recipes-by-input", "filter-recipes-by-output",
-    "filter-recipe-ids-by-pattern", "match-any-recipe-filter", "exclude-recipe-matches"])],
-  ["Edit item tags", new Set(["add-item-tag-entries", "remove-item-tag-entry"])],
 ];
 const formerSections = {
   "script-types": "index.html",
@@ -129,7 +130,7 @@ function renderSidebar() {
       .sort((a, b) => alphabetical.compare(a.title, b.title));
     const grouped = new Set();
     if (folder === "server") {
-      for (const [label, slugs] of [...recipeGroups].sort(([a], [b]) => alphabetical.compare(a, b))) {
+      for (const [label, slugs] of recipeGroups) {
         const members = entries.filter(({ path }) => slugs.has(path.split("/").at(-1).replace(/\.html$/, "")));
         if (!members.length) continue;
         const group = disclosure(label, label, members.some(({ path }) => path === currentPage), openStates);
