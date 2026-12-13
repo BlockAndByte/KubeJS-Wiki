@@ -62,6 +62,7 @@ const serverGroups = [
     "handle-a-smelted-item", "handle-an-item-entity-interaction", "handle-an-item-pickup",
     "handle-an-item-right-click",
   ])],
+  ["Item stacks", new Set(["stack-amount", "stack-arrays", "stack-block", "stack-components", "stack-copy", "stack-count", "stack-damage", "stack-enchant", "stack-exists", "stack-first", "stack-identity", "stack-ingredient", "stack-lore", "stack-name", "stack-sized", "stack-speed", "stack-types"])],
   ["Level and server events", new Set([
     "receive-player-data", "before-explosion", "after-explosion",
     "on-level-load", "on-level-save", "on-level-tick", "on-level-unload", "on-server-unload",
@@ -188,7 +189,7 @@ function renderResults() {
   results.hidden = terms.length === 0;
   if (results.hidden) return;
   if (!pages.length) {
-    results.textContent = searchUnavailable ? "Search is unavailable." : "Loading search…";
+    results.textContent = searchUnavailable ? "Search is unavailable." : "Loading searchâ€¦";
     return;
   }
   const matches = pages.filter(({ title, text }) => {
