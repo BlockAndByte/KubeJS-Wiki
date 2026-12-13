@@ -1,0 +1,22 @@
+---
+layout: wiki
+title: "Hide the dye color in tooltip data"
+section: Server scripts
+---
+
+**Folder** [`kubejs/server_scripts/`](index.md)
+
+```javascript
+ServerEvents.loaded(event => {
+  const stack = Item.of('minecraft:leather_chestplate[dyed_color=0x12AB34, tooltip_display={ hidden_components: ["minecraft:dyed_color"] }]')
+  console.info('stack-dye-tooltip ' + (stack.toItemString()))
+})
+```
+
+## What it does
+
+Keeps the dye color and adds `minecraft:dyed_color` to the list of hidden tooltip components.
+
+## Issues
+
+> On the tested build, calling `stack.setDyedColorWithTooltip(0x12AB34)` raised a Java method conflict (`IncompatibleClassChangeError`) and stopped the event handler. Supply the component when creating the stack, as shown above.

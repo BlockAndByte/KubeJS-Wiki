@@ -54,7 +54,7 @@ const serverGroups = [
   ["Fuel and composting", new Set([
     "remove-a-compostable-item", "remove-a-furnace-fuel", "set-a-compostable-item", "set-a-furnace-fuel",
   ])],
-  ["Ingredients", new Set(["ingredient-and", "ingredient-count", "ingredient-data", "ingredient-except", "ingredient-or", "ingredient-sized-tag", "ingredient-stacks", "ingredient-strict", "ingredient-sugar"])],
+  ["Ingredients", new Set(["ingredient-and", "ingredient-count", "ingredient-data", "ingredient-except", "ingredient-json", "ingredient-key", "ingredient-like", "ingredient-or", "ingredient-parse", "ingredient-sized-tag", "ingredient-stacks", "ingredient-strict", "ingredient-sugar"])],
   ["Inventories", new Set(["inventory-check", "inventory-container", "inventory-count", "inventory-extract", "inventory-insert"])],
   ["Item events", new Set([
     "eat-apple", "first-left", "first-right",
@@ -62,7 +62,7 @@ const serverGroups = [
     "handle-a-smelted-item", "handle-an-item-entity-interaction", "handle-an-item-pickup",
     "handle-an-item-right-click",
   ])],
-  ["Item stacks", new Set(["stack-amount", "stack-arrays", "stack-block", "stack-components", "stack-copy", "stack-count", "stack-damage", "stack-enchant", "stack-exists", "stack-first", "stack-identity", "stack-ingredient", "stack-lore", "stack-name", "stack-sized", "stack-speed", "stack-types"])],
+  ["Item stacks", new Set(["stack-ability", "stack-amount", "stack-arrays", "stack-base-color", "stack-block", "stack-components", "stack-copy", "stack-count", "stack-custom-data", "stack-custom-name", "stack-damage", "stack-dye", "stack-dye-tooltip", "stack-enchant", "stack-entity-data", "stack-exists", "stack-find", "stack-first", "stack-glint", "stack-head", "stack-head-base64", "stack-head-hash", "stack-head-url", "stack-hide-additional", "stack-hide-tooltip", "stack-identity", "stack-ingredient", "stack-like", "stack-lock", "stack-lookup", "stack-loot-seed", "stack-loot-table", "stack-lore", "stack-model-boolean", "stack-model-color", "stack-model-float", "stack-model-string", "stack-name", "stack-potion", "stack-rarity", "stack-rocket", "stack-set-component", "stack-set-lore", "stack-sized", "stack-speed", "stack-state", "stack-styled-lore", "stack-types"])],
   ["JSON helpers", new Set(["json-build", "json-copy", "json-hash", "json-number", "json-parse"])],
   ["Level and server events", new Set([
     "receive-player-data", "before-explosion", "after-explosion",
@@ -112,7 +112,7 @@ const serverGroups = [
     "modify-a-crafting-result", "customize-a-crafting-remainder", "set-a-recipe-field", "merge-recipe-json",
   ])],
   ["Strings", new Set(["string-case", "string-check", "string-event", "string-number"])],
-  ["Text components", new Set(["text-color", "text-color-map", "text-colors", "text-join", "text-literal", "text-lore", "text-rgba", "text-special", "text-tag", "text-translatable", "text-translate", "text-warn"])],
+  ["Text components", new Set(["text-bold", "text-clear-color", "text-click-copy", "text-click-file", "text-click-link", "text-click-page", "text-click-run", "text-click-suggest", "text-color", "text-color-map", "text-colors", "text-font", "text-hover", "text-insertion", "text-italic", "text-iterate", "text-join", "text-literal", "text-lore", "text-obfuscated", "text-rgba", "text-special", "text-strikethrough", "text-structure", "text-tag", "text-translatable", "text-translate", "text-underlined", "text-warn"])],
   ["Utilities", new Set(["util-async", "util-count", "util-expire", "util-finish", "util-lazy", "util-list", "util-random", "util-regex", "util-registry", "util-reset", "util-stat", "util-tab", "util-time", "util-uuid"])],
   ["World blocks", new Set(["world-barrel", "world-center", "world-create", "world-dimension", "world-drops", "world-entity-data", "world-filter", "world-light", "world-neighbors", "world-offset", "world-players", "world-replace", "world-slots", "world-state", "world-states"])],
 ];
