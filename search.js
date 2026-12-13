@@ -117,11 +117,16 @@ const serverGroups = [
   ["World blocks", new Set(["world-barrel", "world-center", "world-create", "world-dimension", "world-drops", "world-entity-data", "world-filter", "world-light", "world-neighbors", "world-offset", "world-players", "world-replace", "world-slots", "world-state", "world-states"])],
 ];
 const startupGroups = [
-  ["Block registration", /^block-(?!renderer-event$)|^register-a-light-emitting-block$/],
+  ["Attributes", /^(attribute-|register-a-player-attribute$)/],
   ["Block entities", /^(add-a-block-entity-|register-block-entity$)/],
+  ["Block registration", /^block-(?!renderer-event$|crop-(?!sound$)|type-)|^register-a-light-emitting-block$/],
+  ["Block types", /^block-type-/],
+  ["Crops", /^block-crop-(?!sound$)/],
+  ["Effects and potions", /^(mob-effect-|potion-|register-a-(mob-effect|potion)$)/],
   ["Fluid registration", /^fluid-/],
   ["Item registration", /^(item-|add-item$|tool-|register-a-tool-tier$)/],
   ["Smithing templates", /^template-/],
+  ["Villagers and job sites", /^(villager-profession-|point-of-interest-type-)/],
 ].map(([label, pattern]) => [label, { has: slug => pattern.test(slug) }]);
 
 const formerSections = {
