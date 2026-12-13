@@ -11,21 +11,62 @@ const folders = [
   ["addons", "Addons"],
 ];
 // Keep Modifiers directly below Specialized recipes. Pages within each group sort by title.
-const recipeGroups = [
+const serverGroups = [
   ["Add recipes", new Set([
     "add-shaped-recipe", "add-shapeless-recipe", "add-smelting-recipe", "add-blasting-recipe",
     "add-smoking-recipe", "add-campfire-recipe", "add-stonecutting-recipe", "add-smithing-recipe",
     "add-a-smithing-trim", "add-custom-recipe", "use-an-item-tag-in-a-recipe",
   ])],
-  ["Change recipes", new Set([
-    "remove-recipe", "replace-recipe-input", "replace-recipe-output",
+  ["Block events", new Set([
+    "cancel-a-block-left-click", "cancel-block-drops", "handle-block-entity-tick",
+    "handle-main-hand-block-click",
   ])],
-  ["Edit item tags", new Set(["add-item-tag-entries", "remove-item-tag-entry"])],
+  ["Change recipes", new Set([
+    "remove-recipe", "remove-a-recipe-after-load", "replace-recipe-input", "replace-recipe-output",
+  ])],
+  ["Commands", new Set([
+    "add-a-player-command", "add-a-public-command", "observe-a-server-command",
+    "register-a-command-with-an-argument",
+  ])],
+  ["Data generation", new Set([
+    "generate-a-loot-table", "generate-a-recipe-from-data", "generate-an-advancement",
+    "register-a-configured-feature",
+  ])],
+  ["Data maps", new Set([
+    "set-a-biome-villager-type", "set-a-copper-oxidation-target", "set-a-copper-waxing-target",
+    "set-a-parrot-imitation", "set-a-raid-hero-gift", "set-a-vibration-frequency",
+    "set-dungeon-spawner-weight",
+  ])],
+  ["Edit tags", new Set([
+    "add-block-tag-entries", "add-item-tag-entries", "remove-item-tag-entry",
+  ])],
+  ["Entity events", new Set([
+    "change-incoming-entity-damage", "handle-an-entity-death", "handle-an-entity-spawn",
+    "handle-entity-damage", "handle-entity-drops",
+  ])],
   ["Filter recipes", new Set(["filter-recipes-by-type", "filter-recipes-by-input", "filter-recipes-by-output",
     "filter-recipe-ids-by-pattern", "match-any-recipe-filter", "exclude-recipe-matches"])],
   ["Find recipes and helpers", new Set([
     "contains-recipe", "count-recipes", "find-recipe-ids", "find-recipes", "for-each-recipe",
     "look-up-recipe-helper", "use-namespaced-recipe-helper",
+  ])],
+  ["Fuel and composting", new Set([
+    "remove-a-compostable-item", "remove-a-furnace-fuel", "set-a-compostable-item", "set-a-furnace-fuel",
+  ])],
+  ["Item events", new Set([
+    "cancel-an-item-toss", "deny-an-item-pickup", "handle-a-crafted-item", "handle-a-destroyed-item",
+    "handle-a-smelted-item", "handle-an-item-entity-interaction", "handle-an-item-pickup",
+    "handle-an-item-right-click",
+  ])],
+  ["Level and server events", new Set([
+    "on-level-load", "on-level-save", "on-level-tick", "on-level-unload", "on-server-unload",
+  ])],
+  ["NeoForge events", new Set(["listen-to-a-neoforge-event"])],
+  ["Recipe registration", new Set([
+    "override-a-special-recipe-flag", "register-a-recipe-mapping", "register-a-recipe-schema",
+  ])],
+  ["Scheduling", new Set([
+    "run-code-on-a-tick-interval", "schedule-a-repeating-server-callback", "schedule-a-server-callback",
   ])],
   ["Specialized recipes", new Set([
     "recipe-black-banner-duplicate",
@@ -110,7 +151,7 @@ function renderSidebar() {
       .sort((a, b) => alphabetical.compare(a.title, b.title));
     const grouped = new Set();
     if (folder === "server") {
-      for (const [label, slugs] of recipeGroups) {
+      for (const [label, slugs] of serverGroups) {
         const members = entries.filter(({ path }) => slugs.has(path.split("/").at(-1).replace(/\.html$/, "")));
         if (!members.length) continue;
         const group = disclosure(label, label, members.some(({ path }) => path === currentPage), openStates);
