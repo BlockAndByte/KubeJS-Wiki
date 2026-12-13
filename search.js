@@ -54,7 +54,7 @@ const serverGroups = [
   ["Fuel and composting", new Set([
     "remove-a-compostable-item", "remove-a-furnace-fuel", "set-a-compostable-item", "set-a-furnace-fuel",
   ])],
-  ["Ingredients", new Set(["ingredient-and", "ingredient-count", "ingredient-data", "ingredient-except", "ingredient-json", "ingredient-key", "ingredient-like", "ingredient-or", "ingredient-parse", "ingredient-sized-tag", "ingredient-stacks", "ingredient-strict", "ingredient-sugar"])],
+  ["Ingredients", new Set(["ingredient-and", "ingredient-count", "ingredient-data", "ingredient-except", "ingredient-instance-first", "ingredient-instance-tag", "ingredient-json", "ingredient-json-string", "ingredient-key", "ingredient-like", "ingredient-or", "ingredient-parse", "ingredient-read", "ingredient-sized-tag", "ingredient-stacks", "ingredient-strict", "ingredient-sugar"])],
   ["Inventories", new Set(["inventory-check", "inventory-container", "inventory-count", "inventory-extract", "inventory-insert"])],
   ["Item events", new Set([
     "eat-apple", "first-left", "first-right",
@@ -62,7 +62,7 @@ const serverGroups = [
     "handle-a-smelted-item", "handle-an-item-entity-interaction", "handle-an-item-pickup",
     "handle-an-item-right-click",
   ])],
-  ["Item stacks", new Set(["stack-ability", "stack-amount", "stack-arrays", "stack-base-color", "stack-block", "stack-components", "stack-copy", "stack-count", "stack-custom-data", "stack-custom-name", "stack-damage", "stack-dye", "stack-dye-tooltip", "stack-enchant", "stack-entity-data", "stack-exists", "stack-find", "stack-first", "stack-glint", "stack-head", "stack-head-base64", "stack-head-hash", "stack-head-url", "stack-hide-additional", "stack-hide-tooltip", "stack-identity", "stack-ingredient", "stack-like", "stack-lock", "stack-lookup", "stack-loot-seed", "stack-loot-table", "stack-lore", "stack-model-boolean", "stack-model-color", "stack-model-float", "stack-model-string", "stack-name", "stack-potion", "stack-rarity", "stack-rocket", "stack-set-component", "stack-set-lore", "stack-sized", "stack-speed", "stack-state", "stack-styled-lore", "stack-types"])],
+  ["Item stacks", new Set(["stack-ability", "stack-amount", "stack-arrays", "stack-base-color", "stack-block", "stack-components", "stack-copy", "stack-count", "stack-custom-data", "stack-custom-name", "stack-damage", "stack-dye", "stack-dye-tooltip", "stack-enchant", "stack-entity-data", "stack-exists", "stack-find", "stack-find-string", "stack-first", "stack-glint", "stack-head", "stack-head-base64", "stack-head-hash", "stack-head-url", "stack-hide-additional", "stack-hide-tooltip", "stack-identity", "stack-ingredient", "stack-item-json", "stack-item-parser", "stack-item-reader", "stack-like", "stack-lock", "stack-lookup", "stack-loot-seed", "stack-loot-table", "stack-lore", "stack-model-boolean", "stack-model-color", "stack-model-float", "stack-model-string", "stack-name", "stack-potion", "stack-rarity", "stack-rocket", "stack-set-component", "stack-set-lore", "stack-sized", "stack-speed", "stack-state", "stack-styled-lore", "stack-types"])],
   ["JSON helpers", new Set(["json-build", "json-copy", "json-hash", "json-number", "json-parse"])],
   ["Level and server events", new Set([
     "receive-player-data", "before-explosion", "after-explosion",
@@ -76,8 +76,9 @@ const serverGroups = [
     "logout", "stage-added", "stage-removed",
     "advancement", "inventory-open", "inventory-close", "chest-open", "chest-close", "login", "clone", "respawn", "inventory-slot", "player-tick", "decorate-chat", "chat",
   ])],
-  ["Player helpers", new Set(["player-attribute", "player-cmd", "player-cmd-silent", "player-cooldown", "player-cursor", "player-equipment", "player-exhaustion", "player-experience", "player-flight", "player-food", "player-give", "player-give-hand", "player-glide", "player-grid", "player-hands", "player-held", "player-inventory", "player-level", "player-levels", "player-listener", "player-meal", "player-menu", "player-message", "player-profile", "player-ray", "player-set-level", "player-set-points", "player-sight", "player-slot", "player-spawn-check", "player-speed-read", "player-stage", "player-stat-add", "player-stats", "player-tell", "player-toast", "player-toast-data", "player-type", "player-update", "player-wear-equip", "player-wear-held", "player-xp", "player-xp-mix"])],
+  ["Player helpers", new Set(["player-advancement", "player-advancement-cycle", "player-attribute", "player-chest", "player-cmd", "player-cmd-silent", "player-cooldown", "player-cursor", "player-equipment", "player-exhaustion", "player-experience", "player-flight", "player-food", "player-give", "player-give-hand", "player-glide", "player-grid", "player-hands", "player-heal", "player-held", "player-inventory", "player-level", "player-levels", "player-listener", "player-meal", "player-menu", "player-menu-button", "player-menu-double-clicked", "player-menu-inventory", "player-menu-left-clicked", "player-menu-lookup", "player-menu-middle-clicked", "player-menu-ray", "player-menu-right-clicked", "player-menu-rows", "player-menu-shift-left-clicked", "player-menu-shift-right-clicked", "player-menu-size", "player-menu-slot", "player-menu-slots", "player-menu-swapped", "player-menu-thrown", "player-message", "player-mode", "player-operator", "player-permission", "player-profile", "player-ray", "player-self", "player-set-level", "player-set-points", "player-sight", "player-slot", "player-snapshot", "player-spawn", "player-spawn-check", "player-speed-read", "player-stage", "player-stat-add", "player-stats", "player-tell", "player-toast", "player-toast-data", "player-type", "player-update", "player-wear-equip", "player-wear-held", "player-xp", "player-xp-mix"])],
   ["Player statistics", new Set(["stat-blocks", "stat-damage", "stat-items", "stat-jump", "stat-mobs", "stat-timers"])],
+  ["Recipe helpers", new Set(["recipe-changed", "recipe-constructor-fields", "recipe-ensure-id", "recipe-function", "recipe-functions", "recipe-get-group", "recipe-input-index", "recipe-inputs", "recipe-keys", "recipe-names", "recipe-namespace", "recipe-optional-fields", "recipe-original", "recipe-original-glass", "recipe-original-ingredients", "recipe-original-json", "recipe-original-result", "recipe-output-names", "recipe-outputs", "recipe-path", "recipe-primary", "recipe-roles", "recipe-schema-constructors", "recipe-schema-generated", "recipe-schema-inputs", "recipe-schema-key", "recipe-schema-optional", "recipe-schema-outputs", "recipe-schema-processors", "recipe-schema-required", "recipe-schema-visibility", "recipe-serializer", "recipe-stream", "recipe-summary", "recipe-type-key"])],
   ["Recipe registration", new Set([
     "override-a-special-recipe-flag", "register-a-recipe-mapping", "register-a-recipe-schema",
   ])],
@@ -88,7 +89,7 @@ const serverGroups = [
   ["Scheduling", new Set([
     "run-code-on-a-tick-interval", "schedule-a-repeating-server-callback", "schedule-a-server-callback",
   ])],
-  ["Server helpers", new Set(["server-entity", "server-level", "server-players"])],
+  ["Server helpers", new Set(["server-entities", "server-entity", "server-level", "server-players", "server-snapshots"])],
   ["Specialized recipes", new Set([
     "recipe-black-banner-duplicate",
     "recipe-black-bundle",

@@ -1,0 +1,28 @@
+---
+layout: wiki
+title: "Handle a shift-left click in a chest menu"
+section: Server scripts
+---
+
+**Folder** [`kubejs/server_scripts/`](index.md)
+
+Right-click a gray terracotta with your main hand. Use the indicated action on the diamond hoe in the first slot. Read the result in the server log.
+
+```javascript
+BlockEvents.rightClicked('minecraft:gray_terracotta', event => {
+  if (event.getHand().name() !== 'MAIN_HAND') return
+  event.player.openChestGUI(Text.of('Garden'), 1, menu => {
+    menu.slot(0, 0, slot => {
+      slot.setItem(Item.of('minecraft:diamond_hoe'))
+      slot.setShiftLeftClicked(click => {
+        click.setHandled()
+        console.info('player-menu-shift-left-clicked ' + (click.type.name() + ' / ' + click.button))
+      })
+    })
+  })
+})
+```
+
+## What it does
+
+The callback marks the input as handled and logs the action and button number. Dispatching the input through the server menu produced `QUICK_MOVE / 0`.
