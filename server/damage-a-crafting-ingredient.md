@@ -1,0 +1,31 @@
+---
+layout: wiki
+title: "Damage a crafting ingredient"
+section: Server scripts
+---
+
+**Folder** [`kubejs/server_scripts/`](index.md)
+
+Call `.damageIngredient(slotFilter, amount)` on a crafting recipe to spend durability on a matching tool. Use an item with durability as the ingredient.
+
+```javascript
+ServerEvents.recipes(event => {
+    const id = 'minecraft:dispenser'
+    event.remove({ id })
+    event.shaped('minecraft:dispenser', ['CCC', 'CBC', 'CRC'], {
+        C: 'minecraft:cobblestone', B: 'minecraft:bow', R: 'minecraft:redstone'
+    }).redstoneCategory().damageIngredient('minecraft:bow').id(id)
+})
+```
+
+## What it does
+
+Crafts a dispenser and returns the bow with one point of durability used. The optional second argument sets the damage amount. A fresh bow loses one point when you omit it.
+
+## Modifiers
+
+[Compare modifiers by recipe type](recipe-modifier-guide.md)
+
+Append a method to the recipe call, for example `.id(id)`. Select a method below for a complete script.
+
+{% include modifiers.md type="shaped" %}

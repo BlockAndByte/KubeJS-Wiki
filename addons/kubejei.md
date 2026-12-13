@@ -1,0 +1,58 @@
+---
+layout: wiki
+title: "KubeJEI"
+section: Addons
+---
+
+Installed version `26.1.2-2.0.0` on Minecraft 26.1.2 NeoForge.
+
+Requires Just Enough Items.
+
+## Add a crafting catalyst
+
+**Folder** [`kubejs/client_scripts/`](../client/index.md)
+
+```javascript
+const $RecipeTypes = Java.loadClass('mezz.jei.api.constants.RecipeTypes')
+
+KubeJEIEvents.registerRecipeCatalysts(event => {
+    event.addItemCatalyst([Item.of('minecraft:diamond_hoe')], $RecipeTypes.CRAFTING.getUid())
+})
+```
+
+### What it does
+
+Shows the diamond hoe in the catalyst column beside JEI's crafting recipes.
+
+## Add a custom recipe display
+
+```javascript
+const showcaseId = 'kubejs:hoe_showcase'
+
+KubeJEIEvents.registerCategories(event => {
+    const category = event.custom(showcaseId)
+    category.title = Text.of('Hoe crafting showcase')
+    category.width = 112
+    category.height = 58
+    category.icon = category.jeiHelpers.getGuiHelper()
+        .createDrawableItemStack(Item.of('minecraft:diamond_hoe'))
+    category.recipeSetHandler = (layout, recipe) => {
+        layout.addInputSlot(12, 9).addItemStack(Item.of('minecraft:diamond'))
+        layout.addInputSlot(30, 9).addItemStack(Item.of('minecraft:diamond'))
+        layout.addInputSlot(30, 27).addItemStack(Item.of('minecraft:stick'))
+        layout.addInputSlot(30, 45).addItemStack(Item.of('minecraft:stick'))
+        layout.addOutputSlot(76, 27).addItemStack(Item.of(recipe.data.result))
+    }
+    category.tooltipHandler = () => [Text.of('Vanilla diamond hoe ingredients')]
+})
+
+KubeJEIEvents.registerRecipes(event => {
+    event.custom(showcaseId).add({ result: 'minecraft:diamond_hoe' })
+})
+```
+
+### What it does
+
+Adds a JEI category that displays the vanilla diamond hoe ingredients, output, and a hover tooltip. Put the script in `kubejs/client_scripts/`.
+
+[Source repository](https://github.com/ZZZank/KubeJEI) · [All addons](index.md)

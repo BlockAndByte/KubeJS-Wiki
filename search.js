@@ -1,25 +1,5 @@
 const root = new URL(".", document.currentScript.src);
 
-// Older cached pages and new examples may only have a plain <pre><code>.
-// Keep explicit languages (Java, HTTP, PowerShell) and default scripts to JS.
-function prepareCodeBlocks() {
-  const blocks = document.querySelectorAll("pre > code");
-  if (!blocks.length) return;
-  for (const block of blocks) {
-    if (!block.closest('[class*="language-"]')) block.classList.add("language-javascript");
-  }
-  if (document.querySelector('script[src*="assets/prism/prism.min.js"]')) return;
-
-  const style = document.querySelector('link[rel="stylesheet"][href*="styles.css"]');
-  if (style && Number(new URL(style.href).searchParams.get("v")) < 12) {
-    style.href = new URL("styles.css?v=12", root);
-  }
-  const highlighter = document.createElement("script");
-  highlighter.src = new URL("assets/prism/prism.min.js", root);
-  document.head.append(highlighter);
-}
-prepareCodeBlocks();
-
 const search = document.querySelector("#search");
 const results = document.querySelector("#results");
 const sidebar = document.querySelector("#sidebar");
@@ -121,7 +101,7 @@ function renderSidebar() {
 
   for (const [folder, title] of folders) {
     const active = currentPage.startsWith(folder + "/");
-    const expanded = active || (currentPage === "index.html" && folder === "server");
+    const expanded = active;
     const sectionLink = pageLink(folder + "/index.html", title);
     const menu = disclosure(folder, sectionLink, expanded, openStates);
     if (active) menu.details.classList.add("current-folder");
@@ -172,7 +152,7 @@ function renderPageDetails() {
 
   const heading = document.createElement("h2");
   heading.textContent = "On this page";
-  panel.append(heading);
+  if (document.querySelector("article h2")) panel.append(heading);
   for (const title of document.querySelectorAll("main h2")) {
     const label = title.textContent.trim();
     title.id ||= label.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
@@ -184,7 +164,7 @@ function renderPageDetails() {
 
   const source = document.createElement("a");
   source.className = "page-source";
-  source.href = new URL(currentPage, "https://github.com/BlockAndByte/KubeJS-Wiki/blob/main/");
+  source.href = new URL(currentPage.replace(/\.html$/, ".md"), "https://github.com/BlockAndByte/KubeJS-Wiki/blob/main/");
   source.textContent = "View on GitHub";
   panel.append(source);
   panel.hidden = false;
@@ -197,7 +177,7 @@ document.querySelector("#search-form").addEventListener("submit", (event) => {
   event.preventDefault();
   results.querySelector("a")?.focus();
 });
-fetch(new URL("search-index.json?v=19", root))
+fetch(new URL("search-index.json" + new URL(document.currentScript.src).search, root))
   .then((response) => {
     if (!response.ok) throw new Error("Search index unavailable");
     return response.json();
@@ -211,3 +191,103 @@ fetch(new URL("search-index.json?v=19", root))
     searchUnavailable = true;
     renderResults();
   });
+
+const nav = document.querySelector("#rail");
+const menu = document.querySelector("#menu");
+const mobile = matchMedia("(max-width: 850px)");
+function setMenu(open) {
+  nav.hidden = !open;
+  menu.setAttribute("aria-expanded", String(open));
+  document.body.classList.toggle("nav-closed", !open);
+}
+setMenu(!mobile.matches);
+mobile.addEventListener("change", () => setMenu(!mobile.matches));
+menu.addEventListener("click", () => setMenu(nav.hidden));
+document.querySelector("#theme").addEventListener("click", () => {
+  const theme = document.documentElement.dataset.theme === "light" ? "dark" : "light";
+  document.documentElement.dataset.theme = theme;
+  try { localStorage.setItem("wiki-theme", theme); } catch {}
+});
+document.addEventListener("keydown", e => {
+  if (e.key === "Escape") {
+    results.hidden = true;
+    if (mobile.matches) setMenu(false);
+    search.blur();
+  }
+  if (e.key === "/" && !e.metaKey && !e.ctrlKey && !e.altKey && !e.target.matches("input, textarea")) {
+    e.preventDefault();
+    search.focus();
+  }
+});
+document.addEventListener("click", e => {
+  if (!e.target.closest("#search-form")) results.hidden = true;
+  if (mobile.matches && !e.target.closest("nav, #menu")) setMenu(false);
+  if (!e.target.closest(".version-picker")) document.querySelector(".version-picker").open = false;
+});
+search.addEventListener("focus", renderResults);
+
+const article = document.querySelector("article");
+for (const code of article.querySelectorAll("pre > code")) {
+  const language = code.closest('[class*="language-"]');
+  if (!language) code.classList.add("language-javascript");
+  const pre = code.parentElement;
+  const wrapper = document.createElement("div");
+  wrapper.className = "snippet";
+  pre.before(wrapper);
+  wrapper.append(pre);
+  const copy = document.createElement("button");
+  copy.className = "copy";
+  copy.textContent = "Copy";
+  copy.setAttribute("aria-label", "Copy code");
+  copy.addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(code.textContent);
+      copy.textContent = "Copied";
+    } catch {
+      const range = document.createRange();
+      range.selectNodeContents(code);
+      getSelection().removeAllRanges();
+      getSelection().addRange(range);
+      copy.textContent = "Selected";
+    }
+    setTimeout(() => { copy.textContent = "Copy"; }, 1700);
+  });
+  wrapper.append(copy);
+}
+for (const title of article.querySelectorAll("h2,h3")) {
+  if (title.textContent.trim() === "Issues") title.classList.add("issue-title");
+}
+if (document.body.classList.contains("home")) {
+  const actions = article.querySelectorAll(":scope > p")[1];
+  if (actions) actions.classList.add("actions");
+  const cards = document.createElement("div");
+  cards.className = "cards";
+  const recommended = article.querySelector("#recommended");
+  if (recommended) {
+    recommended.after(cards);
+    while (cards.nextElementSibling?.matches("h3")) {
+      const heading = cards.nextElementSibling;
+      const description = heading.nextElementSibling;
+      const card = document.createElement("div");
+      card.append(heading);
+      if (description?.matches("p")) card.append(description);
+      cards.append(card);
+    }
+  }
+}
+if (document.body.classList.contains("directory")) {
+  const heading = article.querySelector("#articles");
+  if (heading?.nextElementSibling?.matches("ul")) {
+    const list = heading.nextElementSibling;
+    const filter = document.createElement("input");
+    filter.type = "search";
+    filter.placeholder = "Search articles";
+    filter.setAttribute("aria-label", "Search articles in this section");
+    filter.className = "local-filter";
+    list.before(filter);
+    list.classList.add("articles");
+    filter.addEventListener("input", () => {
+      for (const item of list.children) item.hidden = !item.textContent.toLowerCase().includes(filter.value.trim().toLowerCase());
+    });
+  }
+}

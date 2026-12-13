@@ -1,0 +1,37 @@
+---
+layout: wiki
+title: "Return an item from crafting"
+section: Server scripts
+---
+
+**Folder** [`kubejs/server_scripts/`](index.md)
+
+Call `.replaceIngredient(slotFilter, replacement)` on a crafting recipe to leave a replacement stack in each matching input slot after crafting. The slot filter below matches milk buckets.
+
+```javascript
+ServerEvents.recipes(event => {
+    const id = 'minecraft:cake'
+    event.remove({ id })
+    event.shaped('minecraft:cake', ['MMM', 'SES', 'WWW'], {
+        M: 'minecraft:milk_bucket',
+        S: 'minecraft:sugar',
+        E: '#minecraft:eggs',
+        W: 'minecraft:wheat'
+    }).replaceIngredient('minecraft:milk_bucket', 'minecraft:bucket').id(id)
+})
+```
+
+## Recipe preview
+{: data-recipes="cake_bucket_remainder"}
+
+## What it does
+
+Crafts one cake and returns three empty buckets, one for each milk bucket. This example explicitly recreates the vanilla bucket return.
+
+## Modifiers
+
+[Compare modifiers by recipe type](recipe-modifier-guide.md)
+
+Append a method to the recipe call, for example `.id(id)`. Select a method below for a complete script.
+
+{% include modifiers.md type="shaped" %}

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Block &amp; Byte — KubeJS Wiki</title>
+  <circle cx="32" cy="32" r="32" fill="#291943"/>
+  <polygon fill="#ad8afa" points="6,21 30,32 30,60 6,47"/>
+  <polygon fill="#55d6bc" points="34,32 58,21 58,47 34,60"/>
+  <polygon fill="#e6fff7" points="7,17 31,5 42,10.5 18,22"/>
+  <polygon fill="#a3f1dc" points="22,24 46,12.5 57,18 32,29"/>
+  <polygon fill="#291943" points="24,32 24,38 16,39 24,48 24,54 10,39 10,35"/>
+  <polygon fill="#291943" points="40,32 54,35 54,39 40,54 40,48 48,39 40,38"/>
+</svg>

@@ -1,5 +1,16 @@
 const recipeRoot = new URL(".", document.currentScript.src);
-const recipeMounts = document.querySelectorAll("[data-recipe]");
+const recipeMounts = [];
+for (const heading of document.querySelectorAll("article [data-recipes]")) {
+  const figures = document.createElement("div");
+  figures.className = "recipe-visuals";
+  heading.after(figures);
+  for (const key of heading.dataset.recipes.split(/\s+/)) {
+    const mount = document.createElement("div");
+    mount.dataset.recipe = key;
+    figures.append(mount);
+    recipeMounts.push(mount);
+  }
+}
 
 function recipeElement(tag, className, text) {
   const element = document.createElement(tag);
@@ -73,7 +84,7 @@ function renderRecipe(mount, recipe) {
 
 async function loadRecipeDiagrams() {
   try {
-    const response = await fetch(new URL("recipe-diagrams.json", recipeRoot));
+    const response = await fetch(new URL("recipe-diagrams.json" + new URL(document.currentScript.src).search, recipeRoot));
     if (!response.ok) throw new Error("Recipe data unavailable");
     const recipes = await response.json();
     for (const mount of recipeMounts) renderRecipe(mount, recipes[mount.dataset.recipe]);
@@ -85,4 +96,4 @@ async function loadRecipeDiagrams() {
   }
 }
 
-loadRecipeDiagrams();
+if (recipeMounts.length) loadRecipeDiagrams();

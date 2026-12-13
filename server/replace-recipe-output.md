@@ -1,0 +1,22 @@
+---
+layout: wiki
+title: "Replace a recipe output"
+section: Server scripts
+---
+
+**Folder** [`kubejs/server_scripts/`](../server/index.md)
+
+Use `event.replaceOutput(filter, oldOutput, newOutput)` to change the result of an existing recipe.
+
+```javascript
+ServerEvents.recipes(event => {
+    event.replaceOutput({ id: 'minecraft:wooden_pickaxe' }, 'minecraft:wooden_pickaxe', 'minecraft:diamond_hoe')
+})
+```
+
+## Recipe preview
+{: data-recipes="wooden_pickaxe_diamond_hoe"}
+
+## What it does
+
+Keeps the vanilla wooden pickaxe recipe ID and ingredients, and changes the result to one diamond hoe.

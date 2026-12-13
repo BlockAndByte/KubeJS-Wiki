@@ -1,0 +1,31 @@
+---
+layout: wiki
+title: "Add a player command"
+section: Server scripts
+---
+
+**Folder** [`kubejs/server_scripts/`](../server/index.md)
+
+Save this file in `kubejs/server_scripts/`. Run a full resource reload with `/reload` to rebuild the command list, then enter `/example_hoe` in game.
+
+```javascript
+ServerEvents.basicCommand('example_hoe', event => {
+    const player = event.getPlayer()
+    if (player == null) {
+        event.respond(Text.of('Run this command as a player.'))
+        return
+    }
+
+    if (player.getInventory().add(Item.of('minecraft:diamond_hoe'))) {
+        event.respond(Text.of('Added one diamond hoe.'))
+    } else {
+        event.respond(Text.of('Make room in your inventory first.'))
+    }
+})
+```
+
+## What it does
+
+Gives the calling player one diamond hoe when there is room in their inventory.
+
+On a dedicated server, the built-in basic command requires gamemaster permission. Running it from the console returns a message asking for a player.

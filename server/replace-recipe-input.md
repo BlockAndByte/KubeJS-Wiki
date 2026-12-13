@@ -1,0 +1,22 @@
+---
+layout: wiki
+title: "Replace a recipe input"
+section: Server scripts
+---
+
+**Folder** [`kubejs/server_scripts/`](../server/index.md)
+
+Use `event.replaceInput(filter, oldInput, newInput)` to change the ingredient in a matching recipe. This example keeps the vanilla paper recipe ID and changes its ingredient.
+
+```javascript
+ServerEvents.recipes(event => {
+    event.replaceInput({ id: 'minecraft:paper' }, 'minecraft:sugar_cane', 'minecraft:bamboo')
+})
+```
+
+## Recipe preview
+{: data-recipes="paper_bamboo"}
+
+## What it does
+
+Changes the vanilla paper recipe to use three bamboo in a row. It still produces three paper. The original sugar cane no longer matches this recipe.

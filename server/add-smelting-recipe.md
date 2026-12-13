@@ -1,0 +1,32 @@
+---
+layout: wiki
+title: "Add a furnace smelting recipe"
+section: Server scripts
+---
+
+**Folder** [`kubejs/server_scripts/`](../server/index.md)
+
+Use `event.smelting` with the vanilla glass recipe. The script removes the existing entry and registers it again under the same vanilla recipe ID.
+
+```javascript
+ServerEvents.recipes(event => {
+    const id = 'minecraft:glass'
+    event.remove({ id })
+    event.smelting('minecraft:glass', '#minecraft:smelts_to_glass').xp(0.1).cookingTime(200).id(id)
+})
+```
+
+## Recipe preview
+{: data-recipes="glass"}
+
+## What it does
+
+Smelts an item in the vanilla glass ingredient tag into one glass in 200 ticks for 0.1 experience.
+
+## Modifiers
+
+[Compare modifiers by recipe type](recipe-modifier-guide.md)
+
+Append a method to the recipe call, for example `.id(id)`. Select a method below for a complete script.
+
+{% include modifiers.md type="cooking" %}

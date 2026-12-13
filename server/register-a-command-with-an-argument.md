@@ -1,0 +1,24 @@
+---
+layout: wiki
+title: "Register a command with an argument"
+section: Server scripts
+---
+
+**Folder** [`kubejs/server_scripts/`](index.md)
+
+```javascript
+const $IntegerArgument = Java.loadClass('com.mojang.brigadier.arguments.IntegerArgumentType')
+ServerEvents.commandRegistry(event => {
+    const commands = event.commands
+    event.register(commands.literal('audit_count')
+        .then(commands.argument('count', $IntegerArgument.integer(1, 64))
+            .executes(ctx => {
+                ctx.source.server.persistentData.putInt('audit_command_count', $IntegerArgument.getInteger(ctx, 'count'))
+                return 1
+            })))
+})
+```
+
+## What it does
+
+Registers /audit_count with a required integer from 1 to 64. The test verifies that 4 is stored and 65 is rejected before execution.

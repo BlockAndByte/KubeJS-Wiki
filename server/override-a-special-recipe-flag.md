@@ -1,0 +1,19 @@
+---
+layout: wiki
+title: "Override a special recipe flag"
+section: Server scripts
+---
+
+**Folder** [`kubejs/server_scripts/`](index.md)
+
+```javascript
+ServerEvents.specialRecipeSerializers(event => {
+    event.ignoreSpecialFlag('minecraft:crafting_special_bookcloning')
+})
+```
+
+## What it does
+
+Tells the KubeJS recipe manager to treat book cloning as non-special. The vanilla recipe still reports its original special flag.
+
+[Compare modifiers by recipe type](recipe-modifier-guide.md)

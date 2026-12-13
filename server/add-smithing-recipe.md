@@ -1,0 +1,35 @@
+---
+layout: wiki
+title: "Add a smithing transform"
+section: Server scripts
+---
+
+**Folder** [`kubejs/server_scripts/`](../server/index.md)
+
+Use `event.smithing` with the vanilla netherite hoe upgrade. The script removes the existing entry and registers it again under the same vanilla recipe ID.
+
+```javascript
+ServerEvents.recipes(event => {
+    const id = 'minecraft:netherite_hoe_smithing'
+    event.remove({ id })
+    event.smithing('minecraft:netherite_hoe', 'minecraft:netherite_upgrade_smithing_template',
+        'minecraft:diamond_hoe', '#minecraft:netherite_tool_materials').id(id)
+})
+```
+
+## Recipe preview
+{: data-recipes="netherite_hoe_smithing"}
+
+## What it does
+
+Upgrades a diamond hoe to a netherite hoe using the vanilla template and upgrade material.
+
+## Modifiers
+
+[Compare modifiers by recipe type](recipe-modifier-guide.md)
+
+Append a method to the recipe call, for example `.id(id)`. Select a method below for a complete script.
+
+{% include modifiers.md type="smithing" %}
+
+Smithing recipes loaded with an empty group even when `.group()` supplied a name.

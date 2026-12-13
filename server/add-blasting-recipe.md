@@ -1,0 +1,32 @@
+---
+layout: wiki
+title: "Add a blasting recipe"
+section: Server scripts
+---
+
+**Folder** [`kubejs/server_scripts/`](../server/index.md)
+
+Use `event.blasting` with the vanilla raw iron recipe. The script removes the existing entry and registers it again under the same vanilla recipe ID.
+
+```javascript
+ServerEvents.recipes(event => {
+    const id = 'minecraft:iron_ingot_from_blasting_raw_iron'
+    event.remove({ id })
+    event.blasting('minecraft:iron_ingot', 'minecraft:raw_iron').xp(0.7).cookingTime(100).id(id)
+})
+```
+
+## Recipe preview
+{: data-recipes="iron_ingot_from_blasting_raw_iron"}
+
+## What it does
+
+Processes raw iron in a blast furnace for 100 ticks and produces one iron ingot.
+
+## Modifiers
+
+[Compare modifiers by recipe type](recipe-modifier-guide.md)
+
+Append a method to the recipe call, for example `.id(id)`. Select a method below for a complete script.
+
+{% include modifiers.md type="cooking" %}

@@ -1,0 +1,21 @@
+---
+layout: wiki
+title: "Handle an item pickup"
+section: Server scripts
+---
+
+**Folder** [`kubejs/server_scripts/`](index.md)
+
+```javascript
+ItemEvents.pickedUp('minecraft:stick', event => {
+    event.player.addTag('kubejs_stick_picked_up')
+})
+```
+
+## What it does
+
+Tags the player when the stick pickup event runs.
+
+## Issues
+
+> In KubeJS 26.1.2-8.0.8, the targeted listener ran when the test posted the NeoForge event directly. During complete and partial in-world stick pickups, the inventory gained sticks and the listener did not add the tag.

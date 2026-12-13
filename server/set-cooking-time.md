@@ -1,0 +1,34 @@
+---
+layout: wiki
+title: "Set cooking time"
+section: Server scripts
+---
+
+**Folder** [`kubejs/server_scripts/`](../server/index.md)
+
+Use `.cookingTime(200)` to set the vanilla raw gold furnace recipe’s duration. The script removes the existing entry and registers it again under the same vanilla recipe ID.
+
+`.time(200)` is the shorter form of `.cookingTime(200)`.
+
+```javascript
+ServerEvents.recipes(event => {
+    const id = 'minecraft:gold_ingot_from_smelting_raw_gold'
+    event.remove({ id })
+    event.smelting('minecraft:gold_ingot', 'minecraft:raw_gold').xp(1.0).cookingTime(200).id(id)
+})
+```
+
+## Recipe preview
+{: data-recipes="gold_ingot_from_smelting_raw_gold"}
+
+## What it does
+
+Smelts raw gold into a gold ingot in 200 ticks.
+
+## Modifiers
+
+[Compare modifiers by recipe type](recipe-modifier-guide.md)
+
+Append a method to the recipe call, for example `.id(id)`. Select a method below for a complete script.
+
+{% include modifiers.md type="cooking" %}

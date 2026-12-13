@@ -1,0 +1,54 @@
+---
+layout: wiki
+title: "Keep a crafting ingredient"
+section: Server scripts
+---
+
+**Folder** [`kubejs/server_scripts/`](index.md)
+
+Call `.keepIngredient(slotFilter)` on a crafting recipe to return the matching ingredient itself after crafting.
+
+```javascript
+ServerEvents.recipes(event => {
+    const id = 'minecraft:mushroom_stew'
+    event.remove({ id })
+    event.shapeless('minecraft:mushroom_stew', [
+        'minecraft:brown_mushroom', 'minecraft:red_mushroom', 'minecraft:bowl'
+    ]).keepIngredient('minecraft:bowl').id(id)
+})
+```
+
+### Recipe preview
+{: data-recipes="mushroom_stew"}
+
+## What it does
+
+Crafts mushroom stew and returns the bowl. Both mushrooms are consumed.
+
+## Use a Java ingredient action
+{: #java-action}
+
+Run this alternative on its own. The built-in keep action returns the same bowl as `.keepIngredient()`.
+
+```javascript
+const $KeepAction = Java.loadClass('dev.latvian.mods.kubejs.recipe.ingredientaction.KeepAction')
+
+ServerEvents.recipes(event => {
+    const id = 'minecraft:mushroom_stew'
+    event.remove({ id })
+    event.shapeless('minecraft:mushroom_stew', [
+        'minecraft:brown_mushroom', 'minecraft:red_mushroom', 'minecraft:bowl'
+    ]).ingredientAction('minecraft:bowl', $KeepAction.INSTANCE).id(id)
+})
+```
+
+### Recipe preview
+{: data-recipes="mushroom_stew"}
+
+## Modifiers
+
+[Compare modifiers by recipe type](recipe-modifier-guide.md)
+
+Append a method to the recipe call, for example `.id(id)`. Select a method below for a complete script.
+
+{% include modifiers.md type="shapeless" %}

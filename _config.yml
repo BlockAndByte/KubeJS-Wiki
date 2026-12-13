@@ -1,0 +1,17 @@
+title: KubeJS Wiki
+description: Verified KubeJS examples for Minecraft 26.1.2 on NeoForge
+baseurl: /KubeJS-Wiki
+url: https://blockandbyte.github.io
+repository: BlockAndByte/KubeJS-Wiki
+version: "26.1.2-8.0.8"
+minecraft: "26.1.2"
+neoforge: "26.1.2.130"
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: none
+  smart_quotes: ["apos", "apos", "quot", "quot"]
+plugins:
+  - jekyll-relative-links
+exclude:
+  - README.md

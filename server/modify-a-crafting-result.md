@@ -1,0 +1,42 @@
+---
+layout: wiki
+title: "Modify a crafting result"
+section: Server scripts
+---
+
+**Folder** [`kubejs/server_scripts/`](index.md)
+
+Attach `.modifyResult()` to the recipe and register a `ServerEvents.modifyRecipeResult` handler with the same callback ID. Use `event.exit(stack)` to supply the item stack.
+
+```javascript
+ServerEvents.modifyRecipeResult('minecraft:double_stew', event => {
+    event.exit(Item.of('2x minecraft:mushroom_stew'))
+})
+
+ServerEvents.recipes(event => {
+    const id = 'minecraft:mushroom_stew'
+    event.remove({ id })
+    event.shapeless('minecraft:mushroom_stew', [
+        'minecraft:brown_mushroom',
+        'minecraft:red_mushroom',
+        'minecraft:bowl'
+    ]).modifyResult('minecraft:double_stew').id(id)
+})
+```
+
+## Recipe preview
+{: data-recipes="double_mushroom_stew"}
+
+## What it does
+
+The callback supplies the crafting result. A valid mushroom stew grid produces two bowls of stew.
+
+Use this script on its own. The other mushroom stew examples also replace the same recipe ID.
+
+## Modifiers
+
+[Compare modifiers by recipe type](recipe-modifier-guide.md)
+
+Append a method to the recipe call, for example `.id(id)`. Select a method below for a complete script.
+
+{% include modifiers.md type="shapeless" %}
