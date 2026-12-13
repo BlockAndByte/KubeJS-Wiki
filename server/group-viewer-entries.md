@@ -13,3 +13,11 @@ RecipeViewerEvents.groupEntries('item', event => event.group('minecraft:diamond'
 ## What it does
 
 Sends the diamond filter, group ID `example:gems` and label **Gems** together. The group ID identifies this view of the items.
+
+## Fluid example
+
+```javascript
+RecipeViewerEvents.groupEntries('fluid', event => event.group('minecraft:water', 'example:water', 'Water'))
+```
+
+Groups water under the label **Water**.

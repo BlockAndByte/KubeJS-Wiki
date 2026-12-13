@@ -1,0 +1,21 @@
+---
+layout: wiki
+title: "Check atlas sprite registration"
+section: Client scripts
+---
+
+**Folder** [`kubejs/client_scripts/`](index.md)
+
+```javascript
+ClientEvents.atlasSpriteRegistry('minecraft:blocks', event => {
+  event.register('minecraft:item/diamond_hoe')
+})
+```
+
+## What it does
+
+Passes `minecraft:item/diamond_hoe` to the sprite consumer when the event is supplied. A test harness dispatched the event directly and captured that identifier.
+
+## Issues
+
+> In KubeJS 26.1.2-8.0.8 the listener loaded, but ordinary client startup and world entry did not fire it for `minecraft:blocks`. This example demonstrates the callback only. It does not establish that Minecraft added the sprite to an atlas.

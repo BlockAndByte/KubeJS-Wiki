@@ -13,3 +13,11 @@ RecipeViewerEvents.removeEntriesCompletely('item', event => event.remove('minecr
 ## What it does
 
 Puts gravel in the separate `completelyRemovedEntries` list. The effect on the interface depends on the viewer.
+
+## Fluid example
+
+```javascript
+RecipeViewerEvents.removeEntriesCompletely('fluid', event => event.remove('minecraft:water'))
+```
+
+Records water in the complete removal list.

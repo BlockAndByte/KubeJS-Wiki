@@ -18,6 +18,7 @@ const serverGroups = [
     "add-a-smithing-trim", "add-custom-recipe", "use-an-item-tag-in-a-recipe",
   ])],
   ["Block events", new Set([
+    "log-placement", "log-breaking", "detector-change", "detector-on", "detector-off", "farmland-trampled", "random-block-tick", "sand-start", "sand-stop", "change-drops",
     "pick-block",
     "cancel-a-block-left-click", "cancel-block-drops", "handle-block-entity-tick",
     "handle-main-hand-block-click",
@@ -42,6 +43,7 @@ const serverGroups = [
     "add-block-tag-entries", "add-item-tag-entries", "remove-item-tag-entry",
   ])],
   ["Entity events", new Set([
+    "spawn-check",
     "change-incoming-entity-damage", "handle-an-entity-death", "handle-an-entity-spawn",
     "handle-entity-damage", "handle-entity-drops",
   ])],
@@ -55,14 +57,20 @@ const serverGroups = [
     "remove-a-compostable-item", "remove-a-furnace-fuel", "set-a-compostable-item", "set-a-furnace-fuel",
   ])],
   ["Item events", new Set([
+    "eat-apple", "first-left", "first-right",
     "cancel-an-item-toss", "deny-an-item-pickup", "handle-a-crafted-item", "handle-a-destroyed-item",
     "handle-a-smelted-item", "handle-an-item-entity-interaction", "handle-an-item-pickup",
     "handle-an-item-right-click",
   ])],
   ["Level and server events", new Set([
+    "receive-player-data", "before-explosion", "after-explosion",
     "on-level-load", "on-level-save", "on-level-tick", "on-level-unload", "on-server-unload",
   ])],
   ["NeoForge events", new Set(["listen-to-a-neoforge-event"])],
+  ["Player events", new Set([
+    "logout", "stage-added", "stage-removed",
+    "advancement", "inventory-open", "inventory-close", "chest-open", "chest-close", "login", "clone", "respawn", "inventory-slot", "player-tick", "decorate-chat", "chat",
+  ])],
   ["Recipe registration", new Set([
     "override-a-special-recipe-flag", "register-a-recipe-mapping", "register-a-recipe-schema",
   ])],
