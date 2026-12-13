@@ -1,0 +1,23 @@
+---
+layout: wiki
+title: "Calculate dropped item lifespan"
+section: Startup scripts
+---
+
+**Folder** [`kubejs/startup_scripts/`](index.md)
+
+Restart Minecraft after saving the script.
+
+```javascript
+StartupEvents.registry('item', event => {
+  event.create('kubejs:item_dynamic_life')['getEntityLifespan(java.util.function.ToIntBiFunction)']((stack, level) => 500 + stack.getCount())
+})
+```
+
+## What it does
+
+The explicit Java signature selects the callback overload. The callback adds the stack count to 500, returning 501 ticks for one item.
+
+## Issues
+
+> Calling `getEntityLifespan` directly with the same function selected the integer overload and stopped registration with `Cannot convert Function to int`. Use the signature shown above.

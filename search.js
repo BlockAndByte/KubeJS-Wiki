@@ -116,6 +116,14 @@ const serverGroups = [
   ["Utilities", new Set(["util-async", "util-count", "util-expire", "util-finish", "util-lazy", "util-list", "util-random", "util-regex", "util-registry", "util-reset", "util-stat", "util-tab", "util-time", "util-uuid"])],
   ["World blocks", new Set(["world-barrel", "world-center", "world-create", "world-dimension", "world-drops", "world-entity-data", "world-filter", "world-light", "world-neighbors", "world-offset", "world-players", "world-replace", "world-slots", "world-state", "world-states"])],
 ];
+const startupGroups = [
+  ["Block registration", /^block-(?!renderer-event$)|^register-a-light-emitting-block$/],
+  ["Block entities", /^(add-a-block-entity-|register-block-entity$)/],
+  ["Fluid registration", /^fluid-/],
+  ["Item registration", /^(item-|add-item$|tool-|register-a-tool-tier$)/],
+  ["Smithing templates", /^template-/],
+].map(([label, pattern]) => [label, { has: slug => pattern.test(slug) }]);
+
 const formerSections = {
   "script-types": "index.html",
   "startup-registry": "startup/add-item.html",
@@ -175,11 +183,12 @@ function renderSidebar() {
     const entries = pages.filter((page) => page.folder === folder && !page.path.endsWith("/index.html"))
       .sort((a, b) => alphabetical.compare(a.title, b.title));
     const grouped = new Set();
-    if (folder === "server") {
-      for (const [label, slugs] of serverGroups) {
+    if (folder === "server" || folder === "startup") {
+      const groups = folder === "server" ? serverGroups : startupGroups;
+      for (const [label, slugs] of groups) {
         const members = entries.filter(({ path }) => slugs.has(path.split("/").at(-1).replace(/\.html$/, "")));
         if (!members.length) continue;
-        const group = disclosure(label, label, members.some(({ path }) => path === currentPage), openStates);
+        const group = disclosure(folder + "/" + label, label, members.some(({ path }) => path === currentPage), openStates);
         for (const page of members) {
           group.children.append(pageLink(page.path, page.title));
           grouped.add(page.path);
