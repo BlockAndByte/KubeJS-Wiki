@@ -17,12 +17,7 @@ const serverGroups = [
     "add-smoking-recipe", "add-campfire-recipe", "add-stonecutting-recipe", "add-smithing-recipe",
     "add-a-smithing-trim", "add-custom-recipe", "use-an-item-tag-in-a-recipe",
   ])],
-  ["Block events", new Set([
-    "log-placement", "log-breaking", "detector-change", "detector-on", "detector-off", "farmland-trampled", "random-block-tick", "sand-start", "sand-stop", "change-drops",
-    "pick-block",
-    "cancel-a-block-left-click", "cancel-block-drops", "handle-block-entity-tick",
-    "handle-main-hand-block-click",
-  ])],
+  ["Block events", new Set(["block-facing", "block-lookup", "block-state", "cancel-a-block-left-click", "cancel-block-drops", "change-drops", "detector-change", "detector-off", "detector-on", "farmland-trampled", "handle-block-entity-tick", "handle-main-hand-block-click", "log-breaking", "log-placement", "pick-block", "random-block-tick", "sand-start", "sand-stop"])],
   ["Change recipes", new Set([
     "remove-recipe", "remove-a-recipe-after-load", "replace-recipe-input", "replace-recipe-output",
   ])],
@@ -53,9 +48,11 @@ const serverGroups = [
     "contains-recipe", "count-recipes", "find-recipe-ids", "find-recipes", "for-each-recipe",
     "look-up-recipe-helper", "use-namespaced-recipe-helper",
   ])],
+  ["Fluid stacks", new Set(["fluid-amounts", "fluid-copy", "fluid-data", "fluid-filter", "fluid-holder", "fluid-registry", "fluid-sized", "fluid-test", "fluid-types"])],
   ["Fuel and composting", new Set([
     "remove-a-compostable-item", "remove-a-furnace-fuel", "set-a-compostable-item", "set-a-furnace-fuel",
   ])],
+  ["Ingredients", new Set(["ingredient-and", "ingredient-count", "ingredient-data", "ingredient-except", "ingredient-or", "ingredient-sized-tag", "ingredient-stacks", "ingredient-strict", "ingredient-sugar"])],
   ["Item events", new Set([
     "eat-apple", "first-left", "first-right",
     "cancel-an-item-toss", "deny-an-item-pickup", "handle-a-crafted-item", "handle-a-destroyed-item",
@@ -67,6 +64,8 @@ const serverGroups = [
     "receive-player-data", "before-explosion", "after-explosion",
     "on-level-load", "on-level-save", "on-level-tick", "on-level-unload", "on-server-unload",
   ])],
+  ["Math and positions", new Set(["math-angle", "math-block", "math-blockbox", "math-box", "math-lerp", "math-limit", "math-matrix", "math-turn", "math-vectors"])],
+  ["NBT", new Set(["nbt-compound", "nbt-convert", "nbt-decimals", "nbt-integers", "nbt-list"])],
   ["NeoForge events", new Set(["listen-to-a-neoforge-event"])],
   ["Player events", new Set([
     "logout", "stage-added", "stage-removed",
@@ -103,6 +102,9 @@ const serverGroups = [
     "consume-a-crafting-ingredient", "damage-a-crafting-ingredient",
     "modify-a-crafting-result", "customize-a-crafting-remainder", "set-a-recipe-field", "merge-recipe-json",
   ])],
+  ["Strings", new Set(["string-case", "string-check", "string-event", "string-number"])],
+  ["Text components", new Set(["text-colors", "text-join", "text-literal", "text-lore", "text-special", "text-tag", "text-translatable", "text-translate", "text-warn"])],
+  ["Utilities", new Set(["util-async", "util-count", "util-expire", "util-finish", "util-lazy", "util-list", "util-random", "util-regex", "util-registry", "util-reset", "util-stat", "util-tab", "util-time", "util-uuid"])],
 ];
 const formerSections = {
   "script-types": "index.html",
