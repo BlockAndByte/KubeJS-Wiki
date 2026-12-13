@@ -639,5 +639,64 @@
     },
     "ticks": 80,
     "experience": 0.5
+  },
+  "fixed_hoe": {
+    "name": "Diamond hoe",
+    "station": "Crafting table",
+    "kind": "crafting_shaped",
+    "slots": [
+      {
+        "sprite": "diamond",
+        "name": "Diamond",
+        "tag": "minecraft:diamond_tool_materials"
+      },
+      {
+        "sprite": "diamond",
+        "name": "Diamond",
+        "tag": "minecraft:diamond_tool_materials"
+      },
+      null,
+      null,
+      {
+        "sprite": "stick",
+        "name": "Stick",
+        "tag": null
+      },
+      null,
+      null,
+      {
+        "sprite": "stick",
+        "name": "Stick",
+        "tag": null
+      },
+      null
+    ],
+    "result": {
+      "sprite": "diamond_hoe",
+      "name": "Diamond hoe",
+      "count": 1
+    },
+    "ticks": null,
+    "experience": null
+  },
+  "potato_furnace": {
+    "name": "Baked potato",
+    "station": "Furnace",
+    "kind": "smelting",
+    "slots": [
+      {
+        "sprite": "potato",
+        "name": "Potato",
+        "tag": null
+      }
+    ],
+    "result": {
+      "sprite": "baked_potato",
+      "name": "Baked potato",
+      "tag": null,
+      "count": 1
+    },
+    "ticks": 200,
+    "experience": 0.35
   }
 }

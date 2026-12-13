@@ -5,8 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Tested KubeJS script examples and runtime verification notes from Block &amp; Byte.">
   <title>Run a callback for matching recipes · Block &amp; Byte</title>
-  <link rel="stylesheet" href="../styles.css?v=9">
-  <script defer src="../search.js?v=19"></script>
+  <link rel="stylesheet" href="../styles.css?v=12">
+  <script defer src="../search.js?v=21"></script>
+  <script defer src="../assets/prism/prism.min.js"></script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to documentation</a>
@@ -32,18 +33,20 @@
         <h2 class="nav-title">Wiki navigation</h2>
         <div id="sidebar"></div>
         <p><a href="../index.html">Script folders</a></p>
+        <p><a href="../credits.html">Minecraft asset credits</a></p>
       </nav>
     </aside>
     <main id="content">
       <h1>Run a callback for matching recipes</h1>
       <p class="file-location">Folder <a href="../server/index.html"><code>kubejs/server_scripts/</code></a></p>
       <p><code>event.forEachRecipe(filter, callback)</code> passes a matching recipe object to the callback.</p>
-      <pre><code>ServerEvents.recipes(event =&gt; {
+      <pre><code class="language-javascript">ServerEvents.recipes(event =&gt; {
     event.forEachRecipe({ id: 'minecraft:glass' }, recipe =&gt; {
         console.info(recipe.getId())
     })
 })</code></pre>
       <section class="effect"><h2>What it does</h2><p>Writes the recipe ID to the server log once per matching recipe. It runs once per match, so an unmatched filter makes no callback calls.</p></section>
+      <p><a href="recipe-modifier-guide.html">Compare modifiers by recipe type</a></p>
       <footer>Block &amp; Byte · <a href="../credits.html">Minecraft asset credits</a></footer>
     </main>
     <div id="page-details" class="page-details" hidden></div>

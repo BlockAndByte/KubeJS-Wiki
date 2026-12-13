@@ -5,8 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Tested KubeJS script examples and runtime verification notes from Block &amp; Byte.">
   <title>Register a Java addon binding · Block &amp; Byte</title>
-  <link rel="stylesheet" href="../styles.css?v=9">
-  <script defer src="../search.js?v=19"></script>
+  <link rel="stylesheet" href="../styles.css?v=12">
+  <script defer src="../search.js?v=21"></script>
+  <script defer src="../assets/prism/prism.min.js"></script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to documentation</a>
@@ -32,12 +33,13 @@
         <h2 class="nav-title">Wiki navigation</h2>
         <div id="sidebar"></div>
         <p><a href="../index.html">Script folders</a></p>
+        <p><a href="../credits.html">Minecraft asset credits</a></p>
       </nav>
     </aside>
     <main id="content">
       <h1>Register a Java addon binding</h1>
       <p>In a NeoForge mod with a KubeJS dependency, list the plugin class in <code>src/main/resources/kubejs.plugins.txt</code>. The test mod uses the line <code>kubeai.test.TestKubePlugin</code>.</p>
-      <pre><code>package kubeai.test;
+      <pre><code class="language-java">package kubeai.test;
 
 import dev.latvian.mods.kubejs.plugin.KubeJSPlugin;
 import dev.latvian.mods.kubejs.script.BindingRegistry;

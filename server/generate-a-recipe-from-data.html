@@ -5,8 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Tested KubeJS script examples and runtime verification notes from Block &amp; Byte.">
   <title>Generate a recipe from data · Block &amp; Byte</title>
-  <link rel="stylesheet" href="../styles.css?v=9">
-  <script defer src="../search.js?v=19"></script>
+  <link rel="stylesheet" href="../styles.css?v=12">
+  <script defer src="../search.js?v=21"></script>
+  <script defer src="../assets/prism/prism.min.js"></script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to documentation</a>
@@ -32,13 +33,14 @@
         <h2 class="nav-title">Wiki navigation</h2>
         <div id="sidebar"></div>
         <p><a href="../index.html">Script folders</a></p>
+        <p><a href="../credits.html">Minecraft asset credits</a></p>
       </nav>
     </aside>
     <main id="content">
       <h1>Generate a recipe from data</h1>
       <p class="file-location">Folder <a href="../server/index.html"><code>kubejs/server_scripts/</code></a></p>
       <p>Use <code>ServerEvents.generateData</code> and <code>event.json()</code> to generate a recipe resource. This example uses the vanilla coal-and-stick torch pattern under its own recipe ID.</p>
-      <pre><code>ServerEvents.generateData('after_mods', event =&gt; {
+      <pre><code class="language-javascript">ServerEvents.generateData('after_mods', event =&gt; {
     event.json('kubejs:recipe/generated_torch', {
         type: 'minecraft:crafting_shaped',
         pattern: ['C', 'S'],
@@ -47,6 +49,7 @@
     })
 })</code></pre>
       <section class="effect"><h2>What it does</h2><p>Adds a recipe that crafts four torches from coal above a stick.</p></section>
+      <p><a href="recipe-modifier-guide.html">Compare modifiers by recipe type</a></p>
       <footer>Block &amp; Byte · <a href="../credits.html">Minecraft asset credits</a></footer>
     </main>
     <div id="page-details" class="page-details" hidden></div>

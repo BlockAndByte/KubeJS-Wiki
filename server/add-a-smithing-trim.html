@@ -5,8 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Tested KubeJS script examples and runtime verification notes from Block &amp; Byte.">
   <title>Add a smithing trim · Block &amp; Byte</title>
-  <link rel="stylesheet" href="../styles.css?v=9">
-  <script defer src="../search.js?v=19"></script>
+  <link rel="stylesheet" href="../styles.css?v=12">
+  <script defer src="../recipe-modifiers.js?v=3"></script>
+  <script defer src="../search.js?v=21"></script>
+  <script defer src="../assets/prism/prism.min.js"></script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to documentation</a>
@@ -32,13 +34,14 @@
         <h2 class="nav-title">Wiki navigation</h2>
         <div id="sidebar"></div>
         <p><a href="../index.html">Script folders</a></p>
+        <p><a href="../credits.html">Minecraft asset credits</a></p>
       </nav>
     </aside>
     <main id="content">
       <h1>Add a smithing trim</h1>
       <p class="file-location">Folder <a href="index.html"><code>kubejs/server_scripts/</code></a></p>
       <p>Use <code>event.custom()</code> with the vanilla smithing trim serializer to register a pattern, template, base, and addition.</p>
-      <pre><code>ServerEvents.recipes(event =&gt; {
+      <pre><code class="language-javascript">ServerEvents.recipes(event =&gt; {
     const id = 'minecraft:sentry_armor_trim_smithing_template_smithing_trim'
     event.remove({ id })
     event.custom({
@@ -50,6 +53,24 @@
     }).id(id)
 })</code></pre>
       <section class="effect"><h2>What it does</h2><p>Recreates the vanilla Sentry trim recipe under its original ID. A Sentry template, diamond chestplate, and gold ingot produce a trimmed diamond chestplate.</p></section>
+      <section data-modifiers="trim"><h2>Modifiers</h2><p><a href="recipe-modifier-guide.html">Compare modifiers by recipe type</a></p><p>This example sets the pattern, template, base and addition in the trim JSON. The trim keeps the base item.</p></section>
+      <h2 id="merge-first">Change more than one trim field</h2>
+      <p>Use this alternative on its own. It starts with an iron chestplate and iron ingot, then restores the vanilla armor and material tags.</p>
+      <pre><code class="language-javascript">ServerEvents.recipes(event =&gt; {
+    const id = 'minecraft:sentry_armor_trim_smithing_template_smithing_trim'
+    event.remove({ id })
+    event.custom({
+        type: 'minecraft:smithing_trim',
+        pattern: 'minecraft:sentry',
+        template: 'minecraft:sentry_armor_trim_smithing_template',
+        base: 'minecraft:iron_chestplate',
+        addition: 'minecraft:iron_ingot'
+    }).merge({ addition: '#minecraft:trim_materials' })
+        .set('base', '#minecraft:trimmable_armor')
+        .id(id)
+})</code></pre>
+      <section class="issues"><h2>Issues</h2><p>When <code>.set()</code> ran first, the later <code>.merge()</code> restored the original iron chestplate requirement. A diamond chestplate no longer matched. Merge first, then set the base, or use <code>.set()</code> for both fields.</p></section>
+      <p>Smithing recipes loaded with an empty group even when <code>.group()</code> supplied a name.</p>
       <footer>Block &amp; Byte · <a href="../credits.html">Minecraft asset credits</a></footer>
     </main>
     <div id="page-details" class="page-details" hidden></div>

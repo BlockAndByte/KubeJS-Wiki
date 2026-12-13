@@ -5,8 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Tested KubeJS script examples and runtime verification notes from Block &amp; Byte.">
   <title>FilesJS · Block &amp; Byte</title>
-  <link rel="stylesheet" href="../styles.css?v=9">
-  <script defer src="../search.js?v=19"></script>
+  <link rel="stylesheet" href="../styles.css?v=12">
+  <script defer src="../search.js?v=21"></script>
+  <script defer src="../assets/prism/prism.min.js"></script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to documentation</a>
@@ -31,18 +32,8 @@
         <div id="results" aria-live="polite" hidden></div>
         <h2 class="nav-title">Wiki navigation</h2>
         <div id="sidebar"></div>
-        <h2>Copy, move, and rename files</h2>
-      <p>The headless test uses <code>copy(source, destination)</code>, <code>move(source, destination)</code>, and <code>renameFile(source, destination)</code> on test files. Supply the complete instance-relative path for each argument, including the destination directory when renaming.</p>
-      <p><code>compareFiles(a, b)</code> and <code>getFileMD5(path)</code> matched for the source and its copy. <code>delete(path)</code> removed the test file.</p>
-      <h2>Read and append text</h2>
-      <pre><code>ServerEvents.loaded(event =&gt; {
-    const path = 'kubejs/addon-example.txt'
-    FilesJS.writeFile(path, 'torch')
-    FilesJS.appendFile(path, ' and coal')
-    if (!FilesJS.isFileEmpty(path)) console.info(FilesJS.readFile(path))
-})</code></pre>
-      <p>The example rewrites its own text file and reads back <code>torch and coal</code>. Use <code>readLastLines(path, count)</code> to read the final lines of a file.</p>
-      <p><a href="../index.html">Script folders</a></p>
+        <p><a href="../index.html">Script folders</a></p>
+        <p><a href="../credits.html">Minecraft asset credits</a></p>
       </nav>
     </aside>
     <main id="content">
@@ -50,7 +41,7 @@
       <p>Installed version <code>1.1.0</code> on Minecraft 26.1.2 NeoForge.</p>
       <p>The example uses dedicated files inside the instance.</p>
       <p>Folder <code>kubejs/server_scripts/</code></p>
-      <pre><code>ServerEvents.loaded(event =&gt; {
+      <pre><code class="language-javascript">ServerEvents.loaded(event =&gt; {
     const dir = 'kubejs/addon_example'
     const path = dir + '/materials.txt'
     FilesJS.ensureDirectoryExists(dir)
@@ -59,6 +50,52 @@
     if (FilesJS.exists(path)) console.info(FilesJS.readLines(path))
 })</code></pre>
       <section class="effect"><h2>What it does</h2><p>Creates the example directory, writes two lines, appends a third, and reads them back. Each server start rewrites the example file.</p></section>
+      <h2>Copy, move, and rename files</h2>
+      <p>The headless test uses <code>copy(source, destination)</code>, <code>move(source, destination)</code>, and <code>renameFile(source, destination)</code> on test files. Supply the complete instance-relative path for each argument, including the destination directory when renaming.</p>
+      <p><code>compareFiles(a, b)</code> and <code>getFileMD5(path)</code> matched for the source and its copy. <code>delete(path)</code> removed the test file.</p>
+      <h2>Read and append text</h2>
+      <pre><code class="language-javascript">ServerEvents.loaded(event =&gt; {
+    const path = 'kubejs/addon-example.txt'
+    FilesJS.writeFile(path, 'torch')
+    FilesJS.appendFile(path, ' and coal')
+    if (!FilesJS.isFileEmpty(path)) console.info(FilesJS.readFile(path))
+})</code></pre>
+      <p>The example rewrites its own text file and reads back <code>torch and coal</code>. Use <code>readLastLines(path, count)</code> to read the final lines of a file.</p>
+      <h2>Search, replace, and process text</h2>
+      <pre><code class="language-javascript">ServerEvents.loaded(function (event) {
+    const path = 'kubejs/filesjs-example.txt'
+    FilesJS.writeLines(path, ['oak log', 'oak planks', 'birch log'])
+    console.info(FilesJS.searchInFile(path, 'oak'))
+    FilesJS.replaceInFile(path, 'oak', 'spruce')
+    FilesJS.processLargeFile(path, line =&gt; console.info(String(line)))
+})</code></pre>
+      <p>The search finds two lines. The replacement changes both oak entries to spruce and leaves the birch entry intact. The callback receives each resulting line.</p>
+      <h2>Save JSON text</h2>
+      <p><code>FilesJS.saveJson(path, jsonText)</code> writes JSON supplied as a string. The test read the saved file and parsed the original item ID back from it.</p>
+      <h2>List, copy, merge, and archive files</h2>
+      <p><code>createDirectory</code> and <code>createFiles</code> created fixture paths. <code>listFiles</code>, <code>listDirectories</code>, <code>listFilesRecursively</code>, and <code>getFileInfo</code> reported the fixture entries and file size.</p>
+      <p><code>copyFiles(source, destination, '*.txt')</code> copied the text file and skipped JSON. <code>mergeFiles(paths, output)</code> combined two text files. <code>createZip(directory, output)</code> created an archive whose text entry matched the source.</p>
+      <p><code>saveScript(path, content)</code> appended the <code>.js</code> extension and wrote the supplied content with a generated header. <code>backupFile(path)</code> created a timestamped backup under <code>kubejs/backups/</code>.</p>
+      <h2>Watch a directory for file changes</h2>
+      <pre><code class="language-javascript">ServerEvents.loaded(function (event) {
+    const dir = 'kubejs/filesjs-watch-example'
+    const server = event.server
+    FilesJS.ensureDirectoryExists(dir)
+    FilesJS.watchDirectory(dir, path =&gt; {
+        server.execute(() =&gt; console.info('Changed file ' + path))
+    })
+})</code></pre>
+      <p>The test writes a file and confirms its path reaches the callback.</p>
+      <h2>Watch for significant content changes</h2>
+      <p><code>FilesJS.watchContentChanges(path, 0.5)</code> monitors an existing file. The test replaced all 16 characters and verified that <code>Files.fileContentChangedSignificantly</code> returned the new text.</p>
+      <h2>Schedule a backup</h2>
+      <p><code>FilesJS.scheduleBackup(path, 3)</code> makes a one-shot backup after three server ticks. The test verified this run’s exact file contents in the resulting backup and observed <code>Files.fileBackupCreated</code>.</p>
+      <h2>Handle file and directory events</h2>
+      <pre><code class="language-javascript">Files.fileCreated(event =&gt; {
+    console.info(event.path)
+})</code></pre>
+      <p>The test uses <code>createFiles</code> for the creation event. It also observes <code>fileChanged</code>, <code>fileDeleted</code>, <code>fileCopied</code>, <code>fileMoved</code>, <code>fileRenamed</code>, <code>filesMerged</code>, <code>directoryCreated</code>, and <code>directoryDeleted</code> after exercising the matching operations.</p>
+      <section class="issues"><h2>Issues</h2><p>On FilesJS 1.1.0, a watcher registered with an instance-relative path still reports changes after <code>stopWatching()</code> is called with that same path. No <code>fileWatchStopped</code> event is emitted in that case. Passing the same normalized absolute directory path inside the game instance to both <code>watchDirectory()</code> and <code>stopWatching()</code> produced the stop event in the test.</p></section>
       <p><a href="https://github.com/xiaoliziawa/Files-JS">Source repository</a> · <a href="index.html">All addons</a></p>
       <footer>Block &amp; Byte · <a href="../credits.html">Minecraft asset credits</a></footer>
     </main>

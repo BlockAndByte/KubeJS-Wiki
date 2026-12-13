@@ -5,8 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Tested KubeJS script examples and runtime verification notes from Block &amp; Byte.">
   <title>LootJS · Block &amp; Byte</title>
-  <link rel="stylesheet" href="../styles.css?v=9">
-  <script defer src="../search.js?v=19"></script>
+  <link rel="stylesheet" href="../styles.css?v=12">
+  <script defer src="../search.js?v=21"></script>
+  <script defer src="../assets/prism/prism.min.js"></script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to documentation</a>
@@ -31,14 +32,8 @@
         <div id="results" aria-live="polite" hidden></div>
         <h2 class="nav-title">Wiki navigation</h2>
         <div id="sidebar"></div>
-        <h2>Add loot conditionally</h2>
-      <pre><code>LootJS.modifiers(event =&gt; {
-    event.addTableModifier('minecraft:chests/spawn_bonus_chest')
-        .containsLoot('minecraft:diamond_hoe')
-        .addLoot('minecraft:torch')
-})</code></pre>
-      <p>This adds one torch when the bonus chest roll contains a diamond hoe. The table example above supplies the hoe for testing. The raw table roll still produces only the hoe.</p>
-      <p><a href="../index.html">Script folders</a></p>
+        <p><a href="../index.html">Script folders</a></p>
+        <p><a href="../credits.html">Minecraft asset credits</a></p>
       </nav>
     </aside>
     <main id="content">
@@ -46,7 +41,7 @@
       <p>Installed version <code>26.1.2-4.0.0</code> on Minecraft 26.1.2 NeoForge.</p>
       <p>Use the loot table event in server scripts.</p>
       <p>Folder <code>kubejs/server_scripts/</code></p>
-      <pre><code>LootJS.lootTables(event =&gt; {
+      <pre><code class="language-javascript">LootJS.lootTables(event =&gt; {
     const table = event.getLootTable('minecraft:chests/spawn_bonus_chest')
     table.clear()
     table.createPool(pool =&gt; {
@@ -55,6 +50,75 @@
     })
 })</code></pre>
       <section class="effect"><h2>What it does</h2><p>Replaces the bonus chest loot with one diamond hoe. The test rolls the loaded table and checks the exact stack.</p></section>
+      <h2>Add loot conditionally</h2>
+      <pre><code class="language-javascript">LootJS.modifiers(event =&gt; {
+    event.addTableModifier('minecraft:chests/spawn_bonus_chest')
+        .containsLoot('minecraft:diamond_hoe')
+        .addLoot('minecraft:torch')
+})</code></pre>
+      <p>This adds one torch when the bonus chest roll contains a diamond hoe. The table example above supplies the hoe for testing. The raw table roll still produces only the hoe.</p>
+      <h2>Remove or replace rolled loot</h2>
+      <pre><code class="language-javascript">LootJS.modifiers(event =&gt; {
+    event.addTableModifier('minecraft:chests/simple_dungeon')
+        .removeLoot('minecraft:stick')
+        .replaceLoot('minecraft:coal', 'minecraft:charcoal')
+})</code></pre>
+      <p>Targets the dungeon chest table. If a roll contains sticks, the modifier removes them. If it contains coal, the modifier replaces it with charcoal. The test seeded the table with both items and verified that the final roll contained only charcoal.</p>
+      <h2>Modify a rolled stack</h2>
+      <pre><code class="language-javascript">LootJS.modifiers(event =&gt; {
+    event.addTableModifier('minecraft:chests/simple_dungeon')
+        .modifyLoot('minecraft:charcoal', stack =&gt; Item.of('3x minecraft:charcoal'))
+})</code></pre>
+      <p>Replaces each matching charcoal stack with three charcoal. The fixture applies the callback after the coal-to-charcoal replacement and verifies the final count.</p>
+      <h2>Group alternatives and sequence entries</h2>
+      <pre><code class="language-javascript">LootJS.modifiers(event =&gt; {
+    event.addTableModifier('minecraft:chests/spawn_bonus_chest')
+        .matchDimension('minecraft:overworld')
+        .randomChance(1)
+        .group(group =&gt; {
+            group.addAlternativesLoot(LootEntry.of('minecraft:apple'), LootEntry.of('minecraft:carrot'))
+            group.addSequenceLoot(LootEntry.of('minecraft:stick'), LootEntry.of('minecraft:feather'))
+        })
+})</code></pre>
+      <p>In the test, the apple is the first successful alternative and both sequence entries are added. A separate modifier with <code>randomChance(0)</code> contributes no loot. A modifier targeting the Nether also contributes nothing to the Overworld roll, even at full chance.</p>
+      <h2>Combine a weather check and a loot condition</h2>
+      <pre><code class="language-javascript">LootJS.modifiers(event =&gt; {
+    event.addTableModifier('minecraft:chests/spawn_bonus_chest')
+        .matchWeather(false, false)
+        .matchCustomCondition({ condition: 'minecraft:random_chance', chance: 1 })
+        .pool(pool =&gt; {
+            pool.rolls(1)
+            pool.addEntry(LootEntry.of('minecraft:bone').setCount(4))
+        })
+})</code></pre>
+      <p>The clear-weather bonus chest roll gains four bones. A separate rain-only modifier contributes nothing to that roll. The base loot table remains unchanged.</p>
+      <h2>Target blocks and entities</h2>
+      <pre><code class="language-javascript">LootJS.modifiers(event =&gt; {
+    event.addBlockModifier('minecraft:stone').addLoot('minecraft:torch')
+    event.addTableModifier(LootType.BLOCK).matchBlock('minecraft:stone').addLoot('minecraft:stick')
+    event.addEntityModifier('minecraft:pig').addLoot('minecraft:feather')
+})</code></pre>
+      <p>Stone loot gains a torch and a stick. Pig loot gains a feather. Dirt and cow loot serve as controls and receive none of the additions for the other targets.</p>
+      <h2>Filter entity loot by who caused the drop</h2>
+      <pre><code class="language-javascript">LootJS.modifiers(event =&gt; {
+    event.addEntityModifier('minecraft:pig')
+        .killedByPlayer()
+        .addLoot('minecraft:emerald')
+})</code></pre>
+      <p>A pig loot roll credited to a player gains an emerald. An environmental death without player credit does not gain it.</p>
+      <h2>Check time with a JSON loot condition</h2>
+      <pre><code class="language-javascript">LootJS.modifiers(event =&gt; {
+    event.addTableModifier('minecraft:chests/spawn_bonus_chest')
+        .matchCustomCondition({
+            condition: 'minecraft:time_check',
+            clock: 'minecraft:overworld',
+            period: 1,
+            value: 0
+        })
+        .addLoot('minecraft:gold_nugget')
+})</code></pre>
+      <p>The period-one clock check matches zero. The test checks a gold nugget appears and confirms that the value-one control adds nothing.</p>
+      <section class="issues"><h2>Issues</h2><p>LootJS 26.1.2-4.0.0 reports <code>matchTime()</code> as unsupported. The JSON condition above works with the explicit world clock.</p><p><code>triggerExplosion()</code> produced no explosion during a loot roll. The same test detected both explosion events when it triggered an explosion directly through Minecraft.</p><p>In exact-piece mode, <code>matchStructure()</code> can miss a structure when the loot origin has a fractional negative coordinate. The test matched the structure at the integer origin of the block and missed at a fractional negative Y position inside that same block.</p></section>
       <p><a href="https://github.com/AlmostReliable/lootjs">Source repository</a> · <a href="index.html">All addons</a></p>
       <footer>Block &amp; Byte · <a href="../credits.html">Minecraft asset credits</a></footer>
     </main>

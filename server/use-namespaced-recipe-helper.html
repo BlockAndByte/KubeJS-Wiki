@@ -5,9 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Tested KubeJS script examples and runtime verification notes from Block &amp; Byte.">
   <title>Use a namespaced recipe helper · Block &amp; Byte</title>
-  <link rel="stylesheet" href="../styles.css?v=11">
-  <script defer src="../search.js?v=19"></script>
+  <link rel="stylesheet" href="../styles.css?v=12">
+  <script defer src="../recipe-modifiers.js?v=3"></script>
+  <script defer src="../search.js?v=21"></script>
   <script defer src="../recipe-diagrams.js?v=5"></script>
+  <script defer src="../assets/prism/prism.min.js"></script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to documentation</a>
@@ -33,13 +35,14 @@
         <h2 class="nav-title">Wiki navigation</h2>
         <div id="sidebar"></div>
         <p><a href="../index.html">Script folders</a></p>
+        <p><a href="../credits.html">Minecraft asset credits</a></p>
       </nav>
     </aside>
     <main id="content">
       <h1>Use a namespaced recipe helper</h1>
       <p class="file-location">Folder <a href="../server/index.html"><code>kubejs/server_scripts/</code></a></p>
       <p>Use <code>event.recipes.minecraft.smelting</code> with the vanilla smooth stone recipe. The script removes the existing entry and registers it again under the same vanilla recipe ID.</p>
-      <pre><code>ServerEvents.recipes(event =&gt; {
+      <pre><code class="language-javascript">ServerEvents.recipes(event =&gt; {
     const id = 'minecraft:smooth_stone'
     event.remove({ id })
     event.recipes.minecraft.smelting('minecraft:smooth_stone', 'minecraft:stone')
@@ -49,6 +52,7 @@
         <div data-recipe="smooth_stone"></div>
       </section>
       <section class="effect"><h2>What it does</h2><p>Smelts one stone into one smooth stone.</p></section>
+      <section data-modifiers="cooking"><h2>Modifiers</h2><p><a href="recipe-modifier-guide.html">Compare modifiers by recipe type</a></p><p>Append a method to the recipe call, for example <code>.id(id)</code>. Select a method below for a complete script.</p></section>
       <footer>Block &amp; Byte · <a href="../credits.html">Minecraft asset credits</a></footer>
     </main>
     <div id="page-details" class="page-details" hidden></div>

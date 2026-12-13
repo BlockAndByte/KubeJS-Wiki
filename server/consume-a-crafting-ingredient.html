@@ -5,8 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Tested KubeJS script examples and runtime verification notes from Block &amp; Byte.">
   <title>Consume a crafting ingredient · Block &amp; Byte</title>
-  <link rel="stylesheet" href="../styles.css?v=9">
-  <script defer src="../search.js?v=19"></script>
+  <link rel="stylesheet" href="../styles.css?v=12">
+  <script defer src="../recipe-modifiers.js?v=3"></script>
+  <script defer src="../search.js?v=21"></script>
+  <script defer src="../recipe-diagrams.js?v=5"></script>
+  <script defer src="../assets/prism/prism.min.js"></script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to documentation</a>
@@ -32,14 +35,24 @@
         <h2 class="nav-title">Wiki navigation</h2>
         <div id="sidebar"></div>
         <p><a href="../index.html">Script folders</a></p>
+        <p><a href="../credits.html">Minecraft asset credits</a></p>
       </nav>
     </aside>
     <main id="content">
       <h1>Consume a crafting ingredient</h1>
       <p class="file-location">Folder <a href="index.html"><code>kubejs/server_scripts/</code></a></p>
       <p>Call <code>.consumeIngredient(slotFilter)</code> on a crafting recipe to use up the matching ingredient and suppress its normal remainder.</p>
-      <section class="effect"><h2>What it does</h2><p>A matching milk bucket is consumed without returning an empty bucket.</p></section>
-      <p>See <a href="return-an-item-from-crafting.html">the vanilla cake script</a> for a complete crafting recipe with a remainder action.</p>
+      <pre><code class="language-javascript">ServerEvents.recipes(event =&gt; {
+    const id = 'minecraft:cake'
+    event.remove({ id })
+    event.shaped('minecraft:cake', ['MMM', 'SES', 'WWW'], {
+        M: 'minecraft:milk_bucket', S: 'minecraft:sugar',
+        E: '#minecraft:eggs', W: 'minecraft:wheat'
+    }).consumeIngredient('minecraft:milk_bucket').id(id)
+})</code></pre>
+      <section class="recipe-visuals"><h3>Recipe preview</h3><div data-recipe="cake_bucket_remainder"></div></section>
+      <section class="effect"><h2>What it does</h2><p>Crafts one cake and consumes all three milk buckets. No empty buckets remain.</p></section>
+      <section data-modifiers="shaped"><h2>Modifiers</h2><p><a href="recipe-modifier-guide.html">Compare modifiers by recipe type</a></p><p>Append a method to the recipe call, for example <code>.id(id)</code>. Select a method below for a complete script.</p></section>
       <footer>Block &amp; Byte · <a href="../credits.html">Minecraft asset credits</a></footer>
     </main>
     <div id="page-details" class="page-details" hidden></div>

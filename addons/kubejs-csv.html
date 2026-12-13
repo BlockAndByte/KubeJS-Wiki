@@ -5,8 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Tested KubeJS script examples and runtime verification notes from Block &amp; Byte.">
   <title>KubeJS CSV · Block &amp; Byte</title>
-  <link rel="stylesheet" href="../styles.css?v=9">
-  <script defer src="../search.js?v=19"></script>
+  <link rel="stylesheet" href="../styles.css?v=12">
+  <script defer src="../search.js?v=21"></script>
+  <script defer src="../assets/prism/prism.min.js"></script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to documentation</a>
@@ -31,14 +32,8 @@
         <div id="results" aria-live="polite" hidden></div>
         <h2 class="nav-title">Wiki navigation</h2>
         <div id="sidebar"></div>
-        <h2>Write and read a CSV file</h2>
-      <pre><code>ServerEvents.loaded(event =&gt; {
-    const path = 'kubejs/addon-example.csv'
-    CsvIO.write(path, [{ item: 'minecraft:torch', count: 4 }])
-    console.info(CsvIO.read(path).get(0).get('item'))
-})</code></pre>
-      <p>This uses an example file that is rewritten on each server start. <code>CsvIO.delete(path)</code> deletes the specified CSV file. The headless test verifies that the test-created file is gone after deletion.</p>
-      <p><a href="../index.html">Script folders</a></p>
+        <p><a href="../index.html">Script folders</a></p>
+        <p><a href="../credits.html">Minecraft asset credits</a></p>
       </nav>
     </aside>
     <main id="content">
@@ -46,12 +41,23 @@
       <p>Installed version <code>26.1.2-1.0.0</code> on Minecraft 26.1.2 NeoForge.</p>
       <p>The CsvIO binding is available to server scripts.</p>
       <p>Folder <code>kubejs/server_scripts/</code></p>
-      <pre><code>ServerEvents.loaded(event =&gt; {
+      <pre><code class="language-javascript">ServerEvents.loaded(event =&gt; {
     const rows = CsvIO.parse('item,count\nminecraft:torch,4\n')
     console.info(rows.get(0).get('item'))
     console.info(CsvIO.toString([{ item: 'minecraft:torch', count: 4 }]))
 })</code></pre>
       <section class="effect"><h2>What it does</h2><p>Parses a header and one item row, then serializes a row containing the same values.</p></section>
+      <h2>Write and read a CSV file</h2>
+      <pre><code class="language-javascript">ServerEvents.loaded(event =&gt; {
+    const path = 'kubejs/addon-example.csv'
+    CsvIO.write(path, [{ item: 'minecraft:torch', count: 4 }])
+    console.info(CsvIO.read(path).get(0).get('item'))
+})</code></pre>
+      <p>This uses an example file that is rewritten on each server start. <code>CsvIO.delete(path)</code> deletes the specified CSV file. The headless test verifies that the test-created file is gone after deletion.</p>
+      <section class="issues"><h2>Issues</h2><p>In version 26.1.2-1.0.0, the parser splits quoted commas and turns an embedded newline into a second row. The write-to-string and parse round trip also split an item name containing a comma. Short rows omit trailing empty fields, and extra fields beyond the header are ignored. The quoted-comma loss also occurs after writing a file with <code>CsvIO.write()</code> and reading it back with <code>CsvIO.read()</code>.</p>
+      <pre><code class="language-javascript">const raw = 'label,note\n"coal, charcoal","line one\nline two"\n'
+const rows = CsvIO.parse(raw)
+console.info(rows.size())</code></pre></section>
       <p><a href="https://github.com/ChloePrime/KubeJS-CSV">Source repository</a> · <a href="index.html">All addons</a></p>
       <footer>Block &amp; Byte · <a href="../credits.html">Minecraft asset credits</a></footer>
     </main>

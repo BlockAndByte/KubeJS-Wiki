@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Tested KubeJS script examples and runtime verification notes from Block &amp; Byte.">
   <title>Run headless GameTests · Block &amp; Byte</title>
-  <link rel="stylesheet" href="../styles.css?v=9">
-  <script defer src="../search.js?v=19"></script>
+  <link rel="stylesheet" href="../styles.css?v=12">
+  <script defer src="../search.js?v=21"></script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to documentation</a>
@@ -32,6 +32,7 @@
         <h2 class="nav-title">Wiki navigation</h2>
         <div id="sidebar"></div>
         <p><a href="../index.html">Script folders</a></p>
+        <p><a href="../credits.html">Minecraft asset credits</a></p>
       </nav>
     </aside>
     <main id="content">
@@ -39,6 +40,7 @@
       <p class="file-location"><a href="../verification/index.html">Verification tools</a></p>
       <p>The verified <code>runGameTestServer</code> setup used NeoForge ModDevGradle and Java 25 for Minecraft. The headless server ran independently of the Prism world. Its passing suite included startup registration, shapeless crafting, shaped crafting, block entity dispatch, and Minecraft's built-in sanity test.</p>
         <p>Assert the resulting game state. A clean reload proves a script loaded. A recipe assertion proves the grid and output behaved as intended.</p>
+        <p>For brewing, allow the placed stand to tick normally. The verified test checks that the water bottle and ingredient are still present at tick 399, then checks at tick 405 that the bottle contains Swiftness and the ingredient is gone.</p>
       <section class="effect"><h2>What it does</h2><p>Runs the headless NeoForge assertions in a separate test world.</p></section>
       <footer>Block &amp; Byte · <a href="../credits.html">Minecraft asset credits</a></footer>
     </main>

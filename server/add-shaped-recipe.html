@@ -5,9 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Tested KubeJS script examples and runtime verification notes from Block &amp; Byte.">
   <title>Add a shaped recipe · Block &amp; Byte</title>
-  <link rel="stylesheet" href="../styles.css?v=11">
-  <script defer src="../search.js?v=19"></script>
+  <link rel="stylesheet" href="../styles.css?v=12">
+  <script defer src="../recipe-modifiers.js?v=3"></script>
+  <script defer src="../search.js?v=21"></script>
   <script defer src="../recipe-diagrams.js?v=5"></script>
+  <script defer src="../assets/prism/prism.min.js"></script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to documentation</a>
@@ -33,13 +35,14 @@
         <h2 class="nav-title">Wiki navigation</h2>
         <div id="sidebar"></div>
         <p><a href="../index.html">Script folders</a></p>
+        <p><a href="../credits.html">Minecraft asset credits</a></p>
       </nav>
     </aside>
     <main id="content">
       <h1>Add a shaped recipe</h1>
       <p class="file-location">Folder <a href="../server/index.html"><code>kubejs/server_scripts/</code></a></p>
       <p>Use <code>event.shaped</code> to recreate the vanilla diamond pickaxe and diamond chestplate. The script keeps their existing recipe IDs.</p>
-      <pre><code>ServerEvents.recipes(event =&gt; {
+      <pre><code class="language-javascript">ServerEvents.recipes(event =&gt; {
     const pickaxe = 'minecraft:diamond_pickaxe'
     event.remove({ id: pickaxe })
     event.shaped('minecraft:diamond_pickaxe', ['XXX', ' S ', ' S '], {
@@ -58,6 +61,8 @@
         <div data-recipe="diamond_chestplate"></div>
       </section>
       <section class="effect"><h2>What it does</h2><p>Crafts one diamond pickaxe from three diamonds and two sticks, or one diamond chestplate from eight diamonds. The chestplate pattern leaves the top-center slot empty.</p></section>
+      <section data-modifiers="shaped"><h2>Modifiers</h2><p><a href="recipe-modifier-guide.html">Compare modifiers by recipe type</a></p><p>Append a method to the recipe call, for example <code>.id(id)</code>. Select a method below for a complete script.</p></section>
+      <section class="issues"><h2 id="issues">Issues</h2><p>Both <code>.noShrink()</code> and <code>.kjsShrink(false)</code> still trimmed a trailing blank column in KubeJS 26.1.2-8.0.8. For example, <code>['DS ']</code> loaded two columns wide. Do not rely on outer spaces to enforce a position in the crafting grid.</p></section>
       <footer>Block &amp; Byte · <a href="../credits.html">Minecraft asset credits</a></footer>
     </main>
     <div id="page-details" class="page-details" hidden></div>

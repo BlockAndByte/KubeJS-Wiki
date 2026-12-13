@@ -5,9 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Tested KubeJS script examples and runtime verification notes from Block &amp; Byte.">
   <title>Set cooking time · Block &amp; Byte</title>
-  <link rel="stylesheet" href="../styles.css?v=11">
-  <script defer src="../search.js?v=19"></script>
+  <link rel="stylesheet" href="../styles.css?v=12">
+  <script defer src="../recipe-modifiers.js?v=3"></script>
+  <script defer src="../search.js?v=21"></script>
   <script defer src="../recipe-diagrams.js?v=5"></script>
+  <script defer src="../assets/prism/prism.min.js"></script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to documentation</a>
@@ -33,13 +35,15 @@
         <h2 class="nav-title">Wiki navigation</h2>
         <div id="sidebar"></div>
         <p><a href="../index.html">Script folders</a></p>
+        <p><a href="../credits.html">Minecraft asset credits</a></p>
       </nav>
     </aside>
     <main id="content">
       <h1>Set cooking time</h1>
       <p class="file-location">Folder <a href="../server/index.html"><code>kubejs/server_scripts/</code></a></p>
       <p>Use <code>.cookingTime(200)</code> to set the vanilla raw gold furnace recipe’s duration. The script removes the existing entry and registers it again under the same vanilla recipe ID.</p>
-      <pre><code>ServerEvents.recipes(event =&gt; {
+      <p><code>.time(200)</code> is the shorter form of <code>.cookingTime(200)</code>.</p>
+      <pre><code class="language-javascript">ServerEvents.recipes(event =&gt; {
     const id = 'minecraft:gold_ingot_from_smelting_raw_gold'
     event.remove({ id })
     event.smelting('minecraft:gold_ingot', 'minecraft:raw_gold').xp(1.0).cookingTime(200).id(id)
@@ -48,6 +52,7 @@
         <div data-recipe="gold_ingot_from_smelting_raw_gold"></div>
       </section>
       <section class="effect"><h2>What it does</h2><p>Smelts raw gold into a gold ingot in 200 ticks.</p></section>
+      <section data-modifiers="cooking"><h2>Modifiers</h2><p><a href="recipe-modifier-guide.html">Compare modifiers by recipe type</a></p><p>Append a method to the recipe call, for example <code>.id(id)</code>. Select a method below for a complete script.</p></section>
       <footer>Block &amp; Byte · <a href="../credits.html">Minecraft asset credits</a></footer>
     </main>
     <div id="page-details" class="page-details" hidden></div>

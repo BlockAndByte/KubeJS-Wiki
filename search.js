@@ -1,4 +1,25 @@
 const root = new URL(".", document.currentScript.src);
+
+// Older cached pages and new examples may only have a plain <pre><code>.
+// Keep explicit languages (Java, HTTP, PowerShell) and default scripts to JS.
+function prepareCodeBlocks() {
+  const blocks = document.querySelectorAll("pre > code");
+  if (!blocks.length) return;
+  for (const block of blocks) {
+    if (!block.closest('[class*="language-"]')) block.classList.add("language-javascript");
+  }
+  if (document.querySelector('script[src*="assets/prism/prism.min.js"]')) return;
+
+  const style = document.querySelector('link[rel="stylesheet"][href*="styles.css"]');
+  if (style && Number(new URL(style.href).searchParams.get("v")) < 12) {
+    style.href = new URL("styles.css?v=12", root);
+  }
+  const highlighter = document.createElement("script");
+  highlighter.src = new URL("assets/prism/prism.min.js", root);
+  document.head.append(highlighter);
+}
+prepareCodeBlocks();
+
 const search = document.querySelector("#search");
 const results = document.querySelector("#results");
 const sidebar = document.querySelector("#sidebar");
@@ -10,13 +31,32 @@ const folders = [
   ["addons", "Addons"],
 ];
 const recipeGroups = [
+  ["Specialized crafting", new Set([
+    "recipe-black-banner-duplicate",
+    "recipe-black-bundle",
+    "recipe-book-cloning",
+    "recipe-decorated-pot",
+    "recipe-firework-rocket",
+    "recipe-firework-star",
+    "recipe-firework-star-fade",
+    "recipe-leather-boots-dyed",
+    "recipe-map-extending",
+    "recipe-repair-item",
+    "recipe-shield-decoration",
+    "recipe-tipped-arrow",
+  ])],
   ["Add recipes", new Set([
     "add-shaped-recipe", "add-shapeless-recipe", "add-smelting-recipe", "add-blasting-recipe",
     "add-smoking-recipe", "add-campfire-recipe", "add-stonecutting-recipe", "add-smithing-recipe",
-    "add-custom-recipe", "use-an-item-tag-in-a-recipe",
+    "add-a-smithing-trim", "add-custom-recipe", "use-an-item-tag-in-a-recipe",
   ])],
   ["Change recipes", new Set([
-    "remove-recipe", "replace-recipe-input", "replace-recipe-output", "set-cooking-experience",
+    "remove-recipe", "replace-recipe-input", "replace-recipe-output",
+  ])],
+  ["Modifies", new Set([
+    "recipe-modifier-guide", "disable-recipe-mirroring", "hide-recipe-notifications",
+    "set-a-recipe-id", "group-recipes", "set-a-recipe-category", "change-recipe-ingredients",
+    "set-cooking-experience",
     "set-cooking-time", "return-an-item-from-crafting", "keep-a-crafting-ingredient",
     "consume-a-crafting-ingredient", "damage-a-crafting-ingredient",
     "modify-a-crafting-result", "customize-a-crafting-remainder", "set-a-recipe-field", "merge-recipe-json",
@@ -62,13 +102,15 @@ function disclosure(key, title, open, openStates) {
   details.open = openStates.get(key) ?? open;
 
   const summary = document.createElement("summary");
-  summary.textContent = title;
+  summary.append(title);
 
   const children = document.createElement("div");
   children.className = "nav-children";
   details.append(summary, children);
   return { details, children };
 }
+
+const alphabetical = new Intl.Collator("en", { sensitivity: "base", numeric: true });
 
 function renderSidebar() {
   const openStates = new Map([...sidebar.querySelectorAll("details")].map((menu) => [
@@ -79,14 +121,15 @@ function renderSidebar() {
   for (const [folder, title] of folders) {
     const active = currentPage.startsWith(folder + "/");
     const expanded = active || (currentPage === "index.html" && folder === "server");
-    const menu = disclosure(folder, title, expanded, openStates);
+    const sectionLink = pageLink(folder + "/index.html", title);
+    const menu = disclosure(folder, sectionLink, expanded, openStates);
     if (active) menu.details.classList.add("current-folder");
-    menu.children.append(pageLink(folder + "/index.html", "Overview"));
 
-    const entries = pages.filter((page) => page.folder === folder && !page.path.endsWith("/index.html"));
+    const entries = pages.filter((page) => page.folder === folder && !page.path.endsWith("/index.html"))
+      .sort((a, b) => alphabetical.compare(a.title, b.title));
     const grouped = new Set();
     if (folder === "server") {
-      for (const [label, slugs] of recipeGroups) {
+      for (const [label, slugs] of [...recipeGroups].sort(([a], [b]) => alphabetical.compare(a, b))) {
         const members = entries.filter(({ path }) => slugs.has(path.split("/").at(-1).replace(/\.html$/, "")));
         if (!members.length) continue;
         const group = disclosure(label, label, members.some(({ path }) => path === currentPage), openStates);
@@ -153,7 +196,7 @@ document.querySelector("#search-form").addEventListener("submit", (event) => {
   event.preventDefault();
   results.querySelector("a")?.focus();
 });
-fetch(new URL("search-index.json?v=17", root))
+fetch(new URL("search-index.json?v=19", root))
   .then((response) => {
     if (!response.ok) throw new Error("Search index unavailable");
     return response.json();

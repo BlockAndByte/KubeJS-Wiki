@@ -5,8 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Tested KubeJS script examples and runtime verification notes from Block &amp; Byte.">
   <title>Handle a block entity tick · Block &amp; Byte</title>
-  <link rel="stylesheet" href="../styles.css?v=9">
-  <script defer src="../search.js?v=19"></script>
+  <link rel="stylesheet" href="../styles.css?v=12">
+  <script defer src="../search.js?v=21"></script>
+  <script defer src="../assets/prism/prism.min.js"></script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to documentation</a>
@@ -32,13 +33,14 @@
         <h2 class="nav-title">Wiki navigation</h2>
         <div id="sidebar"></div>
         <p><a href="../index.html">Script folders</a></p>
+        <p><a href="../credits.html">Minecraft asset credits</a></p>
       </nav>
     </aside>
     <main id="content">
       <h1>Handle a block entity tick</h1>
       <p class="file-location">Folder <a href="../server/index.html"><code>kubejs/server_scripts/</code></a></p>
       <p>First <a href="../startup/register-block-entity.html">register the ticking block entity</a>.</p><p>Listen for the same block ID in a server script. The verified callback reads the event's block and entity, then writes a boolean marker to its data.</p>
-        <pre><code>BlockEvents.blockEntityTick('example:ticking_block', event =&gt; {
+        <pre><code class="language-javascript">BlockEvents.blockEntityTick('example:ticking_block', event =&gt; {
     event.getBlock().getEntity().data.putBoolean('callback_seen', true)
 })</code></pre>
         <section class="effect"><h2>What it does</h2><p>Writes a boolean marker to the custom block entity each time its registered callback runs. The listener writes the marker. The startup script enables ticking independently.</p></section>

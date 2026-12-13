@@ -1,5 +1,23 @@
 [
   {
+    "path": "startup/register-a-tool-tier.html",
+    "title": "Register a tool tier",
+    "text": "Use ItemEvents.toolTierRegistry and MutableToolTier to configure a hoe with an iron-based tier and new durability.",
+    "folder": "startup"
+  },
+  {
+    "path": "startup/tint-an-item-texture.html",
+    "title": "Tint an item texture",
+    "text": "Use texture and color to generate a blue tint over the vanilla paper item texture.",
+    "folder": "startup"
+  },
+  {
+    "path": "client/add-an-item-tooltip-line.html",
+    "title": "Add an item tooltip line",
+    "text": "Use ItemEvents.modifyTooltips to add text to the diamond hoe tooltip.",
+    "folder": "client"
+  },
+  {
     "path": "startup/index.html",
     "title": "Startup scripts",
     "text": "Startup scripts Put these scripts in kubejs/startup_scripts/ inside your Minecraft instance. Registers or modifies content during startup. The verified examples create an item and a ticking block entity. Verified functions Add an item Register a ticking block entity Change an item stack size",
@@ -38,13 +56,13 @@
   {
     "path": "server/add-shapeless-recipe.html",
     "title": "Add a shapeless recipe",
-    "text": "Add a shapeless recipe event.shapeless birch planks mushroom stew multiple ingredients brown mushroom red mushroom bowl any order",
+    "text": "Add a shapeless recipe Folder kubejs/server_scripts/ Use event.shapeless to recreate two vanilla recipes. Birch planks use one ingredient slot. Mushroom stew uses three separate slots, which can be arranged in any order. Each script preserves the original recipe ID. Birch planks ServerEvents.recipes(event => { const id = 'minecraft:birch_planks' event.remove({ id }) event.shapeless('4x minecraft:birch_planks', ['#minecraft:birch_logs']).group('planks').id(id) }) Recipe preview What it does Crafts four birch planks from any item in the birch logs tag. Mushroom stew ServerEvents.recipes(event => { const id = 'minecraft:mushroom_stew' event.remove({ id }) event.shapeless('minecraft:mushroom_stew', [ 'minecraft:brown_mushroom', 'minecraft:red_mushroom', 'minecraft:bowl' ]).id(id) }) Recipe preview What it does Crafts one mushroom stew from one brown mushroom, one red mushroom, and one bowl. You can specify a repeated ingredient with a count, such as '2x minecraft:red_dye' . The recipe requires two occupied slots for that dye. A stack of two dye in a single slot does not satisfy both slots. Modifiers Append a method to the recipe call, for example .id(id) . Select a method below for a complete script.",
     "folder": "server"
   },
   {
     "path": "server/add-shaped-recipe.html",
     "title": "Add a shaped recipe",
-    "text": "Add a shaped recipe Folder kubejs/server_scripts/ Use event.shaped to recreate the vanilla diamond pickaxe and diamond chestplate. The script keeps their existing recipe IDs. ServerEvents.recipes(event => { const pickaxe = 'minecraft:diamond_pickaxe' event.remove({ id: pickaxe }) event.shaped('minecraft:diamond_pickaxe', ['XXX', ' S ', ' S '], { X: '#minecraft:diamond_tool_materials', S: 'minecraft:stick' }).id(pickaxe) const chestplate = 'minecraft:diamond_chestplate' event.remove({ id: chestplate }) event.shaped('minecraft:diamond_chestplate', ['D D', 'DDD', 'DDD'], { D: 'minecraft:diamond' }).id(chestplate) }) What it does Crafts one diamond pickaxe from three diamonds and two sticks, or one diamond chestplate from eight diamonds. The chestplate pattern leaves the top-center slot empty.",
+    "text": "Add a shaped recipe Folder kubejs/server_scripts/ Use event.shaped to recreate the vanilla diamond pickaxe and diamond chestplate. The script keeps their existing recipe IDs. ServerEvents.recipes(event => { const pickaxe = 'minecraft:diamond_pickaxe' event.remove({ id: pickaxe }) event.shaped('minecraft:diamond_pickaxe', ['XXX', ' S ', ' S '], { X: '#minecraft:diamond_tool_materials', S: 'minecraft:stick' }).id(pickaxe) const chestplate = 'minecraft:diamond_chestplate' event.remove({ id: chestplate }) event.shaped('minecraft:diamond_chestplate', ['D D', 'DDD', 'DDD'], { D: 'minecraft:diamond' }).id(chestplate) }) Recipe preview What it does Crafts one diamond pickaxe from three diamonds and two sticks, or one diamond chestplate from eight diamonds. The chestplate pattern leaves the top-center slot empty. Modifiers Append a method to the recipe call, for example .id(id) . Select a method below for a complete script. Issues Both .noShrink() and .kjsShrink(false) still trimmed a trailing blank column in KubeJS 26.1.2-8.0.8. For example, ['DS '] loaded two columns wide. Do not rely on outer spaces to enforce a position in the crafting grid.",
     "folder": "server"
   },
   {
@@ -128,37 +146,37 @@
   {
     "path": "server/add-smelting-recipe.html",
     "title": "Add a furnace smelting recipe",
-    "text": "Add a furnace smelting recipe Folder kubejs/server_scripts/ Use event.smelting with the vanilla glass recipe. The script removes the existing entry and registers it again under the same vanilla recipe ID. ServerEvents.recipes(event => { const id = 'minecraft:glass' event.remove({ id }) event.smelting('minecraft:glass', '#minecraft:smelts_to_glass').xp(0.1).cookingTime(200).id(id) }) What it does Smelts an item in the vanilla glass ingredient tag into one glass in 200 ticks for 0.1 experience.",
+    "text": "Add a furnace smelting recipe Folder kubejs/server_scripts/ Use event.smelting with the vanilla glass recipe. The script removes the existing entry and registers it again under the same vanilla recipe ID. ServerEvents.recipes(event => { const id = 'minecraft:glass' event.remove({ id }) event.smelting('minecraft:glass', '#minecraft:smelts_to_glass').xp(0.1).cookingTime(200).id(id) }) Recipe preview What it does Smelts an item in the vanilla glass ingredient tag into one glass in 200 ticks for 0.1 experience. Modifiers Append a method to the recipe call, for example .id(id) . Select a method below for a complete script.",
     "folder": "server"
   },
   {
     "path": "server/add-blasting-recipe.html",
     "title": "Add a blasting recipe",
-    "text": "Add a blasting recipe Folder kubejs/server_scripts/ Use event.blasting with the vanilla raw iron recipe. The script removes the existing entry and registers it again under the same vanilla recipe ID. ServerEvents.recipes(event => { const id = 'minecraft:iron_ingot_from_blasting_raw_iron' event.remove({ id }) event.blasting('minecraft:iron_ingot', 'minecraft:raw_iron').xp(0.7).cookingTime(100).id(id) }) What it does Processes raw iron in a blast furnace for 100 ticks and produces one iron ingot.",
+    "text": "Add a blasting recipe Folder kubejs/server_scripts/ Use event.blasting with the vanilla raw iron recipe. The script removes the existing entry and registers it again under the same vanilla recipe ID. ServerEvents.recipes(event => { const id = 'minecraft:iron_ingot_from_blasting_raw_iron' event.remove({ id }) event.blasting('minecraft:iron_ingot', 'minecraft:raw_iron').xp(0.7).cookingTime(100).id(id) }) Recipe preview What it does Processes raw iron in a blast furnace for 100 ticks and produces one iron ingot. Modifiers Append a method to the recipe call, for example .id(id) . Select a method below for a complete script.",
     "folder": "server"
   },
   {
     "path": "server/add-smoking-recipe.html",
     "title": "Add a smoking recipe",
-    "text": "Add a smoking recipe Folder kubejs/server_scripts/ Use event.smoking with the vanilla potato recipe. The script removes the existing entry and registers it again under the same vanilla recipe ID. ServerEvents.recipes(event => { const id = 'minecraft:baked_potato_from_smoking' event.remove({ id }) event.smoking('minecraft:baked_potato', 'minecraft:potato').xp(0.35).cookingTime(100).id(id) }) What it does Smokes one potato into one baked potato in 100 ticks.",
+    "text": "Add a smoking recipe Folder kubejs/server_scripts/ Use event.smoking with the vanilla potato recipe. The script removes the existing entry and registers it again under the same vanilla recipe ID. ServerEvents.recipes(event => { const id = 'minecraft:baked_potato_from_smoking' event.remove({ id }) event.smoking('minecraft:baked_potato', 'minecraft:potato').xp(0.35).cookingTime(100).id(id) }) Recipe preview What it does Smokes one potato into one baked potato in 100 ticks. Modifiers Append a method to the recipe call, for example .id(id) . Select a method below for a complete script.",
     "folder": "server"
   },
   {
     "path": "server/add-campfire-recipe.html",
     "title": "Add a campfire cooking recipe",
-    "text": "Add a campfire cooking recipe Folder kubejs/server_scripts/ Use event.campfireCooking with the vanilla potato recipe. The script removes the existing entry and registers it again under the same vanilla recipe ID. ServerEvents.recipes(event => { const id = 'minecraft:baked_potato_from_campfire_cooking' event.remove({ id }) event.campfireCooking('minecraft:baked_potato', 'minecraft:potato').xp(0.35).cookingTime(600).id(id) }) What it does Cooks one potato into one baked potato on a campfire in 600 ticks.",
+    "text": "Add a campfire cooking recipe Folder kubejs/server_scripts/ Use event.campfireCooking with the vanilla potato recipe. The script removes the existing entry and registers it again under the same vanilla recipe ID. ServerEvents.recipes(event => { const id = 'minecraft:baked_potato_from_campfire_cooking' event.remove({ id }) event.campfireCooking('minecraft:baked_potato', 'minecraft:potato').xp(0.35).cookingTime(600).id(id) }) Recipe preview What it does Cooks one potato into one baked potato on a campfire in 600 ticks. Modifiers Append a method to the recipe call, for example .id(id) . Select a method below for a complete script.",
     "folder": "server"
   },
   {
     "path": "server/add-stonecutting-recipe.html",
     "title": "Add a stonecutting recipe",
-    "text": "Add a stonecutting recipe Folder kubejs/server_scripts/ Use event.stonecutting with the vanilla stone bricks recipe. The script removes the existing entry and registers it again under the same vanilla recipe ID. ServerEvents.recipes(event => { const id = 'minecraft:stone_bricks_from_stone_stonecutting' event.remove({ id }) event.stonecutting('minecraft:stone_bricks', 'minecraft:stone').id(id) }) What it does Cuts one stone into one stone bricks item.",
+    "text": "Add a stonecutting recipe Folder kubejs/server_scripts/ Use event.stonecutting with the vanilla stone bricks recipe. The script removes the existing entry and registers it again under the same vanilla recipe ID. ServerEvents.recipes(event => { const id = 'minecraft:stone_bricks_from_stone_stonecutting' event.remove({ id }) event.stonecutting('minecraft:stone_bricks', 'minecraft:stone').id(id) }) Recipe preview What it does Cuts one stone into one stone bricks item. Modifiers Append a method to the recipe call, for example .id(id) . Select a method below for a complete script. Issues Calling .group() on a stonecutting recipe left its group empty after loading. The recipe still cut stone into stone bricks.",
     "folder": "server"
   },
   {
     "path": "server/add-custom-recipe.html",
     "title": "Add a recipe from JSON",
-    "text": "Add a recipe from JSON Folder kubejs/server_scripts/ Pass the vanilla green dye recipe JSON to event.custom . The script removes the existing entry and registers it again under the same vanilla recipe ID. ServerEvents.recipes(event => { const id = 'minecraft:green_dye' event.remove({ id }) event.custom({ type: 'minecraft:smelting', category: 'misc', cookingtime: 200, experience: 1.0, ingredient: 'minecraft:cactus', result: { id: 'minecraft:green_dye' } }).id(id) }) What it does Smelts one cactus into one green dye in 200 ticks for 1 experience.",
+    "text": "Add a recipe from JSON Folder kubejs/server_scripts/ Pass the vanilla green dye recipe JSON to event.custom . The script removes the existing entry and registers it again under the same vanilla recipe ID. ServerEvents.recipes(event => { const id = 'minecraft:green_dye' event.remove({ id }) event.custom({ type: 'minecraft:smelting', category: 'misc', cookingtime: 200, experience: 1.0, ingredient: 'minecraft:cactus', result: { id: 'minecraft:green_dye' } }).id(id) }) Recipe preview What it does Smelts one cactus into one green dye in 200 ticks for 1 experience. Modifiers The JSON type selects the modifiers. These apply to the minecraft:smelting example above.",
     "folder": "server"
   },
   {
@@ -194,31 +212,31 @@
   {
     "path": "server/add-smithing-recipe.html",
     "title": "Add a smithing transform",
-    "text": "Add a smithing transform Folder kubejs/server_scripts/ Use event.smithing with the vanilla netherite hoe upgrade. The script removes the existing entry and registers it again under the same vanilla recipe ID. ServerEvents.recipes(event => { const id = 'minecraft:netherite_hoe_smithing' event.remove({ id }) event.smithing('minecraft:netherite_hoe', 'minecraft:netherite_upgrade_smithing_template', 'minecraft:diamond_hoe', '#minecraft:netherite_tool_materials').id(id) }) What it does Upgrades a diamond hoe to a netherite hoe using the vanilla template and upgrade material.",
+    "text": "Add a smithing transform Folder kubejs/server_scripts/ Use event.smithing with the vanilla netherite hoe upgrade. The script removes the existing entry and registers it again under the same vanilla recipe ID. ServerEvents.recipes(event => { const id = 'minecraft:netherite_hoe_smithing' event.remove({ id }) event.smithing('minecraft:netherite_hoe', 'minecraft:netherite_upgrade_smithing_template', 'minecraft:diamond_hoe', '#minecraft:netherite_tool_materials').id(id) }) Recipe preview What it does Upgrades a diamond hoe to a netherite hoe using the vanilla template and upgrade material. Modifiers Compare modifiers by recipe type Append a method to the recipe call, for example .id(id) . Select a method below for a complete script. Smithing recipes loaded with an empty group even when .group() supplied a name.",
     "folder": "server"
   },
   {
     "path": "server/use-namespaced-recipe-helper.html",
     "title": "Use a namespaced recipe helper",
-    "text": "Use a namespaced recipe helper Folder kubejs/server_scripts/ Use event.recipes.minecraft.smelting with the vanilla smooth stone recipe. The script removes the existing entry and registers it again under the same vanilla recipe ID. ServerEvents.recipes(event => { const id = 'minecraft:smooth_stone' event.remove({ id }) event.recipes.minecraft.smelting('minecraft:smooth_stone', 'minecraft:stone') .xp(0.1).cookingTime(200).id(id) }) What it does Smelts one stone into one smooth stone.",
+    "text": "Use a namespaced recipe helper Folder kubejs/server_scripts/ Use event.recipes.minecraft.smelting with the vanilla smooth stone recipe. The script removes the existing entry and registers it again under the same vanilla recipe ID. ServerEvents.recipes(event => { const id = 'minecraft:smooth_stone' event.remove({ id }) event.recipes.minecraft.smelting('minecraft:smooth_stone', 'minecraft:stone') .xp(0.1).cookingTime(200).id(id) }) Recipe preview What it does Smelts one stone into one smooth stone. Modifiers Append a method to the recipe call, for example .id(id) . Select a method below for a complete script.",
     "folder": "server"
   },
   {
     "path": "server/look-up-recipe-helper.html",
     "title": "Look up a recipe helper",
-    "text": "Look up a recipe helper Folder kubejs/server_scripts/ Use event.getRecipeFunction to look up the helper used for the vanilla stone recipe. The script removes the existing entry and registers it again under the same vanilla recipe ID. ServerEvents.recipes(event => { const id = 'minecraft:stone' event.remove({ id }) const smelt = event.getRecipeFunction('minecraft:smelting') smelt('minecraft:stone', 'minecraft:cobblestone').xp(0.1).cookingTime(200).id(id) }) What it does Smelts one cobblestone into one stone.",
+    "text": "Look up a recipe helper Folder kubejs/server_scripts/ Use event.getRecipeFunction to look up the helper used for the vanilla stone recipe. The script removes the existing entry and registers it again under the same vanilla recipe ID. ServerEvents.recipes(event => { const id = 'minecraft:stone' event.remove({ id }) const smelt = event.getRecipeFunction('minecraft:smelting') smelt('minecraft:stone', 'minecraft:cobblestone').xp(0.1).cookingTime(200).id(id) }) Recipe preview What it does Smelts one cobblestone into one stone. Modifiers Append a method to the recipe call, for example .id(id) . Select a method below for a complete script.",
     "folder": "server"
   },
   {
     "path": "server/set-cooking-experience.html",
     "title": "Set cooking experience",
-    "text": "Set cooking experience Folder kubejs/server_scripts/ Use .xp(0.7) to set the vanilla raw iron furnace recipe’s experience value. The script removes the existing entry and registers it again under the same vanilla recipe ID. ServerEvents.recipes(event => { const id = 'minecraft:iron_ingot_from_smelting_raw_iron' event.remove({ id }) event.smelting('minecraft:iron_ingot', 'minecraft:raw_iron').xp(0.7).cookingTime(200).id(id) }) What it does Smelts raw iron into an iron ingot and sets its experience value to 0.7.",
+    "text": "Set cooking experience Folder kubejs/server_scripts/ Use .xp(0.7) to set the vanilla raw iron furnace recipe’s experience value. The script removes the existing entry and registers it again under the same vanilla recipe ID. .experience(0.7) and .xp(0.7) set the same field. ServerEvents.recipes(event => { const id = 'minecraft:iron_ingot_from_smelting_raw_iron' event.remove({ id }) event.smelting('minecraft:iron_ingot', 'minecraft:raw_iron').xp(0.7).cookingTime(200).id(id) }) Recipe preview What it does Smelts raw iron into an iron ingot and sets its experience value to 0.7. Modifiers Append a method to the recipe call, for example .id(id) . Select a method below for a complete script.",
     "folder": "server"
   },
   {
     "path": "server/set-cooking-time.html",
     "title": "Set cooking time",
-    "text": "Set cooking time Folder kubejs/server_scripts/ Use .cookingTime(200) to set the vanilla raw gold furnace recipe’s duration. The script removes the existing entry and registers it again under the same vanilla recipe ID. ServerEvents.recipes(event => { const id = 'minecraft:gold_ingot_from_smelting_raw_gold' event.remove({ id }) event.smelting('minecraft:gold_ingot', 'minecraft:raw_gold').xp(1.0).cookingTime(200).id(id) }) What it does Smelts raw gold into a gold ingot in 200 ticks.",
+    "text": "Set cooking time Folder kubejs/server_scripts/ Use .cookingTime(200) to set the vanilla raw gold furnace recipe’s duration. The script removes the existing entry and registers it again under the same vanilla recipe ID. .time(200) is the shorter form of .cookingTime(200) . ServerEvents.recipes(event => { const id = 'minecraft:gold_ingot_from_smelting_raw_gold' event.remove({ id }) event.smelting('minecraft:gold_ingot', 'minecraft:raw_gold').xp(1.0).cookingTime(200).id(id) }) Recipe preview What it does Smelts raw gold into a gold ingot in 200 ticks. Modifiers Append a method to the recipe call, for example .id(id) . Select a method below for a complete script.",
     "folder": "server"
   },
   {
@@ -260,7 +278,7 @@
   {
     "path": "server/use-an-item-tag-in-a-recipe.html",
     "title": "Use an item tag in a recipe",
-    "text": "Use an item tag in a recipe Folder kubejs/server_scripts/ Prefix a vanilla ingredient tag with # . The script removes the existing entry and registers it again under the same vanilla recipe ID. ServerEvents.recipes(event => { const id = 'minecraft:oak_planks' event.remove({ id }) event.shapeless('4x minecraft:oak_planks', ['#minecraft:oak_logs']).group('planks').id(id) }) What it does Crafts four oak planks from any item in the oak logs tag.",
+    "text": "Use an item tag in a recipe Folder kubejs/server_scripts/ Prefix a vanilla ingredient tag with # . The script removes the existing entry and registers it again under the same vanilla recipe ID. ServerEvents.recipes(event => { const id = 'minecraft:oak_planks' event.remove({ id }) event.shapeless('4x minecraft:oak_planks', ['#minecraft:oak_logs']).group('planks').id(id) }) Recipe preview What it does Crafts four oak planks from any item in the oak logs tag. Modifiers Append a method to the recipe call, for example .id(id) . Select a method below for a complete script.",
     "folder": "server"
   },
   {
@@ -296,49 +314,49 @@
   {
     "path": "server/return-an-item-from-crafting.html",
     "title": "Return an item from crafting",
-    "text": "Return an item from crafting replaceIngredient crafting recipe remainder Crafts one cake and returns three empty buckets, one for each milk bucket. This example explicitly recreates the vanilla bucket return.",
+    "text": "Return an item from crafting Folder kubejs/server_scripts/ Call .replaceIngredient(slotFilter, replacement) on a crafting recipe to leave a replacement stack in each matching input slot after crafting. The slot filter below matches milk buckets. ServerEvents.recipes(event => { const id = 'minecraft:cake' event.remove({ id }) event.shaped('minecraft:cake', ['MMM', 'SES', 'WWW'], { M: 'minecraft:milk_bucket', S: 'minecraft:sugar', E: '#minecraft:eggs', W: 'minecraft:wheat' }).replaceIngredient('minecraft:milk_bucket', 'minecraft:bucket').id(id) }) Recipe preview What it does Crafts one cake and returns three empty buckets, one for each milk bucket. This example explicitly recreates the vanilla bucket return. Modifiers Append a method to the recipe call, for example .id(id) . Select a method below for a complete script.",
     "folder": "server"
   },
   {
     "path": "server/keep-a-crafting-ingredient.html",
     "title": "Keep a crafting ingredient",
-    "text": "Keep a crafting ingredient keepIngredient crafting recipe remainder A matching bowl remains in the grid after crafting. Other ingredients follow their usual rules.",
+    "text": "Keep a crafting ingredient Folder kubejs/server_scripts/ Call .keepIngredient(slotFilter) on a crafting recipe to return the matching ingredient itself after crafting. ServerEvents.recipes(event => { const id = 'minecraft:mushroom_stew' event.remove({ id }) event.shapeless('minecraft:mushroom_stew', [ 'minecraft:brown_mushroom', 'minecraft:red_mushroom', 'minecraft:bowl' ]).keepIngredient('minecraft:bowl').id(id) }) Recipe preview What it does Crafts mushroom stew and returns the bowl. Both mushrooms are consumed. Use a Java ingredient action Run this alternative on its own. The built-in keep action returns the same bowl as .keepIngredient() . const $KeepAction = Java.loadClass('dev.latvian.mods.kubejs.recipe.ingredientaction.KeepAction') ServerEvents.recipes(event => { const id = 'minecraft:mushroom_stew' event.remove({ id }) event.shapeless('minecraft:mushroom_stew', [ 'minecraft:brown_mushroom', 'minecraft:red_mushroom', 'minecraft:bowl' ]).ingredientAction('minecraft:bowl', $KeepAction.INSTANCE).id(id) }) Recipe preview Modifiers Append a method to the recipe call, for example .id(id) . Select a method below for a complete script.",
     "folder": "server"
   },
   {
     "path": "server/consume-a-crafting-ingredient.html",
     "title": "Consume a crafting ingredient",
-    "text": "Consume a crafting ingredient consumeIngredient crafting recipe remainder A matching milk bucket is consumed without returning an empty bucket.",
+    "text": "Consume a crafting ingredient Folder kubejs/server_scripts/ Call .consumeIngredient(slotFilter) on a crafting recipe to use up the matching ingredient and suppress its normal remainder. ServerEvents.recipes(event => { const id = 'minecraft:cake' event.remove({ id }) event.shaped('minecraft:cake', ['MMM', 'SES', 'WWW'], { M: 'minecraft:milk_bucket', S: 'minecraft:sugar', E: '#minecraft:eggs', W: 'minecraft:wheat' }).consumeIngredient('minecraft:milk_bucket').id(id) }) Recipe preview What it does Crafts one cake and consumes all three milk buckets. No empty buckets remain. Modifiers Append a method to the recipe call, for example .id(id) . Select a method below for a complete script.",
     "folder": "server"
   },
   {
     "path": "server/damage-a-crafting-ingredient.html",
     "title": "Damage a crafting ingredient",
-    "text": "Damage a crafting ingredient damageIngredient crafting recipe remainder With an amount of 1, a fresh pair of shears returns with one point of durability used.",
+    "text": "Damage a crafting ingredient Folder kubejs/server_scripts/ Call .damageIngredient(slotFilter, amount) on a crafting recipe to spend durability on a matching tool. Use an item with durability as the ingredient. ServerEvents.recipes(event => { const id = 'minecraft:dispenser' event.remove({ id }) event.shaped('minecraft:dispenser', ['CCC', 'CBC', 'CRC'], { C: 'minecraft:cobblestone', B: 'minecraft:bow', R: 'minecraft:redstone' }).redstoneCategory().damageIngredient('minecraft:bow').id(id) }) What it does Crafts a dispenser and returns the bow with one point of durability used. The optional second argument sets the damage amount. A fresh bow loses one point when you omit it. Modifiers Append a method to the recipe call, for example .id(id) . Select a method below for a complete script.",
     "folder": "server"
   },
   {
     "path": "server/modify-a-crafting-result.html",
     "title": "Modify a crafting result",
-    "text": "Modify a crafting result modifyResult modifyRecipeResult event.exit The callback supplies the crafting result. A valid mushroom stew grid produces two bowls of stew.",
+    "text": "Modify a crafting result Folder kubejs/server_scripts/ Attach .modifyResult() to the recipe and register a ServerEvents.modifyRecipeResult handler with the same callback ID. Use event.exit(stack) to supply the item stack. ServerEvents.modifyRecipeResult('minecraft:double_stew', event => { event.exit(Item.of('2x minecraft:mushroom_stew')) }) ServerEvents.recipes(event => { const id = 'minecraft:mushroom_stew' event.remove({ id }) event.shapeless('minecraft:mushroom_stew', [ 'minecraft:brown_mushroom', 'minecraft:red_mushroom', 'minecraft:bowl' ]).modifyResult('minecraft:double_stew').id(id) }) Recipe preview What it does The callback supplies the crafting result. A valid mushroom stew grid produces two bowls of stew. Use this script on its own. The other mushroom stew examples also replace the same recipe ID. Modifiers Append a method to the recipe call, for example .id(id) . Select a method below for a complete script.",
     "folder": "server"
   },
   {
     "path": "server/customize-a-crafting-remainder.html",
     "title": "Customize a crafting remainder",
-    "text": "Customize a crafting remainder customIngredientAction modifyRecipeIngredient event.exit The callback supplies the remainder for the bowl slot. The mushrooms are consumed, the bowl is returned, and the crafted result is one mushroom stew.",
+    "text": "Customize a crafting remainder Folder kubejs/server_scripts/ Attach .customIngredientAction() to the recipe and register a ServerEvents.modifyRecipeIngredient handler with the same callback ID. Use event.exit(stack) to supply the item stack. ServerEvents.modifyRecipeIngredient('minecraft:return_bowl', event => { event.exit(Item.of('minecraft:bowl')) }) ServerEvents.recipes(event => { const id = 'minecraft:mushroom_stew' event.remove({ id }) event.shapeless('minecraft:mushroom_stew', [ 'minecraft:brown_mushroom', 'minecraft:red_mushroom', 'minecraft:bowl' ]).customIngredientAction('minecraft:bowl', 'minecraft:return_bowl').id(id) }) Recipe preview What it does The callback supplies the remainder for the bowl slot. The mushrooms are consumed, the bowl is returned, and the crafted result is one mushroom stew. Use this script on its own. The other mushroom stew examples also replace the same recipe ID. Modifiers Append a method to the recipe call, for example .id(id) . Select a method below for a complete script.",
     "folder": "server"
   },
   {
     "path": "server/set-a-recipe-field.html",
     "title": "Set a recipe field",
-    "text": "Set a recipe field recipe.set('cookingtime', 100) The vanilla furnace recipe still turns a potato into one baked potato and awards 0.35 experience. Its cooking time changes to 100 ticks.",
+    "text": "Set a recipe field Folder kubejs/server_scripts/ Use recipe.set(key, value) to edit a field defined by the recipe schema. For furnace recipes, cookingtime is measured in game ticks. ServerEvents.recipes(event => { event.forEachRecipe({ id: 'minecraft:baked_potato' }, recipe => { recipe.set('cookingtime', 100) }) }) Recipe preview What it does The vanilla furnace recipe still turns a potato into one baked potato and awards 0.35 experience. Its cooking time changes to 100 ticks. Modifiers These methods apply to the furnace recipe in this example. Use them on the recipe inside the callback.",
     "folder": "server"
   },
   {
     "path": "server/merge-recipe-json.html",
     "title": "Merge recipe JSON",
-    "text": "Merge recipe JSON recipe.merge({ cookingtime: 80, experience: 0.5 }) The vanilla furnace recipe still turns kelp into one dried kelp. Cooking takes 80 ticks and awards 0.5 experience.",
+    "text": "Merge recipe JSON Folder kubejs/server_scripts/ Use recipe.merge(fields) to replace top-level fields in the recipe JSON. The keys must match the recipe serializer. This example targets the furnace recipe by its exact ID. ServerEvents.recipes(event => { event.forEachRecipe({ id: 'minecraft:dried_kelp_from_smelting' }, recipe => { recipe.merge({ cookingtime: 80, experience: 0.5 }) }) }) Recipe preview What it does The vanilla furnace recipe still turns kelp into one dried kelp. Cooking takes 80 ticks and awards 0.5 experience. Modifiers Compare modifiers by recipe type These methods apply to the furnace recipe in this example. Use them on the recipe inside the callback. Specialized crafting recipes Supply the fields for the selected serializer in .merge() . This example restores the vanilla black bundle recipe, including its Equipment category and bundle dye group. ServerEvents.recipes(event => { const id = 'minecraft:black_bundle' event.remove({ id }) event.custom({ type: 'minecraft:crafting_transmute' }) .merge({ category: 'equipment', input: '#minecraft:bundles', material: 'minecraft:black_dye', result: { id: 'minecraft:black_bundle' } }) .group('bundle_dye') .id(id) })",
     "folder": "server"
   },
   {
@@ -393,19 +411,19 @@
     "path": "server/add-a-smithing-trim.html",
     "folder": "server",
     "title": "Add a smithing trim",
-    "text": "Add a smithing trim ServerEvents.recipes(event => {\n    const id = 'minecraft:sentry_armor_trim_smithing_template_smithing_trim'\n    event.remove({ id })\n    event.custom({\n        type: 'minecraft:smithing_trim',\n        addition: '#minecraft:trim_materials',\n        base: '#minecraft:trimmable_armor',\n        pattern: 'minecraft:sentry',\n        template: 'minecraft:sentry_armor_trim_smithing_template'\n    }).id(id)\n}) Recreates the vanilla Sentry trim recipe under its original ID. A Sentry template, diamond chestplate, and gold ingot produce a trimmed diamond chestplate."
+    "text": "Add a smithing trim Folder kubejs/server_scripts/ Use event.custom() with the vanilla smithing trim serializer to register a pattern, template, base, and addition. ServerEvents.recipes(event => { const id = 'minecraft:sentry_armor_trim_smithing_template_smithing_trim' event.remove({ id }) event.custom({ type: 'minecraft:smithing_trim', addition: '#minecraft:trim_materials', base: '#minecraft:trimmable_armor', pattern: 'minecraft:sentry', template: 'minecraft:sentry_armor_trim_smithing_template' }).id(id) }) What it does Recreates the vanilla Sentry trim recipe under its original ID. A Sentry template, diamond chestplate, and gold ingot produce a trimmed diamond chestplate. Modifiers Compare modifiers by recipe type This example sets the pattern, template, base and addition in the trim JSON. The trim keeps the base item. Change more than one trim field Use this alternative on its own. It starts with an iron chestplate and iron ingot, then restores the vanilla armor and material tags. ServerEvents.recipes(event => { const id = 'minecraft:sentry_armor_trim_smithing_template_smithing_trim' event.remove({ id }) event.custom({ type: 'minecraft:smithing_trim', pattern: 'minecraft:sentry', template: 'minecraft:sentry_armor_trim_smithing_template', base: 'minecraft:iron_chestplate', addition: 'minecraft:iron_ingot' }).merge({ addition: '#minecraft:trim_materials' }) .set('base', '#minecraft:trimmable_armor') .id(id) }) Issues When .set() ran first, the later .merge() restored the original iron chestplate requirement. A diamond chestplate no longer matched. Merge first, then set the base, or use .set() for both fields. Smithing recipes loaded with an empty group even when .group() supplied a name."
   },
   {
     "folder": "addons",
     "path": "addons/entityjs.html",
     "title": "EntityJS",
-    "text": "       Installed version  26.1.2-2.4.6  on Minecraft 26.1.2 NeoForge. \n       Requires GeckoLib. \n       Folder  kubejs/startup_scripts/  \n        StartupEvents.registry('entity_type', event =&gt; {\n    event.create('kubejs:audit_cow', 'minecraft:cow')\n})  \n        What it does  Registers a new entity type. The headless test creates an instance and checks that it is a cow.  \n        Source repository  ·  All addons  "
+    "text": "EntityJS Installed version 26.1.2-2.4.6 on Minecraft 26.1.2 NeoForge. Requires GeckoLib. Folder kubejs/startup_scripts/ StartupEvents.registry('entity_type', event =&gt; { event.create('kubejs:audit_cow', 'minecraft:cow') }) What it does Registers a new entity type. The headless test creates an instance and checks that it is a cow. Register more entity types StartupEvents.registry('entity_type', event =&gt; { event.create('kubejs:audit_zombie', 'minecraft:zombie') event.create('kubejs:audit_projectile', 'entityjs:projectile') }) The server instantiates the registered types as a zombie and a projectile. Modify an existing entity attribute EntityJSEvents.attributes(event =&gt; { event.modify('minecraft:pig', attributes =&gt; { attributes.add('minecraft:max_health', 18) }) }) Place this in kubejs/startup_scripts/ . A spawned pig has a maximum health of 18. Replace a mob's goals Put this example in kubejs/server_scripts/ . EntityJSEvents.addGoalSelectors('minecraft:pig', event =&gt; { event.removeAllGoals() event.floatSwim(0) }) The spawned pig has just the float goal. The cow control retains its normal goals. Edit biome spawn entries EntityJSEvents.biomeSpawns(event =&gt; { event.addSpawn('minecraft:pig', ['minecraft:desert'], 7, 2, 3) event.removeSpawn('minecraft:pig', ['minecraft:plains']) }) Registers a pig spawn entry with weight 7 in deserts and removes pigs from the plains spawn list. The test checks the loaded biome tables. Source repository · All addons Block &amp; Byte · Minecraft asset credits addGoalSelectors removeAllGoals floatSwim biomeSpawns addSpawn removeSpawn spawnPlacement replace spawn predicate buildBrainProvider buildBrain addMemory addSensor idleActivity brain tick behavior execution modifyEntity onRemovedFromWorld"
   },
   {
     "folder": "addons",
     "path": "addons/filesjs.html",
     "title": "FilesJS",
-    "text": "\n       FilesJS \n       Installed version  1.1.0  on Minecraft 26.1.2 NeoForge. \n       The example uses dedicated files inside the instance. \n       Folder  kubejs/server_scripts/  \n        ServerEvents.loaded(event =&gt; {\n    const dir = 'kubejs/addon_example'\n    const path = dir + '/materials.txt'\n    FilesJS.ensureDirectoryExists(dir)\n    FilesJS.writeLines(path, ['minecraft:torch', 'minecraft:stick'])\n    FilesJS.appendLine(path, 'minecraft:coal')\n    if (FilesJS.exists(path)) console.info(FilesJS.readLines(path))\n})  \n        What it does  Creates the example directory, writes two lines, appends a third, and reads them back. Each server start rewrites the example file.  \n        Source repository  ·  All addons  \n       Block &amp; Byte ·  Minecraft asset credits  \n     writeFile appendFile readFile isFileEmpty readLastLines"
+    "text": "FilesJS Installed version 1.1.0 on Minecraft 26.1.2 NeoForge. The example uses dedicated files inside the instance. Folder kubejs/server_scripts/ ServerEvents.loaded(event =&gt; { const dir = 'kubejs/addon_example' const path = dir + '/materials.txt' FilesJS.ensureDirectoryExists(dir) FilesJS.writeLines(path, ['minecraft:torch', 'minecraft:stick']) FilesJS.appendLine(path, 'minecraft:coal') if (FilesJS.exists(path)) console.info(FilesJS.readLines(path)) }) What it does Creates the example directory, writes two lines, appends a third, and reads them back. Each server start rewrites the example file. Copy, move, and rename files The headless test uses copy(source, destination) , move(source, destination) , and renameFile(source, destination) on test files. Supply the complete instance-relative path for each argument, including the destination directory when renaming. compareFiles(a, b) and getFileMD5(path) matched for the source and its copy. delete(path) removed the test file. Read and append text ServerEvents.loaded(event =&gt; { const path = 'kubejs/addon-example.txt' FilesJS.writeFile(path, 'torch') FilesJS.appendFile(path, ' and coal') if (!FilesJS.isFileEmpty(path)) console.info(FilesJS.readFile(path)) }) The example rewrites its own text file and reads back torch and coal . Use readLastLines(path, count) to read the final lines of a file. Search, replace, and process text ServerEvents.loaded(function (event) { const path = 'kubejs/filesjs-example.txt' FilesJS.writeLines(path, ['oak log', 'oak planks', 'birch log']) console.info(FilesJS.searchInFile(path, 'oak')) FilesJS.replaceInFile(path, 'oak', 'spruce') FilesJS.processLargeFile(path, line =&gt; console.info(String(line))) }) The search finds two lines. The replacement changes both oak entries to spruce and leaves the birch entry intact. The callback receives each resulting line. Save JSON text FilesJS.saveJson(path, jsonText) writes JSON supplied as a string. The test read the saved file and parsed the original item ID back from it. List, copy, merge, and archive files createDirectory and createFiles created fixture paths. listFiles , listDirectories , listFilesRecursively , and getFileInfo reported the fixture entries and file size. copyFiles(source, destination, '*.txt') copied the text file and skipped JSON. mergeFiles(paths, output) combined two text files. createZip(directory, output) created an archive whose text entry matched the source. saveScript(path, content) appended the .js extension and wrote the supplied content with a generated header. backupFile(path) created a timestamped backup under kubejs/backups/ . Watch a directory for file changes ServerEvents.loaded(function (event) { const dir = 'kubejs/filesjs-watch-example' const server = event.server FilesJS.ensureDirectoryExists(dir) FilesJS.watchDirectory(dir, path =&gt; { server.execute(() =&gt; console.info('Changed file ' + path)) }) }) The test writes a file and confirms its path reaches the callback. Watch for significant content changes FilesJS.watchContentChanges(path, 0.5) monitors an existing file. The test replaced all 16 characters and verified that Files.fileContentChangedSignificantly returned the new text. Schedule a backup FilesJS.scheduleBackup(path, 3) makes a one-shot backup after three server ticks. The test verified this run’s exact file contents in the resulting backup and observed Files.fileBackupCreated . Issues On FilesJS 1.1.0, a watcher registered with an instance-relative path still reports changes after stopWatching() is called with that same path. No fileWatchStopped event is emitted in that case. Source repository · All addons Block &amp; Byte · Minecraft asset credits scheduleBackup fileCreated fileChanged fileDeleted fileCopied fileMoved fileRenamed filesMerged directoryCreated directoryDeleted fileBackupCreated fileContentChangedSignificantly fileWatchStopped stopWatching normalized absolute path"
   },
   {
     "folder": "addons",
@@ -423,19 +441,19 @@
     "folder": "addons",
     "path": "addons/kubecurios.html",
     "title": "KubeCurios",
-    "text": "       Installed version  1.3.4  on Minecraft 26.1.2 NeoForge. \n       Requires Curios API. \n       Folder  kubejs/startup_scripts/  \n        StartupEvents.registry('item', event =&gt; {\n    event.create('kubejs:audit_ring', 'kubecurios:curio').slot('ring')\n})  \n        What it does  Registers a scripted Curios item with a ring slot declaration. The headless test checks the registered item class.  \n        Source repository  ·  All addons  "
+    "text": "KubeCurios Installed version 1.3.4 on Minecraft 26.1.2 NeoForge. Requires Curios API. Folder kubejs/startup_scripts/ StartupEvents.registry('item', event =&gt; { event.create('kubejs:audit_ring', 'kubecurios:curio').slot('ring') }) What it does Registers a scripted Curios item with a ring slot declaration. The headless test checks the registered item class. Assign and validate the ring slot Put this example in kubejs/server_scripts/ alongside the startup item. It sets the whitelist validator and assigns the ring slot to players. ServerEvents.generateData('after_mods', event =&gt; { event.json('curios:curios/slots/ring', { order: 160, icon: 'curios:slot/empty_ring_slot', validators: ['kubecurios:whitelist'] }) event.json('kubejs:curios/entities/audit_player_ring', { entities: ['minecraft:player'], slots: ['ring'] }) }) The player slot lookup returns the ring slot. The validator accepts the scripted ring and rejects a stick. Adding .attribute('minecraft:armor', 2, 'add_value') to the startup builder supplies a +2 armor modifier when Curios queries the item. Handle equip and unequip callbacks StartupEvents.registry('item', event =&gt; { event.create('kubejs:tagged_ring', 'kubecurios:curio') .slot('ring') .onEquip(ctx =&gt; ctx.entity().addTag('ring_equipped')) .onUnequip(ctx =&gt; ctx.entity().addTag('ring_unequipped')) }) Use the ring slot setup above. The headless test invokes the item’s Curios callbacks and verifies both player tags. This checks the callbacks directly. Source repository · All addons Block &amp; Byte · Minecraft asset credits onEquip onUnequip EquipContext isEquipped ring slot insertion removal setAggro clearAggro mob zombie target onActiveCommand cooldown activeSkillCooldownDeadline activateSelected"
   },
   {
     "folder": "addons",
     "path": "addons/kubejs-csv.html",
     "title": "KubeJS CSV",
-    "text": "\n       KubeJS CSV \n       Installed version  26.1.2-1.0.0  on Minecraft 26.1.2 NeoForge. \n       The CsvIO binding is available to server scripts. \n       Folder  kubejs/server_scripts/  \n        ServerEvents.loaded(event =&gt; {\n    const rows = CsvIO.parse('item,count\\nminecraft:torch,4\\n')\n    console.info(rows.get(0).get('item'))\n    console.info(CsvIO.toString([{ item: 'minecraft:torch', count: 4 }]))\n})  \n        What it does  Parses a header and one item row, then serializes a row containing the same values.  \n        Source repository  ·  All addons  \n       Block &amp; Byte ·  Minecraft asset credits  \n    "
+    "text": "KubeJS CSV Installed version 26.1.2-1.0.0 on Minecraft 26.1.2 NeoForge. The CsvIO binding is available to server scripts. Folder kubejs/server_scripts/ ServerEvents.loaded(event =&gt; { const rows = CsvIO.parse('item,count\\nminecraft:torch,4\\n') console.info(rows.get(0).get('item')) console.info(CsvIO.toString([{ item: 'minecraft:torch', count: 4 }])) }) What it does Parses a header and one item row, then serializes a row containing the same values. Write and read a CSV file ServerEvents.loaded(event =&gt; { const path = 'kubejs/addon-example.csv' CsvIO.write(path, [{ item: 'minecraft:torch', count: 4 }]) console.info(CsvIO.read(path).get(0).get('item')) }) This uses an example file that is rewritten on each server start. CsvIO.delete(path) deletes the specified CSV file. The headless test verifies that the test-created file is gone after deletion. Issues In version 26.1.2-1.0.0, the parser splits quoted commas and turns an embedded newline into a second row. The write-to-string and parse round trip also split an item name containing a comma. Use simple fields for the examples shown here. const raw = 'label,note\\n\"coal, charcoal\",\"line one\\nline two\"\\n' const rows = CsvIO.parse(raw) console.info(rows.size()) Source repository · All addons Block &amp; Byte · Minecraft asset credits short rows trailing empty fields extra columns CSV file round trip"
   },
   {
     "folder": "addons",
     "path": "addons/lootjs.html",
     "title": "LootJS",
-    "text": "       Installed version  26.1.2-4.0.0  on Minecraft 26.1.2 NeoForge. \n       Use the loot table event in server scripts. \n       Folder  kubejs/server_scripts/  \n        LootJS.lootTables(event =&gt; {\n    const table = event.getLootTable('minecraft:chests/spawn_bonus_chest')\n    table.clear()\n    table.createPool(pool =&gt; {\n        pool.rolls(1)\n        pool.addEntry(LootEntry.of('minecraft:diamond_hoe'))\n    })\n})  \n        What it does  Replaces the bonus chest loot with one diamond hoe. The test rolls the loaded table and checks the exact stack.  \n        Source repository  ·  All addons   modifiers addTableModifier containsLoot addLoot conditional loot"
+    "text": "LootJS Installed version 26.1.2-4.0.0 on Minecraft 26.1.2 NeoForge. Use the loot table event in server scripts. Folder kubejs/server_scripts/ LootJS.lootTables(event =&gt; { const table = event.getLootTable('minecraft:chests/spawn_bonus_chest') table.clear() table.createPool(pool =&gt; { pool.rolls(1) pool.addEntry(LootEntry.of('minecraft:diamond_hoe')) }) }) What it does Replaces the bonus chest loot with one diamond hoe. The test rolls the loaded table and checks the exact stack. Add loot conditionally LootJS.modifiers(event =&gt; { event.addTableModifier('minecraft:chests/spawn_bonus_chest') .containsLoot('minecraft:diamond_hoe') .addLoot('minecraft:torch') }) This adds one torch when the bonus chest roll contains a diamond hoe. The table example above supplies the hoe for testing. The raw table roll still produces only the hoe. Remove or replace rolled loot LootJS.modifiers(event =&gt; { event.addTableModifier('minecraft:chests/simple_dungeon') .removeLoot('minecraft:stick') .replaceLoot('minecraft:coal', 'minecraft:charcoal') }) Targets the dungeon chest table. If a roll contains sticks, the modifier removes them. If it contains coal, the modifier replaces it with charcoal. The test seeded the table with both items and verified that the final roll contained only charcoal. Modify a rolled stack LootJS.modifiers(event =&gt; { event.addTableModifier('minecraft:chests/simple_dungeon') .modifyLoot('minecraft:charcoal', stack =&gt; Item.of('3x minecraft:charcoal')) }) Replaces each matching charcoal stack with three charcoal. The fixture applies the callback after the coal-to-charcoal replacement and verifies the final count. Group alternatives and sequence entries LootJS.modifiers(event =&gt; { event.addTableModifier('minecraft:chests/spawn_bonus_chest') .matchDimension('minecraft:overworld') .randomChance(1) .group(group =&gt; { group.addAlternativesLoot(LootEntry.of('minecraft:apple'), LootEntry.of('minecraft:carrot')) group.addSequenceLoot(LootEntry.of('minecraft:stick'), LootEntry.of('minecraft:feather')) }) }) In the test, the apple is the first successful alternative and both sequence entries are added. A separate modifier with randomChance(0) contributes no loot. Source repository · All addons Block &amp; Byte · Minecraft asset credits group matchDimension randomChance addAlternativesLoot addSequenceLoot dimension predicate Nether Overworld negative control matchWeather matchCustomCondition pool setCount clear weather rain loot predicate addBlockModifier addEntityModifier LootType.BLOCK matchBlock"
   },
   {
     "folder": "addons",
@@ -460,5 +478,401 @@
     "title": "Listen to a NeoForge event",
     "path": "server/listen-to-a-neoforge-event.html",
     "text": "Listen to a NeoForge event const $Smelted = Java.loadClass('net.neoforged.neoforge.event.entity.player.PlayerEvent$ItemSmeltedEvent')\n\nNativeEvents.onEvent($Smelted, event => {\n    event.entity.addTag('smelted_an_item')\n}) Tags the player when NeoForge posts an item-smelted event. The headless test posts the event for a baked potato and checks the player tag."
+  },
+  {
+    "path": "server/remove-a-furnace-fuel.html",
+    "title": "Remove a furnace fuel",
+    "text": "Remove a furnace fuel event.removeFurnaceFuel('minecraft:stick') Removes the stick fuel entry from the NeoForge furnace fuel data map. Coal remains a fuel.",
+    "folder": "server"
+  },
+  {
+    "path": "server/remove-a-compostable-item.html",
+    "title": "Remove a compostable item",
+    "text": "Remove a compostable item event.removeCompostable('minecraft:wheat_seeds') Removes wheat seeds from the NeoForge compostables data map. Pumpkin seeds remain compostable.",
+    "folder": "server"
+  },
+  {
+    "path": "server/on-level-load.html",
+    "title": "Run a script when a level loads",
+    "text": "Run a script when a level loads LevelEvents.loaded('minecraft:overworld', event => {\n    event.level.server.persistentData.putBoolean('audit_overworld_loaded', true)\n}) Writes a server persistent-data marker when the Overworld loads.",
+    "folder": "server"
+  },
+  {
+    "path": "server/on-level-tick.html",
+    "title": "Run a script on a level tick",
+    "text": "Run a script on a level tick LevelEvents.tick('minecraft:overworld', event => {\n    event.level.server.persistentData.putBoolean('audit_overworld_tick', true)\n}) Writes a server persistent-data marker when the Overworld ticks.",
+    "folder": "server"
+  },
+  {
+    "path": "server/add-a-public-command.html",
+    "title": "Add a public command",
+    "text": "Add a public command ServerEvents.basicPublicCommand('audit_public_hoe', event => {\n    const player = event.getPlayer()\n    if (player != null) player.getInventory().add(Item.of('minecraft:diamond_hoe'))\n}) A player with ordinary permissions can run /audit_public_hoe to receive a diamond hoe. The command only grants an item when the invoker is a player.",
+    "folder": "server"
+  },
+  {
+    "path": "server/observe-a-server-command.html",
+    "title": "Observe a server command",
+    "text": "Observe a server command ServerEvents.basicPublicCommand('audit_public_hoe', event => {\n    const player = event.getPlayer()\n    if (player != null) player.getInventory().add(Item.of('minecraft:diamond_hoe'))\n})\n\nServerEvents.command('audit_public_hoe', event => {\n    event.server.persistentData.putString('audit_command_input', event.input)\n}) Records the input when /audit_public_hoe runs. The example registers the command and its listener together.",
+    "folder": "server"
+  },
+  {
+    "path": "server/remove-a-recipe-after-load.html",
+    "title": "Remove a recipe after loading",
+    "text": "Remove a recipe after loading ServerEvents.afterRecipes(event => {\n    event.remove({ id: 'minecraft:melon_seeds' })\n}) Removes the vanilla melon seed recipe after the recipe manager loads. The pumpkin seed recipe remains available.",
+    "folder": "server"
+  },
+  {
+    "path": "server/handle-a-smelted-item.html",
+    "title": "Handle a smelted item",
+    "text": "Handle a smelted item ItemEvents.smelted('minecraft:baked_potato', event => {\n    event.player.addTag('kubejs_baked_potato_smelted')\n}) Tags the player when the smelted output is a baked potato. The test dispatches the NeoForge smelting event for a baked potato and glass to verify the item filter.",
+    "folder": "server"
+  },
+  {
+    "path": "server/set-dungeon-spawner-weight.html",
+    "title": "Set a dungeon spawner weight",
+    "text": "Set a dungeon spawner weight ServerEvents.generateData('after_mods', event => {\n    event.setMonsterRoomMobs('minecraft:zombie', 7)\n}) Sets the zombie entry in the monster-room mob data map to weight 7.",
+    "folder": "server"
+  },
+  {
+    "path": "server/set-a-copper-oxidation-target.html",
+    "title": "Set a copper oxidation target",
+    "text": "Set a copper oxidation target ServerEvents.generateData('after_mods', event => {\n    event.setOxidizable('minecraft:copper_block', 'minecraft:weathered_copper')\n}) Makes weathered copper the next oxidation stage in the copper block data-map entry.",
+    "folder": "server"
+  },
+  {
+    "path": "server/set-a-copper-waxing-target.html",
+    "title": "Set a copper waxing target",
+    "text": "Set a copper waxing target ServerEvents.generateData('after_mods', event => {\n    event.setWaxable('minecraft:copper_block', 'minecraft:waxed_exposed_copper')\n}) Sets the copper block waxing target to waxed exposed copper.",
+    "folder": "server"
+  },
+  {
+    "path": "server/set-a-parrot-imitation.html",
+    "title": "Set a parrot imitation",
+    "text": "Set a parrot imitation ServerEvents.generateData('after_mods', event => {\n    event.setParrotImitation('minecraft:pig', 'minecraft:entity.zombie.ambient')\n}) Uses the zombie ambient sound for the pig’s parrot-imitation entry.",
+    "folder": "server"
+  },
+  {
+    "path": "server/set-a-raid-hero-gift.html",
+    "title": "Set a raid hero gift",
+    "text": "Set a raid hero gift ServerEvents.generateData('after_mods', event => {\n    event.setRaidHeroGifts('minecraft:farmer', 'minecraft:gameplay/hero_of_the_village/librarian_gift')\n}) Assigns the librarian gift loot table to the farmer’s raid hero gift entry.",
+    "folder": "server"
+  },
+  {
+    "path": "server/set-a-vibration-frequency.html",
+    "title": "Set a vibration frequency",
+    "text": "Set a vibration frequency ServerEvents.generateData('after_mods', event => {\n    event.setVibrationFrequency('minecraft:step', 7)\n}) Sets the step game event’s vibration frequency entry to 7.",
+    "folder": "server"
+  },
+  {
+    "path": "server/set-a-biome-villager-type.html",
+    "title": "Set a biome villager type",
+    "text": "Set a biome villager type ServerEvents.generateData('after_mods', event => {\n    event.json('neoforge:data_maps/worldgen/biome/villager_types', {\n        values: { 'minecraft:plains': 'minecraft:desert' }\n    })\n}) Maps the plains biome to the desert villager type.",
+    "folder": "server"
+  },
+  {
+    "path": "server/register-a-command-with-an-argument.html",
+    "folder": "server",
+    "title": "Register a command with an argument",
+    "text": "Register a command with an argument const $IntegerArgument = Java.loadClass('com.mojang.brigadier.arguments.IntegerArgumentType')\nServerEvents.commandRegistry(event => {\n    const commands = event.commands\n    event.register(commands.literal('audit_count')\n        .then(commands.argument('count', $IntegerArgument.integer(1, 64))\n            .executes(ctx => {\n                ctx.source.server.persistentData.putInt('audit_command_count', $IntegerArgument.getInteger(ctx, 'count'))\n                return 1\n            })))\n}) Registers /audit_count with a required integer from 1 to 64. The test verifies that 4 is stored and 65 is rejected before execution."
+  },
+  {
+    "path": "server/add-block-tag-entries.html",
+    "folder": "server",
+    "title": "Add blocks to a tag",
+    "text": "Add blocks to a tag ServerEvents.tags('block', event => {\n    event.add('kubejs:audit_building_blocks', ['minecraft:stone', 'minecraft:bricks'])\n}) Adds stone and bricks to kubejs:audit_building_blocks. Dirt remains outside the tag."
+  },
+  {
+    "path": "server/on-level-save.html",
+    "folder": "server",
+    "title": "Run a script when a level saves",
+    "text": "Run a script when a level saves LevelEvents.saved('minecraft:overworld', event => console.info('Overworld saved')) Writes a log entry when the Overworld saves. The isolated server emitted the entry during shutdown."
+  },
+  {
+    "path": "server/on-level-unload.html",
+    "folder": "server",
+    "title": "Run a script when a level unloads",
+    "text": "Run a script when a level unloads LevelEvents.unloaded('minecraft:overworld', event => console.info('Overworld unloaded')) Writes a log entry when the Overworld unloads. The isolated server emitted the entry during shutdown."
+  },
+  {
+    "path": "server/on-server-unload.html",
+    "folder": "server",
+    "title": "Run a script when the server unloads",
+    "text": "Run a script when the server unloads ServerEvents.unloaded(event => console.info('Server unloading')) Writes a log entry when the server begins unloading."
+  },
+  {
+    "path": "startup/run-a-startup-lifecycle-script.html",
+    "folder": "startup",
+    "title": "Run a startup lifecycle script",
+    "text": "Run a startup lifecycle script StartupEvents.init(event => {\n    global.auditStartupOrder = 'init'\n})\n\nStartupEvents.postInit(event => {\n    global.auditStartupOrder += ',postInit'\n}) Writes the two phases to shared state in order. The server-side test reads init,postInit after startup."
+  },
+  {
+    "path": "server/cancel-a-block-left-click.html",
+    "folder": "server",
+    "title": "Cancel a block left click",
+    "text": "Cancel a block left click BlockEvents.leftClicked('minecraft:stone', event => {\n    event.cancel()\n}) Cancels the stone left-click event. The dirt event remains uncancelled."
+  },
+  {
+    "path": "server/handle-an-item-right-click.html",
+    "folder": "server",
+    "title": "Handle an item right click",
+    "text": "Handle an item right click ItemEvents.rightClicked('minecraft:stick', event => {\n    event.player.addTag('kubejs_stick_used')\n}) Tags a player when the held item is a stick. The feather control leaves the player untagged."
+  },
+  {
+    "path": "server/change-incoming-entity-damage.html",
+    "folder": "server",
+    "title": "Change incoming entity damage",
+    "text": "Change incoming entity damage EntityEvents.beforeHurt('minecraft:pig', event => {\n    event.damage = 1\n}) Sets incoming pig damage to one point. The test applies a three-point hit and checks that the pig loses one point of health."
+  },
+  {
+    "path": "server/handle-entity-damage.html",
+    "folder": "server",
+    "title": "Handle entity damage",
+    "text": "Handle entity damage EntityEvents.afterHurt('minecraft:pig', event => {\n    event.entity.addTag('kubejs_pig_hurt')\n}) Tags a pig after the damage event runs."
+  },
+  {
+    "path": "server/handle-an-entity-death.html",
+    "folder": "server",
+    "title": "Handle an entity death",
+    "text": "Handle an entity death EntityEvents.death('minecraft:cow', event => {\n    event.entity.addTag('kubejs_cow_died')\n}) Tags the cow when its death event runs. The pig remains unaffected."
+  },
+  {
+    "path": "server/handle-entity-drops.html",
+    "folder": "server",
+    "title": "Handle entity drops",
+    "text": "Handle entity drops EntityEvents.drops('minecraft:cow', event => {\n    event.entity.addTag('kubejs_cow_drops')\n}) Tags the cow during drop processing. The test triggers death through normal server damage."
+  },
+  {
+    "path": "server/register-a-configured-feature.html",
+    "folder": "server",
+    "title": "Register a configured feature",
+    "text": "Register a configured feature ServerEvents.registry('minecraft:worldgen/configured_feature', event => {\n    event.createFromJson('kubejs:audit_stone_feature', {\n        type: 'minecraft:simple_block',\n        config: {\n            to_place: { type: 'minecraft:simple_state_provider', state: { Name: 'minecraft:stone' } }\n        }\n    })\n}) Registers a configured feature named kubejs:audit_stone_feature. The test invokes the loaded feature and confirms that it places stone."
+  },
+  {
+    "path": "server/generate-an-advancement.html",
+    "folder": "server",
+    "title": "Generate an advancement",
+    "text": "Generate an advancement ServerEvents.generateData('after_mods', event => {\n    event.json('kubejs:advancement/audit_torch', {\n        criteria: { script: { trigger: 'minecraft:impossible' } }\n    })\n}) Loads an advancement with an impossible trigger and a criterion named script."
+  },
+  {
+    "path": "server/generate-a-loot-table.html",
+    "folder": "server",
+    "title": "Generate a loot table",
+    "text": "Generate a loot table ServerEvents.generateData('after_mods', event => {\n    event.json('kubejs:loot_table/audit_torch', {\n        type: 'minecraft:generic',\n        pools: [{ rolls: 1, entries: [{ type: 'minecraft:item', name: 'minecraft:torch' }] }]\n    })\n}) Loads a loot table that rolls exactly one torch."
+  },
+  {
+    "path": "startup/add-a-block-entity-inventory.html",
+    "folder": "startup",
+    "title": "Add a block entity inventory",
+    "text": "Add a block entity inventory StartupEvents.registry('block', event => {\n    event.create('kubejs:add_a_block_entity_inventory').blockEntity(info => {\n        info.inventory('storage', ['up'], 2, 1, 'minecraft:stick')\n    })\n}) Adds a two-slot inventory exposed on the top face. It accepts sticks and rejects feathers."
+  },
+  {
+    "path": "startup/add-a-block-entity-fluid-tank.html",
+    "folder": "startup",
+    "title": "Add a block entity fluid tank",
+    "text": "Add a block entity fluid tank StartupEvents.registry('block', event => {\n    event.create('kubejs:add_a_block_entity_fluid_tank').blockEntity(info => {\n        info.fluidTank('tank', ['north'], 1000, 'minecraft:water')\n    })\n}) Exposes a north-facing tank that accepts up to 1,000 mB of water and rejects lava."
+  },
+  {
+    "path": "startup/add-a-block-entity-energy-storage.html",
+    "folder": "startup",
+    "title": "Add block entity energy storage",
+    "text": "Add block entity energy storage StartupEvents.registry('block', event => {\n    event.create('kubejs:add_a_block_entity_energy_storage').blockEntity(info => {\n        info.energyStorage('energy', ['east'], 1000, 100, 100, 0)\n    })\n}) Exposes energy storage on the east face. The test checks that one insertion accepts at most 100 energy."
+  },
+  {
+    "path": "server/deny-an-item-pickup.html",
+    "folder": "server",
+    "title": "Deny an item pickup",
+    "text": "Deny an item pickup ItemEvents.canPickUp('minecraft:feather', event => {\n    event.cancel()\n}) Denies feather pickup. The control leaves stick pickup allowed."
+  },
+  {
+    "path": "server/handle-an-item-pickup.html",
+    "folder": "server",
+    "title": "Handle an item pickup",
+    "text": "Handle an item pickup ItemEvents.pickedUp('minecraft:stick', event => {\n    event.player.addTag('kubejs_stick_picked_up')\n}) Tags the player when the stick pickup event runs."
+  },
+  {
+    "path": "server/cancel-an-item-toss.html",
+    "folder": "server",
+    "title": "Cancel an item toss",
+    "text": "Cancel an item toss ItemEvents.dropped('minecraft:stick', event => {\n    event.cancel()\n}) Cancels a stick toss. The feather toss remains uncancelled."
+  },
+  {
+    "path": "server/handle-a-destroyed-item.html",
+    "folder": "server",
+    "title": "Handle a destroyed item",
+    "text": "Handle a destroyed item ItemEvents.destroyed('minecraft:wooden_pickaxe', event => {\n    event.player.addTag('kubejs_wooden_pickaxe_destroyed')\n}) Tags the player when the destroyed item is a wooden pickaxe."
+  },
+  {
+    "path": "server/handle-an-item-entity-interaction.html",
+    "folder": "server",
+    "title": "Handle an item interaction with an entity",
+    "text": "Handle an item interaction with an entity ItemEvents.entityInteracted('minecraft:stick', event => {\n    event.player.addTag('kubejs_stick_interaction')\n}) Tags the player when they interact with an entity using a stick."
+  },
+  {
+    "path": "server/cancel-block-drops.html",
+    "folder": "server",
+    "title": "Cancel block drops",
+    "text": "Cancel block drops BlockEvents.drops('minecraft:stone', event => {\n    event.cancel()\n}) Cancels the stone drop event. The dirt drop event remains uncancelled."
+  },
+  {
+    "path": "startup/register-a-mob-effect.html",
+    "folder": "startup",
+    "title": "Register a mob effect",
+    "text": "Register a mob effect StartupEvents.registry('mob_effect', event => {\n    event.create('kubejs:audit_effect').beneficial()\n}) Registers a beneficial effect in the mob effect registry."
+  },
+  {
+    "path": "startup/register-a-potion.html",
+    "folder": "startup",
+    "title": "Register a potion",
+    "text": "Register a potion StartupEvents.registry('potion', event => {\n    event.create('kubejs:audit_potion').effect('minecraft:speed', 120, 1)\n}) Registers a potion with one Speed II effect lasting 120 ticks."
+  },
+  {
+    "path": "startup/register-a-player-attribute.html",
+    "folder": "startup",
+    "title": "Register a player attribute",
+    "text": "Register a player attribute StartupEvents.registry('attribute', event => {\n    event.create('kubejs:audit_attribute').range(3, 0, 10).attachToPlayers()\n}) Attaches a ranged attribute to players. Its default value is 3 and its range is 0 to 10."
+  },
+  {
+    "path": "startup/register-a-sound-event.html",
+    "folder": "startup",
+    "title": "Register a sound event",
+    "text": "Register a sound event StartupEvents.registry('sound_event', event => {\n    event.create('kubejs:audit_sound')\n}) Registers a sound event ID on the server. A sound asset is needed for playback."
+  },
+  {
+    "path": "startup/change-block-properties.html",
+    "folder": "startup",
+    "title": "Change block properties",
+    "text": "Change block properties BlockEvents.modification(event => {\n    event.modify('minecraft:dirt', block => {\n        block.destroySpeed = 2\n        block.explosionResistance = 3\n    })\n}) Sets dirt destruction speed to 2 and explosion resistance to 3."
+  },
+  {
+    "path": "server/register-a-recipe-mapping.html",
+    "folder": "server",
+    "title": "Register a recipe mapping",
+    "text": "Register a recipe mapping Folder kubejs/server_scripts/ ServerEvents.recipeMappingRegistry(event => { event.register('kubejs:audit_smelting', 'minecraft:smelting') }) ServerEvents.recipes(event => { event.getRecipeFunction('kubejs:audit_smelting')('minecraft:glass', 'minecraft:sand').id('kubejs:audit_mapped_glass') }) What it does Creates a namespaced alias for the smelting helper. The resulting furnace recipe smelts sand into glass and rejects dirt. Modifiers Append a method to the recipe call, for example .id(id) . Select a method below for a complete script."
+  },
+  {
+    "path": "server/register-a-recipe-schema.html",
+    "folder": "server",
+    "title": "Register a recipe schema",
+    "text": "Register a recipe schema ServerEvents.recipeSchemaRegistry(event => {\n    const furnace = event.namespace('minecraft').getRegisteredOrThrow('smelting')\n    event.register('minecraft:smelting', furnace.schema)\n}) Registers a new schema entry using the existing vanilla smelting schema. The test checks that the entry is replaced, that the same schema is attached, and that a furnace recipe still loads and crafts."
+  },
+  {
+    "path": "server/override-a-special-recipe-flag.html",
+    "folder": "server",
+    "title": "Override a special recipe flag",
+    "text": "Override a special recipe flag ServerEvents.specialRecipeSerializers(event => {\n    event.ignoreSpecialFlag('minecraft:crafting_special_bookcloning')\n}) Tells the KubeJS recipe manager to treat book cloning as non-special. The vanilla recipe still reports its original special flag."
+  },
+  {
+    "path": "server/disable-recipe-mirroring.html",
+    "title": "Disable recipe mirroring",
+    "text": "Disable recipe mirroring Folder kubejs/server_scripts/ Use .noMirror() or .kjsMirror(false) on an asymmetric shaped recipe. A diamond hoe makes the difference visible. A pickaxe looks the same in either orientation. ServerEvents.recipes(event => { const id = 'minecraft:diamond_hoe' event.remove({ id }) event.shaped('minecraft:diamond_hoe', ['DD', ' S', ' S'], { D: '#minecraft:diamond_tool_materials', S: 'minecraft:stick' }).noMirror().equipmentCategory().id(id) }) Recipe preview What it does Place the two sticks below the right diamond. Placing them under the left diamond fails. The pattern can still move within the grid. Modifiers Append a method to the recipe call, for example .id(id) . Select a method below for a complete script. Issues Both .noShrink() and .kjsShrink(false) still trimmed a trailing blank column in KubeJS 26.1.2-8.0.8. For example, ['DS '] loaded two columns wide. Do not rely on outer spaces to enforce a position in the crafting grid.",
+    "folder": "server"
+  },
+  {
+    "path": "server/hide-recipe-notifications.html",
+    "title": "Hide recipe notifications",
+    "text": "Hide recipe notifications Folder kubejs/server_scripts/ Append .noNotification() or .showNotification(false) to a shaped recipe. ServerEvents.recipes(event => { const id = 'minecraft:diamond_hoe' event.remove({ id }) event.shaped('minecraft:diamond_hoe', ['DD', ' S', ' S'], { D: '#minecraft:diamond_tool_materials', S: 'minecraft:stick' }).equipmentCategory().noNotification().id(id) }) Recipe preview What it does Turns off the recipe unlock notification flag. The diamond hoe still crafts with two diamonds and two sticks. Modifiers Append a method to the recipe call, for example .id(id) . Select a method below for a complete script.",
+    "folder": "server"
+  },
+  {
+    "path": "server/set-a-recipe-id.html",
+    "title": "Set a recipe ID",
+    "text": "Set a recipe ID Folder kubejs/server_scripts/ Use .id() to give a recipe a stable name. The output item and recipe ID can differ. Here the output is stone bricks and the ID identifies the stonecutter recipe. ServerEvents.recipes(event => { const id = 'minecraft:stone_bricks_from_stone_stonecutting' event.remove({ id }) event.stonecutting('minecraft:stone_bricks', 'minecraft:stone').id(id) }) Recipe preview What it does Removes the original stonecutting recipe and registers its replacement under the same ID. Other recipes for stone bricks are unaffected. Modifiers Append a method to the recipe call, for example .id(id) . Select a method below for a complete script. Compatibility Core KubeJS 26.1.2-8.0.8 rejects .stage() by default. Assigning an ID does not restrict who can craft the recipe.",
+    "folder": "server"
+  },
+  {
+    "path": "server/group-recipes.html",
+    "title": "Group recipes",
+    "text": "Group recipes Folder kubejs/server_scripts/ Use the same .group(name) value on related recipes. The vanilla planks recipes use planks . ServerEvents.recipes(event => { const id = 'minecraft:birch_planks' event.remove({ id }) event.shapeless('4x minecraft:birch_planks', ['#minecraft:birch_logs']).group('planks').id(id) }) Recipe preview What it does Sets the recipe book group to planks . Each matching birch log still produces four birch planks. A group name is separate from the recipe ID and category. Modifiers Append a method to the recipe call, for example .id(id) . Select a method below for a complete script.",
+    "folder": "server"
+  },
+  {
+    "path": "server/set-a-recipe-category.html",
+    "title": "Set a recipe category",
+    "text": "Set a recipe category Folder kubejs/server_scripts/ Shaped and shapeless recipes accept .buildingCategory() , .equipmentCategory() and .redstoneCategory() . Pick one. The named setter .category('equipment') also selects Equipment. ServerEvents.recipes(event => { const id = 'minecraft:diamond_hoe' event.remove({ id }) event.shaped('minecraft:diamond_hoe', ['DD', ' S', ' S'], { D: '#minecraft:diamond_tool_materials', S: 'minecraft:stick' }).equipmentCategory().id(id) }) Recipe preview What it does Assigns the diamond hoe to Equipment in the crafting recipe book. Cooking Cooking uses a separate category list. This furnace example selects Food. ServerEvents.recipes(event => { const id = 'minecraft:baked_potato' event.remove({ id }) event.smelting('minecraft:baked_potato', 'minecraft:potato') .category('food').xp(0.35).cookingTime(200).id(id) }) Recipe preview The furnace recipe cooks one potato in 200 ticks and sets its category to Food.",
+    "folder": "server"
+  },
+  {
+    "path": "server/change-recipe-ingredients.html",
+    "title": "Change recipe ingredients and results",
+    "text": "Change recipe ingredients and results Folder kubejs/server_scripts/ These setters change the recipe being built. Each example starts with a recipe and changes it before registration. Only the final version is added. Run each example independently. Shaped crafting Replace the rows and symbol map together. The final recipe crafts a chestplate. The original pickaxe recipe stays in place. ServerEvents.recipes(event => { const id = 'minecraft:diamond_chestplate' event.remove({ id }) event.shaped('minecraft:diamond_pickaxe', ['DDD', ' S ', ' S '], { D: '#minecraft:diamond_tool_materials', S: 'minecraft:stick' }).pattern(['D D', 'DDD', 'DDD']) .key({ D: 'minecraft:diamond' }) .result('minecraft:diamond_chestplate').equipmentCategory().id(id) }) Recipe preview Shapeless crafting Replace the entire ingredient list and include the count in the result. ServerEvents.recipes(event => { const id = 'minecraft:birch_planks' event.remove({ id }) event.shapeless('4x minecraft:oak_planks', ['#minecraft:oak_logs']) .ingredients(['#minecraft:birch_logs']).result('4x minecraft:birch_planks') .buildingCategory().group('planks').id(id) }) Recipe preview Cooking Set one ingredient and one output. This furnace recipe takes a potato and produces a baked potato. ServerEvents.recipes(event => { const id = 'minecraft:baked_potato' event.remove({ id }) event.smelting('minecraft:glass', 'minecraft:sand') .ingredient('minecraft:potato').result('minecraft:baked_potato') .category('food').experience(0.35).time(200).id(id) }) Recipe preview Stonecutting Replace the input and output before registration. The finished recipe cuts stone into stone bricks. ServerEvents.recipes(event => { const id = 'minecraft:stone_bricks_from_stone_stonecutting' event.remove({ id }) event.stonecutting('minecraft:cobblestone_stairs', 'minecraft:cobblestone') .ingredient('minecraft:stone').result('minecraft:stone_bricks').id(id) }) Recipe preview Smithing transforms The template selects the upgrade, the base is the diamond hoe and the addition supplies the upgrade material. ServerEvents.recipes(event => { const id = 'minecraft:netherite_hoe_smithing' event.remove({ id }) event.smithing('minecraft:netherite_pickaxe', 'minecraft:netherite_upgrade_smithing_template', 'minecraft:diamond_pickaxe', '#minecraft:netherite_tool_materials') .template('minecraft:netherite_upgrade_smithing_template') .base('minecraft:diamond_hoe').addition('#minecraft:netherite_tool_materials') .result('minecraft:netherite_hoe').id(id) }) Recipe preview Smithing trims Keep the pattern in the recipe JSON. Set the template, armor and material on the recipe. The result is the original armor with the trim applied. ServerEvents.recipes(event => { const id = 'minecraft:sentry_armor_trim_smithing_template_smithing_trim' event.remove({ id }) event.custom({ type: 'minecraft:smithing_trim', pattern: 'minecraft:sentry', template: 'minecraft:sentry_armor_trim_smithing_template', base: 'minecraft:diamond_chestplate', addition: 'minecraft:gold_ingot' }).template('minecraft:sentry_armor_trim_smithing_template') .base('#minecraft:trimmable_armor') .addition('#minecraft:trim_materials') .id(id) })",
+    "folder": "server"
+  },
+  {
+    "path": "server/recipe-black-banner-duplicate.html",
+    "folder": "server",
+    "title": "Duplicate a black banner",
+    "text": "Duplicate a black banner Folder kubejs/server_scripts/ Recreate the vanilla minecraft:crafting_special_bannerduplicate recipe under its original ID. ServerEvents.recipes(event => { const id = 'minecraft:black_banner_duplicate' event.remove({ id }) event.custom({ type: 'minecraft:crafting_special_bannerduplicate' }) .merge({ banner: 'minecraft:black_banner', result: { id: 'minecraft:black_banner' } }) .id(id) }) What it does Selects black banners for the duplication recipe. The output is another black banner. Modifiers Use the field names in the example when changing this recipe. Minecraft keeps this recipe in misc with an empty group. Calling .category() or .group() did not change those values. Compare modifiers by recipe type"
+  },
+  {
+    "path": "server/recipe-black-bundle.html",
+    "folder": "server",
+    "title": "Dye a bundle",
+    "text": "Dye a bundle Folder kubejs/server_scripts/ Recreate the vanilla minecraft:crafting_transmute recipe under its original ID. The input accepts the bundles tag. Black dye is the material and the output is a black bundle. ServerEvents.recipes(event => { const id = 'minecraft:black_bundle' event.remove({ id }) event.custom({ type: 'minecraft:crafting_transmute' }) .merge({ category: 'equipment', input: '#minecraft:bundles', material: 'minecraft:black_dye', result: { id: 'minecraft:black_bundle' } }) .group('bundle_dye') .id(id) }) What it does Combines a bundle with black dye to make a black bundle. The recipe consumes the dye. Modifiers Use the field names in the example when changing this recipe. Pass category through .merge() . This recipe has no KubeJS component named category , so .set('category', …) raises an error. Issues The transmutation recipe accepted .keepIngredient() and .modifyResult() , but the dye was still consumed and the output stayed a black bundle. Use the recipe’s result field to set the output. Compare modifiers by recipe type"
+  },
+  {
+    "path": "server/recipe-book-cloning.html",
+    "folder": "server",
+    "title": "Clone a written book",
+    "text": "Clone a written book Folder kubejs/server_scripts/ Recreate the vanilla minecraft:crafting_special_bookcloning recipe under its original ID. ServerEvents.recipes(event => { const id = 'minecraft:book_cloning' event.remove({ id }) event.custom({ type: 'minecraft:crafting_special_bookcloning' }) .merge({ material: '#minecraft:book_cloning_target', result: { id: 'minecraft:written_book' }, source: 'minecraft:written_book' }) .id(id) }) What it does Uses a written book as the source and accepts a copy target from the minecraft:book_cloning_target tag. Modifiers Use the field names in the example when changing this recipe. Minecraft keeps this recipe in misc with an empty group. Calling .category() or .group() did not change those values. Compare modifiers by recipe type"
+  },
+  {
+    "path": "server/recipe-decorated-pot.html",
+    "folder": "server",
+    "title": "Craft a decorated pot",
+    "text": "Craft a decorated pot Folder kubejs/server_scripts/ Recreate the vanilla minecraft:crafting_decorated_pot recipe under its original ID. ServerEvents.recipes(event => { const id = 'minecraft:decorated_pot' event.remove({ id }) event.custom({ type: 'minecraft:crafting_decorated_pot' }) .merge({ back: '#minecraft:decorated_pot_ingredients', front: '#minecraft:decorated_pot_ingredients', left: '#minecraft:decorated_pot_ingredients', result: { id: 'minecraft:decorated_pot' }, right: '#minecraft:decorated_pot_ingredients' }) .id(id) }) What it does Accepts items from the decorated pot ingredients tag on all four sides. Each side has a separate field. Modifiers Use the field names in the example when changing this recipe. Minecraft keeps this recipe in misc with an empty group. Calling .category() or .group() did not change those values. Compare modifiers by recipe type"
+  },
+  {
+    "path": "server/recipe-firework-rocket.html",
+    "folder": "server",
+    "title": "Craft firework rockets",
+    "text": "Craft firework rockets Folder kubejs/server_scripts/ Recreate the vanilla minecraft:crafting_special_firework_rocket recipe under its original ID. ServerEvents.recipes(event => { const id = 'minecraft:firework_rocket' event.remove({ id }) event.custom({ type: 'minecraft:crafting_special_firework_rocket' }) .merge({ fuel: 'minecraft:gunpowder', result: { count: 3, id: 'minecraft:firework_rocket' }, shell: 'minecraft:paper', star: 'minecraft:firework_star' }) .id(id) }) What it does Sets the output to three rockets and uses the vanilla shell, fuel and star ingredients. Modifiers Use the field names in the example when changing this recipe. Minecraft keeps this recipe in misc with an empty group. Calling .category() or .group() did not change those values. Compare modifiers by recipe type"
+  },
+  {
+    "path": "server/recipe-firework-star.html",
+    "folder": "server",
+    "title": "Craft a firework star",
+    "text": "Craft a firework star Folder kubejs/server_scripts/ Recreate the vanilla minecraft:crafting_special_firework_star recipe under its original ID. ServerEvents.recipes(event => { const id = 'minecraft:firework_star' event.remove({ id }) event.custom({ type: 'minecraft:crafting_special_firework_star' }) .merge({ dye: '#minecraft:dyes', fuel: 'minecraft:gunpowder', result: { id: 'minecraft:firework_star' }, shapes: { burst: 'minecraft:feather', creeper: '#minecraft:skulls', large_ball: 'minecraft:fire_charge', star: 'minecraft:gold_nugget' }, trail: 'minecraft:diamond', twinkle: 'minecraft:glowstone_dust' }) .id(id) }) What it does Restores the vanilla shape choices, including the gold nugget for a star shape. The trail and twinkle ingredients are separate fields. Modifiers Use the field names in the example when changing this recipe. Minecraft keeps this recipe in misc with an empty group. Calling .category() or .group() did not change those values. Compare modifiers by recipe type"
+  },
+  {
+    "path": "server/recipe-firework-star-fade.html",
+    "folder": "server",
+    "title": "Add a fade color to a firework star",
+    "text": "Add a fade color to a firework star Folder kubejs/server_scripts/ Recreate the vanilla minecraft:crafting_special_firework_star_fade recipe under its original ID. ServerEvents.recipes(event => { const id = 'minecraft:firework_star_fade' event.remove({ id }) event.custom({ type: 'minecraft:crafting_special_firework_star_fade' }) .merge({ dye: '#minecraft:dyes', result: { id: 'minecraft:firework_star' }, target: 'minecraft:firework_star' }) .id(id) }) What it does Applies a dye to an existing firework star. The result remains a firework star. Modifiers Use the field names in the example when changing this recipe. Minecraft keeps this recipe in misc with an empty group. Calling .category() or .group() did not change those values. Compare modifiers by recipe type"
+  },
+  {
+    "path": "server/recipe-leather-boots-dyed.html",
+    "folder": "server",
+    "title": "Dye leather boots",
+    "text": "Dye leather boots Folder kubejs/server_scripts/ Recreate the vanilla minecraft:crafting_dye recipe under its original ID. ServerEvents.recipes(event => { const id = 'minecraft:leather_boots_dyed' event.remove({ id }) event.custom({ type: 'minecraft:crafting_dye' }) .merge({ category: 'misc', dye: '#minecraft:dyes', result: { id: 'minecraft:leather_boots' }, target: 'minecraft:leather_boots' }) .group('dyed_armor') .id(id) }) What it does Accepts leather boots and dyes. The result stays in the dyed_armor recipe book group. Modifiers Use the field names in the example when changing this recipe. Pass category through .merge() . This recipe has no KubeJS component named category , so .set('category', …) raises an error. Compare modifiers by recipe type"
+  },
+  {
+    "path": "server/recipe-map-extending.html",
+    "folder": "server",
+    "title": "Extend a map",
+    "text": "Extend a map Folder kubejs/server_scripts/ Recreate the vanilla minecraft:crafting_special_mapextending recipe under its original ID. ServerEvents.recipes(event => { const id = 'minecraft:map_extending' event.remove({ id }) event.custom({ type: 'minecraft:crafting_special_mapextending' }) .merge({ map: 'minecraft:filled_map', material: 'minecraft:paper', result: { id: 'minecraft:filled_map' } }) .id(id) }) What it does Uses paper as the material and a filled map as the input. The result is still a filled map. Modifiers Use the field names in the example when changing this recipe. Minecraft keeps this recipe in misc with an empty group. Calling .category() or .group() did not change those values. Compare modifiers by recipe type"
+  },
+  {
+    "path": "server/recipe-repair-item.html",
+    "folder": "server",
+    "title": "Repair items by crafting",
+    "text": "Repair items by crafting Folder kubejs/server_scripts/ Recreate the vanilla minecraft:crafting_special_repairitem recipe under its original ID. Minecraft supplies the repair rules. The vanilla recipe contains only the type. It has no ingredient list or result stack to edit. ServerEvents.recipes(event => { const id = 'minecraft:repair_item' event.remove({ id }) event.custom({ type: 'minecraft:crafting_special_repairitem' }) .id(id) }) What it does Registers the built-in item repair rule under minecraft:repair_item . Minecraft determines the result from the input items. Modifiers Only the recipe ID is configurable here. Minecraft keeps this recipe in misc with an empty group. Calling .category() or .group() did not change those values. Compare modifiers by recipe type"
+  },
+  {
+    "path": "server/recipe-shield-decoration.html",
+    "folder": "server",
+    "title": "Decorate a shield",
+    "text": "Decorate a shield Folder kubejs/server_scripts/ Recreate the vanilla minecraft:crafting_special_shielddecoration recipe under its original ID. ServerEvents.recipes(event => { const id = 'minecraft:shield_decoration' event.remove({ id }) event.custom({ type: 'minecraft:crafting_special_shielddecoration' }) .merge({ banner: '#minecraft:banners', result: { id: 'minecraft:shield' }, target: 'minecraft:shield' }) .id(id) }) What it does Accepts banners from the vanilla banners tag and uses a shield as the base item. Modifiers Use the field names in the example when changing this recipe. Minecraft keeps this recipe in misc with an empty group. Calling .category() or .group() did not change those values. Compare modifiers by recipe type"
+  },
+  {
+    "path": "server/recipe-tipped-arrow.html",
+    "folder": "server",
+    "title": "Craft tipped arrows",
+    "text": "Craft tipped arrows Folder kubejs/server_scripts/ Recreate the vanilla minecraft:crafting_imbue recipe under its original ID. ServerEvents.recipes(event => { const id = 'minecraft:tipped_arrow' event.remove({ id }) event.custom({ type: 'minecraft:crafting_imbue' }) .merge({ category: 'misc', material: 'minecraft:arrow', result: { count: 8, id: 'minecraft:tipped_arrow' }, source: 'minecraft:lingering_potion' }) .id(id) }) What it does Uses a lingering potion as the source and arrows as the material. Sets the output count to eight. Modifiers Use the field names in the example when changing this recipe. Pass category through .merge() . This recipe has no KubeJS component named category , so .set('category', …) raises an error. Compare modifiers by recipe type"
+  },
+  {
+    "path": "server/recipe-modifier-guide.html",
+    "folder": "server",
+    "title": "Recipe modifiers by type",
+    "text": "Recipe modifiers by type Folder kubejs/server_scripts/ Choose the recipe’s type to find a complete script and its modifiers. The same type controls which fields work when you use event.custom() . Each example replaces a vanilla recipe. Run one example per recipe ID. Crafting Both forms support ingredient actions and result callbacks. Only shaped recipes have a pattern, mirroring and a notification switch. Shaped crafting crafting_shaped Shapeless crafting crafting_shapeless Cooking All four accept ingredient, result, category, group, experience and duration changes. Use .time() or .cookingTime() for ticks and .experience() or .xp() for the recipe’s XP field. Blasting blasting Campfire cooking campfire_cooking Smelting smelting Smoking smoking Stonecutting and smithing Set the input and output for stonecutting. For smithing, select a template, base and addition. Only transforms take an explicit result. These three recipes discard group names. Smithing transforms smithing_transform Smithing trims smithing_trim Stonecutting stonecutting Dyeing, imbuing and transmutation Use .merge() for serializer fields, including the category. These types also retain .group() . Craft tipped arrows crafting_imbue Dye a bundle crafting_transmute Dye leather boots crafting_dye Special crafting Use .id() for identity and .merge() for the fields shown on each page. Repair has no extra JSON fields. These types kept the default category and an empty group. Add a fade color to a firework star crafting_special_firework_star_fade Clone a written book crafting_special_bookcloning Craft a decorated pot crafting_decorated_pot Craft a firework star crafting_special_firework_star Craft firework rockets crafting_special_firework_rocket Decorate a shield crafting_special_shielddecoration Duplicate a black banner crafting_special_bannerduplicate Extend a map crafting_special_mapextending Repair items by crafting crafting_special_repairitem Other workstations Brewing uses NeoForge’s RegisterBrewingRecipesEvent and builder.addMix() . The recipe modifiers above apply to ServerEvents.recipes builders. They do not apply to brewing mixes or workstation menu events."
   }
 ]
