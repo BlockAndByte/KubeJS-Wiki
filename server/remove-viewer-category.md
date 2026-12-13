@@ -1,0 +1,15 @@
+---
+layout: wiki
+title: "Remove a recipe viewer category"
+section: Server scripts
+---
+
+**Folder** [`kubejs/server_scripts/`](index.md)
+
+```javascript
+RecipeViewerEvents.removeCategories(event => event.remove(['minecraft:smelting']))
+```
+
+## What it does
+
+Sends `minecraft:smelting` as a category removal request. This targets the viewer. To change what a furnace can cook, [remove the recipe](remove-recipe.md).

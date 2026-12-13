@@ -18,6 +18,7 @@ const serverGroups = [
     "add-a-smithing-trim", "add-custom-recipe", "use-an-item-tag-in-a-recipe",
   ])],
   ["Block events", new Set([
+    "pick-block",
     "cancel-a-block-left-click", "cancel-block-drops", "handle-block-entity-tick",
     "handle-main-hand-block-click",
   ])],
@@ -64,6 +65,9 @@ const serverGroups = [
   ["NeoForge events", new Set(["listen-to-a-neoforge-event"])],
   ["Recipe registration", new Set([
     "override-a-special-recipe-flag", "register-a-recipe-mapping", "register-a-recipe-schema",
+  ])],
+  ["Recipe viewer", new Set([
+    "add-viewer-entry", "remove-viewer-entry", "remove-viewer-entry-completely", "group-viewer-entries", "viewer-information", "viewer-subtypes", "remove-viewer-category", "remove-viewer-recipes",
   ])],
   ["Scheduling", new Set([
     "run-code-on-a-tick-interval", "schedule-a-repeating-server-callback", "schedule-a-server-callback",
