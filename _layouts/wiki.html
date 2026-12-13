@@ -45,7 +45,7 @@
     <main id="content">
       <div class="crumbs"><a href="{{ '/' | relative_url }}">KubeJS Wiki</a> /
         {% if page.section and page.directory != true %}<a href="./">{{ page.section }}</a> / {% endif %}
-        <span>{{ page.title | escape }}</span>
+        <span>{% if page.path == 'index.md' %}Get started{% else %}{{ page.title | escape }}{% endif %}</span>
       </div>
       <article>
         <h1>{% if page.path == 'index.md' %}Get started with KubeJS{% else %}{{ page.title | escape }}{% endif %}</h1>
