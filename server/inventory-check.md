@@ -1,0 +1,22 @@
+---
+layout: wiki
+title: "Inspect barrel slots"
+section: Server scripts
+---
+
+**Folder** [`kubejs/server_scripts/`](index.md)
+
+Use a spare, empty barrel and right-click it with your main hand. Read the result in the server log.
+
+```javascript
+BlockEvents.rightClicked('minecraft:barrel', event => {
+  if (event.getHand().name() !== 'MAIN_HAND') return
+  const block = event.getBlock()
+  const inv = block.getInventory()
+  console.info('inventory-check ' + (inv.getSlots() + ' / ' + inv.getWidth() + ' / ' + inv.getHeight() + ' / ' + inv.getSlotLimit(0) + ' / ' + inv.isMutable() + ' / ' + inv.isItemValid(0, Item.of('minecraft:diamond_hoe'))))
+})
+```
+
+## What it does
+
+Right-click a barrel to inspect its item handler. It reported 27 slots arranged in nine columns and three rows. Slot zero reported a limit of 99 and accepted a diamond hoe as a valid item. The slot limit alone does not establish how many hoes can stack.

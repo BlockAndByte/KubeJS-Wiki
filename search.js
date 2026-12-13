@@ -42,6 +42,7 @@ const serverGroups = [
     "change-incoming-entity-damage", "handle-an-entity-death", "handle-an-entity-spawn",
     "handle-entity-damage", "handle-entity-drops",
   ])],
+  ["Entity helpers", new Set(["entity-create", "entity-distance", "entity-motion", "entity-name", "entity-nbt", "entity-persistent", "entity-position", "entity-rotate", "entity-team", "entity-teleport", "entity-types"])],
   ["Filter recipes", new Set(["filter-recipes-by-type", "filter-recipes-by-input", "filter-recipes-by-output",
     "filter-recipe-ids-by-pattern", "match-any-recipe-filter", "exclude-recipe-matches"])],
   ["Find recipes and helpers", new Set([
@@ -53,6 +54,7 @@ const serverGroups = [
     "remove-a-compostable-item", "remove-a-furnace-fuel", "set-a-compostable-item", "set-a-furnace-fuel",
   ])],
   ["Ingredients", new Set(["ingredient-and", "ingredient-count", "ingredient-data", "ingredient-except", "ingredient-or", "ingredient-sized-tag", "ingredient-stacks", "ingredient-strict", "ingredient-sugar"])],
+  ["Inventories", new Set(["inventory-check", "inventory-container", "inventory-count", "inventory-extract", "inventory-insert"])],
   ["Item events", new Set([
     "eat-apple", "first-left", "first-right",
     "cancel-an-item-toss", "deny-an-item-pickup", "handle-a-crafted-item", "handle-a-destroyed-item",
@@ -64,6 +66,7 @@ const serverGroups = [
     "receive-player-data", "before-explosion", "after-explosion",
     "on-level-load", "on-level-save", "on-level-tick", "on-level-unload", "on-server-unload",
   ])],
+  ["Level helpers", new Set(["level-barrel"])],
   ["Math and positions", new Set(["math-angle", "math-block", "math-blockbox", "math-box", "math-lerp", "math-limit", "math-matrix", "math-turn", "math-vectors"])],
   ["NBT", new Set(["nbt-compound", "nbt-convert", "nbt-decimals", "nbt-integers", "nbt-list"])],
   ["NeoForge events", new Set(["listen-to-a-neoforge-event"])],
@@ -71,6 +74,8 @@ const serverGroups = [
     "logout", "stage-added", "stage-removed",
     "advancement", "inventory-open", "inventory-close", "chest-open", "chest-close", "login", "clone", "respawn", "inventory-slot", "player-tick", "decorate-chat", "chat",
   ])],
+  ["Player helpers", new Set(["player-attribute", "player-equipment", "player-food", "player-grid", "player-hands", "player-held", "player-inventory", "player-level", "player-profile", "player-ray", "player-sight", "player-slot", "player-speed-read", "player-stage", "player-stats", "player-type", "player-xp"])],
+  ["Player statistics", new Set(["stat-blocks", "stat-damage", "stat-items", "stat-jump", "stat-mobs", "stat-timers"])],
   ["Recipe registration", new Set([
     "override-a-special-recipe-flag", "register-a-recipe-mapping", "register-a-recipe-schema",
   ])],
@@ -80,6 +85,7 @@ const serverGroups = [
   ["Scheduling", new Set([
     "run-code-on-a-tick-interval", "schedule-a-repeating-server-callback", "schedule-a-server-callback",
   ])],
+  ["Server helpers", new Set(["server-entity", "server-level", "server-players"])],
   ["Specialized recipes", new Set([
     "recipe-black-banner-duplicate",
     "recipe-black-bundle",
@@ -105,6 +111,7 @@ const serverGroups = [
   ["Strings", new Set(["string-case", "string-check", "string-event", "string-number"])],
   ["Text components", new Set(["text-colors", "text-join", "text-literal", "text-lore", "text-special", "text-tag", "text-translatable", "text-translate", "text-warn"])],
   ["Utilities", new Set(["util-async", "util-count", "util-expire", "util-finish", "util-lazy", "util-list", "util-random", "util-regex", "util-registry", "util-reset", "util-stat", "util-tab", "util-time", "util-uuid"])],
+  ["World blocks", new Set(["world-barrel", "world-center", "world-create", "world-dimension", "world-drops", "world-entity-data", "world-filter", "world-light", "world-neighbors", "world-offset", "world-players", "world-replace", "world-slots", "world-state", "world-states"])],
 ];
 const formerSections = {
   "script-types": "index.html",
