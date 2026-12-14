@@ -1,0 +1,22 @@
+---
+layout: wiki
+title: "Clear matching stacks"
+section: Server scripts
+---
+
+**Folder** [`kubejs/server_scripts/`](index.md)
+
+```javascript
+ServerEvents.loaded(event => {
+  const Container = Java.loadClass('net.minecraft.world.SimpleContainer')
+  const inventory = new Container['(int)'](9)
+  inventory.setStackInSlot(2, Item.of('3x minecraft:diamond'))
+  inventory.setStackInSlot(5, Item.of('minecraft:stick'))
+  inventory.clear('minecraft:diamond')
+  console.info('inventory-local-clear-match ' + (inventory.count() + ' / ' + inventory.getStackInSlot(5).id))
+})
+```
+
+## What it does
+
+This example uses a temporary nine-slot container. Removes the diamonds and leaves one stick in slot 5.

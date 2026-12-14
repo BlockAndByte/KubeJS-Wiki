@@ -25,6 +25,8 @@ const serverGroups = [
     "add-a-player-command", "add-a-public-command", "observe-a-server-command",
     "register-a-command-with-an-argument",
   ])],
+  ["Console", new Set(["util-console-debug", "util-console-debug-output", "util-console-file", "util-console-line", "util-console-logger", "util-console-muted"])],
+  ["Data components", new Set(["data-component-check-map", "data-component-check-patch", "data-component-empty-map", "data-component-empty-patch", "data-component-info", "data-component-map", "data-component-map-text", "data-component-patch", "data-component-patch-text", "data-component-predicate", "data-component-read-map", "data-component-read-patch", "data-component-read-type", "data-component-type", "data-component-visual", "data-component-wrap"])],
   ["Data generation", new Set([
     "generate-a-loot-table", "generate-a-recipe-from-data", "generate-an-advancement",
     "register-a-configured-feature",
@@ -35,6 +37,7 @@ const serverGroups = [
     "set-a-parrot-imitation", "set-a-raid-hero-gift", "set-a-vibration-frequency",
     "set-dungeon-spawner-weight",
   ])],
+  ["Dropped items", new Set(["entity-drop-countdown", "entity-drop-delay", "entity-drop-instant", "entity-drop-keep", "entity-drop-life", "entity-drop-never", "entity-drop-remaining"])],
   ["Edit tags", new Set([
     "add-block-tag-entries", "add-item-tag-entries", "remove-item-tag-entry",
   ])],
@@ -43,7 +46,7 @@ const serverGroups = [
     "change-incoming-entity-damage", "handle-an-entity-death", "handle-an-entity-spawn",
     "handle-entity-damage", "handle-entity-drops",
   ])],
-  ["Entity helpers", new Set(["entity-create", "entity-distance", "entity-drop-countdown", "entity-drop-delay", "entity-drop-instant", "entity-drop-keep", "entity-drop-life", "entity-drop-never", "entity-drop-remaining", "entity-effect-active", "entity-effect-amplifier", "entity-effect-applicable", "entity-effect-clear", "entity-effect-list", "entity-effect-map", "entity-effect-simple", "entity-effect-timed", "entity-effect-visible", "entity-gear", "entity-health-limit", "entity-motion", "entity-name", "entity-nbt", "entity-offhand-swing", "entity-persistent", "entity-position", "entity-rotate", "entity-script-type", "entity-speed-add", "entity-speed-base", "entity-speed-scale", "entity-speed-total", "entity-swing", "entity-team", "entity-teleport", "entity-teleport-level", "entity-types", "entity-undead"])],
+  ["Entity helpers", new Set(["entity-alias-add-vector", "entity-alias-body-yaw", "entity-alias-clear-fire", "entity-alias-distance-squared", "entity-alias-distance-to", "entity-alias-face", "entity-alias-forge", "entity-alias-glow", "entity-alias-pitch", "entity-alias-registry-type", "entity-alias-same-team", "entity-alias-snap", "entity-alias-source-actual", "entity-alias-source-direct", "entity-alias-uuid", "entity-alias-vector", "entity-alias-yaw", "entity-create", "entity-distance", "entity-effect-active", "entity-effect-amplifier", "entity-effect-applicable", "entity-effect-clear", "entity-effect-list", "entity-effect-map", "entity-effect-simple", "entity-effect-timed", "entity-effect-visible", "entity-gear", "entity-health-limit", "entity-motion", "entity-name", "entity-nbt", "entity-offhand-swing", "entity-persistent", "entity-position", "entity-rotate", "entity-script-type", "entity-speed-add", "entity-speed-base", "entity-speed-scale", "entity-speed-total", "entity-swing", "entity-team", "entity-teleport", "entity-teleport-level", "entity-types", "entity-undead"])],
   ["Filter recipes", new Set(["filter-recipes-by-type", "filter-recipes-by-input", "filter-recipes-by-output",
     "filter-recipe-ids-by-pattern", "match-any-recipe-filter", "exclude-recipe-matches"])],
   ["Find recipes and helpers", new Set([
@@ -54,8 +57,9 @@ const serverGroups = [
   ["Fuel and composting", new Set([
     "remove-a-compostable-item", "remove-a-furnace-fuel", "set-a-compostable-item", "set-a-furnace-fuel",
   ])],
+  ["Identifiers", new Set(["util-id-default", "util-id-default-flag", "util-id-key", "util-id-kjs", "util-id-kube", "util-id-mc", "util-id-namespace", "util-id-path", "util-id-reader", "util-id-reduce", "util-id-resource", "util-id-short", "util-id-url", "util-id-valid"])],
   ["Ingredients", new Set(["ingredient-and", "ingredient-count", "ingredient-data", "ingredient-except", "ingredient-instance-first", "ingredient-instance-tag", "ingredient-json", "ingredient-json-string", "ingredient-key", "ingredient-like", "ingredient-or", "ingredient-parse", "ingredient-read", "ingredient-sized-tag", "ingredient-stacks", "ingredient-strict", "ingredient-sugar"])],
-  ["Inventories", new Set(["inventory-check", "inventory-container", "inventory-count", "inventory-extract", "inventory-insert"])],
+  ["Inventories", new Set(["inventory-check", "inventory-container", "inventory-count", "inventory-extract", "inventory-insert", "inventory-local-clear-all", "inventory-local-clear-match", "inventory-local-contents", "inventory-local-count-all", "inventory-local-count-items", "inventory-local-dimensions", "inventory-local-find-first", "inventory-local-find-match", "inventory-local-find-missing", "inventory-local-insert-any", "inventory-local-limit", "inventory-local-mutable", "inventory-local-occupied", "inventory-local-occupied-match", "inventory-local-simulate-extract", "inventory-local-simulate-insert", "inventory-local-validate"])],
   ["Item events", new Set([
     "eat-apple", "first-left", "first-right",
     "cancel-an-item-toss", "deny-an-item-pickup", "handle-a-crafted-item", "handle-a-destroyed-item",
@@ -68,20 +72,25 @@ const serverGroups = [
     "receive-player-data", "before-explosion", "after-explosion",
     "on-level-load", "on-level-save", "on-level-tick", "on-level-unload", "on-server-unload",
   ])],
-  ["Level helpers", new Set(["level-barrel", "level-create-reason", "level-drop-at", "level-flash", "level-flash-player", "level-force-particles", "level-nearby", "level-particles", "level-players", "level-rocket", "level-spawn", "level-time-check"])],
+  ["Level helpers", new Set(["level-barrel", "level-create-reason", "level-drop-at", "level-flash", "level-flash-player", "level-force-particles", "level-game-counter", "level-nearby", "level-particles", "level-players", "level-rocket", "level-runtime-side", "level-spawn", "level-time-check"])],
   ["Math and positions", new Set(["math-angle", "math-block", "math-blockbox", "math-box", "math-direction-index", "math-direction-pitch", "math-direction-steps", "math-direction-yaw", "math-lerp", "math-limit", "math-matrix", "math-turn", "math-vectors"])],
   ["NBT", new Set(["nbt-compound", "nbt-convert", "nbt-decimals", "nbt-integers", "nbt-list"])],
   ["NeoForge events", new Set(["listen-to-a-neoforge-event"])],
+  ["Notifications", new Set(["text-notice-colors", "text-notice-duration", "text-notice-icon", "text-notice-message", "text-notice-shadow", "text-notice-title"])],
+  ["Platform", new Set(["util-client", "util-data-generation", "util-development", "util-game-version", "util-kube-version", "util-loader", "util-mod-check", "util-mod-id", "util-mod-info", "util-mod-list", "util-mod-name", "util-mod-version", "util-pack-mode", "util-platform", "util-thread", "util-version-number", "util-version-string"])],
   ["Player events", new Set([
     "logout", "stage-added", "stage-removed",
     "advancement", "inventory-open", "inventory-close", "chest-open", "chest-close", "login", "clone", "respawn", "inventory-slot", "player-tick", "decorate-chat", "chat",
   ])],
-  ["Player helpers", new Set(["player-advancement", "player-advancement-cycle", "player-attribute", "player-chest", "player-cmd", "player-cmd-silent", "player-cooldown", "player-cursor", "player-equipment", "player-exhaustion", "player-experience", "player-flight", "player-food", "player-give", "player-give-hand", "player-glide", "player-grid", "player-hands", "player-heal", "player-held", "player-inventory", "player-level", "player-levels", "player-listener", "player-meal", "player-menu", "player-menu-button", "player-menu-double-clicked", "player-menu-inventory", "player-menu-left-clicked", "player-menu-lookup", "player-menu-middle-clicked", "player-menu-ray", "player-menu-right-clicked", "player-menu-rows", "player-menu-shift-left-clicked", "player-menu-shift-right-clicked", "player-menu-size", "player-menu-slot", "player-menu-slots", "player-menu-swapped", "player-menu-thrown", "player-message", "player-mode", "player-operator", "player-permission", "player-profile", "player-ray", "player-self", "player-set-level", "player-set-points", "player-sight", "player-slot", "player-snapshot", "player-spawn", "player-spawn-check", "player-speed-read", "player-stage", "player-stat-add", "player-stats", "player-tell", "player-toast", "player-toast-data", "player-type", "player-update", "player-wear-equip", "player-wear-held", "player-xp", "player-xp-mix"])],
+  ["Player helpers", new Set(["player-advancement", "player-advancement-cycle", "player-attribute", "player-chest", "player-cmd", "player-cmd-silent", "player-cooldown", "player-counter-read", "player-cursor", "player-equipment", "player-exhaustion", "player-experience", "player-flight", "player-food", "player-give", "player-give-hand", "player-glide", "player-grid", "player-hands", "player-heal", "player-held", "player-inventory", "player-level", "player-levels", "player-listener", "player-meal", "player-menu", "player-message", "player-mode", "player-operator", "player-permission", "player-profile", "player-ray", "player-self", "player-set-level", "player-set-points", "player-sight", "player-slot", "player-snapshot", "player-spawn", "player-spawn-check", "player-speed-read", "player-stage", "player-stat-add", "player-stats", "player-tell", "player-toast", "player-toast-data", "player-type", "player-update", "player-wear-equip", "player-wear-held", "player-xp", "player-xp-mix"])],
+  ["Player menus", new Set(["player-menu-button", "player-menu-dismiss", "player-menu-double-clicked", "player-menu-inventory", "player-menu-left-clicked", "player-menu-lookup", "player-menu-middle-clicked", "player-menu-ray", "player-menu-right-clicked", "player-menu-rows", "player-menu-shift-left-clicked", "player-menu-shift-right-clicked", "player-menu-size", "player-menu-slot", "player-menu-slots", "player-menu-swapped", "player-menu-thrown"])],
   ["Player statistics", new Set(["stat-blocks", "stat-damage", "stat-items", "stat-jump", "stat-mobs", "stat-timers"])],
-  ["Recipe helpers", new Set(["recipe-changed", "recipe-constructor-fields", "recipe-ensure-id", "recipe-function", "recipe-functions", "recipe-get-group", "recipe-input-index", "recipe-inputs", "recipe-keys", "recipe-names", "recipe-namespace", "recipe-optional-fields", "recipe-original", "recipe-original-glass", "recipe-original-ingredients", "recipe-original-json", "recipe-original-result", "recipe-output-names", "recipe-outputs", "recipe-path", "recipe-primary", "recipe-roles", "recipe-schema-constructors", "recipe-schema-generated", "recipe-schema-inputs", "recipe-schema-key", "recipe-schema-optional", "recipe-schema-outputs", "recipe-schema-processors", "recipe-schema-required", "recipe-schema-visibility", "recipe-serializer", "recipe-stream", "recipe-summary", "recipe-type-key"])],
+  ["Recipe components", new Set(["recipe-part-allow-empty", "recipe-part-codec", "recipe-part-conditional", "recipe-part-conditional-flag", "recipe-part-double", "recipe-part-either-list", "recipe-part-empty", "recipe-part-float", "recipe-part-ignored", "recipe-part-int", "recipe-part-list", "recipe-part-list-type", "recipe-part-long", "recipe-part-map", "recipe-part-pattern", "recipe-part-self", "recipe-part-single", "recipe-part-type", "recipe-part-union"])],
+  ["Recipe helpers", new Set(["recipe-changed", "recipe-constructor-fields", "recipe-ensure-id", "recipe-function", "recipe-functions", "recipe-get-group", "recipe-input-index", "recipe-inputs", "recipe-keys", "recipe-names", "recipe-namespace", "recipe-optional-fields", "recipe-original", "recipe-original-glass", "recipe-original-ingredients", "recipe-original-json", "recipe-original-result", "recipe-output-names", "recipe-outputs", "recipe-path", "recipe-primary", "recipe-roles", "recipe-serializer", "recipe-stream", "recipe-summary", "recipe-type-key"])],
   ["Recipe registration", new Set([
     "override-a-special-recipe-flag", "register-a-recipe-mapping", "register-a-recipe-schema",
   ])],
+  ["Recipe schemas", new Set(["recipe-schema-constructors", "recipe-schema-generated", "recipe-schema-inputs", "recipe-schema-key", "recipe-schema-optional", "recipe-schema-outputs", "recipe-schema-processors", "recipe-schema-required", "recipe-schema-visibility", "recipe-shape-build-id", "recipe-shape-constructor", "recipe-shape-functions", "recipe-shape-included", "recipe-shape-key-excluded", "recipe-shape-key-role", "recipe-shape-key-write", "recipe-shape-op", "recipe-shape-override", "recipe-shape-two", "recipe-shape-type", "recipe-shape-unique", "recipe-shape-unique-id", "recipe-shape-unique-ids"])],
   ["Recipe viewer", new Set([
     "add-viewer-entry", "remove-viewer-entry", "remove-viewer-entry-completely", "group-viewer-entries", "viewer-information", "viewer-subtypes", "remove-viewer-category", "remove-viewer-recipes",
   ])],
@@ -89,7 +98,7 @@ const serverGroups = [
   ["Scheduling", new Set([
     "run-code-on-a-tick-interval", "schedule-a-repeating-server-callback", "schedule-a-server-callback",
   ])],
-  ["Server helpers", new Set(["server-advancement-children", "server-advancement-description", "server-advancement-display", "server-advancement-icon", "server-advancement-parent", "server-advancement-text", "server-advancement-title", "server-entities", "server-entity", "server-level", "server-players", "server-snapshots", "server-task-again", "server-task-cancel", "server-task-cancel-id", "server-task-delay", "server-task-repeat-ticks", "server-task-repeat-time", "server-task-ticks", "server-task-time"])],
+  ["Server helpers", new Set(["server-advancement-children", "server-advancement-description", "server-advancement-display", "server-advancement-icon", "server-advancement-parent", "server-advancement-text", "server-advancement-title", "server-dedicated", "server-entities", "server-entity", "server-level", "server-players", "server-snapshots", "server-task-again", "server-task-cancel", "server-task-cancel-id", "server-task-delay", "server-task-repeat-ticks", "server-task-repeat-time", "server-task-ticks", "server-task-time"])],
   ["Specialized recipes", new Set([
     "recipe-black-banner-duplicate",
     "recipe-black-bundle",
@@ -113,7 +122,9 @@ const serverGroups = [
     "modify-a-crafting-result", "customize-a-crafting-remainder", "set-a-recipe-field", "merge-recipe-json",
   ])],
   ["Strings", new Set(["string-case", "string-check", "string-event", "string-number"])],
+  ["Tag helpers", new Set(["tag-key-biome", "tag-key-block", "tag-key-entitytype", "tag-key-fluid", "tag-key-item", "tag-stream-byblock", "tag-stream-byblockstate", "tag-stream-byentity", "tag-stream-byentitytype", "tag-stream-byfluid", "tag-stream-byitem", "tag-stream-byitemstack"])],
   ["Text components", new Set(["text-bold", "text-clear-color", "text-click-copy", "text-click-file", "text-click-link", "text-click-page", "text-click-run", "text-click-suggest", "text-color", "text-color-map", "text-colors", "text-font", "text-hover", "text-icons-actions", "text-icons-arithmetic", "text-icons-boolean", "text-icons-components", "text-icons-space", "text-icons-status", "text-icons-types", "text-insertion", "text-italic", "text-iterate", "text-join", "text-literal", "text-lore", "text-obfuscated", "text-rgba", "text-special", "text-strikethrough", "text-structure", "text-tag", "text-translatable", "text-translate", "text-underlined", "text-warn"])],
+  ["Tool materials", new Set(["util-material-drops", "util-material-durability", "util-material-enchantability", "util-material-repair", "util-material-set-drops", "util-material-set-durability", "util-material-set-enchantability", "util-material-set-repair", "util-material-set-speed", "util-material-speed", "util-tier-drops", "util-tier-durability", "util-tier-enchantability", "util-tier-repair", "util-tier-set-drops", "util-tier-set-durability", "util-tier-set-enchantability", "util-tier-set-repair", "util-tier-set-speed", "util-tier-speed"])],
   ["Utilities", new Set(["util-async", "util-count", "util-expire", "util-finish", "util-lazy", "util-list", "util-random", "util-regex", "util-registry", "util-reset", "util-stat", "util-tab", "util-time", "util-uuid"])],
   ["World blocks", new Set(["world-barrel", "world-center", "world-create", "world-dimension", "world-drops", "world-entity-data", "world-filter", "world-light", "world-neighbors", "world-offset", "world-players", "world-replace", "world-slots", "world-state", "world-states"])],
 ];

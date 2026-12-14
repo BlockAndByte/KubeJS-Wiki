@@ -1,0 +1,17 @@
+---
+layout: wiki
+title: "Validate an identifier"
+section: Server scripts
+---
+
+**Folder** [`kubejs/server_scripts/`](index.md)
+
+```javascript
+ServerEvents.loaded(event => {
+  console.info('util-id-valid ' + (ID.isValidKey('minecraft:diamond_hoe') + ' / ' + ID.isValidKey('not valid')))
+})
+```
+
+## What it does
+
+The diamond hoe ID passes validation and the text with a space fails.
