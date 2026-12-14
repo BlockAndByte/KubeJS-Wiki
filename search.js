@@ -131,7 +131,8 @@ const serverGroups = [
 const startupGroups = [
   ["Attributes", /^(attribute-|register-a-player-attribute$)/],
   ["Block entities", /^(add-a-block-entity-|register-block-entity$)/],
-  ["Block entity storage", /^block-hook-(energy|storage|tank)-/],
+  ["Block entity callbacks", /^block-hook-storage-data-/],
+  ["Block entity storage", /^block-hook-(energy|storage|tank)-(?!data-)/],
   ["Block interactions", /^block-hook-(?!(energy|storage|tank)-)/],
   ["Block modifications", /^block-modify-/],
   ["Block registration", /^block-(?!renderer-event$|crop-(?!sound$)|type-|hook-|modify-)|^register-a-light-emitting-block$/],

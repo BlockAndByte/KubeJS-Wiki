@@ -1,0 +1,28 @@
+---
+layout: wiki
+title: "Check an unregistered block event"
+section: Startup scripts
+---
+
+**Folder** [`kubejs/startup_scripts/`](index.md)
+
+Restart Minecraft after saving the script. In a test world, place a fresh block in an empty space with `/setblock ~ ~ ~1 kubejs:block_hook_storage_data_unknown`. Right-click it while holding stone and check the server log.
+
+```javascript
+StartupEvents.registry('block', event => {
+  event.create('kubejs:block_hook_storage_data_unknown')
+    .blockEntity(info => {
+      info.eventHandler(11, (entity, value) => entity.data.putInt('visits', value))
+    })
+    .rightClick(ctx => {
+      const be = ctx.getBlock().getEntity()
+      const result = String(be.triggerEvent(12, 7) + ' / ' + be.data.getIntOr('visits', 0))
+      be.data.putString('last_check', result)
+      console.info(result)
+    })
+})
+```
+
+## What it does
+
+Registers handler `11` and triggers `12`. The log shows `false / 0` because no handler ran and the read used its fallback value.
