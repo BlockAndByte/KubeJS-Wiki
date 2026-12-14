@@ -1,0 +1,25 @@
+---
+layout: wiki
+title: "Format elapsed milliseconds"
+section: Server scripts
+---
+
+**Folder** [`kubejs/server_scripts/`](index.md)
+
+Start the server or reopen the world and read the server log.
+
+```javascript
+ServerEvents.loaded(event => {
+  var Time = Java.loadClass('dev.latvian.mods.kubejs.util.TimeJS')
+  console.info('Format elapsed milliseconds (format short) = ' + (Time.msToString(500)))
+})
+
+ServerEvents.loaded(event => {
+  var Time = Java.loadClass('dev.latvian.mods.kubejs.util.TimeJS')
+  console.info('Format elapsed milliseconds (format long) = ' + (Time.msToString(1500)))
+})
+```
+
+## What it does
+
+The formatter prints `500 ms` for 500 milliseconds and `1.500 s` for 1,500 milliseconds.

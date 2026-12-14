@@ -1,0 +1,31 @@
+---
+layout: wiki
+title: "Check the solid rendering flag"
+section: Server scripts
+---
+
+**Folder** [`kubejs/server_scripts/`](index.md)
+
+Start the server or reopen the world and read the server log. This reads the default block state without placing a block.
+
+```javascript
+ServerEvents.loaded(event => {
+  var state = Block.getBlock('minecraft:stone').defaultBlockState()
+  console.info('Check the solid rendering flag = ' + (state.isSolidRender()))
+})
+```
+
+## What it does
+
+The stone state reports `true` for solid rendering. This is the server’s flag, not a visual inspection. The last four rows are separate custom block examples. The script uses a vanilla block.
+
+| Default state | Result |
+| --- | --- |
+| Stone | `true` |
+| Glass | `false` |
+| Glowstone | `true` |
+| Air | `false` |
+| Custom cutout | `false` |
+| Custom translucent | `false` |
+| Custom `opaque(false)` | `true` |
+| Custom half-height box | `false` |

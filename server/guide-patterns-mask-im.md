@@ -1,0 +1,38 @@
+---
+layout: wiki
+title: "Read regular expression flag masks"
+section: Server scripts
+---
+
+**Folder** [`kubejs/server_scripts/`](index.md)
+
+Start the server or reopen the world and read the server log.
+
+```javascript
+ServerEvents.loaded(event => {
+  var Rx = Java.loadClass('dev.latvian.mods.kubejs.util.RegExpKJS')
+  console.info('Read regular expression flag masks = ' + (Rx.getFlags('im')))
+})
+```
+
+## What it does
+
+The combined mask for `im` is 10. Repeating `i` keeps its value at 2.
+
+| Input | Result |
+| --- | --- |
+| `i` | `2` |
+| `m` | `8` |
+| `s` | `32` |
+| `u` | `64` |
+| `d` | `1` |
+| `x` | `4` |
+| `g` | `0` |
+| `z` | `0` |
+| `im` | `10` |
+| `is` | `34` |
+| `ii` | `2` |
+| `ims` | `42` |
+| `ix` | `6` |
+| `iu` | `66` |
+| `ms` | `40` |

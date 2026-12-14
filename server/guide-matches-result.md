@@ -1,0 +1,48 @@
+---
+layout: wiki
+title: "Check whether a recipe produces an item"
+section: Server scripts
+---
+
+**Folder** [`kubejs/server_scripts/`](index.md)
+
+Start the server or reopen the world and read the server log. The example assumes the vanilla recipe is present. The example assumes the vanilla recipe is present.
+
+```javascript
+ServerEvents.recipes(event => {
+  var recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
+  var Match = Java.loadClass('dev.latvian.mods.kubejs.recipe.filter.RecipeMatchContext$Impl')
+  var context = new Match(recipe)
+  console.info('Check whether a recipe produces an item (result) = ' + (recipe.hasOutput(context, 'minecraft:glass')))
+})
+
+ServerEvents.recipes(event => {
+  var recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
+  var Match = Java.loadClass('dev.latvian.mods.kubejs.recipe.filter.RecipeMatchContext$Impl')
+  var context = new Match(recipe)
+  console.info('Check whether a recipe produces an item (sand) = ' + (recipe.hasOutput(context, 'minecraft:sand')))
+})
+```
+
+## What it does
+
+Creates a match context for the glass recipe. Glass matches as the result and sand does not. The table shows the same check with other vanilla recipes.
+
+| Recipe | Item checked | Match |
+| --- | --- | --- |
+| Diamond pickaxe | diamond pickaxe | true |
+| Diamond pickaxe | dirt | false |
+| Diamond chestplate | diamond chestplate | true |
+| Diamond chestplate | dirt | false |
+| Diamond hoe | diamond hoe | true |
+| Diamond hoe | dirt | false |
+| Bread | bread | true |
+| Bread | dirt | false |
+| Crafting table | crafting table | true |
+| Crafting table | dirt | false |
+| Torch | torch | true |
+| Torch | dirt | false |
+| Iron block | iron block | true |
+| Iron block | dirt | false |
+| Bowl | bowl | true |
+| Bowl | dirt | false |

@@ -1,0 +1,38 @@
+---
+layout: wiki
+title: "Quote strings for text NBT"
+section: Server scripts
+---
+
+**Folder** [`kubejs/server_scripts/`](index.md)
+
+Start the server or reopen the world and read the server log.
+
+```javascript
+ServerEvents.loaded(event => {
+  var NBTTools = Java.loadClass('dev.latvian.mods.kubejs.util.NBTUtils')
+  var Builder = Java.loadClass('java.lang.StringBuilder')
+  var builder = new Builder()
+  NBTTools.quoteAndEscape(builder, "minecraft:diamond_hoe")
+  console.info('Quote strings for text NBT = ' + (builder.toString()))
+})
+```
+
+## What it does
+
+The helper appends quoted text to a string builder. Each of these inputs was surrounded with single quotes. This example does not cover embedded quotes.
+
+| Input | Quoted text |
+| --- | --- |
+| `"apple"` | `'apple'` |
+| `"golden apple"` | `'golden apple'` |
+| `"minecraft:diamond_hoe"` | `'minecraft:diamond_hoe'` |
+| `""` | `''` |
+| `"17"` | `'17'` |
+| `"café"` | `'café'` |
+| `"{test:1}"` | `'{test:1}'` |
+| `"a/b"` | `'a/b'` |
+| `"one,two"` | `'one,two'` |
+| `"[1,2]"` | `'[1,2]'` |
+| `"true"` | `'true'` |
+| `"one-two"` | `'one-two'` |

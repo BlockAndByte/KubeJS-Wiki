@@ -1,0 +1,48 @@
+---
+layout: wiki
+title: "Check whether a recipe uses an ingredient"
+section: Server scripts
+---
+
+**Folder** [`kubejs/server_scripts/`](index.md)
+
+Start the server or reopen the world and read the server log. The example assumes the vanilla recipe is present. The example assumes the vanilla recipe is present.
+
+```javascript
+ServerEvents.recipes(event => {
+  var recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
+  var Match = Java.loadClass('dev.latvian.mods.kubejs.recipe.filter.RecipeMatchContext$Impl')
+  var context = new Match(recipe)
+  console.info('Check whether a recipe uses an ingredient (input) = ' + (recipe.hasInput(context, 'minecraft:sand')))
+})
+
+ServerEvents.recipes(event => {
+  var recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
+  var Match = Java.loadClass('dev.latvian.mods.kubejs.recipe.filter.RecipeMatchContext$Impl')
+  var context = new Match(recipe)
+  console.info('Check whether a recipe uses an ingredient (wrong) = ' + (recipe.hasInput(context, 'minecraft:glass')))
+})
+```
+
+## What it does
+
+Creates a match context for the glass recipe. Sand matches as an input and glass does not. The table shows the same check with other vanilla recipes.
+
+| Recipe | Item checked | Match |
+| --- | --- | --- |
+| Diamond pickaxe | diamond | true |
+| Diamond pickaxe | stick | true |
+| Diamond chestplate | diamond | true |
+| Diamond chestplate | stick | false |
+| Diamond hoe | stick | true |
+| Diamond hoe | diamond | true |
+| Bread | wheat | true |
+| Bread | sugar | false |
+| Crafting table | oak planks | true |
+| Crafting table | spruce planks | true |
+| Torch | coal | true |
+| Torch | stick | true |
+| Iron block | iron ingot | true |
+| Iron block | gold ingot | false |
+| Bowl | oak planks | true |
+| Bowl | spruce planks | true |
