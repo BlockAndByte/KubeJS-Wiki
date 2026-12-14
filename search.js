@@ -43,7 +43,7 @@ const serverGroups = [
     "change-incoming-entity-damage", "handle-an-entity-death", "handle-an-entity-spawn",
     "handle-entity-damage", "handle-entity-drops",
   ])],
-  ["Entity helpers", new Set(["entity-create", "entity-distance", "entity-effect-active", "entity-effect-amplifier", "entity-effect-applicable", "entity-effect-clear", "entity-effect-list", "entity-effect-map", "entity-effect-simple", "entity-effect-timed", "entity-effect-visible", "entity-gear", "entity-health-limit", "entity-motion", "entity-name", "entity-nbt", "entity-offhand-swing", "entity-persistent", "entity-position", "entity-rotate", "entity-script-type", "entity-speed-add", "entity-speed-base", "entity-speed-scale", "entity-speed-total", "entity-swing", "entity-team", "entity-teleport", "entity-teleport-level", "entity-types", "entity-undead"])],
+  ["Entity helpers", new Set(["entity-create", "entity-distance", "entity-drop-countdown", "entity-drop-delay", "entity-drop-instant", "entity-drop-keep", "entity-drop-life", "entity-drop-never", "entity-drop-remaining", "entity-effect-active", "entity-effect-amplifier", "entity-effect-applicable", "entity-effect-clear", "entity-effect-list", "entity-effect-map", "entity-effect-simple", "entity-effect-timed", "entity-effect-visible", "entity-gear", "entity-health-limit", "entity-motion", "entity-name", "entity-nbt", "entity-offhand-swing", "entity-persistent", "entity-position", "entity-rotate", "entity-script-type", "entity-speed-add", "entity-speed-base", "entity-speed-scale", "entity-speed-total", "entity-swing", "entity-team", "entity-teleport", "entity-teleport-level", "entity-types", "entity-undead"])],
   ["Filter recipes", new Set(["filter-recipes-by-type", "filter-recipes-by-input", "filter-recipes-by-output",
     "filter-recipe-ids-by-pattern", "match-any-recipe-filter", "exclude-recipe-matches"])],
   ["Find recipes and helpers", new Set([
@@ -69,7 +69,7 @@ const serverGroups = [
     "on-level-load", "on-level-save", "on-level-tick", "on-level-unload", "on-server-unload",
   ])],
   ["Level helpers", new Set(["level-barrel", "level-create-reason", "level-drop-at", "level-flash", "level-flash-player", "level-force-particles", "level-nearby", "level-particles", "level-players", "level-rocket", "level-spawn", "level-time-check"])],
-  ["Math and positions", new Set(["math-angle", "math-block", "math-blockbox", "math-box", "math-lerp", "math-limit", "math-matrix", "math-turn", "math-vectors"])],
+  ["Math and positions", new Set(["math-angle", "math-block", "math-blockbox", "math-box", "math-direction-index", "math-direction-pitch", "math-direction-steps", "math-direction-yaw", "math-lerp", "math-limit", "math-matrix", "math-turn", "math-vectors"])],
   ["NBT", new Set(["nbt-compound", "nbt-convert", "nbt-decimals", "nbt-integers", "nbt-list"])],
   ["NeoForge events", new Set(["listen-to-a-neoforge-event"])],
   ["Player events", new Set([
@@ -113,19 +113,22 @@ const serverGroups = [
     "modify-a-crafting-result", "customize-a-crafting-remainder", "set-a-recipe-field", "merge-recipe-json",
   ])],
   ["Strings", new Set(["string-case", "string-check", "string-event", "string-number"])],
-  ["Text components", new Set(["text-bold", "text-clear-color", "text-click-copy", "text-click-file", "text-click-link", "text-click-page", "text-click-run", "text-click-suggest", "text-color", "text-color-map", "text-colors", "text-font", "text-hover", "text-insertion", "text-italic", "text-iterate", "text-join", "text-literal", "text-lore", "text-obfuscated", "text-rgba", "text-special", "text-strikethrough", "text-structure", "text-tag", "text-translatable", "text-translate", "text-underlined", "text-warn"])],
+  ["Text components", new Set(["text-bold", "text-clear-color", "text-click-copy", "text-click-file", "text-click-link", "text-click-page", "text-click-run", "text-click-suggest", "text-color", "text-color-map", "text-colors", "text-font", "text-hover", "text-icons-actions", "text-icons-arithmetic", "text-icons-boolean", "text-icons-components", "text-icons-space", "text-icons-status", "text-icons-types", "text-insertion", "text-italic", "text-iterate", "text-join", "text-literal", "text-lore", "text-obfuscated", "text-rgba", "text-special", "text-strikethrough", "text-structure", "text-tag", "text-translatable", "text-translate", "text-underlined", "text-warn"])],
   ["Utilities", new Set(["util-async", "util-count", "util-expire", "util-finish", "util-lazy", "util-list", "util-random", "util-regex", "util-registry", "util-reset", "util-stat", "util-tab", "util-time", "util-uuid"])],
   ["World blocks", new Set(["world-barrel", "world-center", "world-create", "world-dimension", "world-drops", "world-entity-data", "world-filter", "world-light", "world-neighbors", "world-offset", "world-players", "world-replace", "world-slots", "world-state", "world-states"])],
 ];
 const startupGroups = [
   ["Attributes", /^(attribute-|register-a-player-attribute$)/],
   ["Block entities", /^(add-a-block-entity-|register-block-entity$)/],
-  ["Block registration", /^block-(?!renderer-event$|crop-(?!sound$)|type-)|^register-a-light-emitting-block$/],
+  ["Block interactions", /^block-hook-/],
+  ["Block modifications", /^block-modify-/],
+  ["Block registration", /^block-(?!renderer-event$|crop-(?!sound$)|type-|hook-|modify-)|^register-a-light-emitting-block$/],
   ["Block types", /^block-type-/],
   ["Crops", /^block-crop-(?!sound$)/],
   ["Effects and potions", /^(mob-effect-|potion-|register-a-(mob-effect|potion)$)/],
   ["Fluid registration", /^fluid-/],
-  ["Item registration", /^(item-|add-item$|tool-|register-a-tool-tier$)/],
+  ["Item modifications", /^item-modify-/],
+  ["Item registration", /^(item-(?!modify-)|add-item$|tool-|register-a-tool-tier$)/],
   ["Smithing templates", /^template-/],
   ["Villagers and job sites", /^(villager-profession-|point-of-interest-type-)/],
 ].map(([label, pattern]) => [label, { has: slug => pattern.test(slug) }]);
