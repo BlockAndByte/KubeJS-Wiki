@@ -8,10 +8,8 @@ section: Server scripts
 
 ```javascript
 ServerEvents.loaded(event => {
-  const clock = event.server.getScheduledEvents()
-  const start = clock.currentTick
   const pending = event.server.scheduleInTicks(2, task => {
-    console.info('server-task-again ' + (task.timer + ' / ' + (clock.currentTick - start)))
+    console.info('server-task-again ' + (task.timer + ' / ' + task.ofTicks))
   })
   pending.reschedule()
 })
@@ -19,4 +17,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Recalculates the deadline of a pending task while keeping its two-tick timer. The callback observed a scheduler counter change of three during server startup.
+Recalculates the deadline of a pending task while keeping its two-tick timer. The callback reports `2 / true`, confirming the stored delay and tick mode.

@@ -68,7 +68,7 @@ const serverGroups = [
     "receive-player-data", "before-explosion", "after-explosion",
     "on-level-load", "on-level-save", "on-level-tick", "on-level-unload", "on-server-unload",
   ])],
-  ["Level helpers", new Set(["level-barrel"])],
+  ["Level helpers", new Set(["level-barrel", "level-create-reason", "level-drop-at", "level-flash", "level-flash-player", "level-force-particles", "level-nearby", "level-particles", "level-players", "level-rocket", "level-spawn", "level-time-check"])],
   ["Math and positions", new Set(["math-angle", "math-block", "math-blockbox", "math-box", "math-lerp", "math-limit", "math-matrix", "math-turn", "math-vectors"])],
   ["NBT", new Set(["nbt-compound", "nbt-convert", "nbt-decimals", "nbt-integers", "nbt-list"])],
   ["NeoForge events", new Set(["listen-to-a-neoforge-event"])],
@@ -85,11 +85,11 @@ const serverGroups = [
   ["Recipe viewer", new Set([
     "add-viewer-entry", "remove-viewer-entry", "remove-viewer-entry-completely", "group-viewer-entries", "viewer-information", "viewer-subtypes", "remove-viewer-category", "remove-viewer-recipes",
   ])],
-  ["Registries", new Set(["reg-access", "reg-entry", "reg-holders", "reg-key", "reg-random", "reg-sample", "reg-size", "reg-tag", "reg-values"])],
+  ["Registries", new Set(["reg-access", "reg-entry", "reg-holders", "reg-key", "reg-painting-asset", "reg-painting-author", "reg-painting-size", "reg-painting-title", "reg-random", "reg-sample", "reg-size", "reg-song-description", "reg-song-duration", "reg-song-signal", "reg-song-sound", "reg-tag", "reg-values"])],
   ["Scheduling", new Set([
     "run-code-on-a-tick-interval", "schedule-a-repeating-server-callback", "schedule-a-server-callback",
   ])],
-  ["Server helpers", new Set(["server-advancement-children", "server-advancement-description", "server-advancement-display", "server-advancement-icon", "server-advancement-parent", "server-advancement-text", "server-advancement-title", "server-entities", "server-entity", "server-level", "server-players", "server-snapshots", "server-task-again", "server-task-delay", "server-task-repeat-ticks", "server-task-repeat-time", "server-task-ticks", "server-task-time"])],
+  ["Server helpers", new Set(["server-advancement-children", "server-advancement-description", "server-advancement-display", "server-advancement-icon", "server-advancement-parent", "server-advancement-text", "server-advancement-title", "server-entities", "server-entity", "server-level", "server-players", "server-snapshots", "server-task-again", "server-task-cancel", "server-task-cancel-id", "server-task-delay", "server-task-repeat-ticks", "server-task-repeat-time", "server-task-ticks", "server-task-time"])],
   ["Specialized recipes", new Set([
     "recipe-black-banner-duplicate",
     "recipe-black-bundle",

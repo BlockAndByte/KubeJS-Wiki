@@ -1,0 +1,23 @@
+---
+layout: wiki
+title: "Read the placement direction"
+section: Startup scripts
+---
+
+**Folder** [`kubejs/startup_scripts/`](index.md)
+
+Restart Minecraft after saving the script.
+
+```javascript
+StartupEvents.registry('block', event => {
+  const P = Java.loadClass('net.minecraft.world.level.block.state.properties.BlockStateProperties')
+  event.create('kubejs:block_hook_direction').property(P.LIT).defaultState(ctx => ctx.set(P.LIT, false))
+    .placementState(ctx => {
+      if (ctx.getHorizontalDirection().name() === 'SOUTH') ctx.set(P.LIT, true)
+    })
+})
+```
+
+## What it does
+
+The test player faced south. The placement callback changed `lit` from `false` to `true`. This example checks the state property only.
