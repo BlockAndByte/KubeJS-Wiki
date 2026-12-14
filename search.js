@@ -54,6 +54,7 @@ const serverGroups = [
     "look-up-recipe-helper", "use-namespaced-recipe-helper",
   ])],
   ["Fluid stacks", new Set(["fluid-amounts", "fluid-copy", "fluid-data", "fluid-filter", "fluid-holder", "fluid-registry", "fluid-sized", "fluid-test", "fluid-types"])],
+  ["Food builders", new Set(["food-read-apple", "food-read-bowl", "food-read-fast", "food-read-seconds", "food-traits-amplifier", "food-traits-chorus", "food-traits-count", "food-traits-duration", "food-traits-empty", "food-traits-gold", "food-traits-honey", "food-traits-kelp", "food-traits-milk", "food-traits-potato", "food-traits-probability", "food-traits-remaining", "food-traits-remove", "food-traits-reset", "food-traits-speed", "food-traits-stew"])],
   ["Fuel and composting", new Set([
     "remove-a-compostable-item", "remove-a-furnace-fuel", "set-a-compostable-item", "set-a-furnace-fuel",
   ])],
