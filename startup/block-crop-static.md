@@ -1,0 +1,26 @@
+---
+layout: wiki
+title: "Keep a crop at its current age"
+section: Startup scripts
+---
+
+**Folder** [`kubejs/startup_scripts/`](index.md)
+
+Restart Minecraft after saving the script.
+
+```javascript
+StartupEvents.registry('block', event => {
+  event.create('kubejs:probe_static', 'crop')
+    .age(5)
+    .bonemeal(ctx => 0)
+    .growTick(ctx => 0)
+})
+```
+
+## What it does
+
+Returning zero from both callbacks left the crop at its starting age after either bone meal or a random tick. This held at ages 0, 2, 4 and 5.
+
+An immature crop still qualifies as a bone meal target. If you need to prevent targeting, setting the growth amount to zero is insufficient.
+
+[Compare growth at different ages](block-crop-growth.md)

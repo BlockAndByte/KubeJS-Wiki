@@ -1,0 +1,36 @@
+---
+layout: wiki
+title: "Set crop growth from bone meal and random ticks"
+section: Startup scripts
+---
+
+**Folder** [`kubejs/startup_scripts/`](index.md)
+
+Restart Minecraft after saving the script.
+
+```javascript
+StartupEvents.registry('block', event => {
+  event.create('kubejs:probe_growth', 'crop')
+    .age(5, builder => {
+      builder.shape(0, 0, 0, 0, 16, 4, 16)
+      builder.shape(2, 0, 0, 0, 16, 8, 16)
+    })
+    .bonemeal(ctx => 2)
+    .growTick(ctx => 100)
+})
+```
+
+## What it does
+
+This crop has six ages, from 0 to 5. Bone meal adds two stages until the crop reaches age 5. With `growTick(ctx => 100)`, a random tick advanced the crop by one stage in each immature case below. The two columns show separate actions starting at the same age.
+
+| Starting age | After bone meal | After one random tick |
+| --- | --- | --- |
+| 0 | 2 | 1 |
+| 2 | 4 | 3 |
+| 4 | 5 | 5 |
+| 5 | 5 | 5 |
+
+At age 5 the crop stops accepting bone meal. The outline reaches a quarter of a block at age 0 and half a block at age 2.
+
+[Keep a crop at its current age](block-crop-static.md)

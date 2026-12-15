@@ -18,3 +18,5 @@ ServerEvents.recipes(event => {
 ## What it does
 
 The glass recipe’s type is `minecraft:smelting`.
+
+The vanilla raw iron and raw copper smelting recipes also return `minecraft:smelting`. [Read their cooking time](guide-matches-time.md).

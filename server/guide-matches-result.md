@@ -6,7 +6,7 @@ section: Server scripts
 
 **Folder** [`kubejs/server_scripts/`](index.md)
 
-Start the server or reopen the world and read the server log. The example assumes the vanilla recipe is present. The example assumes the vanilla recipe is present.
+Start the server or reopen the world and read the server log. The example assumes the vanilla recipe is present.
 
 ```javascript
 ServerEvents.recipes(event => {
@@ -46,3 +46,18 @@ Creates a match context for the glass recipe. Glass matches as the result and sa
 | Iron block | dirt | false |
 | Bowl | bowl | true |
 | Bowl | dirt | false |
+
+## Compare vanilla outputs
+
+Use the recipe ID in `findRecipes`. The last two columns show what `hasOutput` returns for different items in the same recipe.
+
+| Recipe ID | Returns `true` | Returns `false` |
+| --- | --- | --- |
+| `minecraft:chest` | `minecraft:chest` | `minecraft:barrel` |
+| `minecraft:furnace` | `minecraft:furnace` | `minecraft:dispenser` |
+| `minecraft:oak_planks` | `minecraft:oak_planks` | `minecraft:birch_planks` |
+| `minecraft:stick` | `minecraft:stick` | `minecraft:cobblestone` |
+| `minecraft:copper_ingot_from_smelting_raw_copper` | `minecraft:copper_ingot` | `minecraft:copper_nugget` |
+| `minecraft:iron_ingot_from_smelting_raw_iron` | `minecraft:iron_ingot` | `minecraft:iron_nugget` |
+
+[Check which ingredients these recipes accept](guide-matches-input.md)

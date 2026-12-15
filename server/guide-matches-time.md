@@ -6,7 +6,7 @@ section: Server scripts
 
 **Folder** [`kubejs/server_scripts/`](index.md)
 
-Start the server or reopen the world and read the server log. The example assumes the vanilla recipe is present. The example assumes the vanilla recipe is present. The example assumes the vanilla recipe is present.
+Start the server or reopen the world and read the server log. The example assumes the vanilla recipe is present.
 
 ```javascript
 ServerEvents.recipes(event => {
@@ -28,3 +28,5 @@ ServerEvents.recipes(event => {
 ## What it does
 
 Both tick getters return 200. The duration also exposes a nonempty list of units.
+
+The vanilla recipes for smelting raw iron and raw copper also take 200 ticks each. [Check the recipe type](guide-matches-type.md) before looking for a cooking time.
