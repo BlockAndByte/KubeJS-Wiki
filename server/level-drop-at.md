@@ -25,3 +25,5 @@ BlockEvents.rightClicked('minecraft:mossy_stone_bricks', event => {
 ## What it does
 
 The vector is relative to the player. The test found a diamond hoe item entity one block above the player’s position.
+
+Pass an offset from the entity. For example, `(1, 0.5, -1)` placed the item one block east, half a block up and one block north of a pig. Passing an empty stack returned `null`.

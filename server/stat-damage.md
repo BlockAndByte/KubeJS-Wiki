@@ -34,3 +34,5 @@ BlockEvents.rightClicked('minecraft:emerald_block', event => {
 ## What it does
 
 Prints damage dealt, taken, absorbed and resisted, then deaths. A new player had zero in each counter.
+
+The additional getters `getDamageDealt_absorbed()`, `getDamageDealt_resisted()` and `getDamageBlocked_by_shield()` read separate counters for absorbed outgoing damage, resisted outgoing damage and damage blocked by a shield.

@@ -33,3 +33,5 @@ BlockEvents.rightClicked('minecraft:emerald_block', event => {
 ## What it does
 
 Checks the player, living, fake, server-side, client-side and mining flags in order. The isolated server used a fake player, so the third flag was true.
+
+`isMiningBlock()` returned `false` while idle, `true` after mining started and `false` after the player aborted. The target block remained in place.

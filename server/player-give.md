@@ -23,3 +23,5 @@ BlockEvents.rightClicked('minecraft:diamond_block', event => {
 ## What it does
 
 Starts only when the player inventory is empty. It adds a diamond hoe and checks the resulting count. The test player received one hoe.
+
+With two sticks selected, `give` put three apples in a separate slot. Keep a reference to the stack you pass in and check its remaining count. When only two apples fit, three of the original five stayed in that stack. A full inventory left the supplied diamond hoe untouched.

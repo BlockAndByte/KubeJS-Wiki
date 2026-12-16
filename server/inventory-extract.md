@@ -46,6 +46,8 @@ BlockEvents.rightClicked('minecraft:barrel', event => {
 
 Starts with an empty barrel and inserts three sticks. Simulating extraction returns one stick but leaves three. The actual extraction leaves two, which the script removes at the end.
 
+Requesting 90 from a player slot containing 64 returned 64. Simulation preserved the stack, while committing emptied the slot. Extracting again returned an empty stack.
+
 ## Issues
 
 > Direct `setStackInSlot` calls threw an error on the tested barrel handler. Use `insertItem` and `extractItem` here.

@@ -45,6 +45,8 @@ BlockEvents.rightClicked('minecraft:barrel', event => {
 
 Right-click a spare empty barrel. The simulated insertion returned no remainder and left the barrel empty. The real insertion put three sticks in slot zero. The example removed them again.
 
+In a player slot holding 62 sticks, inserting five returned three. Simulation left 62 in place and committing filled the stack to 64. The same slot rejected apples and sticks carrying different custom data.
+
 ## Issues
 
 > Calling `clear` with a stick filter on this barrel handler attempted to access slot 27. Its last valid slot is 26. The example uses `extractItem` on slot zero instead.

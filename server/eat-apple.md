@@ -17,3 +17,5 @@ ItemEvents.foodEaten('minecraft:apple', event => {
 ## What it does
 
 Tags the player after eating an apple. The listener ran both for the last apple and for one from a stack of two. A carrot left the tag absent.
+
+Calling `player.foodEaten(stack, stack.get('minecraft:food'))` directly dispatched the matching apple callback once. Hunger and stack size stayed unchanged. A carrot did not trigger the apple handler.

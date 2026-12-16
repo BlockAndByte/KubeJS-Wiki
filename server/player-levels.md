@@ -24,3 +24,5 @@ BlockEvents.rightClicked('minecraft:bookshelf', event => {
 ## What it does
 
 Adds two levels. On the fresh test player the level rose from zero to two while `getXp()` still returned zero.
+
+Adding levels preserved both the six stored experience points and the fractional progress toward the next level. [Setting the level](player-set-level.md) cleared both.

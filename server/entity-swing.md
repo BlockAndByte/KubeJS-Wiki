@@ -21,3 +21,5 @@ ServerEvents.loaded(event => {
 ## What it does
 
 This example uses an unspawned chicken. The main-hand swing sets the entity’s swinging flag to `true`.
+
+On a player, `swing()` selected the main hand. Explicit `main_hand` and `off_hand` selected the corresponding arm when the player was idle.

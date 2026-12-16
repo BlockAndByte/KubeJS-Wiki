@@ -25,3 +25,5 @@ BlockEvents.rightClicked('minecraft:light_gray_concrete', event => {
 ## What it does
 
 Checks for a chicken along the player’s view direction within five blocks. A chicken two blocks ahead at eye height returned `true`. The check returned `false` without a target.
+
+The closest matching animal won even when the farther animal spawned first. A cow-only filter found a cow behind a stone wall. If the target must be visible, check `player.hasLineOfSight(target)` separately.

@@ -29,3 +29,5 @@ BlockEvents.rightClicked('minecraft:orange_concrete', event => {
 ## What it does
 
 Fills slots 0 through 2 in the first row. Both endpoints are included. Slot 3 stayed empty.
+
+`menu.slot(1, 1, 3, 2, callback)` visited slots 10, 11, 12, 19, 20 and 21 in that order. Reversing the corners visited no slots.

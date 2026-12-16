@@ -27,3 +27,5 @@ ServerEvents.loaded(event => {
 ## What it does
 
 This example uses a temporary nine-slot container. The insertion leaves no remainder and increases the diamond count to four.
+
+The player inventory overload visited slots in order. It filled a stack of 63 sticks, skipped apples, then placed the other four sticks in the first empty slot. A later stack of 60 stayed unchanged.

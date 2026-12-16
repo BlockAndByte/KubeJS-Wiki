@@ -30,3 +30,5 @@ BlockEvents.rightClicked('minecraft:red_concrete', event => {
 ## What it does
 
 Runs only in Survival. It switches the player to Creative, checks the result and restores Survival in `finally`. The test logged `true / SURVIVAL`.
+
+The Survival guard matters. Starting in Adventure, enabling Creative and then calling `setCreativeMode(false)` left the player in Survival.

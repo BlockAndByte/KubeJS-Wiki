@@ -28,3 +28,5 @@ BlockEvents.rightClicked('minecraft:purple_concrete', event => {
 ## What it does
 
 Skips players who already have the advancement. The test granted it, confirmed completion, revoked it and confirmed it was incomplete again.
+
+Granting the same completed advancement again fired no additional callback. Revoking it twice and granting it again fired one more callback. Granting and revoking a missing ID left the real advancement untouched.

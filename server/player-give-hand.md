@@ -23,3 +23,7 @@ BlockEvents.rightClicked('minecraft:iron_block', event => {
 ## What it does
 
 Puts a diamond hoe in the main hand when it is empty. The check reads the equipped item back.
+
+## Issues
+
+> Keep the empty-hand check. With two sticks selected, calling `giveInHand` with three apples left five sticks and consumed the apples. Use [`player.give`](player-give.md) when the hand might be occupied.

@@ -29,3 +29,5 @@ BlockEvents.rightClicked('minecraft:emerald_block', event => {
 ## What it does
 
 Saves the selected slot, selects the third hotbar slot and restores the saved index. The log reads 0, 2, 0 if the first slot was originally active.
+
+The hotbar uses indices 0 through 8. `setSelectedSlot(-1)` selected slot 0 and `setSelectedSlot(12)` selected slot 8.

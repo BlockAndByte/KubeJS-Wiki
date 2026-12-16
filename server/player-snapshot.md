@@ -36,3 +36,5 @@ Both `captureInventory(false)` and `captureInventory(true)` clear the player's n
 Passing `true` also queues the original items for restoration. Editing the returned stack did not alter the queued copy.
 
 In the tested logout event, KubeJS restored the queued stacks before `PlayerEvents.loggedOut` ran. It replaced the non-equipment inventory, cleared a slot that had been empty at capture time, kept armor equipped, and consumed the queue entry. The restoration function is internal. A script can use the returned container for manual restoration.
+
+With `captureInventory(false)`, the returned container had 36 slots. The selected hotbar index stayed at 8. Slot 8 and the final slot, 35, were cleared and could be restored manually. The offhand and cursor kept their items. No logout restoration was queued.

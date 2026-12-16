@@ -32,3 +32,5 @@ BlockEvents.rightClicked('minecraft:hay_block', event => {
 ## What it does
 
 Saves hunger and saturation, sets them to 10 and 1, then adds three food points with a saturation modifier of 0.5. The result was 13 food and 4 saturation. The script restores both starting values.
+
+`addFood` limited hunger to the range 0 through 20 and saturation to the resulting hunger level. The direct setters accepted values outside that range, including negative values.

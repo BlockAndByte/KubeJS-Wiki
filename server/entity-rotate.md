@@ -28,3 +28,5 @@ BlockEvents.rightClicked('minecraft:oak_log', event => {
 ## What it does
 
 Sets a chicken’s position from the log and rotates it to face west. Setting position and rotation together then changed the facing to north.
+
+On a server player, `setPositionAndRotation(x, y, z, yaw, pitch)` preserved fractional coordinates and negative angles. Read the angles through `player.yaw` and `player.pitch`.

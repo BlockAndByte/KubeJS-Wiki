@@ -28,3 +28,5 @@ BlockEvents.rightClicked('minecraft:ice', event => {
 ## What it does
 
 The hoe was ready before the call and on cooldown afterward. The server sent a cooldown packet for `minecraft:diamond_hoe` lasting 40 ticks.
+
+A new cooldown replaced the previous one. With two ticks remaining, setting a one-tick cooldown made the hoe available after the next tick. Apples remained usable throughout.

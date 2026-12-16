@@ -22,3 +22,5 @@ BlockEvents.rightClicked('minecraft:dried_kelp_block', event => {
 ## What it does
 
 Applies five exhaustion points. The test player still had 20 food immediately after the call. On the next food tick, saturation dropped from five to four and food stayed at 20.
+
+At exactly 4 exhaustion, a food tick left saturation at 2. Adding another 0.25 and ticking again reduced saturation to 1 while hunger stayed at 12.

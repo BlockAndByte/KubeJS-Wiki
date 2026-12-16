@@ -26,3 +26,5 @@ BlockEvents.rightClicked('minecraft:brown_concrete', event => {
 ## What it does
 
 Places a diamond hoe in the first menu slot. The server read back `minecraft:diamond_hoe` at index zero.
+
+The three-argument `openChestGUI` limits the chest to one through six rows. Requesting zero rows gave nine chest slots. Requesting eight gave 54. Both menus also included 36 player slots.

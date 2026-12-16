@@ -31,3 +31,9 @@ BlockEvents.rightClicked('minecraft:light_gray_wool', event => {
 ## What it does
 
 Adds two to the jump statistic, measures the increase and restores the saved count. The final comparison confirmed that the counter matched the starting value.
+
+Adding a negative amount can take the counter below zero. Adding five to 2,147,483,646 stopped at 2,147,483,647.
+
+## Issues
+
+> `PlayerStatsJS.wrapStat('minecraft:jump')` failed during lookup. Use the registered `Stats.JUMP` value as in the example.

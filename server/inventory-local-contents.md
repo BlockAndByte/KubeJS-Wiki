@@ -22,3 +22,5 @@ ServerEvents.loaded(event => {
 ## What it does
 
 This example uses a temporary nine-slot container. The returned list contains two stacks, one per occupied slot.
+
+On a player inventory, `getAllItems()` skipped empty slots. Clearing the returned list left the inventory alone, but changing a stack in that list changed the corresponding stack in the inventory. For a backup, save the slot index and a `stack.copy()` for each occupied slot.

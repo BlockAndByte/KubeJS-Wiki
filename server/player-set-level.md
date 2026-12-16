@@ -22,3 +22,5 @@ BlockEvents.rightClicked('minecraft:cyan_wool', event => {
 ## What it does
 
 Sets the player to level four. The point counter returned zero after the change.
+
+Setting level 3 cleared the accumulated points and partial progress. Setting a negative level returned the player to level 0.

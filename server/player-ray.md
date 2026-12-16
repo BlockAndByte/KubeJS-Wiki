@@ -28,3 +28,5 @@ BlockEvents.rightClicked('minecraft:emerald_block', event => {
 ## What it does
 
 Checks the default view trace, one limited to five blocks and one with its boolean argument disabled. The synthetic click did not aim the test player at the block, so all three traces returned `MISS`.
+
+With source water in front of stone, `rayTrace(5)` and `rayTrace(5, true)` hit the water. `rayTrace(5, false)` reached the stone. A ray too short to reach its target returned `MISS`.

@@ -24,3 +24,5 @@ BlockEvents.rightClicked('minecraft:lapis_block', event => {
 ## What it does
 
 Awards five experience points. A player starting at zero had five points and was still at level zero.
+
+From six points, `addXP(1)` reached level 1. `addXP(-1)` moved the player back to level 0 with six points.
