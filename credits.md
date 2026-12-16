@@ -15,4 +15,10 @@ This is an unofficial Minecraft resource. It is not approved by or associated wi
 
 ## Official wiki
 
+We used the official KubeJS wiki's code formatting guidelines as a reference for this site's examples.
+
 [Visit the official KubeJS wiki](https://kubejs.com/wiki).
+
+## Latvian Dev KubeJS wiki
+
+[Visit the Latvian Dev KubeJS wiki](https://wiki.latvian.dev/books/kubejs).

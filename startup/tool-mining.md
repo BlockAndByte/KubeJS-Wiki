@@ -19,3 +19,9 @@ StartupEvents.registry('item', event => {
 ## What it does
 
 The pickaxe reports a destroy speed of 7.5 against vanilla stone.
+
+`speed(value)` also sets the material's mining speed. A separate pickaxe configured with `speed(8.25)` reported a destroy speed of 8.25 against stone and the same attack speed as the default comparison pickaxe.
+
+## Issues
+
+> On KubeJS 26.1.2-8.0.8, setting `speedBaseline(-0.5)` did not change the attack-speed modifiers on either the tested pickaxe or sword. The reported attack speed also matched each unchanged comparison item.
