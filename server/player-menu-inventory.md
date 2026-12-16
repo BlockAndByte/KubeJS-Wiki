@@ -27,6 +27,17 @@ BlockEvents.rightClicked('minecraft:white_terracotta', event => {
 
 With a nine-slot container the server opened a menu with 45 slots, including 36 player slots. The explicit `(int)` constructor selects the container size overload.
 
+## Choose a menu size
+
+| Call | Result with an 18-slot container |
+| --- | --- |
+| `openInventoryGUI(inventory, title)` | Opened two rows with 54 total slots. |
+| `openInventoryGUI(inventory, title, 9)` | Inferred two rows and exposed container slot 17. |
+| `openInventoryGUI(inventory, title, 9, 2)` | Opened two rows with 54 total slots. |
+| `openInventoryGUI(inventory, title, 9, 1)` | Opened one row with 45 total slots. |
+
+Use a positive width and match the grid to the number of slots you intend to expose. With this container, a nine-by-three request was rejected and a width of zero raised an arithmetic error. The checks covered the server menu and slots.
+
 ## Issues
 
 > With a plain numeric constructor argument, Rhino tried to convert the number to an item stack. Use the explicit signature in the example.

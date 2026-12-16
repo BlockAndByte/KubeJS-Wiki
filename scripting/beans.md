@@ -71,6 +71,7 @@ Bean properties belong to particular Java objects. The table lists the pairs ver
 | Item | Item stack | `stack.mod` | `stack.getMod()` | The item's namespace |
 | Entity | Chicken | `entity.alive` | `entity.isAlive()` | Whether the entity is alive |
 | Entity | Chicken | `entity.health` | `entity.getHealth()` | Current health |
+| Entity | Chicken | `entity.health = 2` | `entity.setHealth(2)` | Sets current health. Both forms read back as 2. |
 | Entity | Chicken | `entity.id` | `entity.getId()` | The entity's numeric runtime ID |
 | Entity | Chicken | `entity.maxHealth` | `entity.getMaxHealth()` | Maximum health |
 | Entity | Chicken | `entity.pitch` | `entity.getPitch()` | Vertical rotation |

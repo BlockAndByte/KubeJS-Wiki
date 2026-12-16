@@ -4,12 +4,29 @@ title: "Script headers"
 section: Scripting basics
 ---
 
-This topic is awaiting a focused check for KubeJS 26.1.2-8.0.8. The current verified examples do not establish which loading headers this build accepts or how they interact.
+Script headers are special comments that control whether KubeJS loads a file and when it runs. Put them before the executable code so readers can find them immediately.
 
-## Organize the verified examples
+| Header | What it controls |
+| --- | --- |
+| `//priority: 10` | Higher priorities ran first. The tested files ran in order from 10 to 0 to −10. |
+| `//ignored: true` | KubeJS skips the file. Use `false` to enable it again. |
+| `//requires: minecraft` | Require a loaded mod. Repeat the header to require multiple mods. |
+| `//packmode: example` | Match the `packmode` value in `kubejs/config/common.json`. |
 
-Use the [script folder](../get-started/script-folders.md) specified by each article and follow its [reload or restart instructions](../get-started/reload.md). The [startup lifecycle example](../startup/run-a-startup-lifecycle-script.md) demonstrates an observed initialization order without relying on header directives.
+## Require multiple mods
 
-When editing a script that already contains machine-readable header comments, preserve their spelling and position. An explanatory comment added by this wiki is ordinary documentation and must not replace an existing directive.
+Save the script as `kubejs/server_scripts/header-example.js` and start the server or reopen the world.
 
-No header example is included here until its load conditions and execution order have been checked on the selected version.
+```javascript
+//requires: minecraft
+//requires: kubejs
+console.info('Both required mods are loaded.')
+```
+
+## What it does
+
+The server log shows the message when both required mods are loaded. A missing mod ID skipped the whole file and appeared in the log. A mismatched pack mode also skipped its file. The same script ran when the configuration matched.
+
+Use different priorities when execution order matters. The tested order does not establish a general rule for equal priorities.
+
+[Find script errors](../get-started/logs.md) or [choose a script folder](../get-started/script-folders.md).

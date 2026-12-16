@@ -34,7 +34,7 @@ On another login event for the same player, a true flag skips the reward and its
 
 `getBooleanOr('example_received_hoe', false)` supplies false when no boolean value is available for the key. `putBoolean('example_received_hoe', true)` records that this reward was granted.
 
-The focused check exercised a first login and a repeated login event for the same player. It did not test player death or a complete save-and-restart cycle. Those lifetimes need their own checks before using this as a permanent reward system.
+The focused check exercised a first login, a repeated login, and a login after saving and loading the player's data into a fresh player object. The last two logins skipped the reward. Player death and a full server restart remain separate cases.
 
 ## Related tasks
 

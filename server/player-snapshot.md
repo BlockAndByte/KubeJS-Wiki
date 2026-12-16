@@ -28,3 +28,11 @@ BlockEvents.rightClicked('minecraft:cyan_concrete', event => {
 ## What it does
 
 Runs with an empty inventory. It places a diamond hoe in slot zero, captures the non-equipment contents and confirms the inventory was cleared. It then takes the hoe out of the captured container and puts it back in slot zero.
+
+## Capture options
+
+Both `captureInventory(false)` and `captureInventory(true)` clear the player's non-equipment slots and return copies of their original contents. The checked slots kept their indices in the returned container. Equipped armor stayed in place.
+
+Passing `true` also queues the original items for restoration. Editing the returned stack did not alter the queued copy.
+
+In the tested logout event, KubeJS restored the queued stacks before `PlayerEvents.loggedOut` ran. It replaced the non-equipment inventory, cleared a slot that had been empty at capture time, kept armor equipped, and consumed the queue entry. The restoration function is internal. A script can use the returned container for manual restoration.
