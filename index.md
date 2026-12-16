@@ -12,6 +12,8 @@ Explore verified KubeJS scripts for Minecraft 26.1.2 on NeoForge. Choose a scrip
 
 [Get started with KubeJS](get-started/index.md) or [learn scripting basics](scripting/index.md). Follow one example at a time and check its result.
 
+This wiki is a reference for verified KubeJS capabilities, with working examples and supporting information. Some pages walk through a task, and the wiki's scope is reference material. If you prefer to learn KubeJS step by step, the many KubeJS tutorials on YouTube are a good place to start.
+
 ## Find a task
 
 ### [Register an item](startup/add-item.md)

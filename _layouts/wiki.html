@@ -40,13 +40,7 @@
     <nav id="rail" aria-label="Documentation">
       <a class="nav-root" href="{{ '/' | relative_url }}"{% if page.path == 'index.md' %} aria-current="page"{% endif %}>Wiki home</a>
       <div id="sidebar"></div>
-      <details{% if page.path == 'credits.md' or page.section == 'Credits' %} open{% endif %}>
-        <summary><a href="{{ '/credits/index.html' | relative_url }}">Credits</a></summary>
-        <div class="nav-children">
-          <a href="{{ '/credits.html' | relative_url }}"{% if page.path == 'credits.md' %} aria-current="page"{% endif %}>Minecraft asset credits</a>
-          <a href="{{ '/credits/official-wiki.html' | relative_url }}"{% if page.path == 'credits/official-wiki.md' %} aria-current="page"{% endif %}>Official wiki</a>
-        </div>
-      </details>
+      <a href="{{ '/credits.html' | relative_url }}"{% if page.path == 'credits.md' %} aria-current="page"{% endif %}>Credits</a>
     </nav>
     <main id="content">
       <div class="crumbs"><a href="{{ '/' | relative_url }}">KubeJS Wiki</a> /
@@ -57,7 +51,7 @@
         <h1>{% if page.path == 'index.md' %}Get started with KubeJS{% else %}{{ page.title | escape }}{% endif %}</h1>
         {{ content }}
       </article>
-      <footer>Block &amp; Byte · <a href="{{ '/credits.html' | relative_url }}">Minecraft asset credits</a> · <a href="https://github.com/{{ site.repository }}/blob/main/{{ page.path }}">View Markdown on GitHub ↗</a></footer>
+      <footer>Block &amp; Byte · <a href="{{ '/credits.html' | relative_url }}">Credits</a> · <a href="https://github.com/{{ site.repository }}/blob/main/{{ page.path }}">View Markdown on GitHub ↗</a></footer>
     </main>
     <aside id="page-details" hidden></aside>
   </div>
