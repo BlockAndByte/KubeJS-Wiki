@@ -7,10 +7,15 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const ops = Java.loadClass('net.minecraft.nbt.NbtOps').INSTANCE
-  const Reader = Java.loadClass('com.mojang.brigadier.StringReader')
-  console.info('stack-item-reader ' + (Item.read(ops, new Reader('minecraft:diamond_hoe')).getOrThrow().id))
+	// Load the NbtOps Java class.
+	const ops = Java.loadClass('net.minecraft.nbt.NbtOps').INSTANCE
+	// Load the StringReader Java class.
+	const Reader = Java.loadClass('com.mojang.brigadier.StringReader')
+	console.info(
+		'stack-item-reader ' + Item.read(ops, new Reader('minecraft:diamond_hoe')).getOrThrow().id
+	)
 })
 ```
 

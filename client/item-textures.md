@@ -7,15 +7,25 @@ section: Client scripts
 **Folder** [`kubejs/client_scripts/`](index.md)
 
 ```javascript
+// Handle ClientEvents.generateAssets with the callback below.
 ClientEvents.generateAssets('after_mods', event => {
-  event.defaultItemModel('example:gem')
-  event.defaultHandheldItemModel('example:wand')
-  const source = event.loadTexture('minecraft:item/diamond')
-  console.info('ASSET_SOURCE ' + source)
-  event.texture('example:item/gem', source.copy())
-  event.texture('example:item/wand', source.copy().resize(16, 16).tint('#66ffff'))
-  event.stencil('example:item/colored', 'minecraft:item/diamond', { '#ffffff': '#ff0000' })
-  console.info('ASSET_MASK ' + event.mask('example:item/masked', 'minecraft:item/diamond', 'minecraft:item/stick'))
+	// Default item model using the values below.
+	event.defaultItemModel('example:gem')
+	// Default handheld item model using the values below.
+	event.defaultHandheldItemModel('example:wand')
+	// Store the load texture result in source.
+	const source = event.loadTexture('minecraft:item/diamond')
+	console.info('ASSET_SOURCE ' + source)
+	// Texture using the values below.
+	event.texture('example:item/gem', source.copy())
+	// Texture using the values below.
+	event.texture('example:item/wand', source.copy().resize(16, 16).tint('#66ffff'))
+	// Stencil using the values below.
+	event.stencil('example:item/colored', 'minecraft:item/diamond', { '#ffffff': '#ff0000' })
+	console.info(
+		'ASSET_MASK ' +
+			event.mask('example:item/masked', 'minecraft:item/diamond', 'minecraft:item/stick')
+	)
 })
 ```
 

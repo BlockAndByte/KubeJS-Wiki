@@ -9,9 +9,11 @@ section: Server scripts
 Start the server or reopen the world and read the server log.
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  var obj = Fluid.water(500).getFluid()
-  console.info('Read tag keys for water = ' + (obj.getTagKeys().size() > 0))
+	// Store the fluid result in obj.
+	const obj = Fluid.water(500).getFluid()
+	console.info('Read tag keys for water = ' + (obj.getTagKeys().size() > 0))
 })
 ```
 

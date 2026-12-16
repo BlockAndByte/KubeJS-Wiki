@@ -7,8 +7,16 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Handle PlayerEvents.chestClosed with the callback below.
 PlayerEvents.chestClosed(event => {
-  console.info('chestClosed ' + event.player.getName().getString() + ' ' + (event.getBlock() ? event.getBlock().id : 'no block') + ' slots=' + event.getInventory().getContainerSize())
+	console.info(
+		'chestClosed ' +
+			event.player.getName().getString() +
+			' ' +
+			(event.getBlock() ? event.getBlock().id : 'no block') +
+			' slots=' +
+			event.getInventory().getContainerSize()
+	)
 })
 ```
 

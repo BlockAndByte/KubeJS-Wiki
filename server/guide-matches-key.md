@@ -9,14 +9,21 @@ section: Server scripts
 Start the server or reopen the world and read the server log. The example assumes the vanilla recipe is present.
 
 ```javascript
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-  var recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
-  console.info('Read a recipe value with a schema key (key) = ' + (recipe.getValue(recipe.getSchema().getKey('cookingtime'))))
+	// Find the minecraft:glass recipe.
+	const recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
+	console.info(
+		'Read a recipe value with a schema key (key) = ' +
+			recipe.getValue(recipe.getSchema().getKey('cookingtime'))
+	)
 })
 
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-  var recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
-  console.info('Read a recipe value with a schema key (raw) = ' + (recipe.get('cookingtime')))
+	// Find the minecraft:glass recipe.
+	const recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
+	console.info('Read a recipe value with a schema key (raw) = ' + recipe.get('cookingtime'))
 })
 ```
 

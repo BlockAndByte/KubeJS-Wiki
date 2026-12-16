@@ -9,8 +9,12 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('item', event => {
-  event.create('kubejs:tool_repair', 'hoe').modifyTier(tier => tier.setRepairItemsTag('minecraft:planks'))
+	// Register kubejs:tool_repair with the settings below.
+	event
+		.create('kubejs:tool_repair', 'hoe')
+		.modifyTier(tier => tier.setRepairItemsTag('minecraft:planks'))
 })
 ```
 

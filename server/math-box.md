@@ -7,11 +7,15 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const a = AABB.of(0, 0, 0, 2, 3, 4)
-  const b = AABB.ofSize(2, 3, 4)
-  const c = AABB.ofSize(KMath.v3(10, 10, 10), 2, 3, 4)
-  console.info('math-box ' + (a + ' ' + b + ' ' + c))
+	// Store the of result in a.
+	const a = AABB.of(0, 0, 0, 2, 3, 4)
+	// Store the of size result in b.
+	const b = AABB.ofSize(2, 3, 4)
+	// Store the v3 result in c.
+	const c = AABB.ofSize(KMath.v3(10, 10, 10), 2, 3, 4)
+	console.info('math-box ' + (a + ' ' + b + ' ' + c))
 })
 ```
 

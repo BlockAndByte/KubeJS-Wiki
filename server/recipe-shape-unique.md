@@ -7,10 +7,20 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-  const recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
-  const source = recipe.getSchema()
-  console.info('recipe-shape-unique ' + (source.uniqueIds().toArray().map(k => k.name).join(', ')))
+	// Find the minecraft:glass recipe.
+	const recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
+	// Store the schema result in source.
+	const source = recipe.getSchema()
+	console.info(
+		'recipe-shape-unique ' +
+			source
+				.uniqueIds()
+				.toArray()
+				.map(k => k.name)
+				.join(', ')
+	)
 })
 ```
 

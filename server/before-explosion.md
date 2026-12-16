@@ -7,8 +7,10 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Handle LevelEvents.beforeExplosion with the callback below.
 LevelEvents.beforeExplosion('minecraft:overworld', event => {
-    event.level.server.persistentData.putBoolean('queue_loot_explosion_before', true)
+	// Level using the values below.
+	event.level.server.persistentData.putBoolean('queue_loot_explosion_before', true)
 })
 ```
 

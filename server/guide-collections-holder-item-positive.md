@@ -9,14 +9,24 @@ section: Server scripts
 Start the server or reopen the world and read the server log.
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  var obj = Item.of('minecraft:oak_planks').getItem()
-  console.info('Check tag membership for oak planks (holder item positive) = ' + (obj.hasTag('minecraft:planks')))
+	// Create the item stack used below.
+	const obj = Item.of('minecraft:oak_planks').getItem()
+	console.info(
+		'Check tag membership for oak planks (holder item positive) = ' +
+			obj.hasTag('minecraft:planks')
+	)
 })
 
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  var obj = Item.of('minecraft:oak_planks').getItem()
-  console.info('Check tag membership for oak planks (holder item negative) = ' + (obj.hasTag('minecraft:missing_example')))
+	// Create the item stack used below.
+	const obj = Item.of('minecraft:oak_planks').getItem()
+	console.info(
+		'Check tag membership for oak planks (holder item negative) = ' +
+			obj.hasTag('minecraft:missing_example')
+	)
 })
 ```
 

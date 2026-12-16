@@ -7,9 +7,10 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this handler on each matching game tick.
 PlayerEvents.tick(event => {
-  if (event.getEntity().tickCount % 100 !== 0) return
-  console.info('tick ' + event.getEntity().getName().getString())
+	if (event.getEntity().tickCount % 100 !== 0) return
+	console.info('tick ' + event.getEntity().getName().getString())
 })
 ```
 

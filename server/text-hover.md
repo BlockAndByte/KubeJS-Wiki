@@ -7,8 +7,11 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  console.info('text-hover ' + (Text.of('Item').hover(Text.of('Diamond')).getStyle().getHoverEvent()))
+	console.info(
+		'text-hover ' + Text.of('Item').hover(Text.of('Diamond')).getStyle().getHoverEvent()
+	)
 })
 ```
 

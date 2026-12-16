@@ -9,14 +9,18 @@ section: Server scripts
 Use `setInterval(callback, delay)` for repeated callbacks and `clearInterval(handle)` to stop them.
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-    const data = event.server.persistentData
-    let pulses = 0
-    const handle = setInterval(() => {
-        pulses++
-        data.putInt('torch_pulses', pulses)
-        if (pulses === 3) clearInterval(handle)
-    }, '2t')
+	// Access the persistent data used by this example.
+	const data = event.server.persistentData
+	// Set the initial pulses value.
+	let pulses = 0
+	// Define the handle helper.
+	const handle = setInterval(() => {
+		pulses++
+		data.putInt('torch_pulses', pulses)
+		if (pulses === 3) clearInterval(handle)
+	}, '2t')
 })
 ```
 

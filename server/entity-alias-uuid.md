@@ -7,9 +7,11 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const mob = event.server.overworld().createEntity('minecraft:chicken')
-  console.info('entity-alias-uuid ' + (mob.getUuid().toString() === String(mob.getStringUuid())))
+	// Create the entity used by this example.
+	const mob = event.server.overworld().createEntity('minecraft:chicken')
+	console.info('entity-alias-uuid ' + (mob.getUuid().toString() === String(mob.getStringUuid())))
 })
 ```
 

@@ -7,10 +7,27 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const items = Registry.of('minecraft:item')
-  const key = 'neoforge:compostables'
-  console.info('data-types ' + ([DataMap['of(dev.latvian.mods.kubejs.plugin.builtin.wrapper.RegistryWrapper,net.minecraft.resources.Identifier)'](items, key).type().id(), DataMap.of('minecraft:item', key).type().id(), DataMap['typeOf(dev.latvian.mods.kubejs.plugin.builtin.wrapper.RegistryWrapper,net.minecraft.resources.Identifier)'](items, key).id(), DataMap.typeOf('minecraft:item', key).id()].join(' / ')))
+	// Store the of result in items.
+	const items = Registry.of('minecraft:item')
+	// Store the key identifier for use below.
+	const key = 'neoforge:compostables'
+	console.info(
+		'data-types ' +
+			[
+				DataMap[
+					'of(dev.latvian.mods.kubejs.plugin.builtin.wrapper.RegistryWrapper,net.minecraft.resources.Identifier)'
+				](items, key)
+					.type()
+					.id(),
+				DataMap.of('minecraft:item', key).type().id(),
+				DataMap[
+					'typeOf(dev.latvian.mods.kubejs.plugin.builtin.wrapper.RegistryWrapper,net.minecraft.resources.Identifier)'
+				](items, key).id(),
+				DataMap.typeOf('minecraft:item', key).id()
+			].join(' / ')
+	)
 })
 ```
 

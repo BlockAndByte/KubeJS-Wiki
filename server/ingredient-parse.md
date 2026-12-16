@@ -7,8 +7,14 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  console.info('ingredient-parse ' + (Ingredient.parseString('minecraft:diamond').getOrThrow().test(Item.of('minecraft:diamond'))))
+	console.info(
+		'ingredient-parse ' +
+			Ingredient.parseString('minecraft:diamond')
+				.getOrThrow()
+				.test(Item.of('minecraft:diamond'))
+	)
 })
 ```
 

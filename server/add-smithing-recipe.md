@@ -9,11 +9,19 @@ section: Server scripts
 Use `event.smithing` with the vanilla netherite hoe upgrade. The script removes the existing entry and registers it again under the same vanilla recipe ID.
 
 ```javascript
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-    const id = 'minecraft:netherite_hoe_smithing'
-    event.remove({ id })
-    event.smithing('minecraft:netherite_hoe', 'minecraft:netherite_upgrade_smithing_template',
-        'minecraft:diamond_hoe', '#minecraft:netherite_tool_materials').id(id)
+	// Store the identifier for reuse below.
+	const id = 'minecraft:netherite_hoe_smithing'
+	// Remove the entries matching this filter.
+	event.remove({ id })
+	// Add the smithing recipe configured below.
+	event.smithing(
+		'minecraft:netherite_hoe',
+		'minecraft:netherite_upgrade_smithing_template',
+		'minecraft:diamond_hoe',
+		'#minecraft:netherite_tool_materials'
+	).id(id)
 })
 ```
 

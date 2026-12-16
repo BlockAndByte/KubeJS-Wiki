@@ -7,8 +7,10 @@ section: Startup scripts
 **Folder** [`kubejs/startup_scripts/`](index.md)
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('mob_effect', event => {
-    event.create('kubejs:audit_effect').beneficial()
+	// Register kubejs:audit_effect with the settings below.
+	event.create('kubejs:audit_effect').beneficial()
 })
 ```
 

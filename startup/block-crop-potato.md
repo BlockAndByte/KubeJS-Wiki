@@ -9,8 +9,10 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('block', event => {
-  event.create('kubejs:block_crop_potato', 'crop').age(7, shapes => shapes.potato())
+	// Register kubejs:block_crop_potato with the settings below.
+	event.create('kubejs:block_crop_potato', 'crop').age(7, shapes => shapes.potato())
 })
 ```
 

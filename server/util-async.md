@@ -7,11 +7,13 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const task = Utils.supplyAsync(() => 6 * 7)
-  task.thenAccept(result => {
-    console.info('util-async ' + result)
-  })
+	// Store the supply async result in task.
+	const task = Utils.supplyAsync(() => 6 * 7)
+	task.thenAccept(result => {
+		console.info('util-async ' + result)
+	})
 })
 ```
 

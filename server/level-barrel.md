@@ -9,12 +9,24 @@ section: Server scripts
 Use a spare, empty barrel and right-click it with your main hand. Read the result in the server log.
 
 ```javascript
+// Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:barrel', event => {
-  if (event.getHand().name() !== 'MAIN_HAND') return
-  const block = event.getBlock()
-  const player = event.player
-  const level = block.getLevel()
-  console.info('level-barrel ' + ([level['getBlock(net.minecraft.world.level.block.entity.BlockEntity)'](block.getEntity()).id, level.getDimension()].join(' / ')))
+	if (event.getHand().name() !== 'MAIN_HAND') return
+	// Get block from this event.
+	const block = event.getBlock()
+	// Get player from this event.
+	const player = event.player
+	// Store the level result in level.
+	const level = block.getLevel()
+	console.info(
+		'level-barrel ' +
+			[
+				level['getBlock(net.minecraft.world.level.block.entity.BlockEntity)'](
+					block.getEntity()
+				).id,
+				level.getDimension()
+			].join(' / ')
+	)
 })
 ```
 

@@ -9,8 +9,10 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('fluid', event => {
-  event.create('kubejs:fluid_fall').type(type => type.fallDistanceModifier(0.25))
+	// Register kubejs:fluid_fall with the settings below.
+	event.create('kubejs:fluid_fall').type(type => type.fallDistanceModifier(0.25))
 })
 ```
 

@@ -7,8 +7,10 @@ section: Startup scripts
 **Folder** [`kubejs/startup_scripts/`](index.md)
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('potion', event => {
-    event.create('kubejs:audit_potion').effect('minecraft:speed', 120, 1)
+	// Register kubejs:audit_potion with the settings below.
+	event.create('kubejs:audit_potion').effect('minecraft:speed', 120, 1)
 })
 ```
 

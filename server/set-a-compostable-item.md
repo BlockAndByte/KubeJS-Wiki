@@ -9,8 +9,10 @@ section: Server scripts
 Use `event.setCompostable()` during server data generation. The second argument is the chance as a fraction.
 
 ```javascript
+// Generate the data files configured below.
 ServerEvents.generateData('after_mods', event => {
-    event.setCompostable('minecraft:feather', 0.5, true)
+	// Set compostable using the values below.
+	event.setCompostable('minecraft:feather', 0.5, true)
 })
 ```
 

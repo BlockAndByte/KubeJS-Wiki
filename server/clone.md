@@ -7,8 +7,16 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Handle PlayerEvents.cloned with the callback below.
 PlayerEvents.cloned(event => {
-  console.info('cloned ' + event.getOldPlayer().getName().getString() + ' to ' + event.getEntity().getName().getString() + ' keep=' + event.getKeepData())
+	console.info(
+		'cloned ' +
+			event.getOldPlayer().getName().getString() +
+			' to ' +
+			event.getEntity().getName().getString() +
+			' keep=' +
+			event.getKeepData()
+	)
 })
 ```
 

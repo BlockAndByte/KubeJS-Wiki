@@ -7,8 +7,9 @@ section: Client scripts
 **Folder** [`kubejs/client_scripts/`](index.md)
 
 ```javascript
+// Handle ClientEvents.leftDebugInfo with the callback below.
 ClientEvents.leftDebugInfo(event => {
-  if (event.getShowDebug()) event.getLines().add('Example left')
+	if (event.getShowDebug()) event.getLines().add('Example left')
 })
 ```
 

@@ -7,14 +7,19 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const level = event.server.overworld()
-  const mob = level.getBlock(0, 0, 0).createEntity('minecraft:chicken')
-  const speed = mob.getAttribute('minecraft:movement_speed')
-  speed.setBaseValue(0.25)
-  const Modifier = Java.loadClass('net.minecraft.world.entity.ai.attributes.AttributeModifier')
-  speed.addTransientModifier(new Modifier('kubejs:example_speed', 0.5, 'add_value'))
-  console.info('entity-speed-add ' + (speed.getValue()))
+	// Store the overworld result in level.
+	const level = event.server.overworld()
+	// Create the entity used by this example.
+	const mob = level.getBlock(0, 0, 0).createEntity('minecraft:chicken')
+	// Store the attribute result in speed.
+	const speed = mob.getAttribute('minecraft:movement_speed')
+	speed.setBaseValue(0.25)
+	// Load the AttributeModifier Java class.
+	const Modifier = Java.loadClass('net.minecraft.world.entity.ai.attributes.AttributeModifier')
+	speed.addTransientModifier(new Modifier('kubejs:example_speed', 0.5, 'add_value'))
+	console.info('entity-speed-add ' + speed.getValue())
 })
 ```
 

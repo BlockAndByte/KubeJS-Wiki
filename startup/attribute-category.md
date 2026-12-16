@@ -9,8 +9,10 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('attribute', event => {
-  event.create('kubejs:attribute_category').range(1, 0, 4).attachToCategory('creature')
+	// Register kubejs:attribute_category with the settings below.
+	event.create('kubejs:attribute_category').range(1, 0, 4).attachToCategory('creature')
 })
 ```
 

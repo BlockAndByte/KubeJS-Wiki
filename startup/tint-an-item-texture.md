@@ -7,8 +7,10 @@ section: Startup scripts
 **Folder** [`kubejs/startup_scripts/`](index.md)
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('item', event => {
-    event.create('blue_paper').texture('minecraft:item/paper').color(0x477bff)
+	// Register blue_paper with the settings below.
+	event.create('blue_paper').texture('minecraft:item/paper').color(0x477bff)
 })
 ```
 

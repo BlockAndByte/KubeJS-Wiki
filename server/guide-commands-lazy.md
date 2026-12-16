@@ -9,10 +9,16 @@ section: Server scripts
 Restart the server, join as a player and run `/garden_status`. Check the server log. Use one command example at a time.
 
 ```javascript
+// Register the public command and its handler.
 ServerEvents.basicPublicCommand('garden_status', event => {
-  var calls = 0
-  event.respondLazily(() => { calls++; return Text.of('Command received') }, false)
-  console.info('Create a command reply on demand = ' + (calls))
+	// Set the initial calls value.
+	let calls = 0
+	// Respond lazily using the values below.
+	event.respondLazily(() => {
+		calls++
+		return Text.of('Command received')
+	}, false)
+	console.info('Create a command reply on demand = ' + calls)
 })
 ```
 

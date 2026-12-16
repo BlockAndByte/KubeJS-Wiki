@@ -7,8 +7,10 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Handle BlockEvents.picked with the callback below.
 BlockEvents.picked('minecraft:stone', event => {
-  event.exit(Item.of('minecraft:diamond_hoe'))
+	// Exit using the values below.
+	event.exit(Item.of('minecraft:diamond_hoe'))
 })
 ```
 

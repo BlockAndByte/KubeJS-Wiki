@@ -9,13 +9,18 @@ section: Server scripts
 Right-click a cobblestone with your main hand. Read the result in the server log.
 
 ```javascript
+// Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:cobblestone', event => {
-  if (event.getHand().name() !== 'MAIN_HAND') return
-  const player = event.player
-  player.openChestGUI(Text.of('Garden'), 1, menu => {})
-  const opened = player.containerMenu !== player.inventoryMenu
-  player.closeMenu()
-  console.info('player-menu-dismiss ' + (opened + ' / ' + (player.containerMenu === player.inventoryMenu)))
+	if (event.getHand().name() !== 'MAIN_HAND') return
+	// Get player from this event.
+	const player = event.player
+	player.openChestGUI(Text.of('Garden'), 1, menu => {})
+	// Read opened for use below.
+	const opened = player.containerMenu !== player.inventoryMenu
+	player.closeMenu()
+	console.info(
+		'player-menu-dismiss ' + (opened + ' / ' + (player.containerMenu === player.inventoryMenu))
+	)
 })
 ```
 

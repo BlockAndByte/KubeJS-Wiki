@@ -9,8 +9,12 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('item', event => {
-  event.create('kubejs:item_edible').food(food => food.nutrition(3).saturation(0.5).alwaysEdible(true).alwaysEdible(false))
+	// Register kubejs:item_edible with the settings below.
+	event
+		.create('kubejs:item_edible')
+		.food(food => food.nutrition(3).saturation(0.5).alwaysEdible(true).alwaysEdible(false))
 })
 ```
 

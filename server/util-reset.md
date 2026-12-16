@@ -7,15 +7,18 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const counts = Utils.newCountingMap()
-  counts.set('stick', 2)
-  counts.add('stick', 3)
-  counts.add('diamond', 1)
-  let seen = 0
-  counts.forEach(entry => seen++)
-  counts.clear()
-  console.info('util-reset ' + (seen + ' / ' + counts.getSize() + ' / ' + counts.getTotalCount()))
+	// Store the new counting map result in counts.
+	const counts = Utils.newCountingMap()
+	counts.set('stick', 2)
+	counts.add('stick', 3)
+	counts.add('diamond', 1)
+	// Set the initial seen value.
+	let seen = 0
+	counts.forEach(entry => seen++)
+	counts.clear()
+	console.info('util-reset ' + (seen + ' / ' + counts.getSize() + ' / ' + counts.getTotalCount()))
 })
 ```
 

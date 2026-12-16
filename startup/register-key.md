@@ -7,8 +7,10 @@ section: Startup scripts
 **Folder** [`kubejs/startup_scripts/`](index.md)
 
 ```javascript
+// Register the content below during startup.
 KeyBindEvents.registry(event => {
-    event.register('queue_audit_core').inGame().defaultKey('KEY_F12')
+	// Register using the values below.
+	event.register('queue_audit_core').inGame().defaultKey('KEY_F12')
 })
 ```
 
@@ -19,8 +21,10 @@ Registers an in-game binding with F12 as the default key. Restart the client and
 ## Set the default during registration
 
 ```javascript
+// Register the content below during startup.
 KeyBindEvents.registry(event => {
-  event.register('example_log', 'KEY_F8').inGame()
+	// Register using the values below.
+	event.register('example_log', 'KEY_F8').inGame()
 })
 ```
 

@@ -7,9 +7,21 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const color = Color.rgba(12, 34, 56, 255)
-  console.info('text-color ' + ([color.argb, color.rgb, color.fireworkRGB, color.toHexString(), color.serialize(), color.createTextColor().serialize()].join(' / ')))
+	// Store the rgba result in color.
+	const color = Color.rgba(12, 34, 56, 255)
+	console.info(
+		'text-color ' +
+			[
+				color.argb,
+				color.rgb,
+				color.fireworkRGB,
+				color.toHexString(),
+				color.serialize(),
+				color.createTextColor().serialize()
+			].join(' / ')
+	)
 })
 ```
 

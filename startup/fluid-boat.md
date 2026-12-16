@@ -9,8 +9,10 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('fluid', event => {
-  event.create('kubejs:fluid_boat').type(type => type.supportsBoating(true))
+	// Register kubejs:fluid_boat with the settings below.
+	event.create('kubejs:fluid_boat').type(type => type.supportsBoating(true))
 })
 ```
 

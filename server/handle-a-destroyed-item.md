@@ -7,8 +7,10 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Handle ItemEvents.destroyed with the callback below.
 ItemEvents.destroyed('minecraft:wooden_pickaxe', event => {
-    event.player.addTag('kubejs_wooden_pickaxe_destroyed')
+	// Player using the values below.
+	event.player.addTag('kubejs_wooden_pickaxe_destroyed')
 })
 ```
 

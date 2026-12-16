@@ -9,8 +9,13 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('mob_effect', event => {
-  event.create('kubejs:mob_effect_instant').effectTick((entity, amplifier) => entity.addTag('effect_tick')).instant()
+	// Register kubejs:mob_effect_instant with the settings below.
+	event
+		.create('kubejs:mob_effect_instant')
+		.effectTick((entity, amplifier) => entity.addTag('effect_tick'))
+		.instant()
 })
 ```
 

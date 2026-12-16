@@ -13,10 +13,13 @@ Requires Just Enough Items.
 **Folder** [`kubejs/client_scripts/`](../client/index.md)
 
 ```javascript
+// Load the RecipeTypes Java class.
 const $RecipeTypes = Java.loadClass('mezz.jei.api.constants.RecipeTypes')
 
+// Handle KubeJEIEvents.registerRecipeCatalysts with the callback below.
 KubeJEIEvents.registerRecipeCatalysts(event => {
-    event.addItemCatalyst([Item.of('minecraft:diamond_hoe')], $RecipeTypes.CRAFTING.getUid())
+	// Add item catalyst using the values below.
+	event.addItemCatalyst([Item.of('minecraft:diamond_hoe')], $RecipeTypes.CRAFTING.getUid())
 })
 ```
 
@@ -27,27 +30,38 @@ Shows the diamond hoe in the catalyst column beside JEI's crafting recipes.
 ## Add a custom recipe display
 
 ```javascript
+// Store the showcase id identifier for use below.
 const showcaseId = 'kubejs:hoe_showcase'
 
+// Handle KubeJEIEvents.registerCategories with the callback below.
 KubeJEIEvents.registerCategories(event => {
-    const category = event.custom(showcaseId)
-    category.title = Text.of('Hoe crafting showcase')
-    category.width = 112
-    category.height = 58
-    category.icon = category.jeiHelpers.getGuiHelper()
-        .createDrawableItemStack(Item.of('minecraft:diamond_hoe'))
-    category.recipeSetHandler = (layout, recipe) => {
-        layout.addInputSlot(12, 9).addItemStack(Item.of('minecraft:diamond'))
-        layout.addInputSlot(30, 9).addItemStack(Item.of('minecraft:diamond'))
-        layout.addInputSlot(30, 27).addItemStack(Item.of('minecraft:stick'))
-        layout.addInputSlot(30, 45).addItemStack(Item.of('minecraft:stick'))
-        layout.addOutputSlot(76, 27).addItemStack(Item.of(recipe.data.result))
-    }
-    category.tooltipHandler = () => [Text.of('Vanilla diamond hoe ingredients')]
+	// Store the custom result in category.
+	const category =
+		event.custom(
+			showcaseId
+		)
+	category.title = Text.of('Hoe crafting showcase')
+	category.width = 112
+	category.height = 58
+	category.icon = category.jeiHelpers
+		.getGuiHelper()
+		.createDrawableItemStack(Item.of('minecraft:diamond_hoe'))
+	category.recipeSetHandler = (layout, recipe) => {
+		layout.addInputSlot(12, 9).addItemStack(Item.of('minecraft:diamond'))
+		layout.addInputSlot(30, 9).addItemStack(Item.of('minecraft:diamond'))
+		layout.addInputSlot(30, 27).addItemStack(Item.of('minecraft:stick'))
+		layout.addInputSlot(30, 45).addItemStack(Item.of('minecraft:stick'))
+		layout.addOutputSlot(76, 27).addItemStack(Item.of(recipe.data.result))
+	}
+	category.tooltipHandler = () => [Text.of('Vanilla diamond hoe ingredients')]
 })
 
+// Handle KubeJEIEvents.registerRecipes with the callback below.
 KubeJEIEvents.registerRecipes(event => {
-    event.custom(showcaseId).add({ result: 'minecraft:diamond_hoe' })
+	// Add the recipe described by the JSON object below.
+	event.custom(
+		showcaseId
+	).add({ result: 'minecraft:diamond_hoe' })
 })
 ```
 

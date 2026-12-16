@@ -9,8 +9,9 @@ section: Server scripts
 Save this script before starting the world. Read the server log when a cow dies.
 
 ```javascript
+// Handle EntityEvents.death with the callback below.
 EntityEvents.death('minecraft:cow', event => {
-  console.info('Read the damage type on death = ' + (event.getSource().getType()))
+	console.info('Read the damage type on death = ' + event.getSource().getType())
 })
 ```
 

@@ -9,10 +9,12 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Modify the registered content configured below.
 BlockEvents.modification(event => {
-  event.modify('minecraft:purple_glazed_terracotta', block => {
-    block.setNameKey('block.minecraft.terracotta')
-  })
+	// Modify the matching content using the callback below.
+	event.modify('minecraft:purple_glazed_terracotta', block => {
+		block.setNameKey('block.minecraft.terracotta')
+	})
 })
 ```
 

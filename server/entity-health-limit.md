@@ -7,11 +7,14 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const level = event.server.overworld()
-  const mob = level.getBlock(0, 0, 0).createEntity('minecraft:chicken')
-  mob.getAttribute('minecraft:max_health').setBaseValue(12)
-  console.info('entity-health-limit ' + (mob.getMaxHealth()))
+	// Store the overworld result in level.
+	const level = event.server.overworld()
+	// Create the entity used by this example.
+	const mob = level.getBlock(0, 0, 0).createEntity('minecraft:chicken')
+	mob.getAttribute('minecraft:max_health').setBaseValue(12)
+	console.info('entity-health-limit ' + mob.getMaxHealth())
 })
 ```
 

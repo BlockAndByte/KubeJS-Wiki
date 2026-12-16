@@ -9,14 +9,24 @@ section: Server scripts
 Start the server or reopen the world and read the server log.
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  var obj = Block.getBlock('minecraft:oak_log')
-  console.info('Check tag membership for an oak log (holder block positive) = ' + (obj.hasTag('minecraft:logs')))
+	// Store the block result in obj.
+	const obj = Block.getBlock('minecraft:oak_log')
+	console.info(
+		'Check tag membership for an oak log (holder block positive) = ' +
+			obj.hasTag('minecraft:logs')
+	)
 })
 
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  var obj = Block.getBlock('minecraft:oak_log')
-  console.info('Check tag membership for an oak log (holder block negative) = ' + (obj.hasTag('minecraft:missing_example')))
+	// Store the block result in obj.
+	const obj = Block.getBlock('minecraft:oak_log')
+	console.info(
+		'Check tag membership for an oak log (holder block negative) = ' +
+			obj.hasTag('minecraft:missing_example')
+	)
 })
 ```
 

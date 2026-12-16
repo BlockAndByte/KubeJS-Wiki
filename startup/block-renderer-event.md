@@ -7,7 +7,9 @@ section: Startup scripts
 **Folder** [`kubejs/startup_scripts/`](index.md)
 
 ```javascript
-ClientEvents.blockEntityRendererRegistry(event => console.info('Block entity registration ' + typeof event.register))
+// Handle ClientEvents.blockEntityRendererRegistry with the callback below.
+ClientEvents.blockEntityRendererRegistry(event =>
+	console.info('Block entity registration ' + typeof event.register))
 ```
 
 ## What it does

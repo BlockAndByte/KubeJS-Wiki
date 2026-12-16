@@ -38,12 +38,13 @@
   </header>
   <div class="layout">
     <nav id="rail" aria-label="Documentation">
-      <a class="nav-root" href="{{ '/' | relative_url }}"{% if page.path == 'index.md' %} aria-current="page"{% endif %}>Get started with KubeJS</a>
+      <a class="nav-root" href="{{ '/' | relative_url }}"{% if page.path == 'index.md' %} aria-current="page"{% endif %}>Wiki home</a>
       <div id="sidebar"></div>
-      <details{% if page.path == 'credits.md' %} open{% endif %}>
-        <summary>Credits</summary>
+      <details{% if page.path == 'credits.md' or page.section == 'Credits' %} open{% endif %}>
+        <summary><a href="{{ '/credits/index.html' | relative_url }}">Credits</a></summary>
         <div class="nav-children">
           <a href="{{ '/credits.html' | relative_url }}"{% if page.path == 'credits.md' %} aria-current="page"{% endif %}>Minecraft asset credits</a>
+          <a href="{{ '/credits/official-wiki.html' | relative_url }}"{% if page.path == 'credits/official-wiki.md' %} aria-current="page"{% endif %}>Official wiki</a>
         </div>
       </details>
     </nav>

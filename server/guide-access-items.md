@@ -9,10 +9,13 @@ section: Server scripts
 Start the server or reopen the world and read the server log.
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  var Access = Java.loadClass('dev.latvian.mods.kubejs.util.RegistryAccessContainer')
-  var access = Access.of()
-  console.info('Check whether the item registry has entries = ' + (access.item().size() > 0))
+	// Load the RegistryAccessContainer Java class.
+	const Access = Java.loadClass('dev.latvian.mods.kubejs.util.RegistryAccessContainer')
+	// Store the of result in access.
+	const access = Access.of()
+	console.info('Check whether the item registry has entries = ' + (access.item().size() > 0))
 })
 ```
 

@@ -7,16 +7,21 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Register the content below during startup.
 ServerEvents.registry('minecraft:jukebox_song', event => {
-  event.create('kubejs:song_sound')
-    .song('minecraft:music_disc.cat', 185)
-    .description(Text.of('C418 - cat'))
-    .comparatorOutput(2)
+	// Register kubejs:song_sound with the settings below.
+	event
+		.create('kubejs:song_sound')
+		.song('minecraft:music_disc.cat', 185)
+		.description(Text.of('C418 - cat'))
+		.comparatorOutput(2)
 })
 
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const value = Registry.of('minecraft:jukebox_song').get('kubejs:song_sound')
-  console.info('reg-song-sound ' + (value.soundEvent().value().location()))
+	// Store the get result in value.
+	const value = Registry.of('minecraft:jukebox_song').get('kubejs:song_sound')
+	console.info('reg-song-sound ' + value.soundEvent().value().location())
 })
 ```
 

@@ -9,14 +9,17 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('block', event => {
-  event.create('kubejs:probe_growth', 'crop')
-    .age(5, builder => {
-      builder.shape(0, 0, 0, 0, 16, 4, 16)
-      builder.shape(2, 0, 0, 0, 16, 8, 16)
-    })
-    .bonemeal(ctx => 2)
-    .growTick(ctx => 100)
+	// Register kubejs:probe_growth with the settings below.
+	event
+		.create('kubejs:probe_growth', 'crop')
+		.age(5, builder => {
+			builder.shape(0, 0, 0, 0, 16, 4, 16)
+			builder.shape(2, 0, 0, 0, 16, 8, 16)
+		})
+		.bonemeal(ctx => 2)
+		.growTick(ctx => 100)
 })
 ```
 

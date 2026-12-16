@@ -7,8 +7,16 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  console.info('math-lerp ' + (KMath.lerp(0.25, 10, 30) + ' ' + KMath.clampedLerp(2, 10, 30) + ' ' + KMath.map(5, 0, 10, 20, 40)))
+	console.info(
+		'math-lerp ' +
+			(KMath.lerp(0.25, 10, 30) +
+				' ' +
+				KMath.clampedLerp(2, 10, 30) +
+				' ' +
+				KMath.map(5, 0, 10, 20, 40))
+	)
 })
 ```
 

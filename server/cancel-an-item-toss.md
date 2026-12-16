@@ -7,8 +7,10 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Handle ItemEvents.dropped with the callback below.
 ItemEvents.dropped('minecraft:stick', event => {
-    event.cancel()
+	// Cancel this event.
+	event.cancel()
 })
 ```
 

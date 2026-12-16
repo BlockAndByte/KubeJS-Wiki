@@ -7,9 +7,11 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const stack = Item.of('minecraft:chest[lock={ items: "minecraft:diamond_hoe" }]')
-  console.info('stack-lock ' + (stack.toItemString()))
+	// Create the item stack used below.
+	const stack = Item.of('minecraft:chest[lock={ items: "minecraft:diamond_hoe" }]')
+	console.info('stack-lock ' + stack.toItemString())
 })
 ```
 

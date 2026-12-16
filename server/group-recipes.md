@@ -9,10 +9,19 @@ section: Server scripts
 Use the same `.group(name)` value on related recipes. The vanilla planks recipes use `planks`.
 
 ```javascript
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-    const id = 'minecraft:birch_planks'
-    event.remove({ id })
-    event.shapeless('4x minecraft:birch_planks', ['#minecraft:birch_logs']).group('planks').id(id)
+	// Store the identifier for reuse below.
+	const id = 'minecraft:birch_planks'
+	// Remove the entries matching this filter.
+	event.remove({ id })
+	// Add a shapeless recipe using the output and ingredients below.
+	event.shapeless(
+		'4x minecraft:birch_planks',
+		[
+			'#minecraft:birch_logs'
+		]
+	).group('planks').id(id)
 })
 ```
 

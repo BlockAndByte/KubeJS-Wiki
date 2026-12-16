@@ -9,8 +9,10 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('block', event => {
-  event.create('kubejs:block_dynamic_map').dynamicMapColor(state => 'grass')
+	// Register kubejs:block_dynamic_map with the settings below.
+	event.create('kubejs:block_dynamic_map').dynamicMapColor(state => 'grass')
 })
 ```
 

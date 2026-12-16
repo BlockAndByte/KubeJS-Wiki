@@ -7,9 +7,16 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const Tags = Java.loadClass('dev.latvian.mods.kubejs.util.Tags')
-  console.info('tag-stream-byentitytype ' + (Tags.byEntityType(Java.loadClass('net.minecraft.world.entity.EntityType').ZOMBIE).anyMatch(key => String(key.location()) === 'minecraft:undead')))
+	// Load the Tags Java class.
+	const Tags = Java.loadClass('dev.latvian.mods.kubejs.util.Tags')
+	console.info(
+		'tag-stream-byentitytype ' +
+			Tags.byEntityType(
+				Java.loadClass('net.minecraft.world.entity.EntityType').ZOMBIE
+			).anyMatch(key => String(key.location()) === 'minecraft:undead')
+	)
 })
 ```
 

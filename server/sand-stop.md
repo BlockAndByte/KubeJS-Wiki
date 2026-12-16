@@ -7,8 +7,18 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Handle BlockEvents.stoppedFalling with the callback below.
 BlockEvents.stoppedFalling('minecraft:sand', event => {
-  console.info('stoppedFalling ' + event.block.id + ' landed at speed ' + event.fallSpeed + ' replacing ' + event.replacedBlock.id + ' entity=' + event.getEntity().type)
+	console.info(
+		'stoppedFalling ' +
+			event.block.id +
+			' landed at speed ' +
+			event.fallSpeed +
+			' replacing ' +
+			event.replacedBlock.id +
+			' entity=' +
+			event.getEntity().type
+	)
 })
 ```
 

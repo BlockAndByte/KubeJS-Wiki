@@ -9,18 +9,23 @@ section: Server scripts
 Right-click a hay block with your main hand. Read the result in the server log.
 
 ```javascript
+// Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:hay_block', event => {
-  if (event.getHand().name() !== 'MAIN_HAND') return
-  const player = event.player
-  const food = player.getFoodLevel()
-  const saturation = player.getSaturation()
-  player.setFoodLevel(10)
-  player.setSaturation(1)
-  player.addFood(3, 0.5)
-  const result = [player.getFoodLevel(), player.getSaturation()].join(' / ')
-  player.setFoodLevel(food)
-  player.setSaturation(saturation)
-  console.info('player-meal ' + (result))
+	if (event.getHand().name() !== 'MAIN_HAND') return
+	// Get player from this event.
+	const player = event.player
+	// Store the food level result in food.
+	const food = player.getFoodLevel()
+	// Store the saturation result in saturation.
+	const saturation = player.getSaturation()
+	player.setFoodLevel(10)
+	player.setSaturation(1)
+	player.addFood(3, 0.5)
+	// Set the initial result value.
+	const result = [player.getFoodLevel(), player.getSaturation()].join(' / ')
+	player.setFoodLevel(food)
+	player.setSaturation(saturation)
+	console.info('player-meal ' + result)
 })
 ```
 

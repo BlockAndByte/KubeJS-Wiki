@@ -9,8 +9,9 @@ section: Server scripts
 Use `or` with a list of alternative filters.
 
 ```javascript
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-    console.info(event.countRecipes({ or: [{ id: 'minecraft:glass' }, { id: 'minecraft:stone' }] }))
+	console.info(event.countRecipes({ or: [{ id: 'minecraft:glass' }, { id: 'minecraft:stone' }] }))
 })
 ```
 

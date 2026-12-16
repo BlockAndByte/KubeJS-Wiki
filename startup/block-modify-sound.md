@@ -9,10 +9,12 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Modify the registered content configured below.
 BlockEvents.modification(event => {
-  event.modify('minecraft:black_glazed_terracotta', block => {
-    block.setSoundType('wood')
-  })
+	// Modify the matching content using the callback below.
+	event.modify('minecraft:black_glazed_terracotta', block => {
+		block.setSoundType('wood')
+	})
 })
 ```
 

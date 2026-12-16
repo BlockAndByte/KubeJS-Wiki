@@ -9,8 +9,10 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('block', event => {
-  event.create('kubejs:block_hook_stepped').steppedOn(ctx => ctx.getEntity().addTag('stepped'))
+	// Register kubejs:block_hook_stepped with the settings below.
+	event.create('kubejs:block_hook_stepped').steppedOn(ctx => ctx.getEntity().addTag('stepped'))
 })
 ```
 

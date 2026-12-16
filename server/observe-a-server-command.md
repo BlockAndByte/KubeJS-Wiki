@@ -7,13 +7,17 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Register the public command and its handler.
 ServerEvents.basicPublicCommand('audit_public_hoe', event => {
-    const player = event.getPlayer()
-    if (player != null) player.getInventory().add(Item.of('minecraft:diamond_hoe'))
+	// Get player from this event.
+	const player = event.getPlayer()
+	if (player != null) player.getInventory().add(Item.of('minecraft:diamond_hoe'))
 })
 
+// Handle ServerEvents.command with the callback below.
 ServerEvents.command('audit_public_hoe', event => {
-    event.server.persistentData.putString('audit_command_input', event.input)
+	// Server using the values below.
+	event.server.persistentData.putString('audit_command_input', event.input)
 })
 ```
 

@@ -9,8 +9,10 @@ section: Server scripts
 Remove one recipe by ID with `event.remove({ id: ... })`. This example removes the wooden shovel recipe.
 
 ```javascript
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-    event.remove({ id: 'minecraft:wooden_shovel' })
+	// Remove the entries matching this filter.
+	event.remove({ id: 'minecraft:wooden_shovel' })
 })
 ```
 

@@ -9,8 +9,10 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('item', event => {
-  event.create('kubejs:tool_shears', 'shears').maxDamage(155)
+	// Register kubejs:tool_shears with the settings below.
+	event.create('kubejs:tool_shears', 'shears').maxDamage(155)
 })
 ```
 

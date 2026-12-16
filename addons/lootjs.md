@@ -12,12 +12,13 @@ Folder `kubejs/server_scripts/`
 
 ```javascript
 LootJS.lootTables(event => {
-    const table = event.getLootTable('minecraft:chests/spawn_bonus_chest')
-    table.clear()
-    table.createPool(pool => {
-        pool.rolls(1)
-        pool.addEntry(LootEntry.of('minecraft:diamond_hoe'))
-    })
+	// Store the loot table result in table.
+	const table = event.getLootTable('minecraft:chests/spawn_bonus_chest')
+	table.clear()
+	table.createPool(pool => {
+		pool.rolls(1)
+		pool.addEntry(LootEntry.of('minecraft:diamond_hoe'))
+	})
 })
 ```
 
@@ -29,9 +30,11 @@ Replaces the bonus chest loot with one diamond hoe. The test rolls the loaded ta
 
 ```javascript
 LootJS.modifiers(event => {
-    event.addTableModifier('minecraft:chests/spawn_bonus_chest')
-        .containsLoot('minecraft:diamond_hoe')
-        .addLoot('minecraft:torch')
+	// Configure a modifier for matching loot tables.
+	event
+		.addTableModifier('minecraft:chests/spawn_bonus_chest')
+		.containsLoot('minecraft:diamond_hoe')
+		.addLoot('minecraft:torch')
 })
 ```
 
@@ -41,9 +44,11 @@ This adds one torch when the bonus chest roll contains a diamond hoe. The table 
 
 ```javascript
 LootJS.modifiers(event => {
-    event.addTableModifier('minecraft:chests/simple_dungeon')
-        .removeLoot('minecraft:stick')
-        .replaceLoot('minecraft:coal', 'minecraft:charcoal')
+	// Configure a modifier for matching loot tables.
+	event
+		.addTableModifier('minecraft:chests/simple_dungeon')
+		.removeLoot('minecraft:stick')
+		.replaceLoot('minecraft:coal', 'minecraft:charcoal')
 })
 ```
 
@@ -53,8 +58,10 @@ Targets the dungeon chest table. If a roll contains sticks, the modifier removes
 
 ```javascript
 LootJS.modifiers(event => {
-    event.addTableModifier('minecraft:chests/simple_dungeon')
-        .modifyLoot('minecraft:charcoal', stack => Item.of('3x minecraft:charcoal'))
+	// Configure a modifier for matching loot tables.
+	event
+		.addTableModifier('minecraft:chests/simple_dungeon')
+		.modifyLoot('minecraft:charcoal', stack => Item.of('3x minecraft:charcoal'))
 })
 ```
 
@@ -64,13 +71,21 @@ Replaces each matching charcoal stack with three charcoal. The fixture applies t
 
 ```javascript
 LootJS.modifiers(event => {
-    event.addTableModifier('minecraft:chests/spawn_bonus_chest')
-        .matchDimension('minecraft:overworld')
-        .randomChance(1)
-        .group(group => {
-            group.addAlternativesLoot(LootEntry.of('minecraft:apple'), LootEntry.of('minecraft:carrot'))
-            group.addSequenceLoot(LootEntry.of('minecraft:stick'), LootEntry.of('minecraft:feather'))
-        })
+	// Configure a modifier for matching loot tables.
+	event
+		.addTableModifier('minecraft:chests/spawn_bonus_chest')
+		.matchDimension('minecraft:overworld')
+		.randomChance(1)
+		.group(group => {
+			group.addAlternativesLoot(
+				LootEntry.of('minecraft:apple'),
+				LootEntry.of('minecraft:carrot')
+			)
+			group.addSequenceLoot(
+				LootEntry.of('minecraft:stick'),
+				LootEntry.of('minecraft:feather')
+			)
+		})
 })
 ```
 
@@ -80,13 +95,15 @@ In the test, the apple is the first successful alternative and both sequence ent
 
 ```javascript
 LootJS.modifiers(event => {
-    event.addTableModifier('minecraft:chests/spawn_bonus_chest')
-        .matchWeather(false, false)
-        .matchCustomCondition({ condition: 'minecraft:random_chance', chance: 1 })
-        .pool(pool => {
-            pool.rolls(1)
-            pool.addEntry(LootEntry.of('minecraft:bone').setCount(4))
-        })
+	// Configure a modifier for matching loot tables.
+	event
+		.addTableModifier('minecraft:chests/spawn_bonus_chest')
+		.matchWeather(false, false)
+		.matchCustomCondition({ condition: 'minecraft:random_chance', chance: 1 })
+		.pool(pool => {
+			pool.rolls(1)
+			pool.addEntry(LootEntry.of('minecraft:bone').setCount(4))
+		})
 })
 ```
 
@@ -96,9 +113,12 @@ The clear-weather bonus chest roll gains four bones. A separate rain-only modifi
 
 ```javascript
 LootJS.modifiers(event => {
-    event.addBlockModifier('minecraft:stone').addLoot('minecraft:torch')
-    event.addTableModifier(LootType.BLOCK).matchBlock('minecraft:stone').addLoot('minecraft:stick')
-    event.addEntityModifier('minecraft:pig').addLoot('minecraft:feather')
+	// Configure a modifier for matching block loot.
+	event.addBlockModifier('minecraft:stone').addLoot('minecraft:torch')
+	// Configure a modifier for matching loot tables.
+	event.addTableModifier(LootType.BLOCK).matchBlock('minecraft:stone').addLoot('minecraft:stick')
+	// Configure a modifier for matching entity loot.
+	event.addEntityModifier('minecraft:pig').addLoot('minecraft:feather')
 })
 ```
 
@@ -108,9 +128,8 @@ Stone loot gains a torch and a stick. Pig loot gains a feather. Dirt and cow loo
 
 ```javascript
 LootJS.modifiers(event => {
-    event.addEntityModifier('minecraft:pig')
-        .killedByPlayer()
-        .addLoot('minecraft:emerald')
+	// Configure a modifier for matching entity loot.
+	event.addEntityModifier('minecraft:pig').killedByPlayer().addLoot('minecraft:emerald')
 })
 ```
 
@@ -120,14 +139,16 @@ A pig loot roll credited to a player gains an emerald. An environmental death wi
 
 ```javascript
 LootJS.modifiers(event => {
-    event.addTableModifier('minecraft:chests/spawn_bonus_chest')
-        .matchCustomCondition({
-            condition: 'minecraft:time_check',
-            clock: 'minecraft:overworld',
-            period: 1,
-            value: 0
-        })
-        .addLoot('minecraft:gold_nugget')
+	// Configure a modifier for matching loot tables.
+	event
+		.addTableModifier('minecraft:chests/spawn_bonus_chest')
+		.matchCustomCondition({
+			condition: 'minecraft:time_check',
+			clock: 'minecraft:overworld',
+			period: 1,
+			value: 0
+		})
+		.addLoot('minecraft:gold_nugget')
 })
 ```
 

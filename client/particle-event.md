@@ -7,7 +7,9 @@ section: Client scripts
 **Folder** [`kubejs/client_scripts/`](index.md)
 
 ```javascript
-ClientEvents.particleProviderRegistry(event => console.info('Particle registration ' + typeof event.register))
+// Handle ClientEvents.particleProviderRegistry with the callback below.
+ClientEvents.particleProviderRegistry(event =>
+	console.info('Particle registration ' + typeof event.register))
 ```
 
 ## What it does

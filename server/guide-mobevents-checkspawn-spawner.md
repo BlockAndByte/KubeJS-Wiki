@@ -9,16 +9,27 @@ section: Server scripts
 Save this script before starting the world. Check the server log when a chicken spawns.
 
 ```javascript
+// Handle EntityEvents.checkSpawn with the callback below.
 EntityEvents.checkSpawn('minecraft:chicken', event => {
-  console.info('Inspect the spawner wrapper (checkspawn spawner) = ' + (event.getSpawner() == null))
+	console.info(
+		'Inspect the spawner wrapper (checkspawn spawner) = ' + (event.getSpawner() == null)
+	)
 })
 
+// Handle EntityEvents.checkSpawn with the callback below.
 EntityEvents.checkSpawn('minecraft:chicken', event => {
-  console.info('Inspect the spawner wrapper (checkspawn block null) = ' + (event.getSpawner().block() == null))
+	console.info(
+		'Inspect the spawner wrapper (checkspawn block null) = ' +
+			(event.getSpawner().block() == null)
+	)
 })
 
+// Handle EntityEvents.checkSpawn with the callback below.
 EntityEvents.checkSpawn('minecraft:chicken', event => {
-  console.info('Inspect the spawner wrapper (checkspawn entity null) = ' + (event.getSpawner().entity() == null))
+	console.info(
+		'Inspect the spawner wrapper (checkspawn entity null) = ' +
+			(event.getSpawner().entity() == null)
+	)
 })
 ```
 

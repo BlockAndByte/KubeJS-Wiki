@@ -14,14 +14,27 @@ These setters change the recipe being built. Each example starts with a recipe a
 Replace the rows and symbol map together. The final recipe crafts a chestplate. The original pickaxe recipe stays in place.
 
 ```javascript
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-    const id = 'minecraft:diamond_chestplate'
-    event.remove({ id })
-    event.shaped('minecraft:diamond_pickaxe', ['DDD', ' S ', ' S '], {
-        D: '#minecraft:diamond_tool_materials', S: 'minecraft:stick'
-    }).pattern(['D D', 'DDD', 'DDD'])
-        .key({ D: 'minecraft:diamond' })
-        .result('minecraft:diamond_chestplate').equipmentCategory().id(id)
+	// Store the identifier for reuse below.
+	const id = 'minecraft:diamond_chestplate'
+	// Remove the entries matching this filter.
+	event.remove({ id })
+	// Add a shaped recipe using the output, pattern and ingredient mapping below.
+	event.shaped(
+		'minecraft:diamond_pickaxe',
+		[
+			'DDD', // Diamond tool materials | Diamond tool materials | Diamond tool materials
+			' S ', // Empty | Stick | Empty
+			' S ' // Empty | Stick | Empty
+		],
+		{
+			D: '#minecraft:diamond_tool_materials',
+			S: 'minecraft:stick'
+		}
+	).pattern(['D D', 'DDD', 'DDD']).key({
+		D: 'minecraft:diamond'
+	}).result('minecraft:diamond_chestplate').equipmentCategory().id(id)
 })
 ```
 
@@ -34,12 +47,21 @@ ServerEvents.recipes(event => {
 Replace the entire ingredient list and include the count in the result.
 
 ```javascript
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-    const id = 'minecraft:birch_planks'
-    event.remove({ id })
-    event.shapeless('4x minecraft:oak_planks', ['#minecraft:oak_logs'])
-        .ingredients(['#minecraft:birch_logs']).result('4x minecraft:birch_planks')
-        .buildingCategory().group('planks').id(id)
+	// Store the identifier for reuse below.
+	const id = 'minecraft:birch_planks'
+	// Remove the entries matching this filter.
+	event.remove({ id })
+	// Add a shapeless recipe using the output and ingredients below.
+	event.shapeless(
+		'4x minecraft:oak_planks',
+		[
+			'#minecraft:oak_logs'
+		]
+	).ingredients([
+		'#minecraft:birch_logs'
+	]).result('4x minecraft:birch_planks').buildingCategory().group('planks').id(id)
 })
 ```
 
@@ -52,12 +74,17 @@ ServerEvents.recipes(event => {
 Set one ingredient and one output. This furnace recipe takes a potato and produces a baked potato.
 
 ```javascript
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-    const id = 'minecraft:baked_potato'
-    event.remove({ id })
-    event.smelting('minecraft:glass', 'minecraft:sand')
-        .ingredient('minecraft:potato').result('minecraft:baked_potato')
-        .category('food').experience(0.35).time(200).id(id)
+	// Store the identifier for reuse below.
+	const id = 'minecraft:baked_potato'
+	// Remove the entries matching this filter.
+	event.remove({ id })
+	// Add the furnace smelting recipe configured below.
+	event.smelting(
+		'minecraft:glass',
+		'minecraft:sand'
+	).ingredient('minecraft:potato').result('minecraft:baked_potato').category('food').experience(0.35).time(200).id(id)
 })
 ```
 
@@ -70,11 +97,17 @@ ServerEvents.recipes(event => {
 Replace the input and output before registration. The finished recipe cuts stone into stone bricks.
 
 ```javascript
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-    const id = 'minecraft:stone_bricks_from_stone_stonecutting'
-    event.remove({ id })
-    event.stonecutting('minecraft:cobblestone_stairs', 'minecraft:cobblestone')
-        .ingredient('minecraft:stone').result('minecraft:stone_bricks').id(id)
+	// Store the identifier for reuse below.
+	const id = 'minecraft:stone_bricks_from_stone_stonecutting'
+	// Remove the entries matching this filter.
+	event.remove({ id })
+	// Add the stonecutter recipe configured below.
+	event.stonecutting(
+		'minecraft:cobblestone_stairs',
+		'minecraft:cobblestone'
+	).ingredient('minecraft:stone').result('minecraft:stone_bricks').id(id)
 })
 ```
 
@@ -87,14 +120,19 @@ ServerEvents.recipes(event => {
 The template selects the upgrade, the base is the diamond hoe and the addition supplies the upgrade material.
 
 ```javascript
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-    const id = 'minecraft:netherite_hoe_smithing'
-    event.remove({ id })
-    event.smithing('minecraft:netherite_pickaxe', 'minecraft:netherite_upgrade_smithing_template',
-        'minecraft:diamond_pickaxe', '#minecraft:netherite_tool_materials')
-        .template('minecraft:netherite_upgrade_smithing_template')
-        .base('minecraft:diamond_hoe').addition('#minecraft:netherite_tool_materials')
-        .result('minecraft:netherite_hoe').id(id)
+	// Store the identifier for reuse below.
+	const id = 'minecraft:netherite_hoe_smithing'
+	// Remove the entries matching this filter.
+	event.remove({ id })
+	// Add the smithing recipe configured below.
+	event.smithing(
+		'minecraft:netherite_pickaxe',
+		'minecraft:netherite_upgrade_smithing_template',
+		'minecraft:diamond_pickaxe',
+		'#minecraft:netherite_tool_materials'
+	).template('minecraft:netherite_upgrade_smithing_template').base('minecraft:diamond_hoe').addition('#minecraft:netherite_tool_materials').result('minecraft:netherite_hoe').id(id)
 })
 ```
 
@@ -107,19 +145,22 @@ ServerEvents.recipes(event => {
 Keep the pattern in the recipe JSON. Set the template, armor and material on the recipe. The result is the original armor with the trim applied.
 
 ```javascript
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-    const id = 'minecraft:sentry_armor_trim_smithing_template_smithing_trim'
-    event.remove({ id })
-    event.custom({
-        type: 'minecraft:smithing_trim',
-        pattern: 'minecraft:sentry',
-        template: 'minecraft:sentry_armor_trim_smithing_template',
-        base: 'minecraft:diamond_chestplate',
-        addition: 'minecraft:gold_ingot'
-    }).template('minecraft:sentry_armor_trim_smithing_template')
-        .base('#minecraft:trimmable_armor')
-        .addition('#minecraft:trim_materials')
-        .id(id)
+	// Store the identifier for reuse below.
+	const id = 'minecraft:sentry_armor_trim_smithing_template_smithing_trim'
+	// Remove the entries matching this filter.
+	event.remove({ id })
+	// Add the recipe described by the JSON object below.
+	event.custom(
+		{
+			type: 'minecraft:smithing_trim',
+			pattern: 'minecraft:sentry',
+			template: 'minecraft:sentry_armor_trim_smithing_template',
+			base: 'minecraft:diamond_chestplate',
+			addition: 'minecraft:gold_ingot'
+		}
+	).template('minecraft:sentry_armor_trim_smithing_template').base('#minecraft:trimmable_armor').addition('#minecraft:trim_materials').id(id)
 })
 ```
 

@@ -7,8 +7,16 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Handle BlockEvents.farmlandTrampled with the callback below.
 BlockEvents.farmlandTrampled('minecraft:dirt', event => {
-  console.info('farmlandTrampled ' + event.getEntity().getName().getString() + ' fell ' + event.getDistance() + ' onto ' + event.getBlock().id)
+	console.info(
+		'farmlandTrampled ' +
+			event.getEntity().getName().getString() +
+			' fell ' +
+			event.getDistance() +
+			' onto ' +
+			event.getBlock().id
+	)
 })
 ```
 

@@ -7,8 +7,10 @@ section: Startup scripts
 **Folder** [`kubejs/startup_scripts/`](index.md)
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('attribute', event => {
-    event.create('kubejs:audit_attribute').range(3, 0, 10).attachToPlayers()
+	// Register kubejs:audit_attribute with the settings below.
+	event.create('kubejs:audit_attribute').range(3, 0, 10).attachToPlayers()
 })
 ```
 

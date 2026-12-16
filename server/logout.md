@@ -7,8 +7,9 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this handler when a player logs out.
 PlayerEvents.loggedOut(event => {
-  console.info('loggedOut ' + event.getEntity().getName().getString())
+	console.info('loggedOut ' + event.getEntity().getName().getString())
 })
 ```
 

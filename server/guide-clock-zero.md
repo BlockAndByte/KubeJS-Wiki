@@ -9,10 +9,13 @@ section: Server scripts
 Start the server or reopen the world and read the server log.
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  var Ticks = Java.loadClass('dev.latvian.mods.kubejs.util.TickDuration')
-  var span = Ticks.of(40)
-  console.info('Use a zero-length duration = ' + (Ticks.ZERO.intTicks()))
+	// Load the TickDuration Java class.
+	const Ticks = Java.loadClass('dev.latvian.mods.kubejs.util.TickDuration')
+	// Store the of result in span.
+	const span = Ticks.of(40)
+	console.info('Use a zero-length duration = ' + Ticks.ZERO.intTicks())
 })
 ```
 

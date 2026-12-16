@@ -9,15 +9,27 @@ section: Server scripts
 Call `.replaceIngredient(slotFilter, replacement)` on a crafting recipe to leave a replacement stack in each matching input slot after crafting. The slot filter below matches milk buckets.
 
 ```javascript
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-    const id = 'minecraft:cake'
-    event.remove({ id })
-    event.shaped('minecraft:cake', ['MMM', 'SES', 'WWW'], {
-        M: 'minecraft:milk_bucket',
-        S: 'minecraft:sugar',
-        E: '#minecraft:eggs',
-        W: 'minecraft:wheat'
-    }).replaceIngredient('minecraft:milk_bucket', 'minecraft:bucket').id(id)
+	// Store the identifier for reuse below.
+	const id = 'minecraft:cake'
+	// Remove the entries matching this filter.
+	event.remove({ id })
+	// Add a shaped recipe using the output, pattern and ingredient mapping below.
+	event.shaped(
+		'minecraft:cake',
+		[
+			'MMM', // Milk bucket | Milk bucket | Milk bucket
+			'SES', // Sugar | Eggs | Sugar
+			'WWW' // Wheat | Wheat | Wheat
+		],
+		{
+			M: 'minecraft:milk_bucket',
+			S: 'minecraft:sugar',
+			E: '#minecraft:eggs',
+			W: 'minecraft:wheat'
+		}
+	).replaceIngredient('minecraft:milk_bucket', 'minecraft:bucket').id(id)
 })
 ```
 

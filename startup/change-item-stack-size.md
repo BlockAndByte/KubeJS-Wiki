@@ -9,10 +9,12 @@ section: Startup scripts
 Use `ItemEvents.modification` in a startup script. Select the item with `event.modify` and assign `item.maxStackSize` in the callback.
 
 ```javascript
+// Modify the registered content configured below.
 ItemEvents.modification(event => {
-    event.modify('minecraft:feather', item => {
-        item.maxStackSize = 16
-    })
+	// Modify the matching content using the callback below.
+	event.modify('minecraft:feather', item => {
+		item.maxStackSize = 16
+	})
 })
 ```
 

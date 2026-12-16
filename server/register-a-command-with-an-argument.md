@@ -7,15 +7,24 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Load the IntegerArgumentType Java class.
 const $IntegerArgument = Java.loadClass('com.mojang.brigadier.arguments.IntegerArgumentType')
+// Handle ServerEvents.commandRegistry with the callback below.
 ServerEvents.commandRegistry(event => {
-    const commands = event.commands
-    event.register(commands.literal('audit_count')
-        .then(commands.argument('count', $IntegerArgument.integer(1, 64))
-            .executes(ctx => {
-                ctx.source.server.persistentData.putInt('audit_command_count', $IntegerArgument.getInteger(ctx, 'count'))
-                return 1
-            })))
+	// Get commands from this event.
+	const commands = event.commands
+	// Register using the values below.
+	event.register(
+		commands.literal('audit_count').then(
+			commands.argument('count', $IntegerArgument.integer(1, 64)).executes(ctx => {
+				ctx.source.server.persistentData.putInt(
+					'audit_command_count',
+					$IntegerArgument.getInteger(ctx, 'count')
+				)
+				return 1
+			})
+		)
+	)
 })
 ```
 

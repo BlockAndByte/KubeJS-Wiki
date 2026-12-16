@@ -9,8 +9,10 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('block', event => {
-  event.create('kubejs:block_sand_sound').sandSoundType()
+	// Register kubejs:block_sand_sound with the settings below.
+	event.create('kubejs:block_sand_sound').sandSoundType()
 })
 ```
 

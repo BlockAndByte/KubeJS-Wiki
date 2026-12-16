@@ -7,9 +7,11 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const line = Text.of('Details').clickOpenUrl('https://kubejs.com/')
-  console.info('text-click-link ' + (line.getStyle().getClickEvent()))
+	// Build the text component used below.
+	const line = Text.of('Details').clickOpenUrl('https://kubejs.com/')
+	console.info('text-click-link ' + line.getStyle().getClickEvent())
 })
 ```
 

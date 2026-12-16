@@ -7,9 +7,18 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Handle PlayerEvents.chat with the callback below.
 PlayerEvents.chat(event => {
-  event.setComponent(Text.of('[chat] ' + event.getMessage()))
-  console.info('chat ' + event.getUsername() + ' ' + event.getMessage() + ' ' + event.getComponent().getString())
+	// Set component using the values below.
+	event.setComponent(Text.of('[chat] ' + event.getMessage()))
+	console.info(
+		'chat ' +
+			event.getUsername() +
+			' ' +
+			event.getMessage() +
+			' ' +
+			event.getComponent().getString()
+	)
 })
 ```
 

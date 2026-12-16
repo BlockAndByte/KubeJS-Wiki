@@ -354,6 +354,7 @@ Registers or modifies content during startup. The verified examples create an it
 - [Tint an item texture](tint-an-item-texture.md)
 - [Turn off instant application](mob-effect-toggle.md)
 - [Turn off the correct tool requirement](block-tool-option.md)
+- [Understand vanilla attributes](attribute-reference.md)
 - [Use beetroot crop outlines](block-crop-beetroot.md)
 - [Use carrot crop outlines](block-crop-carrot.md)
 - [Use crop block sounds](block-crop-sound.md)

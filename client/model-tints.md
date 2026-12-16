@@ -7,12 +7,19 @@ section: Client scripts
 **Folder** [`kubejs/client_scripts/`](index.md)
 
 ```javascript
+// Handle ClientEvents.generateAssets with the callback below.
 ClientEvents.generateAssets('after_mods', event => {
-  const array = Java.loadClass('com.google.gson.JsonArray')
-  event.itemModel('example:tinted', model => {
-    model.parent('minecraft:item/generated')
-    model.texture(['layer0'], 'minecraft:item/diamond')
-  }, new array())
+	// Load the JsonArray Java class.
+	const array = Java.loadClass('com.google.gson.JsonArray')
+	// Item model using the values below.
+	event.itemModel(
+		'example:tinted',
+		model => {
+			model.parent('minecraft:item/generated')
+			model.texture(['layer0'], 'minecraft:item/diamond')
+		},
+		new array()
+	)
 })
 ```
 

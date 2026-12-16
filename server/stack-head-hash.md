@@ -7,9 +7,18 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const head = Item.playerHeadFromSkinHash('0'.repeat(64))
-  console.info('stack-head-hash ' + (head.id + ' / ' + head.toItemString().includes('name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6')))
+	// Store the repeat result in head.
+	const head = Item.playerHeadFromSkinHash('0'.repeat(64))
+	console.info(
+		'stack-head-hash ' +
+			(head.id +
+				' / ' +
+				head
+					.toItemString()
+					.includes('name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6'))
+	)
 })
 ```
 

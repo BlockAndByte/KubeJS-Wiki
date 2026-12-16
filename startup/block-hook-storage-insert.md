@@ -9,18 +9,25 @@ section: Startup scripts
 Restart Minecraft after saving the script. In a test world, place a fresh block in an empty space with `/setblock ~ ~ ~1 kubejs:block_hook_storage_insert`. Right-click it while holding stone and check the server log. Each click resets the example value, so use a disposable block.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('block', event => {
-  event.create('kubejs:block_hook_storage_insert')
-    .blockEntity(info => info.inventory('garden', ['up'], 3, 2, 'minecraft:stick'))
-    .rightClick(ctx => {
-      const be = ctx.getBlock().getEntity()
-      const inv = be.inventoryWrappers.get('garden')
-      inv.setStackInSlot(0, Item.of('60x minecraft:stick'))
-      const rest = inv.insertItem(0, Item.of('6x minecraft:stick'), false)
-      const result = String(rest.getCount() + ' / ' + inv.getStackInSlot(0).getCount())
-      be.data.putString('last_check', result)
-      console.info(result)
-    })
+	// Register kubejs:block_hook_storage_insert with the settings below.
+	event
+		.create('kubejs:block_hook_storage_insert')
+		.blockEntity(info => info.inventory('garden', ['up'], 3, 2, 'minecraft:stick'))
+		.rightClick(ctx => {
+			// Get the block entity used by this example.
+			const be = ctx.getBlock().getEntity()
+			// Look up garden in be.inventoryWrappers.
+			const inv = be.inventoryWrappers.get('garden')
+			inv.setStackInSlot(0, Item.of('60x minecraft:stick'))
+			// Store the of result in rest.
+			const rest = inv.insertItem(0, Item.of('6x minecraft:stick'), false)
+			// Store the count result in result.
+			const result = String(rest.getCount() + ' / ' + inv.getStackInSlot(0).getCount())
+			be.data.putString('last_check', result)
+			console.info(result)
+		})
 })
 ```
 

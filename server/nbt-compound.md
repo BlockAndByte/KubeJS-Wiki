@@ -7,9 +7,20 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const tag = NBT.compoundTag({ item: 'minecraft:diamond_hoe', damage: 4 })
-  console.info('nbt-compound ' + (NBT.isTagCompound(tag) + ' / ' + NBT.isTagCollection(tag) + ' / ' + NBT.toJson(tag) + ' / ' + NBT.compoundTag().isEmpty()))
+	// Store the compound tag result in tag.
+	const tag = NBT.compoundTag({ item: 'minecraft:diamond_hoe', damage: 4 })
+	console.info(
+		'nbt-compound ' +
+			(NBT.isTagCompound(tag) +
+				' / ' +
+				NBT.isTagCollection(tag) +
+				' / ' +
+				NBT.toJson(tag) +
+				' / ' +
+				NBT.compoundTag().isEmpty())
+	)
 })
 ```
 

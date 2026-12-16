@@ -9,8 +9,10 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('fluid', event => {
-  event.create('kubejs:fluid_adjacent').type(type => type.adjacentPathType('water'))
+	// Register kubejs:fluid_adjacent with the settings below.
+	event.create('kubejs:fluid_adjacent').type(type => type.adjacentPathType('water'))
 })
 ```
 

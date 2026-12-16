@@ -7,8 +7,9 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Handle ItemEvents.firstLeftClicked with the callback below.
 ItemEvents.firstLeftClicked('minecraft:feather', event => {
-  console.info('First left click by ' + event.player.getName().getString())
+	console.info('First left click by ' + event.player.getName().getString())
 })
 ```
 

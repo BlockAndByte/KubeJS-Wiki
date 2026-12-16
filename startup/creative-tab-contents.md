@@ -7,19 +7,32 @@ section: Startup scripts
 **Folder** [`kubejs/startup_scripts/`](index.md)
 
 ```javascript
+// Handle StartupEvents.modifyCreativeTab with the callback below.
 StartupEvents.modifyCreativeTab('minecraft:tools_and_utilities', event => {
-  event.setDisplayName('Workshop')
-  event.setIcon('minecraft:diamond_hoe')
-  event.addBefore('minecraft:diamond_hoe', ['minecraft:stone'])
-  event.addAfter('minecraft:diamond_hoe', ['minecraft:dirt'])
-  event.add(['minecraft:gravel'])
-  event.removeFromParent('minecraft:diamond_shovel')
-  event.removeFromSearch('minecraft:diamond_axe')
-  event.remove('minecraft:diamond_pickaxe')
-  const visibility = Java.loadClass('net.minecraft.world.item.CreativeModeTab$TabVisibility')
-  event.addBefore('minecraft:diamond_hoe', ['minecraft:cobblestone'], visibility.PARENT_TAB_ONLY)
-  event.addAfter('minecraft:diamond_hoe', ['minecraft:emerald'], visibility.SEARCH_TAB_ONLY)
-  event.add(['minecraft:diamond'], visibility.PARENT_AND_SEARCH_TABS)
+	// Set display name using the values below.
+	event.setDisplayName('Workshop')
+	// Set icon using the values below.
+	event.setIcon('minecraft:diamond_hoe')
+	// Add before using the values below.
+	event.addBefore('minecraft:diamond_hoe', ['minecraft:stone'])
+	// Add after using the values below.
+	event.addAfter('minecraft:diamond_hoe', ['minecraft:dirt'])
+	// Add the entries configured below.
+	event.add(['minecraft:gravel'])
+	// Remove from parent using the values below.
+	event.removeFromParent('minecraft:diamond_shovel')
+	// Remove from search using the values below.
+	event.removeFromSearch('minecraft:diamond_axe')
+	// Remove the entries matching this filter.
+	event.remove('minecraft:diamond_pickaxe')
+	// Load the CreativeModeTab$TabVisibility Java class.
+	const visibility = Java.loadClass('net.minecraft.world.item.CreativeModeTab$TabVisibility')
+	// Add before using the values below.
+	event.addBefore('minecraft:diamond_hoe', ['minecraft:cobblestone'], visibility.PARENT_TAB_ONLY)
+	// Add after using the values below.
+	event.addAfter('minecraft:diamond_hoe', ['minecraft:emerald'], visibility.SEARCH_TAB_ONLY)
+	// Add the entries configured below.
+	event.add(['minecraft:diamond'], visibility.PARENT_AND_SEARCH_TABS)
 })
 ```
 

@@ -7,10 +7,21 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const raw = '{"item":"minecraft:diamond_hoe","count":1}'
-  const value = JsonIO.parseRaw(raw)
-  console.info('json-parse ' + ([JsonIO.parse(raw).item, JsonIO.toObject(value).count, JsonIO.toString(value), JsonIO.toPrettyString(value).includes('\n')].join(' / ')))
+	// Store the raw identifier for use below.
+	const raw = '{"item":"minecraft:diamond_hoe","count":1}'
+	// Store the parse raw result in value.
+	const value = JsonIO.parseRaw(raw)
+	console.info(
+		'json-parse ' +
+			[
+				JsonIO.parse(raw).item,
+				JsonIO.toObject(value).count,
+				JsonIO.toString(value),
+				JsonIO.toPrettyString(value).includes('\n')
+			].join(' / ')
+	)
 })
 ```
 

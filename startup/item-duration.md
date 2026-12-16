@@ -9,8 +9,10 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('item', event => {
-  event.create('kubejs:item_duration').useDuration((stack, user) => 45)
+	// Register kubejs:item_duration with the settings below.
+	event.create('kubejs:item_duration').useDuration((stack, user) => 45)
 })
 ```
 

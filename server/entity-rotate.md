@@ -9,15 +9,19 @@ section: Server scripts
 Right-click an oak log with your main hand. The example uses an unspawned entity. Read the result in the server log.
 
 ```javascript
+// Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:oak_log', event => {
-  if (event.getHand().name() !== 'MAIN_HAND') return
-  const block = event.getBlock()
-  const mob = block.createEntity('minecraft:chicken')
-  mob.setPosition(block)
-  mob.setRotation(90, 15)
-  const facing = mob.getFacing()
-  mob.setPositionAndRotation(block.x, block.y, block.z, 180, 30)
-  console.info('entity-rotate ' + ([facing, mob.getFacing()].join(' / ')))
+	if (event.getHand().name() !== 'MAIN_HAND') return
+	// Get block from this event.
+	const block = event.getBlock()
+	// Create the entity used by this example.
+	const mob = block.createEntity('minecraft:chicken')
+	mob.setPosition(block)
+	mob.setRotation(90, 15)
+	// Store the facing result in facing.
+	const facing = mob.getFacing()
+	mob.setPositionAndRotation(block.x, block.y, block.z, 180, 30)
+	console.info('entity-rotate ' + [facing, mob.getFacing()].join(' / '))
 })
 ```
 

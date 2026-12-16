@@ -9,18 +9,23 @@ section: Server scripts
 Save this file in `kubejs/server_scripts/`. Run a full resource reload with `/reload` to rebuild the command list, then enter `/example_hoe` in game.
 
 ```javascript
+// Handle ServerEvents.basicCommand with the callback below.
 ServerEvents.basicCommand('example_hoe', event => {
-    const player = event.getPlayer()
-    if (player == null) {
-        event.respond(Text.of('Run this command as a player.'))
-        return
-    }
+	// Get player from this event.
+	const player = event.getPlayer()
+	if (player == null) {
+		// Respond using the values below.
+		event.respond(Text.of('Run this command as a player.'))
+		return
+	}
 
-    if (player.getInventory().add(Item.of('minecraft:diamond_hoe'))) {
-        event.respond(Text.of('Added one diamond hoe.'))
-    } else {
-        event.respond(Text.of('Make room in your inventory first.'))
-    }
+	if (player.getInventory().add(Item.of('minecraft:diamond_hoe'))) {
+		// Respond using the values below.
+		event.respond(Text.of('Added one diamond hoe.'))
+	} else {
+		// Respond using the values below.
+		event.respond(Text.of('Make room in your inventory first.'))
+	}
 })
 ```
 

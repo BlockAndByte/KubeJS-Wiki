@@ -9,8 +9,10 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('mob_effect', event => {
-  event.create('kubejs:mob_effect_harmful').harmful()
+	// Register kubejs:mob_effect_harmful with the settings below.
+	event.create('kubejs:mob_effect_harmful').harmful()
 })
 ```
 

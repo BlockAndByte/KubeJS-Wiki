@@ -7,6 +7,7 @@ section: Startup scripts
 **Folder** [`kubejs/startup_scripts/`](index.md)
 
 ```javascript
+// Handle ClientEvents.menuScreenRegistry with the callback below.
 ClientEvents.menuScreenRegistry(event => console.info('CORE_MENU ' + typeof event.register))
 ```
 

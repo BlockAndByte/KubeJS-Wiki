@@ -9,8 +9,13 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('item', event => {
-  event.create('kubejs:tool_drops', 'pickaxe').modifyTier(tier => tier.setIncorrectBlocksForDropsTag('minecraft:incorrect_for_wooden_tool'))
+	// Register kubejs:tool_drops with the settings below.
+	event
+		.create('kubejs:tool_drops', 'pickaxe')
+		.modifyTier(tier =>
+			tier.setIncorrectBlocksForDropsTag('minecraft:incorrect_for_wooden_tool'))
 })
 ```
 

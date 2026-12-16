@@ -9,10 +9,12 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Modify the registered content configured below.
 ItemEvents.modification(event => {
-  event.modify('minecraft:wooden_hoe', item => {
-    item.setDamage(6)
-  })
+	// Modify the matching content using the callback below.
+	event.modify('minecraft:wooden_hoe', item => {
+		item.setDamage(6)
+	})
 })
 ```
 

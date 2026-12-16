@@ -7,9 +7,16 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const Tags = Java.loadClass('dev.latvian.mods.kubejs.util.Tags')
-  console.info('tag-stream-byitem ' + (Tags.byItem(Item.getItem('minecraft:oak_planks')).anyMatch(key => String(key.location()) === 'minecraft:planks')))
+	// Load the Tags Java class.
+	const Tags = Java.loadClass('dev.latvian.mods.kubejs.util.Tags')
+	console.info(
+		'tag-stream-byitem ' +
+			Tags.byItem(Item.getItem('minecraft:oak_planks')).anyMatch(
+				key => String(key.location()) === 'minecraft:planks'
+			)
+	)
 })
 ```
 

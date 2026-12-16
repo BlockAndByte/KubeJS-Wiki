@@ -9,12 +9,18 @@ section: Server scripts
 Right-click a lime wool with your main hand. Read the result in the server log.
 
 ```javascript
+// Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:lime_wool', event => {
-  if (event.getHand().name() !== 'MAIN_HAND') return
-  const player = event.player
-  const before = player.getDeltaMovement()
-  player.boostElytraFlight()
-  console.info('player-glide ' + ([player.isFallFlying(), before.equals(player.getDeltaMovement())].join(' / ')))
+	if (event.getHand().name() !== 'MAIN_HAND') return
+	// Get player from this event.
+	const player = event.player
+	// Store the delta movement result in before.
+	const before = player.getDeltaMovement()
+	player.boostElytraFlight()
+	console.info(
+		'player-glide ' +
+			[player.isFallFlying(), before.equals(player.getDeltaMovement())].join(' / ')
+	)
 })
 ```
 

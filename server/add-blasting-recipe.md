@@ -9,10 +9,17 @@ section: Server scripts
 Use `event.blasting` with the vanilla raw iron recipe. The script removes the existing entry and registers it again under the same vanilla recipe ID.
 
 ```javascript
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-    const id = 'minecraft:iron_ingot_from_blasting_raw_iron'
-    event.remove({ id })
-    event.blasting('minecraft:iron_ingot', 'minecraft:raw_iron').xp(0.7).cookingTime(100).id(id)
+	// Store the identifier for reuse below.
+	const id = 'minecraft:iron_ingot_from_blasting_raw_iron'
+	// Remove the entries matching this filter.
+	event.remove({ id })
+	// Add the blast furnace recipe configured below.
+	event.blasting(
+		'minecraft:iron_ingot',
+		'minecraft:raw_iron'
+	).xp(0.7).cookingTime(100).id(id)
 })
 ```
 

@@ -7,9 +7,11 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const sticks = Item.of('minecraft:stick', 2)
-  console.info('amount ' + sticks.id + ' ' + sticks.getCount())
+	// Create the item stack used below.
+	const sticks = Item.of('minecraft:stick', 2)
+	console.info('amount ' + sticks.id + ' ' + sticks.getCount())
 })
 ```
 

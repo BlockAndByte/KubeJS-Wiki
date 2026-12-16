@@ -9,11 +9,17 @@ section: Server scripts
 Use `event.recipes.minecraft.smelting` with the vanilla smooth stone recipe. The script removes the existing entry and registers it again under the same vanilla recipe ID.
 
 ```javascript
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-    const id = 'minecraft:smooth_stone'
-    event.remove({ id })
-    event.recipes.minecraft.smelting('minecraft:smooth_stone', 'minecraft:stone')
-        .xp(0.1).cookingTime(200).id(id)
+	// Store the identifier for reuse below.
+	const id = 'minecraft:smooth_stone'
+	// Remove the entries matching this filter.
+	event.remove({ id })
+	// Recipes using the values below.
+	event.recipes.minecraft.smelting(
+		'minecraft:smooth_stone',
+		'minecraft:stone'
+	).xp(0.1).cookingTime(200).id(id)
 })
 ```
 

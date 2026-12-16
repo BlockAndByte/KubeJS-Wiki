@@ -7,11 +7,13 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const mob = event.server.overworld().createEntity('minecraft:chicken')
-  mob.setRemainingFireTicks(80)
-  mob.extinguish()
-  console.info('entity-alias-clear-fire ' + (mob.getRemainingFireTicks()))
+	// Create the entity used by this example.
+	const mob = event.server.overworld().createEntity('minecraft:chicken')
+	mob.setRemainingFireTicks(80)
+	mob.extinguish()
+	console.info('entity-alias-clear-fire ' + mob.getRemainingFireTicks())
 })
 ```
 

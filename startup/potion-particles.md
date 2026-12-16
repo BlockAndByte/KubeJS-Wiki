@@ -9,8 +9,10 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('potion', event => {
-  event.create('kubejs:potion_particles').effect('minecraft:speed', 300, 1, true, false)
+	// Register kubejs:potion_particles with the settings below.
+	event.create('kubejs:potion_particles').effect('minecraft:speed', 300, 1, true, false)
 })
 ```
 

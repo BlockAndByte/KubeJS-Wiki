@@ -9,8 +9,10 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('block', event => {
-  event.create('kubejs:block_plate_time', 'pressure_plate').ticksToStayPressed(30)
+	// Register kubejs:block_plate_time with the settings below.
+	event.create('kubejs:block_plate_time', 'pressure_plate').ticksToStayPressed(30)
 })
 ```
 

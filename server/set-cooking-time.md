@@ -11,10 +11,17 @@ Use `.cookingTime(200)` to set the vanilla raw gold furnace recipe’s duration.
 `.time(200)` is the shorter form of `.cookingTime(200)`.
 
 ```javascript
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-    const id = 'minecraft:gold_ingot_from_smelting_raw_gold'
-    event.remove({ id })
-    event.smelting('minecraft:gold_ingot', 'minecraft:raw_gold').xp(1.0).cookingTime(200).id(id)
+	// Store the identifier for reuse below.
+	const id = 'minecraft:gold_ingot_from_smelting_raw_gold'
+	// Remove the entries matching this filter.
+	event.remove({ id })
+	// Add the furnace smelting recipe configured below.
+	event.smelting(
+		'minecraft:gold_ingot',
+		'minecraft:raw_gold'
+	).xp(1.0).cookingTime(200).id(id)
 })
 ```
 

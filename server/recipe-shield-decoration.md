@@ -9,18 +9,24 @@ section: Server scripts
 Recreate the vanilla `minecraft:crafting_special_shielddecoration` recipe under its original ID.
 
 ```javascript
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-    const id = 'minecraft:shield_decoration'
-    event.remove({ id })
-    event.custom({ type: 'minecraft:crafting_special_shielddecoration' })
-        .merge({
-            banner: '#minecraft:banners',
-            result: {
-                id: 'minecraft:shield'
-            },
-            target: 'minecraft:shield'
-        })
-        .id(id)
+	// Store the identifier for reuse below.
+	const id = 'minecraft:shield_decoration'
+	// Remove the entries matching this filter.
+	event.remove({ id })
+	// Add the recipe described by the JSON object below.
+	event.custom(
+		{
+			type: 'minecraft:crafting_special_shielddecoration'
+		}
+	).merge({
+		banner: '#minecraft:banners',
+		result: {
+			id: 'minecraft:shield'
+		},
+		target: 'minecraft:shield'
+	}).id(id)
 })
 ```
 

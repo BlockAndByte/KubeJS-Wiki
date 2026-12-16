@@ -7,10 +7,13 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-  const Numbers = Java.loadClass('dev.latvian.mods.kubejs.recipe.component.NumberComponent')
-  const range = Numbers.floatRange(1, 64)
-  console.info('recipe-part-float ' + (range.min() + ' / ' + range.max()))
+	// Load the NumberComponent Java class.
+	const Numbers = Java.loadClass('dev.latvian.mods.kubejs.recipe.component.NumberComponent')
+	// Store the float range result in range.
+	const range = Numbers.floatRange(1, 64)
+	console.info('recipe-part-float ' + (range.min() + ' / ' + range.max()))
 })
 ```
 

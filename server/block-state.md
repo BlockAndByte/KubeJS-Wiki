@@ -7,11 +7,15 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const text = Block.toBlockStateString('minecraft:oak_log', { axis: 'x' })
-  const state = Block.parseBlockState(text)
-  const other = Block.withProperties(state, { axis: 'z' })
-  console.info('block-state ' + (text + ' ' + state + ' ' + other))
+	// Store the to block state string result in text.
+	const text = Block.toBlockStateString('minecraft:oak_log', { axis: 'x' })
+	// Store the parse block state result in state.
+	const state = Block.parseBlockState(text)
+	// Store the with properties result in other.
+	const other = Block.withProperties(state, { axis: 'z' })
+	console.info('block-state ' + (text + ' ' + state + ' ' + other))
 })
 ```
 

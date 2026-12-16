@@ -7,8 +7,13 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Generate the data files configured below.
 ServerEvents.generateData('after_mods', event => {
-    event.setRaidHeroGifts('minecraft:farmer', 'minecraft:gameplay/hero_of_the_village/librarian_gift')
+	// Set raid hero gifts using the values below.
+	event.setRaidHeroGifts(
+		'minecraft:farmer',
+		'minecraft:gameplay/hero_of_the_village/librarian_gift'
+	)
 })
 ```
 

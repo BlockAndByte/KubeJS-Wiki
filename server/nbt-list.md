@@ -7,9 +7,20 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const list = NBT.listTag(['diamond', 'stick'])
-  console.info('nbt-list ' + (NBT.isTagCollection(list) + ' / ' + NBT.isTagCompound(list) + ' / ' + NBT.toJson(list) + ' / ' + NBT.listTag().size()))
+	// Store the list tag result in list.
+	const list = NBT.listTag(['diamond', 'stick'])
+	console.info(
+		'nbt-list ' +
+			(NBT.isTagCollection(list) +
+				' / ' +
+				NBT.isTagCompound(list) +
+				' / ' +
+				NBT.toJson(list) +
+				' / ' +
+				NBT.listTag().size())
+	)
 })
 ```
 

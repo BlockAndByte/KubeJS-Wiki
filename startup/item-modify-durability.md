@@ -9,10 +9,12 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Modify the registered content configured below.
 ItemEvents.modification(event => {
-  event.modify('minecraft:golden_hoe', item => {
-    item.setMaxDamage(505)
-  })
+	// Modify the matching content using the callback below.
+	event.modify('minecraft:golden_hoe', item => {
+		item.setMaxDamage(505)
+	})
 })
 ```
 

@@ -7,8 +7,18 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  console.info('math-angle ' + (KMath.rad(180) + ' ' + KMath.deg(Math.PI) + ' ' + KMath.wrapDegrees(370) + ' ' + KMath.degreesDifference(350, 10)))
+	console.info(
+		'math-angle ' +
+			(KMath.rad(180) +
+				' ' +
+				KMath.deg(Math.PI) +
+				' ' +
+				KMath.wrapDegrees(370) +
+				' ' +
+				KMath.degreesDifference(350, 10))
+	)
 })
 ```
 

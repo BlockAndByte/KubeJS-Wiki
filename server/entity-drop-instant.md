@@ -7,12 +7,14 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const drop = event.server.overworld().createEntity('minecraft:item')
-  drop.setItem(Item.of('minecraft:diamond_hoe'))
-  drop.setDefaultPickUpDelay()
-  drop.setNoPickUpDelay()
-  console.info('entity-drop-instant ' + (drop.hasPickUpDelay()))
+	// Create the entity used by this example.
+	const drop = event.server.overworld().createEntity('minecraft:item')
+	drop.setItem(Item.of('minecraft:diamond_hoe'))
+	drop.setDefaultPickUpDelay()
+	drop.setNoPickUpDelay()
+	console.info('entity-drop-instant ' + drop.hasPickUpDelay())
 })
 ```
 

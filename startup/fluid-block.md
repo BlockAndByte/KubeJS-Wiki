@@ -9,8 +9,10 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('fluid', event => {
-  event.create('kubejs:fluid_block').noBlock()
+	// Register kubejs:fluid_block with the settings below.
+	event.create('kubejs:fluid_block').noBlock()
 })
 ```
 

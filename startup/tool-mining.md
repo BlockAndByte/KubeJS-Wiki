@@ -9,8 +9,10 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('item', event => {
-  event.create('kubejs:tool_mining', 'pickaxe').modifyTier(tier => tier.setSpeed(7.5))
+	// Register kubejs:tool_mining with the settings below.
+	event.create('kubejs:tool_mining', 'pickaxe').modifyTier(tier => tier.setSpeed(7.5))
 })
 ```
 

@@ -9,13 +9,18 @@ section: Server scripts
 Right-click an oak log with your main hand. The example uses an unspawned entity. Read the result in the server log.
 
 ```javascript
+// Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:oak_log', event => {
-  if (event.getHand().name() !== 'MAIN_HAND') return
-  const block = event.getBlock()
-  const level = block.getLevel()
-  const a = level.createEntity('minecraft:chicken')
-  const b = level.createEntity('minecraft:cow', 'command')
-  console.info('entity-create ' + (a.type + ' / ' + b.type))
+	if (event.getHand().name() !== 'MAIN_HAND') return
+	// Get block from this event.
+	const block = event.getBlock()
+	// Store the level result in level.
+	const level = block.getLevel()
+	// Create the entity used by this example.
+	const a = level.createEntity('minecraft:chicken')
+	// Create the entity used by this example.
+	const b = level.createEntity('minecraft:cow', 'command')
+	console.info('entity-create ' + (a.type + ' / ' + b.type))
 })
 ```
 

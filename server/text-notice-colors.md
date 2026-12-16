@@ -7,9 +7,18 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const note = Notification.ofText(Text.of('Ready'))
-  console.info('text-notice-colors ' + (note.outlineColor().isPresent() + ' / ' + note.borderColor().isPresent() + ' / ' + note.backgroundColor().isPresent()))
+	// Store the of result in note.
+	const note = Notification.ofText(Text.of('Ready'))
+	console.info(
+		'text-notice-colors ' +
+			(note.outlineColor().isPresent() +
+				' / ' +
+				note.borderColor().isPresent() +
+				' / ' +
+				note.backgroundColor().isPresent())
+	)
 })
 ```
 

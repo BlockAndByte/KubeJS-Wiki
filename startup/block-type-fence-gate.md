@@ -9,8 +9,10 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('block', event => {
-  event.create('kubejs:block_type_fence_gate', 'fence_gate')
+	// Register kubejs:block_type_fence_gate with the settings below.
+	event.create('kubejs:block_type_fence_gate', 'fence_gate')
 })
 ```
 

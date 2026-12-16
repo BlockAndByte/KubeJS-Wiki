@@ -9,10 +9,15 @@ section: Server scripts
 Use `Java.loadClass()` for the NeoForge event type and `NativeEvents.onEvent()` to subscribe.
 
 ```javascript
-const $Smelted = Java.loadClass('net.neoforged.neoforge.event.entity.player.PlayerEvent$ItemSmeltedEvent')
+// Load the PlayerEvent$ItemSmeltedEvent Java class.
+const $Smelted = Java.loadClass(
+	'net.neoforged.neoforge.event.entity.player.PlayerEvent$ItemSmeltedEvent'
+)
 
+// Handle NativeEvents.onEvent with the callback below.
 NativeEvents.onEvent($Smelted, event => {
-    event.entity.addTag('smelted_an_item')
+	// Entity using the values below.
+	event.entity.addTag('smelted_an_item')
 })
 ```
 

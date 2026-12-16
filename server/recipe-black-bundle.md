@@ -9,20 +9,25 @@ section: Server scripts
 Recreate the vanilla `minecraft:crafting_transmute` recipe under its original ID. The input accepts the bundles tag. Black dye is the material and the output is a black bundle.
 
 ```javascript
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-    const id = 'minecraft:black_bundle'
-    event.remove({ id })
-    event.custom({ type: 'minecraft:crafting_transmute' })
-        .merge({
-            category: 'equipment',
-            input: '#minecraft:bundles',
-            material: 'minecraft:black_dye',
-            result: {
-                id: 'minecraft:black_bundle'
-            }
-        })
-        .group('bundle_dye')
-        .id(id)
+	// Store the identifier for reuse below.
+	const id = 'minecraft:black_bundle'
+	// Remove the entries matching this filter.
+	event.remove({ id })
+	// Add the recipe described by the JSON object below.
+	event.custom(
+		{
+			type: 'minecraft:crafting_transmute'
+		}
+	).merge({
+		category: 'equipment',
+		input: '#minecraft:bundles',
+		material: 'minecraft:black_dye',
+		result: {
+			id: 'minecraft:black_bundle'
+		}
+	}).group('bundle_dye').id(id)
 })
 ```
 

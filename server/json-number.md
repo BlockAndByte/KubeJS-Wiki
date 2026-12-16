@@ -7,9 +7,13 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const number = JsonIO.parseRaw('42')
-  console.info('json-number ' + ([JsonIO.toPrimitive(number), JsonIO.toArray(number).size()].join(' / ')))
+	// Store the parse raw result in number.
+	const number = JsonIO.parseRaw('42')
+	console.info(
+		'json-number ' + [JsonIO.toPrimitive(number), JsonIO.toArray(number).size()].join(' / ')
+	)
 })
 ```
 

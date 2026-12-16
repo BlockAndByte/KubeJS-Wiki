@@ -9,18 +9,27 @@ section: Server scripts
 Attach `.customIngredientAction()` to the recipe and register a `ServerEvents.modifyRecipeIngredient` handler with the same callback ID. Use `event.exit(stack)` to supply the item stack.
 
 ```javascript
+// Handle ServerEvents.modifyRecipeIngredient with the callback below.
 ServerEvents.modifyRecipeIngredient('minecraft:return_bowl', event => {
-    event.exit(Item.of('minecraft:bowl'))
+	// Exit using the values below.
+	event.exit(Item.of('minecraft:bowl'))
 })
 
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-    const id = 'minecraft:mushroom_stew'
-    event.remove({ id })
-    event.shapeless('minecraft:mushroom_stew', [
-        'minecraft:brown_mushroom',
-        'minecraft:red_mushroom',
-        'minecraft:bowl'
-    ]).customIngredientAction('minecraft:bowl', 'minecraft:return_bowl').id(id)
+	// Store the identifier for reuse below.
+	const id = 'minecraft:mushroom_stew'
+	// Remove the entries matching this filter.
+	event.remove({ id })
+	// Add a shapeless recipe using the output and ingredients below.
+	event.shapeless(
+		'minecraft:mushroom_stew',
+		[
+			'minecraft:brown_mushroom',
+			'minecraft:red_mushroom',
+			'minecraft:bowl'
+		]
+	).customIngredientAction('minecraft:bowl', 'minecraft:return_bowl').id(id)
 })
 ```
 

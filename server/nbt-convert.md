@@ -7,9 +7,14 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const tag = NBT.intTag(42)
-  console.info('nbt-convert ' + (NBT.fromTag(tag) + ' / ' + NBT.toJson(NBT.toTag(tag)) + ' / ' + NBT.stringTag('stone')))
+	// Store the int tag result in tag.
+	const tag = NBT.intTag(42)
+	console.info(
+		'nbt-convert ' +
+			(NBT.fromTag(tag) + ' / ' + NBT.toJson(NBT.toTag(tag)) + ' / ' + NBT.stringTag('stone'))
+	)
 })
 ```
 

@@ -7,9 +7,11 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const tint = Color.rgba(12, 34, 56, 128)
-  console.info('text-format-get-rgb ' + (tint.getRgb()))
+	// Store the rgba result in tint.
+	const tint = Color.rgba(12, 34, 56, 128)
+	console.info('text-format-get-rgb ' + tint.getRgb())
 })
 ```
 

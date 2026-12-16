@@ -9,11 +9,13 @@ section: Server scripts
 Right-click a pink concrete with your main hand. Read the result in the server log.
 
 ```javascript
+// Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:pink_concrete', event => {
-  if (event.getHand().name() !== 'MAIN_HAND') return
-  const player = event.player
-  player.heal()
-  console.info('player-heal ' + (player.getHealth() === player.getMaxHealth()))
+	if (event.getHand().name() !== 'MAIN_HAND') return
+	// Get player from this event.
+	const player = event.player
+	player.heal()
+	console.info('player-heal ' + (player.getHealth() === player.getMaxHealth()))
 })
 ```
 

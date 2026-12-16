@@ -9,21 +9,28 @@ section: Server scripts
 **Use a disposable test world.** This temporarily changes the world game counter. Right-click a mossy cobblestone with your main hand. Read the result in the server log.
 
 ```javascript
+// Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:mossy_cobblestone', event => {
-  if (event.getHand().name() !== 'MAIN_HAND') return
-  const player = event.player
-  const level = event.getLevel()
-  const data = level.getLevelData()
-  const before = data.getGameTime()
-  const daylight = level.getOverworldClockTime()
-  let result
-  try {
-    level.setTime(before + 10)
-    result = (data.getGameTime() - before) + ' / ' + (daylight === level.getOverworldClockTime())
-  } finally {
-    level.setTime(before)
-  }
-  console.info('level-time-check ' + (result + ' / ' + (data.getGameTime() === before)))
+	if (event.getHand().name() !== 'MAIN_HAND') return
+	// Get player from this event.
+	const player = event.player
+	// Get level from this event.
+	const level = event.getLevel()
+	// Store the level data result in data.
+	const data = level.getLevelData()
+	// Store the game time result in before.
+	const before = data.getGameTime()
+	// Store the overworld clock time result in daylight.
+	const daylight = level.getOverworldClockTime()
+	// Declare result for use below.
+	let result
+	try {
+		level.setTime(before + 10)
+		result = data.getGameTime() - before + ' / ' + (daylight === level.getOverworldClockTime())
+	} finally {
+		level.setTime(before)
+	}
+	console.info('level-time-check ' + (result + ' / ' + (data.getGameTime() === before)))
 })
 ```
 

@@ -11,10 +11,14 @@ Use `event.shapeless` to recreate two vanilla recipes. Birch planks use one ingr
 ## Birch planks
 
 ```javascript
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-    const id = 'minecraft:birch_planks'
-    event.remove({ id })
-    event.shapeless('4x minecraft:birch_planks', ['#minecraft:birch_logs']).group('planks').id(id)
+	// Store the identifier for reuse below.
+	const id = 'minecraft:birch_planks'
+	// Remove the entries matching this filter.
+	event.remove({ id })
+	// Add a shapeless recipe using the output and ingredients below.
+	event.shapeless('4x minecraft:birch_planks', ['#minecraft:birch_logs']).group('planks').id(id)
 })
 ```
 
@@ -28,14 +32,21 @@ Crafts four birch planks from any item in the birch logs tag.
 ## Mushroom stew
 
 ```javascript
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-    const id = 'minecraft:mushroom_stew'
-    event.remove({ id })
-    event.shapeless('minecraft:mushroom_stew', [
-        'minecraft:brown_mushroom',
-        'minecraft:red_mushroom',
-        'minecraft:bowl'
-    ]).id(id)
+	// Store the identifier for reuse below.
+	const id = 'minecraft:mushroom_stew'
+	// Remove the entries matching this filter.
+	event.remove({ id })
+	// Add a shapeless recipe using the output and ingredients below.
+	event.shapeless(
+		'minecraft:mushroom_stew',
+		[
+			'minecraft:brown_mushroom',
+			'minecraft:red_mushroom',
+			'minecraft:bowl'
+		]
+	).id(id)
 })
 ```
 

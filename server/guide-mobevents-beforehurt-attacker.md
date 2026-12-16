@@ -9,12 +9,20 @@ section: Server scripts
 Save this script before starting the world. Watch the server log when a pig takes damage.
 
 ```javascript
+// Handle EntityEvents.beforeHurt with the callback below.
 EntityEvents.beforeHurt('minecraft:pig', event => {
-  console.info('Check the damage source entities before damage (beforehurt attacker) = ' + (event.getSource().getActual() == null))
+	console.info(
+		'Check the damage source entities before damage (beforehurt attacker) = ' +
+			(event.getSource().getActual() == null)
+	)
 })
 
+// Handle EntityEvents.beforeHurt with the callback below.
 EntityEvents.beforeHurt('minecraft:pig', event => {
-  console.info('Check the damage source entities before damage (beforehurt direct) = ' + (event.getSource().getImmediate() == null))
+	console.info(
+		'Check the damage source entities before damage (beforehurt direct) = ' +
+			(event.getSource().getImmediate() == null)
+	)
 })
 ```
 

@@ -9,8 +9,12 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('item', event => {
-  event.create('kubejs:tool_enchantability', 'hoe').modifyTier(tier => tier.setEnchantmentValue(19))
+	// Register kubejs:tool_enchantability with the settings below.
+	event
+		.create('kubejs:tool_enchantability', 'hoe')
+		.modifyTier(tier => tier.setEnchantmentValue(19))
 })
 ```
 

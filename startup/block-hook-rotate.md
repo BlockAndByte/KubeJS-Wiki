@@ -9,10 +9,18 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('block', event => {
-  const P = Java.loadClass('net.minecraft.world.level.block.state.properties.BlockStateProperties')
-  event.create('kubejs:block_hook_rotate').property(P.LIT).defaultState(ctx => ctx.set(P.LIT, false))
-    .rotateState(ctx => ctx.cycle(P.LIT))
+	// Load the BlockStateProperties Java class.
+	const P = Java.loadClass(
+		'net.minecraft.world.level.block.state.properties.BlockStateProperties'
+	)
+	// Register kubejs:block_hook_rotate with the settings below.
+	event
+		.create('kubejs:block_hook_rotate')
+		.property(P.LIT)
+		.defaultState(ctx => ctx.set(P.LIT, false))
+		.rotateState(ctx => ctx.cycle(P.LIT))
 })
 ```
 

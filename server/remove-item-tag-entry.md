@@ -9,8 +9,10 @@ section: Server scripts
 Pass an item tag ID and the item to `event.remove`. This example changes the vanilla planks tag, which may affect recipes that use that tag.
 
 ```javascript
+// Apply these tag changes when tags load or reload.
 ServerEvents.tags('item', event => {
-    event.remove('minecraft:planks', 'minecraft:birch_planks')
+	// Remove the entries matching this filter.
+	event.remove('minecraft:planks', 'minecraft:birch_planks')
 })
 ```
 

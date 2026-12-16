@@ -7,10 +7,13 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const tree = event.server.getAdvancements().tree()
-  const node = tree['get(net.minecraft.resources.Identifier)']('minecraft:story/mine_stone')
-  console.info('server-advancement-text ' + (node.getDisplayText().getString()))
+	// Store the tree result in tree.
+	const tree = event.server.getAdvancements().tree()
+	// Read node for use below.
+	const node = tree['get(net.minecraft.resources.Identifier)']('minecraft:story/mine_stone')
+	console.info('server-advancement-text ' + node.getDisplayText().getString())
 })
 ```
 

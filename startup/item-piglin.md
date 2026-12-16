@@ -9,8 +9,10 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('item', event => {
-  event.create('kubejs:item_piglin').makesPiglinsNeutral(true)
+	// Register kubejs:item_piglin with the settings below.
+	event.create('kubejs:item_piglin').makesPiglinsNeutral(true)
 })
 ```
 

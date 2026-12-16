@@ -9,8 +9,9 @@ section: Server scripts
 Save this script before starting the world. Read the server log when a cow drops loot.
 
 ```javascript
+// Handle EntityEvents.drops with the callback below.
 EntityEvents.drops('minecraft:cow', event => {
-  console.info('Get the entity drop list = ' + (event.getDrops() != null))
+	console.info('Get the entity drop list = ' + (event.getDrops() != null))
 })
 ```
 

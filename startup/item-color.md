@@ -9,8 +9,13 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('item', event => {
-  event.create('kubejs:item_color').maxDamage(60).barColor(stack => Color.rgba(0, 255, 0, 255))
+	// Register kubejs:item_color with the settings below.
+	event
+		.create('kubejs:item_color')
+		.maxDamage(60)
+		.barColor(stack => Color.rgba(0, 255, 0, 255))
 })
 ```
 

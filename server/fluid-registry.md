@@ -7,9 +7,20 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const water = Fluid.water(250)
-  console.info('fluid-registry ' + (water.getMod() + ' ' + water.getIdLocation() + ' ' + water.getKey() + ' ' + water.getRegistryId()))
+	// Store the water result in water.
+	const water = Fluid.water(250)
+	console.info(
+		'fluid-registry ' +
+			(water.getMod() +
+				' ' +
+				water.getIdLocation() +
+				' ' +
+				water.getKey() +
+				' ' +
+				water.getRegistryId())
+	)
 })
 ```
 

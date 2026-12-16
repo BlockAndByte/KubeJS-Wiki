@@ -9,8 +9,10 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('attribute', event => {
-  event.create('kubejs:attribute_neutral').range(1, 0, 4).neutralSentiment()
+	// Register kubejs:attribute_neutral with the settings below.
+	event.create('kubejs:attribute_neutral').range(1, 0, 4).neutralSentiment()
 })
 ```
 

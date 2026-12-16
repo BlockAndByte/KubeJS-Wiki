@@ -9,8 +9,10 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('item', event => {
-  event.create('kubejs:item_tooltip').tooltip(Text.of('Harvest'))
+	// Register kubejs:item_tooltip with the settings below.
+	event.create('kubejs:item_tooltip').tooltip(Text.of('Harvest'))
 })
 ```
 

@@ -9,14 +9,23 @@ section: Server scripts
 Start the server or reopen the world and read the server log.
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  var obj = Fluid.water(500).getFluid()
-  console.info('Check tag membership for water (holder fluid positive) = ' + (obj.hasTag('minecraft:water')))
+	// Store the fluid result in obj.
+	const obj = Fluid.water(500).getFluid()
+	console.info(
+		'Check tag membership for water (holder fluid positive) = ' + obj.hasTag('minecraft:water')
+	)
 })
 
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  var obj = Fluid.water(500).getFluid()
-  console.info('Check tag membership for water (holder fluid negative) = ' + (obj.hasTag('minecraft:missing_example')))
+	// Store the fluid result in obj.
+	const obj = Fluid.water(500).getFluid()
+	console.info(
+		'Check tag membership for water (holder fluid negative) = ' +
+			obj.hasTag('minecraft:missing_example')
+	)
 })
 ```
 

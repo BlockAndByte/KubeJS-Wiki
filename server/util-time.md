@@ -7,8 +7,16 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  console.info('util-time ' + ((Utils.getSystemTime() > 0) + ' / ' + Utils.isWrapped(Item.of('minecraft:stick')) + ' / ' + Utils.isWrapped('stick')))
+	console.info(
+		'util-time ' +
+			((Utils.getSystemTime() > 0) +
+				' / ' +
+				Utils.isWrapped(Item.of('minecraft:stick')) +
+				' / ' +
+				Utils.isWrapped('stick'))
+	)
 })
 ```
 

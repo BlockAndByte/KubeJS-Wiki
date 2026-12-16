@@ -7,10 +7,12 @@ section: Startup scripts
 **Folder** [`kubejs/startup_scripts/`](index.md)
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('block', event => {
-    event.create('kubejs:add_a_block_entity_energy_storage').blockEntity(info => {
-        info.energyStorage('energy', ['east'], 1000, 100, 100, 0)
-    })
+	// Register kubejs:add_a_block_entity_energy_storage with the settings below.
+	event.create('kubejs:add_a_block_entity_energy_storage').blockEntity(info => {
+		info.energyStorage('energy', ['east'], 1000, 100, 100, 0)
+	})
 })
 ```
 

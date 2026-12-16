@@ -7,10 +7,13 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const mob = event.server.overworld().createEntity('minecraft:chicken')
-  const source = mob.damageSources().mobAttack(mob)
-  console.info('entity-alias-source-actual ' + (source.getActual() === mob))
+	// Create the entity used by this example.
+	const mob = event.server.overworld().createEntity('minecraft:chicken')
+	// Store the mob attack result in source.
+	const source = mob.damageSources().mobAttack(mob)
+	console.info('entity-alias-source-actual ' + (source.getActual() === mob))
 })
 ```
 

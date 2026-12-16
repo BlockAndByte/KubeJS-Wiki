@@ -9,17 +9,35 @@ section: Server scripts
 Use a spare, empty barrel and right-click it with your main hand. Read the result in the server log.
 
 ```javascript
+// Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:barrel', event => {
-  if (event.getHand().name() !== 'MAIN_HAND') return
-  const block = event.getBlock()
-  const inv = block.getInventory()
-  if (!inv.isEmpty()) return
-  const rest = inv.insertItem(0, Item.of('minecraft:stick', 3), true)
-  const empty = inv.isEmpty()
-  const left = inv.insertItem(Item.of('minecraft:stick', 3), false)
-  const count = inv.getStackInSlot(0).getCount()
-  inv.extractItem(0, 3, false)
-  console.info('inventory-insert ' + (rest.isEmpty() + ' / ' + empty + ' / ' + left.isEmpty() + ' / ' + count + ' / ' + inv.isEmpty()))
+	if (event.getHand().name() !== 'MAIN_HAND') return
+	// Get block from this event.
+	const block = event.getBlock()
+	// Store the inventory result in inv.
+	const inv = block.getInventory()
+	if (!inv.isEmpty()) return
+	// Store the of result in rest.
+	const rest = inv.insertItem(0, Item.of('minecraft:stick', 3), true)
+	// Store the is empty result in empty.
+	const empty = inv.isEmpty()
+	// Store the of result in left.
+	const left = inv.insertItem(Item.of('minecraft:stick', 3), false)
+	// Store the count result in count.
+	const count = inv.getStackInSlot(0).getCount()
+	inv.extractItem(0, 3, false)
+	console.info(
+		'inventory-insert ' +
+			(rest.isEmpty() +
+				' / ' +
+				empty +
+				' / ' +
+				left.isEmpty() +
+				' / ' +
+				count +
+				' / ' +
+				inv.isEmpty())
+	)
 })
 ```
 

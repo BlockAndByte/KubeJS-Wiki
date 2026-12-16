@@ -7,9 +7,11 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const ingredient = Ingredient.of('#minecraft:planks').and('minecraft:oak_planks')
-  console.info('ingredient-format-intersect ' + (ingredient.canBeUsedForMatching()))
+	// Store the and result in ingredient.
+	const ingredient = Ingredient.of('#minecraft:planks').and('minecraft:oak_planks')
+	console.info('ingredient-format-intersect ' + ingredient.canBeUsedForMatching())
 })
 ```
 

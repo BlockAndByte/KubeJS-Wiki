@@ -9,18 +9,36 @@ section: Server scripts
 Use a spare, empty barrel and right-click it with your main hand. Read the result in the server log.
 
 ```javascript
+// Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:barrel', event => {
-  if (event.getHand().name() !== 'MAIN_HAND') return
-  const block = event.getBlock()
-  const inv = block.getInventory()
-  if (!inv.isEmpty()) return
-  inv.insertItem(0, Item.of('minecraft:stick', 3), false)
-  const before = inv.extractItem(0, 1, true)
-  const count = inv.count()
-  const removed = inv.extractItem(0, 1, false)
-  const after = inv.count()
-  inv.extractItem(0, 2, false)
-  console.info('inventory-extract ' + (before.getCount() + ' / ' + count + ' / ' + removed.getCount() + ' / ' + after + ' / ' + inv.isEmpty()))
+	if (event.getHand().name() !== 'MAIN_HAND') return
+	// Get block from this event.
+	const block = event.getBlock()
+	// Store the inventory result in inv.
+	const inv = block.getInventory()
+	if (!inv.isEmpty()) return
+	inv.insertItem(0, Item.of('minecraft:stick', 3), false)
+	// Store the extract item result in before.
+	const before = inv.extractItem(0, 1, true)
+	// Store the count result in count.
+	const count = inv.count()
+	// Store the extract item result in removed.
+	const removed = inv.extractItem(0, 1, false)
+	// Store the count result in after.
+	const after = inv.count()
+	inv.extractItem(0, 2, false)
+	console.info(
+		'inventory-extract ' +
+			(before.getCount() +
+				' / ' +
+				count +
+				' / ' +
+				removed.getCount() +
+				' / ' +
+				after +
+				' / ' +
+				inv.isEmpty())
+	)
 })
 ```
 

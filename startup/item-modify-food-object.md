@@ -9,10 +9,12 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Modify the registered content configured below.
 ItemEvents.modification(event => {
-  event.modify('minecraft:sweet_berries', item => {
-    item.setFood({ nutrition: 4, saturation: 3, canAlwaysEat: true })
-  })
+	// Modify the matching content using the callback below.
+	event.modify('minecraft:sweet_berries', item => {
+		item.setFood({ nutrition: 4, saturation: 3, canAlwaysEat: true })
+	})
 })
 ```
 

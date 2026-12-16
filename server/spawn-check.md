@@ -7,8 +7,10 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Handle EntityEvents.checkSpawn with the callback below.
 EntityEvents.checkSpawn('minecraft:chicken', event => {
-    event.entity.addTag('audit_spawn_checked')
+	// Entity using the values below.
+	event.entity.addTag('audit_spawn_checked')
 })
 ```
 

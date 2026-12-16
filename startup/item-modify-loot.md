@@ -9,10 +9,12 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Modify the registered content configured below.
 ItemEvents.modification(event => {
-  event.modify('minecraft:cyan_shulker_box', item => {
-    item.setContainerLootTable('minecraft:chests/simple_dungeon')
-  })
+	// Modify the matching content using the callback below.
+	event.modify('minecraft:cyan_shulker_box', item => {
+		item.setContainerLootTable('minecraft:chests/simple_dungeon')
+	})
 })
 ```
 

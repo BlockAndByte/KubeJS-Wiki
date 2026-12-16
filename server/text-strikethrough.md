@@ -7,10 +7,16 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const on = Text.of('Diamond').strikethrough()
-  const off = Text.of('Diamond').strikethrough(false)
-  console.info('text-strikethrough ' + (on.getStyle().isStrikethrough() + ' / ' + off.getStyle().isStrikethrough()))
+	// Build the text component used below.
+	const on = Text.of('Diamond').strikethrough()
+	// Build the text component used below.
+	const off = Text.of('Diamond').strikethrough(false)
+	console.info(
+		'text-strikethrough ' +
+			(on.getStyle().isStrikethrough() + ' / ' + off.getStyle().isStrikethrough())
+	)
 })
 ```
 

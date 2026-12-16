@@ -7,8 +7,16 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Handle PlayerEvents.chestOpened with the callback below.
 PlayerEvents.chestOpened(event => {
-  console.info('chestOpened ' + event.player.getName().getString() + ' ' + (event.getBlock() ? event.getBlock().id : 'no block') + ' slots=' + event.getInventory().getContainerSize())
+	console.info(
+		'chestOpened ' +
+			event.player.getName().getString() +
+			' ' +
+			(event.getBlock() ? event.getBlock().id : 'no block') +
+			' slots=' +
+			event.getInventory().getContainerSize()
+	)
 })
 ```
 

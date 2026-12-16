@@ -9,9 +9,13 @@ section: Server scripts
 Start the server or reopen the world and read the server log. Changes apply only to the temporary stack.
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  var stack = Item.of('minecraft:cod_bucket', { 'minecraft:bucket_entity_data': {Age:1} })
-  console.info('Store entity data in a bucket = ' + (stack.get('minecraft:bucket_entity_data') != null))
+	// Create the item stack used below.
+	const stack = Item.of('minecraft:cod_bucket', { 'minecraft:bucket_entity_data': { Age: 1 } })
+	console.info(
+		'Store entity data in a bucket = ' + (stack.get('minecraft:bucket_entity_data') != null)
+	)
 })
 ```
 

@@ -9,9 +9,11 @@ section: Server scripts
 Use `BlockEvents.rightClicked` with a block ID and check the hand in the callback. Run this in a server script.
 
 ```javascript
+// Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:crafting_table', event => {
-    if (event.getLevel().isClientSide() || event.getHand().name() !== 'MAIN_HAND') return
-    event.getEntity().getInventory().add(Item.of('minecraft:diamond_hoe'))
+	if (event.getLevel().isClientSide() || event.getHand().name() !== 'MAIN_HAND') return
+	// Get entity using the values below.
+	event.getEntity().getInventory().add(Item.of('minecraft:diamond_hoe'))
 })
 ```
 

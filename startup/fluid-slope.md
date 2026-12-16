@@ -9,8 +9,10 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('fluid', event => {
-  event.create('kubejs:fluid_slope').slopeFindDistance(6)
+	// Register kubejs:fluid_slope with the settings below.
+	event.create('kubejs:fluid_slope').slopeFindDistance(6)
 })
 ```
 

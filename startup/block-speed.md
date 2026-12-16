@@ -9,8 +9,10 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('block', event => {
-  event.create('kubejs:block_speed').speedFactor(0.65)
+	// Register kubejs:block_speed with the settings below.
+	event.create('kubejs:block_speed').speedFactor(0.65)
 })
 ```
 

@@ -9,13 +9,25 @@ section: Server scripts
 Use `.noMirror()` or `.kjsMirror(false)` on an asymmetric shaped recipe. A diamond hoe makes the difference visible. A pickaxe looks the same in either orientation.
 
 ```javascript
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-    const id = 'minecraft:diamond_hoe'
-    event.remove({ id })
-    event.shaped('minecraft:diamond_hoe', ['DD', ' S', ' S'], {
-        D: '#minecraft:diamond_tool_materials',
-        S: 'minecraft:stick'
-    }).noMirror().equipmentCategory().id(id)
+	// Store the identifier for reuse below.
+	const id = 'minecraft:diamond_hoe'
+	// Remove the entries matching this filter.
+	event.remove({ id })
+	// Add a shaped recipe using the output, pattern and ingredient mapping below.
+	event.shaped(
+		'minecraft:diamond_hoe',
+		[
+			'DD', // Diamond tool materials | Diamond tool materials
+			' S', // Empty | Stick
+			' S' // Empty | Stick
+		],
+		{
+			D: '#minecraft:diamond_tool_materials',
+			S: 'minecraft:stick'
+		}
+	).noMirror().equipmentCategory().id(id)
 })
 ```
 

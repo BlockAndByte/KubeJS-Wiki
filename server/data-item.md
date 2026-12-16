@@ -7,11 +7,22 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const items = Registry.of('minecraft:item')
-  const compost = items.getDataMap('neoforge:compostables')
-  const entry = compost.iterator().next()
-  console.info('data-item ' + ([items.containsValue(entry.element()), entry.data().chance() >= 0, entry.data().chance() <= 1].join(' / ')))
+	// Store the of result in items.
+	const items = Registry.of('minecraft:item')
+	// Store the data map result in compost.
+	const compost = items.getDataMap('neoforge:compostables')
+	// Store the next result in entry.
+	const entry = compost.iterator().next()
+	console.info(
+		'data-item ' +
+			[
+				items.containsValue(entry.element()),
+				entry.data().chance() >= 0,
+				entry.data().chance() <= 1
+			].join(' / ')
+	)
 })
 ```
 

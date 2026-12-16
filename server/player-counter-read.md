@@ -9,10 +9,12 @@ section: Server scripts
 Right-click a smooth stone with your main hand. Read the result in the server log.
 
 ```javascript
+// Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:smooth_stone', event => {
-  if (event.getHand().name() !== 'MAIN_HAND') return
-  const player = event.player
-  console.info('player-counter-read ' + (player.getStatsCounter() != null))
+	if (event.getHand().name() !== 'MAIN_HAND') return
+	// Get player from this event.
+	const player = event.player
+	console.info('player-counter-read ' + (player.getStatsCounter() != null))
 })
 ```
 

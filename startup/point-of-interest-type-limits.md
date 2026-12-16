@@ -9,8 +9,14 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('point_of_interest_type', event => {
-  event.create('kubejs:point_of_interest_type_limits').block('minecraft:diamond_block').maxTickets(4).validRange(7)
+	// Register kubejs:point_of_interest_type_limits with the settings below.
+	event
+		.create('kubejs:point_of_interest_type_limits')
+		.block('minecraft:diamond_block')
+		.maxTickets(4)
+		.validRange(7)
 })
 ```
 

@@ -7,10 +7,15 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const on = Text.of('Diamond').obfuscated()
-  const off = Text.of('Diamond').obfuscated(false)
-  console.info('text-obfuscated ' + (on.getStyle().isObfuscated() + ' / ' + off.getStyle().isObfuscated()))
+	// Build the text component used below.
+	const on = Text.of('Diamond').obfuscated()
+	// Build the text component used below.
+	const off = Text.of('Diamond').obfuscated(false)
+	console.info(
+		'text-obfuscated ' + (on.getStyle().isObfuscated() + ' / ' + off.getStyle().isObfuscated())
+	)
 })
 ```
 

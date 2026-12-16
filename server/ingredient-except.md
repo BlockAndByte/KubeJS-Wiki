@@ -7,9 +7,18 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const other = Ingredient.of('#minecraft:planks').except('minecraft:oak_planks')
-  console.info('ingredient-except ' + (Ingredient.of('#minecraft:planks').test(Item.of('minecraft:spruce_planks')) + ' ' + other.test(Item.of('minecraft:oak_planks')) + ' ' + other.test(Item.of('minecraft:spruce_planks'))))
+	// Store the except result in other.
+	const other = Ingredient.of('#minecraft:planks').except('minecraft:oak_planks')
+	console.info(
+		'ingredient-except ' +
+			(Ingredient.of('#minecraft:planks').test(Item.of('minecraft:spruce_planks')) +
+				' ' +
+				other.test(Item.of('minecraft:oak_planks')) +
+				' ' +
+				other.test(Item.of('minecraft:spruce_planks')))
+	)
 })
 ```
 

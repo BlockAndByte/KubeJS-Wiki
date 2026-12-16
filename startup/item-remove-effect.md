@@ -9,8 +9,17 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('item', event => {
-  event.create('kubejs:item_remove_effect').food(food => food.nutrition(3).saturation(0.5).effect('minecraft:speed', 200, 0, 1.0).removeEffect('minecraft:speed'))
+	// Register kubejs:item_remove_effect with the settings below.
+	event
+		.create('kubejs:item_remove_effect')
+		.food(food =>
+			food
+				.nutrition(3)
+				.saturation(0.5)
+				.effect('minecraft:speed', 200, 0, 1.0)
+				.removeEffect('minecraft:speed'))
 })
 ```
 

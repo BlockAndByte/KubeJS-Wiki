@@ -7,8 +7,11 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Handle BlockEvents.startedFalling with the callback below.
 BlockEvents.startedFalling('minecraft:sand', event => {
-  console.info('startedFalling ' + event.getBlock().id + ' started falling as ' + event.getEntity().type)
+	console.info(
+		'startedFalling ' + event.getBlock().id + ' started falling as ' + event.getEntity().type
+	)
 })
 ```
 

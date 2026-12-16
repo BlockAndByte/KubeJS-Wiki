@@ -9,10 +9,12 @@ section: Server scripts
 Use `recipe.merge(fields)` to replace top-level fields in the recipe JSON. The keys must match the recipe serializer. This example targets the furnace recipe by its exact ID.
 
 ```javascript
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-    event.forEachRecipe({ id: 'minecraft:dried_kelp_from_smelting' }, recipe => {
-        recipe.merge({ cookingtime: 80, experience: 0.5 })
-    })
+	// For each recipe using the values below.
+	event.forEachRecipe({ id: 'minecraft:dried_kelp_from_smelting' }, recipe => {
+		recipe.merge({ cookingtime: 80, experience: 0.5 })
+	})
 })
 ```
 
@@ -37,19 +39,24 @@ These methods apply to the furnace recipe in this example. Use them on the recip
 Supply the fields for the selected serializer in `.merge()`. This example restores the vanilla black bundle recipe, including its Equipment category and bundle dye group.
 
 ```javascript
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-    const id = 'minecraft:black_bundle'
-    event.remove({ id })
-    event.custom({ type: 'minecraft:crafting_transmute' })
-        .merge({
-            category: 'equipment',
-            input: '#minecraft:bundles',
-            material: 'minecraft:black_dye',
-            result: {
-                id: 'minecraft:black_bundle'
-            }
-        })
-        .group('bundle_dye')
-        .id(id)
+	// Store the identifier for reuse below.
+	const id = 'minecraft:black_bundle'
+	// Remove the entries matching this filter.
+	event.remove({ id })
+	// Add the recipe described by the JSON object below.
+	event.custom(
+		{
+			type: 'minecraft:crafting_transmute'
+		}
+	).merge({
+		category: 'equipment',
+		input: '#minecraft:bundles',
+		material: 'minecraft:black_dye',
+		result: {
+			id: 'minecraft:black_bundle'
+		}
+	}).group('bundle_dye').id(id)
 })
 ```

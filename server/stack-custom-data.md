@@ -7,11 +7,13 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const stack = Item.of('minecraft:diamond_hoe', {
-    'minecraft:custom_data': { harvests: 3 }
-  })
-  console.info('stack-custom-data ' + (stack.toItemString()))
+	// Create the item stack used below.
+	const stack = Item.of('minecraft:diamond_hoe', {
+		'minecraft:custom_data': { harvests: 3 }
+	})
+	console.info('stack-custom-data ' + stack.toItemString())
 })
 ```
 

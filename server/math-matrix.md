@@ -7,11 +7,15 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const a = KMath.m3f()
-  const b = KMath.m4f()
-  const q = KMath.quaternion(0, 0, 0, 1)
-  console.info('math-matrix ' + (a.m00() + ' ' + a.m01() + ' ' + b.m33() + ' ' + q.w))
+	// Store the m3f result in a.
+	const a = KMath.m3f()
+	// Store the m4f result in b.
+	const b = KMath.m4f()
+	// Store the quaternion result in q.
+	const q = KMath.quaternion(0, 0, 0, 1)
+	console.info('math-matrix ' + (a.m00() + ' ' + a.m01() + ' ' + b.m33() + ' ' + q.w))
 })
 ```
 

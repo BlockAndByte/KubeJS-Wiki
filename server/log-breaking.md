@@ -7,8 +7,11 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Handle BlockEvents.broken with the callback below.
 BlockEvents.broken('minecraft:cobblestone', event => {
-  console.info('broken ' + event.getBlock().id + ' broken by ' + event.getEntity().getName().getString())
+	console.info(
+		'broken ' + event.getBlock().id + ' broken by ' + event.getEntity().getName().getString()
+	)
 })
 ```
 

@@ -7,8 +7,10 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Generate the data files configured below.
 ServerEvents.generateData('after_mods', event => {
-    event.setWaxable('minecraft:copper_block', 'minecraft:waxed_exposed_copper')
+	// Set waxable using the values below.
+	event.setWaxable('minecraft:copper_block', 'minecraft:waxed_exposed_copper')
 })
 ```
 

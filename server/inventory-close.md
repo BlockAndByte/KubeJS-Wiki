@@ -7,8 +7,14 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Handle PlayerEvents.inventoryClosed with the callback below.
 PlayerEvents.inventoryClosed(event => {
-  console.info('inventoryClosed ' + event.player.getName().getString() + ' ' + event.getInventoryContainer().containerId)
+	console.info(
+		'inventoryClosed ' +
+			event.player.getName().getString() +
+			' ' +
+			event.getInventoryContainer().containerId
+	)
 })
 ```
 

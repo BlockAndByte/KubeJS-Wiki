@@ -9,8 +9,13 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('attribute', event => {
-  event.create('kubejs:attribute_filter').range(1, 0, 4).attachTo(type => type === Java.loadClass('net.minecraft.world.entity.EntityType').CHICKEN)
+	// Register kubejs:attribute_filter with the settings below.
+	event
+		.create('kubejs:attribute_filter')
+		.range(1, 0, 4)
+		.attachTo(type => type === Java.loadClass('net.minecraft.world.entity.EntityType').CHICKEN)
 })
 ```
 

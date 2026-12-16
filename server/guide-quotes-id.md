@@ -9,12 +9,16 @@ section: Server scripts
 Start the server or reopen the world and read the server log.
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  var NBTTools = Java.loadClass('dev.latvian.mods.kubejs.util.NBTUtils')
-  var Builder = Java.loadClass('java.lang.StringBuilder')
-  var builder = new Builder()
-  NBTTools.quoteAndEscape(builder, "minecraft:diamond_hoe")
-  console.info('Quote strings for text NBT = ' + (builder.toString()))
+	// Load the NBTUtils Java class.
+	const NBTTools = Java.loadClass('dev.latvian.mods.kubejs.util.NBTUtils')
+	// Load the StringBuilder Java class.
+	const Builder = Java.loadClass('java.lang.StringBuilder')
+	// Create the builder object used below.
+	const builder = new Builder()
+	NBTTools.quoteAndEscape(builder, 'minecraft:diamond_hoe')
+	console.info('Quote strings for text NBT = ' + builder.toString())
 })
 ```
 

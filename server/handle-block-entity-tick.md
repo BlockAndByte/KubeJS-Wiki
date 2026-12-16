@@ -11,8 +11,10 @@ First [register the ticking block entity](../startup/register-block-entity.md).
 Listen for the same block ID in a server script. The verified callback reads the event's block and entity, then writes a boolean marker to its data.
 
 ```javascript
+// Handle BlockEvents.blockEntityTick with the callback below.
 BlockEvents.blockEntityTick('example:ticking_block', event => {
-    event.getBlock().getEntity().data.putBoolean('callback_seen', true)
+	// Get block using the values below.
+	event.getBlock().getEntity().data.putBoolean('callback_seen', true)
 })
 ```
 

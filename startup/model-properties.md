@@ -7,9 +7,12 @@ section: Startup scripts
 **Folder** [`kubejs/startup_scripts/`](index.md)
 
 ```javascript
+// Handle ItemEvents.modelProperties with the callback below.
 ItemEvents.modelProperties(event => {
-  event.register('example:first', () => true)
-  event.registerAll('example:second', () => false)
+	// Register using the values below.
+	event.register('example:first', () => true)
+	// Register all using the values below.
+	event.registerAll('example:second', () => false)
 })
 ```
 

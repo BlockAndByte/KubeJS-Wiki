@@ -9,11 +9,15 @@ section: Server scripts
 Use `event.getRecipeFunction` to look up the helper used for the vanilla stone recipe. The script removes the existing entry and registers it again under the same vanilla recipe ID.
 
 ```javascript
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-    const id = 'minecraft:stone'
-    event.remove({ id })
-    const smelt = event.getRecipeFunction('minecraft:smelting')
-    smelt('minecraft:stone', 'minecraft:cobblestone').xp(0.1).cookingTime(200).id(id)
+	// Store the identifier for reuse below.
+	const id = 'minecraft:stone'
+	// Remove the entries matching this filter.
+	event.remove({ id })
+	// Store the recipe function result in smelt.
+	const smelt = event.getRecipeFunction('minecraft:smelting')
+	smelt('minecraft:stone', 'minecraft:cobblestone').xp(0.1).cookingTime(200).id(id)
 })
 ```
 

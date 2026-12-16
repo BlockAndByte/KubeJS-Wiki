@@ -1,0 +1,43 @@
+---
+layout: wiki
+title: "Persistent data"
+section: Scripting basics
+---
+
+Give a player one diamond hoe on their first visit, then remember that the reward has been given.
+
+Save this script as `kubejs/server_scripts/first-visit-reward.js`. Start the server or reopen the world, then join it. If you add it while connected, run `/reload` and leave and rejoin to trigger the login event.
+
+```javascript
+// Give each player a first-visit reward when their flag is absent.
+PlayerEvents.loggedIn(event => {
+	// Read the persistent data attached to this player.
+	const data = event.player.persistentData
+	if (!data.getBooleanOr('example_received_hoe', false)) {
+		// Record that this player has received the reward.
+		data.putBoolean('example_received_hoe', true)
+		// Give the player one diamond hoe.
+		event.player.give('minecraft:diamond_hoe')
+		// Explain the new item in the player's chat.
+		event.player.tell('You received your first-visit diamond hoe!')
+	}
+})
+```
+
+## What it does
+
+When `example_received_hoe` is missing or false, the player receives a diamond hoe and the chat message `You received your first-visit diamond hoe!`. The script writes the flag to that player's persistent data before granting the reward.
+
+On another login event for the same player, a true flag skips the reward and its message. The check belongs to each player's data rather than one global variable shared by everyone.
+
+## Read the flag
+
+`getBooleanOr('example_received_hoe', false)` supplies false when no boolean value is available for the key. `putBoolean('example_received_hoe', true)` records that this reward was granted.
+
+The focused check exercised a first login and a repeated login event for the same player. It did not test player death or a complete save-and-restart cycle. Those lifetimes need their own checks before using this as a permanent reward system.
+
+## Related tasks
+
+- [Send a greeting on login](../get-started/first-script.md)
+- [Read persistent entity data](../server/entity-persistent.md)
+- [Use a global item in a recipe modification](global.md)

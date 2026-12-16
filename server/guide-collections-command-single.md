@@ -9,12 +9,18 @@ section: Server scripts
 Read the server log during command registration.
 
 ```javascript
+// Handle ServerEvents.commandRegistry with the callback below.
 ServerEvents.commandRegistry(event => {
-  console.info('Check the command registration environment (command single) = ' + (event.isForSinglePlayer()))
+	console.info(
+		'Check the command registration environment (command single) = ' + event.isForSinglePlayer()
+	)
 })
 
+// Handle ServerEvents.commandRegistry with the callback below.
 ServerEvents.commandRegistry(event => {
-  console.info('Check the command registration environment (command multi) = ' + (event.isForMultiPlayer()))
+	console.info(
+		'Check the command registration environment (command multi) = ' + event.isForMultiPlayer()
+	)
 })
 ```
 

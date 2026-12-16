@@ -7,9 +7,11 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const stats = Java.loadClass('net.minecraft.stats.Stats')
-  console.info('util-stat ' + (Utils.getStat(stats.JUMP).getValue()))
+	// Load the Stats Java class.
+	const stats = Java.loadClass('net.minecraft.stats.Stats')
+	console.info('util-stat ' + Utils.getStat(stats.JUMP).getValue())
 })
 ```
 

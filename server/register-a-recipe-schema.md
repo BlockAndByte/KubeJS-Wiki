@@ -7,9 +7,12 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Handle ServerEvents.recipeSchemaRegistry with the callback below.
 ServerEvents.recipeSchemaRegistry(event => {
-    const furnace = event.namespace('minecraft').getRegisteredOrThrow('smelting')
-    event.register('minecraft:smelting', furnace.schema)
+	// Store the registered or throw result in furnace.
+	const furnace = event.namespace('minecraft').getRegisteredOrThrow('smelting')
+	// Register using the values below.
+	event.register('minecraft:smelting', furnace.schema)
 })
 ```
 

@@ -7,10 +7,13 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const on = Text.of('Diamond').bold()
-  const off = Text.of('Diamond').bold(false)
-  console.info('text-bold ' + (on.getStyle().isBold() + ' / ' + off.getStyle().isBold()))
+	// Build the text component used below.
+	const on = Text.of('Diamond').bold()
+	// Build the text component used below.
+	const off = Text.of('Diamond').bold(false)
+	console.info('text-bold ' + (on.getStyle().isBold() + ' / ' + off.getStyle().isBold()))
 })
 ```
 

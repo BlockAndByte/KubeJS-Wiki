@@ -11,8 +11,10 @@ Requires Curios API.
 Folder `kubejs/startup_scripts/`
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('item', event => {
-    event.create('kubejs:audit_ring', 'kubecurios:curio').slot('ring')
+	// Register kubejs:audit_ring with the settings below.
+	event.create('kubejs:audit_ring', 'kubecurios:curio').slot('ring')
 })
 ```
 
@@ -25,16 +27,19 @@ Registers a scripted Curios item with a ring slot declaration. The headless test
 Put this example in `kubejs/server_scripts/` alongside the startup item. It sets the whitelist validator and assigns the ring slot to players.
 
 ```javascript
+// Generate the data files configured below.
 ServerEvents.generateData('after_mods', event => {
-    event.json('curios:curios/slots/ring', {
-        order: 160,
-        icon: 'curios:slot/empty_ring_slot',
-        validators: ['kubecurios:whitelist']
-    })
-    event.json('kubejs:curios/entities/audit_player_ring', {
-        entities: ['minecraft:player'],
-        slots: ['ring']
-    })
+	// Generate the JSON resource at the supplied path.
+	event.json('curios:curios/slots/ring', {
+		order: 160,
+		icon: 'curios:slot/empty_ring_slot',
+		validators: ['kubecurios:whitelist']
+	})
+	// Generate the JSON resource at the supplied path.
+	event.json('kubejs:curios/entities/audit_player_ring', {
+		entities: ['minecraft:player'],
+		slots: ['ring']
+	})
 })
 ```
 
@@ -43,11 +48,14 @@ The player slot lookup returns the ring slot. The validator accepts the scripted
 ## Handle equip and unequip callbacks
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('item', event => {
-    event.create('kubejs:tagged_ring', 'kubecurios:curio')
-        .slot('ring')
-        .onEquip(ctx => ctx.entity().addTag('ring_equipped'))
-        .onUnequip(ctx => ctx.entity().addTag('ring_unequipped'))
+	// Register kubejs:tagged_ring with the settings below.
+	event
+		.create('kubejs:tagged_ring', 'kubecurios:curio')
+		.slot('ring')
+		.onEquip(ctx => ctx.entity().addTag('ring_equipped'))
+		.onUnequip(ctx => ctx.entity().addTag('ring_unequipped'))
 })
 ```
 
@@ -66,19 +74,24 @@ Call `CuriosUtils.isEquipped(player, 'ring')` with the configured slot name. The
 Add this to `kubejs/startup_scripts/` with the ring slot configured above.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('item', event => {
-    event.create('kubejs:skill_ring', 'kubecurios:curio')
-        .slot('ring')
-        .onActiveCommand('audit_curio_skill_effect', 40)
+	// Register kubejs:skill_ring with the settings below.
+	event
+		.create('kubejs:skill_ring', 'kubecurios:curio')
+		.slot('ring')
+		.onActiveCommand('audit_curio_skill_effect', 40)
 })
 ```
 
 Add the command to `kubejs/server_scripts/`.
 
 ```javascript
+// Register the public command and its handler.
 ServerEvents.basicPublicCommand('audit_curio_skill_effect', event => {
-    const data = event.server.persistentData
-    data.putInt('audit_curio_skill_count', data.getIntOr('audit_curio_skill_count', 0) + 1)
+	// Access the persistent data used by this example.
+	const data = event.server.persistentData
+	data.putInt('audit_curio_skill_count', data.getIntOr('audit_curio_skill_count', 0) + 1)
 })
 ```
 
@@ -89,12 +102,15 @@ Server-side activation runs the command once and starts a 40-tick cooldown. The 
 Use the ring slot setup above and put this script in `kubejs/startup_scripts/`.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('item', event => {
-    event.create('emerald_appearance_ring', 'kubecurios:curio')
-        .slot('ring')
-        .texture('minecraft:item/emerald')
-        .armorAppearance('head', 'minecraft:iron')
-        .itemAppearance('right_arm', 0, 0.6, 0.3, 0.8)
+	// Register emerald_appearance_ring with the settings below.
+	event
+		.create('emerald_appearance_ring', 'kubecurios:curio')
+		.slot('ring')
+		.texture('minecraft:item/emerald')
+		.armorAppearance('head', 'minecraft:iron')
+		.itemAppearance('right_arm', 0, 0.6, 0.3, 0.8)
 })
 ```
 

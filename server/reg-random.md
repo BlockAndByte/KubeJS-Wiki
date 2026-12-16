@@ -7,9 +7,18 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const items = Registry.of('minecraft:item')
-  console.info('reg-random ' + ([items.containsValue(items.getRandom()), items.getId(items.getRandom(Utils.newRandom(7))), items.getId(items.getRandom(Utils.newRandom(7)))].join(' / ')))
+	// Store the of result in items.
+	const items = Registry.of('minecraft:item')
+	console.info(
+		'reg-random ' +
+			[
+				items.containsValue(items.getRandom()),
+				items.getId(items.getRandom(Utils.newRandom(7))),
+				items.getId(items.getRandom(Utils.newRandom(7)))
+			].join(' / ')
+	)
 })
 ```
 

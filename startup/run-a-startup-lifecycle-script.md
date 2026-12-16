@@ -7,12 +7,14 @@ section: Startup scripts
 **Folder** [`kubejs/startup_scripts/`](index.md)
 
 ```javascript
+// Run this handler during startup initialization.
 StartupEvents.init(event => {
-    global.auditStartupOrder = 'init'
+	global.auditStartupOrder = 'init'
 })
 
+// Run this handler after startup initialization.
 StartupEvents.postInit(event => {
-    global.auditStartupOrder += ',postInit'
+	global.auditStartupOrder += ',postInit'
 })
 ```
 

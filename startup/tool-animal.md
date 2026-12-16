@@ -9,8 +9,10 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('item', event => {
-  event.create('kubejs:tool_animal', 'animal_armor').material('iron')
+	// Register kubejs:tool_animal with the settings below.
+	event.create('kubejs:tool_animal', 'animal_armor').material('iron')
 })
 ```
 

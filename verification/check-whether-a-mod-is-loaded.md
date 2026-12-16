@@ -1,7 +1,7 @@
 ---
 layout: wiki
 title: "Check whether a mod is loaded"
-section: Addons
+section: Verification tools
 ---
 
 **Folder** [`kubejs/server_scripts/`](../server/index.md)
@@ -9,10 +9,11 @@ section: Addons
 Use `Platform.isLoaded(modId)` to guard script code that depends on an optional mod. Pass its loader mod ID.
 
 ```javascript
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-    if (Platform.isLoaded('betteradvancedtooltips')) {
-        console.info('Better Advanced Tooltips is loaded')
-    }
+	if (Platform.isLoaded('betteradvancedtooltips')) {
+		console.info('Better Advanced Tooltips is loaded')
+	}
 })
 ```
 

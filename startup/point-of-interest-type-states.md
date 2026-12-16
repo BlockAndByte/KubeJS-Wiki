@@ -9,8 +9,12 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('point_of_interest_type', event => {
-  event.create('kubejs:point_of_interest_type_states').blocks([Block.getBlock('minecraft:emerald_block').defaultBlockState()])
+	// Register kubejs:point_of_interest_type_states with the settings below.
+	event
+		.create('kubejs:point_of_interest_type_states')
+		.blocks([Block.getBlock('minecraft:emerald_block').defaultBlockState()])
 })
 ```
 

@@ -7,8 +7,10 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Generate the data files configured below.
 ServerEvents.generateData('after_mods', event => {
-    event.setParrotImitation('minecraft:pig', 'minecraft:entity.zombie.ambient')
+	// Set parrot imitation using the values below.
+	event.setParrotImitation('minecraft:pig', 'minecraft:entity.zombie.ambient')
 })
 ```
 

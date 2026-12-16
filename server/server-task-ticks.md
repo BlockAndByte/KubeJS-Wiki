@@ -7,13 +7,16 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  let runs = 0
-  event.server.scheduleInTicks(2, task => {
-    runs++
+	// Set the initial runs value.
+	let runs = 0
+	// Server using the values below.
+	event.server.scheduleInTicks(2, task => {
+		runs++
 
-    console.info('server-task-ticks ' + (runs + ' / ' + task.ofTicks))
-  })
+		console.info('server-task-ticks ' + (runs + ' / ' + task.ofTicks))
+	})
 })
 ```
 

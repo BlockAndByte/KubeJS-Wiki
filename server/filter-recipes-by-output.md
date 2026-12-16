@@ -9,8 +9,9 @@ section: Server scripts
 Add `output` to match a recipe that produces the given item.
 
 ```javascript
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-    console.info(event.countRecipes({ id: 'minecraft:glass', output: 'minecraft:glass' }))
+	console.info(event.countRecipes({ id: 'minecraft:glass', output: 'minecraft:glass' }))
 })
 ```
 

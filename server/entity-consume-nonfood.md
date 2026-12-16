@@ -7,9 +7,11 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const food = Item.of('minecraft:stick').get('minecraft:food')
-  console.info('entity-consume-nonfood ' + (food == null))
+	// Create the item stack used below.
+	const food = Item.of('minecraft:stick').get('minecraft:food')
+	console.info('entity-consume-nonfood ' + (food == null))
 })
 ```
 

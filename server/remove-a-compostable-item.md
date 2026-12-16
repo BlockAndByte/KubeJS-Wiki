@@ -7,8 +7,10 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Generate the data files configured below.
 ServerEvents.generateData('after_mods', event => {
-    event.removeCompostable('minecraft:wheat_seeds')
+	// Remove compostable using the values below.
+	event.removeCompostable('minecraft:wheat_seeds')
 })
 ```
 

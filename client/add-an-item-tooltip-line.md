@@ -7,8 +7,10 @@ section: Client scripts
 **Folder** [`kubejs/client_scripts/`](index.md)
 
 ```javascript
+// Handle ItemEvents.modifyTooltips with the callback below.
 ItemEvents.modifyTooltips(event => {
-    event.add(Ingredient.of('minecraft:diamond_hoe'), [Text.of('Use on dirt to till it.')])
+	// Add the entries configured below.
+	event.add(Ingredient.of('minecraft:diamond_hoe'), [Text.of('Use on dirt to till it.')])
 })
 ```
 
@@ -19,14 +21,22 @@ Adds a line to the diamond hoe tooltip below its usual item information. Hover o
 ## Add a line that uses the current item
 
 ```javascript
+// Handle ItemEvents.modifyTooltips with the callback below.
 ItemEvents.modifyTooltips(event => {
-    event.modify(Ingredient.of('minecraft:diamond_hoe'), lines => lines.dynamic('hoe_durability'))
+	// Modify the matching content using the callback below.
+	event.modify(Ingredient.of('minecraft:diamond_hoe'), lines => lines.dynamic('hoe_durability'))
 })
 
+// Handle ItemEvents.dynamicTooltips with the callback below.
 ItemEvents.dynamicTooltips('hoe_durability', event => {
-    if (!event.startup) {
-        event.add([Text.of('Remaining durability: ' + (event.item.getMaxDamage() - event.item.getDamageValue()))])
-    }
+	if (!event.startup) {
+		// Add the entries configured below.
+		event.add([
+			Text.of(
+				'Remaining durability: ' + (event.item.getMaxDamage() - event.item.getDamageValue())
+			)
+		])
+	}
 })
 ```
 

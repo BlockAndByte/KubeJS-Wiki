@@ -7,9 +7,11 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const parsed = Fluid.sizedIngredientOfString('500x minecraft:water')
-  console.info('fluid-format-decode ' + (parsed.getOrThrow().toNestedJson().toString()))
+	// Store the sized ingredient of string result in parsed.
+	const parsed = Fluid.sizedIngredientOfString('500x minecraft:water')
+	console.info('fluid-format-decode ' + parsed.getOrThrow().toNestedJson().toString())
 })
 ```
 

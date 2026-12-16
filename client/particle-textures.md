@@ -7,8 +7,11 @@ section: Client scripts
 **Folder** [`kubejs/client_scripts/`](index.md)
 
 ```javascript
+// Handle ClientEvents.generateAssets with the callback below.
 ClientEvents.generateAssets('after_mods', event => {
-  event.particle('example:stars', particle => particle.texture('minecraft:flame').textures(['minecraft:heart']))
+	// Particle using the values below.
+	event.particle('example:stars', particle =>
+		particle.texture('minecraft:flame').textures(['minecraft:heart']))
 })
 ```
 

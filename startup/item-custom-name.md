@@ -9,8 +9,10 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('item', event => {
-  event.create('kubejs:item_custom_name').name(stack => Text.of('Harvest ' + stack.getCount()))
+	// Register kubejs:item_custom_name with the settings below.
+	event.create('kubejs:item_custom_name').name(stack => Text.of('Harvest ' + stack.getCount()))
 })
 ```
 

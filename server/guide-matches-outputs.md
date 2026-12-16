@@ -9,14 +9,18 @@ section: Server scripts
 Start the server or reopen the world and read the server log. The example assumes the vanilla recipe is present.
 
 ```javascript
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-  var recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
-  console.info('Count recipe output fields (outputs) = ' + (recipe.outputValues().length))
+	// Find the minecraft:glass recipe.
+	const recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
+	console.info('Count recipe output fields (outputs) = ' + recipe.outputValues().length)
 })
 
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-  var recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
-  console.info('Count recipe output fields (soutputs) = ' + (recipe.getSchema().outputCount()))
+	// Find the minecraft:glass recipe.
+	const recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
+	console.info('Count recipe output fields (soutputs) = ' + recipe.getSchema().outputCount())
 })
 ```
 

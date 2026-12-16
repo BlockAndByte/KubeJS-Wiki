@@ -9,8 +9,12 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('block', event => {
-  event.create('kubejs:block_gate', 'fence_gate').behaviour(Java.loadClass('net.minecraft.world.level.block.state.properties.WoodType').OAK)
+	// Register kubejs:block_gate with the settings below.
+	event
+		.create('kubejs:block_gate', 'fence_gate')
+		.behaviour(Java.loadClass('net.minecraft.world.level.block.state.properties.WoodType').OAK)
 })
 ```
 

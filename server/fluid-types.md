@@ -7,9 +7,20 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const id = Fluid.getId(Fluid.getType('minecraft:water'))
-  console.info('fluid-types ' + (id + ' ' + Fluid.getTypes().size() + ' ' + Fluid.exists(id) + ' ' + Fluid.exists('minecraft:unknown_example')))
+	// Store the type result in id.
+	const id = Fluid.getId(Fluid.getType('minecraft:water'))
+	console.info(
+		'fluid-types ' +
+			(id +
+				' ' +
+				Fluid.getTypes().size() +
+				' ' +
+				Fluid.exists(id) +
+				' ' +
+				Fluid.exists('minecraft:unknown_example'))
+	)
 })
 ```
 

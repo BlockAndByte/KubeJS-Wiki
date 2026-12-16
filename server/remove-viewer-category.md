@@ -7,6 +7,7 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Handle RecipeViewerEvents.removeCategories with the callback below.
 RecipeViewerEvents.removeCategories(event => event.remove(['minecraft:smelting']))
 ```
 

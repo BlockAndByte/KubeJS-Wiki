@@ -7,8 +7,16 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Handle PlayerEvents.stageAdded with the callback below.
 PlayerEvents.stageAdded('example_stage', event => {
-  console.info('Stage added ' + event.getStage() + ' ' + event.getPlayer().getName().getString() + ' has=' + event.getPlayerStages().has(event.getStage()))
+	console.info(
+		'Stage added ' +
+			event.getStage() +
+			' ' +
+			event.getPlayer().getName().getString() +
+			' has=' +
+			event.getPlayerStages().has(event.getStage())
+	)
 })
 ```
 

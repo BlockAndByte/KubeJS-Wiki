@@ -9,10 +9,12 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Modify the registered content configured below.
 ItemEvents.modification(event => {
-  event.modify('minecraft:leather', item => {
-    item.setMaxStackSize(item.get('minecraft:max_stack_size') / 2)
-  })
+	// Modify the matching content using the callback below.
+	event.modify('minecraft:leather', item => {
+		item.setMaxStackSize(item.get('minecraft:max_stack_size') / 2)
+	})
 })
 ```
 

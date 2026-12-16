@@ -9,13 +9,14 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('fluid', event => {
-  event.create('kubejs:probe_stream')
-    .type(type => {
-      type.stillTexture('minecraft:block/lava_still')
-      type.flowingTexture('minecraft:block/lava_flow')
-      type.tintFunction((state, level, pos, index) => Color.rgba(192, 96, 48, 255))
-    })
+	// Register kubejs:probe_stream with the settings below.
+	event.create('kubejs:probe_stream').type(type => {
+		type.stillTexture('minecraft:block/lava_still')
+		type.flowingTexture('minecraft:block/lava_flow')
+		type.tintFunction((state, level, pos, index) => Color.rgba(192, 96, 48, 255))
+	})
 })
 ```
 

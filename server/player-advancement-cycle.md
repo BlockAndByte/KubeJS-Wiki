@@ -9,15 +9,19 @@ section: Server scripts
 **Use a disposable test world.** This grants and revokes Stone Age if it is incomplete. Right-click a purple concrete with your main hand. Read the result in the server log.
 
 ```javascript
+// Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:purple_concrete', event => {
-  if (event.getHand().name() !== 'MAIN_HAND') return
-  const player = event.player
-  const id = 'minecraft:story/mine_stone'
-  if (player.isAdvancementDone(id)) return
-  player.unlockAdvancement(id)
-  const granted = player.isAdvancementDone(id)
-  player.revokeAdvancement(id)
-  console.info('player-advancement-cycle ' + (granted + ' / ' + player.isAdvancementDone(id)))
+	if (event.getHand().name() !== 'MAIN_HAND') return
+	// Get player from this event.
+	const player = event.player
+	// Store the identifier for reuse below.
+	const id = 'minecraft:story/mine_stone'
+	if (player.isAdvancementDone(id)) return
+	player.unlockAdvancement(id)
+	// Store the is advancement done result in granted.
+	const granted = player.isAdvancementDone(id)
+	player.revokeAdvancement(id)
+	console.info('player-advancement-cycle ' + (granted + ' / ' + player.isAdvancementDone(id)))
 })
 ```
 

@@ -9,8 +9,9 @@ section: Server scripts
 Read the server log during command registration.
 
 ```javascript
+// Handle ServerEvents.commandRegistry with the callback below.
 ServerEvents.commandRegistry(event => {
-  console.info('Get the built-in suggestion helpers = ' + (event.getBuiltinSuggestions() != null))
+	console.info('Get the built-in suggestion helpers = ' + (event.getBuiltinSuggestions() != null))
 })
 ```
 

@@ -9,8 +9,14 @@ section: Server scripts
 Use `event.replaceOutput(filter, oldOutput, newOutput)` to change the result of an existing recipe.
 
 ```javascript
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-    event.replaceOutput({ id: 'minecraft:wooden_pickaxe' }, 'minecraft:wooden_pickaxe', 'minecraft:diamond_hoe')
+	// Replace the matching recipe output.
+	event.replaceOutput(
+		{ id: 'minecraft:wooden_pickaxe' },
+		'minecraft:wooden_pickaxe',
+		'minecraft:diamond_hoe'
+	)
 })
 ```
 

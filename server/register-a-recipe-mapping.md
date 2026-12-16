@@ -7,12 +7,18 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Handle ServerEvents.recipeMappingRegistry with the callback below.
 ServerEvents.recipeMappingRegistry(event => {
-    event.register('kubejs:audit_smelting', 'minecraft:smelting')
+	// Register using the values below.
+	event.register('kubejs:audit_smelting', 'minecraft:smelting')
 })
 
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-    event.getRecipeFunction('kubejs:audit_smelting')('minecraft:glass', 'minecraft:sand').id('kubejs:audit_mapped_glass')
+	// Get recipe function using the values below.
+	event
+		.getRecipeFunction('kubejs:audit_smelting')('minecraft:glass', 'minecraft:sand')
+		.id('kubejs:audit_mapped_glass')
 })
 ```
 

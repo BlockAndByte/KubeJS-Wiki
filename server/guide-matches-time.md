@@ -9,19 +9,32 @@ section: Server scripts
 Start the server or reopen the world and read the server log. The example assumes the vanilla recipe is present.
 
 ```javascript
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-  var recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
-  console.info('Read a recipes cooking time in ticks (time) = ' + (recipe.get('cookingtime').intTicks()))
+	// Find the minecraft:glass recipe.
+	const recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
+	console.info(
+		'Read a recipes cooking time in ticks (time) = ' + recipe.get('cookingtime').intTicks()
+	)
 })
 
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-  var recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
-  console.info('Read a recipes cooking time in ticks (long) = ' + (recipe.get('cookingtime').ticks()))
+	// Find the minecraft:glass recipe.
+	const recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
+	console.info(
+		'Read a recipes cooking time in ticks (long) = ' + recipe.get('cookingtime').ticks()
+	)
 })
 
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-  var recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
-  console.info('Read a recipes cooking time in ticks (units) = ' + (recipe.get('cookingtime').getUnits().size() > 0))
+	// Find the minecraft:glass recipe.
+	const recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
+	console.info(
+		'Read a recipes cooking time in ticks (units) = ' +
+			(recipe.get('cookingtime').getUnits().size() > 0)
+	)
 })
 ```
 

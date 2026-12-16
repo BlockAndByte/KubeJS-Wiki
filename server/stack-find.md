@@ -7,8 +7,11 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  console.info('stack-find ' + (Item.findItem('minecraft:diamond_hoe').getOrThrow().value().toString()))
+	console.info(
+		'stack-find ' + Item.findItem('minecraft:diamond_hoe').getOrThrow().value().toString()
+	)
 })
 ```
 

@@ -9,8 +9,9 @@ section: Server scripts
 Save this script before starting the world. Check the server log when a chicken spawns.
 
 ```javascript
+// Handle EntityEvents.checkSpawn with the callback below.
 EntityEvents.checkSpawn('minecraft:chicken', event => {
-  console.info('Read why a chicken spawned = ' + (event.getType().name()))
+	console.info('Read why a chicken spawned = ' + event.getType().name())
 })
 ```
 

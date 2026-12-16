@@ -7,17 +7,24 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Handle BlockEvents.drops with the callback below.
 BlockEvents.drops('minecraft:coal_ore', event => {
-  if (!event.getEntity() || !event.getLevel() || event.getBlock().id !== 'minecraft:coal_ore') return
-  if (event.getTool().id !== 'minecraft:iron_pickaxe') return
-  if (!event.containsItem('minecraft:coal')) return
-  const oldXp = event.getXp()
-  const count = event.getItems().size()
-  event.removeItem('minecraft:coal')
-  event.addItem('minecraft:diamond_hoe')
-  if (!event.containsItem('minecraft:coal') && event.getItemEntities().size() === count) {
-    event.setXp(oldXp + 2)
-  }
+	if (!event.getEntity() || !event.getLevel() || event.getBlock().id !== 'minecraft:coal_ore')
+		return
+	if (event.getTool().id !== 'minecraft:iron_pickaxe') return
+	if (!event.containsItem('minecraft:coal')) return
+	// Get old xp from this event.
+	const oldXp = event.getXp()
+	// Store the size result in count.
+	const count = event.getItems().size()
+	// Remove item using the values below.
+	event.removeItem('minecraft:coal')
+	// Add item using the values below.
+	event.addItem('minecraft:diamond_hoe')
+	if (!event.containsItem('minecraft:coal') && event.getItemEntities().size() === count) {
+		// Set xp using the values below.
+		event.setXp(oldXp + 2)
+	}
 })
 ```
 

@@ -9,10 +9,12 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Modify the registered content configured below.
 ItemEvents.modification(event => {
-  event.modify('minecraft:beetroot', item => {
-    item.setFood(5, 0.5)
-  })
+	// Modify the matching content using the callback below.
+	event.modify('minecraft:beetroot', item => {
+		item.setFood(5, 0.5)
+	})
 })
 ```
 

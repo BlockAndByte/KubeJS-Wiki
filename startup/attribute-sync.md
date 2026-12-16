@@ -9,8 +9,10 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('attribute', event => {
-  event.create('kubejs:attribute_sync').range(2, 0, 10).syncable(true)
+	// Register kubejs:attribute_sync with the settings below.
+	event.create('kubejs:attribute_sync').range(2, 0, 10).syncable(true)
 })
 ```
 

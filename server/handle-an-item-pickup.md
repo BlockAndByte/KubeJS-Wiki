@@ -7,8 +7,10 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Handle ItemEvents.pickedUp with the callback below.
 ItemEvents.pickedUp('minecraft:stick', event => {
-    event.player.addTag('kubejs_stick_picked_up')
+	// Player using the values below.
+	event.player.addTag('kubejs_stick_picked_up')
 })
 ```
 

@@ -9,17 +9,19 @@ section: Server scripts
 Right-click a cyan terracotta with your main hand. Use the indicated action on the diamond hoe in the first slot. Read the result in the server log.
 
 ```javascript
+// Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:cyan_terracotta', event => {
-  if (event.getHand().name() !== 'MAIN_HAND') return
-  event.player.openChestGUI(Text.of('Garden'), 1, menu => {
-    menu.slot(0, 0, slot => {
-      slot.setItem(Item.of('minecraft:diamond_hoe'))
-      slot.setSwapped(click => {
-        click.setHandled()
-        console.info('player-menu-swapped ' + (click.type.name() + ' / ' + click.button))
-      })
-    })
-  })
+	if (event.getHand().name() !== 'MAIN_HAND') return
+	// Player using the values below.
+	event.player.openChestGUI(Text.of('Garden'), 1, menu => {
+		menu.slot(0, 0, slot => {
+			slot.setItem(Item.of('minecraft:diamond_hoe'))
+			slot.setSwapped(click => {
+				click.setHandled()
+				console.info('player-menu-swapped ' + (click.type.name() + ' / ' + click.button))
+			})
+		})
+	})
 })
 ```
 

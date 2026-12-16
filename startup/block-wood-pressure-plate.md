@@ -9,8 +9,14 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('block', event => {
-  event.create('kubejs:block_wood_pressure_plate', 'pressure_plate').behaviour(Java.loadClass('net.minecraft.world.level.block.state.properties.BlockSetType').OAK)
+	// Register kubejs:block_wood_pressure_plate with the settings below.
+	event
+		.create('kubejs:block_wood_pressure_plate', 'pressure_plate')
+		.behaviour(
+			Java.loadClass('net.minecraft.world.level.block.state.properties.BlockSetType').OAK
+		)
 })
 ```
 

@@ -9,8 +9,18 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('potion', event => {
-  event.create('kubejs:potion_explicit').addEffect(new (Java.loadClass('net.minecraft.world.effect.MobEffectInstance'))('minecraft:speed', 180, 1))
+	// Register kubejs:potion_explicit with the settings below.
+	event
+		.create('kubejs:potion_explicit')
+		.addEffect(
+			new (Java.loadClass('net.minecraft.world.effect.MobEffectInstance'))(
+				'minecraft:speed',
+				180,
+				1
+			)
+		)
 })
 ```
 

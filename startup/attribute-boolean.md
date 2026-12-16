@@ -9,8 +9,10 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('attribute', event => {
-  event.create('kubejs:attribute_boolean').bool(true)
+	// Register kubejs:attribute_boolean with the settings below.
+	event.create('kubejs:attribute_boolean').bool(true)
 })
 ```
 

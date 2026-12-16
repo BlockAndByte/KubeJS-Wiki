@@ -7,10 +7,21 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const items = Registry.of('minecraft:item')
-  const planks = items.getValues('#minecraft:planks')
-  console.info('reg-tag ' + ([planks.size(), planks.isEmpty(), planks.contains('minecraft:oak_planks'), planks.containsValue(items.get('minecraft:stone'))].join(' / ')))
+	// Store the of result in items.
+	const items = Registry.of('minecraft:item')
+	// Store the values result in planks.
+	const planks = items.getValues('#minecraft:planks')
+	console.info(
+		'reg-tag ' +
+			[
+				planks.size(),
+				planks.isEmpty(),
+				planks.contains('minecraft:oak_planks'),
+				planks.containsValue(items.get('minecraft:stone'))
+			].join(' / ')
+	)
 })
 ```
 

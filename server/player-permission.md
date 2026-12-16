@@ -9,10 +9,12 @@ section: Server scripts
 Right-click a lime concrete with your main hand. Read the result in the server log.
 
 ```javascript
+// Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:lime_concrete', event => {
-  if (event.getHand().name() !== 'MAIN_HAND') return
-  const player = event.player
-  console.info('player-permission ' + (player.hasPermission(0) + ' / ' + player.hasPermission(2)))
+	if (event.getHand().name() !== 'MAIN_HAND') return
+	// Get player from this event.
+	const player = event.player
+	console.info('player-permission ' + (player.hasPermission(0) + ' / ' + player.hasPermission(2)))
 })
 ```
 

@@ -7,10 +7,15 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const on = Text.of('Diamond').underlined()
-  const off = Text.of('Diamond').underlined(false)
-  console.info('text-underlined ' + (on.getStyle().isUnderlined() + ' / ' + off.getStyle().isUnderlined()))
+	// Build the text component used below.
+	const on = Text.of('Diamond').underlined()
+	// Build the text component used below.
+	const off = Text.of('Diamond').underlined(false)
+	console.info(
+		'text-underlined ' + (on.getStyle().isUnderlined() + ' / ' + off.getStyle().isUnderlined())
+	)
 })
 ```
 

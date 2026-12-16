@@ -9,11 +9,27 @@ section: Server scripts
 Use a spare, empty barrel and right-click it with your main hand. Read the result in the server log.
 
 ```javascript
+// Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:barrel', event => {
-  if (event.getHand().name() !== 'MAIN_HAND') return
-  const block = event.getBlock()
-  const inv = block.getInventory()
-  console.info('inventory-check ' + (inv.getSlots() + ' / ' + inv.getWidth() + ' / ' + inv.getHeight() + ' / ' + inv.getSlotLimit(0) + ' / ' + inv.isMutable() + ' / ' + inv.isItemValid(0, Item.of('minecraft:diamond_hoe'))))
+	if (event.getHand().name() !== 'MAIN_HAND') return
+	// Get block from this event.
+	const block = event.getBlock()
+	// Store the inventory result in inv.
+	const inv = block.getInventory()
+	console.info(
+		'inventory-check ' +
+			(inv.getSlots() +
+				' / ' +
+				inv.getWidth() +
+				' / ' +
+				inv.getHeight() +
+				' / ' +
+				inv.getSlotLimit(0) +
+				' / ' +
+				inv.isMutable() +
+				' / ' +
+				inv.isItemValid(0, Item.of('minecraft:diamond_hoe')))
+	)
 })
 ```
 

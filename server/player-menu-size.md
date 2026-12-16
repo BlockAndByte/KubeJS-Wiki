@@ -9,13 +9,17 @@ section: Server scripts
 Right-click a blue terracotta with your main hand. Read the result in the server log.
 
 ```javascript
+// Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:blue_terracotta', event => {
-  if (event.getHand().name() !== 'MAIN_HAND') return
-  const player = event.player
-  const Container = Java.loadClass('net.minecraft.world.SimpleContainer')
-  const inventory = new Container['(int)'](18)
-  player.openInventoryGUI(inventory, Text.of('Garden'), 9, 2)
-  console.info('player-menu-size ' + (player.containerMenu.slots.size()))
+	if (event.getHand().name() !== 'MAIN_HAND') return
+	// Get player from this event.
+	const player = event.player
+	// Load the SimpleContainer Java class.
+	const Container = Java.loadClass('net.minecraft.world.SimpleContainer')
+	// Create the inventory object used below.
+	const inventory = new Container['(int)'](18)
+	player.openInventoryGUI(inventory, Text.of('Garden'), 9, 2)
+	console.info('player-menu-size ' + player.containerMenu.slots.size())
 })
 ```
 

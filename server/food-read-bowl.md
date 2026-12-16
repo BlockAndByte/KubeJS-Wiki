@@ -7,9 +7,14 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const Food = Java.loadClass('dev.latvian.mods.kubejs.item.FoodBuilder')
-  console.info('food-read-bowl ' + new Food().usingConvertsTo(Item.of('minecraft:bowl')).getUsingConvertsTo().getId())
+	// Load the FoodBuilder Java class.
+	const Food = Java.loadClass('dev.latvian.mods.kubejs.item.FoodBuilder')
+	console.info(
+		'food-read-bowl ' +
+			new Food().usingConvertsTo(Item.of('minecraft:bowl')).getUsingConvertsTo().getId()
+	)
 })
 ```
 

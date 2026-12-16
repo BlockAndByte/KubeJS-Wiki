@@ -9,8 +9,9 @@ section: Server scripts
 Add `type` to match a recipe serializer. Both the ID and type must match.
 
 ```javascript
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-    console.info(event.countRecipes({ id: 'minecraft:glass', type: 'minecraft:smelting' }))
+	console.info(event.countRecipes({ id: 'minecraft:glass', type: 'minecraft:smelting' }))
 })
 ```
 

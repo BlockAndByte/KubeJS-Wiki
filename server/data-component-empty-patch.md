@@ -7,9 +7,11 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const Components = Java.loadClass('dev.latvian.mods.kubejs.component.DataComponentWrapper')
-  console.info('data-component-empty-patch ' + (Components.patchOrEmptyOf(null).isEmpty()))
+	// Load the DataComponentWrapper Java class.
+	const Components = Java.loadClass('dev.latvian.mods.kubejs.component.DataComponentWrapper')
+	console.info('data-component-empty-patch ' + Components.patchOrEmptyOf(null).isEmpty())
 })
 ```
 

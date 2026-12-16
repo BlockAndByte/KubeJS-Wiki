@@ -9,16 +9,22 @@ section: Server scripts
 Use `event.custom()` with the vanilla smithing trim serializer to register a pattern, template, base, and addition.
 
 ```javascript
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-    const id = 'minecraft:sentry_armor_trim_smithing_template_smithing_trim'
-    event.remove({ id })
-    event.custom({
-        type: 'minecraft:smithing_trim',
-        addition: '#minecraft:trim_materials',
-        base: '#minecraft:trimmable_armor',
-        pattern: 'minecraft:sentry',
-        template: 'minecraft:sentry_armor_trim_smithing_template'
-    }).id(id)
+	// Store the identifier for reuse below.
+	const id = 'minecraft:sentry_armor_trim_smithing_template_smithing_trim'
+	// Remove the entries matching this filter.
+	event.remove({ id })
+	// Add the recipe described by the JSON object below.
+	event.custom(
+		{
+			type: 'minecraft:smithing_trim',
+			addition: '#minecraft:trim_materials',
+			base: '#minecraft:trimmable_armor',
+			pattern: 'minecraft:sentry',
+			template: 'minecraft:sentry_armor_trim_smithing_template'
+		}
+	).id(id)
 })
 ```
 
@@ -40,18 +46,24 @@ This example sets the pattern, template, base and addition in the trim JSON. The
 Use this alternative on its own. It starts with an iron chestplate and iron ingot, then restores the vanilla armor and material tags.
 
 ```javascript
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-    const id = 'minecraft:sentry_armor_trim_smithing_template_smithing_trim'
-    event.remove({ id })
-    event.custom({
-        type: 'minecraft:smithing_trim',
-        pattern: 'minecraft:sentry',
-        template: 'minecraft:sentry_armor_trim_smithing_template',
-        base: 'minecraft:iron_chestplate',
-        addition: 'minecraft:iron_ingot'
-    }).merge({ addition: '#minecraft:trim_materials' })
-        .set('base', '#minecraft:trimmable_armor')
-        .id(id)
+	// Store the identifier for reuse below.
+	const id = 'minecraft:sentry_armor_trim_smithing_template_smithing_trim'
+	// Remove the entries matching this filter.
+	event.remove({ id })
+	// Add the recipe described by the JSON object below.
+	event.custom(
+		{
+			type: 'minecraft:smithing_trim',
+			pattern: 'minecraft:sentry',
+			template: 'minecraft:sentry_armor_trim_smithing_template',
+			base: 'minecraft:iron_chestplate',
+			addition: 'minecraft:iron_ingot'
+		}
+	).merge({
+		addition: '#minecraft:trim_materials'
+	}).set('base', '#minecraft:trimmable_armor').id(id)
 })
 ```
 

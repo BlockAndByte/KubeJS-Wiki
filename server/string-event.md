@@ -7,8 +7,16 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  console.info('string-event ' + (StringUtils.stripIdForEvent('minecraft:diamond_hoe') + ' ' + StringUtils.stripEventName('PlayerEvents.loggedIn') + ' ' + StringUtils.getUniqueId({ item: 'minecraft:stick' })))
+	console.info(
+		'string-event ' +
+			(StringUtils.stripIdForEvent('minecraft:diamond_hoe') +
+				' ' +
+				StringUtils.stripEventName('PlayerEvents.loggedIn') +
+				' ' +
+				StringUtils.getUniqueId({ item: 'minecraft:stick' }))
+	)
 })
 ```
 

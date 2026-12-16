@@ -9,10 +9,17 @@ section: Server scripts
 Use `event.stonecutting` with the vanilla stone bricks recipe. The script removes the existing entry and registers it again under the same vanilla recipe ID.
 
 ```javascript
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-    const id = 'minecraft:stone_bricks_from_stone_stonecutting'
-    event.remove({ id })
-    event.stonecutting('minecraft:stone_bricks', 'minecraft:stone').id(id)
+	// Store the identifier for reuse below.
+	const id = 'minecraft:stone_bricks_from_stone_stonecutting'
+	// Remove the entries matching this filter.
+	event.remove({ id })
+	// Add the stonecutter recipe configured below.
+	event.stonecutting(
+		'minecraft:stone_bricks',
+		'minecraft:stone'
+	).id(id)
 })
 ```
 

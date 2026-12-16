@@ -7,9 +7,19 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const head = Item.playerHeadFromBase64('00000000-0000-4000-8000-000000000001', 'eyJ0ZXh0dXJlcyI6e319')
-  console.info('stack-head-base64 ' + (head.id + ' / ' + head.toItemString().includes('name:"textures",value:"eyJ0ZXh0dXJlcyI6e319')))
+	// Store the player head from base64 result in head.
+	const head = Item.playerHeadFromBase64(
+		'00000000-0000-4000-8000-000000000001',
+		'eyJ0ZXh0dXJlcyI6e319'
+	)
+	console.info(
+		'stack-head-base64 ' +
+			(head.id +
+				' / ' +
+				head.toItemString().includes('name:"textures",value:"eyJ0ZXh0dXJlcyI6e319'))
+	)
 })
 ```
 

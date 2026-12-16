@@ -7,8 +7,9 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-  console.info('recipe-namespace ' + (event.getRecipes().containsKey('minecraft')))
+	console.info('recipe-namespace ' + event.getRecipes().containsKey('minecraft'))
 })
 ```
 

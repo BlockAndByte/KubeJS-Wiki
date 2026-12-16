@@ -9,8 +9,10 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('item', event => {
-  event.create('kubejs:item_repair').maxDamage(80).disableRepair()
+	// Register kubejs:item_repair with the settings below.
+	event.create('kubejs:item_repair').maxDamage(80).disableRepair()
 })
 ```
 

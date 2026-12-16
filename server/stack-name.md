@@ -7,10 +7,22 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const hoe = Item.of('minecraft:diamond_hoe')
-  const named = Item.of('minecraft:diamond_hoe', { 'minecraft:custom_name': 'Garden Hoe' })
-  console.info('compare ' + hoe.areItemsEqual(named) + ' ' + hoe.areComponentsEqual(named) + ' ' + named.toItemString() + ' ' + named.getComponentString())
+	// Create the item stack used below.
+	const hoe = Item.of('minecraft:diamond_hoe')
+	// Create the item stack used below.
+	const named = Item.of('minecraft:diamond_hoe', { 'minecraft:custom_name': 'Garden Hoe' })
+	console.info(
+		'compare ' +
+			hoe.areItemsEqual(named) +
+			' ' +
+			hoe.areComponentsEqual(named) +
+			' ' +
+			named.toItemString() +
+			' ' +
+			named.getComponentString()
+	)
 })
 ```
 

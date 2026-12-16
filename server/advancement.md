@@ -7,8 +7,11 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Handle PlayerEvents.advancement with the callback below.
 PlayerEvents.advancement(event => {
-  console.info('advancement ' + event.player.getName().getString() + ' ' + event.getAdvancement().id)
+	console.info(
+		'advancement ' + event.player.getName().getString() + ' ' + event.getAdvancement().id
+	)
 })
 ```
 

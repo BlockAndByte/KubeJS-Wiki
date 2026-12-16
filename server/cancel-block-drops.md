@@ -7,8 +7,10 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Handle BlockEvents.drops with the callback below.
 BlockEvents.drops('minecraft:stone', event => {
-    event.cancel()
+	// Cancel this event.
+	event.cancel()
 })
 ```
 

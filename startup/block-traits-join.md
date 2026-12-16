@@ -9,23 +9,33 @@ section: Startup scripts
 Save the registration in the startup folder. Restart Minecraft after saving both scripts if you use the optional check below.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('block', event => {
-  event.create('kubejs:block_traits_join').box(0, 0, 0, 4, 16, 4).box(12, 0, 12, 16, 16, 16)
+	// Register kubejs:block_traits_join with the settings below.
+	event.create('kubejs:block_traits_join').box(0, 0, 0, 4, 16, 4).box(12, 0, 12, 16, 16, 16)
 })
 ```
 
 To check the registered block, save this second script in [`kubejs/server_scripts/`](../server/index.md) before restarting. Read the server log when the world loads.
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  try {
-    var id = 'kubejs:block_traits_join'
-    var level = event.server.overworld()
-    var pos = BlockPos.ZERO
-    var block = Block.getBlock(id)
-    var state = block.defaultBlockState()
-    console.info('block-traits-join ' + (state.getShape(level, pos).toAabbs().size()))
-  } catch (e) { console.info('STARTFAIL block-traits-join ' + e) }
+	try {
+		// Store the identifier for reuse below.
+		const id = 'kubejs:block_traits_join'
+		// Store the overworld result in level.
+		const level = event.server.overworld()
+		// Read pos for use below.
+		const pos = BlockPos.ZERO
+		// Store the block result in block.
+		const block = Block.getBlock(id)
+		// Store the default block state result in state.
+		const state = block.defaultBlockState()
+		console.info('block-traits-join ' + state.getShape(level, pos).toAabbs().size())
+	} catch (e) {
+		console.info('STARTFAIL block-traits-join ' + e)
+	}
 })
 ```
 

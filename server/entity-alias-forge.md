@@ -7,11 +7,14 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const mob = event.server.overworld().createEntity('minecraft:chicken')
-  const data = mob.getForgePersistentData()
-  data.putInt('garden', 3)
-  console.info('entity-alias-forge ' + (mob.getForgePersistentData().getIntOr('garden', 0)))
+	// Create the entity used by this example.
+	const mob = event.server.overworld().createEntity('minecraft:chicken')
+	// Store the forge persistent data result in data.
+	const data = mob.getForgePersistentData()
+	data.putInt('garden', 3)
+	console.info('entity-alias-forge ' + mob.getForgePersistentData().getIntOr('garden', 0))
 })
 ```
 

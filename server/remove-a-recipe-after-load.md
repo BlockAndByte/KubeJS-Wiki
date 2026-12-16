@@ -7,8 +7,10 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Handle ServerEvents.afterRecipes with the callback below.
 ServerEvents.afterRecipes(event => {
-    event.remove({ id: 'minecraft:melon_seeds' })
+	// Remove the entries matching this filter.
+	event.remove({ id: 'minecraft:melon_seeds' })
 })
 ```
 

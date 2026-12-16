@@ -4,11 +4,13 @@ const search = document.querySelector("#search");
 const results = document.querySelector("#results");
 const sidebar = document.querySelector("#sidebar");
 const folders = [
+  ["get-started", "Get started with KubeJS"],
+  ["scripting", "Scripting basics"],
   ["startup", "Startup scripts"],
   ["server", "Server scripts"],
   ["client", "Client scripts"],
-  ["verification", "Verification tools"],
   ["addons", "Addons"],
+  ["verification", "Verification tools"],
 ];
 // Keep Modifiers directly below Specialized recipes. Pages within each group sort by title.
 const serverGroups = [
@@ -171,7 +173,25 @@ function disclosure(key, title, open, openStates) {
   details.open = openStates.get(key) ?? open;
 
   const summary = document.createElement("summary");
-  summary.append(title);
+  summary.setAttribute("role", "group");
+  summary.tabIndex = -1;
+  const toggle = document.createElement("button");
+  toggle.type = "button";
+  toggle.className = "nav-toggle";
+  const label = typeof title === "string" ? title : title.textContent;
+  const update = () => {
+    toggle.setAttribute("aria-expanded", String(details.open));
+    toggle.setAttribute("aria-label", (details.open ? "Collapse " : "Expand ") + label);
+  };
+  toggle.addEventListener("click", event => {
+    event.preventDefault();
+    event.stopPropagation();
+    details.open = !details.open;
+    update();
+  });
+  details.addEventListener("toggle", update);
+  summary.append(toggle, title);
+  update();
 
   const children = document.createElement("div");
   children.className = "nav-children";
@@ -257,9 +277,20 @@ function renderPageDetails() {
   source.textContent = "View on GitHub";
   panel.append(source);
   panel.hidden = false;
+  const outlineLinks = [...panel.querySelectorAll('a[href^="#"]')];
+  if (outlineLinks.length > 1) {
+    const outline = document.createElement("details");
+    outline.className = "mobile-page-outline";
+    const summary = document.createElement("summary");
+    summary.textContent = "On this page";
+    const links = document.createElement("div");
+    for (const link of outlineLinks) links.append(link.cloneNode(true));
+    outline.append(summary, links);
+    const anchor = document.querySelector(".article-context") || document.querySelector("article h1");
+    anchor.after(outline);
+  }
 }
 
-renderPageDetails();
 renderSidebar();
 search.addEventListener("input", renderResults);
 document.querySelector("#search-form").addEventListener("submit", (event) => {
@@ -316,6 +347,31 @@ document.addEventListener("click", e => {
 search.addEventListener("focus", renderResults);
 
 const article = document.querySelector("article");
+if (currentPage === "get-started/script-folders.html") {
+  article.classList.add("script-folder-guide");
+  for (const table of article.querySelectorAll("table")) {
+    const scroll = document.createElement("div");
+    scroll.className = "table-scroll";
+    scroll.tabIndex = 0;
+    scroll.setAttribute("role", "region");
+    scroll.setAttribute("aria-label", "Script folders table");
+    table.before(scroll);
+    scroll.append(table);
+  }
+}
+if (currentPage === "startup/attribute-reference.html") {
+  article.classList.add("attribute-reference");
+  const table = article.querySelector("table");
+  if (table) {
+    const scroll = document.createElement("div");
+    scroll.className = "table-scroll";
+    scroll.tabIndex = 0;
+    scroll.setAttribute("role", "region");
+    scroll.setAttribute("aria-label", "Vanilla Minecraft attributes");
+    table.before(scroll);
+    scroll.append(table);
+  }
+}
 for (const code of article.querySelectorAll("pre > code")) {
   const language = code.closest('[class*="language-"]');
   if (!language) code.classList.add("language-javascript");
@@ -351,7 +407,7 @@ if (document.body.classList.contains("home")) {
   if (actions) actions.classList.add("actions");
   const cards = document.createElement("div");
   cards.className = "cards";
-  const recommended = article.querySelector("#recommended");
+  const recommended = article.querySelector("#find-a-task");
   if (recommended) {
     recommended.after(cards);
     while (cards.nextElementSibling?.matches("h3")) {
@@ -380,3 +436,83 @@ if (document.body.classList.contains("directory")) {
     });
   }
 }
+
+// Give each example a file location and keep the existing code-copy button.
+if (!document.body.classList.contains("directory")) {
+  const snippets = [...article.querySelectorAll(".snippet")];
+  const folderPattern = /kubejs\/(startup|server|client)_scripts\//;
+  const slug = currentPage.split("/").at(-1).replace(/\.html$/, "");
+  const articleFolder = currentPage.split("/")[0];
+  const contexts = [];
+  for (const [index, snippet] of snippets.entries()) {
+    const code = snippet.querySelector("code");
+    const language = code.closest('[class*="language-"]')?.className || "";
+    const javascript = language.includes("javascript") || language.includes("language-js");
+    let explicitPath = null;
+    for (const paragraph of article.querySelectorAll("p")) {
+      if (!(paragraph.compareDocumentPosition(snippet) & Node.DOCUMENT_POSITION_FOLLOWING)) continue;
+      const match = paragraph.textContent.match(/kubejs\/(startup|server|client)_scripts\/[\w.-]+\.js/);
+      if (match) explicitPath = match[0];
+    }
+    let folder = ["startup", "server", "client"].includes(articleFolder) ? articleFolder : null;
+    if (javascript && !folder) {
+      for (const paragraph of article.querySelectorAll("p")) {
+        if (!(paragraph.compareDocumentPosition(snippet) & Node.DOCUMENT_POSITION_FOLLOWING)) continue;
+        const match = paragraph.textContent.match(folderPattern);
+        if (match) folder = match[1];
+      }
+      if (/StartupEvents\./.test(code.textContent)) folder = "startup";
+      else if (/ServerEvents\.|BlockEvents\.|PlayerEvents\.|LevelEvents\./.test(code.textContent)) folder ||= "server";
+    }
+    const toolbar = document.createElement("div");
+    toolbar.className = "snippet-toolbar";
+    const caption = document.createElement("code");
+    if (javascript && folder) {
+      const file = explicitPath || `kubejs/${folder}_scripts/${slug}${index ? "-" + (index + 1) : ""}.js`;
+      caption.textContent = file;
+      const copyPath = document.createElement("button");
+      copyPath.type = "button";
+      copyPath.textContent = "Copy path";
+      copyPath.setAttribute("aria-label", "Copy script path");
+      copyPath.addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText(file);
+          copyPath.textContent = "Copied";
+        } catch { copyPath.textContent = "Select path"; }
+        setTimeout(() => { copyPath.textContent = "Copy path"; }, 1700);
+      });
+      toolbar.append(caption, copyPath);
+      contexts.push({folder, code: code.textContent});
+    } else {
+      caption.textContent = language.includes("powershell") ? "PowerShell" : language.includes("http") ? "HTTP request" : language.includes("java") ? "Java example" : "Example";
+      toolbar.append(caption);
+    }
+    snippet.prepend(toolbar);
+  }
+  if (contexts.length) {
+    const first = contexts[0];
+    const panel = document.createElement("section");
+    panel.className = "article-context";
+    panel.setAttribute("aria-label", "Run this example");
+    const label = document.createElement("strong");
+    label.textContent = "Run this example";
+    const instructions = document.createElement("p");
+    instructions.textContent = first.folder === "startup" ? "Save the script in your instance and restart Minecraft." : first.folder === "client" ? "Save the script on the client and follow the steps below to run it." : /ServerEvents\.recipes|ServerEvents\.tags/.test(first.code) ? "Save the script, then run /reload in the world or on the server." : "Save the script and start the server or reopen the world. Then follow the steps below.";
+    panel.append(label, instructions);
+    const folderParagraph = [...article.querySelectorAll(":scope > p")].find(p => /^Folder\s+kubejs\//.test(p.textContent));
+    if (folderParagraph) folderParagraph.replaceWith(panel);
+    else article.querySelector("h1").after(panel);
+    const related = document.createElement("section");
+    related.className = "article-related";
+    const heading = document.createElement("h2");
+    heading.textContent = "Related guides";
+    const links = document.createElement("div");
+    const destinations = [["get-started/script-folders.html", "Choose a script folder"], ["scripting/index.html", "Scripting basics"], [first.folder + "/index.html", "Browse " + first.folder + " scripts"]];
+    if (first.code.includes("persistentData")) destinations.push(["scripting/persistent-data.html", "Persistent data"]);
+    if (first.code.includes("global.")) destinations.push(["scripting/global.html", "Global object"]);
+    for (const [path, title] of destinations) if (path !== currentPage) links.append(pageLink(path, title));
+    related.append(heading, links);
+    article.append(related);
+  }
+}
+renderPageDetails();

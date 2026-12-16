@@ -9,8 +9,11 @@ section: Server scripts
 Start the server or reopen the world and read the server log.
 
 ```javascript
+// Apply these tag changes when tags load or reload.
 ServerEvents.tags('item', event => {
-  console.info('Check for registry elements during tag loading = ' + (event.getElementIds().size() > 0))
+	console.info(
+		'Check for registry elements during tag loading = ' + (event.getElementIds().size() > 0)
+	)
 })
 ```
 

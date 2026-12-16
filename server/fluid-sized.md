@@ -7,12 +7,20 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const water = Fluid.ingredientOf('minecraft:water')
-  const a = water.withAmount(500)
-  const b = Fluid.sizedIngredientOf(water, 500)
-  const c = Fluid.sizedIngredientOf(b)
-  console.info('fluid-sized ' + (a.amount() + ' ' + b.test(Fluid.water(499)) + ' ' + c.test(Fluid.water(500))))
+	// Store the ingredient of result in water.
+	const water = Fluid.ingredientOf('minecraft:water')
+	// Store the with amount result in a.
+	const a = water.withAmount(500)
+	// Store the sized ingredient of result in b.
+	const b = Fluid.sizedIngredientOf(water, 500)
+	// Store the sized ingredient of result in c.
+	const c = Fluid.sizedIngredientOf(b)
+	console.info(
+		'fluid-sized ' +
+			(a.amount() + ' ' + b.test(Fluid.water(499)) + ' ' + c.test(Fluid.water(500)))
+	)
 })
 ```
 

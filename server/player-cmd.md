@@ -9,11 +9,13 @@ section: Server scripts
 Right-click a brown wool with your main hand. Read the result in the server log.
 
 ```javascript
+// Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:brown_wool', event => {
-  if (event.getHand().name() !== 'MAIN_HAND') return
-  const player = event.player
-  player.runCommand('garden_check')
-  console.info('player-cmd ' + (player.entityTags().contains('garden_check')))
+	if (event.getHand().name() !== 'MAIN_HAND') return
+	// Get player from this event.
+	const player = event.player
+	player.runCommand('garden_check')
+	console.info('player-cmd ' + player.entityTags().contains('garden_check'))
 })
 ```
 
@@ -26,8 +28,10 @@ Runs the public command below as the clicking player. Its callback added a tag t
 Include this second listener in the same file.
 
 ```javascript
+// Register the public command and its handler.
 ServerEvents.basicPublicCommand('garden_check', event => {
-  const sender = event.getPlayer()
-  if (sender) sender.addTag('garden_check')
+	// Get sender from this event.
+	const sender = event.getPlayer()
+	if (sender) sender.addTag('garden_check')
 })
 ```

@@ -7,12 +7,20 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const data = { 'minecraft:custom_name': 'Garden Hoe' }
-  const hoe = Item.of('minecraft:diamond_hoe', data)
-  const a = Ingredient.withData(['minecraft:diamond_hoe'], data, false)
-  const b = Ingredient.withData(['minecraft:diamond_hoe'], data, true)
-  console.info('ingredient-strict ' + (a.test(hoe) + ' ' + b.test(hoe) + ' ' + a.test(Item.of('minecraft:diamond_hoe'))))
+	// Set the initial data value.
+	const data = { 'minecraft:custom_name': 'Garden Hoe' }
+	// Create the item stack used below.
+	const hoe = Item.of('minecraft:diamond_hoe', data)
+	// Store the with data result in a.
+	const a = Ingredient.withData(['minecraft:diamond_hoe'], data, false)
+	// Store the with data result in b.
+	const b = Ingredient.withData(['minecraft:diamond_hoe'], data, true)
+	console.info(
+		'ingredient-strict ' +
+			(a.test(hoe) + ' ' + b.test(hoe) + ' ' + a.test(Item.of('minecraft:diamond_hoe')))
+	)
 })
 ```
 

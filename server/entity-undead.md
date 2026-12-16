@@ -7,9 +7,14 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const undead = Registry.of('minecraft:entity_type').getValues('#minecraft:undead')
-  console.info('entity-undead ' + (undead.contains('minecraft:chicken') + ' / ' + undead.contains('minecraft:zombie')))
+	// Store the values result in undead.
+	const undead = Registry.of('minecraft:entity_type').getValues('#minecraft:undead')
+	console.info(
+		'entity-undead ' +
+			(undead.contains('minecraft:chicken') + ' / ' + undead.contains('minecraft:zombie'))
+	)
 })
 ```
 

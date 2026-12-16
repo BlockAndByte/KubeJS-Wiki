@@ -7,11 +7,6 @@ directory: true
 
 Use this section to check optional mods and find integration examples verified for the selected Minecraft, loader, and KubeJS versions.
 
-## Check installed mods
-
-- [Check whether a mod is loaded](check-whether-a-mod-is-loaded.md)
-- [Register a Java addon binding](register-a-java-binding.md)
-
 ## Installed addons
 
 - [EntityJS](entityjs.md)

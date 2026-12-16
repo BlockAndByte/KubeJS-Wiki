@@ -7,8 +7,10 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Handle ItemEvents.canPickUp with the callback below.
 ItemEvents.canPickUp('minecraft:feather', event => {
-    event.cancel()
+	// Cancel this event.
+	event.cancel()
 })
 ```
 

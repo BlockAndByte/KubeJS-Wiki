@@ -9,25 +9,36 @@ section: Startup scripts
 Restart Minecraft after saving the script. In a test world, place a fresh block in an empty space with `/setblock ~ ~ ~1 kubejs:block_hook_tank_tx_insert_rollback`. Right-click it while holding stone and check the server log. Each click resets the example value, so use a disposable block.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('block', event => {
-  event.create('kubejs:block_hook_tank_tx_insert_rollback')
-    .blockEntity(info => info.fluidTank('tank', ['north'], 1000, 'minecraft:water'))
-    .rightClick(ctx => {
-      const be = ctx.getBlock().getEntity()
-      const tank = be.fluidWrappers.get('tank')
-      const Transaction = Java.loadClass('net.neoforged.neoforge.transfer.transaction.Transaction')
-      tank.setFluid(Fluid.of('minecraft:water', 250))
-      const tx = Transaction.openRoot()
-      let moved
-      try {
-        moved = tank.insert(0, tank.getResource(0), 150, tx)
-      } finally {
-        tx.close()
-      }
-      const result = String(moved + ' / ' + tank.getAmountAsLong(0))
-      be.data.putString('last_check', result)
-      console.info(result)
-    })
+	// Register kubejs:block_hook_tank_tx_insert_rollback with the settings below.
+	event
+		.create('kubejs:block_hook_tank_tx_insert_rollback')
+		.blockEntity(info => info.fluidTank('tank', ['north'], 1000, 'minecraft:water'))
+		.rightClick(ctx => {
+			// Get the block entity used by this example.
+			const be = ctx.getBlock().getEntity()
+			// Look up tank in be.fluidWrappers.
+			const tank = be.fluidWrappers.get('tank')
+			// Load the Transaction Java class.
+			const Transaction = Java.loadClass(
+				'net.neoforged.neoforge.transfer.transaction.Transaction'
+			)
+			tank.setFluid(Fluid.of('minecraft:water', 250))
+			// Open a root transaction for the transfer below.
+			const tx = Transaction.openRoot()
+			// Declare moved for use below.
+			let moved
+			try {
+				moved = tank.insert(0, tank.getResource(0), 150, tx)
+			} finally {
+				tx.close()
+			}
+			// Store the amount as long result in result.
+			const result = String(moved + ' / ' + tank.getAmountAsLong(0))
+			be.data.putString('last_check', result)
+			console.info(result)
+		})
 })
 ```
 

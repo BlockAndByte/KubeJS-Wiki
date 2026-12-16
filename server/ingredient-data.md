@@ -7,12 +7,26 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const hoe = Item.of('minecraft:diamond_hoe', { 'minecraft:damage': 7 })
-  const damage = { 'minecraft:damage': 7 }
-  const a = Ingredient.withData(['minecraft:diamond_hoe'], damage)
-  const b = Ingredient.withData(['minecraft:diamond_hoe'], damage, true)
-  console.info('ingredient-data ' + (a.test(hoe) + ' ' + a.test(Item.of('minecraft:diamond_hoe')) + ' ' + b.test(hoe) + ' ' + b.test(Item.of('minecraft:diamond_hoe'))))
+	// Create the item stack used below.
+	const hoe = Item.of('minecraft:diamond_hoe', { 'minecraft:damage': 7 })
+	// Set the initial damage value.
+	const damage = { 'minecraft:damage': 7 }
+	// Store the with data result in a.
+	const a = Ingredient.withData(['minecraft:diamond_hoe'], damage)
+	// Store the with data result in b.
+	const b = Ingredient.withData(['minecraft:diamond_hoe'], damage, true)
+	console.info(
+		'ingredient-data ' +
+			(a.test(hoe) +
+				' ' +
+				a.test(Item.of('minecraft:diamond_hoe')) +
+				' ' +
+				b.test(hoe) +
+				' ' +
+				b.test(Item.of('minecraft:diamond_hoe')))
+	)
 })
 ```
 

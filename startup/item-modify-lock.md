@@ -9,10 +9,12 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Modify the registered content configured below.
 ItemEvents.modification(event => {
-  event.modify('minecraft:white_shulker_box', item => {
-    item.setLockCode({ items: 'minecraft:diamond_hoe' })
-  })
+	// Modify the matching content using the callback below.
+	event.modify('minecraft:white_shulker_box', item => {
+		item.setLockCode({ items: 'minecraft:diamond_hoe' })
+	})
 })
 ```
 

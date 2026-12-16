@@ -9,10 +9,12 @@ section: Server scripts
 `event.forEachRecipe(filter, callback)` passes a matching recipe object to the callback.
 
 ```javascript
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-    event.forEachRecipe({ id: 'minecraft:glass' }, recipe => {
-        console.info(recipe.getId())
-    })
+	// For each recipe using the values below.
+	event.forEachRecipe({ id: 'minecraft:glass' }, recipe => {
+		console.info(recipe.getId())
+	})
 })
 ```
 

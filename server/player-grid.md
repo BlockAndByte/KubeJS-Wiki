@@ -9,11 +9,21 @@ section: Server scripts
 Right-click an emerald block with your main hand. Read the result in the server log.
 
 ```javascript
+// Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:emerald_block', event => {
-  if (event.getHand().name() !== 'MAIN_HAND') return
-  const block = event.getBlock()
-  const player = event.player
-  console.info('player-grid ' + ([player.getOpenInventory().containerId, player.getCraftingGrid().getWidth(), player.getCraftingGrid().getHeight()].join(' / ')))
+	if (event.getHand().name() !== 'MAIN_HAND') return
+	// Get block from this event.
+	const block = event.getBlock()
+	// Get player from this event.
+	const player = event.player
+	console.info(
+		'player-grid ' +
+			[
+				player.getOpenInventory().containerId,
+				player.getCraftingGrid().getWidth(),
+				player.getCraftingGrid().getHeight()
+			].join(' / ')
+	)
 })
 ```
 

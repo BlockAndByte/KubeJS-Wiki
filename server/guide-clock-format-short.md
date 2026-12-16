@@ -9,14 +9,18 @@ section: Server scripts
 Start the server or reopen the world and read the server log.
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  var Time = Java.loadClass('dev.latvian.mods.kubejs.util.TimeJS')
-  console.info('Format elapsed milliseconds (format short) = ' + (Time.msToString(500)))
+	// Load the TimeJS Java class.
+	const Time = Java.loadClass('dev.latvian.mods.kubejs.util.TimeJS')
+	console.info('Format elapsed milliseconds (format short) = ' + Time.msToString(500))
 })
 
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  var Time = Java.loadClass('dev.latvian.mods.kubejs.util.TimeJS')
-  console.info('Format elapsed milliseconds (format long) = ' + (Time.msToString(1500)))
+	// Load the TimeJS Java class.
+	const Time = Java.loadClass('dev.latvian.mods.kubejs.util.TimeJS')
+	console.info('Format elapsed milliseconds (format long) = ' + Time.msToString(1500))
 })
 ```
 

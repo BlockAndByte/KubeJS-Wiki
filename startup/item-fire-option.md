@@ -9,8 +9,10 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('item', event => {
-  event.create('kubejs:item_fire_option').fireResistant(true).fireResistant(false)
+	// Register kubejs:item_fire_option with the settings below.
+	event.create('kubejs:item_fire_option').fireResistant(true).fireResistant(false)
 })
 ```
 

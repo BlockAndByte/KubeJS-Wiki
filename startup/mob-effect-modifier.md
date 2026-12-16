@@ -9,8 +9,12 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('mob_effect', event => {
-  event.create('kubejs:mob_effect_modifier').modifyAttribute('minecraft:max_health', 'kubejs:extra_health', 4, 'add_value')
+	// Register kubejs:mob_effect_modifier with the settings below.
+	event
+		.create('kubejs:mob_effect_modifier')
+		.modifyAttribute('minecraft:max_health', 'kubejs:extra_health', 4, 'add_value')
 })
 ```
 

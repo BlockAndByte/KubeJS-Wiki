@@ -9,12 +9,15 @@ section: Server scripts
 Count calls to `ServerEvents.tick` and use the remainder operator to select every twentieth tick.
 
 ```javascript
+// Set the initial elapsed ticks value.
 let elapsedTicks = 0
+// Run this handler on each matching game tick.
 ServerEvents.tick(event => {
-    elapsedTicks++
-    if (elapsedTicks % 20 === 0) {
-        event.getServer().getPersistentData().putInt('example_elapsed_ticks', elapsedTicks)
-    }
+	elapsedTicks++
+	if (elapsedTicks % 20 === 0) {
+		// Get the server associated with this event.
+		event.getServer().getPersistentData().putInt('example_elapsed_ticks', elapsedTicks)
+	}
 })
 ```
 

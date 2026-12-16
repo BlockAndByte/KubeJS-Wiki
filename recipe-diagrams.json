@@ -698,5 +698,37 @@
     },
     "ticks": 200,
     "experience": 0.35
+  },
+  "sticks_birch_only": {
+    "name": "Sticks from birch planks",
+    "station": "Crafting table",
+    "kind": "crafting_shaped",
+    "slots": [
+      null,
+      {
+        "sprite": "birch_planks",
+        "name": "Birch planks",
+        "tag": null
+      },
+      null,
+      null,
+      {
+        "sprite": "birch_planks",
+        "name": "Birch planks",
+        "tag": null
+      },
+      null,
+      null,
+      null,
+      null
+    ],
+    "result": {
+      "sprite": "stick",
+      "name": "Stick",
+      "tag": null,
+      "count": 4
+    },
+    "ticks": null,
+    "experience": null
   }
 }

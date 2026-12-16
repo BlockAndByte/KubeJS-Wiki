@@ -7,11 +7,13 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const stack = Item.of('minecraft:pig_spawn_egg', {
-    'minecraft:entity_data': { id: 'minecraft:pig', Age: -100 }
-  })
-  console.info('stack-entity-data ' + (stack.toItemString()))
+	// Create the item stack used below.
+	const stack = Item.of('minecraft:pig_spawn_egg', {
+		'minecraft:entity_data': { id: 'minecraft:pig', Age: -100 }
+	})
+	console.info('stack-entity-data ' + stack.toItemString())
 })
 ```
 

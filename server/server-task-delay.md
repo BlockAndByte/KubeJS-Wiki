@@ -7,11 +7,13 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const pending = event.server.scheduleInTicks(2, task => {
-    console.info('server-task-delay ' + (task.timer + ' / ' + task.ofTicks))
-  })
-  pending.reschedule(3)
+	// Schedule the callback and keep its task handle.
+	const pending = event.server.scheduleInTicks(2, task => {
+		console.info('server-task-delay ' + (task.timer + ' / ' + task.ofTicks))
+	})
+	pending.reschedule(3)
 })
 ```
 

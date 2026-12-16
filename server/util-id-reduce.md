@@ -7,8 +7,12 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  console.info('util-id-reduce ' + (ID.reduce('minecraft:diamond_hoe') + ' / ' + ID.reduce('kubejs:garden')))
+	console.info(
+		'util-id-reduce ' +
+			(ID.reduce('minecraft:diamond_hoe') + ' / ' + ID.reduce('kubejs:garden'))
+	)
 })
 ```
 

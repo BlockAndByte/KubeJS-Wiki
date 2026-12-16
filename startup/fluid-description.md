@@ -9,8 +9,12 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('fluid', event => {
-  event.create('kubejs:fluid_description').type(type => type.descriptionId('block.minecraft.water'))
+	// Register kubejs:fluid_description with the settings below.
+	event
+		.create('kubejs:fluid_description')
+		.type(type => type.descriptionId('block.minecraft.water'))
 })
 ```
 

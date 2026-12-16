@@ -9,18 +9,24 @@ section: Server scripts
 Recreate the vanilla `minecraft:crafting_special_mapextending` recipe under its original ID.
 
 ```javascript
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-    const id = 'minecraft:map_extending'
-    event.remove({ id })
-    event.custom({ type: 'minecraft:crafting_special_mapextending' })
-        .merge({
-            map: 'minecraft:filled_map',
-            material: 'minecraft:paper',
-            result: {
-                id: 'minecraft:filled_map'
-            }
-        })
-        .id(id)
+	// Store the identifier for reuse below.
+	const id = 'minecraft:map_extending'
+	// Remove the entries matching this filter.
+	event.remove({ id })
+	// Add the recipe described by the JSON object below.
+	event.custom(
+		{
+			type: 'minecraft:crafting_special_mapextending'
+		}
+	).merge({
+		map: 'minecraft:filled_map',
+		material: 'minecraft:paper',
+		result: {
+			id: 'minecraft:filled_map'
+		}
+	}).id(id)
 })
 ```
 

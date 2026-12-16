@@ -7,10 +7,24 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const single = Item.of('minecraft:stick')
-  const pair = single.withCount(2)
-  console.info('counts ' + single.getCount() + ' ' + pair.getCount() + ' ' + pair.equalsIgnoringCount(single) + ' ' + pair.areItemsEqual(single) + ' ' + pair.areComponentsEqual(single))
+	// Create the item stack used below.
+	const single = Item.of('minecraft:stick')
+	// Store the with count result in pair.
+	const pair = single.withCount(2)
+	console.info(
+		'counts ' +
+			single.getCount() +
+			' ' +
+			pair.getCount() +
+			' ' +
+			pair.equalsIgnoringCount(single) +
+			' ' +
+			pair.areItemsEqual(single) +
+			' ' +
+			pair.areComponentsEqual(single)
+	)
 })
 ```
 

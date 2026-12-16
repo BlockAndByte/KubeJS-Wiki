@@ -9,8 +9,13 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('villager_profession', event => {
-  event.create('kubejs:villager_profession_sound').poiType('minecraft:farmer').workSound('minecraft:block.anvil.use')
+	// Register kubejs:villager_profession_sound with the settings below.
+	event
+		.create('kubejs:villager_profession_sound')
+		.poiType('minecraft:farmer')
+		.workSound('minecraft:block.anvil.use')
 })
 ```
 

@@ -9,9 +9,14 @@ section: Server scripts
 Start the server or reopen the world and read the server log. Changes apply only to the temporary stack.
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  var stack = Item.of('minecraft:diamond_hoe')
-  console.info('Check for a specific modifier = ' + (stack.hasAttributeModifier('minecraft:attack_speed', 'minecraft:base_attack_speed')))
+	// Create the item stack used below.
+	const stack = Item.of('minecraft:diamond_hoe')
+	console.info(
+		'Check for a specific modifier = ' +
+			stack.hasAttributeModifier('minecraft:attack_speed', 'minecraft:base_attack_speed')
+	)
 })
 ```
 

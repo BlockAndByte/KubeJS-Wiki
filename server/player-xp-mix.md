@@ -9,13 +9,16 @@ section: Server scripts
 Right-click a light blue wool with your main hand. Read the result in the server log.
 
 ```javascript
+// Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:light_blue_wool', event => {
-  if (event.getHand().name() !== 'MAIN_HAND') return
-  const player = event.player
-  player.setXp(10)
-  const before = player.getXpLevel()
-  player.setXpLevel(3)
-  console.info('player-xp-mix ' + ([before, player.getXpLevel(), player.getXp()].join(' / ')))
+	if (event.getHand().name() !== 'MAIN_HAND') return
+	// Get player from this event.
+	const player = event.player
+	player.setXp(10)
+	// Store the xp level result in before.
+	const before = player.getXpLevel()
+	player.setXpLevel(3)
+	console.info('player-xp-mix ' + [before, player.getXpLevel(), player.getXp()].join(' / '))
 })
 ```
 

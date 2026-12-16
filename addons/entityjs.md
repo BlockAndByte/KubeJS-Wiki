@@ -11,8 +11,10 @@ Requires GeckoLib.
 Folder `kubejs/startup_scripts/`
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('entity_type', event => {
-    event.create('kubejs:audit_cow', 'minecraft:cow')
+	// Register kubejs:audit_cow with the settings below.
+	event.create('kubejs:audit_cow', 'minecraft:cow')
 })
 ```
 
@@ -23,9 +25,12 @@ Registers a new entity type. The headless test creates an instance and checks th
 ## Register more entity types
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('entity_type', event => {
-    event.create('kubejs:audit_zombie', 'minecraft:zombie')
-    event.create('kubejs:audit_projectile', 'entityjs:projectile')
+	// Register kubejs:audit_zombie with the settings below.
+	event.create('kubejs:audit_zombie', 'minecraft:zombie')
+	// Register kubejs:audit_projectile with the settings below.
+	event.create('kubejs:audit_projectile', 'entityjs:projectile')
 })
 ```
 
@@ -34,10 +39,12 @@ The server instantiates the registered types as a zombie and a projectile.
 ## Modify an existing entity attribute
 
 ```javascript
+// Handle EntityJSEvents.attributes with the callback below.
 EntityJSEvents.attributes(event => {
-    event.modify('minecraft:pig', attributes => {
-        attributes.add('minecraft:max_health', 18)
-    })
+	// Modify the matching content using the callback below.
+	event.modify('minecraft:pig', attributes => {
+		attributes.add('minecraft:max_health', 18)
+	})
 })
 ```
 
@@ -48,9 +55,12 @@ Place this in `kubejs/startup_scripts/`. A spawned pig has a maximum health of 1
 Put this example in `kubejs/server_scripts/`.
 
 ```javascript
+// Handle EntityJSEvents.addGoalSelectors with the callback below.
 EntityJSEvents.addGoalSelectors('minecraft:pig', event => {
-    event.removeAllGoals()
-    event.floatSwim(0)
+	// Remove all goals using the values below.
+	event.removeAllGoals()
+	// Float swim using the values below.
+	event.floatSwim(0)
 })
 ```
 
@@ -59,9 +69,12 @@ The spawned pig has just the float goal. The cow control retains its normal goal
 ## Edit biome spawn entries
 
 ```javascript
+// Handle EntityJSEvents.biomeSpawns with the callback below.
 EntityJSEvents.biomeSpawns(event => {
-    event.addSpawn('minecraft:pig', ['minecraft:desert'], 7, 2, 3)
-    event.removeSpawn('minecraft:pig', ['minecraft:plains'])
+	// Add spawn using the values below.
+	event.addSpawn('minecraft:pig', ['minecraft:desert'], 7, 2, 3)
+	// Remove spawn using the values below.
+	event.removeSpawn('minecraft:pig', ['minecraft:plains'])
 })
 ```
 
@@ -72,9 +85,15 @@ Registers a pig spawn entry with weight 7 in deserts and removes pigs from the p
 Put this example in `kubejs/startup_scripts/`.
 
 ```javascript
+// Handle EntityJSEvents.spawnPlacement with the callback below.
 EntityJSEvents.spawnPlacement(event => {
-    event.replace('minecraft:pig', 'on_ground', 'motion_blocking_no_leaves',
-        (type, level, reason, pos, random) => pos.getX() % 2 === 0)
+	// Replace using the values below.
+	event.replace(
+		'minecraft:pig',
+		'on_ground',
+		'motion_blocking_no_leaves',
+		(type, level, reason, pos, random) => pos.getX() % 2 === 0
+	)
 })
 ```
 
@@ -85,16 +104,25 @@ The server’s spawn-placement check accepts the even X coordinate and rejects t
 Put this example in `kubejs/server_scripts/`. The provider hook supplies the memory and sensor registrations for the replacement brain.
 
 ```javascript
-EntityJSEvents.buildBrainProvider('minecraft:pig', function (event) {
-    const $Memory = Java.loadClass('net.minecraft.world.entity.ai.memory.MemoryModuleType')
-    const $Sensor = Java.loadClass('net.minecraft.world.entity.ai.sensing.SensorType')
-    event.addMemory($Memory.LOOK_TARGET)
-    event.addMemory($Memory.NEAREST_LIVING_ENTITIES)
-    event.addMemory($Memory.NEAREST_VISIBLE_LIVING_ENTITIES)
-    event.addSensor($Sensor.NEAREST_LIVING_ENTITIES)
+// Handle EntityJSEvents.buildBrainProvider with the callback below.
+EntityJSEvents.buildBrainProvider('minecraft:pig', event => {
+	// Load the MemoryModuleType Java class.
+	const $Memory = Java.loadClass('net.minecraft.world.entity.ai.memory.MemoryModuleType')
+	// Load the SensorType Java class.
+	const $Sensor = Java.loadClass('net.minecraft.world.entity.ai.sensing.SensorType')
+	// Add memory using the values below.
+	event.addMemory($Memory.LOOK_TARGET)
+	// Add memory using the values below.
+	event.addMemory($Memory.NEAREST_LIVING_ENTITIES)
+	// Add memory using the values below.
+	event.addMemory($Memory.NEAREST_VISIBLE_LIVING_ENTITIES)
+	// Add sensor using the values below.
+	event.addSensor($Sensor.NEAREST_LIVING_ENTITIES)
 })
+// Handle EntityJSEvents.buildBrain with the callback below.
 EntityJSEvents.buildBrain('minecraft:pig', event => {
-    event.idleActivity(7, [event.behaviors.doNothing(20, 20)])
+	// Idle activity using the values below.
+	event.idleActivity(7, [event.behaviors.doNothing(20, 20)])
 })
 ```
 
@@ -103,10 +131,12 @@ The pig's brain registers the look-target memory and nearest-living-entities sen
 ## Handle removal of an existing entity
 
 ```javascript
+// Handle EntityJSEvents.modifyEntity with the callback below.
 EntityJSEvents.modifyEntity(event => {
-    event.modify('minecraft:rabbit', builder => {
-        builder.onRemovedFromWorld(entity => entity.addTag('audit_entityjs_removed'))
-    })
+	// Modify the matching content using the callback below.
+	event.modify('minecraft:rabbit', builder => {
+		builder.onRemovedFromWorld(entity => entity.addTag('audit_entityjs_removed'))
+	})
 })
 ```
 
@@ -117,16 +147,19 @@ Put this in `kubejs/startup_scripts/`. The test removes a spawned rabbit and ver
 Put this example in `kubejs/startup_scripts/`. It uses the wyrm assets bundled with EntityJS.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('entity_type', event => {
-    event.create('visual_wyrm', 'entityjs:living')
-        .modelResource(() => 'kubejs:geckolib/models/entity/wyrm.geo.json')
-        .textureResource(() => 'kubejs:textures/entity/wyrm.png')
-        .animationResource(() => 'kubejs:geckolib/animations/entity/wyrm.animation.json')
-        .newGeoLayer(layer => layer.textureResource(() => 'minecraft:textures/block/red_wool.png'))
-        .addAnimationController('idle', 0, animation => {
-            animation.thenLoop('idle')
-            return true
-        })
+	// Register visual_wyrm with the settings below.
+	event
+		.create('visual_wyrm', 'entityjs:living')
+		.modelResource(() => 'kubejs:geckolib/models/entity/wyrm.geo.json')
+		.textureResource(() => 'kubejs:textures/entity/wyrm.png')
+		.animationResource(() => 'kubejs:geckolib/animations/entity/wyrm.animation.json')
+		.newGeoLayer(layer => layer.textureResource(() => 'minecraft:textures/block/red_wool.png'))
+		.addAnimationController('idle', 0, animation => {
+			animation.thenLoop('idle')
+			return true
+		})
 })
 ```
 

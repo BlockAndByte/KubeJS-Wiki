@@ -9,8 +9,13 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('villager_profession', event => {
-  event.create('kubejs:villager_profession_secondary').poiType('minecraft:farmer').secondaryPoi(['minecraft:hay_block'])
+	// Register kubejs:villager_profession_secondary with the settings below.
+	event
+		.create('kubejs:villager_profession_secondary')
+		.poiType('minecraft:farmer')
+		.secondaryPoi(['minecraft:hay_block'])
 })
 ```
 

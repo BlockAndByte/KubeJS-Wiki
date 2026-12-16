@@ -9,8 +9,9 @@ section: Server scripts
 Add `input` to match a recipe that accepts the given ingredient.
 
 ```javascript
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-    console.info(event.countRecipes({ id: 'minecraft:stone', input: 'minecraft:cobblestone' }))
+	console.info(event.countRecipes({ id: 'minecraft:stone', input: 'minecraft:cobblestone' }))
 })
 ```
 

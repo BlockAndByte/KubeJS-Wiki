@@ -7,7 +7,9 @@ section: Startup scripts
 **Folder** [`kubejs/startup_scripts/`](index.md)
 
 ```javascript
-ClientEvents.entityRendererRegistry(event => console.info('CORE_ENTITY_RENDERER ' + typeof event.register))
+// Handle ClientEvents.entityRendererRegistry with the callback below.
+ClientEvents.entityRendererRegistry(event =>
+	console.info('CORE_ENTITY_RENDERER ' + typeof event.register))
 ```
 
 ## What it does

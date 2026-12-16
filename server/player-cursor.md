@@ -9,14 +9,17 @@ section: Server scripts
 Right-click a white wool with your main hand. Read the result in the server log.
 
 ```javascript
+// Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:white_wool', event => {
-  if (event.getHand().name() !== 'MAIN_HAND') return
-  const player = event.player
-  if (!player.getMouseItem().isEmpty()) return
-  player.setMouseItem(Item.of('minecraft:diamond_hoe'))
-  const held = player.getMouseItem().id
-  player.setMouseItem(Item.getEmpty())
-  console.info('player-cursor ' + ([held, player.getMouseItem().isEmpty()].join(' / ')))
+	if (event.getHand().name() !== 'MAIN_HAND') return
+	// Get player from this event.
+	const player = event.player
+	if (!player.getMouseItem().isEmpty()) return
+	player.setMouseItem(Item.of('minecraft:diamond_hoe'))
+	// Store the mouse item result in held.
+	const held = player.getMouseItem().id
+	player.setMouseItem(Item.getEmpty())
+	console.info('player-cursor ' + [held, player.getMouseItem().isEmpty()].join(' / '))
 })
 ```
 

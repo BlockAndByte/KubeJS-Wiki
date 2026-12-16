@@ -7,8 +7,16 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Handle BlockEvents.placed with the callback below.
 BlockEvents.placed('minecraft:cobblestone', event => {
-  console.info('placed ' + event.getBlock().id + ' placed by ' + event.getEntity().getName().getString() + ' in ' + event.getLevel().dimension)
+	console.info(
+		'placed ' +
+			event.getBlock().id +
+			' placed by ' +
+			event.getEntity().getName().getString() +
+			' in ' +
+			event.getLevel().dimension
+	)
 })
 ```
 

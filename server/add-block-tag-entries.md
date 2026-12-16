@@ -7,8 +7,10 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Apply these tag changes when tags load or reload.
 ServerEvents.tags('block', event => {
-    event.add('kubejs:audit_building_blocks', ['minecraft:stone', 'minecraft:bricks'])
+	// Add the entries configured below.
+	event.add('kubejs:audit_building_blocks', ['minecraft:stone', 'minecraft:bricks'])
 })
 ```
 

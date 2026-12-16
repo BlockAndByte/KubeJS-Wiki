@@ -7,9 +7,13 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const Reader = Java.loadClass('com.mojang.brigadier.StringReader')
-  console.info('util-id-reader ' + (ID.read(new Reader('minecraft:diamond_hoe')).getOrThrow().toString()))
+	// Load the StringReader Java class.
+	const Reader = Java.loadClass('com.mojang.brigadier.StringReader')
+	console.info(
+		'util-id-reader ' + ID.read(new Reader('minecraft:diamond_hoe')).getOrThrow().toString()
+	)
 })
 ```
 

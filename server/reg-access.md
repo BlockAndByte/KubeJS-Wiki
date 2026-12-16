@@ -7,9 +7,19 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const access = Registry.access()
-  console.info('reg-access ' + ([access.item().key().identifier(), access.block().key().identifier(), access.wrapRegistry('minecraft:item').contains('minecraft:stick'), access.registries().count()].join(' / ')))
+	// Store the access result in access.
+	const access = Registry.access()
+	console.info(
+		'reg-access ' +
+			[
+				access.item().key().identifier(),
+				access.block().key().identifier(),
+				access.wrapRegistry('minecraft:item').contains('minecraft:stick'),
+				access.registries().count()
+			].join(' / ')
+	)
 })
 ```
 

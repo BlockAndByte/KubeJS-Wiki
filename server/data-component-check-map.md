@@ -7,9 +7,13 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const Components = Java.loadClass('dev.latvian.mods.kubejs.component.DataComponentWrapper')
-  console.info('data-component-check-map ' + (Components.tryMapOf({ 'minecraft:damage': 4 }).isSuccess()))
+	// Load the DataComponentWrapper Java class.
+	const Components = Java.loadClass('dev.latvian.mods.kubejs.component.DataComponentWrapper')
+	console.info(
+		'data-component-check-map ' + Components.tryMapOf({ 'minecraft:damage': 4 }).isSuccess()
+	)
 })
 ```
 

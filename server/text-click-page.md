@@ -7,9 +7,11 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const line = Text.of('Details').clickChangePage('2')
-  console.info('text-click-page ' + (line.getStyle().getClickEvent()))
+	// Build the text component used below.
+	const line = Text.of('Details').clickChangePage('2')
+	console.info('text-click-page ' + line.getStyle().getClickEvent())
 })
 ```
 

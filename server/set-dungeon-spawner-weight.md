@@ -7,8 +7,10 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Generate the data files configured below.
 ServerEvents.generateData('after_mods', event => {
-    event.setMonsterRoomMobs('minecraft:zombie', 7)
+	// Set monster room mobs using the values below.
+	event.setMonsterRoomMobs('minecraft:zombie', 7)
 })
 ```
 

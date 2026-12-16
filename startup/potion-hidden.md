@@ -9,9 +9,24 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('potion', event => {
-  event.create('kubejs:potion_hidden').effect('minecraft:speed', 100, 1, false, true, true,
-    new (Java.loadClass('net.minecraft.world.effect.MobEffectInstance'))('minecraft:speed', 200, 0))
+	// Register kubejs:potion_hidden with the settings below.
+	event
+		.create('kubejs:potion_hidden')
+		.effect(
+			'minecraft:speed',
+			100,
+			1,
+			false,
+			true,
+			true,
+			new (Java.loadClass('net.minecraft.world.effect.MobEffectInstance'))(
+				'minecraft:speed',
+				200,
+				0
+			)
+		)
 })
 ```
 

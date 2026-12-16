@@ -7,9 +7,11 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const parsed = Fluid.ingredientOfString('minecraft:water')
-  console.info('fluid-format-string ' + (parsed.isSuccess()))
+	// Store the ingredient of string result in parsed.
+	const parsed = Fluid.ingredientOfString('minecraft:water')
+	console.info('fluid-format-string ' + parsed.isSuccess())
 })
 ```
 

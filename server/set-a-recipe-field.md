@@ -9,10 +9,12 @@ section: Server scripts
 Use `recipe.set(key, value)` to edit a field defined by the recipe schema. For furnace recipes, `cookingtime` is measured in game ticks.
 
 ```javascript
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-    event.forEachRecipe({ id: 'minecraft:baked_potato' }, recipe => {
-        recipe.set('cookingtime', 100)
-    })
+	// For each recipe using the values below.
+	event.forEachRecipe({ id: 'minecraft:baked_potato' }, recipe => {
+		recipe.set('cookingtime', 100)
+	})
 })
 ```
 

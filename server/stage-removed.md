@@ -7,8 +7,16 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Handle PlayerEvents.stageRemoved with the callback below.
 PlayerEvents.stageRemoved('example_stage', event => {
-  console.info('Stage removed ' + event.getStage() + ' ' + event.getEntity().getName().getString() + ' has=' + event.getPlayerStages().has(event.getStage()))
+	console.info(
+		'Stage removed ' +
+			event.getStage() +
+			' ' +
+			event.getEntity().getName().getString() +
+			' has=' +
+			event.getPlayerStages().has(event.getStage())
+	)
 })
 ```
 

@@ -9,8 +9,9 @@ section: Server scripts
 Read the server log when the Overworld loads. A world can load more than once.
 
 ```javascript
+// Run this example after the server loads.
 LevelEvents.loaded('minecraft:overworld', event => {
-  console.info('Get the server from a level event = ' + (event.getServer() != null))
+	console.info('Get the server from a level event = ' + (event.getServer() != null))
 })
 ```
 

@@ -9,16 +9,26 @@ section: Server scripts
 Restart the server, join as a player and run `/garden_status`. Check the server log. Use one command example at a time.
 
 ```javascript
+// Register the public command and its handler.
 ServerEvents.basicPublicCommand('garden_status', event => {})
 
+// Handle ServerEvents.command with the callback below.
 ServerEvents.command('garden_status', event => {
-  console.info('Read the command parsers position (remaining) = ' + (event.getParseResults().getReader().getRemainingLength()))
+	console.info(
+		'Read the command parsers position (remaining) = ' +
+			event.getParseResults().getReader().getRemainingLength()
+	)
 })
 
+// Register the public command and its handler.
 ServerEvents.basicPublicCommand('garden_status', event => {})
 
+// Handle ServerEvents.command with the callback below.
 ServerEvents.command('garden_status', event => {
-  console.info('Read the command parsers position (cursor) = ' + (event.getParseResults().getReader().getCursor()))
+	console.info(
+		'Read the command parsers position (cursor) = ' +
+			event.getParseResults().getReader().getCursor()
+	)
 })
 ```
 

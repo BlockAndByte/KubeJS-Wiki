@@ -7,9 +7,11 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const note = Notification.ofTitle(Text.of('Garden'), Text.of('Ready'))
-  console.info('text-notice-title ' + (note.text().getString().split('\n').join(' / ')))
+	// Store the of result in note.
+	const note = Notification.ofTitle(Text.of('Garden'), Text.of('Ready'))
+	console.info('text-notice-title ' + note.text().getString().split('\n').join(' / '))
 })
 ```
 

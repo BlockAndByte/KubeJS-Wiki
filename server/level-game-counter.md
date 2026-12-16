@@ -7,9 +7,11 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const level = event.server.overworld()
-  console.info('level-game-counter ' + (level.getTime() === level.getLevelData().getGameTime()))
+	// Store the overworld result in level.
+	const level = event.server.overworld()
+	console.info('level-game-counter ' + (level.getTime() === level.getLevelData().getGameTime()))
 })
 ```
 

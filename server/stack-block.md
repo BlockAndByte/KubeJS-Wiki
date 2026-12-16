@@ -7,9 +7,18 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const stone = Item.of('minecraft:stone')
-  console.info('registry ' + stone.getRegistry().getKey(stone.getItem()) + ' ' + stone.asHolder().value() + ' ' + stone.getBlock())
+	// Create the item stack used below.
+	const stone = Item.of('minecraft:stone')
+	console.info(
+		'registry ' +
+			stone.getRegistry().getKey(stone.getItem()) +
+			' ' +
+			stone.asHolder().value() +
+			' ' +
+			stone.getBlock()
+	)
 })
 ```
 

@@ -9,8 +9,9 @@ section: Server scripts
 Pass a JavaScript regular expression as the value of `id`.
 
 ```javascript
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-    console.info(event.countRecipes({ id: /^minecraft:glass$/ }))
+	console.info(event.countRecipes({ id: /^minecraft:glass$/ }))
 })
 ```
 

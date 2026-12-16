@@ -7,8 +7,10 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Handle ItemEvents.smelted with the callback below.
 ItemEvents.smelted('minecraft:baked_potato', event => {
-    event.player.addTag('kubejs_baked_potato_smelted')
+	// Player using the values below.
+	event.player.addTag('kubejs_baked_potato_smelted')
 })
 ```
 

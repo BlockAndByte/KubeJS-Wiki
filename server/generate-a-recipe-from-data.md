@@ -9,13 +9,15 @@ section: Server scripts
 Use `ServerEvents.generateData` and `event.json()` to generate a recipe resource. This example uses the vanilla coal-and-stick torch pattern under its own recipe ID.
 
 ```javascript
+// Generate the data files configured below.
 ServerEvents.generateData('after_mods', event => {
-    event.json('kubejs:recipe/generated_torch', {
-        type: 'minecraft:crafting_shaped',
-        pattern: ['C', 'S'],
-        key: { C: 'minecraft:coal', S: 'minecraft:stick' },
-        result: { id: 'minecraft:torch', count: 4 }
-    })
+	// Generate the JSON resource at the supplied path.
+	event.json('kubejs:recipe/generated_torch', {
+		type: 'minecraft:crafting_shaped',
+		pattern: ['C', 'S'],
+		key: { C: 'minecraft:coal', S: 'minecraft:stick' },
+		result: { id: 'minecraft:torch', count: 4 }
+	})
 })
 ```
 

@@ -15,17 +15,27 @@ KubeJS exposes registry IDs, resolved tags, local files, and script diagnostics.
 3. Load a world, then run this PowerShell example from the instance's `minecraft` directory.
 
 ```powershell
+# Use the current Minecraft directory as the instance root.
 $root = (Get-Location).Path
+# Read the local web server configuration.
 $config = Get-Content (Join-Path $root 'kubejs/config/web_server.json') -Raw | ConvertFrom-Json
+# Locate the game log.
 $log = Join-Path $root 'logs/latest.log'
+# Find the most recent local web server address in the log.
 $launch = Select-String -LiteralPath $log -Pattern 'Started the local web server at http://localhost:(\d+)' | Select-Object -Last 1
+# Check that the authenticated web server is enabled and running.
 if (-not $config.enabled -or -not $config.auth -or -not $launch) {
     throw 'Launch the instance with the authenticated KubeJS web server enabled.'
 }
+# Read the active port from the log match.
 $port = $launch.Matches[0].Groups[1].Value
+# Build the localhost address for this session.
 $base = "http://127.0.0.1:$port"
+# Prepare the configured authentication token for protected requests.
 $headers = @{ Authorization = "Bearer $($config.auth)" }
+# Send the request shown below to the local web server.
 Invoke-RestMethod "$base/api/registries/minecraft/item/keys"
+# Send the request shown below to the local web server.
 Invoke-RestMethod "$base/api/console/server/errors" -Headers $headers
 ```
 
@@ -87,6 +97,7 @@ Invoke-WebRequest "$base/api/reload/server" -Method Post -Headers $headers
 Once the log confirms completion, check the errors:
 
 ```powershell
+# Send the request shown below to the local web server.
 Invoke-RestMethod "$base/api/console/server/errors" -Headers $headers
 ```
 
@@ -98,6 +109,6 @@ Reads the running instance over localhost. The root page lists the endpoints reg
 
 ## Live test result
 
-KubeAI returned the item registry and planks tag with HTTP 200. The authenticated reload returned HTTP 204. The game log confirmed completion, and the authenticated error endpoint returned an empty array.
+The test instance returned the item registry and planks tag with HTTP 200. The authenticated reload returned HTTP 204. The game log confirmed completion, and the authenticated error endpoint returned an empty array.
 
 See also [list registered items](list-items.md), [read a tag](check-tag.md), [read server errors](read-errors.md), and [reload server resources](reload-server.md).

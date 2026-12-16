@@ -7,11 +7,24 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const data = { 'minecraft:custom_name': 'Spring Water' }
-  const a = Fluid.of('minecraft:water', data)
-  const b = Fluid.of('minecraft:water', 500, data)
-  console.info('fluid-data ' + (a.get('minecraft:custom_name').getString() + ' ' + b.get('minecraft:custom_name').getString() + ' ' + b.getAmount() + ' ' + b.getHoverName().getString()))
+	// Set the initial data value.
+	const data = { 'minecraft:custom_name': 'Spring Water' }
+	// Store the of result in a.
+	const a = Fluid.of('minecraft:water', data)
+	// Store the of result in b.
+	const b = Fluid.of('minecraft:water', 500, data)
+	console.info(
+		'fluid-data ' +
+			(a.get('minecraft:custom_name').getString() +
+				' ' +
+				b.get('minecraft:custom_name').getString() +
+				' ' +
+				b.getAmount() +
+				' ' +
+				b.getHoverName().getString())
+	)
 })
 ```
 

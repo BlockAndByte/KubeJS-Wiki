@@ -7,9 +7,16 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const ingredient = Ingredient.of('minecraft:diamond')
-  console.info('ingredient-like ' + ([ingredient, 'minecraft:diamond', 3, null].map(v => Ingredient.isIngredientLike(v)).join(', ')))
+	// Store the of result in ingredient.
+	const ingredient = Ingredient.of('minecraft:diamond')
+	console.info(
+		'ingredient-like ' +
+			[ingredient, 'minecraft:diamond', 3, null]
+				.map(v => Ingredient.isIngredientLike(v))
+				.join(', ')
+	)
 })
 ```
 

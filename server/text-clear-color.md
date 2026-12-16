@@ -7,8 +7,11 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  console.info('text-clear-color ' + (Text.of('Item').gold().noColor().getStyle().getColor() == null))
+	console.info(
+		'text-clear-color ' + (Text.of('Item').gold().noColor().getStyle().getColor() == null)
+	)
 })
 ```
 

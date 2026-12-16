@@ -7,10 +7,13 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const origin = KMath.block(0, 0, 0)
-  const end = KMath.block(2, 3, 4)
-  console.info('math-blockbox ' + (AABB.ofBlock(origin) + ' ' + AABB.ofBlocks(origin, end)))
+	// Store the block result in origin.
+	const origin = KMath.block(0, 0, 0)
+	// Store the block result in end.
+	const end = KMath.block(2, 3, 4)
+	console.info('math-blockbox ' + (AABB.ofBlock(origin) + ' ' + AABB.ofBlocks(origin, end)))
 })
 ```
 

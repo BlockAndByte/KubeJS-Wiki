@@ -7,11 +7,13 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const stack = Item.of('minecraft:diamond_hoe', {
-    'minecraft:custom_model_data': { flags: [true] }
-  })
-  console.info('stack-model-boolean ' + (stack.toItemString()))
+	// Create the item stack used below.
+	const stack = Item.of('minecraft:diamond_hoe', {
+		'minecraft:custom_model_data': { flags: [true] }
+	})
+	console.info('stack-model-boolean ' + stack.toItemString())
 })
 ```
 

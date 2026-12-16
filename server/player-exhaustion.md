@@ -9,11 +9,13 @@ section: Server scripts
 Right-click a dried kelp block with your main hand. Read the result in the server log.
 
 ```javascript
+// Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:dried_kelp_block', event => {
-  if (event.getHand().name() !== 'MAIN_HAND') return
-  const player = event.player
-  player.addExhaustion(5)
-  console.info('player-exhaustion ' + (player.getFoodLevel()))
+	if (event.getHand().name() !== 'MAIN_HAND') return
+	// Get player from this event.
+	const player = event.player
+	player.addExhaustion(5)
+	console.info('player-exhaustion ' + player.getFoodLevel())
 })
 ```
 

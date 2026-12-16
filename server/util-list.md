@@ -7,12 +7,24 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const list = Utils.newList()
-  list.add('minecraft:diamond_hoe')
-  const map = Utils.newMap()
-  map.put('hoe', list.get(0))
-  console.info('util-list ' + (list.get(0) + ' / ' + map.get('hoe') + ' / ' + Utils.emptyList().size() + ' / ' + Utils.emptyMap().size()))
+	// Store the new list result in list.
+	const list = Utils.newList()
+	list.add('minecraft:diamond_hoe')
+	// Store the new map result in map.
+	const map = Utils.newMap()
+	map.put('hoe', list.get(0))
+	console.info(
+		'util-list ' +
+			(list.get(0) +
+				' / ' +
+				map.get('hoe') +
+				' / ' +
+				Utils.emptyList().size() +
+				' / ' +
+				Utils.emptyMap().size())
+	)
 })
 ```
 

@@ -9,13 +9,17 @@ section: Server scripts
 Right-click a pink wool with your main hand. Read the result in the server log.
 
 ```javascript
+// Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:pink_wool', event => {
-  if (event.getHand().name() !== 'MAIN_HAND') return
-  const player = event.player
-  const inv = player.getInventory()
-  const before = inv.getTimesChanged()
-  player.sendInventoryUpdate()
-  console.info('player-update ' + (inv.getTimesChanged() - before))
+	if (event.getHand().name() !== 'MAIN_HAND') return
+	// Get player from this event.
+	const player = event.player
+	// Store the inventory result in inv.
+	const inv = player.getInventory()
+	// Store the times changed result in before.
+	const before = inv.getTimesChanged()
+	player.sendInventoryUpdate()
+	console.info('player-update ' + (inv.getTimesChanged() - before))
 })
 ```
 

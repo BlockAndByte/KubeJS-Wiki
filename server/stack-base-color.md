@@ -7,11 +7,13 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const stack = Item.of('minecraft:shield', {
-    'minecraft:base_color': 'blue'
-  })
-  console.info('stack-base-color ' + (stack.toItemString()))
+	// Create the item stack used below.
+	const stack = Item.of('minecraft:shield', {
+		'minecraft:base_color': 'blue'
+	})
+	console.info('stack-base-color ' + stack.toItemString())
 })
 ```
 

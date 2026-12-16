@@ -7,10 +7,13 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  let calls = 0
-  const value = Utils.lazy(() => ++calls)
-  console.info('util-lazy ' + (value.get() + ' / ' + value.get() + ' / ' + calls))
+	// Set the initial calls value.
+	let calls = 0
+	// Store the lazy result in value.
+	const value = Utils.lazy(() => ++calls)
+	console.info('util-lazy ' + (value.get() + ' / ' + value.get() + ' / ' + calls))
 })
 ```
 

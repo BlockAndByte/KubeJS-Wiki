@@ -9,10 +9,12 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Modify the registered content configured below.
 BlockEvents.modification(event => {
-  event.modify('minecraft:green_glazed_terracotta', block => {
-    block.setDestroySpeed(4)
-  })
+	// Modify the matching content using the callback below.
+	event.modify('minecraft:green_glazed_terracotta', block => {
+		block.setDestroySpeed(4)
+	})
 })
 ```
 

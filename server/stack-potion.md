@@ -7,11 +7,13 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const stack = Item.of('minecraft:potion', {
-    'minecraft:potion_contents': { potion: 'minecraft:swiftness' }
-  })
-  console.info('stack-potion ' + (stack.toItemString()))
+	// Create the item stack used below.
+	const stack = Item.of('minecraft:potion', {
+		'minecraft:potion_contents': { potion: 'minecraft:swiftness' }
+	})
+	console.info('stack-potion ' + stack.toItemString())
 })
 ```
 

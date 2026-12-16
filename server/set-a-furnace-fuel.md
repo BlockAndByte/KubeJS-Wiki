@@ -9,8 +9,10 @@ section: Server scripts
 Use `event.setFurnaceFuel()` during server data generation to add a fuel entry.
 
 ```javascript
+// Generate the data files configured below.
 ServerEvents.generateData('after_mods', event => {
-    event.setFurnaceFuel('minecraft:feather', '5s')
+	// Set furnace fuel using the values below.
+	event.setFurnaceFuel('minecraft:feather', '5s')
 })
 ```
 

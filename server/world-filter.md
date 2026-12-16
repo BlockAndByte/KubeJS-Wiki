@@ -9,10 +9,19 @@ section: Server scripts
 Right-click an oak log with your main hand. Read the result in the server log.
 
 ```javascript
+// Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:oak_log', event => {
-  if (event.getHand().name() !== 'MAIN_HAND') return
-  const block = event.getBlock()
-  console.info('world-filter ' + (Block.id('minecraft:oak_log').check(block) + ' / ' + Block.id('minecraft:oak_log', { axis: 'x' }).check(block) + ' / ' + Block.custom(b => b.id === 'minecraft:oak_log').check(block)))
+	if (event.getHand().name() !== 'MAIN_HAND') return
+	// Get block from this event.
+	const block = event.getBlock()
+	console.info(
+		'world-filter ' +
+			(Block.id('minecraft:oak_log').check(block) +
+				' / ' +
+				Block.id('minecraft:oak_log', { axis: 'x' }).check(block) +
+				' / ' +
+				Block.custom(b => b.id === 'minecraft:oak_log').check(block))
+	)
 })
 ```
 

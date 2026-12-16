@@ -11,10 +11,12 @@ The CsvIO binding is available to server scripts.
 Folder `kubejs/server_scripts/`
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-    const rows = CsvIO.parse('item,count\nminecraft:torch,4\n')
-    console.info(rows.get(0).get('item'))
-    console.info(CsvIO.toString([{ item: 'minecraft:torch', count: 4 }]))
+	// Store the parse result in rows.
+	const rows = CsvIO.parse('item,count\nminecraft:torch,4\n')
+	console.info(rows.get(0).get('item'))
+	console.info(CsvIO.toString([{ item: 'minecraft:torch', count: 4 }]))
 })
 ```
 
@@ -25,10 +27,12 @@ Parses a header and one item row, then serializes a row containing the same valu
 ## Write and read a CSV file
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-    const path = 'kubejs/addon-example.csv'
-    CsvIO.write(path, [{ item: 'minecraft:torch', count: 4 }])
-    console.info(CsvIO.read(path).get(0).get('item'))
+	// Store the path text for use below.
+	const path = 'kubejs/addon-example.csv'
+	CsvIO.write(path, [{ item: 'minecraft:torch', count: 4 }])
+	console.info(CsvIO.read(path).get(0).get('item'))
 })
 ```
 
@@ -39,7 +43,9 @@ This uses an example file that is rewritten on each server start. `CsvIO.delete(
 > In version 26.1.2-1.0.0, the parser splits quoted commas and turns an embedded newline into a second row. The write-to-string and parse round trip also split an item name containing a comma. Short rows omit trailing empty fields, and extra fields beyond the header are ignored. The quoted-comma loss also occurs after writing a file with `CsvIO.write()` and reading it back with `CsvIO.read()`.
 >
 > ```javascript
+> // Store the raw text for use below.
 > const raw = 'label,note\n"coal, charcoal","line one\nline two"\n'
+> // Store the parse result in rows.
 > const rows = CsvIO.parse(raw)
 > console.info(rows.size())
 > ```

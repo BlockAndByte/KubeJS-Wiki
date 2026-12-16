@@ -7,8 +7,10 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Generate the data files configured below.
 ServerEvents.generateData('after_mods', event => {
-    event.setOxidizable('minecraft:copper_block', 'minecraft:weathered_copper')
+	// Set oxidizable using the values below.
+	event.setOxidizable('minecraft:copper_block', 'minecraft:weathered_copper')
 })
 ```
 

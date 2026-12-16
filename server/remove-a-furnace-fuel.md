@@ -7,8 +7,10 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Generate the data files configured below.
 ServerEvents.generateData('after_mods', event => {
-    event.removeFurnaceFuel('minecraft:stick')
+	// Remove furnace fuel using the values below.
+	event.removeFurnaceFuel('minecraft:stick')
 })
 ```
 

@@ -7,6 +7,7 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Handle LevelEvents.unloaded with the callback below.
 LevelEvents.unloaded('minecraft:overworld', event => console.info('Overworld unloaded'))
 ```
 

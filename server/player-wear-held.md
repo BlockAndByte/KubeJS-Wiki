@@ -9,19 +9,24 @@ section: Server scripts
 Right-click a blue concrete with your main hand. Read the result in the server log.
 
 ```javascript
+// Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:blue_concrete', event => {
-  if (event.getHand().name() !== 'MAIN_HAND') return
-  const player = event.player
-  if (!player.getMainHandItem().isEmpty()) return
-  player.setMainHandItem(Item.of('minecraft:diamond_hoe'))
-  player.damageHeldItem()
-  const one = player.getMainHandItem().getDamageValue()
-  player.damageHeldItem('main_hand', 2)
-  const three = player.getMainHandItem().getDamageValue()
-  player.damageHeldItem('main_hand', 1, stack => console.info('Item broke'))
-  const four = player.getMainHandItem().getDamageValue()
-  player.setMainHandItem(Item.getEmpty())
-  console.info('player-wear-held ' + ([one, three, four].join(' / ')))
+	if (event.getHand().name() !== 'MAIN_HAND') return
+	// Get player from this event.
+	const player = event.player
+	if (!player.getMainHandItem().isEmpty()) return
+	player.setMainHandItem(Item.of('minecraft:diamond_hoe'))
+	player.damageHeldItem()
+	// Store the damage value result in one.
+	const one = player.getMainHandItem().getDamageValue()
+	player.damageHeldItem('main_hand', 2)
+	// Store the damage value result in three.
+	const three = player.getMainHandItem().getDamageValue()
+	player.damageHeldItem('main_hand', 1, stack => console.info('Item broke'))
+	// Store the damage value result in four.
+	const four = player.getMainHandItem().getDamageValue()
+	player.setMainHandItem(Item.getEmpty())
+	console.info('player-wear-held ' + [one, three, four].join(' / '))
 })
 ```
 

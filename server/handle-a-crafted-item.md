@@ -9,8 +9,10 @@ section: Server scripts
 Use `ItemEvents.crafted` with the crafted item ID to respond to that output.
 
 ```javascript
+// Handle ItemEvents.crafted with the callback below.
 ItemEvents.crafted('minecraft:torch', event => {
-    event.player.addTag('kubejs_crafted_verified')
+	// Player using the values below.
+	event.player.addTag('kubejs_crafted_verified')
 })
 ```
 

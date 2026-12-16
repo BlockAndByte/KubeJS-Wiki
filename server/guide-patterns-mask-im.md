@@ -9,9 +9,11 @@ section: Server scripts
 Start the server or reopen the world and read the server log.
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  var Rx = Java.loadClass('dev.latvian.mods.kubejs.util.RegExpKJS')
-  console.info('Read regular expression flag masks = ' + (Rx.getFlags('im')))
+	// Load the RegExpKJS Java class.
+	const Rx = Java.loadClass('dev.latvian.mods.kubejs.util.RegExpKJS')
+	console.info('Read regular expression flag masks = ' + Rx.getFlags('im'))
 })
 ```
 

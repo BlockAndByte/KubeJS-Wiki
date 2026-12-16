@@ -9,8 +9,12 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('item', event => {
-  event.create('kubejs:item_action').canPerformAction((stack, ability) => ability.name() === 'hoe_till')
+	// Register kubejs:item_action with the settings below.
+	event
+		.create('kubejs:item_action')
+		.canPerformAction((stack, ability) => ability.name() === 'hoe_till')
 })
 ```
 

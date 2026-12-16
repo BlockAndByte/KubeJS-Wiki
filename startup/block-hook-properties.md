@@ -9,12 +9,21 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('block', event => {
-  const P = Java.loadClass('net.minecraft.world.level.block.state.properties.BlockStateProperties')
-  event.create('kubejs:block_hook_properties').property(P.LIT).defaultState(ctx => ctx.set(P.LIT, false))
-    .placementState(ctx => {
-      if (ctx.getProperties().size() === 1 && ctx.getValues().size() === 1) ctx.set(P.LIT, true)
-    })
+	// Load the BlockStateProperties Java class.
+	const P = Java.loadClass(
+		'net.minecraft.world.level.block.state.properties.BlockStateProperties'
+	)
+	// Register kubejs:block_hook_properties with the settings below.
+	event
+		.create('kubejs:block_hook_properties')
+		.property(P.LIT)
+		.defaultState(ctx => ctx.set(P.LIT, false))
+		.placementState(ctx => {
+			if (ctx.getProperties().size() === 1 && ctx.getValues().size() === 1)
+				ctx.set(P.LIT, true)
+		})
 })
 ```
 

@@ -9,8 +9,10 @@ section: Startup scripts
 `StartupEvents.registry('item', …)` supplies a registration event. Call `event.create` with a namespaced ID in a startup script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('item', event => {
-    event.create('example:token')
+	// Register example:token with the settings below.
+	event.create('example:token')
 })
 ```
 

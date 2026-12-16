@@ -8,7 +8,11 @@ Explore verified KubeJS scripts for Minecraft 26.1.2 on NeoForge. Choose a scrip
 
 [Browse server scripts](server/index.md) [Explore addons](addons/index.md)
 
-## Recommended
+## Learn KubeJS
+
+[Get started with KubeJS](get-started/index.md) or [learn scripting basics](scripting/index.md). Follow one example at a time and check its result.
+
+## Find a task
 
 ### [Register an item](startup/add-item.md)
 

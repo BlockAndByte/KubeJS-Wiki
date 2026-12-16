@@ -9,9 +9,11 @@ section: Server scripts
 Start the server or reopen the world and read the server log.
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  var Time = Java.loadClass('dev.latvian.mods.kubejs.util.TimeJS')
-  console.info('Read a temporal amount = ' + (Time.wrapTemporalAmount('2s').toString()))
+	// Load the TimeJS Java class.
+	const Time = Java.loadClass('dev.latvian.mods.kubejs.util.TimeJS')
+	console.info('Read a temporal amount = ' + Time.wrapTemporalAmount('2s').toString())
 })
 ```
 

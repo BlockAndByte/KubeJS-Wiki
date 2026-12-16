@@ -7,10 +7,16 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const Reader = Java.loadClass('com.mojang.brigadier.StringReader')
-  const reader = new Reader('250x minecraft:water')
-  console.info('fluid-format-read ' + (Fluid.readSizedIngredient(reader).getOrThrow().toNestedJson().toString()))
+	// Load the StringReader Java class.
+	const Reader = Java.loadClass('com.mojang.brigadier.StringReader')
+	// Create the reader object used below.
+	const reader = new Reader('250x minecraft:water')
+	console.info(
+		'fluid-format-read ' +
+			Fluid.readSizedIngredient(reader).getOrThrow().toNestedJson().toString()
+	)
 })
 ```
 

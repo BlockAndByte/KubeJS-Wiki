@@ -7,10 +7,14 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const mob = event.server.overworld().createEntity('minecraft:chicken')
-  mob.setMotion(0.25, 0.5, -1)
-  console.info('entity-alias-vector ' + ([mob.getMotionX(), mob.getMotionY(), mob.getMotionZ()].join(', ')))
+	// Create the entity used by this example.
+	const mob = event.server.overworld().createEntity('minecraft:chicken')
+	mob.setMotion(0.25, 0.5, -1)
+	console.info(
+		'entity-alias-vector ' + [mob.getMotionX(), mob.getMotionY(), mob.getMotionZ()].join(', ')
+	)
 })
 ```
 

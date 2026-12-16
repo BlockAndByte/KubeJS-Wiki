@@ -7,11 +7,18 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const Components = Java.loadClass('dev.latvian.mods.kubejs.component.DataComponentWrapper')
-  const ops = Java.loadClass('net.minecraft.nbt.NbtOps').INSTANCE
-  const Reader = Java.loadClass('com.mojang.brigadier.StringReader')
-  console.info('data-component-read-map ' + (Components.readMap(ops, new Reader('[minecraft:damage=4]')).get('minecraft:damage')))
+	// Load the DataComponentWrapper Java class.
+	const Components = Java.loadClass('dev.latvian.mods.kubejs.component.DataComponentWrapper')
+	// Load the NbtOps Java class.
+	const ops = Java.loadClass('net.minecraft.nbt.NbtOps').INSTANCE
+	// Load the StringReader Java class.
+	const Reader = Java.loadClass('com.mojang.brigadier.StringReader')
+	console.info(
+		'data-component-read-map ' +
+			Components.readMap(ops, new Reader('[minecraft:damage=4]')).get('minecraft:damage')
+	)
 })
 ```
 

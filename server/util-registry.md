@@ -7,8 +7,9 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  console.info('util-registry ' + (Utils.getSound('minecraft:block.stone.break').location()))
+	console.info('util-registry ' + Utils.getSound('minecraft:block.stone.break').location())
 })
 ```
 

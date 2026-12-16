@@ -7,8 +7,10 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this handler on each matching game tick.
 LevelEvents.tick('minecraft:overworld', event => {
-    event.level.server.persistentData.putBoolean('audit_overworld_tick', true)
+	// Level using the values below.
+	event.level.server.persistentData.putBoolean('audit_overworld_tick', true)
 })
 ```
 

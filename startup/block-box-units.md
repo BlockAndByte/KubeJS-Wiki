@@ -9,8 +9,10 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('block', event => {
-  event.create('kubejs:block_box_units').box(0, 0, 0, 1, 0.5, 1, false)
+	// Register kubejs:block_box_units with the settings below.
+	event.create('kubejs:block_box_units').box(0, 0, 0, 1, 0.5, 1, false)
 })
 ```
 

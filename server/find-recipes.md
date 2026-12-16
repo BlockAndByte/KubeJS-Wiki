@@ -9,9 +9,11 @@ section: Server scripts
 `event.findRecipes(filter)` returns a Java collection of recipe objects. In this build, `size()`, `isEmpty()`, and iteration through `iterator()` are available from JavaScript.
 
 ```javascript
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-    const matches = event.findRecipes({ id: 'minecraft:glass' })
-    if (!matches.isEmpty()) console.info(matches.iterator().next().getId())
+	// Find the minecraft:glass recipe.
+	const matches = event.findRecipes({ id: 'minecraft:glass' })
+	if (!matches.isEmpty()) console.info(matches.iterator().next().getId())
 })
 ```
 

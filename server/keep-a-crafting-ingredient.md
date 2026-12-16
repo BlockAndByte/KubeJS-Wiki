@@ -9,12 +9,21 @@ section: Server scripts
 Call `.keepIngredient(slotFilter)` on a crafting recipe to return the matching ingredient itself after crafting.
 
 ```javascript
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-    const id = 'minecraft:mushroom_stew'
-    event.remove({ id })
-    event.shapeless('minecraft:mushroom_stew', [
-        'minecraft:brown_mushroom', 'minecraft:red_mushroom', 'minecraft:bowl'
-    ]).keepIngredient('minecraft:bowl').id(id)
+	// Store the identifier for reuse below.
+	const id = 'minecraft:mushroom_stew'
+	// Remove the entries matching this filter.
+	event.remove({ id })
+	// Add a shapeless recipe using the output and ingredients below.
+	event.shapeless(
+		'minecraft:mushroom_stew',
+		[
+			'minecraft:brown_mushroom',
+			'minecraft:red_mushroom',
+			'minecraft:bowl'
+		]
+	).keepIngredient('minecraft:bowl').id(id)
 })
 ```
 
@@ -31,14 +40,24 @@ Crafts mushroom stew and returns the bowl. Both mushrooms are consumed.
 Run this alternative on its own. The built-in keep action returns the same bowl as `.keepIngredient()`.
 
 ```javascript
+// Load the KeepAction Java class.
 const $KeepAction = Java.loadClass('dev.latvian.mods.kubejs.recipe.ingredientaction.KeepAction')
 
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-    const id = 'minecraft:mushroom_stew'
-    event.remove({ id })
-    event.shapeless('minecraft:mushroom_stew', [
-        'minecraft:brown_mushroom', 'minecraft:red_mushroom', 'minecraft:bowl'
-    ]).ingredientAction('minecraft:bowl', $KeepAction.INSTANCE).id(id)
+	// Store the identifier for reuse below.
+	const id = 'minecraft:mushroom_stew'
+	// Remove the entries matching this filter.
+	event.remove({ id })
+	// Add a shapeless recipe using the output and ingredients below.
+	event.shapeless(
+		'minecraft:mushroom_stew',
+		[
+			'minecraft:brown_mushroom',
+			'minecraft:red_mushroom',
+			'minecraft:bowl'
+		]
+	).ingredientAction('minecraft:bowl', $KeepAction.INSTANCE).id(id)
 })
 ```
 

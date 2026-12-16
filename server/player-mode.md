@@ -9,18 +9,21 @@ section: Server scripts
 **Use a disposable test world.** This briefly changes your game mode. Start in Survival. Right-click a red concrete with your main hand. Read the result in the server log.
 
 ```javascript
+// Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:red_concrete', event => {
-  if (event.getHand().name() !== 'MAIN_HAND') return
-  const player = event.player
-  if (player.gameMode().name() !== 'SURVIVAL') return
-  let creative = false
-  try {
-    player.setCreativeMode(true)
-    creative = player.isCreative()
-  } finally {
-    player.setCreativeMode(false)
-  }
-  console.info('player-mode ' + (creative + ' / ' + player.gameMode().name()))
+	if (event.getHand().name() !== 'MAIN_HAND') return
+	// Get player from this event.
+	const player = event.player
+	if (player.gameMode().name() !== 'SURVIVAL') return
+	// Set the initial creative value.
+	let creative = false
+	try {
+		player.setCreativeMode(true)
+		creative = player.isCreative()
+	} finally {
+		player.setCreativeMode(false)
+	}
+	console.info('player-mode ' + (creative + ' / ' + player.gameMode().name()))
 })
 ```
 

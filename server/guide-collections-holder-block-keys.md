@@ -9,9 +9,11 @@ section: Server scripts
 Start the server or reopen the world and read the server log.
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  var obj = Block.getBlock('minecraft:oak_log')
-  console.info('Read tag keys for an oak log = ' + (obj.getTagKeys().size() > 0))
+	// Store the block result in obj.
+	const obj = Block.getBlock('minecraft:oak_log')
+	console.info('Read tag keys for an oak log = ' + (obj.getTagKeys().size() > 0))
 })
 ```
 

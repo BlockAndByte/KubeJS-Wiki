@@ -9,8 +9,14 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('block', event => {
-  event.create('kubejs:block_wood_button', 'button').behaviour(Java.loadClass('net.minecraft.world.level.block.state.properties.BlockSetType').OAK)
+	// Register kubejs:block_wood_button with the settings below.
+	event
+		.create('kubejs:block_wood_button', 'button')
+		.behaviour(
+			Java.loadClass('net.minecraft.world.level.block.state.properties.BlockSetType').OAK
+		)
 })
 ```
 

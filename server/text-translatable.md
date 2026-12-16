@@ -7,8 +7,18 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  console.info('text-translatable ' + (Text.translatable('item.minecraft.diamond_hoe').getString() + ' / ' + Text.translatable('chat.type.text', 'Alex', 'Hello').getString() + ' / ' + Text.translatableWithFallback('example.missing', 'Garden Hoe').getString() + ' / ' + Text.translatableWithFallback('example.missing', 'Tool %s', 'Hoe').getString()))
+	console.info(
+		'text-translatable ' +
+			(Text.translatable('item.minecraft.diamond_hoe').getString() +
+				' / ' +
+				Text.translatable('chat.type.text', 'Alex', 'Hello').getString() +
+				' / ' +
+				Text.translatableWithFallback('example.missing', 'Garden Hoe').getString() +
+				' / ' +
+				Text.translatableWithFallback('example.missing', 'Tool %s', 'Hoe').getString())
+	)
 })
 ```
 

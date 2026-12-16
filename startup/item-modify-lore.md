@@ -9,10 +9,12 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Modify the registered content configured below.
 ItemEvents.modification(event => {
-  event.modify('minecraft:nautilus_shell', item => {
-    item.setLore([Text.of('Ocean treasure')])
-  })
+	// Modify the matching content using the callback below.
+	event.modify('minecraft:nautilus_shell', item => {
+		item.setLore([Text.of('Ocean treasure')])
+	})
 })
 ```
 

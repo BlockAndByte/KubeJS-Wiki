@@ -9,16 +9,22 @@ section: Server scripts
 Right-click a pink terracotta with your main hand. Read the result in the server log.
 
 ```javascript
+// Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:pink_terracotta', event => {
-  if (event.getHand().name() !== 'MAIN_HAND') return
-  const player = event.player
-  player.openChestGUI(Text.of('Garden'), 1, menu => {
-    menu.slot(0, 0, slot => {
-      slot.setItem(Item.of('minecraft:diamond_hoe', { 'minecraft:custom_name': { text: 'Harvest' } }))
-      slot.setLeftClicked(click => player.tell('Harvest'))
-    })
-  })
-  console.info('player-menu-button ' + (player.containerMenu.getSlot(0).getItem().getHoverName().getString()))
+	if (event.getHand().name() !== 'MAIN_HAND') return
+	// Get player from this event.
+	const player = event.player
+	player.openChestGUI(Text.of('Garden'), 1, menu => {
+		menu.slot(0, 0, slot => {
+			slot.setItem(
+				Item.of('minecraft:diamond_hoe', { 'minecraft:custom_name': { text: 'Harvest' } })
+			)
+			slot.setLeftClicked(click => player.tell('Harvest'))
+		})
+	})
+	console.info(
+		'player-menu-button ' + player.containerMenu.getSlot(0).getItem().getHoverName().getString()
+	)
 })
 ```
 

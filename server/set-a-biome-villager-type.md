@@ -7,10 +7,12 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Generate the data files configured below.
 ServerEvents.generateData('after_mods', event => {
-    event.json('neoforge:data_maps/worldgen/biome/villager_types', {
-        values: { 'minecraft:plains': 'minecraft:desert' }
-    })
+	// Generate the JSON resource at the supplied path.
+	event.json('neoforge:data_maps/worldgen/biome/villager_types', {
+		values: { 'minecraft:plains': 'minecraft:desert' }
+	})
 })
 ```
 

@@ -7,13 +7,18 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Register the content below during startup.
 ServerEvents.registry('minecraft:worldgen/configured_feature', event => {
-    event.createFromJson('kubejs:audit_stone_feature', {
-        type: 'minecraft:simple_block',
-        config: {
-            to_place: { type: 'minecraft:simple_state_provider', state: { Name: 'minecraft:stone' } }
-        }
-    })
+	// Create from json using the values below.
+	event.createFromJson('kubejs:audit_stone_feature', {
+		type: 'minecraft:simple_block',
+		config: {
+			to_place: {
+				type: 'minecraft:simple_state_provider',
+				state: { Name: 'minecraft:stone' }
+			}
+		}
+	})
 })
 ```
 

@@ -7,17 +7,27 @@ section: Client scripts
 **Folder** [`kubejs/client_scripts/`](index.md)
 
 ```javascript
+// Handle ClientEvents.lang with the callback below.
 ClientEvents.lang('en_us', event => {
-  event.add('example.single', 'Single')
-  event.add('example', 'example.named', 'Named')
-  event.addAll({ 'example.first': 'First', 'example.second': 'Second' })
-  event.addAll('example', { 'example.third': 'Third' })
-  event.add('item.minecraft.diamond_hoe', 'Garden Hoe')
-  event.renameBlock('minecraft:stone', 'Grey Stone')
-  event.renameEntity('minecraft:cow', 'Dairy Cow')
-  event.renameBiome('minecraft:plains', 'Grassland')
-  event.painting('minecraft:kebab', 'Lunch', 'Artist')
-  console.info('LANG_RAW ' + event.lang() + ' ' + event.map().size())
+	// Add the entries configured below.
+	event.add('example.single', 'Single')
+	// Add the entries configured below.
+	event.add('example', 'example.named', 'Named')
+	// Add all using the values below.
+	event.addAll({ 'example.first': 'First', 'example.second': 'Second' })
+	// Add all using the values below.
+	event.addAll('example', { 'example.third': 'Third' })
+	// Add the entries configured below.
+	event.add('item.minecraft.diamond_hoe', 'Garden Hoe')
+	// Rename block using the values below.
+	event.renameBlock('minecraft:stone', 'Grey Stone')
+	// Rename entity using the values below.
+	event.renameEntity('minecraft:cow', 'Dairy Cow')
+	// Rename biome using the values below.
+	event.renameBiome('minecraft:plains', 'Grassland')
+	// Painting using the values below.
+	event.painting('minecraft:kebab', 'Lunch', 'Artist')
+	console.info('LANG_RAW ' + event.lang() + ' ' + event.map().size())
 })
 ```
 

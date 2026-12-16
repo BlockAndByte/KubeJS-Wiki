@@ -7,9 +7,19 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-  const recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
-  console.info('recipe-optional-fields ' + (recipe.getSchema().keys.toArray().filter(k => k.optional()).map(k => k.name).join(', ')))
+	// Find the minecraft:glass recipe.
+	const recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
+	console.info(
+		'recipe-optional-fields ' +
+			recipe
+				.getSchema()
+				.keys.toArray()
+				.filter(k => k.optional())
+				.map(k => k.name)
+				.join(', ')
+	)
 })
 ```
 

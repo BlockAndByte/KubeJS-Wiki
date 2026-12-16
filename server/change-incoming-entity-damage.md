@@ -7,8 +7,10 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Handle EntityEvents.beforeHurt with the callback below.
 EntityEvents.beforeHurt('minecraft:pig', event => {
-    event.damage = 1
+	// Damage using the values below.
+	event.damage = 1
 })
 ```
 

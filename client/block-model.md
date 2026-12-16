@@ -7,11 +7,13 @@ section: Client scripts
 **Folder** [`kubejs/client_scripts/`](index.md)
 
 ```javascript
+// Handle ClientEvents.generateAssets with the callback below.
 ClientEvents.generateAssets('after_mods', event => {
-  event.blockModel('example:stone', model => {
-    model.parent('minecraft:block/cube_all')
-    model.texture('all', 'minecraft:block/stone')
-  })
+	// Block model using the values below.
+	event.blockModel('example:stone', model => {
+		model.parent('minecraft:block/cube_all')
+		model.texture('all', 'minecraft:block/stone')
+	})
 })
 ```
 

@@ -7,8 +7,9 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  console.info('text-font ' + (Text.of('Diamond').font('minecraft:uniform').getStyle().getFont()))
+	console.info('text-font ' + Text.of('Diamond').font('minecraft:uniform').getStyle().getFont())
 })
 ```
 

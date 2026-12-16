@@ -9,26 +9,32 @@ section: Server scripts
 Recreate the vanilla `minecraft:crafting_special_firework_star` recipe under its original ID.
 
 ```javascript
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-    const id = 'minecraft:firework_star'
-    event.remove({ id })
-    event.custom({ type: 'minecraft:crafting_special_firework_star' })
-        .merge({
-            dye: '#minecraft:dyes',
-            fuel: 'minecraft:gunpowder',
-            result: {
-                id: 'minecraft:firework_star'
-            },
-            shapes: {
-                burst: 'minecraft:feather',
-                creeper: '#minecraft:skulls',
-                large_ball: 'minecraft:fire_charge',
-                star: 'minecraft:gold_nugget'
-            },
-            trail: 'minecraft:diamond',
-            twinkle: 'minecraft:glowstone_dust'
-        })
-        .id(id)
+	// Store the identifier for reuse below.
+	const id = 'minecraft:firework_star'
+	// Remove the entries matching this filter.
+	event.remove({ id })
+	// Add the recipe described by the JSON object below.
+	event.custom(
+		{
+			type: 'minecraft:crafting_special_firework_star'
+		}
+	).merge({
+		dye: '#minecraft:dyes',
+		fuel: 'minecraft:gunpowder',
+		result: {
+			id: 'minecraft:firework_star'
+		},
+		shapes: {
+			burst: 'minecraft:feather',
+			creeper: '#minecraft:skulls',
+			large_ball: 'minecraft:fire_charge',
+			star: 'minecraft:gold_nugget'
+		},
+		trail: 'minecraft:diamond',
+		twinkle: 'minecraft:glowstone_dust'
+	}).id(id)
 })
 ```
 

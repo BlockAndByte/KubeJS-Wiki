@@ -7,12 +7,17 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const point = KMath.v3(1, 2, 3)
-  const precise = KMath.v3d(4, 5, 6)
-  const small = KMath.v3f(7, 8, 9)
-  const four = KMath.v4f(10, 11, 12, 13)
-  console.info('math-vectors ' + (point.x + ' ' + precise.y + ' ' + small.z + ' ' + four.w))
+	// Store the v3 result in point.
+	const point = KMath.v3(1, 2, 3)
+	// Store the v3d result in precise.
+	const precise = KMath.v3d(4, 5, 6)
+	// Store the v3f result in small.
+	const small = KMath.v3f(7, 8, 9)
+	// Store the v4f result in four.
+	const four = KMath.v4f(10, 11, 12, 13)
+	console.info('math-vectors ' + (point.x + ' ' + precise.y + ' ' + small.z + ' ' + four.w))
 })
 ```
 

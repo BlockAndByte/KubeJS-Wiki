@@ -9,11 +9,13 @@ section: Server scripts
 Right-click a red wool with your main hand. Read the result in the server log.
 
 ```javascript
+// Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:red_wool', event => {
-  if (event.getHand().name() !== 'MAIN_HAND') return
-  const player = event.player
-  player.notify({ text: 'Ready', duration: 3000 })
-  console.info('player-toast-data ' + (player.getUsername()))
+	if (event.getHand().name() !== 'MAIN_HAND') return
+	// Get player from this event.
+	const player = event.player
+	player.notify({ text: 'Ready', duration: 3000 })
+	console.info('player-toast-data ' + player.getUsername())
 })
 ```
 

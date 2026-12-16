@@ -7,9 +7,16 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const match = Ingredient.parseJson('minecraft:stick').getOrThrow()
-  console.info('ingredient-json ' + (match.test(Item.of('minecraft:stick')) + ' / ' + match.test(Item.of('minecraft:stone'))))
+	// Store the or throw result in match.
+	const match = Ingredient.parseJson('minecraft:stick').getOrThrow()
+	console.info(
+		'ingredient-json ' +
+			(match.test(Item.of('minecraft:stick')) +
+				' / ' +
+				match.test(Item.of('minecraft:stone')))
+	)
 })
 ```
 

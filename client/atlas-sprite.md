@@ -7,8 +7,10 @@ section: Client scripts
 **Folder** [`kubejs/client_scripts/`](index.md)
 
 ```javascript
+// Handle ClientEvents.atlasSpriteRegistry with the callback below.
 ClientEvents.atlasSpriteRegistry('minecraft:blocks', event => {
-  event.register('minecraft:item/diamond_hoe')
+	// Register using the values below.
+	event.register('minecraft:item/diamond_hoe')
 })
 ```
 

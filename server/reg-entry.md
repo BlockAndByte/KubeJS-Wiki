@@ -7,10 +7,22 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const items = Registry.of('minecraft:item')
-  const hoe = items.get('minecraft:diamond_hoe')
-  console.info('reg-entry ' + ([items.getId(hoe), items.getKey(hoe), items.contains('minecraft:diamond_hoe'), items.contains('minecraft:missing_example'), items.containsValue(hoe)].join(' / ')))
+	// Store the of result in items.
+	const items = Registry.of('minecraft:item')
+	// Look up minecraft:diamond_hoe in items.
+	const hoe = items.get('minecraft:diamond_hoe')
+	console.info(
+		'reg-entry ' +
+			[
+				items.getId(hoe),
+				items.getKey(hoe),
+				items.contains('minecraft:diamond_hoe'),
+				items.contains('minecraft:missing_example'),
+				items.containsValue(hoe)
+			].join(' / ')
+	)
 })
 ```
 

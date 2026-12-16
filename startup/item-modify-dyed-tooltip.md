@@ -9,10 +9,12 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Modify the registered content configured below.
 ItemEvents.modification(event => {
-  event.modify('minecraft:leather_boots', item => {
-    item.setDyedColorWithTooltip(0x1155AA)
-  })
+	// Modify the matching content using the callback below.
+	event.modify('minecraft:leather_boots', item => {
+		item.setDyedColorWithTooltip(0x1155aa)
+	})
 })
 ```
 

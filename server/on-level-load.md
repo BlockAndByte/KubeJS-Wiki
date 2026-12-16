@@ -7,8 +7,10 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 LevelEvents.loaded('minecraft:overworld', event => {
-    event.level.server.persistentData.putBoolean('audit_overworld_loaded', true)
+	// Level using the values below.
+	event.level.server.persistentData.putBoolean('audit_overworld_loaded', true)
 })
 ```
 

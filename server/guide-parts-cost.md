@@ -9,9 +9,11 @@ section: Server scripts
 Start the server or reopen the world and read the server log. Changes apply only to the temporary stack.
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  var stack = Item.of('minecraft:stick', { 'minecraft:repair_cost': 7 })
-  console.info('Set a repair cost component = ' + (stack.get('minecraft:repair_cost')))
+	// Create the item stack used below.
+	const stack = Item.of('minecraft:stick', { 'minecraft:repair_cost': 7 })
+	console.info('Set a repair cost component = ' + stack.get('minecraft:repair_cost'))
 })
 ```
 

@@ -7,9 +7,12 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Handle RecipeViewerEvents.registerSubtypes with the callback below.
 RecipeViewerEvents.registerSubtypes('item', event => {
-  event.useComponents('minecraft:potion', ['minecraft:potion_contents'])
-  event.useComponents('minecraft:enchanted_book')
+	// Use components using the values below.
+	event.useComponents('minecraft:potion', ['minecraft:potion_contents'])
+	// Use components using the values below.
+	event.useComponents('minecraft:enchanted_book')
 })
 ```
 
@@ -20,9 +23,12 @@ Records potion contents as the component for distinguishing potions. The enchant
 ## Fluid example
 
 ```javascript
+// Handle RecipeViewerEvents.registerSubtypes with the callback below.
 RecipeViewerEvents.registerSubtypes('fluid', event => {
-  event.useComponents('minecraft:water', ['minecraft:custom_name'])
-  event.useComponents('minecraft:lava')
+	// Use components using the values below.
+	event.useComponents('minecraft:water', ['minecraft:custom_name'])
+	// Use components using the values below.
+	event.useComponents('minecraft:lava')
 })
 ```
 

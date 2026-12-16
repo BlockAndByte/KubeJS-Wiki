@@ -7,8 +7,16 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  console.info('math-turn ' + (KMath.approach(1, 10, 3) + ' ' + KMath.approachDegrees(350, 10, 5) + ' ' + KMath.rotateIfNecessary(20, 60, 10)))
+	console.info(
+		'math-turn ' +
+			(KMath.approach(1, 10, 3) +
+				' ' +
+				KMath.approachDegrees(350, 10, 5) +
+				' ' +
+				KMath.rotateIfNecessary(20, 60, 10))
+	)
 })
 ```
 

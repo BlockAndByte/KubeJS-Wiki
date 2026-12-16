@@ -7,9 +7,12 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Handle RecipeViewerEvents.removeRecipes with the callback below.
 RecipeViewerEvents.removeRecipes(event => {
-  event.remove(['minecraft:stick'])
-  event.removeFromCategory('minecraft:crafting', ['minecraft:diamond_pickaxe'])
+	// Remove the entries matching this filter.
+	event.remove(['minecraft:stick'])
+	// Remove from category using the values below.
+	event.removeFromCategory('minecraft:crafting', ['minecraft:diamond_pickaxe'])
 })
 ```
 

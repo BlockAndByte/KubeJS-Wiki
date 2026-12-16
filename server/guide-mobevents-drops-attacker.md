@@ -9,12 +9,20 @@ section: Server scripts
 Save this script before starting the world. Read the server log when a cow drops loot.
 
 ```javascript
+// Handle EntityEvents.drops with the callback below.
 EntityEvents.drops('minecraft:cow', event => {
-  console.info('Check the damage source entities during loot drops (drops attacker) = ' + (event.getSource().getActual() == null))
+	console.info(
+		'Check the damage source entities during loot drops (drops attacker) = ' +
+			(event.getSource().getActual() == null)
+	)
 })
 
+// Handle EntityEvents.drops with the callback below.
 EntityEvents.drops('minecraft:cow', event => {
-  console.info('Check the damage source entities during loot drops (drops direct) = ' + (event.getSource().getImmediate() == null))
+	console.info(
+		'Check the damage source entities during loot drops (drops direct) = ' +
+			(event.getSource().getImmediate() == null)
+	)
 })
 ```
 

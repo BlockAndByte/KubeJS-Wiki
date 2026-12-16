@@ -9,12 +9,26 @@ section: Server scripts
 Call `.damageIngredient(slotFilter, amount)` on a crafting recipe to spend durability on a matching tool. Use an item with durability as the ingredient.
 
 ```javascript
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-    const id = 'minecraft:dispenser'
-    event.remove({ id })
-    event.shaped('minecraft:dispenser', ['CCC', 'CBC', 'CRC'], {
-        C: 'minecraft:cobblestone', B: 'minecraft:bow', R: 'minecraft:redstone'
-    }).redstoneCategory().damageIngredient('minecraft:bow').id(id)
+	// Store the identifier for reuse below.
+	const id = 'minecraft:dispenser'
+	// Remove the entries matching this filter.
+	event.remove({ id })
+	// Add a shaped recipe using the output, pattern and ingredient mapping below.
+	event.shaped(
+		'minecraft:dispenser',
+		[
+			'CCC', // Cobblestone | Cobblestone | Cobblestone
+			'CBC', // Cobblestone | Bow | Cobblestone
+			'CRC' // Cobblestone | Redstone | Cobblestone
+		],
+		{
+			C: 'minecraft:cobblestone',
+			B: 'minecraft:bow',
+			R: 'minecraft:redstone'
+		}
+	).redstoneCategory().damageIngredient('minecraft:bow').id(id)
 })
 ```
 

@@ -9,8 +9,9 @@ section: Server scripts
 `event.countRecipes(filter)` returns the number of recipes matched by the filter.
 
 ```javascript
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-    console.info(event.countRecipes({ id: 'minecraft:glass' }))
+	console.info(event.countRecipes({ id: 'minecraft:glass' }))
 })
 ```
 

@@ -9,20 +9,26 @@ section: Server scripts
 Recreate the vanilla `minecraft:crafting_special_firework_rocket` recipe under its original ID.
 
 ```javascript
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-    const id = 'minecraft:firework_rocket'
-    event.remove({ id })
-    event.custom({ type: 'minecraft:crafting_special_firework_rocket' })
-        .merge({
-            fuel: 'minecraft:gunpowder',
-            result: {
-                count: 3,
-                id: 'minecraft:firework_rocket'
-            },
-            shell: 'minecraft:paper',
-            star: 'minecraft:firework_star'
-        })
-        .id(id)
+	// Store the identifier for reuse below.
+	const id = 'minecraft:firework_rocket'
+	// Remove the entries matching this filter.
+	event.remove({ id })
+	// Add the recipe described by the JSON object below.
+	event.custom(
+		{
+			type: 'minecraft:crafting_special_firework_rocket'
+		}
+	).merge({
+		fuel: 'minecraft:gunpowder',
+		result: {
+			count: 3,
+			id: 'minecraft:firework_rocket'
+		},
+		shell: 'minecraft:paper',
+		star: 'minecraft:firework_star'
+	}).id(id)
 })
 ```
 

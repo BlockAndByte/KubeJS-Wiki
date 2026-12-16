@@ -7,9 +7,12 @@ section: Client scripts
 **Folder** [`kubejs/client_scripts/`](index.md)
 
 ```javascript
+// Handle ClientEvents.generateAssets with the callback below.
 ClientEvents.generateAssets('after_mods', event => {
-  event.blockState('example:stone', state => state.simpleVariant('', 'minecraft:block/stone'))
-  event.multipartState('example:stone_parts', state => state.part('', 'minecraft:block/stone'))
+	// Block state using the values below.
+	event.blockState('example:stone', state => state.simpleVariant('', 'minecraft:block/stone'))
+	// Multipart state using the values below.
+	event.multipartState('example:stone_parts', state => state.part('', 'minecraft:block/stone'))
 })
 ```
 

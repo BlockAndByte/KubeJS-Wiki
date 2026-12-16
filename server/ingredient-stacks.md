@@ -7,9 +7,20 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const stick = Ingredient.of('minecraft:stick')
-  console.info('ingredient-stacks ' + (stick.getStackArray()[0].id + ' ' + stick.getDisplayStacks().size() + ' ' + stick.isWildcard() + ' ' + stick.asIngredient().test(Item.of('minecraft:stick'))))
+	// Store the of result in stick.
+	const stick = Ingredient.of('minecraft:stick')
+	console.info(
+		'ingredient-stacks ' +
+			(stick.getStackArray()[0].id +
+				' ' +
+				stick.getDisplayStacks().size() +
+				' ' +
+				stick.isWildcard() +
+				' ' +
+				stick.asIngredient().test(Item.of('minecraft:stick')))
+	)
 })
 ```
 

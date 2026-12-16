@@ -7,9 +7,11 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const food = Item.of('minecraft:golden_apple').get('minecraft:food')
-  console.info('entity-consume-goldfull ' + (food.canAlwaysEat()))
+	// Create the item stack used below.
+	const food = Item.of('minecraft:golden_apple').get('minecraft:food')
+	console.info('entity-consume-goldfull ' + food.canAlwaysEat())
 })
 ```
 

@@ -9,10 +9,17 @@ section: Server scripts
 Use `event.smoking` with the vanilla potato recipe. The script removes the existing entry and registers it again under the same vanilla recipe ID.
 
 ```javascript
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-    const id = 'minecraft:baked_potato_from_smoking'
-    event.remove({ id })
-    event.smoking('minecraft:baked_potato', 'minecraft:potato').xp(0.35).cookingTime(100).id(id)
+	// Store the identifier for reuse below.
+	const id = 'minecraft:baked_potato_from_smoking'
+	// Remove the entries matching this filter.
+	event.remove({ id })
+	// Add the smoker recipe configured below.
+	event.smoking(
+		'minecraft:baked_potato',
+		'minecraft:potato'
+	).xp(0.35).cookingTime(100).id(id)
 })
 ```
 

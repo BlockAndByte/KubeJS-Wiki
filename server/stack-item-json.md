@@ -7,9 +7,14 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const ops = Java.loadClass('net.minecraft.nbt.NbtOps').INSTANCE
-  console.info('stack-item-json ' + (Item.parseJson(ops, { id: 'minecraft:diamond', count: 2 }).getOrThrow().getCount()))
+	// Load the NbtOps Java class.
+	const ops = Java.loadClass('net.minecraft.nbt.NbtOps').INSTANCE
+	console.info(
+		'stack-item-json ' +
+			Item.parseJson(ops, { id: 'minecraft:diamond', count: 2 }).getOrThrow().getCount()
+	)
 })
 ```
 

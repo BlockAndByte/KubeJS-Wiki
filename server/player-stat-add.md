@@ -9,16 +9,22 @@ section: Server scripts
 Right-click a light gray wool with your main hand. Read the result in the server log.
 
 ```javascript
+// Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:light_gray_wool', event => {
-  if (event.getHand().name() !== 'MAIN_HAND') return
-  const player = event.player
-  const stats = player.getStats()
-  const jump = Utils.getStat(Java.loadClass('net.minecraft.stats.Stats').JUMP)
-  const before = stats.get(jump)
-  stats.add(jump, 2)
-  const changed = stats.get(jump)
-  stats.set(jump, before)
-  console.info('player-stat-add ' + ([changed - before, stats.get(jump) === before].join(' / ')))
+	if (event.getHand().name() !== 'MAIN_HAND') return
+	// Get player from this event.
+	const player = event.player
+	// Store the stats result in stats.
+	const stats = player.getStats()
+	// Load the Stats Java class.
+	const jump = Utils.getStat(Java.loadClass('net.minecraft.stats.Stats').JUMP)
+	// Store the get result in before.
+	const before = stats.get(jump)
+	stats.add(jump, 2)
+	// Store the get result in changed.
+	const changed = stats.get(jump)
+	stats.set(jump, before)
+	console.info('player-stat-add ' + [changed - before, stats.get(jump) === before].join(' / '))
 })
 ```
 

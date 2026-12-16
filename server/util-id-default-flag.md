@@ -7,8 +7,9 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  console.info('util-id-default-flag ' + (ID.of('garden', true) + ' / ' + ID.of('garden', false)))
+	console.info('util-id-default-flag ' + (ID.of('garden', true) + ' / ' + ID.of('garden', false)))
 })
 ```
 

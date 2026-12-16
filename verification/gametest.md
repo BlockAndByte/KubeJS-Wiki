@@ -4,7 +4,7 @@ title: "Run headless GameTests"
 section: Verification tools
 ---
 
-The verified `runGameTestServer` setup used NeoForge ModDevGradle and Java 25 for Minecraft. The headless server ran independently of the Prism world. Its passing suite included startup registration, shapeless crafting, shaped crafting, block entity dispatch, and Minecraft's built-in sanity test.
+The verified `runGameTestServer` setup used NeoForge ModDevGradle and Java 25 for Minecraft. The headless server ran in a separate test world. Its passing suite included startup registration, shapeless crafting, shaped crafting, block entity dispatch, and Minecraft's built-in sanity test.
 
 Assert the resulting game state. A clean reload proves a script loaded. A recipe assertion proves the grid and output behaved as intended.
 

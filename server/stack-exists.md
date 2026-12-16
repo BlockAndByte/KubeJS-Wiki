@@ -7,9 +7,22 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const id = 'minecraft:diamond_hoe'
-  console.info('exists ' + Item.exists(id) + ' ' + Item.exists('minecraft:missing_example') + ' ' + Item.getId(Item.getItem(id)) + ' ' + Item.isItem(Item.of(id)) + ' ' + Item.isItem(id))
+	// Store the identifier for reuse below.
+	const id = 'minecraft:diamond_hoe'
+	console.info(
+		'exists ' +
+			Item.exists(id) +
+			' ' +
+			Item.exists('minecraft:missing_example') +
+			' ' +
+			Item.getId(Item.getItem(id)) +
+			' ' +
+			Item.isItem(Item.of(id)) +
+			' ' +
+			Item.isItem(id)
+	)
 })
 ```
 

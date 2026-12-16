@@ -9,20 +9,25 @@ section: Server scripts
 Recreate the vanilla `minecraft:crafting_dye` recipe under its original ID.
 
 ```javascript
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-    const id = 'minecraft:leather_boots_dyed'
-    event.remove({ id })
-    event.custom({ type: 'minecraft:crafting_dye' })
-        .merge({
-            category: 'misc',
-            dye: '#minecraft:dyes',
-            result: {
-                id: 'minecraft:leather_boots'
-            },
-            target: 'minecraft:leather_boots'
-        })
-        .group('dyed_armor')
-        .id(id)
+	// Store the identifier for reuse below.
+	const id = 'minecraft:leather_boots_dyed'
+	// Remove the entries matching this filter.
+	event.remove({ id })
+	// Add the recipe described by the JSON object below.
+	event.custom(
+		{
+			type: 'minecraft:crafting_dye'
+		}
+	).merge({
+		category: 'misc',
+		dye: '#minecraft:dyes',
+		result: {
+			id: 'minecraft:leather_boots'
+		},
+		target: 'minecraft:leather_boots'
+	}).group('dyed_armor').id(id)
 })
 ```
 

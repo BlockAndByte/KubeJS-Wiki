@@ -9,19 +9,42 @@ section: Server scripts
 Use `event.shaped` to recreate the vanilla diamond pickaxe and diamond chestplate. The script keeps their existing recipe IDs.
 
 ```javascript
+// Run these recipe changes when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-    const pickaxe = 'minecraft:diamond_pickaxe'
-    event.remove({ id: pickaxe })
-    event.shaped('minecraft:diamond_pickaxe', ['XXX', ' S ', ' S '], {
-        X: '#minecraft:diamond_tool_materials',
-        S: 'minecraft:stick'
-    }).id(pickaxe)
+	// Store the vanilla diamond pickaxe recipe ID.
+	const pickaxe = 'minecraft:diamond_pickaxe'
+	// Remove the existing pickaxe recipe before reusing its ID.
+	event.remove({ id: pickaxe })
+	// Add the diamond pickaxe recipe with the pattern and ingredients below.
+	event.shaped(
+		'minecraft:diamond_pickaxe',
+		[
+			'XXX', // Diamond | Diamond | Diamond
+			' S ', // Empty   | Stick   | Empty
+			' S '  // Empty   | Stick   | Empty
+		],
+		{
+			X: '#minecraft:diamond_tool_materials',
+			S: 'minecraft:stick'
+		}
+	).id(pickaxe)
 
-    const chestplate = 'minecraft:diamond_chestplate'
-    event.remove({ id: chestplate })
-    event.shaped('minecraft:diamond_chestplate', ['D D', 'DDD', 'DDD'], {
-        D: 'minecraft:diamond'
-    }).id(chestplate)
+	// Store the vanilla diamond chestplate recipe ID.
+	const chestplate = 'minecraft:diamond_chestplate'
+	// Remove the existing chestplate recipe before reusing its ID.
+	event.remove({ id: chestplate })
+	// Add the diamond chestplate recipe with the pattern and ingredients below.
+	event.shaped(
+		'minecraft:diamond_chestplate',
+		[
+			'D D', // Diamond | Empty   | Diamond
+			'DDD', // Diamond | Diamond | Diamond
+			'DDD'  // Diamond | Diamond | Diamond
+		],
+		{
+			D: 'minecraft:diamond'
+		}
+	).id(chestplate)
 })
 ```
 

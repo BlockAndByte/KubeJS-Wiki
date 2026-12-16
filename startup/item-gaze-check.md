@@ -9,8 +9,12 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('item', event => {
-  event.create('kubejs:item_gaze_check').protectFromGaze((stack, wearer, entity) => stack.getCount() === 1)
+	// Register kubejs:item_gaze_check with the settings below.
+	event
+		.create('kubejs:item_gaze_check')
+		.protectFromGaze((stack, wearer, entity) => stack.getCount() === 1)
 })
 ```
 

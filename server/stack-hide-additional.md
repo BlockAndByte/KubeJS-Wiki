@@ -7,9 +7,13 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const stack = Item.of('minecraft:diamond_hoe[tooltip_display={ hidden_components: ["minecraft:attribute_modifiers"] }]')
-  console.info('stack-hide-additional ' + (stack.toItemString()))
+	// Create the item stack used below.
+	const stack = Item.of(
+		'minecraft:diamond_hoe[tooltip_display={ hidden_components: ["minecraft:attribute_modifiers"] }]'
+	)
+	console.info('stack-hide-additional ' + stack.toItemString())
 })
 ```
 

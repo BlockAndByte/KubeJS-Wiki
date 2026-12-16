@@ -7,17 +7,24 @@ section: Startup scripts
 **Folder** [`kubejs/startup_scripts/`](index.md)
 
 ```javascript
+// Load the ItemToolMaterials Java class.
 const $ToolMaterials = Java.loadClass('dev.latvian.mods.kubejs.item.ItemToolMaterials')
+// Load the MutableToolTier Java class.
 const $MutableToolTier = Java.loadClass('dev.latvian.mods.kubejs.item.MutableToolTier')
 
+// Handle ItemEvents.toolTierRegistry with the callback below.
 ItemEvents.toolTierRegistry(event => {
-    event.addBasedOnExisting('durable_iron', 'iron', material => material.setDurability(177))
+	// Add based on existing using the values below.
+	event.addBasedOnExisting('durable_iron', 'iron', material => material.setDurability(177))
 })
 
+// Register the content below during startup.
 StartupEvents.registry('item', event => {
-    event.create('durable_iron_hoe', 'hoe')
-        .texture('minecraft:item/iron_hoe')
-        .tier(new $MutableToolTier($ToolMaterials.wrap('durable_iron')))
+	// Register durable_iron_hoe with the settings below.
+	event
+		.create('durable_iron_hoe', 'hoe')
+		.texture('minecraft:item/iron_hoe')
+		.tier(new $MutableToolTier($ToolMaterials.wrap('durable_iron')))
 })
 ```
 

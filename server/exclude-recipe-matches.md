@@ -9,8 +9,9 @@ section: Server scripts
 Use `not` to exclude recipes that satisfy a nested filter.
 
 ```javascript
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-    console.info(event.countRecipes({ id: 'minecraft:glass', not: { type: 'minecraft:blasting' } }))
+	console.info(event.countRecipes({ id: 'minecraft:glass', not: { type: 'minecraft:blasting' } }))
 })
 ```
 

@@ -7,8 +7,12 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  console.info('util-tab ' + (Utils.findCreativeTab('minecraft:tools_and_utilities').getDisplayName().getString()))
+	console.info(
+		'util-tab ' +
+			Utils.findCreativeTab('minecraft:tools_and_utilities').getDisplayName().getString()
+	)
 })
 ```
 

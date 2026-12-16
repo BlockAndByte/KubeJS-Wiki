@@ -9,9 +9,13 @@ section: Server scripts
 Start the server or reopen the world and read the server log. Changes apply only to the temporary stack.
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  var stack = Item.of('minecraft:stick', { 'minecraft:food': {nutrition: 3, saturation: 0.5} })
-  console.info('Set nutrition on a stack = ' + (stack.get('minecraft:food').nutrition()))
+	// Create the item stack used below.
+	const stack = Item.of('minecraft:stick', {
+		'minecraft:food': { nutrition: 3, saturation: 0.5 }
+	})
+	console.info('Set nutrition on a stack = ' + stack.get('minecraft:food').nutrition())
 })
 ```
 

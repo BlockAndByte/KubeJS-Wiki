@@ -9,8 +9,10 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('block', event => {
-  event.create('kubejs:block_tagblock').tagBlock('kubejs:example_tagblock')
+	// Register kubejs:block_tagblock with the settings below.
+	event.create('kubejs:block_tagblock').tagBlock('kubejs:example_tagblock')
 })
 ```
 

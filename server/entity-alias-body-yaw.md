@@ -7,10 +7,12 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const mob = event.server.overworld().createEntity('minecraft:chicken')
-  mob.setBodyYaw(60)
-  console.info('entity-alias-body-yaw ' + (mob.getBodyYaw()))
+	// Create the entity used by this example.
+	const mob = event.server.overworld().createEntity('minecraft:chicken')
+	mob.setBodyYaw(60)
+	console.info('entity-alias-body-yaw ' + mob.getBodyYaw())
 })
 ```
 

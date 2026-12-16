@@ -7,6 +7,7 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Handle ServerEvents.unloaded with the callback below.
 ServerEvents.unloaded(event => console.info('Server unloading'))
 ```
 

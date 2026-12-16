@@ -7,9 +7,11 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const icons = [TextIcons.logo(), TextIcons.id(), TextIcons.tag(), TextIcons.fire()]
-  console.info('text-icons-types ' + (icons.map(icon => icon.getString()).join(' ')))
+	// Set the initial icons value.
+	const icons = [TextIcons.logo(), TextIcons.id(), TextIcons.tag(), TextIcons.fire()]
+	console.info('text-icons-types ' + icons.map(icon => icon.getString()).join(' '))
 })
 ```
 

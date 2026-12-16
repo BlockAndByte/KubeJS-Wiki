@@ -7,8 +7,12 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  console.info('util-id-valid ' + (ID.isValidKey('minecraft:diamond_hoe') + ' / ' + ID.isValidKey('not valid')))
+	console.info(
+		'util-id-valid ' +
+			(ID.isValidKey('minecraft:diamond_hoe') + ' / ' + ID.isValidKey('not valid'))
+	)
 })
 ```
 

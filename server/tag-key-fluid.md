@@ -7,9 +7,11 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const Tags = Java.loadClass('dev.latvian.mods.kubejs.util.Tags')
-  console.info('tag-key-fluid ' + (Tags.fluid('minecraft:water').location()))
+	// Load the Tags Java class.
+	const Tags = Java.loadClass('dev.latvian.mods.kubejs.util.Tags')
+	console.info('tag-key-fluid ' + Tags.fluid('minecraft:water').location())
 })
 ```
 

@@ -9,12 +9,15 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('item', event => {
-  event.create('kubejs:template_ingredients_slot_description', 'smithing_template')
-    .appliesTo('Diamond tools')
-    .ingredients('Diamond')
-    .appliesToSlotDescription('Add a tool')
-    .ingredientsSlotDescription('Diamond')
+	// Register kubejs:template_ingredients_slot_description with the settings below.
+	event
+		.create('kubejs:template_ingredients_slot_description', 'smithing_template')
+		.appliesTo('Diamond tools')
+		.ingredients('Diamond')
+		.appliesToSlotDescription('Add a tool')
+		.ingredientsSlotDescription('Diamond')
 })
 ```
 

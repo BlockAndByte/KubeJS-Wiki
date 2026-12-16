@@ -7,8 +7,10 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Handle ItemEvents.foodEaten with the callback below.
 ItemEvents.foodEaten('minecraft:apple', event => {
-    event.entity.addTag('audit_apple_eaten')
+	// Entity using the values below.
+	event.entity.addTag('audit_apple_eaten')
 })
 ```
 

@@ -7,8 +7,9 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this handler when a player logs in.
 PlayerEvents.loggedIn(event => {
-  console.info('loggedIn ' + event.getEntity().getName().getString())
+	console.info('loggedIn ' + event.getEntity().getName().getString())
 })
 ```
 

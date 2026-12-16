@@ -9,38 +9,64 @@ section: Server scripts
 Start the server or reopen the world and read the server log. The sample entities stay outside the world. The sample entities stay outside the world. The sample entities stay outside the world.
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  var point = event.server.overworld().getBlock(0, 0, 0)
-  var chicken = point.createEntity('minecraft:chicken')
-  var cow = point.createEntity('minecraft:cow')
-  var List = Java.loadClass('dev.latvian.mods.kubejs.player.EntityArrayList')
-  var group = new List(2)
-  group.add(chicken)
-  group.add(cow)
-  console.info('Filter entities by distance (group distant) = ' + (group.filterDistance(20, 20, 20, 2).size()))
+	// Store the block result in point.
+	const point = event.server.overworld().getBlock(0, 0, 0)
+	// Create the entity used by this example.
+	const chicken = point.createEntity('minecraft:chicken')
+	// Create the entity used by this example.
+	const cow = point.createEntity('minecraft:cow')
+	// Load the EntityArrayList Java class.
+	const List = Java.loadClass('dev.latvian.mods.kubejs.player.EntityArrayList')
+	// Create the group object used below.
+	const group = new List(2)
+	group.add(chicken)
+	group.add(cow)
+	console.info(
+		'Filter entities by distance (group distant) = ' +
+			group.filterDistance(20, 20, 20, 2).size()
+	)
 })
 
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  var point = event.server.overworld().getBlock(0, 0, 0)
-  var chicken = point.createEntity('minecraft:chicken')
-  var cow = point.createEntity('minecraft:cow')
-  var List = Java.loadClass('dev.latvian.mods.kubejs.player.EntityArrayList')
-  var group = new List(2)
-  group.add(chicken)
-  group.add(cow)
-  console.info('Filter entities by distance (group near) = ' + (group.filterDistance(BlockPos.ZERO, 2).size()))
+	// Store the block result in point.
+	const point = event.server.overworld().getBlock(0, 0, 0)
+	// Create the entity used by this example.
+	const chicken = point.createEntity('minecraft:chicken')
+	// Create the entity used by this example.
+	const cow = point.createEntity('minecraft:cow')
+	// Load the EntityArrayList Java class.
+	const List = Java.loadClass('dev.latvian.mods.kubejs.player.EntityArrayList')
+	// Create the group object used below.
+	const group = new List(2)
+	group.add(chicken)
+	group.add(cow)
+	console.info(
+		'Filter entities by distance (group near) = ' +
+			group.filterDistance(BlockPos.ZERO, 2).size()
+	)
 })
 
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  var point = event.server.overworld().getBlock(0, 0, 0)
-  var chicken = point.createEntity('minecraft:chicken')
-  var cow = point.createEntity('minecraft:cow')
-  var List = Java.loadClass('dev.latvian.mods.kubejs.player.EntityArrayList')
-  var group = new List(2)
-  group.add(chicken)
-  group.add(cow)
-  cow.setPos(8, 0, 0)
-  console.info('Filter entities by distance (group radius) = ' + (group.filterDistance(0, 0, 0, 2).size()))
+	// Store the block result in point.
+	const point = event.server.overworld().getBlock(0, 0, 0)
+	// Create the entity used by this example.
+	const chicken = point.createEntity('minecraft:chicken')
+	// Create the entity used by this example.
+	const cow = point.createEntity('minecraft:cow')
+	// Load the EntityArrayList Java class.
+	const List = Java.loadClass('dev.latvian.mods.kubejs.player.EntityArrayList')
+	// Create the group object used below.
+	const group = new List(2)
+	group.add(chicken)
+	group.add(cow)
+	cow.setPos(8, 0, 0)
+	console.info(
+		'Filter entities by distance (group radius) = ' + group.filterDistance(0, 0, 0, 2).size()
+	)
 })
 ```
 

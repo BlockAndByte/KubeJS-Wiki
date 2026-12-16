@@ -7,8 +7,18 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  console.info('string-check ' + (StringUtils.tryParseInt('2').isSuccess() + ' ' + StringUtils.tryParseLong('bad').isSuccess() + ' ' + StringUtils.tryParseFloat('3.5').isSuccess() + ' ' + StringUtils.tryParseDouble('bad').isSuccess()))
+	console.info(
+		'string-check ' +
+			(StringUtils.tryParseInt('2').isSuccess() +
+				' ' +
+				StringUtils.tryParseLong('bad').isSuccess() +
+				' ' +
+				StringUtils.tryParseFloat('3.5').isSuccess() +
+				' ' +
+				StringUtils.tryParseDouble('bad').isSuccess())
+	)
 })
 ```
 

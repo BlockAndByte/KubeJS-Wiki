@@ -9,10 +9,17 @@ section: Server scripts
 Use `event.campfireCooking` with the vanilla potato recipe. The script removes the existing entry and registers it again under the same vanilla recipe ID.
 
 ```javascript
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-    const id = 'minecraft:baked_potato_from_campfire_cooking'
-    event.remove({ id })
-    event.campfireCooking('minecraft:baked_potato', 'minecraft:potato').xp(0.35).cookingTime(600).id(id)
+	// Store the identifier for reuse below.
+	const id = 'minecraft:baked_potato_from_campfire_cooking'
+	// Remove the entries matching this filter.
+	event.remove({ id })
+	// Add the campfire cooking recipe configured below.
+	event.campfireCooking(
+		'minecraft:baked_potato',
+		'minecraft:potato'
+	).xp(0.35).cookingTime(600).id(id)
 })
 ```
 

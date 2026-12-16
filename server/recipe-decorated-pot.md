@@ -9,20 +9,26 @@ section: Server scripts
 Recreate the vanilla `minecraft:crafting_decorated_pot` recipe under its original ID.
 
 ```javascript
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-    const id = 'minecraft:decorated_pot'
-    event.remove({ id })
-    event.custom({ type: 'minecraft:crafting_decorated_pot' })
-        .merge({
-            back: '#minecraft:decorated_pot_ingredients',
-            front: '#minecraft:decorated_pot_ingredients',
-            left: '#minecraft:decorated_pot_ingredients',
-            result: {
-                id: 'minecraft:decorated_pot'
-            },
-            right: '#minecraft:decorated_pot_ingredients'
-        })
-        .id(id)
+	// Store the identifier for reuse below.
+	const id = 'minecraft:decorated_pot'
+	// Remove the entries matching this filter.
+	event.remove({ id })
+	// Add the recipe described by the JSON object below.
+	event.custom(
+		{
+			type: 'minecraft:crafting_decorated_pot'
+		}
+	).merge({
+		back: '#minecraft:decorated_pot_ingredients',
+		front: '#minecraft:decorated_pot_ingredients',
+		left: '#minecraft:decorated_pot_ingredients',
+		result: {
+			id: 'minecraft:decorated_pot'
+		},
+		right: '#minecraft:decorated_pot_ingredients'
+	}).id(id)
 })
 ```
 

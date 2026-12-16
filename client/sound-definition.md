@@ -7,8 +7,12 @@ section: Client scripts
 **Folder** [`kubejs/client_scripts/`](index.md)
 
 ```javascript
+// Handle ClientEvents.generateAssets with the callback below.
 ClientEvents.generateAssets('after_mods', event => {
-  event.sounds('example', sounds => sounds.addSound('tap', sound => sound.sound('minecraft:random/click').subtitle('example.single')))
+	// Sounds using the values below.
+	event.sounds('example', sounds =>
+		sounds.addSound('tap', sound =>
+			sound.sound('minecraft:random/click').subtitle('example.single')))
 })
 ```
 

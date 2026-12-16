@@ -9,8 +9,10 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('fluid', event => {
-  event.create('kubejs:fluid_source').type(type => type.canConvertToSource(true))
+	// Register kubejs:fluid_source with the settings below.
+	event.create('kubejs:fluid_source').type(type => type.canConvertToSource(true))
 })
 ```
 

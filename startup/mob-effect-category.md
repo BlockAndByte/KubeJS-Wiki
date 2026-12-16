@@ -9,8 +9,10 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('mob_effect', event => {
-  event.create('kubejs:mob_effect_category').category('neutral')
+	// Register kubejs:mob_effect_category with the settings below.
+	event.create('kubejs:mob_effect_category').category('neutral')
 })
 ```
 

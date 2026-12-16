@@ -9,8 +9,10 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('attribute', event => {
-  event.create('kubejs:attribute_range').range(3, 1, 9)
+	// Register kubejs:attribute_range with the settings below.
+	event.create('kubejs:attribute_range').range(3, 1, 9)
 })
 ```
 

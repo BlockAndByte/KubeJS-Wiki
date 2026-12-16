@@ -7,6 +7,7 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Handle RecipeViewerEvents.removeEntriesCompletely with the callback below.
 RecipeViewerEvents.removeEntriesCompletely('item', event => event.remove('minecraft:gravel'))
 ```
 
@@ -17,6 +18,7 @@ Puts gravel in the separate `completelyRemovedEntries` list. The effect on the i
 ## Fluid example
 
 ```javascript
+// Handle RecipeViewerEvents.removeEntriesCompletely with the callback below.
 RecipeViewerEvents.removeEntriesCompletely('fluid', event => event.remove('minecraft:water'))
 ```
 

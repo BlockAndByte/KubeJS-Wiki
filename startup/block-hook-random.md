@@ -9,8 +9,10 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('block', event => {
-  event.create('kubejs:block_hook_random').randomTick(ctx => ctx.block.set('minecraft:stone'))
+	// Register kubejs:block_hook_random with the settings below.
+	event.create('kubejs:block_hook_random').randomTick(ctx => ctx.block.set('minecraft:stone'))
 })
 ```
 

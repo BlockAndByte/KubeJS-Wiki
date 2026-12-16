@@ -7,9 +7,18 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const both = Ingredient.of('#minecraft:planks').and('minecraft:oak_planks')
-  console.info('ingredient-and ' + (Ingredient.of('#minecraft:planks').test(Item.of('minecraft:spruce_planks')) + ' ' + both.test(Item.of('minecraft:oak_planks')) + ' ' + both.test(Item.of('minecraft:spruce_planks'))))
+	// Store the and result in both.
+	const both = Ingredient.of('#minecraft:planks').and('minecraft:oak_planks')
+	console.info(
+		'ingredient-and ' +
+			(Ingredient.of('#minecraft:planks').test(Item.of('minecraft:spruce_planks')) +
+				' ' +
+				both.test(Item.of('minecraft:oak_planks')) +
+				' ' +
+				both.test(Item.of('minecraft:spruce_planks')))
+	)
 })
 ```
 

@@ -9,11 +9,14 @@ section: Server scripts
 Right-click a bricks with your main hand. Read the result in the server log.
 
 ```javascript
+// Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:bricks', event => {
-  if (event.getHand().name() !== 'MAIN_HAND') return
-  const player = event.player
-  const mob = event.getLevel().createEntity('minecraft:chicken', 'command')
-  console.info('level-create-reason ' + (mob.getType() + ' / ' + mob.isAddedToLevel()))
+	if (event.getHand().name() !== 'MAIN_HAND') return
+	// Get player from this event.
+	const player = event.player
+	// Create the entity used by this example.
+	const mob = event.getLevel().createEntity('minecraft:chicken', 'command')
+	console.info('level-create-reason ' + (mob.getType() + ' / ' + mob.isAddedToLevel()))
 })
 ```
 

@@ -9,10 +9,17 @@ section: Server scripts
 Use `event.smelting` with the vanilla glass recipe. The script removes the existing entry and registers it again under the same vanilla recipe ID.
 
 ```javascript
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-    const id = 'minecraft:glass'
-    event.remove({ id })
-    event.smelting('minecraft:glass', '#minecraft:smelts_to_glass').xp(0.1).cookingTime(200).id(id)
+	// Store the identifier for reuse below.
+	const id = 'minecraft:glass'
+	// Remove the entries matching this filter.
+	event.remove({ id })
+	// Add the furnace smelting recipe configured below.
+	event.smelting(
+		'minecraft:glass',
+		'#minecraft:smelts_to_glass'
+	).xp(0.1).cookingTime(200).id(id)
 })
 ```
 

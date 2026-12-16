@@ -9,9 +9,11 @@ section: Server scripts
 Start the server or reopen the world and read the server log. This reads the default block state without placing a block.
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  var state = Block.getBlock('minecraft:glowstone').defaultBlockState()
-  console.info('Read a blocks light emission = ' + (state.getLightEmission()))
+	// Store the default block state result in state.
+	const state = Block.getBlock('minecraft:glowstone').defaultBlockState()
+	console.info('Read a blocks light emission = ' + state.getLightEmission())
 })
 ```
 

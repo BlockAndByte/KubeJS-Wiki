@@ -9,8 +9,14 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('item', event => {
-  event.create('kubejs:item_dynamic_life')['getEntityLifespan(java.util.function.ToIntBiFunction)']((stack, level) => 500 + stack.getCount())
+	// Register kubejs:item_dynamic_life with the settings below.
+	event
+		.create('kubejs:item_dynamic_life')
+		['getEntityLifespan(java.util.function.ToIntBiFunction)'](
+			(stack, level) => 500 + stack.getCount()
+		)
 })
 ```
 

@@ -9,12 +9,14 @@ section: Server scripts
 Right-click a diamond block with your main hand. Read the result in the server log.
 
 ```javascript
+// Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:diamond_block', event => {
-  if (event.getHand().name() !== 'MAIN_HAND') return
-  const player = event.player
-  if (!player.getInventory().isEmpty()) return
-  player.give(Item.of('minecraft:diamond_hoe'))
-  console.info('player-give ' + (player.getInventory().count('minecraft:diamond_hoe')))
+	if (event.getHand().name() !== 'MAIN_HAND') return
+	// Get player from this event.
+	const player = event.player
+	if (!player.getInventory().isEmpty()) return
+	player.give(Item.of('minecraft:diamond_hoe'))
+	console.info('player-give ' + player.getInventory().count('minecraft:diamond_hoe'))
 })
 ```
 

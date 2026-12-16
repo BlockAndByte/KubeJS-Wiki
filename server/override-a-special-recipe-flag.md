@@ -7,8 +7,10 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Handle ServerEvents.specialRecipeSerializers with the callback below.
 ServerEvents.specialRecipeSerializers(event => {
-    event.ignoreSpecialFlag('minecraft:crafting_special_bookcloning')
+	// Ignore special flag using the values below.
+	event.ignoreSpecialFlag('minecraft:crafting_special_bookcloning')
 })
 ```
 

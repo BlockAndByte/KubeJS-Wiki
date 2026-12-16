@@ -7,8 +7,14 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  console.info('text-join ' + (Text.join(Text.of('A'), Text.of('B')).getString() + ' / ' + Text.joinSep(', ', [Text.of('Diamond'), Text.of('Stick')]).getString()))
+	console.info(
+		'text-join ' +
+			(Text.join(Text.of('A'), Text.of('B')).getString() +
+				' / ' +
+				Text.joinSep(', ', [Text.of('Diamond'), Text.of('Stick')]).getString())
+	)
 })
 ```
 

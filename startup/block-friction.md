@@ -9,8 +9,10 @@ section: Startup scripts
 Restart Minecraft after saving the script.
 
 ```javascript
+// Register the content below during startup.
 StartupEvents.registry('block', event => {
-  event.create('kubejs:block_friction').slipperiness(0.93)
+	// Register kubejs:block_friction with the settings below.
+	event.create('kubejs:block_friction').slipperiness(0.93)
 })
 ```
 

@@ -9,8 +9,10 @@ section: Server scripts
 Use `event.replaceInput(filter, oldInput, newInput)` to change the ingredient in a matching recipe. This example keeps the vanilla paper recipe ID and changes its ingredient.
 
 ```javascript
+// Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-    event.replaceInput({ id: 'minecraft:paper' }, 'minecraft:sugar_cane', 'minecraft:bamboo')
+	// Replace the matching recipe ingredient.
+	event.replaceInput({ id: 'minecraft:paper' }, 'minecraft:sugar_cane', 'minecraft:bamboo')
 })
 ```
 

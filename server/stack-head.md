@@ -7,9 +7,11 @@ section: Server scripts
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
+// Run this example after the server loads.
 ServerEvents.loaded(event => {
-  const head = Item.playerHead('Steve')
-  console.info('stack-head ' + (head.id + ' / ' + head.toItemString()))
+	// Store the player head result in head.
+	const head = Item.playerHead('Steve')
+	console.info('stack-head ' + (head.id + ' / ' + head.toItemString()))
 })
 ```
 
