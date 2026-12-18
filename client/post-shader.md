@@ -28,4 +28,4 @@ ClientEvents.tick(event => {
 
 ## What it does
 
-The world changes color, blurs and returns to normal. The health icons stay sharp. The counter runs once per script load.
+The client and player both change the same screen effect. Assigning blur replaces invert. Assigning `null` clears the effect. The health icons stay sharp. The counter runs once per script load.

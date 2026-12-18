@@ -39,4 +39,4 @@ KeyBindEvents.tick('example_log', event => console.info('Example held ' + event.
 KeyBindEvents.released('example_log', event => console.info('Example released ' + event.ticks))
 ```
 
-The held and released events expose `getTicks()`. Directly dispatching a fresh event without holding the key returned zero for both.
+Read `event.ticks` in either callback. It gives the same count as `event.getTicks()`. A fresh event starts at zero. With a count of 4 on the held event and 9 on release, the two callbacks logged 4 and 9 respectively.

@@ -22,4 +22,4 @@ EntityJSEvents.modifyEntity(event => {
 
 ## What it does
 
-The cancellation applies to the current sprint request. It leaves the sprint behavior of sheep unchanged.
+Inside the callback, `EntityJSUtils.callbackInfo.cancel()` stops the cow from starting that sprint. It leaves the sprint behavior of sheep unchanged.

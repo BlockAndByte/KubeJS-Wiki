@@ -28,4 +28,4 @@ OritechEvents.soulCollection(event => {
 
 ## What it does
 
-The Arcane Catalyst death listener received three souls for a pig, none for a cow and one for a sheep. Setting zero or a negative value alone still gave one soul. Setting three and cancelling in the same callback still gave two. Keep cancellation separate from the increase.
+Assign the total you want to `event.soulValue`. For example, assigning 3 changes a value of 1 to 3. The getter is hidden from scripts in this build. The Arcane Catalyst death listener received three souls for a pig, none for a cow and one for a sheep. Setting zero or a negative value alone still gave one soul. Setting three and cancelling in the same callback still gave two. Keep cancellation separate from the increase.
