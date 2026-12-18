@@ -97,7 +97,8 @@ for p in sorted(actual):
         if '/addons/' in p and not p.endswith('/addons/index.html'):
             addon=p.split('/addons/')[1].split('/')[0]
             need(key.startswith('addon.'+addon+'.'),'Wrong addon folder '+p)
-        hashes=[hashlib.sha256(html.unescape(x).encode()).hexdigest()
+        # GitHub Pages adds Rouge highlighting spans. Literal tags in code are still escaped here.
+        hashes=[hashlib.sha256(html.unescape(re.sub(r'</?span\b[^>]*>', '', x)).encode()).hexdigest()
                 for x in re.findall(r'<pre[^>]*>\s*<code[^>]*>(.*?)</code>\s*</pre>',body,re.S)]
         need(hashes==records[env][key].get('code_hashes',[]),'Code drift '+p)
     ids=re.findall(r'\sid="([^"]+)"',body)
@@ -108,13 +109,13 @@ for p in sorted(actual):
         if u.netloc!='blockandbyte.github.io':continue
         q=local(u.path)
         if q not in pages:
-            need(q not in aliases or q.startswith('latest/'),'Internal redirect '+p+' → '+q)
-            need((site/q).is_file(),'Missing asset or page '+p+' → '+q)
+            need(q not in aliases or q.startswith('latest/'),'Internal redirect '+p+' â†’ '+q)
+            need((site/q).is_file(),'Missing asset or page '+p+' â†’ '+q)
             continue
         graph[p].add(q)
         if u.fragment:refs.append((p,q,unquote(u.fragment)))
 for p,q,key in refs:
-    need(key in anchors[q],p+' → '+q+'#'+key)
+    need(key in anchors[q],p+' â†’ '+q+'#'+key)
 seen=set()
 stack=['index.html']
 while stack:
