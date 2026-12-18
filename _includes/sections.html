@@ -1,0 +1,4 @@
+{% for section in site.data.sections %}
+  {% assign landing = section[0] | prepend: "/" | append: "/" %}
+  <a href="{{ landing | relative_url }}"{% if page.url == landing %} aria-current="page"{% endif %}>{{ section[1] | escape }}</a>
+{% endfor %}

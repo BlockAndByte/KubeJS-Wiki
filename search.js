@@ -3,15 +3,7 @@ const root = new URL(".", document.currentScript.src);
 const search = document.querySelector("#search");
 const results = document.querySelector("#results");
 const sidebar = document.querySelector("#sidebar");
-const folders = [
-  ["get-started", "Get started with KubeJS"],
-  ["scripting", "Scripting basics"],
-  ["startup", "Startup scripts"],
-  ["server", "Server scripts"],
-  ["client", "Client scripts"],
-  ["addons", "Addons"],
-  ["verification", "Verification tools"],
-];
+const initialSections = Array.from(sidebar.children);
 const formerSections = {
   "script-types": "index.html",
   "startup-registry": "startup/add-item.html",
@@ -145,7 +137,7 @@ function captureRail() {
 function renderSidebar() {
   sidebar.replaceChildren();
   if(!catalog) {
-    for(const [folder,title] of folders)sidebar.append(pageLink(folder+"/index.html",title));
+    sidebar.append(...initialSections);
     return;
   }
   const current=pages.find(p=>p.path===currentPage);
@@ -193,7 +185,7 @@ function renderResults() {
   const terms=search.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
   if(!catalog){
     results.hidden=!terms.length;
-    hits.textContent=searchUnavailable?"Search unavailable. Use the folder links.":"Loading searchâ€¦";
+    hits.textContent=searchUnavailable?"Search unavailable. Use the folder links.":"Loading search…";
     return;
   }
   const {goal,sides,mod,status}=Object.fromEntries(Object.entries(facets).map(([k,v])=>[k,v.value]));
@@ -213,7 +205,7 @@ function renderResults() {
   function more(){
     for(const p of matches.slice(offset,offset+40)){
       const a=pageLink(p.path,p.title);
-      a.append(node("small",[p.status,p.topic,...p.sides.map(s=>names[s])].join(" Â· ")));
+      a.append(node("small",[p.status,p.topic,...p.sides.map(s=>names[s])].join(" · ")));
       hits.append(a);
     }
     offset+=40;
@@ -288,12 +280,11 @@ function decorate(){
   const h=article.querySelector("h1");
   if(currentPage==="index.html"){
     const intro=article.querySelector(":scope > p");
-    intro.textContent="Choose a task to explore KubeJS for Minecraft 26.1.2 on NeoForge. Filter examples by script folder or addon.";
     const grid=node("div","","task-grid");
     for(const [goal,topics] of Object.entries(catalog.goals)){
       const b=node("button",goal);
       b.type="button";
-      b.append(node("small",topics.slice(0,3).join(" Â· ")));
+      b.append(node("small",topics.slice(0,3).join(" · ")));
       b.onclick=()=>{if(goal==="Use addons")location.assign(new URL("addons/index.html",root));else browse(goal)};
       grid.append(b);
     }
@@ -322,22 +313,10 @@ function decorate(){
     b.onclick=()=>{if(goal==="Use addons")location.assign(new URL("addons/index.html",root));else browse(goal)};
     meta.append(b);
   }
-  meta.append(node("span",[...new Set([p.topic,p.mod,...p.sides.map(s=>names[s]),p.status])].join(" Â· ")));
+  meta.append(node("span",[...new Set([p.topic,p.mod,...p.sides.map(s=>names[s]),p.status])].join(" · ")));
   h.after(meta);
   const project=catalog.addons[p.mod];
   if(project){
-    const links=node("section","","addon-resources");
-    links.setAttribute("aria-label",p.mod+" project links");
-    links.append(node("strong",p.mod+" resources"));
-    const group=node("div");
-    for(const [label,url] of Object.entries(project.links)){
-      if(!url)continue;
-      const a=node("a",label);
-      a.href=url;
-      group.append(a);
-    }
-    links.append(group);
-    meta.after(links);
     const crumbs=document.querySelector(".crumbs");
     if(crumbs){
       crumbs.replaceChildren(pageLink("index.html","KubeJS Wiki")," / ",pageLink("addons/index.html","Addons")," / ");
@@ -498,7 +477,6 @@ if (currentPage === "get-started/script-folders.html") {
   }
 }
 if (currentPage === "startup/attribute-reference.html") {
-  article.classList.add("attribute-reference");
   const table = article.querySelector("table");
   if (table) {
     const scroll = document.createElement("div");
@@ -581,7 +559,6 @@ if (!document.body.classList.contains("directory")) {
   const folderPattern = /kubejs\/(startup|server|client)_scripts\//;
   const slug = currentPage.split("/").at(-1).replace(/\.html$/, "");
   const articleFolder = currentPage.split("/")[0];
-  const contexts = [];
   for (const [index, snippet] of snippets.entries()) {
     const code = snippet.querySelector("code");
     const language = code.closest('[class*="language-"]')?.className || "";
@@ -592,20 +569,23 @@ if (!document.body.classList.contains("directory")) {
       const match = paragraph.textContent.match(/kubejs\/(startup|server|client)_scripts\/[\w.-]+\.js/);
       if (match) explicitPath = match[0];
     }
-    let folder = ["startup", "server", "client"].includes(articleFolder) ? articleFolder : null;
-    if (javascript && !folder) {
+    let folder = null;
+    if (javascript) {
       for (const paragraph of article.querySelectorAll("p")) {
         if (!(paragraph.compareDocumentPosition(snippet) & Node.DOCUMENT_POSITION_FOLLOWING)) continue;
         const match = paragraph.textContent.match(folderPattern);
         if (match) folder = match[1];
       }
       if (/StartupEvents\./.test(code.textContent)) folder = "startup";
+      else if (/ClientEvents\./.test(code.textContent)) folder = "client";
       else if (/ServerEvents\.|BlockEvents\.|PlayerEvents\.|LevelEvents\./.test(code.textContent)) folder ||= "server";
+      if (!folder && ["startup", "server", "client"].includes(articleFolder)) folder = articleFolder;
     }
     const toolbar = document.createElement("div");
     toolbar.className = "snippet-toolbar";
     const caption = document.createElement("code");
     if (javascript && folder) {
+      if (explicitPath && !explicitPath.includes("/" + folder + "_scripts/")) explicitPath = null;
       const file = explicitPath || `kubejs/${folder}_scripts/${slug}${index ? "-" + (index + 1) : ""}.js`;
       caption.textContent = file;
       const copyPath = document.createElement("button");
@@ -620,37 +600,11 @@ if (!document.body.classList.contains("directory")) {
         setTimeout(() => { copyPath.textContent = "Copy path"; }, 1700);
       });
       toolbar.append(caption, copyPath);
-      contexts.push({folder, code: code.textContent});
     } else {
       caption.textContent = language.includes("powershell") ? "PowerShell" : language.includes("http") ? "HTTP request" : language.includes("java") ? "Java example" : "Example";
       toolbar.append(caption);
     }
     snippet.prepend(toolbar);
-  }
-  if (contexts.length) {
-    const first = contexts[0];
-    const panel = document.createElement("section");
-    panel.className = "article-context";
-    panel.setAttribute("aria-label", "Run this example");
-    const label = document.createElement("strong");
-    label.textContent = "Run this example";
-    const instructions = document.createElement("p");
-    instructions.textContent = first.folder === "startup" ? "Save the script in your instance and restart Minecraft." : first.folder === "client" ? "Save the script on the client and follow the steps below to run it." : /ServerEvents\.recipes|ServerEvents\.tags/.test(first.code) ? "Save the script, then run /reload in the world or on the server." : "Save the script and start the server or reopen the world. Then follow the steps below.";
-    panel.append(label, instructions);
-    const folderParagraph = [...article.querySelectorAll(":scope > p")].find(p => /^Folder\s+kubejs\//.test(p.textContent));
-    if (folderParagraph) folderParagraph.replaceWith(panel);
-    else article.querySelector("h1").after(panel);
-    const related = document.createElement("section");
-    related.className = "article-related";
-    const heading = document.createElement("h2");
-    heading.textContent = "Related guides";
-    const links = document.createElement("div");
-    const destinations = [["get-started/script-folders.html", "Choose a script folder"], ["scripting/index.html", "Scripting basics"], [first.folder + "/index.html", "Browse " + first.folder + " scripts"]];
-    if (first.code.includes("persistentData")) destinations.push(["scripting/persistent-data.html", "Persistent data"]);
-    if (first.code.includes("global.")) destinations.push(["scripting/global.html", "Global object"]);
-    for (const [path, title] of destinations) if (path !== currentPage) links.append(pageLink(path, title));
-    related.append(heading, links);
-    article.append(related);
   }
 }
 renderPageDetails();

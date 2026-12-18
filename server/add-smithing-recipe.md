@@ -26,7 +26,8 @@ ServerEvents.recipes(event => {
 ```
 
 ## Recipe preview
-{: data-recipes="netherite_hoe_smithing"}
+
+{% include recipes.html ids="netherite_hoe_smithing" %}
 
 ## What it does
 

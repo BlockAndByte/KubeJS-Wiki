@@ -1,0 +1,9 @@
+{
+  "get-started": "Get started with KubeJS",
+  "scripting": "Scripting basics",
+  "startup": "Startup scripts",
+  "server": "Server scripts",
+  "client": "Client scripts",
+  "addons": "Addons",
+  "verification": "Verification tools"
+}

@@ -27,7 +27,8 @@ ServerEvents.recipes(event => {
 ```
 
 ### Recipe preview
-{: data-recipes="birch_planks"}
+
+{% include recipes.html ids="birch_planks" %}
 
 ## Without beans
 
@@ -48,7 +49,8 @@ ServerEvents.recipes(event => {
 ```
 
 ### Recipe preview
-{: data-recipes="birch_planks"}
+
+{% include recipes.html ids="birch_planks" %}
 
 ## What it does
 

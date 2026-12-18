@@ -16,41 +16,41 @@ The table lists all 35 `minecraft:` entries in the entity attribute registry for
 
 | Attribute | Value category | Increase classification | Default entity categories |
 | --- | --- | --- | --- |
-| Armor<br>`minecraft:armor` | Ranged number | Positive | All eight categories |
-| Armor Toughness<br>`minecraft:armor_toughness` | Ranged number | Positive | All eight categories |
-| Attack Damage<br>`minecraft:attack_damage` | Ranged number | Positive | Axolotls, Creature, Miscellaneous, Monster, Water creature |
-| Attack Knockback<br>`minecraft:attack_knockback` | Ranged number | Positive | All eight categories |
-| Attack Speed<br>`minecraft:attack_speed` | Ranged number | Positive | Player (Miscellaneous) |
-| Block Break Speed<br>`minecraft:block_break_speed` | Ranged number | Positive | Player (Miscellaneous) |
-| Block Interaction Range<br>`minecraft:block_interaction_range` | Ranged number | Positive | Player (Miscellaneous) |
-| Burning Time<br>`minecraft:burning_time` | Ranged number | Negative | All eight categories |
-| Camera Distance<br>`minecraft:camera_distance` | Ranged number | Positive | All eight categories |
-| Entity Interaction Range<br>`minecraft:entity_interaction_range` | Ranged number | Positive | All eight categories |
-| Explosion Knockback Resistance<br>`minecraft:explosion_knockback_resistance` | Ranged number | Positive | All eight categories |
-| Fall Damage Multiplier<br>`minecraft:fall_damage_multiplier` | Ranged number | Negative | All eight categories |
-| Flying Speed<br>`minecraft:flying_speed` | Ranged number | Positive | Creature, Monster |
-| Mob Follow Range<br>`minecraft:follow_range` | Ranged number | Positive | All eight categories |
-| Gravity<br>`minecraft:gravity` | Ranged number | Neutral | All eight categories |
-| Jump Strength<br>`minecraft:jump_strength` | Ranged number | Positive | All eight categories |
-| Knockback Resistance<br>`minecraft:knockback_resistance` | PercentageAttribute | Positive | All eight categories |
-| Luck<br>`minecraft:luck` | Ranged number | Positive | Player (Miscellaneous) |
-| Max Absorption<br>`minecraft:max_absorption` | Ranged number | Positive | All eight categories |
-| Max Health<br>`minecraft:max_health` | Ranged number | Positive | All eight categories |
-| Mining Efficiency<br>`minecraft:mining_efficiency` | Ranged number | Positive | Player (Miscellaneous) |
-| Movement Efficiency<br>`minecraft:movement_efficiency` | Ranged number | Positive | All eight categories |
-| Speed<br>`minecraft:movement_speed` | PercentageAttribute | Positive | All eight categories |
-| Oxygen Bonus<br>`minecraft:oxygen_bonus` | Ranged number | Positive | All eight categories |
-| Safe Fall Distance<br>`minecraft:safe_fall_distance` | Ranged number | Positive | All eight categories |
-| Scale<br>`minecraft:scale` | Ranged number | Neutral | All eight categories |
-| Sneaking Speed<br>`minecraft:sneaking_speed` | Ranged number | Positive | Player (Miscellaneous) |
-| Zombie Reinforcements<br>`minecraft:spawn_reinforcements` | Ranged number | Positive | Monster |
-| Step Height<br>`minecraft:step_height` | Ranged number | Positive | All eight categories |
-| Submerged Mining Speed<br>`minecraft:submerged_mining_speed` | Ranged number | Positive | Player (Miscellaneous) |
-| Sweeping Damage Ratio<br>`minecraft:sweeping_damage_ratio` | Ranged number | Positive | Player (Miscellaneous) |
-| Mob Tempt Range<br>`minecraft:tempt_range` | Ranged number | Positive | Axolotls, Creature, Monster, Water creature |
-| Water Movement Efficiency<br>`minecraft:water_movement_efficiency` | Ranged number | Positive | All eight categories |
-| Waypoint Receive Range<br>`minecraft:waypoint_receive_range` | Ranged number | Neutral | Player (Miscellaneous) |
-| Waypoint Transmit Range<br>`minecraft:waypoint_transmit_range` | Ranged number | Neutral | All eight categories |
+| Armor `minecraft:armor` | Ranged number | Positive | All eight categories |
+| Armor Toughness `minecraft:armor_toughness` | Ranged number | Positive | All eight categories |
+| Attack Damage `minecraft:attack_damage` | Ranged number | Positive | Axolotls, Creature, Miscellaneous, Monster, Water creature |
+| Attack Knockback `minecraft:attack_knockback` | Ranged number | Positive | All eight categories |
+| Attack Speed `minecraft:attack_speed` | Ranged number | Positive | Player (Miscellaneous) |
+| Block Break Speed `minecraft:block_break_speed` | Ranged number | Positive | Player (Miscellaneous) |
+| Block Interaction Range `minecraft:block_interaction_range` | Ranged number | Positive | Player (Miscellaneous) |
+| Burning Time `minecraft:burning_time` | Ranged number | Negative | All eight categories |
+| Camera Distance `minecraft:camera_distance` | Ranged number | Positive | All eight categories |
+| Entity Interaction Range `minecraft:entity_interaction_range` | Ranged number | Positive | All eight categories |
+| Explosion Knockback Resistance `minecraft:explosion_knockback_resistance` | Ranged number | Positive | All eight categories |
+| Fall Damage Multiplier `minecraft:fall_damage_multiplier` | Ranged number | Negative | All eight categories |
+| Flying Speed `minecraft:flying_speed` | Ranged number | Positive | Creature, Monster |
+| Mob Follow Range `minecraft:follow_range` | Ranged number | Positive | All eight categories |
+| Gravity `minecraft:gravity` | Ranged number | Neutral | All eight categories |
+| Jump Strength `minecraft:jump_strength` | Ranged number | Positive | All eight categories |
+| Knockback Resistance `minecraft:knockback_resistance` | PercentageAttribute | Positive | All eight categories |
+| Luck `minecraft:luck` | Ranged number | Positive | Player (Miscellaneous) |
+| Max Absorption `minecraft:max_absorption` | Ranged number | Positive | All eight categories |
+| Max Health `minecraft:max_health` | Ranged number | Positive | All eight categories |
+| Mining Efficiency `minecraft:mining_efficiency` | Ranged number | Positive | Player (Miscellaneous) |
+| Movement Efficiency `minecraft:movement_efficiency` | Ranged number | Positive | All eight categories |
+| Speed `minecraft:movement_speed` | PercentageAttribute | Positive | All eight categories |
+| Oxygen Bonus `minecraft:oxygen_bonus` | Ranged number | Positive | All eight categories |
+| Safe Fall Distance `minecraft:safe_fall_distance` | Ranged number | Positive | All eight categories |
+| Scale `minecraft:scale` | Ranged number | Neutral | All eight categories |
+| Sneaking Speed `minecraft:sneaking_speed` | Ranged number | Positive | Player (Miscellaneous) |
+| Zombie Reinforcements `minecraft:spawn_reinforcements` | Ranged number | Positive | Monster |
+| Step Height `minecraft:step_height` | Ranged number | Positive | All eight categories |
+| Submerged Mining Speed `minecraft:submerged_mining_speed` | Ranged number | Positive | Player (Miscellaneous) |
+| Sweeping Damage Ratio `minecraft:sweeping_damage_ratio` | Ranged number | Positive | Player (Miscellaneous) |
+| Mob Tempt Range `minecraft:tempt_range` | Ranged number | Positive | Axolotls, Creature, Monster, Water creature |
+| Water Movement Efficiency `minecraft:water_movement_efficiency` | Ranged number | Positive | All eight categories |
+| Waypoint Receive Range `minecraft:waypoint_receive_range` | Ranged number | Neutral | Player (Miscellaneous) |
+| Waypoint Transmit Range `minecraft:waypoint_transmit_range` | Ranged number | Neutral | All eight categories |
 
 ## Entity category key
 

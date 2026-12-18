@@ -14,7 +14,6 @@
   <script>try { document.documentElement.dataset.theme = localStorage.getItem('wiki-theme') || 'dark' } catch {}</script>
   <script defer src="{{ '/search.js' | relative_url }}?v={{ site.github.build_revision }}"></script>
   <script defer src="{{ '/assets/prism/prism.min.js' | relative_url }}"></script>
-  <script defer src="{{ '/recipe-diagrams.js' | relative_url }}?v={{ site.github.build_revision }}"></script>
 </head>
 <body id="top" class="{% if page.directory %}directory{% endif %}{% if page.path == 'index.md' %} home{% endif %}">
   <a class="skip" href="#content">Skip to documentation</a>
@@ -25,7 +24,7 @@
     <a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/favicon.svg' | relative_url }}" width="34" height="34" alt="">KubeJS Wiki</a>
     <details class="version-picker">
       <summary>KubeJS {{ site.version }}</summary>
-      <div>Minecraft {{ site.minecraft }}<br>NeoForge {{ site.neoforge }}<br>Rhino 2101.2.8-build.91</div>
+      <div>Minecraft {{ site.minecraft }}<br>NeoForge {{ site.neoforge }}<br>Rhino {{ site.rhino | escape }}</div>
     </details>
     <form id="search-form" role="search">
       <svg viewBox="0 0 20 20"><circle cx="8" cy="8" r="5.5"/><path d="m12 12 5 5"/></svg>
@@ -40,7 +39,7 @@
   <div class="layout">
     <nav id="rail" aria-label="Documentation">
       <a class="nav-root" href="{{ '/' | relative_url }}"{% if page.path == 'index.md' %} aria-current="page"{% endif %}>Wiki home</a>
-      <div id="sidebar"></div>
+      <div id="sidebar">{% include sections.html %}</div>
       <a href="{{ '/credits.html' | relative_url }}"{% if page.path == 'credits.md' %} aria-current="page"{% endif %}>Credits</a>
     </nav>
     <main id="content">
@@ -48,9 +47,11 @@
         {% if page.section and page.directory != true and page.section != "Planned" %}<a href="{% if page.script_folder %}../{{ page.script_folder }}/{% else %}./{% endif %}">{{ page.section }}</a> / {% endif %}
         <span>{% if page.path == 'index.md' %}Get started{% else %}{{ page.title | escape }}{% endif %}</span>
       </div>
-      <article>
+      <article{% if page.path == "startup/attribute-reference.md" %} class="attribute-reference"{% endif %}>
         <h1>{% if page.path == 'index.md' %}Get started with KubeJS{% else %}{{ page.title | escape }}{% endif %}</h1>
+        {% include guide-context.html %}
         {{ content }}
+        {% include related.html %}
       </article>
       <footer>Block &amp; Byte · <a href="{{ '/credits.html' | relative_url }}">Credits</a>{% unless page.planned %} · <a href="https://github.com/{{ site.repository }}/blob/main/{{ page.path }}">View Markdown on GitHub ↗</a>{% endunless %}</footer>
     </main>

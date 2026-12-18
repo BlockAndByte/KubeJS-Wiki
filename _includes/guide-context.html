@@ -1,0 +1,31 @@
+{% assign guide_path = page.path | replace: ".md", ".html" %}
+{% assign guide = site.data.catalog.pages[guide_path] %}
+{% assign project = site.data.catalog.addons[guide.mod] %}
+{% if project %}
+<section class="addon-resources" aria-label="{{ guide.mod | escape }} project links">
+  <strong>{{ guide.mod | escape }} resources</strong>
+  <div>
+    {% for link in project.links %}
+      {% if link[1] %}<a href="{{ link[1] | escape }}">{{ link[0] | escape }}</a>{% endif %}
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+{% if guide.examples > 0 and guide.sides.size > 0 %}
+<section class="article-context" aria-label="Run this example">
+  <strong>Run this example</strong>
+  <p>
+    {% if guide.sides.size > 1 %}
+      Save each script in its indicated folder. Restart Minecraft after changing startup scripts.
+    {% elsif guide.sides.first == "startup" %}
+      Save the script in your instance and restart Minecraft.
+    {% elsif guide.sides.first == "client" %}
+      Save the script on the client and follow the steps below to run it.
+    {% elsif guide.events contains "ServerEvents.recipes" or guide.events contains "ServerEvents.tags" %}
+      Save the script, then run <code>/reload</code> in the world or on the server.
+    {% else %}
+      Save the script and start the server or reopen the world. Then follow the steps below.
+    {% endif %}
+  </p>
+</section>
+{% endif %}

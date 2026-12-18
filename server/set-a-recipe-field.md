@@ -19,7 +19,8 @@ ServerEvents.recipes(event => {
 ```
 
 ## Recipe preview
-{: data-recipes="set-a-recipe-field"}
+
+{% include recipes.html ids="set-a-recipe-field" %}
 
 ## What it does
 

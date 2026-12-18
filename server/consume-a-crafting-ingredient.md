@@ -34,7 +34,8 @@ ServerEvents.recipes(event => {
 ```
 
 ### Recipe preview
-{: data-recipes="cake_bucket_remainder"}
+
+{% include recipes.html ids="cake_bucket_remainder" %}
 
 ## What it does
 

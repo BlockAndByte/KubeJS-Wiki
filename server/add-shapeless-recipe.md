@@ -23,7 +23,8 @@ ServerEvents.recipes(event => {
 ```
 
 ### Recipe preview
-{: data-recipes="birch_planks"}
+
+{% include recipes.html ids="birch_planks" %}
 
 ### What it does
 
@@ -51,7 +52,8 @@ ServerEvents.recipes(event => {
 ```
 
 ### Recipe preview
-{: data-recipes="mushroom_stew"}
+
+{% include recipes.html ids="mushroom_stew" %}
 
 ### What it does
 

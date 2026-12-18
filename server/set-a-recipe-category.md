@@ -32,7 +32,8 @@ ServerEvents.recipes(event => {
 ```
 
 ### Recipe preview
-{: data-recipes="fixed_hoe"}
+
+{% include recipes.html ids="fixed_hoe" %}
 
 ## What it does
 
@@ -59,7 +60,8 @@ ServerEvents.recipes(event => {
 ```
 
 ### Recipe preview
-{: data-recipes="potato_furnace"}
+
+{% include recipes.html ids="potato_furnace" %}
 
 The furnace recipe cooks one potato in 200 ticks and sets its category to Food.
 

@@ -19,7 +19,8 @@ ServerEvents.recipes(event => {
 ```
 
 ## Recipe preview
-{: data-recipes="merge-recipe-json"}
+
+{% include recipes.html ids="merge-recipe-json" %}
 
 ## What it does
 

@@ -6,6 +6,7 @@ repository: BlockAndByte/KubeJS-Wiki
 version: "26.1.2-8.0.8"
 minecraft: "26.1.2"
 neoforge: "26.1.2.130"
+rhino: "2101.2.8-build.91"
 markdown: kramdown
 kramdown:
   input: GFM

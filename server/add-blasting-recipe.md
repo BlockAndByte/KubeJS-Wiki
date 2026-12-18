@@ -24,7 +24,8 @@ ServerEvents.recipes(event => {
 ```
 
 ## Recipe preview
-{: data-recipes="iron_ingot_from_blasting_raw_iron"}
+
+{% include recipes.html ids="iron_ingot_from_blasting_raw_iron" %}
 
 ## What it does
 

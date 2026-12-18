@@ -32,7 +32,8 @@ ServerEvents.recipes(event => {
 ```
 
 ### Recipe preview
-{: data-recipes="fixed_hoe"}
+
+{% include recipes.html ids="fixed_hoe" %}
 
 ## What it does
 

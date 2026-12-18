@@ -4,7 +4,7 @@ title: "KubeJS Wiki"
 directory: true
 ---
 
-Explore verified KubeJS scripts for Minecraft 26.1.2 on NeoForge. Choose a script folder, then open an example you can use in your own instance.
+Choose a task to explore verified KubeJS examples for Minecraft 26.1.2 on NeoForge. Filter examples by script folder or addon.
 
 [Browse server scripts](server/index.md) [Explore addons](addons/index.md)
 

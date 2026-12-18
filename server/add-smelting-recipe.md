@@ -24,7 +24,8 @@ ServerEvents.recipes(event => {
 ```
 
 ## Recipe preview
-{: data-recipes="glass"}
+
+{% include recipes.html ids="glass" %}
 
 ## What it does
 

@@ -1,0 +1,52 @@
+{% assign recipe_ids = include.ids | split: " " %}
+<div class="recipe-visuals">
+{% for recipe_id in recipe_ids %}
+  {% assign recipe = site.data.recipes[recipe_id] %}
+  {% case recipe.kind %}
+    {% when "crafting_shaped", "crafting_shapeless" %}{% assign station = "crafting_table" %}
+    {% when "smelting" %}{% assign station = "furnace" %}
+    {% when "blasting" %}{% assign station = "blast_furnace" %}
+    {% when "smoking" %}{% assign station = "smoker" %}
+    {% when "stonecutting" %}{% assign station = "stonecutter" %}
+    {% when "smithing_transform" %}{% assign station = "smithing" %}
+    {% when "campfire_cooking" %}{% assign station = "campfire" %}
+    {% else %}{% assign station = "unknown" %}
+  {% endcase %}
+  <div data-recipe="{{ recipe_id | escape }}">
+    <figure class="recipe-figure">
+      <figcaption class="recipe-caption">{{ recipe.station | escape }} · {{ recipe.name | escape }}</figcaption>
+      <div class="recipe-window" data-layout="{{ station }}">
+        <div class="recipe-inputs">
+          {% for ingredient in recipe.slots %}
+            {% include slot.html item=ingredient %}
+          {% endfor %}
+        </div>
+        {% include slot.html item=recipe.result mode="output" %}
+        {% if station == "stonecutter" %}
+          <div class="recipe-choices" aria-hidden="true">{% include slot.html item=recipe.result mode="choice" %}</div>
+        {% endif %}
+      </div>
+      {% capture notes %}
+        {% if recipe.kind == "crafting_shapeless" %}Ingredients can go in any order.{% endif %}
+        {% if station == "campfire" %}Place the ingredient directly on the campfire.{% endif %}
+        {% if station == "smithing" %}
+          {% for part in recipe.slots %}{{ part.role | escape }} — {{ part.name | escape }}{% unless forloop.last %} · {% endunless %}{% endfor %}
+        {% endif %}
+        {% if recipe.ticks %}{{ recipe.ticks }} ticks · {{ recipe.experience }} XP{% endif %}
+        {% assign seen = "|" %}
+        {% for part in recipe.slots %}
+          {% if part.tag %}
+            {% assign token = part.tag | prepend: "|" | append: "|" %}
+            {% unless seen contains token %}
+              {{ part.name | escape }} represents #{{ part.tag | escape }}.
+              {% assign seen = seen | append: token %}
+            {% endunless %}
+          {% endif %}
+        {% endfor %}
+      {% endcapture %}
+      {% assign notes = notes | strip %}
+      {% unless notes == empty %}<p class="recipe-details">{{ notes }}</p>{% endunless %}
+    </figure>
+  </div>
+{% endfor %}
+</div>

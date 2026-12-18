@@ -39,7 +39,8 @@ ServerEvents.recipes(event => {
 ```
 
 ### Recipe preview
-{: data-recipes="diamond_chestplate"}
+
+{% include recipes.html ids="diamond_chestplate" %}
 
 ## Shapeless crafting
 {: #shapeless}
@@ -66,7 +67,8 @@ ServerEvents.recipes(event => {
 ```
 
 ### Recipe preview
-{: data-recipes="birch_planks"}
+
+{% include recipes.html ids="birch_planks" %}
 
 ## Cooking
 {: #cooking}
@@ -89,7 +91,8 @@ ServerEvents.recipes(event => {
 ```
 
 ### Recipe preview
-{: data-recipes="potato_furnace"}
+
+{% include recipes.html ids="potato_furnace" %}
 
 ## Stonecutting
 {: #cutting}
@@ -112,7 +115,8 @@ ServerEvents.recipes(event => {
 ```
 
 ### Recipe preview
-{: data-recipes="stone_bricks_from_stone_stonecutting"}
+
+{% include recipes.html ids="stone_bricks_from_stone_stonecutting" %}
 
 ## Smithing transforms
 {: #smithing}
@@ -137,7 +141,8 @@ ServerEvents.recipes(event => {
 ```
 
 ### Recipe preview
-{: data-recipes="netherite_hoe_smithing"}
+
+{% include recipes.html ids="netherite_hoe_smithing" %}
 
 ## Smithing trims
 {: #trim}
