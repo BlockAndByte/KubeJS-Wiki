@@ -20,13 +20,15 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Store the of tag result in two.
+	// ID, count.
 	const two = SizedIngredient.ofTag('minecraft:planks', 2)
-	// Store the of result in other.
+	// Ingredient, required count.
 	const other = SizedIngredient.of(Ingredient.of('minecraft:stick'), 2)
 	// Store the of result in copy.
 	const copy = SizedIngredient.of(other)
 	console.info(
 		'ingredient-sized-tag ' +
+			// Item, count.
 			(two.test(Item.of('minecraft:oak_planks', 2)) +
 				' ' +
 				two.test(Item.of('minecraft:oak_planks')) +

@@ -8,10 +8,10 @@ examples:
   - core.server.recipe-input-index.example
 section: Server scripts
 related:
-  - core.server.recipe-ensure-id
   - core.server.recipe-roles
-  - core.server.recipe-original-ingredients
-  - core.server.recipe-original
+  - core.server.register-a-recipe-schema
+  - core.server.recipe-shape-key-role
+  - core.server.recipe-shape-type
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

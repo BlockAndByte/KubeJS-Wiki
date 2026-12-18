@@ -16,8 +16,10 @@ Add a bonus to clay ball smelting without changing the brick recipe.
 
 ```javascript
 // Apply the bonus after the installed mods have supplied their data.
+// Phase, generation callback.
 ServerEvents.generateData('after_mods', event => {
 	// Add one extra brick with a 50 percent chance.
+	// Data, input, output, count, chance.
 	Thaumaturge.infernalBonus(event, 'minecraft:clay_ball', 'minecraft:brick', 1, 0.5)
 })
 ```

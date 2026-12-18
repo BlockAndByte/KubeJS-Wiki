@@ -17,8 +17,10 @@ related:
 
 ```javascript
 // Generate the data files configured below.
+// Phase, generation callback.
 ServerEvents.generateData('after_mods', event => {
 	// Set raid hero gifts using the values below.
+	// Profession, loot table.
 	event.setRaidHeroGifts(
 		'minecraft:farmer',
 		'minecraft:gameplay/hero_of_the_village/librarian_gift'

@@ -18,6 +18,7 @@ related:
 
 ```javascript
 // Handle LevelEvents.saved with the callback below.
+// Dimension, event handler.
 LevelEvents.saved('minecraft:overworld', event => console.info('Overworld saved'))
 ```
 

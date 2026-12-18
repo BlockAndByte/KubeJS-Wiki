@@ -18,8 +18,10 @@ related:
 
 ```javascript
 // Run this example after the server loads.
+// Dimension, event handler.
 LevelEvents.loaded('minecraft:overworld', event => {
 	// Level using the values below.
+	// Key, value.
 	event.level.server.persistentData.putBoolean('audit_overworld_loaded', true)
 })
 ```

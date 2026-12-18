@@ -16,6 +16,7 @@ related:
 
 ```javascript
 // Handle EntityEvents.checkSpawn with the callback below.
+// Filter, event handler.
 EntityEvents.checkSpawn('minecraft:chicken', event => {
 	// Entity using the values below.
 	event.entity.addTag('audit_spawn_checked')

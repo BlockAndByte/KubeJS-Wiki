@@ -16,6 +16,7 @@ Set a cost of one momentum at diorite.
 
 ```javascript
 // Set a cost of one momentum at diorite.
+// ID, impact handler.
 OritechEvents.particleImpact('minecraft:diorite', event => {
 	console.info('Impact on diorite')
 	// Return this impact result to the accelerator.

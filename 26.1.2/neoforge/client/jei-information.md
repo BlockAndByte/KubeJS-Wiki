@@ -19,13 +19,17 @@ With JEI installed, attach text to items and fluids. These examples use core Kub
 
 ```javascript
 // Add an item information page
+// Type, viewer callback.
 RecipeViewerEvents.addInformation('item', event => {
 	// Attach a note to the diamond hoe
+	// Entry, information lines.
 	event.add('minecraft:diamond_hoe', [Text.of('Garden notes')])
 })
 // Add fluid information
+// Type, viewer callback.
 RecipeViewerEvents.addInformation('fluid', event => {
 	// Attach a note to water
+	// Entry, information lines.
 	event.add('minecraft:water', [Text.of('Spring water')])
 })
 ```

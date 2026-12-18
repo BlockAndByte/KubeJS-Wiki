@@ -8,10 +8,10 @@ examples:
   - core.server.text-icons-components.example
 section: Server scripts
 related:
-  - core.server.text-color
   - core.server.text-icons-arithmetic
   - core.server.text-special
   - core.server.text-warn
+  - core.server.text-icons-actions
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

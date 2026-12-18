@@ -8,8 +8,8 @@ examples:
   - core.server.guide-access-wrapper.example
 section: Server scripts
 related:
-  - core.server.reg-painting-title
-  - core.server.reg-painting-size
+  - core.server.guide-access-damage
+  - core.server.guide-access-lookup
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

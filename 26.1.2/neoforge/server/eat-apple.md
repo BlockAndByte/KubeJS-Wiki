@@ -16,6 +16,7 @@ related:
 
 ```javascript
 // Handle ItemEvents.foodEaten with the callback below.
+// Filter, event handler.
 ItemEvents.foodEaten('minecraft:apple', event => {
 	// Entity using the values below.
 	event.entity.addTag('audit_apple_eaten')

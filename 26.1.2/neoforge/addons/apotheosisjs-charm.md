@@ -19,6 +19,7 @@ Prepare a Swiftness charm with Apotheosis installed.
 PlayerEvents.loggedIn(event => {
 	// Create the charm and enable its effect.
 	const swiftCharm = ApothAffix.createPotionCharm('minecraft:swiftness')
+	// Stack, enabled.
 	ApothAffix.setCharmEnabled(swiftCharm, true)
 	console.info('Swiftness enabled ' + ApothAffix.isCharmEnabled(swiftCharm))
 })

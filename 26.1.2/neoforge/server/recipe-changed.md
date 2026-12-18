@@ -8,10 +8,10 @@ examples:
   - core.server.recipe-changed.example
 section: Server scripts
 related:
-  - core.server.guide-matches-schema
   - core.server.recipe-original-glass
-  - core.server.recipe-optional-fields
   - core.server.recipe-function
+  - core.server.recipe-namespace
+  - core.server.recipe-summary
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

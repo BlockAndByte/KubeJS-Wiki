@@ -18,9 +18,11 @@ Use a text value for a numeric property passed to the generic state helper. This
 // Register a heat source with a block state condition.
 ServerEvents.recipes(event => {
 	// Match exactly three snow layers.
+	// Source, heat value.
 	event.recipes.exdeorum.crucible_heat_source(
 		ExDeorumKJS.block('minecraft:snow'),
 		5
+	// Property, value.
 	).state('layers', '3').id('kubejs:pa_exstate_text')
 })
 ```

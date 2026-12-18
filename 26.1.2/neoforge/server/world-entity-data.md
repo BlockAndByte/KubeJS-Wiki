@@ -17,7 +17,7 @@ related:
 Use a spare, empty barrel and right-click it with your main hand. Read the result in the server log.
 
 ```javascript
-// Handle the matching right-click interaction.
+// Match minecraft:barrel, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:barrel', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.
@@ -25,9 +25,11 @@ BlockEvents.rightClicked('minecraft:barrel', event => {
 	// Store the entity data result in tag.
 	const tag = block.entityData
 	// Store the string or result in before.
+	// Key, fallback.
 	const before = tag.getStringOr('CustomName', 'unnamed')
 	block.mergeEntityData({ CustomName: 'Pantry' })
 	// Store the string or result in changed.
+	// Key, fallback.
 	const changed = block.entityData.getStringOr('CustomName', 'unnamed')
 	block.entityData = tag
 	console.info(
@@ -36,6 +38,7 @@ BlockEvents.rightClicked('minecraft:barrel', event => {
 				' / ' +
 				changed +
 				' / ' +
+				// Key, fallback.
 				block.entityData.getStringOr('CustomName', 'unnamed'))
 	)
 })

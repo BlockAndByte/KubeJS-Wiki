@@ -27,14 +27,18 @@ ServerEvents.loaded(event => {
 		'data-types ' +
 			[
 				DataMap[
+					// Registry, entry ID.
 					'of(dev.latvian.mods.kubejs.plugin.builtin.wrapper.RegistryWrapper,net.minecraft.resources.Identifier)'
 				](items, key)
 					.type()
 					.id(),
+				// Registry ID, data map ID.
 				DataMap.of('minecraft:item', key).type().id(),
 				DataMap[
+					// Registry, entry ID.
 					'typeOf(dev.latvian.mods.kubejs.plugin.builtin.wrapper.RegistryWrapper,net.minecraft.resources.Identifier)'
 				](items, key).id(),
+				// Registry, ID.
 				DataMap.typeOf('minecraft:item', key).id()
 			].join(' / ')
 	)

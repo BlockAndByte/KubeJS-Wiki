@@ -25,6 +25,7 @@ ServerEvents.loaded(event => {
 	const Builder = Java.loadClass('java.lang.StringBuilder')
 	// Create the builder object used below.
 	const builder = new Builder()
+	// Destination, text.
 	NBTTools.quoteAndEscape(builder, 'minecraft:diamond_hoe')
 	console.info('Quote strings for text NBT = ' + builder.toString())
 })

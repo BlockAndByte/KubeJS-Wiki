@@ -20,6 +20,7 @@ Restart Minecraft after saving the script.
 // Modify the registered content configured below.
 BlockEvents.modification(event => {
 	// Modify the matching content using the callback below.
+	// Select minecraft:pink_glazed_terracotta and apply the changes in the callback.
 	event.modify('minecraft:pink_glazed_terracotta', block => {
 		block.jumpFactor = 1.5
 	})

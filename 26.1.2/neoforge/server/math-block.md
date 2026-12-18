@@ -17,7 +17,7 @@ related:
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the block result in pos.
+	// Position, yaw, pitch.
 	const pos = KMath.block(1.9, -2.1, 3.5)
 	console.info('math-block ' + (pos.x + ' ' + pos.y + ' ' + pos.z))
 })

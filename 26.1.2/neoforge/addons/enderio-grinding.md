@@ -18,6 +18,7 @@ Use the grinding ball event to attach SAG mill settings to an item.
 // Change grinding ball data when the server builds its data maps.
 EnderIOEvents.grindingBalls(event => {
 	// Set the output, bonus and power multipliers, followed by durability.
+	// Item, output multiplier, bonus multiplier, power multiplier, durability.
 	event.add('minecraft:stick', 1.5, 2, 0.5, 4321)
 })
 ```

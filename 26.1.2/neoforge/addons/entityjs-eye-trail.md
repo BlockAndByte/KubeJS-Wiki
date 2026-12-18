@@ -16,10 +16,13 @@ Restart Minecraft with this startup script, then run `/summon kubejs:quiet_eye ~
 
 ```javascript
 // Register a custom eye that uses the vanilla item texture.
+// Target the entity_type registry and use the callback to register entries.
 StartupEvents.registry('entity_type', event => {
 	// Set its appearance separately from the item it represents.
+	// Give the entry its ID first, then select the builder type.
 	event.create('kubejs:quiet_eye', 'minecraft:eye_of_ender')
 		.noItem()
+		// Scale, Y scale, Z scale.
 		.renderScale(0.18, 0.18, 0.18)
 		.textureLocation(eye => 'minecraft:textures/item/ender_eye.png')
 		.getItem(eye => Item.of('minecraft:ender_eye'))

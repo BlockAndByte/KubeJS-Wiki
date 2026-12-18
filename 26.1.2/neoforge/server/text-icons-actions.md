@@ -10,8 +10,8 @@ section: Server scripts
 related:
   - core.server.text-hover
   - core.server.text-click-run
-  - core.server.text-color
   - core.server.text-icons-arithmetic
+  - core.server.text-icons-components
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

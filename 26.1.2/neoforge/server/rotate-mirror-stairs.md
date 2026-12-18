@@ -19,6 +19,7 @@ Right-click oak stairs with your main hand and check the server log.
 
 ```javascript
 // Run the check when a player uses oak stairs.
+// Match minecraft:oak_stairs, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:oak_stairs', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Load the vanilla rotation and mirror options.

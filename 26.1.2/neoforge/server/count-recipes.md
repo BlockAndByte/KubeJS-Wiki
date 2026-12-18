@@ -27,3 +27,7 @@ ServerEvents.recipes(event => {
 ## What it does
 
 Writes the number of recipes matching the vanilla glass recipe ID to the server log. An unmatched filter has a count of `0`.
+
+## KubeJS 26.1.2-8.0.9
+
+The recipe handler runs at low priority. It saw a normal-priority NeoForge listener’s added and changed recipes both at startup and after reload. The script could remove the added recipe and replace the changed one.

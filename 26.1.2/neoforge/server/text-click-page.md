@@ -10,8 +10,8 @@ section: Server scripts
 related:
   - core.server.text-structure
   - core.server.text-join
-  - core.server.text-color-map
-  - core.server.text-format-get-rgb
+  - core.server.text-click-copy
+  - core.server.text-click-file
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

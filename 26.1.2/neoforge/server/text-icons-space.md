@@ -8,10 +8,10 @@ examples:
   - core.server.text-icons-space.example
 section: Server scripts
 related:
-  - core.server.text-rgba
   - core.server.text-tag
   - core.server.text-structure
   - core.server.text-join
+  - core.server.text-icons-status
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

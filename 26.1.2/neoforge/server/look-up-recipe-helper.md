@@ -27,6 +27,7 @@ ServerEvents.recipes(event => {
 	event.remove({ id })
 	// Store the recipe function result in smelt.
 	const smelt = event.getRecipeFunction('minecraft:smelting')
+	// Output, input.
 	smelt('minecraft:stone', 'minecraft:cobblestone').xp(0.1).cookingTime(200).id(id)
 })
 ```

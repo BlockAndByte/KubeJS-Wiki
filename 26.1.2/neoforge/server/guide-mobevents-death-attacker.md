@@ -20,6 +20,7 @@ Save this script before starting the world. Read the server log when a cow dies.
 
 ```javascript
 // Handle EntityEvents.death with the callback below.
+// Filter, event handler.
 EntityEvents.death('minecraft:cow', event => {
 	console.info(
 		'Check the damage source entities on death (death attacker) = ' +
@@ -28,6 +29,7 @@ EntityEvents.death('minecraft:cow', event => {
 })
 
 // Handle EntityEvents.death with the callback below.
+// Filter, event handler.
 EntityEvents.death('minecraft:cow', event => {
 	console.info(
 		'Check the damage source entities on death (death direct) = ' +

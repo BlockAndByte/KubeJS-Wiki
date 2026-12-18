@@ -17,11 +17,12 @@ related:
 Right-click an orange wool with your main hand. Read the result in the server log.
 
 ```javascript
-// Handle the matching right-click interaction.
+// Match minecraft:orange_wool, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:orange_wool', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
 	const player = event.player
+	// Title, message.
 	player.notify(Text.of('Garden'), Text.of('Ready'))
 	console.info('player-toast ' + player.username)
 })

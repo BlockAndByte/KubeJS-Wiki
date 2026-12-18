@@ -30,11 +30,14 @@ ServerEvents.recipes(event => {
 	// Store the key result in ingredient.
 	const ingredient = source.getKey('ingredient')
 	// Create the schema object used below.
+	// Key, ingredient key.
 	const schema = new Schema(result, ingredient)
 	// Load the RecipeConstructor Java class.
 	const Constructor = Java.loadClass('dev.latvian.mods.kubejs.recipe.schema.RecipeConstructor')
 	// Create the ctor object used below.
+	// Key, ingredient key.
 	const ctor = new Constructor(result, ingredient)
+	// Key, value.
 	ctor.overrideValue(source.getKey('experience'), 0.25)
 	console.info('recipe-shape-override ' + ctor.overrides.size())
 })

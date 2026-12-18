@@ -20,6 +20,7 @@ Right-click packed mud with your main hand and check the server log.
 
 ```javascript
 // Run the example when a player right-clicks packed mud.
+// Match minecraft:packed_mud, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:packed_mud', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Select the NBT format.
@@ -27,8 +28,10 @@ BlockEvents.rightClicked('minecraft:packed_mud', event => {
 	// Include the server registries when decoding.
 	const registryOps = event.server.registryAccess().createSerializationContext(ops)
 	// Encode a value and read it back through its codec.
+	// Operations, value.
 	const roundtrip = value => value.codec.parse(registryOps,value.toNBT()).orThrow
 	// Create named water.
+	// Fluid ID, amount in mB, components.
 	const source = Fluid.of('minecraft:water',500,{'minecraft:custom_name':'Spring Water'})
 	// Restore the saved water.
 	const copy = roundtrip(source)

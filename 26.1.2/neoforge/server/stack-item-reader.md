@@ -24,6 +24,7 @@ ServerEvents.loaded(event => {
 	// Load the StringReader Java class.
 	const Reader = Java.loadClass('com.mojang.brigadier.StringReader')
 	console.info(
+		// Operations, reader.
 		'stack-item-reader ' + Item.read(ops, new Reader('minecraft:diamond_hoe')).orThrow.id
 	)
 })

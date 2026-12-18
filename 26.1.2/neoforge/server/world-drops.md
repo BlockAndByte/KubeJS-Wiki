@@ -18,7 +18,7 @@ related:
 Right-click an oak log with your main hand. Read the result in the server log.
 
 ```javascript
-// Handle the matching right-click interaction.
+// Match minecraft:oak_log, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:oak_log', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.
@@ -27,6 +27,7 @@ BlockEvents.rightClicked('minecraft:oak_log', event => {
 		'world-drops ' +
 			(block.drops.get(0).id +
 				' / ' +
+				// Entity, held item.
 				block.getDrops(event.player, Item.of('minecraft:iron_axe')).get(0).id +
 				' / ' +
 				Item.of('minecraft:iron_axe').getHarvestSpeed(block))

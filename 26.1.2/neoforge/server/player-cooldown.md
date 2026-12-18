@@ -17,7 +17,7 @@ related:
 Right-click an ice with your main hand. Read the result in the server log.
 
 ```javascript
-// Handle the matching right-click interaction.
+// Match minecraft:ice, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:ice', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
@@ -26,6 +26,7 @@ BlockEvents.rightClicked('minecraft:ice', event => {
 	const stack = Item.of('minecraft:diamond_hoe')
 	// Store the is on cooldown result in before.
 	const before = player.cooldowns.isOnCooldown(stack)
+	// Item, cooldown in ticks.
 	player.addItemCooldown('minecraft:diamond_hoe', 40)
 	console.info(
 		'player-cooldown ' + [before, player.cooldowns.isOnCooldown(stack)].join(' / ')

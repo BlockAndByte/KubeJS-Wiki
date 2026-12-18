@@ -19,9 +19,10 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {
 	// Register kubejs:block_crop_beetroot with the settings below.
+	// age: stage, shape callback. event.create: ID, builder type.
 	event.create('kubejs:block_crop_beetroot', 'crop').age(3, shapes => shapes.beetroot())
 })
 ```

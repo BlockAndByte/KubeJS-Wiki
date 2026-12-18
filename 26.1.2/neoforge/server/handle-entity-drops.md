@@ -18,6 +18,7 @@ related:
 
 ```javascript
 // Handle EntityEvents.drops with the callback below.
+// Entity type, drop handler.
 EntityEvents.drops('minecraft:cow', event => {
 	// Entity using the values below.
 	event.entity.addTag('kubejs_cow_drops')

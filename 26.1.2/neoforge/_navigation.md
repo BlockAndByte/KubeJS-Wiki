@@ -57,7 +57,10 @@
 ### Find recipes and helpers
 
 - [Check whether a recipe exists](server/contains-recipe.md)
+- [Count a filtered recipe stream](server/recipe-stream.md)
 - [Count matching recipes](server/count-recipes.md)
+- [Find crafting ingredients by tag](server/find-crafting-input-tag.md)
+- [Find items in a crafting input](server/search-crafting-input.md)
 - [Find matching recipe IDs](server/find-recipe-ids.md)
 - [Find matching recipe objects](server/find-recipes.md)
 - [Look up a recipe helper](server/look-up-recipe-helper.md)
@@ -147,35 +150,23 @@
 - [Check a recipe namespace](server/recipe-namespace.md)
 - [Check for an empty recipe group](server/guide-matches-group.md)
 - [Check special recipe flags by serializer](server/inspect-special-flags.md)
-- [Check that a recipe schema has keys](server/guide-matches-schema.md)
 - [Check the original smelting result](server/recipe-original-glass.md)
 - [Check whether a recipe changed](server/recipe-changed.md)
-- [Check which fields are optional](server/recipe-optional-fields.md)
 - [Compare recipe type functions](server/recipe-function.md)
-- [Count a filtered recipe stream](server/recipe-stream.md)
 - [Count recipe input fields](server/guide-matches-inputs.md)
 - [Count recipe output fields](server/guide-matches-outputs.md)
 - [Describe a recipe conversion](server/recipe-summary.md)
-- [Find crafting ingredients by tag](server/find-crafting-input-tag.md)
-- [Find items in a crafting input](server/search-crafting-input.md)
-- [Find the primary cooking time function](server/recipe-primary.md)
 - [Get the recipe from its match context](server/guide-matches-record.md)
 - [Get the recipe path](server/recipe-path.md)
 - [Inspect input component values](server/recipe-inputs.md)
 - [Inspect output component values](server/recipe-outputs.md)
-- [List aliases for cooking time](server/recipe-names.md)
-- [List cooking time functions](server/recipe-functions.md)
 - [List recipe output fields](server/recipe-output-names.md)
-- [List recipe schema fields](server/recipe-keys.md)
-- [List the two-argument constructor fields](server/recipe-constructor-fields.md)
 - [Look up the recipe serializer](server/recipe-serializer.md)
 - [Read a recipe match context’s registry operations](server/guide-matches-ops.md)
 - [Read a recipe value with a schema key](server/guide-matches-key.md)
 - [Read a recipe’s cooking time in ticks](server/guide-matches-time.md)
 - [Read a recipe’s type ID](server/guide-matches-type.md)
 - [Read an existing recipe ID](server/recipe-ensure-id.md)
-- [Read field roles](server/recipe-roles.md)
-- [Read input field positions](server/recipe-input-index.md)
 - [Read original ingredients](server/recipe-original-ingredients.md)
 - [Read the original cooking time](server/recipe-original.md)
 - [Read the original recipe JSON](server/recipe-original-json.md)
@@ -198,8 +189,10 @@
 - [Check generated constructors](server/recipe-schema-generated.md)
 - [Check schema functions](server/recipe-shape-functions.md)
 - [Check schema visibility](server/recipe-schema-visibility.md)
+- [Check that a recipe schema has keys](server/guide-matches-schema.md)
 - [Check whether a field is always written](server/recipe-shape-key-write.md)
 - [Check whether a field is excluded](server/recipe-shape-key-excluded.md)
+- [Check which fields are optional](server/recipe-optional-fields.md)
 - [Choose an ID field](server/recipe-shape-unique-id.md)
 - [Choose several ID fields](server/recipe-shape-unique-ids.md)
 - [Count included recipe keys](server/recipe-shape-included.md)
@@ -209,10 +202,17 @@
 - [Count recipe post-processors](server/recipe-schema-processors.md)
 - [Count required arguments](server/recipe-schema-required.md)
 - [Find an ingredient schema key](server/recipe-schema-key.md)
+- [Find the primary cooking time function](server/recipe-primary.md)
+- [List aliases for cooking time](server/recipe-names.md)
+- [List cooking time functions](server/recipe-functions.md)
 - [List fields used for unique recipe IDs](server/recipe-shape-unique.md)
+- [List recipe schema fields](server/recipe-keys.md)
+- [List the two-argument constructor fields](server/recipe-constructor-fields.md)
 - [Override a constructor value](server/recipe-shape-override.md)
 - [Override a local schema type](server/recipe-shape-type.md)
 - [Read a recipe key role](server/recipe-shape-key-role.md)
+- [Read field roles](server/recipe-roles.md)
+- [Read input field positions](server/recipe-input-index.md)
 - [Register a recipe schema](server/register-a-recipe-schema.md)
 
 ### Recipe viewer
@@ -221,6 +221,7 @@
 - [Add information to JEI entries](client/jei-information.md)
 - [Add recipe viewer information](server/viewer-information.md)
 - [Change fluid entries in JEI](client/jei-fluids.md)
+- [Check built-in recipe viewer support](planned/built-in-mod-support.md)
 - [Define recipe viewer subtypes](server/viewer-subtypes.md)
 - [Distinguish item stacks in JEI](client/jei-item-subtypes.md)
 - [Group recipe viewer entries](server/group-viewer-entries.md)
@@ -237,28 +238,28 @@
 - [Describe smithing ingredients](startup/template-ingredients.md)
 - [Describe what a smithing template applies to](startup/template-applies-to.md)
 - [Set armor icons for a smithing template](startup/template-armor-icons.md)
-- [Set axe icon for a smithing template](startup/template-axe-icon.md)
-- [Set boots icon for a smithing template](startup/template-boots-icon.md)
-- [Set chestplate icon for a smithing template](startup/template-chestplate-icon.md)
+- [Set axe icon](startup/template-axe-icon.md)
+- [Set boots icon](startup/template-boots-icon.md)
+- [Set chestplate icon](startup/template-chestplate-icon.md)
 - [Set crystal icons for a smithing template](startup/template-crystal-icons.md)
-- [Set custom addition icon for a smithing template](startup/template-add-ingredients-slot-icon.md)
-- [Set custom base icon for a smithing template](startup/template-add-applies-to-slot-icon.md)
-- [Set diamond icon for a smithing template](startup/template-diamond-icon.md)
-- [Set dust icon for a smithing template](startup/template-dust-icon.md)
-- [Set emerald icon for a smithing template](startup/template-emerald-icon.md)
+- [Set custom addition icon](startup/template-add-ingredients-slot-icon.md)
+- [Set custom base icon](startup/template-add-applies-to-slot-icon.md)
+- [Set diamond icon](startup/template-diamond-icon.md)
+- [Set dust icon](startup/template-dust-icon.md)
+- [Set emerald icon](startup/template-emerald-icon.md)
 - [Set equipment icons for a smithing template](startup/template-equipment-icons.md)
-- [Set helmet icon for a smithing template](startup/template-helmet-icon.md)
-- [Set hoe icon for a smithing template](startup/template-hoe-icon.md)
+- [Set helmet icon](startup/template-helmet-icon.md)
+- [Set hoe icon](startup/template-hoe-icon.md)
 - [Set ingot and crystal icons for a smithing template](startup/template-ingot-and-crystal-icons.md)
-- [Set ingot icon for a smithing template](startup/template-ingot-icon.md)
-- [Set lapis icon for a smithing template](startup/template-lapis-icon.md)
-- [Set leggings icon for a smithing template](startup/template-leggings-icon.md)
-- [Set pickaxe icon for a smithing template](startup/template-pickaxe-icon.md)
-- [Set quartz icon for a smithing template](startup/template-quartz-icon.md)
-- [Set shard icon for a smithing template](startup/template-shard-icon.md)
-- [Set shovel icon for a smithing template](startup/template-shovel-icon.md)
+- [Set ingot icon](startup/template-ingot-icon.md)
+- [Set lapis icon](startup/template-lapis-icon.md)
+- [Set leggings icon](startup/template-leggings-icon.md)
+- [Set pickaxe icon](startup/template-pickaxe-icon.md)
+- [Set quartz icon](startup/template-quartz-icon.md)
+- [Set shard icon](startup/template-shard-icon.md)
+- [Set shovel icon](startup/template-shovel-icon.md)
 - [Set smithing template icons and hints](startup/smithing-slot-icons.md)
-- [Set sword icon for a smithing template](startup/template-sword-icon.md)
+- [Set sword icon](startup/template-sword-icon.md)
 - [Set the smithing addition slot description](startup/template-ingredients-slot-description.md)
 - [Set the smithing base slot description](startup/template-applies-to-slot-description.md)
 - [Set tool icons for a smithing template](startup/template-tool-icons.md)
@@ -279,6 +280,14 @@
 - [Repair items by crafting](server/recipe-repair-item.md)
 
 ## Create and modify items
+
+### Armor materials
+
+- [Choose a boots material](startup/tool-boots.md)
+- [Choose a chestplate material](startup/tool-chestplate.md)
+- [Choose a helmet material](startup/tool-helmet.md)
+- [Choose a leggings material](startup/tool-leggings.md)
+- [Choose an animal armor material](startup/tool-animal.md)
 
 ### Creative tabs
 
@@ -312,13 +321,19 @@
 - [Resolve a component type](server/data-component-type.md)
 - [Serialize a component map](server/data-component-map-text.md)
 - [Serialize a component patch](server/data-component-patch-text.md)
+- [Set a component by ID](server/stack-set-component.md)
 - [Set a filled map’s color component](server/guide-parts-map.md)
 - [Set a player head’s note block sound](server/guide-parts-sound.md)
 - [Set a repair cost component](server/guide-parts-cost.md)
 - [Set a stack limit at creation](server/guide-parts-stack.md)
 - [Set an item name at creation](server/guide-parts-name.md)
+- [Set count and components together](server/stack-components.md)
 - [Set nutrition on a stack](server/guide-parts-food.md)
+- [Store boolean model data](server/stack-model-boolean.md)
+- [Store color model data](server/stack-model-color.md)
 - [Store entity data in a bucket](server/guide-parts-bucket.md)
+- [Store float model data](server/stack-model-float.md)
+- [Store string model data](server/stack-model-string.md)
 - [Use an empty component map](server/data-component-empty-map.md)
 - [Use an empty component patch](server/data-component-empty-patch.md)
 - [Wrap a damage component](server/data-component-wrap.md)
@@ -355,6 +370,8 @@
 
 ### Food builders
 
+- [Add a food effect](startup/item-effect.md)
+- [Build food properties](startup/item-meal.md)
 - [Check whether an apple has a container](server/food-traits-empty.md)
 - [Count chorus fruit status effect groups](server/food-traits-chorus.md)
 - [Count configured food effect groups](server/food-traits-speed.md)
@@ -362,6 +379,7 @@
 - [Count effects inside a golden apple group](server/food-traits-count.md)
 - [Count golden apple effect groups](server/food-traits-gold.md)
 - [Identify the effect left after removal](server/food-traits-remaining.md)
+- [Make a fast snack](startup/item-quick.md)
 - [Override a fast eating time](server/food-traits-reset.md)
 - [Read a configured eating time](server/food-read-seconds.md)
 - [Read a food effect’s amplifier](server/food-traits-amplifier.md)
@@ -375,6 +393,10 @@
 - [Read the eating time for dried kelp](server/food-traits-kelp.md)
 - [Read the fast eating time](server/food-read-fast.md)
 - [Read the poisonous potato effect chance](server/food-traits-potato.md)
+- [Remove a food effect](startup/item-remove-effect.md)
+- [Require hunger to eat](startup/item-edible.md)
+- [Set eating time](startup/item-eat-time.md)
+- [Set food values](startup/item-food.md)
 
 ### Fuel and composting
 
@@ -382,6 +404,7 @@
 - [Remove a furnace fuel](server/remove-a-furnace-fuel.md)
 - [Set a compostable item](server/set-a-compostable-item.md)
 - [Set a furnace fuel](server/set-a-furnace-fuel.md)
+- [Set an item burn time](startup/item-fuel.md)
 
 ### Item events
 
@@ -447,12 +470,10 @@
 
 ### Item registration
 
-- [Add a food effect](startup/item-effect.md)
 - [Add an item](startup/add-item.md)
 - [Add an item tooltip](startup/item-tooltip.md)
 - [Add cactus damage immunity](startup/item-immune.md)
 - [Allow walking on powder snow](startup/item-snow.md)
-- [Build food properties](startup/item-meal.md)
 - [Calculate dropped item lifespan](startup/item-dynamic-life.md)
 - [Check an item ability](startup/item-action.md)
 - [Check gaze protection](startup/item-gaze-check.md)
@@ -467,21 +488,15 @@
 - [Give an item a glint](startup/item-glow.md)
 - [Give an item durability](startup/item-durability.md)
 - [Limit damage to cactus damage](startup/item-only.md)
-- [Make a fast snack](startup/item-quick.md)
 - [Make an item unstackable](startup/item-single.md)
 - [Register a fire-resistant item](startup/item-fire.md)
 - [Reject cactus damage](startup/item-damage.md)
-- [Remove a food effect](startup/item-remove-effect.md)
 - [Remove fire resistance](startup/item-fire-option.md)
-- [Require hunger to eat](startup/item-edible.md)
 - [Return a bucket after crafting](startup/item-crafting.md)
 - [Set a stack limit](startup/item-stack.md)
-- [Set an item burn time](startup/item-fuel.md)
 - [Set an item component](startup/item-component.md)
 - [Set dropped item lifespan](startup/item-lifespan.md)
 - [Set durability bar width](startup/item-width.md)
-- [Set eating time](startup/item-eat-time.md)
-- [Set food values](startup/item-food.md)
 - [Set gaze protection](startup/item-gaze.md)
 - [Set piglin neutrality](startup/item-piglin.md)
 - [Set shears durability](startup/tool-shears.md)
@@ -503,8 +518,6 @@
 - [Copy a stack with a new count](server/stack-count.md)
 - [Copy enchantments](server/stack-copy.md)
 - [Count item types](server/stack-types.md)
-- [Create a head from a skin hash](server/stack-head-hash.md)
-- [Create a named player head](server/stack-head.md)
 - [Create a sized ingredient](server/stack-sized.md)
 - [Create a stack of two items](server/stack-amount.md)
 - [Dye a leather chestplate](server/stack-dye.md)
@@ -524,14 +537,10 @@
 - [Read an item ID](server/stack-identity.md)
 - [Rebuild a diamond hoe with a stack codec](server/round-trip-stack-codec.md)
 - [Resolve a NeoForge item ability](server/stack-ability.md)
-- [Set a Base64 head profile](server/stack-head-base64.md)
 - [Set a chest loot seed](server/stack-loot-seed.md)
 - [Set a chest loot table](server/stack-loot-table.md)
-- [Set a component by ID](server/stack-set-component.md)
 - [Set a custom name](server/stack-custom-name.md)
-- [Set a player head texture URL](server/stack-head-url.md)
 - [Set a shield base color](server/stack-base-color.md)
-- [Set count and components together](server/stack-components.md)
 - [Set entity data on a spawn egg](server/stack-entity-data.md)
 - [Set firework flight duration](server/stack-rocket.md)
 - [Set item damage](server/stack-damage.md)
@@ -540,11 +549,14 @@
 - [Store a container lock](server/stack-lock.md)
 - [Store a swiftness potion](server/stack-potion.md)
 - [Store block state properties](server/stack-state.md)
-- [Store boolean model data](server/stack-model-boolean.md)
-- [Store color model data](server/stack-model-color.md)
 - [Store custom data](server/stack-custom-data.md)
-- [Store float model data](server/stack-model-float.md)
-- [Store string model data](server/stack-model-string.md)
+
+### Player heads
+
+- [Create a head from a skin hash](server/stack-head-hash.md)
+- [Create a named player head](server/stack-head.md)
+- [Set a Base64 head profile](server/stack-head-base64.md)
+- [Set a player head texture URL](server/stack-head-url.md)
 
 ### Tool materials
 
@@ -558,11 +570,6 @@
 - [Change a copied iron tier enchantability](server/util-tier-set-enchantability.md)
 - [Change a copied iron tier repair](server/util-tier-set-repair.md)
 - [Change a copied iron tier speed](server/util-tier-set-speed.md)
-- [Choose a boots material](startup/tool-boots.md)
-- [Choose a chestplate material](startup/tool-chestplate.md)
-- [Choose a helmet material](startup/tool-helmet.md)
-- [Choose a leggings material](startup/tool-leggings.md)
-- [Choose an animal armor material](startup/tool-animal.md)
 - [Compare tool material damage bonuses](server/compare-damage-bonuses.md)
 - [Read iron material drops](server/util-material-drops.md)
 - [Read iron material durability](server/util-material-durability.md)
@@ -585,6 +592,7 @@
 
 ### Block entities
 
+- [Find a block by its entity](server/level-barrel.md)
 - [Inspect a barrel block entity](server/world-barrel.md)
 - [Read back barrel data](server/world-entity-data.md)
 - [Register a ticking block entity](startup/register-block-entity.md)
@@ -622,6 +630,7 @@
 - [Fill a nearly full battery](startup/block-hook-energy-limit.md)
 - [Insert into attached storage](startup/block-hook-storage-insert.md)
 - [Preview energy consumption](startup/block-hook-energy-check.md)
+- [Read a barrel inventory](server/world-slots.md)
 - [Read a block battery](startup/block-hook-energy-read.md)
 - [Read a fluid tank](startup/block-hook-tank-read.md)
 - [Read an attached slot limit](startup/block-hook-storage-limit.md)
@@ -733,12 +742,9 @@
 - [Register an unbreakable block](startup/block-unbreakable.md)
 - [Remove a block collision shape](startup/block-collision.md)
 - [Require a correct tool for drops](startup/block-tool.md)
-- [Set a button press duration](startup/block-button-time.md)
 - [Set a jump factor](startup/block-jump.md)
 - [Set a map color](startup/block-map.md)
 - [Set a movement speed factor](startup/block-speed.md)
-- [Set a pressure plate interval](startup/block-plate-time.md)
-- [Set a sound type by name](startup/block-sound.md)
 - [Set blast resistance](startup/block-resistance.md)
 - [Set block friction](startup/block-friction.md)
 - [Set block hardness](startup/block-hardness.md)
@@ -747,13 +753,15 @@
 - [Tag only the block](startup/block-tagblock.md)
 - [Tag only the block item](startup/block-tagitem.md)
 - [Turn off the correct tool requirement](startup/block-tool-option.md)
+
+### Block sounds
+
+- [Set a sound type by name](startup/block-sound.md)
 - [Use crop block sounds](startup/block-crop-sound.md)
 - [Use glass block sounds](startup/block-glass-sound.md)
 - [Use grass block sounds](startup/block-grass-sound.md)
 - [Use gravel block sounds](startup/block-gravel-sound.md)
 - [Use no block sounds](startup/block-no-sound.md)
-- [Use oak behavior for a button](startup/block-wood-button.md)
-- [Use oak behavior for a pressure plate](startup/block-wood-pressure-plate.md)
 - [Use sand block sounds](startup/block-sand-sound.md)
 - [Use stone block sounds](startup/block-stone-sound.md)
 - [Use wood block sounds](startup/block-wood-sound.md)
@@ -789,6 +797,10 @@
 - [Register a wall](startup/block-type-wall.md)
 - [Register carpet](startup/block-type-carpet.md)
 - [Register stairs](startup/block-type-stairs.md)
+- [Set a button press duration](startup/block-button-time.md)
+- [Set a pressure plate interval](startup/block-plate-time.md)
+- [Use oak behavior for a button](startup/block-wood-button.md)
+- [Use oak behavior for a pressure plate](startup/block-wood-pressure-plate.md)
 
 ### Crops
 
@@ -869,6 +881,7 @@
 
 - [Find neighboring blocks](server/world-neighbors.md)
 - [Inspect possible log drops](server/world-drops.md)
+- [Locate the clicked block](server/player-level.md)
 - [Read a block dimension and biome](server/world-dimension.md)
 - [Read light and sky access](server/world-light.md)
 - [Replace a gold block with an oak log](server/world-replace.md)
@@ -972,7 +985,6 @@
 - [Mark the inventory changed](server/player-update.md)
 - [Preview a slot insertion](server/inventory-local-simulate-insert.md)
 - [Preview an extraction](server/inventory-local-simulate-extract.md)
-- [Read a barrel inventory](server/world-slots.md)
 - [Read and restore the cursor stack](server/player-cursor.md)
 - [Read player inventory sizes](server/player-inventory.md)
 - [Read the container contents](server/inventory-local-contents.md)
@@ -992,8 +1004,10 @@
 - [Check the default notification icon](server/text-notice-icon.md)
 - [Read optional notification colors](server/text-notice-colors.md)
 - [Read the default notification duration](server/text-notice-duration.md)
+- [Send a chat message](server/player-tell.md)
 - [Send a notification object](server/player-toast-data.md)
 - [Send a player notification](server/player-toast.md)
+- [Send a status message](server/player-message.md)
 
 ### Player events
 
@@ -1025,14 +1039,11 @@
 - [Check the local-player flag](server/player-self.md)
 - [Check the player spawn helper](server/player-spawn-check.md)
 - [Find a player by name in the current dimension](server/lookup-normalized-name.md)
-- [Locate the clicked block](server/player-level.md)
 - [Look for nearby players](server/world-players.md)
 - [Read a player profile](server/player-profile.md)
 - [Read player movement speed](server/player-speed-read.md)
 - [Read player stages](server/player-stage.md)
 - [Search for a chicken in the player’s line of sight](server/player-menu-ray.md)
-- [Send a chat message](server/player-tell.md)
-- [Send a status message](server/player-message.md)
 - [Set a respawn location](server/player-spawn.md)
 - [Temporarily switch a Survival player to Creative](server/player-mode.md)
 - [Trace a player’s view](server/player-ray.md)
@@ -1088,6 +1099,7 @@
 
 - [Clear the pickup delay](server/entity-drop-instant.md)
 - [Disable item pickup](server/entity-drop-never.md)
+- [Drop a diamond hoe relative to a player](server/level-drop-at.md)
 - [Prevent item despawning](server/entity-drop-keep.md)
 - [Read the time until despawn](server/entity-drop-countdown.md)
 - [Set an item entity lifespan](server/entity-drop-life.md)
@@ -1145,8 +1157,6 @@
 - [Clear an entity fire timer](server/entity-alias-clear-fire.md)
 - [Compare a mob's name and type](server/read-custom-mob-name.md)
 - [Compare entity teams](server/entity-alias-same-team.md)
-- [Create a chicken at a block](server/world-create.md)
-- [Create entities from the level](server/entity-create.md)
 - [Find an entity after changing dimensions](planned/cross-dimension-transfer.md)
 - [Identify a living entity](server/entity-types.md)
 - [Inspect an entity team](server/entity-team.md)
@@ -1159,7 +1169,6 @@
 - [Read an entity script type](server/entity-script-type.md)
 - [Read an entity UUID](server/entity-alias-uuid.md)
 - [Read entity NBT](server/entity-nbt.md)
-- [Read persistent entity data](server/entity-persistent.md)
 - [Read the causing entity](server/entity-alias-source-actual.md)
 - [Read the direct entity](server/entity-alias-source-direct.md)
 - [Read the entity type object](server/entity-alias-registry-type.md)
@@ -1187,10 +1196,18 @@
 - [Filter a list by entity type](server/guide-collections-group-type.md)
 - [Filter entities by distance](server/guide-collections-group-distant.md)
 - [Filter entities with a predicate](server/guide-collections-group-include.md)
+- [Find entities inside a box](server/level-nearby.md)
 - [Read the first entity in a list](server/guide-collections-group-first.md)
 - [Refresh an entity search after removal](server/entity-search-refresh.md)
 - [Select item entities from a list](server/guide-collections-group-drop.md)
 - [Select players from an entity list](server/guide-collections-group-players.md)
+
+### Entity spawning
+
+- [Create a chicken at a block](server/world-create.md)
+- [Create an entity with a spawn reason](server/level-create-reason.md)
+- [Create entities from the level](server/entity-create.md)
+- [Spawn a chicken at a chosen position](server/level-spawn.md)
 
 ### Level and server events
 
@@ -1199,7 +1216,6 @@
 - [Get registry access from a level event](server/guide-access-level-registries.md)
 - [Get the server from a level event](server/guide-access-level-server.md)
 - [Read the loaded level](server/guide-access-level-level.md)
-- [Receive client data](server/receive-player-data.md)
 - [Record an event after an explosion](server/after-explosion.md)
 - [Record an event before an explosion](server/before-explosion.md)
 - [Run a script on a level tick](server/on-level-tick.md)
@@ -1211,21 +1227,10 @@
 ### Level helpers
 
 - [Check which clock setTime changes](server/level-time-check.md)
-- [Choose an explosion particle and sound](server/explosion-particles.md)
-- [Create a visual lightning bolt](server/level-flash.md)
-- [Create an entity with a spawn reason](server/level-create-reason.md)
-- [Drop a diamond hoe relative to a player](server/level-drop-at.md)
-- [Find a block by its entity](server/level-barrel.md)
-- [Find entities inside a box](server/level-nearby.md)
-- [Launch a firework above a block](server/level-rocket.md)
 - [List players in the current level](server/level-players.md)
 - [Read game rules by ID](server/read-level-game-rules.md)
 - [Read level game time](server/level-game-counter.md)
 - [Read the level script side](server/level-runtime-side.md)
-- [Send happy villager particles](server/level-particles.md)
-- [Send particles with the limiter override](server/level-force-particles.md)
-- [Set the player associated with a visual bolt](server/level-flash-player.md)
-- [Spawn a chicken at a chosen position](server/level-spawn.md)
 
 ### Math and positions
 
@@ -1255,7 +1260,26 @@
 - [Set a secondary villager job site](startup/villager-profession-secondary.md)
 - [Set villager requested items](startup/villager-profession-request.md)
 
+### World effects
+
+- [Choose an explosion particle and sound](server/explosion-particles.md)
+- [Create a visual lightning bolt](server/level-flash.md)
+- [Launch a firework above a block](server/level-rocket.md)
+- [Send happy villager particles](server/level-particles.md)
+- [Send particles with the limiter override](server/level-force-particles.md)
+- [Set the player associated with a visual bolt](server/level-flash-player.md)
+
 ## Organize data and tags
+
+### Colors
+
+- [Build an RGBA color](server/text-color.md)
+- [Format an RGBA value](server/text-rgba.md)
+- [Read a color by name](server/text-color-map.md)
+- [Read a packed RGB value](server/text-format-get-rgb.md)
+- [Read a signed ARGB value](server/text-format-get-argb.md)
+- [Read Minecraft text colors](server/text-colors.md)
+- [Read the firework color value](server/text-format-firework.md)
 
 ### Data generation
 
@@ -1266,7 +1290,10 @@
 
 ### Data helpers
 
+- [Build a list and a map](server/util-list.md)
+- [Clear a counting map](server/util-reset.md)
 - [Convert JSON through Java objects and NBT](server/convert-json-java-nbt.md)
+- [Count items by name](server/util-count.md)
 
 ### Data maps
 
@@ -1319,26 +1346,43 @@
 - [Read JSON text](server/json-parse.md)
 - [Write and read a temporary JSON file](server/temporary-json-file.md)
 
+### Jukebox songs
+
+- [Check jukebox duration and comparator limits](server/validate-song-data.md)
+- [Choose a jukebox sound](server/reg-song-sound.md)
+- [Set a jukebox comparator signal](server/reg-song-signal.md)
+- [Set a jukebox song description](server/reg-song-description.md)
+- [Set a jukebox song length](server/reg-song-duration.md)
+
 ### NBT
 
 - [Build a compound tag](server/nbt-compound.md)
 - [Build a list tag](server/nbt-list.md)
-- [Check persistent data after a restart](planned/server-restart-data.md)
 - [Convert a tag to a value](server/nbt-convert.md)
 - [Create decimal tags](server/nbt-decimals.md)
 - [Create integer tags](server/nbt-integers.md)
 - [Quote strings for text NBT](server/guide-quotes-id.md)
 
+### Painting variants
+
+- [Check painting size limits](server/validate-painting-size.md)
+- [Reuse a vanilla painting asset](server/reg-painting-asset.md)
+- [Set a painting author](server/reg-painting-author.md)
+- [Set a painting title](server/reg-painting-title.md)
+- [Set painting dimensions](server/reg-painting-size.md)
+
+### Persistent data
+
+- [Check persistent data after a restart](planned/server-restart-data.md)
+- [Read persistent entity data](server/entity-persistent.md)
+
 ### Registries
 
 - [Access the registry condition context](server/guide-access-context.md)
 - [Check if a registry map is a copy](server/inspect-registry-copy.md)
-- [Check jukebox duration and comparator limits](server/validate-song-data.md)
 - [Check membership in an item tag](server/reg-tag.md)
-- [Check painting size limits](server/validate-painting-size.md)
 - [Check whether the block registry has entries](server/guide-access-blocks.md)
 - [Check whether the item registry has entries](server/guide-access-items.md)
-- [Choose a jukebox sound](server/reg-song-sound.md)
 - [Compare tag loading with tag membership](server/guide-access-planks.md)
 - [Compare two ways to find the block registry](server/guide-access-registry.md)
 - [Count available registries](server/guide-access-list.md)
@@ -1354,15 +1398,8 @@
 - [Read the generic damage source ID](server/guide-access-damage.md)
 - [Read the registry behind a tag](server/reg-holders.md)
 - [Resolve an item registry entry](server/reg-entry.md)
-- [Reuse a vanilla painting asset](server/reg-painting-asset.md)
 - [Sample entries from a tag](server/reg-sample.md)
 - [Select an item with a seed](server/reg-random.md)
-- [Set a jukebox comparator signal](server/reg-song-signal.md)
-- [Set a jukebox song description](server/reg-song-description.md)
-- [Set a jukebox song length](server/reg-song-duration.md)
-- [Set a painting author](server/reg-painting-author.md)
-- [Set a painting title](server/reg-painting-title.md)
-- [Set painting dimensions](server/reg-painting-size.md)
 - [Wrap the item registry by ID](server/guide-access-wrapper.md)
 
 ### Strings
@@ -1410,7 +1447,6 @@
 - [Add hover text](server/text-hover.md)
 - [Attach a command to text](server/text-click-run.md)
 - [Build action labels](server/text-icons-actions.md)
-- [Build an RGBA color](server/text-color.md)
 - [Build arithmetic labels](server/text-icons-arithmetic.md)
 - [Build component labels](server/text-icons-components.md)
 - [Build dynamic text components](server/text-special.md)
@@ -1421,18 +1457,12 @@
 - [Create a file click event](server/text-click-file.md)
 - [Create item lore](server/text-lore.md)
 - [Create plain text](server/text-literal.md)
-- [Format an RGBA value](server/text-rgba.md)
 - [Format text from a tag](server/text-tag.md)
 - [Insert a small space](server/text-icons-space.md)
 - [Inspect styled text and siblings](server/text-structure.md)
 - [Join text components](server/text-join.md)
 - [Link to a book page](server/text-click-page.md)
-- [Read a color by name](server/text-color-map.md)
-- [Read a packed RGB value](server/text-format-get-rgb.md)
-- [Read a signed ARGB value](server/text-format-get-argb.md)
-- [Read Minecraft text colors](server/text-colors.md)
 - [Read nested text components](server/iterate-text-components.md)
-- [Read the firework color value](server/text-format-firework.md)
 - [Resolve a translation with translatable](server/text-translatable.md)
 - [Resolve a translation with translate](server/text-translate.md)
 - [Select an icon from a boolean](server/text-icons-boolean.md)
@@ -1484,25 +1514,18 @@
 
 - [Listen to a NeoForge event](server/listen-to-a-neoforge-event.md)
 
+### Network messages
+
+- [Receive client data](server/receive-player-data.md)
+
 ### Platform
 
-- [Check built-in recipe viewer support](planned/built-in-mod-support.md)
 - [Check for data generation](server/util-data-generation.md)
 - [Check the active mod loader](server/util-loader.md)
 - [Check the development environment](server/util-development.md)
-- [Check the loaded mod map](server/util-mod-list.md)
 - [Check the physical client environment](server/util-client.md)
-- [Check whether a mod is loaded](server/util-mod-check.md)
-- [Look up mod information](server/util-mod-info.md)
-- [Read a mod identifier](server/util-mod-id.md)
-- [Read a mod name](server/util-mod-name.md)
-- [Read a mod version](server/util-mod-version.md)
 - [Read the current thread name](server/util-thread.md)
-- [Read the game version number](server/util-version-number.md)
-- [Read the game version string](server/util-version-string.md)
-- [Read the KubeJS build version](server/util-kube-version.md)
 - [Read the loader name](server/util-platform.md)
-- [Read the Minecraft version](server/util-game-version.md)
 - [Read the pack mode](server/util-pack-mode.md)
 
 ### Scheduling
@@ -1511,11 +1534,13 @@
 - [Cancel a pending task](server/server-task-cancel.md)
 - [Cancel a scheduled task by ID](server/server-task-cancel-id.md)
 - [Cancel a task during the same tick](server/scheduler-order.md)
+- [Read a background calculation](server/util-async.md)
 - [Repeat a task every two ticks](server/server-task-repeat-ticks.md)
 - [Repeat a task on a timer](server/server-task-repeat-time.md)
 - [Reschedule a task](server/server-task-again.md)
 - [Reschedule with a new delay](server/server-task-delay.md)
 - [Reset a private task queue](server/scheduler-reset.md)
+- [Run a background task](server/util-finish.md)
 - [Run code on a tick interval](server/run-code-on-a-tick-interval.md)
 - [Schedule a callback after a duration](server/server-task-time.md)
 - [Schedule a callback in ticks](server/server-task-ticks.md)
@@ -1555,14 +1580,9 @@
 
 ### Utilities
 
-- [Build a list and a map](server/util-list.md)
 - [Cache a calculated value](server/util-lazy.md)
-- [Clear a counting map](server/util-reset.md)
-- [Count items by name](server/util-count.md)
-- [Read a background calculation](server/util-async.md)
 - [Read a time-limited value](server/util-expire.md)
 - [Repeat a random sequence](server/util-random.md)
-- [Run a background task](server/util-finish.md)
 
 ## Customize the client
 
@@ -1621,16 +1641,32 @@
 - [Read the file logging flag](server/util-console-file.md)
 - [Read the logger name](server/util-console-logger.md)
 
+### Mod information
+
+- [Check the loaded mod map](server/util-mod-list.md)
+- [Look up mod information](server/util-mod-info.md)
+- [Read a mod identifier](server/util-mod-id.md)
+- [Read a mod name](server/util-mod-name.md)
+- [Read a mod version](server/util-mod-version.md)
+
 ### Verification tools
 
 - [Verification tools](verification/index.md)
 - [Check whether a mod is loaded](verification/check-whether-a-mod-is-loaded.md)
+- [Compare installed and missing mod IDs](server/util-mod-check.md)
 - [List registered items](verification/list-items.md)
 - [Read a tag](verification/check-tag.md)
 - [Read server script errors](verification/read-errors.md)
 - [Reload server resources](verification/reload-server.md)
 - [Run headless GameTests](verification/gametest.md)
 - [Use the KubeJS local web server](verification/local-web-server.md)
+
+### Version checks
+
+- [Read the game version number](server/util-version-number.md)
+- [Read the game version string](server/util-version-string.md)
+- [Read the KubeJS build version](server/util-kube-version.md)
+- [Read the Minecraft version](server/util-game-version.md)
 
 # Browse by folder
 

@@ -18,6 +18,7 @@ related:
 
 ```javascript
 // Handle EntityEvents.afterHurt with the callback below.
+// Filter, event handler.
 EntityEvents.afterHurt('minecraft:pig', event => {
 	// Entity using the values below.
 	event.entity.addTag('kubejs_pig_hurt')

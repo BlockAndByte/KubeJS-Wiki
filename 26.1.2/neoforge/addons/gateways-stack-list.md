@@ -21,6 +21,7 @@ function previewGateReward() {
 	const draft = Gateway.customBuilder('kubejs:reward_preview')
 
 	// Include a diamond hoe and two apples in one reward.
+	// Item, count.
 	const items = [Item.of('minecraft:diamond_hoe'), Item.of('minecraft:apple', 2)]
 
 	// Check whether the reward builder returns the original draft.
@@ -33,3 +34,5 @@ previewGateReward()
 ## What it does
 
 The server logs `Completion reward accepted true`. An item array works directly. A JSON string passed to this same call can trigger an item lookup error. The draft never opens a gateway or gives the player items.
+
+In a separate check, a reward wrapper returned the original reward object. This check did not open a gateway.

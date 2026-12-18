@@ -17,8 +17,10 @@ related:
 
 ```javascript
 // Handle ClientEvents.generateAssets with the callback below.
+// Phase, generation callback.
 ClientEvents.generateAssets('after_mods', event => {
 	// Particle using the values below.
+	// ID, impact handler.
 	event.particle('example:stars', particle =>
 		particle.texture('minecraft:flame').textures(['minecraft:heart']))
 })

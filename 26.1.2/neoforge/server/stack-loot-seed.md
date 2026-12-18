@@ -9,9 +9,9 @@ examples:
 section: Server scripts
 related:
   - core.server.stack-ability
-  - core.server.stack-head-base64
   - core.server.stack-loot-table
-  - core.server.stack-set-component
+  - core.server.round-trip-stack-codec
+  - core.server.stack-custom-name
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

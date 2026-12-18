@@ -22,6 +22,7 @@ Restart Minecraft after saving the script.
 // Modify the registered content configured below.
 BlockEvents.modification(event => {
 	// Modify the matching content using the callback below.
+	// Select minecraft:black_glazed_terracotta and apply the changes in the callback.
 	event.modify('minecraft:black_glazed_terracotta', block => {
 		block.soundType = 'wood'
 	})

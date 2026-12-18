@@ -16,8 +16,10 @@ Restart Minecraft after adding this script. It registers a monocle in the eyes g
 
 ```javascript
 // Register a golem accessory when the game starts.
+// Target the minecraft:item registry and use the callback to register entries.
 StartupEvents.registry('minecraft:item', event => {
 	// Create a monocle that adds health, armor and range.
+	// Give the entry its ID first, then select the builder type.
 	event.create('kubejs:brass_monocle', 'thaumaturge:golem_accessory')
 		.displayName('Brass Monocle')
 		.group('thaumaturge:eyes')

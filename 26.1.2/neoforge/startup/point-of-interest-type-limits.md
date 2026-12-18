@@ -19,7 +19,7 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the point_of_interest_type registry and use the callback to register entries.
 StartupEvents.registry('point_of_interest_type', event => {
 	// Register kubejs:point_of_interest_type_limits with the settings below.
 	event

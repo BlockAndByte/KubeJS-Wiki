@@ -8,10 +8,10 @@ examples:
   - core.server.util-material-drops.example
 section: Server scripts
 related:
-  - core.startup.tool-animal
   - core.server.compare-damage-bonuses
   - core.server.util-material-durability
   - core.server.util-material-enchantability
+  - core.server.util-material-set-drops
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

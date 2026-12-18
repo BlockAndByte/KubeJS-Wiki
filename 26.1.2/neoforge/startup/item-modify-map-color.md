@@ -22,6 +22,7 @@ Restart Minecraft after saving the script.
 // Modify the registered content configured below.
 ItemEvents.modification(event => {
 	// Modify the matching content using the callback below.
+	// Select minecraft:filled_map and apply the changes in the callback.
 	event.modify('minecraft:filled_map', item => {
 		item.mapItemColor = 0x12ab34
 	})

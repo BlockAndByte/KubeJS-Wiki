@@ -8,10 +8,10 @@ examples:
   - core.server.player-spawn.example
 section: Server scripts
 related:
-  - core.server.player-tell
-  - core.server.player-message
   - core.server.player-mode
   - core.server.player-ray
+  - core.server.player-spawn-check
+  - core.server.player-menu-ray
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
@@ -19,7 +19,7 @@ related:
 **Use a disposable test world.** This replaces your respawn point. Leave two clear blocks above the target. Right-click a green concrete with your main hand. Read the result in the server log.
 
 ```javascript
-// Handle the matching right-click interaction.
+// Match minecraft:green_concrete, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:green_concrete', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.

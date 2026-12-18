@@ -28,8 +28,10 @@ PlayerEvents.tick(event => {
 	// Keep the native path so the stop request matches the watcher.
 	const path = FilesJS.listDirectories('kubejs').toArray().find(dir => /[\\/]watch_example$/.test(String(dir)))
 	if (!path) return
+	// Path, change callback.
 	FilesJS.watchDirectory(String(path), changed => console.info('Watched file changed'))
 	// Stop after 120 server ticks.
+	// Ticks, callback.
 	event.server.scheduleInTicks(120, () => {
 		FilesJS.stopWatching(String(path))
 		console.info('Watch window ended')
@@ -40,3 +42,5 @@ PlayerEvents.tick(event => {
 ## What it does
 
 The watcher reports modifications during the first 120 server ticks. The stop request uses the native path returned by the directory listing. Later edits produced no new callbacks.
+
+Use the same normalized path for both calls. In the [relative path test](filesjs.md#issues), callbacks continued after the stop request and the stop event count stayed at zero.

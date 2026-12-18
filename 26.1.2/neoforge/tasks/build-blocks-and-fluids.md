@@ -7,6 +7,7 @@ directory: true
 
 ## Block entities
 
+- [Find a block by its entity](../server/level-barrel.md)
 - [Inspect a barrel block entity](../server/world-barrel.md)
 - [Read back barrel data](../server/world-entity-data.md)
 - [Register a ticking block entity](../startup/register-block-entity.md)
@@ -44,6 +45,7 @@ directory: true
 - [Fill a nearly full battery](../startup/block-hook-energy-limit.md)
 - [Insert into attached storage](../startup/block-hook-storage-insert.md)
 - [Preview energy consumption](../startup/block-hook-energy-check.md)
+- [Read a barrel inventory](../server/world-slots.md)
 - [Read a block battery](../startup/block-hook-energy-read.md)
 - [Read a fluid tank](../startup/block-hook-tank-read.md)
 - [Read an attached slot limit](../startup/block-hook-storage-limit.md)
@@ -155,12 +157,9 @@ directory: true
 - [Register an unbreakable block](../startup/block-unbreakable.md)
 - [Remove a block collision shape](../startup/block-collision.md)
 - [Require a correct tool for drops](../startup/block-tool.md)
-- [Set a button press duration](../startup/block-button-time.md)
 - [Set a jump factor](../startup/block-jump.md)
 - [Set a map color](../startup/block-map.md)
 - [Set a movement speed factor](../startup/block-speed.md)
-- [Set a pressure plate interval](../startup/block-plate-time.md)
-- [Set a sound type by name](../startup/block-sound.md)
 - [Set blast resistance](../startup/block-resistance.md)
 - [Set block friction](../startup/block-friction.md)
 - [Set block hardness](../startup/block-hardness.md)
@@ -169,13 +168,15 @@ directory: true
 - [Tag only the block](../startup/block-tagblock.md)
 - [Tag only the block item](../startup/block-tagitem.md)
 - [Turn off the correct tool requirement](../startup/block-tool-option.md)
+
+## Block sounds
+
+- [Set a sound type by name](../startup/block-sound.md)
 - [Use crop block sounds](../startup/block-crop-sound.md)
 - [Use glass block sounds](../startup/block-glass-sound.md)
 - [Use grass block sounds](../startup/block-grass-sound.md)
 - [Use gravel block sounds](../startup/block-gravel-sound.md)
 - [Use no block sounds](../startup/block-no-sound.md)
-- [Use oak behavior for a button](../startup/block-wood-button.md)
-- [Use oak behavior for a pressure plate](../startup/block-wood-pressure-plate.md)
 - [Use sand block sounds](../startup/block-sand-sound.md)
 - [Use stone block sounds](../startup/block-stone-sound.md)
 - [Use wood block sounds](../startup/block-wood-sound.md)
@@ -211,6 +212,10 @@ directory: true
 - [Register a wall](../startup/block-type-wall.md)
 - [Register carpet](../startup/block-type-carpet.md)
 - [Register stairs](../startup/block-type-stairs.md)
+- [Set a button press duration](../startup/block-button-time.md)
+- [Set a pressure plate interval](../startup/block-plate-time.md)
+- [Use oak behavior for a button](../startup/block-wood-button.md)
+- [Use oak behavior for a pressure plate](../startup/block-wood-pressure-plate.md)
 
 ## Crops
 
@@ -291,6 +296,7 @@ directory: true
 
 - [Find neighboring blocks](../server/world-neighbors.md)
 - [Inspect possible log drops](../server/world-drops.md)
+- [Locate the clicked block](../server/player-level.md)
 - [Read a block dimension and biome](../server/world-dimension.md)
 - [Read light and sky access](../server/world-light.md)
 - [Replace a gold block with an oak log](../server/world-replace.md)

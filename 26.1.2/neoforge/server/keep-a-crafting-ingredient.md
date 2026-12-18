@@ -26,6 +26,7 @@ ServerEvents.recipes(event => {
 	// Remove the entries matching this filter.
 	event.remove({ id })
 	// Add a shapeless recipe using the output and ingredients below.
+	// Result, ingredients in any order.
 	event.shapeless(
 		'minecraft:mushroom_stew',
 		[
@@ -61,6 +62,7 @@ ServerEvents.recipes(event => {
 	// Remove the entries matching this filter.
 	event.remove({ id })
 	// Add a shapeless recipe using the output and ingredients below.
+	// Result, ingredients in any order.
 	event.shapeless(
 		'minecraft:mushroom_stew',
 		[
@@ -68,6 +70,7 @@ ServerEvents.recipes(event => {
 			'minecraft:red_mushroom',
 			'minecraft:bowl'
 		]
+	// Filter, action.
 	).ingredientAction('minecraft:bowl', $KeepAction.INSTANCE).id(id)
 })
 ```

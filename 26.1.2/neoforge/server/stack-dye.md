@@ -20,6 +20,7 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
+	// Item ID, component values.
 	const stack = Item.of('minecraft:leather_chestplate', {
 		'minecraft:dyed_color': 0x12ab34
 	})

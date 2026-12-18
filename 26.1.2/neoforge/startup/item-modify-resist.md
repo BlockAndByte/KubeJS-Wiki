@@ -22,6 +22,7 @@ Restart Minecraft after saving the script.
 // Modify the registered content configured below.
 ItemEvents.modification(event => {
 	// Modify the matching content using the callback below.
+	// Select minecraft:raw_iron and apply the changes in the callback.
 	event.modify('minecraft:raw_iron', item => {
 		item.damageResistance = '#minecraft:is_fire'
 	})

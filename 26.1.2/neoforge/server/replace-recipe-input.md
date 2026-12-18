@@ -21,6 +21,7 @@ Use `event.replaceInput(filter, oldInput, newInput)` to change the ingredient in
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
 	// Replace the matching recipe ingredient.
+	// Filter, original, replacement.
 	event.replaceInput({ id: 'minecraft:paper' }, 'minecraft:sugar_cane', 'minecraft:bamboo')
 })
 ```

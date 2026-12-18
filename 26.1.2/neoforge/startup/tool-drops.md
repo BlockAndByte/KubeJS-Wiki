@@ -19,10 +19,11 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the item registry and use the callback to register entries.
 StartupEvents.registry('item', event => {
 	// Register kubejs:tool_drops with the settings below.
 	event
+		// ID, builder type.
 		.create('kubejs:tool_drops', 'pickaxe')
 		.modifyTier(tier =>
 			tier.setIncorrectBlocksForDropsTag('minecraft:incorrect_for_wooden_tool'))

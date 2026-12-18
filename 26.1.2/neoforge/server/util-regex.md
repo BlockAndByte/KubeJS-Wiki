@@ -23,6 +23,7 @@ ServerEvents.loaded(event => {
 		'util-regex ' +
 			(Utils.regex('hoe').matcher('HOE').matches() +
 				' / ' +
+				// Pattern, flags.
 				Utils.regex('hoe', 2).matcher('HOE').matches())
 	)
 })

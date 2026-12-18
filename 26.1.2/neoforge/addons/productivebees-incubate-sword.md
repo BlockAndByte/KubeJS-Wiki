@@ -18,6 +18,7 @@ Adapt the cobblestone and stick sword recipe for the incubator. This adds a cust
 // Adapt the cobblestone and stick sword recipe for the incubator.
 ServerEvents.recipes(event => {
 	// Add a separate machine recipe and keep the crafting recipe.
+	// Result, input, catalyst, processing time.
 	event.recipes.productivebees.incubation(
 		'minecraft:stone_sword',
 		'minecraft:stick',

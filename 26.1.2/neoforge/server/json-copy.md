@@ -25,6 +25,7 @@ ServerEvents.loaded(event => {
 	const original = JsonUtils.fromString(raw)
 	// Store the copy result in copy.
 	const copy = JsonUtils.copy(original)
+	// Property, value.
 	copy.addProperty('count', 2)
 	console.info(
 		'json-copy ' +

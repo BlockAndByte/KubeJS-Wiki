@@ -20,6 +20,7 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
+	// Item ID, component values.
 	const stack = Item.of('minecraft:diamond_hoe', {
 		'minecraft:rarity': 'epic'
 	})

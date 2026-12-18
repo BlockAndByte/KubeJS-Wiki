@@ -9,9 +9,9 @@ examples:
 section: Server scripts
 related:
   - core.server.iterate-text-components
-  - core.server.text-format-firework
   - core.server.text-translate
   - core.server.text-icons-boolean
+  - core.server.text-click-page
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
@@ -23,10 +23,13 @@ ServerEvents.loaded(event => {
 		'text-translatable ' +
 			(Text.translatable('item.minecraft.diamond_hoe').string +
 				' / ' +
+				// Key, sender, message.
 				Text.translatable('chat.type.text', 'Alex', 'Hello').string +
 				' / ' +
+				// Key, fallback.
 				Text.translatableWithFallback('example.missing', 'Garden Hoe').string +
 				' / ' +
+				// Key, fallback, substitution.
 				Text.translatableWithFallback('example.missing', 'Tool %s', 'Hoe').string)
 	)
 })

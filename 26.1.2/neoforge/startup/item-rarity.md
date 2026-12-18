@@ -19,7 +19,7 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the item registry and use the callback to register entries.
 StartupEvents.registry('item', event => {
 	// Register kubejs:item_rarity with the settings below.
 	event.create('kubejs:item_rarity').rarity('epic')

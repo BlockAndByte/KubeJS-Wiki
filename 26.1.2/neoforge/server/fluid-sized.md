@@ -24,6 +24,7 @@ ServerEvents.loaded(event => {
 	// Store the with amount result in a.
 	const a = water.withAmount(500)
 	// Store the sized ingredient of result in b.
+	// Ingredient, amount.
 	const b = Fluid.sizedIngredientOf(water, 500)
 	// Store the sized ingredient of result in c.
 	const c = Fluid.sizedIngredientOf(b)

@@ -8,10 +8,10 @@ examples:
   - core.startup.item-meal.example
 section: Startup scripts
 related:
-  - core.startup.item-immune
-  - core.startup.item-snow
-  - core.startup.item-dynamic-life
-  - core.startup.item-action
+  - core.startup.item-effect
+  - core.startup.item-quick
+  - core.startup.item-remove-effect
+  - core.startup.item-edible
 ---
 
 **Folder** [`kubejs/startup_scripts/`](index.md)
@@ -19,7 +19,7 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the item registry and use the callback to register entries.
 StartupEvents.registry('item', event => {
 	// Register kubejs:item_meal with the settings below.
 	event.create('kubejs:item_meal').food(food => food.nutrition(4).saturation(0.5).alwaysEdible())

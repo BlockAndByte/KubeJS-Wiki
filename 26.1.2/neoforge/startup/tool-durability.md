@@ -17,9 +17,10 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the item registry and use the callback to register entries.
 StartupEvents.registry('item', event => {
 	// Register kubejs:tool_durability with the settings below.
+	// Give the entry its ID first, then select the builder type.
 	event.create('kubejs:tool_durability', 'hoe').modifyTier(tier => tier.setUses(321))
 })
 ```

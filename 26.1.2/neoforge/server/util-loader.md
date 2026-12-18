@@ -8,10 +8,10 @@ examples:
   - core.server.util-loader.example
 section: Server scripts
 related:
-  - core.planned.built-in-mod-support
   - core.server.util-data-generation
   - core.server.util-development
-  - core.server.util-mod-list
+  - core.server.util-client
+  - core.server.util-thread
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

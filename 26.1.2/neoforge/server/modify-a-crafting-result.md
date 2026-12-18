@@ -20,6 +20,7 @@ Attach `.modifyResult()` to the recipe and register a `ServerEvents.modifyRecipe
 
 ```javascript
 // Handle ServerEvents.modifyRecipeResult with the callback below.
+// ID, recipe callback.
 ServerEvents.modifyRecipeResult('minecraft:double_stew', event => {
 	// Exit using the values below.
 	event.exit(Item.of('2x minecraft:mushroom_stew'))
@@ -32,6 +33,7 @@ ServerEvents.recipes(event => {
 	// Remove the entries matching this filter.
 	event.remove({ id })
 	// Add a shapeless recipe using the output and ingredients below.
+	// Result, ingredients in any order.
 	event.shapeless(
 		'minecraft:mushroom_stew',
 		[

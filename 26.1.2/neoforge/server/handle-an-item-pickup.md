@@ -18,6 +18,7 @@ related:
 
 ```javascript
 // Handle ItemEvents.pickedUp with the callback below.
+// Filter, event handler.
 ItemEvents.pickedUp('minecraft:stick', event => {
 	// Player using the values below.
 	event.player.addTag('kubejs_stick_picked_up')

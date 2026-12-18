@@ -18,6 +18,7 @@ Build an enabled Speed charm with Apotheosis installed.
 // Build a custom potion charm when a player joins.
 PlayerEvents.loggedIn(event => {
 	// Supply the effect, duration in ticks, amplifier and enabled flag.
+	// Effect ID, duration ticks, amplifier, enabled.
 	const speed = ApothAffix.createCustomPotionCharm('minecraft:speed', 300, 1, true)
 	console.info('Custom charm enabled ' + ApothAffix.isCharmEnabled(speed))
 })

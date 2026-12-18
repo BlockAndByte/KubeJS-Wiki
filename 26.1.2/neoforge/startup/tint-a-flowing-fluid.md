@@ -18,13 +18,16 @@ Reuse the water textures for a new fluid. Restart Minecraft to register it.
 
 ```javascript
 // Register the fluid
+// Target the fluid registry and use the callback to register entries.
 StartupEvents.registry('fluid', event => {
 	// Tint the fluid and bucket orange
 	event.create('kubejs:citrus')
 		.stillTexture('minecraft:block/water_still')
 		.flowingTexture('minecraft:block/water_flow')
+		// Red, green, blue, alpha.
 		.bucketColor(Color.rgba(255, 128, 0, 255))
 		.translucent()
+		// Red, green, blue, alpha.
 		.tintFunction((state, level, pos, index) => Color.rgba(255, 128, 0, 255))
 })
 ```

@@ -8,10 +8,10 @@ examples:
   - core.server.util-async.example
 section: Server scripts
 related:
-  - core.server.util-reset
-  - core.server.util-count
-  - core.server.util-expire
-  - core.server.util-random
+  - core.server.util-finish
+  - core.server.scheduler-order
+  - core.server.server-task-repeat-ticks
+  - core.server.server-task-cancel-id
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

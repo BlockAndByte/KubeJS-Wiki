@@ -19,11 +19,12 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the attribute registry and use the callback to register entries.
 StartupEvents.registry('attribute', event => {
 	// Register kubejs:attribute_filter with the settings below.
 	event
 		.create('kubejs:attribute_filter')
+		// Value, minimum, maximum.
 		.range(1, 0, 4)
 		.attachTo(type => type === Java.loadClass('net.minecraft.world.entity.EntityType').CHICKEN)
 })

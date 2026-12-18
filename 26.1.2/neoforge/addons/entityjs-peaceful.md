@@ -18,6 +18,7 @@ Use EntityJS to keep existing zombies when the difficulty changes to Peaceful.
 // Apply the EntityJS change during startup
 EntityJSEvents.modifyEntity(event => {
 	// Keep zombies on Peaceful
+	// Select minecraft:zombie and apply the changes in the callback.
 	event.modify('minecraft:zombie', builder => {
 		builder.shouldDespawnInPeaceful(false)
 	})

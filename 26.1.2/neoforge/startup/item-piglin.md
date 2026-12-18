@@ -8,10 +8,10 @@ examples:
   - core.startup.item-piglin.example
 section: Startup scripts
 related:
-  - core.startup.item-food
   - core.startup.item-gaze
   - core.startup.tool-shears
   - core.startup.item-animation
+  - core.startup.item-piglin-check
 ---
 
 **Folder** [`kubejs/startup_scripts/`](index.md)
@@ -19,7 +19,7 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the item registry and use the callback to register entries.
 StartupEvents.registry('item', event => {
 	// Register kubejs:item_piglin with the settings below.
 	event.create('kubejs:item_piglin').makesPiglinsNeutral(true)

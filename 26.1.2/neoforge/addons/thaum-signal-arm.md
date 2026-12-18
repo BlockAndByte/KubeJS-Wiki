@@ -16,6 +16,7 @@ Restart Minecraft to register a golem arm with melee and ranged callbacks.
 
 ```javascript
 // Register a golem arm with a custom attack interval.
+// Target the thaumaturge:golem_arm registry and use the callback to register entries.
 StartupEvents.registry('thaumaturge:golem_arm', event => {
 	// Set the ingredients, traits and callbacks for the arm.
 	event.create('kubejs:signal_arm')
@@ -26,6 +27,7 @@ StartupEvents.registry('thaumaturge:golem_arm', event => {
 		.traits(['thaumaturge:fighter', 'thaumaturge:ranged'])
 		.onMeleeHit((golem, target) => console.info('Signal melee ' + target.type))
 		.onRangedAttack((golem, target, power) => console.info('Signal ranged ' + power))
+		// Min interval, max interval, range.
 		.rangedTiming(12, 35, 9)
 })
 ```

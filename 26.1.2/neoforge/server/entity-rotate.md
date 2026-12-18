@@ -19,7 +19,7 @@ related:
 Right-click an oak log with your main hand. The example uses an unspawned entity. Read the result in the server log.
 
 ```javascript
-// Handle the matching right-click interaction.
+// Match minecraft:oak_log, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:oak_log', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.
@@ -27,9 +27,11 @@ BlockEvents.rightClicked('minecraft:oak_log', event => {
 	// Create the entity used by this example.
 	const mob = block.createEntity('minecraft:chicken')
 	mob.setPosition(block)
+	// Yaw, pitch.
 	mob.setRotation(90, 15)
 	// Store the facing result in facing.
 	const facing = mob.facing
+	// X, y, z, yaw, pitch.
 	mob.setPositionAndRotation(block.x, block.y, block.z, 180, 30)
 	console.info('entity-rotate ' + [facing, mob.facing].join(' / '))
 })

@@ -8,10 +8,9 @@ examples:
   - core.server.level-barrel.example
 section: Server scripts
 related:
-  - core.server.level-create-reason
-  - core.server.level-drop-at
-  - core.server.level-nearby
-  - core.server.level-rocket
+  - core.server.world-barrel
+  - core.server.world-entity-data
+  - core.startup.register-block-entity
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
@@ -19,7 +18,7 @@ related:
 Use a spare, empty barrel and right-click it with your main hand. Read the result in the server log.
 
 ```javascript
-// Handle the matching right-click interaction.
+// Match minecraft:barrel, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:barrel', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.

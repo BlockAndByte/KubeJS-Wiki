@@ -18,7 +18,9 @@ related:
 
 ```javascript
 // Handle RecipeViewerEvents.addInformation with the callback below.
+// Type, viewer callback.
 RecipeViewerEvents.addInformation('item', event =>
+	// Entry, information lines.
 	event.add('minecraft:emerald', ['Used in trading']))
 ```
 
@@ -30,7 +32,9 @@ Attaches one line of information to the emerald filter. Pass the lines in an arr
 
 ```javascript
 // Handle RecipeViewerEvents.addInformation with the callback below.
+// Type, viewer callback.
 RecipeViewerEvents.addInformation('fluid', event =>
+	// Entry, information lines.
 	event.add('minecraft:lava', ['Found in the Nether']))
 ```
 

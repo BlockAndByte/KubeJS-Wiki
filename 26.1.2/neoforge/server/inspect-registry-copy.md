@@ -9,8 +9,8 @@ examples:
 section: Server scripts
 related:
   - core.server.guide-access-context
-  - core.server.validate-song-data
   - core.server.reg-tag
+  - core.server.guide-access-registry
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
@@ -19,11 +19,13 @@ Right-click tuff with your main hand and check the server log.
 
 ```javascript
 // Run the example when a player right-clicks tuff.
+// Match minecraft:tuff, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:tuff', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Compare a temporary map with its registry after removing one entry.
 	const check = (registry, name) => {
 		let r = Registry.of('minecraft:'+registry)
+		// Resource name, default to kubejs (true) or minecraft (false).
 		let id = ID.of('minecraft:'+name,false)
 		let original = r.get(id)
 		let copy = r.valueMap
@@ -39,8 +41,11 @@ BlockEvents.rightClicked('minecraft:tuff', event => {
 		}
 		return [sizes,found,intact,count === n,r.getValues(null).size()].join('/')
 	}
+	// Candidate, input.
 	console.info('RESULT regview.items ' + check('item','diamond_hoe'))
+	// Candidate, input.
 	console.info('RESULT regview.art ' + check('painting_variant','fire'))
+	// Candidate, input.
 	console.info('RESULT regview.song ' + check('jukebox_song','cat'))
 })
 ```

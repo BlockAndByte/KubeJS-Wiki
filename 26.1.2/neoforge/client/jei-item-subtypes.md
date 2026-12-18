@@ -20,15 +20,20 @@ With JEI installed, choose which stack details count toward identity. These exam
 
 ```javascript
 // Define the differences JEI should recognize
+// Type, viewer callback.
 RecipeViewerEvents.registerSubtypes('item', event => {
 	// Distinguish stick stacks by count
+	// Item, subtype callback.
 	event.register('minecraft:stick', stack => 'n' + stack.getCount())
 	// Distinguish paper by its custom name
+	// Item, components to compare.
 	event.useComponents('minecraft:paper', ['minecraft:custom_name'])
 })
 // Add another stick entry
+// Type, viewer callback.
 RecipeViewerEvents.addEntries('item', event => {
 	// Show a pair of sticks
+	// Item, count.
 	event.add([Item.of('minecraft:stick', 2)])
 })
 ```

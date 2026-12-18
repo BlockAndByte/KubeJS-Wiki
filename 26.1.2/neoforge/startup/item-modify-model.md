@@ -22,7 +22,9 @@ Restart Minecraft after saving the script.
 // Modify the registered content configured below.
 ItemEvents.modification(event => {
 	// Modify the matching content using the callback below.
+	// Select minecraft:quartz and apply the changes in the callback.
 	event.modify('minecraft:quartz', item => {
+		// Type, values.
 		item.setCustomModelData('float', [1.5])
 	})
 })

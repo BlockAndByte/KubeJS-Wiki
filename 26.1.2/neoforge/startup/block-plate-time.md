@@ -8,10 +8,10 @@ examples:
   - core.startup.block-plate-time.example
 section: Startup scripts
 related:
-  - core.startup.block-map
-  - core.startup.block-speed
-  - core.startup.block-sound
-  - core.startup.block-resistance
+  - core.startup.block-button-time
+  - core.startup.block-wood-pressure-plate
+  - core.startup.block-type-pressure-plate
+  - core.startup.block-wood-button
 ---
 
 **Folder** [`kubejs/startup_scripts/`](index.md)
@@ -19,9 +19,10 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {
 	// Register kubejs:block_plate_time with the settings below.
+	// Give the entry its ID first, then select the builder type.
 	event.create('kubejs:block_plate_time', 'pressure_plate').ticksToStayPressed(30)
 })
 ```

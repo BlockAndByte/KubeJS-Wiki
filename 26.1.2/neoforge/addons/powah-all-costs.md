@@ -18,6 +18,7 @@ Apply one multiplier to energizing recipes. Test this separately from other ener
 // Change the energy cost of all energizing recipes.
 ServerEvents.recipes(event => {
 	// Multiply each positive cost by one half.
+	// Event, multiplier.
 	Powah.scaleEnergizingEnergy(event, 0.5)
 })
 ```

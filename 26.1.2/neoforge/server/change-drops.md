@@ -18,6 +18,7 @@ related:
 
 ```javascript
 // Handle BlockEvents.drops with the callback below.
+// Filter, event handler.
 BlockEvents.drops('minecraft:coal_ore', event => {
 	if (!event.entity || !event.level || event.block.id !== 'minecraft:coal_ore')
 		return

@@ -18,6 +18,7 @@ related:
 
 ```javascript
 // Handle PlayerEvents.inventoryChanged with the callback below.
+// Filter, event handler.
 PlayerEvents.inventoryChanged('minecraft:feather', event => {
 	console.info(
 		'inventoryChanged ' +

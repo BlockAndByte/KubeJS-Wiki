@@ -9,9 +9,9 @@ examples:
 section: Server scripts
 related:
   - core.server.inspect-special-flags
-  - core.server.guide-matches-schema
   - core.server.recipe-changed
-  - core.server.recipe-optional-fields
+  - core.server.recipe-original-ingredients
+  - core.server.recipe-original
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

@@ -11,7 +11,7 @@ related:
   - core.server.stack-rarity
   - core.server.stack-lock
   - core.server.stack-state
-  - core.server.stack-model-boolean
+  - core.server.stack-custom-data
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
@@ -20,6 +20,7 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
+	// Item ID, component values.
 	const stack = Item.of('minecraft:potion', {
 		'minecraft:potion_contents': { potion: 'minecraft:swiftness' }
 	})

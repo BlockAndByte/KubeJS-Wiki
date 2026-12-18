@@ -10,8 +10,8 @@ section: Startup scripts
 related:
   - core.startup.item-glow
   - core.startup.item-durability
-  - core.startup.item-quick
   - core.startup.item-single
+  - core.startup.item-fire
 ---
 
 **Folder** [`kubejs/startup_scripts/`](index.md)
@@ -19,7 +19,7 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the item registry and use the callback to register entries.
 StartupEvents.registry('item', event => {
 	// Register kubejs:item_only with the settings below.
 	event.create('kubejs:item_only').onlyHurtBy(['minecraft:cactus'])

@@ -23,7 +23,9 @@ ServerEvents.loaded(event => {
 	const mob = event.server.overworld().createEntity('minecraft:chicken')
 	// Create the entity used by this example.
 	const cow = event.server.overworld().createEntity('minecraft:cow')
+	// X, y, z.
 	mob.setPos(0, 64, 0)
+	// X, y, z.
 	cow.setPos(3, 64, 4)
 	console.info('entity-alias-distance-squared ' + mob.distanceToEntitySqr(cow))
 })

@@ -18,12 +18,14 @@ With AE2 installed, use the vanilla diamond hoe recipe as a read-only context. T
 // Use a loaded recipe without editing it.
 ServerEvents.recipes(event => {
 	// Run the check once for the vanilla diamond hoe.
+	// Filter, recipe callback.
 	event.forEachRecipe({ id: 'minecraft:diamond_hoe' }, recipe => {
 		// Read ingredients in the current recipe context.
 		const Context = Java.loadClass('dev.latvian.mods.kubejs.recipe.RecipeScriptContext$Impl')
 		// The package name really is spelled compoment in SchemaJS 1.8.0.
 		const slots = Java.loadClass('com.benbenlaw.schemajs.kubejs.ae2.compoment.InscriberIngredientsComponent').INSTANCE
 		// A two-entry list fills the top and middle slots.
+		// Context, input data.
 		const inputs = slots.wrap(new Context(recipe), ['minecraft:diamond', 'minecraft:iron_ingot'])
 		console.info('Top and middle only ' + (inputs.top().present && inputs.middle().test(Item.of('minecraft:iron_ingot')) && inputs.bottom().empty))
 	})

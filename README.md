@@ -69,3 +69,11 @@ The first list in `index.md` defines the task cards in display order. Each entry
 - To display a recipe, put `{% include recipes.html ids="diamond_pickaxe diamond_chestplate" %}` below the preview heading with a blank line in between. Use IDs from `_data/recipes.json`. Jekyll builds each grid and its accessible item labels through the shared recipe and slot includes. The published JSON URL still serves the same data.
 - Use a Markdown blockquote below an Issues heading to highlight a verified limitation.
 - The [asset credits](26.1.2/neoforge/credits.md) explain Minecraft imagery. The syntax highlighter is distributed under its [MIT license](assets/prism/LICENSE.txt).
+
+## Edit an existing guide
+
+For example, to clarify when a player receives a hoe, edit `26.1.2/neoforge/server/player-give-hand.md`. State the empty-hand requirement before the example and keep the separate failure case under **Issues**. Keep the filename, `topic_id: core.server.player-give-hand` and example ID unchanged so bookmarks, version links and evidence still refer to the same guide.
+
+If the label changes, edit the matching link in `26.1.2/neoforge/_navigation.md`. Addon menus live in `addons/_menus/` inside the version directory. Put argument explanations immediately above calls in argument order. Include units and explain flags when they affect the result.
+
+Submit the Markdown changes with any test evidence. Maintainers regenerate the topic map, menus, records, redirects and search data with the local tooling before publication. Leave those generated files alone. The public repository contains the Jekyll site, while the evidence and generation tools are maintained separately.

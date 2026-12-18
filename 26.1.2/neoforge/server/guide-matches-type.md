@@ -11,7 +11,7 @@ related:
   - core.server.guide-matches-key
   - core.server.guide-matches-time
   - core.server.recipe-ensure-id
-  - core.server.recipe-roles
+  - core.server.guide-matches-ops
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

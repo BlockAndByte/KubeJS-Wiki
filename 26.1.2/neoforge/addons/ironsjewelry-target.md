@@ -16,6 +16,7 @@ Listen for the scripted action `kubejs:example`. The handler runs when that acti
 
 ```javascript
 // Read the target and scaled value when this action fires.
+// ID, action handler.
 IronsJewelryEvents.action('kubejs:example', event => {
 	// Compare the chosen target with the other entity.
 	const other = event.other

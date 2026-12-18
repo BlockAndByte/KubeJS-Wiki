@@ -16,6 +16,7 @@ related:
 
 ```javascript
 // Generate the data files configured below.
+// Phase, generation callback.
 ServerEvents.generateData('after_mods', event => {
 	// Remove compostable using the values below.
 	event.removeCompostable('minecraft:wheat_seeds')

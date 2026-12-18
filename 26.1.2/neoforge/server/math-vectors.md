@@ -19,13 +19,13 @@ related:
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the v3 result in point.
+	// X, y, z.
 	const point = KMath.v3(1, 2, 3)
-	// Store the v3d result in precise.
+	// X, y, z.
 	const precise = KMath.v3d(4, 5, 6)
-	// Store the v3f result in small.
+	// X, y, z.
 	const small = KMath.v3f(7, 8, 9)
-	// Store the v4f result in four.
+	// X, y, z, w.
 	const four = KMath.v4f(10, 11, 12, 13)
 	console.info('math-vectors ' + (point.x + ' ' + precise.y + ' ' + small.z + ' ' + four.w))
 })

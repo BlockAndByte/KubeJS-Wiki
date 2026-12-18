@@ -8,8 +8,8 @@ examples:
   - core.server.util-list.example
 section: Server scripts
 related:
-  - core.server.util-lazy
   - core.server.util-reset
+  - core.server.util-count
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
@@ -22,6 +22,7 @@ ServerEvents.loaded(event => {
 	list.add('minecraft:diamond_hoe')
 	// Store the new map result in map.
 	const map = Utils.newMap()
+	// Key, value.
 	map.put('hoe', list.get(0))
 	console.info(
 		'util-list ' +

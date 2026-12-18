@@ -16,7 +16,7 @@ related:
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
-// Handle the matching right-click interaction.
+// Match the held item (minecraft:stick), then run the callback on right-click.
 ItemEvents.rightClicked('minecraft:stick', event => {
 	// Player using the values below.
 	event.player.addTag('kubejs_stick_used')

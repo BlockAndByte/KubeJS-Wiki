@@ -68,41 +68,16 @@ function setupFilters() {
   clear.onclick=()=>{for(const f of Object.values(facets))f.value=""; search.value="";search.focus();renderResults()};
   filters.append(clear);
 }
-function browse(goal) {
-  for(const f of Object.values(facets))f.value="";
-  facets.goal.value=goal;
-  search.value="";
-  search.focus();
-  renderResults();
-}
-// Restore the tree before measuring its scroll position. Keep direct links
-// free to open the article's default branch, and keep each tab independent.
-const railKey = "wiki-rail:" + root.pathname;
+// Keep scroll positions within a section, independently for each tab.
+const railKey = 'wiki-rail:' + root.pathname + ':' + sidebar.dataset.scope;
 function readRail() {
   try {
-    const pending = JSON.parse(sessionStorage.getItem(railKey));
-    sessionStorage.removeItem(railKey);
-    const saved = history.state?.wikiRail ??
-      (pending?.path === location.pathname ? pending.state : null);
-    if (Number.isFinite(saved?.top) && Array.isArray(saved.branches))
-      return {top: saved.top, branches: new Map(saved.branches)};
-  } catch {} // Storage can be disabled.
-  return {top: 0, branches: new Map()};
+    const saved = Number(sessionStorage.getItem(railKey));
+    if (Number.isFinite(saved)) return saved;
+  } catch {}
+  return 0;
 }
-const railState = readRail();
-function captureRail() {
-  
-  for (const item of sidebar.querySelectorAll("details[data-menu]"))
-    railState.branches.set(item.dataset.menu, item.open);
-  if (!nav.hidden) railState.top = nav.scrollTop;
-  return {top: railState.top, branches: [...railState.branches]};
-}
-function renderSidebar() {
-  for(const section of sidebar.querySelectorAll("details[data-menu]")) {
-    const open=railState.branches.get(section.dataset.menu);
-    if(open!==undefined && !section.querySelector("[aria-current]"))section.open=open;
-  }
-}
+let railTop = readRail();
 function renderResults() {
   hits.replaceChildren();
   const terms=search.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
@@ -123,7 +98,7 @@ function renderResults() {
     terms.every(t=>p.words.includes(t)));
   const score=p=>(p.title.toLowerCase()===terms.join(" ")?-5:0)+(p.status==="Coming Soon"?100:0)+(p.title===p.mod?-1:0)+terms.filter(t=>!p.title.toLowerCase().includes(t)).length;
   matches.sort((a,b)=>score(a)-score(b)||byTitle(a,b));
-  hits.append(node("small",matches.length?matches.length+" results":"No matching pages."));
+  hits.append(node("small",matches.length?matches.length+(matches.length===1?" result":" results"):"No matching pages."));
   let offset=0;
   function more(){
     for(const p of matches.slice(offset,offset+40)){
@@ -142,35 +117,26 @@ function renderResults() {
   more();
   results.scrollTop=0;
 }
-const folderPages=folder=>pages.filter(p=>catalog.goals[p.goal] && p.status!=="Coming Soon" &&
-  !isAddon(p) && p.sides.includes(folder) && p.path!=="get-started/script-folders.html");
-function folderDirectory(folder){
-  const list=article.querySelector("#articles ~ ul.articles");
-  if(!list)return;
-  const groups=new Map();
-  for(const p of folderPages(folder).sort(byTitle)){
-    if(!groups.has(p.topic))groups.set(p.topic,[]);
-    groups.get(p.topic).push(p);
-  }
-  const directory=node("div","","folder-directory");
-  for(const [topic,items] of [...groups].sort(([a],[b])=>alphabetical.compare(a,b))){
-    const section=node("details"), summary=node("summary",topic);
-    summary.append(node("small",String(items.length)));
-    const links=node("ul");
-    for(const p of items){
-      const row=node("li");
-      row.append(pageLink(p.path,p.title));
-      links.append(row);
-    }
+function folderDirectory(){
+  const heading=article.querySelector('#articles');
+  if(!heading)return;
+  const directory=node('div','','folder-directory');
+  const filter=node('input','','local-filter');
+  filter.type='search';
+  filter.placeholder='Search articles';
+  filter.setAttribute('aria-label','Search articles in this section');
+  for(const title of article.querySelectorAll('#articles ~ h3')){
+    const links=title.nextElementSibling;
+    if(!links?.matches('ul'))continue;
+    const section=node('details'), summary=node('summary',title.textContent);
+    section.id=title.id;
+    summary.append(node('small',String(links.children.length)));
     section.append(summary,links);
     directory.append(section);
+    title.remove();
   }
   if(!directory.childElementCount)return;
-  const old=article.querySelector(".local-filter");
-  const filter=old.cloneNode(true);
-  filter.value=old.value;
-  old.replaceWith(filter);
-  list.replaceWith(directory);
+  heading.after(filter,directory);
   const empty=node("p","No matching articles.");
   directory.after(empty);
   let saved;
@@ -194,29 +160,20 @@ function folderDirectory(folder){
     if(!term)saved=null;
     empty.hidden=matches>0;
   }
-  filter.addEventListener("input",applyFilter);
+  filter.addEventListener('input',applyFilter);
   applyFilter();
+  function reveal(){
+    const section=document.getElementById(location.hash.slice(1));
+    if(!section || !directory.contains(section))return;
+    filter.value='';
+    applyFilter();
+    section.open=true;
+    section.scrollIntoView();
+  }
+  window.addEventListener('hashchange',reveal);
+  reveal();
 }
 function decorate(){
-  const p=pages.find(x=>x.path===currentPage);
-  if(!p)return;
-  // Cards and guide metadata already exist in the rendered HTML.
-  // Keep normal Markdown destinations until the filter catalog is ready.
-  for(const link of article.querySelectorAll(".task-grid a")){
-    const goal=link.querySelector("strong")?.textContent.trim();
-    if(!catalog.goals[goal] || goal==="Use addons") continue;
-    link.setAttribute("aria-controls","results");
-    link.addEventListener("click",event=>{
-      if(event.defaultPrevented || event.button!==0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey)return;
-      event.preventDefault();
-      browse(goal);
-    });
-  }
-  for(const button of article.querySelectorAll(".guide-meta button[data-goal]")){
-    button.addEventListener("click",()=>browse(button.dataset.goal));
-  }
-  const folder=currentPage.split("/")[0];
-  if(names[folder] && currentPage===folder+"/index.html")folderDirectory(folder);
   if(currentPage==="addons/index.html"){
     article.classList.add("addon-directory");
     for(const heading of article.querySelectorAll("h3")){
@@ -229,7 +186,6 @@ function decorate(){
     if(location.hash)document.getElementById(location.hash.slice(1))?.scrollIntoView();
   }
 }
-renderSidebar();
 search.addEventListener("input", renderResults);
 document.querySelector("#search-form").addEventListener("submit", (event) => {
   event.preventDefault();
@@ -255,37 +211,37 @@ Promise.all(["search-index.json","catalog.json"].map(async file=>{
   console.error(error);
   searchUnavailable=true;
   catalog=null;
-  renderSidebar();
   renderResults();
 });
 
 const nav = document.querySelector("#rail");
 const menu = document.querySelector("#menu");
 const mobile = matchMedia("(max-width: 850px)");
-nav.addEventListener("click", event => {
-  const link = event.target.closest("a[href]");
-  if (!link || event.defaultPrevented || event.ctrlKey || event.metaKey ||
-      event.shiftKey || event.altKey || link.origin !== location.origin) return;
-  try {
-    sessionStorage.setItem(railKey, JSON.stringify({path: link.pathname, state: captureRail()}));
-  } catch {}
+function saveRail(){
+  if (!nav.hidden) railTop=nav.scrollTop;
+  try {sessionStorage.setItem(railKey,String(railTop));} catch {}
+}
+nav.addEventListener('click',event=>{
+  const link=event.target.closest('a[href]');
+  if(!link||event.defaultPrevented||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+  saveRail();
+  if(mobile.matches)setMenu(false);
+  if(link.hash && link.pathname===location.pathname && link.hash===location.hash){
+    const target=document.getElementById(link.hash.slice(1));
+    if(target?.matches('details'))target.open=true;
+  }
 });
-window.addEventListener("pagehide", () => {
-
-  try {
-    history.replaceState({...history.state, wikiRail: captureRail()}, "");
-  } catch {}
-});
+window.addEventListener('pagehide',saveRail);
 function setMenu(open) {
-  if (!open && !nav.hidden ) railState.top = nav.scrollTop;
+  if (!open && !nav.hidden ) railTop = nav.scrollTop;
   const wasHidden = nav.hidden;
   nav.hidden = !open;
-  if (open && wasHidden ) nav.scrollTop = railState.top;
+  if (open && wasHidden ) nav.scrollTop = railTop;
   menu.setAttribute("aria-expanded", String(open));
   document.body.classList.toggle("nav-closed", !open);
 }
 setMenu(!mobile.matches);
-if (!nav.hidden) nav.scrollTop=railState.top;
+if (!nav.hidden) nav.scrollTop=railTop;
 mobile.addEventListener("change", () => setMenu(!mobile.matches));
 menu.addEventListener("click", () => setMenu(nav.hidden));
 document.querySelector("#theme").addEventListener("click", () => {
@@ -388,7 +344,8 @@ if (document.body.classList.contains("home")) {
     }
   }
 }
-if (document.body.classList.contains("directory")) {
+if (names[currentPage.split("/")[0]] && currentPage.endsWith("/index.html")) folderDirectory();
+else if (document.body.classList.contains("directory")) {
   const heading = article.querySelector("#articles");
   if (heading?.nextElementSibling?.matches("ul")) {
     const list = heading.nextElementSibling;
@@ -428,8 +385,8 @@ if (!document.body.classList.contains("directory")) {
         const match = paragraph.textContent.match(folderPattern);
         if (match) folder = match[1];
       }
-      if (/StartupEvents\./.test(code.textContent)) folder = "startup";
-      else if (/ClientEvents\./.test(code.textContent)) folder = "client";
+      if (/StartupEvents\./.test(code.textContent)) folder ||= "startup";
+      else if (/ClientEvents\./.test(code.textContent)) folder ||= "client";
       else if (/ServerEvents\.|BlockEvents\.|PlayerEvents\.|LevelEvents\./.test(code.textContent)) folder ||= "server";
       if (!folder && ["startup", "server", "client"].includes(articleFolder)) folder = articleFolder;
     }

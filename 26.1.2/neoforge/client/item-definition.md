@@ -18,8 +18,10 @@ related:
 
 ```javascript
 // Handle ClientEvents.generateAssets with the callback below.
+// Phase, generation callback.
 ClientEvents.generateAssets('after_mods', event => {
 	// Item definition using the values below.
+	// ID, model, tints.
 	event.itemDefinition('example:tool', 'minecraft:item/diamond_hoe', null)
 })
 ```

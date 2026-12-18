@@ -21,6 +21,7 @@ related:
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
 	// For each recipe using the values below.
+	// Filter, recipe callback.
 	event.forEachRecipe({ id: 'minecraft:glass' }, recipe => {
 		console.info(recipe.getId())
 	})

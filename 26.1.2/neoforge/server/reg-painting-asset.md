@@ -8,18 +8,19 @@ examples:
   - core.server.reg-painting-asset.example
 section: Server scripts
 related:
-  - core.server.reg-holders
-  - core.server.reg-entry
-  - core.server.reg-sample
-  - core.server.reg-random
+  - core.server.reg-painting-author
+  - core.server.reg-painting-title
+  - core.server.reg-painting-size
+  - core.server.validate-painting-size
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
-// Register the content below during startup.
+// Target the minecraft:painting_variant registry and use the callback to register entries.
 ServerEvents.registry('minecraft:painting_variant', event => {
 	// Register kubejs:painting_asset with the settings below.
+	// Width, height.
 	event.create('kubejs:painting_asset').size(2, 2).assetId('minecraft:fire')
 })
 

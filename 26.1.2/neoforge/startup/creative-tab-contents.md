@@ -15,14 +15,17 @@ related:
 
 ```javascript
 // Handle StartupEvents.modifyCreativeTab with the callback below.
+// ID, contents callback.
 StartupEvents.modifyCreativeTab('minecraft:tools_and_utilities', event => {
 	// Set display name using the values below.
 	event.displayName = 'Workshop'
 	// Set icon using the values below.
 	event.icon = 'minecraft:diamond_hoe'
 	// Add before using the values below.
+	// Item, items.
 	event.addBefore('minecraft:diamond_hoe', ['minecraft:stone'])
 	// Add after using the values below.
+	// Item, items.
 	event.addAfter('minecraft:diamond_hoe', ['minecraft:dirt'])
 	// Add the entries configured below.
 	event.add(['minecraft:gravel'])
@@ -35,10 +38,13 @@ StartupEvents.modifyCreativeTab('minecraft:tools_and_utilities', event => {
 	// Load the CreativeModeTab$TabVisibility Java class.
 	const visibility = Java.loadClass('net.minecraft.world.item.CreativeModeTab$TabVisibility')
 	// Add before using the values below.
+	// Item, items, visibility.
 	event.addBefore('minecraft:diamond_hoe', ['minecraft:cobblestone'], visibility.PARENT_TAB_ONLY)
 	// Add after using the values below.
+	// Item, items, visibility.
 	event.addAfter('minecraft:diamond_hoe', ['minecraft:emerald'], visibility.SEARCH_TAB_ONLY)
 	// Add the entries configured below.
+	// Items, visibility.
 	event.add(['minecraft:diamond'], visibility.PARENT_AND_SEARCH_TABS)
 })
 ```

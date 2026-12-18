@@ -17,7 +17,7 @@ Register an Eye of Ender as an extender and insert it into the extender slot of 
 ```javascript
 // Register an item that increases an Ender channel's capacity.
 PowahEvents.registerEnderExtenders(event => {
-	// Add 10,000 FE of capacity with 500 FE already stored.
+	// Use one Eye of Ender ('minecraft:ender_eye') to add 10,000 FE of capacity and 500 FE of stored energy.
 	event.add('minecraft:ender_eye', 10000, 500)
 })
 ```

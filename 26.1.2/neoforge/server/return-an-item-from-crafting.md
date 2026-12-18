@@ -26,6 +26,7 @@ ServerEvents.recipes(event => {
 	// Remove the entries matching this filter.
 	event.remove({ id })
 	// Add a shaped recipe using the output, pattern and ingredient mapping below.
+	// Result, crafting grid rows, ingredient for each letter.
 	event.shaped(
 		'minecraft:cake',
 		[
@@ -39,6 +40,7 @@ ServerEvents.recipes(event => {
 			E: '#minecraft:eggs',
 			W: 'minecraft:wheat'
 		}
+	// Filter, item.
 	).replaceIngredient('minecraft:milk_bucket', 'minecraft:bucket').id(id)
 })
 ```

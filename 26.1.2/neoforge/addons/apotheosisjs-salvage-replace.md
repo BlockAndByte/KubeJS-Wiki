@@ -21,6 +21,7 @@ ApothEvents.salvageItem(event => {
 		// Remove the original drops first.
 		event.clearOutputs()
 		// Give two diamonds instead.
+		// Item, count.
 		event.addOutput(Item.of('minecraft:diamond', 2))
 	}
 })

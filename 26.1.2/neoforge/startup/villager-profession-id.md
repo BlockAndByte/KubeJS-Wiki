@@ -19,7 +19,7 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the villager_profession registry and use the callback to register entries.
 StartupEvents.registry('villager_profession', event => {
 	// Register kubejs:villager_profession_id with the settings below.
 	event.create('kubejs:villager_profession_id').poiType('minecraft:farmer')

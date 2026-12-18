@@ -16,8 +16,10 @@ Request a scan when a player right-clicks with a diamond.
 
 ```javascript
 // Handle right-clicks with a diamond on the server.
+// Match the held item (minecraft:diamond), then run the callback on right-click.
 ItemEvents.rightClicked('minecraft:diamond', event => {
 	// Ask Thaumaturge to scan the held stack.
+	// Player, scan target.
 	Scanning.scan(event.player, event.item)
 })
 ```

@@ -24,6 +24,7 @@ ServerEvents.recipes(event => {
 	// Remove the entries matching this filter.
 	event.remove({ id })
 	// Add a shapeless recipe using the output and ingredients below.
+	// Result, ingredients in any order.
 	event.shapeless(
 		'4x minecraft:oak_planks',
 		[

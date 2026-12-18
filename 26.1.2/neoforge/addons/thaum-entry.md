@@ -1,5 +1,5 @@
 ---
-title: Build a research gate
+title: Require a research entry
 topic_id: addon.kubethaum.thaum-entry
 kind: guide
 addon_id: kubethaum
@@ -26,3 +26,5 @@ PlayerEvents.loggedIn(event => {
 ## What it does
 
 Only the research entry appears in the condition. This creates data without applying it to a recipe.
+
+See [Read a research category](kubethaum-categories.md) for when the research callback runs.

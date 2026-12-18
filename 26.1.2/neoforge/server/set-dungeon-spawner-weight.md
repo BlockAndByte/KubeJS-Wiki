@@ -18,8 +18,10 @@ related:
 
 ```javascript
 // Generate the data files configured below.
+// Phase, generation callback.
 ServerEvents.generateData('after_mods', event => {
 	// Set monster room mobs using the values below.
+	// Entity type, weight.
 	event.setMonsterRoomMobs('minecraft:zombie', 7)
 })
 ```

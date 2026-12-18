@@ -8,10 +8,10 @@ examples:
   - core.server.validate-painting-size.example
 section: Server scripts
 related:
-  - core.server.validate-song-data
-  - core.server.reg-tag
-  - core.server.guide-access-blocks
-  - core.server.guide-access-items
+  - core.server.reg-painting-size
+  - core.server.reg-painting-asset
+  - core.server.reg-painting-author
+  - core.server.reg-painting-title
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
@@ -20,6 +20,7 @@ Right-click tuff with your main hand and check the server log.
 
 ```javascript
 // Run the example when a player right-clicks tuff.
+// Match minecraft:tuff, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:tuff', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Load the registry builder metadata.
@@ -31,10 +32,14 @@ BlockEvents.rightClicked('minecraft:tuff', event => {
 	// Load the JSON parser.
 	const parser = Java.loadClass('com.google.gson.JsonParser')
 	// Return one for accepted input and zero for rejected input.
+	// Operations, value.
 	const valid = (key, data) => Types.info(key).directCodec().parse(ops,parser.parseString(JSON.stringify(data))).success ? 1 : 0
 	// Test the fire painting with the supplied dimensions.
+	// Key, entry data.
 	const art = (w,h) => valid(Keys.PAINTING_VARIANT,{asset_id:'minecraft:fire',width:w,height:h})
+	// Width, height.
 	console.info('RESULT regbounds.width ' + [0,1,16,17].map(w => art(w,1)).join(''))
+	// Width, height.
 	console.info('RESULT regbounds.height ' + [0,1,16,17].map(h => art(1,h)).join(''))
 })
 ```

@@ -18,6 +18,7 @@ Right-click tuff with your main hand and check the server log. This example crea
 
 ```javascript
 // Run the example when a player right-clicks tuff.
+// Match minecraft:tuff, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:tuff', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Choose a new filename for each invocation.
@@ -29,14 +30,17 @@ BlockEvents.rightClicked('minecraft:tuff', event => {
 	console.info('RESULT jsonround.missing ' + missing)
 	if (!missing) return
 	try {
+		// Path, data.
 		JsonIO.write(path,value)
 		// Read the saved object as a JSON tree.
 		var json = JsonIO.readJson(path)
 		console.info('RESULT jsonround.data ' + [json.get('flags').asJsonArray.size(),JsonIO.read(path).name].join('/'))
 		console.info('RESULT jsonround.compact ' + [JsonIO.readString(path) === JsonIO.toString(value),JsonIO.readString(path).includes('\n')].join('/'))
+		// Path, data.
 		JsonIO.write(path,JsonIO.parseRaw('[1,2,3]'))
 		console.info('RESULT jsonround.array ' + [JsonIO.readJson(path).asJsonArray.size(),JsonIO.readString(path)].join('/'))
 	} finally {
+		// Path, data.
 		JsonIO.write(path,null)
 	}
 	console.info('RESULT jsonround.gone ' + (JsonIO.readJson(path) == null))

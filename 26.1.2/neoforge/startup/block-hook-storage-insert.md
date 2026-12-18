@@ -19,22 +19,25 @@ related:
 Restart Minecraft after saving the script. In a test world, place a fresh block in an empty space with `/setblock ~ ~ ~1 kubejs:block_hook_storage_insert`. Right-click it while holding stone and check the server log. Each click resets the example value, so use a disposable block.
 
 ```javascript
-// Register the content below during startup.
+// Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {
 	// Register kubejs:block_hook_storage_insert with the settings below.
 	event
 		.create('kubejs:block_hook_storage_insert')
+		// ID, accessible sides, columns, rows, item filter.
 		.blockEntity(info => info.inventory('garden', ['up'], 3, 2, 'minecraft:stick'))
 		.rightClick(ctx => {
 			// Get the block entity used by this example.
 			const be = ctx.block.entity
 			// Look up garden in be.inventoryWrappers.
 			const inv = be.inventoryWrappers.get('garden')
+			// Index, stack.
 			inv.setStackInSlot(0, Item.of('60x minecraft:stick'))
-			// Store the of result in rest.
+			// Index, stack, simulate only.
 			const rest = inv.insertItem(0, Item.of('6x minecraft:stick'), false)
 			// Store the count result in result.
 			const result = String(rest.getCount() + ' / ' + inv.getStackInSlot(0).getCount())
+			// Key, value.
 			be.data.putString('last_check', result)
 			console.info(result)
 		})

@@ -20,6 +20,7 @@ ServerEvents.recipeSchemaRegistry(event => {
 	// Store the registered or throw result in furnace.
 	const furnace = event.namespace('minecraft').getRegisteredOrThrow('smelting')
 	// Register using the values below.
+	// Recipe type ID, schema.
 	event.register('minecraft:smelting', furnace.schema)
 })
 ```

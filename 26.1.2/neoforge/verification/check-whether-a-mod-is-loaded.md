@@ -8,8 +8,9 @@ examples:
   - core.verification.check-whether-a-mod-is-loaded.example
 section: Verification tools
 related:
-  - core.verification.list-items
-  - core.verification.check-tag
+  - core.server.util-mod-check
+  - core.server.util-mod-list
+  - core.server.util-mod-info
 ---
 
 **Folder** [`kubejs/server_scripts/`](../server/index.md)

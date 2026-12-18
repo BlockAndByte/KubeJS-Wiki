@@ -20,7 +20,7 @@ related:
 Save the registration in the startup folder. Restart Minecraft after saving both scripts if you use the optional check below.
 
 ```javascript
-// Register the content below during startup.
+// Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {
 	// Register kubejs:block_traits_full with the settings below.
 	event.create('kubejs:block_traits_full').fullBlock(false)
@@ -43,6 +43,7 @@ ServerEvents.loaded(event => {
 		const block = Block.getBlock(id)
 		// Store the default block state result in state.
 		const state = block.defaultBlockState()
+		// Level, block position.
 		console.info('block-traits-full ' + state.isCollisionShapeFullBlock(level, pos))
 	} catch (e) {
 		console.info('STARTFAIL block-traits-full ' + e)

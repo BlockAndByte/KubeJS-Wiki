@@ -8,10 +8,9 @@ examples:
   - core.server.stack-head-url.example
 section: Server scripts
 related:
-  - core.server.stack-set-component
-  - core.server.stack-custom-name
-  - core.server.stack-base-color
-  - core.server.stack-components
+  - core.server.stack-head-base64
+  - core.server.stack-head
+  - core.server.stack-head-hash
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

@@ -23,7 +23,9 @@ ServerEvents.loaded(event => {
 	const mob = event.server.overworld().createEntity('minecraft:chicken')
 	// Store the forge persistent data result in data.
 	const data = mob.forgePersistentData
+	// Key, value.
 	data.putInt('garden', 3)
+	// Key, fallback.
 	console.info('entity-alias-forge ' + mob.forgePersistentData.getIntOr('garden', 0))
 })
 ```

@@ -20,6 +20,7 @@ related:
 // Handle ItemEvents.modifyTooltips with the callback below.
 ItemEvents.modifyTooltips(event => {
 	// Add the entries configured below.
+	// Item filter, tooltip lines.
 	event.add(Ingredient.of('minecraft:diamond_hoe'), [Text.of('Use on dirt to till it.')])
 })
 ```
@@ -34,10 +35,12 @@ Adds a line to the diamond hoe tooltip below its usual item information. Hover o
 // Handle ItemEvents.modifyTooltips with the callback below.
 ItemEvents.modifyTooltips(event => {
 	// Modify the matching content using the callback below.
+	// Select minecraft:diamond_hoe and apply the changes in the callback.
 	event.modify(Ingredient.of('minecraft:diamond_hoe'), lines => lines.dynamic('hoe_durability'))
 })
 
 // Handle ItemEvents.dynamicTooltips with the callback below.
+// ID, tooltip handler.
 ItemEvents.dynamicTooltips('hoe_durability', event => {
 	if (!event.startup) {
 		// Add the entries configured below.

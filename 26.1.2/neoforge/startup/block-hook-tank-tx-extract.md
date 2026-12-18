@@ -19,11 +19,12 @@ related:
 Restart Minecraft after saving the script. In a test world, place a fresh block in an empty space with `/setblock ~ ~ ~1 kubejs:block_hook_tank_tx_extract`. Right-click it while holding stone and check the server log. Each click resets the example value, so use a disposable block.
 
 ```javascript
-// Register the content below during startup.
+// Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {
 	// Register kubejs:block_hook_tank_tx_extract with the settings below.
 	event
 		.create('kubejs:block_hook_tank_tx_extract')
+		// ID, accessible sides, capacity, fluid filter.
 		.blockEntity(info => info.fluidTank('tank', ['north'], 1000, 'minecraft:water'))
 		.rightClick(ctx => {
 			// Get the block entity used by this example.
@@ -34,12 +35,14 @@ StartupEvents.registry('block', event => {
 			const Transaction = Java.loadClass(
 				'net.neoforged.neoforge.transfer.transaction.Transaction'
 			)
+			// Fluid ID, amount in mB.
 			tank.fluid = Fluid.of('minecraft:water', 250)
 			// Open a root transaction for the transfer below.
 			const tx = Transaction.openRoot()
 			// Declare moved for use below.
 			let moved
 			try {
+				// Slot, resource, amount, transaction.
 				moved = tank.extract(0, tank.getResource(0), 150, tx)
 				tx.commit()
 			} finally {
@@ -47,6 +50,7 @@ StartupEvents.registry('block', event => {
 			}
 			// Store the amount as long result in result.
 			const result = String(moved + ' / ' + tank.getAmountAsLong(0))
+			// Key, value.
 			be.data.putString('last_check', result)
 			console.info(result)
 		})

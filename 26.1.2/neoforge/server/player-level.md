@@ -8,10 +8,10 @@ examples:
   - core.server.player-level.example
 section: Server scripts
 related:
-  - core.server.player-spawn-check
-  - core.server.lookup-normalized-name
-  - core.server.world-players
-  - core.server.player-profile
+  - core.server.world-dimension
+  - core.server.world-drops
+  - core.server.world-light
+  - core.server.world-neighbors
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
@@ -19,7 +19,7 @@ related:
 Right-click an emerald block with your main hand. Read the result in the server log.
 
 ```javascript
-// Handle the matching right-click interaction.
+// Match minecraft:emerald_block, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:emerald_block', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.
@@ -32,6 +32,7 @@ BlockEvents.rightClicked('minecraft:emerald_block', event => {
 		'player-level ' +
 			[
 				level.overworld,
+				// X, y, z.
 				level.getBlock(block.x, block.y, block.z).id,
 				level.getBlock(block.pos).id
 			].join(' / ')

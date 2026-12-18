@@ -10,7 +10,7 @@ section: Server scripts
 related:
   - core.server.recipe-namespace
   - core.server.inspect-special-flags
-  - core.server.guide-matches-schema
+  - core.server.guide-matches-inputs
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

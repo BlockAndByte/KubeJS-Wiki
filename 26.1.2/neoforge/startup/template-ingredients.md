@@ -17,10 +17,11 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the item registry and use the callback to register entries.
 StartupEvents.registry('item', event => {
 	// Register kubejs:template_ingredients with the settings below.
 	event
+		// ID, builder type.
 		.create('kubejs:template_ingredients', 'smithing_template')
 		.appliesTo('Diamond tools')
 		.appliesToSlotDescription('Add a tool')

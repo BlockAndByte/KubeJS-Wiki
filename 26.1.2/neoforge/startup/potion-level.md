@@ -19,9 +19,10 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the potion registry and use the callback to register entries.
 StartupEvents.registry('potion', event => {
 	// Register kubejs:potion_level with the settings below.
+	// Effect, duration in ticks, amplifier.
 	event.create('kubejs:potion_level').effect('minecraft:speed', 300, 1)
 })
 ```

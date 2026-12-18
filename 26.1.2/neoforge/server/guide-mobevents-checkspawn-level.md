@@ -20,6 +20,7 @@ Save this script before starting the world. Check the server log when a chicken 
 
 ```javascript
 // Handle EntityEvents.checkSpawn with the callback below.
+// Filter, event handler.
 EntityEvents.checkSpawn('minecraft:chicken', event => {
 	console.info(
 		'Compare a spawn events level with the entitys level = ' +

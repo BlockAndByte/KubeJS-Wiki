@@ -18,6 +18,7 @@ Assign a heat value to a block.
 // Register a heat source for Powah.
 PowahEvents.registerHeatSource(event => {
 	// Give obsidian a heat value of 350.
+	// Block, temperature.
 	event.addBlock('minecraft:obsidian', 350)
 })
 ```

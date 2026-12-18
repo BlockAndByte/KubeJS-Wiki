@@ -23,6 +23,7 @@ PlayerEvents.tick(event => {
 	if (spellorderChecked) return
 	spellorderChecked = true
 	// Build a Bolt followed by Fire.
+	// Style, parts.
 	const spell = Spells.chain('instant', ['thaumaturge:bolt', 'thaumaturge:fire'])
 	// Read the identifier from each part key.
 	const parts = spell.nodes().toArray().map(node => String(node.part().identifier()))

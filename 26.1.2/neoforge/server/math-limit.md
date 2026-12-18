@@ -25,6 +25,7 @@ ServerEvents.loaded(event => {
 				' ' +
 				KMath.ceil(-1.5) +
 				' ' +
+				// Value, min, max.
 				KMath.clamp(12, 0, 10) +
 				' ' +
 				KMath.isPowerOfTwo(8) +

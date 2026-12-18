@@ -8,20 +8,21 @@ examples:
   - core.server.reg-song-description.example
 section: Server scripts
 related:
-  - core.server.reg-random
   - core.server.reg-song-signal
   - core.server.reg-song-duration
-  - core.server.reg-painting-author
+  - core.server.reg-song-sound
+  - core.server.validate-song-data
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
-// Register the content below during startup.
+// Target the minecraft:jukebox_song registry and use the callback to register entries.
 ServerEvents.registry('minecraft:jukebox_song', event => {
 	// Register kubejs:song_description with the settings below.
 	event
 		.create('kubejs:song_description')
+		// Sound, length.
 		.song('minecraft:music_disc.cat', 185)
 		.description(Text.of('C418 - cat'))
 		.comparatorOutput(2)

@@ -20,12 +20,14 @@ Right-click white concrete with an empty main hand. Read the comparisons in the 
 
 ```javascript
 // Run these checks when a player uses white concrete.
+// Match minecraft:white_concrete, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:white_concrete', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Make two stacks of the same item with different counts.
 	const one = Item.of('minecraft:stick')
 	const three = Item.of('3x minecraft:stick')
 	// Give a separate stick a custom name.
+	// Item ID, component values.
 	const named = Item.of('minecraft:stick', { 'minecraft:custom_name': { text: 'Twig' } })
 	console.info('RESULT stackcompare.ids ' + [three == 'stick', named == 'minecraft:stick', one == 'minecraft:apple'].join('/'))
 	console.info('RESULT stackcompare.stacks ' + [one == three, one == named, one == one.idLocation].join('/'))

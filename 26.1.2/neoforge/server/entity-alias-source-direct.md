@@ -8,10 +8,10 @@ examples:
   - core.server.entity-alias-source-direct.example
 section: Server scripts
 related:
-  - core.server.entity-persistent
   - core.server.entity-alias-source-actual
   - core.server.entity-alias-registry-type
   - core.server.entity-alias-face
+  - core.server.entity-alias-forge
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

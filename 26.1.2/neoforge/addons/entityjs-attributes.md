@@ -20,7 +20,9 @@ EntityJSEvents.attributes(event => {
 	// Look up the vanilla cow type
 	const types = Java.loadClass('net.minecraft.world.entity.EntityType')
 	// Give cows a base block interaction range of 6.5
+	// Target, changes callback.
 	event.modify(types.COW, attributes => {
+		// Attribute, base value.
 		attributes.add('minecraft:block_interaction_range', 6.5)
 	})
 })

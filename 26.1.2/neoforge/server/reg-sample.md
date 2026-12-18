@@ -9,9 +9,9 @@ examples:
 section: Server scripts
 related:
   - core.server.reg-entry
-  - core.server.reg-painting-asset
   - core.server.reg-random
-  - core.server.reg-song-signal
+  - core.server.reg-holders
+  - core.server.reg-access
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

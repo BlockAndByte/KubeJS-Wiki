@@ -19,12 +19,14 @@ Right-click light blue concrete with your main hand. Check the three comparison 
 
 ```javascript
 // Run the check when a player uses light blue concrete.
+// Match minecraft:light_blue_concrete, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:light_blue_concrete', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Compare water stacks with different amounts.
 	const cup = Fluid.water(250)
 	const bucket = Fluid.water(1000)
 	// Give a third stack a custom name.
+	// Fluid ID, amount in mB, components.
 	const spring = Fluid.of('minecraft:water', 250, { 'minecraft:custom_name': 'Spring Water' })
 	console.info('RESULT fluidcompare.ids ' + [cup == 'water', spring == 'minecraft:water', cup == 'minecraft:lava'].join('/'))
 	console.info('RESULT fluidcompare.stacks ' + [cup == bucket, cup == spring, cup == Fluid.lava(250)].join('/'))

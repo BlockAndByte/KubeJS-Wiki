@@ -22,6 +22,7 @@ Restart Minecraft after saving the script.
 // Modify the registered content configured below.
 ItemEvents.modification(event => {
 	// Modify the matching content using the callback below.
+	// Select minecraft:firework_rocket and apply the changes in the callback.
 	event.modify('minecraft:firework_rocket', item => {
 		item.fireworks = { flight_duration: 2, explosions: [] }
 	})

@@ -16,16 +16,20 @@ Stand in an open area, look toward the horizon and run `/showbeam` after reloadi
 
 ```javascript
 // Draw a short vertical beam in front of the player who ran the command.
+// Name, command handler.
 ServerEvents.basicPublicCommand('showbeam', event => {
 	// Find the player who requested the beam.
 	const player = event.player
 	// Read the direction the player is facing.
 	const look = player.lookAngle
 	// Place the bottom of the beam four blocks ahead.
+	// X offset, Y offset, Z offset.
 	const start = player.position().add(look.x() * 4, 0.5, look.z() * 4)
 	// Place the top two blocks above the bottom.
+	// X offset, Y offset, Z offset.
 	const end = start.add(0, 2, 0)
 	// Request a green beam for this viewer and record the result.
+	// Level, start, end, color, radius, duration ticks, options.
 	const count = CuriosUtils.spawnBeam(player.level, start, end, 0x55FF55, 0.15, 400, { viewer: player })
 	console.info('Beam result ' + count)
 })

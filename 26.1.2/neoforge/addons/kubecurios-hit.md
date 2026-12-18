@@ -16,6 +16,7 @@ Use a ring slot configured for KubeCurios. Equip the ring and hit a living targe
 
 ```javascript
 // Read the wearer, target, damage source and amount on a hit.
+// Script ID, event handlers.
 CurioScripts.define('kubejs:hit_log', {
 	onHit(context) {
 		// Check whether the wearer made the attack.
@@ -27,8 +28,10 @@ CurioScripts.define('kubejs:hit_log', {
 })
 
 // Attach the hit callback to a ring.
+// Target the item registry and use the callback to register entries.
 StartupEvents.registry('item', event => {
 	// Use the same script ID as the definition above.
+	// Give the entry its ID first, then select the builder type.
 	event.create('kubejs:hit_ring', 'kubecurios:curio')
 		.slot('ring')
 		.script('kubejs:hit_log')

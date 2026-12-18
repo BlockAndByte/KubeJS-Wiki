@@ -19,6 +19,7 @@ related:
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
+	// Resource name, default to kubejs (true) or minecraft (false).
 	console.info('util-id-default-flag ' + (ID.of('garden', true) + ' / ' + ID.of('garden', false)))
 })
 ```

@@ -27,6 +27,7 @@ ServerEvents.recipes(event => {
 	const context = new Match(recipe)
 	console.info(
 		'Check whether a recipe produces an item (result) = ' +
+			// Context, ingredient to match.
 			recipe.hasOutput(context, 'minecraft:glass')
 	)
 })
@@ -41,6 +42,7 @@ ServerEvents.recipes(event => {
 	const context = new Match(recipe)
 	console.info(
 		'Check whether a recipe produces an item (sand) = ' +
+			// Context, ingredient to match.
 			recipe.hasOutput(context, 'minecraft:sand')
 	)
 })

@@ -19,15 +19,17 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the fluid registry and use the callback to register entries.
 StartupEvents.registry('fluid', event => {
 	// Register kubejs:probe_spring with the settings below.
 	event
 		.create('kubejs:probe_spring')
 		.stillTexture('minecraft:block/water_still')
 		.flowingTexture('minecraft:block/water_flow')
+		// Red, green, blue, alpha.
 		.bucketColor(Color.rgba(12, 34, 56, 255))
 		.translucent()
+		// Red, green, blue, alpha.
 		.tintFunction((state, level, pos, index) => Color.rgba(32, 64, 96, 255))
 		.type(type => {
 			type.screenOverlayTexture('misc/underwater')

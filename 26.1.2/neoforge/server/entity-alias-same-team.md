@@ -10,8 +10,8 @@ section: Server scripts
 related:
   - core.server.entity-alias-clear-fire
   - core.server.read-custom-mob-name
-  - core.server.world-create
-  - core.server.entity-create
+  - core.server.entity-team
+  - core.server.entity-alias-distance-to
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

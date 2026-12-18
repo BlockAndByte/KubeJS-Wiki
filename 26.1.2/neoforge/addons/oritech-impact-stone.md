@@ -16,6 +16,7 @@ Absorb the particle while keeping its item.
 
 ```javascript
 // Absorb the particle while keeping its item.
+// ID, impact handler.
 OritechEvents.particleImpact('minecraft:stone', event => {
 	console.info('Impact on stone')
 	// Return this impact result to the accelerator.

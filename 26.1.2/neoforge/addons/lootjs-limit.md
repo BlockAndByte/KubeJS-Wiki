@@ -23,6 +23,7 @@ LootJS.lootTables(event => {
 	// Limit a stack of sticks
 	table.createPool(pool => {
 		pool.rolls(1)
+		// Minimum, maximum.
 		pool.addEntry(LootEntry.of('minecraft:stick').setCount(7).limitCount(2, 4))
 	})
 })

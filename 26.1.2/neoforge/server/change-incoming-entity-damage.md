@@ -16,6 +16,7 @@ related:
 
 ```javascript
 // Handle EntityEvents.beforeHurt with the callback below.
+// Filter, event handler.
 EntityEvents.beforeHurt('minecraft:pig', event => {
 	// Damage using the values below.
 	event.damage = 1

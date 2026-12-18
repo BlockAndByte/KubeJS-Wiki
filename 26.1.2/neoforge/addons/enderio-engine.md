@@ -18,6 +18,7 @@ Change the soul data that Ender IO loads for this entity.
 // Change one Ender IO soul entry when server data loads.
 EnderIOEvents.soulData(event => {
 	// Set engine soul values for the selected entity.
+	// Entity, fluid, power, ticks per millibucket.
 	event.engine('minecraft:pig', 'minecraft:water', 7, 22)
 	console.info('Updated engine soul data')
 })

@@ -8,10 +8,10 @@ examples:
   - core.server.entity-types.example
 section: Server scripts
 related:
-  - core.server.entity-create
   - core.planned.cross-dimension-transfer
   - core.server.entity-team
   - core.server.entity-alias-distance-to
+  - core.server.entity-alias-same-team
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
@@ -19,7 +19,7 @@ related:
 Right-click an oak log with your main hand. The example uses an unspawned entity. Read the result in the server log.
 
 ```javascript
-// Handle the matching right-click interaction.
+// Match minecraft:oak_log, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:oak_log', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.

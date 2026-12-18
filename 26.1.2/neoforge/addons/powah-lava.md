@@ -24,3 +24,7 @@ PlayerEvents.loggedIn(event => {
 ## What it does
 
 Lava returned a heat value of 1000. This setting is separate from its Magmator fuel value.
+
+## Heat and energy
+
+Lava returned `1000` as a heat source and `10000` as Magmator fuel. Water returned `0` as a coolant. Choose the lookup that matches how the machine uses the fluid.

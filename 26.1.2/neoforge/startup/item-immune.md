@@ -11,7 +11,7 @@ related:
   - core.startup.add-item
   - core.startup.item-tooltip
   - core.startup.item-snow
-  - core.startup.item-meal
+  - core.startup.item-dynamic-life
 ---
 
 **Folder** [`kubejs/startup_scripts/`](index.md)
@@ -19,7 +19,7 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the item registry and use the callback to register entries.
 StartupEvents.registry('item', event => {
 	// Register kubejs:item_immune with the settings below.
 	event.create('kubejs:item_immune').immuneTo(['minecraft:cactus'])

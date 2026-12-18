@@ -29,6 +29,10 @@ LootJS.modifiers(event => {
 
 The bonus chest roll delivered two emeralds, three diamonds and four gold ingots. The matching lower and upper bounds make each count predictable.
 
+## Loot entry counts
+
+For a stick entry, a plain number set the count directly. Equal endpoints of eight produced eight sticks. A binomial count with fourteen trials and probability one produced fourteen. Probability zero produced zero.
+
 ## Issues
 
 > Passing the result of `NumberProvider.constant`, `NumberProvider.uniform`, or `NumberProvider.binomial` into `setCount` raised a conversion error in this build. Use a number or one of the literal range formats above. Those ranges do not reproduce a binomial distribution.

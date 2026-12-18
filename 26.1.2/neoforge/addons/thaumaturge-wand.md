@@ -19,7 +19,9 @@ Set the air charge on a copy and compare the two stacks.
 const wand = Item.of('thaumaturge:wand')
 
 // Put 100 centivis of air on a copy.
+// Wand, aspect, centivis.
 const charged = WandVis.withVis(wand, 'thaumaturge:aer', 100)
+// Wand, aspect.
 console.info('Air charge ' + WandVis.getVis(charged, 'thaumaturge:aer'))
 ```
 

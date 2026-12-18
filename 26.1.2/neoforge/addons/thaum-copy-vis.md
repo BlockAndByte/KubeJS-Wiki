@@ -20,7 +20,9 @@ PlayerEvents.loggedIn(event => {
 	// Create an uncharged wand.
 	const wand = Item.of('thaumaturge:wand')
 	// Give the copy 42 centivis of Aer.
+	// Wand, aspect, centivis.
 	const copy = WandVis.withVis(wand, 'thaumaturge:aer', 42)
+	// Wand, aspect.
 	console.info('Aer copy ' + WandVis.getVis(wand, 'thaumaturge:aer') + '/' + WandVis.getVis(copy, 'thaumaturge:aer'))
 })
 ```

@@ -20,6 +20,7 @@ PlayerEvents.loggedIn(event => {
 	// Resolve the water key by ID.
 	const waterId = AEKeyHelper.fluid('minecraft:water').get()
 	// Resolve the key from a bucket of water.
+	// Fluid ID, amount in mB.
 	const byFluid = AEKeyHelper.ofFluid(() => Fluid.of('minecraft:water', 1000)).get()
 	console.info('Same water key ' + byFluid.equals(waterId))
 })

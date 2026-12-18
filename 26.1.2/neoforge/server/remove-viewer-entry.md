@@ -18,6 +18,7 @@ related:
 
 ```javascript
 // Handle RecipeViewerEvents.removeEntries with the callback below.
+// Type, viewer callback.
 RecipeViewerEvents.removeEntries('item', event => event.remove('minecraft:stick'))
 ```
 
@@ -29,6 +30,7 @@ Sends a filter matching sticks in the standard removal list. The filter leaves g
 
 ```javascript
 // Handle RecipeViewerEvents.removeEntries with the callback below.
+// Type, viewer callback.
 RecipeViewerEvents.removeEntries('fluid', event => event.remove('minecraft:lava'))
 ```
 

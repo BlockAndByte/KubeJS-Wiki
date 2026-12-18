@@ -8,10 +8,10 @@ examples:
   - core.server.guide-matches-ops.example
 section: Server scripts
 related:
-  - core.server.recipe-constructor-fields
   - core.server.recipe-serializer
   - core.server.guide-matches-key
   - core.server.guide-matches-time
+  - core.server.guide-matches-type
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

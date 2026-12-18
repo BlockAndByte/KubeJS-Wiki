@@ -18,8 +18,10 @@ related:
 
 ```javascript
 // Generate the data files configured below.
+// Phase, generation callback.
 ServerEvents.generateData('after_mods', event => {
 	// Set waxable using the values below.
+	// From, to.
 	event.setWaxable('minecraft:copper_block', 'minecraft:waxed_exposed_copper')
 })
 ```

@@ -18,6 +18,7 @@ Register a Shift shortcut in the movement category with KeyBindJS.
 // Add a keyboard mapping with the Shift modifier
 KeyBindJSEvents.register(event => {
 	// Assign key code 300 to the new action
+	// Name, key code, category.
 	event.create('key.audit.b', 300, 'minecraft:movement').addModifier(KeyModifier.SHIFT)
 })
 ```

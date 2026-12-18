@@ -16,12 +16,15 @@ This KubeCurios example uses an existing ring slot that accepts the new item.
 
 ```javascript
 // Register a new item during startup
+// Target the item registry and use the callback to register entries.
 StartupEvents.registry('item', event => {
 	// Adjust damage while wearing a ring
+	// Give the entry its ID first, then select the builder type.
 	event.create('kubejs:combat_ring', 'kubecurios:curio')
 		.slot('ring')
 		.outgoingDamagePercent(25)
 		.incomingDamagePercent(-50)
+		// Type or tag, percent.
 		.incomingDamageTypePercent('minecraft:fall', -50)
 })
 ```

@@ -73,6 +73,7 @@ ServerEvents.recipes(event => {
 		}
 	).merge({
 		addition: '#minecraft:trim_materials'
+	// Field name, new value.
 	}).set('base', '#minecraft:trimmable_armor').id(id)
 })
 ```

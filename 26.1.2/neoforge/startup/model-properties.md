@@ -20,8 +20,10 @@ related:
 // Handle ItemEvents.modelProperties with the callback below.
 ItemEvents.modelProperties(event => {
 	// Register using the values below.
+	// Property ID, value callback.
 	event.register('example:first', () => true)
 	// Register all using the values below.
+	// Overwrite ID, callback.
 	event.registerAll('example:second', () => false)
 })
 ```

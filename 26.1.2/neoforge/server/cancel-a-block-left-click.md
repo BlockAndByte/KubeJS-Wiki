@@ -15,7 +15,7 @@ related:
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
-// Handle the matching left-click interaction.
+// Filter, click handler.
 BlockEvents.leftClicked('minecraft:stone', event => {
 	// Cancel this event.
 	event.cancel()

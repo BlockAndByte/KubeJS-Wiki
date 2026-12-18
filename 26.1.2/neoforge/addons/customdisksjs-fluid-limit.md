@@ -16,6 +16,7 @@ Restart Minecraft after saving the startup script. Look for Small Tank in the it
 
 ```javascript
 // Register a disk that holds 1,000 fluid units.
+// ID, settings.
 RSDisks.fluid('small_tank', { capacity: K(1), name: 'Small Tank' })
 ```
 

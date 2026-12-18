@@ -19,6 +19,7 @@ Run this example on its own. Right-click lime concrete with your main hand, left
 
 ```javascript
 // Open the first page from lime concrete.
+// Match minecraft:lime_concrete, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:lime_concrete', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Keep the player for the next two clicks.
@@ -28,12 +29,15 @@ BlockEvents.rightClicked('minecraft:lime_concrete', event => {
 	function show(page) {
 		// Keep the title for the first refresh and change it for the last page.
 		const title = page === 2 ? 'Harvest' : 'Garden'
+		// Title, rows, menu callback.
 		player.openChestGUI(Text.of(title), 1, menu => {
+			// Index, amount, simulate only.
 			menu.slot(0, 0, slot => {
 				slot.item = Item.of(icons[page])
 				if (page < 2) slot.leftClicked = click => show(page + 1)
 			})
 			menu.closed = () => console.info('RESULT menurefresh.closed ' + icons[page])
+			// Column, row.
 			console.info('RESULT menurefresh.icon ' + menu.getSlot(0, 0).item.id)
 		})
 	}

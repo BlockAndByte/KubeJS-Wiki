@@ -22,6 +22,7 @@ ServerEvents.loaded(event => {
 	// Set the initial runs value.
 	let runs = 0
 	// Server using the values below.
+	// Ticks, callback.
 	event.server.scheduleInTicks(2, task => {
 		runs++
 

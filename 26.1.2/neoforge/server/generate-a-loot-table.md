@@ -16,8 +16,10 @@ related:
 
 ```javascript
 // Generate the data files configured below.
+// Phase, generation callback.
 ServerEvents.generateData('after_mods', event => {
 	// Generate the JSON resource at the supplied path.
+	// ID, data.
 	event.json('kubejs:loot_table/audit_torch', {
 		type: 'minecraft:generic',
 		pools: [{ rolls: 1, entries: [{ type: 'minecraft:item', name: 'minecraft:torch' }] }]

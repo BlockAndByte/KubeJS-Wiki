@@ -19,12 +19,14 @@ related:
 Right-click an orange concrete with your main hand. Read the result in the server log.
 
 ```javascript
-// Handle the matching right-click interaction.
+// Match minecraft:orange_concrete, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:orange_concrete', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
 	const player = event.player
+	// Title, rows, menu callback.
 	player.openChestGUI(Text.of('Garden'), 1, menu => {
+		// Column, first row, last column, last row, slot callback.
 		menu.slot(0, 0, 2, 0, slot => {
 			slot.item = Item.of('minecraft:diamond')
 		})

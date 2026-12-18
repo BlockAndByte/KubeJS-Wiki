@@ -19,7 +19,7 @@ related:
 Use a spare, empty barrel and right-click it with your main hand. Read the result in the server log.
 
 ```javascript
-// Handle the matching right-click interaction.
+// Match minecraft:barrel, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:barrel', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.
@@ -27,7 +27,9 @@ BlockEvents.rightClicked('minecraft:barrel', event => {
 	// Store the inventory result in inv.
 	const inv = block.inventory
 	if (!inv.empty) return
+	// inv.insertItem: index, stack, simulate only. Item.of: item, count.
 	inv.insertItem(2, Item.of('minecraft:stick', 3), false)
+	// Index, stack, simulate only.
 	inv.insertItem(4, Item.of('minecraft:diamond_hoe'), false)
 	// Set the initial counts value.
 	const counts = [
@@ -39,7 +41,9 @@ BlockEvents.rightClicked('minecraft:barrel', event => {
 		inv.countNonEmpty('minecraft:stick'),
 		inv.allItems.size()
 	]
+	// Index, amount, simulate only.
 	inv.extractItem(2, 3, false)
+	// Index, amount, simulate only.
 	inv.extractItem(4, 1, false)
 	console.info('inventory-count ' + counts.join(' / '))
 })

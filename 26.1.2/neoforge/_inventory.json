@@ -4751,8 +4751,8 @@
     "examples": 1
   },
   "core.get-started.index": {
-    "goal": "Directory",
-    "topic": "Directory",
+    "goal": "Get started",
+    "topic": "Setup and first steps",
     "also": [],
     "sides": [],
     "events": [],
@@ -4827,10 +4827,10 @@
     "examples": 0
   },
   "core.planned.built-in-mod-support": {
-    "goal": "Run commands and automate tasks",
-    "topic": "Platform",
+    "goal": "Craft and change recipes",
+    "topic": "Recipe viewer",
     "also": [
-      "Craft and change recipes"
+      "Customize the client"
     ],
     "sides": [
       "client"
@@ -4875,8 +4875,10 @@
   },
   "core.planned.server-restart-data": {
     "goal": "Organize data and tags",
-    "topic": "NBT",
-    "also": [],
+    "topic": "Persistent data",
+    "also": [
+      "Manage players and inventories"
+    ],
     "sides": [
       "server"
     ],
@@ -4934,8 +4936,8 @@
     "examples": 1
   },
   "core.scripting.index": {
-    "goal": "Directory",
-    "topic": "Directory",
+    "goal": "Get started",
+    "topic": "Scripting basics",
     "also": [],
     "sides": [],
     "events": [],
@@ -6032,7 +6034,7 @@
     ],
     "status": "Example",
     "mod": "Core",
-    "issues": true,
+    "issues": false,
     "examples": 1
   },
   "core.server.eat-apple": {
@@ -6712,7 +6714,7 @@
   },
   "core.server.entity-create": {
     "goal": "Work with entities and worlds",
-    "topic": "Entity helpers",
+    "topic": "Entity spawning",
     "also": [],
     "sides": [
       "server"
@@ -7077,9 +7079,11 @@
     "examples": 1
   },
   "core.server.entity-persistent": {
-    "goal": "Work with entities and worlds",
-    "topic": "Entity helpers",
-    "also": [],
+    "goal": "Organize data and tags",
+    "topic": "Persistent data",
+    "also": [
+      "Work with entities and worlds"
+    ],
     "sides": [
       "server"
     ],
@@ -7318,7 +7322,7 @@
   },
   "core.server.explosion-particles": {
     "goal": "Work with entities and worlds",
-    "topic": "Level helpers",
+    "topic": "World effects",
     "also": [
       "Customize the client"
     ],
@@ -7425,7 +7429,7 @@
   },
   "core.server.find-crafting-input-tag": {
     "goal": "Craft and change recipes",
-    "topic": "Recipe helpers",
+    "topic": "Find recipes and helpers",
     "also": [],
     "sides": [
       "server"
@@ -9618,7 +9622,7 @@
   },
   "core.server.guide-matches-schema": {
     "goal": "Craft and change recipes",
-    "topic": "Recipe helpers",
+    "topic": "Recipe schemas",
     "also": [],
     "sides": [
       "server"
@@ -11560,9 +11564,11 @@
     "examples": 2
   },
   "core.server.level-barrel": {
-    "goal": "Work with entities and worlds",
-    "topic": "Level helpers",
-    "also": [],
+    "goal": "Build blocks and fluids",
+    "topic": "Block entities",
+    "also": [
+      "Work with entities and worlds"
+    ],
     "sides": [
       "server"
     ],
@@ -11576,7 +11582,7 @@
   },
   "core.server.level-create-reason": {
     "goal": "Work with entities and worlds",
-    "topic": "Level helpers",
+    "topic": "Entity spawning",
     "also": [],
     "sides": [
       "server"
@@ -11591,7 +11597,7 @@
   },
   "core.server.level-drop-at": {
     "goal": "Work with entities and worlds",
-    "topic": "Level helpers",
+    "topic": "Dropped items",
     "also": [
       "Manage players and inventories"
     ],
@@ -11608,7 +11614,7 @@
   },
   "core.server.level-flash-player": {
     "goal": "Work with entities and worlds",
-    "topic": "Level helpers",
+    "topic": "World effects",
     "also": [
       "Manage players and inventories"
     ],
@@ -11625,7 +11631,7 @@
   },
   "core.server.level-flash": {
     "goal": "Work with entities and worlds",
-    "topic": "Level helpers",
+    "topic": "World effects",
     "also": [],
     "sides": [
       "server"
@@ -11640,7 +11646,7 @@
   },
   "core.server.level-force-particles": {
     "goal": "Work with entities and worlds",
-    "topic": "Level helpers",
+    "topic": "World effects",
     "also": [
       "Customize the client"
     ],
@@ -11672,7 +11678,7 @@
   },
   "core.server.level-nearby": {
     "goal": "Work with entities and worlds",
-    "topic": "Level helpers",
+    "topic": "Entity lists",
     "also": [],
     "sides": [
       "server"
@@ -11687,7 +11693,7 @@
   },
   "core.server.level-particles": {
     "goal": "Work with entities and worlds",
-    "topic": "Level helpers",
+    "topic": "World effects",
     "also": [
       "Customize the client"
     ],
@@ -11721,7 +11727,7 @@
   },
   "core.server.level-rocket": {
     "goal": "Work with entities and worlds",
-    "topic": "Level helpers",
+    "topic": "World effects",
     "also": [],
     "sides": [
       "server"
@@ -11751,7 +11757,7 @@
   },
   "core.server.level-spawn": {
     "goal": "Work with entities and worlds",
-    "topic": "Level helpers",
+    "topic": "Entity spawning",
     "also": [],
     "sides": [
       "server"
@@ -12693,9 +12699,11 @@
     "examples": 1
   },
   "core.server.player-level": {
-    "goal": "Manage players and inventories",
-    "topic": "Player helpers",
-    "also": [],
+    "goal": "Build blocks and fluids",
+    "topic": "World blocks",
+    "also": [
+      "Manage players and inventories"
+    ],
     "sides": [
       "server"
     ],
@@ -13086,7 +13094,7 @@
   },
   "core.server.player-message": {
     "goal": "Manage players and inventories",
-    "topic": "Player helpers",
+    "topic": "Notifications",
     "also": [],
     "sides": [
       "server"
@@ -13356,7 +13364,7 @@
   },
   "core.server.player-tell": {
     "goal": "Manage players and inventories",
-    "topic": "Player helpers",
+    "topic": "Notifications",
     "also": [],
     "sides": [
       "server"
@@ -13567,9 +13575,11 @@
     "examples": 1
   },
   "core.server.receive-player-data": {
-    "goal": "Work with entities and worlds",
-    "topic": "Level and server events",
-    "also": [],
+    "goal": "Run commands and automate tasks",
+    "topic": "Network messages",
+    "also": [
+      "Customize the client"
+    ],
     "sides": [
       "client",
       "server"
@@ -13645,7 +13655,7 @@
   },
   "core.server.recipe-constructor-fields": {
     "goal": "Craft and change recipes",
-    "topic": "Recipe helpers",
+    "topic": "Recipe schemas",
     "also": [],
     "sides": [
       "server"
@@ -13750,7 +13760,7 @@
   },
   "core.server.recipe-functions": {
     "goal": "Craft and change recipes",
-    "topic": "Recipe helpers",
+    "topic": "Recipe schemas",
     "also": [],
     "sides": [
       "server"
@@ -13780,7 +13790,7 @@
   },
   "core.server.recipe-input-index": {
     "goal": "Craft and change recipes",
-    "topic": "Recipe helpers",
+    "topic": "Recipe schemas",
     "also": [],
     "sides": [
       "server"
@@ -13810,7 +13820,7 @@
   },
   "core.server.recipe-keys": {
     "goal": "Craft and change recipes",
-    "topic": "Recipe helpers",
+    "topic": "Recipe schemas",
     "also": [],
     "sides": [
       "server"
@@ -13868,7 +13878,7 @@
   },
   "core.server.recipe-names": {
     "goal": "Craft and change recipes",
-    "topic": "Recipe helpers",
+    "topic": "Recipe schemas",
     "also": [],
     "sides": [
       "server"
@@ -13898,7 +13908,7 @@
   },
   "core.server.recipe-optional-fields": {
     "goal": "Craft and change recipes",
-    "topic": "Recipe helpers",
+    "topic": "Recipe schemas",
     "also": [],
     "sides": [
       "server"
@@ -14318,7 +14328,7 @@
   },
   "core.server.recipe-primary": {
     "goal": "Craft and change recipes",
-    "topic": "Recipe helpers",
+    "topic": "Recipe schemas",
     "also": [],
     "sides": [
       "server"
@@ -14348,7 +14358,7 @@
   },
   "core.server.recipe-roles": {
     "goal": "Craft and change recipes",
-    "topic": "Recipe helpers",
+    "topic": "Recipe schemas",
     "also": [],
     "sides": [
       "server"
@@ -14738,7 +14748,7 @@
   },
   "core.server.recipe-stream": {
     "goal": "Craft and change recipes",
-    "topic": "Recipe helpers",
+    "topic": "Find recipes and helpers",
     "also": [],
     "sides": [
       "server"
@@ -14858,7 +14868,7 @@
   },
   "core.server.reg-painting-asset": {
     "goal": "Organize data and tags",
-    "topic": "Registries",
+    "topic": "Painting variants",
     "also": [],
     "sides": [
       "server"
@@ -14874,7 +14884,7 @@
   },
   "core.server.reg-painting-author": {
     "goal": "Organize data and tags",
-    "topic": "Registries",
+    "topic": "Painting variants",
     "also": [],
     "sides": [
       "server"
@@ -14890,7 +14900,7 @@
   },
   "core.server.reg-painting-size": {
     "goal": "Organize data and tags",
-    "topic": "Registries",
+    "topic": "Painting variants",
     "also": [
       "Work with entities and worlds"
     ],
@@ -14908,7 +14918,7 @@
   },
   "core.server.reg-painting-title": {
     "goal": "Organize data and tags",
-    "topic": "Registries",
+    "topic": "Painting variants",
     "also": [],
     "sides": [
       "server"
@@ -14969,7 +14979,7 @@
   },
   "core.server.reg-song-description": {
     "goal": "Organize data and tags",
-    "topic": "Registries",
+    "topic": "Jukebox songs",
     "also": [],
     "sides": [
       "server"
@@ -14985,7 +14995,7 @@
   },
   "core.server.reg-song-duration": {
     "goal": "Organize data and tags",
-    "topic": "Registries",
+    "topic": "Jukebox songs",
     "also": [],
     "sides": [
       "server"
@@ -15001,7 +15011,7 @@
   },
   "core.server.reg-song-signal": {
     "goal": "Organize data and tags",
-    "topic": "Registries",
+    "topic": "Jukebox songs",
     "also": [],
     "sides": [
       "server"
@@ -15017,7 +15027,7 @@
   },
   "core.server.reg-song-sound": {
     "goal": "Organize data and tags",
-    "topic": "Registries",
+    "topic": "Jukebox songs",
     "also": [],
     "sides": [
       "server"
@@ -15472,7 +15482,7 @@
   },
   "core.server.search-crafting-input": {
     "goal": "Craft and change recipes",
-    "topic": "Recipe helpers",
+    "topic": "Find recipes and helpers",
     "also": [],
     "sides": [
       "server"
@@ -16124,7 +16134,7 @@
   },
   "core.server.stack-components": {
     "goal": "Create and modify items",
-    "topic": "Item stacks",
+    "topic": "Data components",
     "also": [],
     "sides": [
       "server"
@@ -16353,7 +16363,7 @@
   },
   "core.server.stack-head-base64": {
     "goal": "Create and modify items",
-    "topic": "Item stacks",
+    "topic": "Player heads",
     "also": [],
     "sides": [
       "server"
@@ -16368,7 +16378,7 @@
   },
   "core.server.stack-head-hash": {
     "goal": "Create and modify items",
-    "topic": "Item stacks",
+    "topic": "Player heads",
     "also": [],
     "sides": [
       "server"
@@ -16383,7 +16393,7 @@
   },
   "core.server.stack-head-url": {
     "goal": "Create and modify items",
-    "topic": "Item stacks",
+    "topic": "Player heads",
     "also": [
       "Customize the client",
       "Manage players and inventories"
@@ -16401,7 +16411,7 @@
   },
   "core.server.stack-head": {
     "goal": "Create and modify items",
-    "topic": "Item stacks",
+    "topic": "Player heads",
     "also": [
       "Manage players and inventories"
     ],
@@ -16617,7 +16627,7 @@
   },
   "core.server.stack-model-boolean": {
     "goal": "Create and modify items",
-    "topic": "Item stacks",
+    "topic": "Data components",
     "also": [],
     "sides": [
       "server"
@@ -16632,7 +16642,7 @@
   },
   "core.server.stack-model-color": {
     "goal": "Create and modify items",
-    "topic": "Item stacks",
+    "topic": "Data components",
     "also": [],
     "sides": [
       "server"
@@ -16647,7 +16657,7 @@
   },
   "core.server.stack-model-float": {
     "goal": "Create and modify items",
-    "topic": "Item stacks",
+    "topic": "Data components",
     "also": [],
     "sides": [
       "server"
@@ -16662,7 +16672,7 @@
   },
   "core.server.stack-model-string": {
     "goal": "Create and modify items",
-    "topic": "Item stacks",
+    "topic": "Data components",
     "also": [],
     "sides": [
       "server"
@@ -16752,7 +16762,7 @@
   },
   "core.server.stack-set-component": {
     "goal": "Create and modify items",
-    "topic": "Item stacks",
+    "topic": "Data components",
     "also": [],
     "sides": [
       "server"
@@ -17372,7 +17382,7 @@
   },
   "core.server.text-color-map": {
     "goal": "Organize data and tags",
-    "topic": "Text components",
+    "topic": "Colors",
     "also": [],
     "sides": [
       "server"
@@ -17387,7 +17397,7 @@
   },
   "core.server.text-color": {
     "goal": "Organize data and tags",
-    "topic": "Text components",
+    "topic": "Colors",
     "also": [],
     "sides": [
       "server"
@@ -17402,7 +17412,7 @@
   },
   "core.server.text-colors": {
     "goal": "Organize data and tags",
-    "topic": "Text components",
+    "topic": "Colors",
     "also": [],
     "sides": [
       "server"
@@ -17432,7 +17442,7 @@
   },
   "core.server.text-format-firework": {
     "goal": "Organize data and tags",
-    "topic": "Text components",
+    "topic": "Colors",
     "also": [],
     "sides": [
       "server"
@@ -17447,7 +17457,7 @@
   },
   "core.server.text-format-get-argb": {
     "goal": "Organize data and tags",
-    "topic": "Text components",
+    "topic": "Colors",
     "also": [],
     "sides": [
       "server"
@@ -17462,7 +17472,7 @@
   },
   "core.server.text-format-get-rgb": {
     "goal": "Organize data and tags",
-    "topic": "Text components",
+    "topic": "Colors",
     "also": [],
     "sides": [
       "server"
@@ -17792,7 +17802,7 @@
   },
   "core.server.text-rgba": {
     "goal": "Organize data and tags",
-    "topic": "Text components",
+    "topic": "Colors",
     "also": [],
     "sides": [
       "server"
@@ -17959,7 +17969,7 @@
   },
   "core.server.util-async": {
     "goal": "Run commands and automate tasks",
-    "topic": "Utilities",
+    "topic": "Scheduling",
     "also": [],
     "sides": [
       "server"
@@ -18078,9 +18088,11 @@
     "examples": 1
   },
   "core.server.util-count": {
-    "goal": "Run commands and automate tasks",
-    "topic": "Utilities",
-    "also": [],
+    "goal": "Organize data and tags",
+    "topic": "Data helpers",
+    "also": [
+      "Run commands and automate tasks"
+    ],
     "sides": [
       "server"
     ],
@@ -18139,7 +18151,7 @@
   },
   "core.server.util-finish": {
     "goal": "Run commands and automate tasks",
-    "topic": "Utilities",
+    "topic": "Scheduling",
     "also": [],
     "sides": [
       "server"
@@ -18153,8 +18165,8 @@
     "examples": 1
   },
   "core.server.util-game-version": {
-    "goal": "Run commands and automate tasks",
-    "topic": "Platform",
+    "goal": "Test and troubleshoot",
+    "topic": "Version checks",
     "also": [],
     "sides": [
       "server"
@@ -18378,8 +18390,8 @@
     "examples": 1
   },
   "core.server.util-kube-version": {
-    "goal": "Run commands and automate tasks",
-    "topic": "Platform",
+    "goal": "Test and troubleshoot",
+    "topic": "Version checks",
     "also": [],
     "sides": [
       "server"
@@ -18408,9 +18420,11 @@
     "examples": 1
   },
   "core.server.util-list": {
-    "goal": "Run commands and automate tasks",
-    "topic": "Utilities",
-    "also": [],
+    "goal": "Organize data and tags",
+    "topic": "Data helpers",
+    "also": [
+      "Run commands and automate tasks"
+    ],
     "sides": [
       "server"
     ],
@@ -18588,8 +18602,8 @@
     "examples": 1
   },
   "core.server.util-mod-check": {
-    "goal": "Run commands and automate tasks",
-    "topic": "Platform",
+    "goal": "Test and troubleshoot",
+    "topic": "Verification tools",
     "also": [],
     "sides": [
       "server"
@@ -18603,8 +18617,8 @@
     "examples": 1
   },
   "core.server.util-mod-id": {
-    "goal": "Run commands and automate tasks",
-    "topic": "Platform",
+    "goal": "Test and troubleshoot",
+    "topic": "Mod information",
     "also": [],
     "sides": [
       "server"
@@ -18618,8 +18632,8 @@
     "examples": 1
   },
   "core.server.util-mod-info": {
-    "goal": "Run commands and automate tasks",
-    "topic": "Platform",
+    "goal": "Test and troubleshoot",
+    "topic": "Mod information",
     "also": [],
     "sides": [
       "server"
@@ -18633,8 +18647,8 @@
     "examples": 1
   },
   "core.server.util-mod-list": {
-    "goal": "Run commands and automate tasks",
-    "topic": "Platform",
+    "goal": "Test and troubleshoot",
+    "topic": "Mod information",
     "also": [],
     "sides": [
       "server"
@@ -18648,8 +18662,8 @@
     "examples": 1
   },
   "core.server.util-mod-name": {
-    "goal": "Run commands and automate tasks",
-    "topic": "Platform",
+    "goal": "Test and troubleshoot",
+    "topic": "Mod information",
     "also": [],
     "sides": [
       "server"
@@ -18663,8 +18677,8 @@
     "examples": 1
   },
   "core.server.util-mod-version": {
-    "goal": "Run commands and automate tasks",
-    "topic": "Platform",
+    "goal": "Test and troubleshoot",
+    "topic": "Mod information",
     "also": [],
     "sides": [
       "server"
@@ -18753,9 +18767,11 @@
     "examples": 1
   },
   "core.server.util-reset": {
-    "goal": "Run commands and automate tasks",
-    "topic": "Utilities",
-    "also": [],
+    "goal": "Organize data and tags",
+    "topic": "Data helpers",
+    "also": [
+      "Run commands and automate tasks"
+    ],
     "sides": [
       "server"
     ],
@@ -18993,8 +19009,8 @@
     "examples": 1
   },
   "core.server.util-version-number": {
-    "goal": "Run commands and automate tasks",
-    "topic": "Platform",
+    "goal": "Test and troubleshoot",
+    "topic": "Version checks",
     "also": [],
     "sides": [
       "server"
@@ -19008,8 +19024,8 @@
     "examples": 1
   },
   "core.server.util-version-string": {
-    "goal": "Run commands and automate tasks",
-    "topic": "Platform",
+    "goal": "Test and troubleshoot",
+    "topic": "Version checks",
     "also": [],
     "sides": [
       "server"
@@ -19024,7 +19040,7 @@
   },
   "core.server.validate-painting-size": {
     "goal": "Organize data and tags",
-    "topic": "Registries",
+    "topic": "Painting variants",
     "also": [],
     "sides": [
       "server"
@@ -19039,7 +19055,7 @@
   },
   "core.server.validate-song-data": {
     "goal": "Organize data and tags",
-    "topic": "Registries",
+    "topic": "Jukebox songs",
     "also": [],
     "sides": [
       "server"
@@ -19114,7 +19130,7 @@
   },
   "core.server.world-create": {
     "goal": "Work with entities and worlds",
-    "topic": "Entity helpers",
+    "topic": "Entity spawning",
     "also": [],
     "sides": [
       "server"
@@ -19265,9 +19281,11 @@
     "examples": 1
   },
   "core.server.world-slots": {
-    "goal": "Manage players and inventories",
-    "topic": "Inventories",
-    "also": [],
+    "goal": "Build blocks and fluids",
+    "topic": "Block entity storage",
+    "also": [
+      "Manage players and inventories"
+    ],
     "sides": [
       "server"
     ],
@@ -19553,7 +19571,7 @@
   },
   "core.startup.block-button-time": {
     "goal": "Build blocks and fluids",
-    "topic": "Block registration",
+    "topic": "Block types",
     "also": [],
     "sides": [
       "startup"
@@ -19793,7 +19811,7 @@
   },
   "core.startup.block-crop-sound": {
     "goal": "Build blocks and fluids",
-    "topic": "Block registration",
+    "topic": "Block sounds",
     "also": [],
     "sides": [
       "startup"
@@ -19913,7 +19931,7 @@
   },
   "core.startup.block-glass-sound": {
     "goal": "Build blocks and fluids",
-    "topic": "Block registration",
+    "topic": "Block sounds",
     "also": [],
     "sides": [
       "startup"
@@ -19928,7 +19946,7 @@
   },
   "core.startup.block-grass-sound": {
     "goal": "Build blocks and fluids",
-    "topic": "Block registration",
+    "topic": "Block sounds",
     "also": [],
     "sides": [
       "startup"
@@ -19943,7 +19961,7 @@
   },
   "core.startup.block-gravel-sound": {
     "goal": "Build blocks and fluids",
-    "topic": "Block registration",
+    "topic": "Block sounds",
     "also": [],
     "sides": [
       "startup"
@@ -21153,7 +21171,7 @@
   },
   "core.startup.block-no-sound": {
     "goal": "Build blocks and fluids",
-    "topic": "Block registration",
+    "topic": "Block sounds",
     "also": [],
     "sides": [
       "startup"
@@ -21168,7 +21186,7 @@
   },
   "core.startup.block-plate-time": {
     "goal": "Build blocks and fluids",
-    "topic": "Block registration",
+    "topic": "Block types",
     "also": [],
     "sides": [
       "startup"
@@ -21213,7 +21231,7 @@
   },
   "core.startup.block-sand-sound": {
     "goal": "Build blocks and fluids",
-    "topic": "Block registration",
+    "topic": "Block sounds",
     "also": [],
     "sides": [
       "startup"
@@ -21243,7 +21261,7 @@
   },
   "core.startup.block-sound": {
     "goal": "Build blocks and fluids",
-    "topic": "Block registration",
+    "topic": "Block sounds",
     "also": [],
     "sides": [
       "startup"
@@ -21288,7 +21306,7 @@
   },
   "core.startup.block-stone-sound": {
     "goal": "Build blocks and fluids",
-    "topic": "Block registration",
+    "topic": "Block sounds",
     "also": [],
     "sides": [
       "startup"
@@ -21920,7 +21938,7 @@
   },
   "core.startup.block-wood-button": {
     "goal": "Build blocks and fluids",
-    "topic": "Block registration",
+    "topic": "Block types",
     "also": [],
     "sides": [
       "startup"
@@ -21935,7 +21953,7 @@
   },
   "core.startup.block-wood-pressure-plate": {
     "goal": "Build blocks and fluids",
-    "topic": "Block registration",
+    "topic": "Block types",
     "also": [],
     "sides": [
       "startup"
@@ -21950,7 +21968,7 @@
   },
   "core.startup.block-wood-sound": {
     "goal": "Build blocks and fluids",
-    "topic": "Block registration",
+    "topic": "Block sounds",
     "also": [],
     "sides": [
       "startup"
@@ -22601,7 +22619,7 @@
   },
   "core.startup.item-eat-time": {
     "goal": "Create and modify items",
-    "topic": "Item registration",
+    "topic": "Food builders",
     "also": [],
     "sides": [
       "startup"
@@ -22616,7 +22634,7 @@
   },
   "core.startup.item-edible": {
     "goal": "Create and modify items",
-    "topic": "Item registration",
+    "topic": "Food builders",
     "also": [],
     "sides": [
       "startup"
@@ -22631,7 +22649,7 @@
   },
   "core.startup.item-effect": {
     "goal": "Create and modify items",
-    "topic": "Item registration",
+    "topic": "Food builders",
     "also": [],
     "sides": [
       "startup"
@@ -22676,7 +22694,7 @@
   },
   "core.startup.item-food": {
     "goal": "Create and modify items",
-    "topic": "Item registration",
+    "topic": "Food builders",
     "also": [],
     "sides": [
       "startup"
@@ -22691,7 +22709,7 @@
   },
   "core.startup.item-fuel": {
     "goal": "Create and modify items",
-    "topic": "Item registration",
+    "topic": "Fuel and composting",
     "also": [],
     "sides": [
       "startup"
@@ -22796,7 +22814,7 @@
   },
   "core.startup.item-meal": {
     "goal": "Create and modify items",
-    "topic": "Item registration",
+    "topic": "Food builders",
     "also": [],
     "sides": [
       "startup"
@@ -23526,7 +23544,7 @@
   },
   "core.startup.item-quick": {
     "goal": "Create and modify items",
-    "topic": "Item registration",
+    "topic": "Food builders",
     "also": [],
     "sides": [
       "startup"
@@ -23573,7 +23591,7 @@
   },
   "core.startup.item-remove-effect": {
     "goal": "Create and modify items",
-    "topic": "Item registration",
+    "topic": "Food builders",
     "also": [],
     "sides": [
       "startup"
@@ -24586,7 +24604,7 @@
   },
   "core.startup.tool-animal": {
     "goal": "Create and modify items",
-    "topic": "Tool materials",
+    "topic": "Armor materials",
     "also": [],
     "sides": [
       "startup"
@@ -24601,7 +24619,7 @@
   },
   "core.startup.tool-boots": {
     "goal": "Create and modify items",
-    "topic": "Tool materials",
+    "topic": "Armor materials",
     "also": [],
     "sides": [
       "startup"
@@ -24616,7 +24634,7 @@
   },
   "core.startup.tool-chestplate": {
     "goal": "Create and modify items",
-    "topic": "Tool materials",
+    "topic": "Armor materials",
     "also": [],
     "sides": [
       "startup"
@@ -24676,7 +24694,7 @@
   },
   "core.startup.tool-helmet": {
     "goal": "Create and modify items",
-    "topic": "Tool materials",
+    "topic": "Armor materials",
     "also": [],
     "sides": [
       "startup"
@@ -24691,7 +24709,7 @@
   },
   "core.startup.tool-leggings": {
     "goal": "Create and modify items",
-    "topic": "Tool materials",
+    "topic": "Armor materials",
     "also": [],
     "sides": [
       "startup"
@@ -24862,8 +24880,8 @@
     "examples": 0
   },
   "core.verification.index": {
-    "goal": "Directory",
-    "topic": "Directory",
+    "goal": "Test and troubleshoot",
+    "topic": "Verification tools",
     "also": [],
     "sides": [],
     "events": [],
@@ -24915,5 +24933,191 @@
     "mod": "General",
     "issues": false,
     "examples": 1
+  },
+  "addon.kubejs-curios.overview": {
+    "goal": "Use addons",
+    "topic": "KubeJSCurios",
+    "also": [],
+    "sides": [
+      "startup",
+      "server"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeJSCurios",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubeui.overview": {
+    "goal": "Use addons",
+    "topic": "KubeUI",
+    "also": [],
+    "sides": [
+      "client",
+      "server"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeUI",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubeui.screens": {
+    "goal": "Use addons",
+    "topic": "KubeUI",
+    "also": [],
+    "sides": [
+      "client"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeUI",
+    "issues": true,
+    "examples": 0
+  },
+  "addon.kubeui.actions": {
+    "goal": "Use addons",
+    "topic": "KubeUI",
+    "also": [],
+    "sides": [
+      "server",
+      "client"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeUI",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubeui.economy": {
+    "goal": "Use addons",
+    "topic": "KubeUI",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeUI",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubeui.groups": {
+    "goal": "Use addons",
+    "topic": "KubeUI",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeUI",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubeui.quests": {
+    "goal": "Use addons",
+    "topic": "KubeUI",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeUI",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubeui.status": {
+    "goal": "Use addons",
+    "topic": "KubeUI",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeUI",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubeui.machines": {
+    "goal": "Use addons",
+    "topic": "KubeUI",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeUI",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubejs-curios.slots": {
+    "goal": "Use addons",
+    "topic": "KubeJSCurios",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeJSCurios",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubejs-curios.items": {
+    "goal": "Use addons",
+    "topic": "KubeJSCurios",
+    "also": [],
+    "sides": [
+      "startup",
+      "server"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeJSCurios",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubejs-curios.equipment": {
+    "goal": "Use addons",
+    "topic": "KubeJSCurios",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeJSCurios",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubejs-curios.render": {
+    "goal": "Use addons",
+    "topic": "KubeJSCurios",
+    "also": [],
+    "sides": [
+      "client"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeJSCurios",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubejs-curios.sync": {
+    "goal": "Use addons",
+    "topic": "KubeJSCurios",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeJSCurios",
+    "issues": false,
+    "examples": 0
   }
 }

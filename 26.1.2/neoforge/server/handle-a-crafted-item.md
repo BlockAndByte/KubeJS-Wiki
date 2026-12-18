@@ -20,6 +20,7 @@ Use `ItemEvents.crafted` with the crafted item ID to respond to that output.
 
 ```javascript
 // Handle ItemEvents.crafted with the callback below.
+// Filter, event handler.
 ItemEvents.crafted('minecraft:torch', event => {
 	// Player using the values below.
 	event.player.addTag('kubejs_crafted_verified')

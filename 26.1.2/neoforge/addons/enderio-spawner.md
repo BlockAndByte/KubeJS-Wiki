@@ -18,6 +18,7 @@ Change the soul data that Ender IO loads for this entity.
 // Change one Ender IO soul entry when server data loads.
 EnderIOEvents.soulData(event => {
 	// Set spawner soul power for the selected entity.
+	// Entity, power.
 	event.spawner('minecraft:cow', 175)
 	console.info('Updated spawner soul data')
 })

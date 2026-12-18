@@ -105,12 +105,20 @@ kubejs-thaumaturge:
   links:
     CurseForge: https://www.curseforge.com/minecraft/mc-mods/kubejs-thaumaturge
     Source code: https://github.com/Leclowndu93150/KubeJSThaumaturge
+kubejs-curios:
+  name: KubeJSCurios
+  links:
+    Source code: https://github.com/zhaijineet/KubeJS-Curios
 kubethaum:
   name: KubeThaum
   links:
     CurseForge: https://www.curseforge.com/minecraft/mc-mods/kubethaum
     Source code: https://github.com/BMProjects-Development/KubeThaum
     Documentation: https://github.com/BMProjects-Development/KubeThaum/tree/main/docs
+kubeui:
+  name: KubeUI
+  links:
+    Source code: https://github.com/Zynora-fr/KubeUI
 lootjs:
   name: LootJS
   links:

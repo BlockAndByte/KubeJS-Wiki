@@ -20,6 +20,7 @@ Right-click cyan glazed terracotta with your main hand and check the server log.
 
 ```javascript
 // Run the example when a player right-clicks cyan glazed terracotta.
+// Match minecraft:cyan_glazed_terracotta, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:cyan_glazed_terracotta', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Load the scheduler class.
@@ -31,13 +32,17 @@ BlockEvents.rightClicked('minecraft:cyan_glazed_terracotta', event => {
 	// Record callbacks in the order they run.
 	const trace = []
 	q.tickAll(100)
+	// Delay, use ticks, repeat, callback.
 	q.schedule(1, true, false, task => {
 		trace.push('first' + q.currentTick)
 		q.clear(second.id)
+		// Delay, use ticks, repeat, callback.
 		q.schedule(0, true, false, () => trace.push('nested' + q.currentTick))
 	})
 	// Keep the later task so the first can cancel it.
+	// Delay, use ticks, repeat, callback.
 	const second = q.schedule(1, true, false, () => trace.push('cancelled'))
+	// Delay, use ticks, repeat, callback.
 	q.schedule(1, true, true, task => {
 		trace.push('loop' + q.currentTick)
 		if (q.currentTick === 101) task.reschedule(3)

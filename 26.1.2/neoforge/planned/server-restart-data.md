@@ -9,10 +9,8 @@ examples:
 section: Server scripts
 script_folder: server
 related:
-  - core.server.nbt-compound
-  - core.server.nbt-list
-  - core.server.nbt-convert
-  - core.server.nbt-decimals
+  - core.scripting.persistent-data
+  - core.server.entity-persistent
 ---
 
 **Folder** [`kubejs/server_scripts/`](../server/index.md)
@@ -25,8 +23,10 @@ PlayerEvents.loggedIn(event => {
 	// Get the data shared by this server
 	const data = event.server.persistentData
 	// Use a fallback when the key is absent
+	// Key, fallback.
 	const prior = data.getStringOr('session_probe_server', 'absent')
 	console.info(prior)
+	// Key, value.
 	if (prior === 'absent') data.putString('session_probe_server', 'saved_726')
 })
 ```

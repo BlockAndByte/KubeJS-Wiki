@@ -6,7 +6,7 @@ section: Addons
 directory: true
 ---
 
-Use this section to check optional mods and find integration examples verified for the selected Minecraft, loader, and KubeJS versions.
+Choose an addon to find examples for Minecraft 26.1.2 on NeoForge. Each guide links to the addon’s project and available documentation.
 
 ## Installed addons
 
@@ -32,8 +32,6 @@ Use this section to check optional mods and find integration examples verified f
 - [Set the critical multiplier against pigs](apotheosisjs-crit-damage.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/apotheosisjs) &#183; [Source code](https://github.com/hp3081925122/ApotheosisJS) &#183; [Documentation](https://github.com/hp3081925122/ApotheosisJS/wiki)
 
-**Sockets and enchantments** A nonzero socket count does not guarantee that a gem fits. Check the item category and test the gem before inserting it. A sword accepted Ballast, but the diamond hoe did not. Canceling a library deposit prevented a points increase even though the helper returned true.
-
 ### AppliedJS
 
 - [Adjust AE2 upgrade slots](appliedjs-upgrades.md)
@@ -45,8 +43,6 @@ Use this section to check optional mods and find integration examples verified f
 - [Register an explosion transformation](appliedjs-transform.md)
 - [Set a matter cannon ammunition weight](appliedjs-matter-cannon.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/appliedjs) &#183; [Source code](https://github.com/Y-Xiao233/AppliedJS)
-
-**Inscriber slots** One input occupies the middle slot. Two inputs use the middle and bottom. With three arguments the order is top, middle, bottom. A null first and third argument also left only the middle slot occupied.
 
 ### CommonJS
 
@@ -60,8 +56,6 @@ Use this section to check optional mods and find integration examples verified f
 - [Update a shared object](commonjs-object.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/commonjs) &#183; [Source code](https://github.com/hp3081925122/CommonJS) &#183; [Documentation](https://github.com/hp3081925122/CommonJS/wiki)
 
-**Shared player data** A value written using a player as the key could also be read using the profile UUID or its string form. The integrated server reported a server script running inside a physical client.
-
 ### Custom Disks JS
 
 - [Change a custom disk capacity](customdisksjs-capacity.md)
@@ -69,8 +63,6 @@ Use this section to check optional mods and find integration examples verified f
 - [Limit a storage disk to 16 items](customdisksjs-item-limit.md)
 - [Set the capacity of a new fluid disk](customdisksjs-fluid.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/refined-storage-kubejs-compat-custom-disks-js)
-
-**Disk size and appearance** New item and fluid disks stored 3000 and 2000000 units respectively. The registered item and fluid definitions reported rare and epic, but their stacks both reported common. Check the actual storage size separately from the displayed item settings. Separate disks held exactly 16 apples or 1,000 units of water. Existing disk overrides reported new capacities but retained their original storage limits.
 
 ### EntityJS
 
@@ -93,8 +85,6 @@ Use this section to check optional mods and find integration examples verified f
 - [Update a mob’s synced value](entityjs-update-data.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/entityjs) &#183; [Modrinth](https://modrinth.com/mod/entityjs) &#183; [Source code](https://github.com/liopyu/EntityJS) &#183; [Documentation](https://github.com/liopyu/EntityJS/wiki)
 
-**Navigation** A pig accepted a ground navigator and a water navigator. These checks constructed navigation objects without adding a pig to the world. They do not establish that the animal can follow a route.
-
 ### ExDeorumKJS
 
 - [Hammer basalt variants](exdeorumkjs-hammer.md)
@@ -108,8 +98,6 @@ Use this section to check optional mods and find integration examples verified f
 - [Sieve crushed blackstone for ancient debris](exdeorumkjs-sieve.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs-ex-deorum) &#183; [Source code](https://github.com/NadienDevMC/KubeJS-Ex-Deorum)
 
-**Block predicates and materials** A stone predicate matched the default stone state. Five registered material variants reported hardness 3.5, required the correct tool, and matched the pickaxe tag but did not match the axe tag.
-
 ### FilesJS
 
 - [FilesJS](filesjs.md)
@@ -119,8 +107,6 @@ Use this section to check optional mods and find integration examples verified f
 - [Stop a directory watcher](filesjs-portable-watch.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/filesjs) &#183; [Modrinth](https://modrinth.com/mod/filesjs) &#183; [Source code](https://github.com/xiaoliziawa/Files-JS) &#183; [Documentation](https://github.com/xiaoliziawa/Files-JS/blob/main/README-EN.md)
 
-**File monitoring** The directory watcher reported changes before and after a call to stopWatching with a relative path. The stop event count stayed at zero.
-
 ### FTB Quests KubeJS Events
 
 - [Track a chapter group opening and closing](questjs-chaptergroup.md)
@@ -128,8 +114,6 @@ Use this section to check optional mods and find integration examples verified f
 - [Track a quest opening and closing](questjs-quest.md)
 - [Use player points in a quest](questjs-points.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/questjs)
-
-**Client quest events** Directly posted chapter group, chapter and quest events each identified the opened or closed object.
 
 ### GatewaysJS
 
@@ -147,15 +131,11 @@ Use this section to check optional mods and find integration examples verified f
 - [Reward the first gateway wave](gateways-hook-waveended.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/gatewaysjs) &#183; [Source code](https://github.com/hp3081925122/gatewaysjs) &#183; [Documentation](https://github.com/hp3081925122/gatewaysjs/wiki)
 
-**Gateway definitions** The normal gateway list contained a registered gateway whose reported type was normal. A reward wrapper returned its original reward object. These checks did not open a gateway.
-
 ### Industrial Foregoing KubeJS
 
 - [Set explicit machine addon values](industrialforegoing-values.md)
 - [Set machine addon tiers](industrialforegoing-tiers.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs-industrial-foregoing-neoforge) &#183; [Source code](https://github.com/NadienDevMC/KubeJS-Industrial-Foregoing-Neoforge)
-
-**Augment values** The tier-based and direct examples each produced four settings. Their speed, efficiency, processing and range values matched at 3, 0.8, 4 and 5 respectively.
 
 ### Iron's Jewelry JS
 
@@ -169,8 +149,6 @@ Use this section to check optional mods and find integration examples verified f
 - [Set a healing target](ironsjewelry-healing.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/irons-jewelry-js) &#183; [Source code](https://github.com/hp3081925122/IronsJewelryJS) &#183; [Documentation](https://github.com/hp3081925122/IronsJewelryJS/wiki)
 
-**Pattern access** Creating a Gemset Ring scroll returned a nonempty item. Pattern access was checked separately through the player unlock list. The original list was restored.
-
 ### KeyBindJS
 
 - [KeyBindJS](keybindjs.md)
@@ -181,8 +159,6 @@ Use this section to check optional mods and find integration examples verified f
 - [Look up a key mapping](keybindjs-lookup.md)
 - [Register a keyboard shortcut](keybindjs-keyboard.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/keybindjs) &#183; [Modrinth](https://modrinth.com/mod/keybindjs) &#183; [Source code](https://github.com/yiran1457/KeyBindJS) &#183; [Documentation](https://github.com/yiran1457/KeyBindJS/blob/neoforge-26.1.2/README_EN.md)
-
-**Key mapping lookup** The built-in jump mapping was present. Looking up an unknown mapping returned null. Passing that result to isDown returned false.
 
 ### KubeCurios
 
@@ -197,8 +173,6 @@ Use this section to check optional mods and find integration examples verified f
 - [Show a beam to a player](kubecurios-beam.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubecurios) &#183; [Source code](https://github.com/Mxpea/kubecurios) &#183; [Documentation](https://github.com/Mxpea/kubecurios/blob/master/docs/wiki/Home.md)
 
-**Combat filters** The damage parser classified a fire tag as a tag and the lava damage ID as a single damage type. The formatter displayed −2.5 as 2.5%, zero as 0% and ten as 10%.
-
 ### KubeJEI
 
 - [KubeJEI](kubejei.md)
@@ -206,8 +180,6 @@ Use this section to check optional mods and find integration examples verified f
 - [Check whether a JEI category exists](kubejei-category-check.md)
 - [Hide blasting recipes in JEI](kubejei-blasting.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejei) &#183; [Source code](https://github.com/ZZZank/KubeJEI)
-
-**Recipe filtering and category lookup** The direct ID filter missed the torch recipe. Custom predicates matched individual recipes, but mixed lists kept those recipes visible. Filtering the entire blasting category worked. A successful category lookup does not guarantee that a recipe is visible.
 
 ### KubeJS CSV
 
@@ -221,8 +193,6 @@ Use this section to check optional mods and find integration examples verified f
 - [Write CSV rows with different columns](kubejs-csv-columns.md)
 - [Write only object rows](kubejs-csv-skip.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs-csv) &#183; [Source code](https://github.com/ChloePrime/KubeJS-CSV) &#183; [Documentation](https://github.com/ChloePrime/KubeJS-CSV/blob/master/src/main/resources/docs/usage.md)
-
-**Column handling** A duplicate column name kept the later value. Reading a missing file returned null. A separate round trip through the writer and parser split a name containing a comma into two cells.
 
 ### KubeJS Ender IO
 
@@ -238,8 +208,6 @@ Use this section to check optional mods and find integration examples verified f
 - [Set grinding ball properties](enderio-grinding.md)
 - [Set spawner soul power](enderio-spawner.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs-enderio) &#183; [Modrinth](https://modrinth.com/mod/kubejs-enderio) &#183; [Source code](https://github.com/AlmostReliable/kubejs-enderio) &#183; [Documentation](https://docs.almostreliable.com/kubejs-enderio/)
-
-**SAG mill outputs** A stack alone produced chance 1 and an optional flag of false. Passing 0.25 changed only the chance. Passing 0.5 and true set both. Read the flag with isOptional().
 
 ### KubeJS Oritech
 
@@ -257,8 +225,6 @@ Use this section to check optional mods and find integration examples verified f
 - [Set particle consumption flags](oritech-impact-obsidian.md)
 - [Set pulverizer time in seconds](oritech-seconds.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs-oritech) &#183; [Modrinth](https://modrinth.com/mod/kjs-oritech) &#183; [Source code](https://github.com/AlmostReliable/kubejs-oritech) &#183; [Documentation](https://docs.almostreliable.com/kubejs-oritech/)
-
-**Source quality** A direct dirt entry reported quality 0.75 and an oak log selected through a tag reported 0.5. The following removal checks covered both a direct entry and a tag member.
 
 ### KubeJS Thaumaturge
 
@@ -297,14 +263,22 @@ Use this section to check optional mods and find integration examples verified f
 - [Try draining a different aspect](thaum-jar-wrong.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs-thaumaturge) &#183; [Source code](https://github.com/Leclowndu93150/KubeJSThaumaturge)
 
-**Essentia containers** A stack of three Aer crystals reported the Aer aspect. A stick reported zero capacity and moved no essentia when filled or drained. A placed normal jar accepted essentia through the top face. Transfers through an unsupported face moved nothing.
+### KubeJSCurios
+
+- [KubeJSCurios](kubejs-curios.md)
+- [Create and reload player slots](kubejs-curios-slots.md)
+- [Customize items and death drops](kubejs-curios-items.md)
+- [Find equipped items and change armor](kubejs-curios-equipment.md)
+- [Render an equipped item](kubejs-curios-render.md)
+- [Return custom sync data](kubejs-curios-sync.md)
+- [Source code](https://github.com/zhaijineet/KubeJS-Curios)
 
 ### KubeThaum
 
 - [Add a recipe note to research](kubethaum-addendum.md)
 - [Add an Infernal Furnace bonus](kubethaum-infernal-bonus.md)
-- [Build a research gate](kubethaum-gate.md)
-- [Build a research gate](thaum-entry.md)
+- [Require a specific research stage](kubethaum-gate.md)
+- [Require a research entry](thaum-entry.md)
 - [Check research on a crucible recipe](thaum-gate-copy.md)
 - [Keep a positive research gate](thaum-positive.md)
 - [Negate a research gate](thaum-negative.md)
@@ -314,7 +288,17 @@ Use this section to check optional mods and find integration examples verified f
 - [Set a stage on a recipe copy](thaum-gate-stage.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubethaum) &#183; [Source code](https://github.com/BMProjects-Development/KubeThaum) &#183; [Documentation](https://github.com/BMProjects-Development/KubeThaum/tree/main/docs)
 
-**Research delivery** With both Thaumaturge integrations installed, the direct research handler delivered once on world startup. The Alumentum entry and Alchemy category were available. A script reload alone did not deliver that callback.
+### KubeUI
+
+- [KubeUI](kubeui.md)
+- [Build a form and save settings](kubeui-screens.md)
+- [Handle actions and remote screens](kubeui-actions.md)
+- [Manage balances, shops and transfers](kubeui-economy.md)
+- [Manage groups, claims and homes](kubeui-groups.md)
+- [Track quests, skills and dungeons](kubeui-quests.md)
+- [Track status and combat events](kubeui-status.md)
+- [Use machines, trades and loot](kubeui-machines.md)
+- [Source code](https://github.com/Zynora-fr/KubeUI)
 
 ### LootJS
 
@@ -339,8 +323,6 @@ Use this section to check optional mods and find integration examples verified f
 - [Smelt iron ore in a loot pool](lootjs-smelt.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/lootjs) &#183; [Modrinth](https://modrinth.com/mod/lootjs) &#183; [Source code](https://github.com/AlmostReliable/lootjs) &#183; [Documentation](https://docs.almostreliable.com/lootjs/)
 
-**Loot entry counts** For a stick entry, a plain number set the count directly. Equal endpoints of eight produced eight sticks. A binomial count with fourteen trials and probability one produced fourteen. Probability zero produced zero.
-
 ### ME Infinity Cell
 
 - [Compare fluid keys](meinfinitycell-fluid.md)
@@ -350,8 +332,6 @@ Use this section to check optional mods and find integration examples verified f
 - [Supply one item with an infinity cell](meinfinitycell-single.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/me-infinity-cell) &#183; [Source code](https://github.com/Y-Xiao233/MEInfinityCell)
 
-**Resource keys** Direct item and fluid keys matched keys supplied by stack factories. A custom cell name acquired an ME prefix and an Infinity Cell suffix in the displayed name.
-
 ### Neo Vitae
 
 - [Check a minimum orb tier](neovitae-minimum.md)
@@ -359,8 +339,6 @@ Use this section to check optional mods and find integration examples verified f
 - [Inspect an alchemy table recipe](neovitae-alchemy-input.md)
 - [Match blood orbs by tier](neovitae-orb.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/neovitae) &#183; [Modrinth](https://modrinth.com/mod/neovitae) &#183; [Source code](https://github.com/breakinblocks/NeoVitae) &#183; [Documentation](https://github.com/breakinblocks/NeoVitae/wiki)
-
-**Orb tier matching** The tier ingredient rejected an Apprentice orb at minimum tier two and accepted a Magician orb. The ingredient belongs to the base mod integration. At tier six the list included six orbs, yet none passed the ingredient test.
 
 ### Occultism KubeJS
 
@@ -372,8 +350,6 @@ Use this section to check optional mods and find integration examples verified f
 - [Set the count of a ritual result](occultism-results.md)
 - [Specify a ritual result count](occultism-count.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/occultism-kubejs) &#183; [Modrinth](https://modrinth.com/mod/occultism-kubejs) &#183; [Source code](https://github.com/klikli-dev/occultism-kubejs)
-
-**Ritual results** A stick result defaulted to count one. Supplying five produced a stack of five. With Theurgy present, the global RecipeResult helper created an Occultism result.
 
 ### Powah JS
 
@@ -395,8 +371,6 @@ Use this section to check optional mods and find integration examples verified f
 - [Set a fluid coolant temperature](powah-coolant.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/powahjs) &#183; [Source code](https://github.com/hp3081925122/PowahJS) &#183; [Documentation](https://github.com/hp3081925122/PowahJS/wiki)
 
-**Heat and energy** Lava returned 1000 as a heat source and 10000 as Magmator fuel. Water returned a coolant temperature of zero. The same fluid can have distinct settings in different lookups.
-
 ### Productive Bees JS
 
 - [Add a diamond to hive output](productivebees-bonus.md)
@@ -416,8 +390,6 @@ Use this section to check optional mods and find integration examples verified f
 - [Spawn a bee from an upright oak log](productivebees-oak.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/productivebeesjs) &#183; [Source code](https://github.com/hp3081925122/ProductiveBeesJS) &#183; [Documentation](https://github.com/hp3081925122/ProductiveBeesJS/wiki)
 
-**Gene purity** A diamond type gene defaulted to purity 100. An explicit value of 25 was preserved. An input of negative one produced purity one. A honey treat created with 70 retained that value.
-
 ### RenderJS
 
 - [Check for a hovered stack](renderjs-hover.md)
@@ -428,8 +400,6 @@ Use this section to check optional mods and find integration examples verified f
 - [Register a diamond hoe decoration](renderjs-item-decoration.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/renderjs) &#183; [Modrinth](https://modrinth.com/mod/renderjs) &#183; [Source code](https://github.com/ch1335/RenderJS) &#183; [Documentation](https://github.com/ch1335/RenderJS/wiki)
 
-**Render callbacks** Screen and living entity callbacks ran before and after rendering. These checks establish callback delivery. They do not establish the appearance of a custom model.
-
 ### SchemaJS
 
 - [Check default entity weights](schemajs-weighted-entities.md)
@@ -438,8 +408,6 @@ Use this section to check optional mods and find integration examples verified f
 - [Read the chance of an Ender IO output](schemajs-output-chance.md)
 - [Register Matter Cannon ammunition](schemajs-ammo.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/schema-js) &#183; [Modrinth](https://modrinth.com/mod/schemajs) &#183; [Source code](https://github.com/benbenlaw/Schema-JS) &#183; [Documentation](https://github.com/benbenlaw/Schema-JS/wiki)
-
-**Active schemas** The registered AE2 Matter Cannon definition matched the schema supplied by SchemaJS in the tested installation. A matching namespace alone does not establish which integration supplied a recipe.
 
 ### Summoning Rituals
 
@@ -464,8 +432,6 @@ Use this section to check optional mods and find integration examples verified f
 - [Run a ritual at night](summoningrituals-hours.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/summoningrituals) &#183; [Modrinth](https://modrinth.com/mod/summoningrituals) &#183; [Source code](https://github.com/AlmostReliable/summoningrituals) &#183; [Documentation](https://docs.almostreliable.com/summoningrituals/)
 
-**Altar recipe data** An altar definition retained a duration of 75 ticks, a zone width of four and a single combined condition. Its entity output kept a Z offset of three. This checks recipe data before a ritual runs.
-
 ### Theurgy KubeJS
 
 - [Choose the Theurgy result wrapper](theurgy-count.md)
@@ -474,18 +440,10 @@ Use this section to check optional mods and find integration examples verified f
 - [Use a tag as the source of sulfur](theurgy-log-sulfur.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/theurgy-kubejs) &#183; [Modrinth](https://modrinth.com/mod/theurgy-kubejs) &#183; [Source code](https://github.com/klikli-dev/theurgy-kubejs)
 
-**Stack results** A stack of three sticks retained count three. Passing a single stick stack and an explicit count of seven produced seven sticks. The explicit Theurgy wrapper selected the correct helper with Occultism installed.
-
 ## Source repositories for core and dependencies
 
-- [KubeJS](https://github.com/kube-mods/KubeJS) `26.1.2-8.0.8`
-- [Rhino](https://github.com/kube-mods/Rhino) `2101.2.8-build.91`
-- [Better Advanced Tooltips](https://github.com/latvian-dev/better-advanced-tooltips) `2601.1.0-build.11`
-- [Curios API](https://github.com/TheIllusiveC4/Curios) `15.0.0+26.1.2`
-- [GeckoLib](https://github.com/bernie-g/geckolib) `5.5.3`
-- [Just Enough Items](https://github.com/mezz/JustEnoughItems) `29.54.0.123`
-- [MezzConfig](https://github.com/mezz/MezzConfig) `0.7.1`
+See [Credits](../credits.md#source-repositories-for-core-and-dependencies) for project links and tested versions.
 
 ## Test environment
 
-The headless suite loads Better Advanced Tooltips 2601.1.0-build.11 alongside KubeJS and Rhino. The mod-detection example verifies that its mod ID resolves at runtime. Feature-specific examples require their own tests.
+See [how to check whether a mod is loaded](../verification/check-whether-a-mod-is-loaded.md) using Better Advanced Tooltips.

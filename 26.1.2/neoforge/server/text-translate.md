@@ -8,10 +8,10 @@ examples:
   - core.server.text-translate.example
 section: Server scripts
 related:
-  - core.server.text-format-firework
   - core.server.text-translatable
   - core.server.text-icons-boolean
   - core.server.text-click-copy
+  - core.server.iterate-text-components
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
@@ -23,10 +23,13 @@ ServerEvents.loaded(event => {
 		'text-translate ' +
 			(Text.translate('item.minecraft.diamond_hoe').string +
 				' / ' +
+				// Key, sender, message.
 				Text.translate('chat.type.text', 'Alex', 'Hello').string +
 				' / ' +
+				// Key, fallback.
 				Text.translateWithFallback('example.missing', 'Garden Hoe').string +
 				' / ' +
+				// Key, fallback, substitution.
 				Text.translateWithFallback('example.missing', 'Tool %s', 'Hoe').string)
 	)
 })

@@ -8,10 +8,10 @@ examples:
   - core.startup.item-remove-effect.example
 section: Startup scripts
 related:
-  - core.startup.item-fire
-  - core.startup.item-damage
-  - core.startup.item-fire-option
   - core.startup.item-edible
+  - core.startup.item-effect
+  - core.startup.item-eat-time
+  - core.startup.item-food
 ---
 
 **Folder** [`kubejs/startup_scripts/`](index.md)
@@ -19,7 +19,7 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the item registry and use the callback to register entries.
 StartupEvents.registry('item', event => {
 	// Register kubejs:item_remove_effect with the settings below.
 	event
@@ -28,6 +28,7 @@ StartupEvents.registry('item', event => {
 			food
 				.nutrition(3)
 				.saturation(0.5)
+				// Effect, duration in ticks, amplifier, probability.
 				.effect('minecraft:speed', 200, 0, 1.0)
 				.removeEffect('minecraft:speed'))
 })

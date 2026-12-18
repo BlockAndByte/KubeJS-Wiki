@@ -19,6 +19,7 @@ Save this script before starting the world. Watch the server log after a pig tak
 
 ```javascript
 // Handle EntityEvents.afterHurt with the callback below.
+// Filter, event handler.
 EntityEvents.afterHurt('minecraft:pig', event => {
 	console.info(
 		'Check the damage source entities after damage (afterhurt attacker) = ' +
@@ -27,6 +28,7 @@ EntityEvents.afterHurt('minecraft:pig', event => {
 })
 
 // Handle EntityEvents.afterHurt with the callback below.
+// Filter, event handler.
 EntityEvents.afterHurt('minecraft:pig', event => {
 	console.info(
 		'Check the damage source entities after damage (afterhurt direct) = ' +

@@ -18,6 +18,7 @@ related:
 
 ```javascript
 // Handle ItemEvents.smelted with the callback below.
+// Filter, event handler.
 ItemEvents.smelted('minecraft:baked_potato', event => {
 	// Player using the values below.
 	event.player.addTag('kubejs_baked_potato_smelted')

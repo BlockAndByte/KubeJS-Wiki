@@ -20,6 +20,7 @@ Right-click tuff with your main hand and check the server log.
 
 ```javascript
 // Run the example when a player right-clicks tuff.
+// Match minecraft:tuff, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:tuff', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Load the tint function class.
@@ -33,10 +34,13 @@ BlockEvents.rightClicked('minecraft:tuff', event => {
 	// Create an empty mapping for comparison.
 	const empty = Tint.wrap([])
 	console.info('RESULT tintindex.max ' + [plain.maxTintIndex,mapped.maxTintIndex,empty.maxTintIndex].join('/'))
+	// Stack, tint index.
 	console.info('RESULT tintindex.layers ' + [-1,0,1,2,3].map(i => mapped.getColor(stack,i) == null ? 0 : 1).join(''))
+	// Stack, tint index.
 	console.info('RESULT tintindex.missing ' + [Tint.wrap(null) == null,empty.getColor(stack,0) == null,Tint.wrap(plain) === plain].join('/'))
 	// Check the special case of numeric zero.
 	const zero = Tint.wrap(0)
+	// Stack, tint index.
 	console.info('RESULT tintindex.zero ' + (zero.getColor(stack,0) == null))
 })
 ```

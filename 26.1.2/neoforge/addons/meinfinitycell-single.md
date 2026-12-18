@@ -16,8 +16,10 @@ Use the single-key builder when the cell should supply only one item. Restart Mi
 
 ```javascript
 // Register a cell for a single item.
+// Target the item registry and use the callback to register entries.
 StartupEvents.registry('item', event => {
 	// Use a stick as the key and as the inventory icon.
+	// Give the entry its ID first, then select the builder type.
 	event.create('kubejs:stick_cell', 'meinfinitycell:infinity_cell')
 		.itemType('minecraft:stick')
 		.texture('minecraft:item/stick')

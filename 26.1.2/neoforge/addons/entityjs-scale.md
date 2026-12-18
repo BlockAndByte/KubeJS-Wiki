@@ -18,6 +18,7 @@ Use EntityJS to set the scale value for one species.
 // Apply the EntityJS change during startup
 EntityJSEvents.modifyEntity(event => {
 	// Set the scale of cows
+	// Select minecraft:cow and apply the changes in the callback.
 	event.modify('minecraft:cow', builder => {
 		builder.scale(entity => 1.5)
 	})

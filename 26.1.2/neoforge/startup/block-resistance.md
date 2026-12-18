@@ -8,10 +8,10 @@ examples:
   - core.startup.block-resistance.example
 section: Startup scripts
 related:
-  - core.startup.block-plate-time
-  - core.startup.block-sound
   - core.startup.block-friction
   - core.startup.block-hardness
+  - core.startup.block-speed
+  - core.startup.block-map
 ---
 
 **Folder** [`kubejs/startup_scripts/`](index.md)
@@ -19,7 +19,7 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {
 	// Register kubejs:block_resistance with the settings below.
 	event.create('kubejs:block_resistance').resistance(12)

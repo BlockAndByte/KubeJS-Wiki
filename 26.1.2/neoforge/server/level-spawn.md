@@ -8,8 +8,8 @@ examples:
   - core.server.level-spawn.example
 section: Server scripts
 related:
-  - core.server.level-force-particles
-  - core.server.level-flash-player
+  - core.server.level-create-reason
+  - core.server.entity-create
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
@@ -17,7 +17,7 @@ related:
 Each click creates a chicken. Right-click a granite with your main hand. Read the result in the server log.
 
 ```javascript
-// Handle the matching right-click interaction.
+// Match minecraft:granite, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:granite', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
@@ -32,7 +32,9 @@ BlockEvents.rightClicked('minecraft:granite', event => {
 	const y = pos.y
 	// Store the z result in z.
 	const z = pos.z + 0.5
+	// Type, callback.
 	level.spawnEntity('minecraft:chicken', mob => {
+		// X, y, z.
 		mob.setPos(x, y, z)
 		mob.addTag('garden_chicken')
 	})

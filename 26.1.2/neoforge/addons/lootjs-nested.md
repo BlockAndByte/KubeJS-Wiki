@@ -18,8 +18,10 @@ Choose whether a loot edit reaches entries inside nested groups.
 // Add two loot entries to the bonus chest.
 LootJS.modifiers(event => {
 	// Place one emerald directly in the group and another inside a subgroup.
+	// Entry, second entry.
 	const group = LootEntry.group('minecraft:emerald', LootEntry.group('minecraft:emerald'))
 	// Replace only the outer emerald with a diamond hoe.
+	// Filter, item, deep replace.
 	group.replaceItem('minecraft:emerald', 'minecraft:diamond_hoe', false)
 	// Add the edited group to the chest.
 	event.addTableModifier('minecraft:chests/spawn_bonus_chest').addLoot(group)

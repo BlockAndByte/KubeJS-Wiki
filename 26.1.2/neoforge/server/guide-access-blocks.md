@@ -9,9 +9,9 @@ examples:
 section: Server scripts
 related:
   - core.server.reg-tag
-  - core.server.validate-painting-size
   - core.server.guide-access-items
-  - core.server.reg-song-sound
+  - core.server.guide-access-planks
+  - core.server.guide-access-context
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

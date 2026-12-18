@@ -16,6 +16,7 @@ Create a gene item and inspect its stored purity without spawning a bee.
 
 ```javascript
 // Make a diamond bee type gene with 75 percent purity.
+// Bee ID, purity.
 const diamondGene = ProductiveBees.typeGene('diamond', 75)
 
 // Read the first gene from the stack.
@@ -26,3 +27,7 @@ console.info('Diamond gene purity ' + geneData.get('purity'))
 ## What it does
 
 The server logs a purity of 75. The stack stays in the script and does not enter the player inventory.
+
+## Gene purity
+
+A diamond type gene defaulted to purity 100. An explicit value of 25 was preserved. An input of negative one produced purity one. A honey treat created with 70 retained that value.

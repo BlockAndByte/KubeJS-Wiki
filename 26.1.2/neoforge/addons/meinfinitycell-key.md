@@ -28,3 +28,5 @@ PlayerEvents.loggedIn(event => {
 ## What it does
 
 The two keys identify the same item. This comparison does not register a storage cell.
+
+See [Compare fluid keys](meinfinitycell-fluid.md) for water and [Supply items and fluids from one cell](meinfinitycell-multiple.md) for the displayed cell name.

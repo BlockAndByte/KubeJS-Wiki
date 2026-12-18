@@ -8,10 +8,10 @@ examples:
   - core.server.search-crafting-input.example
 section: Server scripts
 related:
-  - core.server.recipe-summary
   - core.server.find-crafting-input-tag
-  - core.server.recipe-primary
-  - core.server.guide-matches-record
+  - core.server.find-recipe-ids
+  - core.server.count-recipes
+  - core.server.find-recipes
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
@@ -20,6 +20,7 @@ Right-click cyan concrete with your main hand and read the server log. This exam
 
 ```javascript
 // Inspect a diamond pickaxe pattern when a player uses cyan concrete.
+// Match minecraft:cyan_concrete, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:cyan_concrete', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Load the vanilla crafting input class.
@@ -29,6 +30,7 @@ BlockEvents.rightClicked('minecraft:cyan_concrete', event => {
 	// Leave unused slots empty.
 	const empty = () => Item.empty
 	// Build the vanilla pickaxe pattern in row order.
+	// Grid width, grid height, slots.
 	const grid = CraftingInput.of(3, 3, [
 		diamond(), diamond(), diamond(),
 		empty(), Item.of('minecraft:stick'), empty(),
@@ -37,6 +39,7 @@ BlockEvents.rightClicked('minecraft:cyan_concrete', event => {
 	console.info('RESULT gridsearch.all ' + grid.findAll().size())
 	console.info('RESULT gridsearch.matches ' + [grid.findAll('minecraft:diamond').size(), grid.findAll('minecraft:stick').size()].join('/'))
 	console.info('RESULT gridsearch.slot ' + [grid.find(4).id, grid.find(8).empty].join('/'))
+	// Ingredient, zero-based occurrence.
 	console.info('RESULT gridsearch.ordered ' + [grid.find('minecraft:stick', 1).id, grid.find('minecraft:stick', 2).empty].join('/'))
 	console.info('RESULT gridsearch.both ' + [grid.findAll({ item: 'minecraft:stick', index: 4 }).size(), grid.findAll({ item: 'minecraft:stick', index: 0 }).size()].join('/'))
 	// Change a returned copy and read the original slot again.

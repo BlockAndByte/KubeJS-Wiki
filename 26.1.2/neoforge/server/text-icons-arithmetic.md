@@ -9,9 +9,9 @@ examples:
 section: Server scripts
 related:
   - core.server.text-icons-actions
-  - core.server.text-color
   - core.server.text-icons-components
   - core.server.text-special
+  - core.server.text-icons-types
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

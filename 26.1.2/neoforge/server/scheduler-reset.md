@@ -20,6 +20,7 @@ Right-click blue glazed terracotta with your main hand and check the server log.
 
 ```javascript
 // Run the example when a player right-clicks blue glazed terracotta.
+// Match minecraft:blue_glazed_terracotta, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:blue_glazed_terracotta', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Load the scheduler class.
@@ -31,12 +32,15 @@ BlockEvents.rightClicked('minecraft:blue_glazed_terracotta', event => {
 	// Track which tasks run.
 	const calls = []
 	q.tickAll(10)
+	// Delay, use ticks, repeat, callback.
 	q.schedule(3, true, false, () => calls.push('active'))
 	q.tickAll(11)
+	// Delay, use ticks, repeat, callback.
 	q.schedule(2, true, false, () => calls.push('pending'))
 	console.info('RESULT taskreset.before ' + q.events.size() + '/' + q.futureEvents.size())
 	q.clear()
 	console.info('RESULT taskreset.after ' + q.events.size() + '/' + q.futureEvents.size())
+	// Delay, use ticks, repeat, callback.
 	q.schedule(2, true, false, () => calls.push(q.currentTick))
 	q.tickAll(50)
 	q.tickAll(51)

@@ -20,9 +20,13 @@ ServerEvents.loaded(event => {
 	// Keep the example file outside the script folders.
 	const file = 'kubejs/pa_lines_58/in/lines.txt'
 	FilesJS.ensureDirectoryExists('kubejs/pa_lines_58/in')
+	// Path, lines.
 	FilesJS.writeLines(file, ['one', 'two'])
+	// Path, line.
 	FilesJS.appendLine(file, 'three')
+	// File path, number of lines from the end.
 	console.info(FilesJS.readLastLines(file, 1).get(0))
+	// Path, search term.
 	console.info(FilesJS.searchInFile(file, 'two').size())
 })
 ```

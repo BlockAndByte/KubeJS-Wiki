@@ -20,8 +20,10 @@ PlayerEvents.loggedIn(event => {
 	// Use a fresh jar without changing the player's inventory.
 	const jar = Item.of('thaumaturge:jar_normal')
 	// Fill the jar with twelve units of Aer.
+	// Stack, aspect, amount.
 	const filled = Essentia.fillItem(jar, 'thaumaturge:aer', 12).resultingStack()
 	// Drain the available Aer.
+	// Stack, aspect, amount.
 	const drain = Essentia.drainItem(filled, 'thaumaturge:aer', 15)
 	console.info('Jar drain ' + drain.amountMoved())
 })

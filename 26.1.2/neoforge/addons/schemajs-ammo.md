@@ -24,6 +24,7 @@ ServerEvents.recipes(event => {
 	event.remove({ id: id })
 
 	// Register the matter ball with its original weight.
+	// Ammunition, weight.
 	event.recipes.ae2.matter_cannon('ae2:matter_ball', 32).id(id)
 })
 ```

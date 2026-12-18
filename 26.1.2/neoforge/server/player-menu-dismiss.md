@@ -19,11 +19,12 @@ related:
 Right-click a cobblestone with your main hand. Read the result in the server log.
 
 ```javascript
-// Handle the matching right-click interaction.
+// Match minecraft:cobblestone, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:cobblestone', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
 	const player = event.player
+	// Title, rows, menu callback.
 	player.openChestGUI(Text.of('Garden'), 1, menu => {})
 	// Read opened for use below.
 	const opened = player.containerMenu !== player.inventoryMenu

@@ -8,10 +8,10 @@ examples:
   - core.server.stack-set-component.example
 section: Server scripts
 related:
-  - core.server.stack-loot-seed
-  - core.server.stack-loot-table
-  - core.server.stack-custom-name
-  - core.server.stack-head-url
+  - core.server.data-component-patch-text
+  - core.server.data-component-map-text
+  - core.server.data-component-type
+  - core.server.guide-parts-stack
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
@@ -20,6 +20,7 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
+	// Item ID, component values.
 	const stack = Item.of('minecraft:diamond_hoe', {
 		'minecraft:damage': 9
 	})

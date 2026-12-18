@@ -16,11 +16,13 @@ Use a name tag to name a pig Beacon. The goal adds a command tag while that name
 
 ```javascript
 // Register a custom goal for pigs.
+// Type, configuration callback.
 EntityJSEvents.addGoalSelectors('minecraft:pig', event => {
 	// Start the goal when the pig is named Beacon.
 	const isBeacon = pig => pig.hasCustomName() && pig.customName.string === 'Beacon'
 
 	// Add the tag on start and remove it when the name changes.
+	// Name, priority, can use, can continue to use, is interruptable, start, stop, requires update every tick, tick.
 	event.customGoal(
 		'beacon', 1, isBeacon, null, true,
 		pig => pig.entityTags().add('beacon'),

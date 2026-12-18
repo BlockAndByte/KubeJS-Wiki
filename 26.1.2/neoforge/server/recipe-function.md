@@ -9,9 +9,9 @@ examples:
 section: Server scripts
 related:
   - core.server.recipe-changed
-  - core.server.recipe-optional-fields
-  - core.server.recipe-stream
   - core.server.guide-matches-inputs
+  - core.server.recipe-original-glass
+  - core.server.recipe-summary
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

@@ -10,8 +10,8 @@ section: Startup scripts
 related:
   - core.startup.tool-helmet
   - core.startup.tool-leggings
-  - core.server.compare-damage-bonuses
-  - core.server.util-material-drops
+  - core.startup.tool-chestplate
+  - core.startup.tool-boots
 ---
 
 **Folder** [`kubejs/startup_scripts/`](index.md)
@@ -19,9 +19,10 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the item registry and use the callback to register entries.
 StartupEvents.registry('item', event => {
 	// Register kubejs:tool_animal with the settings below.
+	// Give the entry its ID first, then select the builder type.
 	event.create('kubejs:tool_animal', 'animal_armor').material('iron')
 })
 ```

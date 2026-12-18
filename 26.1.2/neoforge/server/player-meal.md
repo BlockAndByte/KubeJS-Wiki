@@ -18,7 +18,7 @@ related:
 Right-click a hay block with your main hand. Read the result in the server log.
 
 ```javascript
-// Handle the matching right-click interaction.
+// Match minecraft:hay_block, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:hay_block', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
@@ -29,6 +29,7 @@ BlockEvents.rightClicked('minecraft:hay_block', event => {
 	const saturation = player.saturation
 	player.foodLevel = 10
 	player.saturation = 1
+	// Nutrition, saturation.
 	player.addFood(3, 0.5)
 	// Set the initial result value.
 	const result = [player.foodLevel, player.saturation].join(' / ')

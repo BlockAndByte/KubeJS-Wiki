@@ -16,6 +16,7 @@ Save this script and load the world. In the commonjs folder under config, open `
 
 ```javascript
 // Create the orchard configuration with a default harvest size.
+// Config ID, default settings.
 const orchard = CommonConfig.define('orchard_sample_368', { apples: 3, basket: { slots: 9 } })
 
 // Log the harvest size each time the server reloads this configuration.

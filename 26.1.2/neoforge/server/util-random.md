@@ -8,9 +8,8 @@ examples:
   - core.server.util-random.example
 section: Server scripts
 related:
-  - core.server.util-async
   - core.server.util-expire
-  - core.server.util-finish
+  - core.server.util-lazy
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
@@ -30,6 +29,7 @@ ServerEvents.loaded(event => {
 				' / ' +
 				Utils.random.nextInt(1) +
 				' / ' +
+				// Source, choices.
 				Utils.randomOf(a, ['stick']))
 	)
 })

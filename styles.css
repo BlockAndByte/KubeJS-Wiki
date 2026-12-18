@@ -54,7 +54,7 @@ nav a,nav summary { display:block;color:var(--text);padding:7px 10px;border-radi
 nav a:hover { text-decoration:none }
 nav [aria-current=page] { background:var(--active);box-shadow:inset 3px 0 var(--link);font-weight:600 }
 .nav-root { font-weight:550 }
-#sidebar { border-top:1px solid var(--line);padding-top:14px;margin-top:14px }
+#sidebar, .nav-credits { border-top:1px solid var(--line);padding-top:14px;margin-top:14px }
 #sidebar > details { margin:2px 0 }
 nav summary { display:flex;align-items:center;list-style:none;font-weight:550;padding-left:0 }
 summary::-webkit-details-marker { display:none }
@@ -407,7 +407,7 @@ article>p:first-of-type { font-size:17px;line-height:1.75;max-width:72ch }
 .addon-directory h3 + ul {margin-top:0}
 .addon-directory h3 + ul li:last-child {list-style:none;margin:.6rem 0 0 -1rem;font-size:.93rem;color:var(--muted)}
 
-.folder-directory details {border-bottom:1px solid var(--line)}
+.folder-directory details {scroll-margin-top:6rem;border-bottom:1px solid var(--line)}
 .folder-directory summary {padding:.75rem .4rem;font-weight:600}
 .folder-directory summary:hover {background:var(--raised)}
 .folder-directory summary small {margin-left:.7rem;color:var(--muted);font-weight:400}

@@ -8,10 +8,10 @@ examples:
   - core.server.recipe-optional-fields.example
 section: Server scripts
 related:
-  - core.server.recipe-original-glass
-  - core.server.recipe-changed
-  - core.server.recipe-function
-  - core.server.recipe-stream
+  - core.server.recipe-schema-optional
+  - core.server.recipe-constructor-fields
+  - core.server.recipe-shape-key-excluded
+  - core.server.recipe-shape-unique-id
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

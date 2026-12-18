@@ -19,6 +19,7 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Store the ingredient of result in sized.
+	// Ingredient, amount.
 	const sized = Fluid.sizedIngredientOf(Fluid.ingredientOf('minecraft:water'), 500)
 	console.info('ingredient-format-water-flat ' + sized.toFlatJson().toString())
 })

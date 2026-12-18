@@ -11,7 +11,7 @@ related:
   - core.startup.block-tag
   - core.startup.block-tagblock
   - core.startup.block-tool-option
-  - core.startup.block-crop-sound
+  - core.startup.block-falling-color
 ---
 
 **Folder** [`kubejs/startup_scripts/`](index.md)
@@ -19,7 +19,7 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {
 	// Register kubejs:block_tagitem with the settings below.
 	event.create('kubejs:block_tagitem').tagItem('kubejs:example_tagitem')

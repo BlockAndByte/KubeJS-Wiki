@@ -8,10 +8,8 @@ examples:
   - core.server.util-expire.example
 section: Server scripts
 related:
-  - core.server.util-count
-  - core.server.util-async
   - core.server.util-random
-  - core.server.util-finish
+  - core.server.util-lazy
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
@@ -22,6 +20,7 @@ ServerEvents.loaded(event => {
 	// Set the initial calls value.
 	let calls = 0
 	// Load the Duration Java class.
+	// Supplier, expires.
 	const value = Utils.expiringLazy(
 		() => ++calls,
 		Java.loadClass('java.time.Duration').ofSeconds(5)

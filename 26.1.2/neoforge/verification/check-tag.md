@@ -22,6 +22,7 @@ GET /api/tags/minecraft/item/values/minecraft/planks
 
 Returns the item IDs that belong to the planks tag in the running game.
 
-## Live test result
+## Response from the test server
+{: #live-test-result}
 
 HTTP 200. The result contained `minecraft:oak_planks`.

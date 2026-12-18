@@ -25,6 +25,7 @@ ServerEvents.recipes(event => {
 	// Remove the entries matching this filter.
 	event.remove({ id })
 	// Add the stonecutter recipe configured below.
+	// Output, input.
 	event.stonecutting(
 		'minecraft:stone_bricks',
 		'minecraft:stone'

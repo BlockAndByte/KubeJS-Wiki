@@ -8,8 +8,8 @@ examples:
   - core.server.level-time-check.example
 section: Server scripts
 related:
-  - core.server.explosion-particles
-  - core.server.level-flash
+  - core.server.level-players
+  - core.server.read-level-game-rules
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
@@ -17,7 +17,7 @@ related:
 **Use a disposable test world.** This temporarily changes the world game counter. Right-click a mossy cobblestone with your main hand. Read the result in the server log.
 
 ```javascript
-// Handle the matching right-click interaction.
+// Match minecraft:mossy_cobblestone, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:mossy_cobblestone', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.

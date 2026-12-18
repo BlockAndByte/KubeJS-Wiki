@@ -10,7 +10,6 @@ section: Server scripts
 related:
   - core.server.util-version-number
   - core.server.util-version-string
-  - core.server.util-platform
   - core.server.util-game-version
 ---
 

@@ -9,9 +9,9 @@ examples:
 section: Startup scripts
 related:
   - core.startup.item-stack
-  - core.startup.item-fuel
   - core.startup.item-lifespan
   - core.startup.item-width
+  - core.startup.item-crafting
 ---
 
 **Folder** [`kubejs/startup_scripts/`](index.md)
@@ -19,9 +19,10 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the item registry and use the callback to register entries.
 StartupEvents.registry('item', event => {
 	// Register kubejs:item_component with the settings below.
+	// ID, value.
 	event.create('kubejs:item_component').component('minecraft:enchantment_glint_override', true)
 })
 ```

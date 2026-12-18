@@ -18,7 +18,9 @@ related:
 
 ```javascript
 // Handle RecipeViewerEvents.groupEntries with the callback below.
+// Type, viewer callback.
 RecipeViewerEvents.groupEntries('item', event =>
+	// Entry filter, group ID, display name.
 	event.group('minecraft:diamond', 'example:gems', 'Gems'))
 ```
 
@@ -30,7 +32,9 @@ Sends the diamond filter, group ID `example:gems` and label **Gems** together. T
 
 ```javascript
 // Handle RecipeViewerEvents.groupEntries with the callback below.
+// Type, viewer callback.
 RecipeViewerEvents.groupEntries('fluid', event =>
+	// Entry filter, group ID, display name.
 	event.group('minecraft:water', 'example:water', 'Water'))
 ```
 

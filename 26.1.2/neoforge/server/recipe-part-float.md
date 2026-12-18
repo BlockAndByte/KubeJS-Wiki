@@ -22,6 +22,7 @@ ServerEvents.recipes(event => {
 	// Load the NumberComponent Java class.
 	const Numbers = Java.loadClass('dev.latvian.mods.kubejs.recipe.component.NumberComponent')
 	// Store the float range result in range.
+	// Min, max.
 	const range = Numbers.floatRange(1, 64)
 	console.info('recipe-part-float ' + (range.min() + ' / ' + range.max()))
 })

@@ -10,8 +10,8 @@ section: Startup scripts
 related:
   - core.startup.item-tooltip
   - core.startup.item-immune
-  - core.startup.item-meal
   - core.startup.item-dynamic-life
+  - core.startup.item-snow-check
 ---
 
 **Folder** [`kubejs/startup_scripts/`](index.md)
@@ -19,7 +19,7 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the item registry and use the callback to register entries.
 StartupEvents.registry('item', event => {
 	// Register kubejs:item_snow with the settings below.
 	event.create('kubejs:item_snow').canWalkOnPowderedSnow(true)

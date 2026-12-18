@@ -27,6 +27,7 @@ ServerEvents.loaded(event => {
 	const Builder = Java.loadClass('java.lang.StringBuilder')
 	console.info(
 		'data-component-map-text ' +
+			// Builder, ops, map.
 			Components.mapToString(
 				new Builder(),
 				ops,

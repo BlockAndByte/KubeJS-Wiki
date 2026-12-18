@@ -19,17 +19,21 @@ Right-click green concrete with your main hand. Left-click the diamond hoe twice
 
 ```javascript
 // Start with one row when the player uses green concrete.
+// Match minecraft:green_concrete, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:green_concrete', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Keep the same player and title when changing the row count.
 	const player = event.player
 	function show(rows) {
+		// Title, rows, menu callback.
 		player.openChestGUI(Text.of('Garden'), rows, menu => {
+			// Index, amount, simulate only.
 			menu.slot(0, 0, slot => {
 				slot.item = Item.of('minecraft:diamond_hoe')
 				slot.leftClicked = click => show(rows === 1 ? 3 : 1)
 			})
 			menu.closed = () => console.info('RESULT rowchange.closed ' + rows)
+			// Column, row.
 			console.info('RESULT rowchange.last ' + menu.getSlot(8, rows - 1).index)
 		})
 	}

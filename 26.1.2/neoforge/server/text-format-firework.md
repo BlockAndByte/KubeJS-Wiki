@@ -9,9 +9,9 @@ examples:
 section: Server scripts
 related:
   - core.server.text-colors
-  - core.server.iterate-text-components
-  - core.server.text-translatable
-  - core.server.text-translate
+  - core.server.text-format-get-argb
+  - core.server.text-format-get-rgb
+  - core.server.text-color-map
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
@@ -19,7 +19,7 @@ related:
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the rgba result in tint.
+	// Red, green, blue, alpha.
 	const tint = Color.rgba(12, 34, 56, 128)
 	console.info('text-format-firework ' + tint.fireworkRGB)
 })

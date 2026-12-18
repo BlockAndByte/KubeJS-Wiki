@@ -10,8 +10,8 @@ section: Server scripts
 related:
   - core.server.text-click-file
   - core.server.text-lore
-  - core.server.text-rgba
   - core.server.text-tag
+  - core.server.text-icons-space
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

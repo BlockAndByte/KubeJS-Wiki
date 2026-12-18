@@ -17,7 +17,7 @@ related:
 **Folder** [`kubejs/startup_scripts/`](index.md)
 
 ```javascript
-// Register the content below during startup.
+// Target the mob_effect registry and use the callback to register entries.
 StartupEvents.registry('mob_effect', event => {
 	// Register kubejs:audit_effect with the settings below.
 	event.create('kubejs:audit_effect').beneficial()

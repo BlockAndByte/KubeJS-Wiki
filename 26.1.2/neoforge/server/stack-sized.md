@@ -8,10 +8,10 @@ examples:
   - core.server.stack-sized.example
 section: Server scripts
 related:
-  - core.server.stack-head-hash
-  - core.server.stack-head
   - core.server.stack-amount
   - core.server.stack-dye
+  - core.server.stack-types
+  - core.server.stack-copy
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
@@ -19,7 +19,7 @@ related:
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the of result in sticks.
+	// Ingredient, required count.
 	const sticks = Ingredient.of('minecraft:stick', 3)
 	console.info(
 		'sized ' + sticks.count() + ' ' + sticks.ingredient().test(Item.of('minecraft:stick'))

@@ -19,7 +19,7 @@ related:
 Restart Minecraft after saving the script. In a test world, place a fresh block in an empty space with `/setblock ~ ~ ~1 kubejs:block_hook_storage_data_placer`. Right-click it while holding stone and check the server log.
 
 ```javascript
-// Register the content below during startup.
+// Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {
 	// Register kubejs:block_hook_storage_data_placer with the settings below.
 	event
@@ -32,6 +32,7 @@ StartupEvents.registry('block', event => {
 			const be = ctx.block.entity
 			// Store the placer result in result.
 			const result = String(be.placer == null)
+			// Key, value.
 			be.data.putString('last_check', result)
 			console.info(result)
 		})

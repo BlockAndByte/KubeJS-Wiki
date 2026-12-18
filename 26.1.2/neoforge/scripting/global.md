@@ -42,6 +42,7 @@ ServerEvents.recipes(event => {
 	// Build the ingredient from the item ID stored by the startup script.
 	const ingredient = Item.of(global.stickIngredient)
 	// Replace the planks tag with the prepared birch planks ingredient.
+	// Filter, original, replacement.
 	event.replaceInput({ id: 'minecraft:stick' }, '#minecraft:planks', ingredient)
 })
 ```

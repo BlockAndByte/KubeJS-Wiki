@@ -9,17 +9,19 @@ examples:
 section: Server scripts
 related:
   - core.server.guide-access-level-level
-  - core.server.receive-player-data
   - core.server.before-explosion
   - core.server.on-level-tick
+  - core.server.guide-access-level-server
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
 // Handle LevelEvents.afterExplosion with the callback below.
+// Dimension, event handler.
 LevelEvents.afterExplosion('minecraft:overworld', event => {
 	// Level using the values below.
+	// Key, value.
 	event.level.server.persistentData.putBoolean('queue_loot_explosion_after', true)
 })
 ```

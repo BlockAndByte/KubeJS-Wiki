@@ -16,6 +16,7 @@ Define a new barrel material and specify which tool should mine it. Restart Mine
 
 ```javascript
 // Configure an Ex Deorum barrel material.
+// Target the barrel registry and use the callback to register entries.
 ExDeorumEvents.registry('barrel', event => {
 	// Set the hardness and require a pickaxe for drops.
 	event.create('sample_stone')
@@ -31,3 +32,5 @@ ExDeorumEvents.registry('barrel', event => {
 ## What it does
 
 The registered barrel reported a hardness of 3.5 and required the correct tool for drops. It belonged to the pickaxe mining tag and was absent from the axe mining tag. This example does not provide block textures.
+
+The same checks across five material variants returned hardness 3.5 for each. All five required the correct tool and matched the pickaxe tag but not the axe tag.

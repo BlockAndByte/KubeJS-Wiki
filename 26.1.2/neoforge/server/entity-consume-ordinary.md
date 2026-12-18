@@ -20,6 +20,7 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the entity used by this example.
+	// X, y, z.
 	const mob = event.server.overworld().getBlock(0, 0, 0).createEntity('minecraft:chicken')
 	// Create the item stack used below.
 	const stack = Item.of('minecraft:apple')

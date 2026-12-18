@@ -9,9 +9,9 @@ examples:
 section: Server scripts
 related:
   - core.server.guide-access-items
-  - core.server.reg-song-sound
   - core.server.guide-access-registry
   - core.server.guide-access-list
+  - core.server.guide-access-blocks
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

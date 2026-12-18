@@ -8,10 +8,10 @@ examples:
   - core.server.level-rocket.example
 section: Server scripts
 related:
-  - core.server.level-barrel
-  - core.server.level-nearby
-  - core.server.level-players
-  - core.server.read-level-game-rules
+  - core.server.level-flash
+  - core.server.level-particles
+  - core.server.level-force-particles
+  - core.server.level-flash-player
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
@@ -19,7 +19,7 @@ related:
 Right-click a diorite with your main hand. Read the result in the server log.
 
 ```javascript
-// Handle the matching right-click interaction.
+// Match minecraft:diorite, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:diorite', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
@@ -36,6 +36,7 @@ BlockEvents.rightClicked('minecraft:diorite', event => {
 	const z = pos.z + 0.5
 	// Store the fireworks result in data.
 	const data = Item.fireworks({ flight_duration: 1, explosions: [] })
+	// X, y, z, firework data, lifetime.
 	level.spawnFireworks(x, y, z, data, 20)
 	console.info('level-rocket ' + 'rocket')
 })

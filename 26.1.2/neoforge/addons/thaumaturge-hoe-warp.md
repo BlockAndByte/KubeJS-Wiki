@@ -16,8 +16,10 @@ Give diamond hoes a warp value in Thaumaturge’s item data.
 
 ```javascript
 // Load this change after the installed mods supply their data.
+// Phase, generation callback.
 ServerEvents.generateData('after_mods', event => {
 	// Give the diamond hoe a warp value of two.
+	// Event, entries.
 	ThaumaturgeData.itemWarp(event, { 'minecraft:diamond_hoe': 2 })
 })
 ```

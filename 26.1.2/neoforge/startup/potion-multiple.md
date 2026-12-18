@@ -19,12 +19,14 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the potion registry and use the callback to register entries.
 StartupEvents.registry('potion', event => {
 	// Register kubejs:potion_multiple with the settings below.
 	event
 		.create('kubejs:potion_multiple')
+		// Effect, duration in ticks, amplifier.
 		.effect('minecraft:speed', 300, 1)
+		// Effect, duration in ticks, amplifier.
 		.effect('minecraft:haste', 200, 0)
 })
 ```

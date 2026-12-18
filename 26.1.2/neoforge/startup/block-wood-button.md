@@ -8,10 +8,10 @@ examples:
   - core.startup.block-wood-button.example
 section: Startup scripts
 related:
-  - core.startup.block-gravel-sound
-  - core.startup.block-no-sound
   - core.startup.block-wood-pressure-plate
-  - core.startup.block-sand-sound
+  - core.startup.block-button-time
+  - core.startup.block-type-button
+  - core.startup.block-plate-time
 ---
 
 **Folder** [`kubejs/startup_scripts/`](index.md)
@@ -19,10 +19,11 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {
 	// Register kubejs:block_wood_button with the settings below.
 	event
+		// ID, builder type.
 		.create('kubejs:block_wood_button', 'button')
 		.behaviour(
 			Java.loadClass('net.minecraft.world.level.block.state.properties.BlockSetType').OAK

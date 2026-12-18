@@ -20,6 +20,7 @@ PlayerEvents.loggedIn(event => {
 	// Create a pig without adding it to the world.
 	const pig = event.player.level.createEntity('minecraft:pig')
 	// Construct ground navigation without requesting a route.
+	// Mob, level.
 	const navigation = EntityJSUtils.createGroundPathNavigation(pig, event.player.level)
 	console.info('Ground navigation idle ' + navigation.done)
 })
@@ -28,3 +29,5 @@ PlayerEvents.loggedIn(event => {
 ## What it does
 
 The new navigator has no active route. The script does not spawn a pig or replace its navigation. To request a route, call `navigation.createPath` with the three block coordinates followed by zero. The two-argument form with a block position was ambiguous in this version. On a clear strip of stone, ground, flying, wall-climbing and amphibious navigators found a route four blocks ahead. The water navigator returned no path on dry stone.
+
+In a separate check, a pig accepted both ground and water navigators without spawning. Creating a navigator alone does not show that the mob can follow a route. See [the water path check](entityjs-water-route.md).

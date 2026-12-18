@@ -20,6 +20,7 @@ Use `event.replaceOutput(filter, oldOutput, newOutput)` to change the result of 
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
 	// Replace the matching recipe output.
+	// Filter, original, replacement.
 	event.replaceOutput(
 		{ id: 'minecraft:wooden_pickaxe' },
 		'minecraft:wooden_pickaxe',

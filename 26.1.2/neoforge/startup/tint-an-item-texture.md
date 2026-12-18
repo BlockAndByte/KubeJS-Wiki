@@ -15,7 +15,7 @@ related:
 **Folder** [`kubejs/startup_scripts/`](index.md)
 
 ```javascript
-// Register the content below during startup.
+// Target the item registry and use the callback to register entries.
 StartupEvents.registry('item', event => {
 	// Register blue_paper with the settings below.
 	event.create('blue_paper').texture('minecraft:item/paper').color(0x477bff)

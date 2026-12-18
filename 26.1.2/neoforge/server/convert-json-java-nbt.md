@@ -15,6 +15,7 @@ Right-click tuff with your main hand and check the server log.
 
 ```javascript
 // Run the example when a player right-clicks tuff.
+// Match minecraft:tuff, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:tuff', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Load the default conversion helpers.
@@ -25,9 +26,13 @@ BlockEvents.rightClicked('minecraft:tuff', event => {
 	const sample = JsonIO.parseRaw('{"item":"minecraft:diamond_hoe","count":1,"tags":["a","b"]}')
 	// Convert the same sample in both contexts.
 	const round = ops => {
+		// Registry operations, value to decode.
 		let obj = ops.json()['convertTo(com.mojang.serialization.DynamicOps,java.lang.Object)'](ops.java(),sample)
+		// Registry operations, value to decode.
 		let nbt = ops.java()['convertTo(com.mojang.serialization.DynamicOps,java.lang.Object)'](ops.nbt(),obj)
+		// Registry operations, value to decode.
 		let back = ops.nbt()['convertTo(com.mojang.serialization.DynamicOps,java.lang.Object)'](ops.json(),nbt)
+		// Key, fallback.
 		return [obj.get('item'),nbt.getIntOr('count',-1),back.equals(sample)].join('/')
 	}
 	console.info('RESULT opsbridge.plain ' + round(simple))

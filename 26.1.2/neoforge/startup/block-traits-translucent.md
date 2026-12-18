@@ -20,7 +20,7 @@ related:
 Save the registration in the startup folder. Restart Minecraft after saving both scripts if you use the optional check below.
 
 ```javascript
-// Register the content below during startup.
+// Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {
 	// Register kubejs:block_traits_translucent with the settings below.
 	event.create('kubejs:block_traits_translucent').defaultTranslucent()
@@ -45,10 +45,13 @@ ServerEvents.loaded(event => {
 		const state = block.defaultBlockState()
 		console.info(
 			'block-traits-translucent ' +
+				// Level, block position.
 				(state.isSuffocating(level, pos) +
 					' / ' +
+					// Level, block position.
 					state.isViewBlocking(level, pos) +
 					' / ' +
+					// Level, block position.
 					state.isRedstoneConductor(level, pos))
 		)
 	} catch (e) {

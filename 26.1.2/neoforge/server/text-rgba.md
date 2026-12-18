@@ -8,10 +8,10 @@ examples:
   - core.server.text-rgba.example
 section: Server scripts
 related:
-  - core.server.text-lore
-  - core.server.text-literal
-  - core.server.text-tag
-  - core.server.text-icons-space
+  - core.server.text-color
+  - core.server.text-color-map
+  - core.server.text-format-get-rgb
+  - core.server.text-format-get-argb
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
@@ -19,7 +19,7 @@ related:
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the rgba result in color.
+	// Red, green, blue, alpha.
 	const color = Color.rgba(12, 34, 56, 128)
 	console.info(
 		'text-rgba ' +

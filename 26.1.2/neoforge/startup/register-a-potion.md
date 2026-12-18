@@ -17,9 +17,10 @@ related:
 **Folder** [`kubejs/startup_scripts/`](index.md)
 
 ```javascript
-// Register the content below during startup.
+// Target the potion registry and use the callback to register entries.
 StartupEvents.registry('potion', event => {
 	// Register kubejs:audit_potion with the settings below.
+	// Effect, duration in ticks, amplifier.
 	event.create('kubejs:audit_potion').effect('minecraft:speed', 120, 1)
 })
 ```

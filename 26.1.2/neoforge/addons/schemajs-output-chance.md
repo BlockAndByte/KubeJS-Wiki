@@ -18,12 +18,14 @@ With Ender IO installed, inspect the chance stored by the SchemaJS output helper
 // Inspect an output without adding a machine recipe.
 ServerEvents.recipes(event => {
 	// Use the vanilla diamond hoe recipe as a read-only context.
+	// Filter, recipe callback.
 	event.forEachRecipe({ id: 'minecraft:diamond_hoe' }, recipe => {
 		// Prepare the recipe context.
 		const Context = Java.loadClass('dev.latvian.mods.kubejs.recipe.RecipeScriptContext$Impl')
 		// Get the SchemaJS output helper for Ender IO.
 		const output = Java.loadClass('com.benbenlaw.schemajs.kubejs.enderio.OutputItemComponent').OUTPUT_ITEM
 		// Set a one-in-four chance for the item.
+		// Context, input data.
 		const result = output.wrap(new Context(recipe), ['minecraft:diamond_hoe', 0.25, false])
 		console.info('Output chance ' + result.chance())
 	})

@@ -27,6 +27,7 @@ ServerEvents.loaded(event => {
 				' ' +
 				KMath.wrapDegrees(370) +
 				' ' +
+				// Current, target.
 				KMath.degreesDifference(350, 10))
 	)
 })

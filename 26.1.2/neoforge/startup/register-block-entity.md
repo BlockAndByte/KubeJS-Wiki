@@ -17,7 +17,7 @@ related:
 Register a block entity in a startup script. The fixture enables server ticking at a frequency of 20 ticks.
 
 ```javascript
-// Register the content below during startup.
+// Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {
 	// Register example:ticking_block with the settings below.
 	event.create('example:ticking_block').blockEntity(info => {

@@ -10,8 +10,8 @@ section: Server scripts
 related:
   - core.server.read-level-game-rules
   - core.server.level-game-counter
-  - core.server.level-particles
-  - core.server.level-force-particles
+  - core.server.level-players
+  - core.server.level-time-check
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

@@ -18,6 +18,7 @@ Change the soul data that Ender IO loads for this entity.
 // Change one Ender IO soul entry when server data loads.
 EnderIOEvents.soulData(event => {
 	// Limit a solar soul to nighttime for the selected entity.
+	// Entity, daytime, nighttime, dimension.
 	event.solar('minecraft:cow', false, true, 'minecraft:overworld')
 	console.info('Updated solar soul data')
 })

@@ -11,7 +11,7 @@ related:
   - core.server.util-tier-set-durability
   - core.server.util-tier-set-enchantability
   - core.server.util-tier-set-speed
-  - core.startup.tool-boots
+  - core.server.util-tier-set-drops
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

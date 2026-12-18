@@ -19,7 +19,7 @@ related:
 Right-click a yellow concrete with your main hand. Read the result in the server log.
 
 ```javascript
-// Handle the matching right-click interaction.
+// Match minecraft:yellow_concrete, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:yellow_concrete', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
@@ -29,9 +29,11 @@ BlockEvents.rightClicked('minecraft:yellow_concrete', event => {
 	player.damageEquipment('head')
 	// Store the damage value result in one.
 	const one = player.headArmorItem.damageValue
+	// Slot, damage.
 	player.damageEquipment('head', 2)
 	// Store the damage value result in three.
 	const three = player.headArmorItem.damageValue
+	// Slot, damage, break callback.
 	player.damageEquipment('head', 1, stack => console.info('Item broke'))
 	// Store the damage value result in four.
 	const four = player.headArmorItem.damageValue

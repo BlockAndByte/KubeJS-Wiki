@@ -25,13 +25,15 @@ const $MutableToolTier = Java.loadClass('dev.latvian.mods.kubejs.item.MutableToo
 // Handle ItemEvents.toolTierRegistry with the callback below.
 ItemEvents.toolTierRegistry(event => {
 	// Add based on existing using the values below.
+	// ID, base material, changes callback.
 	event.addBasedOnExisting('durable_iron', 'iron', material => material.setDurability(177))
 })
 
-// Register the content below during startup.
+// Target the item registry and use the callback to register entries.
 StartupEvents.registry('item', event => {
 	// Register durable_iron_hoe with the settings below.
 	event
+		// ID, builder type.
 		.create('durable_iron_hoe', 'hoe')
 		.texture('minecraft:item/iron_hoe')
 		.tier(new $MutableToolTier($ToolMaterials.wrap('durable_iron')))

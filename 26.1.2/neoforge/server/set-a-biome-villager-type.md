@@ -18,8 +18,10 @@ related:
 
 ```javascript
 // Generate the data files configured below.
+// Phase, generation callback.
 ServerEvents.generateData('after_mods', event => {
 	// Generate the JSON resource at the supplied path.
+	// ID, data.
 	event.json('neoforge:data_maps/worldgen/biome/villager_types', {
 		values: { 'minecraft:plains': 'minecraft:desert' }
 	})

@@ -16,6 +16,7 @@ related:
 
 ```javascript
 // Handle ItemEvents.dropped with the callback below.
+// Filter, event handler.
 ItemEvents.dropped('minecraft:stick', event => {
 	// Cancel this event.
 	event.cancel()

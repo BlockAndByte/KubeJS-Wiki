@@ -26,6 +26,7 @@ ServerEvents.recipes(event => {
 	// Remove the entries matching this filter.
 	event.remove({ id })
 	// Add the smithing recipe configured below.
+	// Result, template, base, addition.
 	event.smithing(
 		'minecraft:netherite_hoe',
 		'minecraft:netherite_upgrade_smithing_template',

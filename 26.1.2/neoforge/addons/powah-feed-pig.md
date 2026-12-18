@@ -18,6 +18,7 @@ This custom interaction exchanges a carrot for bone meal when you use it on a pi
 // Register a transformation for pigs.
 PowahEvents.registerEntityTransforms(event => {
 	// Keep the pig alive and consume the supplied carrot.
+	// ID, input item, target entity, output item.
 	event.add('kubejs:feed_pig', 'minecraft:carrot', 'minecraft:pig', Item.of('minecraft:bone_meal'))
 		.killTarget(false)
 		.consumeInput(true)

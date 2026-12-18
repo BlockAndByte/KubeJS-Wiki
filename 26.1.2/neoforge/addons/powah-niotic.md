@@ -21,6 +21,7 @@ ServerEvents.recipes(event => {
 	event.remove({ id: 'powah:energizing/niotic_crystal' })
 
 	// Supply the ingredients, output and energy cost in that order.
+	// Ingredients, output, energy in FE.
 	event.recipes.powah.energizing(['#c:gems/diamond'], 'powah:crystal_niotic', 300000)
 		.id('kubejs:niotic_crystal')
 })

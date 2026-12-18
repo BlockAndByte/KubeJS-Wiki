@@ -29,6 +29,7 @@ ServerEvents.loaded(event => {
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
+	// Item ID, component values.
 	const stack = Item.of('minecraft:wooden_hoe', { 'minecraft:damage': 1 })
 	console.info('Compare hoe speed modifiers (speed control) = ' + stack.attackSpeed)
 })

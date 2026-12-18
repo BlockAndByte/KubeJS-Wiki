@@ -17,6 +17,7 @@ related:
 
 ```javascript
 // Handle ItemEvents.canPickUp with the callback below.
+// Filter, event handler.
 ItemEvents.canPickUp('minecraft:feather', event => {
 	// Cancel this event.
 	event.cancel()

@@ -8,9 +8,8 @@ examples:
   - core.scripting.persistent-data.example
 section: Scripting basics
 related:
-  - core.scripting.beans
-  - core.scripting.global
-  - core.scripting.headers
+  - core.planned.server-restart-data
+  - core.server.entity-persistent
 ---
 
 Give a player one diamond hoe on their first visit, then remember that the reward has been given.
@@ -22,8 +21,10 @@ Save this script as `kubejs/server_scripts/first-visit-reward.js`. Start the ser
 PlayerEvents.loggedIn(event => {
 	// Read the persistent data attached to this player.
 	const data = event.player.persistentData
+	// Key, fallback.
 	if (!data.getBooleanOr('example_received_hoe', false)) {
 		// Record that this player has received the reward.
+		// Key, value.
 		data.putBoolean('example_received_hoe', true)
 		// Give the player one diamond hoe.
 		event.player.give('minecraft:diamond_hoe')

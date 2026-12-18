@@ -9,9 +9,9 @@ examples:
 section: Server scripts
 related:
   - core.server.inventory-local-simulate-extract
-  - core.server.world-slots
   - core.server.player-inventory
   - core.server.inventory-local-contents
+  - core.server.player-update
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
@@ -19,7 +19,7 @@ related:
 Right-click a white wool with your main hand. Read the result in the server log.
 
 ```javascript
-// Handle the matching right-click interaction.
+// Match minecraft:white_wool, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:white_wool', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.

@@ -20,6 +20,7 @@ ServerEvents.recipes(event => {
 	// Remove the matching original recipe.
 	event.remove({ id: 'exdeorum:compressed_hammer/crushed_blackstone' })
 	// Hammer compressed blackstone.
+	// Output, input, quantity provider.
 	event.recipes.exdeorum.compressed_hammer(
 		'exdeorum:crushed_blackstone',
 		'#exdeorum:compressed/blackstone',

@@ -9,9 +9,9 @@ examples:
 section: Startup scripts
 related:
   - core.startup.item-only
-  - core.startup.item-quick
   - core.startup.item-fire
   - core.startup.item-damage
+  - core.startup.item-durability
 ---
 
 **Folder** [`kubejs/startup_scripts/`](index.md)
@@ -19,7 +19,7 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the item registry and use the callback to register entries.
 StartupEvents.registry('item', event => {
 	// Register kubejs:item_single with the settings below.
 	event.create('kubejs:item_single').unstackable()

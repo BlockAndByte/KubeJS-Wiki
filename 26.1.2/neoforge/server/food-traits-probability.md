@@ -23,6 +23,7 @@ ServerEvents.loaded(event => {
 	const Food = Java.loadClass('dev.latvian.mods.kubejs.item.FoodBuilder')
 	console.info(
 		'food-traits-probability ' +
+			// Effect, duration in ticks, amplifier, probability.
 			new Food().effect('minecraft:speed', 200, 1, 0.5).effects.get(0).probability()
 	)
 })

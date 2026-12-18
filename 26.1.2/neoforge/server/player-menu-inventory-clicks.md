@@ -20,8 +20,10 @@ Run this example on its own. Right-click lime concrete with your main hand. Clic
 
 ```javascript
 // Open a two-row menu when the player uses lime concrete.
+// Match minecraft:lime_concrete, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:lime_concrete', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
+	// Title, rows, menu callback.
 	event.player.openChestGUI(Text.of('Inventory check'), 2, menu => {
 		menu.playerSlots = true
 		let clicks = 0

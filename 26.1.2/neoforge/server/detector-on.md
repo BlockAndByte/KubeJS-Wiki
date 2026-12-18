@@ -19,6 +19,7 @@ related:
 
 ```javascript
 // Handle BlockEvents.detectorPowered with the callback below.
+// ID, signal handler.
 BlockEvents.detectorPowered('audit_detector', event => {
 	console.info('detectorPowered ' + event.detectorId + ' switched on')
 })
@@ -33,9 +34,10 @@ Logs the detector ID when it gains power.
 Save this once in [`kubejs/startup_scripts/`](../startup/index.md) and restart Minecraft. All three detector examples use this same registration. Place the detector and change the redstone signal next to it.
 
 ```javascript
-// Register the content below during startup.
+// Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {
 	// Register audit_detector with the settings below.
+	// Give the entry its ID first, then select the builder type.
 	event.create('audit_detector', 'detector').detectorId('audit_detector')
 })
 ```

@@ -11,7 +11,7 @@ related:
   - core.server.guide-matches-record
   - core.server.recipe-path
   - core.server.recipe-outputs
-  - core.server.recipe-names
+  - core.server.recipe-output-names
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

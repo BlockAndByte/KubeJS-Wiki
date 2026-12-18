@@ -19,10 +19,11 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the item registry and use the callback to register entries.
 StartupEvents.registry('item', event => {
 	// Register kubejs:template_dust_icon with the settings below.
 	event
+		// ID, builder type.
 		.create('kubejs:template_dust_icon', 'smithing_template')
 		.appliesTo('Diamond tools')
 		.ingredients('Diamond')

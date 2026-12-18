@@ -20,6 +20,7 @@ Right-click an oak log with your main hand and read the server log.
 
 ```javascript
 // Run the check when a player uses oak log.
+// Match minecraft:oak_log, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:oak_log', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Read all possible states for this block type.

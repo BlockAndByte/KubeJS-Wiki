@@ -32,6 +32,7 @@ ServerEvents.loaded(event => {
 	// Store the of epoch milli result in origin.
 	const origin = Instant.ofEpochMilli(5000)
 	console.info(
+		// Start (inclusive), end (exclusive).
 		'Measure ticks between instants = ' + unit.between(origin, Instant.ofEpochMilli(6000))
 	)
 })

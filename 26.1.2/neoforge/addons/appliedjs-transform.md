@@ -20,6 +20,7 @@ ServerEvents.recipes(event => {
 	// Remove the original by its exact ID.
 	event.remove({ id: 'ae2:transform/entangled_singularity' })
 	// Use the dust variant of the entangled singularity recipe.
+	// Trigger, result, ingredients.
 	event.recipes.ae2.transform(
 		TransformRecipe.EXPLOSION,
 		'2x ae2:quantum_entangled_singularity',

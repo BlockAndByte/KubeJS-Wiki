@@ -8,10 +8,10 @@ examples:
   - core.server.text-format-get-rgb.example
 section: Server scripts
 related:
-  - core.server.text-click-page
   - core.server.text-color-map
   - core.server.text-format-get-argb
   - core.server.text-colors
+  - core.server.text-format-firework
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
@@ -19,7 +19,7 @@ related:
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the rgba result in tint.
+	// Red, green, blue, alpha.
 	const tint = Color.rgba(12, 34, 56, 128)
 	console.info('text-format-get-rgb ' + tint.rgb)
 })

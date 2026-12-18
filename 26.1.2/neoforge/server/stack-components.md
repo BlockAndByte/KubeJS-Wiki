@@ -8,10 +8,10 @@ examples:
   - core.server.stack-components.example
 section: Server scripts
 related:
-  - core.server.stack-head-url
-  - core.server.stack-base-color
-  - core.server.stack-entity-data
-  - core.server.stack-rocket
+  - core.server.stack-reset-components
+  - core.server.guide-parts-stack
+  - core.server.stack-model-boolean
+  - core.server.stack-model-color
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
@@ -20,6 +20,7 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
+	// Item, count, components.
 	const hoe = Item.of('minecraft:diamond_hoe', 1, { 'minecraft:damage': 8 })
 	console.info('damage_count ' + hoe.toItemString())
 })

@@ -19,7 +19,7 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {
 	// Load the BlockStateProperties Java class.
 	const P = Java.loadClass(
@@ -29,9 +29,11 @@ StartupEvents.registry('block', event => {
 	event
 		.create('kubejs:block_hook_context')
 		.property(P.LIT)
+		// Property, new value.
 		.defaultState(ctx => ctx.set(P.LIT, false))
 		.placementState(ctx => {
 			if (ctx.hand.name() === 'MAIN_HAND' && ctx.item.id === 'minecraft:stone')
+				// Property, new value.
 				ctx.set(P.LIT, true)
 		})
 })

@@ -9,7 +9,7 @@ examples:
 section: Server scripts
 related:
   - core.server.util-platform
-  - core.server.util-game-version
+  - core.server.util-thread
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

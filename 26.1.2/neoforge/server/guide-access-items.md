@@ -8,10 +8,10 @@ examples:
   - core.server.guide-access-items.example
 section: Server scripts
 related:
-  - core.server.validate-painting-size
   - core.server.guide-access-blocks
-  - core.server.reg-song-sound
   - core.server.guide-access-planks
+  - core.server.guide-access-registry
+  - core.server.guide-access-list
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

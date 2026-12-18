@@ -18,7 +18,7 @@ related:
 **This replaces the gold block you right-click.** Read the result in the server log.
 
 ```javascript
-// Handle the matching right-click interaction.
+// Match minecraft:gold_block, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:gold_block', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.
@@ -30,9 +30,11 @@ BlockEvents.rightClicked('minecraft:gold_block', event => {
 	block.set('minecraft:stone')
 	// Store the block result in first.
 	const first = level.getBlock(pos).id
+	// Block, properties, update flags.
 	block.set('minecraft:oak_log', { axis: 'x' }, 3)
 	// Store the get result in second.
 	const second = level.getBlock(pos).properties.get('axis')
+	// Block ID, state properties.
 	block.set('minecraft:oak_log', { axis: 'z' })
 	console.info(
 		'world-replace ' +

@@ -17,6 +17,7 @@ related:
 
 ```javascript
 // Register the public command and its handler.
+// Name, command handler.
 ServerEvents.basicPublicCommand('audit_public_hoe', event => {
 	// Get player from this event.
 	const player = event.player

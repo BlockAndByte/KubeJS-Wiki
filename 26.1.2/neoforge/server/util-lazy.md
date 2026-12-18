@@ -8,9 +8,8 @@ examples:
   - core.server.util-lazy.example
 section: Server scripts
 related:
-  - core.server.util-list
-  - core.server.util-reset
-  - core.server.util-count
+  - core.server.util-expire
+  - core.server.util-random
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

@@ -24,6 +24,16 @@ We used the official KubeJS wiki's code formatting guidelines as a reference for
 
 [Visit the Latvian Dev KubeJS wiki](https://wiki.latvian.dev/books/kubejs).
 
+## Source repositories for core and dependencies
+
+- [KubeJS](https://github.com/kube-mods/KubeJS) `26.1.2-8.0.8`
+- [Rhino](https://github.com/kube-mods/Rhino) `2101.2.8-build.91`
+- [Better Advanced Tooltips](https://github.com/latvian-dev/better-advanced-tooltips) `2601.1.0-build.11`
+- [Curios API](https://github.com/TheIllusiveC4/Curios) `15.0.0+26.1.2`
+- [GeckoLib](https://github.com/bernie-g/geckolib) `5.5.3`
+- [Just Enough Items](https://github.com/mezz/JustEnoughItems) `29.54.0.123`
+- [MezzConfig](https://github.com/mezz/MezzConfig) `0.7.1`
+
 ## Addon credits
 
 - **ApotheosisJS** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/apotheosisjs) &#183; [Source code](https://github.com/hp3081925122/ApotheosisJS)
@@ -44,7 +54,9 @@ We used the official KubeJS wiki's code formatting guidelines as a reference for
 - **KubeJS Ender IO** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs-enderio) &#183; [Modrinth](https://modrinth.com/mod/kubejs-enderio) &#183; [Source code](https://github.com/AlmostReliable/kubejs-enderio)
 - **KubeJS Oritech** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs-oritech) &#183; [Modrinth](https://modrinth.com/mod/kjs-oritech) &#183; [Source code](https://github.com/AlmostReliable/kubejs-oritech)
 - **KubeJS Thaumaturge** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs-thaumaturge) &#183; [Source code](https://github.com/Leclowndu93150/KubeJSThaumaturge)
+- **KubeJSCurios** [Source code](https://github.com/zhaijineet/KubeJS-Curios)
 - **KubeThaum** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubethaum) &#183; [Source code](https://github.com/BMProjects-Development/KubeThaum)
+- **KubeUI** [Source code](https://github.com/Zynora-fr/KubeUI)
 - **LootJS** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/lootjs) &#183; [Modrinth](https://modrinth.com/mod/lootjs) &#183; [Source code](https://github.com/AlmostReliable/lootjs)
 - **ME Infinity Cell** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/me-infinity-cell) &#183; [Source code](https://github.com/Y-Xiao233/MEInfinityCell)
 - **Neo Vitae** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/neovitae) &#183; [Modrinth](https://modrinth.com/mod/neovitae) &#183; [Source code](https://github.com/breakinblocks/NeoVitae)

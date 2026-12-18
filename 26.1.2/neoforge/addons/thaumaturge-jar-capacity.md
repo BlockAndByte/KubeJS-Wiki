@@ -16,8 +16,10 @@ Register a jar with room for 500 units of essentia. Restart the game after savin
 
 ```javascript
 // Register a custom jar block.
+// Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {
 	// Set its capacity and choose the three surface textures.
+	// Give the entry its ID first, then select the builder type.
 	event.create('kubejs:large_jar', 'thaumaturge:jar')
 		.capacity(500)
 		.sideTexture('minecraft:block/glass')

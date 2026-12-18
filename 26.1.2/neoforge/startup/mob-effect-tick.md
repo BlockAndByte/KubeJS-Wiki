@@ -19,7 +19,7 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the mob_effect registry and use the callback to register entries.
 StartupEvents.registry('mob_effect', event => {
 	// Register kubejs:mob_effect_tick with the settings below.
 	event

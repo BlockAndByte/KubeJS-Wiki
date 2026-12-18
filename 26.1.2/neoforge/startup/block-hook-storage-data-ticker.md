@@ -17,7 +17,7 @@ related:
 Restart Minecraft after saving the script. In a test world, place a fresh block in an empty space with `/setblock ~ ~ ~1 kubejs:block_hook_storage_data_ticker`. Right-click it while holding stone and check the server log.
 
 ```javascript
-// Register the content below during startup.
+// Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {
 	// Register kubejs:block_hook_storage_data_ticker with the settings below.
 	event
@@ -28,8 +28,9 @@ StartupEvents.registry('block', event => {
 		.rightClick(ctx => {
 			// Get the block entity used by this example.
 			const be = ctx.block.entity
-			// Store the type result in result.
+			// Level, block entity type.
 			const result = String(be.blockState.getTicker(be.level, be.type) != null)
+			// Key, value.
 			be.data.putString('last_check', result)
 			console.info(result)
 		})

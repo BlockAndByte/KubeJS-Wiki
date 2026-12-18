@@ -18,6 +18,7 @@ Adapt the coal and stick torch recipe for the incubator. This adds a custom mach
 // Adapt the coal and stick torch recipe for the incubator.
 ServerEvents.recipes(event => {
 	// Add a separate machine recipe and keep the crafting recipe.
+	// Result, input, catalyst, processing time.
 	event.recipes.productivebees.incubation(
 		'4x minecraft:torch',
 		'minecraft:coal',

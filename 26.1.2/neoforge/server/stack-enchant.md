@@ -19,11 +19,14 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
+	// Enchantment, level.
 	const hoe = Item.of('minecraft:diamond_hoe').enchant('minecraft:unbreaking', 2)
 	console.info(
 		'enchant ' +
+			// Enchantment, level.
 			hoe.hasEnchantment('minecraft:unbreaking', 2) +
 			' ' +
+			// Enchantment, level.
 			hoe.hasEnchantment('minecraft:unbreaking', 3) +
 			' ' +
 			hoe.enchantments

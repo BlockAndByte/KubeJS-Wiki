@@ -21,9 +21,11 @@ ServerEvents.recipes(event => {
 	event.remove({ id: 'powah:energizing/energized_steel' })
 
 	// Allow up to six ingredient slots in the energizing orb.
+	// Event, unit ingredients, unit output, energy per unit, ID prefix, max slots.
 	Powah.bulkEnergizing(
 		event,
 		['#c:ingots/iron', '#c:ingots/gold'],
+		// Item, count.
 		Item.of('powah:steel_energized', 2),
 		10000,
 		'kubejs:steel_batch',

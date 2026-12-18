@@ -18,6 +18,7 @@ Save this file in `kubejs/server_scripts/`. Run a full resource reload with `/re
 
 ```javascript
 // Handle ServerEvents.basicCommand with the callback below.
+// Name, command handler.
 ServerEvents.basicCommand('example_hoe', event => {
 	// Get player from this event.
 	const player = event.player

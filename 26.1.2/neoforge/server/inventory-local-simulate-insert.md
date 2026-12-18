@@ -11,7 +11,7 @@ related:
   - core.server.player-listener
   - core.server.player-update
   - core.server.inventory-local-simulate-extract
-  - core.server.world-slots
+  - core.server.inventory-local-insert-any
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
@@ -23,9 +23,11 @@ ServerEvents.loaded(event => {
 	const Container = Java.loadClass('net.minecraft.world.SimpleContainer')
 	// Create the inventory object used below.
 	const inventory = new Container['(int)'](9)
+	// Index, stack.
 	inventory.setStackInSlot(2, Item.of('3x minecraft:diamond'))
+	// Index, stack.
 	inventory.setStackInSlot(5, Item.of('minecraft:stick'))
-	// Store the of result in rest.
+	// Index, stack, simulate only.
 	const rest = inventory.insertItem(2, Item.of('64x minecraft:diamond'), true)
 	console.info(
 		'inventory-local-simulate-insert ' +

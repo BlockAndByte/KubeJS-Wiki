@@ -8,10 +8,9 @@ examples:
   - core.server.util-count.example
 section: Server scripts
 related:
-  - core.server.util-lazy
   - core.server.util-reset
-  - core.server.util-async
-  - core.server.util-expire
+  - core.server.util-list
+  - core.server.convert-json-java-nbt
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
@@ -21,8 +20,11 @@ related:
 ServerEvents.loaded(event => {
 	// Store the new counting map result in counts.
 	const counts = Utils.newCountingMap()
+	// Entry, count.
 	counts.set('stick', 2)
+	// Entry, increment.
 	counts.add('stick', 3)
+	// Entry, increment.
 	counts.add('diamond', 1)
 	console.info(
 		'util-count ' +

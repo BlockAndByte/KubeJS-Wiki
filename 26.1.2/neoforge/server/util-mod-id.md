@@ -8,10 +8,10 @@ examples:
   - core.server.util-mod-id.example
 section: Server scripts
 related:
-  - core.server.util-mod-check
   - core.server.util-mod-info
   - core.server.util-mod-name
   - core.server.util-mod-version
+  - core.server.util-mod-list
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

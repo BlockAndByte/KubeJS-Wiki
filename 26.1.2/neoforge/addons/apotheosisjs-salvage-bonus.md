@@ -19,6 +19,7 @@ Salvage an affixed diamond chestplate at an Apotheosis salvaging table.
 ApothEvents.salvageItem(event => {
 	if (event.input.id === 'minecraft:diamond_chestplate') {
 		// Add two sticks to the table output.
+		// Item, count.
 		event.addOutput(Item.of('minecraft:stick', 2))
 	}
 })

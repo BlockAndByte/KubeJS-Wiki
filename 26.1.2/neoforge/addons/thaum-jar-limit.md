@@ -20,8 +20,10 @@ PlayerEvents.loggedIn(event => {
 	// Use a fresh jar without changing the player's inventory.
 	const jar = Item.of('thaumaturge:jar_normal')
 	// Read the capacity for Aer.
+	// Stack, aspect.
 	const limit = Essentia.itemCapacity(jar, 'thaumaturge:aer')
 	// Ask for one extra unit.
+	// Stack, aspect, amount.
 	const fill = Essentia.fillItem(jar, 'thaumaturge:aer', limit + 1)
 	console.info('Jar limit ' + (limit > 0 && fill.amountMoved() === limit))
 })
@@ -30,3 +32,7 @@ PlayerEvents.loggedIn(event => {
 ## What it does
 
 The jar accepts exactly its capacity. Use amountMoved() to find out how much actually fit.
+
+## Comparing containers
+
+A stick reported zero capacity and moved no essentia when filled or drained. In a separate test, a placed normal jar accepted essentia through its top face. An unsupported face transferred nothing.

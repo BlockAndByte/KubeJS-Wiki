@@ -23,10 +23,13 @@ let queueCoreKeyHeld = 0
 let queueCoreKeyReleased = 0
 
 // Handle KeyBindEvents.pressed with the callback below.
+// ID, key handler.
 KeyBindEvents.pressed('queue_audit_core', () => queueCoreKeyPressed++)
 // Run this handler on each matching game tick.
+// Key binding ID, tick handler.
 KeyBindEvents.tick('queue_audit_core', () => queueCoreKeyHeld++)
 // Handle KeyBindEvents.released with the callback below.
+// ID, key handler.
 KeyBindEvents.released('queue_audit_core', () => queueCoreKeyReleased++)
 ```
 
@@ -40,10 +43,13 @@ Use the second binding from [Register a key binding](../startup/register-key.md)
 
 ```javascript
 // Handle KeyBindEvents.pressed with the callback below.
+// ID, key handler.
 KeyBindEvents.pressed('example_log', () => console.info('Example pressed'))
 // Run this handler on each matching game tick.
+// Key binding ID, tick handler.
 KeyBindEvents.tick('example_log', event => console.info('Example held ' + event.ticks))
 // Handle KeyBindEvents.released with the callback below.
+// ID, key handler.
 KeyBindEvents.released('example_log', event => console.info('Example released ' + event.ticks))
 ```
 

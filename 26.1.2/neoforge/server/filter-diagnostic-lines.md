@@ -20,6 +20,7 @@ Right-click tuff with your main hand and check the server log.
 
 ```javascript
 // Run the example when a player right-clicks tuff.
+// Match minecraft:tuff, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:tuff', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Load the stack trace collector.
@@ -29,6 +30,7 @@ BlockEvents.rightClicked('minecraft:tuff', event => {
 	// Keep collected lines in order.
 	const lines = new (Java.loadClass('java.util.ArrayList'))()
 	// Discard one label and uppercase the remaining lines.
+	// Lines, pattern, filter.
 	const writer = new Collector(lines,Pattern.compile('end_marker'),s => s === 'skip' ? '' : s.toUpperCase())
 	writer['print(java.lang.String)']('  first  \n\nskip\nsecond\n')
 	console.info('RESULT tracefilter.print ' + Array.from(lines).join('/'))

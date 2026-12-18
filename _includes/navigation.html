@@ -1,5 +1,7 @@
 <nav id="rail" aria-label="Documentation">
   <a {% if page.topic_id == "wiki.home" %}aria-current="page" {% endif %}class="nav-root" href="{{ release.path | relative_url }}">Wiki home</a>
-  <div id="sidebar">{{ site.data.menus[page.environment][record.menu] | replace_first: record.marker, record.current | replace_first: record.branch, record.open_branch }}</div>
-  <a {% if page.topic_id == "wiki.credits" %}aria-current="page" {% endif %}href="{{ release.path | append: 'credits.html' | relative_url }}">Credits</a>
+  <div id="sidebar" data-scope="{{ record.menu }}">{{ site.data.menus[page.environment][record.menu] | replace_first: record.marker, record.current }}</div>
+  <section class="nav-credits" aria-label="Credits">
+    <a {% if page.topic_id == "wiki.credits" %}aria-current="page" {% endif %}class="nav-root" href="{{ release.path | append: 'credits.html' | relative_url }}">Credits</a>
+  </section>
 </nav>

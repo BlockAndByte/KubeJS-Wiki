@@ -22,6 +22,7 @@ ServerEvents.loaded(event => {
 	// Set the initial runs value.
 	let runs = 0
 	// Server using the values below.
+	// Interval, callback.
 	event.server.scheduleRepeating(Java.loadClass('java.time.Duration').ofMillis(50), task => {
 		runs++
 		if (runs === 1) return

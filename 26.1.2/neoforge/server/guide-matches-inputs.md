@@ -9,9 +9,9 @@ examples:
 section: Server scripts
 related:
   - core.server.recipe-function
-  - core.server.recipe-stream
   - core.server.guide-matches-outputs
   - core.server.recipe-summary
+  - core.server.guide-matches-record
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

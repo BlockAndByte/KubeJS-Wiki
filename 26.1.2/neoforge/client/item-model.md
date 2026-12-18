@@ -18,8 +18,10 @@ related:
 
 ```javascript
 // Handle ClientEvents.generateAssets with the callback below.
+// Phase, generation callback.
 ClientEvents.generateAssets('after_mods', event => {
 	// Item model using the values below.
+	// ID, builder callback.
 	event.itemModel('example:hoe', model => {
 		model.parent('minecraft:item/handheld')
 		model.textures({ layer0: 'minecraft:item/diamond_hoe' })

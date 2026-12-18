@@ -16,6 +16,7 @@ related:
 
 ```javascript
 // Handle RecipeViewerEvents.addEntries with the callback below.
+// Type, viewer callback.
 RecipeViewerEvents.addEntries('item', event => event.add(['minecraft:diamond_hoe']))
 ```
 
@@ -27,6 +28,7 @@ Adds a diamond hoe stack to the list sent to the recipe viewer. The viewer decid
 
 ```javascript
 // Handle RecipeViewerEvents.addEntries with the callback below.
+// RecipeViewerEvents.addEntries: type, viewer callback. Fluid.of: fluid ID, amount in mB.
 RecipeViewerEvents.addEntries('fluid', event => event.add([Fluid.of('minecraft:water', 1000)]))
 ```
 

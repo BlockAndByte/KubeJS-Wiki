@@ -16,6 +16,7 @@ Read the ordinary impact cost for cobblestone.
 
 ```javascript
 // Read the ordinary impact cost for cobblestone.
+// ID, impact handler.
 OritechEvents.particleImpact('minecraft:cobblestone', event => {
 	console.info('Impact on cobblestone')
 	// Run the default collision and log the cost.

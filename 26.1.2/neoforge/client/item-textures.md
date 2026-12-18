@@ -18,6 +18,7 @@ related:
 
 ```javascript
 // Handle ClientEvents.generateAssets with the callback below.
+// Phase, generation callback.
 ClientEvents.generateAssets('after_mods', event => {
 	// Default item model using the values below.
 	event.defaultItemModel('example:gem')
@@ -27,13 +28,17 @@ ClientEvents.generateAssets('after_mods', event => {
 	const source = event.loadTexture('minecraft:item/diamond')
 	console.info('ASSET_SOURCE ' + source)
 	// Texture using the values below.
+	// Texture ID, image.
 	event.texture('example:item/gem', source.copy())
 	// Texture using the values below.
+	// event.texture: texture ID, image. resize: new width, new height.
 	event.texture('example:item/wand', source.copy().resize(16, 16).tint('#66ffff'))
 	// Stencil using the values below.
+	// Target, stencil, colors.
 	event.stencil('example:item/colored', 'minecraft:item/diamond', { '#ffffff': '#ff0000' })
 	console.info(
 		'ASSET_MASK ' +
+			// Target, mask, input.
 			event.mask('example:item/masked', 'minecraft:item/diamond', 'minecraft:item/stick')
 	)
 })

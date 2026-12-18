@@ -17,9 +17,12 @@ related:
 
 ```javascript
 // Handle ClientEvents.generateAssets with the callback below.
+// Phase, generation callback.
 ClientEvents.generateAssets('after_mods', event => {
 	// Sounds using the values below.
+	// Namespace, consumer.
 	event.sounds('example', sounds =>
+		// Path, consumer.
 		sounds.addSound('tap', sound =>
 			sound.sound('minecraft:random/click').subtitle('example.single')))
 })

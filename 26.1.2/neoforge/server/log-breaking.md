@@ -18,6 +18,7 @@ related:
 
 ```javascript
 // Handle BlockEvents.broken with the callback below.
+// Filter, event handler.
 BlockEvents.broken('minecraft:cobblestone', event => {
 	console.info(
 		'broken ' + event.block.id + ' broken by ' + event.entity.name.string

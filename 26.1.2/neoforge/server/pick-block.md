@@ -18,6 +18,7 @@ related:
 
 ```javascript
 // Handle BlockEvents.picked with the callback below.
+// Filter, event handler.
 BlockEvents.picked('minecraft:stone', event => {
 	// Exit using the values below.
 	event.exit(Item.of('minecraft:diamond_hoe'))

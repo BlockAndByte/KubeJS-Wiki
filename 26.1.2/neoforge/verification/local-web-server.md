@@ -113,7 +113,8 @@ The endpoint invokes the fixed Minecraft `/reload` command.
 
 Reads the running instance over localhost. The root page lists the endpoints registered by the installed build.
 
-## Live test result
+## Response from the test server
+{: #live-test-result}
 
 The test instance returned the item registry and planks tag with HTTP 200. The authenticated reload returned HTTP 204. The game log confirmed completion, and the authenticated error endpoint returned an empty array.
 

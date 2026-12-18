@@ -20,8 +20,10 @@ Give the player visual cues for both empty input slots.
 
 ```javascript
 // Register a smithing template
+// Target the item registry and use the callback to register entries.
 StartupEvents.registry('item', event => {
 	// Choose the template name, texture, hints and slot icons
+	// Give the entry its ID first, then select the builder type.
 	event.create('kubejs:diamond_test', 'smithing_template')
 		.displayName('Diamond upgrade')
 		.texture('minecraft:item/diamond')

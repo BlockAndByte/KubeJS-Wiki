@@ -22,6 +22,7 @@ Use `recipe.merge(fields)` to replace top-level fields in the recipe JSON. The k
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
 	// For each recipe using the values below.
+	// Filter, recipe callback.
 	event.forEachRecipe({ id: 'minecraft:dried_kelp_from_smelting' }, recipe => {
 		recipe.merge({ cookingtime: 80, experience: 0.5 })
 	})

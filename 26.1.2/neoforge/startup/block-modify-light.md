@@ -21,6 +21,7 @@ Restart Minecraft after saving the script.
 // Modify the registered content configured below.
 BlockEvents.modification(event => {
 	// Modify the matching content using the callback below.
+	// Select minecraft:gray_glazed_terracotta and apply the changes in the callback.
 	event.modify('minecraft:gray_glazed_terracotta', block => {
 		block.lightEmission = 11
 	})

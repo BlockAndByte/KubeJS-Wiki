@@ -18,6 +18,7 @@ related:
 
 ```javascript
 // Handle ItemEvents.entityInteracted with the callback below.
+// Filter, event handler.
 ItemEvents.entityInteracted('minecraft:stick', event => {
 	// Player using the values below.
 	event.player.addTag('kubejs_stick_interaction')

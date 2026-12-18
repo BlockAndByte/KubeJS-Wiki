@@ -19,20 +19,23 @@ related:
 Restart Minecraft after saving the script. In a test world, place a fresh block in an empty space with `/setblock ~ ~ ~1 kubejs:block_hook_tank_valid`. Right-click it while holding stone and check the server log. Each click resets the example value, so use a disposable block.
 
 ```javascript
-// Register the content below during startup.
+// Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {
 	// Register kubejs:block_hook_tank_valid with the settings below.
 	event
 		.create('kubejs:block_hook_tank_valid')
+		// ID, accessible sides, capacity, fluid filter.
 		.blockEntity(info => info.fluidTank('tank', ['north'], 1000, 'minecraft:water'))
 		.rightClick(ctx => {
 			// Get the block entity used by this example.
 			const be = ctx.block.entity
 			// Look up tank in be.fluidWrappers.
 			const tank = be.fluidWrappers.get('tank')
+			// Fluid ID, amount in mB.
 			tank.fluid = Fluid.of('minecraft:water', 500)
 			// Store the resource result in water.
 			const water = tank.getResource(0)
+			// Fluid ID, amount in mB.
 			tank.fluid = Fluid.of('minecraft:lava', 500)
 			// Store the resource result in lava.
 			const lava = tank.getResource(0)
@@ -40,10 +43,13 @@ StartupEvents.registry('block', event => {
 			const result = String(
 				lava.fluid.toString() +
 					' / ' +
+					// Slot, resource.
 					tank.isValid(0, water) +
 					' / ' +
+					// Slot, resource.
 					tank.isValid(0, lava)
 			)
+			// Key, value.
 			be.data.putString('last_check', result)
 			console.info(result)
 		})

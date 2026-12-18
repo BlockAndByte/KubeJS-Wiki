@@ -8,10 +8,10 @@ examples:
   - core.server.read-level-game-rules.example
 section: Server scripts
 related:
-  - core.server.level-rocket
   - core.server.level-players
   - core.server.level-game-counter
   - core.server.level-runtime-side
+  - core.server.level-time-check
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
@@ -20,6 +20,7 @@ Right-click yellow concrete with your main hand and check the server log. The sc
 
 ```javascript
 // Read the current level's game rules without changing them.
+// Match minecraft:yellow_concrete, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:yellow_concrete', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get the rules for the level where the click happened.

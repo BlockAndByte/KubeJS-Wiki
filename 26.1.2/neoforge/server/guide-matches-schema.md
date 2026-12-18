@@ -8,10 +8,10 @@ examples:
   - core.server.guide-matches-schema.example
 section: Server scripts
 related:
-  - core.server.guide-matches-group
-  - core.server.inspect-special-flags
-  - core.server.recipe-original-glass
-  - core.server.recipe-changed
+  - core.server.recipe-schema-visibility
+  - core.server.recipe-schema-generated
+  - core.server.recipe-schema-optional
+  - core.server.recipe-schema-inputs
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

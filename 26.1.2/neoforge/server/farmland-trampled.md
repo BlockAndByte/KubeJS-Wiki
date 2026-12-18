@@ -18,6 +18,7 @@ related:
 
 ```javascript
 // Handle BlockEvents.farmlandTrampled with the callback below.
+// Filter, event handler.
 BlockEvents.farmlandTrampled('minecraft:dirt', event => {
 	console.info(
 		'farmlandTrampled ' +

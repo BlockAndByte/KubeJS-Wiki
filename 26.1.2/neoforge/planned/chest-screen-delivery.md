@@ -25,11 +25,13 @@ PlayerEvents.loggedIn(event => {
 	// Keep the player for the delayed action
 	const player = event.player
 	// Give the client time to enter the world
+	// Ticks, callback.
 	event.server.scheduleInTicks(25, () => {
 		// Load the vanilla container class
 		const Container = Java.loadClass('net.minecraft.world.SimpleContainer')
 		// Choose the constructor that takes a slot count
 		const chest = new Container['(int)'](9)
+		// Index, stack.
 		chest.setItem(4, Item.of('minecraft:diamond_hoe'))
 		// Send the title and inventory together
 		player.openChestGUI(gui => {

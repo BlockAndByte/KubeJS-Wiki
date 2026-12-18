@@ -27,6 +27,7 @@ ServerEvents.loaded(event => {
 	const Builder = Java.loadClass('java.lang.StringBuilder')
 	console.info(
 		'data-component-patch-text ' +
+			// Builder, ops, patch.
 			Components.patchToString(
 				new Builder(),
 				ops,

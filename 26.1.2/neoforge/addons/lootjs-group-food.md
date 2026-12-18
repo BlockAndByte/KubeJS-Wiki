@@ -22,6 +22,7 @@ LootJS.modifiers(event => {
 		.addLoot('minecraft:apple')
 		.group(group => {
 			// Require at least one edible stack in the chest.
+			// Filter, exact.
 			group.containsLoot(ItemFilter.EDIBLE, false)
 			// Add one diamond on each of two rolls.
 			group.rolls(2).addLoot('minecraft:diamond')

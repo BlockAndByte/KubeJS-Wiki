@@ -18,11 +18,13 @@ Right-click bricks with your main hand and check the server log.
 
 ```javascript
 // Run the example when a player right-clicks bricks.
+// Match minecraft:bricks, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:bricks', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get the server scheduler.
 	const queue = event.server.scheduledEvents
 	// Create a delayed task to cancel.
+	// Ticks, callback.
 	const task = event.server.scheduleInTicks(200, () => {})
 	console.info('RESULT taskowner.identity ' + [queue === task.scheduledEvents,queue === event.server.scheduledEvents].join('/'))
 	console.info('RESULT taskowner.pending ' + queue.futureEvents.contains(task))

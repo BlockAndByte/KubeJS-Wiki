@@ -8,10 +8,10 @@ examples:
   - core.server.level-nearby.example
 section: Server scripts
 related:
-  - core.server.level-drop-at
-  - core.server.level-barrel
-  - core.server.level-rocket
-  - core.server.level-players
+  - core.server.guide-collections-group-first
+  - core.server.guide-collections-group-include
+  - core.server.entity-search-refresh
+  - core.server.guide-collections-group-distant
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
@@ -19,7 +19,7 @@ related:
 Right-click a chiseled stone bricks with your main hand. Read the result in the server log.
 
 ```javascript
-// Handle the matching right-click interaction.
+// Match minecraft:chiseled_stone_bricks, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:chiseled_stone_bricks', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
@@ -37,6 +37,7 @@ BlockEvents.rightClicked('minecraft:chiseled_stone_bricks', event => {
 	// Load the AABB Java class.
 	const box = Java.loadClass('net.minecraft.world.phys.AABB')
 	// Create the area object used below.
+	// X, minimum Y, minimum Z, maximum X, maximum Y, maximum Z.
 	const area = new box(x - 2, y - 2, z - 2, x + 2, y + 2, z + 2)
 	console.info(
 		'level-nearby ' +

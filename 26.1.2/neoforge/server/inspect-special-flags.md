@@ -10,8 +10,8 @@ section: Server scripts
 related:
   - core.server.recipe-namespace
   - core.server.guide-matches-group
-  - core.server.guide-matches-schema
   - core.server.recipe-original-glass
+  - core.server.recipe-changed
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
@@ -20,6 +20,7 @@ Right-click tuff with your main hand and check the server log.
 
 ```javascript
 // Run the example when a player right-clicks tuff.
+// Match minecraft:tuff, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:tuff', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Load the special recipe manager.
@@ -29,6 +30,7 @@ BlockEvents.rightClicked('minecraft:tuff', event => {
 	// Load the key constructor.
 	const Key = Java.loadClass('net.minecraft.resources.ResourceKey')
 	// Look up a vanilla recipe by ID.
+	// Key.create: registry, resource ID. ID.of: resource name, default to kubejs (true) or minecraft (false).
 	const load = id => event.server.recipeManager.byKey(Key.create(R.RECIPE,ID.of('minecraft:'+id,false))).get().value()
 	// Choose a shaped recipe.
 	const pick = load('diamond_pickaxe')

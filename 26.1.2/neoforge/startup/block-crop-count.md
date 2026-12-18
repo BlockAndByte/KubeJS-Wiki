@@ -19,9 +19,10 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {
 	// Register kubejs:block_crop_count with the settings below.
+	// crop: drop, chance. event.create: ID, builder type.
 	event.create('kubejs:block_crop_count', 'crop').crop('minecraft:potato', 3).noSeeds()
 })
 ```

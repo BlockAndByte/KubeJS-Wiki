@@ -17,7 +17,7 @@ related:
 Right-click an emerald block with your main hand. Read the result in the server log.
 
 ```javascript
-// Handle the matching right-click interaction.
+// Match minecraft:emerald_block, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:emerald_block', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.
@@ -26,6 +26,7 @@ BlockEvents.rightClicked('minecraft:emerald_block', event => {
 	const player = event.player
 	console.info(
 		'player-ray ' +
+			// Reach, include fluids.
 			[player.rayTrace().type, player.rayTrace(5).type, player.rayTrace(5, false).type].join(
 				' / '
 			)

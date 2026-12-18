@@ -21,12 +21,16 @@ related:
 ServerEvents.loaded(event => {
 	console.info(
 		'string-number ' +
+			// Input, fallback.
 			(StringUtils.parseInt('42', -1) +
 				' ' +
+				// Input, fallback.
 				StringUtils.parseLong('5000', -1) +
 				' ' +
+				// Input, fallback.
 				StringUtils.parseFloat('1.25', -1) +
 				' ' +
+				// Input, fallback.
 				StringUtils.parseDouble('oops', -1))
 	)
 })

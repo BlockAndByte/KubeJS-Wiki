@@ -19,8 +19,10 @@ Use `ServerEvents.generateData` and `event.json()` to generate a recipe resource
 
 ```javascript
 // Generate the data files configured below.
+// Phase, generation callback.
 ServerEvents.generateData('after_mods', event => {
 	// Generate the JSON resource at the supplied path.
+	// ID, data.
 	event.json('kubejs:recipe/generated_torch', {
 		type: 'minecraft:crafting_shaped',
 		pattern: ['C', 'S'],

@@ -20,9 +20,12 @@ Right-click blue concrete with your main hand. Right-click the diamond hoe in th
 
 ```javascript
 // Use blue concrete to open a two-row chest menu.
+// Match minecraft:blue_concrete, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:blue_concrete', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
+	// Title, rows, menu callback.
 	event.player.openChestGUI(Text.of('Tool shelf'), 2, menu => {
+		// Index, amount, simulate only.
 		menu.slot(6, 1, slot => {
 			slot.item = Item.of('minecraft:diamond_hoe')
 			// Read the clicked slot and change its display item.
@@ -32,6 +35,7 @@ BlockEvents.rightClicked('minecraft:blue_concrete', event => {
 				console.info('RESULT slotcoords.position ' + [target.x, target.y, target.index].join('/'))
 				console.info('RESULT slotcoords.before ' + target.item.id)
 				target.item = Item.of('minecraft:iron_hoe')
+				// Column, row.
 				console.info('RESULT slotcoords.after ' + target.gui.getSlot(6, 1).item.id)
 			}
 		})

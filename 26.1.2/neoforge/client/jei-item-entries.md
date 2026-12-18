@@ -20,11 +20,13 @@ With JEI installed, remove individual items from the ingredient list. These exam
 
 ```javascript
 // Hide gravel from the list
+// Type, viewer callback.
 RecipeViewerEvents.removeEntries('item', event => {
 	// Select gravel
 	event.remove('minecraft:gravel')
 })
 // Remove flint using the complete removal event
+// Type, viewer callback.
 RecipeViewerEvents.removeEntriesCompletely('item', event => {
 	// Select flint
 	event.remove('minecraft:flint')

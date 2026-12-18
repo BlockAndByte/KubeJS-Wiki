@@ -15,9 +15,10 @@ related:
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
-// Register the content below during startup.
+// Target the minecraft:worldgen/configured_feature registry and use the callback to register entries.
 ServerEvents.registry('minecraft:worldgen/configured_feature', event => {
 	// Create from json using the values below.
+	// ID, recipe data.
 	event.createFromJson('kubejs:audit_stone_feature', {
 		type: 'minecraft:simple_block',
 		config: {

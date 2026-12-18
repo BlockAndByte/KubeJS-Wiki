@@ -8,10 +8,10 @@ examples:
   - core.server.util-platform.example
 section: Server scripts
 related:
-  - core.server.util-version-string
-  - core.server.util-kube-version
-  - core.server.util-game-version
   - core.server.util-pack-mode
+  - core.server.util-thread
+  - core.server.util-client
+  - core.server.util-development
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

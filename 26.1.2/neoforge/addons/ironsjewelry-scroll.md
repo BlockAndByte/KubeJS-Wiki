@@ -18,6 +18,7 @@ Prepare a scroll for the Gemset Ring pattern.
 // Look up a pattern after the server loads its data.
 PlayerEvents.loggedIn(event => {
 	// Build a scroll without unlocking the pattern.
+	// Access provider, pattern ID.
 	const scroll = IronsJewelry.createPatternScroll(event.server, 'irons_jewelry:gemset_ring')
 	console.info('Ring scroll created ' + !scroll.empty)
 })

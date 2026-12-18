@@ -27,6 +27,7 @@ ServerEvents.loaded(event => {
 				Fluid.water(250),
 				Fluid.lava(500),
 				Fluid.of('minecraft:water'),
+				// Fluid ID, amount in mB.
 				Fluid.of('minecraft:lava', 100)
 			]
 				.map(f => f.id + '=' + f.getAmount())

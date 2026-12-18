@@ -17,9 +17,10 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {
 	// Register kubejs:block_hook_velocity with the settings below.
+	// Velocity, y velocity, z velocity.
 	event.create('kubejs:block_hook_velocity').afterFallenOn(ctx => ctx.setVelocity(0, 0.75, 0))
 })
 ```

@@ -18,6 +18,7 @@ Assign a range value to a vanilla block.
 // Edit range extenders when server data loads.
 EnderIOEvents.rangeExtenders(event => {
 	// Set the value for a copper block.
+	// Block, range.
 	event.add('minecraft:copper_block', 19)
 	console.info('Updated copper range')
 })

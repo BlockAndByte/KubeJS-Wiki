@@ -19,12 +19,13 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the item registry and use the callback to register entries.
 StartupEvents.registry('item', event => {
 	// Register kubejs:item_color with the settings below.
 	event
 		.create('kubejs:item_color')
 		.maxDamage(60)
+		// Red, green, blue, alpha.
 		.barColor(stack => Color.rgba(0, 255, 0, 255))
 })
 ```

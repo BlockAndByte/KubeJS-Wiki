@@ -21,11 +21,13 @@ ServerEvents.loaded(event => {
 	// Set the initial fired value.
 	let fired = false
 	// Schedule the callback and keep its task handle.
+	// Ticks, callback.
 	const pending = event.server.scheduleInTicks(2, () => {
 		fired = true
 	})
 	pending.clear()
 	// Server using the values below.
+	// Ticks, callback.
 	event.server.scheduleInTicks(6, () => {
 		console.info('server-task-cancel ' + fired)
 	})

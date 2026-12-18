@@ -22,6 +22,7 @@ ServerEvents.loaded(event => {
 	// Load the NbtOps Java class.
 	const ops = Java.loadClass('net.minecraft.nbt.NbtOps').INSTANCE
 	console.info(
+		// Operations, value.
 		'stack-item-parser ' + Item.parseString(ops, '2x minecraft:diamond').orThrow.getCount()
 	)
 })

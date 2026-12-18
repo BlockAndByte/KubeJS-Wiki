@@ -5,6 +5,14 @@ kind: directory
 directory: true
 ---
 
+## Armor materials
+
+- [Choose a boots material](../startup/tool-boots.md)
+- [Choose a chestplate material](../startup/tool-chestplate.md)
+- [Choose a helmet material](../startup/tool-helmet.md)
+- [Choose a leggings material](../startup/tool-leggings.md)
+- [Choose an animal armor material](../startup/tool-animal.md)
+
 ## Creative tabs
 
 - [Change a creative tab](../startup/creative-tab-contents.md)
@@ -37,13 +45,19 @@ directory: true
 - [Resolve a component type](../server/data-component-type.md)
 - [Serialize a component map](../server/data-component-map-text.md)
 - [Serialize a component patch](../server/data-component-patch-text.md)
+- [Set a component by ID](../server/stack-set-component.md)
 - [Set a filled map’s color component](../server/guide-parts-map.md)
 - [Set a player head’s note block sound](../server/guide-parts-sound.md)
 - [Set a repair cost component](../server/guide-parts-cost.md)
 - [Set a stack limit at creation](../server/guide-parts-stack.md)
 - [Set an item name at creation](../server/guide-parts-name.md)
+- [Set count and components together](../server/stack-components.md)
 - [Set nutrition on a stack](../server/guide-parts-food.md)
+- [Store boolean model data](../server/stack-model-boolean.md)
+- [Store color model data](../server/stack-model-color.md)
 - [Store entity data in a bucket](../server/guide-parts-bucket.md)
+- [Store float model data](../server/stack-model-float.md)
+- [Store string model data](../server/stack-model-string.md)
 - [Use an empty component map](../server/data-component-empty-map.md)
 - [Use an empty component patch](../server/data-component-empty-patch.md)
 - [Wrap a damage component](../server/data-component-wrap.md)
@@ -80,6 +94,8 @@ directory: true
 
 ## Food builders
 
+- [Add a food effect](../startup/item-effect.md)
+- [Build food properties](../startup/item-meal.md)
 - [Check whether an apple has a container](../server/food-traits-empty.md)
 - [Count chorus fruit status effect groups](../server/food-traits-chorus.md)
 - [Count configured food effect groups](../server/food-traits-speed.md)
@@ -87,6 +103,7 @@ directory: true
 - [Count effects inside a golden apple group](../server/food-traits-count.md)
 - [Count golden apple effect groups](../server/food-traits-gold.md)
 - [Identify the effect left after removal](../server/food-traits-remaining.md)
+- [Make a fast snack](../startup/item-quick.md)
 - [Override a fast eating time](../server/food-traits-reset.md)
 - [Read a configured eating time](../server/food-read-seconds.md)
 - [Read a food effect’s amplifier](../server/food-traits-amplifier.md)
@@ -100,6 +117,10 @@ directory: true
 - [Read the eating time for dried kelp](../server/food-traits-kelp.md)
 - [Read the fast eating time](../server/food-read-fast.md)
 - [Read the poisonous potato effect chance](../server/food-traits-potato.md)
+- [Remove a food effect](../startup/item-remove-effect.md)
+- [Require hunger to eat](../startup/item-edible.md)
+- [Set eating time](../startup/item-eat-time.md)
+- [Set food values](../startup/item-food.md)
 
 ## Fuel and composting
 
@@ -107,6 +128,7 @@ directory: true
 - [Remove a furnace fuel](../server/remove-a-furnace-fuel.md)
 - [Set a compostable item](../server/set-a-compostable-item.md)
 - [Set a furnace fuel](../server/set-a-furnace-fuel.md)
+- [Set an item burn time](../startup/item-fuel.md)
 
 ## Item events
 
@@ -172,12 +194,10 @@ directory: true
 
 ## Item registration
 
-- [Add a food effect](../startup/item-effect.md)
 - [Add an item](../startup/add-item.md)
 - [Add an item tooltip](../startup/item-tooltip.md)
 - [Add cactus damage immunity](../startup/item-immune.md)
 - [Allow walking on powder snow](../startup/item-snow.md)
-- [Build food properties](../startup/item-meal.md)
 - [Calculate dropped item lifespan](../startup/item-dynamic-life.md)
 - [Check an item ability](../startup/item-action.md)
 - [Check gaze protection](../startup/item-gaze-check.md)
@@ -192,21 +212,15 @@ directory: true
 - [Give an item a glint](../startup/item-glow.md)
 - [Give an item durability](../startup/item-durability.md)
 - [Limit damage to cactus damage](../startup/item-only.md)
-- [Make a fast snack](../startup/item-quick.md)
 - [Make an item unstackable](../startup/item-single.md)
 - [Register a fire-resistant item](../startup/item-fire.md)
 - [Reject cactus damage](../startup/item-damage.md)
-- [Remove a food effect](../startup/item-remove-effect.md)
 - [Remove fire resistance](../startup/item-fire-option.md)
-- [Require hunger to eat](../startup/item-edible.md)
 - [Return a bucket after crafting](../startup/item-crafting.md)
 - [Set a stack limit](../startup/item-stack.md)
-- [Set an item burn time](../startup/item-fuel.md)
 - [Set an item component](../startup/item-component.md)
 - [Set dropped item lifespan](../startup/item-lifespan.md)
 - [Set durability bar width](../startup/item-width.md)
-- [Set eating time](../startup/item-eat-time.md)
-- [Set food values](../startup/item-food.md)
 - [Set gaze protection](../startup/item-gaze.md)
 - [Set piglin neutrality](../startup/item-piglin.md)
 - [Set shears durability](../startup/tool-shears.md)
@@ -228,8 +242,6 @@ directory: true
 - [Copy a stack with a new count](../server/stack-count.md)
 - [Copy enchantments](../server/stack-copy.md)
 - [Count item types](../server/stack-types.md)
-- [Create a head from a skin hash](../server/stack-head-hash.md)
-- [Create a named player head](../server/stack-head.md)
 - [Create a sized ingredient](../server/stack-sized.md)
 - [Create a stack of two items](../server/stack-amount.md)
 - [Dye a leather chestplate](../server/stack-dye.md)
@@ -249,14 +261,10 @@ directory: true
 - [Read an item ID](../server/stack-identity.md)
 - [Rebuild a diamond hoe with a stack codec](../server/round-trip-stack-codec.md)
 - [Resolve a NeoForge item ability](../server/stack-ability.md)
-- [Set a Base64 head profile](../server/stack-head-base64.md)
 - [Set a chest loot seed](../server/stack-loot-seed.md)
 - [Set a chest loot table](../server/stack-loot-table.md)
-- [Set a component by ID](../server/stack-set-component.md)
 - [Set a custom name](../server/stack-custom-name.md)
-- [Set a player head texture URL](../server/stack-head-url.md)
 - [Set a shield base color](../server/stack-base-color.md)
-- [Set count and components together](../server/stack-components.md)
 - [Set entity data on a spawn egg](../server/stack-entity-data.md)
 - [Set firework flight duration](../server/stack-rocket.md)
 - [Set item damage](../server/stack-damage.md)
@@ -265,11 +273,14 @@ directory: true
 - [Store a container lock](../server/stack-lock.md)
 - [Store a swiftness potion](../server/stack-potion.md)
 - [Store block state properties](../server/stack-state.md)
-- [Store boolean model data](../server/stack-model-boolean.md)
-- [Store color model data](../server/stack-model-color.md)
 - [Store custom data](../server/stack-custom-data.md)
-- [Store float model data](../server/stack-model-float.md)
-- [Store string model data](../server/stack-model-string.md)
+
+## Player heads
+
+- [Create a head from a skin hash](../server/stack-head-hash.md)
+- [Create a named player head](../server/stack-head.md)
+- [Set a Base64 head profile](../server/stack-head-base64.md)
+- [Set a player head texture URL](../server/stack-head-url.md)
 
 ## Tool materials
 
@@ -283,11 +294,6 @@ directory: true
 - [Change a copied iron tier enchantability](../server/util-tier-set-enchantability.md)
 - [Change a copied iron tier repair](../server/util-tier-set-repair.md)
 - [Change a copied iron tier speed](../server/util-tier-set-speed.md)
-- [Choose a boots material](../startup/tool-boots.md)
-- [Choose a chestplate material](../startup/tool-chestplate.md)
-- [Choose a helmet material](../startup/tool-helmet.md)
-- [Choose a leggings material](../startup/tool-leggings.md)
-- [Choose an animal armor material](../startup/tool-animal.md)
 - [Compare tool material damage bonuses](../server/compare-damage-bonuses.md)
 - [Read iron material drops](../server/util-material-drops.md)
 - [Read iron material durability](../server/util-material-durability.md)

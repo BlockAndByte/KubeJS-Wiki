@@ -20,9 +20,10 @@ related:
 Save the registration in the startup folder. Restart Minecraft after saving both scripts if you use the optional check below.
 
 ```javascript
-// Register the content below during startup.
+// Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {
 	// Register kubejs:block_traits_wood with the settings below.
+	// Give the entry its ID first, then select the builder type.
 	event.create('kubejs:block_traits_wood', 'door').wooden()
 })
 ```

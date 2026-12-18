@@ -22,7 +22,9 @@ Use `recipe.set(key, value)` to edit a field defined by the recipe schema. For f
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
 	// For each recipe using the values below.
+	// Filter, recipe callback.
 	event.forEachRecipe({ id: 'minecraft:baked_potato' }, recipe => {
+		// Field name, new value.
 		recipe.set('cookingtime', 100)
 	})
 })

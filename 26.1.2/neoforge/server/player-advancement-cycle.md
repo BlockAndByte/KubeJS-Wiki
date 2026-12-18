@@ -19,7 +19,7 @@ related:
 **Use a disposable test world.** This grants and revokes Stone Age if it is incomplete. Right-click a purple concrete with your main hand. Read the result in the server log.
 
 ```javascript
-// Handle the matching right-click interaction.
+// Match minecraft:purple_concrete, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:purple_concrete', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.

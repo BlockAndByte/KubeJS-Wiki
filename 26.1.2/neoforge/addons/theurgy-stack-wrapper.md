@@ -25,6 +25,7 @@ PlayerEvents.tick(event => {
 	// Load the Theurgy helper explicitly.
 	const helper = Java.loadClass('com.klikli_dev.theurgykubejs.RecipeResultWrapper')
 	// Keep the full identifier and quantity in a stack.
+	// Item, count.
 	const result = helper.wrap(Item.of('minecraft:diamond', 3))
 	console.info('Theurgy stack ' + result.stack.id + '/' + result.stack.getCount())
 })

@@ -16,6 +16,7 @@ related:
 
 ```javascript
 // Handle RecipeViewerEvents.removeEntriesCompletely with the callback below.
+// Type, viewer callback.
 RecipeViewerEvents.removeEntriesCompletely('item', event => event.remove('minecraft:gravel'))
 ```
 
@@ -27,6 +28,7 @@ Puts gravel in the separate `completelyRemovedEntries` list. The effect on the i
 
 ```javascript
 // Handle RecipeViewerEvents.removeEntriesCompletely with the callback below.
+// Type, viewer callback.
 RecipeViewerEvents.removeEntriesCompletely('fluid', event => event.remove('minecraft:water'))
 ```
 

@@ -8,10 +8,10 @@ examples:
   - core.server.recipe-stream.example
 section: Server scripts
 related:
-  - core.server.recipe-optional-fields
-  - core.server.recipe-function
-  - core.server.guide-matches-inputs
-  - core.server.guide-matches-outputs
+  - core.server.contains-recipe
+  - core.server.find-recipe-ids
+  - core.server.look-up-recipe-helper
+  - core.server.for-each-recipe
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

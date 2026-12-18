@@ -18,10 +18,13 @@ related:
 
 ```javascript
 // Handle ClientEvents.generateAssets with the callback below.
+// Phase, generation callback.
 ClientEvents.generateAssets('after_mods', event => {
 	// Block model using the values below.
+	// ID, builder callback.
 	event.blockModel('example:stone', model => {
 		model.parent('minecraft:block/cube_all')
+		// Texture key, texture path.
 		model.texture('all', 'minecraft:block/stone')
 	})
 })

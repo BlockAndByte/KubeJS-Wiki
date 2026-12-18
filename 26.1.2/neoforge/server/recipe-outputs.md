@@ -10,8 +10,8 @@ section: Server scripts
 related:
   - core.server.recipe-path
   - core.server.recipe-inputs
-  - core.server.recipe-names
-  - core.server.recipe-functions
+  - core.server.recipe-output-names
+  - core.server.recipe-serializer
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

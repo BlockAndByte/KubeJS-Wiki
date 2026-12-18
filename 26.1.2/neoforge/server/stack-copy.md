@@ -11,7 +11,7 @@ related:
   - core.server.stack-ingredient
   - core.server.stack-count
   - core.server.stack-types
-  - core.server.stack-head-hash
+  - core.server.stack-sized
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
@@ -20,6 +20,7 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
+	// Enchantment, level.
 	const hoe = Item.of('minecraft:diamond_hoe').enchant('minecraft:unbreaking', 2)
 	// Create the item stack used below.
 	const copy = Item.of('minecraft:iron_hoe').enchant(hoe.enchantments)

@@ -9,9 +9,9 @@ examples:
 section: Server scripts
 related:
   - core.server.nbt-list
-  - core.planned.server-restart-data
   - core.server.nbt-decimals
   - core.server.nbt-integers
+  - core.server.nbt-compound
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

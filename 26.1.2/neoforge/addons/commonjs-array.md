@@ -16,9 +16,11 @@ Use a shared list to store item IDs.
 
 ```javascript
 // Start with two Minecraft item IDs.
+// Key, initial value.
 const supplies = SyncArray('example_supplies', ['minecraft:stick', 'minecraft:apple'])
 
 supplies.push('minecraft:diamond')
+// Index, delete count, inserted item.
 supplies.splice(1, 1, 'minecraft:bread')
 console.info(supplies.join(', '))
 ```

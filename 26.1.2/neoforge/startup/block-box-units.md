@@ -19,9 +19,10 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {
 	// Register kubejs:block_box_units with the settings below.
+	// X, minimum Y, minimum Z, maximum X, maximum Y, maximum Z, scale from 16 units.
 	event.create('kubejs:block_box_units').box(0, 0, 0, 1, 0.5, 1, false)
 })
 ```

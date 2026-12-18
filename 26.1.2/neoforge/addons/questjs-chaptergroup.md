@@ -29,3 +29,5 @@ FTBQuestsKubeJSEvents.closeChapterGroup(event => {
 ## What it does
 
 The addon delivered one open event and one close event for a test chapter group. Both comparisons returned true. The test posted events directly on the client without changing a saved quest book.
+
+The [chapter](questjs-chapter.md) and [quest](questjs-quest.md) checks also identified the opened or closed object when events were posted directly.

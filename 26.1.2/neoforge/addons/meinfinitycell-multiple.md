@@ -16,12 +16,14 @@ Use a key list to choose what an infinity cell can supply. Restart Minecraft aft
 
 ```javascript
 // Register one cell that supplies two resources.
+// Target the item registry and use the callback to register entries.
 StartupEvents.registry('item', event => {
 	// Add an item key and a fluid key.
 	const keys = KeyList.create()
 		.add(AEKeyHelper.item('minecraft:stick'))
 		.add(AEKeyHelper.fluid('minecraft:water'))
 	// Assign both keys to the cell.
+	// Give the entry its ID first, then select the builder type.
 	event.create('kubejs:supplies_cell', 'meinfinitycell:infinities_cell')
 		.setKeys(keys)
 		.setName(Text.of('Supplies'))

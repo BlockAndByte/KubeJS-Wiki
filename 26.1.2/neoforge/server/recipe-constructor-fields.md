@@ -8,10 +8,10 @@ examples:
   - core.server.recipe-constructor-fields.example
 section: Server scripts
 related:
-  - core.server.recipe-output-names
   - core.server.recipe-keys
-  - core.server.recipe-serializer
-  - core.server.guide-matches-ops
+  - core.server.recipe-optional-fields
+  - core.server.recipe-shape-constructor
+  - core.server.recipe-shape-override
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

@@ -21,6 +21,7 @@ ServerEvents.recipes(event => {
 	event.recipes.summoningrituals.altar('minecraft:flint')
 		.input('minecraft:iron_ingot')
 		.output(SummoningItem.of('minecraft:flint_and_steel'))
+		// Commands, descriptions, requires player.
 		.commands(['/give @s minecraft:diamond_hoe'], ['Bonus diamond hoe'], true)
 		.id('kubejs:altar_commands')
 })

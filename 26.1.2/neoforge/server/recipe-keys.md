@@ -9,9 +9,9 @@ examples:
 section: Server scripts
 related:
   - core.server.recipe-functions
-  - core.server.recipe-output-names
   - core.server.recipe-constructor-fields
-  - core.server.recipe-serializer
+  - core.server.recipe-shape-unique
+  - core.server.recipe-shape-override
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

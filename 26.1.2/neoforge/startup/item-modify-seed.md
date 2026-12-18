@@ -22,7 +22,9 @@ Restart Minecraft after saving the script.
 // Modify the registered content configured below.
 ItemEvents.modification(event => {
 	// Modify the matching content using the callback below.
+	// Select minecraft:pink_shulker_box and apply the changes in the callback.
 	event.modify('minecraft:pink_shulker_box', item => {
+		// Table, seed.
 		item.setContainerLootTable('minecraft:chests/simple_dungeon', 42)
 	})
 })

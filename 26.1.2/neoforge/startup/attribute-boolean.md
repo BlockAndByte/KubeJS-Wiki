@@ -19,7 +19,7 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the attribute registry and use the callback to register entries.
 StartupEvents.registry('attribute', event => {
 	// Register kubejs:attribute_boolean with the settings below.
 	event.create('kubejs:attribute_boolean').bool(true)

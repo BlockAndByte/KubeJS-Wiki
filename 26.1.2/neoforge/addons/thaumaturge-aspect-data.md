@@ -16,8 +16,10 @@ Load the world after saving this script so the aspect can enter the registry.
 
 ```javascript
 // Generate the aspect definition after the mods supply their data.
+// Phase, generation callback.
 ServerEvents.generateData('after_mods', event => {
 	// Combine air and order under a new aspect ID.
+	// Event, ID, json.
 	ThaumaturgeData.aspect(event, 'kubejs:sky_test', {
 		tag: 'sky_test',
 		color: 3368601,

@@ -8,10 +8,10 @@ examples:
   - core.startup.block-button-time.example
 section: Startup scripts
 related:
-  - core.startup.block-collision
-  - core.startup.block-tool
-  - core.startup.block-jump
-  - core.startup.block-map
+  - core.startup.block-plate-time
+  - core.startup.block-wood-button
+  - core.startup.block-type-button
+  - core.startup.block-type-stairs
 ---
 
 **Folder** [`kubejs/startup_scripts/`](index.md)
@@ -19,9 +19,10 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {
 	// Register kubejs:block_button_time with the settings below.
+	// Give the entry its ID first, then select the builder type.
 	event.create('kubejs:block_button_time', 'button').ticksToStayPressed(40)
 })
 ```

@@ -17,9 +17,11 @@ Use this helper to initialize a score once and increase it on each call.
 ```javascript
 // Set a starting value for a new counter, then add one point.
 function addMobPoint(mob) {
+	// Type, key, initial value.
 	mob.addSyncedData('int', 'example_points', 0)
 	// Read the current score before changing it.
 	const points = mob.getSyncedData('example_points')
+	// Key, value.
 	mob.setSyncedData('example_points', points + 1)
 	return mob.getSyncedData('example_points')
 }

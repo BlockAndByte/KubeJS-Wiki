@@ -20,6 +20,7 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Store the ingredient of result in sized.
+	// Ingredient, amount.
 	const sized = Fluid.sizedIngredientOf(Fluid.ingredientOf('minecraft:lava'), 1000)
 	console.info('ingredient-format-lava-flat ' + sized.toFlatJson().toString())
 })

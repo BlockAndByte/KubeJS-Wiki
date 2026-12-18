@@ -26,9 +26,12 @@ ServerEvents.commandRegistry(event => {
 	// Register using the values below.
 	event.register(
 		commands.literal('audit_count').then(
+			// commands.argument: name, argument type. integer: minimum, maximum.
 			commands.argument('count', $IntegerArgument.integer(1, 64)).executes(ctx => {
+				// Key, value.
 				ctx.source.server.persistentData.putInt(
 					'audit_command_count',
+					// Context, argument name.
 					$IntegerArgument.getInteger(ctx, 'count')
 				)
 				return 1

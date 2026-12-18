@@ -26,6 +26,7 @@ ServerEvents.tick(event => {
 	elapsedTicks++
 	if (elapsedTicks % 20 === 0) {
 		// Get the server associated with this event.
+		// Key, value.
 		event.server.persistentData.putInt('example_elapsed_ticks', elapsedTicks)
 	}
 })

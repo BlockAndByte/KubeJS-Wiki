@@ -8,9 +8,9 @@ examples:
   - core.startup.add-item.example
 section: Startup scripts
 related:
-  - core.startup.item-effect
   - core.startup.item-tooltip
   - core.startup.item-immune
+  - core.startup.item-snow
 ---
 
 **Folder** [`kubejs/startup_scripts/`](../startup/index.md)
@@ -18,7 +18,7 @@ related:
 `StartupEvents.registry('item', …)` supplies a registration event. Call `event.create` with a namespaced ID in a startup script.
 
 ```javascript
-// Register the content below during startup.
+// Target the item registry and use the callback to register entries.
 StartupEvents.registry('item', event => {
 	// Register example:token with the settings below.
 	event.create('example:token')

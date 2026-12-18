@@ -21,9 +21,9 @@ related:
 ServerEvents.loaded(event => {
 	// Set the initial data value.
 	const data = { 'minecraft:custom_name': 'Spring Water' }
-	// Store the of result in a.
+	// Fluid ID, component values.
 	const a = Fluid.of('minecraft:water', data)
-	// Store the of result in b.
+	// Fluid ID, amount in mB, components.
 	const b = Fluid.of('minecraft:water', 500, data)
 	console.info(
 		'fluid-data ' +

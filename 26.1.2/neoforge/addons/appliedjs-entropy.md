@@ -20,6 +20,7 @@ ServerEvents.recipes(event => {
 	// Remove the original by its exact ID.
 	event.remove({ id: 'ae2:entropy/cool/water_ice' })
 	// Build an entropy cooling recipe from a fluid input and a block output.
+	// Mode, output, input.
 	event.recipes.ae2.entropy(
 		EntropyRecipe.COOL,
 		EntropyRecipe.createWithBlock('minecraft:ice').buildAsOutput(),

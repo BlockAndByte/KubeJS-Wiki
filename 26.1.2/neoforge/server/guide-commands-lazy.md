@@ -20,10 +20,12 @@ Restart the server, join as a player and run `/garden_status`. Check the server 
 
 ```javascript
 // Register the public command and its handler.
+// Name, command handler.
 ServerEvents.basicPublicCommand('garden_status', event => {
 	// Set the initial calls value.
 	let calls = 0
 	// Respond lazily using the values below.
+	// Text, inform admins.
 	event.respondLazily(() => {
 		calls++
 		return Text.of('Command received')

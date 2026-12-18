@@ -11,7 +11,7 @@ related:
   - core.server.player-profile
   - core.server.player-speed-read
   - core.server.player-menu-ray
-  - core.server.player-tell
+  - core.server.player-spawn
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
@@ -19,7 +19,7 @@ related:
 Right-click an emerald block with your main hand. Read the result in the server log.
 
 ```javascript
-// Handle the matching right-click interaction.
+// Match minecraft:emerald_block, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:emerald_block', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.

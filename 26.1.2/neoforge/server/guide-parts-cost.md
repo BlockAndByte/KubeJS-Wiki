@@ -22,6 +22,7 @@ Start the server or reopen the world and read the server log. Changes apply only
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
+	// Item ID, component values.
 	const stack = Item.of('minecraft:stick', { 'minecraft:repair_cost': 7 })
 	console.info('Set a repair cost component = ' + stack.get('minecraft:repair_cost'))
 })

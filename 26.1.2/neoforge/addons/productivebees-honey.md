@@ -19,6 +19,7 @@ Process a vanilla honeycomb in a standard centrifuge with this server script ins
 ProductiveBeesEvents.centrifugeComplete(event => {
 	// Leave the wax output and other recipes alone.
 	if (String(event.recipeId) === 'productivebees:centrifuge/honeycomb') {
+		// Fluid ID, amount in mB.
 		event.fluidOutput = Fluid.of('productivebees:honey', 200)
 	}
 })

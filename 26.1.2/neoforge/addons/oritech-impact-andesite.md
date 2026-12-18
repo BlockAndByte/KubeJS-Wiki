@@ -16,6 +16,7 @@ Let a particle cross andesite without using momentum.
 
 ```javascript
 // Let a particle cross andesite without using momentum.
+// ID, impact handler.
 OritechEvents.particleImpact('minecraft:andesite', event => {
 	console.info('Impact on andesite')
 	// Return this impact result to the accelerator.

@@ -8,8 +8,8 @@ examples:
   - core.server.util-finish.example
 section: Server scripts
 related:
-  - core.server.util-expire
-  - core.server.util-random
+  - core.server.util-async
+  - core.server.run-code-on-a-tick-interval
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

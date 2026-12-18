@@ -21,6 +21,7 @@ ServerEvents.recipes(event => {
 	event.recipes.summoningrituals.altar('minecraft:flint')
 		.input('minecraft:iron_ingot')
 		.output(SummoningItem.of('minecraft:flint_and_steel'))
+		// Minimum, maximum.
 		.conditions(c => c.height(64, 100))
 		.id('kubejs:ritual_altitude')
 })

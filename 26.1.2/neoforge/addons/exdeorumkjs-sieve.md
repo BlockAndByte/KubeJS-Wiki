@@ -20,10 +20,12 @@ ServerEvents.recipes(event => {
 	// Remove the matching original recipe.
 	event.remove({ id: 'exdeorum:sieve/crushed_blackstone/diamond/ancient_debris' })
 	// Sieve crushed blackstone for ancient debris.
+	// Output, input, mesh, quantity provider, hand only.
 	event.recipes.exdeorum.sieve(
 		'minecraft:ancient_debris',
 		'exdeorum:crushed_blackstone',
 		'exdeorum:diamond_mesh',
+		// Trials, probability.
 		ExDeorumKJS.binomial(1, 0.06),
 		false
 	).id('kubejs:example_sieve')

@@ -20,12 +20,15 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the entity used by this example.
+	// X, y, z.
 	const mob = event.server.overworld().getBlock(0, 0, 0).createEntity('minecraft:chicken')
 	// Load the EntityPotionEffectsJS Java class.
 	const effects = new (Java.loadClass('dev.latvian.mods.kubejs.entity.EntityPotionEffectsJS'))(
 		mob
 	)
+	// Effect, duration in ticks.
 	effects.add('minecraft:poison', 120)
+	// Level, consumer.
 	Item.of('minecraft:honey_bottle').finishUsingItem(event.server.overworld(), mob)
 	console.info('entity-consume-sick ' + effects.isActive('minecraft:poison'))
 })

@@ -8,10 +8,10 @@ examples:
   - core.server.text-color-map.example
 section: Server scripts
 related:
-  - core.server.text-join
-  - core.server.text-click-page
   - core.server.text-format-get-rgb
   - core.server.text-format-get-argb
+  - core.server.text-color
+  - core.server.text-rgba
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
@@ -20,6 +20,7 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Store the create mapped result in color.
+	// Default, first value, second value.
 	const color = Color.createMapped('red', 'red', 'blue')
 	console.info('text-color-map ' + color.toHexString())
 })

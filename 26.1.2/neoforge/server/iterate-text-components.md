@@ -8,10 +8,10 @@ examples:
   - core.server.iterate-text-components.example
 section: Server scripts
 related:
-  - core.server.text-format-get-argb
-  - core.server.text-colors
-  - core.server.text-format-firework
   - core.server.text-translatable
+  - core.server.text-iterate
+  - core.server.text-icons-components
+  - core.server.text-click-page
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
@@ -20,6 +20,7 @@ Right-click purple concrete with your main hand and read the server log.
 
 ```javascript
 // Run the check when a player uses purple concrete.
+// Match minecraft:purple_concrete, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:purple_concrete', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Build a message with a nested ending.

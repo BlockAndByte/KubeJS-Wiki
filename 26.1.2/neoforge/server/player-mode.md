@@ -8,9 +8,9 @@ examples:
   - core.server.player-mode.example
 section: Server scripts
 related:
-  - core.server.player-message
   - core.server.player-spawn
   - core.server.player-ray
+  - core.server.player-menu-ray
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
@@ -18,7 +18,7 @@ related:
 **Use a disposable test world.** This briefly changes your game mode. Start in Survival. Right-click a red concrete with your main hand. Read the result in the server log.
 
 ```javascript
-// Handle the matching right-click interaction.
+// Match minecraft:red_concrete, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:red_concrete', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.

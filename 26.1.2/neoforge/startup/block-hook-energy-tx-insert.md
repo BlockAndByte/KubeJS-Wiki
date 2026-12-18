@@ -19,11 +19,12 @@ related:
 Restart Minecraft after saving the script. In a test world, place a fresh block in an empty space with `/setblock ~ ~ ~1 kubejs:block_hook_energy_tx_insert`. Right-click it while holding stone and check the server log. Each click resets the example value, so use a disposable block.
 
 ```javascript
-// Register the content below during startup.
+// Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {
 	// Register kubejs:block_hook_energy_tx_insert with the settings below.
 	event
 		.create('kubejs:block_hook_energy_tx_insert')
+		// ID, accessible sides, capacity, max input, max output, automatic output.
 		.blockEntity(info => info.energyStorage('battery', ['east'], 1000, 100, 80, 0))
 		.rightClick(ctx => {
 			// Get the block entity used by this example.
@@ -40,6 +41,7 @@ StartupEvents.registry('block', event => {
 			// Declare moved for use below.
 			let moved
 			try {
+				// Amount, transaction.
 				moved = battery.insert(150, tx)
 				tx.commit()
 			} finally {
@@ -47,6 +49,7 @@ StartupEvents.registry('block', event => {
 			}
 			// Store the energy stored result in result.
 			const result = String(moved + ' / ' + battery.energyStored)
+			// Key, value.
 			be.data.putString('last_check', result)
 			console.info(result)
 		})

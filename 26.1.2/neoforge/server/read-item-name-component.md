@@ -20,11 +20,13 @@ Right-click red concrete with an empty main hand and read the server log.
 
 ```javascript
 // Make a named tool when the player uses red concrete.
+// Match minecraft:red_concrete, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:red_concrete', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get the vanilla component type for the custom name.
 	const nameType = Java.loadClass('net.minecraft.core.component.DataComponents').CUSTOM_NAME
 	// Create the tool with its name already attached.
+	// Item ID, component values.
 	const hoe = Item.of('minecraft:diamond_hoe', { 'minecraft:custom_name': { text: 'Garden' } })
 	console.info('RESULT stackoverride.name ' + hoe.get(nameType).string)
 	// Reset all components on a separate copy.

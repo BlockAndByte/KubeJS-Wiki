@@ -10,8 +10,8 @@ section: Server scripts
 related:
   - core.server.guide-matches-inputs
   - core.server.guide-matches-outputs
-  - core.server.find-crafting-input-tag
-  - core.server.search-crafting-input
+  - core.server.recipe-path
+  - core.server.recipe-function
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

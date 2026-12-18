@@ -20,6 +20,7 @@ Right-click deepslate bricks with your main hand and check the server log.
 
 ```javascript
 // Run the example when a player right-clicks deepslate bricks.
+// Match minecraft:deepslate_bricks, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:deepslate_bricks', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Load the namespace filter.

@@ -27,6 +27,7 @@ ServerEvents.loaded(event => {
 	const Reader = Java.loadClass('com.mojang.brigadier.StringReader')
 	console.info(
 		'data-component-read-patch ' +
+			// Registry ops, reader.
 			Components.readPatch(ops, new Reader('[minecraft:damage=4]'))
 				.getPatch('minecraft:damage')
 				.get()

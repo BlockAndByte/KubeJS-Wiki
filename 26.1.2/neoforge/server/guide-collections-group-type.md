@@ -21,7 +21,7 @@ Start the server or reopen the world and read the server log. The sample entitie
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the block result in point.
+	// X, y, z.
 	const point = event.server.overworld().getBlock(0, 0, 0)
 	// Create the entity used by this example.
 	const chicken = point.createEntity('minecraft:chicken')
@@ -40,7 +40,7 @@ ServerEvents.loaded(event => {
 
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the block result in point.
+	// X, y, z.
 	const point = event.server.overworld().getBlock(0, 0, 0)
 	// Create the entity used by this example.
 	const chicken = point.createEntity('minecraft:chicken')

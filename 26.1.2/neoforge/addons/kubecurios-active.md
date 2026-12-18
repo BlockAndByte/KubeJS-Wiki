@@ -16,10 +16,13 @@ Use a ring slot configured for KubeCurios. Activate this ring to give the wearer
 
 ```javascript
 // Register a ring with an active command.
+// Target the item registry and use the callback to register entries.
 StartupEvents.registry('item', event => {
 	// Give the wearer a tag and set a 40 tick cooldown.
+	// Give the entry its ID first, then select the builder type.
 	event.create('kubejs:signal_ring', 'kubecurios:curio')
 		.slot('ring')
+		// Command, cooldown ticks.
 		.onActiveCommand('tag @s add signal_ring_active', 40)
 })
 ```

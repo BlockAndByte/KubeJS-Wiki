@@ -25,6 +25,7 @@ ServerEvents.loaded(event => {
 	const stack = Item.of('minecraft:diamond_hoe')
 	console.info(
 		'Check for a specific modifier = ' +
+			// Attribute, modifier ID.
 			stack.hasAttributeModifier('minecraft:attack_speed', 'minecraft:base_attack_speed')
 	)
 })

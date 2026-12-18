@@ -16,10 +16,10 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](index.md)
 
-Right-click an iron block with your main hand. Read the result in the server log.
+Right-click an iron block with an empty main hand to receive a diamond hoe. If you’re holding anything in that hand, the script does nothing. Check the server log for the item ID.
 
 ```javascript
-// Handle the matching right-click interaction.
+// Match minecraft:iron_block, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:iron_block', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
@@ -36,4 +36,4 @@ Puts a diamond hoe in the main hand when it is empty. The check reads the equipp
 
 ## Issues
 
-> Keep the empty-hand check. With two sticks selected, calling `giveInHand` with three apples left five sticks and consumed the apples. Use [`player.give`](player-give.md) when the hand might be occupied.
+> Keep the empty-hand check. In a separate test without it, the player held two sticks. Calling `giveInHand` with three apples left five sticks and consumed the apples. Use [`player.give`](player-give.md) when the hand might be occupied.

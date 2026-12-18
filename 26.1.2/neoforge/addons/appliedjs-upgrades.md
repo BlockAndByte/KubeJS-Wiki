@@ -18,9 +18,12 @@ Use a stick as a test target for the AE2 upgrade API. Restart Minecraft after sa
 // Configure the machine inventory that AE2 builds for this test target.
 AE2Events.upgrades(event => {
 	// Add two slots and then one more to the base size.
+	// ID, delta.
 	event.addSlotSize('minecraft:stick', 2)
+	// ID, delta.
 	event.addSlotSize('minecraft:stick', 1)
 	// Limit speed cards to two.
+	// Card, machine, delta.
 	event.setMaxInstalledCount('ae2:speed_card', 'minecraft:stick', 2)
 })
 ```

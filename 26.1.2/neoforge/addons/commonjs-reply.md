@@ -16,11 +16,13 @@ Pair this server script with [Request an item ID from the server](commonjs-reque
 
 ```javascript
 // Limit this request channel to two messages per player per second.
+// ID, settings.
 const fruitChannel = CommonNet.channel('orchard_lookup', { rateLimitPerSecond: 2 })
 
 // Send the answer only to the player who asked.
 fruitChannel.onServer((player, data) => {
 	if (data && data.question === 'fruit') {
+		// Recipient, payload.
 		fruitChannel.sendTo(player, { answer: 'minecraft:apple' })
 	}
 })

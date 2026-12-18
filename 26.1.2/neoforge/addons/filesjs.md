@@ -24,7 +24,9 @@ ServerEvents.loaded(event => {
 	// Read path for use below.
 	const path = dir + '/materials.txt'
 	FilesJS.ensureDirectoryExists(dir)
+	// Path, lines.
 	FilesJS.writeLines(path, ['minecraft:torch', 'minecraft:stick'])
+	// Path, line.
 	FilesJS.appendLine(path, 'minecraft:coal')
 	if (FilesJS.exists(path)) console.info(FilesJS.readLines(path))
 })
@@ -47,7 +49,9 @@ The headless test uses `copy(source, destination)`, `move(source, destination)`,
 ServerEvents.loaded(event => {
 	// Store the path text for use below.
 	const path = 'kubejs/addon-example.txt'
+	// Path, content.
 	FilesJS.writeFile(path, 'torch')
+	// Path, content.
 	FilesJS.appendFile(path, ' and coal')
 	if (!FilesJS.isFileEmpty(path)) console.info(FilesJS.readFile(path))
 })
@@ -62,9 +66,13 @@ The example rewrites its own text file and reads back `torch and coal`. Use `rea
 ServerEvents.loaded(event => {
 	// Store the path text for use below.
 	const path = 'kubejs/filesjs-example.txt'
+	// Path, lines.
 	FilesJS.writeLines(path, ['oak log', 'oak planks', 'birch log'])
+	// Path, search term.
 	console.info(FilesJS.searchInFile(path, 'oak'))
+	// Path, search, replace.
 	FilesJS.replaceInFile(path, 'oak', 'spruce')
+	// Path, line processor.
 	FilesJS.processLargeFile(path, line => console.info(String(line)))
 })
 ```
@@ -93,6 +101,7 @@ ServerEvents.loaded(event => {
 	// Get server from this event.
 	const server = event.server
 	FilesJS.ensureDirectoryExists(dir)
+	// Path, change callback.
 	FilesJS.watchDirectory(dir, path => {
 		server.execute(() => console.info('Changed file ' + path))
 	})
@@ -118,6 +127,7 @@ Files.fileCreated(event => {
 ```
 
 The test uses `createFiles` for the creation event. It also observes `fileChanged`, `fileDeleted`, `fileCopied`, `fileMoved`, `fileRenamed`, `filesMerged`, `directoryCreated`, and `directoryDeleted` after exercising the matching operations.
+
 
 ## Issues
 

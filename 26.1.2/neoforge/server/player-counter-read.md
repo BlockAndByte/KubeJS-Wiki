@@ -17,7 +17,7 @@ related:
 Right-click a smooth stone with your main hand. Read the result in the server log.
 
 ```javascript
-// Handle the matching right-click interaction.
+// Match minecraft:smooth_stone, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:smooth_stone', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.

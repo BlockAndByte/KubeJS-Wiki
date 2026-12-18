@@ -18,6 +18,7 @@ Register a fluid as a coolant and set its temperature.
 // Add a coolant when Powah builds its data maps.
 PowahEvents.registerCoolants(event => {
 	// Set the water coolant temperature to minus 20.
+	// Fluid, temperature.
 	event.addFluid('minecraft:water', -20)
 })
 ```

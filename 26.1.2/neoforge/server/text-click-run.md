@@ -11,7 +11,7 @@ related:
   - core.server.text-click-link
   - core.server.text-hover
   - core.server.text-icons-actions
-  - core.server.text-color
+  - core.server.text-click-file
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

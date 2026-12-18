@@ -19,10 +19,11 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {
 	// Register kubejs:block_gate with the settings below.
 	event
+		// ID, builder type.
 		.create('kubejs:block_gate', 'fence_gate')
 		.behaviour(Java.loadClass('net.minecraft.world.level.block.state.properties.WoodType').OAK)
 })

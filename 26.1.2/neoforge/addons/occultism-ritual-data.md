@@ -20,6 +20,7 @@ ServerEvents.recipes(event => {
 	// Find the installed recipe before removing it.
 	const id = 'occultism:ritual/summon_afrit_rain_weather'
 	// Copy the existing ingredients and settings.
+	// Filter, recipe callback.
 	event.forEachRecipe({ id: id }, recipe => {
 		// Preserve other entity data while adding a marker.
 		const data = JSON.parse(String(recipe.json))

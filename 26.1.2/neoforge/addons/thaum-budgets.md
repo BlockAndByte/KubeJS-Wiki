@@ -23,11 +23,13 @@ PlayerEvents.tick(event => {
 	if (budgetsChecked) return
 	budgetsChecked = true
 	// Build a Bolt followed by Fire.
+	// Style, parts.
 	const spell = Spells.chain('instant', ['thaumaturge:bolt', 'thaumaturge:fire'])
 	// Analyze the same spell with each focus.
 	const budgets = [1, 2, 3].map(tier => {
 		// Select a focus for this tier.
 		const focus = Item.of('thaumaturge:focus_' + tier)
+		// Player, focus, spell.
 		return Spells.analyze(event.player, focus, spell).budget()
 	})
 	console.info('Focus budgets ' + budgets.join('/'))

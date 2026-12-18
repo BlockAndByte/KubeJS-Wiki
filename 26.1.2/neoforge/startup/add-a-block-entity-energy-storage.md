@@ -17,10 +17,11 @@ related:
 **Folder** [`kubejs/startup_scripts/`](index.md)
 
 ```javascript
-// Register the content below during startup.
+// Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {
 	// Register kubejs:add_a_block_entity_energy_storage with the settings below.
 	event.create('kubejs:add_a_block_entity_energy_storage').blockEntity(info => {
+		// ID, accessible sides, capacity, max input, max output, automatic output.
 		info.energyStorage('energy', ['east'], 1000, 100, 100, 0)
 	})
 })

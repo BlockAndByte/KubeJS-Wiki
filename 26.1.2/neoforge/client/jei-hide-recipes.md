@@ -24,6 +24,7 @@ RecipeViewerEvents.removeRecipes(event => {
 	// Hide the torch recipe by ID
 	event.remove(['minecraft:torch'])
 	// Hide the diamond pickaxe in the crafting category
+	// Category, entries to remove.
 	event.removeFromCategory('minecraft:crafting', ['minecraft:diamond_pickaxe'])
 })
 ```

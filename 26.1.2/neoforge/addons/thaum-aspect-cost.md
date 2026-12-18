@@ -23,8 +23,10 @@ PlayerEvents.tick(event => {
 	if (aspectcostChecked) return
 	aspectcostChecked = true
 	// Get the aspect list from a temporary jar of Aer.
+	// Stack, aspect, amount.
 	const air = Essentia.itemContents(Essentia.fillItem(Item.of('thaumaturge:jar_normal'), 'thaumaturge:aer', 3).resultingStack())
 	// Get a second list containing Ignis.
+	// Stack, aspect, amount.
 	const fire = Essentia.itemContents(Essentia.fillItem(Item.of('thaumaturge:jar_normal'), 'thaumaturge:ignis', 4).resultingStack())
 	// Choose the overload that combines two aspect lists.
 	const cost = air['add(com.leclowndu93150.thaumaturge.api.aspect.AspectList)'](fire)

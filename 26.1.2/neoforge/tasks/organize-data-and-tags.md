@@ -5,6 +5,16 @@ kind: directory
 directory: true
 ---
 
+## Colors
+
+- [Build an RGBA color](../server/text-color.md)
+- [Format an RGBA value](../server/text-rgba.md)
+- [Read a color by name](../server/text-color-map.md)
+- [Read a packed RGB value](../server/text-format-get-rgb.md)
+- [Read a signed ARGB value](../server/text-format-get-argb.md)
+- [Read Minecraft text colors](../server/text-colors.md)
+- [Read the firework color value](../server/text-format-firework.md)
+
 ## Data generation
 
 - [Generate a loot table](../server/generate-a-loot-table.md)
@@ -14,7 +24,10 @@ directory: true
 
 ## Data helpers
 
+- [Build a list and a map](../server/util-list.md)
+- [Clear a counting map](../server/util-reset.md)
 - [Convert JSON through Java objects and NBT](../server/convert-json-java-nbt.md)
+- [Count items by name](../server/util-count.md)
 
 ## Data maps
 
@@ -67,26 +80,43 @@ directory: true
 - [Read JSON text](../server/json-parse.md)
 - [Write and read a temporary JSON file](../server/temporary-json-file.md)
 
+## Jukebox songs
+
+- [Check jukebox duration and comparator limits](../server/validate-song-data.md)
+- [Choose a jukebox sound](../server/reg-song-sound.md)
+- [Set a jukebox comparator signal](../server/reg-song-signal.md)
+- [Set a jukebox song description](../server/reg-song-description.md)
+- [Set a jukebox song length](../server/reg-song-duration.md)
+
 ## NBT
 
 - [Build a compound tag](../server/nbt-compound.md)
 - [Build a list tag](../server/nbt-list.md)
-- [Check persistent data after a restart](../planned/server-restart-data.md)
 - [Convert a tag to a value](../server/nbt-convert.md)
 - [Create decimal tags](../server/nbt-decimals.md)
 - [Create integer tags](../server/nbt-integers.md)
 - [Quote strings for text NBT](../server/guide-quotes-id.md)
 
+## Painting variants
+
+- [Check painting size limits](../server/validate-painting-size.md)
+- [Reuse a vanilla painting asset](../server/reg-painting-asset.md)
+- [Set a painting author](../server/reg-painting-author.md)
+- [Set a painting title](../server/reg-painting-title.md)
+- [Set painting dimensions](../server/reg-painting-size.md)
+
+## Persistent data
+
+- [Check persistent data after a restart](../planned/server-restart-data.md)
+- [Read persistent entity data](../server/entity-persistent.md)
+
 ## Registries
 
 - [Access the registry condition context](../server/guide-access-context.md)
 - [Check if a registry map is a copy](../server/inspect-registry-copy.md)
-- [Check jukebox duration and comparator limits](../server/validate-song-data.md)
 - [Check membership in an item tag](../server/reg-tag.md)
-- [Check painting size limits](../server/validate-painting-size.md)
 - [Check whether the block registry has entries](../server/guide-access-blocks.md)
 - [Check whether the item registry has entries](../server/guide-access-items.md)
-- [Choose a jukebox sound](../server/reg-song-sound.md)
 - [Compare tag loading with tag membership](../server/guide-access-planks.md)
 - [Compare two ways to find the block registry](../server/guide-access-registry.md)
 - [Count available registries](../server/guide-access-list.md)
@@ -102,15 +132,8 @@ directory: true
 - [Read the generic damage source ID](../server/guide-access-damage.md)
 - [Read the registry behind a tag](../server/reg-holders.md)
 - [Resolve an item registry entry](../server/reg-entry.md)
-- [Reuse a vanilla painting asset](../server/reg-painting-asset.md)
 - [Sample entries from a tag](../server/reg-sample.md)
 - [Select an item with a seed](../server/reg-random.md)
-- [Set a jukebox comparator signal](../server/reg-song-signal.md)
-- [Set a jukebox song description](../server/reg-song-description.md)
-- [Set a jukebox song length](../server/reg-song-duration.md)
-- [Set a painting author](../server/reg-painting-author.md)
-- [Set a painting title](../server/reg-painting-title.md)
-- [Set painting dimensions](../server/reg-painting-size.md)
 - [Wrap the item registry by ID](../server/guide-access-wrapper.md)
 
 ## Strings
@@ -158,7 +181,6 @@ directory: true
 - [Add hover text](../server/text-hover.md)
 - [Attach a command to text](../server/text-click-run.md)
 - [Build action labels](../server/text-icons-actions.md)
-- [Build an RGBA color](../server/text-color.md)
 - [Build arithmetic labels](../server/text-icons-arithmetic.md)
 - [Build component labels](../server/text-icons-components.md)
 - [Build dynamic text components](../server/text-special.md)
@@ -169,18 +191,12 @@ directory: true
 - [Create a file click event](../server/text-click-file.md)
 - [Create item lore](../server/text-lore.md)
 - [Create plain text](../server/text-literal.md)
-- [Format an RGBA value](../server/text-rgba.md)
 - [Format text from a tag](../server/text-tag.md)
 - [Insert a small space](../server/text-icons-space.md)
 - [Inspect styled text and siblings](../server/text-structure.md)
 - [Join text components](../server/text-join.md)
 - [Link to a book page](../server/text-click-page.md)
-- [Read a color by name](../server/text-color-map.md)
-- [Read a packed RGB value](../server/text-format-get-rgb.md)
-- [Read a signed ARGB value](../server/text-format-get-argb.md)
-- [Read Minecraft text colors](../server/text-colors.md)
 - [Read nested text components](../server/iterate-text-components.md)
-- [Read the firework color value](../server/text-format-firework.md)
 - [Resolve a translation with translatable](../server/text-translatable.md)
 - [Resolve a translation with translate](../server/text-translate.md)
 - [Select an icon from a boolean](../server/text-icons-boolean.md)

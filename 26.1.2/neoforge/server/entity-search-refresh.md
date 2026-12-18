@@ -20,6 +20,7 @@ Right-click tuff with your main hand and check the server log. Leave room above 
 
 ```javascript
 // Run the example when a player right-clicks tuff.
+// Match minecraft:tuff, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:tuff', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Use the level containing the clicked block.
@@ -35,16 +36,21 @@ BlockEvents.rightClicked('minecraft:tuff', event => {
 	// Center the search north to south.
 	const z = pos.z+0.5
 	// Include the spawn position.
+	// X, minimum Y, minimum Z, maximum X, maximum Y, maximum Z.
 	const area = new Box(x-1,y-1,z-1,x+1,y+2,z+1)
 	// Place a second box outside the spawn area.
+	// X, minimum Y, minimum Z, maximum X, maximum Y, maximum Z.
 	const other = new Box(x+5,y-1,z-1,x+6,y+2,z+1)
 	let mob = null
 	// Create a cow without adding it to the level.
 	const detached = level.createEntity('minecraft:cow')
 	try {
+		// X, y, z.
 		detached.setPos(x,y,z)
+		// Type, callback.
 		level.spawnEntity('minecraft:chicken', e => {
 			mob = e
+			// X, y, z.
 			e.setPos(x,y,z)
 		})
 		let live = level.mcEntities

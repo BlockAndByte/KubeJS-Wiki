@@ -8,10 +8,10 @@ examples:
   - core.server.guide-matches-record.example
 section: Server scripts
 related:
-  - core.server.search-crafting-input
-  - core.server.recipe-primary
   - core.server.recipe-path
   - core.server.recipe-inputs
+  - core.server.guide-matches-outputs
+  - core.server.guide-matches-inputs
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

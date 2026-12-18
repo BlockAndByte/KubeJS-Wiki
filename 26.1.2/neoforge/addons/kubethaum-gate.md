@@ -1,5 +1,5 @@
 ---
-title: Build a research gate
+title: Require a specific research stage
 topic_id: addon.kubethaum.kubethaum-gate
 kind: guide
 addon_id: kubethaum
@@ -16,6 +16,7 @@ Describe a condition for the second stage of Alumentum research.
 
 ```javascript
 // Build a stage requirement for Alumentum.
+// Entry, stage.
 const gate = Thaumaturge.gate('thaumaturge:alumentum', 2)
 console.info('Research gate ' + gate)
 ```

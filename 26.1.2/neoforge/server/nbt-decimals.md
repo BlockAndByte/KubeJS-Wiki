@@ -8,10 +8,10 @@ examples:
   - core.server.nbt-decimals.example
 section: Server scripts
 related:
-  - core.planned.server-restart-data
   - core.server.nbt-convert
   - core.server.nbt-integers
   - core.server.guide-quotes-id
+  - core.server.nbt-list
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

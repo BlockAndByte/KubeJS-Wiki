@@ -20,9 +20,11 @@ IronsJewelryEvents.serverData(event => {
 	// Write the generated JSON to the local export folder.
 	event.exportGeneratedJson(true)
 	// Set the ingredient and attach its action.
+	// ID, configurator.
 	event.material('kubejs:example_extras', material => {
 		material.item('minecraft:flint').quality(1).metal().color(0xaaaaaa)
 		material.action(action => {
+			// extra: key, value. action.script: action ID, base value, scalar value.
 			action.script('kubejs:example', 2, 0.25).extra('count', 2).extra('enabled', true).targetSelf()
 			console.info('Defined example_extras')
 		})

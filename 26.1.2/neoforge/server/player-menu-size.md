@@ -17,7 +17,7 @@ related:
 Right-click a blue terracotta with your main hand. Read the result in the server log.
 
 ```javascript
-// Handle the matching right-click interaction.
+// Match minecraft:blue_terracotta, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:blue_terracotta', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
@@ -26,6 +26,7 @@ BlockEvents.rightClicked('minecraft:blue_terracotta', event => {
 	const Container = Java.loadClass('net.minecraft.world.SimpleContainer')
 	// Create the inventory object used below.
 	const inventory = new Container['(int)'](18)
+	// Inventory, title, columns, rows.
 	player.openInventoryGUI(inventory, Text.of('Garden'), 9, 2)
 	console.info('player-menu-size ' + player.containerMenu.slots.size())
 })

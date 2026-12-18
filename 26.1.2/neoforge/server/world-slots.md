@@ -8,10 +8,10 @@ examples:
   - core.server.world-slots.example
 section: Server scripts
 related:
-  - core.server.inventory-local-simulate-insert
-  - core.server.inventory-local-simulate-extract
-  - core.server.player-cursor
-  - core.server.player-inventory
+  - core.startup.block-hook-energy-check
+  - core.startup.block-hook-energy-read
+  - core.startup.block-hook-storage-insert
+  - core.startup.block-hook-tank-read
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
@@ -19,7 +19,7 @@ related:
 Use a spare, empty barrel and right-click it with your main hand. Read the result in the server log.
 
 ```javascript
-// Handle the matching right-click interaction.
+// Match minecraft:barrel, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:barrel', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.

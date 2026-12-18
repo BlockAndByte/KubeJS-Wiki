@@ -8,8 +8,8 @@ examples:
   - core.startup.item-effect.example
 section: Startup scripts
 related:
-  - core.startup.add-item
-  - core.startup.item-tooltip
+  - core.startup.item-remove-effect
+  - core.startup.item-meal
 ---
 
 **Folder** [`kubejs/startup_scripts/`](index.md)
@@ -17,11 +17,12 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the item registry and use the callback to register entries.
 StartupEvents.registry('item', event => {
 	// Register kubejs:item_effect with the settings below.
 	event
 		.create('kubejs:item_effect')
+		// Effect, duration in ticks, amplifier, probability.
 		.food(food => food.nutrition(3).saturation(0.5).effect('minecraft:speed', 200, 0, 1.0))
 })
 ```

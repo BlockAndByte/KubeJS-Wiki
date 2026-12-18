@@ -37,12 +37,15 @@ Parses a header and one item row, then serializes a row containing the same valu
 ServerEvents.loaded(event => {
 	// Store the path text for use below.
 	const path = 'kubejs/addon-example.csv'
+	// Path, data.
 	CsvIO.write(path, [{ item: 'minecraft:torch', count: 4 }])
 	console.info(CsvIO.read(path).get(0).get('item'))
 })
 ```
 
 This uses an example file that is rewritten on each server start. `CsvIO.delete(path)` deletes the specified CSV file. The headless test verifies that the test-created file is gone after deletion.
+
+Reading a missing file returned `null`. For repeated headers, see [Read duplicate CSV column names](kubejs-csv-duplicate.md).
 
 ## Issues
 

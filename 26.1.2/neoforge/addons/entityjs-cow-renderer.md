@@ -16,6 +16,7 @@ Restart Minecraft with this startup script, then run `/summon kubejs:meadow_cow`
 
 ```javascript
 // Register a separate cow type with the vanilla cow renderer.
+// Target the entity_type registry and use the callback to register entries.
 StartupEvents.registry('entity_type', event => {
 	// Use the Minecraft cow class for the new type.
 	const Cow = Java.loadClass('net.minecraft.world.entity.animal.cow.Cow')
@@ -24,7 +25,9 @@ StartupEvents.registry('entity_type', event => {
 	// Use the maximum health attribute when building the cow.
 	const Attributes = Java.loadClass('net.minecraft.world.entity.ai.attributes.Attributes')
 	// Give the new cow 24 maximum health and skip the spawn egg.
+	// ID, entity class, predicate.
 	event.createCustom('kubejs:meadow_cow', Cow, cow => cow.isPersistenceRequired(true))
+		// Attribute, base value.
 		.attributes(attributes => attributes.add(Attributes.MAX_HEALTH, 24))
 		.setRendererFromType(EntityType.COW)
 		.noEggItem()

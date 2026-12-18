@@ -18,8 +18,10 @@ Configure a cow spawner with Apothic Spawners installed.
 // Read the spawner data after the server loads the player.
 PlayerEvents.loggedIn(event => {
 	// Set the number of spawn attempts on a cow spawner.
+	// Entity ID, stats, level.
 	const spawner = ApothSpawner.createSpawnerItem('minecraft:cow', { spawn_count: 3 }, event.player.level)
 	// Read back the stored value without placing the block.
+	// Stack, level.
 	const stats = ApothSpawner.getItemStats(spawner, event.player.level)
 	console.info('Cow spawn count ' + stats.get('spawn_count'))
 })

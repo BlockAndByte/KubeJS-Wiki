@@ -18,7 +18,7 @@ related:
 Right-click a blue concrete with your main hand. Read the result in the server log.
 
 ```javascript
-// Handle the matching right-click interaction.
+// Match minecraft:blue_concrete, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:blue_concrete', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
@@ -28,9 +28,11 @@ BlockEvents.rightClicked('minecraft:blue_concrete', event => {
 	player.damageHeldItem()
 	// Store the damage value result in one.
 	const one = player.mainHandItem.damageValue
+	// Hand, damage.
 	player.damageHeldItem('main_hand', 2)
 	// Store the damage value result in three.
 	const three = player.mainHandItem.damageValue
+	// Hand, damage, break callback.
 	player.damageHeldItem('main_hand', 1, stack => console.info('Item broke'))
 	// Store the damage value result in four.
 	const four = player.mainHandItem.damageValue

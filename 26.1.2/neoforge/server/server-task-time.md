@@ -22,6 +22,7 @@ ServerEvents.loaded(event => {
 	// Set the initial runs value.
 	let runs = 0
 	// Server using the values below.
+	// Delay, callback.
 	event.server.schedule(Java.loadClass('java.time.Duration').ofMillis(50), task => {
 		runs++
 

@@ -18,6 +18,7 @@ Inspect a sample ring without giving it to the player.
 // Inspect a sample when a player joins.
 PlayerEvents.loggedIn(event => {
 	// Build a ring from the installed pattern.
+	// Access provider, pattern ID.
 	const ring = IronsJewelry.createExample(event.server, 'irons_jewelry:gemset_ring')
 	console.info('Ring pattern ' + IronsJewelry.getPatternId(ring))
 })
@@ -26,3 +27,7 @@ PlayerEvents.loggedIn(event => {
 ## What it does
 
 The server logs the pattern ID for the gemset ring. The ring stays in the script.
+
+## Pattern access
+
+Reading a pattern ID does not establish that the player has unlocked it. The separate unlock check read the player’s unlock list and restored it afterward. See [Create a pattern scroll](ironsjewelry-scroll.md) for the scroll itself.

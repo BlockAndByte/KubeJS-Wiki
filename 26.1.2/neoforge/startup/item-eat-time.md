@@ -8,10 +8,10 @@ examples:
   - core.startup.item-eat-time.example
 section: Startup scripts
 related:
-  - core.startup.item-lifespan
-  - core.startup.item-width
   - core.startup.item-food
-  - core.startup.item-gaze
+  - core.startup.item-edible
+  - core.startup.item-remove-effect
+  - core.startup.item-quick
 ---
 
 **Folder** [`kubejs/startup_scripts/`](index.md)
@@ -19,7 +19,7 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the item registry and use the callback to register entries.
 StartupEvents.registry('item', event => {
 	// Register kubejs:item_eat_time with the settings below.
 	event

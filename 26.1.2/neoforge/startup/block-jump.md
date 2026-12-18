@@ -9,9 +9,9 @@ examples:
 section: Startup scripts
 related:
   - core.startup.block-tool
-  - core.startup.block-button-time
   - core.startup.block-map
   - core.startup.block-speed
+  - core.startup.block-collision
 ---
 
 **Folder** [`kubejs/startup_scripts/`](index.md)
@@ -19,7 +19,7 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {
 	// Register kubejs:block_jump with the settings below.
 	event.create('kubejs:block_jump').jumpFactor(1.4)

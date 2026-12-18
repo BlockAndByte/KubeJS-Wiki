@@ -11,7 +11,7 @@ related:
   - core.startup.register-a-light-emitting-block
   - core.startup.block-unbreakable
   - core.startup.block-tool
-  - core.startup.block-button-time
+  - core.startup.block-traits-collision
 ---
 
 **Folder** [`kubejs/startup_scripts/`](index.md)
@@ -19,7 +19,7 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {
 	// Register kubejs:block_collision with the settings below.
 	event.create('kubejs:block_collision').noCollision()

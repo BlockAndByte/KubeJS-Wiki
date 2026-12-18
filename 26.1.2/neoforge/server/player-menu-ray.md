@@ -10,8 +10,8 @@ section: Server scripts
 related:
   - core.server.player-speed-read
   - core.server.player-stage
-  - core.server.player-tell
-  - core.server.player-message
+  - core.server.player-ray
+  - core.server.player-spawn
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
@@ -19,13 +19,14 @@ related:
 Right-click a light gray concrete with your main hand. Read the result in the server log.
 
 ```javascript
-// Handle the matching right-click interaction.
+// Match minecraft:light_gray_concrete, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:light_gray_concrete', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
 	const player = event.player
 	console.info(
 		'player-menu-ray ' +
+			// Reach, entity filter.
 			(player.rayTraceEntity(5, entity => String(entity.type) === 'minecraft:chicken') !=
 				null)
 	)

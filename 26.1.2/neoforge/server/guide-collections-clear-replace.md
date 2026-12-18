@@ -18,8 +18,9 @@ Start the server or reopen the world and read the server log.
 
 ```javascript
 // Apply these tag changes when tags load or reload.
+// Registry, tag callback.
 ServerEvents.tags('item', event => {
-	// Store the add result in tag.
+	// Tag ID, entries to add.
 	const tag = event.add('kubejs:example_tag_replace', 'minecraft:stick')
 	tag.replace()
 	tag.add('minecraft:diamond')

@@ -9,10 +9,10 @@ examples:
 section: Server scripts
 script_folder: server
 related:
-  - core.server.world-create
-  - core.server.entity-create
   - core.server.entity-types
   - core.server.entity-team
+  - core.server.entity-alias-same-team
+  - core.server.read-custom-mob-name
 ---
 
 **Folder** [`kubejs/server_scripts/`](../server/index.md)
@@ -27,17 +27,21 @@ PlayerEvents.loggedIn(event => {
 	// Keep the destination active during the transfer
 	server.runCommandSilent('execute in minecraft:the_nether run forceload add -32 -32 47 47')
 	// Allow time for the world to load
+	// Ticks, callback.
 	server.scheduleInTicks(35, () => {
 		let bird = null
 		// Keep a reference to the original chicken
+		// Type, callback.
 		server.getOverworld().spawnEntity('minecraft:chicken', mob => {
 			bird = mob
+			// X, y, z.
 			mob.setPos(2, 70, 6)
 			mob.noGravity = true
 			mob.noAi = true
 		})
 		// Save the identity before moving the chicken
 		const uuid = bird.uuid
+		// Dimension, x, y, z, yaw, pitch.
 		bird.teleportTo('minecraft:the_nether', 2, 80, 4, 45, 20)
 		// Locate the current entity, even if its runtime ID changed
 		const arrived = server.getEntityByUUID(uuid)

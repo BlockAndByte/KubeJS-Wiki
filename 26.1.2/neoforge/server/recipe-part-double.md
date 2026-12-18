@@ -22,6 +22,7 @@ ServerEvents.recipes(event => {
 	// Load the NumberComponent Java class.
 	const Numbers = Java.loadClass('dev.latvian.mods.kubejs.recipe.component.NumberComponent')
 	// Store the double range result in range.
+	// Min, max.
 	const range = Numbers.doubleRange(1, 64)
 	console.info('recipe-part-double ' + (range.min() + ' / ' + range.max()))
 })

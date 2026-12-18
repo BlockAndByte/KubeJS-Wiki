@@ -8,10 +8,10 @@ examples:
   - core.startup.item-stack.example
 section: Startup scripts
 related:
-  - core.startup.item-edible
   - core.startup.item-crafting
-  - core.startup.item-fuel
   - core.startup.item-component
+  - core.startup.item-fire-option
+  - core.startup.item-lifespan
 ---
 
 **Folder** [`kubejs/startup_scripts/`](index.md)
@@ -19,7 +19,7 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the item registry and use the callback to register entries.
 StartupEvents.registry('item', event => {
 	// Register kubejs:item_stack with the settings below.
 	event.create('kubejs:item_stack').maxStackSize(24)

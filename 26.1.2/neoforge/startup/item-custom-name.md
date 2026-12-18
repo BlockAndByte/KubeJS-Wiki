@@ -19,7 +19,7 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the item registry and use the callback to register entries.
 StartupEvents.registry('item', event => {
 	// Register kubejs:item_custom_name with the settings below.
 	event.create('kubejs:item_custom_name').name(stack => Text.of('Harvest ' + stack.getCount()))

@@ -9,8 +9,9 @@ examples:
 section: Client scripts
 script_folder: client
 related:
-  - core.server.util-data-generation
-  - core.server.util-loader
+  - core.client.jei-hide-category
+  - core.client.jei-hide-recipes
+  - core.server.remove-viewer-category
 ---
 
 **Folder** [`kubejs/client_scripts/`](../client/index.md)

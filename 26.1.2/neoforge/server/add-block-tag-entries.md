@@ -16,8 +16,10 @@ related:
 
 ```javascript
 // Apply these tag changes when tags load or reload.
+// Registry, tag callback.
 ServerEvents.tags('block', event => {
 	// Add the entries configured below.
+	// Tag ID, entries to add.
 	event.add('kubejs:audit_building_blocks', ['minecraft:stone', 'minecraft:bricks'])
 })
 ```

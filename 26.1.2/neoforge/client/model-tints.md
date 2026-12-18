@@ -17,14 +17,17 @@ related:
 
 ```javascript
 // Handle ClientEvents.generateAssets with the callback below.
+// Phase, generation callback.
 ClientEvents.generateAssets('after_mods', event => {
 	// Load the JsonArray Java class.
 	const array = Java.loadClass('com.google.gson.JsonArray')
 	// Item model using the values below.
+	// ID, builder callback, tints.
 	event.itemModel(
 		'example:tinted',
 		model => {
 			model.parent('minecraft:item/generated')
+			// Texture key, texture path.
 			model.texture(['layer0'], 'minecraft:item/diamond')
 		},
 		new array()

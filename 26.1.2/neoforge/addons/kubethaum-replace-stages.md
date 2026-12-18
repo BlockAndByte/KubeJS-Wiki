@@ -20,6 +20,7 @@ const research = Java.loadClass('org.bmp.kubethaum.ThaumaturgeEvents').RESEARCH
 // Replace the stages in the Alumentum entry.
 research(event => {
 	// Keep the same entry and title.
+	// ID, callback.
 	event.edit('thaumaturge:alumentum', entry => {
 		// Remove the existing stages before supplying the new text.
 		entry.clearStages()

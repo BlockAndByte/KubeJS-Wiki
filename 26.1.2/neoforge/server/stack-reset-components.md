@@ -20,9 +20,11 @@ Right-click orange concrete with an empty main hand. The example creates a test 
 
 ```javascript
 // Run these checks when a player uses orange concrete.
+// Match minecraft:orange_concrete, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:orange_concrete', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Make a test stack with a custom name and damage.
+	// Item ID, component values.
 	const hoe = Item.of('minecraft:diamond_hoe', { 'minecraft:custom_name': { text: 'Garden' }, 'minecraft:damage': 7 })
 	// Keep a separate copy to compare after the reset.
 	const copy = hoe.copy()

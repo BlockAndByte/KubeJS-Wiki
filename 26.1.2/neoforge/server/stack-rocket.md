@@ -8,10 +8,10 @@ examples:
   - core.server.stack-rocket.example
 section: Server scripts
 related:
-  - core.server.stack-components
   - core.server.stack-entity-data
   - core.server.stack-damage
   - core.server.stack-set-lore
+  - core.server.stack-base-color
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

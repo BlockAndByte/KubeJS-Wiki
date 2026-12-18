@@ -16,8 +16,10 @@ Register a sulfur item with a source chosen from the vanilla logs tag. Restart M
 
 ```javascript
 // Register the sulfur item during startup.
+// Target the item registry and use the callback to register entries.
 StartupEvents.registry('item', event => {
 	// Clear the default stone source before setting the item tag.
+	// Give the entry its ID first, then select the builder type.
 	event.create('kubejs:log_sulfur', 'theurgy:alchemical_sulfur')
 		.sourceItem(null)
 		.sourceTag('minecraft:logs')

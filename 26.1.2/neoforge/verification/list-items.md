@@ -21,6 +21,7 @@ GET /api/registries/minecraft/item/keys
 
 Returns the IDs in the running game’s item registry.
 
-## Live test result
+## Response from the test server
+{: #live-test-result}
 
 HTTP 200. The result contained `minecraft:stick`.

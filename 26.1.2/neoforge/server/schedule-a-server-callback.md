@@ -21,6 +21,7 @@ Use `setTimeout(callback, delay)` to run a callback once. The delay `2t` is two 
 ServerEvents.loaded(event => {
 	// Access the persistent data used by this example.
 	const data = event.server.persistentData
+	// setTimeout: callback, delay. data.putInt: key, value.
 	setTimeout(() => data.putInt('torch_timer', 1), '2t')
 })
 ```

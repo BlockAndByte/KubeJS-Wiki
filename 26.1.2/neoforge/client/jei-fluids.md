@@ -20,11 +20,14 @@ With JEI installed, select fluid entries separately from item stacks. These exam
 
 ```javascript
 // Add a measured volume of water
+// Type, viewer callback.
 RecipeViewerEvents.addEntries('fluid', event => {
 	// Add 250 millibuckets
+	// Fluid ID, amount in mB.
 	event.add([Fluid.of('minecraft:water', 250)])
 })
 // Hide the lava entry
+// Type, viewer callback.
 RecipeViewerEvents.removeEntries('fluid', event => {
 	// Select lava
 	event.remove('minecraft:lava')

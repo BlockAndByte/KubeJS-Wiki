@@ -16,8 +16,10 @@ The vanilla daylight tag lets you change which mobs burn in the sun. Reload the 
 
 ```javascript
 // Change the entity types affected by daylight.
+// Registry, tag callback.
 ServerEvents.tags('entity_type', event => {
 	// Give husks the same daylight vulnerability as zombies.
+	// Tag ID, entity type.
 	event.add('minecraft:burn_in_daylight', 'minecraft:husk')
 })
 ```

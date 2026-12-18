@@ -22,10 +22,13 @@ ServerEvents.loaded(event => {
 	// Set the initial data value.
 	const data = { 'minecraft:custom_name': 'Garden Hoe' }
 	// Create the item stack used below.
+	// Item ID, component values.
 	const hoe = Item.of('minecraft:diamond_hoe', data)
 	// Store the with data result in a.
+	// Ingredients, component requirements, strict matching.
 	const a = Ingredient.withData(['minecraft:diamond_hoe'], data, false)
 	// Store the with data result in b.
+	// Ingredients, component requirements, strict matching.
 	const b = Ingredient.withData(['minecraft:diamond_hoe'], data, true)
 	console.info(
 		'ingredient-strict ' +

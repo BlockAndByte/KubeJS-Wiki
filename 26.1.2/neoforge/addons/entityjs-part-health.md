@@ -28,10 +28,12 @@ function partDamage(level, passThrough) {
 		if (passThrough) EntityJSUtils.superCall()
 	})
 	// Attach the damage handler to the part.
+	// Parent, part name, width, height, builder.
 	const part = new Part(cow, 'test', 1, 1, builder)
 	try {
 		// Measure the change in the parent cow's health.
 		let before = cow.health
+		// Level, damage source, amount.
 		part.hurtServer(level, level.damageSources().generic(), 1)
 		return before - cow.health
 	} finally {
@@ -45,6 +47,7 @@ let partResult = ''
 PlayerEvents.tick(event => {
 	if (partResult !== '') return
 	partResult = 'running'
+	// Level, test flag.
 	partResult = partDamage(event.level, false) + '/' + partDamage(event.level, true)
 	console.info('Part health lost ' + partResult)
 })

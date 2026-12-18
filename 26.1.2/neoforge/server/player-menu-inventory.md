@@ -19,7 +19,7 @@ related:
 Right-click a white terracotta with your main hand. Read the result in the server log.
 
 ```javascript
-// Handle the matching right-click interaction.
+// Match minecraft:white_terracotta, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:white_terracotta', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
@@ -28,6 +28,7 @@ BlockEvents.rightClicked('minecraft:white_terracotta', event => {
 	const Container = Java.loadClass('net.minecraft.world.SimpleContainer')
 	// Create the inventory object used below.
 	const inventory = new Container['(int)'](9)
+	// Inventory, title.
 	player.openInventoryGUI(inventory, Text.of('Garden'))
 	console.info('player-menu-inventory ' + player.containerMenu.slots.size())
 })

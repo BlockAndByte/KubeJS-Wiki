@@ -28,3 +28,5 @@ PlayerEvents.loggedIn(event => {
 ## What it does
 
 With a normal gateway registered, the server logs normal. The guard skips the lookup when the list is empty.
+
+This check identified the gateway without opening it.

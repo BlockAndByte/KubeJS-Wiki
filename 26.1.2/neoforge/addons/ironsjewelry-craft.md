@@ -22,10 +22,12 @@ IronsJewelryEvents.craftResult(event => {
 	// Access the mod's jewelry data helper.
 	const JewelryData = Java.loadClass('io.redspace.ironsjewelry.core.data.JewelryData')
 	// Create a named ring.
+	// Item, count, components.
 	const ring = Item.of('irons_jewelry:ring', 1, {
 		'minecraft:custom_name': 'Sunrise Ring'
 	})
 	// Copy the original materials and pattern onto the named ring.
+	// Stack, jewelry data.
 	JewelryData.set(ring, JewelryData.get(event.originalResult))
 	// Offer the valid ring in the output slot.
 	event.result = ring

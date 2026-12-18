@@ -1,5 +1,5 @@
 ---
-title: Check whether a mod is loaded
+title: Compare installed and missing mod IDs
 topic_id: core.server.util-mod-check
 kind: guide
 folders:
@@ -8,10 +8,9 @@ examples:
   - core.server.util-mod-check.example
 section: Server scripts
 related:
+  - core.verification.check-whether-a-mod-is-loaded
   - core.server.util-mod-list
-  - core.server.util-client
   - core.server.util-mod-info
-  - core.server.util-mod-id
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

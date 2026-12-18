@@ -8,10 +8,10 @@ examples:
   - core.server.stack-loot-table.example
 section: Server scripts
 related:
-  - core.server.stack-head-base64
   - core.server.stack-loot-seed
-  - core.server.stack-set-component
   - core.server.stack-custom-name
+  - core.server.stack-ability
+  - core.server.stack-base-color
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

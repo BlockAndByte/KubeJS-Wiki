@@ -22,6 +22,7 @@ ServerEvents.loaded(event => {
 	// Create the item stack used below.
 	const hoe = Item.of('minecraft:diamond_hoe')
 	// Create the item stack used below.
+	// Item ID, component values.
 	const named = Item.of('minecraft:diamond_hoe', { 'minecraft:custom_name': 'Garden Hoe' })
 	console.info(
 		'compare ' +

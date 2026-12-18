@@ -18,6 +18,7 @@ Build a perfect Ballast gem with Apotheosis installed.
 // Run after the player enters the world.
 PlayerEvents.loggedIn(event => {
 	// Build the gem without giving it to the player.
+	// Gem ID, purity name.
 	const ballast = ApothGem.createGem('apotheosis:core/ballast', 'perfect')
 	console.info('Ballast purity ' + ApothGem.getGemPurity(ballast))
 })

@@ -10,8 +10,8 @@ section: Server scripts
 related:
   - core.server.guide-matches-time
   - core.server.guide-matches-type
-  - core.server.recipe-roles
-  - core.server.recipe-input-index
+  - core.server.recipe-original-ingredients
+  - core.server.recipe-original
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

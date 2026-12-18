@@ -20,6 +20,7 @@ ServerEvents.recipes(event => {
 	// Remove the original by its exact ID.
 	event.remove({ id: 'ae2:matter_cannon/matter_ball' })
 	// Assign the standard weight to a matter ball.
+	// Ammunition, weight.
 	event.recipes.ae2.matter_cannon('ae2:matter_ball', 32).id('kubejs:example_matter_cannon')
 })
 ```

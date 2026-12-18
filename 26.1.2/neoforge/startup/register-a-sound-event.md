@@ -15,7 +15,7 @@ related:
 **Folder** [`kubejs/startup_scripts/`](index.md)
 
 ```javascript
-// Register the content below during startup.
+// Target the sound_event registry and use the callback to register entries.
 StartupEvents.registry('sound_event', event => {
 	// Register kubejs:audit_sound with the settings below.
 	event.create('kubejs:audit_sound')

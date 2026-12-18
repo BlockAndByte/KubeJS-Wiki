@@ -19,6 +19,7 @@ Drop one diamond hoe when the first wave of any gateway ends.
 GatewaysEvents.waveEnded(event => {
 	if (event.wave !== 0) return
 	// Spawn the reward at the gateway.
+	// Item ID, count.
 	event.addReward('minecraft:diamond_hoe', 1)
 	console.info('First wave reward')
 })

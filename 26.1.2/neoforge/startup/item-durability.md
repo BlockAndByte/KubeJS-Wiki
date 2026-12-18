@@ -11,7 +11,7 @@ related:
   - core.startup.item-repair
   - core.startup.item-glow
   - core.startup.item-only
-  - core.startup.item-quick
+  - core.startup.item-single
 ---
 
 **Folder** [`kubejs/startup_scripts/`](index.md)
@@ -19,7 +19,7 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the item registry and use the callback to register entries.
 StartupEvents.registry('item', event => {
 	// Register kubejs:item_durability with the settings below.
 	event.create('kubejs:item_durability').maxDamage(60)

@@ -10,8 +10,8 @@ section: Startup scripts
 related:
   - core.startup.block-grass-sound
   - core.startup.block-gravel-sound
-  - core.startup.block-wood-button
-  - core.startup.block-wood-pressure-plate
+  - core.startup.block-sand-sound
+  - core.startup.block-stone-sound
 ---
 
 **Folder** [`kubejs/startup_scripts/`](index.md)
@@ -19,7 +19,7 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {
 	// Register kubejs:block_no_sound with the settings below.
 	event.create('kubejs:block_no_sound').noSoundType()

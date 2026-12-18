@@ -21,6 +21,7 @@ ServerEvents.recipes(event => {
 	event.recipes.summoningrituals.altar('minecraft:flint')
 		.input('minecraft:iron_ingot')
 		.output(SummoningItem.of('minecraft:flint_and_steel'))
+		// Offset, block.
 		.blockPattern(b => b.name('Stone').block([1, 0, 0], 'minecraft:stone'))
 		.id('kubejs:altar_pattern')
 })

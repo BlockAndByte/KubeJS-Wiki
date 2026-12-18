@@ -24,6 +24,7 @@ ServerEvents.recipes(event => {
 	// Remove the entries matching this filter.
 	event.remove({ id })
 	// Add the blast furnace recipe configured below.
+	// Output, input.
 	event.blasting(
 		'minecraft:iron_ingot',
 		'minecraft:raw_iron'

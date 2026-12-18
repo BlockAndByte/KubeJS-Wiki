@@ -20,17 +20,22 @@ Right-click tuff with your main hand and check the server log.
 
 ```javascript
 // Run the example when a player right-clicks tuff.
+// Match minecraft:tuff, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:tuff', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Require the name Spring.
 	const data = {'minecraft:custom_name':'Spring'}
 	// Allow additional components.
+	// Ingredients, component requirements, strict matching.
 	const normal = Fluid.ingredientOf(['minecraft:water'],data,false)
 	// Require an exact component match.
+	// Ingredients, component requirements, strict matching.
 	const strict = Fluid.ingredientOf(['minecraft:water'],data,true)
 	// Give the named water a repair cost as well.
+	// Fluid ID, amount in mB, components.
 	const extra = Fluid.of('minecraft:water',250,{'minecraft:custom_name':'Spring','minecraft:repair_cost':2})
 	// Compare plain water, named water, extra data and named lava.
+	// Fluid ID, amount in mB, components.
 	const samples = [Fluid.water(250),Fluid.of('minecraft:water',250,data),extra,Fluid.of('minecraft:lava',250,data)]
 	console.info('RESULT fluidlimits.partial ' + samples.map(s => normal.test(s)).join('/'))
 	console.info('RESULT fluidlimits.strict ' + samples.map(s => strict.test(s)).join('/'))

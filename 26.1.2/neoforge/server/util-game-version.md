@@ -9,8 +9,8 @@ examples:
 section: Server scripts
 related:
   - core.server.util-kube-version
-  - core.server.util-platform
-  - core.server.util-pack-mode
+  - core.server.util-version-string
+  - core.server.util-version-number
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

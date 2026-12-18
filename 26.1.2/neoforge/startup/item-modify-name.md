@@ -20,6 +20,7 @@ Restart Minecraft after saving the script.
 // Modify the registered content configured below.
 ItemEvents.modification(event => {
 	// Modify the matching content using the callback below.
+	// Select minecraft:prismarine_crystals and apply the changes in the callback.
 	event.modify('minecraft:prismarine_crystals', item => {
 		item.customName = Text.of('Sea glass')
 	})

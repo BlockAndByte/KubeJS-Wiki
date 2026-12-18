@@ -18,10 +18,11 @@ related:
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the block result in origin.
+	// Position, yaw, pitch.
 	const origin = KMath.block(0, 0, 0)
-	// Store the block result in end.
+	// Position, yaw, pitch.
 	const end = KMath.block(2, 3, 4)
+	// Corner, second corner.
 	console.info('math-blockbox ' + (AABB.ofBlock(origin) + ' ' + AABB.ofBlocks(origin, end)))
 })
 ```

@@ -22,7 +22,9 @@ PowahEvents.registerReactorCatalysts(event => {
 	event.disableDefaultRedstone()
 
 	// Accept a coal block for carbon and a redstone block for redstone.
+	// Item or tag, amount, temperature.
 	event.addCarbon('minecraft:coal_block', 9, 180)
+	// Item or tag, amount, temperature.
 	event.addRedstone('minecraft:redstone_block', 9, 120)
 })
 ```

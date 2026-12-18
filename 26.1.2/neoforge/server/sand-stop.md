@@ -18,6 +18,7 @@ related:
 
 ```javascript
 // Handle BlockEvents.stoppedFalling with the callback below.
+// Filter, event handler.
 BlockEvents.stoppedFalling('minecraft:sand', event => {
 	console.info(
 		'stoppedFalling ' +

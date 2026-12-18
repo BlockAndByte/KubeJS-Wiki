@@ -19,7 +19,7 @@ related:
 Use a spare, empty barrel and right-click it with your main hand. Read the result in the server log.
 
 ```javascript
-// Handle the matching right-click interaction.
+// Match minecraft:barrel, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:barrel', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.
@@ -38,6 +38,7 @@ BlockEvents.rightClicked('minecraft:barrel', event => {
 				' / ' +
 				inv.mutable +
 				' / ' +
+				// Index, stack.
 				inv.isItemValid(0, Item.of('minecraft:diamond_hoe')))
 	)
 })

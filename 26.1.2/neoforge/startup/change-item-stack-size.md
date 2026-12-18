@@ -22,6 +22,7 @@ Use `ItemEvents.modification` in a startup script. Select the item with `event.m
 // Modify the registered content configured below.
 ItemEvents.modification(event => {
 	// Modify the matching content using the callback below.
+	// Select minecraft:feather and apply the changes in the callback.
 	event.modify('minecraft:feather', item => {
 		item.maxStackSize = 16
 	})

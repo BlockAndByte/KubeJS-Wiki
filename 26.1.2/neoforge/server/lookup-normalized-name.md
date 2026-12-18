@@ -10,8 +10,8 @@ section: Server scripts
 related:
   - core.server.player-self
   - core.server.player-spawn-check
-  - core.server.player-level
   - core.server.world-players
+  - core.server.player-profile
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
@@ -20,6 +20,7 @@ Right-click tuff with your main hand and check the server log.
 
 ```javascript
 // Run the example when a player right-clicks tuff.
+// Match minecraft:tuff, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:tuff', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Read the name of the player who clicked.

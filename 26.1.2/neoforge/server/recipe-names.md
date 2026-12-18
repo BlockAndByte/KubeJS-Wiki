@@ -8,10 +8,10 @@ examples:
   - core.server.recipe-names.example
 section: Server scripts
 related:
-  - core.server.recipe-inputs
-  - core.server.recipe-outputs
   - core.server.recipe-functions
-  - core.server.recipe-output-names
+  - core.server.recipe-primary
+  - core.server.recipe-schema-key
+  - core.server.recipe-shape-unique
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

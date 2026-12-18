@@ -8,10 +8,10 @@ examples:
   - core.server.recipe-path.example
 section: Server scripts
 related:
-  - core.server.recipe-primary
   - core.server.guide-matches-record
   - core.server.recipe-inputs
   - core.server.recipe-outputs
+  - core.server.recipe-summary
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

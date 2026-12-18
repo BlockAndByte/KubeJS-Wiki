@@ -11,7 +11,7 @@ related:
   - core.server.reg-access
   - core.server.guide-access-damage
   - core.server.reg-entry
-  - core.server.reg-painting-asset
+  - core.server.reg-sample
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

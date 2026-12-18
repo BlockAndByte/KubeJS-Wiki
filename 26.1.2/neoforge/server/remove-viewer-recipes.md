@@ -21,6 +21,7 @@ RecipeViewerEvents.removeRecipes(event => {
 	// Remove the entries matching this filter.
 	event.remove(['minecraft:stick'])
 	// Remove from category using the values below.
+	// Category, entries to remove.
 	event.removeFromCategory('minecraft:crafting', ['minecraft:diamond_pickaxe'])
 })
 ```

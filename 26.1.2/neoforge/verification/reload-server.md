@@ -22,6 +22,7 @@ POST /api/reload/server
 
 Requests a server resource reload in the running world.
 
-## Live test result
+## Response from the test server
+{: #live-test-result}
 
 Authenticated HTTP 204. The game log subsequently confirmed server resource and recipe reload completion.

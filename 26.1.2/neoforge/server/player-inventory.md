@@ -8,10 +8,10 @@ examples:
   - core.server.player-inventory.example
 section: Server scripts
 related:
-  - core.server.world-slots
   - core.server.player-cursor
   - core.server.inventory-local-contents
   - core.server.inventory-local-dimensions
+  - core.server.inventory-local-simulate-extract
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
@@ -19,7 +19,7 @@ related:
 Right-click an emerald block with your main hand. Read the result in the server log.
 
 ```javascript
-// Handle the matching right-click interaction.
+// Match minecraft:emerald_block, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:emerald_block', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.

@@ -8,10 +8,9 @@ examples:
   - core.server.util-version-string.example
 section: Server scripts
 related:
-  - core.server.util-thread
   - core.server.util-version-number
   - core.server.util-kube-version
-  - core.server.util-platform
+  - core.server.util-game-version
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

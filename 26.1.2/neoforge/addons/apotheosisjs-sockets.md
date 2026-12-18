@@ -19,10 +19,13 @@ Compare socket count and gem compatibility with Apotheosis installed.
 PlayerEvents.loggedIn(event => {
 	// Prepare a sword with one socket.
 	const blade = Item.of('minecraft:diamond_sword')
+	// Stack, sockets.
 	ApothGem.setSockets(blade, 1)
 
 	// Check the gem against the available socket.
+	// Gem ID, purity name.
 	const stone = ApothGem.createGem('apotheosis:core/ballast', 'perfect')
+	// Stack, gem stack.
 	console.info('Gem fits ' + ApothGem.canSocket(blade, stone))
 })
 ```

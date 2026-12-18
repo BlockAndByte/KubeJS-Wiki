@@ -16,6 +16,7 @@ Register a new fluid disk for Refined Storage. Restart Minecraft before checking
 
 ```javascript
 // Create a new two-million-unit fluid disk.
+// ID, settings.
 RSDisks.fluid('reservoir', {
 	capacity: M(2),
 	name: 'Reservoir',

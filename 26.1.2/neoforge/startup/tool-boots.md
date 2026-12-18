@@ -8,10 +8,10 @@ examples:
   - core.startup.tool-boots.example
 section: Startup scripts
 related:
-  - core.server.util-tier-set-repair
-  - core.server.util-tier-set-speed
   - core.startup.tool-chestplate
   - core.startup.tool-helmet
+  - core.startup.tool-leggings
+  - core.startup.tool-animal
 ---
 
 **Folder** [`kubejs/startup_scripts/`](index.md)
@@ -19,9 +19,10 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the item registry and use the callback to register entries.
 StartupEvents.registry('item', event => {
 	// Register kubejs:tool_boots with the settings below.
+	// Give the entry its ID first, then select the builder type.
 	event.create('kubejs:tool_boots', 'boots').material('iron')
 })
 ```

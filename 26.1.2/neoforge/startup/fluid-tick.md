@@ -19,7 +19,7 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the fluid registry and use the callback to register entries.
 StartupEvents.registry('fluid', event => {
 	// Register kubejs:fluid_tick with the settings below.
 	event.create('kubejs:fluid_tick').tickRate(11)

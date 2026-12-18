@@ -8,10 +8,10 @@ examples:
   - core.server.util-thread.example
 section: Server scripts
 related:
-  - core.server.util-mod-name
-  - core.server.util-mod-version
-  - core.server.util-version-number
-  - core.server.util-version-string
+  - core.server.util-client
+  - core.server.util-platform
+  - core.server.util-development
+  - core.server.util-pack-mode
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

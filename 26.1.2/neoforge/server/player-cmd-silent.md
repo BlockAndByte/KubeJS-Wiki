@@ -17,7 +17,7 @@ related:
 Right-click a black wool with your main hand. Read the result in the server log.
 
 ```javascript
-// Handle the matching right-click interaction.
+// Match minecraft:black_wool, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:black_wool', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
@@ -37,6 +37,7 @@ Include this second listener in the same file.
 
 ```javascript
 // Register the public command and its handler.
+// Name, command handler.
 ServerEvents.basicPublicCommand('garden_check_quiet', event => {
 	// Get sender from this event.
 	const sender = event.player

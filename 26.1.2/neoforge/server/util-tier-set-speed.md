@@ -10,8 +10,8 @@ section: Server scripts
 related:
   - core.server.util-tier-set-enchantability
   - core.server.util-tier-set-repair
-  - core.startup.tool-boots
-  - core.startup.tool-chestplate
+  - core.server.util-tier-set-durability
+  - core.server.util-tier-set-drops
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

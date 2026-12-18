@@ -28,7 +28,9 @@ ServerEvents.recipes(event => {
 	// Store the key result in ingredient.
 	const ingredient = source.getKey('ingredient')
 	// Create the schema object used below.
+	// Key, ingredient key.
 	const schema = new Schema(result, ingredient)
+	// Name, schema key, operation.
 	schema.setOpFunction(
 		'demoCategory',
 		source.getKey('category'),

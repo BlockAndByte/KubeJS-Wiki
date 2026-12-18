@@ -22,8 +22,10 @@ EnderIOEvents.vatReagents(event => {
 	// Create a typed item tag for the reagent group.
 	const tags = Java.loadClass('net.minecraft.tags.TagKey')
 	// Pair the item registry with the explosives tag ID.
+	// tags.create: registry, resource ID. ID.of: resource name, default to kubejs (true) or minecraft (false).
 	const explosives = tags.create(registries.ITEM, ID.of('enderio:explosives', false))
 	// Set the fire charge value to three quarters.
+	// Item, group tag, modifier.
 	event.add('minecraft:fire_charge', explosives, 0.75)
 	console.info('Updated fire charge reagent')
 })

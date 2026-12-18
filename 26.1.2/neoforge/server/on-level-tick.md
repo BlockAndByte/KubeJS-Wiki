@@ -18,8 +18,10 @@ related:
 
 ```javascript
 // Run this handler on each matching game tick.
+// Dimension, event handler.
 LevelEvents.tick('minecraft:overworld', event => {
 	// Level using the values below.
+	// Key, value.
 	event.level.server.persistentData.putBoolean('audit_overworld_tick', true)
 })
 ```

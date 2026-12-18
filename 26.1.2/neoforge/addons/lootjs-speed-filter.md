@@ -18,6 +18,7 @@ Use this helper to check for Speed II with at least ten seconds remaining.
 // Check the mob’s effect level and remaining duration together.
 function hasLongSpeedTwo(mob) {
 	// LootJS reads the effect details from the outer duration field.
+	// Class, value.
 	const filter = Java.cast(MobEffectsPredicate, [{
 		id: 'minecraft:speed',
 		duration: {

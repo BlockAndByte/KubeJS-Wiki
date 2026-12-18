@@ -18,6 +18,7 @@ related:
 
 ```javascript
 // Handle ItemEvents.destroyed with the callback below.
+// Filter, event handler.
 ItemEvents.destroyed('minecraft:wooden_pickaxe', event => {
 	// Player using the values below.
 	event.player.addTag('kubejs_wooden_pickaxe_destroyed')

@@ -20,6 +20,7 @@ Attach `.customIngredientAction()` to the recipe and register a `ServerEvents.mo
 
 ```javascript
 // Handle ServerEvents.modifyRecipeIngredient with the callback below.
+// ID, recipe callback.
 ServerEvents.modifyRecipeIngredient('minecraft:return_bowl', event => {
 	// Exit using the values below.
 	event.exit(Item.of('minecraft:bowl'))
@@ -32,6 +33,7 @@ ServerEvents.recipes(event => {
 	// Remove the entries matching this filter.
 	event.remove({ id })
 	// Add a shapeless recipe using the output and ingredients below.
+	// Result, ingredients in any order.
 	event.shapeless(
 		'minecraft:mushroom_stew',
 		[
@@ -39,6 +41,7 @@ ServerEvents.recipes(event => {
 			'minecraft:red_mushroom',
 			'minecraft:bowl'
 		]
+	// Filter, action ID.
 	).customIngredientAction('minecraft:bowl', 'minecraft:return_bowl').id(id)
 })
 ```

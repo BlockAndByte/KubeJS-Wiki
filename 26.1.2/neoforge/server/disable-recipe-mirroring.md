@@ -26,6 +26,7 @@ ServerEvents.recipes(event => {
 	// Remove the entries matching this filter.
 	event.remove({ id })
 	// Add a shaped recipe using the output, pattern and ingredient mapping below.
+	// Result, crafting grid rows, ingredient for each letter.
 	event.shaped(
 		'minecraft:diamond_hoe',
 		[
@@ -57,7 +58,7 @@ Append a method to the recipe call, for example `.id(id)`. Select a method below
 
 {% include modifiers.md type="shaped" %}
 
-## Issues
+## Pattern spacing
 {: #issues}
 
-> Both `.noShrink()` and `.kjsShrink(false)` still trimmed a trailing blank column in KubeJS 26.1.2-8.0.8. For example, `['DS ']` loaded two columns wide. Do not rely on outer spaces to enforce a position in the crafting grid.
+Disabling mirroring controls which way the pattern faces. For the separate limitation on blank columns, see [the shaped recipe spacing issue](add-shaped-recipe.md#issues).

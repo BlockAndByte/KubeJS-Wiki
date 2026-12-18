@@ -9,6 +9,7 @@ directory: true
 
 - [Clear the pickup delay](../server/entity-drop-instant.md)
 - [Disable item pickup](../server/entity-drop-never.md)
+- [Drop a diamond hoe relative to a player](../server/level-drop-at.md)
 - [Prevent item despawning](../server/entity-drop-keep.md)
 - [Read the time until despawn](../server/entity-drop-countdown.md)
 - [Set an item entity lifespan](../server/entity-drop-life.md)
@@ -66,8 +67,6 @@ directory: true
 - [Clear an entity fire timer](../server/entity-alias-clear-fire.md)
 - [Compare a mob's name and type](../server/read-custom-mob-name.md)
 - [Compare entity teams](../server/entity-alias-same-team.md)
-- [Create a chicken at a block](../server/world-create.md)
-- [Create entities from the level](../server/entity-create.md)
 - [Find an entity after changing dimensions](../planned/cross-dimension-transfer.md)
 - [Identify a living entity](../server/entity-types.md)
 - [Inspect an entity team](../server/entity-team.md)
@@ -80,7 +79,6 @@ directory: true
 - [Read an entity script type](../server/entity-script-type.md)
 - [Read an entity UUID](../server/entity-alias-uuid.md)
 - [Read entity NBT](../server/entity-nbt.md)
-- [Read persistent entity data](../server/entity-persistent.md)
 - [Read the causing entity](../server/entity-alias-source-actual.md)
 - [Read the direct entity](../server/entity-alias-source-direct.md)
 - [Read the entity type object](../server/entity-alias-registry-type.md)
@@ -108,10 +106,18 @@ directory: true
 - [Filter a list by entity type](../server/guide-collections-group-type.md)
 - [Filter entities by distance](../server/guide-collections-group-distant.md)
 - [Filter entities with a predicate](../server/guide-collections-group-include.md)
+- [Find entities inside a box](../server/level-nearby.md)
 - [Read the first entity in a list](../server/guide-collections-group-first.md)
 - [Refresh an entity search after removal](../server/entity-search-refresh.md)
 - [Select item entities from a list](../server/guide-collections-group-drop.md)
 - [Select players from an entity list](../server/guide-collections-group-players.md)
+
+## Entity spawning
+
+- [Create a chicken at a block](../server/world-create.md)
+- [Create an entity with a spawn reason](../server/level-create-reason.md)
+- [Create entities from the level](../server/entity-create.md)
+- [Spawn a chicken at a chosen position](../server/level-spawn.md)
 
 ## Level and server events
 
@@ -120,7 +126,6 @@ directory: true
 - [Get registry access from a level event](../server/guide-access-level-registries.md)
 - [Get the server from a level event](../server/guide-access-level-server.md)
 - [Read the loaded level](../server/guide-access-level-level.md)
-- [Receive client data](../server/receive-player-data.md)
 - [Record an event after an explosion](../server/after-explosion.md)
 - [Record an event before an explosion](../server/before-explosion.md)
 - [Run a script on a level tick](../server/on-level-tick.md)
@@ -132,21 +137,10 @@ directory: true
 ## Level helpers
 
 - [Check which clock setTime changes](../server/level-time-check.md)
-- [Choose an explosion particle and sound](../server/explosion-particles.md)
-- [Create a visual lightning bolt](../server/level-flash.md)
-- [Create an entity with a spawn reason](../server/level-create-reason.md)
-- [Drop a diamond hoe relative to a player](../server/level-drop-at.md)
-- [Find a block by its entity](../server/level-barrel.md)
-- [Find entities inside a box](../server/level-nearby.md)
-- [Launch a firework above a block](../server/level-rocket.md)
 - [List players in the current level](../server/level-players.md)
 - [Read game rules by ID](../server/read-level-game-rules.md)
 - [Read level game time](../server/level-game-counter.md)
 - [Read the level script side](../server/level-runtime-side.md)
-- [Send happy villager particles](../server/level-particles.md)
-- [Send particles with the limiter override](../server/level-force-particles.md)
-- [Set the player associated with a visual bolt](../server/level-flash-player.md)
-- [Spawn a chicken at a chosen position](../server/level-spawn.md)
 
 ## Math and positions
 
@@ -175,3 +169,12 @@ directory: true
 - [Select job sites by tag](../startup/villager-profession-tag.md)
 - [Set a secondary villager job site](../startup/villager-profession-secondary.md)
 - [Set villager requested items](../startup/villager-profession-request.md)
+
+## World effects
+
+- [Choose an explosion particle and sound](../server/explosion-particles.md)
+- [Create a visual lightning bolt](../server/level-flash.md)
+- [Launch a firework above a block](../server/level-rocket.md)
+- [Send happy villager particles](../server/level-particles.md)
+- [Send particles with the limiter override](../server/level-force-particles.md)
+- [Set the player associated with a visual bolt](../server/level-flash-player.md)

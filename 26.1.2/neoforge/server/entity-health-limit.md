@@ -22,6 +22,7 @@ ServerEvents.loaded(event => {
 	// Store the overworld result in level.
 	const level = event.server.overworld()
 	// Create the entity used by this example.
+	// X, y, z.
 	const mob = level.getBlock(0, 0, 0).createEntity('minecraft:chicken')
 	mob.getAttribute('minecraft:max_health').baseValue = 12
 	console.info('entity-health-limit ' + mob.maxHealth)

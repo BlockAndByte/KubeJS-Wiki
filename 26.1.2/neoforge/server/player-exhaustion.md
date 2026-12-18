@@ -17,7 +17,7 @@ related:
 Right-click a dried kelp block with your main hand. Read the result in the server log.
 
 ```javascript
-// Handle the matching right-click interaction.
+// Match minecraft:dried_kelp_block, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:dried_kelp_block', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.

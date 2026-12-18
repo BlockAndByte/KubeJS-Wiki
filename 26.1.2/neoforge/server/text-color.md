@@ -8,10 +8,10 @@ examples:
   - core.server.text-color.example
 section: Server scripts
 related:
-  - core.server.text-click-run
-  - core.server.text-icons-actions
-  - core.server.text-icons-arithmetic
-  - core.server.text-icons-components
+  - core.server.text-color-map
+  - core.server.text-rgba
+  - core.server.text-format-get-rgb
+  - core.server.text-format-get-argb
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
@@ -19,7 +19,7 @@ related:
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the rgba result in color.
+	// Red, green, blue, alpha.
 	const color = Color.rgba(12, 34, 56, 255)
 	console.info(
 		'text-color ' +

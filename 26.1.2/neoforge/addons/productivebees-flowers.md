@@ -21,11 +21,15 @@ ProductiveBeesEvents.registerCustomFlowers(event => {
 	const bee = 'productivebees:gems/diamond'
 
 	// Accept wool blocks and apples.
+	// Bee ID, block or tag.
 	event.addBlock(bee, '#minecraft:wool')
+	// Bee ID, item or tag.
 	event.addItem(bee, 'minecraft:apple')
 
 	// Accept water and pigs as additional sources.
+	// Bee ID, fluid.
 	event.addFluid(bee, 'minecraft:water')
+	// Bee ID, entity type.
 	event.addEntity(bee, 'minecraft:pig')
 })
 ```

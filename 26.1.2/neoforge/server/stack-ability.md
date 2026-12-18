@@ -10,8 +10,8 @@ section: Server scripts
 related:
   - core.server.stack-identity
   - core.server.round-trip-stack-codec
-  - core.server.stack-head-base64
   - core.server.stack-loot-seed
+  - core.server.stack-loot-table
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

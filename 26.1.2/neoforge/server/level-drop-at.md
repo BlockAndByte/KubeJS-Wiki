@@ -8,10 +8,10 @@ examples:
   - core.server.level-drop-at.example
 section: Server scripts
 related:
-  - core.server.level-flash
-  - core.server.level-create-reason
-  - core.server.level-barrel
-  - core.server.level-nearby
+  - core.server.entity-drop-keep
+  - core.server.entity-drop-never
+  - core.server.entity-drop-countdown
+  - core.server.entity-drop-instant
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
@@ -19,14 +19,14 @@ related:
 **Use a test world.** This creates a diamond hoe on each click. Right-click a mossy stone bricks with your main hand. Read the result in the server log.
 
 ```javascript
-// Handle the matching right-click interaction.
+// Match minecraft:mossy_stone_bricks, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:mossy_stone_bricks', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
 	const player = event.player
 	// Load the Vec3 Java class.
 	const Vec = Java.loadClass('net.minecraft.world.phys.Vec3')
-	// Store the of result in item.
+	// player.spawnAtLocation: stack, offset. Vec: x, y, z.
 	const item = player.spawnAtLocation(Item.of('minecraft:diamond_hoe'), new Vec(0, 1, 0))
 	console.info('level-drop-at ' + (item.item.id + ' / ' + (item.y - player.y)))
 })

@@ -11,7 +11,7 @@ related:
   - core.startup.block-glass-sound
   - core.startup.block-grass-sound
   - core.startup.block-no-sound
-  - core.startup.block-wood-button
+  - core.startup.block-sand-sound
 ---
 
 **Folder** [`kubejs/startup_scripts/`](index.md)
@@ -19,7 +19,7 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {
 	// Register kubejs:block_gravel_sound with the settings below.
 	event.create('kubejs:block_gravel_sound').gravelSoundType()

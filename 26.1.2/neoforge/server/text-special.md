@@ -22,8 +22,10 @@ ServerEvents.loaded(event => {
 	// Set the initial parts value.
 	const parts = [
 		Text.keybind('key.jump'),
+		// Selector, objective.
 		Text.score('Alex', 'points'),
 		Text.selector('@a'),
+		// Selector, separator.
 		Text.selector('@a', ', ')
 	]
 	console.info('text-special ' + parts.map(part => part.contents.toString()).join(' / '))

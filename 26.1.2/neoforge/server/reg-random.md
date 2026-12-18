@@ -8,10 +8,10 @@ examples:
   - core.server.reg-random.example
 section: Server scripts
 related:
-  - core.server.reg-painting-asset
   - core.server.reg-sample
-  - core.server.reg-song-signal
-  - core.server.reg-song-description
+  - core.server.reg-entry
+  - core.server.reg-holders
+  - core.server.reg-access
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

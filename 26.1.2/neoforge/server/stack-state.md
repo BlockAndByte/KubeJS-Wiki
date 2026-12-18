@@ -10,8 +10,8 @@ section: Server scripts
 related:
   - core.server.stack-lock
   - core.server.stack-potion
-  - core.server.stack-model-boolean
-  - core.server.stack-model-color
+  - core.server.stack-custom-data
+  - core.server.stack-rarity
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
@@ -20,6 +20,7 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
+	// Item ID, component values.
 	const stack = Item.of('minecraft:oak_stairs', {
 		'minecraft:block_state': { facing: 'east' }
 	})

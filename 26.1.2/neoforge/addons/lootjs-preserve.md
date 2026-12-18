@@ -22,7 +22,9 @@ LootJS.modifiers(event => {
 		const Components = Java.loadClass('net.minecraft.core.component.DataComponents')
 
 		// Add four named emeralds, then replace them with diamonds.
+		// Item, count.
 		loot.addEntry(LootEntry.of('minecraft:emerald', 4).setName(Text.of('Treasure')))
+		// Loot filter, replacement, preserve count, component types.
 		loot.replace('minecraft:emerald', LootEntry.of('minecraft:diamond'), true, [Components.CUSTOM_NAME])
 	})
 })

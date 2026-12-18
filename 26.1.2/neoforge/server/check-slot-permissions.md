@@ -20,6 +20,7 @@ Right-click brown concrete with your main hand. The example uses a temporary con
 
 ```javascript
 // Run the check when a player uses brown concrete.
+// Match minecraft:brown_concrete, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:brown_concrete', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Load the vanilla container type.
@@ -29,6 +30,7 @@ BlockEvents.rightClicked('minecraft:brown_concrete', event => {
 	// Keep the example separate from the player's inventory.
 	const box = new Container['(int)'](2)
 	// Use the second slot of the temporary container.
+	// Inventory, slot index, x, y.
 	const slot = new Slot(box, 1, 0, 0)
 	console.info('RESULT slotaccess.empty ' + [slot.mayPlace(Item.empty), slot.mayPickup(event.player)].join('/'))
 	// Prepare a stack to test insertion and extraction.

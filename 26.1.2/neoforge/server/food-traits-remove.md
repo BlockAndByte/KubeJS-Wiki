@@ -24,7 +24,9 @@ ServerEvents.loaded(event => {
 	console.info(
 		'food-traits-remove ' +
 			new Food()
+				// Effect, duration in ticks, amplifier, probability.
 				.effect('minecraft:speed', 200, 1, 0.5)
+				// Effect, duration in ticks, amplifier, probability.
 				.effect('minecraft:haste', 100, 0, 1)
 				.removeEffect('minecraft:speed')
 				.effects

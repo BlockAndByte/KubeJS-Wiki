@@ -2,8 +2,8 @@
   "version": "26.1.2-8.0.8",
   "goals": {
     "Get started": [
-      "Setup and first steps",
-      "Scripting basics"
+      "Scripting basics",
+      "Setup and first steps"
     ],
     "Craft and change recipes": [
       "Add recipes",
@@ -11,95 +11,105 @@
       "Filter recipes",
       "Find recipes and helpers",
       "Ingredients",
+      "Modifiers",
       "Recipe components",
       "Recipe helpers",
       "Recipe registration",
       "Recipe schemas",
       "Recipe viewer",
-      "Specialized recipes",
-      "Modifiers",
-      "Smithing templates"
+      "Smithing templates",
+      "Specialized recipes"
     ],
     "Create and modify items": [
-      "Item registration",
-      "Item modifications",
-      "Item stacks",
-      "Item events",
-      "Tool materials",
+      "Armor materials",
+      "Creative tabs",
       "Data components",
-      "Food builders",
       "Food and drink",
+      "Food builders",
       "Fuel and composting",
-      "Creative tabs"
+      "Item events",
+      "Item modifications",
+      "Item registration",
+      "Item stacks",
+      "Player heads",
+      "Tool materials"
     ],
     "Build blocks and fluids": [
-      "Block registration",
-      "Block types",
-      "Block modifications",
-      "Block events",
-      "Block state properties",
-      "Block interactions",
       "Block entities",
       "Block entity callbacks",
       "Block entity storage",
+      "Block events",
+      "Block interactions",
+      "Block modifications",
+      "Block registration",
+      "Block sounds",
+      "Block state properties",
+      "Block types",
       "Crops",
       "Fluid registration",
       "Fluid stacks",
       "World blocks"
     ],
     "Manage players and inventories": [
+      "Advancements",
+      "Attributes",
+      "Effects and potions",
+      "Experience",
+      "Health and hunger",
+      "Inventories",
+      "Notifications",
       "Player events",
       "Player helpers",
       "Player menus",
-      "Player statistics",
-      "Inventories",
-      "Notifications",
-      "Attributes",
-      "Effects and potions",
-      "Advancements",
-      "Experience",
-      "Health and hunger",
-      "Player permissions"
+      "Player permissions",
+      "Player statistics"
     ],
     "Work with entities and worlds": [
+      "Dropped items",
+      "Entity effects",
       "Entity events",
       "Entity helpers",
       "Entity lists",
-      "Dropped items",
-      "Level helpers",
+      "Entity spawning",
       "Level and server events",
-      "Villagers and job sites",
+      "Level helpers",
       "Math and positions",
-      "Entity effects"
+      "Villagers and job sites",
+      "World effects"
     ],
     "Organize data and tags": [
+      "Colors",
       "Data generation",
       "Data helpers",
       "Data maps",
       "Edit tags",
-      "Tag helpers",
       "Identifiers",
       "JSON helpers",
+      "Jukebox songs",
       "NBT",
+      "Painting variants",
+      "Persistent data",
       "Registries",
       "Strings",
+      "Tag helpers",
       "Text components"
     ],
     "Run commands and automate tasks": [
       "Commands",
+      "NeoForge events",
+      "Network messages",
+      "Platform",
       "Scheduling",
+      "Script lifecycle",
       "Server helpers",
       "Time and durations",
-      "NeoForge events",
-      "Platform",
-      "Utilities",
-      "Script lifecycle"
+      "Utilities"
     ],
     "Customize the client": [
+      "Controls and client events",
       "Models and textures",
       "Screens and tooltips",
       "Sound and particles",
-      "Controls and client events",
       "Translations"
     ],
     "Use addons": [
@@ -121,7 +131,9 @@
       "KubeJS Ender IO",
       "KubeJS Oritech",
       "KubeJS Thaumaturge",
+      "KubeJSCurios",
       "KubeThaum",
+      "KubeUI",
       "LootJS",
       "ME Infinity Cell",
       "Neo Vitae",
@@ -134,8 +146,10 @@
       "Theurgy KubeJS"
     ],
     "Test and troubleshoot": [
+      "Console",
+      "Mod information",
       "Verification tools",
-      "Console"
+      "Version checks"
     ]
   }
 }

@@ -20,9 +20,11 @@ IronsJewelryEvents.serverData(event => {
 	// Write the generated JSON to the local export folder.
 	event.exportGeneratedJson(true)
 	// Set the ingredient and attach its action.
+	// ID, configurator.
 	event.material('kubejs:example_healing', material => {
 		material.item('minecraft:iron_ingot').quality(1).metal().color(0xaaaaaa)
 		material.action(action => {
+			// Base amount, scalar amount.
 			action.heal(4, 0.5).targetOther()
 			console.info('Defined example_healing')
 		})

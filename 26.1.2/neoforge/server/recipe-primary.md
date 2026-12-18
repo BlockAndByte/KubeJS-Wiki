@@ -8,10 +8,10 @@ examples:
   - core.server.recipe-primary.example
 section: Server scripts
 related:
-  - core.server.find-crafting-input-tag
-  - core.server.search-crafting-input
-  - core.server.guide-matches-record
-  - core.server.recipe-path
+  - core.server.recipe-names
+  - core.server.recipe-schema-key
+  - core.server.recipe-functions
+  - core.server.recipe-schema-required
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

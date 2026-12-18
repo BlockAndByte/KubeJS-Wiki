@@ -16,10 +16,11 @@ related:
 **Folder** [`kubejs/startup_scripts/`](index.md)
 
 ```javascript
-// Register the content below during startup.
+// Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {
 	// Register kubejs:add_a_block_entity_inventory with the settings below.
 	event.create('kubejs:add_a_block_entity_inventory').blockEntity(info => {
+		// ID, accessible sides, columns, rows, item filter.
 		info.inventory('storage', ['up'], 2, 1, 'minecraft:stick')
 	})
 })

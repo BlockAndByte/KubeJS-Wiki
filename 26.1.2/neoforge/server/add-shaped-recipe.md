@@ -22,11 +22,12 @@ Use `event.shaped` to recreate the vanilla diamond pickaxe and diamond chestplat
 ```javascript
 // Run these recipe changes when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
-	// Store the vanilla diamond pickaxe recipe ID.
+	// Use the same ID when removing and recreating the pickaxe recipe.
 	const pickaxe = 'minecraft:diamond_pickaxe'
 	// Remove the existing pickaxe recipe before reusing its ID.
 	event.remove({ id: pickaxe })
 	// Add the diamond pickaxe recipe with the pattern and ingredients below.
+	// Result, crafting grid rows, ingredient for each letter.
 	event.shaped(
 		'minecraft:diamond_pickaxe',
 		[
@@ -40,11 +41,12 @@ ServerEvents.recipes(event => {
 		}
 	).id(pickaxe)
 
-	// Store the vanilla diamond chestplate recipe ID.
+	// Use the same ID when removing and recreating the chestplate recipe.
 	const chestplate = 'minecraft:diamond_chestplate'
 	// Remove the existing chestplate recipe before reusing its ID.
 	event.remove({ id: chestplate })
 	// Add the diamond chestplate recipe with the pattern and ingredients below.
+	// Result, crafting grid rows, ingredient for each letter.
 	event.shaped(
 		'minecraft:diamond_chestplate',
 		[

@@ -9,9 +9,9 @@ examples:
 section: Server scripts
 related:
   - core.server.text-literal
-  - core.server.text-rgba
   - core.server.text-icons-space
   - core.server.text-structure
+  - core.server.text-lore
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

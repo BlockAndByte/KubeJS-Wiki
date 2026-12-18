@@ -19,6 +19,7 @@ Read the block at the feet of a player standing in open air.
 PlayerEvents.loggedIn(event => {
 	// Read the position occupied by the player.
 	const position = event.player.blockPosition()
+	// Level, pos.
 	console.info('Hive count at feet ' + ProductiveBees.getHiveBeeCount(event.player.level, position))
 })
 ```

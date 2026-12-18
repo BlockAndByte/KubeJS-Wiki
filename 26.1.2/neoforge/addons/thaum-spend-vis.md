@@ -19,10 +19,13 @@ Read the balance after two withdrawals.
 PlayerEvents.loggedIn(event => {
 	// Create a temporary wand.
 	const wand = Item.of('thaumaturge:wand')
+	// Wand, aspect, centivis.
 	WandVis.setVis(wand, 'thaumaturge:aer', 75)
 	// Spend 25 centivis and keep the resulting balance.
+	// Wand, aspect, centivis.
 	const left = WandVis.addVis(wand, 'thaumaturge:aer', -25)
 	// Request more than the remaining balance.
+	// Wand, aspect, centivis.
 	const end = WandVis.addVis(wand, 'thaumaturge:aer', -51)
 	console.info('Aer balances ' + left + '/' + end)
 })

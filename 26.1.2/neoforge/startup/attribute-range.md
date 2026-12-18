@@ -19,9 +19,10 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the attribute registry and use the callback to register entries.
 StartupEvents.registry('attribute', event => {
 	// Register kubejs:attribute_range with the settings below.
+	// Value, minimum, maximum.
 	event.create('kubejs:attribute_range').range(3, 1, 9)
 })
 ```

@@ -18,6 +18,7 @@ related:
 
 ```javascript
 // Handle PlayerEvents.stageAdded with the callback below.
+// Stage, event handler.
 PlayerEvents.stageAdded('example_stage', event => {
 	console.info(
 		'Stage added ' +
@@ -37,3 +38,7 @@ Reads the stage ID, player name and membership when the callback receives an eve
 ## Issues
 
 > On KubeJS 26.1.2-8.0.8, ordinary `player.stages.add(...)` changed membership but raised `You must specify which script type to post event to`. The listener did not run through that path. Check membership directly with `player.stages.has('example_stage')` before relying on it.
+
+## KubeJS 26.1.2-8.0.9
+
+The stage synchronization packet kept its original stage list when the server collection changed before encoding. In a separate integrated test, the server sent one stage list before a Nether transfer and a replacement during the transition. After arrival, the client had the replacement stage and no longer had the first. This checks synchronization only. It does not establish when the callback fires.

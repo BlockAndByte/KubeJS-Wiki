@@ -18,8 +18,10 @@ related:
 
 ```javascript
 // Generate the data files configured below.
+// Phase, generation callback.
 ServerEvents.generateData('after_mods', event => {
 	// Set oxidizable using the values below.
+	// From, to.
 	event.setOxidizable('minecraft:copper_block', 'minecraft:weathered_copper')
 })
 ```

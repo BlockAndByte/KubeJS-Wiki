@@ -29,7 +29,9 @@ ServerEvents.recipes(event => {
 	// Store the key result in ingredient.
 	const ingredient = source.getKey('ingredient')
 	// Create the schema object used below.
+	// Key, ingredient key.
 	const schema = new Schema(result, ingredient)
+	// Key, ingredient key.
 	schema.addConstructor(result, ingredient)
 	console.info('recipe-shape-constructor ' + schema.constructors().get(2).keys.size())
 })

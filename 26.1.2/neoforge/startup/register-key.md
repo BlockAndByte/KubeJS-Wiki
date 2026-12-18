@@ -32,6 +32,7 @@ Registers an in-game binding with F12 as the default key. Restart the client and
 // Register the content below during startup.
 KeyBindEvents.registry(event => {
 	// Register using the values below.
+	// Key name, default key.
 	event.register('example_log', 'KEY_F8').inGame()
 })
 ```

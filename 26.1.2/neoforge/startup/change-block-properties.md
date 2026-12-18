@@ -20,6 +20,7 @@ related:
 // Modify the registered content configured below.
 BlockEvents.modification(event => {
 	// Modify the matching content using the callback below.
+	// Select minecraft:dirt and apply the changes in the callback.
 	event.modify('minecraft:dirt', block => {
 		block.destroySpeed = 2
 		block.explosionResistance = 3

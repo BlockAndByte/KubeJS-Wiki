@@ -18,6 +18,7 @@ Install Applied Energistics 2 with Ender IO and its KubeJS integration. Save the
 // Register a red ME conduit when Ender IO builds its conduit registry.
 EnderIOEvents.conduits(event => {
 	// Enable dense channels for the red conduit.
+	// ID, display name, color, dense.
 	event.registerMeConduit('red_link', Text.of('Red Link'), 'red', true)
 })
 ```

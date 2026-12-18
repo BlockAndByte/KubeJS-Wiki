@@ -18,6 +18,7 @@ Keep two entries from a group of three and add them to the bonus chest.
 // Change the bonus chest when loot modifiers load.
 LootJS.modifiers(event => {
 	// Prepare three entries in a fixed order.
+	// Entry, second entry, third entry.
 	const group = LootEntry.group('minecraft:emerald', 'minecraft:gold_ingot', 'minecraft:diamond_hoe')
 	// Advance to the second entry and remove only that entry.
 	const cursor = group.getEntries().iterator()

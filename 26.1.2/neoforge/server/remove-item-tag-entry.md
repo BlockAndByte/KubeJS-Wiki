@@ -20,8 +20,10 @@ Pass an item tag ID and the item to `event.remove`. This example changes the van
 
 ```javascript
 // Apply these tag changes when tags load or reload.
+// Registry, tag callback.
 ServerEvents.tags('item', event => {
 	// Remove the entries matching this filter.
+	// ID, entry to remove.
 	event.remove('minecraft:planks', 'minecraft:birch_planks')
 })
 ```

@@ -8,10 +8,10 @@ examples:
   - core.server.level-players.example
 section: Server scripts
 related:
-  - core.server.level-nearby
-  - core.server.level-rocket
   - core.server.read-level-game-rules
   - core.server.level-game-counter
+  - core.server.level-time-check
+  - core.server.level-runtime-side
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
@@ -19,7 +19,7 @@ related:
 Right-click a stone bricks with your main hand. Read the result in the server log.
 
 ```javascript
-// Handle the matching right-click interaction.
+// Match minecraft:stone_bricks, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:stone_bricks', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.

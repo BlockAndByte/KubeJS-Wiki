@@ -16,9 +16,11 @@ Use one momentum and consume only the item at obsidian.
 
 ```javascript
 // Use one momentum and consume only the item at obsidian.
+// ID, impact handler.
 OritechEvents.particleImpact('minecraft:obsidian', event => {
 	console.info('Impact on obsidian')
 	// Return this impact result to the accelerator.
+	// Used, consume item, consume particle.
 	event.handle(1, true, false)
 })
 ```

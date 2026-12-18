@@ -11,7 +11,7 @@ related:
   - core.server.stack-first
   - core.server.stack-identity
   - core.server.stack-ability
-  - core.server.stack-head-base64
+  - core.server.stack-loot-seed
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
@@ -20,6 +20,7 @@ Right-click tuff with your main hand and check the server log.
 
 ```javascript
 // Run the example when a player right-clicks tuff.
+// Match minecraft:tuff, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:tuff', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Use the current registry context.
@@ -29,7 +30,9 @@ BlockEvents.rightClicked('minecraft:tuff', event => {
 	// Get the stack codec.
 	const codec = hoe.codec
 	// Encode the stack as a Java value.
+	// Operations, value.
 	const data = codec.encodeStart(aware.java(),hoe).orThrow
+	// Operations, value.
 	console.info('RESULT opsbridge.stack ' + codec.parse(aware.java(),data).orThrow.id)
 })
 ```

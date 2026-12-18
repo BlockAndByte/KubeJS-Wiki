@@ -18,7 +18,7 @@ related:
 Right-click a red wool with your main hand. Read the result in the server log.
 
 ```javascript
-// Handle the matching right-click interaction.
+// Match minecraft:red_wool, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:red_wool', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.

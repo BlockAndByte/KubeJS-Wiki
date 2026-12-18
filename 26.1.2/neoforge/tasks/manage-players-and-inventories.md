@@ -101,7 +101,6 @@ directory: true
 - [Mark the inventory changed](../server/player-update.md)
 - [Preview a slot insertion](../server/inventory-local-simulate-insert.md)
 - [Preview an extraction](../server/inventory-local-simulate-extract.md)
-- [Read a barrel inventory](../server/world-slots.md)
 - [Read and restore the cursor stack](../server/player-cursor.md)
 - [Read player inventory sizes](../server/player-inventory.md)
 - [Read the container contents](../server/inventory-local-contents.md)
@@ -121,8 +120,10 @@ directory: true
 - [Check the default notification icon](../server/text-notice-icon.md)
 - [Read optional notification colors](../server/text-notice-colors.md)
 - [Read the default notification duration](../server/text-notice-duration.md)
+- [Send a chat message](../server/player-tell.md)
 - [Send a notification object](../server/player-toast-data.md)
 - [Send a player notification](../server/player-toast.md)
+- [Send a status message](../server/player-message.md)
 
 ## Player events
 
@@ -154,14 +155,11 @@ directory: true
 - [Check the local-player flag](../server/player-self.md)
 - [Check the player spawn helper](../server/player-spawn-check.md)
 - [Find a player by name in the current dimension](../server/lookup-normalized-name.md)
-- [Locate the clicked block](../server/player-level.md)
 - [Look for nearby players](../server/world-players.md)
 - [Read a player profile](../server/player-profile.md)
 - [Read player movement speed](../server/player-speed-read.md)
 - [Read player stages](../server/player-stage.md)
 - [Search for a chicken in the player’s line of sight](../server/player-menu-ray.md)
-- [Send a chat message](../server/player-tell.md)
-- [Send a status message](../server/player-message.md)
 - [Set a respawn location](../server/player-spawn.md)
 - [Temporarily switch a Survival player to Creative](../server/player-mode.md)
 - [Trace a player’s view](../server/player-ray.md)

@@ -29,6 +29,7 @@ ServerEvents.loaded(event => {
 				' / ' +
 				StringUtils.toTitleCase('diamond hoe') +
 				' / ' +
+				// Input text, ignore special characters.
 				StringUtils.toTitleCase('diamond hoe', true))
 	)
 })

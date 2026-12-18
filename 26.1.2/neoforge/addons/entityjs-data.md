@@ -18,10 +18,14 @@ Give each cow its own set of starting values with EntityJS.
 // Apply the EntityJS change during startup
 EntityJSEvents.modifyEntity(event => {
 	// Define data for individual cows
+	// Select minecraft:cow and apply the changes in the callback.
 	event.modify('minecraft:cow', builder => {
 		builder.defineSyncedData(mob => {
+			// Type, key, initial value.
 			mob.addSyncedData('string', 'note', 'fresh')
+			// Type, key, initial value.
 			mob.addSyncedData('int', 'points', 3)
+			// Type, key, initial value.
 			mob.addSyncedData('boolean', 'active', false)
 		})
 	})

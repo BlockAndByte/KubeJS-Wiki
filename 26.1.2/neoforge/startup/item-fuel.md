@@ -8,10 +8,10 @@ examples:
   - core.startup.item-fuel.example
 section: Startup scripts
 related:
-  - core.startup.item-crafting
-  - core.startup.item-stack
-  - core.startup.item-component
-  - core.startup.item-lifespan
+  - core.server.set-a-furnace-fuel
+  - core.server.set-a-compostable-item
+  - core.server.remove-a-furnace-fuel
+  - core.server.remove-a-compostable-item
 ---
 
 **Folder** [`kubejs/startup_scripts/`](index.md)
@@ -19,7 +19,7 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the item registry and use the callback to register entries.
 StartupEvents.registry('item', event => {
 	// Register kubejs:item_fuel with the settings below.
 	event.create('kubejs:item_fuel').burnTime(200)

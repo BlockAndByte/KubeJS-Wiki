@@ -16,6 +16,7 @@ Absorb both the particle and its item at granite.
 
 ```javascript
 // Absorb both the particle and its item at granite.
+// ID, impact handler.
 OritechEvents.particleImpact('minecraft:granite', event => {
 	console.info('Impact on granite')
 	// Return this impact result to the accelerator.

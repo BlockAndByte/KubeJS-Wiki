@@ -21,11 +21,13 @@ related:
 ServerEvents.loaded(event => {
 	// Set the initial data value.
 	const data = { 'minecraft:custom_name': 'Spring Water' }
-	// Store the of result in water.
+	// Fluid ID, amount in mB, components.
 	const water = Fluid.of('minecraft:water', 500, data)
 	// Store the ingredient of result in a.
+	// Ingredients, component requirements.
 	const a = Fluid.ingredientOf(['minecraft:water'], data)
 	// Store the ingredient of result in b.
+	// Ingredients, component requirements, strict matching.
 	const b = Fluid.ingredientOf(['minecraft:water'], data, true)
 	console.info(
 		'fluid-filter ' + (a.test(water) + ' ' + b.test(water) + ' ' + b.test(Fluid.water()))

@@ -8,10 +8,9 @@ examples:
   - core.server.stack-head-hash.example
 section: Server scripts
 related:
-  - core.server.stack-copy
-  - core.server.stack-types
   - core.server.stack-head
-  - core.server.stack-sized
+  - core.server.stack-head-base64
+  - core.server.stack-head-url
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

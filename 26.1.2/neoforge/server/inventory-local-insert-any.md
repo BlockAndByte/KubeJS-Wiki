@@ -23,9 +23,11 @@ ServerEvents.loaded(event => {
 	const Container = Java.loadClass('net.minecraft.world.SimpleContainer')
 	// Create the inventory object used below.
 	const inventory = new Container['(int)'](9)
+	// Index, stack.
 	inventory.setStackInSlot(2, Item.of('3x minecraft:diamond'))
+	// Index, stack.
 	inventory.setStackInSlot(5, Item.of('minecraft:stick'))
-	// Store the of result in rest.
+	// Stack, simulate only.
 	const rest = inventory.insertItem(Item.of('minecraft:diamond'), false)
 	console.info(
 		'inventory-local-insert-any ' +

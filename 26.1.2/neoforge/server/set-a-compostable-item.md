@@ -19,8 +19,10 @@ Use `event.setCompostable()` during server data generation. The second argument 
 
 ```javascript
 // Generate the data files configured below.
+// Phase, generation callback.
 ServerEvents.generateData('after_mods', event => {
 	// Set compostable using the values below.
+	// Items, chance, can villager compost.
 	event.setCompostable('minecraft:feather', 0.5, true)
 })
 ```

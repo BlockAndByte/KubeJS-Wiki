@@ -20,6 +20,7 @@ ServerEvents.recipes(event => {
 	// Remove the matching original recipe.
 	event.remove({ id: 'exdeorum:crook/silkworm' })
 	// Set the silkworm chance for leaves.
+	// Output, input, chance.
 	event.recipes.exdeorum.crook(
 		'exdeorum:silkworm',
 		ExDeorumKJS.blockTag('minecraft:leaves'),

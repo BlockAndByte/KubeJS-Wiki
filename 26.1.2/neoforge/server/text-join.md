@@ -11,7 +11,7 @@ related:
   - core.server.text-icons-space
   - core.server.text-structure
   - core.server.text-click-page
-  - core.server.text-color-map
+  - core.server.iterate-text-components
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
@@ -21,8 +21,10 @@ related:
 ServerEvents.loaded(event => {
 	console.info(
 		'text-join ' +
+			// Text, second text.
 			(Text.join(Text.of('A'), Text.of('B')).string +
 				' / ' +
+				// Separator, texts.
 				Text.joinSep(', ', [Text.of('Diamond'), Text.of('Stick')]).string)
 	)
 })

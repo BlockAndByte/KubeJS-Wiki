@@ -18,8 +18,10 @@ related:
 
 ```javascript
 // Handle RecipeViewerEvents.registerSubtypes with the callback below.
+// Type, viewer callback.
 RecipeViewerEvents.registerSubtypes('item', event => {
 	// Use components using the values below.
+	// Item, components to compare.
 	event.useComponents('minecraft:potion', ['minecraft:potion_contents'])
 	// Use components using the values below.
 	event.useComponents('minecraft:enchanted_book')
@@ -34,8 +36,10 @@ Records potion contents as the component for distinguishing potions. The enchant
 
 ```javascript
 // Handle RecipeViewerEvents.registerSubtypes with the callback below.
+// Type, viewer callback.
 RecipeViewerEvents.registerSubtypes('fluid', event => {
 	// Use components using the values below.
+	// Item, components to compare.
 	event.useComponents('minecraft:water', ['minecraft:custom_name'])
 	// Use components using the values below.
 	event.useComponents('minecraft:lava')

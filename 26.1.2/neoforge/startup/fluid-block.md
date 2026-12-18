@@ -18,7 +18,7 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the fluid registry and use the callback to register entries.
 StartupEvents.registry('fluid', event => {
 	// Register kubejs:fluid_block with the settings below.
 	event.create('kubejs:fluid_block').noBlock()

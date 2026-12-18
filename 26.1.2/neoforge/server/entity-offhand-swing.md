@@ -21,6 +21,7 @@ ServerEvents.loaded(event => {
 	// Store the overworld result in level.
 	const level = event.server.overworld()
 	// Create the entity used by this example.
+	// X, y, z.
 	const mob = level.getBlock(0, 0, 0).createEntity('minecraft:chicken')
 	mob.swing('off_hand')
 	console.info('entity-offhand-swing ' + mob.swingingArm.name())

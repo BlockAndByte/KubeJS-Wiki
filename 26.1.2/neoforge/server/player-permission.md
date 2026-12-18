@@ -17,7 +17,7 @@ related:
 Right-click a lime concrete with your main hand. Read the result in the server log.
 
 ```javascript
-// Handle the matching right-click interaction.
+// Match minecraft:lime_concrete, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:lime_concrete', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.

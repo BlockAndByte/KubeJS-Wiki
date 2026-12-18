@@ -19,7 +19,7 @@ related:
 Use the block registry and set light emission with `.lightLevel()`. The builder accepts a fraction from 0 to 1. Call `.noItem()` to omit the corresponding inventory item.
 
 ```javascript
-// Register the content below during startup.
+// Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {
 	// Register kubejs:audit_light with the settings below.
 	event.create('kubejs:audit_light').lightLevel(0.6).noItem()

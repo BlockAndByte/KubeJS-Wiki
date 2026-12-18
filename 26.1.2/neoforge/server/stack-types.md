@@ -10,8 +10,8 @@ section: Server scripts
 related:
   - core.server.stack-count
   - core.server.stack-copy
-  - core.server.stack-head-hash
-  - core.server.stack-head
+  - core.server.stack-sized
+  - core.server.stack-amount
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

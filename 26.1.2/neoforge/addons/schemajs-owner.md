@@ -28,3 +28,7 @@ ServerEvents.recipes(event => {
 ## What it does
 
 The installed Matter Cannon type uses the SchemaJS schema. Other recipe types can come from different integrations.
+
+## Active schemas
+
+The registered AE2 Matter Cannon definition matched the schema supplied by SchemaJS in the tested installation. A matching namespace alone does not establish which integration supplied a recipe.

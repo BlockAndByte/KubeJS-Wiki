@@ -22,6 +22,7 @@ GET /api/console/server/errors
 
 Returns the current KubeJS server script errors.
 
-## Live test result
+## Response from the test server
+{: #live-test-result}
 
 Authenticated HTTP 200. The server returned `[]` after reload.

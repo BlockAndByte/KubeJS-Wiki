@@ -40,25 +40,18 @@ directory: true
 
 - [Listen to a NeoForge event](../server/listen-to-a-neoforge-event.md)
 
+## Network messages
+
+- [Receive client data](../server/receive-player-data.md)
+
 ## Platform
 
-- [Check built-in recipe viewer support](../planned/built-in-mod-support.md)
 - [Check for data generation](../server/util-data-generation.md)
 - [Check the active mod loader](../server/util-loader.md)
 - [Check the development environment](../server/util-development.md)
-- [Check the loaded mod map](../server/util-mod-list.md)
 - [Check the physical client environment](../server/util-client.md)
-- [Check whether a mod is loaded](../server/util-mod-check.md)
-- [Look up mod information](../server/util-mod-info.md)
-- [Read a mod identifier](../server/util-mod-id.md)
-- [Read a mod name](../server/util-mod-name.md)
-- [Read a mod version](../server/util-mod-version.md)
 - [Read the current thread name](../server/util-thread.md)
-- [Read the game version number](../server/util-version-number.md)
-- [Read the game version string](../server/util-version-string.md)
-- [Read the KubeJS build version](../server/util-kube-version.md)
 - [Read the loader name](../server/util-platform.md)
-- [Read the Minecraft version](../server/util-game-version.md)
 - [Read the pack mode](../server/util-pack-mode.md)
 
 ## Scheduling
@@ -67,11 +60,13 @@ directory: true
 - [Cancel a pending task](../server/server-task-cancel.md)
 - [Cancel a scheduled task by ID](../server/server-task-cancel-id.md)
 - [Cancel a task during the same tick](../server/scheduler-order.md)
+- [Read a background calculation](../server/util-async.md)
 - [Repeat a task every two ticks](../server/server-task-repeat-ticks.md)
 - [Repeat a task on a timer](../server/server-task-repeat-time.md)
 - [Reschedule a task](../server/server-task-again.md)
 - [Reschedule with a new delay](../server/server-task-delay.md)
 - [Reset a private task queue](../server/scheduler-reset.md)
+- [Run a background task](../server/util-finish.md)
 - [Run code on a tick interval](../server/run-code-on-a-tick-interval.md)
 - [Schedule a callback after a duration](../server/server-task-time.md)
 - [Schedule a callback in ticks](../server/server-task-ticks.md)
@@ -111,11 +106,6 @@ directory: true
 
 ## Utilities
 
-- [Build a list and a map](../server/util-list.md)
 - [Cache a calculated value](../server/util-lazy.md)
-- [Clear a counting map](../server/util-reset.md)
-- [Count items by name](../server/util-count.md)
-- [Read a background calculation](../server/util-async.md)
 - [Read a time-limited value](../server/util-expire.md)
 - [Repeat a random sequence](../server/util-random.md)
-- [Run a background task](../server/util-finish.md)

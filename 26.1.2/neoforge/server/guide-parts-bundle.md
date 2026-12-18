@@ -22,6 +22,7 @@ Start the server or reopen the world and read the server log. Changes apply only
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
+	// Item ID, component values.
 	const stack = Item.of('minecraft:bundle', {
 		'minecraft:bundle_contents': [{ id: 'minecraft:stick', count: 2 }]
 	})
@@ -34,6 +35,7 @@ ServerEvents.loaded(event => {
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
+	// Item ID, component values.
 	const stack = Item.of('minecraft:bundle', {
 		'minecraft:bundle_contents': [{ id: 'minecraft:stick', count: 2 }]
 	})

@@ -25,6 +25,7 @@ ServerEvents.recipes(event => {
 	// Remove the entries matching this filter.
 	event.remove({ id })
 	// Add the campfire cooking recipe configured below.
+	// Output, input.
 	event.campfireCooking(
 		'minecraft:baked_potato',
 		'minecraft:potato'

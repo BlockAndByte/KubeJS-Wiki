@@ -11,7 +11,7 @@ related:
   - core.server.entity-name
   - core.server.entity-script-type
   - core.server.entity-nbt
-  - core.server.entity-persistent
+  - core.server.entity-alias-source-actual
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

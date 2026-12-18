@@ -10,8 +10,8 @@ section: Server scripts
 related:
   - core.server.text-format-get-rgb
   - core.server.text-format-get-argb
-  - core.server.iterate-text-components
   - core.server.text-format-firework
+  - core.server.text-color-map
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

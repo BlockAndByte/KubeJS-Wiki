@@ -21,10 +21,13 @@ related:
 ServerEvents.loaded(event => {
 	console.info(
 		'math-lerp ' +
+			// Fraction, start, end.
 			(KMath.lerp(0.25, 10, 30) +
 				' ' +
+				// Fraction, start, end.
 				KMath.clampedLerp(2, 10, 30) +
 				' ' +
+				// Value, input minimum, input maximum, output minimum, output maximum.
 				KMath.map(5, 0, 10, 20, 40))
 	)
 })

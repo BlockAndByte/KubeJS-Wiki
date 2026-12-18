@@ -11,7 +11,7 @@ related:
   - core.server.level-players
   - core.server.read-level-game-rules
   - core.server.level-runtime-side
-  - core.server.level-particles
+  - core.server.level-time-check
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

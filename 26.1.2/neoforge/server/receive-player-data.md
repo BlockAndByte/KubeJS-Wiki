@@ -9,16 +9,15 @@ examples:
   - core.server.receive-player-data.example
 section: Server scripts
 related:
-  - core.server.guide-access-level-server
-  - core.server.guide-access-level-level
-  - core.server.after-explosion
-  - core.server.before-explosion
+  - core.client.login
+  - core.server.login
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
 // Handle NetworkEvents.dataReceived with the callback below.
+// ID, message handler.
 NetworkEvents.dataReceived('example:hello', event => {
 	console.info(
 		'HELLO ' +
@@ -26,6 +25,7 @@ NetworkEvents.dataReceived('example:hello', event => {
 			' ' +
 			event.channel +
 			' ' +
+			// Key, fallback.
 			event.data.getIntOr('number', 0)
 	)
 })
@@ -41,5 +41,6 @@ Put the following listener in [`kubejs/client_scripts/`](../client/index.md). It
 
 ```javascript
 // Run this handler when a player logs in.
+// ID, payload.
 ClientEvents.loggedIn(event => event.player.sendData('example:hello', { number: 42 }))
 ```

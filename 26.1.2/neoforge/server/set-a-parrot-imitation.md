@@ -18,8 +18,10 @@ related:
 
 ```javascript
 // Generate the data files configured below.
+// Phase, generation callback.
 ServerEvents.generateData('after_mods', event => {
 	// Set parrot imitation using the values below.
+	// Type, sound.
 	event.setParrotImitation('minecraft:pig', 'minecraft:entity.zombie.ambient')
 })
 ```

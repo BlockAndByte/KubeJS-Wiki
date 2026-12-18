@@ -33,12 +33,15 @@ function countPartSteps(player, distance) {
 		.nextStep(part => distance)
 		.playStepSound(context => steps++)
 	// Attach one part to the cow.
+	// Parent, part name, width, height, builder.
 	const part = new Part(cow, 'foot', 1, 1, builder)
 	try {
 		for (let i = 0; i < 3; i++) {
 			// Repeat the same stride over the same blocks.
+			// X, y, z.
 			part.setPos(player.x + 2, player.y, player.z)
 			part.setOnGround(true)
+			// part.move: type, displacement. Vec: x, y, z.
 			part.move(Mover.SELF, new Vec(2, -0.1, 0))
 		}
 		return steps
@@ -53,6 +56,7 @@ let measuredSteps = false
 PlayerEvents.tick(event => {
 	if (measuredSteps || !event.player.onGround()) return
 	measuredSteps = true
+	// Player, step count.
 	console.info('Part steps ' + countPartSteps(event.player, 1) + '/' + countPartSteps(event.player, 20))
 })
 ```

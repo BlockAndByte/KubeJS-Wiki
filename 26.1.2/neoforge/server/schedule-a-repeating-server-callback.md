@@ -25,8 +25,10 @@ ServerEvents.loaded(event => {
 	// Set the initial pulses value.
 	let pulses = 0
 	// Define the handle helper.
+	// Callback, interval.
 	const handle = setInterval(() => {
 		pulses++
+		// Key, value.
 		data.putInt('torch_pulses', pulses)
 		if (pulses === 3) clearInterval(handle)
 	}, '2t')

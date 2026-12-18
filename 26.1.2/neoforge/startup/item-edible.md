@@ -9,9 +9,9 @@ examples:
 section: Startup scripts
 related:
   - core.startup.item-remove-effect
-  - core.startup.item-fire-option
-  - core.startup.item-crafting
-  - core.startup.item-stack
+  - core.startup.item-eat-time
+  - core.startup.item-food
+  - core.startup.item-quick
 ---
 
 **Folder** [`kubejs/startup_scripts/`](index.md)
@@ -19,7 +19,7 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the item registry and use the callback to register entries.
 StartupEvents.registry('item', event => {
 	// Register kubejs:item_edible with the settings below.
 	event

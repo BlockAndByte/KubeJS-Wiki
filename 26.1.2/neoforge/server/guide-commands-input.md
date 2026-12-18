@@ -20,17 +20,21 @@ Restart the server, join as a player and run `/garden_status`. Check the server 
 
 ```javascript
 // Register the public command and its handler.
+// Name, command handler.
 ServerEvents.basicPublicCommand('garden_status', event => {})
 
 // Handle ServerEvents.command with the callback below.
+// Context, argument name.
 ServerEvents.command('garden_status', event => {
 	console.info('Read a command name and its input (input) = ' + event.input)
 })
 
 // Register the public command and its handler.
+// Name, command handler.
 ServerEvents.basicPublicCommand('garden_status', event => {})
 
 // Handle ServerEvents.command with the callback below.
+// Context, argument name.
 ServerEvents.command('garden_status', event => {
 	console.info('Read a command name and its input (name) = ' + event.commandName)
 })

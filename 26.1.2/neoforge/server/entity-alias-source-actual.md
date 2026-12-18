@@ -9,9 +9,9 @@ examples:
 section: Server scripts
 related:
   - core.server.entity-nbt
-  - core.server.entity-persistent
   - core.server.entity-alias-source-direct
   - core.server.entity-alias-registry-type
+  - core.server.entity-alias-uuid
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

@@ -22,6 +22,7 @@ Start the server or reopen the world and read the server log. Changes apply only
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
+	// Item ID, component values.
 	const stack = Item.of('minecraft:player_head', {
 		'minecraft:note_block_sound': 'minecraft:block.note_block.bell'
 	})

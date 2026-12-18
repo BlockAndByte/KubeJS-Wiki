@@ -16,6 +16,7 @@ related:
 
 ```javascript
 // Handle ClientEvents.atlasSpriteRegistry with the callback below.
+// ID, sprite handler.
 ClientEvents.atlasSpriteRegistry('minecraft:blocks', event => {
 	// Register using the values below.
 	event.register('minecraft:item/diamond_hoe')

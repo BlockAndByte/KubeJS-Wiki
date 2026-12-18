@@ -17,6 +17,7 @@ related:
 
 ```javascript
 // Handle LevelEvents.unloaded with the callback below.
+// Dimension, event handler.
 LevelEvents.unloaded('minecraft:overworld', event => console.info('Overworld unloaded'))
 ```
 

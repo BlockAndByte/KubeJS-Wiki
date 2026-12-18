@@ -19,13 +19,17 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {
 	// Register kubejs:probe_growth with the settings below.
 	event
+		// ID, builder type.
 		.create('kubejs:probe_growth', 'crop')
+		// Stage, shape callback.
 		.age(5, builder => {
+			// Stage, min X, min Y, min Z, max X, max Y, max Z.
 			builder.shape(0, 0, 0, 0, 16, 4, 16)
+			// Stage, min X, min Y, min Z, max X, max Y, max Z.
 			builder.shape(2, 0, 0, 0, 16, 8, 16)
 		})
 		.bonemeal(ctx => 2)

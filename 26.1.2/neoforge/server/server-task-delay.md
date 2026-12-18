@@ -20,6 +20,7 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Schedule the callback and keep its task handle.
+	// Ticks, callback.
 	const pending = event.server.scheduleInTicks(2, task => {
 		console.info('server-task-delay ' + (task.timer + ' / ' + task.ofTicks))
 	})

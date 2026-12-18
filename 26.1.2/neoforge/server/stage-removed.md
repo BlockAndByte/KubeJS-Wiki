@@ -18,6 +18,7 @@ related:
 
 ```javascript
 // Handle PlayerEvents.stageRemoved with the callback below.
+// Stage, event handler.
 PlayerEvents.stageRemoved('example_stage', event => {
 	console.info(
 		'Stage removed ' +

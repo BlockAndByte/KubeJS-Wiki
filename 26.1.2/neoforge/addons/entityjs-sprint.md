@@ -18,6 +18,7 @@ Cancel a sprint request inside the EntityJS callback.
 // Apply the EntityJS change during startup
 EntityJSEvents.modifyEntity(event => {
 	// Prevent cows from sprinting
+	// Select minecraft:cow and apply the changes in the callback.
 	event.modify('minecraft:cow', builder => {
 		builder.onSprint(mob => {
 			EntityJSUtils.callbackInfo.cancel()

@@ -18,10 +18,13 @@ related:
 
 ```javascript
 // Handle ClientEvents.generateAssets with the callback below.
+// Phase, generation callback.
 ClientEvents.generateAssets('after_mods', event => {
 	// Block state using the values below.
+	// event.blockState: ID, builder callback. state.simpleVariant: key, model.
 	event.blockState('example:stone', state => state.simpleVariant('', 'minecraft:block/stone'))
 	// Multipart state using the values below.
+	// event.multipartState: ID, builder callback. state.part: condition, model.
 	event.multipartState('example:stone_parts', state => state.part('', 'minecraft:block/stone'))
 })
 ```

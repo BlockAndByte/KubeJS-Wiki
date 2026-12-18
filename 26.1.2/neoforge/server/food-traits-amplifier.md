@@ -24,6 +24,7 @@ ServerEvents.loaded(event => {
 	console.info(
 		'food-traits-amplifier ' +
 			new Food()
+				// Effect, duration in ticks, amplifier, probability.
 				.effect('minecraft:speed', 200, 1, 0.5)
 				.effects
 				.get(0)

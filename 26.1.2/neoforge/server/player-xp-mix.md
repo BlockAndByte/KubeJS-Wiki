@@ -19,7 +19,7 @@ related:
 Right-click a light blue wool with your main hand. Read the result in the server log.
 
 ```javascript
-// Handle the matching right-click interaction.
+// Match minecraft:light_blue_wool, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:light_blue_wool', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.

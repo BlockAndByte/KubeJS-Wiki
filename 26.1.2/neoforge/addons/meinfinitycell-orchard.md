@@ -16,7 +16,9 @@ Register a cell that supplies two resources. Restart Minecraft after saving the 
 
 ```javascript
 // Register a cell that supplies an item and a fluid.
+// Target the item registry and use the callback to register entries.
 StartupEvents.registry('item', event => {
+	// Give the entry its ID first, then select the builder type.
 	event.create('kubejs:orchard_cell', 'meinfinitycell:infinities_cell')
 		.texture('minecraft:item/apple')
 		.setName(Text.of('Orchard'))

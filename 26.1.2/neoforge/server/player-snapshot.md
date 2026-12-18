@@ -17,17 +17,19 @@ related:
 **Use a disposable test world.** Start with an empty inventory. This creates a diamond hoe and temporarily clears your inventory. Right-click a cyan concrete with your main hand. Read the result in the server log.
 
 ```javascript
-// Handle the matching right-click interaction.
+// Match minecraft:cyan_concrete, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:cyan_concrete', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
 	const player = event.player
 	if (!player.inventory.empty) return
+	// Index, stack.
 	player.inventory.setItem(0, Item.of('minecraft:diamond_hoe'))
 	// Store the capture inventory result in contents.
 	const contents = player.captureInventory(false)
 	// Store the is empty result in cleared.
 	const cleared = player.inventory.empty
+	// Index, stack.
 	player.inventory.setItem(0, contents.removeItemNoUpdate(0))
 	console.info('player-snapshot ' + (cleared + ' / ' + player.inventory.getItem(0).id))
 })

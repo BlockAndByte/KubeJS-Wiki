@@ -17,6 +17,7 @@ related:
 
 ```javascript
 // Handle BlockEvents.placed with the callback below.
+// Filter, event handler.
 BlockEvents.placed('minecraft:cobblestone', event => {
 	console.info(
 		'placed ' +

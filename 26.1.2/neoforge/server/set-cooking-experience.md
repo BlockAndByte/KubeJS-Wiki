@@ -27,6 +27,7 @@ ServerEvents.recipes(event => {
 	// Remove the entries matching this filter.
 	event.remove({ id })
 	// Add the furnace smelting recipe configured below.
+	// Output, input.
 	event.smelting(
 		'minecraft:iron_ingot',
 		'minecraft:raw_iron'

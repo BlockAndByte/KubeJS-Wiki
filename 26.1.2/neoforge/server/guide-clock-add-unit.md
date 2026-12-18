@@ -30,6 +30,7 @@ ServerEvents.loaded(event => {
 	const Instant = Java.loadClass('java.time.Instant')
 	// Store the of epoch milli result in origin.
 	const origin = Instant.ofEpochMilli(5000)
+	// Temporal, amount.
 	console.info('Advance an instant by a tick count = ' + unit.addTo(origin, 10).toEpochMilli())
 })
 ```

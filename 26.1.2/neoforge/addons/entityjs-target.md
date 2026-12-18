@@ -16,10 +16,12 @@ Use the nearest-target goal without providing a custom search box.
 
 ```javascript
 // Add a cow target selector to pigs.
+// Type, configuration callback.
 EntityJSEvents.addGoals('minecraft:pig', event => {
 	// Use the cow class and leave the additional target filter empty.
 	const Cow = Java.loadClass('net.minecraft.world.entity.animal.cow.Cow')
 	// Use the goal’s standard search area.
+	// Priority, target class, random interval, must see, must reach, target conditions.
 	event.nearestAttackableTarget(1, Cow, 0, false, false, null)
 })
 ```

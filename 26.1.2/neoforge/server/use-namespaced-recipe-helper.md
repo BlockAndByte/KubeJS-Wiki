@@ -24,6 +24,7 @@ ServerEvents.recipes(event => {
 	// Remove the entries matching this filter.
 	event.remove({ id })
 	// Recipes using the values below.
+	// Output, input.
 	event.recipes.minecraft.smelting(
 		'minecraft:smooth_stone',
 		'minecraft:stone'

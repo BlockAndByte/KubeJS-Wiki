@@ -16,10 +16,13 @@ This KubeCurios example uses an existing ring slot that accepts the new item.
 
 ```javascript
 // Register a new item during startup
+// Target the item registry and use the callback to register entries.
 StartupEvents.registry('item', event => {
 	// Grant resistance when hurt
+	// Give the entry its ID first, then select the builder type.
 	event.create('kubejs:ring_five', 'kubecurios:curio')
 		.slot('ring')
+		// Duration ticks, cooldown ticks.
 		.resistanceOnHurt(60, 16)
 })
 ```

@@ -8,10 +8,10 @@ examples:
   - core.server.level-force-particles.example
 section: Server scripts
 related:
-  - core.server.level-runtime-side
   - core.server.level-particles
   - core.server.level-flash-player
-  - core.server.level-spawn
+  - core.server.level-rocket
+  - core.server.level-flash
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
@@ -19,7 +19,7 @@ related:
 Right-click a polished granite with your main hand. Read the result in the server log.
 
 ```javascript
-// Handle the matching right-click interaction.
+// Match minecraft:polished_granite, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:polished_granite', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
@@ -36,6 +36,7 @@ BlockEvents.rightClicked('minecraft:polished_granite', event => {
 	const z = pos.z + 0.5
 	// Load the ParticleTypes Java class.
 	const types = Java.loadClass('net.minecraft.core.particles.ParticleTypes')
+	// Particle, override distance limit, x, y, z, X spread, Y spread, Z spread, count, speed.
 	level.spawnParticles(types.HEART, true, x, y, z, 0, 0, 0, 3, 0)
 	console.info('level-force-particles ' + 'hearts')
 })

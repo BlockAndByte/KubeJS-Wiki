@@ -18,6 +18,7 @@ related:
 
 ```javascript
 // Handle ItemEvents.firstLeftClicked with the callback below.
+// Item filter, click handler.
 ItemEvents.firstLeftClicked('minecraft:feather', event => {
 	console.info('First left click by ' + event.player.name.string)
 })

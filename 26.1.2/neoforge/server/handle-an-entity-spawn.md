@@ -20,6 +20,7 @@ Use `EntityEvents.spawned` with an entity type to handle spawns of that type.
 
 ```javascript
 // Handle EntityEvents.spawned with the callback below.
+// Filter, event handler.
 EntityEvents.spawned('minecraft:pig', event => {
 	// Entity using the values below.
 	event.entity.addTag('kubejs_spawn_verified')

@@ -8,10 +8,10 @@ examples:
   - core.server.recipe-serializer.example
 section: Server scripts
 related:
-  - core.server.recipe-keys
-  - core.server.recipe-constructor-fields
   - core.server.guide-matches-ops
   - core.server.guide-matches-key
+  - core.server.recipe-output-names
+  - core.server.recipe-outputs
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

@@ -29,8 +29,10 @@ PlayerEvents.tick(event => {
 	const gateway = Gateway.customBuilder(id)
 	// Allow 600 ticks for the wave after 40 ticks of setup.
 	const wave = gateway.addWave().maxTime(600).setupTime(40)
+	// Invader ID, count, description.
 	wave.addApotheosisInvader('apotheosis:overworld/bogged', 2, 'Bogged patrol')
 	wave.addApotheosisGemReward('perfect')
+	// Affix chance, rarity ids.
 	wave.addApotheosisAffixModifier(0.25, 'apotheosis:rare')
 	wave.buildWave().addApotheosisAffixReward('apotheosis:rare').register()
 	console.info('Patrol registered ' + Gateway.exists(id))

@@ -20,6 +20,7 @@ Save this script before starting the world. Watch the server log when a pig take
 
 ```javascript
 // Handle EntityEvents.beforeHurt with the callback below.
+// Filter, event handler.
 EntityEvents.beforeHurt('minecraft:pig', event => {
 	console.info(
 		'Check the damage source entities before damage (beforehurt attacker) = ' +
@@ -28,6 +29,7 @@ EntityEvents.beforeHurt('minecraft:pig', event => {
 })
 
 // Handle EntityEvents.beforeHurt with the callback below.
+// Filter, event handler.
 EntityEvents.beforeHurt('minecraft:pig', event => {
 	console.info(
 		'Check the damage source entities before damage (beforehurt direct) = ' +

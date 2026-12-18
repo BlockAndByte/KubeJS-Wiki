@@ -18,10 +18,12 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Store the to block state string result in text.
+	// ID, properties.
 	const text = Block.toBlockStateString('minecraft:oak_log', { axis: 'x' })
 	// Store the parse block state result in state.
 	const state = Block.parseBlockState(text)
 	// Store the with properties result in other.
+	// State, properties.
 	const other = Block.withProperties(state, { axis: 'z' })
 	console.info('block-state ' + (text + ' ' + state + ' ' + other))
 })

@@ -16,6 +16,7 @@ Use the ExDeorumKJS mesh builder to register an item and leave its recipe to a s
 
 ```javascript
 // Register a new mesh after restarting Minecraft.
+// Target the mesh registry and use the callback to register entries.
 ExDeorumEvents.registry('mesh', event => {
 	// Skip the automatic recipe for this mesh.
 	event.create('kubejs:flint_mesh')

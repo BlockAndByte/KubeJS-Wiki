@@ -9,9 +9,9 @@ examples:
 section: Server scripts
 related:
   - core.server.inspect-registry-copy
-  - core.server.validate-song-data
-  - core.server.validate-painting-size
   - core.server.guide-access-blocks
+  - core.server.reg-size
+  - core.server.reg-key
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

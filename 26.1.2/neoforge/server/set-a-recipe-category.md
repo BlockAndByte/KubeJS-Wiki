@@ -26,6 +26,7 @@ ServerEvents.recipes(event => {
 	// Remove the entries matching this filter.
 	event.remove({ id })
 	// Add a shaped recipe using the output, pattern and ingredient mapping below.
+	// Result, crafting grid rows, ingredient for each letter.
 	event.shaped(
 		'minecraft:diamond_hoe',
 		[
@@ -62,6 +63,7 @@ ServerEvents.recipes(event => {
 	// Remove the entries matching this filter.
 	event.remove({ id })
 	// Add the furnace smelting recipe configured below.
+	// Output, input.
 	event.smelting(
 		'minecraft:baked_potato',
 		'minecraft:potato'

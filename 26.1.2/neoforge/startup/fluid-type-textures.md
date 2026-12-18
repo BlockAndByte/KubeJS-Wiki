@@ -19,12 +19,13 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the fluid registry and use the callback to register entries.
 StartupEvents.registry('fluid', event => {
 	// Register kubejs:probe_stream with the settings below.
 	event.create('kubejs:probe_stream').type(type => {
 		type.stillTexture('minecraft:block/lava_still')
 		type.flowingTexture('minecraft:block/lava_flow')
+		// Red, green, blue, alpha.
 		type.tintFunction((state, level, pos, index) => Color.rgba(192, 96, 48, 255))
 	})
 })

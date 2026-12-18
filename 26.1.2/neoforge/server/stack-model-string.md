@@ -8,8 +8,8 @@ examples:
   - core.server.stack-model-string.example
 section: Server scripts
 related:
-  - core.server.stack-custom-data
   - core.server.stack-model-float
+  - core.server.stack-model-color
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
@@ -18,6 +18,7 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
+	// Item ID, component values.
 	const stack = Item.of('minecraft:diamond_hoe', {
 		'minecraft:custom_model_data': { strings: ['harvest'] }
 	})

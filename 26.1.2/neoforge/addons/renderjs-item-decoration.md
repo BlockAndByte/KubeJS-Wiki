@@ -23,6 +23,7 @@ RenderJSEvents.RegisterItemDecorations(event => {
 	// Read the item directly because its stack components may still be loading.
 	const items = Java.loadClass('net.minecraft.world.item.Items')
 	// Listen only for the diamond hoe.
+	// Item, decoration renderer.
 	event.register(items.DIAMOND_HOE, context => {
 		if (hoeSeen) return
 		hoeSeen = true

@@ -26,6 +26,7 @@ ServerEvents.recipes(event => {
 	// Remove the entries matching this filter.
 	event.remove({ id })
 	// Add the smoker recipe configured below.
+	// Output, input.
 	event.smoking(
 		'minecraft:baked_potato',
 		'minecraft:potato'

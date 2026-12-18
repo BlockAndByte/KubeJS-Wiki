@@ -19,6 +19,7 @@ Create an output definition and inspect its limits in the server log. This examp
 const diamondComb = ProductiveBees.comb('productivebees:gems/diamond')
 
 // Set a range of one to three combs at a 25% chance.
+// Output, min count, max count, chance.
 const output = ProductiveBees.chancedOutput(diamondComb, 1, 3, 0.25)
 
 // Print the quantity limits and the chance as a fraction.

@@ -10,7 +10,7 @@ section: Server scripts
 related:
   - core.server.level-particles
   - core.server.level-force-particles
-  - core.server.level-spawn
+  - core.server.level-flash
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
@@ -18,7 +18,7 @@ related:
 Right-click a polished andesite with your main hand. Read the result in the server log.
 
 ```javascript
-// Handle the matching right-click interaction.
+// Match minecraft:polished_andesite, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:polished_andesite', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
@@ -33,6 +33,7 @@ BlockEvents.rightClicked('minecraft:polished_andesite', event => {
 	const y = pos.y
 	// Store the z result in z.
 	const z = pos.z + 0.5
+	// X, y, z, visual only, responsible player.
 	level.spawnLightning(x, y, z, true, player)
 	console.info('level-flash-player ' + 'player bolt')
 })

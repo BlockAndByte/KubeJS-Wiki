@@ -30,6 +30,7 @@ ServerEvents.recipes(event => {
 	// Store the key result in ingredient.
 	const ingredient = source.getKey('ingredient')
 	// Create the schema object used below.
+	// Key, ingredient key.
 	const schema = new Schema(result, ingredient)
 	console.info('recipe-shape-two ' + (schema.inputCount() + ' / ' + schema.outputCount()))
 })

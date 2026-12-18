@@ -17,8 +17,10 @@ related:
 
 ```javascript
 // Generate the data files configured below.
+// Phase, generation callback.
 ServerEvents.generateData('after_mods', event => {
 	// Generate the JSON resource at the supplied path.
+	// ID, data.
 	event.json('kubejs:advancement/audit_torch', {
 		criteria: { script: { trigger: 'minecraft:impossible' } }
 	})

@@ -25,7 +25,9 @@ ServerEvents.recipes(event => {
 	event.originalRecipes.forEach((id, recipe) => {
 		if (String(id) !== 'thaumaturge:crucible/alumentum') return
 		// Make a separate copy for the research condition.
+		// Source line, type, ID, json.
 		const copy = schema.deserialize(recipe.sourceLine, type, String(id), recipe.json.deepCopy())
+		// Recipe, entry.
 		Thaumaturge.requireResearch(copy, 'thaumaturge:alumentum')
 		copy.serialize()
 		console.info('Entry condition ' + String(copy.json.get('research')))

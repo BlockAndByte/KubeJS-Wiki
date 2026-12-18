@@ -19,12 +19,14 @@ related:
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the of result in sized.
+	// Ingredient, required count.
 	const sized = Ingredient.of('minecraft:sugar', 3)
 	console.info(
 		'ingredient-sugar ' +
+			// Item, count.
 			(sized.test(Item.of('minecraft:sugar', 2)) +
 				' ' +
+				// Item, count.
 				sized.test(Item.of('minecraft:sugar', 3)))
 	)
 })

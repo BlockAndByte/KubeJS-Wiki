@@ -16,8 +16,10 @@ Use the tier helpers to configure an Industrial Foregoing addon item. Restart Mi
 
 ```javascript
 // Register a machine addon with four settings.
+// Target the item registry and use the callback to register entries.
 StartupEvents.registry('item', event => {
 	// Set each tier independently.
+	// Give the entry its ID first, then select the builder type.
 	event.create('kubejs:combined_addon', 'industrialforegoing:addon')
 		.speedTier(2)
 		.efficiencyTier(2)

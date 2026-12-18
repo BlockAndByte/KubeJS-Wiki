@@ -18,6 +18,7 @@ Keep the existing bone recipe and change its duration. Supply the pulverizer wit
 // Change only the processing time for the existing bone recipe.
 ServerEvents.recipes(event => {
 	// Let the pulverizer process a bone in six seconds.
+	// Filter, recipe callback.
 	event.forEachRecipe({ id: 'oritech:pulverizer/bone' }, recipe => {
 		recipe.timeInSeconds(6)
 	})

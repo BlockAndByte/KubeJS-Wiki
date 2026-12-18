@@ -11,7 +11,7 @@ related:
   - core.server.text-clear-color
   - core.server.text-click-file
   - core.server.text-literal
-  - core.server.text-rgba
+  - core.server.text-tag
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

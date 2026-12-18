@@ -29,6 +29,7 @@ PlayerEvents.tick(event => {
 	const builder = Gateway.customBuilder(id).asApotheosisTieredGateway('frontier')
 	// Keep the wave reference while adding its entity.
 	const wave = builder.addWave()
+	// Type, count.
 	wave.addEntity('minecraft:pig', 1)
 	wave.buildWave().register()
 	console.info('Tier pearl ' + !Gateway.createPearlItem(id).empty)

@@ -15,24 +15,33 @@ related:
 
 ```javascript
 // Handle ClientEvents.lang with the callback below.
+// Lang code, text.
 ClientEvents.lang('en_us', event => {
 	// Add the entries configured below.
+	// Translation key, displayed text.
 	event.add('example.single', 'Single')
 	// Add the entries configured below.
+	// Namespace, translation key, displayed text.
 	event.add('example', 'example.named', 'Named')
 	// Add all using the values below.
 	event.addAll({ 'example.first': 'First', 'example.second': 'Second' })
 	// Add all using the values below.
+	// Namespace, translations.
 	event.addAll('example', { 'example.third': 'Third' })
 	// Add the entries configured below.
+	// Translation key, displayed text.
 	event.add('item.minecraft.diamond_hoe', 'Garden Hoe')
 	// Rename block using the values below.
+	// Block, name.
 	event.renameBlock('minecraft:stone', 'Grey Stone')
 	// Rename entity using the values below.
+	// ID, name.
 	event.renameEntity('minecraft:cow', 'Dairy Cow')
 	// Rename biome using the values below.
+	// ID, name.
 	event.renameBiome('minecraft:plains', 'Grassland')
 	// Painting using the values below.
+	// Painting ID, title, author.
 	event.painting('minecraft:kebab', 'Lunch', 'Artist')
 	console.info('LANG_RAW ' + event.lang() + ' ' + event.map().size())
 })

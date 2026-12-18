@@ -18,6 +18,7 @@ Check how the gate handles an explicit false flag.
 // Check how the gate handles an explicit false flag.
 PlayerEvents.loggedIn(event => {
 	// Prepare the condition without changing a recipe.
+	// Entry, stage, negate.
 	const gate = Thaumaturge.gate('thaumaturge:alumentum', 0, false)
 	console.info('Gate positive ' + String(gate))
 })

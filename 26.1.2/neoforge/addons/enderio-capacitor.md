@@ -16,11 +16,14 @@ Restart Minecraft after saving this item registration.
 
 ```javascript
 // Register a custom Ender IO capacitor.
+// Target the item registry and use the callback to register entries.
 StartupEvents.registry('item', event => {
 	// Set the base value and override energy capacity.
+	// Give the entry its ID first, then select the builder type.
 	event.create('kubejs:sample_capacitor', 'enderio:capacitor')
 		.displayName('Example Capacitor')
 		.baseValue(2)
+		// Modifier, value.
 		.modifierValue(CapacitorModifier.ENERGY_CAPACITY, 3)
 })
 ```

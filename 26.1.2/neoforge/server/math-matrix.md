@@ -23,7 +23,7 @@ ServerEvents.loaded(event => {
 	const a = KMath.m3f()
 	// Store the m4f result in b.
 	const b = KMath.m4f()
-	// Store the quaternion result in q.
+	// X, y, z, w.
 	const q = KMath.quaternion(0, 0, 0, 1)
 	console.info('math-matrix ' + (a.m00() + ' ' + a.m01() + ' ' + b.m33() + ' ' + q.w))
 })

@@ -10,8 +10,8 @@ section: Server scripts
 related:
   - core.server.util-data-generation
   - core.server.util-loader
-  - core.server.util-mod-list
   - core.server.util-client
+  - core.server.util-thread
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

@@ -16,6 +16,7 @@ Use a temporary listener to inspect updates to a shared value.
 
 ```javascript
 // Create a shared value starting at one.
+// Key, initial value.
 const score = SyncValue('example_score', 1)
 
 // Subscribe before writing to the value.

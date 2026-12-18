@@ -19,11 +19,12 @@ related:
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the of result in a.
+	// X, minimum Y, minimum Z, maximum X, maximum Y, maximum Z.
 	const a = AABB.of(0, 0, 0, 2, 3, 4)
 	// Store the of size result in b.
+	// Width, height, depth.
 	const b = AABB.ofSize(2, 3, 4)
-	// Store the v3 result in c.
+	// AABB.ofSize: center, width, height, depth. KMath.v3: x, y, z.
 	const c = AABB.ofSize(KMath.v3(10, 10, 10), 2, 3, 4)
 	console.info('math-box ' + (a + ' ' + b + ' ' + c))
 })

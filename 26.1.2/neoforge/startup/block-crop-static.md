@@ -19,10 +19,11 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {
 	// Register kubejs:probe_static with the settings below.
 	event
+		// ID, builder type.
 		.create('kubejs:probe_static', 'crop')
 		.age(5)
 		.bonemeal(ctx => 0)

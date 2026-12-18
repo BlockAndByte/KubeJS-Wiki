@@ -18,6 +18,7 @@ related:
 
 ```javascript
 // Register the public command and its handler.
+// Name, command handler.
 ServerEvents.basicPublicCommand('audit_public_hoe', event => {
 	// Get player from this event.
 	const player = event.player
@@ -25,8 +26,10 @@ ServerEvents.basicPublicCommand('audit_public_hoe', event => {
 })
 
 // Handle ServerEvents.command with the callback below.
+// Context, argument name.
 ServerEvents.command('audit_public_hoe', event => {
 	// Server using the values below.
+	// Key, value.
 	event.server.persistentData.putString('audit_command_input', event.input)
 })
 ```

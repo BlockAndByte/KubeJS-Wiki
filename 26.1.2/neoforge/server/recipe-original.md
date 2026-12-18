@@ -8,10 +8,10 @@ examples:
   - core.server.recipe-original.example
 section: Server scripts
 related:
-  - core.server.recipe-input-index
   - core.server.recipe-original-ingredients
   - core.server.recipe-original-json
   - core.server.recipe-original-result
+  - core.server.recipe-original-glass
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

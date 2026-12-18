@@ -17,12 +17,14 @@ related:
 // Handle ServerEvents.recipeMappingRegistry with the callback below.
 ServerEvents.recipeMappingRegistry(event => {
 	// Register using the values below.
+	// Alias, recipe type ID.
 	event.register('kubejs:audit_smelting', 'minecraft:smelting')
 })
 
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
 	// Get recipe function using the values below.
+	// Output, input.
 	event
 		.getRecipeFunction('kubejs:audit_smelting')('minecraft:glass', 'minecraft:sand')
 		.id('kubejs:audit_mapped_glass')

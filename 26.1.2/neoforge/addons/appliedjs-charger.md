@@ -20,6 +20,7 @@ ServerEvents.recipes(event => {
 	// Remove the original by its exact ID.
 	event.remove({ id: 'ae2:charger/guide' })
 	// Charge a book to make the AE2 guide.
+	// Output, input.
 	event.recipes.ae2.charger('ae2:guide', 'minecraft:book').id('kubejs:example_charger')
 })
 ```

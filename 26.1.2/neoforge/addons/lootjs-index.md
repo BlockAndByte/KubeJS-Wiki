@@ -18,6 +18,7 @@ Select the integer version of `remove` explicitly when editing a group of loot e
 // Add a group of items to the starting bonus chest.
 LootJS.modifiers(event => {
 	// Start with three entries in a fixed order.
+	// Entry, second entry, third entry.
 	const group = LootEntry.group('minecraft:emerald', 'minecraft:gold_ingot', 'minecraft:diamond_hoe')
 
 	// Use the integer overload to remove the second entry.

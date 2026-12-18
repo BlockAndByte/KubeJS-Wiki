@@ -16,12 +16,15 @@ Give pigs a target selector that looks for a cow inside a box centered on the pi
 
 ```javascript
 // Register a target selector for pigs.
+// Type, configuration callback.
 EntityJSEvents.addGoals('minecraft:pig', event => {
 	// Select the vanilla cow class.
 	const Cow = Java.loadClass('net.minecraft.world.entity.animal.cow.Cow')
 	// Search three blocks horizontally and two blocks vertically from the pig.
+	// X, minimum Y, minimum Z, maximum X, maximum Y, maximum Z.
 	const box = AABB.of(-3, -2, -3, 3, 2, 3)
 	// Search without an extra filter or a line-of-sight requirement.
+	// Priority, target class, random interval, must see, must reach, target conditions, radius.
 	event.nearestAttackableTarget(1, Cow, 0, false, false, null, box)
 })
 ```

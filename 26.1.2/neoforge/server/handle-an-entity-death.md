@@ -18,6 +18,7 @@ related:
 
 ```javascript
 // Handle EntityEvents.death with the callback below.
+// Filter, event handler.
 EntityEvents.death('minecraft:cow', event => {
 	// Entity using the values below.
 	event.entity.addTag('kubejs_cow_died')

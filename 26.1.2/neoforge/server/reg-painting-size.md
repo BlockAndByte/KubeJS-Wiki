@@ -10,15 +10,16 @@ section: Server scripts
 related:
   - core.server.reg-painting-author
   - core.server.reg-painting-title
-  - core.server.guide-access-wrapper
+  - core.server.reg-painting-asset
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
-// Register the content below during startup.
+// Target the minecraft:painting_variant registry and use the callback to register entries.
 ServerEvents.registry('minecraft:painting_variant', event => {
 	// Register kubejs:painting_size with the settings below.
+	// Width, height.
 	event.create('kubejs:painting_size').size(2, 2).assetId('minecraft:fire')
 })
 

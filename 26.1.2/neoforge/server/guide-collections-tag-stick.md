@@ -20,6 +20,7 @@ Start the server or reopen the world and read the server log.
 
 ```javascript
 // Apply these tag changes when tags load or reload.
+// Registry, tag callback.
 ServerEvents.tags('item', event => {
 	// Load the Identifier Java class.
 	const Id = Java.loadClass('net.minecraft.resources.Identifier')
@@ -30,6 +31,7 @@ ServerEvents.tags('item', event => {
 })
 
 // Apply these tag changes when tags load or reload.
+// Registry, tag callback.
 ServerEvents.tags('item', event => {
 	// Load the Identifier Java class.
 	const Id = Java.loadClass('net.minecraft.resources.Identifier')

@@ -11,7 +11,7 @@
         <a href="{{ pair[1].path | relative_url }}">Browse that wiki</a>
       {% endif %}
     {% endfor %}
-    {% if release %}<small>KubeJS {{ release.kubejs }}<br>{{ release.loader_name }} {{ release.loader_version }}<br>Rhino {{ release.rhino }}</small>{% endif %}
+    {% if release %}<small>KubeJS {{ page.checked_kubejs | default: release.kubejs }}<br>{{ release.loader_name }} {{ release.loader_version }}<br>Rhino {{ release.rhino }}</small>{% endif %}
     <a href="{{ '/' | relative_url }}">All versions</a>
   </div>
 </details>

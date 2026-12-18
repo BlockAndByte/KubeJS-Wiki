@@ -18,7 +18,9 @@ This example uses the log axis, game mode and tool to decide when to spawn a bee
 // Spawn one calm diamond bee from an upright oak log.
 ProductiveBeesEvents.registerBlockBreakSpawns(event => {
 	// Skip creative players and tools with Silk Touch.
+	// Rule ID, block, bee ID.
 	event.add('kubejs:orchard_bee', 'minecraft:oak_log', 'productivebees:gems/diamond')
+		// Property name, expected value.
 		.blockProperty('axis', 'y')
 		.count(1)
 		.chance(1)

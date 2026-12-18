@@ -10,8 +10,8 @@ section: Startup scripts
 related:
   - core.startup.block-jump
   - core.startup.block-map
-  - core.startup.block-plate-time
-  - core.startup.block-sound
+  - core.startup.block-resistance
+  - core.startup.block-friction
 ---
 
 **Folder** [`kubejs/startup_scripts/`](index.md)
@@ -19,7 +19,7 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {
 	// Register kubejs:block_speed with the settings below.
 	event.create('kubejs:block_speed').speedFactor(0.65)

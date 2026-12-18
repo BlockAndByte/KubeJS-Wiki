@@ -18,11 +18,12 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the potion registry and use the callback to register entries.
 StartupEvents.registry('potion', event => {
 	// Register kubejs:potion_hidden with the settings below.
 	event
 		.create('kubejs:potion_hidden')
+		// Effect, duration in ticks, amplifier, ambient, particles, icon, hidden effect.
 		.effect(
 			'minecraft:speed',
 			100,
@@ -30,6 +31,7 @@ StartupEvents.registry('potion', event => {
 			false,
 			true,
 			true,
+			// Effect, duration in ticks, amplifier.
 			new (Java.loadClass('net.minecraft.world.effect.MobEffectInstance'))(
 				'minecraft:speed',
 				200,

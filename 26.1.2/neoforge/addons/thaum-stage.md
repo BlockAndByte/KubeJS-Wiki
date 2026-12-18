@@ -18,6 +18,7 @@ Build an Alumentum condition for stage one.
 // Build an Alumentum condition for stage one.
 PlayerEvents.loggedIn(event => {
 	// Prepare the condition without changing a recipe.
+	// Entry, stage.
 	const gate = Thaumaturge.gate('thaumaturge:alumentum', 1)
 	console.info('Gate stage ' + String(gate))
 })

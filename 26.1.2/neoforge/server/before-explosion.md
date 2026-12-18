@@ -8,18 +8,20 @@ examples:
   - core.server.before-explosion.example
 section: Server scripts
 related:
-  - core.server.receive-player-data
   - core.server.after-explosion
   - core.server.on-level-tick
   - core.server.on-level-load
+  - core.server.guide-access-level-level
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
 // Handle LevelEvents.beforeExplosion with the callback below.
+// Dimension, event handler.
 LevelEvents.beforeExplosion('minecraft:overworld', event => {
 	// Level using the values below.
+	// Key, value.
 	event.level.server.persistentData.putBoolean('queue_loot_explosion_before', true)
 })
 ```

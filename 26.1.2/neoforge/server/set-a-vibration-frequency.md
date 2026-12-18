@@ -16,8 +16,10 @@ related:
 
 ```javascript
 // Generate the data files configured below.
+// Phase, generation callback.
 ServerEvents.generateData('after_mods', event => {
 	// Set vibration frequency using the values below.
+	// Game event, frequency.
 	event.setVibrationFrequency('minecraft:step', 7)
 })
 ```

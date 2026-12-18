@@ -19,10 +19,13 @@ related:
 ServerEvents.loaded(event => {
 	console.info(
 		'math-turn ' +
+			// Current, target, speed.
 			(KMath.approach(1, 10, 3) +
 				' ' +
+				// Current, target, speed.
 				KMath.approachDegrees(350, 10, 5) +
 				' ' +
+				// Current, target, max.
 				KMath.rotateIfNecessary(20, 60, 10))
 	)
 })

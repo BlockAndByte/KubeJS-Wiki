@@ -11,7 +11,7 @@ related:
   - core.server.entity-undead
   - core.server.entity-alias-clear-fire
   - core.server.entity-alias-same-team
-  - core.server.world-create
+  - core.server.entity-name
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
@@ -20,6 +20,7 @@ Right-click tuff with your main hand and check the server log.
 
 ```javascript
 // Run the example when a player right-clicks tuff.
+// Match minecraft:tuff, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:tuff', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Create a cow without adding it to the world.

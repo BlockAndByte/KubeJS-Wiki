@@ -11,7 +11,7 @@ related:
   - core.server.guide-access-level-dimension
   - core.server.guide-access-level-registries
   - core.server.guide-access-level-level
-  - core.server.receive-player-data
+  - core.server.guide-access-level-count
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
@@ -20,6 +20,7 @@ Read the server log when the Overworld loads. A world can load more than once.
 
 ```javascript
 // Run this example after the server loads.
+// Dimension, event handler.
 LevelEvents.loaded('minecraft:overworld', event => {
 	console.info('Get the server from a level event = ' + (event.server != null))
 })

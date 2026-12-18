@@ -8,10 +8,10 @@ examples:
   - core.startup.block-map.example
 section: Startup scripts
 related:
-  - core.startup.block-button-time
   - core.startup.block-jump
   - core.startup.block-speed
-  - core.startup.block-plate-time
+  - core.startup.block-dynamic-map
+  - core.startup.block-resistance
 ---
 
 **Folder** [`kubejs/startup_scripts/`](index.md)
@@ -19,7 +19,7 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {
 	// Register kubejs:block_map with the settings below.
 	event.create('kubejs:block_map').mapColor('grass')

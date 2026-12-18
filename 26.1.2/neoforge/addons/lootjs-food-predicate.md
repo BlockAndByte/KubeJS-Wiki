@@ -19,6 +19,7 @@ Use a LootJS edible filter where a Minecraft item predicate is needed.
 LootJS.modifiers(event => {
 	// Convert the edible filter to a Minecraft item predicate.
 	const Predicate = Java.loadClass('net.minecraft.advancements.criterion.ItemPredicate')
+	// Class, value.
 	const food = Java.cast(Predicate, ItemFilter.EDIBLE)
 
 	// Select the overload that accepts Minecraft item instances.

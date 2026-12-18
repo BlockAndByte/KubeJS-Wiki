@@ -20,6 +20,7 @@ Right-click tuff with your main hand and check the server log.
 
 ```javascript
 // Run the example when a player right-clicks tuff.
+// Match minecraft:tuff, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:tuff', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Load the tag predicate class.
@@ -29,8 +30,10 @@ BlockEvents.rightClicked('minecraft:tuff', event => {
 	// Read the item registry.
 	const registry = Registry.of('minecraft:item').registry()
 	// Select hoes by tag ID.
+	// Resource name, default to kubejs (true) or minecraft (false).
 	const hoes = new Tag['(net.minecraft.resources.Identifier)'](ID.of('minecraft:hoes',false))
 	// Select pickaxes by tag ID.
+	// Resource name, default to kubejs (true) or minecraft (false).
 	const picks = new Tag['(net.minecraft.resources.Identifier)'](ID.of('minecraft:pickaxes',false))
 	// Repeat the hoe filter to check duplicates.
 	const tools = new Any([hoes,picks,hoes])

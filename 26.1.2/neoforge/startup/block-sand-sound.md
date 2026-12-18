@@ -8,10 +8,10 @@ examples:
   - core.startup.block-sand-sound.example
 section: Startup scripts
 related:
-  - core.startup.block-wood-button
-  - core.startup.block-wood-pressure-plate
   - core.startup.block-stone-sound
   - core.startup.block-wood-sound
+  - core.startup.block-no-sound
+  - core.startup.block-gravel-sound
 ---
 
 **Folder** [`kubejs/startup_scripts/`](index.md)
@@ -19,7 +19,7 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {
 	// Register kubejs:block_sand_sound with the settings below.
 	event.create('kubejs:block_sand_sound').sandSoundType()

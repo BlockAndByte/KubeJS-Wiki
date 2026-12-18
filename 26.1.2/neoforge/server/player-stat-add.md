@@ -17,7 +17,7 @@ related:
 Right-click a light gray wool with your main hand. Read the result in the server log.
 
 ```javascript
-// Handle the matching right-click interaction.
+// Match minecraft:light_gray_wool, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:light_gray_wool', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
@@ -28,9 +28,11 @@ BlockEvents.rightClicked('minecraft:light_gray_wool', event => {
 	const jump = Utils.getStat(Java.loadClass('net.minecraft.stats.Stats').JUMP)
 	// Store the get result in before.
 	const before = stats.get(jump)
+	// Statistic, increment.
 	stats.add(jump, 2)
 	// Store the get result in changed.
 	const changed = stats.get(jump)
+	// Statistic, value.
 	stats.set(jump, before)
 	console.info('player-stat-add ' + [changed - before, stats.get(jump) === before].join(' / '))
 })

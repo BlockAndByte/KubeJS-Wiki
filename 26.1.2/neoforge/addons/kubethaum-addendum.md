@@ -20,6 +20,7 @@ const research = Java.loadClass('org.bmp.kubethaum.ThaumaturgeEvents').RESEARCH
 // Append a page without replacing the existing research stages.
 research(event => {
 	// Attach the existing crucible recipe to the note.
+	// ID, callback.
 	event.edit('thaumaturge:alumentum', entry => {
 		entry.addendum(page => page.text('Alumentum uses coal.').recipe('thaumaturge:crucible/alumentum'))
 	})

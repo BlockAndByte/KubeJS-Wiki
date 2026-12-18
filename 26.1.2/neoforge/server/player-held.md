@@ -18,7 +18,7 @@ related:
 Right-click an emerald block with your main hand. Start with an empty inventory. Read the result in the server log.
 
 ```javascript
-// Handle the matching right-click interaction.
+// Match minecraft:emerald_block, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:emerald_block', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.
@@ -26,13 +26,16 @@ BlockEvents.rightClicked('minecraft:emerald_block', event => {
 	// Get player from this event.
 	const player = event.player
 	if (!player.inventory.empty) return
+	// Hand, item.
 	player.setItemInHand('main_hand', Item.of('minecraft:diamond_hoe'))
 	// Set the initial result value.
 	const result = [
 		player.isHoldingInAnyHand('minecraft:diamond_hoe'),
 		player.isHoldingInAnyHand('minecraft:stick')
 	].join(' / ')
+	// Hand, item.
 	player.setItemInHand('main_hand', Item.empty)
+	// Hand, item.
 	player.setItemInHand('off_hand', Item.empty)
 	console.info('player-held ' + result)
 })

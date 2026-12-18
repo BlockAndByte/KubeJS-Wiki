@@ -23,6 +23,7 @@ PlayerEvents.tick(event => {
 	if (firecountChecked) return
 	firecountChecked = true
 	// Set a minimum of two and a maximum of six.
+	// Result, minimum count, maximum count, chance.
 	const output = FireCraftingResult.of(Item.of('minecraft:bone_meal'), 2, 6, 0.5)
 	console.info('Fire bounds ' + output.minCount() + '/' + output.maxCount() + '/' + output.chance())
 })

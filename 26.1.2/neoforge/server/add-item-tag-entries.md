@@ -19,8 +19,10 @@ Use `ServerEvents.tags('item', ...)` and pass the tag ID and a list of item IDs 
 
 ```javascript
 // Apply these tag changes when tags load or reload.
+// Registry, tag callback.
 ServerEvents.tags('item', event => {
 	// Add the entries configured below.
+	// Tag ID, entries to add.
 	event.add('example:plant_fibers', ['minecraft:sugar_cane', 'minecraft:bamboo'])
 })
 ```

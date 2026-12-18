@@ -18,6 +18,7 @@ related:
 
 ```javascript
 // Handle BlockEvents.startedFalling with the callback below.
+// Filter, event handler.
 BlockEvents.startedFalling('minecraft:sand', event => {
 	console.info(
 		'startedFalling ' + event.block.id + ' started falling as ' + event.entity.type

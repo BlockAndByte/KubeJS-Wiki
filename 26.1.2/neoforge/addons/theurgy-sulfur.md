@@ -16,8 +16,10 @@ Use a vanilla item to identify the source of a sulfur derivative.
 
 ```javascript
 // Register a sulfur derivative for a diamond.
+// Target the item registry and use the callback to register entries.
 StartupEvents.registry('item', event => {
 	// Set the source, tier and material category.
+	// Give the entry its ID first, then select the builder type.
 	event.create('kubejs:sample_sulfur', 'theurgy:alchemical_sulfur')
 		.sourceItem('minecraft:diamond')
 		.sourceName('Diamond')

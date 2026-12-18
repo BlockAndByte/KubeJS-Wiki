@@ -10,8 +10,8 @@ section: Server scripts
 related:
   - core.server.util-mod-id
   - core.server.util-mod-name
-  - core.server.util-thread
-  - core.server.util-version-number
+  - core.server.util-mod-info
+  - core.server.util-mod-list
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

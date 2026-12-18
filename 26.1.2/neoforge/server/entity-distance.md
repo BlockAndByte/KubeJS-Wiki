@@ -19,13 +19,14 @@ related:
 Right-click an oak log with your main hand. The example uses an unspawned entity. Read the result in the server log.
 
 ```javascript
-// Handle the matching right-click interaction.
+// Match minecraft:oak_log, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:oak_log', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.
 	const block = event.block
 	// Create the entity used by this example.
 	const mob = block.createEntity('minecraft:chicken')
+	// X, y, z.
 	mob.setPosition(block.x + 3, block.y, block.z + 4)
 	// Store the pos result in pos.
 	const pos = block.pos
@@ -34,10 +35,14 @@ BlockEvents.rightClicked('minecraft:oak_log', event => {
 			[
 				mob.distanceToBlock(pos),
 				mob.distanceToBlockSqr(pos),
+				// X, y, z.
 				mob.distanceTo(block.x, block.y, block.z),
+				// X, y, z.
 				mob.distanceTo(KMath.v3(block.x, block.y, block.z)),
 				mob.getDistanceSq(pos),
+				// X, y, z.
 				mob.getDistance(block.x, block.y, block.z),
+				// X, y, z.
 				mob.getDistanceSq(block.x, block.y, block.z)
 			].join(' / ')
 	)

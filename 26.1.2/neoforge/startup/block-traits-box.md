@@ -20,9 +20,10 @@ related:
 Save the registration in the startup folder. Restart Minecraft after saving both scripts if you use the optional check below.
 
 ```javascript
-// Register the content below during startup.
+// Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {
 	// Register kubejs:block_traits_box with the settings below.
+	// X, minimum Y, minimum Z, maximum X, maximum Y, maximum Z.
 	event.create('kubejs:block_traits_box').box(0, 0, 0, 16, 8, 16)
 })
 ```
@@ -43,6 +44,7 @@ ServerEvents.loaded(event => {
 		const block = Block.getBlock(id)
 		// Store the default block state result in state.
 		const state = block.defaultBlockState()
+		// Level, block position.
 		console.info('block-traits-box ' + state.getShape(level, pos).bounds().maxY)
 	} catch (e) {
 		console.info('STARTFAIL block-traits-box ' + e)

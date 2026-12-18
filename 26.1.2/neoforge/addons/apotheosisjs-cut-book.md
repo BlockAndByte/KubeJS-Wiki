@@ -18,6 +18,7 @@ Adapt the vanilla book recipe for a custom gem cutting recipe.
 // Adapt a crafting recipe for the gem cutting table.
 ServerEvents.recipes(event => {
 	// Register the output, base ingredient and top, left and right slots.
+	// Output, base, top ingredients, left ingredients, right ingredients.
 	event.recipes.apotheosis.basic_gem_cutting(
 		'minecraft:book',
 		'minecraft:leather',

@@ -19,7 +19,9 @@ related:
 ServerEvents.loaded(event => {
 	// Create the entity used by this example.
 	const mob = event.server.overworld().createEntity('minecraft:chicken')
+	// Velocity, y velocity, z velocity.
 	mob.setMotion(0.25, 0.5, -1)
+	// Velocity, y velocity, z velocity.
 	mob.addMotion(0.5, 0, 1)
 	console.info(
 		'entity-alias-add-vector ' +

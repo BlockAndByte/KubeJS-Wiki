@@ -19,7 +19,7 @@ related:
 Restart Minecraft after saving the script.
 
 ```javascript
-// Register the content below during startup.
+// Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {
 	// Register kubejs:block_hook_random with the settings below.
 	event.create('kubejs:block_hook_random').randomTick(ctx => ctx.block.set('minecraft:stone'))

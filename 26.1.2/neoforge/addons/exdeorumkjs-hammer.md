@@ -20,6 +20,7 @@ ServerEvents.recipes(event => {
 	// Remove the matching original recipe.
 	event.remove({ id: 'exdeorum:hammer/basalt' })
 	// Hammer basalt variants.
+	// Output, input, quantity provider.
 	event.recipes.exdeorum.hammer(
 		'minecraft:basalt',
 		['minecraft:polished_basalt', 'minecraft:smooth_basalt'],

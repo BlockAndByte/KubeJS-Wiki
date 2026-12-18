@@ -9,7 +9,7 @@ examples:
 section: Server scripts
 related:
   - core.server.inspect-registry-copy
-  - core.server.validate-song-data
+  - core.server.guide-access-blocks
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

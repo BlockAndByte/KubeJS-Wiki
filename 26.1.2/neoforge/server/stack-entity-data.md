@@ -9,9 +9,9 @@ examples:
 section: Server scripts
 related:
   - core.server.stack-base-color
-  - core.server.stack-components
   - core.server.stack-rocket
   - core.server.stack-damage
+  - core.server.stack-custom-data
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
@@ -20,6 +20,7 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
+	// Item ID, component values.
 	const stack = Item.of('minecraft:pig_spawn_egg', {
 		'minecraft:entity_data': { id: 'minecraft:pig', Age: -100 }
 	})

@@ -8,10 +8,9 @@ examples:
   - core.server.level-create-reason.example
 section: Server scripts
 related:
-  - core.server.explosion-particles
-  - core.server.level-flash
-  - core.server.level-drop-at
-  - core.server.level-barrel
+  - core.server.entity-create
+  - core.server.world-create
+  - core.server.level-spawn
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
@@ -19,12 +18,13 @@ related:
 Right-click a bricks with your main hand. Read the result in the server log.
 
 ```javascript
-// Handle the matching right-click interaction.
+// Match minecraft:bricks, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:bricks', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
 	const player = event.player
 	// Create the entity used by this example.
+	// Type, spawn reason.
 	const mob = event.level.createEntity('minecraft:chicken', 'command')
 	console.info('level-create-reason ' + (mob.type + ' / ' + mob.addedToLevel))
 })

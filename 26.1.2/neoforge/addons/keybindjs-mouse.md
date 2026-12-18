@@ -18,6 +18,7 @@ Register a mouse button with KeyBindJS and keep the click available to another h
 // Disable automatic click consumption for this mapping
 KeyBindJSEvents.register(event => {
 	// Bind mouse button index 5 in the movement category
+	// Name, mouse button, category, consume click.
 	event.createMouse('key.audit.actions', 5, 'minecraft:movement', false)
 })
 ```

@@ -8,9 +8,9 @@ examples:
   - core.server.util-data-generation.example
 section: Server scripts
 related:
-  - core.planned.built-in-mod-support
   - core.server.util-loader
   - core.server.util-development
+  - core.server.util-client
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

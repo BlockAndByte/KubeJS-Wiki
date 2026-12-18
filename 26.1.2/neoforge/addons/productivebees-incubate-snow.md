@@ -18,6 +18,7 @@ Adapt the four-snowball crafting recipe for the incubator. This adds a custom ma
 // Adapt the four-snowball crafting recipe for the incubator.
 ServerEvents.recipes(event => {
 	// Add a separate machine recipe and keep the crafting recipe.
+	// Result, input.
 	event.recipes.productivebees.incubation(
 		'minecraft:snow_block',
 		'minecraft:snowball'

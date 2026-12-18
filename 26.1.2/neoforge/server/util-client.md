@@ -9,9 +9,9 @@ examples:
 section: Server scripts
 related:
   - core.server.util-development
-  - core.server.util-mod-list
-  - core.server.util-mod-check
-  - core.server.util-mod-info
+  - core.server.util-thread
+  - core.server.util-loader
+  - core.server.util-platform
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)

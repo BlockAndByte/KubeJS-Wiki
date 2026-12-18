@@ -19,11 +19,13 @@ related:
 Right-click a yellow terracotta with your main hand. Use the indicated action on the diamond hoe in the first slot. Read the result in the server log.
 
 ```javascript
-// Handle the matching right-click interaction.
+// Match minecraft:yellow_terracotta, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:yellow_terracotta', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Player using the values below.
+	// Title, rows, menu callback.
 	event.player.openChestGUI(Text.of('Garden'), 1, menu => {
+		// Index, amount, simulate only.
 		menu.slot(0, 0, slot => {
 			slot.item = Item.of('minecraft:diamond_hoe')
 			slot.leftClicked = click => {

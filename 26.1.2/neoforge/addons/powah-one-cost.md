@@ -18,6 +18,7 @@ Use a recipe ID to change one energy cost. Run this example without the global m
 // Reduce the cost of one energizing recipe.
 ServerEvents.recipes(event => {
 	// Charge half the usual energy for a niotic crystal.
+	// Event, recipe filter, multiplier.
 	Powah.scaleEnergizingEnergy(event, { id: 'powah:energizing/niotic_crystal' }, 0.5)
 })
 ```

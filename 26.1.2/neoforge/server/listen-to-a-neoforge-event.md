@@ -20,6 +20,7 @@ const $Smelted = Java.loadClass(
 )
 
 // Handle NativeEvents.onEvent with the callback below.
+// Class, event handler.
 NativeEvents.onEvent($Smelted, event => {
 	// Entity using the values below.
 	event.entity.addTag('smelted_an_item')

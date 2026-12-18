@@ -8,10 +8,10 @@ examples:
   - core.server.compare-damage-bonuses.example
 section: Server scripts
 related:
-  - core.startup.tool-leggings
-  - core.startup.tool-animal
   - core.server.util-material-drops
   - core.server.util-material-durability
+  - core.server.util-tier-set-speed
+  - core.server.util-tier-set-repair
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
@@ -20,6 +20,7 @@ Right-click tuff with your main hand and check the server log.
 
 ```javascript
 // Run the example when a player right-clicks tuff.
+// Match minecraft:tuff, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:tuff', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Load the editable tool material.

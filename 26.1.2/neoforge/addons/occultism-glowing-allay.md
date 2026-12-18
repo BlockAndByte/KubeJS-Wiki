@@ -20,6 +20,7 @@ ServerEvents.recipes(event => {
 	// Select the existing allay resurrection ritual.
 	const id = 'occultism:ritual/resurrect_allay'
 	// Copy the ritual before replacing it.
+	// Filter, recipe callback.
 	event.forEachRecipe({ id: id }, recipe => {
 		// Preserve the original ingredients and ritual settings.
 		const data = JSON.parse(String(recipe.json))

@@ -8,10 +8,10 @@ examples:
   - core.server.level-flash.example
 section: Server scripts
 related:
-  - core.server.level-time-check
   - core.server.explosion-particles
-  - core.server.level-create-reason
-  - core.server.level-drop-at
+  - core.server.level-flash-player
+  - core.server.level-rocket
+  - core.server.level-particles
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
@@ -19,7 +19,7 @@ related:
 Right-click an andesite with your main hand. Read the result in the server log.
 
 ```javascript
-// Handle the matching right-click interaction.
+// Match minecraft:andesite, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:andesite', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
@@ -34,6 +34,7 @@ BlockEvents.rightClicked('minecraft:andesite', event => {
 	const y = pos.y
 	// Store the z result in z.
 	const z = pos.z + 0.5
+	// X, y, z, visual only.
 	level.spawnLightning(x, y, z, true)
 	console.info('level-flash ' + 'lightning')
 })

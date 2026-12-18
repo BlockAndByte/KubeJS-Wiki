@@ -35,3 +35,7 @@ PlayerEvents.tick(event => {
 ## What it does
 
 The ingredient lists six orbs at tier six, but none pass its test. At tier five, the only listed orb passes. Use the test to check whether a stack qualifies.
+
+## Orb tier matching
+
+The tier ingredient rejected an Apprentice orb at minimum tier two and accepted a Magician orb. The ingredient belongs to the base mod integration. At tier six the list included six orbs, yet none passed the ingredient test.

@@ -29,6 +29,7 @@ ServerEvents.recipes(event => {
 	// Remove the entries matching this filter.
 	event.remove({ id })
 	// Add a shaped recipe using the output, pattern and ingredient mapping below.
+	// Result, crafting grid rows, ingredient for each letter.
 	event.shaped(
 		'minecraft:diamond_pickaxe',
 		[
@@ -63,6 +64,7 @@ ServerEvents.recipes(event => {
 	// Remove the entries matching this filter.
 	event.remove({ id })
 	// Add a shapeless recipe using the output and ingredients below.
+	// Result, ingredients in any order.
 	event.shapeless(
 		'4x minecraft:oak_planks',
 		[
@@ -91,6 +93,7 @@ ServerEvents.recipes(event => {
 	// Remove the entries matching this filter.
 	event.remove({ id })
 	// Add the furnace smelting recipe configured below.
+	// Output, input.
 	event.smelting(
 		'minecraft:glass',
 		'minecraft:sand'
@@ -115,6 +118,7 @@ ServerEvents.recipes(event => {
 	// Remove the entries matching this filter.
 	event.remove({ id })
 	// Add the stonecutter recipe configured below.
+	// Output, input.
 	event.stonecutting(
 		'minecraft:cobblestone_stairs',
 		'minecraft:cobblestone'
@@ -139,6 +143,7 @@ ServerEvents.recipes(event => {
 	// Remove the entries matching this filter.
 	event.remove({ id })
 	// Add the smithing recipe configured below.
+	// Result, template, base, addition.
 	event.smithing(
 		'minecraft:netherite_pickaxe',
 		'minecraft:netherite_upgrade_smithing_template',

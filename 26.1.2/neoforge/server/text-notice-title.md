@@ -18,7 +18,7 @@ related:
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the of result in note.
+	// Title, text.
 	const note = Notification.ofTitle(Text.of('Garden'), Text.of('Ready'))
 	console.info('text-notice-title ' + note.text().string.split('\n').join(' / '))
 })

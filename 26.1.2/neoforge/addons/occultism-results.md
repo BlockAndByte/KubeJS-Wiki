@@ -18,6 +18,7 @@ Inspect an Occultism result before using it in a recipe.
 // Inspect the result after the server loads.
 ServerEvents.loaded(event => {
 	// Request five sticks and read the resulting stack.
+	// Item, count.
 	const result = RecipeResult.of('minecraft:stick', 5)
 	console.info(result.stack.getCount())
 })

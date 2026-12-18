@@ -401,6 +401,24 @@
   "addon.kubejs-csv.overview": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-csv.html"
   },
+  "addon.kubejs-curios.equipment": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-curios-equipment.html"
+  },
+  "addon.kubejs-curios.items": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-curios-items.html"
+  },
+  "addon.kubejs-curios.render": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-curios-render.html"
+  },
+  "addon.kubejs-curios.slots": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-curios-slots.html"
+  },
+  "addon.kubejs-curios.sync": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-curios-sync.html"
+  },
+  "addon.kubejs-curios.overview": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-curios.html"
+  },
   "addon.kubethaum.kubethaum-addendum": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubethaum-addendum.html"
   },
@@ -415,6 +433,30 @@
   },
   "addon.kubethaum.kubethaum-replace-stages": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubethaum-replace-stages.html"
+  },
+  "addon.kubeui.actions": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubeui-actions.html"
+  },
+  "addon.kubeui.economy": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubeui-economy.html"
+  },
+  "addon.kubeui.groups": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubeui-groups.html"
+  },
+  "addon.kubeui.machines": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubeui-machines.html"
+  },
+  "addon.kubeui.quests": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubeui-quests.html"
+  },
+  "addon.kubeui.screens": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubeui-screens.html"
+  },
+  "addon.kubeui.status": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubeui-status.html"
+  },
+  "addon.kubeui.overview": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubeui.html"
   },
   "addon.lootjs.lootjs-attributes": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/lootjs-attributes.html"

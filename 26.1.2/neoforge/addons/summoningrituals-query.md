@@ -21,6 +21,7 @@ ServerEvents.recipes(event => {
 	event.recipes.summoningrituals.altar('minecraft:flint')
 		.input('minecraft:iron_ingot')
 		.output(SummoningItem.of('minecraft:flint_and_steel'))
+		// Offset, block tag, query name.
 		.blockPattern(b => b.queryableTag([1, 0, 0], 'minecraft:logs', 'wood'))
 		.id('kubejs:altar_query')
 })

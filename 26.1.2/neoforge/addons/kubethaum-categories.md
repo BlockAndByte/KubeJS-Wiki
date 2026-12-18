@@ -27,3 +27,5 @@ onResearch(event => {
 ## What it does
 
 The category exists when the world starts. Reopen the world for this check. A server script reload alone did not deliver this event.
+
+With both Thaumaturge integrations installed, the research handler ran once at world startup. The Alumentum entry and Alchemy category were both available.

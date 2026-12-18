@@ -25,6 +25,7 @@ ServerEvents.recipes(event => {
 	event.originalRecipes.forEach((id, recipe) => {
 		if (String(id) !== 'oritech:pulverizer/bone') return
 		// Change a separate copy so the original stays intact.
+		// Source line, type, ID, json.
 		const copy = schema.deserialize(recipe.sourceLine, type, String(id), recipe.json.deepCopy())
 		copy.seconds(3)
 		copy.serialize()

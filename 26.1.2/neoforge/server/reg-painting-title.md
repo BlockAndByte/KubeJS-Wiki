@@ -8,20 +8,21 @@ examples:
   - core.server.reg-painting-title.example
 section: Server scripts
 related:
-  - core.server.reg-song-duration
   - core.server.reg-painting-author
   - core.server.reg-painting-size
-  - core.server.guide-access-wrapper
+  - core.server.reg-painting-asset
+  - core.server.validate-painting-size
 ---
 
 **Folder** [`kubejs/server_scripts/`](index.md)
 
 ```javascript
-// Register the content below during startup.
+// Target the minecraft:painting_variant registry and use the callback to register entries.
 ServerEvents.registry('minecraft:painting_variant', event => {
 	// Register kubejs:painting_title with the settings below.
 	event
 		.create('kubejs:painting_title')
+		// Width, height.
 		.size(2, 2)
 		.assetId('minecraft:fire')
 		.title(Text.of('Fire'))

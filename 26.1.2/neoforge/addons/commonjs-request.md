@@ -16,6 +16,7 @@ Install [Reply to a client request](commonjs-reply.md) on the server first. Save
 
 ```javascript
 // Use the same channel and rate limit as the server.
+// ID, settings.
 const fruitChannel = CommonNet.channel('orchard_lookup', { rateLimitPerSecond: 2 })
 
 // Write the reply to the client log.
