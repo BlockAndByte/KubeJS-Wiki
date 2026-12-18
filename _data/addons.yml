@@ -108,6 +108,7 @@ kubejs-thaumaturge:
 kubejs-curios:
   name: KubeJSCurios
   links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/kubejs-curios
     Source code: https://github.com/zhaijineet/KubeJS-Curios
 kubethaum:
   name: KubeThaum
@@ -118,6 +119,8 @@ kubethaum:
 kubeui:
   name: KubeUI
   links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/kubeui
+    Modrinth: https://modrinth.com/mod/kubeui
     Source code: https://github.com/Zynora-fr/KubeUI
 lootjs:
   name: LootJS

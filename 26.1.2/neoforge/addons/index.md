@@ -271,7 +271,7 @@ Choose an addon to find examples for Minecraft 26.1.2 on NeoForge. Each guide li
 - [Find equipped items and change armor](kubejs-curios-equipment.md)
 - [Render an equipped item](kubejs-curios-render.md)
 - [Return custom sync data](kubejs-curios-sync.md)
-- [Source code](https://github.com/zhaijineet/KubeJS-Curios)
+- [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs-curios) &#183; [Source code](https://github.com/zhaijineet/KubeJS-Curios)
 
 ### KubeThaum
 
@@ -298,7 +298,7 @@ Choose an addon to find examples for Minecraft 26.1.2 on NeoForge. Each guide li
 - [Track quests, skills and dungeons](kubeui-quests.md)
 - [Track status and combat events](kubeui-status.md)
 - [Use machines, trades and loot](kubeui-machines.md)
-- [Source code](https://github.com/Zynora-fr/KubeUI)
+- [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubeui) &#183; [Modrinth](https://modrinth.com/mod/kubeui) &#183; [Source code](https://github.com/Zynora-fr/KubeUI)
 
 ### LootJS
 
