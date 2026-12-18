@@ -1,0 +1,37 @@
+---
+title: List recipe schema fields
+topic_id: core.server.recipe-keys
+kind: guide
+folders:
+  - server_scripts
+examples:
+  - core.server.recipe-keys.example
+section: Server scripts
+related:
+  - core.server.recipe-functions
+  - core.server.recipe-constructor-fields
+  - core.server.recipe-shape-unique
+  - core.server.recipe-shape-override
+---
+
+**Folder** [`kubejs/server_scripts/`](../../index.md)
+
+```javascript
+// Run this handler when the server loads or reloads recipes.
+ServerEvents.recipes(event => {
+	// Find the minecraft:glass recipe.
+	const recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
+	console.info(
+		'recipe-keys ' +
+			recipe
+				.schema
+				.keys.toArray()
+				.map(k => k.name)
+				.join(', ')
+	)
+})
+```
+
+## What it does
+
+The smelting schema lists `result`, `ingredient`, `experience`, `cookingtime` and `category` in that order.

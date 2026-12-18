@@ -1,0 +1,31 @@
+---
+title: Set a dungeon spawner weight
+topic_id: core.server.set-dungeon-spawner-weight
+kind: guide
+folders:
+  - server_scripts
+examples:
+  - core.server.set-dungeon-spawner-weight.example
+section: Server scripts
+related:
+  - core.server.set-a-copper-oxidation-target
+  - core.server.set-a-copper-waxing-target
+  - core.server.set-a-parrot-imitation
+  - core.server.set-a-raid-hero-gift
+---
+
+**Folder** [`kubejs/server_scripts/`](../../index.md)
+
+```javascript
+// Generate the data files configured below.
+// Phase, generation callback.
+ServerEvents.generateData('after_mods', event => {
+	// Set monster room mobs using the values below.
+	// Entity type, weight.
+	event.setMonsterRoomMobs('minecraft:zombie', 7)
+})
+```
+
+## What it does
+
+Sets the zombie entry in the monster-room mob data map to weight 7.

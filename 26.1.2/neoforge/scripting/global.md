@@ -57,4 +57,4 @@ Two birch planks placed vertically still produce four sticks. Oak planks no long
 
 The startup file supplies the value and the server file reads it. This example checks that startup-to-server use. It does not establish disk persistence for globals or synchronization to another client.
 
-[Replace a recipe input](../server/replace-recipe-input.md) or [compare global values with persistent data](persistent-data.md).
+[Replace a recipe input](../server/recipes/change-recipes/replace-recipe-input.md) or [compare global values with persistent data](persistent-data.md).

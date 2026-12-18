@@ -1,0 +1,31 @@
+---
+title: Check the stack for piglin neutrality
+topic_id: core.startup.item-piglin-check
+kind: guide
+folders:
+  - startup_scripts
+examples:
+  - core.startup.item-piglin-check.example
+section: Startup scripts
+related:
+  - core.startup.item-action
+  - core.startup.item-gaze-check
+  - core.startup.item-snow-check
+  - core.startup.item-remainder
+---
+
+**Folder** [`kubejs/startup_scripts/`](../../index.md)
+
+```javascript
+// Target the item registry and use the callback to register entries.
+StartupEvents.registry('item', event => {
+	// Register kubejs:item_piglin_check with the settings below.
+	event
+		.create('kubejs:item_piglin_check')
+		.makesPiglinsNeutral((stack, entity) => stack.getCount() === 1)
+})
+```
+
+## What it does
+
+The callback checks the stack count. The piglin neutrality check accepted a one-item stack.

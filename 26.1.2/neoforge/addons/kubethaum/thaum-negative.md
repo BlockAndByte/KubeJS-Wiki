@@ -1,0 +1,29 @@
+---
+title: Negate a research gate
+topic_id: addon.kubethaum.thaum-negative
+kind: guide
+addon_id: kubethaum
+folders:
+  - server_scripts
+examples:
+  - addon.kubethaum.thaum-negative.example
+section: Addons
+---
+
+**Folder** [`kubejs/server_scripts/`](../../server/index.md)
+
+Build a negated condition for stage one.
+
+```javascript
+// Build a negated condition for stage one.
+PlayerEvents.loggedIn(event => {
+	// Prepare the condition without changing a recipe.
+	// Entry, stage, negate.
+	const gate = Thaumaturge.gate('thaumaturge:alumentum', 1, true)
+	console.info('Gate negative ' + String(gate))
+})
+```
+
+## What it does
+
+The condition includes both the stage and a true negate flag. This creates data without applying it to a recipe.

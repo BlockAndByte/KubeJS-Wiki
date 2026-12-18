@@ -1,0 +1,35 @@
+---
+title: Check an identifier type
+topic_id: core.server.util-id-key
+kind: guide
+folders:
+  - server_scripts
+examples:
+  - core.server.util-id-key.example
+section: Server scripts
+related:
+  - core.server.util-id-kube
+  - core.server.util-id-resource
+  - core.server.util-id-default-flag
+  - core.server.util-id-kjs
+---
+
+**Folder** [`kubejs/server_scripts/`](../../index.md)
+
+```javascript
+// Run this example after the server loads.
+ServerEvents.loaded(event => {
+	console.info(
+		'util-id-key ' +
+			(ID.isKey(ID.mc('diamond_hoe')) +
+				' / ' +
+				ID.isKey('minecraft:diamond_hoe') +
+				' / ' +
+				ID.isKey(5))
+	)
+})
+```
+
+## What it does
+
+Both the identifier and its string form pass the key check. A number fails.

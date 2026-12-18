@@ -26,7 +26,7 @@ We used the official KubeJS wiki's code formatting guidelines as a reference for
 
 ## Source repositories for core and dependencies
 
-- [KubeJS](https://github.com/kube-mods/KubeJS) `26.1.2-8.0.8`
+- [KubeJS](https://github.com/kube-mods/KubeJS) · `26.1.2-8.0.8` for the original examples and `26.1.2-8.0.9` for the later checks identified on individual pages.
 - [Rhino](https://github.com/kube-mods/Rhino) `2101.2.8-build.91`
 - [Better Advanced Tooltips](https://github.com/latvian-dev/better-advanced-tooltips) `2601.1.0-build.11`
 - [Curios API](https://github.com/TheIllusiveC4/Curios) `15.0.0+26.1.2`
@@ -59,8 +59,8 @@ We used the official KubeJS wiki's code formatting guidelines as a reference for
 - **KubeUI** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubeui) &#183; [Modrinth](https://modrinth.com/mod/kubeui) &#183; [Source code](https://github.com/Zynora-fr/KubeUI)
 - **LootJS** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/lootjs) &#183; [Modrinth](https://modrinth.com/mod/lootjs) &#183; [Source code](https://github.com/AlmostReliable/lootjs)
 - **ME Infinity Cell** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/me-infinity-cell) &#183; [Source code](https://github.com/Y-Xiao233/MEInfinityCell)
-- **Neo Vitae** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/neovitae) &#183; [Modrinth](https://modrinth.com/mod/neovitae) &#183; [Source code](https://github.com/breakinblocks/NeoVitae)
-- **NeoVitae KubeJS Addon** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs-neovitae) &#183; [Source code](https://github.com/NadienDevMC/KubeJS-Neo-Vitae)
+- **Neo Vitae** (base mod) [CurseForge](https://www.curseforge.com/minecraft/mc-mods/neovitae) &#183; [Modrinth](https://modrinth.com/mod/neovitae) &#183; [Source code](https://github.com/breakinblocks/NeoVitae)
+- **NeoVitae KubeJS Addon** (integration project) [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs-neovitae) &#183; [Source code](https://github.com/NadienDevMC/KubeJS-Neo-Vitae)
 - **Occultism KubeJS** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/occultism-kubejs) &#183; [Modrinth](https://modrinth.com/mod/occultism-kubejs) &#183; [Source code](https://github.com/klikli-dev/occultism-kubejs)
 - **Powah JS** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/powahjs) &#183; [Source code](https://github.com/hp3081925122/PowahJS)
 - **Productive Bees JS** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/productivebeesjs) &#183; [Source code](https://github.com/hp3081925122/ProductiveBeesJS)

@@ -1,0 +1,31 @@
+---
+title: Consume the item and particle with absorb(true)
+impact_setup: true
+check_scope: Accelerator impact
+topic_id: addon.kubejs-oritech.oritech-impact-granite
+kind: guide
+addon_id: kubejs-oritech
+folders:
+  - server_scripts
+examples:
+  - addon.kubejs-oritech.oritech-impact-granite.example
+section: Addons
+---
+
+**Folder** [`kubejs/server_scripts/`](../../server/index.md)
+
+Absorb both the particle and its item at granite.
+
+```javascript
+// Absorb both the particle and its item at granite.
+// ID, impact handler.
+OritechEvents.particleImpact('minecraft:granite', event => {
+	console.info('Impact on granite')
+	// Return this impact result to the accelerator.
+	event.absorb(true)
+})
+```
+
+## What it does
+
+The granite impact consumes both the particle and the apple. The accelerator has no active item afterward.

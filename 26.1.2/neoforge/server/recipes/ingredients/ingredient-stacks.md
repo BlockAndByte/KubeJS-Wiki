@@ -1,0 +1,39 @@
+---
+title: Read ingredient display stacks
+topic_id: core.server.ingredient-stacks
+kind: guide
+folders:
+  - server_scripts
+examples:
+  - core.server.ingredient-stacks.example
+section: Server scripts
+related:
+  - core.server.ingredient-parse
+  - core.server.ingredient-json
+  - core.server.ingredient-sized-tag
+  - core.server.ingredient-json-string
+---
+
+**Folder** [`kubejs/server_scripts/`](../../index.md)
+
+```javascript
+// Run this example after the server loads.
+ServerEvents.loaded(event => {
+	// Store the of result in stick.
+	const stick = Ingredient.of('minecraft:stick')
+	console.info(
+		'ingredient-stacks ' +
+			(stick.stackArray[0].id +
+				' ' +
+				stick.displayStacks.size() +
+				' ' +
+				stick.wildcard +
+				' ' +
+				stick.asIngredient().test(Item.of('minecraft:stick')))
+	)
+})
+```
+
+## What it does
+
+The stick ingredient had one display entry, was not a wildcard and matched a stick.

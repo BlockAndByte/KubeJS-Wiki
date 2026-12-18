@@ -1,0 +1,28 @@
+---
+title: Register stairs
+topic_id: core.startup.block-type-stairs
+kind: guide
+folders:
+  - startup_scripts
+examples:
+  - core.startup.block-type-stairs.example
+section: Startup scripts
+related:
+  - core.startup.block-type-wall
+  - core.startup.block-type-carpet
+---
+
+**Folder** [`kubejs/startup_scripts/`](../../index.md)
+
+```javascript
+// Target the block registry and use the callback to register entries.
+StartupEvents.registry('block', event => {
+	// Register kubejs:block_type_stairs with the settings below.
+	// Give the entry its ID first, then select the builder type.
+	event.create('kubejs:block_type_stairs', 'stairs')
+})
+```
+
+## What it does
+
+Registers `kubejs:block_type_stairs` with the following state properties — `facing`, `half`, `shape`, `waterlogged`. The matching inventory item uses the same ID.

@@ -12,8 +12,12 @@ Find a working script for your Minecraft version and mod loader. Each wiki cover
 ## Choose your Minecraft version
 
 {% for entry in site.data.releases %}
-- [**{{ entry[1].label }}** *KubeJS {{ entry[1].kubejs }}*]({{ entry[1].path | relative_url }})
+- [**{{ entry[1].label }}** *KubeJS {{ entry[1].patches | default: entry[1].kubejs }}*]({{ entry[1].path | relative_url }})
 {% endfor %}
+
+For a bookmark that follows updates, use [Latest NeoForge]({{ '/latest/neoforge/' | relative_url }}). Bookmark an individual article to keep its Minecraft version.
+
+[All current pages]({{ '/all-pages.txt' | relative_url }})
 
 ## How we check examples
 

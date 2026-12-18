@@ -11,7 +11,7 @@ directory: true
 
 New to KubeJS? [Run your first script](get-started/first-script.md) or [find the right script folder](get-started/script-folders.md).
 
-Choose a task or search for a method such as `event.shaped`.
+Choose a task or search for a method such as `event.shaped`. The version beside each example identifies the KubeJS build used for that check. A later check of one behavior only covers that behavior.
 
 - [**Setup and scripting basics** *Folders · Reloading · Script errors*](tasks/get-started.md)
 - [**Craft and change recipes** *Add recipes · Change recipes · Filter recipes*](tasks/craft-and-change-recipes.md)
@@ -33,15 +33,15 @@ This wiki is a reference for verified KubeJS capabilities, with working examples
 
 ## Find a task
 
-### [Register an item](startup/add-item.md)
+### [Register an item](startup/items/item-registration/add-item.md)
 
 Create an item in a startup script and learn when to restart the game.
 
-### [Add a shaped recipe](server/add-shaped-recipe.md)
+### [Add a shaped recipe](server/recipes/add-recipes/add-shaped-recipe.md)
 
 Build a diamond pickaxe and chestplate with a crafting grid and a symbol key.
 
-### [Compare recipe modifiers](server/recipe-modifier-guide.md)
+### [Compare recipe modifiers](server/recipes/modifiers/recipe-modifier-guide.md)
 
 Find the methods that work for each of the 21 vanilla recipe types.
 

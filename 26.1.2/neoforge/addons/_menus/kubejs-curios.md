@@ -1,8 +1,8 @@
 # KubeJSCurios
 
-- [KubeJSCurios](../../addons/kubejs-curios.md)
-- [Create and reload player slots](../../addons/kubejs-curios-slots.md)
-- [Customize items and death drops](../../addons/kubejs-curios-items.md)
-- [Find equipped items and change armor](../../addons/kubejs-curios-equipment.md)
-- [Render an equipped item](../../addons/kubejs-curios-render.md)
-- [Return custom sync data](../../addons/kubejs-curios-sync.md)
+- [KubeJSCurios](../kubejs-curios/kubejs-curios.md)
+- [Create and reload player slots](../kubejs-curios/kubejs-curios-slots.md)
+- [Customize items and death drops](../kubejs-curios/kubejs-curios-items.md)
+- [Read or clear a KubeJSCurios equipment slot](../kubejs-curios/kubejs-curios-equipment.md)
+- [Render an equipped item](../kubejs-curios/kubejs-curios-render.md)
+- [Return custom sync data](../kubejs-curios/kubejs-curios-sync.md)

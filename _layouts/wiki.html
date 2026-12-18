@@ -15,6 +15,14 @@
       {% if record.overview %}<a href="{{ release.path | append: record.overview | relative_url }}">{{ guide.mod | escape }}</a> /{% endif %}
       <span>{{ page.title | escape }}</span>
     </div>
+    {% assign current_key = site.data.latest[release.loader] %}
+    {% assign current_release = site.data.releases[current_key] %}
+    {% assign equivalent = site.data.topic_map[page.topic_id][current_key] %}
+    {% if current_key and current_key != page.environment %}
+      <p class="limit-note">You’re reading {{ release.label | escape }}.
+      {% if equivalent %}<a href="{{ equivalent | relative_url }}">View this topic for {{ current_release.label | escape }}</a>.
+      {% else %}This topic has no matching guide for {{ current_release.label | escape }}. <a href="{{ current_release.path | relative_url }}">Browse that version</a>.{% endif %}</p>
+    {% endif %}
     <article class="{{ record.style }}">
       <h1>{{ page.title | escape }}</h1>
       {% include guide-context.html %}

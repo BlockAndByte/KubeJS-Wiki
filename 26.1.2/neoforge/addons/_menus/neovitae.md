@@ -1,6 +1,6 @@
 # Neo Vitae
 
-- [Check a minimum orb tier](../../addons/neovitae-minimum.md)
-- [Check which orbs meet a tier requirement](../../addons/neovitae-orb-tier.md)
-- [Inspect an alchemy table recipe](../../addons/neovitae-alchemy-input.md)
-- [Match blood orbs by tier](../../addons/neovitae-orb.md)
+- [Check one Magician orb against two minimum tiers](../neovitae/neovitae-minimum.md)
+- [Compare listed orbs with stacks that pass the tier check](../neovitae/neovitae-orb-tier.md)
+- [Compare two blood orbs at tier two](../neovitae/neovitae-orb.md)
+- [Inspect an alchemy table recipe](../neovitae/neovitae-alchemy-input.md)

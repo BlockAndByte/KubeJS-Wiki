@@ -1,0 +1,29 @@
+---
+title: Set an adjacent path type
+topic_id: core.startup.fluid-adjacent
+kind: guide
+folders:
+  - startup_scripts
+examples:
+  - core.startup.fluid-adjacent.example
+section: Startup scripts
+related:
+  - core.startup.fluid-path
+  - core.startup.fluid-overlays
+  - core.startup.fluid-resistance
+  - core.startup.fluid-density
+---
+
+**Folder** [`kubejs/startup_scripts/`](../../index.md)
+
+```javascript
+// Target the fluid registry and use the callback to register entries.
+StartupEvents.registry('fluid', event => {
+	// Register kubejs:fluid_adjacent with the settings below.
+	event.create('kubejs:fluid_adjacent').type(type => type.adjacentPathType('water'))
+})
+```
+
+## What it does
+
+The adjacent path type check returns `WATER`.

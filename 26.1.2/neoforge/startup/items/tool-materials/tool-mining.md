@@ -1,0 +1,35 @@
+---
+title: Set tool mining speed
+topic_id: core.startup.tool-mining
+kind: guide
+folders:
+  - startup_scripts
+examples:
+  - core.startup.tool-mining.example
+section: Startup scripts
+related:
+  - core.startup.tool-drops
+  - core.startup.tool-enchantability
+  - core.startup.tool-durability
+---
+
+**Folder** [`kubejs/startup_scripts/`](../../index.md)
+
+```javascript
+// Target the item registry and use the callback to register entries.
+StartupEvents.registry('item', event => {
+	// Register kubejs:tool_mining with the settings below.
+	// Give the entry its ID first, then select the builder type.
+	event.create('kubejs:tool_mining', 'pickaxe').modifyTier(tier => tier.setSpeed(7.5))
+})
+```
+
+## What it does
+
+The pickaxe reports a destroy speed of 7.5 against vanilla stone.
+
+`speed(value)` also sets the material's mining speed. A separate pickaxe configured with `speed(8.25)` reported a destroy speed of 8.25 against stone and the same attack speed as the default comparison pickaxe.
+
+## Issues
+
+> On KubeJS 26.1.2-8.0.8, setting `speedBaseline(-0.5)` did not change the attack-speed modifiers on either the tested pickaxe or sword. The reported attack speed also matched each unchanged comparison item.

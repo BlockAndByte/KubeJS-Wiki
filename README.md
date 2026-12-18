@@ -72,8 +72,16 @@ The first list in `index.md` defines the task cards in display order. Each entry
 
 ## Edit an existing guide
 
-For example, to clarify when a player receives a hoe, edit `26.1.2/neoforge/server/player-give-hand.md`. State the empty-hand requirement before the example and keep the separate failure case under **Issues**. Keep the filename, `topic_id: core.server.player-give-hand` and example ID unchanged so bookmarks, version links and evidence still refer to the same guide.
+For example, to clarify when a player receives a hoe, edit `26.1.2/neoforge/server/players/inventories/player-give-hand.md`. State the empty-hand requirement before the example and keep the separate failure case under **Issues**. Keep the filename, `topic_id: core.server.player-give-hand` and example ID unchanged so bookmarks, version links and evidence still refer to the same guide.
 
 If the label changes, edit the matching link in `26.1.2/neoforge/_navigation.md`. Addon menus live in `addons/_menus/` inside the version directory. Put argument explanations immediately above calls in argument order. Include units and explain flags when they affect the result.
 
-Submit the Markdown changes with any test evidence. Maintainers regenerate the topic map, menus, records, redirects and search data with the local tooling before publication. Leave those generated files alone. The public repository contains the Jekyll site, while the evidence and generation tools are maintained separately.
+Submit the Markdown changes with any test evidence. Maintainers regenerate the topic map, menus, records, latest-version shortcuts and search data with the local tooling before publication. Leave those generated files alone. The public repository contains the Jekyll site, while the evidence and generation tools are maintained separately.
+
+## Publishing and version checks
+
+- Keep unverified ideas and roadmap drafts outside the published tree. A reference table links to the individual verified guides. Keep their topic IDs and examples intact.
+- Put core articles under their script folder, family and topic. Put addon guides under `addons/<addon-id>/`. When moving an article, update its incoming links and keep its topic ID. Do not generate redirects for old paths.
+- Add a release to `_data/releases.yml` and its folder defaults in `_config.yml` only after its inventory and evidence are ready. Select the current release for each loader in `_data/latest.json`. The version picker uses the topic ID and offers the release home if that topic is unavailable.
+- Jekyll generates `all-pages.txt` and `sitemap.xml` from the topic map. Both list canonical content only. Only the latest-version shortcuts use HTML redirects. They preserve query strings and fragments when JavaScript runs.
+- The validation workflow builds without deploying. For a local Jekyll build, run `python _checks/site.py _site` and `node _checks/search.cjs` from the repository root. Rebuild the generated metadata with the project tools after editing content. Review version gaps and similar titles before publishing.

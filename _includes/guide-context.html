@@ -12,18 +12,25 @@
 </div>
 {% endif %}
 {% if guide.examples > 0 %}
-<p class="build-note">Example checked with KubeJS {{ page.checked_kubejs | default: release.kubejs | escape }}</p>
+<p class="build-note"><strong>{{ page.check_scope | default: "Example" | escape }}</strong> · Checked on KubeJS {{ page.checked_kubejs | default: release.kubejs | escape }}{% if guide.issues %} · <a href="#issues">See issues</a>{% endif %}</p>
 {% endif %}
 {% if page.limitation %}<p class="limit-note"><strong>Limit</strong> · {{ page.limitation | escape }}</p>{% endif %}
 {% if project %}
 <section class="addon-resources" aria-label="{{ guide.mod | escape }} project links">
   <strong>{{ guide.mod | escape }} resources</strong>
+  {% if record.addon_scope %}<span class="addon-scope">{{ record.addon_scope | escape }}</span>{% endif %}
   <div>
     {% for link in project.links %}
       {% if link[1] %}<a href="{{ link[1] | escape }}">{{ link[0] | escape }}</a>{% endif %}
     {% endfor %}
   </div>
 </section>
+{% endif %}
+{% if page.impact_setup %}
+<details class="impact-setup">
+  <summary>How the impact was checked</summary>
+  <p>A powered accelerator fired an apple through a ring, a motor and a sensor. The collision triggered the handler for the block shown below. The accelerator’s active item indicated whether it kept the apple.</p>
+</details>
 {% endif %}
 {% unless page.custom_run %}
 {% if record.show_run and guide.examples > 0 and guide.sides.size > 0 %}

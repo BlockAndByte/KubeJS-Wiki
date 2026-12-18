@@ -1,0 +1,49 @@
+---
+title: Consume stored energy
+topic_id: core.startup.block-hook-energy-spend
+kind: guide
+folders:
+  - startup_scripts
+examples:
+  - core.startup.block-hook-energy-spend.example
+section: Startup scripts
+related:
+  - core.startup.block-hook-energy-tx-extract
+  - core.startup.block-hook-energy-tx-insert
+  - core.startup.block-hook-tank-size
+  - core.startup.block-hook-storage-extract
+---
+
+**Folder** [`kubejs/startup_scripts/`](../../index.md)
+
+In a test world, place a fresh block in an empty space with `/setblock ~ ~ ~1 kubejs:block_hook_energy_spend`. Right-click it while holding stone and check the server log. Each click resets the example value, so use a disposable block.
+
+```javascript
+// Target the block registry and use the callback to register entries.
+StartupEvents.registry('block', event => {
+	// Register kubejs:block_hook_energy_spend with the settings below.
+	event
+		.create('kubejs:block_hook_energy_spend')
+		// ID, accessible sides, capacity, max input, max output, automatic output.
+		.blockEntity(info => info.energyStorage('battery', ['east'], 1000, 100, 80, 0))
+		.rightClick(ctx => {
+			// Get the block entity used by this example.
+			const be = ctx.block.entity
+			// Look up battery in be.energyWrappers.
+			const battery = be.energyWrappers.get('battery')
+			battery.energyStored = 250
+			// Store the use energy result in used.
+			// Amount, simulate only.
+			const used = battery.useEnergy(50, false)
+			// Store the energy stored result in result.
+			const result = String(used + ' / ' + battery.energyStored)
+			// Key, value.
+			be.data.putString('last_check', result)
+			console.info(result)
+		})
+})
+```
+
+## What it does
+
+Spends 50 from 250. The log shows `true / 200`.

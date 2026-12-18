@@ -1,10 +1,10 @@
 # AppliedJS
 
-- [Adjust AE2 upgrade slots](../../addons/appliedjs-upgrades.md)
-- [Check a transform recipe for a circumstance](../../addons/appliedjs-transform-field.md)
-- [Choose inscriber input positions](../../addons/appliedjs-slots.md)
-- [Cool water into ice](../../addons/appliedjs-entropy.md)
-- [Press fluix dust in an inscriber](../../addons/appliedjs-inscriber.md)
-- [Register a charger recipe](../../addons/appliedjs-charger.md)
-- [Register an explosion transformation](../../addons/appliedjs-transform.md)
-- [Set a matter cannon ammunition weight](../../addons/appliedjs-matter-cannon.md)
+- [Adjust AE2 upgrade slots](../appliedjs/appliedjs-upgrades.md)
+- [Check a transform recipe for a circumstance](../appliedjs/appliedjs-transform-field.md)
+- [Choose inscriber input positions](../appliedjs/appliedjs-slots.md)
+- [Cool water into ice](../appliedjs/appliedjs-entropy.md)
+- [Press fluix dust in an inscriber](../appliedjs/appliedjs-inscriber.md)
+- [Register a charger recipe](../appliedjs/appliedjs-charger.md)
+- [Register an explosion transformation](../appliedjs/appliedjs-transform.md)
+- [Set a matter cannon ammunition weight](../appliedjs/appliedjs-matter-cannon.md)

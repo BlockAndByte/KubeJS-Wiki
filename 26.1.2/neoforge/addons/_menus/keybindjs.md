@@ -1,9 +1,9 @@
 # KeyBindJS
 
-- [Change a registered key](../../addons/keybindjs-modify.md)
-- [KeyBindJS](../../addons/keybindjs.md)
-- [Leave a mouse click available](../../addons/keybindjs-mouse.md)
-- [List key mapping IDs](../../addons/keybindjs-ids.md)
-- [List the available key names](../../addons/keybindjs-list.md)
-- [Look up a key mapping](../../addons/keybindjs-lookup.md)
-- [Register a keyboard shortcut](../../addons/keybindjs-keyboard.md)
+- [Change a registered key](../keybindjs/keybindjs-modify.md)
+- [KeyBindJS](../keybindjs/keybindjs.md)
+- [Leave a mouse click available](../keybindjs/keybindjs-mouse.md)
+- [List key mapping IDs](../keybindjs/keybindjs-ids.md)
+- [List the available key names](../keybindjs/keybindjs-list.md)
+- [Look up a key mapping](../keybindjs/keybindjs-lookup.md)
+- [Register a keyboard shortcut](../keybindjs/keybindjs-keyboard.md)

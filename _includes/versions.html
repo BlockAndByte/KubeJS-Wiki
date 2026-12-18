@@ -3,15 +3,16 @@
   <div>
     {% for pair in site.data.releases %}
       {% assign environment_key = pair[0] %}
+      {% assign loader_key = pair[1].loader %}
       {% assign target = site.data.topic_map[page.topic_id][environment_key] %}
       {% if target or page.kind == 'home' %}
-        <a href="{{ target | default: pair[1].path | relative_url }}">{{ pair[1].label | escape }}</a>
+        <a href="{{ target | default: pair[1].path | relative_url }}">{{ pair[1].label | escape }}{% if site.data.latest[loader_key] == environment_key %} · Latest for {{ pair[1].loader_name | escape }}{% endif %}</a>
       {% else %}
         <span>No verified page for {{ pair[1].label | escape }}</span>
         <a href="{{ pair[1].path | relative_url }}">Browse that wiki</a>
       {% endif %}
     {% endfor %}
-    {% if release %}<small>KubeJS {{ page.checked_kubejs | default: release.kubejs }}<br>{{ release.loader_name }} {{ release.loader_version }}<br>Rhino {{ release.rhino }}</small>{% endif %}
+    {% if release %}<small>KubeJS {% if page.checked_kubejs %}{{ page.checked_kubejs }}{% elsif guide.examples > 0 %}{{ release.kubejs }}{% else %}{{ release.patches | default: release.kubejs }}{% endif %}<br>{{ release.loader_name }} {{ release.loader_version }}<br>Rhino {{ release.rhino }}</small>{% endif %}
     <a href="{{ '/' | relative_url }}">All versions</a>
   </div>
 </details>

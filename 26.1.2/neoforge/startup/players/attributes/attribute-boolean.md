@@ -1,0 +1,29 @@
+---
+title: Create a boolean attribute
+topic_id: core.startup.attribute-boolean
+kind: guide
+folders:
+  - startup_scripts
+examples:
+  - core.startup.attribute-boolean.example
+section: Startup scripts
+related:
+  - core.startup.attribute-category
+  - core.startup.attribute-monster
+  - core.startup.attribute-sync
+  - core.startup.register-a-player-attribute
+---
+
+**Folder** [`kubejs/startup_scripts/`](../../index.md)
+
+```javascript
+// Target the attribute registry and use the callback to register entries.
+StartupEvents.registry('attribute', event => {
+	// Register kubejs:attribute_boolean with the settings below.
+	event.create('kubejs:attribute_boolean').bool(true)
+})
+```
+
+## What it does
+
+The boolean attribute starts at `true`, represented by the value 1.

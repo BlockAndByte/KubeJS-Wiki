@@ -16,6 +16,9 @@ plugins:
   - jekyll-relative-links
 exclude:
   - README.md
+  - "planned/*.md"
+  - "**/planned/**/*.md"
+  - "**/roadmap/**"
 defaults:
   - scope:
       path: 26.1.2/neoforge

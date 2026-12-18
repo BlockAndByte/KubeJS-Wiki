@@ -1,0 +1,34 @@
+---
+title: Enable a list condition
+topic_id: core.server.recipe-part-conditional-flag
+kind: guide
+folders:
+  - server_scripts
+examples:
+  - core.server.recipe-part-conditional-flag.example
+section: Server scripts
+related:
+  - core.server.recipe-part-union
+  - core.server.compare-object-builders
+  - core.server.recipe-part-self
+  - core.server.recipe-part-allow-empty
+---
+
+**Folder** [`kubejs/server_scripts/`](../../index.md)
+
+```javascript
+// Run this handler when the server loads or reloads recipes.
+ServerEvents.recipes(event => {
+	// Find the minecraft:glass recipe.
+	const glass = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
+	// Store the key result in ingredient.
+	const ingredient = glass.schema.getKey('ingredient').component
+	console.info(
+		'recipe-part-conditional-flag ' + ingredient.asList().asConditional().conditional()
+	)
+})
+```
+
+## What it does
+
+Converting a list with `asConditional()` enables its conditional flag.

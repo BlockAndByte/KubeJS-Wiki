@@ -4,22 +4,8 @@ const search = document.querySelector("#search");
 const results = document.querySelector("#results");
 const sidebar = document.querySelector("#sidebar");
 
-const formerSections = {
-  "script-types": "index.html",
-  "startup-registry": "startup/add-item.html",
-  shapeless: "server/add-shapeless-recipe.html",
-  shaped: "server/add-shaped-recipe.html",
-  "block-entity": "server/handle-block-entity-tick.html",
-  "web-api": "verification/index.html",
-  gametest: "verification/gametest.html",
-};
 const current = location.pathname.slice(root.pathname.length) || "index.html";
 const currentPage = current.endsWith("/") ? current + "index.html" : current;
-const formerPage = formerSections[location.hash.slice(1)];
-if (currentPage === "index.html" && formerPage) {
-  location.replace(new URL(formerPage, root));
-}
-
 let pages = [];
 let searchUnavailable = false;
 
@@ -318,7 +304,7 @@ if (currentPage === "get-started/script-folders.html") {
     scroll.append(table);
   }
 }
-if (currentPage === "startup/attribute-reference.html") {
+if (currentPage === "startup/players/attributes/attribute-reference.html") {
   const table = article.querySelector("table");
   if (table) {
     const scroll = document.createElement("div");

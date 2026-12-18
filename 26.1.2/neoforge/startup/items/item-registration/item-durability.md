@@ -1,0 +1,29 @@
+---
+title: Give an item durability
+topic_id: core.startup.item-durability
+kind: guide
+folders:
+  - startup_scripts
+examples:
+  - core.startup.item-durability.example
+section: Startup scripts
+related:
+  - core.startup.item-repair
+  - core.startup.item-glow
+  - core.startup.item-only
+  - core.startup.item-single
+---
+
+**Folder** [`kubejs/startup_scripts/`](../../index.md)
+
+```javascript
+// Target the item registry and use the callback to register entries.
+StartupEvents.registry('item', event => {
+	// Register kubejs:item_durability with the settings below.
+	event.create('kubejs:item_durability').maxDamage(60)
+})
+```
+
+## What it does
+
+Sets maximum damage to 60.

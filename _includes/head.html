@@ -3,6 +3,7 @@
 <head>
   {% if page.planned %}<meta name="robots" content="noindex">{% endif %}
   <meta charset="utf-8">
+  <link rel="canonical" href="{{ site.url }}{{ page.url | replace: '/index.html', '/' | relative_url }}">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ page.title | escape }}{% unless page.path == 'index.md' %} · KubeJS Wiki{% endunless %}{% if release %} · {{ release.label }}{% endif %} · Block &amp; Byte</title>
   <meta name="description" content="{{ page.summary | default: page.description | default: site.description | escape }}">

@@ -1,0 +1,31 @@
+---
+title: Set eating time
+topic_id: core.startup.item-eat-time
+kind: guide
+folders:
+  - startup_scripts
+examples:
+  - core.startup.item-eat-time.example
+section: Startup scripts
+related:
+  - core.startup.item-food
+  - core.startup.item-edible
+  - core.startup.item-remove-effect
+  - core.startup.item-quick
+---
+
+**Folder** [`kubejs/startup_scripts/`](../../index.md)
+
+```javascript
+// Target the item registry and use the callback to register entries.
+StartupEvents.registry('item', event => {
+	// Register kubejs:item_eat_time with the settings below.
+	event
+		.create('kubejs:item_eat_time')
+		.food(food => food.nutrition(3).saturation(0.5).eatSeconds(2.5))
+})
+```
+
+## What it does
+
+Sets the consumable duration to 2.5 seconds.

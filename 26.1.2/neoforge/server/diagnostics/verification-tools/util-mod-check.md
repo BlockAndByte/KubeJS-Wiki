@@ -1,0 +1,30 @@
+---
+title: Compare installed and missing mod IDs
+topic_id: core.server.util-mod-check
+kind: guide
+folders:
+  - server_scripts
+examples:
+  - core.server.util-mod-check.example
+section: Server scripts
+related:
+  - core.verification.check-whether-a-mod-is-loaded
+  - core.server.util-mod-list
+  - core.server.util-mod-info
+---
+
+**Folder** [`kubejs/server_scripts/`](../../index.md)
+
+```javascript
+// Run this example after the server loads.
+ServerEvents.loaded(event => {
+	console.info(
+		'util-mod-check ' +
+			(Platform.isLoaded('kubejs') + ' / ' + Platform.isLoaded('missing_example'))
+	)
+})
+```
+
+## What it does
+
+The installed `kubejs` ID matched. The missing example ID did not.

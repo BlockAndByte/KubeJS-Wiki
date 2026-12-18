@@ -11,7 +11,7 @@ Check live state in your Minecraft instance or run gameplay assertions in the he
 ## Articles
 
 - [Check whether a mod is loaded](check-whether-a-mod-is-loaded.md)
-- [Compare installed and missing mod IDs](../server/util-mod-check.md)
+- [Compare installed and missing mod IDs](../server/diagnostics/verification-tools/util-mod-check.md)
 - [List registered items](list-items.md)
 - [Read a tag](check-tag.md)
 - [Read server script errors](read-errors.md)

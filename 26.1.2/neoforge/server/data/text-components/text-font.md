@@ -1,0 +1,28 @@
+---
+title: Set a font
+topic_id: core.server.text-font
+kind: guide
+folders:
+  - server_scripts
+examples:
+  - core.server.text-font.example
+section: Server scripts
+related:
+  - core.server.text-icons-boolean
+  - core.server.text-click-copy
+  - core.server.text-insertion
+  - core.server.text-click-suggest
+---
+
+**Folder** [`kubejs/server_scripts/`](../../index.md)
+
+```javascript
+// Run this example after the server loads.
+ServerEvents.loaded(event => {
+	console.info('text-font ' + Text.of('Diamond').font('minecraft:uniform').style.font)
+})
+```
+
+## What it does
+
+Assigns the `minecraft:uniform` font to the text and reads the font ID from the style.

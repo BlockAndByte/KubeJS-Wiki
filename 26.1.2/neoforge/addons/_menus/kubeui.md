@@ -1,10 +1,10 @@
 # KubeUI
 
-- [KubeUI](../../addons/kubeui.md)
-- [Build a form and save settings](../../addons/kubeui-screens.md)
-- [Handle actions and remote screens](../../addons/kubeui-actions.md)
-- [Manage balances, shops and transfers](../../addons/kubeui-economy.md)
-- [Manage groups, claims and homes](../../addons/kubeui-groups.md)
-- [Track quests, skills and dungeons](../../addons/kubeui-quests.md)
-- [Track status and combat events](../../addons/kubeui-status.md)
-- [Use machines, trades and loot](../../addons/kubeui-machines.md)
+- [KubeUI](../kubeui/kubeui.md)
+- [Handle actions and remote screens](../kubeui/kubeui-actions.md)
+- [Manage balances, shops and transfers](../kubeui/kubeui-economy.md)
+- [Manage groups, claims and homes](../kubeui/kubeui-groups.md)
+- [Open a KubeUI form and read the selection](../kubeui/kubeui-screens.md)
+- [Track quests, skills and dungeons](../kubeui/kubeui-quests.md)
+- [Track status and combat events](../kubeui/kubeui-status.md)
+- [Use machines, trades and loot](../kubeui/kubeui-machines.md)

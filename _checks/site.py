@@ -1,0 +1,138 @@
+"""Read-only checks for a native GitHub Pages build. Python standard library only."""
+from pathlib import Path
+from urllib.parse import urljoin, urlsplit, unquote
+from collections import defaultdict
+from difflib import SequenceMatcher
+import html, hashlib, json, re, sys
+import xml.etree.ElementTree as ET
+
+source = Path(__file__).resolve().parents[1]
+site = Path(sys.argv[1] if len(sys.argv)>1 else '_site').resolve()
+origin = 'https://blockandbyte.github.io'
+base = '/KubeJS-Wiki/'
+def read(p):
+    return p.read_text(encoding='utf-8-sig')
+def load(name):
+    return json.loads(read(source/'_data'/(name+'.json')))
+def canonical(path):
+    return origin+base+re.sub(r'(^|/)index\.html$',r'\1',path)
+def need(ok, msg):
+    if not ok:
+        raise ValueError(msg)
+def local(path):
+    need(path.startswith(base), 'Outside wiki: '+path)
+    return unquote(path[len(base):])+('index.html' if path.endswith('/') else '')
+def check_list(label, urls, expected):
+    need(len(urls)==len(set(urls)), label+' has duplicate URLs')
+    need(set(urls)==expected, label+' differs: '+str(sorted(set(urls)^expected)[:5]))
+
+topics,aliases,records = load('topic_map'),load('aliases'),load('records')
+pages={'index.html':None}
+by_env=defaultdict(set)
+for topic,versions in topics.items():
+    for env,route in versions.items():
+        p=route.lstrip('/')
+        need(p not in pages and p not in aliases, 'Duplicate page '+p)
+        need(not {'planned','roadmap'} & set(p.split('/')), 'Roadmap page '+p)
+        pages[p]=(env,topic)
+        by_env[env].add(topic)
+need(set(records)==set(by_env),'Environment mismatch')
+for env,ids in by_env.items():
+    need(set(records[env])==ids, 'Metadata mismatch '+env)
+    root=topics['wiki.home'][env].lstrip('/').removesuffix('index.html')
+    index=json.loads(read(site/root/'search-index.json'))
+    catalog=json.loads(read(site/root/'catalog.json'))['pages']
+    check_list('Search index', [root+e['path'] for e in index],
+               {topics[t][env].lstrip('/') for t in ids})
+    need(set(catalog)=={e['path'] for e in index},'Filter catalog does not match search index')
+    for e in index:
+        p=root+e['path']
+        _,key=pages[p]
+        record=records[env][key]
+        text=read(source/record['source'])
+        need(hashlib.sha256(text.encode()).hexdigest()==record['source_hash'], 'Regenerate metadata for '+p)
+        head,body=text.split('\n---\n',1)
+        need('topic_id: '+key in head and e['text']==body, 'Stale article or index '+p)
+        need(record['guide']==catalog[e['path']] and record['guide']['status'] in ('Example','Reference'),'Unapproved status '+p)
+        need(not re.search(r'^(planned|draft):\s*true|^published:\s*false',head,re.M),'Unpublished '+p)
+        need(record['source']==p[:-5]+'.md','Stale source path '+p)
+    missing=set(topics)-ids
+    if missing:
+        print('Topic gaps',env,len(missing),sorted(missing)[:10])
+
+expected={canonical(p) for p in pages}
+check_list('all-pages.txt',read(site/'all-pages.txt').splitlines(),expected)
+check_list('sitemap.xml',[e.text for e in ET.parse(site/'sitemap.xml').iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')],expected)
+actual={p.relative_to(site).as_posix() for p in site.rglob('*.html')}
+need(actual==set(pages)|set(aliases),'Unexpected or missing HTML '+str(sorted(actual^(set(pages)|set(aliases)))[:8]))
+need(set(aliases)=={'latest/'+loader+'/index.html' for loader in load('latest')},'Only loader shortcuts may redirect')
+current_versions=set(load('latest').values())
+graph=defaultdict(set)
+titles=defaultdict(dict)
+anchors={}
+refs=[]
+for p in sorted(actual):
+    body=read(site/p)
+    dest=local(aliases[p]) if p in aliases else p
+    need(dest in pages,'Missing target or redirect chain '+p)
+    need(re.findall(r'<link rel="canonical" href="([^"]+)"',body)==[canonical(dest)],'Canonical '+p)
+    if p in aliases:
+        url=aliases[p]
+        need('location.replace('+json.dumps(url)+'+location.search+location.hash)' in body and
+             'content="0;url='+url+'"' in body and 'href="'+url+'"' in body,'Redirect '+p)
+        continue
+    need('noindex' not in body and 'Liquid error' not in body,'Non-indexable '+p)
+    if pages[p]:
+        env,key=pages[p]
+        picker=body.partition('class="version-picker"')[2].partition('</details>')[0]
+        if env in current_versions:
+            need('Latest for ' in picker,'Missing current version label '+p)
+        title=re.findall('<h1>(.*?)</h1>',body)
+        need(len(title)==1,'Heading '+p)
+        title=html.unescape(re.sub('<[^>]+>','',title[0])).strip()
+        need(title.casefold() not in titles[env], 'Duplicate title '+p)
+        titles[env][title.casefold()]=p
+        for other in topics[key].values():
+            need('href="'+base+other.lstrip('/')+'"' in body,'Missing version link '+p)
+        if '/addons/' in p and not p.endswith('/addons/index.html'):
+            addon=p.split('/addons/')[1].split('/')[0]
+            need(key.startswith('addon.'+addon+'.'),'Wrong addon folder '+p)
+        hashes=[hashlib.sha256(html.unescape(x).encode()).hexdigest()
+                for x in re.findall(r'<pre[^>]*>\s*<code[^>]*>(.*?)</code>\s*</pre>',body,re.S)]
+        need(hashes==records[env][key].get('code_hashes',[]),'Code drift '+p)
+    ids=re.findall(r'\sid="([^"]+)"',body)
+    need(len(set(ids))==len(ids),'Duplicate fragment '+p)
+    anchors[p]=set(ids)
+    for link in re.findall(r'\s(?:href|src)="([^"]+)"',body):
+        u=urlsplit(urljoin(origin+base+p,html.unescape(link)))
+        if u.netloc!='blockandbyte.github.io':continue
+        q=local(u.path)
+        if q not in pages:
+            need(q not in aliases or q.startswith('latest/'),'Internal redirect '+p+' → '+q)
+            need((site/q).is_file(),'Missing asset or page '+p+' → '+q)
+            continue
+        graph[p].add(q)
+        if u.fragment:refs.append((p,q,unquote(u.fragment)))
+for p,q,key in refs:
+    need(key in anchors[q],p+' → '+q+'#'+key)
+seen=set()
+stack=['index.html']
+while stack:
+    p=stack.pop()
+    if p not in seen:
+        seen.add(p)
+        stack.extend(graph[p]-seen)
+need(seen==set(pages),'Orphans '+str(sorted(set(pages)-seen)[:12]))
+for loader,env in load('latest').items():
+    need(aliases['latest/'+loader+'/index.html']==base+topics['wiki.home'][env].lstrip('/'),'Wrong latest '+loader)
+for env,entries in titles.items():
+    # Compare both project folders and legacy filename families. Similarity is advisory.
+    pairs=set()
+    for left,right in [('kubecurios/','kubejs-curios/'),('kubethaum/','kubejs-thaumaturge/'),('/thaum-','/thaumaturge-')]:
+        group=lambda name:[(title,p) for title,p in entries.items() if '/addons/' in p and name in p]
+        for a,p in group(left):
+            for b,q in group(right):
+                if (a,b)==('kubecurios','kubejscurios'):continue  # Official project names
+                if SequenceMatcher(None,a,b).ratio()>=.78:pairs.add((p,q))
+    for p,q in sorted(pairs):print('::warning::Check similar addon titles',p,q)
+print(len(pages),'canonical pages,',len(aliases),'redirects,',len(refs),'fragment links. All reachable.')

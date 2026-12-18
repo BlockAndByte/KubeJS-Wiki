@@ -1,0 +1,36 @@
+---
+title: Register a ticking block entity
+topic_id: core.startup.register-block-entity
+kind: guide
+folders:
+  - startup_scripts
+examples:
+  - core.startup.register-block-entity.example
+section: Startup scripts
+related:
+  - core.server.world-barrel
+  - core.server.world-entity-data
+---
+
+**Folder** [`kubejs/startup_scripts/`](../../index.md)
+
+Register a block entity in a startup script. The block entity runs on the server every 20 ticks.
+
+```javascript
+// Target the block registry and use the callback to register entries.
+StartupEvents.registry('block', event => {
+	// Register example:ticking_block with the settings below.
+	event.create('example:ticking_block').blockEntity(info => {
+		info.serverTicking()
+		info.tickFrequency(20)
+	})
+})
+```
+
+[Handle its ticks in a server script](../../../server/blocks/block-entity-callbacks/handle-block-entity-tick.md).
+
+## What it does
+
+Registers `example:ticking_block` with a server-side block entity ticker that runs every 20 ticks.
+
+Use `info.tickOffset(3)` to run the callback when the block entity’s tick counter leaves a remainder of three after division by 20.

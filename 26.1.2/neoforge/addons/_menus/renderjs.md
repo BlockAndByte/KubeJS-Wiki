@@ -1,8 +1,8 @@
 # RenderJS
 
-- [Check for a hovered stack](../../addons/renderjs-hover.md)
-- [Check the physical client](../../addons/renderjs-client.md)
-- [Pack a GUI color](../../addons/renderjs-color.md)
-- [Read the camera position](../../addons/renderjs-camera.md)
-- [Read the scaled window size](../../addons/renderjs-window.md)
-- [Register a diamond hoe decoration](../../addons/renderjs-item-decoration.md)
+- [Check for a hovered stack](../renderjs/renderjs-hover.md)
+- [Check the physical client](../renderjs/renderjs-client.md)
+- [Pack a GUI color](../renderjs/renderjs-color.md)
+- [Read the camera position](../renderjs/renderjs-camera.md)
+- [Read the scaled window size](../renderjs/renderjs-window.md)
+- [Register a diamond hoe decoration](../renderjs/renderjs-item-decoration.md)

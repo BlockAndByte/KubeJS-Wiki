@@ -1,0 +1,31 @@
+---
+title: Generate an item definition
+topic_id: core.client.item-definition
+kind: guide
+folders:
+  - client_scripts
+examples:
+  - core.client.item-definition.example
+section: Client scripts
+related:
+  - core.startup.entity-renderer-event
+  - core.client.block-model
+  - core.client.item-model
+  - core.client.blockstates
+---
+
+**Folder** [`kubejs/client_scripts/`](../../index.md)
+
+```javascript
+// Handle ClientEvents.generateAssets with the callback below.
+// Phase, generation callback.
+ClientEvents.generateAssets('after_mods', event => {
+	// Item definition using the values below.
+	// ID, model, tints.
+	event.itemDefinition('example:tool', 'minecraft:item/diamond_hoe', null)
+})
+```
+
+## What it does
+
+Creates `items/tool.json` with a `minecraft:model` reference to the existing diamond hoe model. This generates a resource without registering new content.

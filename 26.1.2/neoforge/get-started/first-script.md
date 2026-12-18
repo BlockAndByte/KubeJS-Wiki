@@ -32,6 +32,6 @@ Saving the file or reloading scripts while you stay connected does not itself tr
 
 ## Try another task
 
-- [Add a shaped recipe](../server/add-shaped-recipe.md)
+- [Add a shaped recipe](../server/recipes/add-recipes/add-shaped-recipe.md)
 - [Give a first-visit reward using persistent data](../scripting/persistent-data.md)
 - [Find script errors](logs.md)

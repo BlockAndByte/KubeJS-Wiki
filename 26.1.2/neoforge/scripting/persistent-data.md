@@ -49,5 +49,5 @@ The focused check exercised a first login, a repeated login, and a login after s
 ## Related tasks
 
 - [Send a greeting on login](../get-started/first-script.md)
-- [Read persistent entity data](../server/entity-persistent.md)
+- [Read persistent entity data](../server/data/persistent-data/entity-persistent.md)
 - [Use a global item in a recipe modification](global.md)

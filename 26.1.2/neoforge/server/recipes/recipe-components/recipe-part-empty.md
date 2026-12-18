@@ -1,0 +1,32 @@
+---
+title: Check an empty ingredient list
+topic_id: core.server.recipe-part-empty
+kind: guide
+folders:
+  - server_scripts
+examples:
+  - core.server.recipe-part-empty.example
+section: Server scripts
+related:
+  - core.server.recipe-part-map
+  - core.server.recipe-part-pattern
+  - core.server.recipe-part-ignored
+  - core.server.recipe-part-union
+---
+
+**Folder** [`kubejs/server_scripts/`](../../index.md)
+
+```javascript
+// Run this handler when the server loads or reloads recipes.
+ServerEvents.recipes(event => {
+	// Find the minecraft:glass recipe.
+	const glass = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
+	// Store the key result in ingredient.
+	const ingredient = glass.schema.getKey('ingredient').component
+	console.info('recipe-part-empty ' + ingredient.asList().isEmpty([]))
+})
+```
+
+## What it does
+
+The empty array passes the component’s emptiness check.

@@ -1,0 +1,177 @@
+{
+  "addon.kubejs-oritech.compare-impacts": {
+    "legacy": "addons/kubejs-oritech/compare-impacts",
+    "addon": "kubejs-oritech",
+    "hashes": [],
+    "examples": [],
+    "folders": [
+      "server_scripts"
+    ],
+    "members": [
+      "addon.kubejs-oritech.oritech-impact-andesite",
+      "addon.kubejs-oritech.oritech-impact-diorite",
+      "addon.kubejs-oritech.oritech-impact-obsidian",
+      "addon.kubejs-oritech.oritech-impact-stone",
+      "addon.kubejs-oritech.oritech-impact-granite",
+      "addon.kubejs-oritech.oritech-impact-cobblestone"
+    ]
+  },
+  "addon.summoningrituals.compare-ritual-conditions": {
+    "legacy": "addons/summoningrituals/compare-ritual-conditions",
+    "addon": "summoningrituals",
+    "hashes": [],
+    "examples": [],
+    "folders": [
+      "server_scripts"
+    ],
+    "members": [
+      "addon.summoningrituals.summoningrituals-altitude",
+      "addon.summoningrituals.summoningrituals-biome",
+      "addon.summoningrituals.summoningrituals-dimension",
+      "addon.summoningrituals.summoningrituals-facing",
+      "addon.summoningrituals.summoningrituals-hours",
+      "addon.summoningrituals.summoningrituals-light",
+      "addon.summoningrituals.summoningrituals-phase",
+      "addon.summoningrituals.summoningrituals-rain",
+      "addon.summoningrituals.summoningrituals-sky"
+    ]
+  },
+  "core.compare-tools": {
+    "legacy": "server/items/tool-materials/compare-tools",
+    "addon": null,
+    "hashes": [],
+    "examples": [],
+    "folders": [
+      "server_scripts"
+    ],
+    "members": [
+      "core.server.util-material-durability",
+      "core.server.util-tier-durability",
+      "core.server.util-material-speed",
+      "core.server.util-tier-speed",
+      "core.server.util-material-repair",
+      "core.server.util-tier-repair",
+      "core.server.util-material-drops",
+      "core.server.util-tier-drops",
+      "core.server.util-material-enchantability",
+      "core.server.util-tier-enchantability",
+      "core.server.util-material-set-durability",
+      "core.server.util-tier-set-durability",
+      "core.server.util-material-set-speed",
+      "core.server.util-tier-set-speed",
+      "core.server.util-material-set-repair",
+      "core.server.util-tier-set-repair",
+      "core.server.util-material-set-drops",
+      "core.server.util-tier-set-drops",
+      "core.server.util-material-set-enchantability",
+      "core.server.util-tier-set-enchantability"
+    ]
+  },
+  "core.compare-damage": {
+    "legacy": "server/entities/entity-events/compare-damage",
+    "addon": null,
+    "hashes": [],
+    "examples": [],
+    "folders": [
+      "server_scripts"
+    ],
+    "members": [
+      "core.server.guide-mobevents-beforehurt-damage",
+      "core.server.guide-mobevents-afterhurt-damage",
+      "core.server.guide-mobevents-beforehurt-entity",
+      "core.server.guide-mobevents-afterhurt-entity",
+      "core.server.guide-mobevents-beforehurt-source",
+      "core.server.guide-mobevents-afterhurt-source",
+      "core.server.guide-mobevents-beforehurt-attacker",
+      "core.server.guide-mobevents-afterhurt-attacker"
+    ]
+  },
+  "core.compare-durations": {
+    "legacy": "server/utilities/time-and-durations/compare-durations",
+    "addon": null,
+    "hashes": [],
+    "examples": [],
+    "folders": [
+      "server_scripts"
+    ],
+    "members": [
+      "core.server.guide-clock-add",
+      "core.server.guide-clock-add-unit",
+      "core.server.guide-clock-subtract",
+      "core.server.guide-clock-between",
+      "core.server.guide-clock-parse-1m-5s",
+      "core.server.guide-clock-wrap",
+      "core.server.guide-clock-temporal",
+      "core.server.guide-clock-format-short"
+    ]
+  },
+  "core.compare-colors": {
+    "legacy": "server/data/colors/compare-colors",
+    "addon": null,
+    "hashes": [],
+    "examples": [],
+    "folders": [
+      "server_scripts"
+    ],
+    "members": [
+      "core.server.text-format-get-rgb",
+      "core.server.text-format-get-argb",
+      "core.server.text-format-firework",
+      "core.server.text-color-map",
+      "core.server.text-colors"
+    ]
+  },
+  "core.compare-components": {
+    "legacy": "server/recipes/recipe-components/compare-components",
+    "addon": null,
+    "hashes": [],
+    "examples": [],
+    "folders": [
+      "server_scripts"
+    ],
+    "members": [
+      "core.server.recipe-part-codec",
+      "core.server.recipe-part-list",
+      "core.server.recipe-part-self",
+      "core.server.recipe-part-conditional",
+      "core.server.recipe-part-either-list",
+      "core.server.recipe-part-map",
+      "core.server.recipe-part-pattern",
+      "core.server.recipe-part-union"
+    ]
+  },
+  "core.compare-icons": {
+    "legacy": "startup/recipes/smithing-templates/compare-icons",
+    "addon": null,
+    "hashes": [],
+    "examples": [],
+    "folders": [
+      "startup_scripts"
+    ],
+    "members": [
+      "core.startup.template-add-applies-to-slot-icon",
+      "core.startup.template-add-ingredients-slot-icon",
+      "core.startup.template-armor-icons",
+      "core.startup.template-axe-icon",
+      "core.startup.template-boots-icon",
+      "core.startup.template-chestplate-icon",
+      "core.startup.template-crystal-icons",
+      "core.startup.template-diamond-icon",
+      "core.startup.template-dust-icon",
+      "core.startup.template-emerald-icon",
+      "core.startup.template-equipment-icons",
+      "core.startup.template-helmet-icon",
+      "core.startup.template-hoe-icon",
+      "core.startup.template-ingot-and-crystal-icons",
+      "core.startup.template-ingot-icon",
+      "core.startup.template-lapis-icon",
+      "core.startup.template-leggings-icon",
+      "core.startup.template-pickaxe-icon",
+      "core.startup.template-quartz-icon",
+      "core.startup.template-shard-icon",
+      "core.startup.template-shovel-icon",
+      "core.startup.template-sword-icon",
+      "core.startup.template-tool-icons"
+    ]
+  }
+}

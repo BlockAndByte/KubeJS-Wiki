@@ -25139,5 +25139,109 @@
     "mod": "KubeJSCurios",
     "issues": false,
     "examples": 0
+  },
+  "addon.kubejs-oritech.compare-impacts": {
+    "goal": "Use addons",
+    "topic": "KubeJS Oritech",
+    "also": [],
+    "events": [],
+    "sides": [
+      "server"
+    ],
+    "examples": 0,
+    "issues": false,
+    "mod": "KubeJS Oritech",
+    "status": "Reference"
+  },
+  "addon.summoningrituals.compare-ritual-conditions": {
+    "goal": "Use addons",
+    "topic": "Summoning Rituals",
+    "also": [],
+    "events": [],
+    "sides": [
+      "server"
+    ],
+    "examples": 0,
+    "issues": false,
+    "mod": "Summoning Rituals",
+    "status": "Reference"
+  },
+  "core.compare-tools": {
+    "goal": "Create and modify items",
+    "topic": "Tool materials",
+    "also": [],
+    "events": [],
+    "sides": [
+      "server"
+    ],
+    "examples": 0,
+    "issues": false,
+    "mod": "Core",
+    "status": "Reference"
+  },
+  "core.compare-damage": {
+    "goal": "Work with entities and worlds",
+    "topic": "Entity events",
+    "also": [],
+    "events": [],
+    "sides": [
+      "server"
+    ],
+    "examples": 0,
+    "issues": false,
+    "mod": "Core",
+    "status": "Reference"
+  },
+  "core.compare-durations": {
+    "goal": "Run commands and automate tasks",
+    "topic": "Time and durations",
+    "also": [],
+    "events": [],
+    "sides": [
+      "server"
+    ],
+    "examples": 0,
+    "issues": false,
+    "mod": "Core",
+    "status": "Reference"
+  },
+  "core.compare-colors": {
+    "goal": "Organize data and tags",
+    "topic": "Colors",
+    "also": [],
+    "events": [],
+    "sides": [
+      "server"
+    ],
+    "examples": 0,
+    "issues": false,
+    "mod": "Core",
+    "status": "Reference"
+  },
+  "core.compare-components": {
+    "goal": "Craft and change recipes",
+    "topic": "Recipe components",
+    "also": [],
+    "events": [],
+    "sides": [
+      "server"
+    ],
+    "examples": 0,
+    "issues": false,
+    "mod": "Core",
+    "status": "Reference"
+  },
+  "core.compare-icons": {
+    "goal": "Craft and change recipes",
+    "topic": "Smithing templates",
+    "also": [],
+    "events": [],
+    "sides": [
+      "startup"
+    ],
+    "examples": 0,
+    "issues": false,
+    "mod": "Core",
+    "status": "Reference"
   }
 }

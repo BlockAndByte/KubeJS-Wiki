@@ -1,0 +1,30 @@
+---
+title: Get the argument type helpers
+topic_id: core.server.guide-collections-command-arguments
+kind: guide
+folders:
+  - server_scripts
+examples:
+  - core.server.guide-collections-command-arguments.example
+section: Server scripts
+related:
+  - core.server.guide-commands-effects
+  - core.server.guide-commands-lazy
+  - core.server.guide-collections-command-suggest
+  - core.server.guide-collections-command-commands
+---
+
+**Folder** [`kubejs/server_scripts/`](../../index.md)
+
+Read the server log during command registration.
+
+```javascript
+// Handle ServerEvents.commandRegistry with the callback below.
+ServerEvents.commandRegistry(event => {
+	console.info('Get the argument type helpers = ' + (event.arguments != null))
+})
+```
+
+## What it does
+
+The event exposes a wrapper for command argument types.

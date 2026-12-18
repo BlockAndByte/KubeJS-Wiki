@@ -103,4 +103,4 @@ Bean properties belong to particular Java objects. The table lists the pairs ver
 | Boolean getter | `object.empty` reads a flag exposed by an `is…()` method | Check both flag values where possible |
 | Setter | `object.value = newValue` writes through an available one-argument bean setter | Verify the assignment and read back the result |
 
-[Add a shapeless recipe](../server/add-shapeless-recipe.md) or [learn about persistent data](persistent-data.md).
+[Add a shapeless recipe](../server/recipes/add-recipes/add-shapeless-recipe.md) or [learn about persistent data](persistent-data.md).

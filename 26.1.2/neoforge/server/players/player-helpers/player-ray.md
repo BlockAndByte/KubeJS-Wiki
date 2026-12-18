@@ -1,0 +1,41 @@
+---
+title: Trace a player’s view
+topic_id: core.server.player-ray
+kind: guide
+folders:
+  - server_scripts
+examples:
+  - core.server.player-ray.example
+section: Server scripts
+related:
+  - core.server.player-spawn
+  - core.server.player-mode
+---
+
+**Folder** [`kubejs/server_scripts/`](../../index.md)
+
+Right-click an emerald block with your main hand. Read the result in the server log.
+
+```javascript
+// Match minecraft:emerald_block, then run the callback on right-click.
+BlockEvents.rightClicked('minecraft:emerald_block', event => {
+	if (event.hand.name() !== 'MAIN_HAND') return
+	// Get block from this event.
+	const block = event.block
+	// Get player from this event.
+	const player = event.player
+	console.info(
+		'player-ray ' +
+			// Reach, include fluids.
+			[player.rayTrace().type, player.rayTrace(5).type, player.rayTrace(5, false).type].join(
+				' / '
+			)
+	)
+})
+```
+
+## What it does
+
+Checks the default view trace, one limited to five blocks and one with its boolean argument disabled. The synthetic click did not aim the test player at the block, so all three traces returned `MISS`.
+
+With source water in front of stone, `rayTrace(5)` and `rayTrace(5, true)` hit the water. `rayTrace(5, false)` reached the stone. A ray too short to reach its target returned `MISS`.
