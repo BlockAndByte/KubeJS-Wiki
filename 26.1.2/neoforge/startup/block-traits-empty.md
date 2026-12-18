@@ -1,0 +1,55 @@
+---
+title: Check for an empty collision shape
+topic_id: core.startup.block-traits-empty
+kind: guide
+folders:
+  - server_scripts
+  - startup_scripts
+examples:
+  - core.startup.block-traits-empty.example
+section: Startup scripts
+related:
+  - core.startup.block-traits-cutout
+  - core.startup.block-traits-occlusion
+  - core.startup.block-traits-water
+  - core.startup.block-traits-opaque
+---
+
+**Folder** [`kubejs/startup_scripts/`](index.md)
+
+Save the registration in the startup folder. Restart Minecraft after saving both scripts if you use the optional check below.
+
+```javascript
+// Register the content below during startup.
+StartupEvents.registry('block', event => {
+	// Register kubejs:block_traits_empty with the settings below.
+	event.create('kubejs:block_traits_empty').noCollision()
+})
+```
+
+To check the registered block, save this second script in [`kubejs/server_scripts/`](../server/index.md) before restarting. Read the server log when the world loads.
+
+```javascript
+// Run this example after the server loads.
+ServerEvents.loaded(event => {
+	try {
+		// Store the identifier for reuse below.
+		const id = 'kubejs:block_traits_empty'
+		// Store the overworld result in level.
+		const level = event.server.overworld()
+		// Read pos for use below.
+		const pos = BlockPos.ZERO
+		// Store the block result in block.
+		const block = Block.getBlock(id)
+		// Store the default block state result in state.
+		const state = block.defaultBlockState()
+		console.info('block-traits-empty ' + state.getCollisionShape(level, pos).empty)
+	} catch (e) {
+		console.info('STARTFAIL block-traits-empty ' + e)
+	}
+})
+```
+
+## What it does
+
+Registers a block with `noCollision()` and checks its default collision shape. The empty-shape check returns `true`.

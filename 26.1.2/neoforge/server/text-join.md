@@ -1,0 +1,37 @@
+---
+title: Join text components
+topic_id: core.server.text-join
+kind: guide
+folders:
+  - server_scripts
+examples:
+  - core.server.text-join.example
+section: Server scripts
+related:
+  - core.server.text-icons-space
+  - core.server.text-structure
+  - core.server.text-click-page
+  - core.server.text-color-map
+---
+
+**Folder** [`kubejs/server_scripts/`](index.md)
+
+```javascript
+// Run this example after the server loads.
+ServerEvents.loaded(event => {
+	console.info(
+		'text-join ' +
+			(Text.join(Text.of('A'), Text.of('B')).string +
+				' / ' +
+				Text.joinSep(', ', [Text.of('Diamond'), Text.of('Stick')]).string)
+	)
+})
+```
+
+## What it does
+
+`join` joins adjacent components. `joinSep` inserts a separator between components.
+
+## Issues
+
+> Passing an array of plain strings to `joinSep` caused a component conversion error. Wrap each entry with `Text.of` as shown.

@@ -1,0 +1,34 @@
+---
+title: Register an instant effect
+topic_id: core.startup.mob-effect-instant
+kind: guide
+folders:
+  - startup_scripts
+examples:
+  - core.startup.mob-effect-instant.example
+section: Startup scripts
+related:
+  - core.startup.register-a-mob-effect
+  - core.startup.register-a-potion
+  - core.startup.mob-effect-tick
+  - core.startup.potion-level
+---
+
+**Folder** [`kubejs/startup_scripts/`](index.md)
+
+Restart Minecraft after saving the script.
+
+```javascript
+// Register the content below during startup.
+StartupEvents.registry('mob_effect', event => {
+	// Register kubejs:mob_effect_instant with the settings below.
+	event
+		.create('kubejs:mob_effect_instant')
+		.effectTick((entity, amplifier) => entity.addTag('effect_tick'))
+		.instant()
+})
+```
+
+## What it does
+
+The registered effect reports that it is instantaneous. Supply `effectTick` as well as `instant()`. The instant flag alone returned `false` without a callback.

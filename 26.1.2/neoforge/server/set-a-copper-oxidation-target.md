@@ -1,0 +1,29 @@
+---
+title: Set a copper oxidation target
+topic_id: core.server.set-a-copper-oxidation-target
+kind: guide
+folders:
+  - server_scripts
+examples:
+  - core.server.set-a-copper-oxidation-target.example
+section: Server scripts
+related:
+  - core.server.data-compost
+  - core.server.set-a-biome-villager-type
+  - core.server.set-a-copper-waxing-target
+  - core.server.set-dungeon-spawner-weight
+---
+
+**Folder** [`kubejs/server_scripts/`](index.md)
+
+```javascript
+// Generate the data files configured below.
+ServerEvents.generateData('after_mods', event => {
+	// Set oxidizable using the values below.
+	event.setOxidizable('minecraft:copper_block', 'minecraft:weathered_copper')
+})
+```
+
+## What it does
+
+Makes weathered copper the next oxidation stage in the copper block data-map entry.

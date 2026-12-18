@@ -1,0 +1,30 @@
+---
+title: Compare recipe type functions
+topic_id: core.server.recipe-function
+kind: guide
+folders:
+  - server_scripts
+examples:
+  - core.server.recipe-function.example
+section: Server scripts
+related:
+  - core.server.recipe-changed
+  - core.server.recipe-optional-fields
+  - core.server.recipe-stream
+  - core.server.guide-matches-inputs
+---
+
+**Folder** [`kubejs/server_scripts/`](index.md)
+
+```javascript
+// Run this handler when the server loads or reloads recipes.
+ServerEvents.recipes(event => {
+	// Find the minecraft:glass recipe.
+	const recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
+	console.info('recipe-function ' + (recipe.serializationTypeFunction === recipe.type))
+})
+```
+
+## What it does
+
+The serializer function and `recipe.type` refer to the same object for the vanilla glass recipe.

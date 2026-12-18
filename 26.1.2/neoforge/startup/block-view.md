@@ -1,0 +1,29 @@
+---
+title: Allow sight through a block
+topic_id: core.startup.block-view
+kind: guide
+folders:
+  - startup_scripts
+examples:
+  - core.startup.block-view.example
+section: Startup scripts
+related:
+  - core.startup.block-tagboth
+  - core.startup.block-traits-dry
+---
+
+**Folder** [`kubejs/startup_scripts/`](index.md)
+
+Restart Minecraft after saving the script.
+
+```javascript
+// Register the content below during startup.
+StartupEvents.registry('block', event => {
+	// Register kubejs:block_view with the settings below.
+	event.create('kubejs:block_view').viewBlocking(false)
+})
+```
+
+## What it does
+
+The view-blocking check returns `false` for the default state.

@@ -1,0 +1,28 @@
+---
+title: Read the aspect of an essentia crystal
+topic_id: addon.kubejs-thaumaturge.thaumaturge-aspect
+kind: guide
+addon_id: kubejs-thaumaturge
+folders:
+  - server_scripts
+examples:
+  - addon.kubejs-thaumaturge.thaumaturge-aspect.example
+section: Addons
+---
+
+**Folder** [`kubejs/server_scripts/`](../server/index.md)
+
+Create Aer crystals and identify their aspect.
+
+```javascript
+// Run after the player enters the world.
+PlayerEvents.loggedIn(event => {
+	// Build three crystals of the same aspect.
+	const airCrystals = Essentia.crystal('thaumaturge:aer', 3)
+	console.info('Crystal aspect ' + Essentia.crystalAspect(airCrystals))
+})
+```
+
+## What it does
+
+The crystal stack reports thaumaturge:aer. The lookup reads the aspect from the stack.

@@ -1,0 +1,61 @@
+---
+title: Simulate inserting a stack
+topic_id: core.server.inventory-insert
+kind: guide
+folders:
+  - server_scripts
+examples:
+  - core.server.inventory-insert.example
+section: Server scripts
+related:
+  - core.server.player-slot
+  - core.server.player-equipment
+  - core.server.inventory-extract
+---
+
+**Folder** [`kubejs/server_scripts/`](index.md)
+
+Use a spare, empty barrel and right-click it with your main hand. Read the result in the server log.
+
+```javascript
+// Handle the matching right-click interaction.
+BlockEvents.rightClicked('minecraft:barrel', event => {
+	if (event.hand.name() !== 'MAIN_HAND') return
+	// Get block from this event.
+	const block = event.block
+	// Store the inventory result in inv.
+	const inv = block.inventory
+	if (!inv.empty) return
+	// Store the of result in rest.
+	const rest = inv.insertItem(0, Item.of('minecraft:stick', 3), true)
+	// Store the is empty result in empty.
+	const empty = inv.empty
+	// Store the of result in left.
+	const left = inv.insertItem(Item.of('minecraft:stick', 3), false)
+	// Store the count result in count.
+	const count = inv.getStackInSlot(0).getCount()
+	inv.extractItem(0, 3, false)
+	console.info(
+		'inventory-insert ' +
+			(rest.empty +
+				' / ' +
+				empty +
+				' / ' +
+				left.empty +
+				' / ' +
+				count +
+				' / ' +
+				inv.empty)
+	)
+})
+```
+
+## What it does
+
+Right-click a spare empty barrel. The simulated insertion returned no remainder and left the barrel empty. The real insertion put three sticks in slot zero. The example removed them again.
+
+In a player slot holding 62 sticks, inserting five returned three. Simulation left 62 in place and committing filled the stack to 64. The same slot rejected apples and sticks carrying different custom data.
+
+## Issues
+
+> Calling `clear` with a stick filter on this barrel handler attempted to access slot 27. Its last valid slot is 26. The example uses `extractItem` on slot zero instead.

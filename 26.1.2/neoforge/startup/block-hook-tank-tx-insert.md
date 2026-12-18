@@ -1,0 +1,58 @@
+---
+title: Commit a water insertion
+topic_id: core.startup.block-hook-tank-tx-insert
+kind: guide
+folders:
+  - startup_scripts
+examples:
+  - core.startup.block-hook-tank-tx-insert.example
+section: Startup scripts
+related:
+  - core.startup.block-hook-storage-mutable
+  - core.startup.block-hook-tank-tx-extract
+  - core.startup.block-hook-energy-tx-extract
+  - core.startup.block-hook-energy-tx-insert
+---
+
+**Folder** [`kubejs/startup_scripts/`](index.md)
+
+Restart Minecraft after saving the script. In a test world, place a fresh block in an empty space with `/setblock ~ ~ ~1 kubejs:block_hook_tank_tx_insert`. Right-click it while holding stone and check the server log. Each click resets the example value, so use a disposable block.
+
+```javascript
+// Register the content below during startup.
+StartupEvents.registry('block', event => {
+	// Register kubejs:block_hook_tank_tx_insert with the settings below.
+	event
+		.create('kubejs:block_hook_tank_tx_insert')
+		.blockEntity(info => info.fluidTank('tank', ['north'], 1000, 'minecraft:water'))
+		.rightClick(ctx => {
+			// Get the block entity used by this example.
+			const be = ctx.block.entity
+			// Look up tank in be.fluidWrappers.
+			const tank = be.fluidWrappers.get('tank')
+			// Load the Transaction Java class.
+			const Transaction = Java.loadClass(
+				'net.neoforged.neoforge.transfer.transaction.Transaction'
+			)
+			tank.fluid = Fluid.of('minecraft:water', 250)
+			// Open a root transaction for the transfer below.
+			const tx = Transaction.openRoot()
+			// Declare moved for use below.
+			let moved
+			try {
+				moved = tank.insert(0, tank.getResource(0), 150, tx)
+				tx.commit()
+			} finally {
+				tx.close()
+			}
+			// Store the amount as long result in result.
+			const result = String(moved + ' / ' + tank.getAmountAsLong(0))
+			be.data.putString('last_check', result)
+			console.info(result)
+		})
+})
+```
+
+## What it does
+
+Starts with 250 mB of water and requests an insertion of 150. The tank accepts the entire transfer. Committing applies the change. The log shows `150 / 400` for the amount offered by the transaction and the final stored amount.

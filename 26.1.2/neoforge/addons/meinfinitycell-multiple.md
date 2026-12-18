@@ -1,0 +1,34 @@
+---
+title: Supply items and fluids from one cell
+topic_id: addon.me-infinity-cell.meinfinitycell-multiple
+kind: guide
+addon_id: me-infinity-cell
+folders:
+  - startup_scripts
+examples:
+  - addon.me-infinity-cell.meinfinitycell-multiple.example
+section: Addons
+---
+
+**Folder** [`kubejs/startup_scripts/`](../startup/index.md)
+
+Use a key list to choose what an infinity cell can supply. Restart Minecraft after saving.
+
+```javascript
+// Register one cell that supplies two resources.
+StartupEvents.registry('item', event => {
+	// Add an item key and a fluid key.
+	const keys = KeyList.create()
+		.add(AEKeyHelper.item('minecraft:stick'))
+		.add(AEKeyHelper.fluid('minecraft:water'))
+	// Assign both keys to the cell.
+	event.create('kubejs:supplies_cell', 'meinfinitycell:infinities_cell')
+		.setKeys(keys)
+		.setName(Text.of('Supplies'))
+		.texture('minecraft:item/water_bucket')
+})
+```
+
+## What it does
+
+Simulated extraction returned seven units each for sticks and water and zero for lava. AE2 adds ME before the name and Infinity Cell after it.

@@ -1,0 +1,44 @@
+---
+title: Read a fluid tank
+topic_id: core.startup.block-hook-tank-read
+kind: guide
+folders:
+  - startup_scripts
+examples:
+  - core.startup.block-hook-tank-read.example
+section: Startup scripts
+related:
+  - core.startup.block-hook-energy-check
+  - core.startup.block-hook-energy-read
+  - core.startup.block-hook-storage-limit
+  - core.startup.block-hook-energy-amount
+---
+
+**Folder** [`kubejs/startup_scripts/`](index.md)
+
+Restart Minecraft after saving the script. In a test world, place a fresh block in an empty space with `/setblock ~ ~ ~1 kubejs:block_hook_tank_read`. Right-click it while holding stone and check the server log. Each click resets the example value, so use a disposable block.
+
+```javascript
+// Register the content below during startup.
+StartupEvents.registry('block', event => {
+	// Register kubejs:block_hook_tank_read with the settings below.
+	event
+		.create('kubejs:block_hook_tank_read')
+		.blockEntity(info => info.fluidTank('tank', ['north'], 1000, 'minecraft:water'))
+		.rightClick(ctx => {
+			// Get the block entity used by this example.
+			const be = ctx.block.entity
+			// Look up tank in be.fluidWrappers.
+			const tank = be.fluidWrappers.get('tank')
+			tank.fluid = Fluid.of('minecraft:water', 250)
+			// Store the amount result in result.
+			const result = String(tank.fluid.getAmount())
+			be.data.putString('last_check', result)
+			console.info(result)
+		})
+})
+```
+
+## What it does
+
+Sets the tank to 250 mB of water and reads `250` from the fluid stack.

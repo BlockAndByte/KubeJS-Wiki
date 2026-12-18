@@ -1,0 +1,32 @@
+---
+title: Check whether a field is excluded
+topic_id: core.server.recipe-shape-key-excluded
+kind: guide
+folders:
+  - server_scripts
+examples:
+  - core.server.recipe-shape-key-excluded.example
+section: Server scripts
+related:
+  - core.server.recipe-schema-visibility
+  - core.server.recipe-shape-key-write
+  - core.server.recipe-shape-unique-id
+  - core.server.recipe-shape-unique-ids
+---
+
+**Folder** [`kubejs/server_scripts/`](index.md)
+
+```javascript
+// Run this handler when the server loads or reloads recipes.
+ServerEvents.recipes(event => {
+	// Find the minecraft:glass recipe.
+	const recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
+	// Store the schema result in source.
+	const source = recipe.schema
+	console.info('recipe-shape-key-excluded ' + source.getKey('category').excluded)
+})
+```
+
+## What it does
+
+The category key reports that it is excluded.

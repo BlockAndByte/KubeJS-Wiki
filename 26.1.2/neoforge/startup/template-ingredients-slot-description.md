@@ -1,0 +1,36 @@
+---
+title: Set the smithing addition slot description
+topic_id: core.startup.template-ingredients-slot-description
+kind: guide
+folders:
+  - startup_scripts
+examples:
+  - core.startup.template-ingredients-slot-description.example
+section: Startup scripts
+related:
+  - core.startup.smithing-slot-icons
+  - core.startup.template-sword-icon
+  - core.startup.template-applies-to-slot-description
+  - core.startup.template-tool-icons
+---
+
+**Folder** [`kubejs/startup_scripts/`](index.md)
+
+Restart Minecraft after saving the script.
+
+```javascript
+// Register the content below during startup.
+StartupEvents.registry('item', event => {
+	// Register kubejs:template_ingredients_slot_description with the settings below.
+	event
+		.create('kubejs:template_ingredients_slot_description', 'smithing_template')
+		.appliesTo('Diamond tools')
+		.ingredients('Diamond')
+		.appliesToSlotDescription('Add a tool')
+		.ingredientsSlotDescription('Diamond')
+})
+```
+
+## What it does
+
+The registered template uses a translation key ending in `.ingredient_slot_description` for the addition slot. This checks the key before client localization.

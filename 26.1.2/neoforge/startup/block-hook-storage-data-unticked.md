@@ -1,0 +1,42 @@
+---
+title: Check a block without ticking
+topic_id: core.startup.block-hook-storage-data-unticked
+kind: guide
+folders:
+  - startup_scripts
+examples:
+  - core.startup.block-hook-storage-data-unticked.example
+section: Startup scripts
+related:
+  - core.startup.block-hook-storage-data-ticker
+  - core.startup.block-hook-storage-data-unknown
+  - core.startup.block-hook-storage-data-placer
+---
+
+**Folder** [`kubejs/startup_scripts/`](index.md)
+
+Restart Minecraft after saving the script. In a test world, place a fresh block in an empty space with `/setblock ~ ~ ~1 kubejs:block_hook_storage_data_unticked`. Right-click it while holding stone and check the server log.
+
+```javascript
+// Register the content below during startup.
+StartupEvents.registry('block', event => {
+	// Register kubejs:block_hook_storage_data_unticked with the settings below.
+	event
+		.create('kubejs:block_hook_storage_data_unticked')
+		.blockEntity(info => {
+			info.initialData({})
+		})
+		.rightClick(ctx => {
+			// Get the block entity used by this example.
+			const be = ctx.block.entity
+			// Store the type result in result.
+			const result = String(be.blockState.getTicker(be.level, be.type) == null)
+			be.data.putString('last_check', result)
+			console.info(result)
+		})
+})
+```
+
+## What it does
+
+Creates a block entity without enabling ticking. Its server ticker is absent, so the null check returns `true`.

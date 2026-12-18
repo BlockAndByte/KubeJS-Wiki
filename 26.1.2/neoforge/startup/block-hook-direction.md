@@ -1,0 +1,41 @@
+---
+title: Read the placement direction
+topic_id: core.startup.block-hook-direction
+kind: guide
+folders:
+  - startup_scripts
+examples:
+  - core.startup.block-hook-direction.example
+section: Startup scripts
+related:
+  - core.startup.block-hook-use
+  - core.startup.block-hook-face
+  - core.startup.block-hook-context
+  - core.startup.block-hook-position
+---
+
+**Folder** [`kubejs/startup_scripts/`](index.md)
+
+Restart Minecraft after saving the script.
+
+```javascript
+// Register the content below during startup.
+StartupEvents.registry('block', event => {
+	// Load the BlockStateProperties Java class.
+	const P = Java.loadClass(
+		'net.minecraft.world.level.block.state.properties.BlockStateProperties'
+	)
+	// Register kubejs:block_hook_direction with the settings below.
+	event
+		.create('kubejs:block_hook_direction')
+		.property(P.LIT)
+		.defaultState(ctx => ctx.set(P.LIT, false))
+		.placementState(ctx => {
+			if (ctx.horizontalDirection.name() === 'SOUTH') ctx.set(P.LIT, true)
+		})
+})
+```
+
+## What it does
+
+The test player faced south. The placement callback changed `lit` from `false` to `true`. This example checks the state property only.

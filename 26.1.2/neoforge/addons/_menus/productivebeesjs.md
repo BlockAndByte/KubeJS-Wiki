@@ -1,0 +1,17 @@
+# Productive Bees JS
+
+- [Add a diamond to hive output](../../addons/productivebees-bonus.md)
+- [Add flower choices for diamond bees](../../addons/productivebees-flowers.md)
+- [Cancel diamond bee pollination](../../addons/productivebees-pollination-handler.md)
+- [Change a bee filter key](../../addons/productivebees-filter-handler.md)
+- [Define a chance and quantity range](../../addons/productivebees-chanced.md)
+- [Detect a position without a hive](../../addons/productivebees-hive.md)
+- [Edit a hive upgrade list](../../addons/productivebees-upgrades-handler.md)
+- [Fuel a honey generator with water](../../addons/productivebees-generator.md)
+- [Increase honey from a centrifuge](../../addons/productivebees-honey.md)
+- [Read the purity of a bee gene](../../addons/productivebees-genes.md)
+- [Recognize honey delivery](../../addons/productivebees-release-handler.md)
+- [Set incubator time and output count](../../addons/productivebees-incubate-torches.md)
+- [Set the incubator catalyst count](../../addons/productivebees-incubate-sword.md)
+- [Set the incubator input count](../../addons/productivebees-incubate-snow.md)
+- [Spawn a bee from an upright oak log](../../addons/productivebees-oak.md)

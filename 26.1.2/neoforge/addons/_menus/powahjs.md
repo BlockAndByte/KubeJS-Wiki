@@ -1,0 +1,18 @@
+# Powah JS
+
+- [Add the held stack to a charging event](../../addons/powah-charge-handler.md)
+- [Change energy during an orb check](../../addons/powah-orb-check.md)
+- [Energize steel in batches](../../addons/powah-steel-batches.md)
+- [Generate solar energy at night](../../addons/powah-night.md)
+- [Increase Ender Cell capacity with an Eye of Ender](../../addons/powah-extend.md)
+- [Keep a diamond’s name when energizing it](../../addons/powah-orb-copy.md)
+- [Keep an animal alive during a transformation](../../addons/powah-feed-pig.md)
+- [Read a fluid heat source](../../addons/powah-lava.md)
+- [Read a solid coolant](../../addons/powah-solid.md)
+- [Read Magmator fuel energy](../../addons/powah-fuel.md)
+- [Register an energizing recipe](../../addons/powah-niotic.md)
+- [Restrict reactor catalysts to blocks](../../addons/powah-reactor-slots.md)
+- [Scale all energizing costs](../../addons/powah-all-costs.md)
+- [Scale one energizing cost](../../addons/powah-one-cost.md)
+- [Set a block heat source](../../addons/powah-heat.md)
+- [Set a fluid coolant temperature](../../addons/powah-coolant.md)

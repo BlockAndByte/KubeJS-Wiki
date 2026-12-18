@@ -1,0 +1,44 @@
+---
+title: Read a block battery
+topic_id: core.startup.block-hook-energy-read
+kind: guide
+folders:
+  - startup_scripts
+examples:
+  - core.startup.block-hook-energy-read.example
+section: Startup scripts
+related:
+  - core.startup.block-hook-storage-insert
+  - core.startup.block-hook-energy-check
+  - core.startup.block-hook-tank-read
+  - core.startup.block-hook-storage-limit
+---
+
+**Folder** [`kubejs/startup_scripts/`](index.md)
+
+Restart Minecraft after saving the script. In a test world, place a fresh block in an empty space with `/setblock ~ ~ ~1 kubejs:block_hook_energy_read`. Right-click it while holding stone and check the server log. Each click resets the example value, so use a disposable block.
+
+```javascript
+// Register the content below during startup.
+StartupEvents.registry('block', event => {
+	// Register kubejs:block_hook_energy_read with the settings below.
+	event
+		.create('kubejs:block_hook_energy_read')
+		.blockEntity(info => info.energyStorage('battery', ['east'], 1000, 100, 80, 0))
+		.rightClick(ctx => {
+			// Get the block entity used by this example.
+			const be = ctx.block.entity
+			// Look up battery in be.energyWrappers.
+			const battery = be.energyWrappers.get('battery')
+			battery.energyStored = 250
+			// Store the energy stored result in result.
+			const result = String(battery.energyStored)
+			be.data.putString('last_check', result)
+			console.info(result)
+		})
+})
+```
+
+## What it does
+
+Sets the battery to 250 and reads back `250`.

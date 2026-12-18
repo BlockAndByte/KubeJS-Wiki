@@ -1,0 +1,31 @@
+---
+title: Tag only the block
+topic_id: core.startup.block-tagblock
+kind: guide
+folders:
+  - startup_scripts
+examples:
+  - core.startup.block-tagblock.example
+section: Startup scripts
+related:
+  - core.startup.block-falling-color
+  - core.startup.block-tag
+  - core.startup.block-tagitem
+  - core.startup.block-tool-option
+---
+
+**Folder** [`kubejs/startup_scripts/`](index.md)
+
+Restart Minecraft after saving the script.
+
+```javascript
+// Register the content below during startup.
+StartupEvents.registry('block', event => {
+	// Register kubejs:block_tagblock with the settings below.
+	event.create('kubejs:block_tagblock').tagBlock('kubejs:example_tagblock')
+})
+```
+
+## What it does
+
+Adds `kubejs:example_tagblock` to the block only. The registered block and item tag lists were checked separately.

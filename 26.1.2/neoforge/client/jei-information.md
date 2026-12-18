@@ -1,0 +1,35 @@
+---
+title: Add information to JEI entries
+topic_id: core.client.jei-information
+kind: guide
+folders:
+  - client_scripts
+examples:
+  - core.client.jei-information.example
+section: Client scripts
+related:
+  - core.server.add-viewer-entry
+  - core.server.viewer-information
+  - core.client.jei-fluids
+---
+
+**Folder** [`kubejs/client_scripts/`](index.md)
+
+With JEI installed, attach text to items and fluids. These examples use core KubeJS without the KubeJEI addon.
+
+```javascript
+// Add an item information page
+RecipeViewerEvents.addInformation('item', event => {
+	// Attach a note to the diamond hoe
+	event.add('minecraft:diamond_hoe', [Text.of('Garden notes')])
+})
+// Add fluid information
+RecipeViewerEvents.addInformation('fluid', event => {
+	// Attach a note to water
+	event.add('minecraft:water', [Text.of('Spring water')])
+})
+```
+
+## What it does
+
+JEI registers Garden notes for the diamond hoe and Spring water for water.

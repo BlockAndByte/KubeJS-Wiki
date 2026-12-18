@@ -1,0 +1,31 @@
+---
+title: Set a fluid path type
+topic_id: core.startup.fluid-path
+kind: guide
+folders:
+  - startup_scripts
+examples:
+  - core.startup.fluid-path.example
+section: Startup scripts
+related:
+  - core.startup.fluid-motion
+  - core.startup.fluid-fall
+  - core.startup.fluid-overlays
+  - core.startup.fluid-adjacent
+---
+
+**Folder** [`kubejs/startup_scripts/`](index.md)
+
+Restart Minecraft after saving the script.
+
+```javascript
+// Register the content below during startup.
+StartupEvents.registry('fluid', event => {
+	// Register kubejs:fluid_path with the settings below.
+	event.create('kubejs:fluid_path').type(type => type.pathType('water'))
+})
+```
+
+## What it does
+
+The fluid state reports `WATER` for the path type.

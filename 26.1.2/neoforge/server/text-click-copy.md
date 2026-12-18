@@ -1,0 +1,30 @@
+---
+title: Set a clipboard action
+topic_id: core.server.text-click-copy
+kind: guide
+folders:
+  - server_scripts
+examples:
+  - core.server.text-click-copy.example
+section: Server scripts
+related:
+  - core.server.text-translate
+  - core.server.text-icons-boolean
+  - core.server.text-font
+  - core.server.text-insertion
+---
+
+**Folder** [`kubejs/server_scripts/`](index.md)
+
+```javascript
+// Run this example after the server loads.
+ServerEvents.loaded(event => {
+	// Build the text component used below.
+	const line = Text.of('Details').clickCopy('Diamond')
+	console.info('text-click-copy ' + line.style.clickEvent)
+})
+```
+
+## What it does
+
+Attaches `CopyToClipboard[value=Diamond]` to the label `Details`. The script inspects the click event on the server without sending the label to a client or triggering the action.

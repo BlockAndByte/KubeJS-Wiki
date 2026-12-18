@@ -1,0 +1,34 @@
+---
+title: Look up the recipe serializer
+topic_id: core.server.recipe-serializer
+kind: guide
+folders:
+  - server_scripts
+examples:
+  - core.server.recipe-serializer.example
+section: Server scripts
+related:
+  - core.server.recipe-keys
+  - core.server.recipe-constructor-fields
+  - core.server.guide-matches-ops
+  - core.server.guide-matches-key
+---
+
+**Folder** [`kubejs/server_scripts/`](index.md)
+
+```javascript
+// Run this handler when the server loads or reloads recipes.
+ServerEvents.recipes(event => {
+	// Find the minecraft:glass recipe.
+	const recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
+	console.info(
+		'recipe-serializer ' +
+			(recipe.serializer ===
+				Registry.of('minecraft:recipe_serializer').get('minecraft:smelting'))
+	)
+})
+```
+
+## What it does
+
+Compares the recipe’s serializer with the smelting entry in the registry. Both refer to the same object.

@@ -1,0 +1,43 @@
+---
+title: Register a command with an argument
+topic_id: core.server.register-a-command-with-an-argument
+kind: guide
+folders:
+  - server_scripts
+examples:
+  - core.server.register-a-command-with-an-argument.example
+section: Server scripts
+related:
+  - core.server.guide-commands-remaining
+  - core.server.guide-commands-source
+  - core.server.guide-commands-reset
+  - core.server.player-cmd
+---
+
+**Folder** [`kubejs/server_scripts/`](index.md)
+
+```javascript
+// Load the IntegerArgumentType Java class.
+const $IntegerArgument = Java.loadClass('com.mojang.brigadier.arguments.IntegerArgumentType')
+// Handle ServerEvents.commandRegistry with the callback below.
+ServerEvents.commandRegistry(event => {
+	// Get commands from this event.
+	const commands = event.commands
+	// Register using the values below.
+	event.register(
+		commands.literal('audit_count').then(
+			commands.argument('count', $IntegerArgument.integer(1, 64)).executes(ctx => {
+				ctx.source.server.persistentData.putInt(
+					'audit_command_count',
+					$IntegerArgument.getInteger(ctx, 'count')
+				)
+				return 1
+			})
+		)
+	)
+})
+```
+
+## What it does
+
+Registers /audit_count with a required integer from 1 to 64. The test verifies that 4 is stored and 65 is rejected before execution.

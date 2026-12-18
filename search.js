@@ -1,9 +1,9 @@
-const root = new URL(".", document.currentScript.src);
+const root = new URL(document.body.dataset.release, location.origin);
 
 const search = document.querySelector("#search");
 const results = document.querySelector("#results");
 const sidebar = document.querySelector("#sidebar");
-const initialSections = Array.from(sidebar.children);
+
 const formerSections = {
   "script-types": "index.html",
   "startup-registry": "startup/add-item.html",
@@ -29,43 +29,6 @@ function pageLink(path, title) {
   link.textContent = title;
   if (path === currentPage) link.setAttribute("aria-current", "page");
   return link;
-}
-
-function disclosure(key, title, open, openStates) {
-  const details = document.createElement("details");
-  details.dataset.menu = key;
-  details.open = openStates.get(key) ?? open;
-
-  const summary = document.createElement("summary");
-  summary.setAttribute("role", "group");
-  summary.tabIndex = -1;
-  const toggle = document.createElement("button");
-  toggle.type = "button";
-  toggle.className = "nav-toggle";
-  const label = typeof title === "string" ? title : title.textContent;
-  const update = () => {
-    toggle.setAttribute("aria-expanded", String(details.open));
-    toggle.setAttribute("aria-label", (details.open ? "Collapse " : "Expand ") + label);
-  };
-  toggle.addEventListener("click", event => {
-    event.preventDefault();
-    event.stopPropagation();
-    details.open = !details.open;
-    update();
-  });
-  details.addEventListener("toggle", update);
-  summary.append(toggle, title);
-  if(typeof title==="string")summary.addEventListener("click",event=>{
-    event.preventDefault();
-    details.open=!details.open;
-    update();
-  });
-  update();
-
-  const children = document.createElement("div");
-  children.className = "nav-children";
-  details.append(summary, children);
-  return { details, children };
 }
 
 const alphabetical = new Intl.Collator("en", { sensitivity: "base", numeric: true });
@@ -128,57 +91,17 @@ function readRail() {
 }
 const railState = readRail();
 function captureRail() {
-  if (!catalog) return;
+  
   for (const item of sidebar.querySelectorAll("details[data-menu]"))
     railState.branches.set(item.dataset.menu, item.open);
   if (!nav.hidden) railState.top = nav.scrollTop;
   return {top: railState.top, branches: [...railState.branches]};
 }
 function renderSidebar() {
-  sidebar.replaceChildren();
-  if(!catalog) {
-    sidebar.append(...initialSections);
-    return;
+  for(const section of sidebar.querySelectorAll("details[data-menu]")) {
+    const open=railState.branches.get(section.dataset.menu);
+    if(open!==undefined && !section.querySelector("[aria-current]"))section.open=open;
   }
-  const current=pages.find(p=>p.path===currentPage);
-  function branch(parent,label,list,open=false,landing=null) {
-    const menu=disclosure(label,landing?pageLink(landing,label):label,open,railState.branches);
-    parent.append(menu.details);
-    const fill=()=>{
-      if(!menu.details.open||menu.children.childElementCount)return;
-      const grouped=new Map();
-      for(const p of list) {
-        if(!grouped.has(p.topic))grouped.set(p.topic,[]);
-        grouped.get(p.topic).push(p);
-      }
-      const order=t=>t==="Modifiers" && grouped.has("Specialized recipes")?"Specialized recipes 2":t;
-      const topics=[...grouped].sort(([a],[b])=>alphabetical.compare(order(a),order(b)));
-      for(const [topic,items] of topics) {
-        const overview=items.find(p=>p.mod===topic && p.title===topic);
-        const intro=overview?.path || (topic==="Scripting basics" && label==="Get started"?"scripting/index.html":null);
-        const header=intro?pageLink(intro,topic):topic;
-        const expand=open && (current?.topic===topic || currentPage===intro);
-        const dst=topics.length===1 && !intro ? {children:menu.children} : disclosure(label+"/"+topic,header,expand,railState.branches);
-        if(dst.details)menu.children.append(dst.details);
-        for(const p of items.sort(byTitle)){
-          if(p!==overview)dst.children.append(pageLink(p.path,p.title));
-        }
-      }
-    };
-    menu.details.addEventListener("toggle",fill);
-    fill();
-  }
-  const active=pages.filter(p=>catalog.goals[p.goal] && p.status!=="Coming Soon");
-  sidebar.append(node("strong","Browse by task","rail-label"));
-  for(const goal of Object.keys(catalog.goals)) {
-    const landing={"Get started":"get-started/index.html","Use addons":"addons/index.html","Test and troubleshoot":"verification/index.html"}[goal];
-    branch(sidebar,goal,active.filter(p=>p.goal===goal),(current?.goal===goal&&current.status!=="Coming Soon")||currentPage===landing||(goal==="Get started"&&currentPage==="scripting/index.html"),landing);
-  }
-  sidebar.append(node("strong","Browse by folder","rail-label"));
-  for(const [folder,label] of Object.entries(names))branch(sidebar,label,folderPages(folder),currentPage===folder+"/index.html",folder+"/index.html");
-
-  const pending=pages.filter(p=>p.status==="Coming Soon");
-  if(pending.length)branch(sidebar,"Coming Soon",pending,current?.status==="Coming Soon");
 }
 function renderResults() {
   hits.replaceChildren();
@@ -198,7 +121,7 @@ function renderResults() {
     (!goal||goalsFor(p).includes(goal)) && (!sides||p.sides.includes(sides)) &&
     (!mod||p.mod===mod) && (!status||(status==="With issues"?p.issues:p.status===status)) &&
     terms.every(t=>p.words.includes(t)));
-  const score=p=>(p.status==="Coming Soon"?100:0)+(p.title===p.mod?-1:0)+terms.filter(t=>!p.title.toLowerCase().includes(t)).length;
+  const score=p=>(p.title.toLowerCase()===terms.join(" ")?-5:0)+(p.status==="Coming Soon"?100:0)+(p.title===p.mod?-1:0)+terms.filter(t=>!p.title.toLowerCase().includes(t)).length;
   matches.sort((a,b)=>score(a)-score(b)||byTitle(a,b));
   hits.append(node("small",matches.length?matches.length+" results":"No matching pages."));
   let offset=0;
@@ -306,39 +229,6 @@ function decorate(){
     if(location.hash)document.getElementById(location.hash.slice(1))?.scrollIntoView();
   }
 }
-function renderPageDetails() {
-  const panel = document.querySelector("#page-details");
-  if (!panel) return;
-
-  const heading = document.createElement("h2");
-  heading.textContent = "On this page";
-  if (document.querySelector("article h2")) panel.append(heading);
-  for (const title of document.querySelectorAll("main h2")) {
-    const label = title.textContent.trim();
-    title.id ||= label.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
-    const link = document.createElement("a");
-    link.href = "#" + title.id;
-    link.textContent = label;
-    panel.append(link);
-  }
-
-  const source = panel.querySelector(".page-source");
-  if (source) panel.append(source);
-  panel.hidden = false;
-  const outlineLinks = [...panel.querySelectorAll('a[href^="#"]')];
-  if (outlineLinks.length > 1) {
-    const outline = document.createElement("details");
-    outline.className = "mobile-page-outline";
-    const summary = document.createElement("summary");
-    summary.textContent = "On this page";
-    const links = document.createElement("div");
-    for (const link of outlineLinks) links.append(link.cloneNode(true));
-    outline.append(summary, links);
-    const anchor = document.querySelector(".article-context") || document.querySelector("article h1");
-    anchor.after(outline);
-  }
-}
-
 renderSidebar();
 search.addEventListener("input", renderResults);
 document.querySelector("#search-form").addEventListener("submit", (event) => {
@@ -358,10 +248,9 @@ Promise.all(["search-index.json","catalog.json"].map(async file=>{
   });
   catalog=data;
   setupFilters();
-  renderSidebar();
   decorate();
   renderResults();
-  if (!nav.hidden) nav.scrollTop = railState.top;
+
 }).catch(error=>{
   console.error(error);
   searchUnavailable=true;
@@ -375,27 +264,28 @@ const menu = document.querySelector("#menu");
 const mobile = matchMedia("(max-width: 850px)");
 nav.addEventListener("click", event => {
   const link = event.target.closest("a[href]");
-  if (!link || !catalog || event.defaultPrevented || event.ctrlKey || event.metaKey ||
+  if (!link || event.defaultPrevented || event.ctrlKey || event.metaKey ||
       event.shiftKey || event.altKey || link.origin !== location.origin) return;
   try {
     sessionStorage.setItem(railKey, JSON.stringify({path: link.pathname, state: captureRail()}));
   } catch {}
 });
 window.addEventListener("pagehide", () => {
-  if (!catalog) return;
+
   try {
     history.replaceState({...history.state, wikiRail: captureRail()}, "");
   } catch {}
 });
 function setMenu(open) {
-  if (!open && !nav.hidden && catalog) railState.top = nav.scrollTop;
+  if (!open && !nav.hidden ) railState.top = nav.scrollTop;
   const wasHidden = nav.hidden;
   nav.hidden = !open;
-  if (open && wasHidden && catalog) nav.scrollTop = railState.top;
+  if (open && wasHidden ) nav.scrollTop = railState.top;
   menu.setAttribute("aria-expanded", String(open));
   document.body.classList.toggle("nav-closed", !open);
 }
 setMenu(!mobile.matches);
+if (!nav.hidden) nav.scrollTop=railState.top;
 mobile.addEventListener("change", () => setMenu(!mobile.matches));
 menu.addEventListener("click", () => setMenu(nav.hidden));
 document.querySelector("#theme").addEventListener("click", () => {
@@ -409,7 +299,7 @@ document.addEventListener("keydown", e => {
     if (mobile.matches) setMenu(false);
     search.blur();
   }
-  if (e.key === "/" && !e.metaKey && !e.ctrlKey && !e.altKey && !e.target.matches("input, textarea")) {
+  if (e.key === "/" && !e.metaKey && !e.ctrlKey && !e.altKey && !e.target.matches("input, textarea, select, [contenteditable]")) {
     e.preventDefault();
     search.focus();
   }
@@ -569,4 +459,4 @@ if (!document.body.classList.contains("directory")) {
     snippet.prepend(toolbar);
   }
 }
-renderPageDetails();
+

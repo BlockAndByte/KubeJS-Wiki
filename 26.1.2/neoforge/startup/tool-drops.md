@@ -1,0 +1,34 @@
+---
+title: Set the incorrect drops tag
+topic_id: core.startup.tool-drops
+kind: guide
+folders:
+  - startup_scripts
+examples:
+  - core.startup.tool-drops.example
+section: Startup scripts
+related:
+  - core.startup.register-a-tool-tier
+  - core.startup.tool-repair
+  - core.startup.tool-enchantability
+  - core.startup.tool-mining
+---
+
+**Folder** [`kubejs/startup_scripts/`](index.md)
+
+Restart Minecraft after saving the script.
+
+```javascript
+// Register the content below during startup.
+StartupEvents.registry('item', event => {
+	// Register kubejs:tool_drops with the settings below.
+	event
+		.create('kubejs:tool_drops', 'pickaxe')
+		.modifyTier(tier =>
+			tier.setIncorrectBlocksForDropsTag('minecraft:incorrect_for_wooden_tool'))
+})
+```
+
+## What it does
+
+The pickaxe’s tool rules reference `minecraft:incorrect_for_wooden_tool`.

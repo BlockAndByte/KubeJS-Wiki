@@ -1,0 +1,27 @@
+---
+title: Scale all energizing costs
+topic_id: addon.powahjs.powah-all-costs
+kind: guide
+addon_id: powahjs
+folders:
+  - server_scripts
+examples:
+  - addon.powahjs.powah-all-costs.example
+section: Addons
+---
+
+**Folder** [`kubejs/server_scripts/`](../server/index.md)
+
+Apply one multiplier to energizing recipes. Test this separately from other energy changes.
+
+```javascript
+// Change the energy cost of all energizing recipes.
+ServerEvents.recipes(event => {
+	// Multiply each positive cost by one half.
+	Powah.scaleEnergizingEnergy(event, 0.5)
+})
+```
+
+## What it does
+
+In Powah 7.0.4-alpha, the recipe costs dropped to 5,000 FE for energized steel, 150,000 FE for niotic crystal and 500,000 FE for spirited crystal.

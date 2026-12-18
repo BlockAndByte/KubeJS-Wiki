@@ -1,0 +1,43 @@
+---
+title: Check both hands for an item
+topic_id: core.server.player-held
+kind: guide
+folders:
+  - server_scripts
+examples:
+  - core.server.player-held.example
+section: Server scripts
+related:
+  - core.server.player-snapshot
+  - core.server.inventory-local-find-missing
+  - core.server.inventory-local-mutable
+---
+
+**Folder** [`kubejs/server_scripts/`](index.md)
+
+Right-click an emerald block with your main hand. Start with an empty inventory. Read the result in the server log.
+
+```javascript
+// Handle the matching right-click interaction.
+BlockEvents.rightClicked('minecraft:emerald_block', event => {
+	if (event.hand.name() !== 'MAIN_HAND') return
+	// Get block from this event.
+	const block = event.block
+	// Get player from this event.
+	const player = event.player
+	if (!player.inventory.empty) return
+	player.setItemInHand('main_hand', Item.of('minecraft:diamond_hoe'))
+	// Set the initial result value.
+	const result = [
+		player.isHoldingInAnyHand('minecraft:diamond_hoe'),
+		player.isHoldingInAnyHand('minecraft:stick')
+	].join(' / ')
+	player.setItemInHand('main_hand', Item.empty)
+	player.setItemInHand('off_hand', Item.empty)
+	console.info('player-held ' + result)
+})
+```
+
+## What it does
+
+With an empty inventory, puts a diamond hoe in the main hand, checks both hands for a hoe and a stick, then removes the temporary hoe. The checks returned true and false.

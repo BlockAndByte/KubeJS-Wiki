@@ -1,0 +1,29 @@
+---
+title: Set a matter cannon ammunition weight
+topic_id: addon.appliedjs.appliedjs-matter-cannon
+kind: guide
+addon_id: appliedjs
+folders:
+  - server_scripts
+examples:
+  - addon.appliedjs.appliedjs-matter-cannon.example
+section: Addons
+---
+
+**Folder** [`kubejs/server_scripts/`](../server/index.md)
+
+Assign the standard weight to a matter ball.
+
+```javascript
+// Replace the existing AE2 recipe without duplicating it.
+ServerEvents.recipes(event => {
+	// Remove the original by its exact ID.
+	event.remove({ id: 'ae2:matter_cannon/matter_ball' })
+	// Assign the standard weight to a matter ball.
+	event.recipes.ae2.matter_cannon('ae2:matter_ball', 32).id('kubejs:example_matter_cannon')
+})
+```
+
+## What it does
+
+The replacement ammunition entry reports a weight of 32. This example replaces the existing recipe with the same ingredients under a new ID.

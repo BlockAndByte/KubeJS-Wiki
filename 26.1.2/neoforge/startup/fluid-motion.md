@@ -1,0 +1,31 @@
+---
+title: Scale fluid motion
+topic_id: core.startup.fluid-motion
+kind: guide
+folders:
+  - startup_scripts
+examples:
+  - core.startup.fluid-motion.example
+section: Startup scripts
+related:
+  - core.startup.fluid-hydrate
+  - core.startup.fluid-light
+  - core.startup.fluid-fall
+  - core.startup.fluid-path
+---
+
+**Folder** [`kubejs/startup_scripts/`](index.md)
+
+Restart Minecraft after saving the script.
+
+```javascript
+// Register the content below during startup.
+StartupEvents.registry('fluid', event => {
+	// Register kubejs:fluid_motion with the settings below.
+	event.create('kubejs:fluid_motion').type(type => type.motionScale(0.03))
+})
+```
+
+## What it does
+
+The motion scale query returns `0.03`.

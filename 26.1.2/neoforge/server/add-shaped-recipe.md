@@ -1,0 +1,81 @@
+---
+title: Add a shaped recipe
+topic_id: core.recipes.add-shaped
+kind: guide
+folders:
+  - server_scripts
+examples:
+  - core.recipes.add-shaped.example
+section: Server scripts
+summary: Recreate the vanilla diamond pickaxe and chestplate using a shaped crafting recipe.
+related:
+  - core.server.add-smelting-recipe
+  - core.server.add-custom-recipe
+  - core.recipes.add-shapeless
+  - core.server.add-smithing-recipe
+---
+
+**Folder** [`kubejs/server_scripts/`](../server/index.md)
+
+Use `event.shaped` to recreate the vanilla diamond pickaxe and diamond chestplate. The script keeps their existing recipe IDs.
+
+```javascript
+// Run these recipe changes when the server loads or reloads recipes.
+ServerEvents.recipes(event => {
+	// Store the vanilla diamond pickaxe recipe ID.
+	const pickaxe = 'minecraft:diamond_pickaxe'
+	// Remove the existing pickaxe recipe before reusing its ID.
+	event.remove({ id: pickaxe })
+	// Add the diamond pickaxe recipe with the pattern and ingredients below.
+	event.shaped(
+		'minecraft:diamond_pickaxe',
+		[
+			'XXX', // Diamond | Diamond | Diamond
+			' S ', // Empty   | Stick   | Empty
+			' S '  // Empty   | Stick   | Empty
+		],
+		{
+			X: '#minecraft:diamond_tool_materials',
+			S: 'minecraft:stick'
+		}
+	).id(pickaxe)
+
+	// Store the vanilla diamond chestplate recipe ID.
+	const chestplate = 'minecraft:diamond_chestplate'
+	// Remove the existing chestplate recipe before reusing its ID.
+	event.remove({ id: chestplate })
+	// Add the diamond chestplate recipe with the pattern and ingredients below.
+	event.shaped(
+		'minecraft:diamond_chestplate',
+		[
+			'D D', // Diamond | Empty   | Diamond
+			'DDD', // Diamond | Diamond | Diamond
+			'DDD'  // Diamond | Diamond | Diamond
+		],
+		{
+			D: 'minecraft:diamond'
+		}
+	).id(chestplate)
+})
+```
+
+## Recipe preview
+
+{% include recipes.html ids="diamond_pickaxe diamond_chestplate" %}
+
+## What it does
+
+Crafts one diamond pickaxe from three diamonds and two sticks, or one diamond chestplate from eight diamonds. The chestplate pattern leaves the top-center slot empty.
+
+## Modifiers
+
+[Compare modifiers by recipe type](recipe-modifier-guide.md)
+
+Append a method to the recipe call, for example `.id(id)`. Select a method below for a complete script.
+
+{% include modifiers.md type="shaped" %}
+
+## Issues
+{: #issues}
+
+> Both `.noShrink()` and `.kjsShrink(false)` still trimmed a trailing blank column in KubeJS 26.1.2-8.0.8. For example, `['DS ']` loaded two columns wide. Do not rely on outer spaces to enforce a position in the crafting grid.

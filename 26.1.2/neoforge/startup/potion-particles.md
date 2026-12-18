@@ -1,0 +1,31 @@
+---
+title: Set potion visibility
+topic_id: core.startup.potion-particles
+kind: guide
+folders:
+  - startup_scripts
+examples:
+  - core.startup.potion-particles.example
+section: Startup scripts
+related:
+  - core.startup.potion-time
+  - core.startup.mob-effect-color
+  - core.startup.potion-icon
+  - core.startup.potion-hidden
+---
+
+**Folder** [`kubejs/startup_scripts/`](index.md)
+
+Restart Minecraft after saving the script.
+
+```javascript
+// Register the content below during startup.
+StartupEvents.registry('potion', event => {
+	// Register kubejs:potion_particles with the settings below.
+	event.create('kubejs:potion_particles').effect('minecraft:speed', 300, 1, true, false)
+})
+```
+
+## What it does
+
+The Speed entry has the ambient flag set. Both particles and the icon are disabled.

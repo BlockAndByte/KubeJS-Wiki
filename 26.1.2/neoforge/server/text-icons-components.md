@@ -1,0 +1,30 @@
+---
+title: Build component labels
+topic_id: core.server.text-icons-components
+kind: guide
+folders:
+  - server_scripts
+examples:
+  - core.server.text-icons-components.example
+section: Server scripts
+related:
+  - core.server.text-color
+  - core.server.text-icons-arithmetic
+  - core.server.text-special
+  - core.server.text-warn
+---
+
+**Folder** [`kubejs/server_scripts/`](index.md)
+
+```javascript
+// Run this example after the server loads.
+ServerEvents.loaded(event => {
+	// Set the initial icons value.
+	const icons = [TextIcons.prototypeComponent(), TextIcons.patchedComponent()]
+	console.info('text-icons-components ' + icons.map(icon => icon.string).join(' '))
+})
+```
+
+## What it does
+
+Reads the plain text behind the icon components. In the order shown, the log contains `P Q`. The client may draw these characters differently using the icon font.

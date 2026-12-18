@@ -1,0 +1,31 @@
+---
+title: Replace salvaging outputs
+topic_id: addon.apotheosisjs.apotheosisjs-salvage-replace
+kind: guide
+addon_id: apotheosisjs
+folders:
+  - server_scripts
+examples:
+  - addon.apotheosisjs.apotheosisjs-salvage-replace.example
+section: Addons
+---
+
+**Folder** [`kubejs/server_scripts/`](../server/index.md)
+
+This example replaces the normal drops from an affixed diamond chestplate. Try it separately from other salvaging scripts.
+
+```javascript
+// Replace the normal output for a diamond chestplate.
+ApothEvents.salvageItem(event => {
+	if (event.input.id === 'minecraft:diamond_chestplate') {
+		// Remove the original drops first.
+		event.clearOutputs()
+		// Give two diamonds instead.
+		event.addOutput(Item.of('minecraft:diamond', 2))
+	}
+})
+```
+
+## What it does
+
+The table consumed the chestplate and produced only two diamonds. Calling `clearOutputs()` before adding the diamonds removed the normal drops.

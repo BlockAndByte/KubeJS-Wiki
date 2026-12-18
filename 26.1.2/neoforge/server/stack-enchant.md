@@ -1,0 +1,36 @@
+---
+title: Check an enchantment level
+topic_id: core.server.stack-enchant
+kind: guide
+folders:
+  - server_scripts
+examples:
+  - core.server.stack-enchant.example
+section: Server scripts
+related:
+  - core.server.stack-lore
+  - core.server.stack-lookup
+  - core.server.stack-like
+---
+
+**Folder** [`kubejs/server_scripts/`](index.md)
+
+```javascript
+// Run this example after the server loads.
+ServerEvents.loaded(event => {
+	// Create the item stack used below.
+	const hoe = Item.of('minecraft:diamond_hoe').enchant('minecraft:unbreaking', 2)
+	console.info(
+		'enchant ' +
+			hoe.hasEnchantment('minecraft:unbreaking', 2) +
+			' ' +
+			hoe.hasEnchantment('minecraft:unbreaking', 3) +
+			' ' +
+			hoe.enchantments
+	)
+})
+```
+
+## What it does
+
+The hoe received Unbreaking II. The check for level two returned true and the check for level three returned false.

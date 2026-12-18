@@ -1,0 +1,29 @@
+---
+title: Handle entity drops
+topic_id: core.server.handle-entity-drops
+kind: guide
+folders:
+  - server_scripts
+examples:
+  - core.server.handle-entity-drops.example
+section: Server scripts
+related:
+  - core.server.handle-an-entity-spawn
+  - core.server.handle-entity-damage
+  - core.server.guide-mobevents-checkspawn-spawner
+  - core.server.guide-mobevents-checkspawn-block
+---
+
+**Folder** [`kubejs/server_scripts/`](index.md)
+
+```javascript
+// Handle EntityEvents.drops with the callback below.
+EntityEvents.drops('minecraft:cow', event => {
+	// Entity using the values below.
+	event.entity.addTag('kubejs_cow_drops')
+})
+```
+
+## What it does
+
+Tags the cow during drop processing. The test triggers death through normal server damage.

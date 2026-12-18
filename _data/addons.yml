@@ -1,0 +1,177 @@
+apotheosisjs:
+  name: ApotheosisJS
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/apotheosisjs
+    Source code: https://github.com/hp3081925122/ApotheosisJS
+    Documentation: https://github.com/hp3081925122/ApotheosisJS/wiki
+appliedjs:
+  name: AppliedJS
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/appliedjs
+    Source code: https://github.com/Y-Xiao233/AppliedJS
+commonjs:
+  name: CommonJS
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/commonjs
+    Source code: https://github.com/hp3081925122/CommonJS
+    Documentation: https://github.com/hp3081925122/CommonJS/wiki
+refined-storage-kubejs-compat-custom-disks-js:
+  name: Custom Disks JS
+  links:
+    CurseForge: >-
+      https://www.curseforge.com/minecraft/mc-mods/refined-storage-kubejs-compat-custom-disks-js
+entityjs:
+  name: EntityJS
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/entityjs
+    Modrinth: https://modrinth.com/mod/entityjs
+    Source code: https://github.com/liopyu/EntityJS
+    Documentation: https://github.com/liopyu/EntityJS/wiki
+kubejs-ex-deorum:
+  name: ExDeorumKJS
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/kubejs-ex-deorum
+    Source code: https://github.com/NadienDevMC/KubeJS-Ex-Deorum
+questjs:
+  name: FTB Quests KubeJS Events
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/questjs
+filesjs:
+  name: FilesJS
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/filesjs
+    Modrinth: https://modrinth.com/mod/filesjs
+    Source code: https://github.com/xiaoliziawa/Files-JS
+    Documentation: https://github.com/xiaoliziawa/Files-JS/blob/main/README-EN.md
+gatewaysjs:
+  name: GatewaysJS
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/gatewaysjs
+    Source code: https://github.com/hp3081925122/gatewaysjs
+    Documentation: https://github.com/hp3081925122/gatewaysjs/wiki
+kubejs-industrial-foregoing-neoforge:
+  name: Industrial Foregoing KubeJS
+  links:
+    CurseForge: >-
+      https://www.curseforge.com/minecraft/mc-mods/kubejs-industrial-foregoing-neoforge
+    Source code: https://github.com/NadienDevMC/KubeJS-Industrial-Foregoing-Neoforge
+irons-jewelry-js:
+  name: Iron's Jewelry JS
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/irons-jewelry-js
+    Source code: https://github.com/hp3081925122/IronsJewelryJS
+    Documentation: https://github.com/hp3081925122/IronsJewelryJS/wiki
+keybindjs:
+  name: KeyBindJS
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/keybindjs
+    Modrinth: https://modrinth.com/mod/keybindjs
+    Source code: https://github.com/yiran1457/KeyBindJS
+    Documentation: https://github.com/yiran1457/KeyBindJS/blob/neoforge-26.1.2/README_EN.md
+kubecurios:
+  name: KubeCurios
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/kubecurios
+    Source code: https://github.com/Mxpea/kubecurios
+    Documentation: https://github.com/Mxpea/kubecurios/blob/master/docs/wiki/Home.md
+kubejei:
+  name: KubeJEI
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/kubejei
+    Source code: https://github.com/ZZZank/KubeJEI
+kubejs-csv:
+  name: KubeJS CSV
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/kubejs-csv
+    Source code: https://github.com/ChloePrime/KubeJS-CSV
+    Documentation: >-
+      https://github.com/ChloePrime/KubeJS-CSV/blob/master/src/main/resources/docs/usage.md
+kubejs-enderio:
+  name: KubeJS Ender IO
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/kubejs-enderio
+    Modrinth: https://modrinth.com/mod/kubejs-enderio
+    Source code: https://github.com/AlmostReliable/kubejs-enderio
+    Documentation: https://docs.almostreliable.com/kubejs-enderio/
+kubejs-oritech:
+  name: KubeJS Oritech
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/kubejs-oritech
+    Modrinth: https://modrinth.com/mod/kjs-oritech
+    Source code: https://github.com/AlmostReliable/kubejs-oritech
+    Documentation: https://docs.almostreliable.com/kubejs-oritech/
+kubejs-thaumaturge:
+  name: KubeJS Thaumaturge
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/kubejs-thaumaturge
+    Source code: https://github.com/Leclowndu93150/KubeJSThaumaturge
+kubethaum:
+  name: KubeThaum
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/kubethaum
+    Source code: https://github.com/BMProjects-Development/KubeThaum
+    Documentation: https://github.com/BMProjects-Development/KubeThaum/tree/main/docs
+lootjs:
+  name: LootJS
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/lootjs
+    Modrinth: https://modrinth.com/mod/lootjs
+    Source code: https://github.com/AlmostReliable/lootjs
+    Documentation: https://docs.almostreliable.com/lootjs/
+me-infinity-cell:
+  name: ME Infinity Cell
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/me-infinity-cell
+    Source code: https://github.com/Y-Xiao233/MEInfinityCell
+neovitae:
+  name: Neo Vitae
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/neovitae
+    Modrinth: https://modrinth.com/mod/neovitae
+    Source code: https://github.com/breakinblocks/NeoVitae
+    Documentation: https://github.com/breakinblocks/NeoVitae/wiki
+occultism-kubejs:
+  name: Occultism KubeJS
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/occultism-kubejs
+    Modrinth: https://modrinth.com/mod/occultism-kubejs
+    Source code: https://github.com/klikli-dev/occultism-kubejs
+powahjs:
+  name: Powah JS
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/powahjs
+    Source code: https://github.com/hp3081925122/PowahJS
+    Documentation: https://github.com/hp3081925122/PowahJS/wiki
+productivebeesjs:
+  name: Productive Bees JS
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/productivebeesjs
+    Source code: https://github.com/hp3081925122/ProductiveBeesJS
+    Documentation: https://github.com/hp3081925122/ProductiveBeesJS/wiki
+renderjs:
+  name: RenderJS
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/renderjs
+    Modrinth: https://modrinth.com/mod/renderjs
+    Source code: https://github.com/ch1335/RenderJS
+    Documentation: https://github.com/ch1335/RenderJS/wiki
+schema-js:
+  name: SchemaJS
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/schema-js
+    Modrinth: https://modrinth.com/mod/schemajs
+    Source code: https://github.com/benbenlaw/Schema-JS
+    Documentation: https://github.com/benbenlaw/Schema-JS/wiki
+summoningrituals:
+  name: Summoning Rituals
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/summoningrituals
+    Modrinth: https://modrinth.com/mod/summoningrituals
+    Source code: https://github.com/AlmostReliable/summoningrituals
+    Documentation: https://docs.almostreliable.com/summoningrituals/
+theurgy-kubejs:
+  name: Theurgy KubeJS
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/theurgy-kubejs
+    Modrinth: https://modrinth.com/mod/theurgy-kubejs
+    Source code: https://github.com/klikli-dev/theurgy-kubejs

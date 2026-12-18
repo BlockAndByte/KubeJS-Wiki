@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  {% if page.planned %}<meta name="robots" content="noindex">{% endif %}
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }}{% unless page.path == 'index.md' %} · KubeJS Wiki{% endunless %}{% if release %} · {{ release.label }}{% endif %} · Block &amp; Byte</title>
+  <meta name="description" content="{{ page.summary | default: page.description | default: site.description | escape }}">
+  <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="16x16 32x32 48x48 64x64">
+  <link rel="icon" href="{{ '/favicon-32.png' | relative_url }}" type="image/png" sizes="32x32">
+  <link rel="icon" href="{{ '/favicon.svg' | relative_url }}" type="image/svg+xml" sizes="any">
+  <link rel="apple-touch-icon" href="{{ '/apple-touch-icon.png' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/styles.css' | relative_url }}?v={{ site.github.build_revision }}">
+  <script>try { document.documentElement.dataset.theme = localStorage.getItem('wiki-theme') || 'dark' } catch {}</script>
+  {% if release %}<script defer src="{{ '/search.js' | relative_url }}?v={{ site.github.build_revision }}"></script>
+  <script defer src="{{ '/assets/prism/prism.min.js' | relative_url }}"></script>{% endif %}
+  <noscript><style>#search-form,#theme,#menu{display:none}@media(max-width:850px){#rail{position:static;min-height:0;max-height:45vh;width:auto}}</style></noscript>
+</head>

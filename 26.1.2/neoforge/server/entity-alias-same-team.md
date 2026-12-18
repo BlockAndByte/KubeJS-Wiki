@@ -1,0 +1,32 @@
+---
+title: Compare entity teams
+topic_id: core.server.entity-alias-same-team
+kind: guide
+folders:
+  - server_scripts
+examples:
+  - core.server.entity-alias-same-team.example
+section: Server scripts
+related:
+  - core.server.entity-alias-clear-fire
+  - core.server.read-custom-mob-name
+  - core.server.world-create
+  - core.server.entity-create
+---
+
+**Folder** [`kubejs/server_scripts/`](index.md)
+
+```javascript
+// Run this example after the server loads.
+ServerEvents.loaded(event => {
+	// Create the entity used by this example.
+	const mob = event.server.overworld().createEntity('minecraft:chicken')
+	// Create the entity used by this example.
+	const other = event.server.overworld().createEntity('minecraft:cow')
+	console.info('entity-alias-same-team ' + mob.isOnSameTeam(other))
+})
+```
+
+## What it does
+
+This example uses an unspawned chicken. Two entities with no team assigned returned `false`.

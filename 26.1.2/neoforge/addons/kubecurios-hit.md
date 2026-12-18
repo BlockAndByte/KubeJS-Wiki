@@ -1,0 +1,40 @@
+---
+title: Read a hit from an equipped ring
+topic_id: addon.kubecurios.kubecurios-hit
+kind: guide
+addon_id: kubecurios
+folders:
+  - startup_scripts
+examples:
+  - addon.kubecurios.kubecurios-hit.example
+section: Addons
+---
+
+**Folder** [`kubejs/startup_scripts/`](../startup/index.md)
+
+Use a ring slot configured for KubeCurios. Equip the ring and hit a living target to log the attack.
+
+```javascript
+// Read the wearer, target, damage source and amount on a hit.
+CurioScripts.define('kubejs:hit_log', {
+	onHit(context) {
+		// Check whether the wearer made the attack.
+		const wearerAttacked = context.attacker() === context.entity()
+		// Read the target entity type.
+		const target = context.target().type
+		console.info([wearerAttacked, target, context.damageSource(), context.damage()].join(' | '))
+	}
+})
+
+// Attach the hit callback to a ring.
+StartupEvents.registry('item', event => {
+	// Use the same script ID as the definition above.
+	event.create('kubejs:hit_ring', 'kubecurios:curio')
+		.slot('ring')
+		.script('kubejs:hit_log')
+})
+```
+
+## What it does
+
+The callback identified the wearer as the attacker, a cow as the target and a player attack as the damage source. The reported amount was 3.

@@ -1,0 +1,34 @@
+---
+title: Match a snow layer count
+topic_id: addon.kubejs-ex-deorum.exdeorumkjs-snow
+kind: guide
+addon_id: kubejs-ex-deorum
+folders:
+  - server_scripts
+examples:
+  - addon.kubejs-ex-deorum.exdeorumkjs-snow.example
+section: Addons
+---
+
+**Folder** [`kubejs/server_scripts/`](../server/index.md)
+
+Use a text value for a numeric property passed to the generic state helper. This example adds a crucible heat source for a snow block with three layers.
+
+```javascript
+// Register a heat source with a block state condition.
+ServerEvents.recipes(event => {
+	// Match exactly three snow layers.
+	event.recipes.exdeorum.crucible_heat_source(
+		ExDeorumKJS.block('minecraft:snow'),
+		5
+	).state('layers', '3').id('kubejs:pa_exstate_text')
+})
+```
+
+## What it does
+
+The registered predicate matched only the three-layer snow state. The check compared every snow layer count.
+
+## Issues
+
+> Passing the JavaScript number 3 to the generic state helper matched no snow states. The string '3' and an explicit Java integer both worked.

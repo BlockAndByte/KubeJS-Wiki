@@ -1,0 +1,31 @@
+---
+title: Define a normalized shape
+topic_id: core.startup.block-box-units
+kind: guide
+folders:
+  - startup_scripts
+examples:
+  - core.startup.block-box-units.example
+section: Startup scripts
+related:
+  - core.startup.block-copy
+  - core.startup.block-box
+  - core.startup.block-drop
+  - core.startup.block-solid
+---
+
+**Folder** [`kubejs/startup_scripts/`](index.md)
+
+Restart Minecraft after saving the script.
+
+```javascript
+// Register the content below during startup.
+StartupEvents.registry('block', event => {
+	// Register kubejs:block_box_units with the settings below.
+	event.create('kubejs:block_box_units').box(0, 0, 0, 1, 0.5, 1, false)
+})
+```
+
+## What it does
+
+Passing `false` as the seventh argument makes a height of `0.5` produce a half-block outline.

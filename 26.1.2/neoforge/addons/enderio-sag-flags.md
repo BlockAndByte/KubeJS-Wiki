@@ -1,0 +1,33 @@
+---
+title: Read SAG Mill output options
+topic_id: addon.kubejs-enderio.enderio-sag-flags
+kind: guide
+addon_id: kubejs-enderio
+folders:
+  - server_scripts
+examples:
+  - addon.kubejs-enderio.enderio-sag-flags.example
+section: Addons
+---
+
+**Folder** [`kubejs/server_scripts/`](../server/index.md)
+
+Read the chance and optional flag separately.
+
+```javascript
+// Run once on the first player tick after the script loads.
+let sagflagsChecked = false
+
+// Read the chance and optional flag separately.
+PlayerEvents.tick(event => {
+	if (sagflagsChecked) return
+	sagflagsChecked = true
+	// Create an optional output with a one-in-four chance.
+	const output = SagMillOutput.of(Item.of('minecraft:bone_meal', 6), 0.25, true)
+	console.info('Mill options ' + output.chance() + '/' + output.optional)
+})
+```
+
+## What it does
+
+The chance is 0.25 and the optional flag is true. This example inspects the output without adding a recipe.

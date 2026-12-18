@@ -1,0 +1,17 @@
+<header>
+    {% if release %}<button class="icon" id="menu" aria-label="Toggle navigation" aria-controls="rail" aria-expanded="true">
+      <svg viewBox="0 0 20 20"><rect x="2" y="3" width="16" height="14" rx="2"/><path d="M8 3v14"/></svg>
+    </button>{% endif %}
+    <a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/favicon.svg' | relative_url }}" width="34" height="34" alt="">KubeJS Wiki</a>
+    {% include versions.html %}
+    {% if release %}<a class="section-link" href="{{ release.path | relative_url }}">Core</a><a class="section-link" href="{{ release.path | append: 'addons/' | relative_url }}">Addons</a>
+    <form id="search-form" role="search">
+      <svg viewBox="0 0 20 20"><circle cx="8" cy="8" r="5.5"/><path d="m12 12 5 5"/></svg>
+      <input id="search" type="search" placeholder="Search the wiki" aria-label="Search the wiki" aria-controls="results" autocomplete="off"><kbd>/</kbd>
+      <div id="results" hidden aria-live="polite"></div>
+    </form>
+    <button class="icon" id="theme" aria-label="Switch color theme" title="Switch color theme">
+      <svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="4"/><path d="M10 1v2m0 14v2M1 10h2m14 0h2M4 4l1 1m10 10 1 1M4 16l1-1M15 5l1-1"/></svg>
+    </button>
+    {% endif %}<a class="repo" href="https://github.com/{{ site.repository }}">GitHub ↗</a>
+  </header>

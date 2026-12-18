@@ -1,0 +1,141 @@
+{
+  "version": "26.1.2-8.0.8",
+  "goals": {
+    "Get started": [
+      "Setup and first steps",
+      "Scripting basics"
+    ],
+    "Craft and change recipes": [
+      "Add recipes",
+      "Change recipes",
+      "Filter recipes",
+      "Find recipes and helpers",
+      "Ingredients",
+      "Recipe components",
+      "Recipe helpers",
+      "Recipe registration",
+      "Recipe schemas",
+      "Recipe viewer",
+      "Specialized recipes",
+      "Modifiers",
+      "Smithing templates"
+    ],
+    "Create and modify items": [
+      "Item registration",
+      "Item modifications",
+      "Item stacks",
+      "Item events",
+      "Tool materials",
+      "Data components",
+      "Food builders",
+      "Food and drink",
+      "Fuel and composting",
+      "Creative tabs"
+    ],
+    "Build blocks and fluids": [
+      "Block registration",
+      "Block types",
+      "Block modifications",
+      "Block events",
+      "Block state properties",
+      "Block interactions",
+      "Block entities",
+      "Block entity callbacks",
+      "Block entity storage",
+      "Crops",
+      "Fluid registration",
+      "Fluid stacks",
+      "World blocks"
+    ],
+    "Manage players and inventories": [
+      "Player events",
+      "Player helpers",
+      "Player menus",
+      "Player statistics",
+      "Inventories",
+      "Notifications",
+      "Attributes",
+      "Effects and potions",
+      "Advancements",
+      "Experience",
+      "Health and hunger",
+      "Player permissions"
+    ],
+    "Work with entities and worlds": [
+      "Entity events",
+      "Entity helpers",
+      "Entity lists",
+      "Dropped items",
+      "Level helpers",
+      "Level and server events",
+      "Villagers and job sites",
+      "Math and positions",
+      "Entity effects"
+    ],
+    "Organize data and tags": [
+      "Data generation",
+      "Data helpers",
+      "Data maps",
+      "Edit tags",
+      "Tag helpers",
+      "Identifiers",
+      "JSON helpers",
+      "NBT",
+      "Registries",
+      "Strings",
+      "Text components"
+    ],
+    "Run commands and automate tasks": [
+      "Commands",
+      "Scheduling",
+      "Server helpers",
+      "Time and durations",
+      "NeoForge events",
+      "Platform",
+      "Utilities",
+      "Script lifecycle"
+    ],
+    "Customize the client": [
+      "Models and textures",
+      "Screens and tooltips",
+      "Sound and particles",
+      "Controls and client events",
+      "Translations"
+    ],
+    "Use addons": [
+      "ApotheosisJS",
+      "AppliedJS",
+      "CommonJS",
+      "Custom Disks JS",
+      "EntityJS",
+      "ExDeorumKJS",
+      "FilesJS",
+      "FTB Quests KubeJS Events",
+      "GatewaysJS",
+      "Industrial Foregoing KubeJS",
+      "Iron's Jewelry JS",
+      "KeyBindJS",
+      "KubeCurios",
+      "KubeJEI",
+      "KubeJS CSV",
+      "KubeJS Ender IO",
+      "KubeJS Oritech",
+      "KubeJS Thaumaturge",
+      "KubeThaum",
+      "LootJS",
+      "ME Infinity Cell",
+      "Neo Vitae",
+      "Occultism KubeJS",
+      "Powah JS",
+      "Productive Bees JS",
+      "RenderJS",
+      "SchemaJS",
+      "Summoning Rituals",
+      "Theurgy KubeJS"
+    ],
+    "Test and troubleshoot": [
+      "Verification tools",
+      "Console"
+    ]
+  }
+}

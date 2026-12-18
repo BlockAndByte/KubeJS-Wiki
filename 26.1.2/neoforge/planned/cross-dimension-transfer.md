@@ -1,0 +1,56 @@
+---
+title: Find an entity after changing dimensions
+topic_id: core.planned.cross-dimension-transfer
+kind: guide
+folders:
+  - server_scripts
+examples:
+  - core.planned.cross-dimension-transfer.example
+section: Server scripts
+script_folder: server
+related:
+  - core.server.world-create
+  - core.server.entity-create
+  - core.server.entity-types
+  - core.server.entity-team
+---
+
+**Folder** [`kubejs/server_scripts/`](../server/index.md)
+
+Use a fresh disposable world with no existing forced chunks. This script temporarily loads a five-by-five area of Nether chunks near the origin. This demonstration briefly creates a chicken, moves it to the Nether and removes the test chicken.
+
+```javascript
+// Start the demonstration on login
+PlayerEvents.loggedIn(event => {
+	// Get the server for the UUID lookup
+	const server = event.server
+	// Keep the destination active during the transfer
+	server.runCommandSilent('execute in minecraft:the_nether run forceload add -32 -32 47 47')
+	// Allow time for the world to load
+	server.scheduleInTicks(35, () => {
+		let bird = null
+		// Keep a reference to the original chicken
+		server.getOverworld().spawnEntity('minecraft:chicken', mob => {
+			bird = mob
+			mob.setPos(2, 70, 6)
+			mob.noGravity = true
+			mob.noAi = true
+		})
+		// Save the identity before moving the chicken
+		const uuid = bird.uuid
+		bird.teleportTo('minecraft:the_nether', 2, 80, 4, 45, 20)
+		// Locate the current entity, even if its runtime ID changed
+		const arrived = server.getEntityByUUID(uuid)
+		if (arrived) {
+			console.info(arrived.level === server.getLevel('minecraft:the_nether'))
+			arrived.discard()
+		}
+		// Release the temporary test area
+		server.runCommandSilent('execute in minecraft:the_nether run forceload remove -32 -32 47 47')
+	})
+})
+```
+
+## What it does
+
+The destination must be ticking. In a test world with loaded chunks around Nether coordinates 2, 80, 4, the lookup found a new runtime ID with the original UUID. Reading coordinates from the old object can give the previous position.

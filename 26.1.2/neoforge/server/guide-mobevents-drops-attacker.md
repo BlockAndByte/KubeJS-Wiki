@@ -1,0 +1,41 @@
+---
+title: Check the damage source entities during loot drops
+topic_id: core.server.guide-mobevents-drops-attacker
+kind: guide
+folders:
+  - server_scripts
+examples:
+  - core.server.guide-mobevents-drops-attacker.example
+section: Server scripts
+related:
+  - core.server.guide-mobevents-afterhurt-attacker
+  - core.server.guide-mobevents-beforehurt-attacker
+  - core.server.guide-mobevents-death-attacker
+  - core.server.guide-mobevents-drops-recent
+---
+
+**Folder** [`kubejs/server_scripts/`](index.md)
+
+Save this script before starting the world. Read the server log when a cow drops loot.
+
+```javascript
+// Handle EntityEvents.drops with the callback below.
+EntityEvents.drops('minecraft:cow', event => {
+	console.info(
+		'Check the damage source entities during loot drops (drops attacker) = ' +
+			(event.source.actual == null)
+	)
+})
+
+// Handle EntityEvents.drops with the callback below.
+EntityEvents.drops('minecraft:cow', event => {
+	console.info(
+		'Check the damage source entities during loot drops (drops direct) = ' +
+			(event.source.immediate == null)
+	)
+})
+```
+
+## What it does
+
+Checks whether the responsible entity and the immediate source are absent. Both checks returned `true` for generic damage with no attacker.

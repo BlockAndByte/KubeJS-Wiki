@@ -1,0 +1,28 @@
+---
+title: Deny an item pickup
+topic_id: core.server.deny-an-item-pickup
+kind: guide
+folders:
+  - server_scripts
+examples:
+  - core.server.deny-an-item-pickup.example
+section: Server scripts
+related:
+  - core.server.cancel-an-item-toss
+  - core.server.first-left
+  - core.server.first-right
+---
+
+**Folder** [`kubejs/server_scripts/`](index.md)
+
+```javascript
+// Handle ItemEvents.canPickUp with the callback below.
+ItemEvents.canPickUp('minecraft:feather', event => {
+	// Cancel this event.
+	event.cancel()
+})
+```
+
+## What it does
+
+Denies feather pickup. The control leaves stick pickup allowed.

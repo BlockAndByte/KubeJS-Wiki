@@ -1,0 +1,30 @@
+---
+title: Get the tag key of an ingredient
+topic_id: core.server.ingredient-key
+kind: guide
+folders:
+  - server_scripts
+examples:
+  - core.server.ingredient-key.example
+section: Server scripts
+related:
+  - core.server.ingredient-instance-tag
+  - core.server.ingredient-instance-first
+  - core.server.ingredient-and
+  - core.server.combine-tool-tags
+---
+
+**Folder** [`kubejs/server_scripts/`](index.md)
+
+```javascript
+// Run this example after the server loads.
+ServerEvents.loaded(event => {
+	console.info(
+		'ingredient-key ' + Ingredient.tagKeyOf(Ingredient.of('#minecraft:logs')).location()
+	)
+})
+```
+
+## What it does
+
+Reads the tag key and logs its identifier without the leading `#`.

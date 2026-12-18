@@ -6,9 +6,9 @@ GitHub Pages builds the Markdown articles on the main branch with Jekyll and the
 
 ## Add an article
 
-1. Choose the appropriate folder and create a Markdown file with a lowercase, hyphenated name. Copy the front matter from a nearby article and change its title.
+1. Work under `26.1.2/neoforge/`. Choose a unique topic ID for a new subject. Keep that ID when renaming a page or documenting the same topic in another release.
 2. Describe the verified behavior, show a complete fenced code example with the language specified, and explain what it does. Use the verified version in the header. Document an issue only when a control reproduces it.
-3. Link the article from the folder’s `index.md`. Use relative Markdown links. Regenerate `_data/catalog.json` from the project inventory. Assign one task and topic, other relevant tasks, and the applicable script folders. Keep one URL per guide.
+3. Add a relative link to the release’s `_navigation.md` or the addon's file under `addons/_menus/`. Regenerate the menus, topic map, records and search index with the project build tools before submitting a change.
 4. Review the local build and obtain approval before publication. Keep private paths, authorization tokens, and logs out of the repository.
 
 ## Code formatting
@@ -61,11 +61,11 @@ The first list in `index.md` defines the task cards in display order. Each entry
 ## Shared elements
 
 - `get-started/` contains the introductory path, `scripting/` contains concept guides written for this wiki, and `credits.md` lists the sources and licenses. Keep unverified behavior clearly marked and out of working examples.
-- Jekyll reads `_data/catalog.json` and `_data/guide_links.json` to build guide details, addon resources, breadcrumbs, run instructions and topic suggestions. Regenerate both from the article inventory. `search.js` handles expandable navigation, script-path labels, article outlines and filters. The filename shown above a snippet is a suggested save location unless the article supplies a specific filename. For pages with several scripts, check the folder before each example.
+- Jekyll uses the release defaults and generated data in `_data/` to render the sidebar, outline, run instructions and related guides. Search and copy controls use JavaScript. Check the suggested file path for each example.
 - Keep event-specific run steps in the Markdown article. The shared context panel supplements those steps and must not replace required interactions, prerequisites or checks.
 
 - `_layouts/wiki.html` supplies the site header, favicon, navigation, and page title. Update `_data/sections.json` for the section links available before search loads. Use Markdown tables and fenced code in articles. Keep common markup in `_includes/` and presentation in `styles.css`.
 - `_includes/modifiers.md` contains the shared Markdown reference. The include type selects the applicable methods.
 - To display a recipe, put `{% include recipes.html ids="diamond_pickaxe diamond_chestplate" %}` below the preview heading with a blank line in between. Use IDs from `_data/recipes.json`. Jekyll builds each grid and its accessible item labels through the shared recipe and slot includes. The published JSON URL still serves the same data.
 - Use a Markdown blockquote below an Issues heading to highlight a verified limitation.
-- The [asset credits](credits.md) explain Minecraft imagery. The syntax highlighter is distributed under its [MIT license](assets/prism/LICENSE.txt).
+- The [asset credits](26.1.2/neoforge/credits.md) explain Minecraft imagery. The syntax highlighter is distributed under its [MIT license](assets/prism/LICENSE.txt).

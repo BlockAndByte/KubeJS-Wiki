@@ -1,0 +1,44 @@
+---
+title: Read the position of a clicked menu slot
+topic_id: core.server.player-menu-click-position
+kind: guide
+folders:
+  - server_scripts
+examples:
+  - core.server.player-menu-click-position.example
+section: Server scripts
+related:
+  - core.server.player-menu-inventory
+  - core.server.player-menu
+  - core.server.player-menu-refresh
+  - core.server.player-menu-size
+---
+
+**Folder** [`kubejs/server_scripts/`](index.md)
+
+Right-click blue concrete with your main hand. Right-click the diamond hoe in the seventh column of the second row.
+
+```javascript
+// Use blue concrete to open a two-row chest menu.
+BlockEvents.rightClicked('minecraft:blue_concrete', event => {
+	if (event.hand.name() !== 'MAIN_HAND') return
+	event.player.openChestGUI(Text.of('Tool shelf'), 2, menu => {
+		menu.slot(6, 1, slot => {
+			slot.item = Item.of('minecraft:diamond_hoe')
+			// Read the clicked slot and change its display item.
+			slot.rightClicked = click => {
+				// Get the slot that received the right click.
+				const target = click.slot
+				console.info('RESULT slotcoords.position ' + [target.x, target.y, target.index].join('/'))
+				console.info('RESULT slotcoords.before ' + target.item.id)
+				target.item = Item.of('minecraft:iron_hoe')
+				console.info('RESULT slotcoords.after ' + target.gui.getSlot(6, 1).item.id)
+			}
+		})
+	})
+})
+```
+
+## What it does
+
+The slot reports coordinates 6 and 1 and index 15. Counting starts at zero. A left click leaves the diamond hoe in place. A right click changes the menu item to an iron hoe without adding it to the player inventory.

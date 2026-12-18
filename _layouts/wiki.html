@@ -1,68 +1,36 @@
-<!doctype html>
-<html lang="en">
-<head>
-  {% if page.planned %}<meta name="robots" content="noindex">{% endif %}
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ page.title | escape }}{% unless page.path == 'index.md' %} · KubeJS Wiki{% endunless %} · Block &amp; Byte</title>
-  <meta name="description" content="{{ page.description | default: site.description | escape }}">
-  <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="16x16 32x32 48x48 64x64">
-  <link rel="icon" href="{{ '/favicon-32.png' | relative_url }}" type="image/png" sizes="32x32">
-  <link rel="icon" href="{{ '/favicon.svg' | relative_url }}" type="image/svg+xml" sizes="any">
-  <link rel="apple-touch-icon" href="{{ '/apple-touch-icon.png' | relative_url }}">
-  <link rel="stylesheet" href="{{ '/styles.css' | relative_url }}?v={{ site.github.build_revision }}">
-  <script>try { document.documentElement.dataset.theme = localStorage.getItem('wiki-theme') || 'dark' } catch {}</script>
-  <script defer src="{{ '/search.js' | relative_url }}?v={{ site.github.build_revision }}"></script>
-  <script defer src="{{ '/assets/prism/prism.min.js' | relative_url }}"></script>
-</head>
-<body id="top" class="{% if page.directory %}directory{% endif %}{% if page.path == 'index.md' %} home{% endif %}">
-  <a class="skip" href="#content">Skip to documentation</a>
-  <header>
-    <button class="icon" id="menu" aria-label="Toggle navigation" aria-controls="rail" aria-expanded="true">
-      <svg viewBox="0 0 20 20"><rect x="2" y="3" width="16" height="14" rx="2"/><path d="M8 3v14"/></svg>
-    </button>
-    <a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/favicon.svg' | relative_url }}" width="34" height="34" alt="">KubeJS Wiki</a>
-    <details class="version-picker">
-      <summary>KubeJS {{ site.version }}</summary>
-      <div>Minecraft {{ site.minecraft }}<br>NeoForge {{ site.neoforge }}<br>Rhino {{ site.rhino | escape }}</div>
-    </details>
-    <form id="search-form" role="search">
-      <svg viewBox="0 0 20 20"><circle cx="8" cy="8" r="5.5"/><path d="m12 12 5 5"/></svg>
-      <input id="search" type="search" placeholder="Search the wiki" aria-label="Search the wiki" aria-controls="results" autocomplete="off"><kbd>/</kbd>
-      <div id="results" hidden aria-live="polite"></div>
-    </form>
-    <button class="icon" id="theme" aria-label="Switch color theme" title="Switch color theme">
-      <svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="4"/><path d="M10 1v2m0 14v2M1 10h2m14 0h2M4 4l1 1m10 10 1 1M4 16l1-1M15 5l1-1"/></svg>
-    </button>
-    <a class="repo" href="https://github.com/{{ site.repository }}">GitHub ↗</a>
-  </header>
-  <div class="layout">
-    <nav id="rail" aria-label="Documentation">
-      <a class="nav-root" href="{{ '/' | relative_url }}"{% if page.path == 'index.md' %} aria-current="page"{% endif %}>Wiki home</a>
-      <div id="sidebar">{% include sections.html %}</div>
-      <a href="{{ '/credits.html' | relative_url }}"{% if page.path == 'credits.md' %} aria-current="page"{% endif %}>Credits</a>
-    </nav>
-    <main id="content">
-      <div class="crumbs">{% if page.section == "Addons" and page.directory != true %}
-        {% include addon-crumbs.html %}
-        {% else %}<a href="{{ '/' | relative_url }}">KubeJS Wiki</a> /
-        {% if page.section and page.directory != true and page.section != "Planned" %}<a href="{% if page.script_folder %}../{{ page.script_folder }}/{% else %}./{% endif %}">{{ page.section }}</a> / {% endif %}
-        <span>{% if page.path == 'index.md' %}Get started{% else %}{{ page.title | escape }}{% endif %}</span>
-        {% endif %}
-      </div>
-      <article{% if page.path == "startup/attribute-reference.md" %} class="attribute-reference"{% endif %}>
-        <h1>{% if page.path == 'index.md' %}Get started with KubeJS{% else %}{{ page.title | escape }}{% endif %}</h1>
-        {% include guide-context.html %}
-        {% if page.path == "index.md" %}
-          {{ content | replace_first: '<ul>', '<ul class="task-grid">' }}
-        {% else %}
-          {{ content }}
-        {% endif %}
-        {% include related.html %}
-      </article>
-      <footer>Block &amp; Byte · <a href="{{ '/credits.html' | relative_url }}">Credits</a>{% unless page.planned %} · <a href="https://github.com/{{ site.repository }}/blob/main/{{ page.path }}">View Markdown on GitHub ↗</a>{% endunless %}</footer>
-    </main>
-    <aside id="page-details">{% unless page.planned %}<a class="page-source" href="https://github.com/{{ site.repository }}/blob/main/{{ page.path }}">View on GitHub</a>{% endunless %}</aside>
-  </div>
-</body>
-</html>
+{% assign release = site.data.releases[page.environment] %}
+{% assign record = site.data.records[page.environment][page.topic_id] %}
+{% assign guide = record.guide %}
+{% assign project = site.data.addons[page.addon_id] %}
+{% include head.html %}
+<body id="top" data-release="{{ release.path | relative_url }}" class="{{ page.kind }}{% if page.directory %} directory{% endif %}{% if page.topic_id == 'wiki.home' %} home{% endif %}">
+<a class="skip" href="#content">Skip to documentation</a>
+{% include header.html %}
+<div class="layout">
+  {% include navigation.html %}
+  <main id="content">
+    <div class="crumbs">
+      <a href="{{ release.path | relative_url }}">{{ release.label }}</a> /
+      {% if record.task %}<a href="{{ release.path | append: record.task | relative_url }}">{{ guide.goal | escape }}</a> /{% endif %}
+      {% if record.overview %}<a href="{{ release.path | append: record.overview | relative_url }}">{{ guide.mod | escape }}</a> /{% endif %}
+      <span>{{ page.title | escape }}</span>
+    </div>
+    <article class="{{ record.style }}">
+      <h1>{{ page.title | escape }}</h1>
+      {% include guide-context.html %}
+      {% if record.outline != '' %}<details class="mobile-page-outline"><summary>On this page</summary>{{ record.outline }}</details>{% endif %}
+      {% if page.topic_id == 'wiki.home' %}
+        {{ content | replace_first: '<ul>', '<ul class="task-grid">' }}
+      {% else %}
+        {{ content }}
+      {% endif %}
+      {% include related.html %}
+    </article>
+    <footer>Block &amp; Byte · <a href="{{ release.path | append: 'credits.html' | relative_url }}">Credits</a> · <a href="https://github.com/{{ site.repository }}">GitHub</a></footer>
+  </main>
+  <aside id="page-details">
+    {% if record.outline != '' %}<h2>On this page</h2>{{ record.outline }}{% endif %}
+    {% if record.source %}<a class="page-source" href="https://github.com/{{ site.repository }}/blob/main/{{ record.source }}">View on GitHub</a>{% endif %}
+  </aside>
+</div>
+</body></html>

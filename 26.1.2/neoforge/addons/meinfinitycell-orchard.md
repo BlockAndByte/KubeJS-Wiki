@@ -1,0 +1,30 @@
+---
+title: Supply apples and water from one cell
+topic_id: addon.me-infinity-cell.meinfinitycell-orchard
+kind: guide
+addon_id: me-infinity-cell
+folders:
+  - startup_scripts
+examples:
+  - addon.me-infinity-cell.meinfinitycell-orchard.example
+section: Addons
+---
+
+**Folder** [`kubejs/startup_scripts/`](../startup/index.md)
+
+Register a cell that supplies two resources. Restart Minecraft after saving the script.
+
+```javascript
+// Register a cell that supplies an item and a fluid.
+StartupEvents.registry('item', event => {
+	event.create('kubejs:orchard_cell', 'meinfinitycell:infinities_cell')
+		.texture('minecraft:item/apple')
+		.setName(Text.of('Orchard'))
+		.setKeys(KeyList.create().add(AEKeyHelper.item('minecraft:apple')).add(AEKeyHelper.fluid('minecraft:water')))
+		.setNeedTip(true)
+})
+```
+
+## What it does
+
+A simulated request for 13 units returned 13 for apples, 13 for water and zero for sticks. With JEI installed, the information layout has one input for the cell and two outputs for the apple and water. With `setNeedTip(true)`, the apple and water bucket tooltips mention Orchard. Hold Shift and use the cell to list both resources in chat.

@@ -1,0 +1,15 @@
+# KubeJS Oritech
+
+- [Absorb a particle at stone](../../addons/oritech-impact-stone.md)
+- [Cancel a diamond particle collision](../../addons/oritech-cancel-diamond.md)
+- [Change how many souls a collector receives](../../addons/oritech-soul-collection.md)
+- [Change pulverizer processing time](../../addons/oritech-bone-time.md)
+- [Consume the particle and its item](../../addons/oritech-impact-granite.md)
+- [Convert a pulverizer duration to ticks](../../addons/oritech-duration.md)
+- [Let a particle pass through andesite](../../addons/oritech-impact-andesite.md)
+- [Read the default impact cost](../../addons/oritech-impact-cobblestone.md)
+- [Remove a source block](../../addons/oritech-remove.md)
+- [Set a particle momentum cost](../../addons/oritech-impact-diorite.md)
+- [Set a source quality](../../addons/oritech-source.md)
+- [Set particle consumption flags](../../addons/oritech-impact-obsidian.md)
+- [Set pulverizer time in seconds](../../addons/oritech-seconds.md)

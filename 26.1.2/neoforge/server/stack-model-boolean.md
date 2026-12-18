@@ -1,0 +1,36 @@
+---
+title: Store boolean model data
+topic_id: core.server.stack-model-boolean
+kind: guide
+folders:
+  - server_scripts
+examples:
+  - core.server.stack-model-boolean.example
+section: Server scripts
+related:
+  - core.server.stack-potion
+  - core.server.stack-state
+  - core.server.stack-model-color
+  - core.server.stack-custom-data
+---
+
+**Folder** [`kubejs/server_scripts/`](index.md)
+
+```javascript
+// Run this example after the server loads.
+ServerEvents.loaded(event => {
+	// Create the item stack used below.
+	const stack = Item.of('minecraft:diamond_hoe', {
+		'minecraft:custom_model_data': { flags: [true] }
+	})
+	console.info('stack-model-boolean ' + stack.toItemString())
+})
+```
+
+## What it does
+
+Populates `flags` with `true` in the custom model data. The log checks the stored value only.
+
+## Issues
+
+> On the tested build, calling `stack.setCustomModelData('boolean', [true])` raised a Java method conflict (`IncompatibleClassChangeError`) and stopped the event handler. Supply the component when creating the stack, as shown above.

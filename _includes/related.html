@@ -1,31 +1,9 @@
-{% assign guide_path = page.path | replace: ".md", ".html" %}
-{% assign guide = site.data.catalog.pages[guide_path] %}
-{% assign neighbors = site.data.guide_links.neighbors[guide_path] %}
-{% if site.data.catalog.addons[guide.mod] %}
-  {% assign neighbors = site.data.guide_links.addons[guide.mod] %}
-{% endif %}
-{% if site.data.catalog.goals[guide.goal] %}
+{% if record.related.size > 0 %}
 <section class="article-related">
   <h2 id="related-guides">Related guides</h2>
   <div>
-    {% if guide.examples > 0 and guide.sides.size > 0 %}
-      <a href="{{ '/get-started/script-folders.html' | relative_url }}">Choose a script folder</a>
-      <a href="{{ '/scripting/' | relative_url }}">Scripting basics</a>
-      {% for side in guide.sides %}
-        {% assign folder_url = side | prepend: "/" | append: "/" %}
-        <a href="{{ folder_url | relative_url }}">Browse {{ side | escape }} scripts</a>
-      {% endfor %}
-      {% if content contains "persistentData" and guide_path != "scripting/persistent-data.html" %}
-        <a href="{{ '/scripting/persistent-data.html' | relative_url }}">Persistent data</a>
-      {% endif %}
-      {% if content contains "global." and guide_path != "scripting/global.html" %}
-        <a href="{{ '/scripting/global.html' | relative_url }}">Global object</a>
-      {% endif %}
-    {% endif %}
-    {% for neighbor in neighbors %}
-      {% unless neighbor == guide_path %}
-        <a href="{{ neighbor | relative_url }}">{{ site.data.guide_links.titles[neighbor] | escape }}</a>
-      {% endunless %}
+    {% for item in record.related %}
+      <a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a>
     {% endfor %}
   </div>
 </section>
