@@ -10,7 +10,7 @@ section: Server scripts
 // Handle PlayerEvents.advancement with the callback below.
 PlayerEvents.advancement(event => {
 	console.info(
-		'advancement ' + event.player.getName().getString() + ' ' + event.getAdvancement().id
+		'advancement ' + event.player.name.string + ' ' + event.advancement.id
 	)
 })
 ```

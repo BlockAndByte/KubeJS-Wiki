@@ -11,9 +11,9 @@ section: Server scripts
 ServerEvents.loaded(event => {
 	console.info(
 		'text-join ' +
-			(Text.join(Text.of('A'), Text.of('B')).getString() +
+			(Text.join(Text.of('A'), Text.of('B')).string +
 				' / ' +
-				Text.joinSep(', ', [Text.of('Diamond'), Text.of('Stick')]).getString())
+				Text.joinSep(', ', [Text.of('Diamond'), Text.of('Stick')]).string)
 	)
 })
 ```

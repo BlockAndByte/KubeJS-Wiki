@@ -1,0 +1,24 @@
+---
+layout: wiki
+title: "Create ground navigation for a mob"
+section: Addons
+---
+
+**Folder** [`kubejs/server_scripts/`](../server/index.md)
+
+Inspect a navigation object for a pig without spawning the animal.
+
+```javascript
+// Prepare a navigation object when a player joins.
+PlayerEvents.loggedIn(event => {
+	// Create a pig without adding it to the world.
+	const pig = event.player.level.createEntity('minecraft:pig')
+	// Construct ground navigation without requesting a route.
+	const navigation = EntityJSUtils.createGroundPathNavigation(pig, event.player.level)
+	console.info('Ground navigation idle ' + navigation.done)
+})
+```
+
+## What it does
+
+The new navigator has no active route. The script does not spawn a pig or replace its navigation. To request a route, call `navigation.createPath` with the three block coordinates followed by zero. The two-argument form with a block position was ambiguous in this version. On a clear strip of stone, ground, flying, wall-climbing and amphibious navigators found a route four blocks ahead. The water navigator returned no path on dry stone.

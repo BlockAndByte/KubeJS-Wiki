@@ -11,11 +11,11 @@ Right-click a cyan wool with your main hand. Read the result in the server log.
 ```javascript
 // Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:cyan_wool', event => {
-	if (event.getHand().name() !== 'MAIN_HAND') return
+	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
 	const player = event.player
-	player.setXpLevel(4)
-	console.info('player-set-level ' + [player.getXpLevel(), player.getXp()].join(' / '))
+	player.xpLevel = 4
+	console.info('player-set-level ' + [player.xpLevel, player.xp].join(' / '))
 })
 ```
 

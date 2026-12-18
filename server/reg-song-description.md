@@ -21,7 +21,7 @@ ServerEvents.registry('minecraft:jukebox_song', event => {
 ServerEvents.loaded(event => {
 	// Store the get result in value.
 	const value = Registry.of('minecraft:jukebox_song').get('kubejs:song_description')
-	console.info('reg-song-description ' + value.description().getString())
+	console.info('reg-song-description ' + value.description().string)
 })
 ```
 

@@ -13,7 +13,7 @@ Restart Minecraft after saving the script.
 ItemEvents.modification(event => {
 	// Modify the matching content using the callback below.
 	event.modify('minecraft:flint', item => {
-		item.setItemName(Text.of('Flint chip'))
+		item.itemName = Text.of('Flint chip')
 	})
 })
 ```

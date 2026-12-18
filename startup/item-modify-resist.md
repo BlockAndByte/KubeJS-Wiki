@@ -13,7 +13,7 @@ Restart Minecraft after saving the script.
 ItemEvents.modification(event => {
 	// Modify the matching content using the callback below.
 	event.modify('minecraft:raw_iron', item => {
-		item.setDamageResistance('#minecraft:is_fire')
+		item.damageResistance = '#minecraft:is_fire'
 	})
 })
 ```

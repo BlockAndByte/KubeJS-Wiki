@@ -17,7 +17,7 @@ ServerEvents.loaded(event => {
 			' ' +
 			hoe.hasEnchantment('minecraft:unbreaking', 3) +
 			' ' +
-			hoe.getEnchantments()
+			hoe.enchantments
 	)
 })
 ```

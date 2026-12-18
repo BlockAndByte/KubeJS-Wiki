@@ -13,7 +13,7 @@ ServerEvents.loaded(event => {
 	const water = Fluid.water(250)
 	// Store the copy result in copy.
 	const copy = water.copy(500)
-	console.info('fluid-copy ' + (water.getAmount() + ' ' + copy.getAmount() + ' ' + copy.getId()))
+	console.info('fluid-copy ' + (water.getAmount() + ' ' + copy.getAmount() + ' ' + copy.id))
 })
 ```
 

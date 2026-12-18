@@ -13,7 +13,7 @@ section: Server scripts
 ServerEvents.recipes(event => {
 	// Store the find recipe ids result in ids.
 	const ids = event.findRecipeIds({ id: 'minecraft:glass' })
-	if (!ids.isEmpty()) console.info(String(ids.iterator().next()))
+	if (!ids.empty) console.info(String(ids.iterator().next()))
 })
 ```
 

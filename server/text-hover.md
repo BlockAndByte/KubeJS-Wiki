@@ -10,7 +10,7 @@ section: Server scripts
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	console.info(
-		'text-hover ' + Text.of('Item').hover(Text.of('Diamond')).getStyle().getHoverEvent()
+		'text-hover ' + Text.of('Item').hover(Text.of('Diamond')).style.hoverEvent
 	)
 })
 ```

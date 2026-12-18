@@ -13,7 +13,7 @@ Start the server or reopen the world and read the server log. This reads the def
 ServerEvents.loaded(event => {
 	// Store the default block state result in state.
 	const state = Block.getBlock('minecraft:stone').defaultBlockState()
-	console.info('Read light dampening = ' + state.getLightDampening())
+	console.info('Read light dampening = ' + state.lightDampening)
 })
 ```
 

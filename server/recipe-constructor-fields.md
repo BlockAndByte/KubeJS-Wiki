@@ -14,7 +14,7 @@ ServerEvents.recipes(event => {
 	console.info(
 		'recipe-constructor-fields ' +
 			recipe
-				.getSchema()
+				.schema
 				.constructors()
 				.get(2)
 				.keys.toArray()

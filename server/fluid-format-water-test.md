@@ -13,9 +13,9 @@ ServerEvents.loaded(event => {
 	const parsed = Fluid.ingredientOfString('minecraft:water')
 	console.info(
 		'fluid-format-water-test ' +
-			(parsed.getOrThrow().test(Fluid.water(500)) +
+			(parsed.orThrow.test(Fluid.water(500)) +
 				' / ' +
-				parsed.getOrThrow().test(Fluid.lava(500)))
+				parsed.orThrow.test(Fluid.lava(500)))
 	)
 })
 ```

@@ -1,0 +1,29 @@
+---
+layout: wiki
+title: "Check default entity weights"
+section: Addons
+---
+
+**Folder** [`kubejs/server_scripts/`](../server/index.md)
+
+Read the weights that SchemaJS assigns to entries in a weighted entity list.
+
+```javascript
+// Read weights without spawning entities.
+ServerEvents.recipes(event => {
+	// Use the vanilla diamond hoe recipe for context.
+	event.forEachRecipe({ id: 'minecraft:diamond_hoe' }, recipe => {
+		// Prepare the recipe context.
+		const Context = Java.loadClass('dev.latvian.mods.kubejs.recipe.RecipeScriptContext$Impl')
+		// Get the SchemaJS weighted list helper.
+		const entities = Java.loadClass('com.benbenlaw.schemajs.kubejs.util.WeightedEntityListComponent').ENTITY_LIST
+		// Give the pig an explicit weight and leave the cow at its default.
+		const entries = entities.wrap(new Context(recipe), [['minecraft:pig', 3], ['minecraft:cow']])
+		console.info('Pig and cow weights ' + entries.get(0).weight() + '/' + entries.get(1).weight())
+	})
+})
+```
+
+## What it does
+
+The log reports a weight of 3 for the pig and 1 for the cow. This reads the list without changing the recipe or measuring spawn rates.

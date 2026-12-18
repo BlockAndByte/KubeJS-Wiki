@@ -9,7 +9,7 @@ section: Server scripts
 ```javascript
 // Handle BlockEvents.randomTick with the callback below.
 BlockEvents.randomTick('kubejs:audit_random_tick', event => {
-	console.info('randomTick ' + event.getBlock().id + ' received a random tick')
+	console.info('randomTick ' + event.block.id + ' received a random tick')
 })
 ```
 

@@ -11,17 +11,17 @@ section: Server scripts
 ```javascript
 // Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:cyan_concrete', event => {
-	if (event.getHand().name() !== 'MAIN_HAND') return
+	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
 	const player = event.player
-	if (!player.getInventory().isEmpty()) return
-	player.getInventory().setItem(0, Item.of('minecraft:diamond_hoe'))
+	if (!player.inventory.empty) return
+	player.inventory.setItem(0, Item.of('minecraft:diamond_hoe'))
 	// Store the capture inventory result in contents.
 	const contents = player.captureInventory(false)
 	// Store the is empty result in cleared.
-	const cleared = player.getInventory().isEmpty()
-	player.getInventory().setItem(0, contents.removeItemNoUpdate(0))
-	console.info('player-snapshot ' + (cleared + ' / ' + player.getInventory().getItem(0).id))
+	const cleared = player.inventory.empty
+	player.inventory.setItem(0, contents.removeItemNoUpdate(0))
+	console.info('player-snapshot ' + (cleared + ' / ' + player.inventory.getItem(0).id))
 })
 ```
 

@@ -9,7 +9,7 @@ section: Server scripts
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	console.info('util-console-line ' + console.getScriptLine())
+	console.info('util-console-line ' + console.scriptLine)
 })
 ```
 

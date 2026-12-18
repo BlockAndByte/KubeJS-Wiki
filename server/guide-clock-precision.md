@@ -16,8 +16,8 @@ ServerEvents.loaded(event => {
 	// Store the of result in span.
 	const span = Ticks.of(40)
 	// Store the get result in unit.
-	const unit = span.getUnits().get(0)
-	console.info('Inspect the tick unit (precision) = ' + unit.isDurationEstimated())
+	const unit = span.units.get(0)
+	console.info('Inspect the tick unit (precision) = ' + unit.durationEstimated)
 })
 
 // Run this example after the server loads.
@@ -27,8 +27,8 @@ ServerEvents.loaded(event => {
 	// Store the of result in span.
 	const span = Ticks.of(40)
 	// Store the get result in unit.
-	const unit = span.getUnits().get(0)
-	console.info('Inspect the tick unit (date) = ' + unit.isDateBased())
+	const unit = span.units.get(0)
+	console.info('Inspect the tick unit (date) = ' + unit.dateBased)
 })
 
 // Run this example after the server loads.
@@ -38,8 +38,8 @@ ServerEvents.loaded(event => {
 	// Store the of result in span.
 	const span = Ticks.of(40)
 	// Store the get result in unit.
-	const unit = span.getUnits().get(0)
-	console.info('Inspect the tick unit (clock) = ' + unit.isTimeBased())
+	const unit = span.units.get(0)
+	console.info('Inspect the tick unit (clock) = ' + unit.timeBased)
 })
 ```
 

@@ -9,7 +9,7 @@ section: Server scripts
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	console.info('stack-lookup ' + Item.findItem('minecraft:missing_example').isSuccess())
+	console.info('stack-lookup ' + Item.findItem('minecraft:missing_example').success)
 })
 ```
 

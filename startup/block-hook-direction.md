@@ -21,7 +21,7 @@ StartupEvents.registry('block', event => {
 		.property(P.LIT)
 		.defaultState(ctx => ctx.set(P.LIT, false))
 		.placementState(ctx => {
-			if (ctx.getHorizontalDirection().name() === 'SOUTH') ctx.set(P.LIT, true)
+			if (ctx.horizontalDirection.name() === 'SOUTH') ctx.set(P.LIT, true)
 		})
 })
 ```

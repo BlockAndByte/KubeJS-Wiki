@@ -11,13 +11,13 @@ Right-click a purple wool with your main hand. Read the result in the server log
 ```javascript
 // Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:purple_wool', event => {
-	if (event.getHand().name() !== 'MAIN_HAND') return
+	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
 	const player = event.player
 	// Store the id result in before.
-	const before = player.getId()
+	const before = player.id
 	player.spawn()
-	console.info('player-spawn-check ' + (before === player.getId()))
+	console.info('player-spawn-check ' + (before === player.id))
 })
 ```
 

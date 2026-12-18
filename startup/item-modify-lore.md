@@ -13,7 +13,7 @@ Restart Minecraft after saving the script.
 ItemEvents.modification(event => {
 	// Modify the matching content using the callback below.
 	event.modify('minecraft:nautilus_shell', item => {
-		item.setLore([Text.of('Ocean treasure')])
+		item.lore = [Text.of('Ocean treasure')]
 	})
 })
 ```

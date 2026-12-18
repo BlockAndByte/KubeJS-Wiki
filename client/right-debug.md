@@ -9,7 +9,7 @@ section: Client scripts
 ```javascript
 // Handle ClientEvents.rightDebugInfo with the callback below.
 ClientEvents.rightDebugInfo(event => {
-	if (event.getShowDebug()) event.getLines().add('Example right')
+	if (event.showDebug) event.lines.add('Example right')
 })
 ```
 

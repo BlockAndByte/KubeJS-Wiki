@@ -18,7 +18,7 @@ ServerEvents.loaded(event => {
 	// Create the reader object used below.
 	const reader = new Reader('/apple/i')
 	console.info(
-		'Convert a pattern back to a string = ' + Rx.toRegExpString(Rx.tryRead(reader).getOrThrow())
+		'Convert a pattern back to a string = ' + Rx.toRegExpString(Rx.tryRead(reader).orThrow)
 	)
 })
 ```

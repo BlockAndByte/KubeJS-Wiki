@@ -1,0 +1,30 @@
+---
+layout: wiki
+title: "Change fluid entries in JEI"
+section: Client scripts
+---
+
+**Folder** [`kubejs/client_scripts/`](index.md)
+
+With JEI installed, select fluid entries separately from item stacks. These examples use core KubeJS without the KubeJEI addon.
+
+```javascript
+// Add a measured volume of water
+RecipeViewerEvents.addEntries('fluid', event => {
+	// Add 250 millibuckets
+	event.add([Fluid.of('minecraft:water', 250)])
+})
+// Hide the lava entry
+RecipeViewerEvents.removeEntries('fluid', event => {
+	// Select lava
+	event.remove('minecraft:lava')
+})
+```
+
+## What it does
+
+JEI lists a 250 mB water entry and hides lava.
+
+## Issues
+
+> In separate fluid subtype checks, both `register` and `useComponents` for water raised a `ClassCastException` when a list was treated as a `FluidStack`. The entry events above worked.

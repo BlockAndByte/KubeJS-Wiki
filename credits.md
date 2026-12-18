@@ -22,3 +22,36 @@ We used the official KubeJS wiki's code formatting guidelines as a reference for
 ## Latvian Dev KubeJS wiki
 
 [Visit the Latvian Dev KubeJS wiki](https://wiki.latvian.dev/books/kubejs).
+
+## Addon credits
+
+- **ApotheosisJS** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/apotheosisjs) &#183; [Source code](https://github.com/hp3081925122/ApotheosisJS)
+- **AppliedJS** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/appliedjs) &#183; [Source code](https://github.com/Y-Xiao233/AppliedJS)
+- **CommonJS** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/commonjs) &#183; [Source code](https://github.com/hp3081925122/CommonJS)
+- **Custom Disks JS** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/refined-storage-kubejs-compat-custom-disks-js)
+- **EntityJS** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/entityjs) &#183; [Modrinth](https://modrinth.com/mod/entityjs) &#183; [Source code](https://github.com/liopyu/EntityJS)
+- **ExDeorumKJS** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs-ex-deorum) &#183; [Source code](https://github.com/NadienDevMC/KubeJS-Ex-Deorum)
+- **FilesJS** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/filesjs) &#183; [Modrinth](https://modrinth.com/mod/filesjs) &#183; [Source code](https://github.com/xiaoliziawa/Files-JS)
+- **FTB Quests KubeJS Events** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/questjs)
+- **GatewaysJS** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/gatewaysjs) &#183; [Source code](https://github.com/hp3081925122/gatewaysjs)
+- **Industrial Foregoing KubeJS** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs-industrial-foregoing-neoforge) &#183; [Source code](https://github.com/NadienDevMC/KubeJS-Industrial-Foregoing-Neoforge)
+- **Iron's Jewelry JS** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/irons-jewelry-js) &#183; [Source code](https://github.com/hp3081925122/IronsJewelryJS)
+- **KeyBindJS** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/keybindjs) &#183; [Modrinth](https://modrinth.com/mod/keybindjs) &#183; [Source code](https://github.com/yiran1457/KeyBindJS)
+- **KubeCurios** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubecurios) &#183; [Source code](https://github.com/Mxpea/kubecurios)
+- **KubeJEI** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejei) &#183; [Source code](https://github.com/ZZZank/KubeJEI)
+- **KubeJS CSV** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs-csv) &#183; [Source code](https://github.com/ChloePrime/KubeJS-CSV)
+- **KubeJS Ender IO** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs-enderio) &#183; [Modrinth](https://modrinth.com/mod/kubejs-enderio) &#183; [Source code](https://github.com/AlmostReliable/kubejs-enderio)
+- **KubeJS Oritech** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs-oritech) &#183; [Modrinth](https://modrinth.com/mod/kjs-oritech) &#183; [Source code](https://github.com/AlmostReliable/kubejs-oritech)
+- **KubeJS Thaumaturge** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs-thaumaturge) &#183; [Source code](https://github.com/Leclowndu93150/KubeJSThaumaturge)
+- **KubeThaum** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubethaum) &#183; [Source code](https://github.com/BMProjects-Development/KubeThaum)
+- **LootJS** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/lootjs) &#183; [Modrinth](https://modrinth.com/mod/lootjs) &#183; [Source code](https://github.com/AlmostReliable/lootjs)
+- **ME Infinity Cell** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/me-infinity-cell) &#183; [Source code](https://github.com/Y-Xiao233/MEInfinityCell)
+- **Neo Vitae** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/neovitae) &#183; [Modrinth](https://modrinth.com/mod/neovitae) &#183; [Source code](https://github.com/breakinblocks/NeoVitae)
+- **NeoVitae KubeJS Addon** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs-neovitae) &#183; [Source code](https://github.com/NadienDevMC/KubeJS-Neo-Vitae)
+- **Occultism KubeJS** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/occultism-kubejs) &#183; [Modrinth](https://modrinth.com/mod/occultism-kubejs) &#183; [Source code](https://github.com/klikli-dev/occultism-kubejs)
+- **Powah JS** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/powahjs) &#183; [Source code](https://github.com/hp3081925122/PowahJS)
+- **Productive Bees JS** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/productivebeesjs) &#183; [Source code](https://github.com/hp3081925122/ProductiveBeesJS)
+- **RenderJS** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/renderjs) &#183; [Modrinth](https://modrinth.com/mod/renderjs) &#183; [Source code](https://github.com/ch1335/RenderJS)
+- **SchemaJS** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/schema-js) &#183; [Modrinth](https://modrinth.com/mod/schemajs) &#183; [Source code](https://github.com/benbenlaw/Schema-JS)
+- **Summoning Rituals** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/summoningrituals) &#183; [Modrinth](https://modrinth.com/mod/summoningrituals) &#183; [Source code](https://github.com/AlmostReliable/summoningrituals)
+- **Theurgy KubeJS** [CurseForge](https://www.curseforge.com/minecraft/mc-mods/theurgy-kubejs) &#183; [Modrinth](https://modrinth.com/mod/theurgy-kubejs) &#183; [Source code](https://github.com/klikli-dev/theurgy-kubejs)

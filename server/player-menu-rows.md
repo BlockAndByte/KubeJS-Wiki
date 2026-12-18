@@ -11,7 +11,7 @@ Right-click a red terracotta with your main hand. Read the result in the server 
 ```javascript
 // Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:red_terracotta', event => {
-	if (event.getHand().name() !== 'MAIN_HAND') return
+	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
 	const player = event.player
 	// Load the SimpleContainer Java class.

@@ -13,12 +13,12 @@ Restart Minecraft after saving the script.
 ItemEvents.modification(event => {
 	// Modify the matching content using the callback below.
 	event.modify('minecraft:wooden_shovel', item => {
-		item.setTool({
+		item.tool = {
 			rules: [],
 			defaultMiningSpeed: 2.5,
 			damagePerBlock: 1,
 			canDestroyBlocksInCreative: true
-		})
+		}
 	})
 })
 ```

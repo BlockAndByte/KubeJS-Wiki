@@ -15,7 +15,7 @@ ServerEvents.recipes(event => {
 	const recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
 	console.info(
 		'Read a recipe value with a schema key (key) = ' +
-			recipe.getValue(recipe.getSchema().getKey('cookingtime'))
+			recipe.getValue(recipe.schema.getKey('cookingtime'))
 	)
 })
 

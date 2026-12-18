@@ -16,7 +16,7 @@ ServerEvents.loaded(event => {
 	// Store the of result in span.
 	const span = Ticks.of(40)
 	// Store the get result in unit.
-	const unit = span.getUnits().get(0)
+	const unit = span.units.get(0)
 	// Load the Instant Java class.
 	const Instant = Java.loadClass('java.time.Instant')
 	// Store the of epoch milli result in origin.

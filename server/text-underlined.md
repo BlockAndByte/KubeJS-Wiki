@@ -14,7 +14,7 @@ ServerEvents.loaded(event => {
 	// Build the text component used below.
 	const off = Text.of('Diamond').underlined(false)
 	console.info(
-		'text-underlined ' + (on.getStyle().isUnderlined() + ' / ' + off.getStyle().isUnderlined())
+		'text-underlined ' + (on.style.underlined + ' / ' + off.style.underlined)
 	)
 })
 ```

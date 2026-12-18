@@ -14,7 +14,7 @@ ServerEvents.loaded(event => {
 	// Create the entity used by this example.
 	const mob = level.getBlock(0, 0, 0).createEntity('minecraft:chicken')
 	mob.teleportToLevel(level, 1, 60, 2, 0, 0)
-	console.info('entity-teleport-level ' + (mob.getX() + ' / ' + mob.getY() + ' / ' + mob.getZ()))
+	console.info('entity-teleport-level ' + (mob.x + ' / ' + mob.y + ' / ' + mob.z))
 })
 ```
 

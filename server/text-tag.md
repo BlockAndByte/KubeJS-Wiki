@@ -11,9 +11,9 @@ section: Server scripts
 ServerEvents.loaded(event => {
 	console.info(
 		'text-tag ' +
-			(Text.ofTag(NBT.stringTag('Diamond')).getString() +
+			(Text.ofTag(NBT.stringTag('Diamond')).string +
 				' / ' +
-				Text.prettyPrintNbt(NBT.compoundTag({ count: 3 })).getString())
+				Text.prettyPrintNbt(NBT.compoundTag({ count: 3 })).string)
 	)
 })
 ```

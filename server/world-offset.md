@@ -11,9 +11,9 @@ Right-click an oak log with your main hand. Read the result in the server log.
 ```javascript
 // Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:oak_log', event => {
-	if (event.getHand().name() !== 'MAIN_HAND') return
+	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.
-	const block = event.getBlock()
+	const block = event.block
 	// Store the offset result in a.
 	const a = block.offset('up')
 	// Store the offset result in b.
@@ -22,7 +22,7 @@ BlockEvents.rightClicked('minecraft:oak_log', event => {
 	const c = block.offset(4, 0, 0)
 	console.info(
 		'world-offset ' +
-			(a.getY() - block.y + ' / ' + (b.getY() - block.y) + ' / ' + (c.getX() - block.x))
+			(a.y - block.y + ' / ' + (b.y - block.y) + ' / ' + (c.x - block.x))
 	)
 })
 ```

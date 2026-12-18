@@ -11,17 +11,17 @@ section: Server scripts
 ```javascript
 // Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:red_concrete', event => {
-	if (event.getHand().name() !== 'MAIN_HAND') return
+	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
 	const player = event.player
 	if (player.gameMode().name() !== 'SURVIVAL') return
 	// Set the initial creative value.
 	let creative = false
 	try {
-		player.setCreativeMode(true)
-		creative = player.isCreative()
+		player.creativeMode = true
+		creative = player.creative
 	} finally {
-		player.setCreativeMode(false)
+		player.creativeMode = false
 	}
 	console.info('player-mode ' + (creative + ' / ' + player.gameMode().name()))
 })

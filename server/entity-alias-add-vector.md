@@ -15,7 +15,7 @@ ServerEvents.loaded(event => {
 	mob.addMotion(0.5, 0, 1)
 	console.info(
 		'entity-alias-add-vector ' +
-			[mob.getMotionX(), mob.getMotionY(), mob.getMotionZ()].join(', ')
+			[mob.motionX, mob.motionY, mob.motionZ].join(', ')
 	)
 })
 ```

@@ -12,7 +12,7 @@ Start the server or reopen the world and read the server log.
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Store the fluid result in obj.
-	const obj = Fluid.water(500).getFluid()
+	const obj = Fluid.water(500).fluid
 	console.info(
 		'Check tag membership for water (holder fluid positive) = ' + obj.hasTag('minecraft:water')
 	)
@@ -21,7 +21,7 @@ ServerEvents.loaded(event => {
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Store the fluid result in obj.
-	const obj = Fluid.water(500).getFluid()
+	const obj = Fluid.water(500).fluid
 	console.info(
 		'Check tag membership for water (holder fluid negative) = ' +
 			obj.hasTag('minecraft:missing_example')

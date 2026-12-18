@@ -13,7 +13,7 @@ ServerEvents.loaded(event => {
 	const D = Java.loadClass('net.minecraft.core.Direction')
 	// Read d for use below.
 	const d = D.EAST
-	console.info('math-direction-steps ' + [d.getX(), d.getY(), d.getZ()].join(', '))
+	console.info('math-direction-steps ' + [d.x, d.y, d.z].join(', '))
 })
 ```
 

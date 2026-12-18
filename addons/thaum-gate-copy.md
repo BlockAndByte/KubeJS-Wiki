@@ -1,0 +1,32 @@
+---
+layout: wiki
+title: "Check research on a crucible recipe"
+section: Addons
+---
+
+**Folder** [`kubejs/server_scripts/`](../server/index.md)
+
+Read the research condition from a copy of the Alumentum recipe.
+
+```javascript
+// Read the research condition from a copy of the Alumentum recipe.
+ServerEvents.recipes(event => {
+	// Read the schema for a Thaumaturge crucible.
+	const schema = event.recipeSchemaStorage.namespaces.get('thaumaturge').get('crucible').schema
+	// Get the matching recipe function.
+	const type = event.getRecipeFunction('thaumaturge:crucible')
+	// Find the original Alumentum recipe.
+	event.originalRecipes.forEach((id, recipe) => {
+		if (String(id) !== 'thaumaturge:crucible/alumentum') return
+		// Make a separate copy for the research condition.
+		const copy = schema.deserialize(recipe.sourceLine, type, String(id), recipe.json.deepCopy())
+		Thaumaturge.requireResearch(copy, 'thaumaturge:alumentum')
+		copy.serialize()
+		console.info('Entry condition ' + String(copy.json.get('research')))
+	})
+})
+```
+
+## What it does
+
+The log shows the Alumentum research entry. The script changes only a copy. It leaves the original recipe available under its existing conditions.

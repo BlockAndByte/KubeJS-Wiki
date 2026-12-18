@@ -21,7 +21,7 @@ ServerEvents.registry('minecraft:painting_variant', event => {
 ServerEvents.loaded(event => {
 	// Store the get result in value.
 	const value = Registry.of('minecraft:painting_variant').get('kubejs:painting_author')
-	console.info('reg-painting-author ' + value.author().get().getString())
+	console.info('reg-painting-author ' + value.author().get().string)
 })
 ```
 

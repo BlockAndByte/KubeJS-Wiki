@@ -13,11 +13,11 @@ ServerEvents.loaded(event => {
 	const water = Fluid.water(250)
 	console.info(
 		'fluid-holder ' +
-			(water.getRegistry().getKey(water.getFluid()) +
+			(water.registry.getKey(water.fluid) +
 				' ' +
 				water.asHolder().value() +
 				' ' +
-				Fluid.getEmpty().isEmpty())
+				Fluid.empty.empty)
 	)
 })
 ```

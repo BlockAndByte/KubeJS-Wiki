@@ -13,7 +13,7 @@ Restart Minecraft after saving the script.
 ItemEvents.modification(event => {
 	// Modify the matching content using the callback below.
 	event.modify('minecraft:goat_horn', item => {
-		item.setInstrument('minecraft:ponder_goat_horn')
+		item.instrument = 'minecraft:ponder_goat_horn'
 	})
 })
 ```

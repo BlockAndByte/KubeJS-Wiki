@@ -19,7 +19,7 @@ ServerEvents.loaded(event => {
 	const rest = inventory.insertItem(Item.of('minecraft:diamond'), false)
 	console.info(
 		'inventory-local-insert-any ' +
-			(rest.isEmpty() + ' / ' + inventory.count('minecraft:diamond'))
+			(rest.empty + ' / ' + inventory.count('minecraft:diamond'))
 	)
 })
 ```

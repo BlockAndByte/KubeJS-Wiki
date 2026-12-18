@@ -14,7 +14,7 @@ ServerEvents.basicPublicCommand('garden_status', event => {})
 
 // Handle ServerEvents.command with the callback below.
 ServerEvents.command('garden_status', event => {
-	console.info('Read a command name and its input (input) = ' + event.getInput())
+	console.info('Read a command name and its input (input) = ' + event.input)
 })
 
 // Register the public command and its handler.
@@ -22,7 +22,7 @@ ServerEvents.basicPublicCommand('garden_status', event => {})
 
 // Handle ServerEvents.command with the callback below.
 ServerEvents.command('garden_status', event => {
-	console.info('Read a command name and its input (name) = ' + event.getCommandName())
+	console.info('Read a command name and its input (name) = ' + event.commandName)
 })
 ```
 

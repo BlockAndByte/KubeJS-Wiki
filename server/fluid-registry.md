@@ -13,13 +13,13 @@ ServerEvents.loaded(event => {
 	const water = Fluid.water(250)
 	console.info(
 		'fluid-registry ' +
-			(water.getMod() +
+			(water.mod +
 				' ' +
-				water.getIdLocation() +
+				water.idLocation +
 				' ' +
-				water.getKey() +
+				water.key +
 				' ' +
-				water.getRegistryId())
+				water.registryId)
 	)
 })
 ```

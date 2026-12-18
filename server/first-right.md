@@ -9,7 +9,7 @@ section: Server scripts
 ```javascript
 // Handle ItemEvents.firstRightClicked with the callback below.
 ItemEvents.firstRightClicked('minecraft:feather', event => {
-	console.info('First right click by ' + event.player.getName().getString())
+	console.info('First right click by ' + event.player.name.string)
 })
 ```
 

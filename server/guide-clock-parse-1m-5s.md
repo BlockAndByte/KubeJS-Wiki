@@ -15,7 +15,7 @@ ServerEvents.loaded(event => {
 	const Time = Java.loadClass('dev.latvian.mods.kubejs.util.TimeJS')
 	console.info(
 		'Parse duration strings (parse 1m 5s) = ' +
-			Time.readDuration('1m 5s').getOrThrow().toMillis()
+			Time.readDuration('1m 5s').orThrow.toMillis()
 	)
 })
 
@@ -23,7 +23,7 @@ ServerEvents.loaded(event => {
 ServerEvents.loaded(event => {
 	// Load the TimeJS Java class.
 	const Time = Java.loadClass('dev.latvian.mods.kubejs.util.TimeJS')
-	console.info('Parse duration strings (invalid) = ' + Time.readDuration('nonsense').isSuccess())
+	console.info('Parse duration strings (invalid) = ' + Time.readDuration('nonsense').success)
 })
 ```
 

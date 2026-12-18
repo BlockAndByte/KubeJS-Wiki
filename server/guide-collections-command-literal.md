@@ -11,7 +11,7 @@ Read the server log during command registration.
 ```javascript
 // Handle ServerEvents.commandRegistry with the callback below.
 ServerEvents.commandRegistry(event => {
-	console.info('Read a command literal = ' + event.getCommands().literal('example').getLiteral())
+	console.info('Read a command literal = ' + event.commands.literal('example').literal)
 })
 ```
 

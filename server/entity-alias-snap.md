@@ -14,7 +14,7 @@ ServerEvents.loaded(event => {
 	mob.snapToBlockPos(new BlockPos(3, 66, 5), 90, 30)
 	console.info(
 		'entity-alias-snap ' +
-			[mob.getX(), mob.getY(), mob.getZ(), mob.getYaw(), mob.getPitch()].join(', ')
+			[mob.x, mob.y, mob.z, mob.yaw, mob.pitch].join(', ')
 	)
 })
 ```

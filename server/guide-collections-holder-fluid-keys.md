@@ -12,8 +12,8 @@ Start the server or reopen the world and read the server log.
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Store the fluid result in obj.
-	const obj = Fluid.water(500).getFluid()
-	console.info('Read tag keys for water = ' + (obj.getTagKeys().size() > 0))
+	const obj = Fluid.water(500).fluid
+	console.info('Read tag keys for water = ' + (obj.tagKeys.size() > 0))
 })
 ```
 

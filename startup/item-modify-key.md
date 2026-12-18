@@ -13,7 +13,7 @@ Restart Minecraft after saving the script.
 ItemEvents.modification(event => {
 	// Modify the matching content using the callback below.
 	event.modify('minecraft:amethyst_shard', item => {
-		item.setNameKey('item.minecraft.diamond')
+		item.nameKey = 'item.minecraft.diamond'
 	})
 })
 ```

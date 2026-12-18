@@ -12,7 +12,7 @@ Restart Minecraft after saving the script.
 // Register the content below during startup.
 StartupEvents.registry('block', event => {
 	// Register kubejs:block_hook_use with the settings below.
-	event.create('kubejs:block_hook_use').rightClick(ctx => ctx.getEntity().addTag('use'))
+	event.create('kubejs:block_hook_use').rightClick(ctx => ctx.entity.addTag('use'))
 })
 ```
 

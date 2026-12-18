@@ -13,7 +13,7 @@ Start the server or reopen the world and read the server log.
 ServerEvents.loaded(event => {
 	// Store the block result in obj.
 	const obj = Block.getBlock('minecraft:oak_log')
-	console.info('Read tag keys for an oak log = ' + (obj.getTagKeys().size() > 0))
+	console.info('Read tag keys for an oak log = ' + (obj.tagKeys.size() > 0))
 })
 ```
 

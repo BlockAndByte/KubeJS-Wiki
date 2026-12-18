@@ -13,7 +13,7 @@ Restart Minecraft after saving the script.
 ItemEvents.modification(event => {
 	// Modify the matching content using the callback below.
 	event.modify('minecraft:golden_hoe', item => {
-		item.setMaxDamage(505)
+		item.maxDamage = 505
 	})
 })
 ```

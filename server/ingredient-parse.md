@@ -12,7 +12,7 @@ ServerEvents.loaded(event => {
 	console.info(
 		'ingredient-parse ' +
 			Ingredient.parseString('minecraft:diamond')
-				.getOrThrow()
+				.orThrow
 				.test(Item.of('minecraft:diamond'))
 	)
 })

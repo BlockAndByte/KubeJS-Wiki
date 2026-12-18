@@ -10,7 +10,7 @@ section: Server scripts
 // Handle BlockEvents.startedFalling with the callback below.
 BlockEvents.startedFalling('minecraft:sand', event => {
 	console.info(
-		'startedFalling ' + event.getBlock().id + ' started falling as ' + event.getEntity().type
+		'startedFalling ' + event.block.id + ' started falling as ' + event.entity.type
 	)
 })
 ```

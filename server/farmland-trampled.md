@@ -11,11 +11,11 @@ section: Server scripts
 BlockEvents.farmlandTrampled('minecraft:dirt', event => {
 	console.info(
 		'farmlandTrampled ' +
-			event.getEntity().getName().getString() +
+			event.entity.name.string +
 			' fell ' +
-			event.getDistance() +
+			event.distance +
 			' onto ' +
-			event.getBlock().id
+			event.block.id
 	)
 })
 ```

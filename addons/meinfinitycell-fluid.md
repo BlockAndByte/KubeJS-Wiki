@@ -1,0 +1,24 @@
+---
+layout: wiki
+title: "Compare fluid keys"
+section: Addons
+---
+
+**Folder** [`kubejs/server_scripts/`](../server/index.md)
+
+Compare water keys obtained from an ID and a fluid stack.
+
+```javascript
+// Compare fluid keys when a player enters the world.
+PlayerEvents.loggedIn(event => {
+	// Resolve the water key by ID.
+	const waterId = AEKeyHelper.fluid('minecraft:water').get()
+	// Resolve the key from a bucket of water.
+	const byFluid = AEKeyHelper.ofFluid(() => Fluid.of('minecraft:water', 1000)).get()
+	console.info('Same water key ' + byFluid.equals(waterId))
+})
+```
+
+## What it does
+
+Both methods produce an equal water key. No fluid is inserted or extracted.

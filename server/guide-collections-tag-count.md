@@ -12,7 +12,7 @@ Start the server or reopen the world and read the server log.
 // Apply these tag changes when tags load or reload.
 ServerEvents.tags('item', event => {
 	console.info(
-		'Check for registry elements during tag loading = ' + (event.getElementIds().size() > 0)
+		'Check for registry elements during tag loading = ' + (event.elementIds.size() > 0)
 	)
 })
 ```

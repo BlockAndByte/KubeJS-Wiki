@@ -11,21 +11,21 @@ Right-click a blue concrete with your main hand. Read the result in the server l
 ```javascript
 // Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:blue_concrete', event => {
-	if (event.getHand().name() !== 'MAIN_HAND') return
+	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
 	const player = event.player
-	if (!player.getMainHandItem().isEmpty()) return
-	player.setMainHandItem(Item.of('minecraft:diamond_hoe'))
+	if (!player.mainHandItem.empty) return
+	player.mainHandItem = Item.of('minecraft:diamond_hoe')
 	player.damageHeldItem()
 	// Store the damage value result in one.
-	const one = player.getMainHandItem().getDamageValue()
+	const one = player.mainHandItem.damageValue
 	player.damageHeldItem('main_hand', 2)
 	// Store the damage value result in three.
-	const three = player.getMainHandItem().getDamageValue()
+	const three = player.mainHandItem.damageValue
 	player.damageHeldItem('main_hand', 1, stack => console.info('Item broke'))
 	// Store the damage value result in four.
-	const four = player.getMainHandItem().getDamageValue()
-	player.setMainHandItem(Item.getEmpty())
+	const four = player.mainHandItem.damageValue
+	player.mainHandItem = Item.empty
 	console.info('player-wear-held ' + [one, three, four].join(' / '))
 })
 ```

@@ -17,7 +17,7 @@ ServerEvents.loaded(event => {
 		TextIcons.error(),
 		TextIcons.info()
 	]
-	console.info('text-icons-status ' + icons.map(icon => icon.getString()).join(' '))
+	console.info('text-icons-status ' + icons.map(icon => icon.string).join(' '))
 })
 ```
 

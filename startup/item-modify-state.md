@@ -13,7 +13,7 @@ Restart Minecraft after saving the script.
 ItemEvents.modification(event => {
 	// Modify the matching content using the callback below.
 	event.modify('minecraft:spruce_stairs', item => {
-		item.setBlockStateProperties({ facing: 'west' })
+		item.blockStateProperties = { facing: 'west' }
 	})
 })
 ```

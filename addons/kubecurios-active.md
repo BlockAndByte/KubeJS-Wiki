@@ -1,0 +1,23 @@
+---
+layout: wiki
+title: "Run a command from a ring"
+section: Addons
+---
+
+**Folder** [`kubejs/startup_scripts/`](../startup/index.md)
+
+Use a ring slot configured for KubeCurios. Activate this ring to give the wearer a scoreboard tag.
+
+```javascript
+// Register a ring with an active command.
+StartupEvents.registry('item', event => {
+	// Give the wearer a tag and set a 40 tick cooldown.
+	event.create('kubejs:signal_ring', 'kubecurios:curio')
+		.slot('ring')
+		.onActiveCommand('tag @s add signal_ring_active', 40)
+})
+```
+
+## What it does
+
+The command added `signal_ring_active` to the wearer. After the tag was removed, an immediate second activation did not add it back. The cooldown was 40 ticks. In a separate inventory check, a scripted ring with an emerald texture appeared once in the Curios panel beside the player. After a server reload the panel opened without accessory slots. A fresh launch showed the slots again. If your slots disappear, check them after restarting before changing your script.

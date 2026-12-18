@@ -369,3 +369,43 @@ article>p:first-of-type { font-size:17px;line-height:1.75;max-width:72ch }
  .snippet-toolbar { align-items:flex-start }
  .snippet-toolbar code { max-width:calc(100% - 82px) }
 }
+
+/* Task browsing and article metadata */
+.rail-label {display:block;color:var(--muted);font-size:12px;letter-spacing:.07em;text-transform:uppercase;margin:18px 0 6px 8px}
+.rail-label:first-child {margin-top:0}
+.task-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,242px),1fr));gap:12px;margin:18px 0 26px}
+.task-grid button {text-align:left;background:var(--surface);padding:16px 18px;color:var(--link);font-weight:600;line-height:1.4}
+.task-grid button:hover,.guide-meta button:hover {border-color:var(--link);background:var(--raised)}
+.task-grid small,#results small {display:block;font-size:13px;line-height:1.45;color:var(--muted);font-weight:400;margin-top:5px}
+.guide-meta {display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:12px 0 18px;font-size:13px}
+.guide-meta span {flex-basis:100%;color:var(--muted);margin-top:4px}
+.guide-meta button {color:var(--link);padding:3px 8px}
+.facets {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-bottom:10px}
+.facets select,.facets button {font:inherit;font-size:14px;min-width:0;padding:7px 6px;border-radius:6px;color:var(--text);background:var(--bg);border:1px solid var(--line)}
+#results {overscroll-behavior:contain;text-align:left;max-height:min(70vh,680px)}
+#results a {overflow-wrap:anywhere;line-height:1.4}
+#results a:focus-visible {outline:2px solid var(--link)}
+#sidebar summary {overflow-wrap:anywhere}
+@media(max-width:850px){
+ #search-form #results {position:fixed;inset:calc(var(--bar) + 4px) 10px auto;width:auto;max-height:calc(100dvh - var(--bar) - 24px)}
+ .guide-meta button {text-align:left}
+}
+
+.addon-resources {margin:1rem 0 1.5rem;padding:1rem;border:1px solid var(--line);border-radius:8px;background:var(--raised)}
+.addon-resources div {display:flex;flex-wrap:wrap;gap:.4rem 1.25rem;margin-top:.45rem;font-size:.925rem}
+.addon-resources span {color:var(--muted)}
+.addon-directory h3 {border-top:1px solid var(--line);padding-top:1.2rem;margin:1.6rem 0 .5rem}
+.addon-directory h3,.addon-directory h3 span {scroll-margin-top:6rem}
+.addon-directory h3 + ul {margin-top:0}
+.addon-directory h3 + ul li:last-child {list-style:none;margin:.6rem 0 0 -1rem;font-size:.93rem;color:var(--muted)}
+
+.folder-directory details {border-bottom:1px solid var(--line)}
+.folder-directory summary {padding:.75rem .4rem;font-weight:600}
+.folder-directory summary:hover {background:var(--raised)}
+.folder-directory summary small {margin-left:.7rem;color:var(--muted);font-weight:400}
+.folder-directory summary::before {content:"+";display:inline-block;width:1.5em;color:var(--link)}
+.folder-directory details[open] summary::before {content:"\2212"}
+.folder-directory summary {list-style:none}
+
+/* Keep wheel and touch scrolling inside the documentation rail at its edges. */
+#rail { overscroll-behavior-y:contain; scrollbar-gutter:stable; overflow-anchor:none }

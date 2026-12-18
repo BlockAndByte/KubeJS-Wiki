@@ -1,0 +1,26 @@
+---
+layout: wiki
+title: "Try draining a different aspect"
+section: Addons
+---
+
+**Folder** [`kubejs/server_scripts/`](../server/index.md)
+
+Request Ignis from a jar of Aer.
+
+```javascript
+// Request Ignis from a jar of Aer.
+PlayerEvents.loggedIn(event => {
+	// Use a fresh jar without changing the player's inventory.
+	const jar = Item.of('thaumaturge:jar_normal')
+	// Fill the jar with twelve units of Aer.
+	const filled = Essentia.fillItem(jar, 'thaumaturge:aer', 12).resultingStack()
+	// Try to drain Ignis.
+	const drain = Essentia.drainItem(filled, 'thaumaturge:ignis', 3)
+	console.info('Other drain ' + drain.amountMoved())
+})
+```
+
+## What it does
+
+No Ignis moves because the jar contains Aer.

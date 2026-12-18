@@ -1,0 +1,24 @@
+---
+layout: wiki
+title: "Read a jewelry action target"
+section: Addons
+---
+
+**Folder** [`kubejs/server_scripts/`](../server/index.md)
+
+Listen for the scripted action `kubejs:example`. The handler runs when that action fires.
+
+```javascript
+// Read the target and scaled value when this action fires.
+IronsJewelryEvents.action('kubejs:example', event => {
+	// Compare the chosen target with the other entity.
+	const other = event.other
+	// Read the value after the addon applies jewelry quality.
+	const value = event.value
+	console.info('Other target ' + (other != null && event.target === other) + ', value ' + value)
+})
+```
+
+## What it does
+
+The test supplied a separate entity and targeted it. With a base of 4, a scalar of 2 and quality of 1.5, the value was 5. Before limits apply, the addon subtracts 1 from quality, multiplies by the scalar and adds the base. In a separate combat check, a gemset ring crafted at the station and equipped in a Curios ring slot triggered its scripted attack action once. With a base of 3, a scalar of 0 and self-targeting disabled, the event identified the attacking player as the wearer and the cow as the target. The value was 3. Registering the listener alone does not attach an action to a ring.

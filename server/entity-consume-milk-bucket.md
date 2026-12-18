@@ -15,7 +15,7 @@ ServerEvents.loaded(event => {
 	const stack = Item.of('minecraft:milk_bucket')
 	// Store the overworld result in left.
 	const left = stack.finishUsingItem(event.server.overworld(), mob)
-	console.info('entity-consume-milk-bucket ' + (left.isEmpty() ? 'empty' : left.getId()))
+	console.info('entity-consume-milk-bucket ' + (left.empty ? 'empty' : left.id))
 })
 ```
 

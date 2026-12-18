@@ -9,7 +9,7 @@ section: Server scripts
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	console.info('server-entities ' + (event.server.getMcEntities().iterator() != null))
+	console.info('server-entities ' + (event.server.mcEntities.iterator() != null))
 })
 ```
 

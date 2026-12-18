@@ -15,9 +15,9 @@ ServerEvents.loaded(event => {
 		'block-lookup ' +
 			(id +
 				' ' +
-				Block.getTypeList().size() +
+				Block.typeList.size() +
 				' ' +
-				Block.getAllBlockStates().size() +
+				Block.allBlockStates.size() +
 				' ' +
 				Block.getTaggedIds('minecraft:planks').size())
 	)

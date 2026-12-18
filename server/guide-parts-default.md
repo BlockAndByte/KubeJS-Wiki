@@ -13,7 +13,7 @@ Start the server or reopen the world and read the server log. Changes apply only
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
 	const stack = Item.of('minecraft:diamond_hoe')
-	console.info('Read a tools base speed modifier = ' + stack.getBaseAttackSpeed())
+	console.info('Read a tools base speed modifier = ' + stack.baseAttackSpeed)
 })
 ```
 

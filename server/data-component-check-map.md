@@ -12,7 +12,7 @@ ServerEvents.loaded(event => {
 	// Load the DataComponentWrapper Java class.
 	const Components = Java.loadClass('dev.latvian.mods.kubejs.component.DataComponentWrapper')
 	console.info(
-		'data-component-check-map ' + Components.tryMapOf({ 'minecraft:damage': 4 }).isSuccess()
+		'data-component-check-map ' + Components.tryMapOf({ 'minecraft:damage': 4 }).success
 	)
 })
 ```

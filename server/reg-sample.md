@@ -16,7 +16,7 @@ ServerEvents.loaded(event => {
 	console.info(
 		'reg-sample ' +
 			[
-				planks.containsValue(planks.getRandom()),
+				planks.containsValue(planks.random),
 				items.getId(planks.getRandom(Utils.newRandom(7))),
 				items.getId(planks.getRandom(Utils.newRandom(7)))
 			].join(' / ')

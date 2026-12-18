@@ -18,7 +18,7 @@ ServerEvents.loaded(event => {
 	let seen = 0
 	counts.forEach(entry => seen++)
 	counts.clear()
-	console.info('util-reset ' + (seen + ' / ' + counts.getSize() + ' / ' + counts.getTotalCount()))
+	console.info('util-reset ' + (seen + ' / ' + counts.size + ' / ' + counts.totalCount))
 })
 ```
 

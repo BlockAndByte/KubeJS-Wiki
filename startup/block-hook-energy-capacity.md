@@ -17,11 +17,11 @@ StartupEvents.registry('block', event => {
 		.blockEntity(info => info.energyStorage('battery', ['east'], 1000, 100, 80, 0))
 		.rightClick(ctx => {
 			// Get the block entity used by this example.
-			const be = ctx.getBlock().getEntity()
+			const be = ctx.block.entity
 			// Look up battery in be.energyWrappers.
 			const battery = be.energyWrappers.get('battery')
 			// Store the capacity as long result in result.
-			const result = String(battery.getCapacityAsLong())
+			const result = String(battery.capacityAsLong)
 			be.data.putString('last_check', result)
 			console.info(result)
 		})

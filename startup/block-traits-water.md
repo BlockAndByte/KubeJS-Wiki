@@ -32,7 +32,7 @@ ServerEvents.loaded(event => {
 		const block = Block.getBlock(id)
 		// Store the default block state result in state.
 		const state = block.defaultBlockState()
-		console.info('block-traits-water ' + block.getBlockBuilder().canBeWaterlogged())
+		console.info('block-traits-water ' + block.blockBuilder.canBeWaterlogged())
 	} catch (e) {
 		console.info('STARTFAIL block-traits-water ' + e)
 	}

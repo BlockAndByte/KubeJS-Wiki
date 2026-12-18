@@ -11,19 +11,19 @@ Right-click an oak log with your main hand. The example uses an unspawned entity
 ```javascript
 // Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:oak_log', event => {
-	if (event.getHand().name() !== 'MAIN_HAND') return
+	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.
-	const block = event.getBlock()
+	const block = event.block
 	// Create the entity used by this example.
 	const mob = block.createEntity('minecraft:chicken')
 	console.info(
 		'entity-team ' +
 			[
-				mob.getTeamId() == null,
-				mob.getTeamName() == null,
-				mob.isOnScoreboardTeam(),
+				mob.teamId == null,
+				mob.teamName == null,
+				mob.onScoreboardTeam,
 				mob.isOnScoreboardTeam('example'),
-				mob.getPassengers().size()
+				mob.passengers.size()
 			].join(' / ')
 	)
 })

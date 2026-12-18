@@ -13,7 +13,7 @@ Read the server log when the Overworld loads. A world can load more than once.
 LevelEvents.loaded('minecraft:overworld', event => {
 	console.info(
 		'Confirm the loaded level is the Overworld = ' +
-			(event.getLevel() == event.getServer().overworld())
+			(event.level == event.server.overworld())
 	)
 })
 ```

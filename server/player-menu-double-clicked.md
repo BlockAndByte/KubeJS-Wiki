@@ -11,17 +11,17 @@ Right-click a purple terracotta with your main hand. Use the indicated action on
 ```javascript
 // Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:purple_terracotta', event => {
-	if (event.getHand().name() !== 'MAIN_HAND') return
+	if (event.hand.name() !== 'MAIN_HAND') return
 	// Player using the values below.
 	event.player.openChestGUI(Text.of('Garden'), 1, menu => {
 		menu.slot(0, 0, slot => {
-			slot.setItem(Item.of('minecraft:diamond_hoe'))
-			slot.setDoubleClicked(click => {
+			slot.item = Item.of('minecraft:diamond_hoe')
+			slot.doubleClicked = click => {
 				click.setHandled()
 				console.info(
 					'player-menu-double-clicked ' + (click.type.name() + ' / ' + click.button)
 				)
-			})
+			}
 		})
 	})
 })

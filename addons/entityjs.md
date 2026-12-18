@@ -92,7 +92,7 @@ EntityJSEvents.spawnPlacement(event => {
 		'minecraft:pig',
 		'on_ground',
 		'motion_blocking_no_leaves',
-		(type, level, reason, pos, random) => pos.getX() % 2 === 0
+		(type, level, reason, pos, random) => pos.x % 2 === 0
 	)
 })
 ```
@@ -140,7 +140,7 @@ EntityJSEvents.modifyEntity(event => {
 })
 ```
 
-Put this in `kubejs/startup_scripts/`. The test removes a spawned rabbit and verifies that its removal callback sets the tag.
+Put this in `kubejs/startup_scripts/`. The test removes a spawned rabbit and verifies that its removal callback sets the tag. For an existing cow, `onAddedToWorld` ran on the server. `onRemovedFromWorld` ran on both sides, and `onClientRemoval` ran on the client. If a callback should change gameplay only once, keep that change on the server.
 
 ## Render and animate a custom living entity
 
@@ -164,5 +164,15 @@ StartupEvents.registry('entity_type', event => {
 ```
 
 After restarting, `/summon kubejs:visual_wyrm` spawns the wyrm. Its idle animation moves its tail, and the added layer renders with the red wool texture.
+
+On a fresh animation controller, `thenWait(12)` added a twelve-tick pause. `thenPlayXTimes` with a count of three created three stages. A count of zero left the controller empty. Use `then` to build a sequence in order. These checks inspected controller state.
+
+For armor layers, `setLegArmorBone` selected the right leg and `setFeetArmorBone` selected the right foot. Use the separate left and right setters to map both sides. `withArmorBoneMapping` cleared the previous mappings and used the supplied map.
+
+The living, animated projectile and custom model checks resolved both the model and the animation above to `kubejs:entity/wyrm`. The texture kept its full `kubejs:textures/entity/wyrm.png` path.
+
+`modelSize` takes height first and width second. Passing 1.25 and 0.75 produced those height and width scales on all three renderers. `shouldRenderAtSqrDistance` receives squared distance. For an eight-block cutoff, compare `distanceToPlayer` with 64.
+
+In model and renderer factory callbacks, `getModelManager()` returned the same entity model set as `getModelSet()`. `getItemInHandRenderer()` and `getItemRenderer()` both returned the item model resolver. Use `bakeLayer` to obtain the parts of a model layer.
 
 [Source repository](https://github.com/liopyu/EntityJS) · [All addons](index.md)

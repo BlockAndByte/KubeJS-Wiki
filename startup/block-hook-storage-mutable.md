@@ -17,11 +17,11 @@ StartupEvents.registry('block', event => {
 		.blockEntity(info => info.inventory('garden', ['up'], 3, 2, 'minecraft:stick'))
 		.rightClick(ctx => {
 			// Get the block entity used by this example.
-			const be = ctx.getBlock().getEntity()
+			const be = ctx.block.entity
 			// Look up garden in be.inventoryWrappers.
 			const inv = be.inventoryWrappers.get('garden')
 			// Store the is mutable result in result.
-			const result = String(inv.isMutable())
+			const result = String(inv.mutable)
 			be.data.putString('last_check', result)
 			console.info(result)
 		})

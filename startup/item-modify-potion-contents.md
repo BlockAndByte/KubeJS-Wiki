@@ -13,7 +13,7 @@ Restart Minecraft after saving the script.
 ItemEvents.modification(event => {
 	// Modify the matching content using the callback below.
 	event.modify('minecraft:splash_potion', item => {
-		item.setPotionContents({ potion: 'minecraft:healing' })
+		item.potionContents = { potion: 'minecraft:healing' }
 	})
 })
 ```

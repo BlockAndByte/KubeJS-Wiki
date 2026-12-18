@@ -9,7 +9,7 @@ section: Server scripts
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	console.info('ingredient-instance-first ' + Ingredient.of('minecraft:diamond').getFirst().id)
+	console.info('ingredient-instance-first ' + Ingredient.of('minecraft:diamond').first.id)
 })
 ```
 

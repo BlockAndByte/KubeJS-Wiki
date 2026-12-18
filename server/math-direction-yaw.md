@@ -13,7 +13,7 @@ ServerEvents.loaded(event => {
 	const D = Java.loadClass('net.minecraft.core.Direction')
 	// Read d for use below.
 	const d = D.EAST
-	console.info('math-direction-yaw ' + d.getYaw())
+	console.info('math-direction-yaw ' + d.yaw)
 })
 ```
 

@@ -1,0 +1,33 @@
+---
+layout: wiki
+title: "Change the row count of a chest menu"
+section: Server scripts
+---
+
+**Folder** [`kubejs/server_scripts/`](index.md)
+
+Right-click green concrete with your main hand. Left-click the diamond hoe twice, then close the menu.
+
+```javascript
+// Start with one row when the player uses green concrete.
+BlockEvents.rightClicked('minecraft:green_concrete', event => {
+	if (event.hand.name() !== 'MAIN_HAND') return
+	// Keep the same player and title when changing the row count.
+	const player = event.player
+	function show(rows) {
+		player.openChestGUI(Text.of('Garden'), rows, menu => {
+			menu.slot(0, 0, slot => {
+				slot.item = Item.of('minecraft:diamond_hoe')
+				slot.leftClicked = click => show(rows === 1 ? 3 : 1)
+			})
+			menu.closed = () => console.info('RESULT rowchange.closed ' + rows)
+			console.info('RESULT rowchange.last ' + menu.getSlot(8, rows - 1).index)
+		})
+	}
+	show(1)
+})
+```
+
+## What it does
+
+The menu switches from one row to three and back to one. The title stays the same. Changing the row count creates a new server menu and calls the previous close handler. The last slot index changes from 8 to 26 and back to 8.

@@ -15,7 +15,7 @@ ServerEvents.loaded(event => {
 	const d = D.EAST
 	console.info(
 		'math-direction-pitch ' +
-			(D.UP.getPitch() + ' / ' + d.getPitch() + ' / ' + D.DOWN.getPitch())
+			(D.UP.pitch + ' / ' + d.pitch + ' / ' + D.DOWN.pitch)
 	)
 })
 ```

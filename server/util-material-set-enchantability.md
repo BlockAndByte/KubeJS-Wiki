@@ -15,8 +15,8 @@ ServerEvents.loaded(event => {
 	const MutableToolMaterial = Java.loadClass('dev.latvian.mods.kubejs.item.MutableToolMaterial')
 	// Create the iron object used below.
 	const iron = new MutableToolMaterial(Materials.wrap('iron'))
-	iron.setEnchantmentValue(18)
-	console.info('util-material-set-enchantability ' + iron.getEnchantmentValue())
+	iron.enchantmentValue = 18
+	console.info('util-material-set-enchantability ' + iron.enchantmentValue)
 })
 ```
 

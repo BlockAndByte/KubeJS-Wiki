@@ -15,7 +15,7 @@ ServerEvents.loaded(event => {
 	const stack = Item.of('minecraft:rabbit_stew')
 	// Store the overworld result in left.
 	const left = stack.finishUsingItem(event.server.overworld(), mob)
-	console.info('entity-consume-rabbit-stew ' + (left.isEmpty() ? 'empty' : left.getId()))
+	console.info('entity-consume-rabbit-stew ' + (left.empty ? 'empty' : left.id))
 })
 ```
 

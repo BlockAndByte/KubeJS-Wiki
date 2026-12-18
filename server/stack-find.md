@@ -10,7 +10,7 @@ section: Server scripts
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	console.info(
-		'stack-find ' + Item.findItem('minecraft:diamond_hoe').getOrThrow().value().toString()
+		'stack-find ' + Item.findItem('minecraft:diamond_hoe').orThrow.value().toString()
 	)
 })
 ```

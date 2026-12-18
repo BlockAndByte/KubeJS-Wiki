@@ -13,7 +13,7 @@ Start the server or reopen the world and read the server log. This reads the def
 ServerEvents.loaded(event => {
 	// Store the default block state result in state.
 	const state = Block.getBlock('minecraft:glowstone').defaultBlockState()
-	console.info('Read a blocks light emission = ' + state.getLightEmission())
+	console.info('Read a blocks light emission = ' + state.lightEmission)
 })
 ```
 

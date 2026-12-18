@@ -13,7 +13,7 @@ ServerEvents.loaded(event => {
 	const Components = Java.loadClass('dev.latvian.mods.kubejs.component.DataComponentWrapper')
 	console.info(
 		'data-component-wrap ' +
-			Components.tryWrapComponent('minecraft:damage', 6).getOrThrow().get()
+			Components.tryWrapComponent('minecraft:damage', 6).orThrow.get()
 	)
 })
 ```

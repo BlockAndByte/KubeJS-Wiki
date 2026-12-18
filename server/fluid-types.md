@@ -15,7 +15,7 @@ ServerEvents.loaded(event => {
 		'fluid-types ' +
 			(id +
 				' ' +
-				Fluid.getTypes().size() +
+				Fluid.types.size() +
 				' ' +
 				Fluid.exists(id) +
 				' ' +

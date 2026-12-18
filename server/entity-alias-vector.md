@@ -13,7 +13,7 @@ ServerEvents.loaded(event => {
 	const mob = event.server.overworld().createEntity('minecraft:chicken')
 	mob.setMotion(0.25, 0.5, -1)
 	console.info(
-		'entity-alias-vector ' + [mob.getMotionX(), mob.getMotionY(), mob.getMotionZ()].join(', ')
+		'entity-alias-vector ' + [mob.motionX, mob.motionY, mob.motionZ].join(', ')
 	)
 })
 ```

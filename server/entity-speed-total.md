@@ -15,11 +15,11 @@ ServerEvents.loaded(event => {
 	const mob = level.getBlock(0, 0, 0).createEntity('minecraft:chicken')
 	// Store the attribute result in speed.
 	const speed = mob.getAttribute('minecraft:movement_speed')
-	speed.setBaseValue(0.25)
+	speed.baseValue = 0.25
 	// Load the AttributeModifier Java class.
 	const Modifier = Java.loadClass('net.minecraft.world.entity.ai.attributes.AttributeModifier')
 	speed.addTransientModifier(new Modifier('kubejs:example_speed', 0.5, 'add_multiplied_total'))
-	console.info('entity-speed-total ' + speed.getValue())
+	console.info('entity-speed-total ' + speed.value)
 })
 ```
 

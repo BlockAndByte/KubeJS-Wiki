@@ -11,13 +11,13 @@ section: Server scripts
 ServerEvents.loaded(event => {
 	console.info(
 		'text-literal ' +
-			(Text.of('Hoe').getString() +
+			(Text.of('Hoe').string +
 				' / ' +
-				Text.string('Hoe').getString() +
+				Text.string('Hoe').string +
 				' / ' +
-				Text.literal('Hoe').getString() +
+				Text.literal('Hoe').string +
 				' / ' +
-				Text.ofString('Hoe').getString() +
+				Text.ofString('Hoe').string +
 				' / ' +
 				Text.isEmpty(Text.empty()))
 	)

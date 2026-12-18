@@ -17,7 +17,7 @@ ServerEvents.loaded(event => {
 				.effect('minecraft:speed', 200, 1, 0.5)
 				.effect('minecraft:haste', 100, 0, 1)
 				.removeEffect('minecraft:speed')
-				.getEffects()
+				.effects
 				.size()
 	)
 })

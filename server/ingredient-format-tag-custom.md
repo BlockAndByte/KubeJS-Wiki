@@ -11,7 +11,7 @@ section: Server scripts
 ServerEvents.loaded(event => {
 	// Store the of result in ingredient.
 	const ingredient = Ingredient.of('#minecraft:planks')
-	console.info('ingredient-format-tag-custom ' + ingredient.isCustom())
+	console.info('ingredient-format-tag-custom ' + ingredient.custom)
 })
 ```
 

@@ -12,7 +12,7 @@ Restart the server, join as a player and run `/garden_status`. Check the server 
 // Register the public command and its handler.
 ServerEvents.basicPublicCommand('garden_status', event => {
 	console.info(
-		'Check the command players head slot = ' + event.getPlayer().getEquipment('head').isEmpty()
+		'Check the command players head slot = ' + event.player.getEquipment('head').empty
 	)
 })
 ```

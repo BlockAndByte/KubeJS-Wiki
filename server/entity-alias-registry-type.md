@@ -13,7 +13,7 @@ ServerEvents.loaded(event => {
 	const mob = event.server.overworld().createEntity('minecraft:chicken')
 	console.info(
 		'entity-alias-registry-type ' +
-			Registry.of('minecraft:entity_type').getId(mob.getEntityType())
+			Registry.of('minecraft:entity_type').getId(mob.entityType)
 	)
 })
 ```

@@ -11,7 +11,7 @@ section: Server scripts
 ServerEvents.loaded(event => {
 	// Build the text component used below.
 	const line = Text.of('Details').clickOpenUrl('https://kubejs.com/')
-	console.info('text-click-link ' + line.getStyle().getClickEvent())
+	console.info('text-click-link ' + line.style.clickEvent)
 })
 ```
 

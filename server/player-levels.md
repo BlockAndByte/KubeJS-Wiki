@@ -11,13 +11,13 @@ Right-click a bookshelf with your main hand. Read the result in the server log.
 ```javascript
 // Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:bookshelf', event => {
-	if (event.getHand().name() !== 'MAIN_HAND') return
+	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
 	const player = event.player
 	// Store the xp level result in before.
-	const before = player.getXpLevel()
+	const before = player.xpLevel
 	player.addXPLevels(2)
-	console.info('player-levels ' + [before, player.getXpLevel(), player.getXp()].join(' / '))
+	console.info('player-levels ' + [before, player.xpLevel, player.xp].join(' / '))
 })
 ```
 

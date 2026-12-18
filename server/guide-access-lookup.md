@@ -17,7 +17,7 @@ ServerEvents.loaded(event => {
 	const access = Access.of()
 	// Load the Registries Java class.
 	const Keys = Java.loadClass('net.minecraft.core.registries.Registries')
-	console.info('Look up the item registry by key = ' + access.lookup(Keys.ITEM).isPresent())
+	console.info('Look up the item registry by key = ' + access.lookup(Keys.ITEM).present)
 })
 ```
 

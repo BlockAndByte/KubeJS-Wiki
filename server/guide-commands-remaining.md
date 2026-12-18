@@ -16,7 +16,7 @@ ServerEvents.basicPublicCommand('garden_status', event => {})
 ServerEvents.command('garden_status', event => {
 	console.info(
 		'Read the command parsers position (remaining) = ' +
-			event.getParseResults().getReader().getRemainingLength()
+			event.parseResults.reader.remainingLength
 	)
 })
 
@@ -27,7 +27,7 @@ ServerEvents.basicPublicCommand('garden_status', event => {})
 ServerEvents.command('garden_status', event => {
 	console.info(
 		'Read the command parsers position (cursor) = ' +
-			event.getParseResults().getReader().getCursor()
+			event.parseResults.reader.cursor
 	)
 })
 ```

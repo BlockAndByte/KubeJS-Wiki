@@ -9,9 +9,9 @@ section: Client scripts
 ```javascript
 // Run this handler when a player logs out.
 ClientEvents.loggedOut(event => {
-	if (!event.getPlayer()) return
+	if (!event.player) return
 	console.info(
-		'client loggedOut ' + event.getPlayer().getName().getString() + ' ' + event.getEntity().type
+		'client loggedOut ' + event.player.name.string + ' ' + event.entity.type
 	)
 })
 ```

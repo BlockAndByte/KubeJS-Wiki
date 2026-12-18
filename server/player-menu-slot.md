@@ -11,7 +11,7 @@ Right-click a brown concrete with your main hand. Read the result in the server 
 ```javascript
 // Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:brown_concrete', event => {
-	if (event.getHand().name() !== 'MAIN_HAND') return
+	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
 	const player = event.player
 	player.openChestGUI(Text.of('Garden'), 1, menu => {
@@ -19,7 +19,7 @@ BlockEvents.rightClicked('minecraft:brown_concrete', event => {
 			slot.item = Item.of('minecraft:diamond_hoe')
 		})
 	})
-	console.info('player-menu-slot ' + player.containerMenu.getSlot(0).getItem().id)
+	console.info('player-menu-slot ' + player.containerMenu.getSlot(0).item.id)
 })
 ```
 

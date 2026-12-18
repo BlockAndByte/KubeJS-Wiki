@@ -11,7 +11,7 @@ section: Server scripts
 ServerEvents.loaded(event => {
 	// Store the of result in ingredient.
 	const ingredient = Ingredient.of('minecraft:stick')
-	console.info('ingredient-format-simple-custom ' + ingredient.isCustom())
+	console.info('ingredient-format-simple-custom ' + ingredient.custom)
 })
 ```
 

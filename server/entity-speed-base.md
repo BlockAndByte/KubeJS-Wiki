@@ -13,8 +13,8 @@ ServerEvents.loaded(event => {
 	const level = event.server.overworld()
 	// Create the entity used by this example.
 	const mob = level.getBlock(0, 0, 0).createEntity('minecraft:chicken')
-	mob.getAttribute('minecraft:movement_speed').setBaseValue(0.25)
-	console.info('entity-speed-base ' + mob.getAttribute('minecraft:movement_speed').getBaseValue())
+	mob.getAttribute('minecraft:movement_speed').baseValue = 0.25
+	console.info('entity-speed-base ' + mob.getAttribute('minecraft:movement_speed').baseValue)
 })
 ```
 

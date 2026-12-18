@@ -9,7 +9,7 @@ section: Server scripts
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	console.info('util-console-muted ' + console.getMuted())
+	console.info('util-console-muted ' + console.muted)
 })
 ```
 

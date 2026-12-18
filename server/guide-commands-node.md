@@ -15,7 +15,7 @@ ServerEvents.basicPublicCommand('garden_status', event => {})
 // Handle ServerEvents.command with the callback below.
 ServerEvents.command('garden_status', event => {
 	console.info(
-		'Count parsed command nodes = ' + event.getParseResults().getContext().getNodes().size()
+		'Count parsed command nodes = ' + event.parseResults.context.nodes.size()
 	)
 })
 ```

@@ -1,0 +1,28 @@
+---
+layout: wiki
+title: "Compare fluid stacks"
+section: Server scripts
+---
+
+**Folder** [`kubejs/server_scripts/`](index.md)
+
+Right-click light blue concrete with your main hand. Check the three comparison lines in the server log.
+
+```javascript
+// Run the check when a player uses light blue concrete.
+BlockEvents.rightClicked('minecraft:light_blue_concrete', event => {
+	if (event.hand.name() !== 'MAIN_HAND') return
+	// Compare water stacks with different amounts.
+	const cup = Fluid.water(250)
+	const bucket = Fluid.water(1000)
+	// Give a third stack a custom name.
+	const spring = Fluid.of('minecraft:water', 250, { 'minecraft:custom_name': 'Spring Water' })
+	console.info('RESULT fluidcompare.ids ' + [cup == 'water', spring == 'minecraft:water', cup == 'minecraft:lava'].join('/'))
+	console.info('RESULT fluidcompare.stacks ' + [cup == bucket, cup == spring, cup == Fluid.lava(250)].join('/'))
+	console.info('RESULT fluidcompare.amount ' + [cup.getAmount(), bucket.getAmount()].join('/'))
+})
+```
+
+## What it does
+
+The `==` operator matches a water stack against the short ID `water` and a named stack against `minecraft:water`. Comparing two stacks ignores the difference between 250 and 1000 units of water. Giving one stack a custom name makes the comparison false. Water and lava also compare unequal.

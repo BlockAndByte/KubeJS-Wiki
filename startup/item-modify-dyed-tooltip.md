@@ -13,7 +13,7 @@ Restart Minecraft after saving the script.
 ItemEvents.modification(event => {
 	// Modify the matching content using the callback below.
 	event.modify('minecraft:leather_boots', item => {
-		item.setDyedColorWithTooltip(0x1155aa)
+		item.dyedColorWithTooltip = 0x1155aa
 	})
 })
 ```

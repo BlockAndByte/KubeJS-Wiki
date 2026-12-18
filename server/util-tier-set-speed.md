@@ -15,8 +15,8 @@ ServerEvents.loaded(event => {
 	const MutableToolTier = Java.loadClass('dev.latvian.mods.kubejs.item.MutableToolTier')
 	// Create the iron object used below.
 	const iron = new MutableToolTier(Materials.wrap('iron'))
-	iron.setSpeed(7.5)
-	console.info('util-tier-set-speed ' + iron.getSpeed())
+	iron.speed = 7.5
+	console.info('util-tier-set-speed ' + iron.speed)
 })
 ```
 

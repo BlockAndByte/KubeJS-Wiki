@@ -15,7 +15,7 @@ ServerEvents.loaded(event => {
 	const reader = new Reader('250x minecraft:water')
 	console.info(
 		'fluid-format-read ' +
-			Fluid.readSizedIngredient(reader).getOrThrow().toNestedJson().toString()
+			Fluid.readSizedIngredient(reader).orThrow.toNestedJson().toString()
 	)
 })
 ```

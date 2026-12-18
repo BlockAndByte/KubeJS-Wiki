@@ -17,13 +17,13 @@ ServerEvents.loaded(event => {
 	const b = Fluid.of('minecraft:water', 500, data)
 	console.info(
 		'fluid-data ' +
-			(a.get('minecraft:custom_name').getString() +
+			(a.get('minecraft:custom_name').string +
 				' ' +
-				b.get('minecraft:custom_name').getString() +
+				b.get('minecraft:custom_name').string +
 				' ' +
 				b.getAmount() +
 				' ' +
-				b.getHoverName().getString())
+				b.hoverName.string)
 	)
 })
 ```

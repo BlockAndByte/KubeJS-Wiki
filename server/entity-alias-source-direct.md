@@ -13,7 +13,7 @@ ServerEvents.loaded(event => {
 	const mob = event.server.overworld().createEntity('minecraft:chicken')
 	// Store the mob attack result in source.
 	const source = mob.damageSources().mobAttack(mob)
-	console.info('entity-alias-source-direct ' + (source.getImmediate() === mob))
+	console.info('entity-alias-source-direct ' + (source.immediate === mob))
 })
 ```
 

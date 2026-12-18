@@ -20,7 +20,7 @@ ServerEvents.recipes(event => {
 ServerEvents.recipes(event => {
 	// Find the minecraft:glass recipe.
 	const recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
-	console.info('Count recipe output fields (soutputs) = ' + recipe.getSchema().outputCount())
+	console.info('Count recipe output fields (soutputs) = ' + recipe.schema.outputCount())
 })
 ```
 

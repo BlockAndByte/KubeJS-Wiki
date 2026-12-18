@@ -1,0 +1,27 @@
+---
+layout: wiki
+title: "Pack a GUI color"
+section: Addons
+---
+
+**Folder** [`kubejs/client_scripts/`](../client/index.md)
+
+Pack red, green, blue and alpha channels into a single number.
+
+```javascript
+// Limit logging to one frame after the player joins.
+let colorChecked = false
+
+// Pack red, green, blue and alpha channels into a single number.
+RenderJSEvents.onGuiPreRender(event => {
+	if (colorChecked || !Client.player) return
+	colorChecked = true
+	// Supply alpha last and check its position in the packed value.
+	const color = event.argb(1, 2, 3, 4)
+	console.info('Alpha first in result ' + (color === 0x04010203))
+})
+```
+
+## What it does
+
+The fourth argument became the high byte. The remaining bytes contained red, green and blue in order.

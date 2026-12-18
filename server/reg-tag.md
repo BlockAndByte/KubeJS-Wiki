@@ -17,7 +17,7 @@ ServerEvents.loaded(event => {
 		'reg-tag ' +
 			[
 				planks.size(),
-				planks.isEmpty(),
+				planks.empty,
 				planks.contains('minecraft:oak_planks'),
 				planks.containsValue(items.get('minecraft:stone'))
 			].join(' / ')

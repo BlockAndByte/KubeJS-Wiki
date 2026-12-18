@@ -13,7 +13,7 @@ ServerEvents.loaded(event => {
 	const Food = Java.loadClass('dev.latvian.mods.kubejs.item.FoodBuilder')
 	console.info(
 		'food-read-bowl ' +
-			new Food().usingConvertsTo(Item.of('minecraft:bowl')).getUsingConvertsTo().getId()
+			new Food().usingConvertsTo(Item.of('minecraft:bowl')).getUsingConvertsTo().id
 	)
 })
 ```

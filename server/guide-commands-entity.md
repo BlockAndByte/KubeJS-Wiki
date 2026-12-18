@@ -12,7 +12,7 @@ Restart the server, join as a player and run `/garden_status`. Check the server 
 // Register the public command and its handler.
 ServerEvents.basicPublicCommand('garden_status', event => {
 	console.info(
-		'Compare the command entity and player = ' + (event.getEntity() == event.getPlayer())
+		'Compare the command entity and player = ' + (event.entity == event.player)
 	)
 })
 ```

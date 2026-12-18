@@ -15,7 +15,7 @@ ServerEvents.loaded(event => {
 	const inventory = new Container['(int)'](9)
 	inventory.setStackInSlot(2, Item.of('3x minecraft:diamond'))
 	inventory.setStackInSlot(5, Item.of('minecraft:stick'))
-	console.info('inventory-local-mutable ' + inventory.isMutable())
+	console.info('inventory-local-mutable ' + inventory.mutable)
 })
 ```
 

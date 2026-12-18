@@ -15,7 +15,7 @@ ServerEvents.loaded(event => {
 	const off = Text.of('Diamond').strikethrough(false)
 	console.info(
 		'text-strikethrough ' +
-			(on.getStyle().isStrikethrough() + ' / ' + off.getStyle().isStrikethrough())
+			(on.style.strikethrough + ' / ' + off.style.strikethrough)
 	)
 })
 ```

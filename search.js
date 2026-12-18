@@ -12,134 +12,6 @@ const folders = [
   ["addons", "Addons"],
   ["verification", "Verification tools"],
 ];
-// Keep Modifiers directly below Specialized recipes. Pages within each group sort by title.
-const serverGroups = [
-  ["Add recipes", new Set([
-    "add-shaped-recipe", "add-shapeless-recipe", "add-smelting-recipe", "add-blasting-recipe",
-    "add-smoking-recipe", "add-campfire-recipe", "add-stonecutting-recipe", "add-smithing-recipe",
-    "add-a-smithing-trim", "add-custom-recipe", "use-an-item-tag-in-a-recipe",
-  ])],
-  ["Block events", new Set(["block-facing", "block-lookup", "block-state", "cancel-a-block-left-click", "cancel-block-drops", "change-drops", "detector-change", "detector-off", "detector-on", "farmland-trampled", "handle-block-entity-tick", "handle-main-hand-block-click", "log-breaking", "log-placement", "pick-block", "random-block-tick", "sand-start", "sand-stop"])],
-  ["Block state properties", new Set(["guide-light-glass-skylight", "guide-light-glowstone-emission", "guide-light-stone-dampening", "guide-light-stone-solid"])],
-  ["Change recipes", new Set([
-    "remove-recipe", "remove-a-recipe-after-load", "replace-recipe-input", "replace-recipe-output",
-  ])],
-  ["Commands", new Set(["add-a-player-command", "add-a-public-command", "guide-collections-command-arguments", "guide-collections-command-commands", "guide-collections-command-literal", "guide-collections-command-single", "guide-collections-command-suggest", "guide-commands-block", "guide-commands-effects", "guide-commands-entity", "guide-commands-equipment", "guide-commands-errors", "guide-commands-exception", "guide-commands-id", "guide-commands-input", "guide-commands-lazy", "guide-commands-level", "guide-commands-node", "guide-commands-parse", "guide-commands-player", "guide-commands-remaining", "guide-commands-reset", "guide-commands-source", "guide-commands-undead", "observe-a-server-command", "register-a-command-with-an-argument"])],
-  ["Console", new Set(["util-console-debug", "util-console-debug-output", "util-console-file", "util-console-line", "util-console-logger", "util-console-muted"])],
-  ["Data components", new Set(["data-component-check-map", "data-component-check-patch", "data-component-empty-map", "data-component-empty-patch", "data-component-info", "data-component-map", "data-component-map-text", "data-component-patch", "data-component-patch-text", "data-component-predicate", "data-component-read-map", "data-component-read-patch", "data-component-read-type", "data-component-type", "data-component-visual", "data-component-wrap", "guide-parts-attribute", "guide-parts-bucket", "guide-parts-bundle", "guide-parts-cost", "guide-parts-default", "guide-parts-fire-before", "guide-parts-food", "guide-parts-map", "guide-parts-modifier", "guide-parts-modifiers", "guide-parts-name", "guide-parts-read", "guide-parts-resistance", "guide-parts-sound", "guide-parts-speed", "guide-parts-stack", "guide-parts-unbreakable"])],
-  ["Data generation", new Set([
-    "generate-a-loot-table", "generate-a-recipe-from-data", "generate-an-advancement",
-    "register-a-configured-feature",
-  ])],
-  ["Data helpers", new Set(["data-compost", "data-item", "data-map", "data-types"])],
-  ["Data maps", new Set([
-    "set-a-biome-villager-type", "set-a-copper-oxidation-target", "set-a-copper-waxing-target",
-    "set-a-parrot-imitation", "set-a-raid-hero-gift", "set-a-vibration-frequency",
-    "set-dungeon-spawner-weight",
-  ])],
-  ["Dropped items", new Set(["entity-drop-countdown", "entity-drop-delay", "entity-drop-instant", "entity-drop-keep", "entity-drop-life", "entity-drop-never", "entity-drop-remaining"])],
-  ["Edit tags", new Set(["add-block-tag-entries", "add-item-tag-entries", "guide-collections-clear-event", "guide-collections-clear-remove", "guide-collections-clear-replace", "guide-collections-clear-wrapper", "remove-item-tag-entry"])],
-  ["Entity events", new Set(["change-incoming-entity-damage", "guide-mobevents-afterhurt-attacker", "guide-mobevents-afterhurt-damage", "guide-mobevents-afterhurt-entity", "guide-mobevents-afterhurt-source", "guide-mobevents-beforehurt-attacker", "guide-mobevents-beforehurt-damage", "guide-mobevents-beforehurt-entity", "guide-mobevents-beforehurt-source", "guide-mobevents-checkspawn-block", "guide-mobevents-checkspawn-entity", "guide-mobevents-checkspawn-level", "guide-mobevents-checkspawn-reason", "guide-mobevents-checkspawn-spawner", "guide-mobevents-checkspawn-worldgen", "guide-mobevents-death-attacker", "guide-mobevents-death-entity", "guide-mobevents-death-source", "guide-mobevents-drops-attacker", "guide-mobevents-drops-entity", "guide-mobevents-drops-list", "guide-mobevents-drops-recent", "guide-mobevents-drops-source", "handle-an-entity-death", "handle-an-entity-spawn", "handle-entity-damage", "handle-entity-drops", "spawn-check"])],
-  ["Entity helpers", new Set(["entity-alias-add-vector", "entity-alias-body-yaw", "entity-alias-clear-fire", "entity-alias-distance-squared", "entity-alias-distance-to", "entity-alias-face", "entity-alias-forge", "entity-alias-glow", "entity-alias-pitch", "entity-alias-registry-type", "entity-alias-same-team", "entity-alias-snap", "entity-alias-source-actual", "entity-alias-source-direct", "entity-alias-uuid", "entity-alias-vector", "entity-alias-yaw", "entity-create", "entity-distance", "entity-effect-active", "entity-effect-amplifier", "entity-effect-applicable", "entity-effect-clear", "entity-effect-list", "entity-effect-map", "entity-effect-simple", "entity-effect-timed", "entity-effect-visible", "entity-gear", "entity-health-limit", "entity-motion", "entity-name", "entity-nbt", "entity-offhand-swing", "entity-persistent", "entity-position", "entity-rotate", "entity-script-type", "entity-speed-add", "entity-speed-base", "entity-speed-scale", "entity-speed-total", "entity-swing", "entity-team", "entity-teleport", "entity-teleport-level", "entity-types", "entity-undead"])],
-  ["Entity lists", new Set(["guide-collections-group-append", "guide-collections-group-copy", "guide-collections-group-distant", "guide-collections-group-drop", "guide-collections-group-first", "guide-collections-group-include", "guide-collections-group-overlap", "guide-collections-group-players", "guide-collections-group-type"])],
-  ["Filter recipes", new Set(["exclude-recipe-matches", "filter-recipe-ids-by-pattern", "filter-recipes-by-input", "filter-recipes-by-output", "filter-recipes-by-type", "guide-matches-input", "guide-matches-result", "match-any-recipe-filter"])],
-  ["Find recipes and helpers", new Set([
-    "contains-recipe", "count-recipes", "find-recipe-ids", "find-recipes", "for-each-recipe",
-    "look-up-recipe-helper", "use-namespaced-recipe-helper",
-  ])],
-  ["Fluid stacks", new Set(["fluid-amounts", "fluid-copy", "fluid-data", "fluid-filter", "fluid-format-decode", "fluid-format-missing", "fluid-format-read", "fluid-format-short", "fluid-format-sized", "fluid-format-string", "fluid-format-water-test", "fluid-holder", "fluid-registry", "fluid-sized", "fluid-test", "fluid-types"])],
-  ["Food and drink", new Set(["entity-consume-apple", "entity-consume-beetroot-soup", "entity-consume-boost", "entity-consume-bottle", "entity-consume-clean", "entity-consume-default", "entity-consume-dried-kelp", "entity-consume-duration", "entity-consume-empty", "entity-consume-fast", "entity-consume-golden-apple", "entity-consume-goldfull", "entity-consume-honey", "entity-consume-honey-bottle", "entity-consume-honey-stack", "entity-consume-keep", "entity-consume-milk-bucket", "entity-consume-mushroom-stew", "entity-consume-nonfood", "entity-consume-nutrition", "entity-consume-ordinary", "entity-consume-plainfull", "entity-consume-rabbit-stew", "entity-consume-saturation", "entity-consume-sick", "entity-consume-stack", "entity-consume-suspicious-stew"])],
-  ["Food builders", new Set(["food-read-apple", "food-read-bowl", "food-read-fast", "food-read-seconds", "food-traits-amplifier", "food-traits-chorus", "food-traits-count", "food-traits-duration", "food-traits-empty", "food-traits-gold", "food-traits-honey", "food-traits-kelp", "food-traits-milk", "food-traits-potato", "food-traits-probability", "food-traits-remaining", "food-traits-remove", "food-traits-reset", "food-traits-speed", "food-traits-stew"])],
-  ["Fuel and composting", new Set([
-    "remove-a-compostable-item", "remove-a-furnace-fuel", "set-a-compostable-item", "set-a-furnace-fuel",
-  ])],
-  ["Identifiers", new Set(["util-id-default", "util-id-default-flag", "util-id-key", "util-id-kjs", "util-id-kube", "util-id-mc", "util-id-namespace", "util-id-path", "util-id-reader", "util-id-reduce", "util-id-resource", "util-id-short", "util-id-url", "util-id-valid"])],
-  ["Ingredients", new Set(["ingredient-and", "ingredient-count", "ingredient-data", "ingredient-except", "ingredient-format-except", "ingredient-format-except-custom", "ingredient-format-intersect", "ingredient-format-intersect-custom", "ingredient-format-lava-flat", "ingredient-format-lava-nested", "ingredient-format-simple", "ingredient-format-simple-custom", "ingredient-format-tag", "ingredient-format-tag-custom", "ingredient-format-union", "ingredient-format-union-custom", "ingredient-format-water-flat", "ingredient-format-water-nested", "ingredient-instance-first", "ingredient-instance-tag", "ingredient-json", "ingredient-json-string", "ingredient-key", "ingredient-like", "ingredient-or", "ingredient-parse", "ingredient-read", "ingredient-sized-tag", "ingredient-stacks", "ingredient-strict", "ingredient-sugar"])],
-  ["Inventories", new Set(["inventory-check", "inventory-container", "inventory-count", "inventory-extract", "inventory-insert", "inventory-local-clear-all", "inventory-local-clear-match", "inventory-local-contents", "inventory-local-count-all", "inventory-local-count-items", "inventory-local-dimensions", "inventory-local-find-first", "inventory-local-find-match", "inventory-local-find-missing", "inventory-local-insert-any", "inventory-local-limit", "inventory-local-mutable", "inventory-local-occupied", "inventory-local-occupied-match", "inventory-local-simulate-extract", "inventory-local-simulate-insert", "inventory-local-validate"])],
-  ["Item events", new Set([
-    "eat-apple", "first-left", "first-right",
-    "cancel-an-item-toss", "deny-an-item-pickup", "handle-a-crafted-item", "handle-a-destroyed-item",
-    "handle-a-smelted-item", "handle-an-item-entity-interaction", "handle-an-item-pickup",
-    "handle-an-item-right-click",
-  ])],
-  ["Item stacks", new Set(["stack-ability", "stack-amount", "stack-arrays", "stack-base-color", "stack-block", "stack-components", "stack-copy", "stack-count", "stack-custom-data", "stack-custom-name", "stack-damage", "stack-dye", "stack-dye-tooltip", "stack-enchant", "stack-entity-data", "stack-exists", "stack-find", "stack-find-string", "stack-first", "stack-glint", "stack-head", "stack-head-base64", "stack-head-hash", "stack-head-url", "stack-hide-additional", "stack-hide-tooltip", "stack-identity", "stack-ingredient", "stack-item-json", "stack-item-parser", "stack-item-reader", "stack-like", "stack-lock", "stack-lookup", "stack-loot-seed", "stack-loot-table", "stack-lore", "stack-model-boolean", "stack-model-color", "stack-model-float", "stack-model-string", "stack-name", "stack-potion", "stack-rarity", "stack-rocket", "stack-set-component", "stack-set-lore", "stack-sized", "stack-speed", "stack-state", "stack-styled-lore", "stack-types"])],
-  ["JSON helpers", new Set(["json-build", "json-copy", "json-hash", "json-number", "json-parse"])],
-  ["Level and server events", new Set(["after-explosion", "before-explosion", "guide-access-level-count", "guide-access-level-dimension", "guide-access-level-level", "guide-access-level-registries", "guide-access-level-server", "on-level-load", "on-level-save", "on-level-tick", "on-level-unload", "on-server-unload", "receive-player-data"])],
-  ["Level helpers", new Set(["level-barrel", "level-create-reason", "level-drop-at", "level-flash", "level-flash-player", "level-force-particles", "level-game-counter", "level-nearby", "level-particles", "level-players", "level-rocket", "level-runtime-side", "level-spawn", "level-time-check"])],
-  ["Math and positions", new Set(["math-angle", "math-block", "math-blockbox", "math-box", "math-direction-index", "math-direction-pitch", "math-direction-steps", "math-direction-yaw", "math-lerp", "math-limit", "math-matrix", "math-turn", "math-vectors"])],
-  ["NBT", new Set(["guide-quotes-id", "nbt-compound", "nbt-convert", "nbt-decimals", "nbt-integers", "nbt-list"])],
-  ["NeoForge events", new Set(["listen-to-a-neoforge-event"])],
-  ["Notifications", new Set(["text-notice-colors", "text-notice-duration", "text-notice-icon", "text-notice-message", "text-notice-shadow", "text-notice-title"])],
-  ["Platform", new Set(["util-client", "util-data-generation", "util-development", "util-game-version", "util-kube-version", "util-loader", "util-mod-check", "util-mod-id", "util-mod-info", "util-mod-list", "util-mod-name", "util-mod-version", "util-pack-mode", "util-platform", "util-thread", "util-version-number", "util-version-string"])],
-  ["Player events", new Set([
-    "logout", "stage-added", "stage-removed",
-    "advancement", "inventory-open", "inventory-close", "chest-open", "chest-close", "login", "clone", "respawn", "inventory-slot", "player-tick", "decorate-chat", "chat",
-  ])],
-  ["Player helpers", new Set(["player-advancement", "player-advancement-cycle", "player-attribute", "player-chest", "player-cmd", "player-cmd-silent", "player-cooldown", "player-counter-read", "player-cursor", "player-equipment", "player-exhaustion", "player-experience", "player-flight", "player-food", "player-give", "player-give-hand", "player-glide", "player-grid", "player-hands", "player-heal", "player-held", "player-inventory", "player-level", "player-levels", "player-listener", "player-meal", "player-menu", "player-message", "player-mode", "player-operator", "player-permission", "player-profile", "player-ray", "player-self", "player-set-level", "player-set-points", "player-sight", "player-slot", "player-snapshot", "player-spawn", "player-spawn-check", "player-speed-read", "player-stage", "player-stat-add", "player-stats", "player-tell", "player-toast", "player-toast-data", "player-type", "player-update", "player-wear-equip", "player-wear-held", "player-xp", "player-xp-mix"])],
-  ["Player menus", new Set(["player-menu-button", "player-menu-dismiss", "player-menu-double-clicked", "player-menu-inventory", "player-menu-left-clicked", "player-menu-lookup", "player-menu-middle-clicked", "player-menu-ray", "player-menu-right-clicked", "player-menu-rows", "player-menu-shift-left-clicked", "player-menu-shift-right-clicked", "player-menu-size", "player-menu-slot", "player-menu-slots", "player-menu-swapped", "player-menu-thrown"])],
-  ["Player statistics", new Set(["stat-blocks", "stat-damage", "stat-items", "stat-jump", "stat-mobs", "stat-timers"])],
-  ["Recipe components", new Set(["recipe-part-allow-empty", "recipe-part-codec", "recipe-part-conditional", "recipe-part-conditional-flag", "recipe-part-double", "recipe-part-either-list", "recipe-part-empty", "recipe-part-float", "recipe-part-ignored", "recipe-part-int", "recipe-part-list", "recipe-part-list-type", "recipe-part-long", "recipe-part-map", "recipe-part-pattern", "recipe-part-self", "recipe-part-single", "recipe-part-type", "recipe-part-union"])],
-  ["Recipe helpers", new Set(["guide-matches-group", "guide-matches-input-sand", "guide-matches-inputs", "guide-matches-key", "guide-matches-ops", "guide-matches-outputs", "guide-matches-record", "guide-matches-schema", "guide-matches-time", "guide-matches-type", "recipe-changed", "recipe-constructor-fields", "recipe-ensure-id", "recipe-function", "recipe-functions", "recipe-get-group", "recipe-input-index", "recipe-inputs", "recipe-keys", "recipe-names", "recipe-namespace", "recipe-optional-fields", "recipe-original", "recipe-original-glass", "recipe-original-ingredients", "recipe-original-json", "recipe-original-result", "recipe-output-names", "recipe-outputs", "recipe-path", "recipe-primary", "recipe-roles", "recipe-serializer", "recipe-stream", "recipe-summary", "recipe-type-key"])],
-  ["Recipe registration", new Set([
-    "override-a-special-recipe-flag", "register-a-recipe-mapping", "register-a-recipe-schema",
-  ])],
-  ["Recipe schemas", new Set(["recipe-schema-constructors", "recipe-schema-generated", "recipe-schema-inputs", "recipe-schema-key", "recipe-schema-optional", "recipe-schema-outputs", "recipe-schema-processors", "recipe-schema-required", "recipe-schema-visibility", "recipe-shape-build-id", "recipe-shape-constructor", "recipe-shape-functions", "recipe-shape-included", "recipe-shape-key-excluded", "recipe-shape-key-role", "recipe-shape-key-write", "recipe-shape-op", "recipe-shape-override", "recipe-shape-two", "recipe-shape-type", "recipe-shape-unique", "recipe-shape-unique-id", "recipe-shape-unique-ids"])],
-  ["Recipe viewer", new Set([
-    "add-viewer-entry", "remove-viewer-entry", "remove-viewer-entry-completely", "group-viewer-entries", "viewer-information", "viewer-subtypes", "remove-viewer-category", "remove-viewer-recipes",
-  ])],
-  ["Registries", new Set(["guide-access-access", "guide-access-blocks", "guide-access-cache", "guide-access-context", "guide-access-damage", "guide-access-items", "guide-access-list", "guide-access-lookup", "guide-access-planks", "guide-access-registry", "guide-access-wrapper", "reg-access", "reg-entry", "reg-holders", "reg-key", "reg-painting-asset", "reg-painting-author", "reg-painting-size", "reg-painting-title", "reg-random", "reg-sample", "reg-size", "reg-song-description", "reg-song-duration", "reg-song-signal", "reg-song-sound", "reg-tag", "reg-values"])],
-  ["Scheduling", new Set([
-    "run-code-on-a-tick-interval", "schedule-a-repeating-server-callback", "schedule-a-server-callback",
-  ])],
-  ["Server helpers", new Set(["server-advancement-children", "server-advancement-description", "server-advancement-display", "server-advancement-icon", "server-advancement-parent", "server-advancement-text", "server-advancement-title", "server-dedicated", "server-entities", "server-entity", "server-level", "server-players", "server-snapshots", "server-task-again", "server-task-cancel", "server-task-cancel-id", "server-task-delay", "server-task-repeat-ticks", "server-task-repeat-time", "server-task-ticks", "server-task-time"])],
-  ["Specialized recipes", new Set([
-    "recipe-black-banner-duplicate",
-    "recipe-black-bundle",
-    "recipe-book-cloning",
-    "recipe-decorated-pot",
-    "recipe-firework-rocket",
-    "recipe-firework-star",
-    "recipe-firework-star-fade",
-    "recipe-leather-boots-dyed",
-    "recipe-map-extending",
-    "recipe-repair-item",
-    "recipe-shield-decoration",
-    "recipe-tipped-arrow",
-  ])],
-  ["Modifiers", new Set([
-    "recipe-modifier-guide", "disable-recipe-mirroring", "hide-recipe-notifications",
-    "set-a-recipe-id", "group-recipes", "set-a-recipe-category", "change-recipe-ingredients",
-    "set-cooking-experience",
-    "set-cooking-time", "return-an-item-from-crafting", "keep-a-crafting-ingredient",
-    "consume-a-crafting-ingredient", "damage-a-crafting-ingredient",
-    "modify-a-crafting-result", "customize-a-crafting-remainder", "set-a-recipe-field", "merge-recipe-json",
-  ])],
-  ["Strings", new Set(["guide-patterns-flag-i", "guide-patterns-mask-im", "guide-patterns-match", "guide-patterns-parse-simple", "guide-patterns-roundtrip", "guide-patterns-unfinished-pattern", "string-case", "string-check", "string-event", "string-number"])],
-  ["Tag helpers", new Set(["guide-collections-holder-block-keys", "guide-collections-holder-block-positive", "guide-collections-holder-fluid-keys", "guide-collections-holder-fluid-positive", "guide-collections-holder-item-keys", "guide-collections-holder-item-positive", "guide-collections-tag-count", "guide-collections-tag-event", "guide-collections-tag-id", "guide-collections-tag-stick", "tag-key-biome", "tag-key-block", "tag-key-entitytype", "tag-key-fluid", "tag-key-item", "tag-stream-byblock", "tag-stream-byblockstate", "tag-stream-byentity", "tag-stream-byentitytype", "tag-stream-byfluid", "tag-stream-byitem", "tag-stream-byitemstack"])],
-  ["Text components", new Set(["text-bold", "text-clear-color", "text-click-copy", "text-click-file", "text-click-link", "text-click-page", "text-click-run", "text-click-suggest", "text-color", "text-color-map", "text-colors", "text-font", "text-format-firework", "text-format-get-argb", "text-format-get-rgb", "text-hover", "text-icons-actions", "text-icons-arithmetic", "text-icons-boolean", "text-icons-components", "text-icons-space", "text-icons-status", "text-icons-types", "text-insertion", "text-italic", "text-iterate", "text-join", "text-literal", "text-lore", "text-obfuscated", "text-rgba", "text-special", "text-strikethrough", "text-structure", "text-tag", "text-translatable", "text-translate", "text-underlined", "text-warn"])],
-  ["Time and durations", new Set(["guide-clock-add", "guide-clock-add-unit", "guide-clock-between", "guide-clock-count", "guide-clock-format-short", "guide-clock-integer", "guide-clock-millis", "guide-clock-parse-1m-5s", "guide-clock-precision", "guide-clock-single", "guide-clock-subtract", "guide-clock-temporal", "guide-clock-units", "guide-clock-wrap", "guide-clock-zero"])],
-  ["Tool materials", new Set(["util-material-drops", "util-material-durability", "util-material-enchantability", "util-material-repair", "util-material-set-drops", "util-material-set-durability", "util-material-set-enchantability", "util-material-set-repair", "util-material-set-speed", "util-material-speed", "util-tier-drops", "util-tier-durability", "util-tier-enchantability", "util-tier-repair", "util-tier-set-drops", "util-tier-set-durability", "util-tier-set-enchantability", "util-tier-set-repair", "util-tier-set-speed", "util-tier-speed"])],
-  ["Utilities", new Set(["util-async", "util-count", "util-expire", "util-finish", "util-lazy", "util-list", "util-random", "util-regex", "util-registry", "util-reset", "util-stat", "util-tab", "util-time", "util-uuid"])],
-  ["World blocks", new Set(["world-barrel", "world-center", "world-create", "world-dimension", "world-drops", "world-entity-data", "world-filter", "world-light", "world-neighbors", "world-offset", "world-players", "world-replace", "world-slots", "world-state", "world-states"])],
-];
-const startupGroups = [
-  ["Attributes", /^(attribute-|register-a-player-attribute$)/],
-  ["Block entities", /^(add-a-block-entity-|register-block-entity$)/],
-  ["Block entity callbacks", /^block-hook-storage-data-/],
-  ["Block entity storage", /^block-hook-(energy|storage|tank)-(?!data-)/],
-  ["Block interactions", /^block-hook-(?!(energy|storage|tank)-)/],
-  ["Block modifications", /^block-modify-/],
-  ["Block registration", /^block-(?!renderer-event$|crop-(?!sound$)|type-|hook-|modify-)|^register-a-light-emitting-block$/],
-  ["Block types", /^block-type-/],
-  ["Crops", /^block-crop-(?!sound$)/],
-  ["Effects and potions", /^(mob-effect-|potion-|register-a-(mob-effect|potion)$)/],
-  ["Fluid registration", /^fluid-/],
-  ["Item modifications", /^item-modify-/],
-  ["Item registration", /^(item-(?!modify-)|add-item$|tool-|register-a-tool-tier$)/],
-  ["Smithing templates", /^template-/],
-  ["Villagers and job sites", /^(villager-profession-|point-of-interest-type-)/],
-].map(([label, pattern]) => [label, { has: slug => pattern.test(slug) }]);
-
 const formerSections = {
   "script-types": "index.html",
   "startup-registry": "startup/add-item.html",
@@ -191,6 +63,11 @@ function disclosure(key, title, open, openStates) {
   });
   details.addEventListener("toggle", update);
   summary.append(toggle, title);
+  if(typeof title==="string")summary.addEventListener("click",event=>{
+    event.preventDefault();
+    details.open=!details.open;
+    update();
+  });
   update();
 
   const children = document.createElement("div");
@@ -201,60 +78,290 @@ function disclosure(key, title, open, openStates) {
 
 const alphabetical = new Intl.Collator("en", { sensitivity: "base", numeric: true });
 
-function renderSidebar() {
-  const openStates = new Map([...sidebar.querySelectorAll("details")].map((menu) => [
-    menu.dataset.menu, menu.open,
-  ]));
-  sidebar.replaceChildren();
-
-  for (const [folder, title] of folders) {
-    const active = currentPage.startsWith(folder + "/");
-    const expanded = active;
-    const sectionLink = pageLink(folder + "/index.html", title);
-    const menu = disclosure(folder, sectionLink, expanded, openStates);
-    if (active) menu.details.classList.add("current-folder");
-
-    const entries = pages.filter((page) => page.folder === folder && !page.path.endsWith("/index.html"))
-      .sort((a, b) => alphabetical.compare(a.title, b.title));
-    const grouped = new Set();
-    if (folder === "server" || folder === "startup") {
-      const groups = folder === "server" ? serverGroups : startupGroups;
-      for (const [label, slugs] of groups) {
-        const members = entries.filter(({ path }) => slugs.has(path.split("/").at(-1).replace(/\.html$/, "")));
-        if (!members.length) continue;
-        const group = disclosure(folder + "/" + label, label, members.some(({ path }) => path === currentPage), openStates);
-        for (const page of members) {
-          group.children.append(pageLink(page.path, page.title));
-          grouped.add(page.path);
-        }
-        menu.children.append(group.details);
-      }
-    }
-
-    for (const { path, title: pageTitle } of entries) {
-      if (!grouped.has(path)) menu.children.append(pageLink(path, pageTitle));
-    }
-    sidebar.append(menu.details);
+const byTitle = (a,b) => alphabetical.compare(a.title,b.title);
+const isAddon = p => p.path.startsWith("addons/");
+const goalsFor = p => isAddon(p) ? [p.goal] : [p.goal,...p.also];
+const node = (tag, text, cls) => {
+  const el=document.createElement(tag);
+  if (text) el.textContent=text;
+  if (cls) el.className=cls;
+  return el;
+};
+let catalog;
+const facets = {};
+const filters = node("div", "", "facets");
+const hits = node("div");
+results.append(filters,hits);
+const names = {startup:"Startup scripts",server:"Server scripts",client:"Client scripts"};
+function setupFilters() {
+  for (const [key, label, values] of [
+    ["goal","All tasks",Object.keys(catalog.goals)],
+    ["sides","All folders",Object.keys(names)],
+    ["mod","All sources",[...new Set(pages.map(p=>p.mod))].sort()],
+    ["status","All articles",["Example","Reference","Coming Soon","With issues"]]
+  ]) {
+    const select=node("select");
+    select.setAttribute("aria-label",label);
+    select.add(new Option(label,""));
+    for(const value of values)select.add(new Option(names[value]||value,value));
+    select.onchange=renderResults;
+    facets[key]=select;
+    filters.append(select);
   }
+  const clear=node("button","Clear filters");
+  clear.type="button";
+  clear.onclick=()=>{for(const f of Object.values(facets))f.value=""; search.value="";search.focus();renderResults()};
+  filters.append(clear);
 }
-
-function renderResults() {
-  const terms = search.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
-  results.replaceChildren();
-  results.hidden = terms.length === 0;
-  if (results.hidden) return;
-  if (!pages.length) {
-    results.textContent = searchUnavailable ? "Search is unavailable." : "Loading searchâ€¦";
+function browse(goal) {
+  for(const f of Object.values(facets))f.value="";
+  facets.goal.value=goal;
+  search.value="";
+  search.focus();
+  renderResults();
+}
+// Restore the tree before measuring its scroll position. Keep direct links
+// free to open the article's default branch, and keep each tab independent.
+const railKey = "wiki-rail:" + root.pathname;
+function readRail() {
+  try {
+    const pending = JSON.parse(sessionStorage.getItem(railKey));
+    sessionStorage.removeItem(railKey);
+    const saved = history.state?.wikiRail ??
+      (pending?.path === location.pathname ? pending.state : null);
+    if (Number.isFinite(saved?.top) && Array.isArray(saved.branches))
+      return {top: saved.top, branches: new Map(saved.branches)};
+  } catch {} // Storage can be disabled.
+  return {top: 0, branches: new Map()};
+}
+const railState = readRail();
+function captureRail() {
+  if (!catalog) return;
+  for (const item of sidebar.querySelectorAll("details[data-menu]"))
+    railState.branches.set(item.dataset.menu, item.open);
+  if (!nav.hidden) railState.top = nav.scrollTop;
+  return {top: railState.top, branches: [...railState.branches]};
+}
+function renderSidebar() {
+  sidebar.replaceChildren();
+  if(!catalog) {
+    for(const [folder,title] of folders)sidebar.append(pageLink(folder+"/index.html",title));
     return;
   }
-  const matches = pages.filter(({ title, text }) => {
-    const contents = (title + " " + text).toLowerCase();
-    return terms.every((term) => contents.includes(term));
-  });
-  if (!matches.length) results.textContent = "No matching pages.";
-  for (const { path, title } of matches) results.append(pageLink(path, title));
-}
+  const current=pages.find(p=>p.path===currentPage);
+  function branch(parent,label,list,open=false,landing=null) {
+    const menu=disclosure(label,landing?pageLink(landing,label):label,open,railState.branches);
+    parent.append(menu.details);
+    const fill=()=>{
+      if(!menu.details.open||menu.children.childElementCount)return;
+      const grouped=new Map();
+      for(const p of list) {
+        if(!grouped.has(p.topic))grouped.set(p.topic,[]);
+        grouped.get(p.topic).push(p);
+      }
+      const order=t=>t==="Modifiers" && grouped.has("Specialized recipes")?"Specialized recipes 2":t;
+      const topics=[...grouped].sort(([a],[b])=>alphabetical.compare(order(a),order(b)));
+      for(const [topic,items] of topics) {
+        const overview=items.find(p=>p.mod===topic && p.title===topic);
+        const intro=overview?.path || (topic==="Scripting basics" && label==="Get started"?"scripting/index.html":null);
+        const header=intro?pageLink(intro,topic):topic;
+        const expand=open && (current?.topic===topic || currentPage===intro);
+        const dst=topics.length===1 && !intro ? {children:menu.children} : disclosure(label+"/"+topic,header,expand,railState.branches);
+        if(dst.details)menu.children.append(dst.details);
+        for(const p of items.sort(byTitle)){
+          if(p!==overview)dst.children.append(pageLink(p.path,p.title));
+        }
+      }
+    };
+    menu.details.addEventListener("toggle",fill);
+    fill();
+  }
+  const active=pages.filter(p=>catalog.goals[p.goal] && p.status!=="Coming Soon");
+  sidebar.append(node("strong","Browse by task","rail-label"));
+  for(const goal of Object.keys(catalog.goals)) {
+    const landing={"Get started":"get-started/index.html","Use addons":"addons/index.html","Test and troubleshoot":"verification/index.html"}[goal];
+    branch(sidebar,goal,active.filter(p=>p.goal===goal),(current?.goal===goal&&current.status!=="Coming Soon")||currentPage===landing||(goal==="Get started"&&currentPage==="scripting/index.html"),landing);
+  }
+  sidebar.append(node("strong","Browse by folder","rail-label"));
+  for(const [folder,label] of Object.entries(names))branch(sidebar,label,folderPages(folder),currentPage===folder+"/index.html",folder+"/index.html");
 
+  const pending=pages.filter(p=>p.status==="Coming Soon");
+  if(pending.length)branch(sidebar,"Coming Soon",pending,current?.status==="Coming Soon");
+}
+function renderResults() {
+  hits.replaceChildren();
+  const terms=search.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+  if(!catalog){
+    results.hidden=!terms.length;
+    hits.textContent=searchUnavailable?"Search unavailable. Use the folder links.":"Loading searchâ€¦";
+    return;
+  }
+  const {goal,sides,mod,status}=Object.fromEntries(Object.entries(facets).map(([k,v])=>[k,v.value]));
+  results.hidden=!(terms.length||goal||sides||mod||status||document.activeElement===search||filters.contains(document.activeElement));
+  if(results.hidden)return;
+  // A folder alone browses core guides. An explicit addon filter can narrow by side.
+  const addonFilter = goal==="Use addons" || Object.hasOwn(catalog.addons,mod);
+  const matches=pages.filter(p=>
+    (!sides || addonFilter || !isAddon(p)) &&
+    (!goal||goalsFor(p).includes(goal)) && (!sides||p.sides.includes(sides)) &&
+    (!mod||p.mod===mod) && (!status||(status==="With issues"?p.issues:p.status===status)) &&
+    terms.every(t=>p.words.includes(t)));
+  const score=p=>(p.status==="Coming Soon"?100:0)+(p.title===p.mod?-1:0)+terms.filter(t=>!p.title.toLowerCase().includes(t)).length;
+  matches.sort((a,b)=>score(a)-score(b)||byTitle(a,b));
+  hits.append(node("small",matches.length?matches.length+" results":"No matching pages."));
+  let offset=0;
+  function more(){
+    for(const p of matches.slice(offset,offset+40)){
+      const a=pageLink(p.path,p.title);
+      a.append(node("small",[p.status,p.topic,...p.sides.map(s=>names[s])].join(" Â· ")));
+      hits.append(a);
+    }
+    offset+=40;
+    if(matches.length>offset){
+      const next=node("button","Show more");
+      next.type="button";
+      next.onclick=()=>{next.remove();more()};
+      hits.append(next);
+    }
+  }
+  more();
+  results.scrollTop=0;
+}
+const folderPages=folder=>pages.filter(p=>catalog.goals[p.goal] && p.status!=="Coming Soon" &&
+  !isAddon(p) && p.sides.includes(folder) && p.path!=="get-started/script-folders.html");
+function folderDirectory(folder){
+  const list=article.querySelector("#articles ~ ul.articles");
+  if(!list)return;
+  const groups=new Map();
+  for(const p of folderPages(folder).sort(byTitle)){
+    if(!groups.has(p.topic))groups.set(p.topic,[]);
+    groups.get(p.topic).push(p);
+  }
+  const directory=node("div","","folder-directory");
+  for(const [topic,items] of [...groups].sort(([a],[b])=>alphabetical.compare(a,b))){
+    const section=node("details"), summary=node("summary",topic);
+    summary.append(node("small",String(items.length)));
+    const links=node("ul");
+    for(const p of items){
+      const row=node("li");
+      row.append(pageLink(p.path,p.title));
+      links.append(row);
+    }
+    section.append(summary,links);
+    directory.append(section);
+  }
+  if(!directory.childElementCount)return;
+  const old=article.querySelector(".local-filter");
+  const filter=old.cloneNode(true);
+  filter.value=old.value;
+  old.replaceWith(filter);
+  list.replaceWith(directory);
+  const empty=node("p","No matching articles.");
+  directory.after(empty);
+  let saved;
+  function applyFilter(){
+    const term=filter.value.trim().toLowerCase();
+    if(term && !saved)saved=new Set(directory.querySelectorAll("details[open]"));
+    let matches=0;
+    for(const section of directory.children){
+      const heading=section.querySelector("summary");
+      const topicMatch=heading.firstChild.textContent.toLowerCase().includes(term);
+      let count=0;
+      for(const row of section.querySelectorAll("li")){
+        row.hidden=!topicMatch&&!row.textContent.toLowerCase().includes(term);
+        if(!row.hidden)count++;
+      }
+      heading.querySelector("small").textContent=String(count);
+      section.hidden=!count;
+      section.open=term?!!count:!!saved?.has(section);
+      matches+=count;
+    }
+    if(!term)saved=null;
+    empty.hidden=matches>0;
+  }
+  filter.addEventListener("input",applyFilter);
+  applyFilter();
+}
+function decorate(){
+  const p=pages.find(x=>x.path===currentPage);
+  if(!p)return;
+  const h=article.querySelector("h1");
+  if(currentPage==="index.html"){
+    const intro=article.querySelector(":scope > p");
+    intro.textContent="Choose a task to explore KubeJS for Minecraft 26.1.2 on NeoForge. Filter examples by script folder or addon.";
+    const grid=node("div","","task-grid");
+    for(const [goal,topics] of Object.entries(catalog.goals)){
+      const b=node("button",goal);
+      b.type="button";
+      b.append(node("small",topics.slice(0,3).join(" Â· ")));
+      b.onclick=()=>{if(goal==="Use addons")location.assign(new URL("addons/index.html",root));else browse(goal)};
+      grid.append(b);
+    }
+    intro.after(grid);
+    return;
+  }
+  const folder=currentPage.split("/")[0];
+  if(names[folder] && currentPage===folder+"/index.html")folderDirectory(folder);
+  if(currentPage==="addons/index.html"){
+    article.classList.add("addon-directory");
+    for(const heading of article.querySelectorAll("h3")){
+      const project=catalog.addons[heading.textContent.trim()];
+      if(!project)continue;
+      const anchor=node("span");
+      anchor.id=project.id;
+      if(heading.id!==anchor.id)heading.prepend(anchor);
+    }
+    if(location.hash)document.getElementById(location.hash.slice(1))?.scrollIntoView();
+  }
+  if(!catalog.goals[p.goal])return;
+  const meta=node("div","","guide-meta");
+  meta.setAttribute("aria-label","Guide details");
+  for(const goal of goalsFor(p)){
+    const b=node("button",goal);
+    b.type="button";
+    b.onclick=()=>{if(goal==="Use addons")location.assign(new URL("addons/index.html",root));else browse(goal)};
+    meta.append(b);
+  }
+  meta.append(node("span",[...new Set([p.topic,p.mod,...p.sides.map(s=>names[s]),p.status])].join(" Â· ")));
+  h.after(meta);
+  const project=catalog.addons[p.mod];
+  if(project){
+    const links=node("section","","addon-resources");
+    links.setAttribute("aria-label",p.mod+" project links");
+    links.append(node("strong",p.mod+" resources"));
+    const group=node("div");
+    for(const [label,url] of Object.entries(project.links)){
+      if(!url)continue;
+      const a=node("a",label);
+      a.href=url;
+      group.append(a);
+    }
+    links.append(group);
+    meta.after(links);
+    const crumbs=document.querySelector(".crumbs");
+    if(crumbs){
+      crumbs.replaceChildren(pageLink("index.html","KubeJS Wiki")," / ",pageLink("addons/index.html","Addons")," / ");
+      const overview=pages.find(x=>x.mod===p.mod && x.title===p.mod);
+      if(p.title!==p.mod)crumbs.append(pageLink(overview?.path||"addons/index.html#"+project.id,p.mod)," / ");
+      crumbs.append(node("span",p.title));
+    }
+  }
+  const related=pages.filter(x=>isAddon(x)===isAddon(p) && x.topic===p.topic && x.path!==p.path && x.status!=="Coming Soon").sort(byTitle);
+  if(related.length){
+    let box=article.querySelector(".article-related div");
+    if(!box){
+      const section=node("section","","article-related");
+      box=node("div");
+      section.append(node("strong","Related guides"),box);
+      article.append(section);
+    }
+    const i=related.findIndex(x=>byTitle(x,p)>0);
+    for(const x of project?related:related.slice(Math.max(0,(i<0?related.length:i)-2),i<0?related.length:i+2)){
+      const link=pageLink(x.path,x.title);
+      if(![...box.children].some(a=>a.href===link.href))box.append(link);
+    }
+  }
+}
 function renderPageDetails() {
   const panel = document.querySelector("#page-details");
   if (!panel) return;
@@ -275,7 +382,7 @@ function renderPageDetails() {
   source.className = "page-source";
   source.href = new URL(currentPage.replace(/\.html$/, ".md"), "https://github.com/BlockAndByte/KubeJS-Wiki/blob/main/");
   source.textContent = "View on GitHub";
-  panel.append(source);
+  if (!document.querySelector('meta[name="robots"][content="noindex"]')) panel.append(source);
   panel.hidden = false;
   const outlineLinks = [...panel.querySelectorAll('a[href^="#"]')];
   if (outlineLinks.length > 1) {
@@ -297,26 +404,53 @@ document.querySelector("#search-form").addEventListener("submit", (event) => {
   event.preventDefault();
   results.querySelector("a")?.focus();
 });
-fetch(new URL("search-index.json" + new URL(document.currentScript.src).search, root))
-  .then((response) => {
-    if (!response.ok) throw new Error("Search index unavailable");
-    return response.json();
-  })
-  .then((entries) => {
-    pages = entries;
-    renderSidebar();
-    renderResults();
-  })
-  .catch(() => {
-    searchUnavailable = true;
-    renderResults();
+const revision=new URL(document.currentScript.src).search;
+Promise.all(["search-index.json","catalog.json"].map(async file=>{
+  const response=await fetch(new URL(file+revision,root));
+  if(!response.ok)throw new Error(file);
+  return response.json();
+})).then(([entries,data])=>{
+  pages=entries.map(entry=>{
+    const p={...entry,...data.pages[entry.path]};
+    p.words=[p.title,p.text,p.topic,p.mod,...p.events,...goalsFor(p)].join(" ").toLowerCase();
+    return p;
   });
+  catalog=data;
+  setupFilters();
+  renderSidebar();
+  decorate();
+  renderResults();
+  if (!nav.hidden) nav.scrollTop = railState.top;
+}).catch(error=>{
+  console.error(error);
+  searchUnavailable=true;
+  catalog=null;
+  renderSidebar();
+  renderResults();
+});
 
 const nav = document.querySelector("#rail");
 const menu = document.querySelector("#menu");
 const mobile = matchMedia("(max-width: 850px)");
+nav.addEventListener("click", event => {
+  const link = event.target.closest("a[href]");
+  if (!link || !catalog || event.defaultPrevented || event.ctrlKey || event.metaKey ||
+      event.shiftKey || event.altKey || link.origin !== location.origin) return;
+  try {
+    sessionStorage.setItem(railKey, JSON.stringify({path: link.pathname, state: captureRail()}));
+  } catch {}
+});
+window.addEventListener("pagehide", () => {
+  if (!catalog) return;
+  try {
+    history.replaceState({...history.state, wikiRail: captureRail()}, "");
+  } catch {}
+});
 function setMenu(open) {
+  if (!open && !nav.hidden && catalog) railState.top = nav.scrollTop;
+  const wasHidden = nav.hidden;
   nav.hidden = !open;
+  if (open && wasHidden && catalog) nav.scrollTop = railState.top;
   menu.setAttribute("aria-expanded", String(open));
   document.body.classList.toggle("nav-closed", !open);
 }
@@ -340,11 +474,15 @@ document.addEventListener("keydown", e => {
   }
 });
 document.addEventListener("click", e => {
-  if (!e.target.closest("#search-form")) results.hidden = true;
+  if (!e.target.closest("#search-form, .task-grid, .guide-meta")) results.hidden = true;
   if (mobile.matches && !e.target.closest("nav, #menu")) setMenu(false);
   if (!e.target.closest(".version-picker")) document.querySelector(".version-picker").open = false;
 });
 search.addEventListener("focus", renderResults);
+search.addEventListener("click", renderResults);
+document.querySelector("#search-form").addEventListener("focusout",()=>setTimeout(()=>{
+  if(!document.activeElement.closest("#search-form")) results.hidden=true;
+},0));
 
 const article = document.querySelector("article");
 if (currentPage === "get-started/script-folders.html") {

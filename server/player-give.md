@@ -11,12 +11,12 @@ Right-click a diamond block with your main hand. Read the result in the server l
 ```javascript
 // Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:diamond_block', event => {
-	if (event.getHand().name() !== 'MAIN_HAND') return
+	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
 	const player = event.player
-	if (!player.getInventory().isEmpty()) return
+	if (!player.inventory.empty) return
 	player.give(Item.of('minecraft:diamond_hoe'))
-	console.info('player-give ' + player.getInventory().count('minecraft:diamond_hoe'))
+	console.info('player-give ' + player.inventory.count('minecraft:diamond_hoe'))
 })
 ```
 

@@ -32,7 +32,7 @@ ServerEvents.loaded(event => {
 		const block = Block.getBlock(id)
 		// Store the default block state result in state.
 		const state = block.defaultBlockState()
-		console.info('block-traits-empty ' + state.getCollisionShape(level, pos).isEmpty())
+		console.info('block-traits-empty ' + state.getCollisionShape(level, pos).empty)
 	} catch (e) {
 		console.info('STARTFAIL block-traits-empty ' + e)
 	}

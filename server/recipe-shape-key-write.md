@@ -12,7 +12,7 @@ ServerEvents.recipes(event => {
 	// Find the minecraft:glass recipe.
 	const recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
 	// Store the schema result in source.
-	const source = recipe.getSchema()
+	const source = recipe.schema
 	console.info('recipe-shape-key-write ' + source.getKey('experience').alwaysWrite)
 })
 ```

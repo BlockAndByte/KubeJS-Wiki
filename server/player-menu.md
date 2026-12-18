@@ -11,11 +11,11 @@ Right-click a gray concrete with your main hand. Read the result in the server l
 ```javascript
 // Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:gray_concrete', event => {
-	if (event.getHand().name() !== 'MAIN_HAND') return
+	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
 	const player = event.player
 	// Store the open inventory result in menu.
-	const menu = player.getOpenInventory()
+	const menu = player.openInventory
 	console.info('player-menu ' + menu.containerId)
 })
 ```

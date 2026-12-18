@@ -19,7 +19,7 @@ ServerEvents.loaded(event => {
 				' / ' +
 				NBT.toJson(tag) +
 				' / ' +
-				NBT.compoundTag().isEmpty())
+				NBT.compoundTag().empty)
 	)
 })
 ```

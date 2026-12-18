@@ -15,8 +15,8 @@ ServerEvents.loaded(event => {
 	const MutableToolMaterial = Java.loadClass('dev.latvian.mods.kubejs.item.MutableToolMaterial')
 	// Create the iron object used below.
 	const iron = new MutableToolMaterial(Materials.wrap('iron'))
-	iron.setRepairItemsTag('minecraft:planks')
-	console.info('util-material-set-repair ' + iron.getRepairItemsTag())
+	iron.repairItemsTag = 'minecraft:planks'
+	console.info('util-material-set-repair ' + iron.repairItemsTag)
 })
 ```
 

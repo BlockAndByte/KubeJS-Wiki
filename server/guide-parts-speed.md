@@ -13,14 +13,14 @@ Start the server or reopen the world and read the server log. Changes apply only
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
 	const stack = Item.of('minecraft:diamond_hoe')
-	console.info('Compare hoe speed modifiers (speed) = ' + stack.getAttackSpeed())
+	console.info('Compare hoe speed modifiers (speed) = ' + stack.attackSpeed)
 })
 
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
 	const stack = Item.of('minecraft:wooden_hoe', { 'minecraft:damage': 1 })
-	console.info('Compare hoe speed modifiers (speed control) = ' + stack.getAttackSpeed())
+	console.info('Compare hoe speed modifiers (speed control) = ' + stack.attackSpeed)
 })
 ```
 

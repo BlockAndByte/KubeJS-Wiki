@@ -14,7 +14,7 @@ ServerEvents.recipes(event => {
 	console.info(
 		'recipe-roles ' +
 			recipe
-				.getSchema()
+				.schema
 				.keys.toArray()
 				.map(k => k.role.name())
 				.join(', ')

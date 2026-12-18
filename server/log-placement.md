@@ -11,11 +11,11 @@ section: Server scripts
 BlockEvents.placed('minecraft:cobblestone', event => {
 	console.info(
 		'placed ' +
-			event.getBlock().id +
+			event.block.id +
 			' placed by ' +
-			event.getEntity().getName().getString() +
+			event.entity.name.string +
 			' in ' +
-			event.getLevel().dimension
+			event.level.dimension
 	)
 })
 ```

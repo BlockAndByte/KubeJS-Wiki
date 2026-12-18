@@ -10,14 +10,14 @@ section: Server scripts
 // Handle PlayerEvents.chat with the callback below.
 PlayerEvents.chat(event => {
 	// Set component using the values below.
-	event.setComponent(Text.of('[chat] ' + event.getMessage()))
+	event.component = Text.of('[chat] ' + event.message)
 	console.info(
 		'chat ' +
-			event.getUsername() +
+			event.username +
 			' ' +
-			event.getMessage() +
+			event.message +
 			' ' +
-			event.getComponent().getString()
+			event.component.string
 	)
 })
 ```

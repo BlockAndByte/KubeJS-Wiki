@@ -9,7 +9,7 @@ section: Server scripts
 ```javascript
 // Run this handler when a player logs out.
 PlayerEvents.loggedOut(event => {
-	console.info('loggedOut ' + event.getEntity().getName().getString())
+	console.info('loggedOut ' + event.entity.name.string)
 })
 ```
 

@@ -11,7 +11,7 @@ section: Server scripts
 ServerEvents.loaded(event => {
 	// Build the text component used below.
 	const line = Text.of('Details').clickSuggestCommand('/help')
-	console.info('text-click-suggest ' + line.getStyle().getClickEvent())
+	console.info('text-click-suggest ' + line.style.clickEvent)
 })
 ```
 

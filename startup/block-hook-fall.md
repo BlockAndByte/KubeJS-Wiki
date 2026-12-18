@@ -13,7 +13,7 @@ Restart Minecraft after saving the script.
 StartupEvents.registry('block', event => {
 	// Register kubejs:block_hook_fall with the settings below.
 	event.create('kubejs:block_hook_fall').fallenOn(ctx => {
-		if (ctx.getFallHeight() >= 3) ctx.getEntity().addTag('fall')
+		if (ctx.fallHeight >= 3) ctx.entity.addTag('fall')
 	})
 })
 ```

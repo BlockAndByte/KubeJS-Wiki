@@ -15,7 +15,7 @@ ServerEvents.loaded(event => {
 	const stack = Item.of('minecraft:beetroot_soup')
 	// Store the overworld result in left.
 	const left = stack.finishUsingItem(event.server.overworld(), mob)
-	console.info('entity-consume-beetroot-soup ' + (left.isEmpty() ? 'empty' : left.getId()))
+	console.info('entity-consume-beetroot-soup ' + (left.empty ? 'empty' : left.id))
 })
 ```
 

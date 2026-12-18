@@ -9,7 +9,7 @@ section: Server scripts
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	console.info('server-dedicated ' + event.server.isDedicated())
+	console.info('server-dedicated ' + event.server.dedicated)
 })
 ```
 

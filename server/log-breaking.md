@@ -10,7 +10,7 @@ section: Server scripts
 // Handle BlockEvents.broken with the callback below.
 BlockEvents.broken('minecraft:cobblestone', event => {
 	console.info(
-		'broken ' + event.getBlock().id + ' broken by ' + event.getEntity().getName().getString()
+		'broken ' + event.block.id + ' broken by ' + event.entity.name.string
 	)
 })
 ```

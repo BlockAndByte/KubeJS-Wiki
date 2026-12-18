@@ -11,8 +11,8 @@ section: Server scripts
 ServerEvents.loaded(event => {
 	// Create the entity used by this example.
 	const mob = event.server.overworld().createEntity('minecraft:chicken')
-	mob.setYaw(45)
-	console.info('entity-alias-yaw ' + mob.getYaw())
+	mob.yaw = 45
+	console.info('entity-alias-yaw ' + mob.yaw)
 })
 ```
 

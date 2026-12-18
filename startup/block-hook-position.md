@@ -21,7 +21,7 @@ StartupEvents.registry('block', event => {
 		.property(P.LIT)
 		.defaultState(ctx => ctx.set(P.LIT, false))
 		.placementState(ctx => {
-			if (ctx.getClickedBlock().getPos().equals(ctx.getClickedPos())) ctx.set(P.LIT, true)
+			if (ctx.clickedBlock.pos.equals(ctx.clickedPos)) ctx.set(P.LIT, true)
 		})
 })
 ```

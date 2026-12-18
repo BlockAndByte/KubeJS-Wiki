@@ -1,0 +1,25 @@
+---
+layout: wiki
+title: "Prevent cows from sprinting"
+section: Addons
+---
+
+**Folder** [`kubejs/startup_scripts/`](../startup/index.md)
+
+Cancel a sprint request inside the EntityJS callback.
+
+```javascript
+// Apply the EntityJS change during startup
+EntityJSEvents.modifyEntity(event => {
+	// Prevent cows from sprinting
+	event.modify('minecraft:cow', builder => {
+		builder.onSprint(mob => {
+			EntityJSUtils.callbackInfo.cancel()
+		})
+	})
+})
+```
+
+## What it does
+
+The cancellation applies to the current sprint request. It leaves the sprint behavior of sheep unchanged.

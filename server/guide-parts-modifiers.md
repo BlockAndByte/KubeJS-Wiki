@@ -15,7 +15,7 @@ ServerEvents.loaded(event => {
 	const stack = Item.of('minecraft:diamond_hoe', { 'minecraft:attribute_modifiers': [] })
 	console.info(
 		'Create a stack without attribute modifiers = ' +
-			stack.getAttributeModifiers().modifiers().size()
+			stack.attributeModifiers.modifiers().size()
 	)
 })
 ```

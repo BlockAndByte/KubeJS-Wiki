@@ -11,7 +11,7 @@ section: Server scripts
 ServerEvents.loaded(event => {
 	// Set the initial icons value.
 	const icons = [TextIcons.copy(), TextIcons.camera(), TextIcons.crafting(), TextIcons.vscode()]
-	console.info('text-icons-actions ' + icons.map(icon => icon.getString()).join(' '))
+	console.info('text-icons-actions ' + icons.map(icon => icon.string).join(' '))
 })
 ```
 

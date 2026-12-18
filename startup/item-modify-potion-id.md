@@ -13,7 +13,7 @@ Restart Minecraft after saving the script.
 ItemEvents.modification(event => {
 	// Modify the matching content using the callback below.
 	event.modify('minecraft:lingering_potion', item => {
-		item.setPotionId('minecraft:swiftness')
+		item.potionId = 'minecraft:swiftness'
 	})
 })
 ```

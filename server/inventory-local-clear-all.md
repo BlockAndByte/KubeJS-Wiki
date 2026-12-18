@@ -16,7 +16,7 @@ ServerEvents.loaded(event => {
 	inventory.setStackInSlot(2, Item.of('3x minecraft:diamond'))
 	inventory.setStackInSlot(5, Item.of('minecraft:stick'))
 	inventory.clear()
-	console.info('inventory-local-clear-all ' + inventory.isEmpty())
+	console.info('inventory-local-clear-all ' + inventory.empty)
 })
 ```
 

@@ -18,7 +18,7 @@ ServerEvents.loaded(event => {
 	// Store the identifier for reuse below.
 	const id = 'minecraft:speed'
 	effects.add(id, 120)
-	console.info('entity-effect-map ' + effects.getMap().size())
+	console.info('entity-effect-map ' + effects.map.size())
 })
 ```
 

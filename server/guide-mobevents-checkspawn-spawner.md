@@ -12,7 +12,7 @@ Save this script before starting the world. Check the server log when a chicken 
 // Handle EntityEvents.checkSpawn with the callback below.
 EntityEvents.checkSpawn('minecraft:chicken', event => {
 	console.info(
-		'Inspect the spawner wrapper (checkspawn spawner) = ' + (event.getSpawner() == null)
+		'Inspect the spawner wrapper (checkspawn spawner) = ' + (event.spawner == null)
 	)
 })
 
@@ -20,7 +20,7 @@ EntityEvents.checkSpawn('minecraft:chicken', event => {
 EntityEvents.checkSpawn('minecraft:chicken', event => {
 	console.info(
 		'Inspect the spawner wrapper (checkspawn block null) = ' +
-			(event.getSpawner().block() == null)
+			(event.spawner.block() == null)
 	)
 })
 
@@ -28,7 +28,7 @@ EntityEvents.checkSpawn('minecraft:chicken', event => {
 EntityEvents.checkSpawn('minecraft:chicken', event => {
 	console.info(
 		'Inspect the spawner wrapper (checkspawn entity null) = ' +
-			(event.getSpawner().entity() == null)
+			(event.spawner.entity() == null)
 	)
 })
 ```

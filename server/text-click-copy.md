@@ -11,7 +11,7 @@ section: Server scripts
 ServerEvents.loaded(event => {
 	// Build the text component used below.
 	const line = Text.of('Details').clickCopy('Diamond')
-	console.info('text-click-copy ' + line.getStyle().getClickEvent())
+	console.info('text-click-copy ' + line.style.clickEvent)
 })
 ```
 

@@ -15,7 +15,7 @@ StartupEvents.registry('block', event => {
 	event
 		.create('kubejs:block_hook_inside')
 		.noCollision()
-		.entityInside(ctx => ctx.getEntity().addTag('inside'))
+		.entityInside(ctx => ctx.entity.addTag('inside'))
 })
 ```
 

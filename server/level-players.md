@@ -11,13 +11,13 @@ Right-click a stone bricks with your main hand. Read the result in the server lo
 ```javascript
 // Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:stone_bricks', event => {
-	if (event.getHand().name() !== 'MAIN_HAND') return
+	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
 	const player = event.player
 	// Get level from this event.
-	const level = event.getLevel()
+	const level = event.level
 	console.info(
-		'level-players ' + (level.getMcPlayers().size() + ' / ' + level.getPlayers().size())
+		'level-players ' + (level.mcPlayers.size() + ' / ' + level.players.size())
 	)
 })
 ```

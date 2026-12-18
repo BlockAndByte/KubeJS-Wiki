@@ -21,7 +21,7 @@ ServerEvents.loaded(event => {
 			' ' +
 			named.toItemString() +
 			' ' +
-			named.getComponentString()
+			named.componentString
 	)
 })
 ```

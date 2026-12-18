@@ -11,9 +11,9 @@ section: Server scripts
 ServerEvents.loaded(event => {
 	// Create the entity used by this example.
 	const drop = event.server.overworld().createEntity('minecraft:item')
-	drop.setItem(Item.of('minecraft:diamond_hoe'))
-	drop.setLifespan(825)
-	console.info('entity-drop-countdown ' + drop.getTicksUntilDespawn())
+	drop.item = Item.of('minecraft:diamond_hoe')
+	drop.lifespan = 825
+	console.info('entity-drop-countdown ' + drop.ticksUntilDespawn)
 })
 ```
 

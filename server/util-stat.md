@@ -11,7 +11,7 @@ section: Server scripts
 ServerEvents.loaded(event => {
 	// Load the Stats Java class.
 	const stats = Java.loadClass('net.minecraft.stats.Stats')
-	console.info('util-stat ' + Utils.getStat(stats.JUMP).getValue())
+	console.info('util-stat ' + Utils.getStat(stats.JUMP).value)
 })
 ```
 

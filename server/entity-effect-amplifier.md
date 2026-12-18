@@ -18,7 +18,7 @@ ServerEvents.loaded(event => {
 	// Store the identifier for reuse below.
 	const id = 'minecraft:speed'
 	effects.add(id, 120, 1)
-	console.info('entity-effect-amplifier ' + effects.getActive(id).getAmplifier())
+	console.info('entity-effect-amplifier ' + effects.getActive(id).amplifier)
 })
 ```
 

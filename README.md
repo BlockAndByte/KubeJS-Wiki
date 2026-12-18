@@ -8,8 +8,8 @@ GitHub Pages builds the Markdown articles on the main branch with Jekyll and the
 
 1. Choose the appropriate folder and create a Markdown file with a lowercase, hyphenated name. Copy the front matter from a nearby article and change its title.
 2. Describe the verified behavior, show a complete fenced code example with the language specified, and explain what it does. Use the verified version in the header. Document an issue only when a control reproduces it.
-3. Link the article from the folder’s `index.md`. Use relative Markdown links. The search index and folder navigation include pages that use the `wiki` layout. The named server subgroups are defined in `search.js`.
-4. Review the Pages build and check the published example. Keep private paths, authorization tokens, and logs out of the repository.
+3. Link the article from the folder’s `index.md`. Use relative Markdown links. Regenerate `catalog.json` from the project inventory. Assign one task and topic, other relevant tasks, and the applicable script folders. Keep one URL per guide.
+4. Review the local build and obtain approval before publication. Keep private paths, authorization tokens, and logs out of the repository.
 
 ## Code formatting
 

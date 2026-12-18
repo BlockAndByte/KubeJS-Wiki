@@ -16,7 +16,7 @@ ServerEvents.loaded(event => {
 		Text.selector('@a'),
 		Text.selector('@a', ', ')
 	]
-	console.info('text-special ' + parts.map(part => part.getContents().toString()).join(' / '))
+	console.info('text-special ' + parts.map(part => part.contents.toString()).join(' / '))
 })
 ```
 

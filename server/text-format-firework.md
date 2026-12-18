@@ -11,7 +11,7 @@ section: Server scripts
 ServerEvents.loaded(event => {
 	// Store the rgba result in tint.
 	const tint = Color.rgba(12, 34, 56, 128)
-	console.info('text-format-firework ' + tint.getFireworkRGB())
+	console.info('text-format-firework ' + tint.fireworkRGB)
 })
 ```
 

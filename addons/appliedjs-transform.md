@@ -1,0 +1,27 @@
+---
+layout: wiki
+title: "Register an explosion transformation"
+section: Addons
+---
+
+**Folder** [`kubejs/server_scripts/`](../server/index.md)
+
+Use the dust variant of the entangled singularity recipe.
+
+```javascript
+// Replace the existing AE2 recipe without duplicating it.
+ServerEvents.recipes(event => {
+	// Remove the original by its exact ID.
+	event.remove({ id: 'ae2:transform/entangled_singularity' })
+	// Use the dust variant of the entangled singularity recipe.
+	event.recipes.ae2.transform(
+		TransformRecipe.EXPLOSION,
+		'2x ae2:quantum_entangled_singularity',
+		['ae2:singularity', '#c:dusts/ender_pearl']
+	).id('kubejs:example_transform')
+})
+```
+
+## What it does
+
+The explosion recipe produces two quantum entangled singularities. The separate pearl variant keeps its own ID. This example replaces the existing recipe with the same ingredients under a new ID.

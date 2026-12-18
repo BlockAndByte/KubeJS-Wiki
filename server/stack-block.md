@@ -13,11 +13,11 @@ ServerEvents.loaded(event => {
 	const stone = Item.of('minecraft:stone')
 	console.info(
 		'registry ' +
-			stone.getRegistry().getKey(stone.getItem()) +
+			stone.registry.getKey(stone.item) +
 			' ' +
 			stone.asHolder().value() +
 			' ' +
-			stone.getBlock()
+			stone.block
 	)
 })
 ```

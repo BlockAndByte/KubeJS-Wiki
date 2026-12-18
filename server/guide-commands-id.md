@@ -11,7 +11,7 @@ Restart the server, join as a player and run `/garden_status`. Check the server 
 ```javascript
 // Register the public command and its handler.
 ServerEvents.basicPublicCommand('garden_status', event => {
-	console.info('Read a public commands ID = ' + event.getId())
+	console.info('Read a public commands ID = ' + event.id)
 })
 ```
 

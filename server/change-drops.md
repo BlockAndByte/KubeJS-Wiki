@@ -9,21 +9,21 @@ section: Server scripts
 ```javascript
 // Handle BlockEvents.drops with the callback below.
 BlockEvents.drops('minecraft:coal_ore', event => {
-	if (!event.getEntity() || !event.getLevel() || event.getBlock().id !== 'minecraft:coal_ore')
+	if (!event.entity || !event.level || event.block.id !== 'minecraft:coal_ore')
 		return
-	if (event.getTool().id !== 'minecraft:iron_pickaxe') return
+	if (event.tool.id !== 'minecraft:iron_pickaxe') return
 	if (!event.containsItem('minecraft:coal')) return
 	// Get old xp from this event.
-	const oldXp = event.getXp()
+	const oldXp = event.xp
 	// Store the size result in count.
-	const count = event.getItems().size()
+	const count = event.items.size()
 	// Remove item using the values below.
 	event.removeItem('minecraft:coal')
 	// Add item using the values below.
 	event.addItem('minecraft:diamond_hoe')
-	if (!event.containsItem('minecraft:coal') && event.getItemEntities().size() === count) {
+	if (!event.containsItem('minecraft:coal') && event.itemEntities.size() === count) {
 		// Set xp using the values below.
-		event.setXp(oldXp + 2)
+		event.xp = oldXp + 2
 	}
 })
 ```

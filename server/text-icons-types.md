@@ -11,7 +11,7 @@ section: Server scripts
 ServerEvents.loaded(event => {
 	// Set the initial icons value.
 	const icons = [TextIcons.logo(), TextIcons.id(), TextIcons.tag(), TextIcons.fire()]
-	console.info('text-icons-types ' + icons.map(icon => icon.getString()).join(' '))
+	console.info('text-icons-types ' + icons.map(icon => icon.string).join(' '))
 })
 ```
 

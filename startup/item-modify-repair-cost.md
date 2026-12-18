@@ -13,7 +13,7 @@ Restart Minecraft after saving the script.
 ItemEvents.modification(event => {
 	// Modify the matching content using the callback below.
 	event.modify('minecraft:golden_pickaxe', item => {
-		item.setRepairCost(5)
+		item.repairCost = 5
 	})
 })
 ```

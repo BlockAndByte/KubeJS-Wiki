@@ -1,0 +1,22 @@
+---
+layout: wiki
+title: "Read a jewelry pattern"
+section: Addons
+---
+
+**Folder** [`kubejs/server_scripts/`](../server/index.md)
+
+Inspect a sample ring without giving it to the player.
+
+```javascript
+// Inspect a sample when a player joins.
+PlayerEvents.loggedIn(event => {
+	// Build a ring from the installed pattern.
+	const ring = IronsJewelry.createExample(event.server, 'irons_jewelry:gemset_ring')
+	console.info('Ring pattern ' + IronsJewelry.getPatternId(ring))
+})
+```
+
+## What it does
+
+The server logs the pattern ID for the gemset ring. The ring stays in the script.

@@ -12,7 +12,7 @@ ServerEvents.loaded(event => {
 	// Load the FoodBuilder Java class.
 	const Food = Java.loadClass('dev.latvian.mods.kubejs.item.FoodBuilder')
 	console.info(
-		'food-traits-speed ' + new Food().effect('minecraft:speed', 200, 1, 0.5).getEffects().size()
+		'food-traits-speed ' + new Food().effect('minecraft:speed', 200, 1, 0.5).effects.size()
 	)
 })
 ```

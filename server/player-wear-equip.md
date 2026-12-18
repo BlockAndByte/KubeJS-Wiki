@@ -11,21 +11,21 @@ Right-click a yellow concrete with your main hand. Read the result in the server
 ```javascript
 // Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:yellow_concrete', event => {
-	if (event.getHand().name() !== 'MAIN_HAND') return
+	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
 	const player = event.player
-	if (!player.getHeadArmorItem().isEmpty()) return
-	player.setHeadArmorItem(Item.of('minecraft:iron_helmet'))
+	if (!player.headArmorItem.empty) return
+	player.headArmorItem = Item.of('minecraft:iron_helmet')
 	player.damageEquipment('head')
 	// Store the damage value result in one.
-	const one = player.getHeadArmorItem().getDamageValue()
+	const one = player.headArmorItem.damageValue
 	player.damageEquipment('head', 2)
 	// Store the damage value result in three.
-	const three = player.getHeadArmorItem().getDamageValue()
+	const three = player.headArmorItem.damageValue
 	player.damageEquipment('head', 1, stack => console.info('Item broke'))
 	// Store the damage value result in four.
-	const four = player.getHeadArmorItem().getDamageValue()
-	player.setHeadArmorItem(Item.getEmpty())
+	const four = player.headArmorItem.damageValue
+	player.headArmorItem = Item.empty
 	console.info('player-wear-equip ' + [one, three, four].join(' / '))
 })
 ```

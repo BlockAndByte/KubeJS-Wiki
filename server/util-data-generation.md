@@ -9,7 +9,7 @@ section: Server scripts
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	console.info('util-data-generation ' + Platform.isGeneratingData())
+	console.info('util-data-generation ' + Platform.generatingData)
 })
 ```
 

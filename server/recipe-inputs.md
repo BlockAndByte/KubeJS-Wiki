@@ -15,7 +15,7 @@ ServerEvents.recipes(event => {
 		'recipe-inputs ' +
 			recipe
 				.inputValues()
-				.map(v => v.getKey().name)
+				.map(v => v.key.name)
 				.join(', ')
 	)
 })

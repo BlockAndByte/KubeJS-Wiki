@@ -15,7 +15,7 @@ ServerEvents.recipes(event => {
 		'recipe-input-index ' +
 			recipe
 				.inputValues()
-				.map(v => v.getIndex())
+				.map(v => v.index)
 				.join(', ')
 	)
 })

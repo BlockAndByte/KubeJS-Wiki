@@ -9,7 +9,7 @@ section: Server scripts
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	console.info('text-font ' + Text.of('Diamond').font('minecraft:uniform').getStyle().getFont())
+	console.info('text-font ' + Text.of('Diamond').font('minecraft:uniform').style.font)
 })
 ```
 

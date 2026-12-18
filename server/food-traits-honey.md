@@ -13,7 +13,7 @@ ServerEvents.loaded(event => {
 	const Food = Java.loadClass('dev.latvian.mods.kubejs.item.FoodBuilder')
 	console.info(
 		'food-traits-honey ' +
-			new Food(Item.of('minecraft:honey_bottle')).getUsingConvertsTo().getId()
+			new Food(Item.of('minecraft:honey_bottle')).getUsingConvertsTo().id
 	)
 })
 ```

@@ -10,9 +10,9 @@ section: Startup scripts
 // Handle StartupEvents.modifyCreativeTab with the callback below.
 StartupEvents.modifyCreativeTab('minecraft:tools_and_utilities', event => {
 	// Set display name using the values below.
-	event.setDisplayName('Workshop')
+	event.displayName = 'Workshop'
 	// Set icon using the values below.
-	event.setIcon('minecraft:diamond_hoe')
+	event.icon = 'minecraft:diamond_hoe'
 	// Add before using the values below.
 	event.addBefore('minecraft:diamond_hoe', ['minecraft:stone'])
 	// Add after using the values below.

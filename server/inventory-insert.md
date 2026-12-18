@@ -11,16 +11,16 @@ Use a spare, empty barrel and right-click it with your main hand. Read the resul
 ```javascript
 // Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:barrel', event => {
-	if (event.getHand().name() !== 'MAIN_HAND') return
+	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.
-	const block = event.getBlock()
+	const block = event.block
 	// Store the inventory result in inv.
-	const inv = block.getInventory()
-	if (!inv.isEmpty()) return
+	const inv = block.inventory
+	if (!inv.empty) return
 	// Store the of result in rest.
 	const rest = inv.insertItem(0, Item.of('minecraft:stick', 3), true)
 	// Store the is empty result in empty.
-	const empty = inv.isEmpty()
+	const empty = inv.empty
 	// Store the of result in left.
 	const left = inv.insertItem(Item.of('minecraft:stick', 3), false)
 	// Store the count result in count.
@@ -28,15 +28,15 @@ BlockEvents.rightClicked('minecraft:barrel', event => {
 	inv.extractItem(0, 3, false)
 	console.info(
 		'inventory-insert ' +
-			(rest.isEmpty() +
+			(rest.empty +
 				' / ' +
 				empty +
 				' / ' +
-				left.isEmpty() +
+				left.empty +
 				' / ' +
 				count +
 				' / ' +
-				inv.isEmpty())
+				inv.empty)
 	)
 })
 ```

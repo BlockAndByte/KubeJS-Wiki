@@ -13,7 +13,7 @@ Restart Minecraft after saving the script.
 ItemEvents.modification(event => {
 	// Modify the matching content using the callback below.
 	event.modify('minecraft:firework_rocket', item => {
-		item.setFireworks({ flight_duration: 2, explosions: [] })
+		item.fireworks = { flight_duration: 2, explosions: [] }
 	})
 })
 ```

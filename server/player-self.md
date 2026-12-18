@@ -11,7 +11,7 @@ Right-click a light blue concrete with your main hand. Read the result in the se
 ```javascript
 // Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:light_blue_concrete', event => {
-	if (event.getHand().name() !== 'MAIN_HAND') return
+	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
 	const player = event.player
 	console.info('player-self ' + player.isSelf())

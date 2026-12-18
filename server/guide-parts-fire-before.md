@@ -17,7 +17,7 @@ ServerEvents.loaded(event => {
 	})
 	// Look up minecraft:damage_resistant in stack.
 	const before = stack.get('minecraft:damage_resistant') != null
-	stack.setFireResistant(false)
+	stack.fireResistant = false
 	console.info(
 		'Check the old fire resistance switch = ' +
 			(before + ' / ' + (stack.get('minecraft:damage_resistant') == null))

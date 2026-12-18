@@ -13,7 +13,7 @@ ServerEvents.loaded(event => {
 	const Food = Java.loadClass('dev.latvian.mods.kubejs.item.FoodBuilder')
 	console.info(
 		'food-traits-count ' +
-			new Food(Item.of('minecraft:golden_apple')).getEffects().get(0).effects().size()
+			new Food(Item.of('minecraft:golden_apple')).effects.get(0).effects().size()
 	)
 })
 ```

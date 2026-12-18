@@ -14,7 +14,7 @@ ServerEvents.loaded(event => {
 	console.info(
 		'reg-random ' +
 			[
-				items.containsValue(items.getRandom()),
+				items.containsValue(items.random),
 				items.getId(items.getRandom(Utils.newRandom(7))),
 				items.getId(items.getRandom(Utils.newRandom(7)))
 			].join(' / ')

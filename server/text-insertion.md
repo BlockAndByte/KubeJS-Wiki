@@ -10,7 +10,7 @@ section: Server scripts
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	console.info(
-		'text-insertion ' + Text.of('Item').insertion('minecraft:diamond').getStyle().getInsertion()
+		'text-insertion ' + Text.of('Item').insertion('minecraft:diamond').style.insertion
 	)
 })
 ```

@@ -11,14 +11,14 @@ Right-click a magenta wool with your main hand. Read the result in the server lo
 ```javascript
 // Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:magenta_wool', event => {
-	if (event.getHand().name() !== 'MAIN_HAND') return
+	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
 	const player = event.player
-	if (!player.isFallFlying()) return
+	if (!player.fallFlying) return
 	// Store the delta movement result in before.
-	const before = player.getDeltaMovement()
+	const before = player.deltaMovement
 	player.boostElytraFlight()
-	console.info('player-flight ' + before.equals(player.getDeltaMovement()))
+	console.info('player-flight ' + before.equals(player.deltaMovement))
 })
 ```
 

@@ -13,7 +13,7 @@ ServerEvents.loaded(event => {
 	const Food = Java.loadClass('dev.latvian.mods.kubejs.item.FoodBuilder')
 	console.info(
 		'food-traits-stew ' +
-			new Food(Item.of('minecraft:mushroom_stew')).getUsingConvertsTo().getId()
+			new Food(Item.of('minecraft:mushroom_stew')).getUsingConvertsTo().id
 	)
 })
 ```

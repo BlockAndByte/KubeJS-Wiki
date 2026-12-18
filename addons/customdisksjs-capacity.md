@@ -1,0 +1,26 @@
+---
+layout: wiki
+title: "Change a custom disk capacity"
+section: Addons
+---
+
+**Folder** [`kubejs/startup_scripts/`](../startup/index.md)
+
+Register a Refined Storage item disk and change its capacity before item registration closes. Restart Minecraft to load the new disk.
+
+```javascript
+// Define an item disk with two tooltip lines.
+RSDisks.item('pa_item', {
+	capacity: K(2),
+	tooltip: ['First', 'Second']
+})
+// Double the capacity and change the name.
+RSDisks.modify('pa_item', {
+	capacity: K(4),
+	name: 'Test Item'
+})
+```
+
+## What it does
+
+The registered disk reported 4,000 units of capacity and retained both tooltip lines. K multiplies by 1,000. M multiplies by one million and B by one billion. The scaled result must be a whole number within the signed 64-bit range.

@@ -13,7 +13,7 @@ Restart Minecraft after saving the script.
 ItemEvents.modification(event => {
 	// Modify the matching content using the callback below.
 	event.modify('minecraft:filled_map', item => {
-		item.setMapItemColor(0x12ab34)
+		item.mapItemColor = 0x12ab34
 	})
 })
 ```

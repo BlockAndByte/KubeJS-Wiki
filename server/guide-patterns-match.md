@@ -19,7 +19,7 @@ ServerEvents.loaded(event => {
 	const reader = new Reader('/apple/i')
 	console.info(
 		'Match a string without regard to case = ' +
-			Rx.tryRead(reader).getOrThrow().matcher('APPLE').matches()
+			Rx.tryRead(reader).orThrow.matcher('APPLE').matches()
 	)
 })
 ```

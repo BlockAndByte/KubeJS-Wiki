@@ -11,7 +11,7 @@ section: Server scripts
 ServerEvents.loaded(event => {
 	console.info(
 		'util-time ' +
-			((Utils.getSystemTime() > 0) +
+			((Utils.systemTime > 0) +
 				' / ' +
 				Utils.isWrapped(Item.of('minecraft:stick')) +
 				' / ' +

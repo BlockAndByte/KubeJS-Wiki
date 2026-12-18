@@ -11,7 +11,7 @@ section: Server scripts
 ServerEvents.loaded(event => {
 	// Set the initial icons value.
 	const icons = [TextIcons.plus(), TextIcons.minus(), TextIcons.tilde()]
-	console.info('text-icons-arithmetic ' + icons.map(icon => icon.getString()).join(' '))
+	console.info('text-icons-arithmetic ' + icons.map(icon => icon.string).join(' '))
 })
 ```
 

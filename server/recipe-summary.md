@@ -11,7 +11,7 @@ section: Server scripts
 ServerEvents.recipes(event => {
 	// Find the minecraft:glass recipe.
 	const recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
-	console.info('recipe-summary ' + recipe.getFromToString().split(' -> ')[1])
+	console.info('recipe-summary ' + recipe.fromToString.split(' -> ')[1])
 })
 ```
 

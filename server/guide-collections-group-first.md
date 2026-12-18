@@ -23,7 +23,7 @@ ServerEvents.loaded(event => {
 	const group = new List(2)
 	group.add(chicken)
 	group.add(cow)
-	console.info('Read the first entity in a list = ' + group.getFirst().getType().toString())
+	console.info('Read the first entity in a list = ' + group.first.type.toString())
 })
 ```
 

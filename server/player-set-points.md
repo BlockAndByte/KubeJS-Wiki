@@ -11,11 +11,11 @@ Right-click a blue wool with your main hand. Read the result in the server log.
 ```javascript
 // Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:blue_wool', event => {
-	if (event.getHand().name() !== 'MAIN_HAND') return
+	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
 	const player = event.player
-	player.setXp(10)
-	console.info('player-set-points ' + [player.getXp(), player.getXpLevel()].join(' / '))
+	player.xp = 10
+	console.info('player-set-points ' + [player.xp, player.xpLevel].join(' / '))
 })
 ```
 

@@ -16,8 +16,8 @@ ServerEvents.loaded(event => {
 	// Store the of result in span.
 	const span = Ticks.of(40)
 	// Store the get result in unit.
-	const unit = span.getUnits().get(0)
-	console.info('Convert one tick to milliseconds = ' + unit.getDuration().toMillis())
+	const unit = span.units.get(0)
+	console.info('Convert one tick to milliseconds = ' + unit.duration.toMillis())
 })
 ```
 

@@ -16,7 +16,7 @@ ServerEvents.basicPublicCommand('garden_status', event => {})
 ServerEvents.command('garden_status', event => {
 	console.info(
 		'Read the command sources player name = ' +
-			event.getParseResults().getContext().getSource().getPlayer().getName().getString()
+			event.parseResults.context.source.player.name.string
 	)
 })
 ```

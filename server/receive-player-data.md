@@ -11,11 +11,11 @@ section: Server scripts
 NetworkEvents.dataReceived('example:hello', event => {
 	console.info(
 		'HELLO ' +
-			event.getEntity().getName().getString() +
+			event.entity.name.string +
 			' ' +
-			event.getChannel() +
+			event.channel +
 			' ' +
-			event.getData().getIntOr('number', 0)
+			event.data.getIntOr('number', 0)
 	)
 })
 ```

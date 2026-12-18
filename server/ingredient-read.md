@@ -14,7 +14,7 @@ ServerEvents.loaded(event => {
 	console.info(
 		'ingredient-read ' +
 			Ingredient.read(new Reader('minecraft:stick'))
-				.getOrThrow()
+				.orThrow
 				.test(Item.of('minecraft:stick'))
 	)
 })

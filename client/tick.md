@@ -9,9 +9,9 @@ section: Client scripts
 ```javascript
 // Run this handler on each matching game tick.
 ClientEvents.tick(event => {
-	if (!event.getPlayer() || event.getPlayer().tickCount % 100 !== 0) return
+	if (!event.player || event.player.tickCount % 100 !== 0) return
 	console.info(
-		'client tick ' + event.getPlayer().getName().getString() + ' ' + event.getEntity().type
+		'client tick ' + event.player.name.string + ' ' + event.entity.type
 	)
 })
 ```

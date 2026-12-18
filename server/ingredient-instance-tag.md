@@ -10,7 +10,7 @@ section: Server scripts
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	console.info(
-		'ingredient-instance-tag ' + Ingredient.of('#minecraft:logs').getTagKey().location()
+		'ingredient-instance-tag ' + Ingredient.of('#minecraft:logs').tagKey.location()
 	)
 })
 ```

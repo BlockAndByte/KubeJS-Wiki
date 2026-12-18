@@ -13,11 +13,11 @@ ServerEvents.loaded(event => {
 	const note = Notification.ofText(Text.of('Ready'))
 	console.info(
 		'text-notice-colors ' +
-			(note.outlineColor().isPresent() +
+			(note.outlineColor().present +
 				' / ' +
-				note.borderColor().isPresent() +
+				note.borderColor().present +
 				' / ' +
-				note.backgroundColor().isPresent())
+				note.backgroundColor().present)
 	)
 })
 ```

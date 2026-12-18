@@ -12,7 +12,7 @@ ServerEvents.loaded(event => {
 	// Create the item stack used below.
 	const hoe = Item.of('minecraft:diamond_hoe').enchant('minecraft:unbreaking', 2)
 	// Create the item stack used below.
-	const copy = Item.of('minecraft:iron_hoe').enchant(hoe.getEnchantments())
+	const copy = Item.of('minecraft:iron_hoe').enchant(hoe.enchantments)
 	console.info('copy ' + copy.toItemString())
 })
 ```

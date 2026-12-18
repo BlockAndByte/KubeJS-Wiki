@@ -11,12 +11,12 @@ Right-click an iron block with your main hand. Read the result in the server log
 ```javascript
 // Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:iron_block', event => {
-	if (event.getHand().name() !== 'MAIN_HAND') return
+	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
 	const player = event.player
-	if (!player.getMainHandItem().isEmpty()) return
+	if (!player.mainHandItem.empty) return
 	player.giveInHand(Item.of('minecraft:diamond_hoe'))
-	console.info('player-give-hand ' + player.getMainHandItem().id)
+	console.info('player-give-hand ' + player.mainHandItem.id)
 })
 ```
 

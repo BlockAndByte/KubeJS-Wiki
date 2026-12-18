@@ -16,8 +16,8 @@ ServerEvents.loaded(event => {
 	console.info(
 		'reg-values ' +
 			[
-				planks.getKeys().size(),
-				planks.getValues().size(),
+				planks.keys.size(),
+				planks.values.size(),
 				planks.iterator().hasNext(),
 				planks.holders().size()
 			].join(' / ')

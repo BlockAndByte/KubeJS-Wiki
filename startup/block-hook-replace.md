@@ -14,7 +14,7 @@ StartupEvents.registry('block', event => {
 	// Register kubejs:block_hook_replace with the settings below.
 	event
 		.create('kubejs:block_hook_replace')
-		.canBeReplaced(ctx => ctx.getClickedFace().name() === 'UP')
+		.canBeReplaced(ctx => ctx.clickedFace.name() === 'UP')
 })
 ```
 

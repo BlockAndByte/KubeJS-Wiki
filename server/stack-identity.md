@@ -13,15 +13,15 @@ ServerEvents.loaded(event => {
 	const hoe = Item.of('minecraft:diamond_hoe')
 	console.info(
 		'identity ' +
-			hoe.getId() +
+			hoe.id +
 			' ' +
-			hoe.getMod() +
+			hoe.mod +
 			' ' +
-			hoe.getIdLocation() +
+			hoe.idLocation +
 			' ' +
-			hoe.getKey() +
+			hoe.key +
 			' ' +
-			hoe.getRegistryId()
+			hoe.registryId
 	)
 })
 ```

@@ -11,7 +11,7 @@ section: Server scripts
 ServerEvents.loaded(event => {
 	// Store the or result in ingredient.
 	const ingredient = Ingredient.of('minecraft:stick').or('minecraft:diamond')
-	console.info('ingredient-format-union-custom ' + ingredient.isCustom())
+	console.info('ingredient-format-union-custom ' + ingredient.custom)
 })
 ```
 

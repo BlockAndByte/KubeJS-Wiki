@@ -15,8 +15,8 @@ ServerEvents.loaded(event => {
 	const MutableToolMaterial = Java.loadClass('dev.latvian.mods.kubejs.item.MutableToolMaterial')
 	// Create the iron object used below.
 	const iron = new MutableToolMaterial(Materials.wrap('iron'))
-	iron.setDurability(475)
-	console.info('util-material-set-durability ' + iron.getDurability())
+	iron.durability = 475
+	console.info('util-material-set-durability ' + iron.durability)
 })
 ```
 

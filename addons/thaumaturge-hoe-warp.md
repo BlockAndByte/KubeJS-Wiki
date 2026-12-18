@@ -1,0 +1,21 @@
+---
+layout: wiki
+title: "Set the warp value of a diamond hoe"
+section: Addons
+---
+
+**Folder** [`kubejs/server_scripts/`](../server/index.md)
+
+Give diamond hoes a warp value in Thaumaturge’s item data.
+
+```javascript
+// Load this change after the installed mods supply their data.
+ServerEvents.generateData('after_mods', event => {
+	// Give the diamond hoe a warp value of two.
+	ThaumaturgeData.itemWarp(event, { 'minecraft:diamond_hoe': 2 })
+})
+```
+
+## What it does
+
+The loaded item data reports a warp value of two for a diamond hoe. This changes the item definition. It does not directly assign warp to a player.

@@ -13,7 +13,7 @@ Restart Minecraft after saving the script.
 ItemEvents.modification(event => {
 	// Modify the matching content using the callback below.
 	event.modify('minecraft:cow_spawn_egg', item => {
-		item.setEntityData({ id: 'minecraft:cow', Age: -100 })
+		item.entityData = { id: 'minecraft:cow', Age: -100 }
 	})
 })
 ```

@@ -1,0 +1,24 @@
+---
+layout: wiki
+title: "Choose the Theurgy result wrapper"
+section: Addons
+---
+
+**Folder** [`kubejs/server_scripts/`](../server/index.md)
+
+Select the Theurgy class explicitly when Occultism is installed too.
+
+```javascript
+// Run after the player enters the world.
+PlayerEvents.loggedIn(event => {
+	// Select the result helper from Theurgy.
+	const theurgyResult = Java.loadClass('com.klikli_dev.theurgykubejs.RecipeResultWrapper')
+	// Use an item stack and an explicit count.
+	const alchemyOutput = theurgyResult.of(Item.of('minecraft:stick'), 7)
+	console.info('Alchemy stack size ' + alchemyOutput.stack.getCount())
+})
+```
+
+## What it does
+
+The stack contains seven sticks. With both integrations installed, the global RecipeResult name resolved to Occultism.

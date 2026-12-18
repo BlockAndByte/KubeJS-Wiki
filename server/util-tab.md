@@ -11,7 +11,7 @@ section: Server scripts
 ServerEvents.loaded(event => {
 	console.info(
 		'util-tab ' +
-			Utils.findCreativeTab('minecraft:tools_and_utilities').getDisplayName().getString()
+			Utils.findCreativeTab('minecraft:tools_and_utilities').displayName.string
 	)
 })
 ```

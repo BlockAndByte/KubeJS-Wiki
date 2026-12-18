@@ -1,0 +1,27 @@
+---
+layout: wiki
+title: "Cool water into ice"
+section: Addons
+---
+
+**Folder** [`kubejs/server_scripts/`](../server/index.md)
+
+Build an entropy cooling recipe from a fluid input and a block output.
+
+```javascript
+// Replace the existing AE2 recipe without duplicating it.
+ServerEvents.recipes(event => {
+	// Remove the original by its exact ID.
+	event.remove({ id: 'ae2:entropy/cool/water_ice' })
+	// Build an entropy cooling recipe from a fluid input and a block output.
+	event.recipes.ae2.entropy(
+		EntropyRecipe.COOL,
+		EntropyRecipe.createWithBlock('minecraft:ice').buildAsOutput(),
+		EntropyRecipe.createWithFluid('minecraft:water').buildAsInput()
+	).id('kubejs:example_entropy')
+})
+```
+
+## What it does
+
+The registered recipe uses cooling mode and outputs ice. The output comes before the input in the function call. This example replaces the existing recipe with the same ingredients under a new ID.

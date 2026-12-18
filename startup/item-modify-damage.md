@@ -13,7 +13,7 @@ Restart Minecraft after saving the script.
 ItemEvents.modification(event => {
 	// Modify the matching content using the callback below.
 	event.modify('minecraft:wooden_hoe', item => {
-		item.setDamage(6)
+		item.damage = 6
 	})
 })
 ```

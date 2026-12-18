@@ -11,7 +11,7 @@ section: Server scripts
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
 	const hoe = Item.of('minecraft:diamond_hoe')
-	console.info('speed ' + hoe.getHarvestSpeed() + ' ' + hoe.getTypeData().size())
+	console.info('speed ' + hoe.harvestSpeed + ' ' + hoe.typeData.size())
 })
 ```
 

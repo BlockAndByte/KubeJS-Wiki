@@ -11,11 +11,11 @@ section: Server scripts
 PlayerEvents.chestClosed(event => {
 	console.info(
 		'chestClosed ' +
-			event.player.getName().getString() +
+			event.player.name.string +
 			' ' +
-			(event.getBlock() ? event.getBlock().id : 'no block') +
+			(event.block ? event.block.id : 'no block') +
 			' slots=' +
-			event.getInventory().getContainerSize()
+			event.inventory.containerSize
 	)
 })
 ```

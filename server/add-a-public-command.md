@@ -10,8 +10,8 @@ section: Server scripts
 // Register the public command and its handler.
 ServerEvents.basicPublicCommand('audit_public_hoe', event => {
 	// Get player from this event.
-	const player = event.getPlayer()
-	if (player != null) player.getInventory().add(Item.of('minecraft:diamond_hoe'))
+	const player = event.player
+	if (player != null) player.inventory.add(Item.of('minecraft:diamond_hoe'))
 })
 ```
 

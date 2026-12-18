@@ -1,0 +1,24 @@
+---
+layout: wiki
+title: "Check a swimming route"
+section: Addons
+---
+
+**Folder** [`kubejs/server_scripts/`](../server/index.md)
+
+Pass a submerged mob and destination coordinates to this helper to check whether a water route reaches the destination.
+
+```javascript
+// Check a route without changing the mob’s own navigation.
+function canSwimTo(mob, x, y, z) {
+	// Build a separate water navigator for this mob.
+	const navigator = EntityJSUtils.createWaterBoundPathNavigation(mob, mob.level)
+	// Request a route to the exact target block.
+	const route = navigator.createPath(x, y, z, 0)
+	return route != null && route.canReach()
+}
+```
+
+## What it does
+
+The helper returned true for a cod with four blocks of open water ahead and false for a target beyond the water. It checks a path without moving the mob. Defining the helper alone has no effect until a script calls it.

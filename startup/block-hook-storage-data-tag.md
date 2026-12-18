@@ -20,9 +20,9 @@ StartupEvents.registry('block', event => {
 		})
 		.rightClick(ctx => {
 			// Get the block entity used by this example.
-			const be = ctx.getBlock().getEntity()
+			const be = ctx.block.entity
 			// Store the to string result in result.
-			const result = String(be.getUpdateTag(be.getLevel().registryAccess()).toString())
+			const result = String(be.getUpdateTag(be.level.registryAccess()).toString())
 			be.data.putString('last_check', result)
 			console.info(result)
 		})

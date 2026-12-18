@@ -1,0 +1,26 @@
+---
+layout: wiki
+title: "Hide an Eye of Ender trail"
+section: Addons
+---
+
+**Folder** [`kubejs/startup_scripts/`](../startup/index.md)
+
+Restart Minecraft with this startup script, then run `/summon kubejs:quiet_eye ~ ~2 ~` in a world with commands enabled. The custom eye stays visible briefly without a purple trail.
+
+```javascript
+// Register a custom eye that uses the vanilla item texture.
+StartupEvents.registry('entity_type', event => {
+	// Set its appearance separately from the item it represents.
+	event.create('kubejs:quiet_eye', 'minecraft:eye_of_ender')
+		.noItem()
+		.renderScale(0.18, 0.18, 0.18)
+		.textureLocation(eye => 'minecraft:textures/item/ender_eye.png')
+		.getItem(eye => Item.of('minecraft:ender_eye'))
+		.disableTrailParticles()
+})
+```
+
+## What it does
+
+`disableTrailParticles()` hides the portal particles. `textureLocation()` supplies the image for the flying eye. With only `getItem()` and no matching texture file, the test eye displayed a missing-texture pattern. The vanilla Eye of Ender is unchanged.

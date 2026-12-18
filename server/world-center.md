@@ -11,19 +11,19 @@ Right-click an oak log with your main hand. Read the result in the server log.
 ```javascript
 // Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:oak_log', event => {
-	if (event.getHand().name() !== 'MAIN_HAND') return
+	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.
-	const block = event.getBlock()
+	const block = event.block
 	console.info(
 		'world-center ' +
-			(block.getCenterX() -
-				block.getX() +
+			(block.centerX -
+				block.x +
 				' / ' +
-				(block.getCenterY() - block.getY()) +
+				(block.centerY - block.y) +
 				' / ' +
-				(block.getCenterZ() - block.getZ()) +
+				(block.centerZ - block.z) +
 				' / ' +
-				(block.getPos().getX() === block.getX()))
+				(block.pos.x === block.x))
 	)
 })
 ```

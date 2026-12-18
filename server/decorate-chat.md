@@ -10,14 +10,14 @@ section: Server scripts
 // Handle PlayerEvents.decorateChat with the callback below.
 PlayerEvents.decorateChat(event => {
 	// Set component using the values below.
-	event.setComponent(Text.of('[decorateChat] ' + event.getMessage()))
+	event.component = Text.of('[decorateChat] ' + event.message)
 	console.info(
 		'decorateChat ' +
-			event.getUsername() +
+			event.username +
 			' ' +
-			event.getMessage() +
+			event.message +
 			' ' +
-			event.getComponent().getString()
+			event.component.string
 	)
 })
 ```

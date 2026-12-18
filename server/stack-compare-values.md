@@ -1,0 +1,30 @@
+---
+layout: wiki
+title: "Compare an item stack with an ID or another stack"
+section: Server scripts
+---
+
+**Folder** [`kubejs/server_scripts/`](index.md)
+
+Right-click white concrete with an empty main hand. Read the comparisons in the server log.
+
+```javascript
+// Run these checks when a player uses white concrete.
+BlockEvents.rightClicked('minecraft:white_concrete', event => {
+	if (event.hand.name() !== 'MAIN_HAND') return
+	// Make two stacks of the same item with different counts.
+	const one = Item.of('minecraft:stick')
+	const three = Item.of('3x minecraft:stick')
+	// Give a separate stick a custom name.
+	const named = Item.of('minecraft:stick', { 'minecraft:custom_name': { text: 'Twig' } })
+	console.info('RESULT stackcompare.ids ' + [three == 'stick', named == 'minecraft:stick', one == 'minecraft:apple'].join('/'))
+	console.info('RESULT stackcompare.stacks ' + [one == three, one == named, one == one.idLocation].join('/'))
+	console.info('RESULT stackcompare.empty ' + [Item.empty == 'minecraft:air', one == Item.empty].join('/'))
+	// Put the larger stack in an empty main hand.
+	if (event.player.mainHandItem.empty) event.player.mainHandItem = three
+})
+```
+
+## What it does
+
+The `==` operator matches three sticks against the short ID `stick` and a renamed stick against `minecraft:stick`. Comparing two stacks ignores count but distinguishes the custom name. The empty stack matches `minecraft:air`. The example gives you three sticks if your main hand is empty.

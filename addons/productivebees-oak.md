@@ -1,0 +1,27 @@
+---
+layout: wiki
+title: "Spawn a bee from an upright oak log"
+section: Addons
+---
+
+**Folder** [`kubejs/server_scripts/`](../server/index.md)
+
+This example uses the log axis, game mode and tool to decide when to spawn a bee.
+
+```javascript
+// Spawn one calm diamond bee from an upright oak log.
+ProductiveBeesEvents.registerBlockBreakSpawns(event => {
+	// Skip creative players and tools with Silk Touch.
+	event.add('kubejs:orchard_bee', 'minecraft:oak_log', 'productivebees:gems/diamond')
+		.blockProperty('axis', 'y')
+		.count(1)
+		.chance(1)
+		.angry(false)
+		.ignoreCreative(true)
+		.requireNoSilkTouch(true)
+})
+```
+
+## What it does
+
+In a simulated block break, upright oak spawned one diamond bee. Sideways oak, birch, creative mode and a Silk Touch axe each produced none.

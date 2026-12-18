@@ -19,7 +19,7 @@ ServerEvents.loaded(event => {
 				' / ' +
 				b.nextInt(100) +
 				' / ' +
-				Utils.getRandom().nextInt(1) +
+				Utils.random.nextInt(1) +
 				' / ' +
 				Utils.randomOf(a, ['stick']))
 	)

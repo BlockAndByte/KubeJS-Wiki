@@ -11,7 +11,7 @@ Right-click a brown wool with your main hand. Read the result in the server log.
 ```javascript
 // Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:brown_wool', event => {
-	if (event.getHand().name() !== 'MAIN_HAND') return
+	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
 	const player = event.player
 	player.runCommand('garden_check')
@@ -31,7 +31,7 @@ Include this second listener in the same file.
 // Register the public command and its handler.
 ServerEvents.basicPublicCommand('garden_check', event => {
 	// Get sender from this event.
-	const sender = event.getPlayer()
+	const sender = event.player
 	if (sender) sender.addTag('garden_check')
 })
 ```

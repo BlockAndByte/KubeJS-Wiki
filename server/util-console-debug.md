@@ -9,7 +9,7 @@ section: Server scripts
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	console.info('util-console-debug ' + console.getDebugEnabled())
+	console.info('util-console-debug ' + console.debugEnabled)
 })
 ```
 

@@ -21,7 +21,7 @@ StartupEvents.registry('block', event => {
 		.property(P.LIT)
 		.defaultState(ctx => ctx.set(P.LIT, false))
 		.placementState(ctx => {
-			if (!ctx.isInWater() && ctx.getFluidStateAtClickedPos().isEmpty()) ctx.set(P.LIT, true)
+			if (!ctx.inWater && ctx.fluidStateAtClickedPos.empty) ctx.set(P.LIT, true)
 		})
 })
 ```

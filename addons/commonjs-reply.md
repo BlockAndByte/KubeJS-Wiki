@@ -1,0 +1,25 @@
+---
+layout: wiki
+title: "Reply to a client request"
+section: Addons
+---
+
+**Folder** [`kubejs/server_scripts/`](../server/index.md)
+
+Pair this server script with [Request an item ID from the server](commonjs-request.md). Save both scripts before joining the world.
+
+```javascript
+// Limit this request channel to two messages per player per second.
+const fruitChannel = CommonNet.channel('orchard_lookup', { rateLimitPerSecond: 2 })
+
+// Send the answer only to the player who asked.
+fruitChannel.onServer((player, data) => {
+	if (data && data.question === 'fruit') {
+		fruitChannel.sendTo(player, { answer: 'minecraft:apple' })
+	}
+})
+```
+
+## What it does
+
+Replies only to the player asking about fruit. The reply contains the item ID `minecraft:apple`. The channel accepted two requests in a burst, dropped a third and accepted a later request. In a separate two-player check, each client received its own direct reply. Both received a broadcast and an Overworld message. Neither received the message sent to the Nether. A tracking message reached both players when they were together, then reached only the host after the other player moved 512 blocks away.

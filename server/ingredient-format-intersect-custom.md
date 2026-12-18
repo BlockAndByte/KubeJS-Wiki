@@ -11,7 +11,7 @@ section: Server scripts
 ServerEvents.loaded(event => {
 	// Store the and result in ingredient.
 	const ingredient = Ingredient.of('#minecraft:planks').and('minecraft:oak_planks')
-	console.info('ingredient-format-intersect-custom ' + ingredient.isCustom())
+	console.info('ingredient-format-intersect-custom ' + ingredient.custom)
 })
 ```
 

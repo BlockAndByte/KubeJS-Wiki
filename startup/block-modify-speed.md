@@ -13,7 +13,7 @@ Restart Minecraft after saving the script.
 BlockEvents.modification(event => {
 	// Modify the matching content using the callback below.
 	event.modify('minecraft:orange_glazed_terracotta', block => {
-		block.setSpeedFactor(0.75)
+		block.speedFactor = 0.75
 	})
 })
 ```

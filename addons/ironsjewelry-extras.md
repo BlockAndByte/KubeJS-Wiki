@@ -1,0 +1,29 @@
+---
+layout: wiki
+title: "Pass values to a scripted action"
+section: Addons
+---
+
+**Folder** [`kubejs/server_scripts/`](../server/index.md)
+
+Save this script before opening the world. Look in the exported folder under kubejs for the generated material JSON.
+
+```javascript
+// Define a material and export its data for inspection.
+IronsJewelryEvents.serverData(event => {
+	// Write the generated JSON to the local export folder.
+	event.exportGeneratedJson(true)
+	// Set the ingredient and attach its action.
+	event.material('kubejs:example_extras', material => {
+		material.item('minecraft:flint').quality(1).metal().color(0xaaaaaa)
+		material.action(action => {
+			action.script('kubejs:example', 2, 0.25).extra('count', 2).extra('enabled', true).targetSelf()
+			console.info('Defined example_extras')
+		})
+	})
+})
+```
+
+## What it does
+
+The exported action has a numeric base of 2 and scalar of 0.25. Its extra fields contain the strings `"2.0"` and `"true"`. This defines the action data only. A separate handler is needed for gameplay effects.

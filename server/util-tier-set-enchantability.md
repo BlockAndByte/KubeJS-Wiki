@@ -15,8 +15,8 @@ ServerEvents.loaded(event => {
 	const MutableToolTier = Java.loadClass('dev.latvian.mods.kubejs.item.MutableToolTier')
 	// Create the iron object used below.
 	const iron = new MutableToolTier(Materials.wrap('iron'))
-	iron.setEnchantmentValue(18)
-	console.info('util-tier-set-enchantability ' + iron.getEnchantmentValue())
+	iron.enchantmentValue = 18
+	console.info('util-tier-set-enchantability ' + iron.enchantmentValue)
 })
 ```
 

@@ -14,7 +14,7 @@ ServerEvents.basicPublicCommand('garden_status', event => {})
 
 // Handle ServerEvents.command with the callback below.
 ServerEvents.command('garden_status', event => {
-	console.info('Check for a command exception = ' + (event.getException() == null))
+	console.info('Check for a command exception = ' + (event.exception == null))
 })
 ```
 

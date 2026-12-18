@@ -21,7 +21,7 @@ StartupEvents.registry('block', event => {
 		.property(P.LIT)
 		.defaultState(ctx => ctx.set(P.LIT, false))
 		.placementState(ctx => {
-			if (ctx.getClickedFace().name() === 'UP') ctx.set(P.LIT, true)
+			if (ctx.clickedFace.name() === 'UP') ctx.set(P.LIT, true)
 		})
 })
 ```

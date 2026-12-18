@@ -14,7 +14,7 @@ ServerEvents.recipes(event => {
 	console.info(
 		'recipe-keys ' +
 			recipe
-				.getSchema()
+				.schema
 				.keys.toArray()
 				.map(k => k.name)
 				.join(', ')

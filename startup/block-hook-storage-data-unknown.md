@@ -19,7 +19,7 @@ StartupEvents.registry('block', event => {
 		})
 		.rightClick(ctx => {
 			// Get the block entity used by this example.
-			const be = ctx.getBlock().getEntity()
+			const be = ctx.block.entity
 			// Store the int or result in result.
 			const result = String(be.triggerEvent(12, 7) + ' / ' + be.data.getIntOr('visits', 0))
 			be.data.putString('last_check', result)

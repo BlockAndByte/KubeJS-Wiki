@@ -13,7 +13,7 @@ Restart Minecraft after saving the script.
 ItemEvents.modification(event => {
 	// Modify the matching content using the callback below.
 	event.modify('minecraft:rabbit_hide', item => {
-		item.setMaxStackSize(32)
+		item.maxStackSize = 32
 	})
 })
 ```

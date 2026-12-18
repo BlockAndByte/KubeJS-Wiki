@@ -1,0 +1,34 @@
+---
+layout: wiki
+title: "Save and restore fluid data with NBT"
+section: Server scripts
+---
+
+**Folder** [`kubejs/server_scripts/`](index.md)
+
+Right-click packed mud with your main hand and check the server log.
+
+```javascript
+// Run the example when a player right-clicks packed mud.
+BlockEvents.rightClicked('minecraft:packed_mud', event => {
+	if (event.hand.name() !== 'MAIN_HAND') return
+	// Select the NBT format.
+	const ops = Java.loadClass('net.minecraft.nbt.NbtOps').INSTANCE
+	// Include the server registries when decoding.
+	const registryOps = event.server.registryAccess().createSerializationContext(ops)
+	// Encode a value and read it back through its codec.
+	const roundtrip = value => value.codec.parse(registryOps,value.toNBT()).orThrow
+	// Create named water.
+	const source = Fluid.of('minecraft:water',500,{'minecraft:custom_name':'Spring Water'})
+	// Restore the saved water.
+	const copy = roundtrip(source)
+	console.info('RESULT fluidencoding.fluid ' + [copy.id,copy.getAmount(),copy.get('minecraft:custom_name').string].join('/'))
+	console.info('RESULT fluidencoding.display ' + [source,copy].map(s => s.hoverName.string).join('/'))
+	copy.setAmount(250)
+	console.info('RESULT fluidencoding.source ' + source.getAmount())
+})
+```
+
+## What it does
+
+The restored stack holds 500 units and retains the custom name Spring Water. Both hover names still read Water. Changing the restored amount leaves the original at 500.

@@ -9,7 +9,7 @@ section: Server scripts
 ```javascript
 // Run this handler when a player logs in.
 PlayerEvents.loggedIn(event => {
-	console.info('loggedIn ' + event.getEntity().getName().getString())
+	console.info('loggedIn ' + event.entity.name.string)
 })
 ```
 

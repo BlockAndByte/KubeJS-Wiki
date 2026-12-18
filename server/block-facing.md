@@ -10,7 +10,7 @@ section: Server scripts
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	console.info(
-		'block-facing ' + (Block.getFacing().get('north') + ' ' + Block.getFacing().get('up'))
+		'block-facing ' + (Block.facing.get('north') + ' ' + Block.facing.get('up'))
 	)
 })
 ```

@@ -13,7 +13,7 @@ ServerEvents.loaded(event => {
 	const on = Text.of('Diamond').italic()
 	// Build the text component used below.
 	const off = Text.of('Diamond').italic(false)
-	console.info('text-italic ' + (on.getStyle().isItalic() + ' / ' + off.getStyle().isItalic()))
+	console.info('text-italic ' + (on.style.italic + ' / ' + off.style.italic))
 })
 ```
 

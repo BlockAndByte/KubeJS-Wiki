@@ -11,7 +11,7 @@ section: Server scripts
 ServerEvents.loaded(event => {
 	console.info(
 		'stack-find-string ' +
-			Item['findItem(java.lang.String)']('minecraft:diamond_hoe').getOrThrow().toString()
+			Item['findItem(java.lang.String)']('minecraft:diamond_hoe').orThrow.toString()
 	)
 })
 ```

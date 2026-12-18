@@ -12,7 +12,7 @@ ServerEvents.loaded(event => {
 	// Build the text component used below.
 	const line = Text.of('A').blue().append(Text.of('B'))
 	console.info(
-		'text-structure ' + (line.hasStyle() + ' / ' + line.hasSiblings() + ' / ' + line.isEmpty())
+		'text-structure ' + (line.hasStyle() + ' / ' + line.hasSiblings() + ' / ' + line.empty)
 	)
 })
 ```

@@ -13,7 +13,7 @@ Restart Minecraft after saving the script.
 ItemEvents.modification(event => {
 	// Modify the matching content using the callback below.
 	event.modify('minecraft:sweet_berries', item => {
-		item.setFood({ nutrition: 4, saturation: 3, canAlwaysEat: true })
+		item.food = { nutrition: 4, saturation: 3, canAlwaysEat: true }
 	})
 })
 ```

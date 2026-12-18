@@ -21,7 +21,7 @@ StartupEvents.registry('block', event => {
 		.property(P.LIT)
 		.defaultState(ctx => ctx.set(P.LIT, false))
 		.placementState(ctx => {
-			if (ctx.getHand().name() === 'MAIN_HAND' && ctx.getItem().id === 'minecraft:stone')
+			if (ctx.hand.name() === 'MAIN_HAND' && ctx.item.id === 'minecraft:stone')
 				ctx.set(P.LIT, true)
 		})
 })

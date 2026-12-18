@@ -15,10 +15,10 @@ ServerEvents.basicPublicCommand('garden_status', event => {})
 // Handle ServerEvents.command with the callback below.
 ServerEvents.command('garden_status', event => {
 	// Get original from this event.
-	const original = event.getParseResults()
+	const original = event.parseResults
 	// Set parse results using the values below.
-	event.setParseResults(original)
-	console.info('Restore a commands parse results = ' + (event.getParseResults() == original))
+	event.parseResults = original
+	console.info('Restore a commands parse results = ' + (event.parseResults == original))
 })
 ```
 

@@ -9,8 +9,8 @@ section: Server scripts
 ```javascript
 // Run this handler on each matching game tick.
 PlayerEvents.tick(event => {
-	if (event.getEntity().tickCount % 100 !== 0) return
-	console.info('tick ' + event.getEntity().getName().getString())
+	if (event.entity.tickCount % 100 !== 0) return
+	console.info('tick ' + event.entity.name.string)
 })
 ```
 

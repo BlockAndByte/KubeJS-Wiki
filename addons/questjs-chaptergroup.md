@@ -1,0 +1,25 @@
+---
+layout: wiki
+title: "Track a chapter group opening and closing"
+section: Addons
+---
+
+**Folder** [`kubejs/client_scripts/`](../client/index.md)
+
+Log which chapter group event fired and check the object it carries.
+
+```javascript
+// Compare the opened object with the chapter group in this event.
+FTBQuestsKubeJSEvents.openChapterGroup(event => {
+	console.info('Opened chapter group ' + (event.openedObject === event.chapterGroup))
+})
+
+// Check the closed object separately.
+FTBQuestsKubeJSEvents.closeChapterGroup(event => {
+	console.info('Closed chapter group ' + (event.closedObject === event.chapterGroup))
+})
+```
+
+## What it does
+
+The addon delivered one open event and one close event for a test chapter group. Both comparisons returned true. The test posted events directly on the client without changing a saved quest book.

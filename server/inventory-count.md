@@ -11,12 +11,12 @@ Use a spare, empty barrel and right-click it with your main hand. Read the resul
 ```javascript
 // Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:barrel', event => {
-	if (event.getHand().name() !== 'MAIN_HAND') return
+	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.
-	const block = event.getBlock()
+	const block = event.block
 	// Store the inventory result in inv.
-	const inv = block.getInventory()
-	if (!inv.isEmpty()) return
+	const inv = block.inventory
+	if (!inv.empty) return
 	inv.insertItem(2, Item.of('minecraft:stick', 3), false)
 	inv.insertItem(4, Item.of('minecraft:diamond_hoe'), false)
 	// Set the initial counts value.
@@ -27,7 +27,7 @@ BlockEvents.rightClicked('minecraft:barrel', event => {
 		inv.count('minecraft:stick'),
 		inv.countNonEmpty(),
 		inv.countNonEmpty('minecraft:stick'),
-		inv.getAllItems().size()
+		inv.allItems.size()
 	]
 	inv.extractItem(2, 3, false)
 	inv.extractItem(4, 1, false)

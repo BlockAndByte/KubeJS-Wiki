@@ -13,7 +13,7 @@ section: Server scripts
 ServerEvents.recipes(event => {
 	// Find the minecraft:glass recipe.
 	const matches = event.findRecipes({ id: 'minecraft:glass' })
-	if (!matches.isEmpty()) console.info(matches.iterator().next().getId())
+	if (!matches.empty) console.info(matches.iterator().next().getId())
 })
 ```
 

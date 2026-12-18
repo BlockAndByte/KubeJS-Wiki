@@ -13,7 +13,7 @@ ServerEvents.loaded(event => {
 	const level = event.server.overworld()
 	// Create the entity used by this example.
 	const mob = level.getBlock(0, 0, 0).createEntity('minecraft:chicken')
-	console.info('entity-script-type ' + mob.getScriptType().name())
+	console.info('entity-script-type ' + mob.scriptType.name())
 })
 ```
 

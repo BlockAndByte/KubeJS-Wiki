@@ -1,0 +1,33 @@
+---
+layout: wiki
+title: "Read nested text components"
+section: Server scripts
+---
+
+**Folder** [`kubejs/server_scripts/`](index.md)
+
+Right-click purple concrete with your main hand and read the server log.
+
+```javascript
+// Run the check when a player uses purple concrete.
+BlockEvents.rightClicked('minecraft:purple_concrete', event => {
+	if (event.hand.name() !== 'MAIN_HAND') return
+	// Build a message with a nested ending.
+	const ending = Text.of('two').append(Text.of('three'))
+	// Attach the ending to the first part.
+	const message = Text.of('one').append(ending)
+	// Collect the complete string at each position.
+	const strings = []
+	for (const part of message.asIterable()) strings.push(part.string)
+	console.info('RESULT textparts.nested ' + strings.join('/'))
+	// Check a single component as well.
+	const single = []
+	for (const part of Text.of('solo').asIterable()) single.push(part.string)
+	console.info('RESULT textparts.single ' + single.join('/'))
+	console.info('RESULT textparts.root ' + message.string)
+})
+```
+
+## What it does
+
+`asIterable()` visits the root and then the nested text components. Each `getString()` includes that component’s children. This example logs `onetwothree/twothree/three`. Joining those strings would repeat the ending. For the complete message once, call `getString()` on the root. A single component produces one entry.

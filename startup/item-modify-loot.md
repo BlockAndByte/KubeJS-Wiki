@@ -13,7 +13,7 @@ Restart Minecraft after saving the script.
 ItemEvents.modification(event => {
 	// Modify the matching content using the callback below.
 	event.modify('minecraft:cyan_shulker_box', item => {
-		item.setContainerLootTable('minecraft:chests/simple_dungeon')
+		item.containerLootTable = 'minecraft:chests/simple_dungeon'
 	})
 })
 ```

@@ -15,7 +15,7 @@ ServerEvents.loaded(event => {
 	const stack = Item.of('3x minecraft:honey_bottle')
 	// Store the overworld result in left.
 	const left = stack.finishUsingItem(event.server.overworld(), mob)
-	console.info('entity-consume-honey-stack ' + (left.getId() + ' / ' + left.getCount()))
+	console.info('entity-consume-honey-stack ' + (left.id + ' / ' + left.getCount()))
 })
 ```
 

@@ -13,7 +13,7 @@ ServerEvents.loaded(event => {
 	const Tags = Java.loadClass('dev.latvian.mods.kubejs.util.Tags')
 	console.info(
 		'tag-stream-byfluid ' +
-			Tags.byFluid(Fluid.of('minecraft:water').getFluid()).anyMatch(
+			Tags.byFluid(Fluid.of('minecraft:water').fluid).anyMatch(
 				key => String(key.location()) === 'minecraft:water'
 			)
 	)

@@ -12,7 +12,7 @@ ServerEvents.loaded(event => {
 	// Load the FoodBuilder Java class.
 	const Food = Java.loadClass('dev.latvian.mods.kubejs.item.FoodBuilder')
 	console.info(
-		'food-traits-empty ' + new Food(Item.of('minecraft:apple')).getUsingConvertsTo().isEmpty()
+		'food-traits-empty ' + new Food(Item.of('minecraft:apple')).getUsingConvertsTo().empty
 	)
 })
 ```

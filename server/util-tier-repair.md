@@ -15,7 +15,7 @@ ServerEvents.loaded(event => {
 	const MutableToolTier = Java.loadClass('dev.latvian.mods.kubejs.item.MutableToolTier')
 	// Create the iron object used below.
 	const iron = new MutableToolTier(Materials.wrap('iron'))
-	console.info('util-tier-repair ' + iron.getRepairItemsTag())
+	console.info('util-tier-repair ' + iron.repairItemsTag)
 })
 ```
 

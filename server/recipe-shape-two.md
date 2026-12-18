@@ -12,7 +12,7 @@ ServerEvents.recipes(event => {
 	// Find the minecraft:glass recipe.
 	const recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
 	// Store the schema result in source.
-	const source = recipe.getSchema()
+	const source = recipe.schema
 	// Load the RecipeSchema Java class.
 	const Schema = Java.loadClass('dev.latvian.mods.kubejs.recipe.schema.RecipeSchema')
 	// Store the key result in result.

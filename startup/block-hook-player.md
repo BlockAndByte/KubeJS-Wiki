@@ -21,7 +21,7 @@ StartupEvents.registry('block', event => {
 		.property(P.LIT)
 		.defaultState(ctx => ctx.set(P.LIT, false))
 		.placementState(ctx => {
-			if (ctx.getPlayer() != null && ctx.getLevel() != null) ctx.set(P.LIT, true)
+			if (ctx.player != null && ctx.level != null) ctx.set(P.LIT, true)
 		})
 })
 ```

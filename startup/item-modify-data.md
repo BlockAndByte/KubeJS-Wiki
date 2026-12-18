@@ -13,7 +13,7 @@ Restart Minecraft after saving the script.
 ItemEvents.modification(event => {
 	// Modify the matching content using the callback below.
 	event.modify('minecraft:clay_ball', item => {
-		item.setCustomData({ garden: true })
+		item.customData = { garden: true }
 	})
 })
 ```

@@ -15,7 +15,7 @@ ServerEvents.loaded(event => {
 	const Ticks = Java.loadClass('dev.latvian.mods.kubejs.util.TickDuration')
 	// Store the of result in span.
 	const span = Ticks.of(40)
-	console.info('Read a duration in its own unit (units) = ' + span.getUnits().size())
+	console.info('Read a duration in its own unit (units) = ' + span.units.size())
 })
 
 // Run this example after the server loads.
@@ -25,7 +25,7 @@ ServerEvents.loaded(event => {
 	// Store the of result in span.
 	const span = Ticks.of(40)
 	// Store the get result in unit.
-	const unit = span.getUnits().get(0)
+	const unit = span.units.get(0)
 	console.info('Read a duration in its own unit (get) = ' + span.get(unit))
 })
 ```

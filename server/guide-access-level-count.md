@@ -13,7 +13,7 @@ Read the server log when the Overworld loads. A world can load more than once.
 LevelEvents.loaded('minecraft:overworld', event => {
 	console.info(
 		'Check the loaded levels registry stream = ' +
-			(event.getRegistries().registries().count() > 0)
+			(event.registries.registries().count() > 0)
 	)
 })
 ```

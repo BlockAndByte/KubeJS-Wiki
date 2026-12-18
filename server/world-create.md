@@ -11,18 +11,18 @@ Right-click an oak log with your main hand. Read the result in the server log.
 ```javascript
 // Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:oak_log', event => {
-	if (event.getHand().name() !== 'MAIN_HAND') return
+	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.
-	const block = event.getBlock()
+	const block = event.block
 	// Create the entity used by this example.
 	const chicken = block.createEntity('minecraft:chicken')
 	console.info(
 		'world-create ' +
 			(chicken.type +
 				' / ' +
-				(chicken.getX() - block.getX()) +
+				(chicken.x - block.x) +
 				' / ' +
-				(chicken.getZ() - block.getZ()))
+				(chicken.z - block.z))
 	)
 })
 ```

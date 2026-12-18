@@ -13,7 +13,7 @@ Restart Minecraft after saving the script.
 ItemEvents.modification(event => {
 	// Modify the matching content using the callback below.
 	event.modify('minecraft:leather_leggings', item => {
-		item.setDyedColor(0x12ab34)
+		item.dyedColor = 0x12ab34
 	})
 })
 ```

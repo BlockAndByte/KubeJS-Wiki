@@ -11,11 +11,11 @@ section: Server scripts
 PlayerEvents.cloned(event => {
 	console.info(
 		'cloned ' +
-			event.getOldPlayer().getName().getString() +
+			event.oldPlayer.name.string +
 			' to ' +
-			event.getEntity().getName().getString() +
+			event.entity.name.string +
 			' keep=' +
-			event.getKeepData()
+			event.keepData
 	)
 })
 ```

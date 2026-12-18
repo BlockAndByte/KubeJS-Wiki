@@ -13,7 +13,7 @@ Restart Minecraft after saving the script.
 BlockEvents.modification(event => {
 	// Modify the matching content using the callback below.
 	event.modify('minecraft:purple_glazed_terracotta', block => {
-		block.setNameKey('block.minecraft.terracotta')
+		block.nameKey = 'block.minecraft.terracotta'
 	})
 })
 ```

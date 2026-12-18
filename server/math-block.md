@@ -11,7 +11,7 @@ section: Server scripts
 ServerEvents.loaded(event => {
 	// Store the block result in pos.
 	const pos = KMath.block(1.9, -2.1, 3.5)
-	console.info('math-block ' + (pos.getX() + ' ' + pos.getY() + ' ' + pos.getZ()))
+	console.info('math-block ' + (pos.x + ' ' + pos.y + ' ' + pos.z))
 })
 ```
 

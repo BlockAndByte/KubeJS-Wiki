@@ -1,0 +1,26 @@
+---
+layout: wiki
+title: "Extend an altar pattern"
+section: Addons
+---
+
+**Folder** [`kubejs/server_scripts/`](../server/index.md)
+
+Define the main block pattern before adding the extension. Use this flint and steel example on its own.
+
+```javascript
+// Define the main block pattern before adding the extension.
+ServerEvents.recipes(event => {
+	// Use flint to start the ritual and an iron ingot as the input.
+	event.recipes.summoningrituals.altar('minecraft:flint')
+		.input('minecraft:iron_ingot')
+		.output(SummoningItem.of('minecraft:flint_and_steel'))
+		.blockPattern(b => b.block([1, 0, 0], 'minecraft:stone'))
+		.blockPatternExtension(b => b.block([-1, 0, 0], 'minecraft:gold_block'))
+		.id('kubejs:altar_extension')
+})
+```
+
+## What it does
+
+The recipe retained stone and gold in separate patterns on opposite sides of the altar.

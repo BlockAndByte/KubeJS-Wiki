@@ -13,7 +13,7 @@ ServerEvents.loaded(event => {
 	const on = Text.of('Diamond').bold()
 	// Build the text component used below.
 	const off = Text.of('Diamond').bold(false)
-	console.info('text-bold ' + (on.getStyle().isBold() + ' / ' + off.getStyle().isBold()))
+	console.info('text-bold ' + (on.style.bold + ' / ' + off.style.bold))
 })
 ```
 

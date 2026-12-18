@@ -1,0 +1,22 @@
+---
+layout: wiki
+title: "Find the material for a rarity"
+section: Addons
+---
+
+**Folder** [`kubejs/server_scripts/`](../server/index.md)
+
+Use the material item to look up a rarity with Apotheosis installed.
+
+```javascript
+// Read the conversion in both directions when a player joins.
+PlayerEvents.loggedIn(event => {
+	// Get the material corresponding to rare equipment.
+	const material = ApothAffix.getRarityMaterial('apotheosis:rare')
+	console.info('Material rarity ' + ApothAffix.getMaterialRarity(material.defaultInstance))
+})
+```
+
+## What it does
+
+The default stack of the returned material resolves back to the rare equipment tier.

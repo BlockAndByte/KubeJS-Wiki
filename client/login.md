@@ -10,7 +10,7 @@ section: Client scripts
 // Run this handler when a player logs in.
 ClientEvents.loggedIn(event => {
 	console.info(
-		'client loggedIn ' + event.getPlayer().getName().getString() + ' ' + event.getEntity().type
+		'client loggedIn ' + event.player.name.string + ' ' + event.entity.type
 	)
 })
 ```

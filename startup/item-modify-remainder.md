@@ -13,7 +13,7 @@ Restart Minecraft after saving the script.
 ItemEvents.modification(event => {
 	// Modify the matching content using the callback below.
 	event.modify('minecraft:honey_bottle', item => {
-		item.setCraftingRemainder('minecraft:bowl')
+		item.craftingRemainder = 'minecraft:bowl'
 	})
 })
 ```

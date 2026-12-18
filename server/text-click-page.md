@@ -11,7 +11,7 @@ section: Server scripts
 ServerEvents.loaded(event => {
 	// Build the text component used below.
 	const line = Text.of('Details').clickChangePage('2')
-	console.info('text-click-page ' + line.getStyle().getClickEvent())
+	console.info('text-click-page ' + line.style.clickEvent)
 })
 ```
 

@@ -11,7 +11,7 @@ section: Server scripts
 ServerEvents.recipes(event => {
 	// Find the minecraft:diamond_hoe recipe.
 	const recipe = event.findRecipes({ id: 'minecraft:diamond_hoe' }).iterator().next()
-	console.info('recipe-original-result ' + recipe.getOriginalRecipeResult().id)
+	console.info('recipe-original-result ' + recipe.originalRecipeResult.id)
 })
 ```
 

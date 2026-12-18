@@ -12,7 +12,7 @@ ServerEvents.loaded(event => {
 	// Load the FoodBuilder Java class.
 	const Food = Java.loadClass('dev.latvian.mods.kubejs.item.FoodBuilder')
 	console.info(
-		'food-traits-gold ' + new Food(Item.of('minecraft:golden_apple')).getEffects().size()
+		'food-traits-gold ' + new Food(Item.of('minecraft:golden_apple')).effects.size()
 	)
 })
 ```

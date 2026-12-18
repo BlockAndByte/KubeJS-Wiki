@@ -13,7 +13,7 @@ Restart the server, join as a player and run `/garden_status`. Check the server 
 ServerEvents.basicPublicCommand('garden_status', event => {
 	console.info(
 		'Count the command players active effects = ' +
-			event.getPlayer().getPotionEffects().getActive().size()
+			event.player.potionEffects.active.size()
 	)
 })
 ```

@@ -20,7 +20,7 @@ ServerEvents.loaded(event => {
 	effects.add(id, 120, 1, true, false)
 	console.info(
 		'entity-effect-visible ' +
-			(effects.getActive(id).isAmbient() + ' / ' + effects.getActive(id).isVisible())
+			(effects.getActive(id).ambient + ' / ' + effects.getActive(id).visible)
 	)
 })
 ```

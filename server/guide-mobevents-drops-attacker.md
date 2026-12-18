@@ -13,7 +13,7 @@ Save this script before starting the world. Read the server log when a cow drops
 EntityEvents.drops('minecraft:cow', event => {
 	console.info(
 		'Check the damage source entities during loot drops (drops attacker) = ' +
-			(event.getSource().getActual() == null)
+			(event.source.actual == null)
 	)
 })
 
@@ -21,7 +21,7 @@ EntityEvents.drops('minecraft:cow', event => {
 EntityEvents.drops('minecraft:cow', event => {
 	console.info(
 		'Check the damage source entities during loot drops (drops direct) = ' +
-			(event.getSource().getImmediate() == null)
+			(event.source.immediate == null)
 	)
 })
 ```

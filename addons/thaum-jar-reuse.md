@@ -1,0 +1,28 @@
+---
+layout: wiki
+title: "Reuse a drained jar"
+section: Addons
+---
+
+**Folder** [`kubejs/server_scripts/`](../server/index.md)
+
+Switch a normal jar from Aer to Ignis after emptying it.
+
+```javascript
+// Switch a normal jar from Aer to Ignis after emptying it.
+PlayerEvents.loggedIn(event => {
+	// Use a fresh jar without changing the player's inventory.
+	const jar = Item.of('thaumaturge:jar_normal')
+	// Fill the jar with twelve units of Aer.
+	const filled = Essentia.fillItem(jar, 'thaumaturge:aer', 12).resultingStack()
+	// Keep the stack returned by the drain.
+	const empty = Essentia.drainItem(filled, 'thaumaturge:aer', 12).resultingStack()
+	// Add Ignis to the empty jar.
+	const next = Essentia.fillItem(empty, 'thaumaturge:ignis', 6)
+	console.info('Reused jar ' + next.amountMoved())
+})
+```
+
+## What it does
+
+The emptied jar accepts six units of Ignis. Each operation uses the stack returned by the previous one.

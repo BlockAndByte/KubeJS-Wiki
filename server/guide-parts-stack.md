@@ -13,7 +13,7 @@ Start the server or reopen the world and read the server log. Changes apply only
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
 	const stack = Item.of('minecraft:stick', { 'minecraft:max_stack_size': 16 })
-	console.info('Set a stack limit at creation = ' + stack.getMaxStackSize())
+	console.info('Set a stack limit at creation = ' + stack.maxStackSize)
 })
 ```
 

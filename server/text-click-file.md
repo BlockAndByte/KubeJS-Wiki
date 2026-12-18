@@ -11,7 +11,7 @@ section: Server scripts
 ServerEvents.loaded(event => {
 	// Build the text component used below.
 	const line = Text.of('Details').clickOpenFile('latest.log')
-	console.info('text-click-file ' + line.getStyle().getClickEvent())
+	console.info('text-click-file ' + line.style.clickEvent)
 })
 ```
 

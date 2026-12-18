@@ -11,11 +11,11 @@ Right-click an orange wool with your main hand. Read the result in the server lo
 ```javascript
 // Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:orange_wool', event => {
-	if (event.getHand().name() !== 'MAIN_HAND') return
+	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
 	const player = event.player
 	player.notify(Text.of('Garden'), Text.of('Ready'))
-	console.info('player-toast ' + player.getUsername())
+	console.info('player-toast ' + player.username)
 })
 ```
 

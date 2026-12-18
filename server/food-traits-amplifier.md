@@ -15,11 +15,11 @@ ServerEvents.loaded(event => {
 		'food-traits-amplifier ' +
 			new Food()
 				.effect('minecraft:speed', 200, 1, 0.5)
-				.getEffects()
+				.effects
 				.get(0)
 				.effects()
 				.get(0)
-				.getAmplifier()
+				.amplifier
 	)
 })
 ```

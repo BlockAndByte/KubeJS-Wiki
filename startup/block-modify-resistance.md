@@ -13,7 +13,7 @@ Restart Minecraft after saving the script.
 BlockEvents.modification(event => {
 	// Modify the matching content using the callback below.
 	event.modify('minecraft:red_glazed_terracotta', block => {
-		block.setExplosionResistance(18)
+		block.explosionResistance = 18
 	})
 })
 ```

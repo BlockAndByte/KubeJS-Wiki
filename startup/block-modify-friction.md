@@ -13,7 +13,7 @@ Restart Minecraft after saving the script.
 BlockEvents.modification(event => {
 	// Modify the matching content using the callback below.
 	event.modify('minecraft:white_glazed_terracotta', block => {
-		block.setFriction(0.875)
+		block.friction = 0.875
 	})
 })
 ```

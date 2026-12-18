@@ -11,7 +11,7 @@ Restart the server, join as a player and run `/garden_status`. Check the server 
 ```javascript
 // Register the public command and its handler.
 ServerEvents.basicPublicCommand('garden_status', event => {
-	console.info('Get the commands level = ' + (event.getLevel() == event.getPlayer().level))
+	console.info('Get the commands level = ' + (event.level == event.player.level))
 })
 ```
 

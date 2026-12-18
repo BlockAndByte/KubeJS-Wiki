@@ -11,7 +11,7 @@ section: Server scripts
 ServerEvents.loaded(event => {
 	// Set the initial icons value.
 	const icons = [TextIcons.smallSpace()]
-	console.info('text-icons-space ' + icons.map(icon => icon.getString()).join(' '))
+	console.info('text-icons-space ' + icons.map(icon => icon.string).join(' '))
 })
 ```
 

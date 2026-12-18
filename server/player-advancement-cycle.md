@@ -11,7 +11,7 @@ section: Server scripts
 ```javascript
 // Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:purple_concrete', event => {
-	if (event.getHand().name() !== 'MAIN_HAND') return
+	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
 	const player = event.player
 	// Store the identifier for reuse below.

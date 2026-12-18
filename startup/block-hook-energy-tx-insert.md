@@ -17,14 +17,14 @@ StartupEvents.registry('block', event => {
 		.blockEntity(info => info.energyStorage('battery', ['east'], 1000, 100, 80, 0))
 		.rightClick(ctx => {
 			// Get the block entity used by this example.
-			const be = ctx.getBlock().getEntity()
+			const be = ctx.block.entity
 			// Look up battery in be.energyWrappers.
 			const battery = be.energyWrappers.get('battery')
 			// Load the Transaction Java class.
 			const Transaction = Java.loadClass(
 				'net.neoforged.neoforge.transfer.transaction.Transaction'
 			)
-			battery.setEnergyStored(250)
+			battery.energyStored = 250
 			// Open a root transaction for the transfer below.
 			const tx = Transaction.openRoot()
 			// Declare moved for use below.
@@ -36,7 +36,7 @@ StartupEvents.registry('block', event => {
 				tx.close()
 			}
 			// Store the energy stored result in result.
-			const result = String(moved + ' / ' + battery.getEnergyStored())
+			const result = String(moved + ' / ' + battery.energyStored)
 			be.data.putString('last_check', result)
 			console.info(result)
 		})

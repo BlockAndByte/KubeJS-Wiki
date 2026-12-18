@@ -13,7 +13,7 @@ Restart Minecraft after saving the script.
 ItemEvents.modification(event => {
 	// Modify the matching content using the callback below.
 	event.modify('minecraft:zombie_head', item => {
-		item.setNoteBlockSound('minecraft:block.note_block.bell')
+		item.noteBlockSound = 'minecraft:block.note_block.bell'
 	})
 })
 ```

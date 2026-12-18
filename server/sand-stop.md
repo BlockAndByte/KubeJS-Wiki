@@ -17,7 +17,7 @@ BlockEvents.stoppedFalling('minecraft:sand', event => {
 			' replacing ' +
 			event.replacedBlock.id +
 			' entity=' +
-			event.getEntity().type
+			event.entity.type
 	)
 })
 ```

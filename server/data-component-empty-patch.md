@@ -11,7 +11,7 @@ section: Server scripts
 ServerEvents.loaded(event => {
 	// Load the DataComponentWrapper Java class.
 	const Components = Java.loadClass('dev.latvian.mods.kubejs.component.DataComponentWrapper')
-	console.info('data-component-empty-patch ' + Components.patchOrEmptyOf(null).isEmpty())
+	console.info('data-component-empty-patch ' + Components.patchOrEmptyOf(null).empty)
 })
 ```
 

@@ -9,7 +9,7 @@ section: Server scripts
 ```javascript
 // Handle BlockEvents.detectorUnpowered with the callback below.
 BlockEvents.detectorUnpowered('audit_detector', event => {
-	console.info('detectorUnpowered ' + event.getDetectorId() + ' switched off')
+	console.info('detectorUnpowered ' + event.detectorId + ' switched off')
 })
 ```
 

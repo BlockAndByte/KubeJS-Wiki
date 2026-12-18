@@ -14,7 +14,7 @@ Listen for the same block ID in a server script. The verified callback reads the
 // Handle BlockEvents.blockEntityTick with the callback below.
 BlockEvents.blockEntityTick('example:ticking_block', event => {
 	// Get block using the values below.
-	event.getBlock().getEntity().data.putBoolean('callback_seen', true)
+	event.block.entity.data.putBoolean('callback_seen', true)
 })
 ```
 

@@ -12,7 +12,7 @@ Restart Minecraft after saving the script.
 // Register the content below during startup.
 StartupEvents.registry('block', event => {
 	// Register kubejs:block_hook_stepped with the settings below.
-	event.create('kubejs:block_hook_stepped').steppedOn(ctx => ctx.getEntity().addTag('stepped'))
+	event.create('kubejs:block_hook_stepped').steppedOn(ctx => ctx.entity.addTag('stepped'))
 })
 ```
 

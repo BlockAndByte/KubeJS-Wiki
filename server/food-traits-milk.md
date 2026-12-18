@@ -13,7 +13,7 @@ ServerEvents.loaded(event => {
 	const Food = Java.loadClass('dev.latvian.mods.kubejs.item.FoodBuilder')
 	console.info(
 		'food-traits-milk ' +
-			new Food(Item.of('minecraft:milk_bucket')).getUsingConvertsTo().getId()
+			new Food(Item.of('minecraft:milk_bucket')).getUsingConvertsTo().id
 	)
 })
 ```

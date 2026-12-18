@@ -15,7 +15,7 @@ ServerEvents.loaded(event => {
 	const stack = Item.of('minecraft:diamond_hoe')
 	console.info(
 		'Check for item attribute modifiers = ' +
-			(stack.getAttributeModifiers().modifiers().size() > 0)
+			(stack.attributeModifiers.modifiers().size() > 0)
 	)
 })
 ```

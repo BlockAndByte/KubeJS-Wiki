@@ -19,9 +19,9 @@ StartupEvents.registry('block', event => {
 		})
 		.rightClick(ctx => {
 			// Get the block entity used by this example.
-			const be = ctx.getBlock().getEntity()
+			const be = ctx.block.entity
 			// Store the type result in result.
-			const result = String(be.getBlockState().getTicker(be.getLevel(), be.getType()) != null)
+			const result = String(be.blockState.getTicker(be.level, be.type) != null)
 			be.data.putString('last_check', result)
 			console.info(result)
 		})

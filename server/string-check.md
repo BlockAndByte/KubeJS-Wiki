@@ -11,13 +11,13 @@ section: Server scripts
 ServerEvents.loaded(event => {
 	console.info(
 		'string-check ' +
-			(StringUtils.tryParseInt('2').isSuccess() +
+			(StringUtils.tryParseInt('2').success +
 				' ' +
-				StringUtils.tryParseLong('bad').isSuccess() +
+				StringUtils.tryParseLong('bad').success +
 				' ' +
-				StringUtils.tryParseFloat('3.5').isSuccess() +
+				StringUtils.tryParseFloat('3.5').success +
 				' ' +
-				StringUtils.tryParseDouble('bad').isSuccess())
+				StringUtils.tryParseDouble('bad').success)
 	)
 })
 ```

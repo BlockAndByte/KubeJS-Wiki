@@ -19,7 +19,7 @@ ServerEvents.loaded(event => {
 				Fluid.of('minecraft:water'),
 				Fluid.of('minecraft:lava', 100)
 			]
-				.map(f => f.getId() + '=' + f.getAmount())
+				.map(f => f.id + '=' + f.getAmount())
 				.join(', ')
 	)
 })

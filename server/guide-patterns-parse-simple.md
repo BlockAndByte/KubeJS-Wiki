@@ -17,7 +17,7 @@ ServerEvents.loaded(event => {
 	const Reader = Java.loadClass('com.mojang.brigadier.StringReader')
 	// Create the reader object used below.
 	const reader = new Reader('/apple/')
-	console.info('Parse a regular expression (parse simple) = ' + Rx.tryRead(reader).isSuccess())
+	console.info('Parse a regular expression (parse simple) = ' + Rx.tryRead(reader).success)
 })
 
 // Run this example after the server loads.
@@ -28,7 +28,7 @@ ServerEvents.loaded(event => {
 	const Reader = Java.loadClass('com.mojang.brigadier.StringReader')
 	// Create the reader object used below.
 	const reader = new Reader('/[/i')
-	console.info('Parse a regular expression (parse bad) = ' + Rx.tryRead(reader).isSuccess())
+	console.info('Parse a regular expression (parse bad) = ' + Rx.tryRead(reader).success)
 })
 ```
 

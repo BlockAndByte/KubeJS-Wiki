@@ -11,7 +11,7 @@ section: Server scripts
 ServerEvents.loaded(event => {
 	// Store the of result in note.
 	const note = Notification.ofText(Text.of('Ready'))
-	console.info('text-notice-message ' + note.text().getString())
+	console.info('text-notice-message ' + note.text().string)
 })
 ```
 

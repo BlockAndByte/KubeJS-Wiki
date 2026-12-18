@@ -44,7 +44,7 @@ KubeJEIEvents.registerCategories(event => {
 	category.width = 112
 	category.height = 58
 	category.icon = category.jeiHelpers
-		.getGuiHelper()
+		.guiHelper
 		.createDrawableItemStack(Item.of('minecraft:diamond_hoe'))
 	category.recipeSetHandler = (layout, recipe) => {
 		layout.addInputSlot(12, 9).addItemStack(Item.of('minecraft:diamond'))

@@ -13,11 +13,11 @@ ServerEvents.loaded(event => {
 	const stick = Ingredient.of('minecraft:stick')
 	console.info(
 		'ingredient-stacks ' +
-			(stick.getStackArray()[0].id +
+			(stick.stackArray[0].id +
 				' ' +
-				stick.getDisplayStacks().size() +
+				stick.displayStacks.size() +
 				' ' +
-				stick.isWildcard() +
+				stick.wildcard +
 				' ' +
 				stick.asIngredient().test(Item.of('minecraft:stick')))
 	)

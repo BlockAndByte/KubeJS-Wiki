@@ -12,14 +12,14 @@ Save this file in `kubejs/server_scripts/`. Run a full resource reload with `/re
 // Handle ServerEvents.basicCommand with the callback below.
 ServerEvents.basicCommand('example_hoe', event => {
 	// Get player from this event.
-	const player = event.getPlayer()
+	const player = event.player
 	if (player == null) {
 		// Respond using the values below.
 		event.respond(Text.of('Run this command as a player.'))
 		return
 	}
 
-	if (player.getInventory().add(Item.of('minecraft:diamond_hoe'))) {
+	if (player.inventory.add(Item.of('minecraft:diamond_hoe'))) {
 		// Respond using the values below.
 		event.respond(Text.of('Added one diamond hoe.'))
 	} else {

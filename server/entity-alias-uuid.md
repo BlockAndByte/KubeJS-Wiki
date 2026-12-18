@@ -11,7 +11,7 @@ section: Server scripts
 ServerEvents.loaded(event => {
 	// Create the entity used by this example.
 	const mob = event.server.overworld().createEntity('minecraft:chicken')
-	console.info('entity-alias-uuid ' + (mob.getUuid().toString() === String(mob.getStringUuid())))
+	console.info('entity-alias-uuid ' + (mob.uuid.toString() === String(mob.stringUuid)))
 })
 ```
 

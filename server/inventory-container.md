@@ -11,17 +11,17 @@ Use a spare, empty barrel and right-click it with your main hand. Read the resul
 ```javascript
 // Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:barrel', event => {
-	if (event.getHand().name() !== 'MAIN_HAND') return
+	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.
-	const block = event.getBlock()
+	const block = event.block
 	// Store the inventory result in inv.
-	const inv = block.getInventory()
+	const inv = block.inventory
 	console.info(
 		'inventory-container ' +
 			[
 				inv.asContainer() == null,
-				block.getEntity().getContainerSize(),
-				inv.getBlock(block.getLevel()) == null
+				block.entity.containerSize,
+				inv.getBlock(block.level) == null
 			].join(' / ')
 	)
 })

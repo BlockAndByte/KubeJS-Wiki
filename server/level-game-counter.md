@@ -11,7 +11,7 @@ section: Server scripts
 ServerEvents.loaded(event => {
 	// Store the overworld result in level.
 	const level = event.server.overworld()
-	console.info('level-game-counter ' + (level.getTime() === level.getLevelData().getGameTime()))
+	console.info('level-game-counter ' + (level.time === level.levelData.gameTime))
 })
 ```
 

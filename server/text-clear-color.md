@@ -10,7 +10,7 @@ section: Server scripts
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	console.info(
-		'text-clear-color ' + (Text.of('Item').gold().noColor().getStyle().getColor() == null)
+		'text-clear-color ' + (Text.of('Item').gold().noColor().style.color == null)
 	)
 })
 ```

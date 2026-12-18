@@ -13,7 +13,7 @@ Restart Minecraft after saving the script.
 ItemEvents.modification(event => {
 	// Modify the matching content using the callback below.
 	event.modify('minecraft:leather', item => {
-		item.setMaxStackSize(item.get('minecraft:max_stack_size') / 2)
+		item.maxStackSize = item.get('minecraft:max_stack_size') / 2
 	})
 })
 ```

@@ -12,7 +12,7 @@ ServerEvents.loaded(event => {
 	// Load the FoodBuilder Java class.
 	const Food = Java.loadClass('dev.latvian.mods.kubejs.item.FoodBuilder')
 	console.info(
-		'food-traits-chorus ' + new Food(Item.of('minecraft:chorus_fruit')).getEffects().size()
+		'food-traits-chorus ' + new Food(Item.of('minecraft:chorus_fruit')).effects.size()
 	)
 })
 ```

@@ -13,7 +13,7 @@ Restart Minecraft after saving the script.
 ItemEvents.modification(event => {
 	// Modify the matching content using the callback below.
 	event.modify('minecraft:white_shulker_box', item => {
-		item.setLockCode({ items: 'minecraft:diamond_hoe' })
+		item.lockCode = { items: 'minecraft:diamond_hoe' }
 	})
 })
 ```

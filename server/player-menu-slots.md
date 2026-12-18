@@ -11,7 +11,7 @@ Right-click an orange concrete with your main hand. Read the result in the serve
 ```javascript
 // Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:orange_concrete', event => {
-	if (event.getHand().name() !== 'MAIN_HAND') return
+	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
 	const player = event.player
 	player.openChestGUI(Text.of('Garden'), 1, menu => {
@@ -21,7 +21,7 @@ BlockEvents.rightClicked('minecraft:orange_concrete', event => {
 	})
 	console.info(
 		'player-menu-slots ' +
-			[0, 1, 2, 3].map(i => player.containerMenu.getSlot(i).getItem().id).join(', ')
+			[0, 1, 2, 3].map(i => player.containerMenu.getSlot(i).item.id).join(', ')
 	)
 })
 ```

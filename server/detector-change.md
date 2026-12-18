@@ -11,11 +11,11 @@ section: Server scripts
 BlockEvents.detectorChanged('audit_detector', event => {
 	console.info(
 		'detectorChanged ' +
-			event.getDetectorId() +
+			event.detectorId +
 			' powered=' +
-			event.isPowered() +
+			event.powered +
 			' block=' +
-			event.getBlock().id
+			event.block.id
 	)
 })
 ```

@@ -19,9 +19,9 @@ StartupEvents.registry('block', event => {
 		})
 		.rightClick(ctx => {
 			// Get the block entity used by this example.
-			const be = ctx.getBlock().getEntity()
+			const be = ctx.block.entity
 			// Store the placer result in result.
-			const result = String(be.getPlacer() == null)
+			const result = String(be.placer == null)
 			be.data.putString('last_check', result)
 			console.info(result)
 		})

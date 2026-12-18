@@ -11,7 +11,7 @@ section: Server scripts
 ServerEvents.loaded(event => {
 	// Store the except result in ingredient.
 	const ingredient = Ingredient.of('#minecraft:planks').except('minecraft:oak_planks')
-	console.info('ingredient-format-except-custom ' + ingredient.isCustom())
+	console.info('ingredient-format-except-custom ' + ingredient.custom)
 })
 ```
 

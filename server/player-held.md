@@ -11,20 +11,20 @@ Right-click an emerald block with your main hand. Start with an empty inventory.
 ```javascript
 // Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:emerald_block', event => {
-	if (event.getHand().name() !== 'MAIN_HAND') return
+	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.
-	const block = event.getBlock()
+	const block = event.block
 	// Get player from this event.
 	const player = event.player
-	if (!player.getInventory().isEmpty()) return
+	if (!player.inventory.empty) return
 	player.setItemInHand('main_hand', Item.of('minecraft:diamond_hoe'))
 	// Set the initial result value.
 	const result = [
 		player.isHoldingInAnyHand('minecraft:diamond_hoe'),
 		player.isHoldingInAnyHand('minecraft:stick')
 	].join(' / ')
-	player.setItemInHand('main_hand', Item.getEmpty())
-	player.setItemInHand('off_hand', Item.getEmpty())
+	player.setItemInHand('main_hand', Item.empty)
+	player.setItemInHand('off_hand', Item.empty)
 	console.info('player-held ' + result)
 })
 ```

@@ -11,11 +11,11 @@ Right-click a light gray wool with your main hand. Read the result in the server
 ```javascript
 // Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:light_gray_wool', event => {
-	if (event.getHand().name() !== 'MAIN_HAND') return
+	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
 	const player = event.player
 	// Store the stats result in stats.
-	const stats = player.getStats()
+	const stats = player.stats
 	// Load the Stats Java class.
 	const jump = Utils.getStat(Java.loadClass('net.minecraft.stats.Stats').JUMP)
 	// Store the get result in before.

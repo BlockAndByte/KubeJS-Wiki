@@ -11,7 +11,7 @@ section: Server scripts
 ServerEvents.loaded(event => {
 	// Build the text component used below.
 	const line = Text.of('Details').clickRunCommand('/help')
-	console.info('text-click-run ' + line.getStyle().getClickEvent())
+	console.info('text-click-run ' + line.style.clickEvent)
 })
 ```
 

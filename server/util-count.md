@@ -18,15 +18,15 @@ ServerEvents.loaded(event => {
 		'util-count ' +
 			(counts.get('stick') +
 				' / ' +
-				counts.getSize() +
+				counts.size +
 				' / ' +
-				counts.getTotalCount() +
+				counts.totalCount +
 				' / ' +
-				counts.getKeys().size() +
+				counts.keys.size() +
 				' / ' +
-				counts.getValues().size() +
+				counts.values.size() +
 				' / ' +
-				counts.getEntries().size())
+				counts.entries.size())
 	)
 })
 ```

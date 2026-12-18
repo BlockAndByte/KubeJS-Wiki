@@ -9,7 +9,7 @@ section: Server scripts
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	console.info('lists ' + Item.getTypeList().size() + ' ' + Item.getEmpty().isEmpty())
+	console.info('lists ' + Item.typeList.size() + ' ' + Item.empty.empty)
 })
 ```
 

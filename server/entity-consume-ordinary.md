@@ -13,7 +13,7 @@ ServerEvents.loaded(event => {
 	const mob = event.server.overworld().getBlock(0, 0, 0).createEntity('minecraft:chicken')
 	// Create the item stack used below.
 	const stack = Item.of('minecraft:apple')
-	console.info('entity-consume-ordinary ' + stack.getUseAnimation().toString())
+	console.info('entity-consume-ordinary ' + stack.useAnimation.toString())
 })
 ```
 

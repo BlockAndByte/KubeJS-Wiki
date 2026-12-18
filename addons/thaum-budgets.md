@@ -1,0 +1,33 @@
+---
+layout: wiki
+title: "Compare focus budgets"
+section: Addons
+---
+
+**Folder** [`kubejs/server_scripts/`](../server/index.md)
+
+Read the complexity budget for each of the three focus tiers.
+
+```javascript
+// Run once on the first player tick after the script loads.
+let budgetsChecked = false
+
+// Read the complexity budget for each of the three focus tiers.
+PlayerEvents.tick(event => {
+	if (budgetsChecked) return
+	budgetsChecked = true
+	// Build a Bolt followed by Fire.
+	const spell = Spells.chain('instant', ['thaumaturge:bolt', 'thaumaturge:fire'])
+	// Analyze the same spell with each focus.
+	const budgets = [1, 2, 3].map(tier => {
+		// Select a focus for this tier.
+		const focus = Item.of('thaumaturge:focus_' + tier)
+		return Spells.analyze(event.player, focus, spell).budget()
+	})
+	console.info('Focus budgets ' + budgets.join('/'))
+})
+```
+
+## What it does
+
+The three tiers allow 20, 40 and 75 complexity in the tested configuration. A larger budget does not unlock research.

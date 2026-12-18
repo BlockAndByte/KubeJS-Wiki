@@ -11,7 +11,7 @@ section: Server scripts
 ServerEvents.loaded(event => {
 	// Store the ingredient of string result in parsed.
 	const parsed = Fluid.ingredientOfString('minecraft:missing_fluid')
-	console.info('fluid-format-missing ' + parsed.isSuccess())
+	console.info('fluid-format-missing ' + parsed.success)
 })
 ```
 

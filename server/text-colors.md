@@ -29,7 +29,7 @@ ServerEvents.loaded(event => {
 		Text.white('white')
 	]
 	console.info(
-		'text-colors ' + labels.map(label => label.getStyle().getColor().serialize()).join(', ')
+		'text-colors ' + labels.map(label => label.style.color.serialize()).join(', ')
 	)
 })
 ```

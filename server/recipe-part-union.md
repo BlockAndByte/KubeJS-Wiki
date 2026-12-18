@@ -12,10 +12,10 @@ ServerEvents.recipes(event => {
 	// Find the minecraft:glass recipe.
 	const glass = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
 	// Store the key result in ingredient.
-	const ingredient = glass.getSchema().getKey('ingredient').component
+	const ingredient = glass.schema.getKey('ingredient').component
 	console.info(
 		'recipe-part-union ' +
-			ingredient.or(glass.getSchema().getKey('result').component).typeInfo().toString()
+			ingredient.or(glass.schema.getKey('result').component).typeInfo().toString()
 	)
 })
 ```

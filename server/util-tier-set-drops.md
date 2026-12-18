@@ -15,8 +15,8 @@ ServerEvents.loaded(event => {
 	const MutableToolTier = Java.loadClass('dev.latvian.mods.kubejs.item.MutableToolTier')
 	// Create the iron object used below.
 	const iron = new MutableToolTier(Materials.wrap('iron'))
-	iron.setIncorrectBlocksForDropsTag('minecraft:incorrect_for_wooden_tool')
-	console.info('util-tier-set-drops ' + iron.getIncorrectBlocksForDropsTag())
+	iron.incorrectBlocksForDropsTag = 'minecraft:incorrect_for_wooden_tool'
+	console.info('util-tier-set-drops ' + iron.incorrectBlocksForDropsTag)
 })
 ```
 

@@ -13,7 +13,7 @@ Restart Minecraft after saving the script.
 ItemEvents.modification(event => {
 	// Modify the matching content using the callback below.
 	event.modify('minecraft:salmon_bucket', item => {
-		item.setBucketEntityData({ Health: 2 })
+		item.bucketEntityData = { Health: 2 }
 	})
 })
 ```

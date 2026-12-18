@@ -13,7 +13,7 @@ ServerEvents.loaded(event => {
 	const line = Text.of('A').append(Text.of('B'))
 	// Set the initial parts value.
 	const parts = []
-	line.forEach(part => parts.push(part.getString()))
+	line.forEach(part => parts.push(part.string))
 	console.info('text-iterate ' + parts.join(', '))
 })
 ```

@@ -11,11 +11,11 @@ section: Server scripts
 PlayerEvents.stageRemoved('example_stage', event => {
 	console.info(
 		'Stage removed ' +
-			event.getStage() +
+			event.stage +
 			' ' +
-			event.getEntity().getName().getString() +
+			event.entity.name.string +
 			' has=' +
-			event.getPlayerStages().has(event.getStage())
+			event.playerStages.has(event.stage)
 	)
 })
 ```

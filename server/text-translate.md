@@ -11,13 +11,13 @@ section: Server scripts
 ServerEvents.loaded(event => {
 	console.info(
 		'text-translate ' +
-			(Text.translate('item.minecraft.diamond_hoe').getString() +
+			(Text.translate('item.minecraft.diamond_hoe').string +
 				' / ' +
-				Text.translate('chat.type.text', 'Alex', 'Hello').getString() +
+				Text.translate('chat.type.text', 'Alex', 'Hello').string +
 				' / ' +
-				Text.translateWithFallback('example.missing', 'Garden Hoe').getString() +
+				Text.translateWithFallback('example.missing', 'Garden Hoe').string +
 				' / ' +
-				Text.translateWithFallback('example.missing', 'Tool %s', 'Hoe').getString())
+				Text.translateWithFallback('example.missing', 'Tool %s', 'Hoe').string)
 	)
 })
 ```

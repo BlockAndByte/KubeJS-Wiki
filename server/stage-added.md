@@ -11,11 +11,11 @@ section: Server scripts
 PlayerEvents.stageAdded('example_stage', event => {
 	console.info(
 		'Stage added ' +
-			event.getStage() +
+			event.stage +
 			' ' +
-			event.getPlayer().getName().getString() +
+			event.player.name.string +
 			' has=' +
-			event.getPlayerStages().has(event.getStage())
+			event.playerStages.has(event.stage)
 	)
 })
 ```

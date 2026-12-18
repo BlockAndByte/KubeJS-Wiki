@@ -13,7 +13,7 @@ ServerEvents.loaded(event => {
 	const color = Color.rgba(12, 34, 56, 128)
 	console.info(
 		'text-rgba ' +
-			[color.toString(), color.getArgb(), color.getRgb(), color.serialize()].join(' / ')
+			[color.toString(), color.argb, color.rgb, color.serialize()].join(' / ')
 	)
 })
 ```

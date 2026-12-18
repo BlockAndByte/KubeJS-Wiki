@@ -14,7 +14,7 @@ ServerEvents.loaded(event => {
 	// Build the text component used below.
 	const off = Text.of('Diamond').obfuscated(false)
 	console.info(
-		'text-obfuscated ' + (on.getStyle().isObfuscated() + ' / ' + off.getStyle().isObfuscated())
+		'text-obfuscated ' + (on.style.obfuscated + ' / ' + off.style.obfuscated)
 	)
 })
 ```

@@ -17,12 +17,12 @@ StartupEvents.registry('block', event => {
 		.blockEntity(info => info.fluidTank('tank', ['north'], 1000, 'minecraft:water'))
 		.rightClick(ctx => {
 			// Get the block entity used by this example.
-			const be = ctx.getBlock().getEntity()
+			const be = ctx.block.entity
 			// Look up tank in be.fluidWrappers.
 			const tank = be.fluidWrappers.get('tank')
-			tank.setFluid(Fluid.of('minecraft:water', 250))
+			tank.fluid = Fluid.of('minecraft:water', 250)
 			// Store the amount result in result.
-			const result = String(tank.getFluid().getAmount())
+			const result = String(tank.fluid.getAmount())
 			be.data.putString('last_check', result)
 			console.info(result)
 		})

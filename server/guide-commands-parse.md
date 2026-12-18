@@ -15,7 +15,7 @@ ServerEvents.basicPublicCommand('garden_status', event => {})
 // Handle ServerEvents.command with the callback below.
 ServerEvents.command('garden_status', event => {
 	console.info(
-		'Read the command parsers input = ' + event.getParseResults().getReader().getString()
+		'Read the command parsers input = ' + event.parseResults.reader.string
 	)
 })
 ```

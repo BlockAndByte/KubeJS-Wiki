@@ -13,7 +13,7 @@ Save this script before starting the world. Check the server log when a chicken 
 EntityEvents.checkSpawn('minecraft:chicken', event => {
 	console.info(
 		'Compare a spawn events level with the entitys level = ' +
-			(event.getLevel() == event.getEntity().level)
+			(event.level == event.entity.level)
 	)
 })
 ```

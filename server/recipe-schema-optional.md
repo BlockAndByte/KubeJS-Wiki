@@ -12,7 +12,7 @@ ServerEvents.recipes(event => {
 	// Find the minecraft:glass recipe.
 	const recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
 	console.info(
-		'recipe-schema-optional ' + (recipe.getSchema().getOptionalKey('missing_field') == null)
+		'recipe-schema-optional ' + (recipe.schema.getOptionalKey('missing_field') == null)
 	)
 })
 ```

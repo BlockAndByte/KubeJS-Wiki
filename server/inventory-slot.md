@@ -11,11 +11,11 @@ section: Server scripts
 PlayerEvents.inventoryChanged('minecraft:feather', event => {
 	console.info(
 		'inventoryChanged ' +
-			event.getEntity().getName().getString() +
+			event.entity.name.string +
 			' ' +
-			event.getItem().id +
+			event.item.id +
 			' slot=' +
-			event.getSlot()
+			event.slot
 	)
 })
 ```

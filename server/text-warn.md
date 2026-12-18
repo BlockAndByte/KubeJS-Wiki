@@ -10,7 +10,7 @@ section: Server scripts
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	console.info(
-		'text-warn ' + (Text.info('Ready').getString() + ' / ' + Text.warn('Check').getString())
+		'text-warn ' + (Text.info('Ready').string + ' / ' + Text.warn('Check').string)
 	)
 })
 ```

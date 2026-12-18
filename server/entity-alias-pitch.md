@@ -11,8 +11,8 @@ section: Server scripts
 ServerEvents.loaded(event => {
 	// Create the entity used by this example.
 	const mob = event.server.overworld().createEntity('minecraft:chicken')
-	mob.setPitch(30)
-	console.info('entity-alias-pitch ' + mob.getPitch())
+	mob.pitch = 30
+	console.info('entity-alias-pitch ' + mob.pitch)
 })
 ```
 

@@ -11,13 +11,13 @@ Right-click a lapis block with your main hand. Read the result in the server log
 ```javascript
 // Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:lapis_block', event => {
-	if (event.getHand().name() !== 'MAIN_HAND') return
+	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
 	const player = event.player
 	// Store the xp result in before.
-	const before = player.getXp()
+	const before = player.xp
 	player.addXP(5)
-	console.info('player-experience ' + [before, player.getXp(), player.getXpLevel()].join(' / '))
+	console.info('player-experience ' + [before, player.xp, player.xpLevel].join(' / '))
 })
 ```
 

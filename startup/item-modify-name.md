@@ -13,7 +13,7 @@ Restart Minecraft after saving the script.
 ItemEvents.modification(event => {
 	// Modify the matching content using the callback below.
 	event.modify('minecraft:prismarine_crystals', item => {
-		item.setCustomName(Text.of('Sea glass'))
+		item.customName = Text.of('Sea glass')
 	})
 })
 ```

@@ -9,7 +9,7 @@ section: Server scripts
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	console.info('util-thread ' + Platform.getCurrentThreadName())
+	console.info('util-thread ' + Platform.currentThreadName)
 })
 ```
 

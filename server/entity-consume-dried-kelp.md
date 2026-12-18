@@ -15,7 +15,7 @@ ServerEvents.loaded(event => {
 	const stack = Item.of('minecraft:dried_kelp')
 	// Store the overworld result in left.
 	const left = stack.finishUsingItem(event.server.overworld(), mob)
-	console.info('entity-consume-dried-kelp ' + (left.isEmpty() ? 'empty' : left.getId()))
+	console.info('entity-consume-dried-kelp ' + (left.empty ? 'empty' : left.id))
 })
 ```
 

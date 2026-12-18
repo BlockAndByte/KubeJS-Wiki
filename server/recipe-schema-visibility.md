@@ -11,7 +11,7 @@ section: Server scripts
 ServerEvents.recipes(event => {
 	// Find the minecraft:glass recipe.
 	const recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
-	console.info('recipe-schema-visibility ' + recipe.getSchema().isHidden())
+	console.info('recipe-schema-visibility ' + recipe.schema.hidden)
 })
 ```
 

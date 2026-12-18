@@ -11,22 +11,22 @@ Use a spare, empty barrel and right-click it with your main hand. Read the resul
 ```javascript
 // Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:barrel', event => {
-	if (event.getHand().name() !== 'MAIN_HAND') return
+	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.
-	const block = event.getBlock()
+	const block = event.block
 	// Store the inventory result in inv.
-	const inv = block.getInventory()
+	const inv = block.inventory
 	console.info(
 		'inventory-check ' +
-			(inv.getSlots() +
+			(inv.slots +
 				' / ' +
-				inv.getWidth() +
+				inv.width +
 				' / ' +
-				inv.getHeight() +
+				inv.height +
 				' / ' +
 				inv.getSlotLimit(0) +
 				' / ' +
-				inv.isMutable() +
+				inv.mutable +
 				' / ' +
 				inv.isItemValid(0, Item.of('minecraft:diamond_hoe')))
 	)

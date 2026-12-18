@@ -19,7 +19,7 @@ ServerEvents.loaded(event => {
 	const id = 'minecraft:speed'
 	effects.add(id, 120)
 	effects.add('minecraft:haste', 60)
-	console.info('entity-effect-list ' + effects.getActive().size())
+	console.info('entity-effect-list ' + effects.active.size())
 })
 ```
 

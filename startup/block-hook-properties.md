@@ -21,7 +21,7 @@ StartupEvents.registry('block', event => {
 		.property(P.LIT)
 		.defaultState(ctx => ctx.set(P.LIT, false))
 		.placementState(ctx => {
-			if (ctx.getProperties().size() === 1 && ctx.getValues().size() === 1)
+			if (ctx.properties.size() === 1 && ctx.values.size() === 1)
 				ctx.set(P.LIT, true)
 		})
 })

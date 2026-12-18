@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
+  {% if page.planned %}<meta name="robots" content="noindex">{% endif %}
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ page.title | escape }}{% unless page.path == 'index.md' %} · KubeJS Wiki{% endunless %} · Block &amp; Byte</title>
@@ -44,14 +45,14 @@
     </nav>
     <main id="content">
       <div class="crumbs"><a href="{{ '/' | relative_url }}">KubeJS Wiki</a> /
-        {% if page.section and page.directory != true %}<a href="./">{{ page.section }}</a> / {% endif %}
+        {% if page.section and page.directory != true and page.section != "Planned" %}<a href="{% if page.script_folder %}../{{ page.script_folder }}/{% else %}./{% endif %}">{{ page.section }}</a> / {% endif %}
         <span>{% if page.path == 'index.md' %}Get started{% else %}{{ page.title | escape }}{% endif %}</span>
       </div>
       <article>
         <h1>{% if page.path == 'index.md' %}Get started with KubeJS{% else %}{{ page.title | escape }}{% endif %}</h1>
         {{ content }}
       </article>
-      <footer>Block &amp; Byte · <a href="{{ '/credits.html' | relative_url }}">Credits</a> · <a href="https://github.com/{{ site.repository }}/blob/main/{{ page.path }}">View Markdown on GitHub ↗</a></footer>
+      <footer>Block &amp; Byte · <a href="{{ '/credits.html' | relative_url }}">Credits</a>{% unless page.planned %} · <a href="https://github.com/{{ site.repository }}/blob/main/{{ page.path }}">View Markdown on GitHub ↗</a>{% endunless %}</footer>
     </main>
     <aside id="page-details" hidden></aside>
   </div>

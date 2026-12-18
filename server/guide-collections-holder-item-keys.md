@@ -12,8 +12,8 @@ Start the server or reopen the world and read the server log.
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
-	const obj = Item.of('minecraft:oak_planks').getItem()
-	console.info('Read tag keys for oak planks = ' + (obj.getTagKeys().size() > 0))
+	const obj = Item.of('minecraft:oak_planks').item
+	console.info('Read tag keys for oak planks = ' + (obj.tagKeys.size() > 0))
 })
 ```
 

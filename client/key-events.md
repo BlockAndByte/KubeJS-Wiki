@@ -34,9 +34,9 @@ Use the second binding from [Register a key binding](../startup/register-key.md)
 // Handle KeyBindEvents.pressed with the callback below.
 KeyBindEvents.pressed('example_log', () => console.info('Example pressed'))
 // Run this handler on each matching game tick.
-KeyBindEvents.tick('example_log', event => console.info('Example held ' + event.getTicks()))
+KeyBindEvents.tick('example_log', event => console.info('Example held ' + event.ticks))
 // Handle KeyBindEvents.released with the callback below.
-KeyBindEvents.released('example_log', event => console.info('Example released ' + event.getTicks()))
+KeyBindEvents.released('example_log', event => console.info('Example released ' + event.ticks))
 ```
 
 The held and released events expose `getTicks()`. Directly dispatching a fresh event without holding the key returned zero for both.

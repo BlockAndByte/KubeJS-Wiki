@@ -11,19 +11,19 @@ section: Server scripts
 ```javascript
 // Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:gold_block', event => {
-	if (event.getHand().name() !== 'MAIN_HAND') return
+	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.
-	const block = event.getBlock()
+	const block = event.block
 	// Store the pos result in pos.
-	const pos = block.getPos()
+	const pos = block.pos
 	// Store the level result in level.
-	const level = block.getLevel()
+	const level = block.level
 	block.set('minecraft:stone')
 	// Store the block result in first.
 	const first = level.getBlock(pos).id
 	block.set('minecraft:oak_log', { axis: 'x' }, 3)
 	// Store the get result in second.
-	const second = level.getBlock(pos).getProperties().get('axis')
+	const second = level.getBlock(pos).properties.get('axis')
 	block.set('minecraft:oak_log', { axis: 'z' })
 	console.info(
 		'world-replace ' +

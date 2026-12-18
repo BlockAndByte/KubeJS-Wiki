@@ -11,11 +11,11 @@ section: Server scripts
 ServerEvents.loaded(event => {
 	// Create the entity used by this example.
 	const mob = event.server.overworld().createEntity('minecraft:chicken')
-	mob.setGlowing(true)
+	mob.glowing = true
 	// Store the is glowing result in on.
-	const on = mob.isGlowing()
-	mob.setGlowing(false)
-	console.info('entity-alias-glow ' + (on + ' / ' + mob.isGlowing()))
+	const on = mob.glowing
+	mob.glowing = false
+	console.info('entity-alias-glow ' + (on + ' / ' + mob.glowing))
 })
 ```
 

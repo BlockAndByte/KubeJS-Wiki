@@ -9,7 +9,7 @@ section: Server scripts
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	console.info('util-mod-name ' + Platform.getInfo('neoforge').getName())
+	console.info('util-mod-name ' + Platform.getInfo('neoforge').name)
 })
 ```
 

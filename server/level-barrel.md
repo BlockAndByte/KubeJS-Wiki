@@ -11,20 +11,20 @@ Use a spare, empty barrel and right-click it with your main hand. Read the resul
 ```javascript
 // Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:barrel', event => {
-	if (event.getHand().name() !== 'MAIN_HAND') return
+	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.
-	const block = event.getBlock()
+	const block = event.block
 	// Get player from this event.
 	const player = event.player
 	// Store the level result in level.
-	const level = block.getLevel()
+	const level = block.level
 	console.info(
 		'level-barrel ' +
 			[
 				level['getBlock(net.minecraft.world.level.block.entity.BlockEntity)'](
-					block.getEntity()
+					block.entity
 				).id,
-				level.getDimension()
+				level.dimension
 			].join(' / ')
 	)
 })

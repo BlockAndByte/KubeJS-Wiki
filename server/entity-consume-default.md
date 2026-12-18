@@ -15,9 +15,9 @@ ServerEvents.loaded(event => {
 	const stack = Item.of('minecraft:apple')
 	console.info(
 		'entity-consume-default ' +
-			(stack.finishUsingItem(event.server.overworld(), mob).isEmpty() +
+			(stack.finishUsingItem(event.server.overworld(), mob).empty +
 				' / ' +
-				mob.getActiveEffects().size())
+				mob.activeEffects.size())
 	)
 })
 ```

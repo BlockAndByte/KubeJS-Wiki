@@ -16,7 +16,7 @@ ServerEvents.loaded(event => {
 	inventory.setStackInSlot(2, Item.of('3x minecraft:diamond'))
 	inventory.setStackInSlot(5, Item.of('minecraft:stick'))
 	console.info(
-		'inventory-local-dimensions ' + (inventory.getWidth() + ' / ' + inventory.getHeight())
+		'inventory-local-dimensions ' + (inventory.width + ' / ' + inventory.height)
 	)
 })
 ```

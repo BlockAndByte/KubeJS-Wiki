@@ -11,7 +11,7 @@ Read the server log during command registration.
 ```javascript
 // Handle ServerEvents.commandRegistry with the callback below.
 ServerEvents.commandRegistry(event => {
-	console.info('Get the command builder class = ' + (event.getCommands() != null))
+	console.info('Get the command builder class = ' + (event.commands != null))
 })
 ```
 

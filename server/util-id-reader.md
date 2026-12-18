@@ -12,7 +12,7 @@ ServerEvents.loaded(event => {
 	// Load the StringReader Java class.
 	const Reader = Java.loadClass('com.mojang.brigadier.StringReader')
 	console.info(
-		'util-id-reader ' + ID.read(new Reader('minecraft:diamond_hoe')).getOrThrow().toString()
+		'util-id-reader ' + ID.read(new Reader('minecraft:diamond_hoe')).orThrow.toString()
 	)
 })
 ```

@@ -11,7 +11,7 @@ section: Server scripts
 ServerEvents.loaded(event => {
 	// Store the of result in note.
 	const note = Notification.ofTitle(Text.of('Garden'), Text.of('Ready'))
-	console.info('text-notice-title ' + note.text().getString().split('\n').join(' / '))
+	console.info('text-notice-title ' + note.text().string.split('\n').join(' / '))
 })
 ```
 

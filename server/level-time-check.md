@@ -11,26 +11,26 @@ section: Server scripts
 ```javascript
 // Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:mossy_cobblestone', event => {
-	if (event.getHand().name() !== 'MAIN_HAND') return
+	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
 	const player = event.player
 	// Get level from this event.
-	const level = event.getLevel()
+	const level = event.level
 	// Store the level data result in data.
-	const data = level.getLevelData()
+	const data = level.levelData
 	// Store the game time result in before.
-	const before = data.getGameTime()
+	const before = data.gameTime
 	// Store the overworld clock time result in daylight.
-	const daylight = level.getOverworldClockTime()
+	const daylight = level.overworldClockTime
 	// Declare result for use below.
 	let result
 	try {
-		level.setTime(before + 10)
-		result = data.getGameTime() - before + ' / ' + (daylight === level.getOverworldClockTime())
+		level.time = before + 10
+		result = data.gameTime - before + ' / ' + (daylight === level.overworldClockTime)
 	} finally {
-		level.setTime(before)
+		level.time = before
 	}
-	console.info('level-time-check ' + (result + ' / ' + (data.getGameTime() === before)))
+	console.info('level-time-check ' + (result + ' / ' + (data.gameTime === before)))
 })
 ```
 

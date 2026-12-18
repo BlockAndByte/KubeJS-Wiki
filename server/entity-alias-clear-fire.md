@@ -11,9 +11,9 @@ section: Server scripts
 ServerEvents.loaded(event => {
 	// Create the entity used by this example.
 	const mob = event.server.overworld().createEntity('minecraft:chicken')
-	mob.setRemainingFireTicks(80)
+	mob.remainingFireTicks = 80
 	mob.extinguish()
-	console.info('entity-alias-clear-fire ' + mob.getRemainingFireTicks())
+	console.info('entity-alias-clear-fire ' + mob.remainingFireTicks)
 })
 ```
 

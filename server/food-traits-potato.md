@@ -13,7 +13,7 @@ ServerEvents.loaded(event => {
 	const Food = Java.loadClass('dev.latvian.mods.kubejs.item.FoodBuilder')
 	console.info(
 		'food-traits-potato ' +
-			new Food(Item.of('minecraft:poisonous_potato')).getEffects().get(0).probability()
+			new Food(Item.of('minecraft:poisonous_potato')).effects.get(0).probability()
 	)
 })
 ```

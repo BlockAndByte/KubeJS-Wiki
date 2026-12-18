@@ -11,17 +11,17 @@ Right-click a lime terracotta with your main hand. Use the indicated action on t
 ```javascript
 // Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:lime_terracotta', event => {
-	if (event.getHand().name() !== 'MAIN_HAND') return
+	if (event.hand.name() !== 'MAIN_HAND') return
 	// Player using the values below.
 	event.player.openChestGUI(Text.of('Garden'), 1, menu => {
 		menu.slot(0, 0, slot => {
-			slot.setItem(Item.of('minecraft:diamond_hoe'))
-			slot.setMiddleClicked(click => {
+			slot.item = Item.of('minecraft:diamond_hoe')
+			slot.middleClicked = click => {
 				click.setHandled()
 				console.info(
 					'player-menu-middle-clicked ' + (click.type.name() + ' / ' + click.button)
 				)
-			})
+			}
 		})
 	})
 })

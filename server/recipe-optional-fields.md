@@ -14,7 +14,7 @@ ServerEvents.recipes(event => {
 	console.info(
 		'recipe-optional-fields ' +
 			recipe
-				.getSchema()
+				.schema
 				.keys.toArray()
 				.filter(k => k.optional())
 				.map(k => k.name)

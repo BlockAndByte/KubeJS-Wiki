@@ -11,16 +11,16 @@ Right-click an emerald block with your main hand. Read the result in the server 
 ```javascript
 // Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:emerald_block', event => {
-	if (event.getHand().name() !== 'MAIN_HAND') return
+	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.
-	const block = event.getBlock()
+	const block = event.block
 	// Get player from this event.
 	const player = event.player
 	// Store the stages result in stages.
-	const stages = player.getStages()
+	const stages = player.stages
 	console.info(
 		'player-stage ' +
-			[stages.getAll().size(), stages.has('example_stage'), stages.getPlayer() == null].join(
+			[stages.all.size(), stages.has('example_stage'), stages.getPlayer() == null].join(
 				' / '
 			)
 	)

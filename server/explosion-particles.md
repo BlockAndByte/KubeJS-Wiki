@@ -1,0 +1,33 @@
+---
+layout: wiki
+title: "Choose an explosion particle and sound"
+section: Server scripts
+---
+
+**Folder** [`kubejs/server_scripts/`](index.md)
+
+Use an empty test world only. Right-click tuff to trigger two explosions twelve blocks above it. These blasts can damage blocks and entities. Keep the area clear.
+
+```javascript
+// Run the example when a player right-clicks tuff.
+BlockEvents.rightClicked('minecraft:tuff', event => {
+	if (event.hand.name() !== 'MAIN_HAND') return
+	// Load vanilla particle types.
+	const types = Java.loadClass('net.minecraft.core.particles.ParticleTypes')
+	// Load vanilla sound events.
+	const sounds = Java.loadClass('net.minecraft.sounds.SoundEvents')
+	// Set the two particle choices and the sound.
+	const burst = (strength,particles) => event.level.explode(event.block.x+0.5,event.block.y+12,event.block.z+0.5,{
+		strength:strength,mode:'block',causesFire:false,particles:particles,
+		smallParticles:types.HEART,largeParticles:types.HAPPY_VILLAGER,explosionSound:sounds.NOTE_BLOCK_BELL
+	})
+	burst(0.5,false)
+	console.info('RESULT blastwire.small ' + event.block.id)
+	burst(2.5,true)
+	console.info('RESULT blastwire.large ' + event.block.id)
+})
+```
+
+## What it does
+
+The server sends a heart at strength 0.5 and a happy villager particle at 2.5. Both packets select the note block bell. Turning off particles removes the block particle list but leaves the main particle in the packet. Appearance and playback remain unverified.

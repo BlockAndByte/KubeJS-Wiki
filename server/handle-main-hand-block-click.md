@@ -11,9 +11,9 @@ Use `BlockEvents.rightClicked` with a block ID and check the hand in the callbac
 ```javascript
 // Handle the matching right-click interaction.
 BlockEvents.rightClicked('minecraft:crafting_table', event => {
-	if (event.getLevel().isClientSide() || event.getHand().name() !== 'MAIN_HAND') return
+	if (event.level.clientSide || event.hand.name() !== 'MAIN_HAND') return
 	// Get entity using the values below.
-	event.getEntity().getInventory().add(Item.of('minecraft:diamond_hoe'))
+	event.entity.inventory.add(Item.of('minecraft:diamond_hoe'))
 })
 ```
 

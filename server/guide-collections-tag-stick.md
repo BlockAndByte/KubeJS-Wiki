@@ -15,7 +15,7 @@ ServerEvents.tags('item', event => {
 	const Id = Java.loadClass('net.minecraft.resources.Identifier')
 	console.info(
 		'Look up an element ID during tag loading (tag stick) = ' +
-			event.getElementIds().contains(Id.parse('minecraft:stick'))
+			event.elementIds.contains(Id.parse('minecraft:stick'))
 	)
 })
 
@@ -25,7 +25,7 @@ ServerEvents.tags('item', event => {
 	const Id = Java.loadClass('net.minecraft.resources.Identifier')
 	console.info(
 		'Look up an element ID during tag loading (tag none) = ' +
-			event.getElementIds().contains(Id.parse('minecraft:missing_example'))
+			event.elementIds.contains(Id.parse('minecraft:missing_example'))
 	)
 })
 ```

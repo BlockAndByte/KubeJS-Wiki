@@ -10,7 +10,7 @@ section: Server scripts
 // Handle PlayerEvents.respawned with the callback below.
 PlayerEvents.respawned(event => {
 	console.info(
-		'respawned ' + event.getEntity().getName().getString() + ' end=' + event.isEndConquered()
+		'respawned ' + event.entity.name.string + ' end=' + event.endConquered
 	)
 })
 ```

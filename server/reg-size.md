@@ -14,10 +14,10 @@ ServerEvents.loaded(event => {
 	console.info(
 		'reg-size ' +
 			[
-				items.getEntrySet().size(),
-				items.getValueMap().size(),
-				items.getValues().size(),
-				items.getKeys().size(),
+				items.entrySet.size(),
+				items.valueMap.size(),
+				items.values.size(),
+				items.keys.size(),
 				items.iterator().hasNext()
 			].join(' / ')
 	)

@@ -33,7 +33,7 @@ ItemEvents.dynamicTooltips('hoe_durability', event => {
 		// Add the entries configured below.
 		event.add([
 			Text.of(
-				'Remaining durability: ' + (event.item.getMaxDamage() - event.item.getDamageValue())
+				'Remaining durability: ' + (event.item.maxDamage - event.item.damageValue)
 			)
 		])
 	}

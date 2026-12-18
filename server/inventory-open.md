@@ -11,9 +11,9 @@ section: Server scripts
 PlayerEvents.inventoryOpened(event => {
 	console.info(
 		'inventoryOpened ' +
-			event.player.getName().getString() +
+			event.player.name.string +
 			' ' +
-			event.getInventoryContainer().containerId
+			event.inventoryContainer.containerId
 	)
 })
 ```

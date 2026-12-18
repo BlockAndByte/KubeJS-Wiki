@@ -19,7 +19,7 @@ ServerEvents.loaded(event => {
 	const reader = new Reader('/apple')
 	console.info(
 		'Read a pattern with a missing delimiter (unfinished pattern) = ' +
-			Rx.tryRead(reader).getOrThrow().pattern()
+			Rx.tryRead(reader).orThrow.pattern()
 	)
 })
 
@@ -33,7 +33,7 @@ ServerEvents.loaded(event => {
 	const reader = new Reader('/apple')
 	console.info(
 		'Read a pattern with a missing delimiter (unfinished match) = ' +
-			Rx.tryRead(reader).getOrThrow().matcher('apple').matches()
+			Rx.tryRead(reader).orThrow.matcher('apple').matches()
 	)
 })
 ```
