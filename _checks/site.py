@@ -109,13 +109,13 @@ for p in sorted(actual):
         if u.netloc!='blockandbyte.github.io':continue
         q=local(u.path)
         if q not in pages:
-            need(q not in aliases or q.startswith('latest/'),'Internal redirect '+p+' â†’ '+q)
-            need((site/q).is_file(),'Missing asset or page '+p+' â†’ '+q)
+            need(q not in aliases or q.startswith('latest/'),'Internal redirect '+p+' → '+q)
+            need((site/q).is_file(),'Missing asset or page '+p+' → '+q)
             continue
         graph[p].add(q)
         if u.fragment:refs.append((p,q,unquote(u.fragment)))
 for p,q,key in refs:
-    need(key in anchors[q],p+' â†’ '+q+'#'+key)
+    need(key in anchors[q],p+' → '+q+'#'+key)
 seen=set()
 stack=['index.html']
 while stack:
