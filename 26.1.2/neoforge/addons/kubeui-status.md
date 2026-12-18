@@ -1,15 +1,37 @@
 ---
 title: Track status and combat events
 topic_id: addon.kubeui.status
-kind: reference
+kind: guide
 addon_id: kubeui
 checked_kubejs: 26.1.2-8.0.9
 folders:
   - server_scripts
 section: Addons
+examples:
+  - addon.kubeui.status.example
 ---
 
-Checked with KubeUI 0.4.0 and KubeJS 26.1.2-8.0.9.
+With KubeUI 0.4.0 installed, run `/warmup` as a player and check the server log.
+
+**Folder** [`kubejs/server_scripts/`](../server/index.md)
+
+```javascript
+// Register /warmup and run this handler for each command.
+ServerEvents.basicCommand('warmup', event => {
+	if (!event.player) return
+	// Set the status ID, display name and icon.
+	KubeUIActions.defineStatus('example:warm', 'Warm', 'minecraft:coal')
+	// Apply the named status to this player for 100 ticks.
+	KubeUIActions.applyStatus(event.player, 'example:warm', 100)
+	// Check this player for the same status immediately.
+	const active = KubeUIActions.hasStatus(event.player, 'example:warm')
+	console.info('Warm: ' + active)
+})
+```
+
+## What it does
+
+Applies a custom KubeUI status and checks it immediately. The command does not apply a vanilla potion effect. The test logged `Warm: true`.
 
 ## Status duration
 

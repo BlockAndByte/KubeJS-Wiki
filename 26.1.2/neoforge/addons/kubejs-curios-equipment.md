@@ -1,15 +1,34 @@
 ---
 title: Find equipped items and change armor
 topic_id: addon.kubejs-curios.equipment
-kind: reference
+kind: guide
 addon_id: kubejs-curios
 checked_kubejs: 26.1.2-8.0.9
 folders:
   - server_scripts
 section: Addons
+examples:
+  - addon.kubejs-curios.equipment.example
 ---
 
-Checked with KubeJSCurios 2.0.0 and KubeJS 26.1.2-8.0.9.
+First [create the gem slot](kubejs-curios-slots.md) with KubeJSCurios 2.0.0. Equip the emerald and run `/checkgem` as a player.
+
+**Folder** [`kubejs/server_scripts/`](../server/index.md)
+
+```javascript
+// Register /checkgem and handle each invocation.
+ServerEvents.basicCommand('checkgem', event => {
+	if (!event.player) return
+	// Read the gem slot at index zero.
+	const gem = event.player.curios().getEquippedStack('gem', 0)
+	// Write the equipped item ID to the server log.
+	console.info('Gem slot: ' + gem.id)
+})
+```
+
+## What it does
+
+The command writes `Gem slot: minecraft:emerald` to the server log. It leaves the item equipped.
 
 ## Read and clear equipment
 

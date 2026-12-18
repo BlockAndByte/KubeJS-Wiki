@@ -1,15 +1,53 @@
 ---
 title: Build a form and save settings
 topic_id: addon.kubeui.screens
-kind: reference
+kind: guide
+custom_run: true
 addon_id: kubeui
 checked_kubejs: 26.1.2-8.0.9
 folders:
   - client_scripts
+  - server_scripts
 section: Addons
+examples:
+  - addon.kubeui.screens.example
 ---
 
-Checked with KubeUI 0.4.0 and KubeJS 26.1.2-8.0.9.
+Install KubeUI 0.4.0 on both sides. Save both files, restart Minecraft and the server, then run `/workshop` as a player.
+
+**Folder** [`kubejs/client_scripts/`](../client/index.md)
+
+```javascript
+// Match the server’s screen ID and build the form when it arrives.
+KubeUIRemoteScreens.register('example:workshop', data => {
+	KubeUI.builder('Workshop')
+		// Set the field ID, choices, initial material and change handler.
+		.dropdown('material', ['Stone', 'Gold'], 'Stone', (ctx, value) => {})
+		// Set the field ID, minimum, maximum, initial count and change handler.
+		.number('amount', 1, 10, 3, (ctx, value) => {})
+		// Set the button label and the action to run on click.
+		.button('Apply', ctx => {
+			console.info('Order: ' + ctx.getNumberValue('amount') + ' ' + ctx.getDropdownValue('material'))
+			KubeUI.close()
+		})
+		.open()
+})
+```
+
+**Folder** [`kubejs/server_scripts/`](../server/index.md)
+
+```javascript
+// Register /workshop and run this handler for each command.
+ServerEvents.basicCommand('workshop', event => {
+	if (!event.player) return
+	// Send the player a screen ID and an empty data object.
+	KubeUIActions.openRemote(event.player, 'example:workshop', {})
+})
+```
+
+## What it does
+
+Leave the defaults selected and click **Apply**. The client logs `Order: 3 Stone`. The form only records your selection. It does not grant items or save an order on the server.
 
 ## Client screens and settings
 

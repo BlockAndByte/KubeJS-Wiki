@@ -1,16 +1,37 @@
 ---
 title: Customize items and death drops
 topic_id: addon.kubejs-curios.items
-kind: reference
+kind: guide
+custom_run: true
 addon_id: kubejs-curios
 checked_kubejs: 26.1.2-8.0.9
 folders:
   - startup_scripts
   - server_scripts
 section: Addons
+examples:
+  - addon.kubejs-curios.items.example
 ---
 
-Checked with KubeJSCurios 2.0.0 and KubeJS 26.1.2-8.0.9.
+Give an emerald a four-point armor bonus with KubeJSCurios 2.0.0. To wear it, also [create a gem slot](kubejs-curios-slots.md). Restart Minecraft after saving both scripts.
+
+**Folder** [`kubejs/startup_scripts/`](../startup/index.md)
+
+```javascript
+// Change an existing item during startup.
+ItemEvents.modification(event => {
+	// Select the emerald and configure its item properties.
+	event.modify('minecraft:emerald', item => {
+		// Set the attribute, unique modifier ID, amount and operation.
+		const bonus = CurioCapability.create().addAttribute('minecraft:armor', 'example:gem_armor', 4, 'add_value')
+		item.setCurioCapability(bonus)
+	})
+})
+```
+
+## What it does
+
+The bonus applies while the emerald is equipped as a curio. In the equipment check, a cow with a compatible slot gained four armor points and lost them again when the emerald was removed.
 
 ## Customize an existing item
 

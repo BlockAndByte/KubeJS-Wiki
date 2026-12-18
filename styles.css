@@ -109,7 +109,7 @@ pre code { padding:0;background:none;overflow-wrap:normal;tab-size:4 }
 .copy { position:absolute;right:9px;top:9px;color:#e6edf3;background:#242c35;border-color:#46515d;font-size:12px;padding:4px 7px }
 .copy:hover { background:#37404c }
 blockquote { border-left:4px solid var(--line);margin-inline:0;padding:.25rem 1rem }
-.issue-title+blockquote { background:#ffebe9;color:#821e22;border-color:#d1242f;border-radius:5px }
+:is(#issues,.issue-title)+blockquote { background:#ffebe9;color:#821e22;border-color:#d1242f;border-radius:5px }
 blockquote code { background:#ffd6d3;color:#691820 }
 blockquote pre code { color:inherit;background:none }
 table { width:100%;border-collapse:collapse;font-size:15px;margin:20px 0;table-layout:fixed }
@@ -402,10 +402,6 @@ article>p:first-of-type { font-size:17px;line-height:1.75;max-width:72ch }
 .addon-resources {margin:1rem 0 1.5rem;padding:1rem;border:1px solid var(--line);border-radius:8px;background:var(--raised)}
 .addon-resources div {display:flex;flex-wrap:wrap;gap:.4rem 1.25rem;margin-top:.45rem;font-size:.925rem}
 .addon-resources span {color:var(--muted)}
-.addon-directory h3 {border-top:1px solid var(--line);padding-top:1.2rem;margin:1.6rem 0 .5rem}
-.addon-directory h3,.addon-directory h3 span {scroll-margin-top:6rem}
-.addon-directory h3 + ul {margin-top:0}
-.addon-directory h3 + ul li:last-child {list-style:none;margin:.6rem 0 0 -1rem;font-size:.93rem;color:var(--muted)}
 
 .folder-directory details {scroll-margin-top:6rem;border-bottom:1px solid var(--line)}
 .folder-directory summary {padding:.75rem .4rem;font-weight:600}
@@ -459,3 +455,14 @@ article>table {display:block;overflow:auto}
  @media(min-width:851px){#rail {position:sticky;max-height:calc(100vh - var(--bar))}}
 }
 
+
+.addon-group {border-bottom:1px solid var(--line);scroll-margin-top:6rem}
+.addon-group summary {padding:.85rem .4rem;font-weight:600;cursor:pointer}
+.addon-group summary:hover {background:var(--raised)}
+.addon-group summary span {display:block;margin:.2rem 0 0 1.25rem;color:var(--muted);font-size:.93rem;font-weight:400}
+.addon-group ul {margin-top:0}
+.addon-group li:last-child {list-style:none;margin:.6rem 0 0 -1rem;font-size:.93rem}
+.build-note,.limit-note {padding:.5rem .85rem;border-left:4px solid;border-radius:4px}
+.build-note {background:#e7f7ec;color:#155632;border-color:#258744;font-size:.92rem}
+.limit-note {background:#eaf4ff;color:#113f73;border-color:#2372b6}
+.limit-note code {color:inherit;background:#d5e8ff}

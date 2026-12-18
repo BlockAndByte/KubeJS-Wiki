@@ -2,6 +2,8 @@
 title: Count matching recipes
 topic_id: core.server.count-recipes
 kind: guide
+checked_kubejs: 26.1.2-8.0.8
+limitation: The 8.0.9 follow-up checked recipe event priority. The counting example was checked on 8.0.8.
 folders:
   - server_scripts
 examples:

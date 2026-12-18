@@ -13,7 +13,7 @@ section: Addons
 
 Installed version `1.3.4` on Minecraft 26.1.2 NeoForge.
 
-Requires Curios API.
+Requires Curios API. If your mod list says **KubeJSCurios**, use [the KubeJSCurios guides](kubejs-curios.md) instead.
 
 Folder `kubejs/startup_scripts/`
 

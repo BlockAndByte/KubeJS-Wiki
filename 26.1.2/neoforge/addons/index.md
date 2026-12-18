@@ -6,11 +6,12 @@ section: Addons
 directory: true
 ---
 
-Choose an addon to find examples for Minecraft 26.1.2 on NeoForge. Each guide links to the addon’s project and available documentation.
+Expand an addon to see its guides and project links. Check the exact name in your mod list, especially for KubeCurios and KubeJSCurios.
 
 ## Installed addons
 
-### ApotheosisJS
+<details class="addon-group" id="apotheosisjs" markdown="1">
+<summary>ApotheosisJS<span>Salvaging, gems, affixes and spawners</span></summary>
 
 - [Add a bonus to salvaging](apotheosisjs-salvage-bonus.md)
 - [Apply an armor affix and check its level](apotheosisjs-inspect-affix.md)
@@ -32,7 +33,10 @@ Choose an addon to find examples for Minecraft 26.1.2 on NeoForge. Each guide li
 - [Set the critical multiplier against pigs](apotheosisjs-crit-damage.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/apotheosisjs) &#183; [Source code](https://github.com/hp3081925122/ApotheosisJS) &#183; [Documentation](https://github.com/hp3081925122/ApotheosisJS/wiki)
 
-### AppliedJS
+</details>
+
+<details class="addon-group" id="appliedjs" markdown="1">
+<summary>AppliedJS<span>Applied Energistics 2 upgrades and machines</span></summary>
 
 - [Adjust AE2 upgrade slots](appliedjs-upgrades.md)
 - [Check a transform recipe for a circumstance](appliedjs-transform-field.md)
@@ -44,7 +48,10 @@ Choose an addon to find examples for Minecraft 26.1.2 on NeoForge. Each guide li
 - [Set a matter cannon ammunition weight](appliedjs-matter-cannon.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/appliedjs) &#183; [Source code](https://github.com/Y-Xiao233/AppliedJS)
 
-### CommonJS
+</details>
+
+<details class="addon-group" id="commonjs" markdown="1">
+<summary>CommonJS<span>Script side and shared helpers</span></summary>
 
 - [Check the script side](commonjs-side.md)
 - [Distinguish a server script from its host](commonjs-physical.md)
@@ -56,7 +63,10 @@ Choose an addon to find examples for Minecraft 26.1.2 on NeoForge. Each guide li
 - [Update a shared object](commonjs-object.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/commonjs) &#183; [Source code](https://github.com/hp3081925122/CommonJS) &#183; [Documentation](https://github.com/hp3081925122/CommonJS/wiki)
 
-### Custom Disks JS
+</details>
+
+<details class="addon-group" id="custom-disks-js" markdown="1">
+<summary>Custom Disks JS<span>Custom storage disk capacity</span></summary>
 
 - [Change a custom disk capacity](customdisksjs-capacity.md)
 - [Limit a fluid disk to one bucket](customdisksjs-fluid-limit.md)
@@ -64,7 +74,10 @@ Choose an addon to find examples for Minecraft 26.1.2 on NeoForge. Each guide li
 - [Set the capacity of a new fluid disk](customdisksjs-fluid.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/refined-storage-kubejs-compat-custom-disks-js)
 
-### EntityJS
+</details>
+
+<details class="addon-group" id="entityjs" markdown="1">
+<summary>EntityJS<span>Entity types, behavior and interactions</span></summary>
 
 - [EntityJS](entityjs.md)
 - [Add a block interaction range to cows](entityjs-attributes.md)
@@ -85,7 +98,10 @@ Choose an addon to find examples for Minecraft 26.1.2 on NeoForge. Each guide li
 - [Update a mob’s synced value](entityjs-update-data.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/entityjs) &#183; [Modrinth](https://modrinth.com/mod/entityjs) &#183; [Source code](https://github.com/liopyu/EntityJS) &#183; [Documentation](https://github.com/liopyu/EntityJS/wiki)
 
-### ExDeorumKJS
+</details>
+
+<details class="addon-group" id="exdeorumkjs" markdown="1">
+<summary>ExDeorumKJS<span>Hammer drops and processing recipes</span></summary>
 
 - [Hammer basalt variants](exdeorumkjs-hammer.md)
 - [Hammer compressed blackstone](exdeorumkjs-compressed-hammer.md)
@@ -98,7 +114,10 @@ Choose an addon to find examples for Minecraft 26.1.2 on NeoForge. Each guide li
 - [Sieve crushed blackstone for ancient debris](exdeorumkjs-sieve.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs-ex-deorum) &#183; [Source code](https://github.com/NadienDevMC/KubeJS-Ex-Deorum)
 
-### FilesJS
+</details>
+
+<details class="addon-group" id="filesjs" markdown="1">
+<summary>FilesJS<span>Read and write files</span></summary>
 
 - [FilesJS](filesjs.md)
 - [Check for a script folder](filesjs-directory.md)
@@ -107,7 +126,10 @@ Choose an addon to find examples for Minecraft 26.1.2 on NeoForge. Each guide li
 - [Stop a directory watcher](filesjs-portable-watch.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/filesjs) &#183; [Modrinth](https://modrinth.com/mod/filesjs) &#183; [Source code](https://github.com/xiaoliziawa/Files-JS) &#183; [Documentation](https://github.com/xiaoliziawa/Files-JS/blob/main/README-EN.md)
 
-### FTB Quests KubeJS Events
+</details>
+
+<details class="addon-group" id="ftb-quests-kubejs-events" markdown="1">
+<summary>FTB Quests KubeJS Events<span>Quest progress and chapter events</span></summary>
 
 - [Track a chapter group opening and closing](questjs-chaptergroup.md)
 - [Track a chapter opening and closing](questjs-chapter.md)
@@ -115,7 +137,10 @@ Choose an addon to find examples for Minecraft 26.1.2 on NeoForge. Each guide li
 - [Use player points in a quest](questjs-points.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/questjs)
 
-### GatewaysJS
+</details>
+
+<details class="addon-group" id="gatewaysjs" markdown="1">
+<summary>GatewaysJS<span>Gateway waves and enemies</span></summary>
 
 - [Count active gateway enemies](gateways-hook-wavestarted.md)
 - [Identify a gateway timeout](gateways-hook-failed.md)
@@ -131,13 +156,19 @@ Choose an addon to find examples for Minecraft 26.1.2 on NeoForge. Each guide li
 - [Reward the first gateway wave](gateways-hook-waveended.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/gatewaysjs) &#183; [Source code](https://github.com/hp3081925122/gatewaysjs) &#183; [Documentation](https://github.com/hp3081925122/gatewaysjs/wiki)
 
-### Industrial Foregoing KubeJS
+</details>
+
+<details class="addon-group" id="industrial-foregoing-kubejs" markdown="1">
+<summary>Industrial Foregoing KubeJS<span>Machine upgrades and addon values</span></summary>
 
 - [Set explicit machine addon values](industrialforegoing-values.md)
 - [Set machine addon tiers](industrialforegoing-tiers.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs-industrial-foregoing-neoforge) &#183; [Source code](https://github.com/NadienDevMC/KubeJS-Industrial-Foregoing-Neoforge)
 
-### Iron's Jewelry JS
+</details>
+
+<details class="addon-group" id="irons-jewelry-js" markdown="1">
+<summary>Iron's Jewelry JS<span>Jewelry effects and limits</span></summary>
 
 - [Cap a jewelry effect](ironsjewelry-speed.md)
 - [Change a jewelcrafting result](ironsjewelry-craft.md)
@@ -149,7 +180,10 @@ Choose an addon to find examples for Minecraft 26.1.2 on NeoForge. Each guide li
 - [Set a healing target](ironsjewelry-healing.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/irons-jewelry-js) &#183; [Source code](https://github.com/hp3081925122/IronsJewelryJS) &#183; [Documentation](https://github.com/hp3081925122/IronsJewelryJS/wiki)
 
-### KeyBindJS
+</details>
+
+<details class="addon-group" id="keybindjs" markdown="1">
+<summary>KeyBindJS<span>Keyboard shortcuts and input events</span></summary>
 
 - [KeyBindJS](keybindjs.md)
 - [Change a registered key](keybindjs-modify.md)
@@ -160,7 +194,10 @@ Choose an addon to find examples for Minecraft 26.1.2 on NeoForge. Each guide li
 - [Register a keyboard shortcut](keybindjs-keyboard.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/keybindjs) &#183; [Modrinth](https://modrinth.com/mod/keybindjs) &#183; [Source code](https://github.com/yiran1457/KeyBindJS) &#183; [Documentation](https://github.com/yiran1457/KeyBindJS/blob/neoforge-26.1.2/README_EN.md)
 
-### KubeCurios
+</details>
+
+<details class="addon-group" id="kubecurios" markdown="1">
+<summary>KubeCurios<span>Ring attributes and damage hooks in KubeCurios 1.3.4</span></summary>
 
 - [KubeCurios](kubecurios.md)
 - [Add armor and toughness to a ring](kubecurios-armor.md)
@@ -173,7 +210,10 @@ Choose an addon to find examples for Minecraft 26.1.2 on NeoForge. Each guide li
 - [Show a beam to a player](kubecurios-beam.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubecurios) &#183; [Source code](https://github.com/Mxpea/kubecurios) &#183; [Documentation](https://github.com/Mxpea/kubecurios/blob/master/docs/wiki/Home.md)
 
-### KubeJEI
+</details>
+
+<details class="addon-group" id="kubejei" markdown="1">
+<summary>KubeJEI<span>JEI ingredients and recipe visibility</span></summary>
 
 - [KubeJEI](kubejei.md)
 - [Access the JEI configuration manager](kubejei-configuration.md)
@@ -181,7 +221,10 @@ Choose an addon to find examples for Minecraft 26.1.2 on NeoForge. Each guide li
 - [Hide blasting recipes in JEI](kubejei-blasting.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejei) &#183; [Source code](https://github.com/ZZZank/KubeJEI)
 
-### KubeJS CSV
+</details>
+
+<details class="addon-group" id="kubejs-csv" markdown="1">
+<summary>KubeJS CSV<span>Read and write tabular data</span></summary>
 
 - [KubeJS CSV](kubejs-csv.md)
 - [Check the CSV separator](kubejs-csv-separator.md)
@@ -194,7 +237,10 @@ Choose an addon to find examples for Minecraft 26.1.2 on NeoForge. Each guide li
 - [Write only object rows](kubejs-csv-skip.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs-csv) &#183; [Source code](https://github.com/ChloePrime/KubeJS-CSV) &#183; [Documentation](https://github.com/ChloePrime/KubeJS-CSV/blob/master/src/main/resources/docs/usage.md)
 
-### KubeJS Ender IO
+</details>
+
+<details class="addon-group" id="kubejs-ender-io" markdown="1">
+<summary>KubeJS Ender IO<span>Ender IO recipes and soul conditions</span></summary>
 
 - [Limit a solar soul to nighttime](enderio-solar.md)
 - [Read SAG Mill output options](enderio-sag-flags.md)
@@ -209,7 +255,10 @@ Choose an addon to find examples for Minecraft 26.1.2 on NeoForge. Each guide li
 - [Set spawner soul power](enderio-spawner.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs-enderio) &#183; [Modrinth](https://modrinth.com/mod/kubejs-enderio) &#183; [Source code](https://github.com/AlmostReliable/kubejs-enderio) &#183; [Documentation](https://docs.almostreliable.com/kubejs-enderio/)
 
-### KubeJS Oritech
+</details>
+
+<details class="addon-group" id="kubejs-oritech" markdown="1">
+<summary>KubeJS Oritech<span>Oritech particles and processing</span></summary>
 
 - [Absorb a particle at stone](oritech-impact-stone.md)
 - [Cancel a diamond particle collision](oritech-cancel-diamond.md)
@@ -226,7 +275,10 @@ Choose an addon to find examples for Minecraft 26.1.2 on NeoForge. Each guide li
 - [Set pulverizer time in seconds](oritech-seconds.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs-oritech) &#183; [Modrinth](https://modrinth.com/mod/kjs-oritech) &#183; [Source code](https://github.com/AlmostReliable/kubejs-oritech) &#183; [Documentation](https://docs.almostreliable.com/kubejs-oritech/)
 
-### KubeJS Thaumaturge
+</details>
+
+<details class="addon-group" id="kubejs-thaumaturge" markdown="1">
+<summary>KubeJS Thaumaturge<span>Spell effects and targeting</span></summary>
 
 - [Block healing spells on pigs](thaumaturge-heal-veto.md)
 - [Build an essentia crystal stack](thaum-crystal.md)
@@ -263,7 +315,10 @@ Choose an addon to find examples for Minecraft 26.1.2 on NeoForge. Each guide li
 - [Try draining a different aspect](thaum-jar-wrong.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs-thaumaturge) &#183; [Source code](https://github.com/Leclowndu93150/KubeJSThaumaturge)
 
-### KubeJSCurios
+</details>
+
+<details class="addon-group" id="kubejscurios" markdown="1">
+<summary>KubeJSCurios<span>Slots, equipment and item capabilities in KubeJSCurios 2.0.0</span></summary>
 
 - [KubeJSCurios](kubejs-curios.md)
 - [Create and reload player slots](kubejs-curios-slots.md)
@@ -273,7 +328,10 @@ Choose an addon to find examples for Minecraft 26.1.2 on NeoForge. Each guide li
 - [Return custom sync data](kubejs-curios-sync.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs-curios) &#183; [Source code](https://github.com/zhaijineet/KubeJS-Curios)
 
-### KubeThaum
+</details>
+
+<details class="addon-group" id="kubethaum" markdown="1">
+<summary>KubeThaum<span>Research entries and recipe notes</span></summary>
 
 - [Add a recipe note to research](kubethaum-addendum.md)
 - [Add an Infernal Furnace bonus](kubethaum-infernal-bonus.md)
@@ -288,7 +346,10 @@ Choose an addon to find examples for Minecraft 26.1.2 on NeoForge. Each guide li
 - [Set a stage on a recipe copy](thaum-gate-stage.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubethaum) &#183; [Source code](https://github.com/BMProjects-Development/KubeThaum) &#183; [Documentation](https://github.com/BMProjects-Development/KubeThaum/tree/main/docs)
 
-### KubeUI
+</details>
+
+<details class="addon-group" id="kubeui" markdown="1">
+<summary>KubeUI<span>Custom screens, server actions and player data</span></summary>
 
 - [KubeUI](kubeui.md)
 - [Build a form and save settings](kubeui-screens.md)
@@ -300,7 +361,10 @@ Choose an addon to find examples for Minecraft 26.1.2 on NeoForge. Each guide li
 - [Use machines, trades and loot](kubeui-machines.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubeui) &#183; [Modrinth](https://modrinth.com/mod/kubeui) &#183; [Source code](https://github.com/Zynora-fr/KubeUI)
 
-### LootJS
+</details>
+
+<details class="addon-group" id="lootjs" markdown="1">
+<summary>LootJS<span>Loot tables and drop modifiers</span></summary>
 
 - [LootJS](lootjs.md)
 - [Add a Luck modifier to a drop](lootjs-attributes.md)
@@ -323,7 +387,10 @@ Choose an addon to find examples for Minecraft 26.1.2 on NeoForge. Each guide li
 - [Smelt iron ore in a loot pool](lootjs-smelt.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/lootjs) &#183; [Modrinth](https://modrinth.com/mod/lootjs) &#183; [Source code](https://github.com/AlmostReliable/lootjs) &#183; [Documentation](https://docs.almostreliable.com/lootjs/)
 
-### ME Infinity Cell
+</details>
+
+<details class="addon-group" id="me-infinity-cell" markdown="1">
+<summary>ME Infinity Cell<span>Storage keys and cell behavior</span></summary>
 
 - [Compare fluid keys](meinfinitycell-fluid.md)
 - [Compare item keys](meinfinitycell-key.md)
@@ -332,7 +399,10 @@ Choose an addon to find examples for Minecraft 26.1.2 on NeoForge. Each guide li
 - [Supply one item with an infinity cell](meinfinitycell-single.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/me-infinity-cell) &#183; [Source code](https://github.com/Y-Xiao233/MEInfinityCell)
 
-### Neo Vitae
+</details>
+
+<details class="addon-group" id="neo-vitae" markdown="1">
+<summary>Neo Vitae<span>Blood orbs and tier requirements</span></summary>
 
 - [Check a minimum orb tier](neovitae-minimum.md)
 - [Check which orbs meet a tier requirement](neovitae-orb-tier.md)
@@ -340,7 +410,10 @@ Choose an addon to find examples for Minecraft 26.1.2 on NeoForge. Each guide li
 - [Match blood orbs by tier](neovitae-orb.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/neovitae) &#183; [Modrinth](https://modrinth.com/mod/neovitae) &#183; [Source code](https://github.com/breakinblocks/NeoVitae) &#183; [Documentation](https://github.com/breakinblocks/NeoVitae/wiki)
 
-### Occultism KubeJS
+</details>
+
+<details class="addon-group" id="occultism-kubejs" markdown="1">
+<summary>Occultism KubeJS<span>Rituals and entity data</span></summary>
 
 - [Change the entity data in a ritual](occultism-ritual-data.md)
 - [Give a summoned allay a glowing outline](occultism-glowing-allay.md)
@@ -351,7 +424,10 @@ Choose an addon to find examples for Minecraft 26.1.2 on NeoForge. Each guide li
 - [Specify a ritual result count](occultism-count.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/occultism-kubejs) &#183; [Modrinth](https://modrinth.com/mod/occultism-kubejs) &#183; [Source code](https://github.com/klikli-dev/occultism-kubejs)
 
-### Powah JS
+</details>
+
+<details class="addon-group" id="powah-js" markdown="1">
+<summary>Powah JS<span>Charging events and energy costs</span></summary>
 
 - [Add the held stack to a charging event](powah-charge-handler.md)
 - [Change energy during an orb check](powah-orb-check.md)
@@ -371,7 +447,10 @@ Choose an addon to find examples for Minecraft 26.1.2 on NeoForge. Each guide li
 - [Set a fluid coolant temperature](powah-coolant.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/powahjs) &#183; [Source code](https://github.com/hp3081925122/PowahJS) &#183; [Documentation](https://github.com/hp3081925122/PowahJS/wiki)
 
-### Productive Bees JS
+</details>
+
+<details class="addon-group" id="productive-bees-js" markdown="1">
+<summary>Productive Bees JS<span>Bee products and hive output</span></summary>
 
 - [Add a diamond to hive output](productivebees-bonus.md)
 - [Add flower choices for diamond bees](productivebees-flowers.md)
@@ -390,7 +469,10 @@ Choose an addon to find examples for Minecraft 26.1.2 on NeoForge. Each guide li
 - [Spawn a bee from an upright oak log](productivebees-oak.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/productivebeesjs) &#183; [Source code](https://github.com/hp3081925122/ProductiveBeesJS) &#183; [Documentation](https://github.com/hp3081925122/ProductiveBeesJS/wiki)
 
-### RenderJS
+</details>
+
+<details class="addon-group" id="renderjs" markdown="1">
+<summary>RenderJS<span>Client rendering and hovered items</span></summary>
 
 - [Check for a hovered stack](renderjs-hover.md)
 - [Check the physical client](renderjs-client.md)
@@ -400,7 +482,10 @@ Choose an addon to find examples for Minecraft 26.1.2 on NeoForge. Each guide li
 - [Register a diamond hoe decoration](renderjs-item-decoration.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/renderjs) &#183; [Modrinth](https://modrinth.com/mod/renderjs) &#183; [Source code](https://github.com/ch1335/RenderJS) &#183; [Documentation](https://github.com/ch1335/RenderJS/wiki)
 
-### SchemaJS
+</details>
+
+<details class="addon-group" id="schemajs" markdown="1">
+<summary>SchemaJS<span>Modded recipe schemas and ingredients</span></summary>
 
 - [Check default entity weights](schemajs-weighted-entities.md)
 - [Check the active Matter Cannon schema](schemajs-owner.md)
@@ -409,7 +494,10 @@ Choose an addon to find examples for Minecraft 26.1.2 on NeoForge. Each guide li
 - [Register Matter Cannon ammunition](schemajs-ammo.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/schema-js) &#183; [Modrinth](https://modrinth.com/mod/schemajs) &#183; [Source code](https://github.com/benbenlaw/Schema-JS) &#183; [Documentation](https://github.com/benbenlaw/Schema-JS/wiki)
 
-### Summoning Rituals
+</details>
+
+<details class="addon-group" id="summoning-rituals" markdown="1">
+<summary>Summoning Rituals<span>Ritual conditions and cancellation</span></summary>
 
 - [Cancel a ritual before it starts](summoningrituals-stop-start.md)
 - [Craft flint and steel at an altar](summoningrituals-flint-steel.md)
@@ -432,13 +520,18 @@ Choose an addon to find examples for Minecraft 26.1.2 on NeoForge. Each guide li
 - [Run a ritual at night](summoningrituals-hours.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/summoningrituals) &#183; [Modrinth](https://modrinth.com/mod/summoningrituals) &#183; [Source code](https://github.com/AlmostReliable/summoningrituals) &#183; [Documentation](https://docs.almostreliable.com/summoningrituals/)
 
-### Theurgy KubeJS
+</details>
+
+<details class="addon-group" id="theurgy-kubejs" markdown="1">
+<summary>Theurgy KubeJS<span>Theurgy recipes, sulfur and results</span></summary>
 
 - [Choose the Theurgy result wrapper](theurgy-count.md)
 - [Keep a namespaced Theurgy result](theurgy-stack-wrapper.md)
 - [Register alchemical sulfur](theurgy-sulfur.md)
 - [Use a tag as the source of sulfur](theurgy-log-sulfur.md)
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/theurgy-kubejs) &#183; [Modrinth](https://modrinth.com/mod/theurgy-kubejs) &#183; [Source code](https://github.com/klikli-dev/theurgy-kubejs)
+
+</details>
 
 ## Source repositories for core and dependencies
 

@@ -1,15 +1,38 @@
 ---
 title: Track quests, skills and dungeons
 topic_id: addon.kubeui.quests
-kind: reference
+kind: guide
 addon_id: kubeui
 checked_kubejs: 26.1.2-8.0.9
 folders:
   - server_scripts
 section: Addons
+examples:
+  - addon.kubeui.quests.example
 ---
 
-Checked with KubeUI 0.4.0 and KubeJS 26.1.2-8.0.9.
+With KubeUI 0.4.0 installed, run `/huntstate` as a player and check the server log.
+
+**Folder** [`kubejs/server_scripts/`](../server/index.md)
+
+```javascript
+// Register /huntstate and run this handler for each command.
+ServerEvents.basicCommand('huntstate', event => {
+	if (!event.player) return
+	// Set the quest ID and define a goal of defeating two zombies.
+	KubeUIActions.defineQuest('example_hunt', {
+		title: 'Zombie hunt',
+		objectives: [{ id: 'hits', type: 'kill', entity: 'minecraft:zombie', target: 2 }]
+	})
+	// Read this player's state for the hunt.
+	const state = KubeUIActions.questState(event.player, 'example_hunt')
+	console.info('Hunt: ' + state)
+})
+```
+
+## What it does
+
+Shows the initial state of a newly defined quest. Reading the state does not accept the quest. The test logged `Hunt: not_started`.
 
 ## Skills, quests and dialogue
 

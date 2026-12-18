@@ -12,7 +12,7 @@
 
 ### Setup and first steps
 
-- [Get started with KubeJS](get-started/index.md)
+- [Set up your scripts](get-started/index.md)
 - [Find script errors](get-started/logs.md)
 - [Find your Minecraft instance](get-started/installation.md)
 - [Reload or restart](get-started/reload.md)

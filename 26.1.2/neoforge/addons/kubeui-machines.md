@@ -1,15 +1,36 @@
 ---
 title: Use machines, trades and loot
 topic_id: addon.kubeui.machines
-kind: reference
+kind: guide
+limitation: The loot stack exposes count as a function here. Use getCount() to read the number of items.
 addon_id: kubeui
 checked_kubejs: 26.1.2-8.0.9
 folders:
   - server_scripts
 section: Addons
+examples:
+  - addon.kubeui.machines.example
 ---
 
-Checked with KubeUI 0.4.0 and KubeJS 26.1.2-8.0.9.
+With KubeUI 0.4.0 installed, run `/previewloot` as a player and check the server log.
+
+**Folder** [`kubejs/server_scripts/`](../server/index.md)
+
+```javascript
+// Register /previewloot and run this handler for each command.
+ServerEvents.basicCommand('previewloot', event => {
+	if (!event.player) return
+	// Name the table and give its only entry an item, count and selection weight.
+	KubeUIActions.defineLootTable('example_sticks', [{ item: 'minecraft:stick', count: 3, weight: 1 }])
+	// Roll the named table once.
+	const stack = KubeUIActions.rollLoot('example_sticks', 1)
+	console.info('Preview: ' + stack.getCount() + ' ' + stack.id)
+})
+```
+
+## What it does
+
+Rolls a table with one possible result and prints the stack. The preview leaves the inventory unchanged. The test logged `Preview: 3 minecraft:stick`.
 
 ## Trades, loot and machines
 

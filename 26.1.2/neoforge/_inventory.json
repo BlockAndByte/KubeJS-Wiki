@@ -24967,13 +24967,16 @@
     "topic": "KubeUI",
     "also": [],
     "sides": [
-      "client"
+      "client",
+      "server"
     ],
-    "events": [],
-    "status": "Reference",
+    "events": [
+      "ServerEvents.basicCommand"
+    ],
+    "status": "Example",
     "mod": "KubeUI",
     "issues": true,
-    "examples": 0
+    "examples": 1
   },
   "addon.kubeui.actions": {
     "goal": "Use addons",
@@ -24996,11 +24999,13 @@
     "sides": [
       "server"
     ],
-    "events": [],
-    "status": "Reference",
+    "events": [
+      "ServerEvents.basicCommand"
+    ],
+    "status": "Example",
     "mod": "KubeUI",
     "issues": false,
-    "examples": 0
+    "examples": 1
   },
   "addon.kubeui.groups": {
     "goal": "Use addons",
@@ -25009,11 +25014,13 @@
     "sides": [
       "server"
     ],
-    "events": [],
-    "status": "Reference",
+    "events": [
+      "ServerEvents.basicCommand"
+    ],
+    "status": "Example",
     "mod": "KubeUI",
     "issues": false,
-    "examples": 0
+    "examples": 1
   },
   "addon.kubeui.quests": {
     "goal": "Use addons",
@@ -25022,11 +25029,13 @@
     "sides": [
       "server"
     ],
-    "events": [],
-    "status": "Reference",
+    "events": [
+      "ServerEvents.basicCommand"
+    ],
+    "status": "Example",
     "mod": "KubeUI",
     "issues": false,
-    "examples": 0
+    "examples": 1
   },
   "addon.kubeui.status": {
     "goal": "Use addons",
@@ -25035,11 +25044,13 @@
     "sides": [
       "server"
     ],
-    "events": [],
-    "status": "Reference",
+    "events": [
+      "ServerEvents.basicCommand"
+    ],
+    "status": "Example",
     "mod": "KubeUI",
     "issues": false,
-    "examples": 0
+    "examples": 1
   },
   "addon.kubeui.machines": {
     "goal": "Use addons",
@@ -25048,11 +25059,13 @@
     "sides": [
       "server"
     ],
-    "events": [],
-    "status": "Reference",
+    "events": [
+      "ServerEvents.basicCommand"
+    ],
+    "status": "Example",
     "mod": "KubeUI",
     "issues": false,
-    "examples": 0
+    "examples": 1
   },
   "addon.kubejs-curios.slots": {
     "goal": "Use addons",
@@ -25061,11 +25074,14 @@
     "sides": [
       "server"
     ],
-    "events": [],
-    "status": "Reference",
+    "events": [
+      "ServerEvents.generateData",
+      "ServerEvents.tags"
+    ],
+    "status": "Example",
     "mod": "KubeJSCurios",
     "issues": false,
-    "examples": 0
+    "examples": 1
   },
   "addon.kubejs-curios.items": {
     "goal": "Use addons",
@@ -25075,11 +25091,13 @@
       "startup",
       "server"
     ],
-    "events": [],
-    "status": "Reference",
+    "events": [
+      "ItemEvents.modification"
+    ],
+    "status": "Example",
     "mod": "KubeJSCurios",
     "issues": false,
-    "examples": 0
+    "examples": 1
   },
   "addon.kubejs-curios.equipment": {
     "goal": "Use addons",
@@ -25088,11 +25106,13 @@
     "sides": [
       "server"
     ],
-    "events": [],
-    "status": "Reference",
+    "events": [
+      "ServerEvents.basicCommand"
+    ],
+    "status": "Example",
     "mod": "KubeJSCurios",
     "issues": false,
-    "examples": 0
+    "examples": 1
   },
   "addon.kubejs-curios.render": {
     "goal": "Use addons",

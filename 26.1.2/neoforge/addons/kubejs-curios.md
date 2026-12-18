@@ -12,7 +12,9 @@ section: Addons
 
 KubeJSCurios 2.0.0 was checked with KubeJS 26.1.2-8.0.9 on NeoForge.
 
-These pages cover KubeJSCurios with Curios API 15.0.1. KubeCurios is a separate addon.
+These pages cover KubeJSCurios with Curios API 15.0.1. [KubeCurios](kubecurios.md) is a separate addon with a different API.
+
+To try the emerald example, save the slot and item scripts together. Restart Minecraft, equip an emerald and run `/checkgem` with the equipment script installed.
 
 - [Create and reload player slots](kubejs-curios-slots.md)
 - [Customize items and death drops](kubejs-curios-items.md)

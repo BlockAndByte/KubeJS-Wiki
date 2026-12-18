@@ -1,5 +1,5 @@
 ---
-title: Get started
+title: Setup and scripting basics
 topic_id: tasks.get-started
 kind: directory
 directory: true
@@ -15,7 +15,7 @@ directory: true
 
 ## Setup and first steps
 
-- [Get started with KubeJS](../get-started/index.md)
+- [Set up your scripts](../get-started/index.md)
 - [Find script errors](../get-started/logs.md)
 - [Find your Minecraft instance](../get-started/installation.md)
 - [Reload or restart](../get-started/reload.md)

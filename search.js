@@ -58,7 +58,7 @@ function setupFilters() {
     const select=node("select");
     select.setAttribute("aria-label",label);
     select.add(new Option(label,""));
-    for(const value of values)select.add(new Option(names[value]||value,value));
+    for(const value of values)select.add(new Option(names[value]||(value==="Get started"?"Setup and scripting basics":value),value));
     select.onchange=renderResults;
     facets[key]=select;
     filters.append(select);
@@ -78,9 +78,46 @@ function readRail() {
   return 0;
 }
 let railTop = readRail();
+function queryTerms(value) {
+  const words=value.toLowerCase().replace(/\(\)/g,"").trim().split(/\s+/).filter(Boolean);
+  const meaningful=words.filter(w=>!/^(a|an|the|how|do|i|to|in|with|for|my|can|is|of)$/.test(w));
+  const aliases={workbench:"crafting",chestpiece:"chestplate",buckets:"bucket",recipes:"recipe"};
+  return (meaningful.length?meaningful:words).map(w=>Object.hasOwn(aliases,w)?aliases[w]:w);
+}
+function prepareSearch(p){
+  // Exclude JavaScript return statements when matching prose.
+  const prose=p.text.replace(/^\s*return\b/gm,"");
+  p.words=[p.title,prose,p.topic,p.mod,...p.events,...goalsFor(p)].join(" ").toLowerCase();
+  p.methods=new Set(Array.from(p.text.matchAll(/([\w$.]+)\s*\(/g),m=>m[1].toLowerCase()));
+  p.heading=queryTerms(p.title).join(" ");
+  return p;
+}
+function rankPages(pages,terms,{goal,sides,mod,status},catalog){
+  const addonFilter = goal==="Use addons" || Object.hasOwn(catalog.addons,mod);
+  const matches=pages.filter(p=>
+    (!sides || addonFilter || !isAddon(p)) &&
+    (!goal||goalsFor(p).includes(goal)) && (!sides||p.sides.includes(sides)) &&
+    (!mod||p.mod===mod) && (!status||(status==="With issues"?p.issues:p.status===status)) &&
+    terms.every(t=>p.words.includes(t)));
+  const phrase=terms.join(" ");
+  function score(p){
+    let points=p.status==="Coming Soon"?-100:0;
+    if(p.heading===phrase)points+=70;
+    else if(phrase && p.heading.includes(phrase))points+=30;
+    for(const t of terms){
+      if(p.heading.split(" ").includes(t))points+=12;
+      if(p.methods.has(t))points+=20;
+      if(p.events.some(e=>e.toLowerCase()===t))points+=8;
+    }
+    if(p.title===p.mod)points++;
+    return points;
+  }
+  const scores=new Map(matches.map(p=>[p,score(p)]));
+  return matches.sort((a,b)=>scores.get(b)-scores.get(a)||byTitle(a,b));
+}
 function renderResults() {
   hits.replaceChildren();
-  const terms=search.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+  const terms=queryTerms(search.value);
   if(!catalog){
     results.hidden=!terms.length;
     hits.textContent=searchUnavailable?"Search unavailable. Use the folder links.":"Loading search…";
@@ -89,15 +126,7 @@ function renderResults() {
   const {goal,sides,mod,status}=Object.fromEntries(Object.entries(facets).map(([k,v])=>[k,v.value]));
   results.hidden=!(terms.length||goal||sides||mod||status||document.activeElement===search||filters.contains(document.activeElement));
   if(results.hidden)return;
-  // A folder alone browses core guides. An explicit addon filter can narrow by side.
-  const addonFilter = goal==="Use addons" || Object.hasOwn(catalog.addons,mod);
-  const matches=pages.filter(p=>
-    (!sides || addonFilter || !isAddon(p)) &&
-    (!goal||goalsFor(p).includes(goal)) && (!sides||p.sides.includes(sides)) &&
-    (!mod||p.mod===mod) && (!status||(status==="With issues"?p.issues:p.status===status)) &&
-    terms.every(t=>p.words.includes(t)));
-  const score=p=>(p.title.toLowerCase()===terms.join(" ")?-5:0)+(p.status==="Coming Soon"?100:0)+(p.title===p.mod?-1:0)+terms.filter(t=>!p.title.toLowerCase().includes(t)).length;
-  matches.sort((a,b)=>score(a)-score(b)||byTitle(a,b));
+  const matches=rankPages(pages,terms,{goal,sides,mod,status},catalog);
   hits.append(node("small",matches.length?matches.length+(matches.length===1?" result":" results"):"No matching pages."));
   let offset=0;
   function more(){
@@ -173,18 +202,16 @@ function folderDirectory(){
   window.addEventListener('hashchange',reveal);
   reveal();
 }
-function decorate(){
-  if(currentPage==="addons/index.html"){
-    article.classList.add("addon-directory");
-    for(const heading of article.querySelectorAll("h3")){
-      const project=catalog.addons[heading.textContent.trim()];
-      if(!project)continue;
-      const anchor=node("span");
-      anchor.id=project.id;
-      if(heading.id!==anchor.id)heading.prepend(anchor);
-    }
-    if(location.hash)document.getElementById(location.hash.slice(1))?.scrollIntoView();
+function revealAddon(){
+  const target=document.getElementById(location.hash.slice(1));
+  if(target?.matches('details.addon-group')){
+    target.open=true;
+    target.scrollIntoView();
   }
+}
+if(currentPage==="addons/index.html"){
+  revealAddon();
+  window.addEventListener('hashchange',revealAddon);
 }
 search.addEventListener("input", renderResults);
 document.querySelector("#search-form").addEventListener("submit", (event) => {
@@ -199,12 +226,19 @@ Promise.all(["search-index.json","catalog.json"].map(async file=>{
 })).then(([entries,data])=>{
   pages=entries.map(entry=>{
     const p={...entry,...data.pages[entry.path]};
-    p.words=[p.title,p.text,p.topic,p.mod,...p.events,...goalsFor(p)].join(" ").toLowerCase();
-    return p;
+    return prepareSearch(p);
   });
   catalog=data;
   setupFilters();
-  decorate();
+  if(currentPage==="addons/index.html"){
+    for(const group of article.querySelectorAll(".addon-group")){
+      const name=group.querySelector("summary").firstChild.textContent.trim();
+      if(catalog.addons[name]?.id===location.hash.slice(1) && group.id!==location.hash.slice(1)){
+        group.open=true;
+        group.scrollIntoView();
+      }
+    }
+  }
   renderResults();
 
 }).catch(error=>{
@@ -327,8 +361,6 @@ for (const title of article.querySelectorAll("h2,h3")) {
   if (title.textContent.trim() === "Issues") title.classList.add("issue-title");
 }
 if (document.body.classList.contains("home")) {
-  const actions = article.querySelectorAll(":scope > p")[1];
-  if (actions) actions.classList.add("actions");
   const cards = document.createElement("div");
   cards.className = "cards";
   const recommended = article.querySelector("#find-a-task");

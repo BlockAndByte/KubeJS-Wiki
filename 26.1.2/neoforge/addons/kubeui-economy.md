@@ -1,15 +1,35 @@
 ---
 title: Manage balances, shops and transfers
 topic_id: addon.kubeui.economy
-kind: reference
+kind: guide
 addon_id: kubeui
 checked_kubejs: 26.1.2-8.0.9
 folders:
   - server_scripts
 section: Addons
+examples:
+  - addon.kubeui.economy.example
 ---
 
-Checked with KubeUI 0.4.0 and KubeJS 26.1.2-8.0.9.
+With KubeUI 0.4.0 installed, run `/coins` as a player and check the server log.
+
+**Folder** [`kubejs/server_scripts/`](../server/index.md)
+
+```javascript
+// Register /coins and run this handler for each command.
+ServerEvents.basicCommand('coins', event => {
+	if (!event.player) return
+	// Register a currency for this example.
+	KubeUIActions.registerCurrency('example_coins')
+	// Read this player's balance for the named currency.
+	const amount = KubeUIActions.balance(event.player, 'example_coins')
+	console.info('Coins: ' + amount)
+})
+```
+
+## What it does
+
+Reads the balance without paying or charging the player. A new account starts at zero. The test logged `Coins: 0`.
 
 ## Check a balance
 

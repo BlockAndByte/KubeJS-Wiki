@@ -9,10 +9,13 @@ examples:
 section: Server scripts
 summary: Recreate the vanilla diamond pickaxe and chestplate using a shaped crafting recipe.
 related:
-  - core.server.add-smelting-recipe
-  - core.server.add-custom-recipe
-  - core.recipes.add-shapeless
-  - core.server.add-smithing-recipe
+  - core.server.recipe-modifier-guide
+  - core.server.return-an-item-from-crafting
+  - core.server.damage-a-crafting-ingredient
+  - core.server.disable-recipe-mirroring
+  - core.server.replace-recipe-input
+  - core.server.replace-recipe-output
+  - core.server.remove-recipe
 ---
 
 **Folder** [`kubejs/server_scripts/`](../server/index.md)

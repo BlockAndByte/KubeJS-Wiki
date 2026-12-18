@@ -1,5 +1,5 @@
 ---
-title: Get started with KubeJS
+title: KubeJS reference
 topic_id: wiki.home
 kind: directory
 folders:
@@ -9,9 +9,11 @@ folders:
 directory: true
 ---
 
-Choose a task below or search by method name. You can filter results by script folder or addon.
+New to KubeJS? [Run your first script](get-started/first-script.md) or [find the right script folder](get-started/script-folders.md).
 
-- [**Get started** *Setup and first steps · Scripting basics*](tasks/get-started.md)
+Choose a task or search for a method such as `event.shaped`.
+
+- [**Setup and scripting basics** *Folders · Reloading · Script errors*](tasks/get-started.md)
 - [**Craft and change recipes** *Add recipes · Change recipes · Filter recipes*](tasks/craft-and-change-recipes.md)
 - [**Create and modify items** *Item registration · Item stacks · Armor materials*](tasks/create-and-modify-items.md)
 - [**Build blocks and fluids** *Block registration · Block types · Block modifications*](tasks/build-blocks-and-fluids.md)
@@ -20,14 +22,12 @@ Choose a task below or search by method name. You can filter results by script f
 - [**Organize data and tags** *Data generation · Data helpers · Data maps*](tasks/organize-data-and-tags.md)
 - [**Run commands and automate tasks** *Commands · Network messages · Scheduling*](tasks/run-commands-and-automate-tasks.md)
 - [**Customize the client** *Models and textures · Screens and tooltips · Sound and particles*](tasks/customize-the-client.md)
-- [**Use addons** *ApotheosisJS · AppliedJS · CommonJS*](addons/index.md)
+- [**Use addons** *Browse by mod · Find project links*](addons/index.md)
 - [**Test and troubleshoot** *Verification tools · Mod information · Version checks*](tasks/test-and-troubleshoot.md)
-
-[Browse server scripts](server/index.md) [Explore addons](addons/index.md)
 
 ## Learn KubeJS
 
-[Get started with KubeJS](get-started/index.md) or [learn scripting basics](scripting/index.md). Follow one example at a time and check its result.
+[Set up your scripts](get-started/index.md) or [learn scripting basics](scripting/index.md). Follow one example at a time and check its result.
 
 This wiki is a reference for verified KubeJS capabilities, with working examples and supporting information. Some pages walk through a task, and the wiki's scope is reference material. If you prefer to learn KubeJS step by step, the many KubeJS tutorials on YouTube are a good place to start.
 

@@ -1,15 +1,34 @@
 ---
 title: Manage groups, claims and homes
 topic_id: addon.kubeui.groups
-kind: reference
+kind: guide
+limitation: The chat check confirmed delivery to the sender. Delivery to distant players was not tested.
 addon_id: kubeui
 checked_kubejs: 26.1.2-8.0.9
 folders:
   - server_scripts
 section: Addons
+examples:
+  - addon.kubeui.groups.example
 ---
 
-Checked with KubeUI 0.4.0 and KubeJS 26.1.2-8.0.9.
+With KubeUI 0.4.0 installed, run `/myclaims` as a player and check the server log.
+
+**Folder** [`kubejs/server_scripts/`](../server/index.md)
+
+```javascript
+// Register /myclaims and run this handler for each command.
+ServerEvents.basicCommand('myclaims', event => {
+	if (!event.player) return
+	// Count the land claims owned by this player.
+	const claims = KubeUIActions.claimsOf(event.player)
+	console.info('Claims: ' + claims.size())
+})
+```
+
+## What it does
+
+Counts claims owned by the player. A player with no claims logs zero. The test logged `Claims: 0`.
 
 ## Groups, claims and homes
 
@@ -31,7 +50,7 @@ A structure zone at the player’s coordinates registered only after structure i
 
 ## Send messages to a group
 
-The connected player received guild, party and nearby chat with the guild name, Party and Local labels respectively. The local message used a radius of three blocks. This test confirms delivery to the sender. It does not check what a distant player sees.
+The connected player received guild, party and nearby chat with the guild name, Party and Local labels respectively. The local message used a radius of three blocks.
 
 For a visible orange area indicator, the test used a radius of 4 and the signed ARGB value `-39424` (`0xFFFF6600`). The client displayed an orange dotted circle around the crosshair.
 

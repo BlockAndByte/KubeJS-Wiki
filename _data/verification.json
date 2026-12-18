@@ -522,6 +522,18 @@
         "topic_id": "addon.kubejs-csv.overview",
         "blocks": 3
       },
+      "addon.kubejs-curios.equipment.example": {
+        "topic_id": "addon.kubejs-curios.equipment",
+        "blocks": 1
+      },
+      "addon.kubejs-curios.items.example": {
+        "topic_id": "addon.kubejs-curios.items",
+        "blocks": 1
+      },
+      "addon.kubejs-curios.slots.example": {
+        "topic_id": "addon.kubejs-curios.slots",
+        "blocks": 1
+      },
       "addon.kubethaum.kubethaum-addendum.example": {
         "topic_id": "addon.kubethaum.kubethaum-addendum",
         "blocks": 1
@@ -540,6 +552,30 @@
       },
       "addon.kubethaum.kubethaum-replace-stages.example": {
         "topic_id": "addon.kubethaum.kubethaum-replace-stages",
+        "blocks": 1
+      },
+      "addon.kubeui.economy.example": {
+        "topic_id": "addon.kubeui.economy",
+        "blocks": 1
+      },
+      "addon.kubeui.groups.example": {
+        "topic_id": "addon.kubeui.groups",
+        "blocks": 1
+      },
+      "addon.kubeui.machines.example": {
+        "topic_id": "addon.kubeui.machines",
+        "blocks": 1
+      },
+      "addon.kubeui.quests.example": {
+        "topic_id": "addon.kubeui.quests",
+        "blocks": 1
+      },
+      "addon.kubeui.screens.example": {
+        "topic_id": "addon.kubeui.screens",
+        "blocks": 2
+      },
+      "addon.kubeui.status.example": {
+        "topic_id": "addon.kubeui.status",
         "blocks": 1
       },
       "addon.lootjs.lootjs-attributes.example": {

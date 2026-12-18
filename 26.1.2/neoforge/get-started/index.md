@@ -1,5 +1,5 @@
 ---
-title: Get started with KubeJS
+title: Set up your scripts
 topic_id: core.get-started.index
 kind: directory
 section: Get started with KubeJS

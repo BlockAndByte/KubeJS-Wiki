@@ -2,6 +2,8 @@
 title: Inspect a stage addition
 topic_id: core.server.stage-added
 kind: guide
+checked_kubejs: 26.1.2-8.0.8
+limitation: The 8.0.8 check used explicit event dispatch. The 8.0.9 check covered synchronization only. Automatic callback delivery remains unconfirmed.
 folders:
   - server_scripts
 examples:
