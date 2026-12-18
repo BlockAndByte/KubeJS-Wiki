@@ -6,6 +6,18 @@ directory: true
 
 Choose a task to explore verified KubeJS examples for Minecraft 26.1.2 on NeoForge. Filter examples by script folder or addon.
 
+- [**Get started** *Setup and first steps · Scripting basics*](get-started/index.md)
+- [**Craft and change recipes** *Add recipes · Change recipes · Filter recipes*](server/add-shaped-recipe.md)
+- [**Create and modify items** *Item registration · Item modifications · Item stacks*](startup/add-item.md)
+- [**Build blocks and fluids** *Block registration · Block types · Block modifications*](startup/register-a-light-emitting-block.md)
+- [**Manage players and inventories** *Player events · Player helpers · Player menus*](server/player-give-hand.md)
+- [**Work with entities and worlds** *Entity events · Entity helpers · Entity lists*](server/entity-search-refresh.md)
+- [**Organize data and tags** *Data generation · Data helpers · Data maps*](server/generate-a-loot-table.md)
+- [**Run commands and automate tasks** *Commands · Scheduling · Server helpers*](server/add-a-player-command.md)
+- [**Customize the client** *Models and textures · Screens and tooltips · Sound and particles*](client/index.md)
+- [**Use addons** *ApotheosisJS · AppliedJS · CommonJS*](addons/index.md)
+- [**Test and troubleshoot** *Verification tools · Console*](verification/index.md)
+
 [Browse server scripts](server/index.md) [Explore addons](addons/index.md)
 
 ## Learn KubeJS

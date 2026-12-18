@@ -1,6 +1,19 @@
 {% assign guide_path = page.path | replace: ".md", ".html" %}
 {% assign guide = site.data.catalog.pages[guide_path] %}
 {% assign project = site.data.catalog.addons[guide.mod] %}
+{% if site.data.catalog.goals[guide.goal] %}
+<div class="guide-meta" aria-label="Guide details">
+  {% if project %}
+    <a href="{{ '/addons/' | relative_url }}">{{ guide.goal | escape }}</a>
+  {% else %}
+    <button type="button" data-goal="{{ guide.goal | escape }}">{{ guide.goal | escape }}</button>
+    {% for alternate in guide.also %}
+      <button type="button" data-goal="{{ alternate | escape }}">{{ alternate | escape }}</button>
+    {% endfor %}
+  {% endif %}
+  <span>{{ guide.topic | escape }}{% unless guide.topic == guide.mod %} · {{ guide.mod | escape }}{% endunless %}{% for side in guide.sides %} · {{ site.data.sections[side] | escape }}{% endfor %} · {{ guide.status | escape }}</span>
+</div>
+{% endif %}
 {% if project %}
 <section class="addon-resources" aria-label="{{ guide.mod | escape }} project links">
   <strong>{{ guide.mod | escape }} resources</strong>

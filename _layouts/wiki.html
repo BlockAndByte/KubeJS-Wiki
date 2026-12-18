@@ -43,19 +43,26 @@
       <a href="{{ '/credits.html' | relative_url }}"{% if page.path == 'credits.md' %} aria-current="page"{% endif %}>Credits</a>
     </nav>
     <main id="content">
-      <div class="crumbs"><a href="{{ '/' | relative_url }}">KubeJS Wiki</a> /
+      <div class="crumbs">{% if page.section == "Addons" and page.directory != true %}
+        {% include addon-crumbs.html %}
+        {% else %}<a href="{{ '/' | relative_url }}">KubeJS Wiki</a> /
         {% if page.section and page.directory != true and page.section != "Planned" %}<a href="{% if page.script_folder %}../{{ page.script_folder }}/{% else %}./{% endif %}">{{ page.section }}</a> / {% endif %}
         <span>{% if page.path == 'index.md' %}Get started{% else %}{{ page.title | escape }}{% endif %}</span>
+        {% endif %}
       </div>
       <article{% if page.path == "startup/attribute-reference.md" %} class="attribute-reference"{% endif %}>
         <h1>{% if page.path == 'index.md' %}Get started with KubeJS{% else %}{{ page.title | escape }}{% endif %}</h1>
         {% include guide-context.html %}
-        {{ content }}
+        {% if page.path == "index.md" %}
+          {{ content | replace_first: '<ul>', '<ul class="task-grid">' }}
+        {% else %}
+          {{ content }}
+        {% endif %}
         {% include related.html %}
       </article>
       <footer>Block &amp; Byte · <a href="{{ '/credits.html' | relative_url }}">Credits</a>{% unless page.planned %} · <a href="https://github.com/{{ site.repository }}/blob/main/{{ page.path }}">View Markdown on GitHub ↗</a>{% endunless %}</footer>
     </main>
-    <aside id="page-details" hidden></aside>
+    <aside id="page-details">{% unless page.planned %}<a class="page-source" href="https://github.com/{{ site.repository }}/blob/main/{{ page.path }}">View on GitHub</a>{% endunless %}</aside>
   </div>
 </body>
 </html>

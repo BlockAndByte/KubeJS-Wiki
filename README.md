@@ -54,10 +54,14 @@ The `.editorconfig` and `.prettierrc.json` files provide editor defaults. Recipe
 
 The formatting conventions draw on the [KubeJS contribution guide](https://kubejs.com/wiki/contributing#formatting-rules) and the [expanded recipe examples](https://kubejs.com/wiki/tutorials/recipes#shaped).
 
+## Homepage cards
+
+The first list in `index.md` defines the task cards in display order. Each entry is an ordinary Markdown link. Its bold text matches a search goal, its italic text gives the short description, and the destination opens a relevant page on GitHub or when search is unavailable. With search active, a normal click filters the wiki. Use addons always opens the addon directory.
+
 ## Shared elements
 
 - `get-started/` contains the introductory path, `scripting/` contains concept guides written for this wiki, and `credits.md` lists the sources and licenses. Keep unverified behavior clearly marked and out of working examples.
-- Jekyll reads `_data/catalog.json` to build addon resources, run instructions, and related links. `search.js` adds expandable navigation, script-path labels, article outlines, filters, and topic suggestions. The filename shown above a snippet is a suggested save location unless the article supplies a specific filename. For pages with several scripts, check the folder before each example.
+- Jekyll reads `_data/catalog.json` and `_data/guide_links.json` to build guide details, addon resources, breadcrumbs, run instructions and topic suggestions. Regenerate both from the article inventory. `search.js` handles expandable navigation, script-path labels, article outlines and filters. The filename shown above a snippet is a suggested save location unless the article supplies a specific filename. For pages with several scripts, check the folder before each example.
 - Keep event-specific run steps in the Markdown article. The shared context panel supplements those steps and must not replace required interactions, prerequisites or checks.
 
 - `_layouts/wiki.html` supplies the site header, favicon, navigation, and page title. Update `_data/sections.json` for the section links available before search loads. Use Markdown tables and fenced code in articles. Keep common markup in `_includes/` and presentation in `styles.css`.

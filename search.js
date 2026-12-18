@@ -277,19 +277,20 @@ function folderDirectory(folder){
 function decorate(){
   const p=pages.find(x=>x.path===currentPage);
   if(!p)return;
-  const h=article.querySelector("h1");
-  if(currentPage==="index.html"){
-    const intro=article.querySelector(":scope > p");
-    const grid=node("div","","task-grid");
-    for(const [goal,topics] of Object.entries(catalog.goals)){
-      const b=node("button",goal);
-      b.type="button";
-      b.append(node("small",topics.slice(0,3).join(" · ")));
-      b.onclick=()=>{if(goal==="Use addons")location.assign(new URL("addons/index.html",root));else browse(goal)};
-      grid.append(b);
-    }
-    intro.after(grid);
-    return;
+  // Cards and guide metadata already exist in the rendered HTML.
+  // Keep normal Markdown destinations until the filter catalog is ready.
+  for(const link of article.querySelectorAll(".task-grid a")){
+    const goal=link.querySelector("strong")?.textContent.trim();
+    if(!catalog.goals[goal] || goal==="Use addons") continue;
+    link.setAttribute("aria-controls","results");
+    link.addEventListener("click",event=>{
+      if(event.defaultPrevented || event.button!==0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey)return;
+      event.preventDefault();
+      browse(goal);
+    });
+  }
+  for(const button of article.querySelectorAll(".guide-meta button[data-goal]")){
+    button.addEventListener("click",()=>browse(button.dataset.goal));
   }
   const folder=currentPage.split("/")[0];
   if(names[folder] && currentPage===folder+"/index.html")folderDirectory(folder);
@@ -303,42 +304,6 @@ function decorate(){
       if(heading.id!==anchor.id)heading.prepend(anchor);
     }
     if(location.hash)document.getElementById(location.hash.slice(1))?.scrollIntoView();
-  }
-  if(!catalog.goals[p.goal])return;
-  const meta=node("div","","guide-meta");
-  meta.setAttribute("aria-label","Guide details");
-  for(const goal of goalsFor(p)){
-    const b=node("button",goal);
-    b.type="button";
-    b.onclick=()=>{if(goal==="Use addons")location.assign(new URL("addons/index.html",root));else browse(goal)};
-    meta.append(b);
-  }
-  meta.append(node("span",[...new Set([p.topic,p.mod,...p.sides.map(s=>names[s]),p.status])].join(" · ")));
-  h.after(meta);
-  const project=catalog.addons[p.mod];
-  if(project){
-    const crumbs=document.querySelector(".crumbs");
-    if(crumbs){
-      crumbs.replaceChildren(pageLink("index.html","KubeJS Wiki")," / ",pageLink("addons/index.html","Addons")," / ");
-      const overview=pages.find(x=>x.mod===p.mod && x.title===p.mod);
-      if(p.title!==p.mod)crumbs.append(pageLink(overview?.path||"addons/index.html#"+project.id,p.mod)," / ");
-      crumbs.append(node("span",p.title));
-    }
-  }
-  const related=pages.filter(x=>isAddon(x)===isAddon(p) && x.topic===p.topic && x.path!==p.path && x.status!=="Coming Soon").sort(byTitle);
-  if(related.length){
-    let box=article.querySelector(".article-related div");
-    if(!box){
-      const section=node("section","","article-related");
-      box=node("div");
-      section.append(node("strong","Related guides"),box);
-      article.append(section);
-    }
-    const i=related.findIndex(x=>byTitle(x,p)>0);
-    for(const x of project?related:related.slice(Math.max(0,(i<0?related.length:i)-2),i<0?related.length:i+2)){
-      const link=pageLink(x.path,x.title);
-      if(![...box.children].some(a=>a.href===link.href))box.append(link);
-    }
   }
 }
 function renderPageDetails() {
@@ -357,11 +322,8 @@ function renderPageDetails() {
     panel.append(link);
   }
 
-  const source = document.createElement("a");
-  source.className = "page-source";
-  source.href = new URL(currentPage.replace(/\.html$/, ".md"), "https://github.com/BlockAndByte/KubeJS-Wiki/blob/main/");
-  source.textContent = "View on GitHub";
-  if (!document.querySelector('meta[name="robots"][content="noindex"]')) panel.append(source);
+  const source = panel.querySelector(".page-source");
+  if (source) panel.append(source);
   panel.hidden = false;
   const outlineLinks = [...panel.querySelectorAll('a[href^="#"]')];
   if (outlineLinks.length > 1) {

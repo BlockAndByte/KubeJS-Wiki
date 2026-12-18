@@ -1,0 +1,7 @@
+{% assign guide_path = page.path | replace: ".md", ".html" %}
+{% assign guide = site.data.catalog.pages[guide_path] %}
+{% assign overview = site.data.guide_links.overviews[guide.mod] %}
+<a href="{{ '/' | relative_url }}">KubeJS Wiki</a> /
+<a href="{{ '/addons/index.html' | relative_url }}">Addons</a> /
+{% unless overview == guide_path %}<a href="{{ overview | relative_url }}">{{ guide.mod | escape }}</a> /{% endunless %}
+<span>{{ site.data.guide_links.titles[guide_path] | escape }}</span>
