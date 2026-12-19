@@ -1,9 +1,30 @@
 ---
 title: "Check the creative tab permission flag"
 topic_id: core.startup.creative-tab-restrictions
-kind: reference
+kind: guide
 folders:
   - startup_scripts
+examples:
+  - core.startup.creative-tab-restrictions.example1
 ---
+
+Save the following script before starting Minecraft. Restart after changing startup scripts.
+
+`kubejs/startup_scripts/creative-tab-restrictions.js`
+
+```javascript
+// Check the creative tab permission flag.
+global.tabFlags = ''
+// Pass the event filter and callback.
+StartupEvents.modifyCreativeTab('minecraft:combat', event => {
+	global.tabFlags +=
+		(event.showRestrictedItems ? 'yes' : 'no') +
+		':' +
+		(event.tab === Utils.findCreativeTab('minecraft:combat')) +
+		'/'
+})
+```
+
+## What it does
 
 Inside `StartupEvents.modifyCreativeTab`, `event.tab` matched the Combat tab returned by `Utils.findCreativeTab('minecraft:combat')`. `event.showRestrictedItems` was true when rebuilding with restricted items enabled and false on the next rebuild with them disabled.

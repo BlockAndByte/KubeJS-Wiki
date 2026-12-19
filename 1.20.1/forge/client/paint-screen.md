@@ -1,9 +1,30 @@
 ---
 title: "Read screen dimensions"
 topic_id: core.client.paint-screen
-kind: reference
+kind: guide
 folders:
   - client_scripts
+examples:
+  - core.client.paint-screen.example1
 ---
+
+Load this client script before joining the test world.
+
+Look for `CORE1201` in the log to find the values printed by the script.
+
+`kubejs/client_scripts/paint-screen.js`
+
+```javascript
+// Read screen dimensions.
+let ticks = 0
+let seen = false
+ClientEvents.paintScreen(event => {
+	if (ticks < 35 || ticks > 80 || seen || event.inventory) return
+	seen = true
+	console.info('CORE1201 active ' + (event.width > 0 && event.height > 0) + ' END')
+})
+```
+
+## What it does
 
 Read `event.width` and `event.height` in the client listener. Both were positive during ordinary gameplay with the inventory closed and debug view off. This verifies the callback and dimensions only.

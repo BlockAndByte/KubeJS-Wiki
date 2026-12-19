@@ -1,9 +1,29 @@
 ---
 title: "Choose where to listen for feeding"
 topic_id: core.server.feeding-sides
-kind: reference
+kind: guide
 folders:
   - server_scripts
+examples:
+  - core.server.feeding-sides.example1
 ---
+
+Load this server script before opening the test world.
+
+`kubejs/server_scripts/feeding-sides.js`
+
+```javascript
+// Choose where to listen for feeding.
+let cow = null,
+	spawn = 0,
+	feed = 0,
+	hits = 0,
+	deaths = 0,
+	drops = 0
+// Pass the event filter and callback.
+ItemEvents.entityInteracted('minecraft:wheat', event => feed++)
+```
+
+## What it does
 
 Feeding a cow wheat from the client fired `ItemEvents.entityInteracted` once on each side. The server confirmed the cow entered love mode and one of the two wheat items remained.

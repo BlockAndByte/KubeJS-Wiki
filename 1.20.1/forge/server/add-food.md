@@ -1,9 +1,69 @@
 ---
 title: "Restore hunger"
 topic_id: core.server.add-food
-kind: reference
+kind: guide
 folders:
   - server_scripts
+examples:
+  - core.server.add-food.example1
 ---
+
+Load this server script before opening the test world.
+
+Look for `CORE1201` in the log to find the values printed by the script.
+
+`kubejs/server_scripts/add-food.js`
+
+```javascript
+// Restore hunger.
+ServerEvents.loaded(event => {
+	const p = Java.loadClass('net.minecraftforge.common.util.FakePlayerFactory').getMinecraft(
+		event.server.overworld()
+	)
+
+	p.foodLevel = 12
+	p.saturation = 2
+	// Pass the food points and saturation modifier.
+	p.addFood(3, 0.5)
+	p.addExhaustion(1)
+	p.xp = 7
+	const first = p.xpLevel
+	p.addXP(9)
+	const second = p.xpLevel
+	const total = p.xp
+	p.xpLevel = 4
+	p.addXPLevels(2)
+	p.selectedSlot = 2
+	p.giveInHand('minecraft:diamond_hoe')
+	// Restore hunger.
+	p.addItemCooldown('minecraft:stick', 20)
+	const held = p.mainHandItem.id
+
+	console.info(
+		'CORE1201 who ' + [p.isPlayer(), p.isFake(), p.isLiving()].join('/') + ' END'
+	)
+	console.info(
+		'CORE1201 food ' +
+			[p.foodLevel, p.saturation, p.foodData.exhaustionLevel].join('/') +
+			' END'
+	)
+	console.info('CORE1201 xp ' + [first, second, total, p.xpLevel, p.xp].join('/') + ' END')
+	console.info(
+		'CORE1201 slot ' +
+			[p.selectedSlot, held, p.getInventory().isEmpty()].join('/') +
+			' END'
+	)
+	console.info(
+		'CORE1201 cool ' +
+			[
+				p.cooldowns.isOnCooldown(Item.of('minecraft:stick').item),
+				p.cooldowns.isOnCooldown(Item.of('minecraft:coal').item)
+			].join('/') +
+			' END'
+	)
+})
+```
+
+## What it does
 
 Starting with 12 food points and two saturation points, `player.addFood(3, 0.5)` raised food to 15 and saturation to five on the Forge test player.

@@ -1,9 +1,36 @@
 ---
 title: "Bounce entities after a fall"
 topic_id: core.startup.block-bounce
-kind: reference
+kind: guide
 folders:
   - startup_scripts
+examples:
+  - core.startup.block-bounce.example1
 ---
+
+Save the following script before starting Minecraft. Restart after changing startup scripts.
+
+`kubejs/startup_scripts/block-bounce.js`
+
+```javascript
+// Pass the registry ID and registration callback.
+StartupEvents.registry('block', event => {
+	event
+		.create('amber')
+		.mapColor('gold')
+		.instrument('bell')
+		.bounciness(0.75)
+		.noValidSpawns(true)
+		.redstoneConductor(false)
+		.viewBlocking(false)
+		.suffocating(false)
+	event
+		.create('blue')
+		.dynamicMapColor(state => 'diamond')
+		.defaultCutout()
+})
+```
+
+## What it does
 
 The callback installed by `bounciness(0.75)` changed a pig's vertical velocity from minus two to plus 1.5.

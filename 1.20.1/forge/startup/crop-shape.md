@@ -1,9 +1,41 @@
 ---
 title: "Set a crop shape for each age"
 topic_id: core.startup.crop-shape
-kind: reference
+kind: guide
 folders:
   - startup_scripts
+examples:
+  - core.startup.crop-shape.example1
 ---
+
+Save the following script before starting Minecraft. Restart after changing startup scripts.
+
+`kubejs/startup_scripts/crop-shape.js`
+
+```javascript
+// Pass the registry ID and registration callback.
+StartupEvents.registry('block', event => {
+	event
+		// Pass the entry ID and builder type.
+		.create('stalk', 'crop')
+		// Set a crop shape for each age.
+		.age(3, shapes => {
+			// Set a crop shape for each age.
+			shapes.shape(0, 0, 0, 0, 16, 2, 16)
+			// Set a crop shape for each age.
+			shapes.shape(1, 0, 0, 0, 16, 4, 16)
+			// Set a crop shape for each age.
+			shapes.shape(2, 0, 0, 0, 16, 8, 16)
+			// Set a crop shape for each age.
+			shapes.shape(3, 0, 0, 0, 16, 14, 16)
+			if (shapes.getShapes().size() !== 4) throw Error('Missing crop shapes')
+		})
+		// Set a crop shape for each age.
+		.crop('minecraft:carrot', 1)
+		.dropSeed(false)
+})
+```
+
+## What it does
 
 A maximum age of three produced four states. The measured shapes grew from 2 to 4, 8 and 14 sixteenths of a block. This test measured shape height only.

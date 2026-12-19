@@ -1,9 +1,26 @@
 ---
 title: "Assign a particle deserializer"
 topic_id: core.startup.particle-deserializer
-kind: reference
+kind: guide
 folders:
   - startup_scripts
+examples:
+  - core.startup.particle-deserializer.example1
 ---
+
+Save the following script before starting Minecraft. Restart after changing startup scripts.
+
+`kubejs/startup_scripts/particle-deserializer.js`
+
+```javascript
+// Pass the registry ID and registration callback.
+StartupEvents.registry('particle_type', event => {
+	const dust = Java.loadClass('net.minecraft.core.particles.ParticleTypes').DUST
+	event.create('colored_dust').deserializer(dust.getDeserializer())
+	event.create('plain_dust')
+})
+```
+
+## What it does
 
 Calling `deserializer` on the particle builder with the vanilla dust parser retained the same parser in the registered particle type. The simple control had a codec, while the custom parser type returned null for its codec. Registration alone does not establish client rendering or data serialization.

@@ -1,9 +1,36 @@
 ---
 title: "Choose a block's map color"
 topic_id: core.startup.map-color
-kind: reference
+kind: guide
 folders:
   - startup_scripts
+examples:
+  - core.startup.map-color.example1
 ---
+
+Save the following script before starting Minecraft. Restart after changing startup scripts.
+
+`kubejs/startup_scripts/map-color.js`
+
+```javascript
+// Pass the registry ID and registration callback.
+StartupEvents.registry('block', event => {
+	event
+		.create('amber')
+		.mapColor('gold')
+		.instrument('bell')
+		.bounciness(0.75)
+		.noValidSpawns(true)
+		.redstoneConductor(false)
+		.viewBlocking(false)
+		.suffocating(false)
+	event
+		.create('blue')
+		.dynamicMapColor(state => 'diamond')
+		.defaultCutout()
+})
+```
+
+## What it does
 
 The fixed `mapColor('gold')` setting returned the Minecraft gold map color. A `dynamicMapColor` callback returning diamond gave the diamond map color.

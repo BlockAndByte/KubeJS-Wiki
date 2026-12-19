@@ -1,9 +1,33 @@
 ---
 title: "Copy a name to a loot drop"
 topic_id: core.server.copy-loot-name
-kind: reference
+kind: guide
 folders:
   - server_scripts
+examples:
+  - core.server.copy-loot-name.example1
 ---
+
+Load this server script before opening the test world.
+
+`kubejs/server_scripts/copy-loot-name.js`
+
+```javascript
+// Copy a name to a loot drop.
+ServerEvents.chestLootTables(event => {
+	// Copy a name to a loot drop.
+	event.addChest('kubejs:fruit_box', table => {
+		// Copy a name to a loot drop.
+		table.addPool(pool => pool.addTag('kubejs:fruit', true))
+		// Copy a name to a loot drop.
+		table.addPool(pool => pool.addTag('kubejs:fruit', false))
+		table.addPool(pool => pool.addItem('minecraft:paper').copyName('this'))
+		// Copy a name to a loot drop.
+		table.addPool(pool => pool.addItem('minecraft:stick').name('Twigs', 'this'))
+	})
+})
+```
+
+## What it does
 
 With a pig named Truffles as the loot context entity, `entry.copyName('this')` gave the dropped paper the name Truffles.

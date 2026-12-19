@@ -1,9 +1,54 @@
 ---
 title: "Tick a block entity on both sides"
 topic_id: core.startup.tile-tick-both
-kind: reference
+kind: guide
 folders:
   - startup_scripts
+examples:
+  - core.startup.tile-tick-both.example1
 ---
+
+Save the following script before starting Minecraft. Restart after changing startup scripts.
+
+`kubejs/startup_scripts/tile-tick-both.js`
+
+```javascript
+// Pass the registry ID and registration callback.
+StartupEvents.registry('block', event => {
+	event.create('timer_0').blockEntity(info => {
+		info.enableSync()
+		// Tick a block entity on both sides.
+		info.inventory(3, 2)
+		info.tick(be => {
+			if (!be.level.clientSide && be.tick === 10) {
+				// Pass the key and integer value.
+				be.data.putInt('signal', 42)
+				be.sync()
+			}
+		})
+	})
+	event.create('timer_1').blockEntity(info => {
+		info.enableSync()
+		// Tick a block entity on both sides.
+		info.attach('inventory', { width: 2, height: 2 })
+		// Tick a block entity on both sides.
+		info.tick(4, 1, be => {
+			if (!be.level.clientSide && be.tick === 9) {
+				// Pass the key and integer value.
+				be.data.putInt('signal', 73)
+				be.sync()
+			}
+		})
+	})
+	event.create('timer_2').blockEntity(info => info.clientTick(be => {}))
+	event.create('timer_3').blockEntity(info => {
+		info.serverTick(be => {})
+		// Tick a block entity on both sides.
+		info.clientTick(3, 1, be => {})
+	})
+})
+```
+
+## What it does
 
 Inside a block entity builder, `info.tick(callback)` advanced the server and client tick counters. The form `info.tick(4, 1, callback)` also ran on both sides. Its server callback sent the value 73 on tick 9.

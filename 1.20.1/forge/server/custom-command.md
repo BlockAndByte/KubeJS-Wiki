@@ -1,9 +1,22 @@
 ---
 title: "Handle a custom command"
 topic_id: core.server.custom-command
-kind: reference
+kind: guide
 folders:
   - server_scripts
+examples:
+  - core.server.custom-command.example1
 ---
 
-Register `ServerEvents.customCommand` with the ID `pingprobe` and a callback. Running `kubejs custom_command pingprobe` from the server console gave the callback that ID and a null entity. Check for an entity before using player methods.
+Save this in `kubejs/server_scripts/custom-command.js`. Start the server.
+
+```javascript
+// Listen for the pingprobe command and log its ID.
+ServerEvents.customCommand('pingprobe', event => {
+	console.info('Received ' + event.id)
+})
+```
+
+## What it does
+
+Run `kubejs custom_command pingprobe` in the server console. The listener logs `Received pingprobe`.

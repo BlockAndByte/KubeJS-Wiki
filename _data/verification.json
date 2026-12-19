@@ -6711,12 +6711,88 @@
         "topic_id": "core.client.all-tooltips",
         "blocks": 1
       },
+      "core.client.asset-generator-json.example1": {
+        "topic_id": "core.client.asset-generator-json",
+        "blocks": 1
+      },
+      "core.client.atlas-sprite-registry.example1": {
+        "topic_id": "core.client.atlas-sprite-registry",
+        "blocks": 1
+      },
       "core.client.block-variants.example1": {
         "topic_id": "core.client.block-variants",
         "blocks": 1
       },
+      "core.client.button-texture.example1": {
+        "topic_id": "core.client.button-texture",
+        "blocks": 1
+      },
+      "core.client.cancel-timeout.example1": {
+        "topic_id": "core.client.cancel-timeout",
+        "blocks": 1
+      },
+      "core.client.clear-interval.example1": {
+        "topic_id": "core.client.clear-interval",
+        "blocks": 1
+      },
+      "core.client.command-client-errors.example1": {
+        "topic_id": "core.client.command-client-errors",
+        "blocks": 2
+      },
+      "core.client.command-client-errors.example2": {
+        "topic_id": "core.client.command-client-errors",
+        "blocks": 2
+      },
+      "core.client.command-reload-language.example1": {
+        "topic_id": "core.client.command-reload-language",
+        "blocks": 2
+      },
+      "core.client.command-reload-language.example2": {
+        "topic_id": "core.client.command-reload-language",
+        "blocks": 2
+      },
+      "core.client.command-reload-scripts.example1": {
+        "topic_id": "core.client.command-reload-scripts",
+        "blocks": 2
+      },
+      "core.client.command-reload-scripts.example2": {
+        "topic_id": "core.client.command-reload-scripts",
+        "blocks": 2
+      },
+      "core.client.command-reload-textures.example1": {
+        "topic_id": "core.client.command-reload-textures",
+        "blocks": 2
+      },
+      "core.client.command-reload-textures.example2": {
+        "topic_id": "core.client.command-reload-textures",
+        "blocks": 2
+      },
+      "core.client.command.example1": {
+        "topic_id": "core.client.command",
+        "blocks": 1
+      },
+      "core.client.creative-tab-ingredient.example1": {
+        "topic_id": "core.client.creative-tab-ingredient",
+        "blocks": 1
+      },
       "core.client.cube-model.example1": {
         "topic_id": "core.client.cube-model",
+        "blocks": 1
+      },
+      "core.client.current-screen.example1": {
+        "topic_id": "core.client.current-screen",
+        "blocks": 1
+      },
+      "core.client.debug-visible.example1": {
+        "topic_id": "core.client.debug-visible",
+        "blocks": 1
+      },
+      "core.client.first-left.example1": {
+        "topic_id": "core.client.first-left",
+        "blocks": 1
+      },
+      "core.client.first-right.example1": {
+        "topic_id": "core.client.first-right",
         "blocks": 1
       },
       "core.client.generate-asset.example1": {
@@ -6727,20 +6803,252 @@
         "topic_id": "core.client.generated-item-model",
         "blocks": 1
       },
+      "core.client.generator-block-model.example1": {
+        "topic_id": "core.client.generator-block-model",
+        "blocks": 1
+      },
+      "core.client.generator-item-model.example1": {
+        "topic_id": "core.client.generator-item-model",
+        "blocks": 1
+      },
+      "core.client.generator-multipart.example1": {
+        "topic_id": "core.client.generator-multipart",
+        "blocks": 1
+      },
+      "core.client.generator-variant.example1": {
+        "topic_id": "core.client.generator-variant",
+        "blocks": 1
+      },
+      "core.client.gradient-precedence.example1": {
+        "topic_id": "core.client.gradient-precedence",
+        "blocks": 1
+      },
+      "core.client.group-layout.example1": {
+        "topic_id": "core.client.group-layout",
+        "blocks": 1
+      },
+      "core.client.group-visibility.example1": {
+        "topic_id": "core.client.group-visibility",
+        "blocks": 1
+      },
       "core.client.handheld-model.example1": {
         "topic_id": "core.client.handheld-model",
+        "blocks": 1
+      },
+      "core.client.hud-painter-units.example1": {
+        "topic_id": "core.client.hud-painter-units",
+        "blocks": 1
+      },
+      "core.client.identify-self.example1": {
+        "topic_id": "core.client.identify-self",
+        "blocks": 2
+      },
+      "core.client.identify-self.example2": {
+        "topic_id": "core.client.identify-self",
+        "blocks": 2
+      },
+      "core.client.ingredient-json.example1": {
+        "topic_id": "core.client.ingredient-json",
+        "blocks": 1
+      },
+      "core.client.item-center.example1": {
+        "topic_id": "core.client.item-center",
         "blocks": 1
       },
       "core.client.language-entry.example1": {
         "topic_id": "core.client.language-entry",
         "blocks": 1
       },
+      "core.client.language-key-fields.example1": {
+        "topic_id": "core.client.language-key-fields",
+        "blocks": 1
+      },
       "core.client.language-map.example1": {
         "topic_id": "core.client.language-map",
         "blocks": 1
       },
+      "core.client.left-debug.example1": {
+        "topic_id": "core.client.left-debug",
+        "blocks": 1
+      },
+      "core.client.line-spacing.example1": {
+        "topic_id": "core.client.line-spacing",
+        "blocks": 1
+      },
+      "core.client.list-event-names.example1": {
+        "topic_id": "core.client.list-event-names",
+        "blocks": 1
+      },
+      "core.client.local-chat.example1": {
+        "topic_id": "core.client.local-chat",
+        "blocks": 2
+      },
+      "core.client.local-chat.example2": {
+        "topic_id": "core.client.local-chat",
+        "blocks": 2
+      },
+      "core.client.local-overlay.example1": {
+        "topic_id": "core.client.local-overlay",
+        "blocks": 2
+      },
+      "core.client.local-overlay.example2": {
+        "topic_id": "core.client.local-overlay",
+        "blocks": 2
+      },
+      "core.client.login.example1": {
+        "topic_id": "core.client.login",
+        "blocks": 1
+      },
+      "core.client.logout.example1": {
+        "topic_id": "core.client.logout",
+        "blocks": 1
+      },
+      "core.client.menu-values.example1": {
+        "topic_id": "core.client.menu-values",
+        "blocks": 1
+      },
+      "core.client.mirror-texture.example1": {
+        "topic_id": "core.client.mirror-texture",
+        "blocks": 1
+      },
+      "core.client.modifier-keys.example1": {
+        "topic_id": "core.client.modifier-keys",
+        "blocks": 2
+      },
+      "core.client.modifier-keys.example2": {
+        "topic_id": "core.client.modifier-keys",
+        "blocks": 2
+      },
       "core.client.multipart-state.example1": {
         "topic_id": "core.client.multipart-state",
+        "blocks": 1
+      },
+      "core.client.null-tint.example1": {
+        "topic_id": "core.client.null-tint",
+        "blocks": 1
+      },
+      "core.client.opaque-black.example1": {
+        "topic_id": "core.client.opaque-black",
+        "blocks": 1
+      },
+      "core.client.pack-window-icons.example1": {
+        "topic_id": "core.client.pack-window-icons",
+        "blocks": 1
+      },
+      "core.client.paint-align.example1": {
+        "topic_id": "core.client.paint-align",
+        "blocks": 1
+      },
+      "core.client.paint-frame-fields.example1": {
+        "topic_id": "core.client.paint-frame-fields",
+        "blocks": 1
+      },
+      "core.client.paint-matrix.example1": {
+        "topic_id": "core.client.paint-matrix",
+        "blocks": 1
+      },
+      "core.client.paint-rectangle.example1": {
+        "topic_id": "core.client.paint-rectangle",
+        "blocks": 1
+      },
+      "core.client.paint-rotate.example1": {
+        "topic_id": "core.client.paint-rotate",
+        "blocks": 1
+      },
+      "core.client.paint-screen.example1": {
+        "topic_id": "core.client.paint-screen",
+        "blocks": 1
+      },
+      "core.client.painted-atlas.example1": {
+        "topic_id": "core.client.painted-atlas",
+        "blocks": 1
+      },
+      "core.client.painter-all.example1": {
+        "topic_id": "core.client.painter-all",
+        "blocks": 1
+      },
+      "core.client.painter-atlas.example1": {
+        "topic_id": "core.client.painter-atlas",
+        "blocks": 1
+      },
+      "core.client.painter-bulk.example1": {
+        "topic_id": "core.client.painter-bulk",
+        "blocks": 1
+      },
+      "core.client.painter-children.example1": {
+        "topic_id": "core.client.painter-children",
+        "blocks": 1
+      },
+      "core.client.painter-draw-mode.example1": {
+        "topic_id": "core.client.painter-draw-mode",
+        "blocks": 1
+      },
+      "core.client.painter-expand.example1": {
+        "topic_id": "core.client.painter-expand",
+        "blocks": 1
+      },
+      "core.client.painter-expression.example1": {
+        "topic_id": "core.client.painter-expression",
+        "blocks": 1
+      },
+      "core.client.painter-factory.example1": {
+        "topic_id": "core.client.painter-factory",
+        "blocks": 1
+      },
+      "core.client.painter-gradient-direction.example1": {
+        "topic_id": "core.client.painter-gradient-direction",
+        "blocks": 1
+      },
+      "core.client.painter-item.example1": {
+        "topic_id": "core.client.painter-item",
+        "blocks": 1
+      },
+      "core.client.painter-line.example1": {
+        "topic_id": "core.client.painter-line",
+        "blocks": 1
+      },
+      "core.client.painter-mode-visibility.example1": {
+        "topic_id": "core.client.painter-mode-visibility",
+        "blocks": 1
+      },
+      "core.client.painter-remove.example1": {
+        "topic_id": "core.client.painter-remove",
+        "blocks": 1
+      },
+      "core.client.painter-storage.example1": {
+        "topic_id": "core.client.painter-storage",
+        "blocks": 1
+      },
+      "core.client.painter-text-lines.example1": {
+        "topic_id": "core.client.painter-text-lines",
+        "blocks": 1
+      },
+      "core.client.painter-unit-default.example1": {
+        "topic_id": "core.client.painter-unit-default",
+        "blocks": 1
+      },
+      "core.client.painter-updated.example1": {
+        "topic_id": "core.client.painter-updated",
+        "blocks": 1
+      },
+      "core.client.painter-variable.example1": {
+        "topic_id": "core.client.painter-variable",
+        "blocks": 1
+      },
+      "core.client.read-config.example1": {
+        "topic_id": "core.client.read-config",
+        "blocks": 1
+      },
+      "core.client.recipe-sync.example1": {
+        "topic_id": "core.client.recipe-sync",
+        "blocks": 1
+      },
+      "core.client.rectangle-pixels.example1": {
+        "topic_id": "core.client.rectangle-pixels",
+        "blocks": 1
+      },
+      "core.client.rectangle-uv.example1": {
+        "topic_id": "core.client.rectangle-uv",
         "blocks": 1
       },
       "core.client.rename-biome.example1": {
@@ -6759,12 +7067,104 @@
         "topic_id": "core.client.rename-item",
         "blocks": 1
       },
+      "core.client.repeat-ticks.example1": {
+        "topic_id": "core.client.repeat-ticks",
+        "blocks": 1
+      },
       "core.client.request-toast.example1": {
         "topic_id": "core.client.request-toast",
         "blocks": 1
       },
+      "core.client.right-debug.example1": {
+        "topic_id": "core.client.right-debug",
+        "blocks": 1
+      },
+      "core.client.script-type.example1": {
+        "topic_id": "core.client.script-type",
+        "blocks": 2
+      },
+      "core.client.script-type.example2": {
+        "topic_id": "core.client.script-type",
+        "blocks": 2
+      },
+      "core.client.shader-color.example1": {
+        "topic_id": "core.client.shader-color",
+        "blocks": 1
+      },
+      "core.client.stencil-metadata.example1": {
+        "topic_id": "core.client.stencil-metadata",
+        "blocks": 1
+      },
+      "core.client.synced-ingredient-tests.example1": {
+        "topic_id": "core.client.synced-ingredient-tests",
+        "blocks": 1
+      },
+      "core.client.tag-instance-label.example1": {
+        "topic_id": "core.client.tag-instance-label",
+        "blocks": 1
+      },
+      "core.client.tag-instance.example1": {
+        "topic_id": "core.client.tag-instance",
+        "blocks": 1
+      },
+      "core.client.text-pixels.example1": {
+        "topic_id": "core.client.text-pixels",
+        "blocks": 1
+      },
+      "core.client.texture-stencil.example1": {
+        "topic_id": "core.client.texture-stencil",
+        "blocks": 1
+      },
+      "core.client.texture-vertices.example1": {
+        "topic_id": "core.client.texture-vertices",
+        "blocks": 1
+      },
+      "core.client.tick.example1": {
+        "topic_id": "core.client.tick",
+        "blocks": 1
+      },
+      "core.client.timer-context.example1": {
+        "topic_id": "core.client.timer-context",
+        "blocks": 1
+      },
+      "core.client.toast-atlas.example1": {
+        "topic_id": "core.client.toast-atlas",
+        "blocks": 1
+      },
+      "core.client.toast-dimensions.example1": {
+        "topic_id": "core.client.toast-dimensions",
+        "blocks": 1
+      },
+      "core.client.toast-icon-offset.example1": {
+        "topic_id": "core.client.toast-icon-offset",
+        "blocks": 1
+      },
+      "core.client.toast-style.example1": {
+        "topic_id": "core.client.toast-style",
+        "blocks": 1
+      },
+      "core.client.toast-texture.example1": {
+        "topic_id": "core.client.toast-texture",
+        "blocks": 1
+      },
+      "core.client.tooltip-empty.example1": {
+        "topic_id": "core.client.tooltip-empty",
+        "blocks": 1
+      },
       "core.client.tooltip-keys.example1": {
         "topic_id": "core.client.tooltip-keys",
+        "blocks": 1
+      },
+      "core.client.vertex-buffer.example1": {
+        "topic_id": "core.client.vertex-buffer",
+        "blocks": 1
+      },
+      "core.server.action-priority.example1": {
+        "topic_id": "core.server.action-priority",
+        "blocks": 1
+      },
+      "core.server.action-transform.example1": {
+        "topic_id": "core.server.action-transform",
         "blocks": 1
       },
       "core.recipes.add-blasting.example1": {
@@ -6775,8 +7175,24 @@
         "topic_id": "core.recipes.add-campfire",
         "blocks": 1
       },
+      "core.server.add-deserialized-recipe.example1": {
+        "topic_id": "core.server.add-deserialized-recipe",
+        "blocks": 2
+      },
+      "core.server.add-deserialized-recipe.example2": {
+        "topic_id": "core.server.add-deserialized-recipe",
+        "blocks": 2
+      },
       "core.server.add-drop.example1": {
         "topic_id": "core.server.add-drop",
+        "blocks": 1
+      },
+      "core.server.add-effect.example1": {
+        "topic_id": "core.server.add-effect",
+        "blocks": 1
+      },
+      "core.server.add-food.example1": {
+        "topic_id": "core.server.add-food",
         "blocks": 1
       },
       "core.server.add-item-tag-entries.example1": {
@@ -6803,16 +7219,232 @@
         "topic_id": "core.recipes.add-smoking",
         "blocks": 1
       },
+      "core.server.add-stage.example1": {
+        "topic_id": "core.server.add-stage",
+        "blocks": 1
+      },
       "core.recipes.add-stonecutting.example1": {
         "topic_id": "core.recipes.add-stonecutting",
+        "blocks": 1
+      },
+      "core.server.advancement-child.example1": {
+        "topic_id": "core.server.advancement-child",
+        "blocks": 1
+      },
+      "core.server.advancement-display.example1": {
+        "topic_id": "core.server.advancement-display",
+        "blocks": 1
+      },
+      "core.server.angle-difference.example1": {
+        "topic_id": "core.server.angle-difference",
+        "blocks": 1
+      },
+      "core.server.armor-material-lookup.example1": {
+        "topic_id": "core.server.armor-material-lookup",
+        "blocks": 2
+      },
+      "core.server.armor-material-lookup.example2": {
+        "topic_id": "core.server.armor-material-lookup",
+        "blocks": 2
+      },
+      "core.server.attachment-inventory.example1": {
+        "topic_id": "core.server.attachment-inventory",
+        "blocks": 2
+      },
+      "core.server.attachment-inventory.example2": {
+        "topic_id": "core.server.attachment-inventory",
+        "blocks": 2
+      },
+      "core.server.attribute-map-edit.example1": {
+        "topic_id": "core.server.attribute-map-edit",
+        "blocks": 1
+      },
+      "core.server.attribute-map-original.example1": {
+        "topic_id": "core.server.attribute-map-original",
+        "blocks": 1
+      },
+      "core.server.attribute-map-restore.example1": {
+        "topic_id": "core.server.attribute-map-restore",
         "blocks": 1
       },
       "core.recipes.available-types.example1": {
         "topic_id": "core.recipes.available-types",
         "blocks": 1
       },
+      "core.server.axis-rotation.example1": {
+        "topic_id": "core.server.axis-rotation",
+        "blocks": 1
+      },
+      "core.server.base-attribute.example1": {
+        "topic_id": "core.server.base-attribute",
+        "blocks": 1
+      },
+      "core.server.biome-filter-parts.example1": {
+        "topic_id": "core.server.biome-filter-parts",
+        "blocks": 1
+      },
+      "core.server.block-builder-reference.example1": {
+        "topic_id": "core.server.block-builder-reference",
+        "blocks": 2
+      },
+      "core.server.block-builder-reference.example2": {
+        "topic_id": "core.server.block-builder-reference",
+        "blocks": 2
+      },
+      "core.server.block-coordinates.example1": {
+        "topic_id": "core.server.block-coordinates",
+        "blocks": 1
+      },
+      "core.server.block-custom-condition.example1": {
+        "topic_id": "core.server.block-custom-condition",
+        "blocks": 1
+      },
+      "core.server.block-drops.example1": {
+        "topic_id": "core.server.block-drops",
+        "blocks": 1
+      },
+      "core.server.block-entity.example1": {
+        "topic_id": "core.server.block-entity",
+        "blocks": 1
+      },
+      "core.server.block-explosion.example1": {
+        "topic_id": "core.server.block-explosion",
+        "blocks": 2
+      },
+      "core.server.block-explosion.example2": {
+        "topic_id": "core.server.block-explosion",
+        "blocks": 2
+      },
+      "core.server.block-facing-map.example1": {
+        "topic_id": "core.server.block-facing-map",
+        "blocks": 1
+      },
+      "core.server.block-from-entity.example1": {
+        "topic_id": "core.server.block-from-entity",
+        "blocks": 1
+      },
+      "core.server.block-id-axis.example1": {
+        "topic_id": "core.server.block-id-axis",
+        "blocks": 1
+      },
+      "core.server.block-id-match.example1": {
+        "topic_id": "core.server.block-id-match",
+        "blocks": 1
+      },
+      "core.server.block-local-light.example1": {
+        "topic_id": "core.server.block-local-light",
+        "blocks": 1
+      },
       "core.server.block-loot-pool.example1": {
         "topic_id": "core.server.block-loot-pool",
+        "blocks": 1
+      },
+      "core.server.block-placer-id.example1": {
+        "topic_id": "core.server.block-placer-id",
+        "blocks": 2
+      },
+      "core.server.block-placer-id.example2": {
+        "topic_id": "core.server.block-placer-id",
+        "blocks": 2
+      },
+      "core.server.block-predicate-axis.example1": {
+        "topic_id": "core.server.block-predicate-axis",
+        "blocks": 1
+      },
+      "core.server.block-tag-ids.example1": {
+        "topic_id": "core.server.block-tag-ids",
+        "blocks": 1
+      },
+      "core.server.builder-vs-registration.example1": {
+        "topic_id": "core.server.builder-vs-registration",
+        "blocks": 2
+      },
+      "core.server.builder-vs-registration.example2": {
+        "topic_id": "core.server.builder-vs-registration",
+        "blocks": 2
+      },
+      "core.server.cached-states.example1": {
+        "topic_id": "core.server.cached-states",
+        "blocks": 1
+      },
+      "core.server.can-pick-up.example1": {
+        "topic_id": "core.server.can-pick-up",
+        "blocks": 1
+      },
+      "core.server.can-stack-relaxed.example1": {
+        "topic_id": "core.server.can-stack-relaxed",
+        "blocks": 1
+      },
+      "core.server.cancel-advancement.example1": {
+        "topic_id": "core.server.cancel-advancement",
+        "blocks": 1
+      },
+      "core.server.cancel-block-break.example1": {
+        "topic_id": "core.server.cancel-block-break",
+        "blocks": 1
+      },
+      "core.server.cancel-block-click.example1": {
+        "topic_id": "core.server.cancel-block-click",
+        "blocks": 1
+      },
+      "core.server.cancel-block-place.example1": {
+        "topic_id": "core.server.cancel-block-place",
+        "blocks": 1
+      },
+      "core.server.cancel-custom-command.example1": {
+        "topic_id": "core.server.cancel-custom-command",
+        "blocks": 1
+      },
+      "core.server.cancel-damage.example1": {
+        "topic_id": "core.server.cancel-damage",
+        "blocks": 1
+      },
+      "core.server.cancel-data.example1": {
+        "topic_id": "core.server.cancel-data",
+        "blocks": 1
+      },
+      "core.server.cancel-entity-drops.example1": {
+        "topic_id": "core.server.cancel-entity-drops",
+        "blocks": 1
+      },
+      "core.server.cancel-explosion.example1": {
+        "topic_id": "core.server.cancel-explosion",
+        "blocks": 1
+      },
+      "core.server.cancel-feeding.example1": {
+        "topic_id": "core.server.cancel-feeding",
+        "blocks": 1
+      },
+      "core.server.cancel-item-use.example1": {
+        "topic_id": "core.server.cancel-item-use",
+        "blocks": 1
+      },
+      "core.server.cancel-left-click.example1": {
+        "topic_id": "core.server.cancel-left-click",
+        "blocks": 1
+      },
+      "core.server.cancel-pickup.example1": {
+        "topic_id": "core.server.cancel-pickup",
+        "blocks": 1
+      },
+      "core.server.cancel-toss.example1": {
+        "topic_id": "core.server.cancel-toss",
+        "blocks": 1
+      },
+      "core.server.cancel-trampling.example1": {
+        "topic_id": "core.server.cancel-trampling",
+        "blocks": 1
+      },
+      "core.server.capture-inventory.example1": {
+        "topic_id": "core.server.capture-inventory",
+        "blocks": 1
+      },
+      "core.server.capture-trace.example1": {
+        "topic_id": "core.server.capture-trace",
+        "blocks": 1
+      },
+      "core.server.change-dimension.example1": {
+        "topic_id": "core.server.change-dimension",
         "blocks": 1
       },
       "core.recipes.changed.example1": {
@@ -6827,8 +7459,64 @@
         "topic_id": "core.server.chat-cancel-delivery",
         "blocks": 1
       },
+      "core.server.chat-edit.example1": {
+        "topic_id": "core.server.chat-edit",
+        "blocks": 1
+      },
+      "core.server.check-spawn.example1": {
+        "topic_id": "core.server.check-spawn",
+        "blocks": 1
+      },
+      "core.server.chest-button.example1": {
+        "topic_id": "core.server.chest-button",
+        "blocks": 1
+      },
+      "core.server.chest-closed.example1": {
+        "topic_id": "core.server.chest-closed",
+        "blocks": 1
+      },
+      "core.server.chest-container.example1": {
+        "topic_id": "core.server.chest-container",
+        "blocks": 1
+      },
+      "core.server.chest-menu-sides.example1": {
+        "topic_id": "core.server.chest-menu-sides",
+        "blocks": 1
+      },
+      "core.server.chest-opened.example1": {
+        "topic_id": "core.server.chest-opened",
+        "blocks": 1
+      },
+      "core.server.chest-player-click.example1": {
+        "topic_id": "core.server.chest-player-click",
+        "blocks": 1
+      },
       "core.server.chest-seed.example1": {
         "topic_id": "core.server.chest-seed",
+        "blocks": 1
+      },
+      "core.server.chest-slot-backing.example1": {
+        "topic_id": "core.server.chest-slot-backing",
+        "blocks": 1
+      },
+      "core.server.clear-cache.example1": {
+        "topic_id": "core.server.clear-cache",
+        "blocks": 1
+      },
+      "core.server.clear-effects.example1": {
+        "topic_id": "core.server.clear-effects",
+        "blocks": 1
+      },
+      "core.server.clear-inventory.example1": {
+        "topic_id": "core.server.clear-inventory",
+        "blocks": 1
+      },
+      "core.server.clear-item-tag.example1": {
+        "topic_id": "core.server.clear-item-tag",
+        "blocks": 1
+      },
+      "core.server.clear-loot-pools.example1": {
+        "topic_id": "core.server.clear-loot-pools",
         "blocks": 1
       },
       "core.server.clear-tag.example1": {
@@ -6839,9 +7527,257 @@
         "topic_id": "core.server.click-event",
         "blocks": 1
       },
+      "core.server.combine-filters.example1": {
+        "topic_id": "core.server.combine-filters",
+        "blocks": 1
+      },
+      "core.server.command-all-dimensions.example1": {
+        "topic_id": "core.server.command-all-dimensions",
+        "blocks": 1
+      },
+      "core.server.command-argument-lookup.example1": {
+        "topic_id": "core.server.command-argument-lookup",
+        "blocks": 1
+      },
+      "core.server.command-component.example1": {
+        "topic_id": "core.server.command-component",
+        "blocks": 1
+      },
+      "core.server.command-context.example1": {
+        "topic_id": "core.server.command-context",
+        "blocks": 1
+      },
+      "core.server.command-data-dimension.example1": {
+        "topic_id": "core.server.command-data-dimension",
+        "blocks": 1
+      },
+      "core.server.command-data-export.example1": {
+        "topic_id": "core.server.command-data-export",
+        "blocks": 1
+      },
+      "core.server.command-data-import.example1": {
+        "topic_id": "core.server.command-data-import",
+        "blocks": 1
+      },
+      "core.server.command-data-merge.example1": {
+        "topic_id": "core.server.command-data-merge",
+        "blocks": 1
+      },
+      "core.server.command-data-remove.example1": {
+        "topic_id": "core.server.command-data-remove",
+        "blocks": 1
+      },
+      "core.server.command-dump-events.example1": {
+        "topic_id": "core.server.command-dump-events",
+        "blocks": 1
+      },
+      "core.server.command-dump-registry.example1": {
+        "topic_id": "core.server.command-dump-registry",
+        "blocks": 1
+      },
+      "core.server.command-entities.example1": {
+        "topic_id": "core.server.command-entities",
+        "blocks": 1
+      },
+      "core.server.command-entity-data.example1": {
+        "topic_id": "core.server.command-entity-data",
+        "blocks": 1
+      },
+      "core.server.command-errors.example1": {
+        "topic_id": "core.server.command-errors",
+        "blocks": 1
+      },
+      "core.server.command-export-folders.example1": {
+        "topic_id": "core.server.command-export-folders",
+        "blocks": 1
+      },
+      "core.server.command-export-registries.example1": {
+        "topic_id": "core.server.command-export-registries",
+        "blocks": 1
+      },
+      "core.server.command-export-zips.example1": {
+        "topic_id": "core.server.command-export-zips",
+        "blocks": 1
+      },
+      "core.server.command-generate-typings.example1": {
+        "topic_id": "core.server.command-generate-typings",
+        "blocks": 1
+      },
+      "core.server.command-hand.example1": {
+        "topic_id": "core.server.command-hand",
+        "blocks": 2
+      },
+      "core.server.command-hand.example2": {
+        "topic_id": "core.server.command-hand",
+        "blocks": 2
+      },
+      "core.server.command-help.example1": {
+        "topic_id": "core.server.command-help",
+        "blocks": 1
+      },
+      "core.server.command-hotbar.example1": {
+        "topic_id": "core.server.command-hotbar",
+        "blocks": 2
+      },
+      "core.server.command-hotbar.example2": {
+        "topic_id": "core.server.command-hotbar",
+        "blocks": 2
+      },
+      "core.server.command-inventory.example1": {
+        "topic_id": "core.server.command-inventory",
+        "blocks": 2
+      },
+      "core.server.command-inventory.example2": {
+        "topic_id": "core.server.command-inventory",
+        "blocks": 2
+      },
+      "core.server.command-item.example1": {
+        "topic_id": "core.server.command-item",
+        "blocks": 1
+      },
+      "core.server.command-list-tag.example1": {
+        "topic_id": "core.server.command-list-tag",
+        "blocks": 1
+      },
+      "core.server.command-nbt.example1": {
+        "topic_id": "core.server.command-nbt",
+        "blocks": 1
+      },
+      "core.server.command-number.example1": {
+        "topic_id": "core.server.command-number",
+        "blocks": 1
+      },
+      "core.server.command-offhand.example1": {
+        "topic_id": "core.server.command-offhand",
+        "blocks": 2
+      },
+      "core.server.command-offhand.example2": {
+        "topic_id": "core.server.command-offhand",
+        "blocks": 2
+      },
+      "core.server.command-packmode.example1": {
+        "topic_id": "core.server.command-packmode",
+        "blocks": 1
+      },
+      "core.server.command-painter.example1": {
+        "topic_id": "core.server.command-painter",
+        "blocks": 1
+      },
+      "core.server.command-player.example1": {
+        "topic_id": "core.server.command-player",
+        "blocks": 1
+      },
+      "core.server.command-ranges.example1": {
+        "topic_id": "core.server.command-ranges",
+        "blocks": 1
+      },
       "core.server.command-registry.example1": {
         "topic_id": "core.server.command-registry",
         "blocks": 1
+      },
+      "core.server.command-reload-server-scripts.example1": {
+        "topic_id": "core.server.command-reload-server-scripts",
+        "blocks": 1
+      },
+      "core.server.command-selection.example1": {
+        "topic_id": "core.server.command-selection",
+        "blocks": 1
+      },
+      "core.server.command-stage-add.example1": {
+        "topic_id": "core.server.command-stage-add",
+        "blocks": 1
+      },
+      "core.server.command-stage-clear.example1": {
+        "topic_id": "core.server.command-stage-clear",
+        "blocks": 1
+      },
+      "core.server.command-stage-remove.example1": {
+        "topic_id": "core.server.command-stage-remove",
+        "blocks": 1
+      },
+      "core.server.command-suggestions.example1": {
+        "topic_id": "core.server.command-suggestions",
+        "blocks": 1
+      },
+      "core.server.command-text.example1": {
+        "topic_id": "core.server.command-text",
+        "blocks": 1
+      },
+      "core.server.command-time.example1": {
+        "topic_id": "core.server.command-time",
+        "blocks": 1
+      },
+      "core.server.command-vectors.example1": {
+        "topic_id": "core.server.command-vectors",
+        "blocks": 1
+      },
+      "core.server.common-config-defaults.example1": {
+        "topic_id": "core.server.common-config-defaults",
+        "blocks": 1
+      },
+      "core.server.compare-blocks.example1": {
+        "topic_id": "core.server.compare-blocks",
+        "blocks": 1
+      },
+      "core.server.compare-fluids.example1": {
+        "topic_id": "core.server.compare-fluids",
+        "blocks": 1
+      },
+      "core.server.compare-stacks.example1": {
+        "topic_id": "core.server.compare-stacks",
+        "blocks": 1
+      },
+      "core.recipes.component-copy.example1": {
+        "topic_id": "core.recipes.component-copy",
+        "blocks": 2
+      },
+      "core.recipes.component-copy.example2": {
+        "topic_id": "core.recipes.component-copy",
+        "blocks": 2
+      },
+      "core.server.component-empty-check.example1": {
+        "topic_id": "core.server.component-empty-check",
+        "blocks": 2
+      },
+      "core.server.component-empty-check.example2": {
+        "topic_id": "core.server.component-empty-check",
+        "blocks": 2
+      },
+      "core.recipes.component-input.example1": {
+        "topic_id": "core.recipes.component-input",
+        "blocks": 2
+      },
+      "core.recipes.component-input.example2": {
+        "topic_id": "core.recipes.component-input",
+        "blocks": 2
+      },
+      "core.server.component-json.example1": {
+        "topic_id": "core.server.component-json",
+        "blocks": 1
+      },
+      "core.recipes.component-output.example1": {
+        "topic_id": "core.recipes.component-output",
+        "blocks": 2
+      },
+      "core.recipes.component-output.example2": {
+        "topic_id": "core.recipes.component-output",
+        "blocks": 2
+      },
+      "core.recipes.component-priority.example1": {
+        "topic_id": "core.recipes.component-priority",
+        "blocks": 2
+      },
+      "core.recipes.component-priority.example2": {
+        "topic_id": "core.recipes.component-priority",
+        "blocks": 2
+      },
+      "core.recipes.component-roundtrip.example1": {
+        "topic_id": "core.recipes.component-roundtrip",
+        "blocks": 2
+      },
+      "core.recipes.component-roundtrip.example2": {
+        "topic_id": "core.recipes.component-roundtrip",
+        "blocks": 2
       },
       "core.server.conditional-hoe-result.example1": {
         "topic_id": "core.server.conditional-hoe-result",
@@ -6855,20 +7791,168 @@
         "topic_id": "core.server.console-class",
         "blocks": 1
       },
+      "core.server.console-context.example1": {
+        "topic_id": "core.server.console-context",
+        "blocks": 1
+      },
+      "core.server.console-debug.example1": {
+        "topic_id": "core.server.console-debug",
+        "blocks": 1
+      },
+      "core.server.console-format.example1": {
+        "topic_id": "core.server.console-format",
+        "blocks": 1
+      },
+      "core.server.console-group.example1": {
+        "topic_id": "core.server.console-group",
+        "blocks": 1
+      },
+      "core.server.console-log.example1": {
+        "topic_id": "core.server.console-log",
+        "blocks": 1
+      },
+      "core.server.console-object.example1": {
+        "topic_id": "core.server.console-object",
+        "blocks": 1
+      },
+      "core.server.console-summary.example1": {
+        "topic_id": "core.server.console-summary",
+        "blocks": 1
+      },
+      "core.server.console-trace.example1": {
+        "topic_id": "core.server.console-trace",
+        "blocks": 1
+      },
+      "core.server.console-warning.example1": {
+        "topic_id": "core.server.console-warning",
+        "blocks": 1
+      },
+      "core.server.console-write.example1": {
+        "topic_id": "core.server.console-write",
+        "blocks": 1
+      },
+      "core.server.constant-filter.example1": {
+        "topic_id": "core.server.constant-filter",
+        "blocks": 1
+      },
       "core.recipes.consume-ingredient.example1": {
         "topic_id": "core.recipes.consume-ingredient",
+        "blocks": 1
+      },
+      "core.server.contains-recipe.example1": {
+        "topic_id": "core.server.contains-recipe",
+        "blocks": 1
+      },
+      "core.server.convert-angles.example1": {
+        "topic_id": "core.server.convert-angles",
+        "blocks": 1
+      },
+      "core.server.cooldown.example1": {
+        "topic_id": "core.server.cooldown",
+        "blocks": 1
+      },
+      "core.server.copy-food-properties.example1": {
+        "topic_id": "core.server.copy-food-properties",
+        "blocks": 1
+      },
+      "core.server.copy-json.example1": {
+        "topic_id": "core.server.copy-json",
+        "blocks": 1
+      },
+      "core.server.copy-loot-name.example1": {
+        "topic_id": "core.server.copy-loot-name",
+        "blocks": 1
+      },
+      "core.server.copy-stack.example1": {
+        "topic_id": "core.server.copy-stack",
+        "blocks": 1
+      },
+      "core.server.count-items.example1": {
+        "topic_id": "core.server.count-items",
+        "blocks": 1
+      },
+      "core.server.count-recipes.example1": {
+        "topic_id": "core.server.count-recipes",
         "blocks": 1
       },
       "core.server.counting-map.example1": {
         "topic_id": "core.server.counting-map",
         "blocks": 1
       },
+      "core.server.cow-event-sides.example1": {
+        "topic_id": "core.server.cow-event-sides",
+        "blocks": 1
+      },
+      "core.server.crafted.example1": {
+        "topic_id": "core.server.crafted",
+        "blocks": 1
+      },
+      "core.server.crafting-sides.example1": {
+        "topic_id": "core.server.crafting-sides",
+        "blocks": 1
+      },
+      "core.server.create-stack.example1": {
+        "topic_id": "core.server.create-stack",
+        "blocks": 1
+      },
+      "core.server.create-voxel-shape.example1": {
+        "topic_id": "core.server.create-voxel-shape",
+        "blocks": 1
+      },
+      "core.server.cursor-stack.example1": {
+        "topic_id": "core.server.cursor-stack",
+        "blocks": 1
+      },
+      "core.server.custom-command.example1": {
+        "topic_id": "core.server.custom-command",
+        "blocks": 1
+      },
       "core.server.custom-console.example1": {
         "topic_id": "core.server.custom-console",
         "blocks": 1
       },
+      "core.recipes.custom-filter.example1": {
+        "topic_id": "core.recipes.custom-filter",
+        "blocks": 1
+      },
       "core.recipes.custom-ingredient-action.example1": {
         "topic_id": "core.recipes.custom-ingredient-action",
+        "blocks": 1
+      },
+      "core.server.custom-ingredient-recipe.example1": {
+        "topic_id": "core.server.custom-ingredient-recipe",
+        "blocks": 1
+      },
+      "core.server.custom-ingredient-timing.example1": {
+        "topic_id": "core.server.custom-ingredient-timing",
+        "blocks": 2
+      },
+      "core.server.custom-ingredient-timing.example2": {
+        "topic_id": "core.server.custom-ingredient-timing",
+        "blocks": 2
+      },
+      "core.server.custom-ingredient.example1": {
+        "topic_id": "core.server.custom-ingredient",
+        "blocks": 1
+      },
+      "core.recipes.custom-json.example1": {
+        "topic_id": "core.recipes.custom-json",
+        "blocks": 1
+      },
+      "core.server.custom-menu.example1": {
+        "topic_id": "core.server.custom-menu",
+        "blocks": 1
+      },
+      "core.server.custom-nbt.example1": {
+        "topic_id": "core.server.custom-nbt",
+        "blocks": 1
+      },
+      "core.server.damage-equipment.example1": {
+        "topic_id": "core.server.damage-equipment",
+        "blocks": 1
+      },
+      "core.server.damage-held-item.example1": {
+        "topic_id": "core.server.damage-held-item",
         "blocks": 1
       },
       "core.recipes.damage-ingredient.example1": {
@@ -6879,12 +7963,160 @@
         "topic_id": "core.server.damage-loot",
         "blocks": 1
       },
+      "core.server.damage-statistics.example1": {
+        "topic_id": "core.server.damage-statistics",
+        "blocks": 1
+      },
+      "core.server.decorate-chat.example1": {
+        "topic_id": "core.server.decorate-chat",
+        "blocks": 1
+      },
+      "core.server.delay.example1": {
+        "topic_id": "core.server.delay",
+        "blocks": 1
+      },
+      "core.server.detect-placement.example1": {
+        "topic_id": "core.server.detect-placement",
+        "blocks": 1
+      },
+      "core.server.detector-sides.example1": {
+        "topic_id": "core.server.detector-sides",
+        "blocks": 2
+      },
+      "core.server.detector-sides.example2": {
+        "topic_id": "core.server.detector-sides",
+        "blocks": 2
+      },
+      "core.server.detector.example1": {
+        "topic_id": "core.server.detector",
+        "blocks": 2
+      },
+      "core.server.detector.example2": {
+        "topic_id": "core.server.detector",
+        "blocks": 2
+      },
+      "core.server.dev-logging-defaults.example1": {
+        "topic_id": "core.server.dev-logging-defaults",
+        "blocks": 1
+      },
+      "core.server.dev-properties-location.example1": {
+        "topic_id": "core.server.dev-properties-location",
+        "blocks": 1
+      },
+      "core.server.diamond-pickup-sides.example1": {
+        "topic_id": "core.server.diamond-pickup-sides",
+        "blocks": 1
+      },
+      "core.server.direction-alias.example1": {
+        "topic_id": "core.server.direction-alias",
+        "blocks": 1
+      },
+      "core.server.disconnect-player.example1": {
+        "topic_id": "core.server.disconnect-player",
+        "blocks": 1
+      },
+      "core.server.dispatch-food.example1": {
+        "topic_id": "core.server.dispatch-food",
+        "blocks": 1
+      },
+      "core.server.distance.example1": {
+        "topic_id": "core.server.distance",
+        "blocks": 1
+      },
+      "core.server.drain-forge-tank.example1": {
+        "topic_id": "core.server.drain-forge-tank",
+        "blocks": 1
+      },
+      "core.server.drop-context.example1": {
+        "topic_id": "core.server.drop-context",
+        "blocks": 1
+      },
+      "core.server.drop-item.example1": {
+        "topic_id": "core.server.drop-item",
+        "blocks": 1
+      },
+      "core.server.duration-queue.example1": {
+        "topic_id": "core.server.duration-queue",
+        "blocks": 1
+      },
+      "core.server.eating-sides.example1": {
+        "topic_id": "core.server.eating-sides",
+        "blocks": 1
+      },
+      "core.server.elytra-boost.example1": {
+        "topic_id": "core.server.elytra-boost",
+        "blocks": 1
+      },
       "core.server.enchant-loot.example1": {
         "topic_id": "core.server.enchant-loot",
         "blocks": 1
       },
+      "core.server.enchant.example1": {
+        "topic_id": "core.server.enchant",
+        "blocks": 1
+      },
+      "core.server.entities-in-box.example1": {
+        "topic_id": "core.server.entities-in-box",
+        "blocks": 1
+      },
+      "core.server.entity-coordinates.example1": {
+        "topic_id": "core.server.entity-coordinates",
+        "blocks": 1
+      },
+      "core.server.entity-script-type.example1": {
+        "topic_id": "core.server.entity-script-type",
+        "blocks": 1
+      },
+      "core.server.entity-selector-identity.example1": {
+        "topic_id": "core.server.entity-selector-identity",
+        "blocks": 1
+      },
+      "core.server.entity-sound.example1": {
+        "topic_id": "core.server.entity-sound",
+        "blocks": 2
+      },
+      "core.server.entity-sound.example2": {
+        "topic_id": "core.server.entity-sound",
+        "blocks": 2
+      },
+      "core.server.equip.example1": {
+        "topic_id": "core.server.equip",
+        "blocks": 1
+      },
+      "core.server.event-cancel.example1": {
+        "topic_id": "core.server.event-cancel",
+        "blocks": 1
+      },
+      "core.server.event-exit.example1": {
+        "topic_id": "core.server.event-exit",
+        "blocks": 1
+      },
+      "core.server.event-handler-view.example1": {
+        "topic_id": "core.server.event-handler-view",
+        "blocks": 1
+      },
+      "core.server.event-list.example1": {
+        "topic_id": "core.server.event-list",
+        "blocks": 2
+      },
+      "core.server.event-list.example2": {
+        "topic_id": "core.server.event-list",
+        "blocks": 2
+      },
+      "core.server.event-result-flags.example1": {
+        "topic_id": "core.server.event-result-flags",
+        "blocks": 1
+      },
       "core.server.event-stage.example1": {
         "topic_id": "core.server.event-stage",
+        "blocks": 1
+      },
+      "core.server.event-success.example1": {
+        "topic_id": "core.server.event-success",
+        "blocks": 1
+      },
+      "core.server.experience.example1": {
+        "topic_id": "core.server.experience",
         "blocks": 1
       },
       "core.server.explosion-clear-blocks.example1": {
@@ -6895,16 +8127,432 @@
         "topic_id": "core.server.explosion-clear-entities",
         "blocks": 1
       },
+      "core.server.explosion-exclude-block.example1": {
+        "topic_id": "core.server.explosion-exclude-block",
+        "blocks": 1
+      },
+      "core.server.explosion-exclude-entity.example1": {
+        "topic_id": "core.server.explosion-exclude-entity",
+        "blocks": 1
+      },
+      "core.server.explosion-knockback.example1": {
+        "topic_id": "core.server.explosion-knockback",
+        "blocks": 1
+      },
+      "core.server.explosion-sides.example1": {
+        "topic_id": "core.server.explosion-sides",
+        "blocks": 2
+      },
+      "core.server.explosion-sides.example2": {
+        "topic_id": "core.server.explosion-sides",
+        "blocks": 2
+      },
+      "core.server.explosion-size.example1": {
+        "topic_id": "core.server.explosion-size",
+        "blocks": 1
+      },
+      "core.server.export-loot-tables.example1": {
+        "topic_id": "core.server.export-loot-tables",
+        "blocks": 1
+      },
+      "core.server.farmland-sides.example1": {
+        "topic_id": "core.server.farmland-sides",
+        "blocks": 1
+      },
+      "core.server.feeding-sides.example1": {
+        "topic_id": "core.server.feeding-sides",
+        "blocks": 1
+      },
+      "core.server.file-resolution.example1": {
+        "topic_id": "core.server.file-resolution",
+        "blocks": 1
+      },
+      "core.server.fill-forge-tank.example1": {
+        "topic_id": "core.server.fill-forge-tank",
+        "blocks": 1
+      },
+      "core.server.filter-entities.example1": {
+        "topic_id": "core.server.filter-entities",
+        "blocks": 1
+      },
+      "core.server.filter-tag-reference.example1": {
+        "topic_id": "core.server.filter-tag-reference",
+        "blocks": 1
+      },
+      "core.server.find-advancement.example1": {
+        "topic_id": "core.server.find-advancement",
+        "blocks": 1
+      },
+      "core.recipes.find-grid-items.example1": {
+        "topic_id": "core.recipes.find-grid-items",
+        "blocks": 1
+      },
+      "core.server.find-recipe-ids.example1": {
+        "topic_id": "core.server.find-recipe-ids",
+        "blocks": 1
+      },
+      "core.server.find-recipes.example1": {
+        "topic_id": "core.server.find-recipes",
+        "blocks": 1
+      },
+      "core.server.find-slot.example1": {
+        "topic_id": "core.server.find-slot",
+        "blocks": 1
+      },
+      "core.server.find-tab.example1": {
+        "topic_id": "core.server.find-tab",
+        "blocks": 1
+      },
+      "core.server.firework-shapes.example1": {
+        "topic_id": "core.server.firework-shapes",
+        "blocks": 1
+      },
+      "core.server.fireworks.example1": {
+        "topic_id": "core.server.fireworks",
+        "blocks": 1
+      },
+      "core.server.flag-special-mod.example1": {
+        "topic_id": "core.server.flag-special-mod",
+        "blocks": 1
+      },
+      "core.server.fluid-amount-constants.example1": {
+        "topic_id": "core.server.fluid-amount-constants",
+        "blocks": 1
+      },
+      "core.server.fluid-amount.example1": {
+        "topic_id": "core.server.fluid-amount",
+        "blocks": 1
+      },
+      "core.server.fluid-chance.example1": {
+        "topic_id": "core.server.fluid-chance",
+        "blocks": 1
+      },
+      "core.server.fluid-check.example1": {
+        "topic_id": "core.server.fluid-check",
+        "blocks": 1
+      },
+      "core.server.fluid-json.example1": {
+        "topic_id": "core.server.fluid-json",
+        "blocks": 1
+      },
+      "core.server.fluid-of.example1": {
+        "topic_id": "core.server.fluid-of",
+        "blocks": 1
+      },
+      "core.server.fluid-remove-chance.example1": {
+        "topic_id": "core.server.fluid-remove-chance",
+        "blocks": 1
+      },
+      "core.server.food-eaten-cancel.example1": {
+        "topic_id": "core.server.food-eaten-cancel",
+        "blocks": 1
+      },
+      "core.server.food-eaten.example1": {
+        "topic_id": "core.server.food-eaten",
+        "blocks": 1
+      },
+      "core.server.for-each-recipe.example1": {
+        "topic_id": "core.server.for-each-recipe",
+        "blocks": 1
+      },
+      "core.server.format-json.example1": {
+        "topic_id": "core.server.format-json",
+        "blocks": 1
+      },
+      "core.server.format-text.example1": {
+        "topic_id": "core.server.format-text",
+        "blocks": 1
+      },
+      "core.server.function-proxy.example1": {
+        "topic_id": "core.server.function-proxy",
+        "blocks": 1
+      },
       "core.server.generate-a-loot-table.example1": {
         "topic_id": "core.server.generate-a-loot-table",
+        "blocks": 1
+      },
+      "core.server.get-version.example1": {
+        "topic_id": "core.server.get-version",
+        "blocks": 1
+      },
+      "core.server.gui-inventory-size.example1": {
+        "topic_id": "core.server.gui-inventory-size",
+        "blocks": 1
+      },
+      "core.server.gui-slots.example1": {
+        "topic_id": "core.server.gui-slots",
+        "blocks": 1
+      },
+      "core.server.handle-click.example1": {
+        "topic_id": "core.server.handle-click",
+        "blocks": 1
+      },
+      "core.server.handle-entity-drops.example1": {
+        "topic_id": "core.server.handle-entity-drops",
+        "blocks": 1
+      },
+      "core.server.harvest-speed.example1": {
+        "topic_id": "core.server.harvest-speed",
+        "blocks": 1
+      },
+      "core.server.has-enchantment.example1": {
+        "topic_id": "core.server.has-enchantment",
+        "blocks": 1
+      },
+      "core.server.head-texture.example1": {
+        "topic_id": "core.server.head-texture",
+        "blocks": 1
+      },
+      "core.server.header-ignore.example1": {
+        "topic_id": "core.server.header-ignore",
+        "blocks": 3
+      },
+      "core.server.header-ignore.example2": {
+        "topic_id": "core.server.header-ignore",
+        "blocks": 3
+      },
+      "core.server.header-ignore.example3": {
+        "topic_id": "core.server.header-ignore",
+        "blocks": 3
+      },
+      "core.server.header-pack-mode.example1": {
+        "topic_id": "core.server.header-pack-mode",
+        "blocks": 2
+      },
+      "core.server.header-pack-mode.example2": {
+        "topic_id": "core.server.header-pack-mode",
+        "blocks": 2
+      },
+      "core.server.header-priority.example1": {
+        "topic_id": "core.server.header-priority",
+        "blocks": 3
+      },
+      "core.server.header-priority.example2": {
+        "topic_id": "core.server.header-priority",
+        "blocks": 3
+      },
+      "core.server.header-priority.example3": {
+        "topic_id": "core.server.header-priority",
+        "blocks": 3
+      },
+      "core.server.header-requires.example1": {
+        "topic_id": "core.server.header-requires",
+        "blocks": 3
+      },
+      "core.server.header-requires.example2": {
+        "topic_id": "core.server.header-requires",
+        "blocks": 3
+      },
+      "core.server.header-requires.example3": {
+        "topic_id": "core.server.header-requires",
+        "blocks": 3
+      },
+      "core.server.health.example1": {
+        "topic_id": "core.server.health",
+        "blocks": 1
+      },
+      "core.server.helper-custom-predicate.example1": {
+        "topic_id": "core.server.helper-custom-predicate",
+        "blocks": 1
+      },
+      "core.server.id-defaults.example1": {
+        "topic_id": "core.server.id-defaults",
+        "blocks": 1
+      },
+      "core.server.id-parts.example1": {
+        "topic_id": "core.server.id-parts",
+        "blocks": 1
+      },
+      "core.server.ignore-nbt.example1": {
+        "topic_id": "core.server.ignore-nbt",
+        "blocks": 1
+      },
+      "core.server.ignore-special-mod.example1": {
+        "topic_id": "core.server.ignore-special-mod",
+        "blocks": 1
+      },
+      "core.server.ignore-unique-ids.example1": {
+        "topic_id": "core.server.ignore-unique-ids",
+        "blocks": 1
+      },
+      "core.server.ingredient-action-filter.example1": {
+        "topic_id": "core.server.ingredient-action-filter",
+        "blocks": 1
+      },
+      "core.server.ingredient-count.example1": {
+        "topic_id": "core.server.ingredient-count",
+        "blocks": 1
+      },
+      "core.server.ingredient-from-json.example1": {
+        "topic_id": "core.server.ingredient-from-json",
         "blocks": 1
       },
       "core.server.ingredient-helper-and.example1": {
         "topic_id": "core.server.ingredient-helper-and",
         "blocks": 1
       },
+      "core.server.ingredient-helper-or.example1": {
+        "topic_id": "core.server.ingredient-helper-or",
+        "blocks": 1
+      },
+      "core.server.ingredient-helper-subtract.example1": {
+        "topic_id": "core.server.ingredient-helper-subtract",
+        "blocks": 1
+      },
+      "core.server.ingredient-helper-tag.example1": {
+        "topic_id": "core.server.ingredient-helper-tag",
+        "blocks": 1
+      },
+      "core.server.ingredient-intersection.example1": {
+        "topic_id": "core.server.ingredient-intersection",
+        "blocks": 1
+      },
+      "core.recipes.ingredient-json.example1": {
+        "topic_id": "core.recipes.ingredient-json",
+        "blocks": 1
+      },
+      "core.server.ingredient-match-any.example1": {
+        "topic_id": "core.server.ingredient-match-any",
+        "blocks": 1
+      },
+      "core.server.ingredient-match-stack.example1": {
+        "topic_id": "core.server.ingredient-match-stack",
+        "blocks": 1
+      },
+      "core.server.ingredient-subtract.example1": {
+        "topic_id": "core.server.ingredient-subtract",
+        "blocks": 1
+      },
       "core.server.ingredient-tag-context.example1": {
         "topic_id": "core.server.ingredient-tag-context",
+        "blocks": 1
+      },
+      "core.server.ingredient-union.example1": {
+        "topic_id": "core.server.ingredient-union",
+        "blocks": 1
+      },
+      "core.server.ingredient-wildcard-test.example1": {
+        "topic_id": "core.server.ingredient-wildcard-test",
+        "blocks": 1
+      },
+      "core.server.input-count-overload.example1": {
+        "topic_id": "core.server.input-count-overload",
+        "blocks": 1
+      },
+      "core.server.input-ingredient.example1": {
+        "topic_id": "core.server.input-ingredient",
+        "blocks": 1
+      },
+      "core.server.input-match-valid.example1": {
+        "topic_id": "core.server.input-match-valid",
+        "blocks": 1
+      },
+      "core.server.input-transformer.example1": {
+        "topic_id": "core.server.input-transformer",
+        "blocks": 1
+      },
+      "core.server.insert-stacked.example1": {
+        "topic_id": "core.server.insert-stacked",
+        "blocks": 1
+      },
+      "core.server.integer-provider.example1": {
+        "topic_id": "core.server.integer-provider",
+        "blocks": 1
+      },
+      "core.server.interact-entity.example1": {
+        "topic_id": "core.server.interact-entity",
+        "blocks": 1
+      },
+      "core.server.interpolate.example1": {
+        "topic_id": "core.server.interpolate",
+        "blocks": 1
+      },
+      "core.server.inventory-attachment-read.example1": {
+        "topic_id": "core.server.inventory-attachment-read",
+        "blocks": 2
+      },
+      "core.server.inventory-attachment-read.example2": {
+        "topic_id": "core.server.inventory-attachment-read",
+        "blocks": 2
+      },
+      "core.server.inventory-changed.example1": {
+        "topic_id": "core.server.inventory-changed",
+        "blocks": 1
+      },
+      "core.server.is-wrapped.example1": {
+        "topic_id": "core.server.is-wrapped",
+        "blocks": 1
+      },
+      "core.server.item-builder-reference.example1": {
+        "topic_id": "core.server.item-builder-reference",
+        "blocks": 2
+      },
+      "core.server.item-builder-reference.example2": {
+        "topic_id": "core.server.item-builder-reference",
+        "blocks": 2
+      },
+      "core.server.item-delay.example1": {
+        "topic_id": "core.server.item-delay",
+        "blocks": 1
+      },
+      "core.server.item-entity-identity.example1": {
+        "topic_id": "core.server.item-entity-identity",
+        "blocks": 1
+      },
+      "core.server.item-exists.example1": {
+        "topic_id": "core.server.item-exists",
+        "blocks": 1
+      },
+      "core.server.item-lifespan.example1": {
+        "topic_id": "core.server.item-lifespan",
+        "blocks": 1
+      },
+      "core.server.item-origin.example1": {
+        "topic_id": "core.server.item-origin",
+        "blocks": 2
+      },
+      "core.server.item-origin.example2": {
+        "topic_id": "core.server.item-origin",
+        "blocks": 2
+      },
+      "core.server.item-picked-up.example1": {
+        "topic_id": "core.server.item-picked-up",
+        "blocks": 1
+      },
+      "core.server.item-registry-lookup.example1": {
+        "topic_id": "core.server.item-registry-lookup",
+        "blocks": 1
+      },
+      "core.server.item-string.example1": {
+        "topic_id": "core.server.item-string",
+        "blocks": 1
+      },
+      "core.server.item-unlimited.example1": {
+        "topic_id": "core.server.item-unlimited",
+        "blocks": 1
+      },
+      "core.server.item-variants.example1": {
+        "topic_id": "core.server.item-variants",
+        "blocks": 1
+      },
+      "core.server.java-list-fallback.example1": {
+        "topic_id": "core.server.java-list-fallback",
+        "blocks": 1
+      },
+      "core.server.join-text.example1": {
+        "topic_id": "core.server.join-text",
+        "blocks": 1
+      },
+      "core.server.json-container.example1": {
+        "topic_id": "core.server.json-container",
+        "blocks": 1
+      },
+      "core.server.json-match-config.example1": {
+        "topic_id": "core.server.json-match-config",
+        "blocks": 1
+      },
+      "core.server.json-null-write.example1": {
+        "topic_id": "core.server.json-null-write",
         "blocks": 1
       },
       "core.recipes.keep-ingredient.example1": {
@@ -6915,9 +8563,65 @@
         "topic_id": "core.server.killed-by-player",
         "blocks": 1
       },
+      "core.server.kubejs-command-tree.example1": {
+        "topic_id": "core.server.kubejs-command-tree",
+        "blocks": 1
+      },
+      "core.server.lava.example1": {
+        "topic_id": "core.server.lava",
+        "blocks": 1
+      },
+      "core.server.lazy-cache.example1": {
+        "topic_id": "core.server.lazy-cache",
+        "blocks": 1
+      },
+      "core.server.lazy.example1": {
+        "topic_id": "core.server.lazy",
+        "blocks": 1
+      },
+      "core.server.left-click-block.example1": {
+        "topic_id": "core.server.left-click-block",
+        "blocks": 1
+      },
+      "core.server.legacy-bindings.example1": {
+        "topic_id": "core.server.legacy-bindings",
+        "blocks": 1
+      },
+      "core.server.legacy-component.example1": {
+        "topic_id": "core.server.legacy-component",
+        "blocks": 1
+      },
+      "core.server.level-load.example1": {
+        "topic_id": "core.server.level-load",
+        "blocks": 1
+      },
+      "core.server.level-tick.example1": {
+        "topic_id": "core.server.level-tick",
+        "blocks": 1
+      },
+      "core.server.light.example1": {
+        "topic_id": "core.server.light",
+        "blocks": 1
+      },
+      "core.server.lightning.example1": {
+        "topic_id": "core.server.lightning",
+        "blocks": 1
+      },
+      "core.server.list-event-names.example1": {
+        "topic_id": "core.server.list-event-names",
+        "blocks": 1
+      },
       "core.server.log-group.example1": {
         "topic_id": "core.server.log-group",
         "blocks": 1
+      },
+      "core.server.lookup-component-value.example1": {
+        "topic_id": "core.server.lookup-component-value",
+        "blocks": 2
+      },
+      "core.server.lookup-component-value.example2": {
+        "topic_id": "core.server.lookup-component-value",
+        "blocks": 2
       },
       "core.server.loot-bonus-rolls.example1": {
         "topic_id": "core.server.loot-bonus-rolls",
@@ -6927,8 +8631,24 @@
         "topic_id": "core.server.loot-custom-id",
         "blocks": 1
       },
+      "core.server.loot-custom-target.example1": {
+        "topic_id": "core.server.loot-custom-target",
+        "blocks": 1
+      },
+      "core.server.loot-directories.example1": {
+        "topic_id": "core.server.loot-directories",
+        "blocks": 1
+      },
       "core.server.loot-drop-self.example1": {
         "topic_id": "core.server.loot-drop-self",
+        "blocks": 1
+      },
+      "core.server.loot-entity-type.example1": {
+        "topic_id": "core.server.loot-entity-type",
+        "blocks": 1
+      },
+      "core.server.loot-entry-weight.example1": {
+        "topic_id": "core.server.loot-entry-weight",
         "blocks": 1
       },
       "core.server.loot-name.example1": {
@@ -6939,6 +8659,10 @@
         "topic_id": "core.server.loot-rolls",
         "blocks": 1
       },
+      "core.server.loot-score.example1": {
+        "topic_id": "core.server.loot-score",
+        "blocks": 1
+      },
       "core.server.looting-chance.example1": {
         "topic_id": "core.server.looting-chance",
         "blocks": 1
@@ -6947,8 +8671,132 @@
         "topic_id": "core.server.looting-count",
         "blocks": 1
       },
+      "core.server.lore.example1": {
+        "topic_id": "core.server.lore",
+        "blocks": 1
+      },
+      "core.server.main-inventory-view.example1": {
+        "topic_id": "core.server.main-inventory-view",
+        "blocks": 1
+      },
+      "core.server.map-color-closest.example1": {
+        "topic_id": "core.server.map-color-closest",
+        "blocks": 1
+      },
+      "core.server.map-color-lookup.example1": {
+        "topic_id": "core.server.map-color-lookup",
+        "blocks": 1
+      },
+      "core.server.map-json-key.example1": {
+        "topic_id": "core.server.map-json-key",
+        "blocks": 1
+      },
+      "core.server.map-recipe-key.example1": {
+        "topic_id": "core.server.map-recipe-key",
+        "blocks": 1
+      },
+      "core.recipes.match-one.example1": {
+        "topic_id": "core.recipes.match-one",
+        "blocks": 1
+      },
+      "core.server.matrix-translation.example1": {
+        "topic_id": "core.server.matrix-translation",
+        "blocks": 1
+      },
+      "core.server.menu-closed.example1": {
+        "topic_id": "core.server.menu-closed",
+        "blocks": 1
+      },
+      "core.server.menu-dispatch.example1": {
+        "topic_id": "core.server.menu-dispatch",
+        "blocks": 1
+      },
+      "core.server.menu-opened.example1": {
+        "topic_id": "core.server.menu-opened",
+        "blocks": 1
+      },
+      "core.server.menu-reuse.example1": {
+        "topic_id": "core.server.menu-reuse",
+        "blocks": 1
+      },
+      "core.server.menu-row-range.example1": {
+        "topic_id": "core.server.menu-row-range",
+        "blocks": 1
+      },
+      "core.server.merge-block-data.example1": {
+        "topic_id": "core.server.merge-block-data",
+        "blocks": 1
+      },
+      "core.recipes.merge.example1": {
+        "topic_id": "core.recipes.merge",
+        "blocks": 1
+      },
+      "core.server.message-audience.example1": {
+        "topic_id": "core.server.message-audience",
+        "blocks": 2
+      },
+      "core.server.message-audience.example2": {
+        "topic_id": "core.server.message-audience",
+        "blocks": 2
+      },
+      "core.server.mining-sides.example1": {
+        "topic_id": "core.server.mining-sides",
+        "blocks": 1
+      },
+      "core.server.mob-categories.example1": {
+        "topic_id": "core.server.mob-categories",
+        "blocks": 1
+      },
+      "core.server.mob-filter-parts.example1": {
+        "topic_id": "core.server.mob-filter-parts",
+        "blocks": 1
+      },
+      "core.server.mob-memory.example1": {
+        "topic_id": "core.server.mob-memory",
+        "blocks": 1
+      },
+      "core.server.mob-profile.example1": {
+        "topic_id": "core.server.mob-profile",
+        "blocks": 1
+      },
+      "core.server.mob-type-id.example1": {
+        "topic_id": "core.server.mob-type-id",
+        "blocks": 1
+      },
+      "core.server.mod-loaded.example1": {
+        "topic_id": "core.server.mod-loaded",
+        "blocks": 1
+      },
+      "core.server.model-cull.example1": {
+        "topic_id": "core.server.model-cull",
+        "blocks": 1
+      },
+      "core.server.model-element.example1": {
+        "topic_id": "core.server.model-element",
+        "blocks": 1
+      },
+      "core.server.model-parent.example1": {
+        "topic_id": "core.server.model-parent",
+        "blocks": 1
+      },
+      "core.server.model-textures.example1": {
+        "topic_id": "core.server.model-textures",
+        "blocks": 1
+      },
+      "core.server.model-uv.example1": {
+        "topic_id": "core.server.model-uv",
+        "blocks": 1
+      },
       "core.server.modify-block-loot.example1": {
         "topic_id": "core.server.modify-block-loot",
+        "blocks": 1
+      },
+      "core.server.modify-chest-loot.example1": {
+        "topic_id": "core.server.modify-chest-loot",
+        "blocks": 1
+      },
+      "core.server.modify-health.example1": {
+        "topic_id": "core.server.modify-health",
         "blocks": 1
       },
       "core.server.modify-mob-loot.example1": {
@@ -6959,8 +8807,72 @@
         "topic_id": "core.recipes.modify-result",
         "blocks": 1
       },
+      "core.server.modify-speed.example1": {
+        "topic_id": "core.server.modify-speed",
+        "blocks": 1
+      },
+      "core.server.motion.example1": {
+        "topic_id": "core.server.motion",
+        "blocks": 1
+      },
+      "core.server.mute-console-errors.example1": {
+        "topic_id": "core.server.mute-console-errors",
+        "blocks": 1
+      },
+      "core.server.mute-console.example1": {
+        "topic_id": "core.server.mute-console",
+        "blocks": 1
+      },
+      "core.server.name-stack.example1": {
+        "topic_id": "core.server.name-stack",
+        "blocks": 1
+      },
+      "core.server.nbt-array.example1": {
+        "topic_id": "core.server.nbt-array",
+        "blocks": 1
+      },
+      "core.server.nbt-collection.example1": {
+        "topic_id": "core.server.nbt-collection",
+        "blocks": 1
+      },
+      "core.server.nbt-from-tag.example1": {
+        "topic_id": "core.server.nbt-from-tag",
+        "blocks": 1
+      },
+      "core.server.nbt-list.example1": {
+        "topic_id": "core.server.nbt-list",
+        "blocks": 1
+      },
+      "core.server.nbt-null-write.example1": {
+        "topic_id": "core.server.nbt-null-write",
+        "blocks": 1
+      },
+      "core.server.nbt-numbers.example1": {
+        "topic_id": "core.server.nbt-numbers",
+        "blocks": 1
+      },
+      "core.server.nbt-quote-js.example1": {
+        "topic_id": "core.server.nbt-quote-js",
+        "blocks": 1
+      },
+      "core.server.nbt-tag-collection.example1": {
+        "topic_id": "core.server.nbt-tag-collection",
+        "blocks": 1
+      },
+      "core.server.nbt-to-json.example1": {
+        "topic_id": "core.server.nbt-to-json",
+        "blocks": 1
+      },
+      "core.server.nbtio-read.example1": {
+        "topic_id": "core.server.nbtio-read",
+        "blocks": 1
+      },
       "core.server.nbtio-write.example1": {
         "topic_id": "core.server.nbtio-write",
+        "blocks": 1
+      },
+      "core.server.nested-delay.example1": {
+        "topic_id": "core.server.nested-delay",
         "blocks": 1
       },
       "core.server.nested-tag-removal.example1": {
@@ -6971,6 +8883,10 @@
         "topic_id": "core.recipes.no-mirror",
         "blocks": 1
       },
+      "core.recipes.no-shrink.example1": {
+        "topic_id": "core.recipes.no-shrink",
+        "blocks": 1
+      },
       "core.server.notification-colors.example1": {
         "topic_id": "core.server.notification-colors",
         "blocks": 1
@@ -6979,28 +8895,572 @@
         "topic_id": "core.server.notification-duration",
         "blocks": 1
       },
+      "core.server.notification-from-text.example1": {
+        "topic_id": "core.server.notification-from-text",
+        "blocks": 1
+      },
+      "core.server.notify-list.example1": {
+        "topic_id": "core.server.notify-list",
+        "blocks": 2
+      },
+      "core.server.notify-list.example2": {
+        "topic_id": "core.server.notify-list",
+        "blocks": 2
+      },
+      "core.server.number-provider-json.example1": {
+        "topic_id": "core.server.number-provider-json",
+        "blocks": 1
+      },
+      "core.server.offset.example1": {
+        "topic_id": "core.server.offset",
+        "blocks": 1
+      },
+      "core.server.on-match-do.example1": {
+        "topic_id": "core.server.on-match-do",
+        "blocks": 1
+      },
+      "core.server.open-chest-gui.example1": {
+        "topic_id": "core.server.open-chest-gui",
+        "blocks": 1
+      },
+      "core.server.open-inventory-gui.example1": {
+        "topic_id": "core.server.open-inventory-gui",
+        "blocks": 1
+      },
+      "core.recipes.original-result.example1": {
+        "topic_id": "core.recipes.original-result",
+        "blocks": 1
+      },
+      "core.server.output-chance-overload.example1": {
+        "topic_id": "core.server.output-chance-overload",
+        "blocks": 1
+      },
+      "core.server.output-count-field.example1": {
+        "topic_id": "core.server.output-count-field",
+        "blocks": 2
+      },
+      "core.server.output-count-field.example2": {
+        "topic_id": "core.server.output-count-field",
+        "blocks": 2
+      },
+      "core.server.output-roll-bounds.example1": {
+        "topic_id": "core.server.output-roll-bounds",
+        "blocks": 1
+      },
+      "core.server.output-transformer.example1": {
+        "topic_id": "core.server.output-transformer",
+        "blocks": 1
+      },
+      "core.server.packet-channel.example1": {
+        "topic_id": "core.server.packet-channel",
+        "blocks": 1
+      },
+      "core.server.parallel-java.example1": {
+        "topic_id": "core.server.parallel-java",
+        "blocks": 1
+      },
+      "core.server.parse-ingredient-actions.example1": {
+        "topic_id": "core.server.parse-ingredient-actions",
+        "blocks": 1
+      },
+      "core.server.parse-long.example1": {
+        "topic_id": "core.server.parse-long",
+        "blocks": 1
+      },
+      "core.server.parse-number.example1": {
+        "topic_id": "core.server.parse-number",
+        "blocks": 1
+      },
+      "core.server.parse-state.example1": {
+        "topic_id": "core.server.parse-state",
+        "blocks": 1
+      },
+      "core.server.passengers.example1": {
+        "topic_id": "core.server.passengers",
+        "blocks": 1
+      },
+      "core.server.path-overloads.example1": {
+        "topic_id": "core.server.path-overloads",
+        "blocks": 1
+      },
+      "core.server.persist-across-restarts.example1": {
+        "topic_id": "core.server.persist-across-restarts",
+        "blocks": 1
+      },
+      "core.server.persist-pack-mode.example1": {
+        "topic_id": "core.server.persist-pack-mode",
+        "blocks": 1
+      },
       "core.recipes.pin-pattern.example1": {
         "topic_id": "core.recipes.pin-pattern",
         "blocks": 1
       },
+      "core.server.platform-breakpoint.example1": {
+        "topic_id": "core.server.platform-breakpoint",
+        "blocks": 1
+      },
+      "core.server.platform.example1": {
+        "topic_id": "core.server.platform",
+        "blocks": 1
+      },
+      "core.server.player-chat.example1": {
+        "topic_id": "core.server.player-chat",
+        "blocks": 1
+      },
+      "core.server.player-data-isolation.example1": {
+        "topic_id": "core.server.player-data-isolation",
+        "blocks": 2
+      },
+      "core.server.player-data-isolation.example2": {
+        "topic_id": "core.server.player-data-isolation",
+        "blocks": 2
+      },
+      "core.server.player-grid.example1": {
+        "topic_id": "core.server.player-grid",
+        "blocks": 1
+      },
+      "core.server.player-head.example1": {
+        "topic_id": "core.server.player-head",
+        "blocks": 1
+      },
+      "core.server.player-login.example1": {
+        "topic_id": "core.server.player-login",
+        "blocks": 1
+      },
+      "core.server.player-logout.example1": {
+        "topic_id": "core.server.player-logout",
+        "blocks": 1
+      },
+      "core.server.player-lookup.example1": {
+        "topic_id": "core.server.player-lookup",
+        "blocks": 2
+      },
+      "core.server.player-lookup.example2": {
+        "topic_id": "core.server.player-lookup",
+        "blocks": 2
+      },
+      "core.server.player-mode.example1": {
+        "topic_id": "core.server.player-mode",
+        "blocks": 1
+      },
+      "core.server.player-selector-fallback.example1": {
+        "topic_id": "core.server.player-selector-fallback",
+        "blocks": 2
+      },
+      "core.server.player-selector-fallback.example2": {
+        "topic_id": "core.server.player-selector-fallback",
+        "blocks": 2
+      },
+      "core.server.player-selector-fuzzy.example1": {
+        "topic_id": "core.server.player-selector-fuzzy",
+        "blocks": 2
+      },
+      "core.server.player-selector-fuzzy.example2": {
+        "topic_id": "core.server.player-selector-fuzzy",
+        "blocks": 2
+      },
+      "core.server.player-spawn.example1": {
+        "topic_id": "core.server.player-spawn",
+        "blocks": 1
+      },
+      "core.server.player-statistics.example1": {
+        "topic_id": "core.server.player-statistics",
+        "blocks": 1
+      },
+      "core.server.player-tick.example1": {
+        "topic_id": "core.server.player-tick",
+        "blocks": 1
+      },
+      "core.server.pop-item.example1": {
+        "topic_id": "core.server.pop-item",
+        "blocks": 1
+      },
+      "core.server.predicate-state-match.example1": {
+        "topic_id": "core.server.predicate-state-match",
+        "blocks": 1
+      },
+      "core.server.preferred-slot.example1": {
+        "topic_id": "core.server.preferred-slot",
+        "blocks": 1
+      },
+      "core.server.pretty-nbt.example1": {
+        "topic_id": "core.server.pretty-nbt",
+        "blocks": 1
+      },
+      "core.server.prevent-entity-join.example1": {
+        "topic_id": "core.server.prevent-entity-join",
+        "blocks": 1
+      },
+      "core.server.prevent-lethal-hit.example1": {
+        "topic_id": "core.server.prevent-lethal-hit",
+        "blocks": 1
+      },
+      "core.server.primitive-arrays.example1": {
+        "topic_id": "core.server.primitive-arrays",
+        "blocks": 1
+      },
+      "core.server.property-defaults.example1": {
+        "topic_id": "core.server.property-defaults",
+        "blocks": 1
+      },
+      "core.server.queue-io.example1": {
+        "topic_id": "core.server.queue-io",
+        "blocks": 1
+      },
+      "core.server.queued-block-event.example1": {
+        "topic_id": "core.server.queued-block-event",
+        "blocks": 2
+      },
+      "core.server.queued-block-event.example2": {
+        "topic_id": "core.server.queued-block-event",
+        "blocks": 2
+      },
       "core.recipes.random-samples.example1": {
         "topic_id": "core.recipes.random-samples",
+        "blocks": 1
+      },
+      "core.server.raw-item-lookup.example1": {
+        "topic_id": "core.server.raw-item-lookup",
+        "blocks": 1
+      },
+      "core.server.ray-hit-vector.example1": {
+        "topic_id": "core.server.ray-hit-vector",
+        "blocks": 1
+      },
+      "core.server.ray-trace.example1": {
+        "topic_id": "core.server.ray-trace",
+        "blocks": 1
+      },
+      "core.server.read-advancement.example1": {
+        "topic_id": "core.server.read-advancement",
+        "blocks": 1
+      },
+      "core.server.read-broken-block.example1": {
+        "topic_id": "core.server.read-broken-block",
+        "blocks": 1
+      },
+      "core.server.read-ingredient-actions.example1": {
+        "topic_id": "core.server.read-ingredient-actions",
+        "blocks": 1
+      },
+      "core.recipes.read-input-fluid.example1": {
+        "topic_id": "core.recipes.read-input-fluid",
+        "blocks": 1
+      },
+      "core.recipes.read-input-item.example1": {
+        "topic_id": "core.recipes.read-input-item",
+        "blocks": 1
+      },
+      "core.server.read-inventory.example1": {
+        "topic_id": "core.server.read-inventory",
+        "blocks": 1
+      },
+      "core.server.read-json.example1": {
+        "topic_id": "core.server.read-json",
+        "blocks": 1
+      },
+      "core.recipes.read-output-fluid.example1": {
+        "topic_id": "core.recipes.read-output-fluid",
+        "blocks": 1
+      },
+      "core.recipes.read-output-item.example1": {
+        "topic_id": "core.recipes.read-output-item",
+        "blocks": 1
+      },
+      "core.server.read-recipe-stage.example1": {
+        "topic_id": "core.server.read-recipe-stage",
+        "blocks": 1
+      },
+      "core.server.read-result-callback.example1": {
+        "topic_id": "core.server.read-result-callback",
+        "blocks": 1
+      },
+      "core.recipes.rebuild-recipe.example1": {
+        "topic_id": "core.recipes.rebuild-recipe",
+        "blocks": 1
+      },
+      "core.server.receive-data.example1": {
+        "topic_id": "core.server.receive-data",
+        "blocks": 1
+      },
+      "core.server.recipe-alias-io.example1": {
+        "topic_id": "core.server.recipe-alias-io",
+        "blocks": 2
+      },
+      "core.server.recipe-alias-io.example2": {
+        "topic_id": "core.server.recipe-alias-io",
+        "blocks": 2
+      },
+      "core.server.recipe-change-state.example1": {
+        "topic_id": "core.server.recipe-change-state",
+        "blocks": 1
+      },
+      "core.server.recipe-component-copy.example1": {
+        "topic_id": "core.server.recipe-component-copy",
+        "blocks": 1
+      },
+      "core.server.recipe-component-key-identity.example1": {
+        "topic_id": "core.server.recipe-component-key-identity",
+        "blocks": 2
+      },
+      "core.server.recipe-component-key-identity.example2": {
+        "topic_id": "core.server.recipe-component-key-identity",
+        "blocks": 2
+      },
+      "core.server.recipe-component-roles.example1": {
+        "topic_id": "core.server.recipe-component-roles",
+        "blocks": 1
+      },
+      "core.server.recipe-custom-id-function.example1": {
+        "topic_id": "core.server.recipe-custom-id-function",
+        "blocks": 1
+      },
+      "core.server.recipe-function-view.example1": {
+        "topic_id": "core.server.recipe-function-view",
         "blocks": 1
       },
       "core.recipes.recipe-function.example1": {
         "topic_id": "core.recipes.recipe-function",
         "blocks": 1
       },
+      "core.server.recipe-input-id.example1": {
+        "topic_id": "core.server.recipe-input-id",
+        "blocks": 1
+      },
+      "core.server.recipe-mapping-lookup.example1": {
+        "topic_id": "core.server.recipe-mapping-lookup",
+        "blocks": 2
+      },
+      "core.server.recipe-mapping-lookup.example2": {
+        "topic_id": "core.server.recipe-mapping-lookup",
+        "blocks": 2
+      },
+      "core.server.recipe-optional-default.example1": {
+        "topic_id": "core.server.recipe-optional-default",
+        "blocks": 2
+      },
+      "core.server.recipe-optional-default.example2": {
+        "topic_id": "core.server.recipe-optional-default",
+        "blocks": 2
+      },
+      "core.server.recipe-output-id.example1": {
+        "topic_id": "core.server.recipe-output-id",
+        "blocks": 1
+      },
+      "core.recipes.recipe-schema.example1": {
+        "topic_id": "core.recipes.recipe-schema",
+        "blocks": 1
+      },
+      "core.server.recipe-stream.example1": {
+        "topic_id": "core.server.recipe-stream",
+        "blocks": 1
+      },
+      "core.server.recipe-tracking.example1": {
+        "topic_id": "core.server.recipe-tracking",
+        "blocks": 1
+      },
+      "core.server.recipe-type-exposure.example1": {
+        "topic_id": "core.server.recipe-type-exposure",
+        "blocks": 1
+      },
+      "core.recipes.recipe-values.example1": {
+        "topic_id": "core.recipes.recipe-values",
+        "blocks": 1
+      },
+      "core.server.refresh-block-view.example1": {
+        "topic_id": "core.server.refresh-block-view",
+        "blocks": 1
+      },
+      "core.server.refresh-stack-lists.example1": {
+        "topic_id": "core.server.refresh-stack-lists",
+        "blocks": 1
+      },
+      "core.server.regex-parse.example1": {
+        "topic_id": "core.server.regex-parse",
+        "blocks": 1
+      },
+      "core.server.regex.example1": {
+        "topic_id": "core.server.regex",
+        "blocks": 1
+      },
+      "core.server.registry-builder-types.example1": {
+        "topic_id": "core.server.registry-builder-types",
+        "blocks": 1
+      },
+      "core.server.registry-check-id.example1": {
+        "topic_id": "core.server.registry-check-id",
+        "blocks": 1
+      },
+      "core.server.registry-id.example1": {
+        "topic_id": "core.server.registry-id",
+        "blocks": 1
+      },
+      "core.server.relative-position.example1": {
+        "topic_id": "core.server.relative-position",
+        "blocks": 1
+      },
+      "core.server.remove-item-tags.example1": {
+        "topic_id": "core.server.remove-item-tags",
+        "blocks": 1
+      },
       "core.recipes.remove-one.example1": {
         "topic_id": "core.recipes.remove-one",
+        "blocks": 1
+      },
+      "core.server.reparse-command.example1": {
+        "topic_id": "core.server.reparse-command",
+        "blocks": 1
+      },
+      "core.server.repeat.example1": {
+        "topic_id": "core.server.repeat",
+        "blocks": 1
+      },
+      "core.recipes.replace-ingredient.example1": {
+        "topic_id": "core.recipes.replace-ingredient",
+        "blocks": 1
+      },
+      "core.recipes.replace-input.example1": {
+        "topic_id": "core.recipes.replace-input",
+        "blocks": 1
+      },
+      "core.recipes.replace-output.example1": {
+        "topic_id": "core.recipes.replace-output",
+        "blocks": 1
+      },
+      "core.server.reschedule.example1": {
+        "topic_id": "core.server.reschedule",
+        "blocks": 1
+      },
+      "core.recipes.reserve-id.example1": {
+        "topic_id": "core.recipes.reserve-id",
+        "blocks": 1
+      },
+      "core.server.reset-special-flags.example1": {
+        "topic_id": "core.server.reset-special-flags",
+        "blocks": 1
+      },
+      "core.server.resource-id-conversion.example1": {
+        "topic_id": "core.server.resource-id-conversion",
+        "blocks": 1
+      },
+      "core.server.respawn-old.example1": {
+        "topic_id": "core.server.respawn-old",
+        "blocks": 1
+      },
+      "core.server.respawn.example1": {
+        "topic_id": "core.server.respawn",
+        "blocks": 1
+      },
+      "core.recipes.result-key.example1": {
+        "topic_id": "core.recipes.result-key",
+        "blocks": 1
+      },
+      "core.server.right-click-block.example1": {
+        "topic_id": "core.server.right-click-block",
+        "blocks": 1
+      },
+      "core.server.rocket-fields.example1": {
+        "topic_id": "core.server.rocket-fields",
+        "blocks": 1
+      },
+      "core.server.rocket-lifetime.example1": {
+        "topic_id": "core.server.rocket-lifetime",
+        "blocks": 1
+      },
+      "core.server.roll-chest.example1": {
+        "topic_id": "core.server.roll-chest",
+        "blocks": 1
+      },
+      "core.server.rotation-axis-name.example1": {
+        "topic_id": "core.server.rotation-axis-name",
+        "blocks": 1
+      },
+      "core.server.rotation-vector.example1": {
+        "topic_id": "core.server.rotation-vector",
+        "blocks": 1
+      },
+      "core.server.rule-read.example1": {
+        "topic_id": "core.server.rule-read",
         "blocks": 1
       },
       "core.server.rule-write.example1": {
         "topic_id": "core.server.rule-write",
         "blocks": 1
       },
+      "core.server.run-async.example1": {
+        "topic_id": "core.server.run-async",
+        "blocks": 1
+      },
+      "core.server.schema-factory-values.example1": {
+        "topic_id": "core.server.schema-factory-values",
+        "blocks": 2
+      },
+      "core.server.schema-factory-values.example2": {
+        "topic_id": "core.server.schema-factory-values",
+        "blocks": 2
+      },
+      "core.server.scoreboard-team.example1": {
+        "topic_id": "core.server.scoreboard-team",
+        "blocks": 1
+      },
+      "core.server.script-file-selection.example1": {
+        "topic_id": "core.server.script-file-selection",
+        "blocks": 5
+      },
+      "core.server.script-file-selection.example2": {
+        "topic_id": "core.server.script-file-selection",
+        "blocks": 5
+      },
+      "core.server.script-file-selection.example3": {
+        "topic_id": "core.server.script-file-selection",
+        "blocks": 5
+      },
+      "core.server.script-file-selection.example4": {
+        "topic_id": "core.server.script-file-selection",
+        "blocks": 5
+      },
+      "core.server.script-file-selection.example5": {
+        "topic_id": "core.server.script-file-selection",
+        "blocks": 5
+      },
+      "core.server.script-log-file.example1": {
+        "topic_id": "core.server.script-log-file",
+        "blocks": 2
+      },
+      "core.server.script-log-file.example2": {
+        "topic_id": "core.server.script-log-file",
+        "blocks": 2
+      },
+      "core.server.self-reference.example1": {
+        "topic_id": "core.server.self-reference",
+        "blocks": 1
+      },
+      "core.server.send-data-to-all.example1": {
+        "topic_id": "core.server.send-data-to-all",
+        "blocks": 1
+      },
+      "core.server.send-data-to-one.example1": {
+        "topic_id": "core.server.send-data-to-one",
+        "blocks": 1
+      },
+      "core.server.send-message.example1": {
+        "topic_id": "core.server.send-message",
+        "blocks": 2
+      },
+      "core.server.send-message.example2": {
+        "topic_id": "core.server.send-message",
+        "blocks": 2
+      },
+      "core.server.send-particles.example1": {
+        "topic_id": "core.server.send-particles",
+        "blocks": 1
+      },
       "core.server.server-only-serializer.example1": {
         "topic_id": "core.server.server-only-serializer",
+        "blocks": 1
+      },
+      "core.server.server-resources.example1": {
+        "topic_id": "core.server.server-resources",
         "blocks": 1
       },
       "core.server.set-a-compostable-item.example1": {
@@ -7011,6 +9471,38 @@
         "topic_id": "core.recipes.set-group",
         "blocks": 1
       },
+      "core.server.set-position.example1": {
+        "topic_id": "core.server.set-position",
+        "blocks": 1
+      },
+      "core.server.set-rotation.example1": {
+        "topic_id": "core.server.set-rotation",
+        "blocks": 1
+      },
+      "core.server.set-world-time.example1": {
+        "topic_id": "core.server.set-world-time",
+        "blocks": 1
+      },
+      "core.server.shaped-from-json.example1": {
+        "topic_id": "core.server.shaped-from-json",
+        "blocks": 1
+      },
+      "core.server.shapeless-from-json.example1": {
+        "topic_id": "core.server.shapeless-from-json",
+        "blocks": 1
+      },
+      "core.server.simulate-transfer.example1": {
+        "topic_id": "core.server.simulate-transfer",
+        "blocks": 1
+      },
+      "core.server.single-item-match.example1": {
+        "topic_id": "core.server.single-item-match",
+        "blocks": 1
+      },
+      "core.server.slot-click.example1": {
+        "topic_id": "core.server.slot-click",
+        "blocks": 1
+      },
       "core.recipes.slot-filter.example1": {
         "topic_id": "core.recipes.slot-filter",
         "blocks": 1
@@ -7019,9 +9511,65 @@
         "topic_id": "core.server.smelt-loot",
         "blocks": 1
       },
+      "core.server.smelted.example1": {
+        "topic_id": "core.server.smelted",
+        "blocks": 1
+      },
+      "core.server.smelting-sides.example1": {
+        "topic_id": "core.server.smelting-sides",
+        "blocks": 1
+      },
+      "core.server.smithing-trim-function.example1": {
+        "topic_id": "core.server.smithing-trim-function",
+        "blocks": 1
+      },
+      "core.server.spawn-check-sides.example1": {
+        "topic_id": "core.server.spawn-check-sides",
+        "blocks": 1
+      },
+      "core.server.spawn-source.example1": {
+        "topic_id": "core.server.spawn-source",
+        "blocks": 1
+      },
       "core.server.special-recipe-flags.example1": {
         "topic_id": "core.server.special-recipe-flags",
         "blocks": 1
+      },
+      "core.server.stack-cache.example1": {
+        "topic_id": "core.server.stack-cache",
+        "blocks": 1
+      },
+      "core.server.stack-from-recipe-json.example1": {
+        "topic_id": "core.server.stack-from-recipe-json",
+        "blocks": 1
+      },
+      "core.server.stack-json.example1": {
+        "topic_id": "core.server.stack-json",
+        "blocks": 2
+      },
+      "core.server.stack-json.example2": {
+        "topic_id": "core.server.stack-json",
+        "blocks": 2
+      },
+      "core.server.stack-loot-functions.example1": {
+        "topic_id": "core.server.stack-loot-functions",
+        "blocks": 1
+      },
+      "core.server.stack-set-list.example1": {
+        "topic_id": "core.server.stack-set-list",
+        "blocks": 1
+      },
+      "core.server.stack-set.example1": {
+        "topic_id": "core.server.stack-set",
+        "blocks": 1
+      },
+      "core.server.stack-special-equals.example1": {
+        "topic_id": "core.server.stack-special-equals",
+        "blocks": 2
+      },
+      "core.server.stack-special-equals.example2": {
+        "topic_id": "core.server.stack-special-equals",
+        "blocks": 2
       },
       "core.recipes.stage-marker.example1": {
         "topic_id": "core.recipes.stage-marker",
@@ -7035,8 +9583,100 @@
         "topic_id": "core.recipes.stage-shapeless",
         "blocks": 1
       },
+      "core.server.stages-and-tags.example1": {
+        "topic_id": "core.server.stages-and-tags",
+        "blocks": 1
+      },
+      "core.server.stat-add.example1": {
+        "topic_id": "core.server.stat-add",
+        "blocks": 1
+      },
+      "core.server.stat-id.example1": {
+        "topic_id": "core.server.stat-id",
+        "blocks": 1
+      },
+      "core.server.state-list-filter.example1": {
+        "topic_id": "core.server.state-list-filter",
+        "blocks": 1
+      },
+      "core.server.state-rule.example1": {
+        "topic_id": "core.server.state-rule",
+        "blocks": 1
+      },
+      "core.server.stats-by-type.example1": {
+        "topic_id": "core.server.stats-by-type",
+        "blocks": 1
+      },
+      "core.server.status-message.example1": {
+        "topic_id": "core.server.status-message",
+        "blocks": 2
+      },
+      "core.server.status-message.example2": {
+        "topic_id": "core.server.status-message",
+        "blocks": 2
+      },
+      "core.server.strip-event-name.example1": {
+        "topic_id": "core.server.strip-event-name",
+        "blocks": 1
+      },
+      "core.server.strong-nbt.example1": {
+        "topic_id": "core.server.strong-nbt",
+        "blocks": 1
+      },
+      "core.server.supply-async.example1": {
+        "topic_id": "core.server.supply-async",
+        "blocks": 1
+      },
+      "core.server.swing-arm.example1": {
+        "topic_id": "core.server.swing-arm",
+        "blocks": 1
+      },
+      "core.server.sync-ingredient-actions.example1": {
+        "topic_id": "core.server.sync-ingredient-actions",
+        "blocks": 1
+      },
+      "core.server.sync-stages.example1": {
+        "topic_id": "core.server.sync-stages",
+        "blocks": 1
+      },
+      "core.server.tab-icon.example1": {
+        "topic_id": "core.server.tab-icon",
+        "blocks": 1
+      },
+      "core.server.tab-title.example1": {
+        "topic_id": "core.server.tab-title",
+        "blocks": 1
+      },
+      "core.server.tag-action-queue.example1": {
+        "topic_id": "core.server.tag-action-queue",
+        "blocks": 1
+      },
+      "core.server.tag-counters.example1": {
+        "topic_id": "core.server.tag-counters",
+        "blocks": 1
+      },
+      "core.server.tag-load-view.example1": {
+        "topic_id": "core.server.tag-load-view",
+        "blocks": 1
+      },
       "core.server.tag-loot.example1": {
         "topic_id": "core.server.tag-loot",
+        "blocks": 1
+      },
+      "core.server.tag-members.example1": {
+        "topic_id": "core.server.tag-members",
+        "blocks": 1
+      },
+      "core.server.tag-namespace-remove.example1": {
+        "topic_id": "core.server.tag-namespace-remove",
+        "blocks": 2
+      },
+      "core.server.tag-namespace-remove.example2": {
+        "topic_id": "core.server.tag-namespace-remove",
+        "blocks": 2
+      },
+      "core.server.tag-read-phases.example1": {
+        "topic_id": "core.server.tag-read-phases",
         "blocks": 1
       },
       "core.server.tag-regex-list.example1": {
@@ -7047,16 +9687,220 @@
         "topic_id": "core.server.tag-remove-reference",
         "blocks": 1
       },
+      "core.server.tags-biome-key.example1": {
+        "topic_id": "core.server.tags-biome-key",
+        "blocks": 1
+      },
+      "core.server.tags-by-block.example1": {
+        "topic_id": "core.server.tags-by-block",
+        "blocks": 1
+      },
+      "core.server.tags-by-entity.example1": {
+        "topic_id": "core.server.tags-by-entity",
+        "blocks": 1
+      },
+      "core.server.tags-by-fluid.example1": {
+        "topic_id": "core.server.tags-by-fluid",
+        "blocks": 1
+      },
+      "core.server.tags-by-stack.example1": {
+        "topic_id": "core.server.tags-by-stack",
+        "blocks": 1
+      },
+      "core.server.target-loot-name.example1": {
+        "topic_id": "core.server.target-loot-name",
+        "blocks": 1
+      },
+      "core.server.teleport.example1": {
+        "topic_id": "core.server.teleport",
+        "blocks": 1
+      },
+      "core.server.temporal-amount.example1": {
+        "topic_id": "core.server.temporal-amount",
+        "blocks": 1
+      },
+      "core.server.temporary-ban.example1": {
+        "topic_id": "core.server.temporary-ban",
+        "blocks": 1
+      },
+      "core.server.text-action.example1": {
+        "topic_id": "core.server.text-action",
+        "blocks": 1
+      },
+      "core.server.text-colors.example1": {
+        "topic_id": "core.server.text-colors",
+        "blocks": 1
+      },
+      "core.server.text-hover.example1": {
+        "topic_id": "core.server.text-hover",
+        "blocks": 1
+      },
+      "core.server.tick-duration-arithmetic.example1": {
+        "topic_id": "core.server.tick-duration-arithmetic",
+        "blocks": 1
+      },
+      "core.server.tick-duration-units.example1": {
+        "topic_id": "core.server.tick-duration-units",
+        "blocks": 1
+      },
+      "core.server.tick-duration.example1": {
+        "topic_id": "core.server.tick-duration",
+        "blocks": 1
+      },
+      "core.server.tick-sides.example1": {
+        "topic_id": "core.server.tick-sides",
+        "blocks": 1
+      },
+      "core.server.ticker-frequency.example1": {
+        "topic_id": "core.server.ticker-frequency",
+        "blocks": 2
+      },
+      "core.server.ticker-frequency.example2": {
+        "topic_id": "core.server.ticker-frequency",
+        "blocks": 2
+      },
+      "core.server.tile-filter.example1": {
+        "topic_id": "core.server.tile-filter",
+        "blocks": 1
+      },
+      "core.server.time-constants.example1": {
+        "topic_id": "core.server.time-constants",
+        "blocks": 1
+      },
+      "core.server.timeout.example1": {
+        "topic_id": "core.server.timeout",
+        "blocks": 1
+      },
+      "core.server.timer-id.example1": {
+        "topic_id": "core.server.timer-id",
+        "blocks": 1
+      },
+      "core.server.timestamp-buffer.example1": {
+        "topic_id": "core.server.timestamp-buffer",
+        "blocks": 1
+      },
+      "core.server.tiny-map.example1": {
+        "topic_id": "core.server.tiny-map",
+        "blocks": 1
+      },
+      "core.server.title-case.example1": {
+        "topic_id": "core.server.title-case",
+        "blocks": 1
+      },
+      "core.server.to-item-string.example1": {
+        "topic_id": "core.server.to-item-string",
+        "blocks": 1
+      },
       "core.server.toast-icon.example1": {
         "topic_id": "core.server.toast-icon",
+        "blocks": 1
+      },
+      "core.server.toast-title.example1": {
+        "topic_id": "core.server.toast-title",
+        "blocks": 1
+      },
+      "core.server.tool-broken.example1": {
+        "topic_id": "core.server.tool-broken",
+        "blocks": 1
+      },
+      "core.server.tool-tier-lookup.example1": {
+        "topic_id": "core.server.tool-tier-lookup",
+        "blocks": 2
+      },
+      "core.server.tool-tier-lookup.example2": {
+        "topic_id": "core.server.tool-tier-lookup",
+        "blocks": 2
+      },
+      "core.server.trample.example1": {
+        "topic_id": "core.server.trample",
+        "blocks": 1
+      },
+      "core.server.translate-item.example1": {
+        "topic_id": "core.server.translate-item",
+        "blocks": 1
+      },
+      "core.server.translate-text.example1": {
+        "topic_id": "core.server.translate-text",
         "blocks": 1
       },
       "core.server.try-java.example1": {
         "topic_id": "core.server.try-java",
         "blocks": 1
       },
+      "core.server.type-buffer.example1": {
+        "topic_id": "core.server.type-buffer",
+        "blocks": 1
+      },
+      "core.server.type-data.example1": {
+        "topic_id": "core.server.type-data",
+        "blocks": 2
+      },
+      "core.server.type-data.example2": {
+        "topic_id": "core.server.type-data",
+        "blocks": 2
+      },
+      "core.server.type-description.example1": {
+        "topic_id": "core.server.type-description",
+        "blocks": 1
+      },
+      "core.server.type-stack-map.example1": {
+        "topic_id": "core.server.type-stack-map",
+        "blocks": 1
+      },
+      "core.server.unlock-advancement.example1": {
+        "topic_id": "core.server.unlock-advancement",
+        "blocks": 1
+      },
+      "core.server.use-item.example1": {
+        "topic_id": "core.server.use-item",
+        "blocks": 1
+      },
       "core.recipes.used-types.example1": {
         "topic_id": "core.recipes.used-types",
+        "blocks": 1
+      },
+      "core.server.uuid-string.example1": {
+        "topic_id": "core.server.uuid-string",
+        "blocks": 1
+      },
+      "core.server.vector-center.example1": {
+        "topic_id": "core.server.vector-center",
+        "blocks": 1
+      },
+      "core.server.vector-floor.example1": {
+        "topic_id": "core.server.vector-floor",
+        "blocks": 1
+      },
+      "core.server.vector-length.example1": {
+        "topic_id": "core.server.vector-length",
+        "blocks": 1
+      },
+      "core.server.vector.example1": {
+        "topic_id": "core.server.vector",
+        "blocks": 1
+      },
+      "core.server.walk-text.example1": {
+        "topic_id": "core.server.walk-text",
+        "blocks": 1
+      },
+      "core.server.water.example1": {
+        "topic_id": "core.server.water",
+        "blocks": 1
+      },
+      "core.server.weak-nbt.example1": {
+        "topic_id": "core.server.weak-nbt",
+        "blocks": 1
+      },
+      "core.server.with-count.example1": {
+        "topic_id": "core.server.with-count",
+        "blocks": 1
+      },
+      "core.server.with-nbt.example1": {
+        "topic_id": "core.server.with-nbt",
+        "blocks": 1
+      },
+      "core.server.wrap-json.example1": {
+        "topic_id": "core.server.wrap-json",
         "blocks": 1
       },
       "core.server.write-json.example1": {
@@ -7103,6 +9947,10 @@
         "topic_id": "core.startup.armor-toughness",
         "blocks": 1
       },
+      "core.startup.attachment-index.example1": {
+        "topic_id": "core.startup.attachment-index",
+        "blocks": 1
+      },
       "core.startup.attack-damage.example1": {
         "topic_id": "core.startup.attack-damage",
         "blocks": 1
@@ -7123,8 +9971,16 @@
         "topic_id": "core.startup.biome-spawn-tag",
         "blocks": 1
       },
+      "core.startup.biome-spawn-wildcard.example1": {
+        "topic_id": "core.startup.biome-spawn-wildcard",
+        "blocks": 1
+      },
       "core.startup.blast-resistance.example1": {
         "topic_id": "core.startup.blast-resistance",
+        "blocks": 1
+      },
+      "core.startup.block-bounce.example1": {
+        "topic_id": "core.startup.block-bounce",
         "blocks": 1
       },
       "core.startup.block-box.example1": {
@@ -7135,6 +9991,10 @@
         "topic_id": "core.startup.block-entity-counter",
         "blocks": 1
       },
+      "core.startup.block-exploded.example1": {
+        "topic_id": "core.startup.block-exploded",
+        "blocks": 1
+      },
       "core.startup.block-friction.example1": {
         "topic_id": "core.startup.block-friction",
         "blocks": 1
@@ -7143,20 +10003,64 @@
         "topic_id": "core.startup.block-hardness",
         "blocks": 1
       },
+      "core.startup.block-item-limit.example1": {
+        "topic_id": "core.startup.block-item-limit",
+        "blocks": 1
+      },
+      "core.startup.block-item-translation-key.example1": {
+        "topic_id": "core.startup.block-item-translation-key",
+        "blocks": 1
+      },
       "core.startup.block-movement.example1": {
         "topic_id": "core.startup.block-movement",
+        "blocks": 1
+      },
+      "core.startup.block-occlusion.example1": {
+        "topic_id": "core.startup.block-occlusion",
+        "blocks": 1
+      },
+      "core.startup.block-owner.example1": {
+        "topic_id": "core.startup.block-owner",
+        "blocks": 1
+      },
+      "core.startup.block-right-click.example1": {
+        "topic_id": "core.startup.block-right-click",
         "blocks": 1
       },
       "core.startup.block-tint.example1": {
         "topic_id": "core.startup.block-tint",
         "blocks": 1
       },
+      "core.startup.block-types.example1": {
+        "topic_id": "core.startup.block-types",
+        "blocks": 1
+      },
+      "core.startup.bounce-entity.example1": {
+        "topic_id": "core.startup.bounce-entity",
+        "blocks": 1
+      },
       "core.startup.bucket-color.example1": {
         "topic_id": "core.startup.bucket-color",
         "blocks": 1
       },
+      "core.startup.builder-derived-id.example1": {
+        "topic_id": "core.startup.builder-derived-id",
+        "blocks": 1
+      },
+      "core.startup.builder-registry-type.example1": {
+        "topic_id": "core.startup.builder-registry-type",
+        "blocks": 1
+      },
+      "core.startup.builder-translation-key.example1": {
+        "topic_id": "core.startup.builder-translation-key",
+        "blocks": 1
+      },
       "core.startup.burn-time.example1": {
         "topic_id": "core.startup.burn-time",
+        "blocks": 1
+      },
+      "core.startup.button-sound.example1": {
+        "topic_id": "core.startup.button-sound",
         "blocks": 1
       },
       "core.startup.change-food.example1": {
@@ -7167,12 +10071,76 @@
         "topic_id": "core.startup.chest-renderer",
         "blocks": 1
       },
+      "core.startup.client-init.example1": {
+        "topic_id": "core.startup.client-init",
+        "blocks": 1
+      },
+      "core.startup.command-reload-startup.example1": {
+        "topic_id": "core.startup.command-reload-startup",
+        "blocks": 1
+      },
+      "core.startup.component-array.example1": {
+        "topic_id": "core.startup.component-array",
+        "blocks": 1
+      },
+      "core.startup.component-description.example1": {
+        "topic_id": "core.startup.component-description",
+        "blocks": 1
+      },
+      "core.startup.component-map-both.example1": {
+        "topic_id": "core.startup.component-map-both",
+        "blocks": 1
+      },
+      "core.startup.component-map-in.example1": {
+        "topic_id": "core.startup.component-map-in",
+        "blocks": 1
+      },
+      "core.startup.component-map-keys.example1": {
+        "topic_id": "core.startup.component-map-keys",
+        "blocks": 1
+      },
+      "core.startup.component-map-out.example1": {
+        "topic_id": "core.startup.component-map-out",
+        "blocks": 1
+      },
+      "core.startup.component-map-validation.example1": {
+        "topic_id": "core.startup.component-map-validation",
+        "blocks": 1
+      },
+      "core.startup.component-pattern-key.example1": {
+        "topic_id": "core.startup.component-pattern-key",
+        "blocks": 1
+      },
+      "core.startup.component-role-order.example1": {
+        "topic_id": "core.startup.component-role-order",
+        "blocks": 1
+      },
+      "core.startup.component-roles.example1": {
+        "topic_id": "core.startup.component-roles",
+        "blocks": 1
+      },
+      "core.startup.component-scalar.example1": {
+        "topic_id": "core.startup.component-scalar",
+        "blocks": 1
+      },
+      "core.startup.component-simple-map.example1": {
+        "topic_id": "core.startup.component-simple-map",
+        "blocks": 1
+      },
       "core.startup.create-tab.example1": {
         "topic_id": "core.startup.create-tab",
         "blocks": 1
       },
+      "core.startup.creative-tab-restrictions.example1": {
+        "topic_id": "core.startup.creative-tab-restrictions",
+        "blocks": 1
+      },
       "core.startup.crop-growth.example1": {
         "topic_id": "core.startup.crop-growth",
+        "blocks": 1
+      },
+      "core.startup.crop-shape.example1": {
+        "topic_id": "core.startup.crop-shape",
         "blocks": 1
       },
       "core.startup.custom-object.example1": {
@@ -7181,6 +10149,18 @@
       },
       "core.startup.custom-stat.example1": {
         "topic_id": "core.startup.custom-stat",
+        "blocks": 1
+      },
+      "core.startup.cutout.example1": {
+        "topic_id": "core.startup.cutout",
+        "blocks": 1
+      },
+      "core.startup.default-replacement.example1": {
+        "topic_id": "core.startup.default-replacement",
+        "blocks": 1
+      },
+      "core.startup.default-tag-flag.example1": {
+        "topic_id": "core.startup.default-tag-flag",
         "blocks": 1
       },
       "core.startup.detector-id.example1": {
@@ -7195,8 +10175,16 @@
         "topic_id": "core.startup.disc-sound-event",
         "blocks": 1
       },
+      "core.startup.double-recipe-range.example1": {
+        "topic_id": "core.startup.double-recipe-range",
+        "blocks": 1
+      },
       "core.startup.dust-color.example1": {
         "topic_id": "core.startup.dust-color",
+        "blocks": 1
+      },
+      "core.startup.dynamic-component.example1": {
+        "topic_id": "core.startup.dynamic-component",
         "blocks": 1
       },
       "core.startup.dynamic-item-name.example1": {
@@ -7223,6 +10211,10 @@
         "topic_id": "core.startup.enchant-slots",
         "blocks": 1
       },
+      "core.startup.enchantment-category.example1": {
+        "topic_id": "core.startup.enchantment-category",
+        "blocks": 1
+      },
       "core.startup.enchantment-compatibility.example1": {
         "topic_id": "core.startup.enchantment-compatibility",
         "blocks": 1
@@ -7247,12 +10239,60 @@
         "topic_id": "core.startup.enchantment",
         "blocks": 1
       },
+      "core.startup.enum-conversion.example1": {
+        "topic_id": "core.startup.enum-conversion",
+        "blocks": 1
+      },
+      "core.startup.equipment-builder-fields.example1": {
+        "topic_id": "core.startup.equipment-builder-fields",
+        "blocks": 1
+      },
+      "core.startup.exclude-optional-key.example1": {
+        "topic_id": "core.startup.exclude-optional-key",
+        "blocks": 1
+      },
+      "core.startup.explosion-cause.example1": {
+        "topic_id": "core.startup.explosion-cause",
+        "blocks": 1
+      },
       "core.startup.face-textures.example1": {
         "topic_id": "core.startup.face-textures",
         "blocks": 1
       },
+      "core.startup.fall-damage.example1": {
+        "topic_id": "core.startup.fall-damage",
+        "blocks": 1
+      },
+      "core.startup.feature-logs.example1": {
+        "topic_id": "core.startup.feature-logs",
+        "blocks": 1
+      },
+      "core.startup.filtered-string.example1": {
+        "topic_id": "core.startup.filtered-string",
+        "blocks": 1
+      },
       "core.startup.finish-using.example1": {
         "topic_id": "core.startup.finish-using",
+        "blocks": 1
+      },
+      "core.startup.float-recipe-range.example1": {
+        "topic_id": "core.startup.float-recipe-range",
+        "blocks": 1
+      },
+      "core.startup.fluid-builder-links.example1": {
+        "topic_id": "core.startup.fluid-builder-links",
+        "blocks": 1
+      },
+      "core.startup.fluid-density.example1": {
+        "topic_id": "core.startup.fluid-density",
+        "blocks": 1
+      },
+      "core.startup.fluid-no-bucket.example1": {
+        "topic_id": "core.startup.fluid-no-bucket",
+        "blocks": 1
+      },
+      "core.startup.fluid-optional-builders.example1": {
+        "topic_id": "core.startup.fluid-optional-builders",
         "blocks": 1
       },
       "core.startup.fluid-properties.example1": {
@@ -7271,8 +10311,20 @@
         "topic_id": "core.startup.food-flags",
         "blocks": 1
       },
+      "core.startup.forge-bus-identity.example1": {
+        "topic_id": "core.startup.forge-bus-identity",
+        "blocks": 1
+      },
+      "core.startup.forge-client-setup.example1": {
+        "topic_id": "core.startup.forge-client-setup",
+        "blocks": 1
+      },
       "core.startup.forge-mod-events.example1": {
         "topic_id": "core.startup.forge-mod-events",
+        "blocks": 1
+      },
+      "core.startup.forge-server-starting.example1": {
+        "topic_id": "core.startup.forge-server-starting",
         "blocks": 1
       },
       "core.startup.formatted-item-name.example1": {
@@ -7311,12 +10363,24 @@
         "topic_id": "core.startup.hurt-enemy",
         "blocks": 1
       },
+      "core.startup.instrument.example1": {
+        "topic_id": "core.startup.instrument",
+        "blocks": 1
+      },
+      "core.startup.int-recipe-range.example1": {
+        "topic_id": "core.startup.int-recipe-range",
+        "blocks": 1
+      },
       "core.startup.integer-block-state.example1": {
         "topic_id": "core.startup.integer-block-state",
         "blocks": 1
       },
       "core.startup.inventory-size-keys.example1": {
         "topic_id": "core.startup.inventory-size-keys",
+        "blocks": 1
+      },
+      "core.startup.iron-tools.example1": {
+        "topic_id": "core.startup.iron-tools",
         "blocks": 1
       },
       "core.startup.item-bar-color.example1": {
@@ -7347,6 +10411,14 @@
         "topic_id": "core.startup.layered-model",
         "blocks": 1
       },
+      "core.startup.legacy-material.example1": {
+        "topic_id": "core.startup.legacy-material",
+        "blocks": 1
+      },
+      "core.startup.legacy-waterlogged.example1": {
+        "topic_id": "core.startup.legacy-waterlogged",
+        "blocks": 1
+      },
       "core.startup.light-emission.example1": {
         "topic_id": "core.startup.light-emission",
         "blocks": 1
@@ -7355,8 +10427,24 @@
         "topic_id": "core.startup.log-spawns",
         "blocks": 1
       },
+      "core.startup.long-recipe-range.example1": {
+        "topic_id": "core.startup.long-recipe-range",
+        "blocks": 1
+      },
+      "core.startup.map-color.example1": {
+        "topic_id": "core.startup.map-color",
+        "blocks": 1
+      },
       "core.startup.max-damage.example1": {
         "topic_id": "core.startup.max-damage",
+        "blocks": 1
+      },
+      "core.startup.menu-screen.example1": {
+        "topic_id": "core.startup.menu-screen",
+        "blocks": 1
+      },
+      "core.startup.mirror-facing.example1": {
+        "topic_id": "core.startup.mirror-facing",
         "blocks": 1
       },
       "core.startup.mob-effect.example1": {
@@ -7383,20 +10471,52 @@
         "topic_id": "core.startup.open-block-inventory",
         "blocks": 1
       },
+      "core.startup.optional-property.example1": {
+        "topic_id": "core.startup.optional-property",
+        "blocks": 1
+      },
       "core.startup.ore-layer.example1": {
         "topic_id": "core.startup.ore-layer",
+        "blocks": 1
+      },
+      "core.startup.override-stage-creation.example1": {
+        "topic_id": "core.startup.override-stage-creation",
         "blocks": 1
       },
       "core.startup.painting-variant.example1": {
         "topic_id": "core.startup.painting-variant",
         "blocks": 1
       },
+      "core.startup.particle-deserializer.example1": {
+        "topic_id": "core.startup.particle-deserializer",
+        "blocks": 1
+      },
       "core.startup.particle-type.example1": {
         "topic_id": "core.startup.particle-type",
         "blocks": 1
       },
+      "core.startup.pick-block-context.example1": {
+        "topic_id": "core.startup.pick-block-context",
+        "blocks": 1
+      },
       "core.startup.pick-block.example1": {
         "topic_id": "core.startup.pick-block",
+        "blocks": 1
+      },
+      "core.startup.pig-renderer.example1": {
+        "topic_id": "core.startup.pig-renderer",
+        "blocks": 1
+      },
+      "core.startup.placement-angles.example1": {
+        "topic_id": "core.startup.placement-angles",
+        "blocks": 1
+      },
+      "core.startup.placement-context.example1": {
+        "topic_id": "core.startup.placement-context",
+        "blocks": 1
+      },
+      "core.startup.placement-fluid.example1": {
+        "topic_id": "core.startup.placement-fluid",
         "blocks": 1
       },
       "core.startup.plate-sound.example1": {
@@ -7419,6 +10539,10 @@
         "topic_id": "core.startup.potion",
         "blocks": 1
       },
+      "core.startup.profession-tag.example1": {
+        "topic_id": "core.startup.profession-tag",
+        "blocks": 1
+      },
       "core.startup.profession.example1": {
         "topic_id": "core.startup.profession",
         "blocks": 1
@@ -7431,6 +10555,18 @@
         "topic_id": "core.startup.recipe-alias",
         "blocks": 1
       },
+      "core.startup.recipe-computed-default.example1": {
+        "topic_id": "core.startup.recipe-computed-default",
+        "blocks": 1
+      },
+      "core.startup.recipe-namespace.example1": {
+        "topic_id": "core.startup.recipe-namespace",
+        "blocks": 1
+      },
+      "core.startup.recipe-output-array-id.example1": {
+        "topic_id": "core.startup.recipe-output-array-id",
+        "blocks": 1
+      },
       "core.startup.register-crop.example1": {
         "topic_id": "core.startup.register-crop",
         "blocks": 1
@@ -7439,8 +10575,28 @@
         "topic_id": "core.startup.register-item",
         "blocks": 1
       },
+      "core.startup.register-recipe-schema.example1": {
+        "topic_id": "core.startup.register-recipe-schema",
+        "blocks": 1
+      },
+      "core.startup.registry-component-lookup.example1": {
+        "topic_id": "core.startup.registry-component-lookup",
+        "blocks": 1
+      },
+      "core.startup.registry-wrapper-flags.example1": {
+        "topic_id": "core.startup.registry-wrapper-flags",
+        "blocks": 1
+      },
       "core.startup.release-using.example1": {
         "topic_id": "core.startup.release-using",
+        "blocks": 1
+      },
+      "core.startup.remove-all-spawns.example1": {
+        "topic_id": "core.startup.remove-all-spawns",
+        "blocks": 1
+      },
+      "core.startup.remove-biome-spawn.example1": {
+        "topic_id": "core.startup.remove-biome-spawn",
         "blocks": 1
       },
       "core.startup.remove-collision.example1": {
@@ -7475,6 +10631,10 @@
         "topic_id": "core.startup.replaceable",
         "blocks": 1
       },
+      "core.startup.report-features.example1": {
+        "topic_id": "core.startup.report-features",
+        "blocks": 1
+      },
       "core.startup.resource-recipe-alias.example1": {
         "topic_id": "core.startup.resource-recipe-alias",
         "blocks": 1
@@ -7487,8 +10647,72 @@
         "topic_id": "core.startup.schema-add-constructor",
         "blocks": 1
       },
+      "core.startup.schema-arguments.example1": {
+        "topic_id": "core.startup.schema-arguments",
+        "blocks": 1
+      },
+      "core.startup.schema-block-state.example1": {
+        "topic_id": "core.startup.schema-block-state",
+        "blocks": 1
+      },
+      "core.startup.schema-constructors.example1": {
+        "topic_id": "core.startup.schema-constructors",
+        "blocks": 1
+      },
+      "core.startup.schema-enum.example1": {
+        "topic_id": "core.startup.schema-enum",
+        "blocks": 1
+      },
+      "core.startup.schema-fluid.example1": {
+        "topic_id": "core.startup.schema-fluid",
+        "blocks": 1
+      },
+      "core.startup.schema-item.example1": {
+        "topic_id": "core.startup.schema-item",
+        "blocks": 1
+      },
+      "core.startup.schema-key-alias.example1": {
+        "topic_id": "core.startup.schema-key-alias",
+        "blocks": 1
+      },
+      "core.startup.schema-mixed.example1": {
+        "topic_id": "core.startup.schema-mixed",
+        "blocks": 1
+      },
+      "core.startup.schema-negative.example1": {
+        "topic_id": "core.startup.schema-negative",
+        "blocks": 1
+      },
+      "core.startup.schema-normalize-id.example1": {
+        "topic_id": "core.startup.schema-normalize-id",
+        "blocks": 1
+      },
+      "core.startup.schema-range.example1": {
+        "topic_id": "core.startup.schema-range",
+        "blocks": 1
+      },
+      "core.startup.schema-registry.example1": {
+        "topic_id": "core.startup.schema-registry",
+        "blocks": 1
+      },
+      "core.startup.schema-string.example1": {
+        "topic_id": "core.startup.schema-string",
+        "blocks": 1
+      },
+      "core.startup.schema-tag.example1": {
+        "topic_id": "core.startup.schema-tag",
+        "blocks": 1
+      },
+      "core.startup.schema-time.example1": {
+        "topic_id": "core.startup.schema-time",
+        "blocks": 1
+      },
       "core.startup.separate-tags.example1": {
         "topic_id": "core.startup.separate-tags",
+        "blocks": 1
+      },
+      "core.startup.set-landing-speed.example1": {
+        "topic_id": "core.startup.set-landing-speed",
         "blocks": 1
       },
       "core.startup.shear-baseline.example1": {
@@ -7535,6 +10759,18 @@
         "topic_id": "core.startup.stack-size",
         "blocks": 1
       },
+      "core.startup.stage-added.example1": {
+        "topic_id": "core.startup.stage-added",
+        "blocks": 1
+      },
+      "core.startup.stage-removed.example1": {
+        "topic_id": "core.startup.stage-removed",
+        "blocks": 1
+      },
+      "core.startup.suppress-bounce.example1": {
+        "topic_id": "core.startup.suppress-bounce",
+        "blocks": 1
+      },
       "core.startup.tab-parent-only.example1": {
         "topic_id": "core.startup.tab-parent-only",
         "blocks": 1
@@ -7559,6 +10795,10 @@
         "topic_id": "core.startup.tab-visible-before",
         "blocks": 1
       },
+      "core.startup.tag-component-registry.example1": {
+        "topic_id": "core.startup.tag-component-registry",
+        "blocks": 1
+      },
       "core.startup.template-styled-labels.example1": {
         "topic_id": "core.startup.template-styled-labels",
         "blocks": 1
@@ -7571,8 +10811,24 @@
         "topic_id": "core.startup.thin-fluid",
         "blocks": 1
       },
+      "core.startup.tile-attachment.example1": {
+        "topic_id": "core.startup.tile-attachment",
+        "blocks": 1
+      },
+      "core.startup.tile-client-tick.example1": {
+        "topic_id": "core.startup.tile-client-tick",
+        "blocks": 1
+      },
       "core.startup.tile-sync.example1": {
         "topic_id": "core.startup.tile-sync",
+        "blocks": 1
+      },
+      "core.startup.tile-tick-both.example1": {
+        "topic_id": "core.startup.tile-tick-both",
+        "blocks": 1
+      },
+      "core.startup.time-scale.example1": {
+        "topic_id": "core.startup.time-scale",
         "blocks": 1
       },
       "core.startup.tool-speed.example1": {
@@ -7591,8 +10847,16 @@
         "topic_id": "core.startup.undead-bonus",
         "blocks": 1
       },
+      "core.startup.update-shape.example1": {
+        "topic_id": "core.startup.update-shape",
+        "blocks": 1
+      },
       "core.startup.vanilla-block-tick.example1": {
         "topic_id": "core.startup.vanilla-block-tick",
+        "blocks": 1
+      },
+      "core.startup.vertical-anchors.example1": {
+        "topic_id": "core.startup.vertical-anchors",
         "blocks": 1
       },
       "core.startup.villager-type.example1": {

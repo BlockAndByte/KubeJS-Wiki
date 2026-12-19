@@ -1,9 +1,46 @@
 ---
 title: "Identify the recipe book button texture"
 topic_id: core.client.button-texture
-kind: reference
+kind: guide
 folders:
   - client_scripts
+examples:
+  - core.client.button-texture.example1
 ---
+
+Load this client script before joining the test world.
+
+Look for `CORE1201` in the log to find the values printed by the script.
+
+`kubejs/client_scripts/button-texture.js`
+
+```javascript
+// Identify the recipe book button texture.
+let ticks = 0
+ClientEvents.tick(event => {
+	ticks++
+	if (ticks === 30) Client.options.renderDebug = true
+	if (ticks === 60) {
+		Client.options.renderDebug = false
+		var Screen = Java.loadClass(
+			'net.minecraft.client.gui.screens.inventory.InventoryScreen'
+		)
+		Client.setScreen(new Screen(Client.player))
+	}
+	if (ticks === 75) {
+		var textures = []
+		Client.screen.children().forEach(child => {
+			if (typeof child.kjs$getButtonTexture === 'function')
+				textures.push(String(child.kjs$getButtonTexture()))
+			else if (typeof child.getButtonTexture === 'function')
+				textures.push(String(child.getButtonTexture()))
+		})
+		console.info('CORE1201 button ' + textures.join(',') + ' END')
+		Client.setScreen(null)
+	}
+})
+```
+
+## What it does
 
 Inspecting the image buttons on the player's inventory screen returned the resource ID `minecraft:textures/gui/recipe_button.png` for the recipe button.

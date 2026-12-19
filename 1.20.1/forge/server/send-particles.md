@@ -1,9 +1,32 @@
 ---
 title: "Send particles from the server"
 topic_id: core.server.send-particles
-kind: reference
+kind: guide
 folders:
   - server_scripts
+examples:
+  - core.server.send-particles.example1
 ---
+
+> Use an isolated test world. Keep these message handlers off public servers. The examples assume trusted players.
+
+Load this server script before opening the test world.
+
+The server listens for `particle`. The matching sender must send the message to trigger the callbacks.
+
+`kubejs/server_scripts/send-particles.js`
+
+```javascript
+// Pass the message channel and handler.
+NetworkEvents.dataReceived('particle', event => {
+	const p = event.player
+
+	// Send particles from the server.
+	p.level.spawnParticles('minecraft:flame', true, p.x, p.y + 1, p.z, 0, 0, 0, 17, 0)
+	p.sendData('sent')
+})
+```
+
+## What it does
 
 The server sent 17 flames near a player. The client particle count rose from zero to 17 and returned to zero. In `level.spawnParticles`, pass the particle ID, the override flag, three position coordinates, three spread values, the count and speed. The check used zero spread and speed.

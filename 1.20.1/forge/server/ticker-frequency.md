@@ -1,9 +1,63 @@
 ---
 title: "Choose the first block entity tick"
 topic_id: core.server.ticker-frequency
-kind: reference
+kind: guide
 folders:
+  - startup_scripts
   - server_scripts
+examples:
+  - core.server.ticker-frequency.example1
+  - core.server.ticker-frequency.example2
 ---
+
+Save the following files before starting Minecraft. Restart after changing startup scripts.
+
+Look for `CORE1201` in the log to find the values printed by the script.
+
+`kubejs/startup_scripts/ticker-frequency.js`
+
+```javascript
+// Pass the registry ID and registration callback.
+StartupEvents.registry('block', event => {
+	event.create('clock_tile').blockEntity(info => {
+		global.slotInfo = info
+		info.initialData({ ticks: 0 })
+	})
+})
+```
+
+`kubejs/server_scripts/ticker-frequency.js`
+
+```javascript
+// Choose the first block entity tick.
+ServerEvents.loaded(event => {
+	const Ticker = Java.loadClass('dev.latvian.mods.kubejs.block.entity.BlockEntityJSTicker')
+	const l = event.server.overworld()
+	// Choose the first block entity tick.
+	const b = l.getBlock(0, 80, 0)
+	b.set('kubejs:clock_tile')
+	const be = b.entity
+	const calls = []
+	// Choose the first block entity tick.
+	const ticker = new Ticker(global.slotInfo, 3, 1, tile => calls.push(tile.tick), true)
+	const start = be.tick
+	// Choose the first block entity tick.
+	for (var i = 0; i < 9; i++) ticker.tick(l, b.pos, b.blockState, be)
+	console.info(
+		'CORE1201 metadata ' +
+			[
+				ticker.info() === global.slotInfo,
+				ticker.frequency(),
+				ticker.offset(),
+				ticker.server(),
+				ticker.callback() != null
+			].join('/') +
+			' END'
+	)
+	console.info('CORE1201 ticks ' + [start, calls.join(','), be.tick].join('/') + ' END')
+})
+```
+
+## What it does
 
 With a frequency of three and an offset of one, the callback ran at ticks 1, 4 and 7. The block entity tick counter advanced on all nine calls, including those that skipped the callback.

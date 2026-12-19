@@ -1,10 +1,58 @@
 ---
 title: "Choose when to create a custom ingredient"
 topic_id: core.server.custom-ingredient-timing
-kind: reference
+kind: guide
 folders:
+  - startup_scripts
   - server_scripts
+examples:
+  - core.server.custom-ingredient-timing.example1
+  - core.server.custom-ingredient-timing.example2
 ---
+
+Save the following files before starting Minecraft. Restart after changing startup scripts.
+
+Look for `CORE1201` in the log to find the values printed by the script.
+
+`kubejs/startup_scripts/custom-ingredient-timing.js`
+
+```javascript
+// Prepare the startup bindings for this example.
+StartupEvents.init(event => {
+	// Prepare the startup bindings for this example.
+	global.earlyIngredient = Ingredient.custom('minecraft:stick', stack => stack.count > 1)
+})
+```
+
+`kubejs/server_scripts/custom-ingredient-timing.js`
+
+```javascript
+// Choose when to create a custom ingredient.
+ServerEvents.loaded(event => {
+	const api = Java.loadClass('dev.latvian.mods.kubejs.item.ingredient.IngredientJS')
+	// Choose when to create a custom ingredient.
+	const late = Ingredient.custom('minecraft:stick', stack => stack.count > 1)
+	const early = global.earlyIngredient
+	const a = Item.of('minecraft:stick')
+	// Pass the item and count or data.
+	const b = Item.of('minecraft:stick', 2)
+	// Pass the item and count or data.
+	const c = Item.of('minecraft:coal', 2)
+	function result(i) {
+		return [i.test(a), i.test(b), i.test(c)].join(',')
+	}
+	console.info('CORE1201 when ' + [result(early), result(late)].join('/') + ' END')
+	console.info(
+		'CORE1201 copy ' +
+			[result(api.ofJson(early.toJson())), result(api.ofJson(late.toJson()))].join(
+				'/'
+			) +
+			' END'
+	)
+})
+```
+
+## What it does
 
 A stick ingredient with the predicate `stack => stack.count > 1` accepted two sticks and rejected one in both phases.
 

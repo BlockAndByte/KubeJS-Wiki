@@ -1,9 +1,22 @@
 ---
 title: "Cancel incoming damage"
 topic_id: core.server.cancel-damage
-kind: reference
+kind: guide
 folders:
   - server_scripts
+examples:
+  - core.server.cancel-damage.example1
 ---
 
-Call `event.cancel()` in the pig hurt listener. Canceling three damage left the pig at ten health. Letting the next hit of 40 through killed it.
+Save this in `kubejs/server_scripts/cancel-damage.js`. Start the server.
+
+```javascript
+// Protect pigs from light hits, but let stronger attacks through.
+EntityEvents.hurt('minecraft:pig', event => {
+	if (event.damage <= 3) event.cancel()
+})
+```
+
+## What it does
+
+Hits of three damage or less are canceled. A pig stayed at ten health after a hit of three. A subsequent hit of 40 killed it.

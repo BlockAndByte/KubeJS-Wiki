@@ -1,10 +1,34 @@
 ---
 title: "Check lighter-than-air behavior"
 topic_id: core.startup.fluid-density
-kind: reference
+kind: guide
 folders:
   - startup_scripts
+examples:
+  - core.startup.fluid-density.example1
 ---
+
+Save the following script before starting Minecraft. Restart after changing startup scripts.
+
+`kubejs/startup_scripts/fluid-density.js`
+
+```javascript
+// Pass the registry ID and registration callback.
+StartupEvents.registry('fluid', event => {
+	event
+		.create('syrup')
+		.density(1400)
+		.temperature(355)
+		.viscosity(2300)
+		.luminosity(7)
+		.rarity('rare')
+		.tag('kubejs:liquids')
+	event.create('light').density(-100).noBucket().noBlock()
+	event.create('mist').gaseous().noBlock().noBucket()
+})
+```
+
+## What it does
 
 The fluid with negative density reported true for `isLighterThanAir()`. Its positive-density control reported false.
 

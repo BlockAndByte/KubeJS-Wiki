@@ -1,9 +1,40 @@
 ---
 title: "Check whether one mob sees another"
 topic_id: core.server.mob-memory
-kind: reference
+kind: guide
 folders:
   - server_scripts
+examples:
+  - core.server.mob-memory.example1
 ---
 
-After 60 ticks in a loaded chunk, `villager.canEntityBeSeen(cow)` returned true. The reverse call returned false. The result depends on which mob you ask, so avoid using this as a general test for an unobstructed path.
+> Use a disposable test world. Use a flat world with a floor at y = −61. Keep the chunk at x = 3, z = 4 loaded.
+
+Save this in `kubejs/server_scripts/mob-memory.js`. Start the server.
+
+```javascript
+// Create a villager and a cow when the server loads.
+ServerEvents.loaded(event => {
+	const level = event.server.overworld()
+	const viewer = level.createEntity('minecraft:villager')
+	const target = level.createEntity('minecraft:cow')
+	// Position the villager using x, y and z.
+	viewer.setPosition(3.5, -60, 4.5)
+	// Place the cow two blocks east on the same level.
+	target.setPosition(5.5, -60, 4.5)
+	viewer.spawn()
+	target.spawn()
+
+	// Wait 60 ticks before checking visibility in both directions.
+	event.server.scheduleInTicks(60, task => {
+		console.info('Villager sees cow ' + viewer.canEntityBeSeen(target))
+		console.info('Cow sees villager ' + target.canEntityBeSeen(viewer))
+		viewer.discard()
+		target.discard()
+	})
+})
+```
+
+## What it does
+
+Use a disposable flat world with the chunk at x = 3, z = 4 loaded and a floor at y = −61. The script spawns two mobs and removes them after the check. After 60 ticks in a loaded chunk, `villager.canEntityBeSeen(cow)` returned true. The reverse call returned false. The result depends on which mob you ask, so avoid using this as a general test for an unobstructed path.

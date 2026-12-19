@@ -1,10 +1,35 @@
 ---
 title: "Recognize an obsolete block material setting"
 topic_id: core.startup.legacy-material
-kind: reference
+kind: guide
 folders:
   - startup_scripts
+examples:
+  - core.startup.legacy-material.example1
 ---
+
+Save the following script before starting Minecraft. Restart after changing startup scripts.
+
+`kubejs/startup_scripts/legacy-material.js`
+
+```javascript
+// Pass the registry ID and registration callback.
+StartupEvents.registry('block', event => {
+	event
+		.create('old_tile')
+		.material('metal')
+		.setWaterlogged(true)
+		.setWaterlogged(false)
+		.transparent(true)
+		.steppedOn(ctx => {
+			const tag = ctx.entity.persistentData
+			// Pass the key and integer value.
+			tag.putInt('steps', tag.getInt('steps') + (ctx.isSuppressingBounce() ? 2 : 1))
+		})
+})
+```
+
+## What it does
 
 KubeJS logged a warning when loading a block with `.material('metal')`.
 

@@ -1,9 +1,39 @@
 ---
 title: "Compare Forge server startup with KubeJS loading"
 topic_id: core.startup.forge-server-starting
-kind: reference
+kind: guide
 folders:
   - startup_scripts
+examples:
+  - core.startup.forge-server-starting.example1
 ---
+
+Save the following script before starting Minecraft. Restart after changing startup scripts.
+
+`kubejs/startup_scripts/forge-server-starting.js`
+
+```javascript
+// Compare Forge server startup with KubeJS loading.
+global.observedBuses = []
+// Pass the event filter and callback.
+ForgeModEvents.onEvent('net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent', event =>
+	global.observedBuses.push('common')
+)
+// Pass the event filter and callback.
+ForgeModEvents.onEvent(
+	'net.minecraftforge.fml.event.lifecycle.FMLDedicatedServerSetupEvent',
+	event => global.observedBuses.push('dedicated')
+)
+// Pass the event filter and callback.
+ForgeModEvents.onEvent('net.minecraftforge.fml.event.lifecycle.FMLLoadCompleteEvent', event =>
+	global.observedBuses.push('complete')
+)
+// Pass the event filter and callback.
+ForgeEvents.onEvent('net.minecraftforge.event.server.ServerStartingEvent', event =>
+	global.observedBuses.push('starting')
+)
+```
+
+## What it does
 
 The startup listener for `net.minecraftforge.event.server.ServerStartingEvent` ran after the KubeJS `ServerEvents.loaded` observation and before the first `ServerEvents.tick` observation on the dedicated server. Register this listener through `ForgeEvents.onEvent`.

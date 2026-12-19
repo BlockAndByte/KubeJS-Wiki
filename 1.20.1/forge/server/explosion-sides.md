@@ -1,9 +1,36 @@
 ---
 title: "Choose where to listen for an explosion"
 topic_id: core.server.explosion-sides
-kind: reference
+kind: guide
 folders:
+  - startup_scripts
   - server_scripts
+examples:
+  - core.server.explosion-sides.example1
+  - core.server.explosion-sides.example2
 ---
+
+Save the following files before starting Minecraft. Restart after changing startup scripts.
+
+`kubejs/startup_scripts/explosion-sides.js`
+
+```javascript
+// Pass the registry ID and registration callback.
+StartupEvents.registry('block', event => event.create('signal_detector', 'detector'))
+```
+
+`kubejs/server_scripts/explosion-sides.js`
+
+```javascript
+// Choose where to listen for an explosion.
+let changed = 0,
+	on = 0,
+	off = 0,
+	before = 0,
+	after = 0
+LevelEvents.beforeExplosion(event => before++)
+```
+
+## What it does
 
 A server-created explosion above the player triggered one `LevelEvents.beforeExplosion` and one `LevelEvents.afterExplosion` on the server. Neither client listener ran in the same session.

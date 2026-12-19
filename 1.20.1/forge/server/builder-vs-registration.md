@@ -1,9 +1,69 @@
 ---
 title: "Check whether an item builder registered an item"
 topic_id: core.server.builder-vs-registration
-kind: reference
+kind: guide
 folders:
+  - startup_scripts
   - server_scripts
+examples:
+  - core.server.builder-vs-registration.example1
+  - core.server.builder-vs-registration.example2
 ---
+
+Save the following files before starting Minecraft. Restart after changing startup scripts.
+
+Look for `CORE1201` in the log to find the values printed by the script.
+
+`kubejs/startup_scripts/builder-vs-registration.js`
+
+```javascript
+// Pass the registry ID and registration callback.
+StartupEvents.registry('item', event => {
+	event.create('registered_token')
+	const T = Java.loadClass('dev.latvian.mods.kubejs.block.entity.BlockEntityAttachmentType')
+	const H = Java.loadClass(
+		'dev.latvian.mods.kubejs.block.entity.BlockEntityAttachmentHolder'
+	)
+	const factory = T.ALL.get().get('inventory').factory().apply({ width: 2, height: 1 })
+	// Prepare the startup bindings for this example.
+	const holder = new H(3, factory)
+	console.info(
+		'CORE1201 holder ' +
+			[holder.index(), String(holder), holder.factory() === factory].join('/') +
+			' END'
+	)
+})
+```
+
+`kubejs/server_scripts/builder-vs-registration.js`
+
+```javascript
+// Check whether an item builder registered an item.
+ServerEvents.loaded(event => {
+	const R = Java.loadClass('dev.latvian.mods.kubejs.registry.RegistryInfo')
+	const info = R.ITEM
+	const token = Utils.id('kubejs:registered_token')
+	const temp = Utils.id('kubejs:preview_token')
+	const entry = info.objects.get(token)
+	const type = info.getDefaultType()
+	const preview = type.factory().createBuilder(temp)
+	const reg = info.getArchitecturyRegistrar()
+	console.info(
+		'CORE1201 factory ' +
+			[
+				type.builderClass() != null,
+				info.objectBaseClass != null,
+				entry.id,
+				preview.id,
+				info.objects.containsKey(temp),
+				reg.contains(temp),
+				reg.get(token) === entry.get()
+			].join('/') +
+			' END'
+	)
+})
+```
+
+## What it does
 
 The default factory’s `createBuilder(id)` returned a builder carrying the requested ID. That ID was absent from both the builder map and the live item registry. An item created through `StartupEvents.registry('item', …)` appeared in both and the registrar returned the builder’s item.

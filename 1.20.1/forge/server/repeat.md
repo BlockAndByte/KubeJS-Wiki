@@ -1,10 +1,28 @@
 ---
 title: "Repeat work in ticks"
 topic_id: core.server.repeat
-kind: reference
+kind: guide
 folders:
   - server_scripts
+examples:
+  - core.server.repeat.example1
 ---
+
+Save this in `kubejs/server_scripts/repeat.js`. Start the server.
+
+```javascript
+// Start a counter each time the server starts.
+ServerEvents.loaded(event => {
+	let count = 0
+	// Run every two ticks and stop after three calls.
+	event.server.scheduleRepeatingInTicks(2, task => {
+		console.info('Repeat number ' + ++count)
+		if (count === 3) task.clear()
+	})
+})
+```
+
+## What it does
 
 The handle passed into `scheduleRepeatingInTicks` can stop repetition. Calling `clear()` on its third invocation prevented further calls during the test.
 

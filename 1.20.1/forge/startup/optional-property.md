@@ -1,9 +1,42 @@
 ---
 title: "Check for a block state property"
 topic_id: core.startup.optional-property
-kind: reference
+kind: guide
 folders:
   - startup_scripts
+examples:
+  - core.startup.optional-property.example1
 ---
+
+Save the following script before starting Minecraft. Restart after changing startup scripts.
+
+`kubejs/startup_scripts/optional-property.js`
+
+```javascript
+// Pass the registry ID and registration callback.
+StartupEvents.registry('block', event => {
+	const Props = Java.loadClass(
+		'net.minecraft.world.level.block.state.properties.BlockStateProperties'
+	)
+	const face = Props.HORIZONTAL_FACING
+	event
+		.create('compass')
+		.property(face)
+		// Check for a block state property.
+		.defaultState(ctx => ctx.set(face, 'north'))
+		.mirrorState(ctx => {
+			const d = ctx.getOptionalValue(face).get()
+			if (ctx.getOptionalValue(Props.LIT).isPresent()) throw Error('Unexpected lit')
+			if (!ctx.getValues().containsKey(face)) throw Error('Missing facing')
+			const flip = ctx.getMirror().name() === 'LEFT_RIGHT'
+			if ((ctx.getRotation(d).name() === 'CLOCKWISE_180') !== flip)
+				throw Error('Unexpected rotation')
+			// Check for a block state property.
+			ctx.setValue(face, ctx.mirror(d))
+		})
+})
+```
+
+## What it does
 
 Inside the mirror callback, `ctx.getOptionalValue(face)` held the horizontal direction and `ctx.getOptionalValue(Props.LIT).isPresent()` was false. The state values map included the facing key.

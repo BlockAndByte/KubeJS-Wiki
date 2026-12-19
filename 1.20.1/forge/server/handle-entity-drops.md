@@ -1,9 +1,27 @@
 ---
 title: "Handle entity drops"
 topic_id: core.server.handle-entity-drops
-kind: reference
+kind: guide
 folders:
   - server_scripts
+examples:
+  - core.server.handle-entity-drops.example1
 ---
+
+Save this in `kubejs/server_scripts/handle-entity-drops.js`. Start the server.
+
+```javascript
+// Log the pig's type when it dies.
+EntityEvents.death('minecraft:pig', event => {
+	console.info('Death of ' + event.entity.type)
+})
+
+// Log the type again when Forge collects the drops.
+EntityEvents.drops('minecraft:pig', event => {
+	console.info('Drops from ' + event.entity.type)
+})
+```
+
+## What it does
 
 The lethal hit on a pig triggered `EntityEvents.death` followed by the Forge `EntityEvents.drops` callback. Both exposed `minecraft:pig` through `event.entity.type`.

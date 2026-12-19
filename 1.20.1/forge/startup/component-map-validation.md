@@ -1,9 +1,45 @@
 ---
 title: "Validate a recipe map"
 topic_id: core.startup.component-map-validation
-kind: reference
+kind: guide
 folders:
   - startup_scripts
+examples:
+  - core.startup.component-map-validation.example1
 ---
+
+Save the following script before starting Minecraft. Restart after changing startup scripts.
+
+`kubejs/startup_scripts/component-map-validation.js`
+
+```javascript
+// Validate a recipe map.
+StartupEvents.recipeSchemaRegistry(event => {
+	const t = event.components.anyString()
+	const map = t.asMap(t)
+	const pattern = t.asPatternKey()
+	function valid(c, x) {
+		// Validate a recipe map.
+		return c.checkEmpty(c.key('materials'), c.read(null, x)) === ''
+	}
+	const bool = event.components.bool()
+	global.auditMap = [
+		// Validate a recipe map.
+		!valid(map, {}),
+		// Validate a recipe map.
+		valid(map, { metal: 'iron' }),
+		// Validate a recipe map.
+		!valid(pattern, {}),
+		// Validate a recipe map.
+		valid(pattern, { M: 'iron' }),
+		// Validate a recipe map.
+		valid(bool, false),
+		// Validate a recipe map.
+		valid(t, '')
+	].join('/')
+})
+```
+
+## What it does
 
 An empty map failed checkEmpty for both asMap and asPatternKey. A single entry passed. The bool component accepted false, and anyString accepted an empty string.

@@ -21,10 +21,21 @@ Folder: `kubejs/client_scripts/`
 
 ### Commands
 
+- [Check for script errors](../server/command-errors.md)
+- [Check the typings command](../server/command-generate-typings.md)
+- [Export registry and mod data](../server/command-export-registries.md)
+- [Find KubeJS help links](../server/command-help.md)
+- [List registered IDs](../server/command-dump-registry.md)
+- [List tags and their contents](../server/command-list-tag.md)
 - [Open the client diagnostics screen](command-client-errors.md)
+- [Read or change the pack mode](../server/command-packmode.md)
 - [Reload client scripts](command-reload-scripts.md)
 - [Reload language data](command-reload-language.md)
 - [Reload textures separately](command-reload-textures.md)
+
+### Loot tables
+
+- [Find exported loot tables](../server/export-loot-tables.md)
 
 ### Language and resources
 

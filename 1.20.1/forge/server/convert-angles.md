@@ -1,10 +1,43 @@
 ---
 title: "Convert degrees and radians"
 topic_id: core.server.convert-angles
-kind: reference
+kind: guide
 folders:
   - server_scripts
+examples:
+  - core.server.convert-angles.example1
 ---
+
+Look for `CORE1201 convert-angles` in the log.
+
+Save this in `kubejs/server_scripts/convert-angles.js`. Start the server.
+
+```javascript
+// Convert degrees and radians.
+ServerEvents.loaded(event => {
+	const k = KMath
+	console.info(
+		'CORE1201 convert-angles degrees ' +
+			[
+				k.deg(k.PI),
+				k.rad(180) === k.PI,
+				k.wrapDegrees(180),
+				// Convert degrees and radians.
+				k.degreesDifference(170, -170),
+				// Convert degrees and radians.
+				k.rotateIfNecessary(0, 50, 20),
+				// Convert degrees and radians.
+				k.approachDegrees(170, -170, 5)
+			].join('/') +
+			' END'
+	)
+	console.info(
+		'CORE1201 convert-angles pi ' + [typeof Math.PI, typeof KMath.PI].join('/') + ' END'
+	)
+})
+```
+
+## What it does
 
 Calling `KMath.rad(180)` returned `KMath.PI`, and `KMath.deg(KMath.PI)` returned 180.
 

@@ -1,9 +1,30 @@
 ---
 title: "Stop later custom command listeners"
 topic_id: core.server.cancel-custom-command
-kind: reference
+kind: guide
 folders:
   - server_scripts
+examples:
+  - core.server.cancel-custom-command.example1
 ---
+
+Load this server script before opening the test world.
+
+`kubejs/server_scripts/cancel-custom-command.js`
+
+```javascript
+// Stop later custom command listeners.
+let block = true
+let events = []
+// Pass the event filter and callback.
+ServerEvents.customCommand('audit', e => {
+	events.push('cmd')
+	if (block) e.cancel()
+})
+// Pass the event filter and callback.
+ServerEvents.customCommand('audit', e => events.push('last'))
+```
+
+## What it does
 
 Canceling ServerEvents.customCommand skipped the next listener for that command. The command still returned 1 in both trials.

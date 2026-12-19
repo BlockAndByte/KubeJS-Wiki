@@ -1,9 +1,27 @@
 ---
 title: "Choose where to detect a broken block"
 topic_id: core.server.mining-sides
-kind: reference
+kind: guide
 folders:
   - server_scripts
+examples:
+  - core.server.mining-sides.example1
 ---
+
+Load this server script before opening the test world.
+
+`kubejs/server_scripts/mining-sides.js`
+
+```javascript
+// Choose where to detect a broken block.
+let placed = 0,
+	left = 0,
+	broken = 0,
+	tools = 0
+// Pass the event filter and callback.
+BlockEvents.leftClicked('minecraft:stone', event => left++)
+```
+
+## What it does
 
 A player placed stone and mined it with a wooden pickaxe that had one durability point left. `BlockEvents.leftClicked` reached both sides. Only the server reported `BlockEvents.placed`, `BlockEvents.broken` and `ItemEvents.destroyed`. The client saw air after mining, and the server confirmed an empty hand.

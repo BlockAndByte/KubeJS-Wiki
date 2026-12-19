@@ -1,9 +1,33 @@
 ---
 title: "Name loot with an entity target"
 topic_id: core.server.target-loot-name
-kind: reference
+kind: guide
 folders:
   - server_scripts
+examples:
+  - core.server.target-loot-name.example1
 ---
+
+Load this server script before opening the test world.
+
+`kubejs/server_scripts/target-loot-name.js`
+
+```javascript
+// Name loot with an entity target.
+ServerEvents.chestLootTables(event => {
+	// Name loot with an entity target.
+	event.addChest('kubejs:fruit_box', table => {
+		// Name loot with an entity target.
+		table.addPool(pool => pool.addTag('kubejs:fruit', true))
+		// Name loot with an entity target.
+		table.addPool(pool => pool.addTag('kubejs:fruit', false))
+		table.addPool(pool => pool.addItem('minecraft:paper').copyName('this'))
+		// Name loot with an entity target.
+		table.addPool(pool => pool.addItem('minecraft:stick').name('Twigs', 'this'))
+	})
+})
+```
+
+## What it does
 
 The call `entry.name('Twigs', 'this')` supplied a fixed name and selected the current entity as the context. The stick was named Twigs.

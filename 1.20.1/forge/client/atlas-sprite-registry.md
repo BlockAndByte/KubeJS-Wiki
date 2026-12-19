@@ -1,10 +1,27 @@
 ---
 title: "Check block atlas support"
 topic_id: core.client.atlas-sprite-registry
-kind: reference
+kind: guide
 folders:
   - client_scripts
+examples:
+  - core.client.atlas-sprite-registry.example1
 ---
+
+**Unavailable on this build.** This diagnostic registers a listener, but Forge did not dispatch the callback. The counter stayed at zero.
+
+Load this client script before joining the test world.
+
+`kubejs/client_scripts/atlas-sprite-registry.js`
+
+```javascript
+// Check block atlas support.
+let atlas = 0
+// Pass the event filter and callback.
+ClientEvents.atlasSpriteRegistry('minecraft:textures/atlas/blocks.png', event => atlas++)
+```
+
+## What it does
 
 The Forge client created the block atlas during resource loading.
 
