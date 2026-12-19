@@ -1,0 +1,27 @@
+---
+title: "Choose a set of smithing icons"
+topic_id: core.startup.smithing-icon-sets
+kind: guide
+folders:
+  - startup_scripts
+examples:
+  - core.startup.smithing-icon-sets.example1
+---
+
+Save this in `kubejs/startup_scripts/smithing-icon-sets.js`. Restart the server.
+
+```javascript
+// Select the item registry and supply the callback.
+StartupEvents.registry('item', event => {
+	// Register the armor template ID and type and select both icon sets.
+	event.create('armor_set','smithing_template').armorIcons().ingotAndCrystalIcons()
+	// Register the tool template ID and type and select both icon sets.
+	event.create('tool_set','smithing_template').toolIcons().crystalIcons()
+	// Register the equipment template ID and type and select all nine base icons.
+	event.create('equipment_set','smithing_template').equipmentIcons()
+})
+```
+
+## What it does
+
+The armor preset stored four base icons, tools stored five and equipment combined all nine. The crystal preset provided six additional slot icons and the ingot and crystal preset provided seven. The individual icon helpers produced the same sets.

@@ -1,0 +1,28 @@
+---
+title: "Record the item used to hit a target"
+topic_id: core.startup.hurt-enemy
+kind: guide
+folders:
+  - startup_scripts
+examples:
+  - core.startup.hurt-enemy.example1
+---
+
+Save this in `kubejs/startup_scripts/hurt-enemy.js`. Restart the server.
+
+```javascript
+// Select the item registry and supply a callback.
+StartupEvents.registry('item', event => {
+	// Register a wand that cannot stack.
+	event.create('wand').unstackable()
+		.hurtEnemy(ctx => {
+			// Write the item ID under hit in the target's persistent data.
+			ctx.target.persistentData.putString('hit',ctx.item.id)
+			return true
+		})
+})
+```
+
+## What it does
+
+The callback recorded the wand's ID on the target pig and returned true.

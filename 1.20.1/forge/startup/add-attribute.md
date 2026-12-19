@@ -1,0 +1,26 @@
+---
+title: "Add an attribute to a vanilla tool"
+topic_id: core.startup.add-attribute
+kind: guide
+folders:
+  - startup_scripts
+examples:
+  - core.startup.add-attribute.example1
+---
+
+Save this in `kubejs/startup_scripts/add-attribute.js`. Restart the server.
+
+```javascript
+// Handle modifications to existing items.
+ItemEvents.modification(event => {
+	// Select diamond hoes and provide a modification callback.
+	event.modify('minecraft:diamond_hoe', item => {
+		// Pass the luck attribute ID, modifier UUID, name, amount and additive operation.
+		item.addAttribute('minecraft:generic.luck','6e232b15-f623-4bc3-8355-5ef54fd09633','Garden',3,'addition')
+	})
+})
+```
+
+## What it does
+
+The diamond hoe gained a luck modifier of three. The same amount appeared on its main-hand stack.

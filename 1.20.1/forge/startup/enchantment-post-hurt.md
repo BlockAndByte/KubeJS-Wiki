@@ -1,0 +1,25 @@
+---
+title: "React after an enchanted wearer is hurt"
+topic_id: core.startup.enchantment-post-hurt
+kind: guide
+folders:
+  - startup_scripts
+examples:
+  - core.startup.enchantment-post-hurt.example1
+---
+
+Save this in `kubejs/startup_scripts/enchantment-post-hurt.js`. Restart the server.
+
+```javascript
+// Select the enchantment registry and supply a callback.
+StartupEvents.registry('enchantment', event => {
+	// Create a weapon enchantment with three levels.
+	event.create('guard').weapon().maxLevel(3)
+		// Receive the wearer, other entity and level and store the level under hurt on the wearer.
+		.postHurt((user,target,level) => user.persistentData.putInt('hurt',level))
+})
+```
+
+## What it does
+
+The first argument received the hurt marker with the supplied level of three when the post-hurt hook was called.

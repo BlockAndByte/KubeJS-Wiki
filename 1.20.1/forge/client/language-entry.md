@@ -1,0 +1,27 @@
+---
+title: "Add an English language entry"
+topic_id: core.client.language-entry
+kind: guide
+folders:
+  - client_scripts
+examples:
+  - core.client.language-entry.example1
+---
+
+Save this in `kubejs/client_scripts/language-entry.js`. Restart Minecraft.
+
+```javascript
+// Choose the en_us locale and register its callback.
+ClientEvents.lang('en_us', event => {
+	// Supply the namespace, translation key and displayed text.
+	event.add('kubejs', 'test.forge.hello', 'Verified')
+})
+```
+
+## What it does
+
+The English client resolved `test.forge.hello` to `Verified`. Save this in the client installation and restart Minecraft.
+
+## Issues
+
+Calling `event.addLang()` inside `ClientEvents.highPriorityAssets` logged an error and left the key untranslated. Use the language event shown here.

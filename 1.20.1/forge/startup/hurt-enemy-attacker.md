@@ -1,0 +1,27 @@
+---
+title: "Identify who used an item to attack"
+topic_id: core.startup.hurt-enemy-attacker
+kind: guide
+folders:
+  - startup_scripts
+examples:
+  - core.startup.hurt-enemy-attacker.example1
+---
+
+Save this in `kubejs/startup_scripts/hurt-enemy-attacker.js`. Restart the server.
+
+```javascript
+// Register an item at startup.
+StartupEvents.registry('item',event=>{
+	// Handle attacks with the training rod.
+	event.create('training_rod').hurtEnemy(ctx=>{
+		// Save the source key with the attacking entity's type.
+		ctx.target.persistentData.putString('source',ctx.attacker.type)
+		return ctx.attacker.type==='minecraft:player'
+	})
+})
+```
+
+## What it does
+
+The callback stored the attacker's entity type on the target. It returned true for a player attacker and false for a pig attacker.

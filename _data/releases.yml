@@ -9,3 +9,14 @@ mc_26_1_2_neoforge:
   rhino: 2101.2.8-build.91
   path: /26.1.2/neoforge/
   assets: /assets/
+
+mc_1_20_1_forge:
+  minecraft: 1.20.1
+  loader: forge
+  loader_name: Forge
+  label: 1.20.1 · Forge
+  loader_version: 47.4.28
+  kubejs: 2001.6.5-build.26
+  rhino: 2001.2.3-build.10
+  path: /1.20.1/forge/
+  assets: /assets/1.20.1/

@@ -1,0 +1,23 @@
+---
+title: "Register a model property"
+topic_id: core.startup.model-property
+kind: guide
+folders:
+  - startup_scripts
+examples:
+  - core.startup.model-property.example1
+---
+
+Save this in `kubejs/startup_scripts/model-property.js`. Restart the server.
+
+```javascript
+// Register the property during client startup.
+ItemEvents.modelProperties(event => {
+	// Pass the item, property ID and callback that returns the value.
+	event.register('minecraft:stick','trial',(stack,level,entity,seed)=>0.75)
+})
+```
+
+## What it does
+
+The client returned 0.75 for `kubejs:trial` on a stick. This registers the value. A model would need to reference it to change the appearance.

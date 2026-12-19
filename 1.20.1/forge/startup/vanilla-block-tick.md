@@ -1,0 +1,27 @@
+---
+title: "Give an existing block a random tick"
+topic_id: core.startup.vanilla-block-tick
+kind: guide
+folders:
+  - startup_scripts
+examples:
+  - core.startup.vanilla-block-tick.example1
+---
+
+Save this in `kubejs/startup_scripts/vanilla-block-tick.js`. Restart the server.
+
+```javascript
+// Handle changes to existing blocks.
+BlockEvents.modification(event => {
+	// Select granite and supply its modification callback.
+	event.modify('minecraft:granite',block => {
+		block.soundType='wood'
+		block.setIsRandomlyTicking(true)
+		block.randomTickCallback=ctx=>ctx.block.set('minecraft:diorite')
+	})
+})
+```
+
+## What it does
+
+Granite reported wood sounds and random ticking. Invoking the tick changed the block to diorite.

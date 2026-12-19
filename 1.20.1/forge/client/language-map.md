@@ -1,0 +1,25 @@
+---
+title: "Register multiple language entries"
+topic_id: core.client.language-map
+kind: guide
+folders:
+  - client_scripts
+examples:
+  - core.client.language-map.example1
+---
+
+Save this in `kubejs/client_scripts/language-map.js`. Restart Minecraft.
+
+```javascript
+// Use the English locale and its language event.
+ClientEvents.lang('en_us',event=>{
+	// Register two keys with their display text.
+	event.addAll({'audit.one':'First','audit.two':'Second'})
+	// Pass the namespace followed by the map of keys and text.
+	event.addAll('kubejs',{'audit.three':'Third'})
+})
+```
+
+## What it does
+
+The client resolved all three keys. The first call supplies a map and the second includes an explicit namespace.

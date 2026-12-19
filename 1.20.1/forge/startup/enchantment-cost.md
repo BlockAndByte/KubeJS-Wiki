@@ -1,0 +1,23 @@
+---
+title: "Set enchantment cost limits"
+topic_id: core.startup.enchantment-cost
+kind: guide
+folders:
+  - startup_scripts
+examples:
+  - core.startup.enchantment-cost.example1
+---
+
+Save this in `kubejs/startup_scripts/enchantment-cost.js`. Restart the server.
+
+```javascript
+// Select the enchantment registry and supply the callback.
+StartupEvents.registry('enchantment', event => {
+	// Register an armor curse and calculate both costs from the level.
+	event.create('type0').armor().uncommon().curse().minCost(level=>level*3).maxCost(level=>level+15)
+})
+```
+
+## What it does
+
+Calling the cost functions with level two returned a minimum of six and a maximum of seventeen. The enchantment also reported uncommon rarity and the curse flag.

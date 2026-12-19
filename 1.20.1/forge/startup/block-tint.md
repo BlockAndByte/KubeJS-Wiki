@@ -1,0 +1,33 @@
+---
+title: "Set a block tint"
+topic_id: core.startup.block-tint
+kind: guide
+folders:
+  - startup_scripts
+examples:
+  - core.startup.block-tint.example1
+---
+
+Save this in `kubejs/startup_scripts/block-tint.js`. Restart the server.
+
+```javascript
+// Register two blocks in the block registry.
+StartupEvents.registry('block',event=>{
+	// Use the leaf model for the first block.
+	event.create('fern_tile').model('minecraft:block/oak_leaves')
+		// Return green for the supplied state, level, position and tint index.
+		.color((state,level,pos,index)=>Color.of(0x00ff00))
+		// Disable occlusion and select cutout rendering.
+		.notSolid().opaque(false).fullBlock(false).renderType('cutout')
+		// Limit the block item to 16 per stack.
+		.item(item=>item.maxStackSize(16))
+	// Use the ice model for the second block.
+	event.create('ice_tile').model('minecraft:block/ice')
+		// For tint index one, return blue from the callback.
+		.color(1,(state,level,pos,index)=>Color.of(0x0000ff))
+})
+```
+
+## What it does
+
+The client returned green for the first block's tint at index zero and blue for the second block at index one. A model needs a matching tint index to show the color. These checks read the color provider directly.

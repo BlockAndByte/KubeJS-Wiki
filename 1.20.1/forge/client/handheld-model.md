@@ -1,0 +1,23 @@
+---
+title: "Generate a handheld item model"
+topic_id: core.client.handheld-model
+kind: guide
+folders:
+  - client_scripts
+examples:
+  - core.client.handheld-model.example1
+---
+
+Save this in `kubejs/client_scripts/handheld-model.js`. Restart Minecraft.
+
+```javascript
+// Generate client assets at high priority.
+ClientEvents.highPriorityAssets(event=>{
+	// Generate a handheld model for the wand ID.
+	event.defaultHandheldItemModel('kubejs:wand')
+})
+```
+
+## What it does
+
+The wand model used the Minecraft handheld parent and the layer zero texture path kubejs:item/wand. This check read the generated JSON.

@@ -1,0 +1,23 @@
+---
+title: "Cut stone slabs"
+topic_id: core.recipes.add-stonecutting
+kind: guide
+folders:
+  - server_scripts
+examples:
+  - core.recipes.add-stonecutting.example1
+---
+
+Save this in `kubejs/server_scripts/add-stonecutting.js`. Start the server.
+
+```javascript
+// Register a stonecutter recipe.
+ServerEvents.recipes(event => {
+	// Give the counted result followed by the input.
+	event.stonecutting('2x minecraft:stone_slab', 'minecraft:stone').id('kubejs:slab')
+})
+```
+
+## What it does
+
+One stone matched and produced two stone slabs. Dirt did not match.

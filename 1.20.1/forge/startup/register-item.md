@@ -1,0 +1,23 @@
+---
+title: "Register an item"
+topic_id: core.startup.register-item
+kind: guide
+folders:
+  - startup_scripts
+examples:
+  - core.startup.register-item.example1
+---
+
+Save this in `kubejs/startup_scripts/register-item.js`. Restart the server.
+
+```javascript
+// Select the item registry and provide its registration callback.
+StartupEvents.registry('item', event => {
+	// Create the token and set the maximum stack size.
+	event.create('kubejs:probe_token').maxStackSize(13)
+})
+```
+
+## What it does
+
+The token stacks to 13. The vanilla stick still stacks to 64.

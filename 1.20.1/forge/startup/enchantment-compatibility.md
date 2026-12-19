@@ -1,0 +1,24 @@
+---
+title: "Exclude an enchantment combination"
+topic_id: core.startup.enchantment-compatibility
+kind: guide
+folders:
+  - startup_scripts
+examples:
+  - core.startup.enchantment-compatibility.example1
+---
+
+Save this in `kubejs/startup_scripts/enchantment-compatibility.js`. Restart the server.
+
+```javascript
+// Select the enchantment registry and supply a callback.
+StartupEvents.registry('enchantment', event => {
+	// Create a weapon enchantment with three levels.
+	event.create('guard').weapon().maxLevel(3)
+		.checkCompatibility(id => String(id) !== 'minecraft:sharpness')
+})
+```
+
+## What it does
+
+The compatibility check rejected Sharpness and the enchantment itself while allowing Unbreaking.

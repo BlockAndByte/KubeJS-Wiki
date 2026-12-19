@@ -1,0 +1,27 @@
+---
+title: "Set a tool's mining speed"
+topic_id: core.startup.tool-speed
+kind: guide
+folders:
+  - startup_scripts
+examples:
+  - core.startup.tool-speed.example1
+---
+
+Save this in `kubejs/startup_scripts/tool-speed.js`. Restart the server.
+
+```javascript
+// Choose the item registry and provide its callback.
+StartupEvents.registry('item', event => {
+	// Register the first pickaxe ID and type with an iron tier.
+	event.create('trial_a','pickaxe').tier('iron')
+		.attackDamageBaseline(4).attackDamageBonus(5).speedBaseline(-2).speed(7)
+	// Register the second pickaxe ID and type with an iron tier.
+	event.create('trial_b','pickaxe').tier('iron')
+		.attackDamageBaseline(4).attackDamageBonus(5).speedBaseline(-2).speed(13)
+})
+```
+
+## What it does
+
+The two iron pickaxes reported mining speeds of 7 and 13. Both reported an attack speed modifier of minus two from `speedBaseline(-2)`. Both also had an attack damage modifier of nine from the baseline of four plus a tier bonus of five.

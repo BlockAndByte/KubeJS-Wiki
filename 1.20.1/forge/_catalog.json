@@ -1,0 +1,57 @@
+{
+  "version": "2001.6.5-build.26",
+  "goals": {
+    "Craft and change recipes": [
+      "Crafting",
+      "Recipe serializers",
+      "Taking results",
+      "Finding recipes",
+      "Cooking",
+      "Workstations",
+      "Crafting remainders",
+      "Ingredients"
+    ],
+    "Change items and blocks": [
+      "Items",
+      "Blocks",
+      "Item movement",
+      "Using items",
+      "Item stacks",
+      "Fluid stacks",
+      "Equipment",
+      "Container inventories",
+      "Registries"
+    ],
+    "Manage world events": [
+      "Server lifecycle",
+      "Entities and explosions",
+      "Biome spawns",
+      "Players",
+      "Scheduling",
+      "Entity movement",
+      "Living entities",
+      "World generation",
+      "Commands"
+    ],
+    "Manage loot and data": [
+      "Loot tables",
+      "Composting",
+      "Item tags"
+    ],
+    "Customize the client": [
+      "Language and resources",
+      "Client lifecycle",
+      "Debug display",
+      "Input",
+      "Item display",
+      "Screen drawing"
+    ],
+    "Work with data": [
+      "Text",
+      "Utilities",
+      "JSON files",
+      "Math",
+      "NBT"
+    ]
+  }
+}

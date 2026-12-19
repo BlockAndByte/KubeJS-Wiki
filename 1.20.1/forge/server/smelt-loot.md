@@ -1,0 +1,25 @@
+---
+title: "Smelt loot before it drops"
+topic_id: core.server.smelt-loot
+kind: guide
+folders:
+  - server_scripts
+examples:
+  - core.server.smelt-loot.example1
+---
+
+Save this in `kubejs/server_scripts/smelt-loot.js`. Start the server.
+
+```javascript
+// Handle chest loot tables.
+ServerEvents.chestLootTables(event=>{
+	// Name the pantry table and supply its builder.
+	event.addChest('kubejs:pantry',table=>{
+		table.addPool(pool=>pool.addItem('minecraft:raw_iron').furnaceSmelt())
+	})
+})
+```
+
+## What it does
+
+Calling `furnaceSmelt()` on a raw iron entry produced an iron ingot.

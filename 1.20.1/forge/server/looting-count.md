@@ -1,0 +1,26 @@
+---
+title: "Limit the extra items from Looting"
+topic_id: core.server.looting-count
+kind: guide
+folders:
+  - server_scripts
+examples:
+  - core.server.looting-count.example1
+---
+
+Save this in `kubejs/server_scripts/looting-count.js`. Start the server.
+
+```javascript
+// Handle entity loot tables.
+ServerEvents.entityLootTables(event=>{
+	// Replace the pig table with the supplied builder.
+	event.addEntity('minecraft:pig',table=>{
+		// Add two per Looting level and cap the total at four.
+		table.addPool(pool=>pool.addItem('minecraft:stick').lootingEnchant(2,4))
+	})
+})
+```
+
+## What it does
+
+The pig dropped one stick without Looting. With Looting III the stack reached the cap of four.

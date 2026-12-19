@@ -1,0 +1,25 @@
+---
+title: "Replace the text a player sees in chat"
+topic_id: core.server.chat-bean-delivery
+kind: guide
+folders:
+  - server_scripts
+examples:
+  - core.server.chat-bean-delivery.example1
+---
+
+Save this in `kubejs/server_scripts/chat-bean-delivery.js`. Start the server.
+
+```javascript
+// Decorate chat messages before delivery.
+PlayerEvents.decorateChat(event=>{
+	if(event.message==='Visible seed'){
+		// Replace the matching message with a text component.
+		event.component=Text.of('Visible fruit')
+	}
+})
+```
+
+## What it does
+
+Setting `event.component` changed the delivered message from Visible seed to Visible fruit. The client saw only the replacement. Other messages were unchanged.

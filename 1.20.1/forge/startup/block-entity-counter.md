@@ -1,0 +1,34 @@
+---
+title: "Update a block entity counter"
+topic_id: core.startup.block-entity-counter
+kind: guide
+folders:
+  - startup_scripts
+examples:
+  - core.startup.block-entity-counter.example1
+---
+
+Save this in `kubejs/startup_scripts/block-entity-counter.js`. Restart the server.
+
+```javascript
+// Select the block registry and supply a callback.
+StartupEvents.registry('block', event => {
+	event.create('counter').blockEntity(info=>{
+		info.initialData({n:3})
+		// Set three columns, two rows and the accepted item.
+		info.inventory(3,2,'minecraft:stick')
+		// Listen for event 7 and store its value under the signal key.
+		info.eventHandler(7,(be,value)=>be.data.putInt('signal',value))
+		// Set a four-tick interval, zero offset and the update callback.
+		info.serverTick(4,0,be=>{
+			// Write the next value under n.
+			be.data.putInt('n',be.data.getInt('n')+1)
+			be.save()
+		})
+	})
+})
+```
+
+## What it does
+
+Place the counter block in a loaded chunk. Its counter starts at three and increases as the server ticks. The block entity also exposes a six-slot inventory that accepts sticks and rejects coal. Event 7 stores its numeric payload under `signal`.

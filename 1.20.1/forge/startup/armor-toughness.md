@@ -1,0 +1,25 @@
+---
+title: "Change armor toughness"
+topic_id: core.startup.armor-toughness
+kind: guide
+folders:
+  - startup_scripts
+examples:
+  - core.startup.armor-toughness.example1
+---
+
+Save this in `kubejs/startup_scripts/armor-toughness.js`. Restart the server.
+
+```javascript
+// Change an existing armor item.
+ItemEvents.modification(event => {
+	// Select a diamond chestplate and set its toughness.
+	event.modify('minecraft:diamond_chestplate', item => {
+		item.setArmorToughness(4)
+	})
+})
+```
+
+## What it does
+
+The chest-slot modifier reported four toughness points.

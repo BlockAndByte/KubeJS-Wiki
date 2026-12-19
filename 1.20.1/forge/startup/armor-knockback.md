@@ -1,0 +1,25 @@
+---
+title: "Change armor knockback resistance"
+topic_id: core.startup.armor-knockback
+kind: guide
+folders:
+  - startup_scripts
+examples:
+  - core.startup.armor-knockback.example1
+---
+
+Save this in `kubejs/startup_scripts/armor-knockback.js`. Restart the server.
+
+```javascript
+// Change an existing armor item.
+ItemEvents.modification(event => {
+	// Select a diamond chestplate and set knockback resistance.
+	event.modify('minecraft:diamond_chestplate', item => {
+		item.setArmorKnockbackResistance(0.25)
+	})
+})
+```
+
+## What it does
+
+The chest-slot knockback resistance modifier reported 0.25.

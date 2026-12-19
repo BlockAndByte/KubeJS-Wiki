@@ -1,0 +1,23 @@
+---
+title: "Choose a detector event ID"
+topic_id: core.startup.detector-id
+kind: guide
+folders:
+  - startup_scripts
+examples:
+  - core.startup.detector-id.example1
+---
+
+Save this in `kubejs/startup_scripts/detector-id.js`. Restart the server.
+
+```javascript
+// Register a block through the block registry.
+StartupEvents.registry('block',event=>{
+	// Supply the block ID and detector type, then choose alarm as its event ID.
+	event.create('bell_detector','detector').detectorId('alarm')
+})
+```
+
+## What it does
+
+The bell detector sent its powered and unpowered transitions to the alarm listener. The bell listener received neither event.

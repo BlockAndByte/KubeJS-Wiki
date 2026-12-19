@@ -1,0 +1,29 @@
+---
+title: "Edit a creative tab"
+topic_id: core.startup.edit-creative-tab
+kind: guide
+folders:
+  - startup_scripts
+examples:
+  - core.startup.edit-creative-tab.example1
+---
+
+Save this in `kubejs/startup_scripts/edit-creative-tab.js`. Restart the server.
+
+```javascript
+// Select the Tools and Utilities tab and provide its callback.
+StartupEvents.modifyCreativeTab('minecraft:tools_and_utilities', event => {
+	// Add an apple.
+	event.add(['minecraft:apple'])
+	// Remove the diamond hoe.
+	event.remove('minecraft:diamond_hoe')
+	// Give the anchor item and the items to insert before it.
+	event.addBefore('minecraft:iron_hoe',['minecraft:carrot'])
+	// Give the anchor item and the items to insert after it.
+	event.addAfter('minecraft:iron_hoe',['minecraft:potato'])
+})
+```
+
+## What it does
+
+The Tools and Utilities tab gained an apple and lost the diamond hoe. A carrot and potato appeared immediately before and after the iron hoe. The Food and Drinks tab kept its apple.

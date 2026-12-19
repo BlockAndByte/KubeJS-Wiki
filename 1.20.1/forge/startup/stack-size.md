@@ -1,0 +1,25 @@
+---
+title: "Change a stack limit"
+topic_id: core.startup.stack-size
+kind: guide
+folders:
+  - startup_scripts
+examples:
+  - core.startup.stack-size.example1
+---
+
+Save this in `kubejs/startup_scripts/stack-size.js`. Restart the server.
+
+```javascript
+// Change an existing item at startup.
+ItemEvents.modification(event => {
+	// Select the stick and set its stack limit.
+	event.modify('minecraft:stick', item => {
+		item.maxStackSize = 16
+	})
+})
+```
+
+## What it does
+
+A stick reported a maximum of 16 after startup.

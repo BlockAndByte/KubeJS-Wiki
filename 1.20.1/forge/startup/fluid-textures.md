@@ -1,0 +1,24 @@
+---
+title: "Choose still and flowing textures"
+topic_id: core.startup.fluid-textures
+kind: guide
+folders:
+  - startup_scripts
+examples:
+  - core.startup.fluid-textures.example1
+---
+
+Save this in `kubejs/startup_scripts/fluid-textures.js`. Restart the server.
+
+```javascript
+// Choose the fluid registry and provide a callback.
+StartupEvents.registry('fluid', event => {
+	// Register the fluid and select its stationary texture.
+	event.create('clear').stillTexture('minecraft:block/water_still')
+		.flowingTexture('minecraft:block/water_flow').color(0x0000ff).translucent()
+})
+```
+
+## What it does
+
+The client returned the vanilla still and flowing water textures for this fluid with a blue tint. The check inspected resource names and tint values.

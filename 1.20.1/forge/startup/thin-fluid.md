@@ -1,0 +1,27 @@
+---
+title: "Use the built-in thin fluid textures"
+topic_id: core.startup.thin-fluid
+kind: guide
+folders:
+  - startup_scripts
+examples:
+  - core.startup.thin-fluid.example1
+---
+
+Save this in `kubejs/startup_scripts/thin-fluid.js`. Restart the server.
+
+```javascript
+// Choose the fluid registry and provide a callback.
+StartupEvents.registry('fluid', event => {
+	// Register juice and select the green thin texture preset.
+	event.create('juice').thinTexture(0x00ff00)
+})
+```
+
+## What it does
+
+The client selected the thin still and flow texture IDs with a green tint. Both PNGs were available to the resource manager.
+
+## Issues
+
+The separate `builtinTextures()` helper selected missing files under `kubejs:fluid/`. The `thinTexture()` example uses the bundled files under `kubejs:block/`.

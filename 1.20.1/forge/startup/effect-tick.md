@@ -1,0 +1,30 @@
+---
+title: "Run a callback on each effect tick"
+topic_id: core.startup.effect-tick
+kind: guide
+folders:
+  - startup_scripts
+examples:
+  - core.startup.effect-tick.example1
+---
+
+Save this in `kubejs/startup_scripts/effect-tick.js`. Restart the server.
+
+```javascript
+// Choose the status effect registry and supply its callback.
+StartupEvents.registry('mob_effect', event => {
+	// Register a beneficial effect.
+	event.create('heart').category('beneficial')
+		// Receive the affected entity and the amplifier.
+		.effectTick((mob,amplifier) => {
+			// Store the incremented pulse count under pulses.
+			mob.persistentData.putInt('pulses',mob.persistentData.getInt('pulses')+1)
+			// Save the current strength under amplifier.
+			mob.persistentData.putInt('amplifier',amplifier)
+		})
+})
+```
+
+## What it does
+
+A pig with this effect for eight ticks accumulated eight pulses. The callback received amplifier one on the tested effect.

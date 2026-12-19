@@ -1,0 +1,25 @@
+---
+title: "Add damage against undead targets"
+topic_id: core.startup.undead-bonus
+kind: guide
+folders:
+  - startup_scripts
+examples:
+  - core.startup.undead-bonus.example1
+---
+
+Save this in `kubejs/startup_scripts/undead-bonus.js`. Restart the server.
+
+```javascript
+// Select the enchantment registry and supply a callback.
+StartupEvents.registry('enchantment', event => {
+	// Create a weapon enchantment with three levels.
+	event.create('guard').weapon().maxLevel(3)
+		// Use the enchantment level and target mob type to calculate bonus damage.
+		.damageBonus((level,type) => type === 'undead' ? level*2 : 0)
+})
+```
+
+## What it does
+
+At level two, the bonus callback returned four for a zombie and zero for a pig. These are the callback values before any other combat adjustments.

@@ -1,0 +1,29 @@
+---
+title: "Make an existing item edible"
+topic_id: core.startup.change-food
+kind: guide
+folders:
+  - startup_scripts
+examples:
+  - core.startup.change-food.example1
+---
+
+Save this in `kubejs/startup_scripts/change-food.js`. Restart the server.
+
+```javascript
+// Handle modifications to existing items.
+ItemEvents.modification(event => {
+	// Select sticks and provide a modification callback.
+	event.modify('minecraft:stick', item => {
+		item.setFoodProperties(food=>food.hunger(3).saturation(0.5))
+	})
+})
+```
+
+## What it does
+
+The stick became edible with a nutrition value of three. The same setter changed an apple's nutrition to eight.
+
+## Issues
+
+The assignment `item.foodProperties = ...` raised a missing property error. Use the explicit setter shown here.

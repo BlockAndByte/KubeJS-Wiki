@@ -6695,5 +6695,914 @@
         "blocks": 1
       }
     }
+  },
+  "mc_1_20_1_forge": {
+    "basis": "2001.6.5-build.26",
+    "examples": {
+      "core.client.add-tooltip.example1": {
+        "topic_id": "core.client.add-tooltip",
+        "blocks": 1
+      },
+      "core.client.advanced-tooltip.example1": {
+        "topic_id": "core.client.advanced-tooltip",
+        "blocks": 1
+      },
+      "core.client.all-tooltips.example1": {
+        "topic_id": "core.client.all-tooltips",
+        "blocks": 1
+      },
+      "core.client.block-variants.example1": {
+        "topic_id": "core.client.block-variants",
+        "blocks": 1
+      },
+      "core.client.cube-model.example1": {
+        "topic_id": "core.client.cube-model",
+        "blocks": 1
+      },
+      "core.client.generate-asset.example1": {
+        "topic_id": "core.client.generate-asset",
+        "blocks": 1
+      },
+      "core.client.generated-item-model.example1": {
+        "topic_id": "core.client.generated-item-model",
+        "blocks": 1
+      },
+      "core.client.handheld-model.example1": {
+        "topic_id": "core.client.handheld-model",
+        "blocks": 1
+      },
+      "core.client.language-entry.example1": {
+        "topic_id": "core.client.language-entry",
+        "blocks": 1
+      },
+      "core.client.language-map.example1": {
+        "topic_id": "core.client.language-map",
+        "blocks": 1
+      },
+      "core.client.multipart-state.example1": {
+        "topic_id": "core.client.multipart-state",
+        "blocks": 1
+      },
+      "core.client.rename-biome.example1": {
+        "topic_id": "core.client.rename-biome",
+        "blocks": 1
+      },
+      "core.client.rename-block.example1": {
+        "topic_id": "core.client.rename-block",
+        "blocks": 1
+      },
+      "core.client.rename-entity.example1": {
+        "topic_id": "core.client.rename-entity",
+        "blocks": 1
+      },
+      "core.client.rename-item.example1": {
+        "topic_id": "core.client.rename-item",
+        "blocks": 1
+      },
+      "core.client.request-toast.example1": {
+        "topic_id": "core.client.request-toast",
+        "blocks": 1
+      },
+      "core.client.tooltip-keys.example1": {
+        "topic_id": "core.client.tooltip-keys",
+        "blocks": 1
+      },
+      "core.recipes.add-blasting.example1": {
+        "topic_id": "core.recipes.add-blasting",
+        "blocks": 1
+      },
+      "core.recipes.add-campfire.example1": {
+        "topic_id": "core.recipes.add-campfire",
+        "blocks": 1
+      },
+      "core.server.add-drop.example1": {
+        "topic_id": "core.server.add-drop",
+        "blocks": 1
+      },
+      "core.server.add-item-tag-entries.example1": {
+        "topic_id": "core.server.add-item-tag-entries",
+        "blocks": 1
+      },
+      "core.recipes.add-shaped.example1": {
+        "topic_id": "core.recipes.add-shaped",
+        "blocks": 1
+      },
+      "core.recipes.add-shapeless.example1": {
+        "topic_id": "core.recipes.add-shapeless",
+        "blocks": 1
+      },
+      "core.recipes.add-smelting.example1": {
+        "topic_id": "core.recipes.add-smelting",
+        "blocks": 1
+      },
+      "core.recipes.add-smithing.example1": {
+        "topic_id": "core.recipes.add-smithing",
+        "blocks": 1
+      },
+      "core.recipes.add-smoking.example1": {
+        "topic_id": "core.recipes.add-smoking",
+        "blocks": 1
+      },
+      "core.recipes.add-stonecutting.example1": {
+        "topic_id": "core.recipes.add-stonecutting",
+        "blocks": 1
+      },
+      "core.recipes.available-types.example1": {
+        "topic_id": "core.recipes.available-types",
+        "blocks": 1
+      },
+      "core.server.block-loot-pool.example1": {
+        "topic_id": "core.server.block-loot-pool",
+        "blocks": 1
+      },
+      "core.recipes.changed.example1": {
+        "topic_id": "core.recipes.changed",
+        "blocks": 1
+      },
+      "core.server.chat-bean-delivery.example1": {
+        "topic_id": "core.server.chat-bean-delivery",
+        "blocks": 1
+      },
+      "core.server.chat-cancel-delivery.example1": {
+        "topic_id": "core.server.chat-cancel-delivery",
+        "blocks": 1
+      },
+      "core.server.chest-seed.example1": {
+        "topic_id": "core.server.chest-seed",
+        "blocks": 1
+      },
+      "core.server.clear-tag.example1": {
+        "topic_id": "core.server.clear-tag",
+        "blocks": 1
+      },
+      "core.server.click-event.example1": {
+        "topic_id": "core.server.click-event",
+        "blocks": 1
+      },
+      "core.server.command-registry.example1": {
+        "topic_id": "core.server.command-registry",
+        "blocks": 1
+      },
+      "core.server.conditional-hoe-result.example1": {
+        "topic_id": "core.server.conditional-hoe-result",
+        "blocks": 1
+      },
+      "core.server.conditional-loot.example1": {
+        "topic_id": "core.server.conditional-loot",
+        "blocks": 1
+      },
+      "core.server.console-class.example1": {
+        "topic_id": "core.server.console-class",
+        "blocks": 1
+      },
+      "core.recipes.consume-ingredient.example1": {
+        "topic_id": "core.recipes.consume-ingredient",
+        "blocks": 1
+      },
+      "core.server.counting-map.example1": {
+        "topic_id": "core.server.counting-map",
+        "blocks": 1
+      },
+      "core.server.custom-console.example1": {
+        "topic_id": "core.server.custom-console",
+        "blocks": 1
+      },
+      "core.recipes.custom-ingredient-action.example1": {
+        "topic_id": "core.recipes.custom-ingredient-action",
+        "blocks": 1
+      },
+      "core.recipes.damage-ingredient.example1": {
+        "topic_id": "core.recipes.damage-ingredient",
+        "blocks": 1
+      },
+      "core.server.damage-loot.example1": {
+        "topic_id": "core.server.damage-loot",
+        "blocks": 1
+      },
+      "core.server.enchant-loot.example1": {
+        "topic_id": "core.server.enchant-loot",
+        "blocks": 1
+      },
+      "core.server.event-stage.example1": {
+        "topic_id": "core.server.event-stage",
+        "blocks": 1
+      },
+      "core.server.explosion-clear-blocks.example1": {
+        "topic_id": "core.server.explosion-clear-blocks",
+        "blocks": 1
+      },
+      "core.server.explosion-clear-entities.example1": {
+        "topic_id": "core.server.explosion-clear-entities",
+        "blocks": 1
+      },
+      "core.server.generate-a-loot-table.example1": {
+        "topic_id": "core.server.generate-a-loot-table",
+        "blocks": 1
+      },
+      "core.server.ingredient-helper-and.example1": {
+        "topic_id": "core.server.ingredient-helper-and",
+        "blocks": 1
+      },
+      "core.server.ingredient-tag-context.example1": {
+        "topic_id": "core.server.ingredient-tag-context",
+        "blocks": 1
+      },
+      "core.recipes.keep-ingredient.example1": {
+        "topic_id": "core.recipes.keep-ingredient",
+        "blocks": 1
+      },
+      "core.server.killed-by-player.example1": {
+        "topic_id": "core.server.killed-by-player",
+        "blocks": 1
+      },
+      "core.server.log-group.example1": {
+        "topic_id": "core.server.log-group",
+        "blocks": 1
+      },
+      "core.server.loot-bonus-rolls.example1": {
+        "topic_id": "core.server.loot-bonus-rolls",
+        "blocks": 1
+      },
+      "core.server.loot-custom-id.example1": {
+        "topic_id": "core.server.loot-custom-id",
+        "blocks": 1
+      },
+      "core.server.loot-drop-self.example1": {
+        "topic_id": "core.server.loot-drop-self",
+        "blocks": 1
+      },
+      "core.server.loot-name.example1": {
+        "topic_id": "core.server.loot-name",
+        "blocks": 1
+      },
+      "core.server.loot-rolls.example1": {
+        "topic_id": "core.server.loot-rolls",
+        "blocks": 1
+      },
+      "core.server.looting-chance.example1": {
+        "topic_id": "core.server.looting-chance",
+        "blocks": 1
+      },
+      "core.server.looting-count.example1": {
+        "topic_id": "core.server.looting-count",
+        "blocks": 1
+      },
+      "core.server.modify-block-loot.example1": {
+        "topic_id": "core.server.modify-block-loot",
+        "blocks": 1
+      },
+      "core.server.modify-mob-loot.example1": {
+        "topic_id": "core.server.modify-mob-loot",
+        "blocks": 1
+      },
+      "core.recipes.modify-result.example1": {
+        "topic_id": "core.recipes.modify-result",
+        "blocks": 1
+      },
+      "core.server.nbtio-write.example1": {
+        "topic_id": "core.server.nbtio-write",
+        "blocks": 1
+      },
+      "core.server.nested-tag-removal.example1": {
+        "topic_id": "core.server.nested-tag-removal",
+        "blocks": 1
+      },
+      "core.recipes.no-mirror.example1": {
+        "topic_id": "core.recipes.no-mirror",
+        "blocks": 1
+      },
+      "core.server.notification-colors.example1": {
+        "topic_id": "core.server.notification-colors",
+        "blocks": 1
+      },
+      "core.server.notification-duration.example1": {
+        "topic_id": "core.server.notification-duration",
+        "blocks": 1
+      },
+      "core.recipes.pin-pattern.example1": {
+        "topic_id": "core.recipes.pin-pattern",
+        "blocks": 1
+      },
+      "core.recipes.random-samples.example1": {
+        "topic_id": "core.recipes.random-samples",
+        "blocks": 1
+      },
+      "core.recipes.recipe-function.example1": {
+        "topic_id": "core.recipes.recipe-function",
+        "blocks": 1
+      },
+      "core.recipes.remove-one.example1": {
+        "topic_id": "core.recipes.remove-one",
+        "blocks": 1
+      },
+      "core.server.rule-write.example1": {
+        "topic_id": "core.server.rule-write",
+        "blocks": 1
+      },
+      "core.server.server-only-serializer.example1": {
+        "topic_id": "core.server.server-only-serializer",
+        "blocks": 1
+      },
+      "core.server.set-a-compostable-item.example1": {
+        "topic_id": "core.server.set-a-compostable-item",
+        "blocks": 1
+      },
+      "core.recipes.set-group.example1": {
+        "topic_id": "core.recipes.set-group",
+        "blocks": 1
+      },
+      "core.recipes.slot-filter.example1": {
+        "topic_id": "core.recipes.slot-filter",
+        "blocks": 1
+      },
+      "core.server.smelt-loot.example1": {
+        "topic_id": "core.server.smelt-loot",
+        "blocks": 1
+      },
+      "core.server.special-recipe-flags.example1": {
+        "topic_id": "core.server.special-recipe-flags",
+        "blocks": 1
+      },
+      "core.recipes.stage-marker.example1": {
+        "topic_id": "core.recipes.stage-marker",
+        "blocks": 1
+      },
+      "core.recipes.stage-shaped.example1": {
+        "topic_id": "core.recipes.stage-shaped",
+        "blocks": 1
+      },
+      "core.recipes.stage-shapeless.example1": {
+        "topic_id": "core.recipes.stage-shapeless",
+        "blocks": 1
+      },
+      "core.server.tag-loot.example1": {
+        "topic_id": "core.server.tag-loot",
+        "blocks": 1
+      },
+      "core.server.tag-regex-list.example1": {
+        "topic_id": "core.server.tag-regex-list",
+        "blocks": 1
+      },
+      "core.server.tag-remove-reference.example1": {
+        "topic_id": "core.server.tag-remove-reference",
+        "blocks": 1
+      },
+      "core.server.toast-icon.example1": {
+        "topic_id": "core.server.toast-icon",
+        "blocks": 1
+      },
+      "core.server.try-java.example1": {
+        "topic_id": "core.server.try-java",
+        "blocks": 1
+      },
+      "core.recipes.used-types.example1": {
+        "topic_id": "core.recipes.used-types",
+        "blocks": 1
+      },
+      "core.server.write-json.example1": {
+        "topic_id": "core.server.write-json",
+        "blocks": 1
+      },
+      "core.startup.add-attribute.example1": {
+        "topic_id": "core.startup.add-attribute",
+        "blocks": 1
+      },
+      "core.startup.add-biome-spawn.example1": {
+        "topic_id": "core.startup.add-biome-spawn",
+        "blocks": 1
+      },
+      "core.startup.additional-enchantable.example1": {
+        "topic_id": "core.startup.additional-enchantable",
+        "blocks": 1
+      },
+      "core.startup.apple-nutrition.example1": {
+        "topic_id": "core.startup.apple-nutrition",
+        "blocks": 1
+      },
+      "core.startup.armor-equip-sound.example1": {
+        "topic_id": "core.startup.armor-equip-sound",
+        "blocks": 1
+      },
+      "core.startup.armor-knockback.example1": {
+        "topic_id": "core.startup.armor-knockback",
+        "blocks": 1
+      },
+      "core.startup.armor-protection.example1": {
+        "topic_id": "core.startup.armor-protection",
+        "blocks": 1
+      },
+      "core.startup.armor-tier-edit.example1": {
+        "topic_id": "core.startup.armor-tier-edit",
+        "blocks": 1
+      },
+      "core.startup.armor-tier.example1": {
+        "topic_id": "core.startup.armor-tier",
+        "blocks": 1
+      },
+      "core.startup.armor-toughness.example1": {
+        "topic_id": "core.startup.armor-toughness",
+        "blocks": 1
+      },
+      "core.startup.attack-damage.example1": {
+        "topic_id": "core.startup.attack-damage",
+        "blocks": 1
+      },
+      "core.startup.attack-speed.example1": {
+        "topic_id": "core.startup.attack-speed",
+        "blocks": 1
+      },
+      "core.startup.basic-recipe-keys.example1": {
+        "topic_id": "core.startup.basic-recipe-keys",
+        "blocks": 1
+      },
+      "core.startup.biome-spawn-filter.example1": {
+        "topic_id": "core.startup.biome-spawn-filter",
+        "blocks": 1
+      },
+      "core.startup.biome-spawn-tag.example1": {
+        "topic_id": "core.startup.biome-spawn-tag",
+        "blocks": 1
+      },
+      "core.startup.blast-resistance.example1": {
+        "topic_id": "core.startup.blast-resistance",
+        "blocks": 1
+      },
+      "core.startup.block-box.example1": {
+        "topic_id": "core.startup.block-box",
+        "blocks": 1
+      },
+      "core.startup.block-entity-counter.example1": {
+        "topic_id": "core.startup.block-entity-counter",
+        "blocks": 1
+      },
+      "core.startup.block-friction.example1": {
+        "topic_id": "core.startup.block-friction",
+        "blocks": 1
+      },
+      "core.startup.block-hardness.example1": {
+        "topic_id": "core.startup.block-hardness",
+        "blocks": 1
+      },
+      "core.startup.block-movement.example1": {
+        "topic_id": "core.startup.block-movement",
+        "blocks": 1
+      },
+      "core.startup.block-tint.example1": {
+        "topic_id": "core.startup.block-tint",
+        "blocks": 1
+      },
+      "core.startup.bucket-color.example1": {
+        "topic_id": "core.startup.bucket-color",
+        "blocks": 1
+      },
+      "core.startup.burn-time.example1": {
+        "topic_id": "core.startup.burn-time",
+        "blocks": 1
+      },
+      "core.startup.change-food.example1": {
+        "topic_id": "core.startup.change-food",
+        "blocks": 1
+      },
+      "core.startup.chest-renderer.example1": {
+        "topic_id": "core.startup.chest-renderer",
+        "blocks": 1
+      },
+      "core.startup.create-tab.example1": {
+        "topic_id": "core.startup.create-tab",
+        "blocks": 1
+      },
+      "core.startup.crop-growth.example1": {
+        "topic_id": "core.startup.crop-growth",
+        "blocks": 1
+      },
+      "core.startup.custom-object.example1": {
+        "topic_id": "core.startup.custom-object",
+        "blocks": 1
+      },
+      "core.startup.custom-stat.example1": {
+        "topic_id": "core.startup.custom-stat",
+        "blocks": 1
+      },
+      "core.startup.detector-id.example1": {
+        "topic_id": "core.startup.detector-id",
+        "blocks": 1
+      },
+      "core.startup.dig-speed.example1": {
+        "topic_id": "core.startup.dig-speed",
+        "blocks": 1
+      },
+      "core.startup.disc-sound-event.example1": {
+        "topic_id": "core.startup.disc-sound-event",
+        "blocks": 1
+      },
+      "core.startup.dust-color.example1": {
+        "topic_id": "core.startup.dust-color",
+        "blocks": 1
+      },
+      "core.startup.dynamic-item-name.example1": {
+        "topic_id": "core.startup.dynamic-item-name",
+        "blocks": 1
+      },
+      "core.startup.edit-creative-tab.example1": {
+        "topic_id": "core.startup.edit-creative-tab",
+        "blocks": 1
+      },
+      "core.startup.edit-tier.example1": {
+        "topic_id": "core.startup.edit-tier",
+        "blocks": 1
+      },
+      "core.startup.effect-attribute.example1": {
+        "topic_id": "core.startup.effect-attribute",
+        "blocks": 1
+      },
+      "core.startup.effect-tick.example1": {
+        "topic_id": "core.startup.effect-tick",
+        "blocks": 1
+      },
+      "core.startup.enchant-slots.example1": {
+        "topic_id": "core.startup.enchant-slots",
+        "blocks": 1
+      },
+      "core.startup.enchantment-compatibility.example1": {
+        "topic_id": "core.startup.enchantment-compatibility",
+        "blocks": 1
+      },
+      "core.startup.enchantment-cost.example1": {
+        "topic_id": "core.startup.enchantment-cost",
+        "blocks": 1
+      },
+      "core.startup.enchantment-post-attack.example1": {
+        "topic_id": "core.startup.enchantment-post-attack",
+        "blocks": 1
+      },
+      "core.startup.enchantment-post-hurt.example1": {
+        "topic_id": "core.startup.enchantment-post-hurt",
+        "blocks": 1
+      },
+      "core.startup.enchantment-protection.example1": {
+        "topic_id": "core.startup.enchantment-protection",
+        "blocks": 1
+      },
+      "core.startup.enchantment.example1": {
+        "topic_id": "core.startup.enchantment",
+        "blocks": 1
+      },
+      "core.startup.face-textures.example1": {
+        "topic_id": "core.startup.face-textures",
+        "blocks": 1
+      },
+      "core.startup.finish-using.example1": {
+        "topic_id": "core.startup.finish-using",
+        "blocks": 1
+      },
+      "core.startup.fluid-properties.example1": {
+        "topic_id": "core.startup.fluid-properties",
+        "blocks": 1
+      },
+      "core.startup.fluid-textures.example1": {
+        "topic_id": "core.startup.fluid-textures",
+        "blocks": 1
+      },
+      "core.startup.food-effects.example1": {
+        "topic_id": "core.startup.food-effects",
+        "blocks": 1
+      },
+      "core.startup.food-flags.example1": {
+        "topic_id": "core.startup.food-flags",
+        "blocks": 1
+      },
+      "core.startup.forge-mod-events.example1": {
+        "topic_id": "core.startup.forge-mod-events",
+        "blocks": 1
+      },
+      "core.startup.formatted-item-name.example1": {
+        "topic_id": "core.startup.formatted-item-name",
+        "blocks": 1
+      },
+      "core.startup.fractional-box.example1": {
+        "topic_id": "core.startup.fractional-box",
+        "blocks": 1
+      },
+      "core.startup.furnace-fuel.example1": {
+        "topic_id": "core.startup.furnace-fuel",
+        "blocks": 1
+      },
+      "core.startup.gate-sound.example1": {
+        "topic_id": "core.startup.gate-sound",
+        "blocks": 1
+      },
+      "core.startup.generic-forge-listener.example1": {
+        "topic_id": "core.startup.generic-forge-listener",
+        "blocks": 1
+      },
+      "core.startup.global-feature.example1": {
+        "topic_id": "core.startup.global-feature",
+        "blocks": 1
+      },
+      "core.startup.global-model-property.example1": {
+        "topic_id": "core.startup.global-model-property",
+        "blocks": 1
+      },
+      "core.startup.hurt-enemy-attacker.example1": {
+        "topic_id": "core.startup.hurt-enemy-attacker",
+        "blocks": 1
+      },
+      "core.startup.hurt-enemy.example1": {
+        "topic_id": "core.startup.hurt-enemy",
+        "blocks": 1
+      },
+      "core.startup.integer-block-state.example1": {
+        "topic_id": "core.startup.integer-block-state",
+        "blocks": 1
+      },
+      "core.startup.inventory-size-keys.example1": {
+        "topic_id": "core.startup.inventory-size-keys",
+        "blocks": 1
+      },
+      "core.startup.item-bar-color.example1": {
+        "topic_id": "core.startup.item-bar-color",
+        "blocks": 1
+      },
+      "core.startup.item-bar-width.example1": {
+        "topic_id": "core.startup.item-bar-width",
+        "blocks": 1
+      },
+      "core.startup.item-modifier.example1": {
+        "topic_id": "core.startup.item-modifier",
+        "blocks": 1
+      },
+      "core.startup.item-use.example1": {
+        "topic_id": "core.startup.item-use",
+        "blocks": 1
+      },
+      "core.startup.jump-factor.example1": {
+        "topic_id": "core.startup.jump-factor",
+        "blocks": 1
+      },
+      "core.startup.landing-velocity.example1": {
+        "topic_id": "core.startup.landing-velocity",
+        "blocks": 1
+      },
+      "core.startup.layered-model.example1": {
+        "topic_id": "core.startup.layered-model",
+        "blocks": 1
+      },
+      "core.startup.light-emission.example1": {
+        "topic_id": "core.startup.light-emission",
+        "blocks": 1
+      },
+      "core.startup.log-spawns.example1": {
+        "topic_id": "core.startup.log-spawns",
+        "blocks": 1
+      },
+      "core.startup.max-damage.example1": {
+        "topic_id": "core.startup.max-damage",
+        "blocks": 1
+      },
+      "core.startup.mob-effect.example1": {
+        "topic_id": "core.startup.mob-effect",
+        "blocks": 1
+      },
+      "core.startup.model-json.example1": {
+        "topic_id": "core.startup.model-json",
+        "blocks": 1
+      },
+      "core.startup.model-property.example1": {
+        "topic_id": "core.startup.model-property",
+        "blocks": 1
+      },
+      "core.startup.music-disc.example1": {
+        "topic_id": "core.startup.music-disc",
+        "blocks": 1
+      },
+      "core.startup.no-item.example1": {
+        "topic_id": "core.startup.no-item",
+        "blocks": 1
+      },
+      "core.startup.open-block-inventory.example1": {
+        "topic_id": "core.startup.open-block-inventory",
+        "blocks": 1
+      },
+      "core.startup.ore-layer.example1": {
+        "topic_id": "core.startup.ore-layer",
+        "blocks": 1
+      },
+      "core.startup.painting-variant.example1": {
+        "topic_id": "core.startup.painting-variant",
+        "blocks": 1
+      },
+      "core.startup.particle-type.example1": {
+        "topic_id": "core.startup.particle-type",
+        "blocks": 1
+      },
+      "core.startup.pick-block.example1": {
+        "topic_id": "core.startup.pick-block",
+        "blocks": 1
+      },
+      "core.startup.plate-sound.example1": {
+        "topic_id": "core.startup.plate-sound",
+        "blocks": 1
+      },
+      "core.startup.poi-states.example1": {
+        "topic_id": "core.startup.poi-states",
+        "blocks": 1
+      },
+      "core.startup.poi.example1": {
+        "topic_id": "core.startup.poi",
+        "blocks": 1
+      },
+      "core.startup.potion-instance.example1": {
+        "topic_id": "core.startup.potion-instance",
+        "blocks": 1
+      },
+      "core.startup.potion.example1": {
+        "topic_id": "core.startup.potion",
+        "blocks": 1
+      },
+      "core.startup.profession.example1": {
+        "topic_id": "core.startup.profession",
+        "blocks": 1
+      },
+      "core.startup.random-tick.example1": {
+        "topic_id": "core.startup.random-tick",
+        "blocks": 1
+      },
+      "core.startup.recipe-alias.example1": {
+        "topic_id": "core.startup.recipe-alias",
+        "blocks": 1
+      },
+      "core.startup.register-crop.example1": {
+        "topic_id": "core.startup.register-crop",
+        "blocks": 1
+      },
+      "core.startup.register-item.example1": {
+        "topic_id": "core.startup.register-item",
+        "blocks": 1
+      },
+      "core.startup.release-using.example1": {
+        "topic_id": "core.startup.release-using",
+        "blocks": 1
+      },
+      "core.startup.remove-collision.example1": {
+        "topic_id": "core.startup.remove-collision",
+        "blocks": 1
+      },
+      "core.startup.remove-every-feature.example1": {
+        "topic_id": "core.startup.remove-every-feature",
+        "blocks": 1
+      },
+      "core.startup.remove-every-spawn.example1": {
+        "topic_id": "core.startup.remove-every-spawn",
+        "blocks": 1
+      },
+      "core.startup.remove-feature-id.example1": {
+        "topic_id": "core.startup.remove-feature-id",
+        "blocks": 1
+      },
+      "core.startup.remove-feature-layer.example1": {
+        "topic_id": "core.startup.remove-feature-layer",
+        "blocks": 1
+      },
+      "core.startup.remove-food.example1": {
+        "topic_id": "core.startup.remove-food",
+        "blocks": 1
+      },
+      "core.startup.remove-ore.example1": {
+        "topic_id": "core.startup.remove-ore",
+        "blocks": 1
+      },
+      "core.startup.replaceable.example1": {
+        "topic_id": "core.startup.replaceable",
+        "blocks": 1
+      },
+      "core.startup.resource-recipe-alias.example1": {
+        "topic_id": "core.startup.resource-recipe-alias",
+        "blocks": 1
+      },
+      "core.startup.rotate-state.example1": {
+        "topic_id": "core.startup.rotate-state",
+        "blocks": 1
+      },
+      "core.startup.schema-add-constructor.example1": {
+        "topic_id": "core.startup.schema-add-constructor",
+        "blocks": 1
+      },
+      "core.startup.separate-tags.example1": {
+        "topic_id": "core.startup.separate-tags",
+        "blocks": 1
+      },
+      "core.startup.shear-baseline.example1": {
+        "topic_id": "core.startup.shear-baseline",
+        "blocks": 1
+      },
+      "core.startup.shears.example1": {
+        "topic_id": "core.startup.shears",
+        "blocks": 1
+      },
+      "core.startup.smithing-custom-icons.example1": {
+        "topic_id": "core.startup.smithing-custom-icons",
+        "blocks": 1
+      },
+      "core.startup.smithing-icon-sets.example1": {
+        "topic_id": "core.startup.smithing-icon-sets",
+        "blocks": 1
+      },
+      "core.startup.smithing-icons.example1": {
+        "topic_id": "core.startup.smithing-icons",
+        "blocks": 1
+      },
+      "core.startup.sound-event.example1": {
+        "topic_id": "core.startup.sound-event",
+        "blocks": 1
+      },
+      "core.startup.sound-type.example1": {
+        "topic_id": "core.startup.sound-type",
+        "blocks": 1
+      },
+      "core.startup.spawn-category.example1": {
+        "topic_id": "core.startup.spawn-category",
+        "blocks": 1
+      },
+      "core.startup.spawn-string.example1": {
+        "topic_id": "core.startup.spawn-string",
+        "blocks": 1
+      },
+      "core.startup.speed-factor.example1": {
+        "topic_id": "core.startup.speed-factor",
+        "blocks": 1
+      },
+      "core.startup.stack-size.example1": {
+        "topic_id": "core.startup.stack-size",
+        "blocks": 1
+      },
+      "core.startup.tab-parent-only.example1": {
+        "topic_id": "core.startup.tab-parent-only",
+        "blocks": 1
+      },
+      "core.startup.tab-search-after.example1": {
+        "topic_id": "core.startup.tab-search-after",
+        "blocks": 1
+      },
+      "core.startup.tab-search-only.example1": {
+        "topic_id": "core.startup.tab-search-only",
+        "blocks": 1
+      },
+      "core.startup.tab-title.example1": {
+        "topic_id": "core.startup.tab-title",
+        "blocks": 1
+      },
+      "core.startup.tab-variants.example1": {
+        "topic_id": "core.startup.tab-variants",
+        "blocks": 1
+      },
+      "core.startup.tab-visible-before.example1": {
+        "topic_id": "core.startup.tab-visible-before",
+        "blocks": 1
+      },
+      "core.startup.template-styled-labels.example1": {
+        "topic_id": "core.startup.template-styled-labels",
+        "blocks": 1
+      },
+      "core.startup.texture-json.example1": {
+        "topic_id": "core.startup.texture-json",
+        "blocks": 1
+      },
+      "core.startup.thin-fluid.example1": {
+        "topic_id": "core.startup.thin-fluid",
+        "blocks": 1
+      },
+      "core.startup.tile-sync.example1": {
+        "topic_id": "core.startup.tile-sync",
+        "blocks": 1
+      },
+      "core.startup.tool-speed.example1": {
+        "topic_id": "core.startup.tool-speed",
+        "blocks": 1
+      },
+      "core.startup.tool-tier.example1": {
+        "topic_id": "core.startup.tool-tier",
+        "blocks": 1
+      },
+      "core.startup.translucent-block.example1": {
+        "topic_id": "core.startup.translucent-block",
+        "blocks": 1
+      },
+      "core.startup.undead-bonus.example1": {
+        "topic_id": "core.startup.undead-bonus",
+        "blocks": 1
+      },
+      "core.startup.vanilla-block-tick.example1": {
+        "topic_id": "core.startup.vanilla-block-tick",
+        "blocks": 1
+      },
+      "core.startup.villager-type.example1": {
+        "topic_id": "core.startup.villager-type",
+        "blocks": 1
+      },
+      "core.startup.waterlogging.example1": {
+        "topic_id": "core.startup.waterlogging",
+        "blocks": 1
+      }
+    }
   }
 }

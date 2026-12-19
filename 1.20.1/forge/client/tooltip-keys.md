@@ -1,0 +1,26 @@
+---
+title: "Read modifier keys in tooltips"
+topic_id: core.client.tooltip-keys
+kind: guide
+folders:
+  - client_scripts
+examples:
+  - core.client.tooltip-keys.example1
+---
+
+Save this in `kubejs/client_scripts/tooltip-keys.js`. Restart Minecraft.
+
+```javascript
+// Register item tooltip rules.
+ItemEvents.tooltip(event=>{
+	// Handle each tooltip with its stack, advanced flag and lines.
+	event.addAdvancedToAll((stack,advanced,lines)=>{
+		// Append Shift, Ctrl and Alt states in that order.
+		lines.add(Text.of('Keys '+[event.isShift(),event.isCtrl(),event.isAlt()].join('/')))
+	})
+})
+```
+
+## What it does
+
+The shared dynamic tooltip reported false for Shift, Ctrl and Alt on the diamond hoe and stick when no modifier was held.
