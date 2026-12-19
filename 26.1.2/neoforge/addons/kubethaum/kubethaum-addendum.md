@@ -30,3 +30,7 @@ research(event => {
 ## What it does
 
 The loaded Alumentum research entry contains an additional note with its crucible recipe ID. A server script reload alone did not load the edit. The client received the note, but the initial Alumentum research spread still showed the original text. The note did not replace the opening pages.
+
+## Find the addendum
+
+After completing Alumentum research, turn to the next spread. The first page stayed the same. The next spread showed “Addendum 1” and “Alumentum uses coal.”

@@ -1,5 +1,6 @@
 # ExDeorumKJS
 
+- [ExDeorumKJS](../kubejs-ex-deorum/overview.md)
 - [Hammer basalt variants](../kubejs-ex-deorum/exdeorumkjs-hammer.md)
 - [Hammer compressed blackstone](../kubejs-ex-deorum/exdeorumkjs-compressed-hammer.md)
 - [Inspect the tall flower compost ingredient](../kubejs-ex-deorum/exdeorumkjs-flower-input.md)

@@ -1,5 +1,6 @@
 # ApotheosisJS
 
+- [ApotheosisJS](../apotheosisjs/overview.md)
 - [Add a bonus to salvaging](../apotheosisjs/apotheosisjs-salvage-bonus.md)
 - [Apply an armor affix and check its level](../apotheosisjs/apotheosisjs-inspect-affix.md)
 - [Check whether a gem fits](../apotheosisjs/apotheosisjs-sockets.md)

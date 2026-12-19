@@ -35,18 +35,8 @@ The command writes `Gem slot: minecraft:emerald` to the server log. It leaves th
 
 Read a slot with `player.curios().getEquippedStack`. Passing `Item.empty` to `player.setEquippedCurio` cleared the equipped item on the server.
 
-## Look up a newly equipped item
+## Further reading
 
-For an immediate lookup, use `player.curios().findWhere(stack => stack.id == 'minecraft:emerald')`. This found the emerald on the same server tick.
-
-If you checked an empty slot just before equipping the item, `isEquippedItem` and `findFirstByItem` can still return the earlier result. Both found the emerald three ticks later. The exact refresh time is unknown.
-
-## Remove slot modifiers
-
-Remove a specific modifier to leave the others in place. With one transient and one permanent modifier, removing the transient one left the permanent one active. Use `clearSlotModifiers()` to remove both kinds.
-
-## Change armor while equipped
-
-Use the [emerald armor bonus](kubejs-curios-items.md) to grant four armor points while equipped. To cancel a bonus on a different item, use `removeAttribute` on that item’s capability.
-
-On a cow with a compatible slot, armor rose from 0 to 4 with the emerald. Swapping to a diamond whose bonus had been removed returned armor to 0. Unequipping the diamond left it at 0.
+- <span id="change-armor-while-equipped"></span>[Check an armor bonus while equipped](check-an-armor-bonus-while-equipped.md)
+- <span id="look-up-a-newly-equipped-item"></span>[Look up a newly equipped item](look-up-a-newly-equipped-item.md)
+- <span id="remove-slot-modifiers"></span>[Remove slot modifiers](remove-slot-modifiers.md)

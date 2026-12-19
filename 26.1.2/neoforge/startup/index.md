@@ -34,7 +34,7 @@ Registers or modifies content during startup. The verified examples create an it
 - [Set negative attribute sentiment](players/attributes/attribute-negative.md)
 - [Set neutral attribute sentiment](players/attributes/attribute-neutral.md)
 - [Set positive attribute sentiment](players/attributes/attribute-positive.md)
-- [Understand vanilla attributes](players/attributes/attribute-reference.md)
+- [Understand attributes](players/attributes/attribute-reference.md)
 
 ### Block entities
 

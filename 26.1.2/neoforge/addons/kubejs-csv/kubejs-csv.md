@@ -3,60 +3,26 @@ title: KubeJS CSV
 topic_id: addon.kubejs-csv.overview
 kind: addon
 addon_id: kubejs-csv
-folders:
-  - server_scripts
-examples:
-  - addon.kubejs-csv.overview.example
 section: Addons
 ---
 
-Installed version `26.1.2-1.0.0` on Minecraft 26.1.2 NeoForge.
+Use `CsvIO` in server scripts to parse rows, write tables and read CSV files. Check the parser limitations before using quoted text.
 
-The CsvIO binding is available to server scripts.
+## Dependencies
 
-Folder `kubejs/server_scripts/`
+Use KubeJS on Minecraft 26.1.2 NeoForge. The examples use KubeJS CSV 26.1.2-1.0.0.
 
-```javascript
-// Run this example after the server loads.
-ServerEvents.loaded(event => {
-	// Store the parse result in rows.
-	const rows = CsvIO.parse('item,count\nminecraft:torch,4\n')
-	console.info(rows.get(0).get('item'))
-	console.info(CsvIO.toString([{ item: 'minecraft:torch', count: 4 }]))
-})
-```
+## Guides
 
-## What it does
+<span id="related-guides"></span>[Browse all addons](../index.md)
 
-Parses a header and one item row, then serializes a row containing the same values.
-
-## Write and read a CSV file
-
-```javascript
-// Run this example after the server loads.
-ServerEvents.loaded(event => {
-	// Store the path text for use below.
-	const path = 'kubejs/addon-example.csv'
-	// Path, data.
-	CsvIO.write(path, [{ item: 'minecraft:torch', count: 4 }])
-	console.info(CsvIO.read(path).get(0).get('item'))
-})
-```
-
-This uses an example file that is rewritten on each server start. `CsvIO.delete(path)` deletes the specified CSV file. On the headless server, the file was gone after deletion.
-
-Reading a missing file returned `null`. For repeated headers, see [Read duplicate CSV column names](kubejs-csv-duplicate.md).
-
-## Issues
-
-> In version 26.1.2-1.0.0, the parser splits quoted commas and turns an embedded newline into a second row. The write-to-string and parse round trip also split an item name containing a comma. Short rows omit trailing empty fields, and extra fields beyond the header are ignored. The quoted-comma loss also occurs after writing a file with `CsvIO.write()` and reading it back with `CsvIO.read()`.
->
-> ```javascript
-> // Store the raw text for use below.
-> const raw = 'label,note\n"coal, charcoal","line one\nline two"\n'
-> // Store the parse result in rows.
-> const rows = CsvIO.parse(raw)
-> console.info(rows.size())
-> ```
-
-[Source repository](https://github.com/ChloePrime/KubeJS-CSV) · [All addons](../index.md)
+- [Check the CSV separator](kubejs-csv-separator.md)
+- [Compare CSV numbers](kubejs-csv-compare.md)
+- <span id="what-it-does"></span>[Parse and serialize CSV rows](parse-and-serialize-csv-rows.md)
+- [Read CSV numbers in scientific notation](kubejs-csv-notation.md)
+- [Read duplicate CSV column names](kubejs-csv-duplicate.md)
+- [Read empty CSV cells](kubejs-csv-cells.md)
+- [Read numbers and flags from CSV](kubejs-csv-values.md)
+- <span id="write-and-read-a-csv-file"></span><span id="issues"></span>[Write and read a CSV file](write-and-read-a-csv-file.md)
+- [Write CSV rows with different columns](kubejs-csv-columns.md)
+- [Write only object rows](kubejs-csv-skip.md)

@@ -1,5 +1,5 @@
 ---
-title: Customize items and death drops
+title: Give an equipped emerald an armor bonus
 check_scope: Armor on a cow
 topic_id: addon.kubejs-curios.items
 kind: guide
@@ -40,12 +40,9 @@ In `ItemEvents.modification`, use `setCurioCapability` to attach behavior to an 
 
 The capability’s `canDrop` predicate returned a drop rule of `ALWAYS_DROP` for true and `ALWAYS_KEEP` for false. This tests how the rule is selected. Other handlers can affect the final drops.
 
-## Override a death drop
+## Further reading
 
-On a cow with a custom slot, `CuriosJSEvents.change` reported an emerald and then a diamond as the equipment changed. After the emerald was put back, `CuriosJSEvents.dropRules` applied an `always_drop` override to it. The `drops` event followed and one emerald appeared in the world despite the item’s own keep rule.
-
-## Override item behavior
-
-Use `setCurioCapability` to replace an earlier capability. After replacement, only the current use and break handlers ran. For changes that need the old behavior, see [how to wrap the capability](#customize-an-existing-item).
-
-The slot and attribute tooltip handlers returned different text. The Fortune hook returned 3 and the Looting hook returned 2. These values describe what the hooks returned. Actual drops and the appearance of the tooltips were not checked here.
+- [Check attribute and slot tooltips](check-attribute-and-slot-tooltips.md)
+- [Handle an equipped item breaking](handle-an-equipped-item-breaking.md)
+- <span id="override-a-death-drop"></span>[Override a death drop](override-a-death-drop.md)
+- <span id="override-item-behavior"></span>[Replace a capability and restrict equipment slots](replace-a-capability-and-restrict-equipment-slots.md)

@@ -1,0 +1,33 @@
+---
+title: Change how an equipped ring looks
+topic_id: addon.kubecurios.change-how-an-equipped-ring-looks
+kind: guide
+addon_id: kubecurios
+folders:
+  - startup_scripts
+examples:
+  - addon.kubecurios.change-how-an-equipped-ring-looks.example
+section: Addons
+---
+
+**Folder** [`kubejs/startup_scripts/`](../../startup/index.md)
+
+Use the [ring slot setup](assign-and-validate-the-ring-slot.md) and put this script in `kubejs/startup_scripts/`.
+
+```javascript
+// Target the item registry and use the callback to register entries.
+StartupEvents.registry('item', event => {
+	// Register emerald_appearance_ring with the settings below.
+	event
+		// ID, builder type.
+		.create('emerald_appearance_ring', 'kubecurios:curio')
+		.slot('ring')
+		.texture('minecraft:item/emerald')
+		// Part, equipment asset.
+		.armorAppearance('head', 'minecraft:iron')
+		// Anchor, x, y, z, scale.
+		.itemAppearance('right_arm', 0, 0.6, 0.3, 0.8)
+})
+```
+
+While the ring is equipped, the player model shows an iron helmet and an emerald at the right arm. The slot’s visibility toggle hides both appearances while keeping the ring equipped.

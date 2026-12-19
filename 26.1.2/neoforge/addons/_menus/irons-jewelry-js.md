@@ -1,5 +1,6 @@
 # Iron's Jewelry JS
 
+- [Iron's Jewelry JS](../irons-jewelry-js/overview.md)
 - [Cap a jewelry effect](../irons-jewelry-js/ironsjewelry-speed.md)
 - [Change a jewelcrafting result](../irons-jewelry-js/ironsjewelry-craft.md)
 - [Check equipped jewelry and bonuses](../irons-jewelry-js/ironsjewelry-equipped.md)

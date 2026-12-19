@@ -8,3 +8,4 @@ mc_26_1_2_neoforge:
   patches: "8.0.8 and 8.0.9"
   rhino: 2101.2.8-build.91
   path: /26.1.2/neoforge/
+  assets: /assets/

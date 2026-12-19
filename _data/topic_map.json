@@ -128,6 +128,9 @@
   "addon.apotheosisjs.apotheosisjs-stat": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/apotheosisjs/apotheosisjs-stat.html"
   },
+  "addon.apotheosisjs.overview": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/apotheosisjs/overview.html"
+  },
   "addon.appliedjs.appliedjs-charger": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/appliedjs/appliedjs-charger.html"
   },
@@ -152,6 +155,9 @@
   "addon.appliedjs.appliedjs-upgrades": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/appliedjs/appliedjs-upgrades.html"
   },
+  "addon.appliedjs.overview": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/appliedjs/overview.html"
+  },
   "addon.commonjs.commonjs-array": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/commonjs/commonjs-array.html"
   },
@@ -175,6 +181,15 @@
   },
   "addon.commonjs.commonjs-watch": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/commonjs/commonjs-watch.html"
+  },
+  "addon.commonjs.overview": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/commonjs/overview.html"
+  },
+  "addon.entityjs.build-a-mob-brain": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/entityjs/build-a-mob-brain.html"
+  },
+  "addon.entityjs.edit-biome-spawn-entries": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/entityjs/edit-biome-spawn-entries.html"
   },
   "addon.entityjs.entityjs-attributes": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/entityjs/entityjs-attributes.html"
@@ -227,6 +242,33 @@
   "addon.entityjs.overview": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/entityjs/entityjs.html"
   },
+  "addon.entityjs.handle-removal-of-an-existing-entity": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/entityjs/handle-removal-of-an-existing-entity.html"
+  },
+  "addon.entityjs.modify-an-existing-entity-attribute": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/entityjs/modify-an-existing-entity-attribute.html"
+  },
+  "addon.entityjs.register-a-cow-entity-type": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/entityjs/register-a-cow-entity-type.html"
+  },
+  "addon.entityjs.register-a-zombie-and-a-projectile": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/entityjs/register-a-zombie-and-a-projectile.html"
+  },
+  "addon.entityjs.render-and-animate-a-custom-living-entity": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/entityjs/render-and-animate-a-custom-living-entity.html"
+  },
+  "addon.entityjs.replace-a-mobs-goals": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/entityjs/replace-a-mobs-goals.html"
+  },
+  "addon.entityjs.replace-a-spawn-placement-predicate": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/entityjs/replace-a-spawn-placement-predicate.html"
+  },
+  "addon.filesjs.copy-move-and-rename-files": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/filesjs/copy-move-and-rename-files.html"
+  },
+  "addon.filesjs.create-a-directory-and-write-a-text-file": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/filesjs/create-a-directory-and-write-a-text-file.html"
+  },
   "addon.filesjs.filesjs-changes": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/filesjs/filesjs-changes.html"
   },
@@ -241,6 +283,30 @@
   },
   "addon.filesjs.overview": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/filesjs/filesjs.html"
+  },
+  "addon.filesjs.handle-file-and-directory-events": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/filesjs/handle-file-and-directory-events.html"
+  },
+  "addon.filesjs.list-copy-merge-and-archive-files": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/filesjs/list-copy-merge-and-archive-files.html"
+  },
+  "addon.filesjs.read-and-append-text": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/filesjs/read-and-append-text.html"
+  },
+  "addon.filesjs.save-json-text": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/filesjs/save-json-text.html"
+  },
+  "addon.filesjs.schedule-a-backup": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/filesjs/schedule-a-backup.html"
+  },
+  "addon.filesjs.search-replace-and-process-text": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/filesjs/search-replace-and-process-text.html"
+  },
+  "addon.filesjs.watch-a-directory-for-file-changes": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/filesjs/watch-a-directory-for-file-changes.html"
+  },
+  "addon.filesjs.watch-for-significant-file-changes": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/filesjs/watch-for-significant-file-changes.html"
   },
   "addon.gatewaysjs.gateways-hook-completed": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/gatewaysjs/gateways-hook-completed.html"
@@ -278,6 +344,9 @@
   "addon.gatewaysjs.gateways-wave-json": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/gatewaysjs/gateways-wave-json.html"
   },
+  "addon.gatewaysjs.overview": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/gatewaysjs/overview.html"
+  },
   "addon.irons-jewelry-js.ironsjewelry-craft": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/irons-jewelry-js/ironsjewelry-craft.html"
   },
@@ -302,6 +371,9 @@
   "addon.irons-jewelry-js.ironsjewelry-target": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/irons-jewelry-js/ironsjewelry-target.html"
   },
+  "addon.irons-jewelry-js.overview": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/irons-jewelry-js/overview.html"
+  },
   "addon.keybindjs.keybindjs-ids": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/keybindjs/keybindjs-ids.html"
   },
@@ -322,6 +394,18 @@
   },
   "addon.keybindjs.overview": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/keybindjs/keybindjs.html"
+  },
+  "addon.kubecurios.assign-and-validate-the-ring-slot": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubecurios/assign-and-validate-the-ring-slot.html"
+  },
+  "addon.kubecurios.change-how-an-equipped-ring-looks": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubecurios/change-how-an-equipped-ring-looks.html"
+  },
+  "addon.kubecurios.check-whether-a-ring-is-equipped": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubecurios/check-whether-a-ring-is-equipped.html"
+  },
+  "addon.kubecurios.handle-equip-and-unequip-callbacks": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubecurios/handle-equip-and-unequip-callbacks.html"
   },
   "addon.kubecurios.kubecurios-active": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubecurios/kubecurios-active.html"
@@ -349,6 +433,24 @@
   },
   "addon.kubecurios.overview": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubecurios/kubecurios.html"
+  },
+  "addon.kubecurios.percentage-display": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubecurios/percentage-display.html"
+  },
+  "addon.kubecurios.register-a-ring-item": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubecurios/register-a-ring-item.html"
+  },
+  "addon.kubecurios.run-an-active-command-with-a-cooldown": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubecurios/run-an-active-command-with-a-cooldown.html"
+  },
+  "addon.kubecurios.set-and-clear-a-mobs-target": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubecurios/set-and-clear-a-mobs-target.html"
+  },
+  "addon.kubejei.add-a-crafting-catalyst": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejei/add-a-crafting-catalyst.html"
+  },
+  "addon.kubejei.add-a-custom-recipe-display": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejei/add-a-custom-recipe-display.html"
   },
   "addon.kubejei.kubejei-blasting": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejei/kubejei-blasting.html"
@@ -389,6 +491,33 @@
   "addon.kubejs-csv.overview": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-csv/kubejs-csv.html"
   },
+  "addon.kubejs-csv.parse-and-serialize-csv-rows": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-csv/parse-and-serialize-csv-rows.html"
+  },
+  "addon.kubejs-csv.write-and-read-a-csv-file": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-csv/write-and-read-a-csv-file.html"
+  },
+  "addon.kubejs-curios.check-an-armor-bonus-while-equipped": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-curios/check-an-armor-bonus-while-equipped.html"
+  },
+  "addon.kubejs-curios.check-attribute-and-slot-tooltips": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-curios/check-attribute-and-slot-tooltips.html"
+  },
+  "addon.kubejs-curios.handle-an-equipped-item-breaking": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-curios/handle-an-equipped-item-breaking.html"
+  },
+  "addon.kubejs-curios.access": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-curios/kubejs-curios-access.html"
+  },
+  "addon.kubejs-curios.attribute-events": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-curios/kubejs-curios-attribute-events.html"
+  },
+  "addon.kubejs-curios.callbacks": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-curios/kubejs-curios-callbacks.html"
+  },
+  "addon.kubejs-curios.equipment-events": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-curios/kubejs-curios-equipment-events.html"
+  },
   "addon.kubejs-curios.equipment": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-curios/kubejs-curios-equipment.html"
   },
@@ -398,6 +527,9 @@
   "addon.kubejs-curios.render": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-curios/kubejs-curios-render.html"
   },
+  "addon.kubejs-curios.slot-options": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-curios/kubejs-curios-slot-options.html"
+  },
   "addon.kubejs-curios.slots": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-curios/kubejs-curios-slots.html"
   },
@@ -406,6 +538,18 @@
   },
   "addon.kubejs-curios.overview": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-curios/kubejs-curios.html"
+  },
+  "addon.kubejs-curios.look-up-a-newly-equipped-item": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-curios/look-up-a-newly-equipped-item.html"
+  },
+  "addon.kubejs-curios.override-a-death-drop": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-curios/override-a-death-drop.html"
+  },
+  "addon.kubejs-curios.remove-slot-modifiers": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-curios/remove-slot-modifiers.html"
+  },
+  "addon.kubejs-curios.replace-a-capability-and-restrict-equipment-slots": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-curios/replace-a-capability-and-restrict-equipment-slots.html"
   },
   "addon.kubejs-enderio.enderio-capacitor": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-enderio/enderio-capacitor.html"
@@ -440,6 +584,9 @@
   "addon.kubejs-enderio.enderio-vat": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-enderio/enderio-vat.html"
   },
+  "addon.kubejs-enderio.overview": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-enderio/overview.html"
+  },
   "addon.kubejs-ex-deorum.exdeorumkjs-barrel": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-ex-deorum/exdeorumkjs-barrel.html"
   },
@@ -467,11 +614,17 @@
   "addon.kubejs-ex-deorum.exdeorumkjs-snow": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-ex-deorum/exdeorumkjs-snow.html"
   },
+  "addon.kubejs-ex-deorum.overview": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-ex-deorum/overview.html"
+  },
   "addon.kubejs-industrial-foregoing-neoforge.industrialforegoing-tiers": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-industrial-foregoing-neoforge/industrialforegoing-tiers.html"
   },
   "addon.kubejs-industrial-foregoing-neoforge.industrialforegoing-values": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-industrial-foregoing-neoforge/industrialforegoing-values.html"
+  },
+  "addon.kubejs-industrial-foregoing-neoforge.overview": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-industrial-foregoing-neoforge/overview.html"
   },
   "addon.kubejs-oritech.compare-impacts": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-oritech/compare-impacts.html"
@@ -514,6 +667,12 @@
   },
   "addon.kubejs-oritech.oritech-source": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-oritech/oritech-source.html"
+  },
+  "addon.kubejs-oritech.overview": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-oritech/overview.html"
+  },
+  "addon.kubejs-thaumaturge.overview": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-thaumaturge/overview.html"
   },
   "addon.kubejs-thaumaturge.thaum-aspect-afford": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-thaumaturge/thaum-aspect-afford.html"
@@ -629,6 +788,9 @@
   "addon.kubethaum.kubethaum-replace-stages": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubethaum/kubethaum-replace-stages.html"
   },
+  "addon.kubethaum.overview": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubethaum/overview.html"
+  },
   "addon.kubethaum.thaum-entry": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubethaum/thaum-entry.html"
   },
@@ -647,29 +809,152 @@
   "addon.kubethaum.thaum-stage": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubethaum/thaum-stage.html"
   },
+  "addon.kubeui.accept-or-deny-a-teleport-request": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubeui/accept-or-deny-a-teleport-request.html"
+  },
+  "addon.kubeui.advance-a-quest-objective": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubeui/advance-a-quest-objective.html"
+  },
+  "addon.kubeui.buy-an-item-from-a-shop": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubeui/buy-an-item-from-a-shop.html"
+  },
+  "addon.kubeui.buy-from-an-npc-merchant": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubeui/buy-from-an-npc-merchant.html"
+  },
+  "addon.kubeui.check-dungeon-room-progress": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubeui/check-dungeon-room-progress.html"
+  },
+  "addon.kubeui.check-friend-activity-notifications": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubeui/check-friend-activity-notifications.html"
+  },
+  "addon.kubeui.check-party-membership-and-sharing-flags": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubeui/check-party-membership-and-sharing-flags.html"
+  },
+  "addon.kubeui.filter-party-guild-and-nearby-chat": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubeui/filter-party-guild-and-nearby-chat.html"
+  },
+  "addon.kubeui.grant-temporary-access-to-a-claim": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubeui/grant-temporary-access-to-a-claim.html"
+  },
+  "addon.kubeui.hud-and-social-tabs": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubeui/hud-and-social-tabs.html"
+  },
+  "addon.kubeui.inspect-trades-and-offer-limits": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubeui/inspect-trades-and-offer-limits.html"
+  },
   "addon.kubeui.actions": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubeui/kubeui-actions.html"
+  },
+  "addon.kubeui.administration": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubeui/kubeui-administration.html"
+  },
+  "addon.kubeui.controls": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubeui/kubeui-controls.html"
   },
   "addon.kubeui.economy": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubeui/kubeui-economy.html"
   },
+  "addon.kubeui.event-fields": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubeui/kubeui-event-fields.html"
+  },
   "addon.kubeui.groups": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubeui/kubeui-groups.html"
+  },
+  "addon.kubeui.interaction": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubeui/kubeui-interaction.html"
+  },
+  "addon.kubeui.layout": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubeui/kubeui-layout.html"
   },
   "addon.kubeui.machines": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubeui/kubeui-machines.html"
   },
+  "addon.kubeui.preferences": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubeui/kubeui-preferences.html"
+  },
   "addon.kubeui.quests": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubeui/kubeui-quests.html"
+  },
+  "addon.kubeui.requests": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubeui/kubeui-requests.html"
   },
   "addon.kubeui.screens": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubeui/kubeui-screens.html"
   },
+  "addon.kubeui.settings": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubeui/kubeui-settings.html"
+  },
   "addon.kubeui.status": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubeui/kubeui-status.html"
   },
+  "addon.kubeui.style": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubeui/kubeui-style.html"
+  },
+  "addon.kubeui.values": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubeui/kubeui-values.html"
+  },
   "addon.kubeui.overview": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubeui/kubeui.html"
+  },
+  "addon.kubeui.limit-and-split-land-claims": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubeui/limit-and-split-land-claims.html"
+  },
+  "addon.kubeui.manage-guild-invitations-and-roles": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubeui/manage-guild-invitations-and-roles.html"
+  },
+  "addon.kubeui.mark-a-structure-zone": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubeui/mark-a-structure-zone.html"
+  },
+  "addon.kubeui.power-and-connect-machines": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubeui/power-and-connect-machines.html"
+  },
+  "addon.kubeui.read-leaderboard-scores": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubeui/read-leaderboard-scores.html"
+  },
+  "addon.kubeui.read-the-player-data-tag": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubeui/read-the-player-data-tag.html"
+  },
+  "addon.kubeui.resolve-a-loot-vote": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubeui/resolve-a-loot-vote.html"
+  },
+  "addon.kubeui.schedule-a-guild-event": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubeui/schedule-a-guild-event.html"
+  },
+  "addon.kubeui.send-a-remote-form-to-one-or-more-players": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubeui/send-a-remote-form-to-one-or-more-players.html"
+  },
+  "addon.kubeui.set-up-a-quest-giver": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubeui/set-up-a-quest-giver.html"
+  },
+  "addon.kubeui.track-combat-presence": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubeui/track-combat-presence.html"
+  },
+  "addon.kubeui.track-item-exchange-events": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubeui/track-item-exchange-events.html"
+  },
+  "addon.kubeui.transfer-a-balance-between-players": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubeui/transfer-a-balance-between-players.html"
+  },
+  "addon.kubeui.unlock-and-refund-skill-points": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubeui/unlock-and-refund-skill-points.html"
+  },
+  "addon.kubeui.update-a-boss-bar": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubeui/update-a-boss-bar.html"
+  },
+  "addon.lootjs.add-loot-when-a-roll-contains-a-diamond-hoe": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/lootjs/add-loot-when-a-roll-contains-a-diamond-hoe.html"
+  },
+  "addon.lootjs.check-time-with-a-json-loot-condition": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/lootjs/check-time-with-a-json-loot-condition.html"
+  },
+  "addon.lootjs.combine-a-weather-check-and-a-loot-condition": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/lootjs/combine-a-weather-check-and-a-loot-condition.html"
+  },
+  "addon.lootjs.filter-entity-loot-by-who-caused-the-drop": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/lootjs/filter-entity-loot-by-who-caused-the-drop.html"
+  },
+  "addon.lootjs.group-alternatives-and-sequence-entries": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/lootjs/group-alternatives-and-sequence-entries.html"
   },
   "addon.lootjs.lootjs-attributes": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/lootjs/lootjs-attributes.html"
@@ -728,6 +1013,18 @@
   "addon.lootjs.overview": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/lootjs/lootjs.html"
   },
+  "addon.lootjs.modify-a-rolled-stack": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/lootjs/modify-a-rolled-stack.html"
+  },
+  "addon.lootjs.remove-or-replace-rolled-loot": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/lootjs/remove-or-replace-rolled-loot.html"
+  },
+  "addon.lootjs.replace-the-bonus-chest-loot-table": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/lootjs/replace-the-bonus-chest-loot-table.html"
+  },
+  "addon.lootjs.target-blocks-and-entities": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/lootjs/target-blocks-and-entities.html"
+  },
   "addon.me-infinity-cell.meinfinitycell-fluid": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/me-infinity-cell/meinfinitycell-fluid.html"
   },
@@ -743,6 +1040,9 @@
   "addon.me-infinity-cell.meinfinitycell-single": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/me-infinity-cell/meinfinitycell-single.html"
   },
+  "addon.me-infinity-cell.overview": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/me-infinity-cell/overview.html"
+  },
   "addon.neovitae.neovitae-alchemy-input": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/neovitae/neovitae-alchemy-input.html"
   },
@@ -754,6 +1054,9 @@
   },
   "addon.neovitae.neovitae-orb": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/neovitae/neovitae-orb.html"
+  },
+  "addon.neovitae.overview": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/neovitae/overview.html"
   },
   "addon.occultism-kubejs.occultism-count": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/occultism-kubejs/occultism-count.html"
@@ -775,6 +1078,12 @@
   },
   "addon.occultism-kubejs.occultism-weight-result": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/occultism-kubejs/occultism-weight-result.html"
+  },
+  "addon.occultism-kubejs.overview": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/occultism-kubejs/overview.html"
+  },
+  "addon.powahjs.overview": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/powahjs/overview.html"
   },
   "addon.powahjs.powah-all-costs": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/powahjs/powah-all-costs.html"
@@ -824,6 +1133,9 @@
   "addon.powahjs.powah-steel-batches": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/powahjs/powah-steel-batches.html"
   },
+  "addon.productivebeesjs.overview": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/productivebeesjs/overview.html"
+  },
   "addon.productivebeesjs.productivebees-bonus": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/productivebeesjs/productivebees-bonus.html"
   },
@@ -869,6 +1181,9 @@
   "addon.productivebeesjs.productivebees-upgrades-handler": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/productivebeesjs/productivebees-upgrades-handler.html"
   },
+  "addon.questjs.overview": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/questjs/overview.html"
+  },
   "addon.questjs.questjs-chapter": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/questjs/questjs-chapter.html"
   },
@@ -893,6 +1208,12 @@
   "addon.refined-storage-kubejs-compat-custom-disks-js.customdisksjs-item-limit": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/refined-storage-kubejs-compat-custom-disks-js/customdisksjs-item-limit.html"
   },
+  "addon.refined-storage-kubejs-compat-custom-disks-js.overview": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/refined-storage-kubejs-compat-custom-disks-js/overview.html"
+  },
+  "addon.renderjs.overview": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/renderjs/overview.html"
+  },
   "addon.renderjs.renderjs-camera": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/renderjs/renderjs-camera.html"
   },
@@ -911,6 +1232,9 @@
   "addon.renderjs.renderjs-window": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/renderjs/renderjs-window.html"
   },
+  "addon.schema-js.overview": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/schema-js/overview.html"
+  },
   "addon.schema-js.schemajs-ammo": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/schema-js/schemajs-ammo.html"
   },
@@ -928,6 +1252,9 @@
   },
   "addon.summoningrituals.compare-ritual-conditions": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/summoningrituals/compare-ritual-conditions.html"
+  },
+  "addon.summoningrituals.overview": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/summoningrituals/overview.html"
   },
   "addon.summoningrituals.summoningrituals-altitude": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/summoningrituals/summoningrituals-altitude.html"
@@ -985,6 +1312,9 @@
   },
   "addon.summoningrituals.summoningrituals-stop-start": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/summoningrituals/summoningrituals-stop-start.html"
+  },
+  "addon.theurgy-kubejs.overview": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/theurgy-kubejs/overview.html"
   },
   "addon.theurgy-kubejs.theurgy-count": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/theurgy-kubejs/theurgy-count.html"

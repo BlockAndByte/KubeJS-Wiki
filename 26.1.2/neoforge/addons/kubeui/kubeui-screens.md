@@ -66,4 +66,4 @@ For a form that also includes a rating, use `getRatingValue`. In a separate form
 
 ## Issues
 
-> In KubeUI 0.4.0, dragging the lower-right corner scrolled the contents of a form with a text field, button and label. The field accepted focus, but the panel stayed at its minimum height of 30 with `resizable(30, 100)`. Other widgets intercepted input across the entire 8 × 8 handle. This finding applies to that layout.
+> In KubeUI 0.4.0, dragging the lower-right corner scrolled a form containing a text field, button and label. The field accepted focus, but the panel stayed at its minimum height of 30 with `resizable(30, 100)`. Other widgets intercepted input across the entire 8 × 8 handle. At the center, the scroll container received the click first. Calling the resize handler directly changed the height from 30 to 60 and back to 30. This finding applies to that layout.

@@ -1,0 +1,30 @@
+---
+title: Combine a weather check and a loot condition
+topic_id: addon.lootjs.combine-a-weather-check-and-a-loot-condition
+kind: guide
+addon_id: lootjs
+folders:
+  - server_scripts
+examples:
+  - addon.lootjs.combine-a-weather-check-and-a-loot-condition.example
+section: Addons
+---
+
+**Folder** [`kubejs/server_scripts/`](../../server/index.md)
+
+```javascript
+LootJS.modifiers(event => {
+	// Configure a modifier for matching loot tables.
+	event
+		.addTableModifier('minecraft:chests/spawn_bonus_chest')
+		// Raining, thundering.
+		.matchWeather(false, false)
+		.matchCustomCondition({ condition: 'minecraft:random_chance', chance: 1 })
+		.pool(pool => {
+			pool.rolls(1)
+			pool.addEntry(LootEntry.of('minecraft:bone').setCount(4))
+		})
+})
+```
+
+The clear-weather bonus chest roll gains four bones. A separate rain-only modifier contributes nothing to that roll. The base loot table remains unchanged.

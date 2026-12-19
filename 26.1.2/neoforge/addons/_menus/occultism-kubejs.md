@@ -1,5 +1,6 @@
 # Occultism KubeJS
 
+- [Occultism KubeJS](../occultism-kubejs/overview.md)
 - [Change the entity data in a ritual](../occultism-kubejs/occultism-ritual-data.md)
 - [Give a summoned allay a glowing outline](../occultism-kubejs/occultism-glowing-allay.md)
 - [Read an Occultism result string](../occultism-kubejs/occultism-parse-result.md)

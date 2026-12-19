@@ -1,7 +1,8 @@
 # Summoning Rituals
 
-- [Choose a summoning ritual condition](../summoningrituals/compare-ritual-conditions.md)
+- [Summoning Rituals](../summoningrituals/overview.md)
 - [Cancel a ritual before it starts](../summoningrituals/summoningrituals-stop-start.md)
+- [Choose a summoning ritual condition](../summoningrituals/compare-ritual-conditions.md)
 - [Craft flint and steel at an altar](../summoningrituals/summoningrituals-flint-steel.md)
 - [Extend an altar pattern](../summoningrituals/summoningrituals-extension.md)
 - [Find a named block in an altar pattern](../summoningrituals/summoningrituals-query.md)

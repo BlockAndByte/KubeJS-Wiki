@@ -182,6 +182,14 @@
         "topic_id": "addon.commonjs.commonjs-watch",
         "blocks": 1
       },
+      "addon.entityjs.build-a-mob-brain.example": {
+        "topic_id": "addon.entityjs.build-a-mob-brain",
+        "blocks": 1
+      },
+      "addon.entityjs.edit-biome-spawn-entries.example": {
+        "topic_id": "addon.entityjs.edit-biome-spawn-entries",
+        "blocks": 1
+      },
       "addon.entityjs.entityjs-attributes.example": {
         "topic_id": "addon.entityjs.entityjs-attributes",
         "blocks": 1
@@ -246,9 +254,37 @@
         "topic_id": "addon.entityjs.entityjs-water-route",
         "blocks": 1
       },
+      "addon.entityjs.handle-removal-of-an-existing-entity.example": {
+        "topic_id": "addon.entityjs.handle-removal-of-an-existing-entity",
+        "blocks": 1
+      },
+      "addon.entityjs.modify-an-existing-entity-attribute.example": {
+        "topic_id": "addon.entityjs.modify-an-existing-entity-attribute",
+        "blocks": 1
+      },
       "addon.entityjs.overview.example": {
-        "topic_id": "addon.entityjs.overview",
-        "blocks": 9
+        "topic_id": "addon.entityjs.register-a-cow-entity-type",
+        "blocks": 1
+      },
+      "addon.entityjs.register-a-zombie-and-a-projectile.example": {
+        "topic_id": "addon.entityjs.register-a-zombie-and-a-projectile",
+        "blocks": 1
+      },
+      "addon.entityjs.render-and-animate-a-custom-living-entity.example": {
+        "topic_id": "addon.entityjs.render-and-animate-a-custom-living-entity",
+        "blocks": 1
+      },
+      "addon.entityjs.replace-a-mobs-goals.example": {
+        "topic_id": "addon.entityjs.replace-a-mobs-goals",
+        "blocks": 1
+      },
+      "addon.entityjs.replace-a-spawn-placement-predicate.example": {
+        "topic_id": "addon.entityjs.replace-a-spawn-placement-predicate",
+        "blocks": 1
+      },
+      "addon.filesjs.overview.example": {
+        "topic_id": "addon.filesjs.create-a-directory-and-write-a-text-file",
+        "blocks": 1
       },
       "addon.filesjs.filesjs-changes.example": {
         "topic_id": "addon.filesjs.filesjs-changes",
@@ -266,9 +302,21 @@
         "topic_id": "addon.filesjs.filesjs-portable-watch",
         "blocks": 1
       },
-      "addon.filesjs.overview.example": {
-        "topic_id": "addon.filesjs.overview",
-        "blocks": 5
+      "addon.filesjs.handle-file-and-directory-events.example": {
+        "topic_id": "addon.filesjs.handle-file-and-directory-events",
+        "blocks": 1
+      },
+      "addon.filesjs.read-and-append-text.example": {
+        "topic_id": "addon.filesjs.read-and-append-text",
+        "blocks": 1
+      },
+      "addon.filesjs.search-replace-and-process-text.example": {
+        "topic_id": "addon.filesjs.search-replace-and-process-text",
+        "blocks": 1
+      },
+      "addon.filesjs.watch-a-directory-for-file-changes.example": {
+        "topic_id": "addon.filesjs.watch-a-directory-for-file-changes",
+        "blocks": 1
       },
       "addon.gatewaysjs.gateways-hook-completed.example": {
         "topic_id": "addon.gatewaysjs.gateways-hook-completed",
@@ -374,6 +422,18 @@
         "topic_id": "addon.keybindjs.keybindjs-mouse",
         "blocks": 1
       },
+      "addon.kubecurios.assign-and-validate-the-ring-slot.example": {
+        "topic_id": "addon.kubecurios.assign-and-validate-the-ring-slot",
+        "blocks": 1
+      },
+      "addon.kubecurios.change-how-an-equipped-ring-looks.example": {
+        "topic_id": "addon.kubecurios.change-how-an-equipped-ring-looks",
+        "blocks": 1
+      },
+      "addon.kubecurios.handle-equip-and-unequip-callbacks.example": {
+        "topic_id": "addon.kubecurios.handle-equip-and-unequip-callbacks",
+        "blocks": 1
+      },
       "addon.kubecurios.kubecurios-active.example": {
         "topic_id": "addon.kubecurios.kubecurios-active",
         "blocks": 1
@@ -407,8 +467,20 @@
         "blocks": 1
       },
       "addon.kubecurios.overview.example": {
-        "topic_id": "addon.kubecurios.overview",
-        "blocks": 6
+        "topic_id": "addon.kubecurios.register-a-ring-item",
+        "blocks": 1
+      },
+      "addon.kubecurios.run-an-active-command-with-a-cooldown.example": {
+        "topic_id": "addon.kubecurios.run-an-active-command-with-a-cooldown",
+        "blocks": 2
+      },
+      "addon.kubejei.overview.example": {
+        "topic_id": "addon.kubejei.add-a-crafting-catalyst",
+        "blocks": 1
+      },
+      "addon.kubejei.add-a-custom-recipe-display.example": {
+        "topic_id": "addon.kubejei.add-a-custom-recipe-display",
+        "blocks": 1
       },
       "addon.kubejei.kubejei-blasting.example": {
         "topic_id": "addon.kubejei.kubejei-blasting",
@@ -421,10 +493,6 @@
       "addon.kubejei.kubejei-configuration.example": {
         "topic_id": "addon.kubejei.kubejei-configuration",
         "blocks": 1
-      },
-      "addon.kubejei.overview.example": {
-        "topic_id": "addon.kubejei.overview",
-        "blocks": 2
       },
       "addon.kubejs-csv.kubejs-csv-cells.example": {
         "topic_id": "addon.kubejs-csv.kubejs-csv-cells",
@@ -459,8 +527,12 @@
         "blocks": 1
       },
       "addon.kubejs-csv.overview.example": {
-        "topic_id": "addon.kubejs-csv.overview",
-        "blocks": 3
+        "topic_id": "addon.kubejs-csv.parse-and-serialize-csv-rows",
+        "blocks": 1
+      },
+      "addon.kubejs-csv.write-and-read-a-csv-file.example": {
+        "topic_id": "addon.kubejs-csv.write-and-read-a-csv-file",
+        "blocks": 2
       },
       "addon.kubejs-curios.equipment.example": {
         "topic_id": "addon.kubejs-curios.equipment",
@@ -814,6 +886,26 @@
         "topic_id": "addon.kubeui.status",
         "blocks": 1
       },
+      "addon.lootjs.add-loot-when-a-roll-contains-a-diamond-hoe.example": {
+        "topic_id": "addon.lootjs.add-loot-when-a-roll-contains-a-diamond-hoe",
+        "blocks": 1
+      },
+      "addon.lootjs.check-time-with-a-json-loot-condition.example": {
+        "topic_id": "addon.lootjs.check-time-with-a-json-loot-condition",
+        "blocks": 1
+      },
+      "addon.lootjs.combine-a-weather-check-and-a-loot-condition.example": {
+        "topic_id": "addon.lootjs.combine-a-weather-check-and-a-loot-condition",
+        "blocks": 1
+      },
+      "addon.lootjs.filter-entity-loot-by-who-caused-the-drop.example": {
+        "topic_id": "addon.lootjs.filter-entity-loot-by-who-caused-the-drop",
+        "blocks": 1
+      },
+      "addon.lootjs.group-alternatives-and-sequence-entries.example": {
+        "topic_id": "addon.lootjs.group-alternatives-and-sequence-entries",
+        "blocks": 1
+      },
       "addon.lootjs.lootjs-attributes.example": {
         "topic_id": "addon.lootjs.lootjs-attributes",
         "blocks": 1
@@ -886,9 +978,21 @@
         "topic_id": "addon.lootjs.lootjs-weight-floor",
         "blocks": 1
       },
+      "addon.lootjs.modify-a-rolled-stack.example": {
+        "topic_id": "addon.lootjs.modify-a-rolled-stack",
+        "blocks": 1
+      },
+      "addon.lootjs.remove-or-replace-rolled-loot.example": {
+        "topic_id": "addon.lootjs.remove-or-replace-rolled-loot",
+        "blocks": 1
+      },
       "addon.lootjs.overview.example": {
-        "topic_id": "addon.lootjs.overview",
-        "blocks": 9
+        "topic_id": "addon.lootjs.replace-the-bonus-chest-loot-table",
+        "blocks": 1
+      },
+      "addon.lootjs.target-blocks-and-entities.example": {
+        "topic_id": "addon.lootjs.target-blocks-and-entities",
+        "blocks": 1
       },
       "addon.me-infinity-cell.meinfinitycell-fluid.example": {
         "topic_id": "addon.me-infinity-cell.meinfinitycell-fluid",

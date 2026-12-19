@@ -178,19 +178,19 @@ th:first-child:nth-last-child(3) { width:18% }
   --input-y: 17;
   --output-x: 124;
   --output-y: 35;
-  background-image: url("assets/gui/crafting_table.png");
+  background-image: var(--gui-crafting_table);
 }
 
 .recipe-window[data-layout="furnace"] {
-  background-image: url("assets/gui/furnace.png");
+  background-image: var(--gui-furnace);
 }
 
 .recipe-window[data-layout="blast_furnace"] {
-  background-image: url("assets/gui/blast_furnace.png");
+  background-image: var(--gui-blast_furnace);
 }
 
 .recipe-window[data-layout="smoker"] {
-  background-image: url("assets/gui/smoker.png");
+  background-image: var(--gui-smoker);
 }
 
 .recipe-window[data-layout="smithing"] {
@@ -198,7 +198,7 @@ th:first-child:nth-last-child(3) { width:18% }
   --input-y: 48;
   --output-x: 98;
   --output-y: 48;
-  background-image: url("assets/gui/smithing.png");
+  background-image: var(--gui-smithing);
 }
 
 .recipe-window[data-layout="stonecutter"] {
@@ -206,7 +206,7 @@ th:first-child:nth-last-child(3) { width:18% }
   --input-y: 33;
   --output-x: 143;
   --output-y: 33;
-  background-image: url("assets/gui/stonecutter.png");
+  background-image: var(--gui-stonecutter);
 }
 
 .recipe-inputs {
@@ -265,7 +265,7 @@ th:first-child:nth-last-child(3) { width:18% }
   top: calc(15 * var(--pixel));
   width: calc(16 * var(--pixel));
   height: calc(18 * var(--pixel));
-  background: url("assets/gui/stonecutter-recipe_selected.png") center / 100% 100%;
+  background: var(--gui-stonecutter-recipe_selected) center / 100% 100%;
 }
 
 .recipe-choices .recipe-slot {
@@ -279,12 +279,12 @@ th:first-child:nth-last-child(3) { width:18% }
   top: 0;
   width: calc(12 * var(--pixel));
   height: calc(15 * var(--pixel));
-  background: url("assets/gui/stonecutter-scroller_disabled.png") center / 100% 100%;
+  background: var(--gui-stonecutter-scroller_disabled) center / 100% 100%;
 }
 
 .recipe-window[data-layout="campfire"] {
   --input-y: 35;
-  background-image: url("assets/gui/furnace.png");
+  background-image: var(--gui-furnace);
 }
 
 /* Clear the furnace controls, then reuse the 18px input frame at output height. */
@@ -305,7 +305,7 @@ th:first-child:nth-last-child(3) { width:18% }
 .recipe-window[data-layout="campfire"]::after {
   top: calc(34 * var(--pixel));
   height: calc(18 * var(--pixel));
-  background: url("assets/gui/furnace.png") no-repeat
+  background: var(--gui-furnace) no-repeat
     calc(-55 * var(--pixel)) calc(-16 * var(--pixel)) /
     calc(176 * var(--pixel)) calc(81 * var(--pixel));
 }
@@ -472,3 +472,8 @@ article>table {display:block;overflow:auto}
 .impact-setup {margin:1rem 0;border-left:3px solid var(--line);padding:.25rem .8rem}
 .impact-setup summary {cursor:pointer;font-weight:600}
 .impact-setup p {margin-bottom:.25rem}
+
+#sidebar .addon-nav > div { margin-left:15px; padding-left:6px; border-left:1px solid var(--line) }
+#sidebar .addon-nav > summary { padding:0; min-height:36px }
+#sidebar .addon-nav > summary a { min-width:0; overflow-wrap:anywhere }
+article li > span[id]:empty { scroll-margin-top:calc(var(--bar) + 1rem) }

@@ -1,5 +1,6 @@
 # Productive Bees JS
 
+- [Productive Bees JS](../productivebeesjs/overview.md)
 - [Add a diamond to hive output](../productivebeesjs/productivebees-bonus.md)
 - [Add flower choices for diamond bees](../productivebeesjs/productivebees-flowers.md)
 - [Cancel diamond bee pollination](../productivebeesjs/productivebees-pollination-handler.md)

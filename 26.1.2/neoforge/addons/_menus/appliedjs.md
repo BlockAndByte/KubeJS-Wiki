@@ -1,5 +1,6 @@
 # AppliedJS
 
+- [AppliedJS](../appliedjs/overview.md)
 - [Adjust AE2 upgrade slots](../appliedjs/appliedjs-upgrades.md)
 - [Check a transform recipe for a circumstance](../appliedjs/appliedjs-transform-field.md)
 - [Choose inscriber input positions](../appliedjs/appliedjs-slots.md)

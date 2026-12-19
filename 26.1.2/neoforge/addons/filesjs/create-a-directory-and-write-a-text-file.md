@@ -1,0 +1,33 @@
+---
+title: Create a directory and write a text file
+topic_id: addon.filesjs.create-a-directory-and-write-a-text-file
+kind: guide
+addon_id: filesjs
+folders:
+  - server_scripts
+examples:
+  - addon.filesjs.overview.example
+section: Addons
+---
+
+**Folder** [`kubejs/server_scripts/`](../../server/index.md)
+
+```javascript
+// Run this example after the server loads.
+ServerEvents.loaded(event => {
+	// Store the dir text for use below.
+	const dir = 'kubejs/addon_example'
+	// Read path for use below.
+	const path = dir + '/materials.txt'
+	FilesJS.ensureDirectoryExists(dir)
+	// Path, lines.
+	FilesJS.writeLines(path, ['minecraft:torch', 'minecraft:stick'])
+	// Path, line.
+	FilesJS.appendLine(path, 'minecraft:coal')
+	if (FilesJS.exists(path)) console.info(FilesJS.readLines(path))
+})
+```
+
+## What it does
+
+Creates the example directory, writes two lines, appends a third, and reads them back. Each server start rewrites the example file.

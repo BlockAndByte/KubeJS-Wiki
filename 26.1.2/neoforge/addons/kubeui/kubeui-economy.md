@@ -1,5 +1,5 @@
 ---
-title: Manage balances, shops and transfers
+title: Check a player’s balance
 check_scope: Server command
 topic_id: addon.kubeui.economy
 kind: guide
@@ -34,14 +34,13 @@ For a new account, the server logs `Coins: 0`. Checking the balance leaves it un
 
 ## Check a balance
 
+To check whether a currency is registered, look for its ID in `KubeUIActions.knownCurrencies()`. A new ID was absent before `registerCurrency` and present immediately afterward.
+
 Check the balance before charging a player. With 12 units deposited, an attempt to withdraw more than 12 failed without changing the balance. Withdrawing 5 left 7.
 
-## Shops and transfers
+## Further reading
 
-A shop with one stick in stock rejected a purchase at zero balance. Buying the stick for 10 reduced a balance of 20 to 10. Selling it back at the default rate returned 5. The shop rejected a second purchase while out of stock and a second sale with no stick.
-
-With a 25% transfer tax, sending 8 from a balance of 10 left 2 and credited the recipient with 6. Sending to yourself or spending more than the remaining balance failed.
-
-## Item exchanges and events
-
-Exchanging two sticks for 4 units fired `transaction` and then `balanceChanged`. Buying one stick for 3 units fired the same pair with a delta of −3 and a balance of 1. Failed exchanges produced no additional events.
+- <span id="shops-and-transfers"></span>[Buy an item from a shop](buy-an-item-from-a-shop.md)
+- <span id="buy-from-a-merchant"></span>[Buy from an NPC merchant](buy-from-an-npc-merchant.md)
+- <span id="item-exchanges-and-events"></span>[Track item exchange events](track-item-exchange-events.md)
+- <span id="transfer-a-balance"></span>[Transfer a balance between players](transfer-a-balance-between-players.md)

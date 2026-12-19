@@ -54,3 +54,7 @@ KeyBindEvents.released('example_log', event => console.info('Example released ' 
 ```
 
 Read `event.ticks` in either callback. It gives the same count as `event.getTicks()`. A fresh event starts at zero. With a count of 4 on the held event and 9 on release, the two callbacks logged 4 and 9 respectively.
+
+## Switch away from Minecraft
+
+With pause on focus loss turned off, the F12 binding was up while another window had focus. After returning to Minecraft, holding F12 again produced one press, repeated ticks and one release. The key did not stay stuck down.

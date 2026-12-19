@@ -1,5 +1,5 @@
 ---
-title: Understand vanilla attributes
+title: Understand attributes
 topic_id: core.startup.attribute-reference
 kind: reference
 folders:
@@ -12,7 +12,21 @@ related:
 
 Attributes are values attached to living entities that help determine their behavior. Maximum health, movement speed and armor are examples. An entity has a base value, and modifiers can adjust the value used by the game.
 
-An attribute must be present on an entity for its attribute instance to be available. Registering a new attribute and attaching it to entity types are separate steps. Start with [creating an attribute](register-a-player-attribute.md), [attaching by category](attribute-category.md), or [selecting entity types](attribute-filter.md).
+This reference covers 80 entity attributes in the tested setup. Minecraft supplies 35, NeoForge adds 3 and six other mods add 42. An entity can use an attribute only when it has an instance of that attribute.
+
+## Contents
+
+- [Minecraft attributes](#vanilla-attributes) · [Entity categories](#entity-category-key) · [Increase classifications](#what-the-increase-classification-means)
+- [NeoForge attributes](#neoforge-attributes)
+- [Registering custom attributes with KubeJS](#registering-custom-attributes-with-kubejs)
+- [Additional mod attributes](#additional-mod-attributes)
+  - [Apothic Attributes](#apothic-attributes)
+  - [Apothic Enchanting](#apothic-enchanting)
+  - [FTB Ultimine](#ftb-ultimine)
+  - [Iron’s Lib](#irons-lib)
+  - [Neo Vitae](#neo-vitae)
+  - [Thaumaturge](#thaumaturge)
+- [Environment attributes](#environment-attributes) · [NeoForge](#neoforge-environment) · [Lithostitched](#lithostitched-environment)
 
 ## Vanilla attributes
 
@@ -58,7 +72,7 @@ The table lists all 35 `minecraft:` entries in the entity attribute registry for
 | Waypoint Receive Range `minecraft:waypoint_receive_range` | Ranged number | Neutral | Player (Miscellaneous) |
 | Waypoint Transmit Range `minecraft:waypoint_transmit_range` | Ranged number | Neutral | All eight categories |
 
-## Entity category key
+### Entity category key
 
 | Registry category | Table label |
 | --- | --- |
@@ -73,14 +87,140 @@ The table lists all 35 `minecraft:` entries in the entity attribute registry for
 
 Miscellaneous includes the player category. Rows marked Player list only the player in the checked default suppliers. All eight categories means that the registry check found at least one supporting vanilla entity in each category.
 
-## What the increase classification means
+### What the increase classification means
 
 Positive attributes style a positive change blue and a negative change red. Negative attributes reverse those colors. Neutral attributes use gray for both. This describes presentation rather than a rule that larger values always improve gameplay.
 
 For custom attributes, see [positive](attribute-positive.md), [negative](attribute-negative.md) and [neutral](attribute-neutral.md) classification examples.
 
-## Related tasks
+## NeoForge attributes
+
+NeoForge adds three entity attributes. The defaults below are registry values. The player and cow columns show which entities had an attribute instance in the check.
+
+| Attribute ID | Default | Range | Player | Cow |
+|---|---:|---|---|---|
+| `neoforge:creative_flight` | 0 | 0 or 1 | Yes | No |
+| `neoforge:nametag_distance` | 32 | 0 to 32 | Yes | Yes |
+| `neoforge:swim_speed` | 1 | 0 to 1024 | Yes | Yes |
+
+- **Creative flight** allows a player to fly outside Creative mode. Use `ADD_VALUE` with 1 to grant flight or `ADD_MULTIPLIED_TOTAL` with −1 to suppress attribute-granted flight. A game mode can still grant flight independently.
+- **Nametag distance** sets the nameplate distance limit in blocks. Other visibility rules still apply.
+- **Swim speed** multiplies swimming speed in water. A value of 1 leaves the speed unchanged.
+
+## Registering custom attributes with KubeJS
+
+KubeJS adds no entity attributes by default. In a startup script, [register a player attribute](register-a-player-attribute.md) and choose which entities receive it. Use an [entity category](attribute-category.md) or a [filter](attribute-filter.md) to narrow the selection. A registered ID alone does not give every entity a value.
+
+### Related tasks
 
 - [Create a boolean attribute](attribute-boolean.md)
 - [Create a ranged attribute](attribute-range.md)
 - [Synchronize an attribute](attribute-sync.md)
+
+## Additional mod attributes
+
+Use the full ID, including the mod name. For example, `apothic_attributes:crit_damage` defaults to 1.5 and `irons_lib:crit_damage` defaults to 1.
+
+**Default** and **Range** come from the registry. **Yes** means the test player or cow had the attribute and its value could be changed and restored. **No** means that entity had no instance of the attribute. These checks do not measure the effect on gameplay.
+
+### Apothic Attributes
+
+Version 3.1.0.
+
+| Attribute ID | Default | Range | Player | Cow |
+|---|---:|---|---|---|
+| `apothic_attributes:armor_pierce` | 0 | 0 to 1000 | Yes | Yes |
+| `apothic_attributes:armor_shred` | 0 | 0 to 2 | Yes | Yes |
+| `apothic_attributes:arrow_damage` | 1 | 0 to 10 | Yes | Yes |
+| `apothic_attributes:arrow_velocity` | 1 | 0 to 10 | Yes | Yes |
+| `apothic_attributes:cold_damage` | 0 | 0 to 1000 | Yes | Yes |
+| `apothic_attributes:cooldown_reduction` | 0 | -10 to 0.95 | Yes | Yes |
+| `apothic_attributes:crit_chance` | 0.05 | 0 to 10 | Yes | Yes |
+| `apothic_attributes:crit_damage` | 1.5 | 1 to 100 | Yes | Yes |
+| `apothic_attributes:current_hp_damage` | 0 | 0 to 1 | Yes | Yes |
+| `apothic_attributes:dodge_chance` | 0 | 0 to 1 | Yes | Yes |
+| `apothic_attributes:draw_speed` | 1 | 0 to 4 | Yes | Yes |
+| `apothic_attributes:elytra_flight` | 0 | 0 or 1 | Yes | Yes |
+| `apothic_attributes:experience_gained` | 1 | 0 to 1000 | Yes | Yes |
+| `apothic_attributes:fire_damage` | 0 | 0 to 1000 | Yes | Yes |
+| `apothic_attributes:ghost_health` | 0 | 0 to 1000 | Yes | Yes |
+| `apothic_attributes:healing_received` | 1 | 0 to 1000 | Yes | Yes |
+| `apothic_attributes:life_steal` | 0 | 0 to 10 | Yes | Yes |
+| `apothic_attributes:overheal` | 0 | 0 to 10 | Yes | Yes |
+| `apothic_attributes:projectile_damage` | 1 | 0 to 10 | Yes | Yes |
+| `apothic_attributes:prot_pierce` | 0 | 0 to 34 | Yes | Yes |
+| `apothic_attributes:prot_shred` | 0 | 0 to 0.9 | Yes | Yes |
+
+### Apothic Enchanting
+
+Version 2.1.0.
+
+| Attribute ID | Default | Range | Player | Cow |
+|---|---:|---|---|---|
+| `apothic_enchanting:max_eterna` | 100 | 0 to 100 | Yes | Yes |
+
+### FTB Ultimine
+
+Version 26.1.2.7. The range describes the values the attribute can store. Mining rules can impose additional limits.
+
+| Attribute ID | Default | Range | Player | Cow |
+|---|---:|---|---|---|
+| `ftbultimine:cooldown_modifier` | 0 | Any finite double | Yes | No |
+| `ftbultimine:exhaustion_modifier` | 0 | Any finite double | Yes | No |
+| `ftbultimine:experience_modifier` | 0 | Any finite double | Yes | No |
+| `ftbultimine:max_blocks_modifier` | 0 | Any finite double | Yes | No |
+
+### Iron’s Lib
+
+Version 2.5.0. Keep the `irons_lib:` prefix. Critical damage and dodge chance have different defaults in Apothic Attributes.
+
+| Attribute ID | Default | Range | Player | Cow |
+|---|---:|---|---|---|
+| `irons_lib:armor_pierce` | 0 | 0 to 1024 | Yes | Yes |
+| `irons_lib:arrow_damage` | 1 | 0 to 1024 | Yes | Yes |
+| `irons_lib:crit_damage` | 1 | 0 to 1024 | Yes | Yes |
+| `irons_lib:dodge_chance` | 1 | 0 to 1024 | Yes | Yes |
+| `irons_lib:experience_gained` | 1 | 0 to 1024 | Yes | Yes |
+| `irons_lib:healing_received` | 1 | 0 to 1024 | Yes | Yes |
+| `irons_lib:mining_speed` | 1 | 0 to 1024 | Yes | Yes |
+| `irons_lib:projectile_damage` | 1 | 0 to 1024 | Yes | Yes |
+
+### Neo Vitae
+
+Version 1.1.57. Keep the period in `neovitae:player.self_sacrifice_multiplier`. It is part of the ID.
+
+| Attribute ID | Default | Range | Player | Cow |
+|---|---:|---|---|---|
+| `neovitae:blood_shield` | 0 | 0 to 100 | Yes | No |
+| `neovitae:blood_siphon` | 0 | 0 to 1024 | Yes | No |
+| `neovitae:bonus_sacrifice` | 0 | 0 to 1000 | Yes | No |
+| `neovitae:bonus_self_sacrifice` | 0 | 0 to 1000 | Yes | No |
+| `neovitae:bonus_spiritus` | 0 | 0 to 1000 | Yes | No |
+| `neovitae:player.self_sacrifice_multiplier` | 1 | 0 to 100 | Yes | No |
+| `neovitae:sigil_cost_reduction` | 0 | 0 to 100 | Yes | No |
+
+### Thaumaturge
+
+Version 1.1.0. The registered range for vis discount runs from 0 to 1.
+
+| Attribute ID | Default | Range | Player | Cow |
+|---|---:|---|---|---|
+| `thaumaturge:vis_discount` | 0 | 0 to 1 | Yes | No |
+
+## Environment attributes
+
+These four IDs belong to the environment registry. They cannot be used as entity attributes. The registry check confirmed their presence. It did not test rendering or music playback.
+
+### NeoForge environment
+
+| Environment ID | Setting |
+|---|---|
+| `neoforge:custom_skybox` | Skybox |
+| `neoforge:custom_clouds` | Clouds |
+| `neoforge:custom_weather_effects` | Weather effects |
+
+### Lithostitched environment
+
+| Environment ID | Setting |
+|---|---|
+| `lithostitched:structure/reset_music` | Structure music reset in Lithostitched 1.8.1 |

@@ -1,9 +1,10 @@
 # KubeJS Oritech
 
-- [Compare Oritech particle impacts](../kubejs-oritech/compare-impacts.md)
+- [KubeJS Oritech](../kubejs-oritech/overview.md)
 - [Cancel a diamond particle collision](../kubejs-oritech/oritech-cancel-diamond.md)
 - [Change how many souls a collector receives](../kubejs-oritech/oritech-soul-collection.md)
 - [Change pulverizer processing time](../kubejs-oritech/oritech-bone-time.md)
+- [Compare Oritech particle impacts](../kubejs-oritech/compare-impacts.md)
 - [Consume only the particle with absorb()](../kubejs-oritech/oritech-impact-stone.md)
 - [Consume the item and particle with absorb(true)](../kubejs-oritech/oritech-impact-granite.md)
 - [Convert a pulverizer duration to ticks](../kubejs-oritech/oritech-duration.md)

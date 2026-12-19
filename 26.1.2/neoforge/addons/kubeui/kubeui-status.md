@@ -1,5 +1,5 @@
 ---
-title: Track status and combat events
+title: Apply a timed player status
 check_scope: Server command
 topic_id: addon.kubeui.status
 kind: guide
@@ -38,8 +38,7 @@ The server logs `Warm: true` immediately after applying the 100-tick KubeUI stat
 
 Handle expiration separately from the countdown. For a two-tick status, `KubeUICombatEvents.statusTick` reported 2 and then 1. The next update removed the status without reporting zero.
 
-## Combat and scheduled events
+## Further reading
 
-After dealing 3 damage, the player's presence changed to `in_combat`. When checked 105 ticks later, `KubeUICombatEvents.combatEnded` reported 3 damage dealt, no damage taken and a victory. Presence returned to `online`.
-
-Scheduling a guild event twice with the same guild and event ID replaced the first schedule. Only the new name reached `KubeUIGuildScriptEvents.scheduledEventTriggered`.
+- [Schedule a guild event](schedule-a-guild-event.md)
+- <span id="combat-and-scheduled-events"></span>[Track combat presence](track-combat-presence.md)

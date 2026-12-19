@@ -921,7 +921,7 @@
 - [Set negative attribute sentiment](startup/players/attributes/attribute-negative.md)
 - [Set neutral attribute sentiment](startup/players/attributes/attribute-neutral.md)
 - [Set positive attribute sentiment](startup/players/attributes/attribute-positive.md)
-- [Understand vanilla attributes](startup/players/attributes/attribute-reference.md)
+- [Understand attributes](startup/players/attributes/attribute-reference.md)
 
 ### Effects and potions
 

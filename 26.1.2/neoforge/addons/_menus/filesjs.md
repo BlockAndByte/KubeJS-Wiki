@@ -1,7 +1,17 @@
 # FilesJS
 
-- [Check for a script folder](../filesjs/filesjs-directory.md)
 - [FilesJS](../filesjs/filesjs.md)
+- [Check for a script folder](../filesjs/filesjs-directory.md)
+- [Copy, move, and rename files](../filesjs/copy-move-and-rename-files.md)
+- [Create a directory and write a text file](../filesjs/create-a-directory-and-write-a-text-file.md)
+- [Handle file and directory events](../filesjs/handle-file-and-directory-events.md)
+- [List, copy, merge, and archive files](../filesjs/list-copy-merge-and-archive-files.md)
 - [Read a changed file in a callback](../filesjs/filesjs-changes.md)
+- [Read and append text](../filesjs/read-and-append-text.md)
 - [Read the last line of a file](../filesjs/filesjs-lines.md)
+- [Save JSON text](../filesjs/save-json-text.md)
+- [Schedule a backup](../filesjs/schedule-a-backup.md)
+- [Search, replace, and process text](../filesjs/search-replace-and-process-text.md)
 - [Stop a directory watcher](../filesjs/filesjs-portable-watch.md)
+- [Watch a directory for file changes](../filesjs/watch-a-directory-for-file-changes.md)
+- [Watch for significant file changes](../filesjs/watch-for-significant-file-changes.md)

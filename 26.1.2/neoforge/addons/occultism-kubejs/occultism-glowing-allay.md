@@ -1,6 +1,6 @@
 ---
 title: Give a summoned allay a glowing outline
-check_scope: Ritual completion only
+check_scope: Full allay resurrection ritual
 topic_id: addon.occultism-kubejs.occultism-glowing-allay
 kind: guide
 addon_id: occultism-kubejs
@@ -37,4 +37,8 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-The ritual’s completion step summoned one allay with the Glowing flag set. Minecraft’s selector for glowing allays matched it. Only the completion step was called directly. The pentacle layout and sacrifice remain unchecked.
+The ritual’s completion step summoned one allay with the Glowing flag set. Minecraft’s selector for glowing allays matched it.
+
+## Complete the ritual
+
+Use the white chalk pattern for `occultism:resurrect_spirit`. Place the golden bowl in the center and use four sacrificial bowls for redstone, glowstone dust, silver dust and gold dust. Activate the ritual with sugar, kill a vex inside the ritual area and wait for the ritual to finish. One glowing allay appeared.

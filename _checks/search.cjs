@@ -1,11 +1,19 @@
 const fs=require('node:fs'),assert=require('node:assert/strict')
-const dir=__dirname+'/../26.1.2/neoforge/'
+const roots=require('../_data/topic_map.json')['wiki.home']
 const src=fs.readFileSync(__dirname+'/../search.js','utf8')
 const methods=src.slice(src.indexOf('const alphabetical'),src.indexOf('const node ='))+src.slice(src.indexOf('function queryTerms'),src.indexOf('function renderResults'))
 const {rankPages,prepareSearch,queryTerms}=require('node:vm').runInNewContext(methods+';({rankPages,prepareSearch,queryTerms})')
+for(const [env,home] of Object.entries(roots)){
+const dir=__dirname+'/..'+home.replace(/index[.]html$/,'')
 const catalog=require(dir+'catalog.json')
 const pages=require(dir+'search-index.json').map(e=>prepareSearch({...e,...catalog.pages[e.path]}))
 const find=(q,filters={})=>rankPages(pages,queryTerms(q),filters,catalog)
+assert.equal(pages.length,Object.keys(catalog.pages).length)
+for(const mod of new Set(pages.filter(p=>p.path.startsWith('addons/')&&p.mod!=='General').map(p=>p.mod))){
+ const hits=find('',{mod,goal:'Use addons'})
+ assert(hits.length&&hits.every(p=>p.mod===mod),env+' '+mod)
+}
+if(env!=='mc_26_1_2_neoforge')continue
 for(const q of ['event.shaped','return an item','return bucket','getEquippedStack','KubeUI.builder','how do I add a shaped recipe','workbench','chestpiece','durability','remove recipe']){
  const hits=find(q); console.log(q,hits.length,hits.slice(0,2).map(p=>p.title).join(' / '))
 }
@@ -26,3 +34,5 @@ for(const [text,filters] of [['',{sides:'server'}],['',{sides:'client',mod:'Kube
  }
 }
 console.log('Ranking and filter checks passed')
+
+}

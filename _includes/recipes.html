@@ -1,7 +1,9 @@
 {% assign recipe_ids = include.ids | split: " " %}
-<div class="recipe-visuals">
+{% assign sprite_root = site.data.releases[page.environment].assets %}
+{% assign windows = "blast_furnace crafting_table furnace smithing smoker stonecutter stonecutter-recipe_selected stonecutter-scroller_disabled" | split: " " %}
+<div class="recipe-visuals" style="{% for window in windows %}--gui-{{ window }}:url('{{ sprite_root | append: "gui/" | append: window | append: ".png" | relative_url }}');{% endfor %}">
 {% for recipe_id in recipe_ids %}
-  {% assign recipe = site.data.recipes[recipe_id] %}
+  {% assign recipe = site.data.recipes[page.environment][recipe_id] %}
   {% case recipe.kind %}
     {% when "crafting_shaped", "crafting_shapeless" %}{% assign station = "crafting_table" %}
     {% when "smelting" %}{% assign station = "furnace" %}

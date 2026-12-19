@@ -1,5 +1,6 @@
 # KubeJS Thaumaturge
 
+- [KubeJS Thaumaturge](../kubejs-thaumaturge/overview.md)
 - [Block healing spells on pigs](../kubejs-thaumaturge/thaumaturge-heal-veto.md)
 - [Build an essentia crystal stack](../kubejs-thaumaturge/thaum-crystal.md)
 - [Change a tube filter](../kubejs-thaumaturge/thaum-filter.md)

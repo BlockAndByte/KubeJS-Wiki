@@ -954,24 +954,12 @@
     "goal": "Use addons",
     "topic": "EntityJS",
     "also": [],
-    "sides": [
-      "server",
-      "startup"
-    ],
-    "events": [
-      "EntityJSEvents.addGoalSelectors",
-      "EntityJSEvents.attributes",
-      "EntityJSEvents.biomeSpawns",
-      "EntityJSEvents.buildBrain",
-      "EntityJSEvents.buildBrainProvider",
-      "EntityJSEvents.modifyEntity",
-      "EntityJSEvents.spawnPlacement",
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
+    "sides": [],
+    "events": [],
+    "status": "Reference",
     "mod": "EntityJS",
     "issues": false,
-    "examples": 9
+    "examples": 0
   },
   "addon.kubejs-ex-deorum.exdeorumkjs-barrel": {
     "goal": "Use addons",
@@ -1170,16 +1158,12 @@
     "goal": "Use addons",
     "topic": "FilesJS",
     "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
+    "sides": [],
+    "events": [],
+    "status": "Reference",
     "mod": "FilesJS",
-    "issues": true,
-    "examples": 5
+    "issues": false,
+    "examples": 0
   },
   "addon.gatewaysjs.gateways-hook-completed": {
     "goal": "Use addons",
@@ -1613,9 +1597,7 @@
     "goal": "Use addons",
     "topic": "KeyBindJS",
     "also": [],
-    "sides": [
-      "client"
-    ],
+    "sides": [],
     "events": [],
     "status": "Reference",
     "mod": "KeyBindJS",
@@ -1746,19 +1728,12 @@
     "goal": "Use addons",
     "topic": "KubeCurios",
     "also": [],
-    "sides": [
-      "server",
-      "startup"
-    ],
-    "events": [
-      "ServerEvents.basicPublicCommand",
-      "ServerEvents.generateData",
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
+    "sides": [],
+    "events": [],
+    "status": "Reference",
     "mod": "KubeCurios",
     "issues": false,
-    "examples": 6
+    "examples": 0
   },
   "addon.kubejei.kubejei-blasting": {
     "goal": "Use addons",
@@ -1809,18 +1784,12 @@
     "goal": "Use addons",
     "topic": "KubeJEI",
     "also": [],
-    "sides": [
-      "client"
-    ],
-    "events": [
-      "KubeJEIEvents.registerCategories",
-      "KubeJEIEvents.registerRecipeCatalysts",
-      "KubeJEIEvents.registerRecipes"
-    ],
-    "status": "Example",
+    "sides": [],
+    "events": [],
+    "status": "Reference",
     "mod": "KubeJEI",
     "issues": false,
-    "examples": 2
+    "examples": 0
   },
   "addon.kubejs-csv.kubejs-csv-cells": {
     "goal": "Use addons",
@@ -1940,16 +1909,12 @@
     "goal": "Use addons",
     "topic": "KubeJS CSV",
     "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
+    "sides": [],
+    "events": [],
+    "status": "Reference",
     "mod": "KubeJS CSV",
-    "issues": true,
-    "examples": 2
+    "issues": false,
+    "examples": 0
   },
   "addon.kubethaum.kubethaum-addendum": {
     "goal": "Use addons",
@@ -2256,14 +2221,12 @@
     "goal": "Use addons",
     "topic": "LootJS",
     "also": [],
-    "sides": [
-      "server"
-    ],
+    "sides": [],
     "events": [],
-    "status": "Example",
+    "status": "Reference",
     "mod": "LootJS",
-    "issues": true,
-    "examples": 9
+    "issues": false,
+    "examples": 0
   },
   "addon.me-infinity-cell.meinfinitycell-fluid": {
     "goal": "Use addons",
@@ -24938,10 +24901,7 @@
     "goal": "Use addons",
     "topic": "KubeJSCurios",
     "also": [],
-    "sides": [
-      "startup",
-      "server"
-    ],
+    "sides": [],
     "events": [],
     "status": "Reference",
     "mod": "KubeJSCurios",
@@ -24952,10 +24912,7 @@
     "goal": "Use addons",
     "topic": "KubeUI",
     "also": [],
-    "sides": [
-      "client",
-      "server"
-    ],
+    "sides": [],
     "events": [],
     "status": "Reference",
     "mod": "KubeUI",
@@ -25243,5 +25200,1445 @@
     "issues": false,
     "mod": "Core",
     "status": "Reference"
+  },
+  "addon.kubeui.controls": {
+    "goal": "Use addons",
+    "topic": "KubeUI",
+    "also": [],
+    "sides": [
+      "client"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeUI",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubeui.layout": {
+    "goal": "Use addons",
+    "topic": "KubeUI",
+    "also": [],
+    "sides": [
+      "client"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeUI",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubeui.style": {
+    "goal": "Use addons",
+    "topic": "KubeUI",
+    "also": [],
+    "sides": [
+      "client"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeUI",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubeui.interaction": {
+    "goal": "Use addons",
+    "topic": "KubeUI",
+    "also": [],
+    "sides": [
+      "client"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeUI",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubeui.values": {
+    "goal": "Use addons",
+    "topic": "KubeUI",
+    "also": [],
+    "sides": [
+      "client"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeUI",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubeui.requests": {
+    "goal": "Use addons",
+    "topic": "KubeUI",
+    "also": [],
+    "sides": [
+      "client"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeUI",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubeui.preferences": {
+    "goal": "Use addons",
+    "topic": "KubeUI",
+    "also": [],
+    "sides": [
+      "client"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeUI",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubeui.settings": {
+    "goal": "Use addons",
+    "topic": "KubeUI",
+    "also": [],
+    "sides": [
+      "client"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeUI",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubeui.administration": {
+    "goal": "Use addons",
+    "topic": "KubeUI",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeUI",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubejs-curios.access": {
+    "goal": "Use addons",
+    "topic": "KubeJSCurios",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeJSCurios",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubejs-curios.callbacks": {
+    "goal": "Use addons",
+    "topic": "KubeJSCurios",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeJSCurios",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubejs-curios.slot-options": {
+    "goal": "Use addons",
+    "topic": "KubeJSCurios",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeJSCurios",
+    "issues": true,
+    "examples": 0
+  },
+  "addon.kubejs-curios.attribute-events": {
+    "goal": "Use addons",
+    "topic": "KubeJSCurios",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeJSCurios",
+    "issues": true,
+    "examples": 0
+  },
+  "addon.kubejs-curios.equipment-events": {
+    "goal": "Use addons",
+    "topic": "KubeJSCurios",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeJSCurios",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubeui.event-fields": {
+    "goal": "Use addons",
+    "topic": "KubeUI",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeUI",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubeui.check-party-membership-and-sharing-flags": {
+    "goal": "Use addons",
+    "topic": "KubeUI",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeUI",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubeui.manage-guild-invitations-and-roles": {
+    "goal": "Use addons",
+    "topic": "KubeUI",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeUI",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubeui.limit-and-split-land-claims": {
+    "goal": "Use addons",
+    "topic": "KubeUI",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeUI",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubeui.check-friend-activity-notifications": {
+    "goal": "Use addons",
+    "topic": "KubeUI",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeUI",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubeui.read-leaderboard-scores": {
+    "goal": "Use addons",
+    "topic": "KubeUI",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeUI",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubeui.mark-a-structure-zone": {
+    "goal": "Use addons",
+    "topic": "KubeUI",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeUI",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubeui.filter-party-guild-and-nearby-chat": {
+    "goal": "Use addons",
+    "topic": "KubeUI",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeUI",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubeui.accept-or-deny-a-teleport-request": {
+    "goal": "Use addons",
+    "topic": "KubeUI",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeUI",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubeui.grant-temporary-access-to-a-claim": {
+    "goal": "Use addons",
+    "topic": "KubeUI",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeUI",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubeui.inspect-trades-and-offer-limits": {
+    "goal": "Use addons",
+    "topic": "KubeUI",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeUI",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubeui.power-and-connect-machines": {
+    "goal": "Use addons",
+    "topic": "KubeUI",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeUI",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubeui.update-a-boss-bar": {
+    "goal": "Use addons",
+    "topic": "KubeUI",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeUI",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubeui.resolve-a-loot-vote": {
+    "goal": "Use addons",
+    "topic": "KubeUI",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeUI",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubeui.buy-an-item-from-a-shop": {
+    "goal": "Use addons",
+    "topic": "KubeUI",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeUI",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubeui.transfer-a-balance-between-players": {
+    "goal": "Use addons",
+    "topic": "KubeUI",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeUI",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubeui.track-item-exchange-events": {
+    "goal": "Use addons",
+    "topic": "KubeUI",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeUI",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubeui.buy-from-an-npc-merchant": {
+    "goal": "Use addons",
+    "topic": "KubeUI",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeUI",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubeui.set-up-a-quest-giver": {
+    "goal": "Use addons",
+    "topic": "KubeUI",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeUI",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubeui.unlock-and-refund-skill-points": {
+    "goal": "Use addons",
+    "topic": "KubeUI",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeUI",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubeui.advance-a-quest-objective": {
+    "goal": "Use addons",
+    "topic": "KubeUI",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeUI",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubeui.check-dungeon-room-progress": {
+    "goal": "Use addons",
+    "topic": "KubeUI",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeUI",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubeui.track-combat-presence": {
+    "goal": "Use addons",
+    "topic": "KubeUI",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeUI",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubeui.schedule-a-guild-event": {
+    "goal": "Use addons",
+    "topic": "KubeUI",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeUI",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubeui.send-a-remote-form-to-one-or-more-players": {
+    "goal": "Use addons",
+    "topic": "KubeUI",
+    "also": [],
+    "sides": [
+      "server",
+      "client"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeUI",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubeui.read-the-player-data-tag": {
+    "goal": "Use addons",
+    "topic": "KubeUI",
+    "also": [],
+    "sides": [
+      "server",
+      "client"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeUI",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubejs-curios.look-up-a-newly-equipped-item": {
+    "goal": "Use addons",
+    "topic": "KubeJSCurios",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeJSCurios",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubejs-curios.remove-slot-modifiers": {
+    "goal": "Use addons",
+    "topic": "KubeJSCurios",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeJSCurios",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubejs-curios.check-an-armor-bonus-while-equipped": {
+    "goal": "Use addons",
+    "topic": "KubeJSCurios",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeJSCurios",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubejs-curios.override-a-death-drop": {
+    "goal": "Use addons",
+    "topic": "KubeJSCurios",
+    "also": [],
+    "sides": [
+      "startup",
+      "server"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeJSCurios",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubejs-curios.replace-a-capability-and-restrict-equipment-slots": {
+    "goal": "Use addons",
+    "topic": "KubeJSCurios",
+    "also": [],
+    "sides": [
+      "startup",
+      "server"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeJSCurios",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubejs-curios.handle-an-equipped-item-breaking": {
+    "goal": "Use addons",
+    "topic": "KubeJSCurios",
+    "also": [],
+    "sides": [
+      "startup",
+      "server"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeJSCurios",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubejs-curios.check-attribute-and-slot-tooltips": {
+    "goal": "Use addons",
+    "topic": "KubeJSCurios",
+    "also": [],
+    "sides": [
+      "startup",
+      "server"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeJSCurios",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.apotheosisjs.overview": {
+    "goal": "Use addons",
+    "topic": "ApotheosisJS",
+    "also": [],
+    "sides": [],
+    "events": [],
+    "status": "Reference",
+    "mod": "ApotheosisJS",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.appliedjs.overview": {
+    "goal": "Use addons",
+    "topic": "AppliedJS",
+    "also": [],
+    "sides": [],
+    "events": [],
+    "status": "Reference",
+    "mod": "AppliedJS",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.commonjs.overview": {
+    "goal": "Use addons",
+    "topic": "CommonJS",
+    "also": [],
+    "sides": [],
+    "events": [],
+    "status": "Reference",
+    "mod": "CommonJS",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.refined-storage-kubejs-compat-custom-disks-js.overview": {
+    "goal": "Use addons",
+    "topic": "Custom Disks JS",
+    "also": [],
+    "sides": [],
+    "events": [],
+    "status": "Reference",
+    "mod": "Custom Disks JS",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.entityjs.register-a-cow-entity-type": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.register-a-zombie-and-a-projectile": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.modify-an-existing-entity-attribute": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "EntityJSEvents.attributes"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.replace-a-mobs-goals": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "EntityJSEvents.addGoalSelectors"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.edit-biome-spawn-entries": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "EntityJSEvents.biomeSpawns"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.replace-a-spawn-placement-predicate": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "EntityJSEvents.spawnPlacement"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.build-a-mob-brain": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "EntityJSEvents.buildBrain",
+      "EntityJSEvents.buildBrainProvider"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.handle-removal-of-an-existing-entity": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "EntityJSEvents.modifyEntity"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.render-and-animate-a-custom-living-entity": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-ex-deorum.overview": {
+    "goal": "Use addons",
+    "topic": "ExDeorumKJS",
+    "also": [],
+    "sides": [],
+    "events": [],
+    "status": "Reference",
+    "mod": "ExDeorumKJS",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.filesjs.create-a-directory-and-write-a-text-file": {
+    "goal": "Use addons",
+    "topic": "FilesJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.loaded"
+    ],
+    "status": "Example",
+    "mod": "FilesJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.filesjs.copy-move-and-rename-files": {
+    "goal": "Use addons",
+    "topic": "FilesJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "FilesJS",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.filesjs.read-and-append-text": {
+    "goal": "Use addons",
+    "topic": "FilesJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.loaded"
+    ],
+    "status": "Example",
+    "mod": "FilesJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.filesjs.search-replace-and-process-text": {
+    "goal": "Use addons",
+    "topic": "FilesJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.loaded"
+    ],
+    "status": "Example",
+    "mod": "FilesJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.filesjs.save-json-text": {
+    "goal": "Use addons",
+    "topic": "FilesJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "FilesJS",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.filesjs.list-copy-merge-and-archive-files": {
+    "goal": "Use addons",
+    "topic": "FilesJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "FilesJS",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.filesjs.watch-a-directory-for-file-changes": {
+    "goal": "Use addons",
+    "topic": "FilesJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.loaded"
+    ],
+    "status": "Example",
+    "mod": "FilesJS",
+    "issues": true,
+    "examples": 1
+  },
+  "addon.filesjs.watch-for-significant-file-changes": {
+    "goal": "Use addons",
+    "topic": "FilesJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "FilesJS",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.filesjs.schedule-a-backup": {
+    "goal": "Use addons",
+    "topic": "FilesJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "FilesJS",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.filesjs.handle-file-and-directory-events": {
+    "goal": "Use addons",
+    "topic": "FilesJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Example",
+    "mod": "FilesJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.questjs.overview": {
+    "goal": "Use addons",
+    "topic": "FTB Quests KubeJS Events",
+    "also": [],
+    "sides": [],
+    "events": [],
+    "status": "Reference",
+    "mod": "FTB Quests KubeJS Events",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.gatewaysjs.overview": {
+    "goal": "Use addons",
+    "topic": "GatewaysJS",
+    "also": [],
+    "sides": [],
+    "events": [],
+    "status": "Reference",
+    "mod": "GatewaysJS",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubejs-industrial-foregoing-neoforge.overview": {
+    "goal": "Use addons",
+    "topic": "Industrial Foregoing KubeJS",
+    "also": [],
+    "sides": [],
+    "events": [],
+    "status": "Reference",
+    "mod": "Industrial Foregoing KubeJS",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.irons-jewelry-js.overview": {
+    "goal": "Use addons",
+    "topic": "Iron's Jewelry JS",
+    "also": [],
+    "sides": [],
+    "events": [],
+    "status": "Reference",
+    "mod": "Iron's Jewelry JS",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubecurios.register-a-ring-item": {
+    "goal": "Use addons",
+    "topic": "KubeCurios",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "KubeCurios",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubecurios.assign-and-validate-the-ring-slot": {
+    "goal": "Use addons",
+    "topic": "KubeCurios",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.generateData"
+    ],
+    "status": "Example",
+    "mod": "KubeCurios",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubecurios.handle-equip-and-unequip-callbacks": {
+    "goal": "Use addons",
+    "topic": "KubeCurios",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "KubeCurios",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubecurios.check-whether-a-ring-is-equipped": {
+    "goal": "Use addons",
+    "topic": "KubeCurios",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeCurios",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubecurios.set-and-clear-a-mobs-target": {
+    "goal": "Use addons",
+    "topic": "KubeCurios",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeCurios",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubecurios.run-an-active-command-with-a-cooldown": {
+    "goal": "Use addons",
+    "topic": "KubeCurios",
+    "also": [],
+    "sides": [
+      "startup",
+      "server"
+    ],
+    "events": [
+      "ServerEvents.basicPublicCommand",
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "KubeCurios",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubecurios.change-how-an-equipped-ring-looks": {
+    "goal": "Use addons",
+    "topic": "KubeCurios",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "KubeCurios",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubecurios.percentage-display": {
+    "goal": "Use addons",
+    "topic": "KubeCurios",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeCurios",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubejei.add-a-crafting-catalyst": {
+    "goal": "Use addons",
+    "topic": "KubeJEI",
+    "also": [],
+    "sides": [
+      "client"
+    ],
+    "events": [
+      "KubeJEIEvents.registerRecipeCatalysts"
+    ],
+    "status": "Example",
+    "mod": "KubeJEI",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejei.add-a-custom-recipe-display": {
+    "goal": "Use addons",
+    "topic": "KubeJEI",
+    "also": [],
+    "sides": [
+      "client"
+    ],
+    "events": [
+      "KubeJEIEvents.registerCategories",
+      "KubeJEIEvents.registerRecipes"
+    ],
+    "status": "Example",
+    "mod": "KubeJEI",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-csv.parse-and-serialize-csv-rows": {
+    "goal": "Use addons",
+    "topic": "KubeJS CSV",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.loaded"
+    ],
+    "status": "Example",
+    "mod": "KubeJS CSV",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-csv.write-and-read-a-csv-file": {
+    "goal": "Use addons",
+    "topic": "KubeJS CSV",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.loaded"
+    ],
+    "status": "Example",
+    "mod": "KubeJS CSV",
+    "issues": true,
+    "examples": 1
+  },
+  "addon.kubejs-enderio.overview": {
+    "goal": "Use addons",
+    "topic": "KubeJS Ender IO",
+    "also": [],
+    "sides": [],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeJS Ender IO",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubejs-oritech.overview": {
+    "goal": "Use addons",
+    "topic": "KubeJS Oritech",
+    "also": [],
+    "sides": [],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeJS Oritech",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubejs-thaumaturge.overview": {
+    "goal": "Use addons",
+    "topic": "KubeJS Thaumaturge",
+    "also": [],
+    "sides": [],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeJS Thaumaturge",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubethaum.overview": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.kubeui.hud-and-social-tabs": {
+    "goal": "Use addons",
+    "topic": "KubeUI",
+    "also": [],
+    "sides": [
+      "client"
+    ],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeUI",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.lootjs.replace-the-bonus-chest-loot-table": {
+    "goal": "Use addons",
+    "topic": "LootJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Example",
+    "mod": "LootJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.lootjs.add-loot-when-a-roll-contains-a-diamond-hoe": {
+    "goal": "Use addons",
+    "topic": "LootJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Example",
+    "mod": "LootJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.lootjs.remove-or-replace-rolled-loot": {
+    "goal": "Use addons",
+    "topic": "LootJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Example",
+    "mod": "LootJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.lootjs.modify-a-rolled-stack": {
+    "goal": "Use addons",
+    "topic": "LootJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Example",
+    "mod": "LootJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.lootjs.group-alternatives-and-sequence-entries": {
+    "goal": "Use addons",
+    "topic": "LootJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Example",
+    "mod": "LootJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.lootjs.combine-a-weather-check-and-a-loot-condition": {
+    "goal": "Use addons",
+    "topic": "LootJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Example",
+    "mod": "LootJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.lootjs.target-blocks-and-entities": {
+    "goal": "Use addons",
+    "topic": "LootJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Example",
+    "mod": "LootJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.lootjs.filter-entity-loot-by-who-caused-the-drop": {
+    "goal": "Use addons",
+    "topic": "LootJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Example",
+    "mod": "LootJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.lootjs.check-time-with-a-json-loot-condition": {
+    "goal": "Use addons",
+    "topic": "LootJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [],
+    "status": "Example",
+    "mod": "LootJS",
+    "issues": true,
+    "examples": 1
+  },
+  "addon.me-infinity-cell.overview": {
+    "goal": "Use addons",
+    "topic": "ME Infinity Cell",
+    "also": [],
+    "sides": [],
+    "events": [],
+    "status": "Reference",
+    "mod": "ME Infinity Cell",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.neovitae.overview": {
+    "goal": "Use addons",
+    "topic": "Neo Vitae",
+    "also": [],
+    "sides": [],
+    "events": [],
+    "status": "Reference",
+    "mod": "Neo Vitae",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.occultism-kubejs.overview": {
+    "goal": "Use addons",
+    "topic": "Occultism KubeJS",
+    "also": [],
+    "sides": [],
+    "events": [],
+    "status": "Reference",
+    "mod": "Occultism KubeJS",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.powahjs.overview": {
+    "goal": "Use addons",
+    "topic": "Powah JS",
+    "also": [],
+    "sides": [],
+    "events": [],
+    "status": "Reference",
+    "mod": "Powah JS",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.productivebeesjs.overview": {
+    "goal": "Use addons",
+    "topic": "Productive Bees JS",
+    "also": [],
+    "sides": [],
+    "events": [],
+    "status": "Reference",
+    "mod": "Productive Bees JS",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.renderjs.overview": {
+    "goal": "Use addons",
+    "topic": "RenderJS",
+    "also": [],
+    "sides": [],
+    "events": [],
+    "status": "Reference",
+    "mod": "RenderJS",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.schema-js.overview": {
+    "goal": "Use addons",
+    "topic": "SchemaJS",
+    "also": [],
+    "sides": [],
+    "events": [],
+    "status": "Reference",
+    "mod": "SchemaJS",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.summoningrituals.overview": {
+    "goal": "Use addons",
+    "topic": "Summoning Rituals",
+    "also": [],
+    "sides": [],
+    "events": [],
+    "status": "Reference",
+    "mod": "Summoning Rituals",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.theurgy-kubejs.overview": {
+    "goal": "Use addons",
+    "topic": "Theurgy KubeJS",
+    "also": [],
+    "sides": [],
+    "events": [],
+    "status": "Reference",
+    "mod": "Theurgy KubeJS",
+    "issues": false,
+    "examples": 0
   }
 }

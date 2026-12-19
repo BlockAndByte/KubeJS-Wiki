@@ -26,3 +26,7 @@ KeyBindJSEvents.register(event => {
 ## What it does
 
 The new keyboard mapping uses code `300` and requires Shift. Registration defines the shortcut. A separate callback supplies its action. In a separate test with an unmodified shortcut, `firstKeyPress` fired once while `keyPress` repeated as the mapping stayed down. Opening the creative inventory released the mapping and fired `keyRelease` once. This checks the in-game mapping state.
+
+## Return to the game after Alt+Tab
+
+An unmodified F8 mapping was up while another window had focus. After switching back, holding F8 again fired `firstKeyPress` once, `keyPress` repeatedly and `keyRelease` once on release. Minecraft was set to keep running in the background.

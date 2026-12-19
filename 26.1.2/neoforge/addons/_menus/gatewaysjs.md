@@ -1,5 +1,6 @@
 # GatewaysJS
 
+- [GatewaysJS](../gatewaysjs/overview.md)
 - [Count active gateway enemies](../gatewaysjs/gateways-hook-wavestarted.md)
 - [Identify a gateway timeout](../gatewaysjs/gateways-hook-failed.md)
 - [Identify a gateway wave entity](../gatewaysjs/gateways-hook-waveentityspawned.md)

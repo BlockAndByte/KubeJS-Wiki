@@ -1,5 +1,6 @@
 # Powah JS
 
+- [Powah JS](../powahjs/overview.md)
 - [Add the held stack to a charging event](../powahjs/powah-charge-handler.md)
 - [Change energy during an orb check](../powahjs/powah-orb-check.md)
 - [Energize steel in batches](../powahjs/powah-steel-batches.md)

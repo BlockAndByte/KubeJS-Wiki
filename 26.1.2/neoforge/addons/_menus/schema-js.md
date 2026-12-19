@@ -1,5 +1,6 @@
 # SchemaJS
 
+- [SchemaJS](../schema-js/overview.md)
 - [Check default entity weights](../schema-js/schemajs-weighted-entities.md)
 - [Check the active Matter Cannon schema](../schema-js/schemajs-owner.md)
 - [Check the order of inscriber ingredients](../schema-js/schemajs-inscriber-slots.md)

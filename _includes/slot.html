@@ -1,5 +1,5 @@
 {% if include.item %}
-  {% assign sprite = include.item.sprite | prepend: "/assets/items/" | append: ".png" %}
+  {% assign sprite = include.item.sprite | prepend: "items/" | prepend: sprite_root | append: ".png" %}
   <div class="recipe-slot{% if include.mode == 'output' %} recipe-output{% endif %}" title="{% if include.mode == 'output' %}Result: {% elsif include.item.role %}{{ include.item.role | escape }}: {% endif %}{{ include.item.name | escape }}">
     <img class="recipe-sprite" src="{{ sprite | relative_url }}" alt="{{ include.item.name | escape }}" loading="lazy">
     {% if include.item.count and include.item.count > 1 and include.mode != "choice" %}

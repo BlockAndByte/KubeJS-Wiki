@@ -1,5 +1,6 @@
 # KubeJS Ender IO
 
+- [KubeJS Ender IO](../kubejs-enderio/overview.md)
 - [Limit a solar soul to nighttime](../kubejs-enderio/enderio-solar.md)
 - [Read SAG Mill output options](../kubejs-enderio/enderio-sag-flags.md)
 - [Register a red ME conduit](../kubejs-enderio/enderio-red-me.md)

@@ -1,0 +1,1117 @@
+{
+  "addon.kubeui.check-party-membership-and-sharing-flags": {
+    "addon": "kubeui",
+    "examples": [],
+    "folders": [
+      "server_scripts"
+    ],
+    "body": "840e26df992d9258151e54910a5d7087a774ec4db0ead46c17caad582d2dcc59",
+    "origin": "addon.kubeui.groups",
+    "indices": []
+  },
+  "addon.kubeui.manage-guild-invitations-and-roles": {
+    "addon": "kubeui",
+    "examples": [],
+    "folders": [
+      "server_scripts"
+    ],
+    "body": "9696422a932e4492f85cc39e742334ae13510d47b590b0cd5f90ddc0b002ab6b",
+    "origin": "addon.kubeui.groups",
+    "indices": []
+  },
+  "addon.kubeui.limit-and-split-land-claims": {
+    "addon": "kubeui",
+    "examples": [],
+    "folders": [
+      "server_scripts"
+    ],
+    "body": "ea732b1212857f59c0e6e239904d33434b6806df7ae94db5fe6daf636dd99319",
+    "origin": "addon.kubeui.groups",
+    "indices": []
+  },
+  "addon.kubeui.check-friend-activity-notifications": {
+    "addon": "kubeui",
+    "examples": [],
+    "folders": [
+      "server_scripts"
+    ],
+    "body": "8d2155f356c56aed3d1ec7f3555fb9eb9cb4d2c9f986956afff7ddda7670dfea",
+    "origin": "addon.kubeui.groups",
+    "indices": []
+  },
+  "addon.kubeui.read-leaderboard-scores": {
+    "addon": "kubeui",
+    "examples": [],
+    "folders": [
+      "server_scripts"
+    ],
+    "body": "abf5935ef64f8e70ae0620ffb26fe4e044e494ec507e83be837ab78bc369be8d",
+    "origin": "addon.kubeui.groups",
+    "indices": []
+  },
+  "addon.kubeui.mark-a-structure-zone": {
+    "addon": "kubeui",
+    "examples": [],
+    "folders": [
+      "server_scripts"
+    ],
+    "body": "9b533038f2576aa60bd23ac974d4a84cad44e1f27dc386c8f72af45540987eef",
+    "origin": "addon.kubeui.groups",
+    "indices": []
+  },
+  "addon.kubeui.filter-party-guild-and-nearby-chat": {
+    "addon": "kubeui",
+    "examples": [],
+    "folders": [
+      "server_scripts"
+    ],
+    "body": "49c8e6f2593396d06b4b7673694c59cdd1397ed8f1ac9b4fc825dbc22cbced15",
+    "origin": "addon.kubeui.groups",
+    "indices": []
+  },
+  "addon.kubeui.accept-or-deny-a-teleport-request": {
+    "addon": "kubeui",
+    "examples": [],
+    "folders": [
+      "server_scripts"
+    ],
+    "body": "35788712ed92f61998193bf1272caacca3d7d27d9dd65bb10ed2cc0ae10fb733",
+    "origin": "addon.kubeui.groups",
+    "indices": []
+  },
+  "addon.kubeui.grant-temporary-access-to-a-claim": {
+    "addon": "kubeui",
+    "examples": [],
+    "folders": [
+      "server_scripts"
+    ],
+    "body": "be7d79f5d08c48fbb0e9798f06188fc756c57cfa4c355a8845248a15a0462458",
+    "origin": "addon.kubeui.groups",
+    "indices": []
+  },
+  "addon.kubeui.inspect-trades-and-offer-limits": {
+    "addon": "kubeui",
+    "examples": [],
+    "folders": [
+      "server_scripts"
+    ],
+    "body": "638de3ff5a98654c105739702089e72b40cdd9b9087bafcfdb0a0a6934880388",
+    "origin": "addon.kubeui.machines",
+    "indices": []
+  },
+  "addon.kubeui.power-and-connect-machines": {
+    "addon": "kubeui",
+    "examples": [],
+    "folders": [
+      "server_scripts"
+    ],
+    "body": "ecda257b3379711890275dda883bcb2c1ffb6f58b22d0bea87e639a18408541b",
+    "origin": "addon.kubeui.machines",
+    "indices": []
+  },
+  "addon.kubeui.update-a-boss-bar": {
+    "addon": "kubeui",
+    "examples": [],
+    "folders": [
+      "server_scripts"
+    ],
+    "body": "2f2c302dbe83cb7297a01b47307c9df11c01e50d03dc52d53602cb26901b9020",
+    "origin": "addon.kubeui.machines",
+    "indices": []
+  },
+  "addon.kubeui.resolve-a-loot-vote": {
+    "addon": "kubeui",
+    "examples": [],
+    "folders": [
+      "server_scripts"
+    ],
+    "body": "6d922baebaa2f54464307c7bb4cea2a3faa1a013b51dcbfe193143a37dcd1616",
+    "origin": "addon.kubeui.machines",
+    "indices": []
+  },
+  "addon.kubeui.buy-an-item-from-a-shop": {
+    "addon": "kubeui",
+    "examples": [],
+    "folders": [
+      "server_scripts"
+    ],
+    "body": "6d843b65ca7e72ba8ef8e2f4f1cd2fb6811721c5b6496d2dad769696ed3efe76",
+    "origin": "addon.kubeui.economy",
+    "indices": []
+  },
+  "addon.kubeui.transfer-a-balance-between-players": {
+    "addon": "kubeui",
+    "examples": [],
+    "folders": [
+      "server_scripts"
+    ],
+    "body": "41b3c999bd4344b3d81238813531c8e2234115d06b8b0176ae2b19333c037f70",
+    "origin": "addon.kubeui.economy",
+    "indices": []
+  },
+  "addon.kubeui.track-item-exchange-events": {
+    "addon": "kubeui",
+    "examples": [],
+    "folders": [
+      "server_scripts"
+    ],
+    "body": "fa3fa477d2b1ed92d9b64df51c428b88c6470c8793a6ecdb9fc7b1777a181dd2",
+    "origin": "addon.kubeui.economy",
+    "indices": []
+  },
+  "addon.kubeui.buy-from-an-npc-merchant": {
+    "addon": "kubeui",
+    "examples": [],
+    "folders": [
+      "server_scripts"
+    ],
+    "body": "e30af47fb4cb9829c5f806f11c2bf1d439d731b3f53764b4083d96018c682558",
+    "origin": "addon.kubeui.economy",
+    "indices": []
+  },
+  "addon.kubeui.set-up-a-quest-giver": {
+    "addon": "kubeui",
+    "examples": [],
+    "folders": [
+      "server_scripts"
+    ],
+    "body": "7a0e932fbac2ed5df40254c9a79bee0e7b7282e80762449998b8dd6d732ac46b",
+    "origin": "addon.kubeui.quests",
+    "indices": []
+  },
+  "addon.kubeui.unlock-and-refund-skill-points": {
+    "addon": "kubeui",
+    "examples": [],
+    "folders": [
+      "server_scripts"
+    ],
+    "body": "0579c2ba56afad218ab5de6b3f39f6f4af1897d7b088e94c7cdac292e72be6bb",
+    "origin": "addon.kubeui.quests",
+    "indices": []
+  },
+  "addon.kubeui.advance-a-quest-objective": {
+    "addon": "kubeui",
+    "examples": [],
+    "folders": [
+      "server_scripts"
+    ],
+    "body": "95154246a247453043e13e6165123d59bf5806361b8fd877bc1bb903c2d2314e",
+    "origin": "addon.kubeui.quests",
+    "indices": []
+  },
+  "addon.kubeui.check-dungeon-room-progress": {
+    "addon": "kubeui",
+    "examples": [],
+    "folders": [
+      "server_scripts"
+    ],
+    "body": "1c36a9444d05646cd12d6f30a7ce2d3b3b5f5543a287febf3f05ff788dabe85b",
+    "origin": "addon.kubeui.quests",
+    "indices": []
+  },
+  "addon.kubeui.track-combat-presence": {
+    "addon": "kubeui",
+    "examples": [],
+    "folders": [
+      "server_scripts"
+    ],
+    "body": "5e8e11b7066408252715532c746d7163317bd1d75fb08a4d985838789c0cf305",
+    "origin": "addon.kubeui.status",
+    "indices": []
+  },
+  "addon.kubeui.schedule-a-guild-event": {
+    "addon": "kubeui",
+    "examples": [],
+    "folders": [
+      "server_scripts"
+    ],
+    "body": "5317dbb7aa38a1be2ba6ad8a1cc51a852c59fc69216cd87dc05da58eb11ff5c8",
+    "origin": "addon.kubeui.status",
+    "indices": []
+  },
+  "addon.kubeui.send-a-remote-form-to-one-or-more-players": {
+    "addon": "kubeui",
+    "examples": [],
+    "folders": [
+      "server_scripts",
+      "client_scripts"
+    ],
+    "body": "b221b12585efcbf461218d446147988b5ea347cee688afe6033dde2673d8f5b6",
+    "origin": "addon.kubeui.actions",
+    "indices": []
+  },
+  "addon.kubeui.read-the-player-data-tag": {
+    "addon": "kubeui",
+    "examples": [],
+    "folders": [
+      "server_scripts",
+      "client_scripts"
+    ],
+    "body": "643408ee3dfcf5340e32135daf4bcffb3904960b2d9364d7b543f55717057f67",
+    "origin": "addon.kubeui.actions",
+    "indices": []
+  },
+  "addon.kubejs-curios.look-up-a-newly-equipped-item": {
+    "addon": "kubejs-curios",
+    "examples": [],
+    "folders": [
+      "server_scripts"
+    ],
+    "body": "b1a2d3464f185255921a60e4e9ca0d0deebfa6030e1ea23d408a337f3ba2486b",
+    "origin": "addon.kubejs-curios.equipment",
+    "indices": []
+  },
+  "addon.kubejs-curios.remove-slot-modifiers": {
+    "addon": "kubejs-curios",
+    "examples": [],
+    "folders": [
+      "server_scripts"
+    ],
+    "body": "a0530ff0423dc42d8962fbdbc4d1650279a58920ce01fa3d3b650474c75fd20c",
+    "origin": "addon.kubejs-curios.equipment",
+    "indices": []
+  },
+  "addon.kubejs-curios.check-an-armor-bonus-while-equipped": {
+    "addon": "kubejs-curios",
+    "examples": [],
+    "folders": [
+      "server_scripts"
+    ],
+    "body": "aa80110612e0157bec5306c2ea0ab370ad223af2c35dca84a59e578aff93e9ea",
+    "origin": "addon.kubejs-curios.equipment",
+    "indices": []
+  },
+  "addon.kubejs-curios.override-a-death-drop": {
+    "addon": "kubejs-curios",
+    "examples": [],
+    "folders": [
+      "startup_scripts",
+      "server_scripts"
+    ],
+    "body": "ab449bccc3852569cbe129c81da2ea350b4f5687ff2e098fbe670180fee48ce3",
+    "origin": "addon.kubejs-curios.items",
+    "indices": []
+  },
+  "addon.kubejs-curios.replace-a-capability-and-restrict-equipment-slots": {
+    "addon": "kubejs-curios",
+    "examples": [],
+    "folders": [
+      "startup_scripts",
+      "server_scripts"
+    ],
+    "body": "189795154d9119a81ad9c5a4683ec4e31d1275f7a75fa2ac867d4a8e7597da7f",
+    "origin": "addon.kubejs-curios.items",
+    "indices": []
+  },
+  "addon.kubejs-curios.handle-an-equipped-item-breaking": {
+    "addon": "kubejs-curios",
+    "examples": [],
+    "folders": [
+      "startup_scripts",
+      "server_scripts"
+    ],
+    "body": "78db7cca409e893f76341da16cb15dc19918f92e4a3b1b706da1b038edd8a5f4",
+    "origin": "addon.kubejs-curios.items",
+    "indices": []
+  },
+  "addon.kubejs-curios.check-attribute-and-slot-tooltips": {
+    "addon": "kubejs-curios",
+    "examples": [],
+    "folders": [
+      "startup_scripts",
+      "server_scripts"
+    ],
+    "body": "185137d65afd689400902e090a9ac428dd350687c1c19f5c1f8dd6cb3ea0de7c",
+    "origin": "addon.kubejs-curios.items",
+    "indices": []
+  },
+  "addon.apotheosisjs.overview": {
+    "addon": "apotheosisjs",
+    "examples": [],
+    "folders": [],
+    "body": "cabe39c22567deacb67b3a76d6458faf8b186db3efc17e37b8767ec7d1f2d1cd",
+    "origin": null,
+    "indices": []
+  },
+  "addon.appliedjs.overview": {
+    "addon": "appliedjs",
+    "examples": [],
+    "folders": [],
+    "body": "aa5949be433f6e43e02d12f71143a3b9eb5cd240182c09bff4584bbbe778a788",
+    "origin": null,
+    "indices": []
+  },
+  "addon.commonjs.overview": {
+    "addon": "commonjs",
+    "examples": [],
+    "folders": [],
+    "body": "78eb88c0fbf612baacc0f0e59f8f06f481283be098e61114d02b73b83cca7135",
+    "origin": null,
+    "indices": []
+  },
+  "addon.refined-storage-kubejs-compat-custom-disks-js.overview": {
+    "addon": "refined-storage-kubejs-compat-custom-disks-js",
+    "examples": [],
+    "folders": [],
+    "body": "0816bddfb3f4b8ec5261bee8825197bfd8b6f9c26474b607ba9317ba8fe13cf6",
+    "origin": null,
+    "indices": []
+  },
+  "addon.entityjs.register-a-cow-entity-type": {
+    "addon": "entityjs",
+    "examples": [
+      "addon.entityjs.overview.example"
+    ],
+    "folders": [
+      "startup_scripts"
+    ],
+    "body": "07f543dfd2899edd0364f505fed2a82bb1d259bdb45d71133020eda57076e34c",
+    "origin": "addon.entityjs.overview",
+    "indices": [
+      0
+    ]
+  },
+  "addon.entityjs.register-a-zombie-and-a-projectile": {
+    "addon": "entityjs",
+    "examples": [
+      "addon.entityjs.register-a-zombie-and-a-projectile.example"
+    ],
+    "folders": [
+      "startup_scripts"
+    ],
+    "body": "a3d6351b430a2334f9ae10008115586e17c3d882e83a27b7081a454433b81e62",
+    "origin": "addon.entityjs.overview",
+    "indices": [
+      1
+    ]
+  },
+  "addon.entityjs.modify-an-existing-entity-attribute": {
+    "addon": "entityjs",
+    "examples": [
+      "addon.entityjs.modify-an-existing-entity-attribute.example"
+    ],
+    "folders": [
+      "startup_scripts"
+    ],
+    "body": "c009d7649265ad8063db877019f50715977b9fa544f11fb368edb5a6b4734ea7",
+    "origin": "addon.entityjs.overview",
+    "indices": [
+      2
+    ]
+  },
+  "addon.entityjs.replace-a-mobs-goals": {
+    "addon": "entityjs",
+    "examples": [
+      "addon.entityjs.replace-a-mobs-goals.example"
+    ],
+    "folders": [
+      "server_scripts"
+    ],
+    "body": "ecc05e5c9bc5cd58965548233f45239eb67a5a72a4e7dcd25801ffe20582dcf5",
+    "origin": "addon.entityjs.overview",
+    "indices": [
+      3
+    ]
+  },
+  "addon.entityjs.edit-biome-spawn-entries": {
+    "addon": "entityjs",
+    "examples": [
+      "addon.entityjs.edit-biome-spawn-entries.example"
+    ],
+    "folders": [
+      "server_scripts"
+    ],
+    "body": "1133c683615bed86325ce3411040480b5adf3292ef1590f1e57d04f1f713420f",
+    "origin": "addon.entityjs.overview",
+    "indices": [
+      4
+    ]
+  },
+  "addon.entityjs.replace-a-spawn-placement-predicate": {
+    "addon": "entityjs",
+    "examples": [
+      "addon.entityjs.replace-a-spawn-placement-predicate.example"
+    ],
+    "folders": [
+      "startup_scripts"
+    ],
+    "body": "7eea643c1dee38b990023cd9678b607ed22fa5a3903cb7b73a7837689583b571",
+    "origin": "addon.entityjs.overview",
+    "indices": [
+      5
+    ]
+  },
+  "addon.entityjs.build-a-mob-brain": {
+    "addon": "entityjs",
+    "examples": [
+      "addon.entityjs.build-a-mob-brain.example"
+    ],
+    "folders": [
+      "server_scripts"
+    ],
+    "body": "b4d5b26925c1af2f1ff68bb99e3e25ab2f187e69e5a152c81f72a2b49aed783c",
+    "origin": "addon.entityjs.overview",
+    "indices": [
+      6
+    ]
+  },
+  "addon.entityjs.handle-removal-of-an-existing-entity": {
+    "addon": "entityjs",
+    "examples": [
+      "addon.entityjs.handle-removal-of-an-existing-entity.example"
+    ],
+    "folders": [
+      "startup_scripts"
+    ],
+    "body": "1846dc42d85172f692ec7e17bf664a96f8f020ea595542f5dc8e0acf7f18cc37",
+    "origin": "addon.entityjs.overview",
+    "indices": [
+      7
+    ]
+  },
+  "addon.entityjs.render-and-animate-a-custom-living-entity": {
+    "addon": "entityjs",
+    "examples": [
+      "addon.entityjs.render-and-animate-a-custom-living-entity.example"
+    ],
+    "folders": [
+      "startup_scripts"
+    ],
+    "body": "d04d75a8f85f6adfb06f2739ba4914ef9e01a2e99e86746ea19a7009e48de9c0",
+    "origin": "addon.entityjs.overview",
+    "indices": [
+      8
+    ]
+  },
+  "addon.entityjs.overview": {
+    "addon": "entityjs",
+    "examples": [],
+    "folders": [],
+    "body": "d984c048fb305c759645632dc996772e584bd9bf41aae5ce3ad81769f3fa5454",
+    "origin": null,
+    "indices": []
+  },
+  "addon.kubejs-ex-deorum.overview": {
+    "addon": "kubejs-ex-deorum",
+    "examples": [],
+    "folders": [],
+    "body": "63edfc2465219ab98a9bae2da96053dc3389253533a6d3c067dfa9da5bbfc92c",
+    "origin": null,
+    "indices": []
+  },
+  "addon.filesjs.create-a-directory-and-write-a-text-file": {
+    "addon": "filesjs",
+    "examples": [
+      "addon.filesjs.overview.example"
+    ],
+    "folders": [
+      "server_scripts"
+    ],
+    "body": "12dd3f430a9511ef393c9ba96ea6803e43b5a7250c4d53b62cf1576744103113",
+    "origin": "addon.filesjs.overview",
+    "indices": [
+      0
+    ]
+  },
+  "addon.filesjs.copy-move-and-rename-files": {
+    "addon": "filesjs",
+    "examples": [],
+    "folders": [
+      "server_scripts"
+    ],
+    "body": "3821178fb43e2880ed6e8a3d0fa49f7fdc5cd55cee6826e07432a1e9a425d170",
+    "origin": "addon.filesjs.overview",
+    "indices": []
+  },
+  "addon.filesjs.read-and-append-text": {
+    "addon": "filesjs",
+    "examples": [
+      "addon.filesjs.read-and-append-text.example"
+    ],
+    "folders": [
+      "server_scripts"
+    ],
+    "body": "5263ac9ae3018a17958d6ab788d566e5ac0eb88392b4563afa45a80e83299fd5",
+    "origin": "addon.filesjs.overview",
+    "indices": [
+      1
+    ]
+  },
+  "addon.filesjs.search-replace-and-process-text": {
+    "addon": "filesjs",
+    "examples": [
+      "addon.filesjs.search-replace-and-process-text.example"
+    ],
+    "folders": [
+      "server_scripts"
+    ],
+    "body": "9749d4b68cf76813a3980e71fd3a1fc812478feda02c96d552771b4f731a6408",
+    "origin": "addon.filesjs.overview",
+    "indices": [
+      2
+    ]
+  },
+  "addon.filesjs.save-json-text": {
+    "addon": "filesjs",
+    "examples": [],
+    "folders": [
+      "server_scripts"
+    ],
+    "body": "7111f8f3f900ea18e7bd5b826529d3500a4d974ac1f9448d8b4daa1782ee5341",
+    "origin": "addon.filesjs.overview",
+    "indices": []
+  },
+  "addon.filesjs.list-copy-merge-and-archive-files": {
+    "addon": "filesjs",
+    "examples": [],
+    "folders": [
+      "server_scripts"
+    ],
+    "body": "0b9b02fd60ce2d32f38c44e79981dce337b29fbb0ded8458bac431bc670e7d42",
+    "origin": "addon.filesjs.overview",
+    "indices": []
+  },
+  "addon.filesjs.watch-a-directory-for-file-changes": {
+    "addon": "filesjs",
+    "examples": [
+      "addon.filesjs.watch-a-directory-for-file-changes.example"
+    ],
+    "folders": [
+      "server_scripts"
+    ],
+    "body": "9c6a05cfcf72000fcd08a4b0513e5e7f3312d8557b6e25181a4a1801daf25faf",
+    "origin": "addon.filesjs.overview",
+    "indices": [
+      3
+    ]
+  },
+  "addon.filesjs.watch-for-significant-file-changes": {
+    "addon": "filesjs",
+    "examples": [],
+    "folders": [
+      "server_scripts"
+    ],
+    "body": "8d5bfd80336419d0f005a16deb5adbf1e15bf29d65c777500eebecc3e0ffa99c",
+    "origin": "addon.filesjs.overview",
+    "indices": []
+  },
+  "addon.filesjs.schedule-a-backup": {
+    "addon": "filesjs",
+    "examples": [],
+    "folders": [
+      "server_scripts"
+    ],
+    "body": "ba00159e5d266fcb90b4ec6820f552888dd0b538bdcd902aef4dabf88ed0150b",
+    "origin": "addon.filesjs.overview",
+    "indices": []
+  },
+  "addon.filesjs.handle-file-and-directory-events": {
+    "addon": "filesjs",
+    "examples": [
+      "addon.filesjs.handle-file-and-directory-events.example"
+    ],
+    "folders": [
+      "server_scripts"
+    ],
+    "body": "111bc541d6b27d1e7157c440819c93d3099eb132ea31aa7fac34d71bd7fa42d2",
+    "origin": "addon.filesjs.overview",
+    "indices": [
+      4
+    ]
+  },
+  "addon.filesjs.overview": {
+    "addon": "filesjs",
+    "examples": [],
+    "folders": [],
+    "body": "6cac8b6e26d87cf480f07d93375a00e404febe242aba3c2c7bf239188943ea90",
+    "origin": null,
+    "indices": []
+  },
+  "addon.questjs.overview": {
+    "addon": "questjs",
+    "examples": [],
+    "folders": [],
+    "body": "ab4d0d74fbcabd09959be191ccf175ce42989a47033c96a80c0e86dcf4971b63",
+    "origin": null,
+    "indices": []
+  },
+  "addon.gatewaysjs.overview": {
+    "addon": "gatewaysjs",
+    "examples": [],
+    "folders": [],
+    "body": "bd92f59049ef5c82285ba4e17da5e38d5d49c3dbddb071752fe99ec3ac554978",
+    "origin": null,
+    "indices": []
+  },
+  "addon.kubejs-industrial-foregoing-neoforge.overview": {
+    "addon": "kubejs-industrial-foregoing-neoforge",
+    "examples": [],
+    "folders": [],
+    "body": "1e19c5be497b0a041fc96d0b9a7ae47d636f36569094980357fa53a34b6aadf8",
+    "origin": null,
+    "indices": []
+  },
+  "addon.irons-jewelry-js.overview": {
+    "addon": "irons-jewelry-js",
+    "examples": [],
+    "folders": [],
+    "body": "3578b3d37f43a712dde684c2441f1a9a63048c0df270b6e3533aa5e2f17e8ad5",
+    "origin": null,
+    "indices": []
+  },
+  "addon.keybindjs.overview": {
+    "addon": "keybindjs",
+    "examples": [],
+    "folders": [],
+    "body": "cd1dfd2d26a531c32f299472cf8e8351d8f1b95decf6f12745f9873aa7d826b3",
+    "origin": null,
+    "indices": []
+  },
+  "addon.kubecurios.register-a-ring-item": {
+    "addon": "kubecurios",
+    "examples": [
+      "addon.kubecurios.overview.example"
+    ],
+    "folders": [
+      "startup_scripts"
+    ],
+    "body": "bd1f7087896e8eb77b894ff1853353aa2fe5e5df50d74885bd22290e594834fb",
+    "origin": "addon.kubecurios.overview",
+    "indices": [
+      0
+    ]
+  },
+  "addon.kubecurios.assign-and-validate-the-ring-slot": {
+    "addon": "kubecurios",
+    "examples": [
+      "addon.kubecurios.assign-and-validate-the-ring-slot.example"
+    ],
+    "folders": [
+      "server_scripts"
+    ],
+    "body": "4ebb4ae1b645722e08fce8b8c8db56c274a54e15d61ba5e3d74243b42367278d",
+    "origin": "addon.kubecurios.overview",
+    "indices": [
+      1
+    ]
+  },
+  "addon.kubecurios.handle-equip-and-unequip-callbacks": {
+    "addon": "kubecurios",
+    "examples": [
+      "addon.kubecurios.handle-equip-and-unequip-callbacks.example"
+    ],
+    "folders": [
+      "startup_scripts"
+    ],
+    "body": "12a6c053087e08152d670e37ace403b7a11e14881cc67499dbadd612d11ae749",
+    "origin": "addon.kubecurios.overview",
+    "indices": [
+      2
+    ]
+  },
+  "addon.kubecurios.check-whether-a-ring-is-equipped": {
+    "addon": "kubecurios",
+    "examples": [],
+    "folders": [
+      "server_scripts"
+    ],
+    "body": "e7a71ae5efaaf0fc8f726da160bf9c60d63545c482b2c8b2bf26e4e3e650eb74",
+    "origin": "addon.kubecurios.overview",
+    "indices": []
+  },
+  "addon.kubecurios.set-and-clear-a-mobs-target": {
+    "addon": "kubecurios",
+    "examples": [],
+    "folders": [
+      "server_scripts"
+    ],
+    "body": "486f2b040f9d63ad1aa776d3f015288955248a87521b251c9f482c55bcfab1dc",
+    "origin": "addon.kubecurios.overview",
+    "indices": []
+  },
+  "addon.kubecurios.run-an-active-command-with-a-cooldown": {
+    "addon": "kubecurios",
+    "examples": [
+      "addon.kubecurios.run-an-active-command-with-a-cooldown.example"
+    ],
+    "folders": [
+      "startup_scripts",
+      "server_scripts"
+    ],
+    "body": "a429716146d838cc5366c6af3291d762cac3b89d650bdb5787fb97cfc152a6db",
+    "origin": "addon.kubecurios.overview",
+    "indices": [
+      3,
+      4
+    ]
+  },
+  "addon.kubecurios.change-how-an-equipped-ring-looks": {
+    "addon": "kubecurios",
+    "examples": [
+      "addon.kubecurios.change-how-an-equipped-ring-looks.example"
+    ],
+    "folders": [
+      "startup_scripts"
+    ],
+    "body": "e7dde8562e7ee0d2b4582c0b424cbd52277fe404557566f34c6601dd1d4cd8a2",
+    "origin": "addon.kubecurios.overview",
+    "indices": [
+      5
+    ]
+  },
+  "addon.kubecurios.percentage-display": {
+    "addon": "kubecurios",
+    "examples": [],
+    "folders": [
+      "server_scripts"
+    ],
+    "body": "51b2fb9cc5a6ea4ea43e217e1b01664cc244101ad97f53db944d8a2158573bc8",
+    "origin": "addon.kubecurios.overview",
+    "indices": []
+  },
+  "addon.kubecurios.overview": {
+    "addon": "kubecurios",
+    "examples": [],
+    "folders": [],
+    "body": "bb610bcb3fde861b3ec94c99ab59fff90db73196af37dab650aa7911001f7f6e",
+    "origin": null,
+    "indices": []
+  },
+  "addon.kubejei.add-a-crafting-catalyst": {
+    "addon": "kubejei",
+    "examples": [
+      "addon.kubejei.overview.example"
+    ],
+    "folders": [
+      "client_scripts"
+    ],
+    "body": "76d6101211a5d8d8bd12bff2977c11b547fdafac8483029617527e430da3c952",
+    "origin": "addon.kubejei.overview",
+    "indices": [
+      0
+    ]
+  },
+  "addon.kubejei.add-a-custom-recipe-display": {
+    "addon": "kubejei",
+    "examples": [
+      "addon.kubejei.add-a-custom-recipe-display.example"
+    ],
+    "folders": [
+      "client_scripts"
+    ],
+    "body": "5746033660e5b35a2aab34fe5d6c56d934009841ac4659c7b226c6f4e9a4b36a",
+    "origin": "addon.kubejei.overview",
+    "indices": [
+      1
+    ]
+  },
+  "addon.kubejei.overview": {
+    "addon": "kubejei",
+    "examples": [],
+    "folders": [],
+    "body": "968fe6b20facb38eff8b62bc1c27098bfd98e48deb405e1325827c8346ec14f8",
+    "origin": null,
+    "indices": []
+  },
+  "addon.kubejs-csv.parse-and-serialize-csv-rows": {
+    "addon": "kubejs-csv",
+    "examples": [
+      "addon.kubejs-csv.overview.example"
+    ],
+    "folders": [
+      "server_scripts"
+    ],
+    "body": "75c5228cb80c120a450784feef4bad0766eaf0ecbec2ee24f4cbeb1a81c1c13e",
+    "origin": "addon.kubejs-csv.overview",
+    "indices": [
+      0
+    ]
+  },
+  "addon.kubejs-csv.write-and-read-a-csv-file": {
+    "addon": "kubejs-csv",
+    "examples": [
+      "addon.kubejs-csv.write-and-read-a-csv-file.example"
+    ],
+    "folders": [
+      "server_scripts"
+    ],
+    "body": "df6c50f2a2ace2b194de4f3bb428de9b068d8d95d4e30b180502f8b7ce3cfb4a",
+    "origin": "addon.kubejs-csv.overview",
+    "indices": [
+      1,
+      2
+    ]
+  },
+  "addon.kubejs-csv.overview": {
+    "addon": "kubejs-csv",
+    "examples": [],
+    "folders": [],
+    "body": "77f92fd64c8718093cffb858ed6e879207699a2b812a312b737edaf706aa9154",
+    "origin": null,
+    "indices": []
+  },
+  "addon.kubejs-enderio.overview": {
+    "addon": "kubejs-enderio",
+    "examples": [],
+    "folders": [],
+    "body": "71c38826c68d25a57982c6322a44a3e60a3897c90252ade628f15be13bf3b15f",
+    "origin": null,
+    "indices": []
+  },
+  "addon.kubejs-oritech.overview": {
+    "addon": "kubejs-oritech",
+    "examples": [],
+    "folders": [],
+    "body": "64922b79f303b29d611f2b732bb6c4ef473bd6df78947a8ee9517d0997a08c2a",
+    "origin": null,
+    "indices": []
+  },
+  "addon.kubejs-thaumaturge.overview": {
+    "addon": "kubejs-thaumaturge",
+    "examples": [],
+    "folders": [],
+    "body": "471564df6e39e5fe82d1d66b0dea1980741459e4d0f53b2e1a421d4dd4484b3b",
+    "origin": null,
+    "indices": []
+  },
+  "addon.kubejs-curios.overview": {
+    "addon": "kubejs-curios",
+    "examples": [],
+    "folders": [],
+    "body": "80e778091a3c8ec82dfebf8f6bd6738e8cd297622d314dc73cd100165fa0eb70",
+    "origin": null,
+    "indices": []
+  },
+  "addon.kubethaum.overview": {
+    "addon": "kubethaum",
+    "examples": [],
+    "folders": [],
+    "body": "94de706bfcb2efaf9e6bb88b215bc6073de2f0eb80aafea2d87276ad67e4a6e1",
+    "origin": null,
+    "indices": []
+  },
+  "addon.kubeui.hud-and-social-tabs": {
+    "addon": "kubeui",
+    "examples": [],
+    "folders": [
+      "client_scripts"
+    ],
+    "body": "fae9eb2a1e955ac6856738740fe5ae90515c1308cfc1114fda4e5d73213fd350",
+    "origin": "addon.kubeui.overview",
+    "indices": []
+  },
+  "addon.kubeui.overview": {
+    "addon": "kubeui",
+    "examples": [],
+    "folders": [],
+    "body": "dd7a62da70b2dab753c34d47bbd39e76dc3816cff6c5bc4a1d136c4a44672077",
+    "origin": null,
+    "indices": []
+  },
+  "addon.lootjs.replace-the-bonus-chest-loot-table": {
+    "addon": "lootjs",
+    "examples": [
+      "addon.lootjs.overview.example"
+    ],
+    "folders": [
+      "server_scripts"
+    ],
+    "body": "2d4eec9ccf7c96dad66d0cb64e262ccdfc3a47fd8a5d3d5f718d9c8ae8f4264e",
+    "origin": "addon.lootjs.overview",
+    "indices": [
+      0
+    ]
+  },
+  "addon.lootjs.add-loot-when-a-roll-contains-a-diamond-hoe": {
+    "addon": "lootjs",
+    "examples": [
+      "addon.lootjs.add-loot-when-a-roll-contains-a-diamond-hoe.example"
+    ],
+    "folders": [
+      "server_scripts"
+    ],
+    "body": "3213ab22bb8317c77821ad179c86f62b3118900aa43fd1879ff64054896f5efa",
+    "origin": "addon.lootjs.overview",
+    "indices": [
+      1
+    ]
+  },
+  "addon.lootjs.remove-or-replace-rolled-loot": {
+    "addon": "lootjs",
+    "examples": [
+      "addon.lootjs.remove-or-replace-rolled-loot.example"
+    ],
+    "folders": [
+      "server_scripts"
+    ],
+    "body": "ab7b65b460598de29ebe161be90de53ca7d7fe13c40da41eb80687f2a8eddf36",
+    "origin": "addon.lootjs.overview",
+    "indices": [
+      2
+    ]
+  },
+  "addon.lootjs.modify-a-rolled-stack": {
+    "addon": "lootjs",
+    "examples": [
+      "addon.lootjs.modify-a-rolled-stack.example"
+    ],
+    "folders": [
+      "server_scripts"
+    ],
+    "body": "aed900753fa652529745463b1480e4e8af378e8f51d7a0e53ee1271002ebccfa",
+    "origin": "addon.lootjs.overview",
+    "indices": [
+      3
+    ]
+  },
+  "addon.lootjs.group-alternatives-and-sequence-entries": {
+    "addon": "lootjs",
+    "examples": [
+      "addon.lootjs.group-alternatives-and-sequence-entries.example"
+    ],
+    "folders": [
+      "server_scripts"
+    ],
+    "body": "32178c08bcbd538bf8984578291bc66b9e39672268355ac923773e45abc46b1e",
+    "origin": "addon.lootjs.overview",
+    "indices": [
+      4
+    ]
+  },
+  "addon.lootjs.combine-a-weather-check-and-a-loot-condition": {
+    "addon": "lootjs",
+    "examples": [
+      "addon.lootjs.combine-a-weather-check-and-a-loot-condition.example"
+    ],
+    "folders": [
+      "server_scripts"
+    ],
+    "body": "90c83e017c933af6404af8d3cf6060cd5466bb414ce12add6d60ce63cade1259",
+    "origin": "addon.lootjs.overview",
+    "indices": [
+      5
+    ]
+  },
+  "addon.lootjs.target-blocks-and-entities": {
+    "addon": "lootjs",
+    "examples": [
+      "addon.lootjs.target-blocks-and-entities.example"
+    ],
+    "folders": [
+      "server_scripts"
+    ],
+    "body": "5e091b1674c7e9b434456bc5af45c99f3323a02acf59c39ac3116786d95a583a",
+    "origin": "addon.lootjs.overview",
+    "indices": [
+      6
+    ]
+  },
+  "addon.lootjs.filter-entity-loot-by-who-caused-the-drop": {
+    "addon": "lootjs",
+    "examples": [
+      "addon.lootjs.filter-entity-loot-by-who-caused-the-drop.example"
+    ],
+    "folders": [
+      "server_scripts"
+    ],
+    "body": "a15f5b612f3ce0f2f83e5733cc02d35415f4f258676647a90e87cf2fdfe5cfa3",
+    "origin": "addon.lootjs.overview",
+    "indices": [
+      7
+    ]
+  },
+  "addon.lootjs.check-time-with-a-json-loot-condition": {
+    "addon": "lootjs",
+    "examples": [
+      "addon.lootjs.check-time-with-a-json-loot-condition.example"
+    ],
+    "folders": [
+      "server_scripts"
+    ],
+    "body": "b2e4612c84065d3b9df15da723ea10f4b0f1b4249289711cd5a3b47a62dfc5fb",
+    "origin": "addon.lootjs.overview",
+    "indices": [
+      8
+    ]
+  },
+  "addon.lootjs.overview": {
+    "addon": "lootjs",
+    "examples": [],
+    "folders": [],
+    "body": "4e1817f1fb42b35894a9061155e6b9c2cb4459131b53e11ed6adb74dcec8e0e4",
+    "origin": null,
+    "indices": []
+  },
+  "addon.me-infinity-cell.overview": {
+    "addon": "me-infinity-cell",
+    "examples": [],
+    "folders": [],
+    "body": "1b25b5777fef1038b7017da5277f2636c2cda3a9d928655fdcda24b5829b2c69",
+    "origin": null,
+    "indices": []
+  },
+  "addon.neovitae.overview": {
+    "addon": "neovitae",
+    "examples": [],
+    "folders": [],
+    "body": "ffde3f413d30392e8cde26abaaadf7994ccfa40413c084dc2a562e8c2970ee62",
+    "origin": null,
+    "indices": []
+  },
+  "addon.occultism-kubejs.overview": {
+    "addon": "occultism-kubejs",
+    "examples": [],
+    "folders": [],
+    "body": "49b0a34ad6224a07f44e90e9a1b81d679480eb2e1a3558f98165460eeb5c4c2b",
+    "origin": null,
+    "indices": []
+  },
+  "addon.powahjs.overview": {
+    "addon": "powahjs",
+    "examples": [],
+    "folders": [],
+    "body": "de50dbc47777b515cf1052d3c957a532c646dda051583573e12817161c02d3d2",
+    "origin": null,
+    "indices": []
+  },
+  "addon.productivebeesjs.overview": {
+    "addon": "productivebeesjs",
+    "examples": [],
+    "folders": [],
+    "body": "80cf1c8f2ae9b003383396648aa12895888c08c69a88033bb1e1a376fcaa3290",
+    "origin": null,
+    "indices": []
+  },
+  "addon.renderjs.overview": {
+    "addon": "renderjs",
+    "examples": [],
+    "folders": [],
+    "body": "88e46e428a3d803fd3a3c2ef95be476b9a23124d6c9f035ab45bb6d589abc21e",
+    "origin": null,
+    "indices": []
+  },
+  "addon.schema-js.overview": {
+    "addon": "schema-js",
+    "examples": [],
+    "folders": [],
+    "body": "c0840c882f2c6770acd12562b50586f6a34d6fc82c6f61cac70306aadc0d4ce0",
+    "origin": null,
+    "indices": []
+  },
+  "addon.summoningrituals.overview": {
+    "addon": "summoningrituals",
+    "examples": [],
+    "folders": [],
+    "body": "9e73c8d83ee707d338536cacc12df4fc888371abb89a3c3efcfe4406e25f5b14",
+    "origin": null,
+    "indices": []
+  },
+  "addon.theurgy-kubejs.overview": {
+    "addon": "theurgy-kubejs",
+    "examples": [],
+    "folders": [],
+    "body": "acd51855ab18e3f0aaf10de01442a1f5c935b13343dbb0044b5d7de04cc15853",
+    "origin": null,
+    "indices": []
+  }
+}
