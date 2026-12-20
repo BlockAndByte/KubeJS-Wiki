@@ -92,4 +92,4 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-The two-key input builder retained its input role after `createCopy().outputRole()` assigned the output role to the copy. The copy retained both keys.
+The two-key input builder retained its input role after `createCopy().outputRole()` assigned the output role to the copy. The copy retained both keys. `RecipeComponentBuilderMap` accepted a builder, a key array or a holder array when the constructor signature was selected explicitly. All three produced two holders. Copying holders preserved oak when the source value changed to stone. The builder checks the change flag on the second object. Two independently decoded objects with different strings reported no change. Replacing ingredients and the result through the builder set the flag.

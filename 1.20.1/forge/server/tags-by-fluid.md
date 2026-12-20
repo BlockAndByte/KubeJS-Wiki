@@ -37,4 +37,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Load `const Tags = Java.loadClass('dev.latvian.mods.kubejs.util.Tags')`. The stream returned by `Tags.byFluid(water)` contained the key from `Tags.fluid(Utils.id('minecraft:water'))`.
+Load `const Tags = Java.loadClass('dev.latvian.mods.kubejs.util.Tags')`. The stream returned by `Tags.byFluid(water)` contained the key from `Tags.fluid(Utils.id('minecraft:water'))`. The collection from `fluid.getTags()` contained the water ID and excluded the lava ID on a stack of water.

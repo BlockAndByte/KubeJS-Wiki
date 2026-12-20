@@ -66,4 +66,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-The simulated player received a 20-tick stick cooldown. The stick was on cooldown immediately afterward and coal was unaffected.
+The simulated player received a 20-tick stick cooldown. The stick was on cooldown immediately afterward and coal was unaffected. A cooldown applied locally to the diamond hoe left the iron hoe ready to use.

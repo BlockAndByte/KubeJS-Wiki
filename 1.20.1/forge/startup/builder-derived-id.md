@@ -37,4 +37,4 @@ StartupEvents.registry('item', event => {
 
 ## What it does
 
-On the gem builder, `newID('cut_', '_piece')` returned `kubejs:cut_gem_piece`. Empty prefix and suffix strings returned the original `kubejs:gem` ID.
+On the gem builder, `newID('cut_', '_piece')` returned `kubejs:cut_gem_piece`. Empty prefix and suffix strings returned the original `kubejs:gem` ID. Passing empty strings to `newID()` preserved the ID. With `raw_` and `_2`, the path `spring_token` became `raw_spring_token_2` in the same namespace.

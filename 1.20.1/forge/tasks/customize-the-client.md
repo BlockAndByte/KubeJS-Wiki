@@ -36,6 +36,7 @@ directory: true
 - [Check the vanilla pig renderer provider](../startup/pig-renderer.md)
 - [Count client ticks](../client/tick.md)
 - [Detect a client login](../client/login.md)
+- [Find a client block by position](../client/lookup-block.md)
 - [Handle a client disconnect](../client/logout.md)
 - [Handle client initialization](../startup/client-init.md)
 - [List the names in an event group](../client/list-event-names.md)
@@ -49,6 +50,7 @@ directory: true
 - [Repeat a client callback in ticks](../client/repeat-ticks.md)
 - [Request a notification from the server](../client/request-toast.md)
 - [Send a command from the client](../client/command.md)
+- [Set the window title](../client/window-title.md)
 - [Stop a repeating client timer](../client/clear-interval.md)
 - [Write a JSON resource through the generator](../client/asset-generator-json.md)
 

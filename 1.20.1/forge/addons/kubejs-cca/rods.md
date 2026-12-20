@@ -1,0 +1,29 @@
+---
+title: "Recreate the iron rod recipe"
+topic_id: addon.kubejs-cca.rods
+kind: guide
+addon_id: kubejs-cca
+section: Addons
+folders:
+  - server_scripts
+examples:
+  - addon.kubejs-cca.rods.example1
+---
+
+Requires [KubeJS Create Crafts & Additions 1.20.1](https://www.curseforge.com/minecraft/mc-mods/kubejs-cca/files/6798970).
+
+`kubejs/server_scripts/kubejs-cca_rods.js`
+
+## What it does
+
+Replaces the original rolling mill recipe with `kubejs:rods`. The recipe manager contained the new ID and the old ID was absent.
+
+```javascript
+// Recreate the rolling mill recipe for iron rods.
+ServerEvents.recipes(event => {
+	// Remove the original recipe.
+	event.remove({ id: 'createaddition:rolling/iron_ingot' })
+	// Use one iron ingot as the input and two iron rods as the output.
+	event.recipes.createaddition.rolling('#forge:ingots/iron', '2x createaddition:iron_rod').id('kubejs:rods')
+})
+```

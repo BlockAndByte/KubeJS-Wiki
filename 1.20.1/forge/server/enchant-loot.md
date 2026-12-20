@@ -24,4 +24,4 @@ ServerEvents.chestLootTables(event=>{
 
 ## What it does
 
-The book received Mending from a one-entry list. The pickaxe rolled with enchantments from the level-based function.
+The book received Mending from a one-entry list. The pickaxe rolled with enchantments from the level-based function. Table, pool and conditional functions all produced a Mending book with the restricted list and an enchanted diamond pickaxe with the level-based helper.

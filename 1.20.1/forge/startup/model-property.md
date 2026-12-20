@@ -20,4 +20,4 @@ ItemEvents.modelProperties(event => {
 
 ## What it does
 
-The client returned 0.75 for `kubejs:trial` on a stick. This registers the value. A model would need to reference it to change the appearance.
+The client returned 0.75 for `kubejs:trial` on a stick. This registers the value. A model would need to reference it to change the appearance. On a dedicated server, the event class could be instantiated but neither `register` nor `registerAll` was available. Run model property registration on a client.

@@ -1,0 +1,28 @@
+---
+title: "Build an item tooltip"
+topic_id: addon.tooltipjs.item
+kind: guide
+addon_id: tooltipjs
+section: Addons
+folders:
+  - client_scripts
+examples:
+  - addon.tooltipjs.item.example1
+---
+
+Requires [TooltipJS 1.0.1](https://www.curseforge.com/minecraft/mc-mods/tooltipjs/files/7453582).
+
+`kubejs/client_scripts/tooltipjs_item.js`
+
+## What it does
+
+Create a tooltip component for a diamond hoe and log its height. The client reported 24 pixels.
+
+```javascript
+// Prepare an item icon for a tooltip.
+ClientEvents.loggedIn(event => {
+	// Choose the diamond hoe and an icon size of 24 pixels.
+	const icon = tjs$TooltipUtil.itemTooltip(Item.of('minecraft:diamond_hoe'), 24)
+	console.info(icon.height)
+})
+```

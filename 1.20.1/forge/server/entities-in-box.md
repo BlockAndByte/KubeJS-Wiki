@@ -73,4 +73,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Calling `level.getEntitiesWithin(box)` returned the nearby cow and pig while excluding a pig beyond the maximum X coordinate. An empty entity list returned null for `first`.
+Calling `level.getEntitiesWithin(box)` returned the nearby cow and pig while excluding a pig beyond the maximum X coordinate. An empty entity list returned null for `first`. The local player appeared in the player list, the entity list and the query using the player’s bounding box on both sides.

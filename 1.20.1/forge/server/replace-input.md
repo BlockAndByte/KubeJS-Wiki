@@ -48,4 +48,4 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-Use `event.replaceInput` with a recipe filter, a matching ingredient and its replacement. On a single hoe recipe, the replacement matched and the original input stopped matching. The recipe kept its ID and output.
+Use `event.replaceInput` with a recipe filter, a matching ingredient and its replacement. On a single hoe recipe, the replacement matched and the original input stopped matching. The recipe kept its ID and output. Make this change during `ServerEvents.recipes`. In `ServerEvents.loaded`, calling `replaceInput()` on the already loaded pickaxe and plank recipes returned `false`. Both still matched their original ingredients.

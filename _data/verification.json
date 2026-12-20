@@ -6855,6 +6855,42 @@
         "topic_id": "core.client.item-center",
         "blocks": 1
       },
+      "core.client.jei-add-fluids.example1": {
+        "topic_id": "core.client.jei-add-fluids",
+        "blocks": 1
+      },
+      "core.client.jei-add-items.example1": {
+        "topic_id": "core.client.jei-add-items",
+        "blocks": 1
+      },
+      "core.client.jei-hide-custom.example1": {
+        "topic_id": "core.client.jei-hide-custom",
+        "blocks": 1
+      },
+      "core.client.jei-hide-fluids.example1": {
+        "topic_id": "core.client.jei-hide-fluids",
+        "blocks": 1
+      },
+      "core.client.jei-hide-items.example1": {
+        "topic_id": "core.client.jei-hide-items",
+        "blocks": 1
+      },
+      "core.client.jei-information.example1": {
+        "topic_id": "core.client.jei-information",
+        "blocks": 1
+      },
+      "core.client.jei-remove-categories.example1": {
+        "topic_id": "core.client.jei-remove-categories",
+        "blocks": 1
+      },
+      "core.client.jei-remove-recipes.example1": {
+        "topic_id": "core.client.jei-remove-recipes",
+        "blocks": 1
+      },
+      "core.client.jei-subtypes.example1": {
+        "topic_id": "core.client.jei-subtypes",
+        "blocks": 1
+      },
       "core.client.language-entry.example1": {
         "topic_id": "core.client.language-entry",
         "blocks": 1
@@ -6901,6 +6937,10 @@
       },
       "core.client.logout.example1": {
         "topic_id": "core.client.logout",
+        "blocks": 1
+      },
+      "core.client.lookup-block.example1": {
+        "topic_id": "core.client.lookup-block",
         "blocks": 1
       },
       "core.client.menu-values.example1": {
@@ -7051,6 +7091,30 @@
         "topic_id": "core.client.rectangle-uv",
         "blocks": 1
       },
+      "core.client.rei-add.example1": {
+        "topic_id": "core.client.rei-add",
+        "blocks": 1
+      },
+      "core.client.rei-group-entries.example1": {
+        "topic_id": "core.client.rei-group-entries",
+        "blocks": 1
+      },
+      "core.client.rei-hide.example1": {
+        "topic_id": "core.client.rei-hide",
+        "blocks": 1
+      },
+      "core.client.rei-information.example1": {
+        "topic_id": "core.client.rei-information",
+        "blocks": 1
+      },
+      "core.client.rei-remove-categories.example1": {
+        "topic_id": "core.client.rei-remove-categories",
+        "blocks": 1
+      },
+      "core.client.rei-remove-recipes.example1": {
+        "topic_id": "core.client.rei-remove-recipes",
+        "blocks": 1
+      },
       "core.client.rename-biome.example1": {
         "topic_id": "core.client.rename-biome",
         "blocks": 1
@@ -7159,6 +7223,10 @@
         "topic_id": "core.client.vertex-buffer",
         "blocks": 1
       },
+      "core.client.window-title.example1": {
+        "topic_id": "core.client.window-title",
+        "blocks": 1
+      },
       "core.server.action-priority.example1": {
         "topic_id": "core.server.action-priority",
         "blocks": 1
@@ -7246,6 +7314,10 @@
       "core.server.armor-material-lookup.example2": {
         "topic_id": "core.server.armor-material-lookup",
         "blocks": 2
+      },
+      "core.server.attached-map.example1": {
+        "topic_id": "core.server.attached-map",
+        "blocks": 1
       },
       "core.server.attachment-inventory.example1": {
         "topic_id": "core.server.attachment-inventory",
@@ -7947,6 +8019,10 @@
         "topic_id": "core.server.custom-nbt",
         "blocks": 1
       },
+      "core.server.damage-entity.example1": {
+        "topic_id": "core.server.damage-entity",
+        "blocks": 1
+      },
       "core.server.damage-equipment.example1": {
         "topic_id": "core.server.damage-equipment",
         "blocks": 1
@@ -8267,6 +8343,14 @@
         "topic_id": "core.server.function-proxy",
         "blocks": 1
       },
+      "core.server.gamestages-stage-added.example1": {
+        "topic_id": "core.server.gamestages-stage-added",
+        "blocks": 1
+      },
+      "core.server.gamestages-stage-removed.example1": {
+        "topic_id": "core.server.gamestages-stage-removed",
+        "blocks": 1
+      },
       "core.server.generate-a-loot-table.example1": {
         "topic_id": "core.server.generate-a-loot-table",
         "blocks": 1
@@ -8491,12 +8575,20 @@
         "topic_id": "core.server.item-builder-reference",
         "blocks": 2
       },
+      "core.server.item-count-map.example1": {
+        "topic_id": "core.server.item-count-map",
+        "blocks": 1
+      },
       "core.server.item-delay.example1": {
         "topic_id": "core.server.item-delay",
         "blocks": 1
       },
       "core.server.item-entity-identity.example1": {
         "topic_id": "core.server.item-entity-identity",
+        "blocks": 1
+      },
+      "core.recipes.item-error-flag.example1": {
+        "topic_id": "core.recipes.item-error-flag",
         "blocks": 1
       },
       "core.server.item-exists.example1": {
@@ -8727,6 +8819,10 @@
         "topic_id": "core.server.merge-block-data",
         "blocks": 1
       },
+      "core.server.merge-entity-nbt.example1": {
+        "topic_id": "core.server.merge-entity-nbt",
+        "blocks": 1
+      },
       "core.recipes.merge.example1": {
         "topic_id": "core.recipes.merge",
         "blocks": 1
@@ -8859,6 +8955,10 @@
         "topic_id": "core.server.nbt-tag-collection",
         "blocks": 1
       },
+      "core.server.nbt-text.example1": {
+        "topic_id": "core.server.nbt-text",
+        "blocks": 1
+      },
       "core.server.nbt-to-json.example1": {
         "topic_id": "core.server.nbt-to-json",
         "blocks": 1
@@ -8869,6 +8969,10 @@
       },
       "core.server.nbtio-write.example1": {
         "topic_id": "core.server.nbtio-write",
+        "blocks": 1
+      },
+      "core.server.nearby-players.example1": {
+        "topic_id": "core.server.nearby-players",
         "blocks": 1
       },
       "core.server.nested-delay.example1": {
@@ -9431,6 +9535,10 @@
         "topic_id": "core.server.script-log-file",
         "blocks": 2
       },
+      "core.server.seeded-choice.example1": {
+        "topic_id": "core.server.seeded-choice",
+        "blocks": 1
+      },
       "core.server.self-reference.example1": {
         "topic_id": "core.server.self-reference",
         "blocks": 1
@@ -9521,6 +9629,10 @@
       },
       "core.server.smithing-trim-function.example1": {
         "topic_id": "core.server.smithing-trim-function",
+        "blocks": 1
+      },
+      "core.server.spawn-at-block.example1": {
+        "topic_id": "core.server.spawn-at-block",
         "blocks": 1
       },
       "core.server.spawn-check-sides.example1": {
@@ -9637,6 +9749,10 @@
       },
       "core.server.sync-stages.example1": {
         "topic_id": "core.server.sync-stages",
+        "blocks": 1
+      },
+      "core.server.system-time.example1": {
+        "topic_id": "core.server.system-time",
         "blocks": 1
       },
       "core.server.tab-icon.example1": {
@@ -9979,6 +10095,10 @@
         "topic_id": "core.startup.blast-resistance",
         "blocks": 1
       },
+      "core.startup.block-blast-resistance.example1": {
+        "topic_id": "core.startup.block-blast-resistance",
+        "blocks": 1
+      },
       "core.startup.block-bounce.example1": {
         "topic_id": "core.startup.block-bounce",
         "blocks": 1
@@ -10011,8 +10131,16 @@
         "topic_id": "core.startup.block-item-translation-key",
         "blocks": 1
       },
+      "core.startup.block-label.example1": {
+        "topic_id": "core.startup.block-label",
+        "blocks": 1
+      },
       "core.startup.block-movement.example1": {
         "topic_id": "core.startup.block-movement",
+        "blocks": 1
+      },
+      "core.startup.block-name-key.example1": {
+        "topic_id": "core.startup.block-name-key",
         "blocks": 1
       },
       "core.startup.block-occlusion.example1": {
@@ -10021,6 +10149,10 @@
       },
       "core.startup.block-owner.example1": {
         "topic_id": "core.startup.block-owner",
+        "blocks": 1
+      },
+      "core.startup.block-render-layer.example1": {
+        "topic_id": "core.startup.block-render-layer",
         "blocks": 1
       },
       "core.startup.block-right-click.example1": {
@@ -10127,6 +10259,10 @@
         "topic_id": "core.startup.component-simple-map",
         "blocks": 1
       },
+      "core.startup.crafting-remainder.example1": {
+        "topic_id": "core.startup.crafting-remainder",
+        "blocks": 1
+      },
       "core.startup.create-tab.example1": {
         "topic_id": "core.startup.create-tab",
         "blocks": 1
@@ -10169,6 +10305,10 @@
       },
       "core.startup.dig-speed.example1": {
         "topic_id": "core.startup.dig-speed",
+        "blocks": 1
+      },
+      "core.startup.disable-collision.example1": {
+        "topic_id": "core.startup.disable-collision",
         "blocks": 1
       },
       "core.startup.disc-sound-event.example1": {
@@ -10273,6 +10413,10 @@
       },
       "core.startup.finish-using.example1": {
         "topic_id": "core.startup.finish-using",
+        "blocks": 1
+      },
+      "core.startup.fire-resistant.example1": {
+        "topic_id": "core.startup.fire-resistant",
         "blocks": 1
       },
       "core.startup.float-recipe-range.example1": {
@@ -10393,6 +10537,10 @@
       },
       "core.startup.item-modifier.example1": {
         "topic_id": "core.startup.item-modifier",
+        "blocks": 1
+      },
+      "core.startup.item-tooltip.example1": {
+        "topic_id": "core.startup.item-tooltip",
         "blocks": 1
       },
       "core.startup.item-use.example1": {
@@ -10865,6 +11013,606 @@
       },
       "core.startup.waterlogging.example1": {
         "topic_id": "core.startup.waterlogging",
+        "blocks": 1
+      },
+      "addon.advancementjs.root.example1": {
+        "topic_id": "addon.advancementjs.root",
+        "blocks": 1
+      },
+      "addon.alloy-smelter-js.controller.example1": {
+        "topic_id": "addon.alloy-smelter-js.controller",
+        "blocks": 1
+      },
+      "addon.animationjs.hand.example1": {
+        "topic_id": "addon.animationjs.hand",
+        "blocks": 1
+      },
+      "addon.apotheosisjs.categories.example1": {
+        "topic_id": "addon.apotheosisjs.categories",
+        "blocks": 1
+      },
+      "addon.apotheosisjs.stats.example1": {
+        "topic_id": "addon.apotheosisjs.stats",
+        "blocks": 1
+      },
+      "addon.applied-kubejs.checks.example1": {
+        "topic_id": "addon.applied-kubejs.checks",
+        "blocks": 1
+      },
+      "addon.arsjs.boots.example1": {
+        "topic_id": "addon.arsjs.boots",
+        "blocks": 1
+      },
+      "addon.arsjs.hood.example1": {
+        "topic_id": "addon.arsjs.hood",
+        "blocks": 1
+      },
+      "addon.arsjs.leggings.example1": {
+        "topic_id": "addon.arsjs.leggings",
+        "blocks": 1
+      },
+      "addon.arsjs.robes.example1": {
+        "topic_id": "addon.arsjs.robes",
+        "blocks": 1
+      },
+      "addon.auratip.tip.example1": {
+        "topic_id": "addon.auratip.tip",
+        "blocks": 1
+      },
+      "addon.buddycardsjs.folders.example1": {
+        "topic_id": "addon.buddycardsjs.folders",
+        "blocks": 1
+      },
+      "addon.capejs.cape.example1": {
+        "topic_id": "addon.capejs.cape",
+        "blocks": 1
+      },
+      "addon.chatjs.provider.example1": {
+        "topic_id": "addon.chatjs.provider",
+        "blocks": 1
+      },
+      "addon.classjs.class.example1": {
+        "topic_id": "addon.classjs.class",
+        "blocks": 1
+      },
+      "addon.classjs.field-descriptor.example1": {
+        "topic_id": "addon.classjs.field-descriptor",
+        "blocks": 1
+      },
+      "addon.classjs.stack-name.example1": {
+        "topic_id": "addon.classjs.stack-name",
+        "blocks": 1
+      },
+      "addon.classjs.type-variable.example1": {
+        "topic_id": "addon.classjs.type-variable",
+        "blocks": 1
+      },
+      "addon.configjs.common.example1": {
+        "topic_id": "addon.configjs.common",
+        "blocks": 1
+      },
+      "addon.create-heat-js.heat.example1": {
+        "topic_id": "addon.create-heat-js.heat",
+        "blocks": 1
+      },
+      "addon.createjs.parcel.example1": {
+        "topic_id": "addon.createjs.parcel",
+        "blocks": 1
+      },
+      "addon.cucumberjs.sickle.example1": {
+        "topic_id": "addon.cucumberjs.sickle",
+        "blocks": 1
+      },
+      "addon.custom-rarity.assign.example1": {
+        "topic_id": "addon.custom-rarity.assign",
+        "blocks": 1
+      },
+      "addon.custommeteorjs.shell.example1": {
+        "topic_id": "addon.custommeteorjs.shell",
+        "blocks": 1
+      },
+      "addon.enchantjs.limits.example1": {
+        "topic_id": "addon.enchantjs.limits",
+        "blocks": 1
+      },
+      "addon.ender-io-custom-capacitors.register.example1": {
+        "topic_id": "addon.ender-io-custom-capacitors.register",
+        "blocks": 1
+      },
+      "addon.entityjs.animal.example1": {
+        "topic_id": "addon.entityjs.animal",
+        "blocks": 1
+      },
+      "addon.eventjs.bus.example1": {
+        "topic_id": "addon.eventjs.bus",
+        "blocks": 1
+      },
+      "addon.eventjs.capability.example1": {
+        "topic_id": "addon.eventjs.capability",
+        "blocks": 1
+      },
+      "addon.eventjs.genericbus.example1": {
+        "topic_id": "addon.eventjs.genericbus",
+        "blocks": 1
+      },
+      "addon.eventjs.genericpriority.example1": {
+        "topic_id": "addon.eventjs.genericpriority",
+        "blocks": 1
+      },
+      "addon.eventjs.join.example1": {
+        "topic_id": "addon.eventjs.join",
+        "blocks": 1
+      },
+      "addon.eventjs.priority.example1": {
+        "topic_id": "addon.eventjs.priority",
+        "blocks": 1
+      },
+      "addon.filesjs.backup.example1": {
+        "topic_id": "addon.filesjs.backup",
+        "blocks": 1
+      },
+      "addon.filesjs.catalog.example1": {
+        "topic_id": "addon.filesjs.catalog",
+        "blocks": 1
+      },
+      "addon.filesjs.content.example1": {
+        "topic_id": "addon.filesjs.content",
+        "blocks": 1
+      },
+      "addon.filesjs.merge.example1": {
+        "topic_id": "addon.filesjs.merge",
+        "blocks": 1
+      },
+      "addon.filesjs.relative-watch.example1": {
+        "topic_id": "addon.filesjs.relative-watch",
+        "blocks": 1
+      },
+      "addon.filesjs.text-files.example1": {
+        "topic_id": "addon.filesjs.text-files",
+        "blocks": 1
+      },
+      "addon.forbidden-arcanus-js.clibano.example1": {
+        "topic_id": "addon.forbidden-arcanus-js.clibano",
+        "blocks": 1
+      },
+      "addon.garnished-kubejs.hatchet.example1": {
+        "topic_id": "addon.garnished-kubejs.hatchet",
+        "blocks": 1
+      },
+      "addon.geckojs.hoe.example1": {
+        "topic_id": "addon.geckojs.hoe",
+        "blocks": 1
+      },
+      "addon.geckojs.item.example1": {
+        "topic_id": "addon.geckojs.item",
+        "blocks": 1
+      },
+      "addon.guijs.register.example1": {
+        "topic_id": "addon.guijs.register",
+        "blocks": 1
+      },
+      "addon.guijs.screen.example1": {
+        "topic_id": "addon.guijs.screen",
+        "blocks": 1
+      },
+      "addon.isskjs.spellbook.example1": {
+        "topic_id": "addon.isskjs.spellbook",
+        "blocks": 1
+      },
+      "addon.javascriptjs.write.example1": {
+        "topic_id": "addon.javascriptjs.write",
+        "blocks": 1
+      },
+      "addon.jei-kubejs.hooks.example1": {
+        "topic_id": "addon.jei-kubejs.hooks",
+        "blocks": 1
+      },
+      "addon.keybindjs.register.example1": {
+        "topic_id": "addon.keybindjs.register",
+        "blocks": 1
+      },
+      "addon.keyboardjs.state.example1": {
+        "topic_id": "addon.keyboardjs.state",
+        "blocks": 1
+      },
+      "addon.kube-packages.package.example1": {
+        "topic_id": "addon.kube-packages.package",
+        "blocks": 1
+      },
+      "addon.kube-utils.empty.example1": {
+        "topic_id": "addon.kube-utils.empty",
+        "blocks": 1
+      },
+      "addon.kubejs-additions.travel.example1": {
+        "topic_id": "addon.kubejs-additions.travel",
+        "blocks": 1
+      },
+      "addon.kubejs-addon-blood-magic.slate.example1": {
+        "topic_id": "addon.kubejs-addon-blood-magic.slate",
+        "blocks": 1
+      },
+      "addon.kubejs-alchemistry-chemlib.element.example1": {
+        "topic_id": "addon.kubejs-alchemistry-chemlib.element",
+        "blocks": 1
+      },
+      "addon.kubejs-assets-override.label.example1": {
+        "topic_id": "addon.kubejs-assets-override.label",
+        "blocks": 1
+      },
+      "addon.kubejs-botania.rune.example1": {
+        "topic_id": "addon.kubejs-botania.rune",
+        "blocks": 1
+      },
+      "addon.kubejs-botany-pots.dirt.example1": {
+        "topic_id": "addon.kubejs-botany-pots.dirt",
+        "blocks": 1
+      },
+      "addon.kubejs-cca.rods.example1": {
+        "topic_id": "addon.kubejs-cca.rods",
+        "blocks": 1
+      },
+      "addon.kubejs-create.sandpaper.example1": {
+        "topic_id": "addon.kubejs-create.sandpaper",
+        "blocks": 1
+      },
+      "addon.kubejs-create-automation.fans.example1": {
+        "topic_id": "addon.kubejs-create-automation.fans",
+        "blocks": 1
+      },
+      "addon.kubejs-csv.format.example1": {
+        "topic_id": "addon.kubejs-csv.format",
+        "blocks": 1
+      },
+      "addon.kubejs-csv.parse.example1": {
+        "topic_id": "addon.kubejs-csv.parse",
+        "blocks": 1
+      },
+      "addon.kubejs-csv.temporary-file.example1": {
+        "topic_id": "addon.kubejs-csv.temporary-file",
+        "blocks": 1
+      },
+      "addon.kubejs-curios.slot.example1": {
+        "topic_id": "addon.kubejs-curios.slot",
+        "blocks": 1
+      },
+      "addon.kubejs-delight.knife.example1": {
+        "topic_id": "addon.kubejs-delight.knife",
+        "blocks": 1
+      },
+      "addon.kubejs-diesel-generators.cutter.example1": {
+        "topic_id": "addon.kubejs-diesel-generators.cutter",
+        "blocks": 1
+      },
+      "addon.kubejs-diesel-generators.hammer.example1": {
+        "topic_id": "addon.kubejs-diesel-generators.hammer",
+        "blocks": 1
+      },
+      "addon.kubejs-easynpc.objective.example1": {
+        "topic_id": "addon.kubejs-easynpc.objective",
+        "blocks": 1
+      },
+      "addon.kubejs-enderio.bonus.example1": {
+        "topic_id": "addon.kubejs-enderio.bonus",
+        "blocks": 1
+      },
+      "addon.kubejs-ex-deorum.double-hammer.example1": {
+        "topic_id": "addon.kubejs-ex-deorum.double-hammer",
+        "blocks": 1
+      },
+      "addon.kubejs-ex-deorum.sieve-hammer.example1": {
+        "topic_id": "addon.kubejs-ex-deorum.sieve-hammer",
+        "blocks": 1
+      },
+      "addon.kubejs-ex-deorum.sieve-mesh.example1": {
+        "topic_id": "addon.kubejs-ex-deorum.sieve-mesh",
+        "blocks": 1
+      },
+      "addon.kubejs-extended-crafting.pickaxe.example1": {
+        "topic_id": "addon.kubejs-extended-crafting.pickaxe",
+        "blocks": 1
+      },
+      "addon.kubejs-eyejs.register.example1": {
+        "topic_id": "addon.kubejs-eyejs.register",
+        "blocks": 1
+      },
+      "addon.kubejs-figura.avatar.example1": {
+        "topic_id": "addon.kubejs-figura.avatar",
+        "blocks": 1
+      },
+      "addon.kubejs-goety.scroll.example1": {
+        "topic_id": "addon.kubejs-goety.scroll",
+        "blocks": 1
+      },
+      "addon.kubejs-gt-dynamic-render.models.example1": {
+        "topic_id": "addon.kubejs-gt-dynamic-render.models",
+        "blocks": 1
+      },
+      "addon.kubejs-immersive-engineering-unofficial.crusher.example1": {
+        "topic_id": "addon.kubejs-immersive-engineering-unofficial.crusher",
+        "blocks": 1
+      },
+      "addon.kubejs-industrial-foregoing.crusher.example1": {
+        "topic_id": "addon.kubejs-industrial-foregoing.crusher",
+        "blocks": 1
+      },
+      "addon.kubejs-kaleidoscope.chef-knife.example1": {
+        "topic_id": "addon.kubejs-kaleidoscope.chef-knife",
+        "blocks": 1
+      },
+      "addon.kubejs-kaleidoscope.harvest-sickle.example1": {
+        "topic_id": "addon.kubejs-kaleidoscope.harvest-sickle",
+        "blocks": 1
+      },
+      "addon.kubejs-kaleidoscope.kitchen-spatula.example1": {
+        "topic_id": "addon.kubejs-kaleidoscope.kitchen-spatula",
+        "blocks": 1
+      },
+      "addon.kubejs-mna.mana-battery.example1": {
+        "topic_id": "addon.kubejs-mna.mana-battery",
+        "blocks": 1
+      },
+      "addon.kubejs-mystical-agriculture.crop.example1": {
+        "topic_id": "addon.kubejs-mystical-agriculture.crop",
+        "blocks": 1
+      },
+      "addon.kubejs-natures-aura.cache.example1": {
+        "topic_id": "addon.kubejs-natures-aura.cache",
+        "blocks": 1
+      },
+      "addon.kubejs-pluscc-tweaked.pair.example1": {
+        "topic_id": "addon.kubejs-pluscc-tweaked.pair",
+        "blocks": 1
+      },
+      "addon.kubejs-pluscc-tweaked.peripheral.example1": {
+        "topic_id": "addon.kubejs-pluscc-tweaked.peripheral",
+        "blocks": 1
+      },
+      "addon.kubejs-pneumaticcraft.iron.example1": {
+        "topic_id": "addon.kubejs-pneumaticcraft.iron",
+        "blocks": 1
+      },
+      "addon.kubejs-powah.crystal.example1": {
+        "topic_id": "addon.kubejs-powah.crystal",
+        "blocks": 1
+      },
+      "addon.kubejs-powah-reborn.crystal.example1": {
+        "topic_id": "addon.kubejs-powah-reborn.crystal",
+        "blocks": 1
+      },
+      "addon.kubejs-projecte-fork.emc.example1": {
+        "topic_id": "addon.kubejs-projecte-fork.emc",
+        "blocks": 1
+      },
+      "addon.kubejs-sanity.quiet-boots.example1": {
+        "topic_id": "addon.kubejs-sanity.quiet-boots",
+        "blocks": 1
+      },
+      "addon.kubejs-sanity.quiet-coat.example1": {
+        "topic_id": "addon.kubejs-sanity.quiet-coat",
+        "blocks": 1
+      },
+      "addon.kubejs-sanity.quiet-hood.example1": {
+        "topic_id": "addon.kubejs-sanity.quiet-hood",
+        "blocks": 1
+      },
+      "addon.kubejs-sanity.quiet-leggings.example1": {
+        "topic_id": "addon.kubejs-sanity.quiet-leggings",
+        "blocks": 1
+      },
+      "addon.kubejs-structure-preview.igloo.example1": {
+        "topic_id": "addon.kubejs-structure-preview.igloo",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.sample-chisel.example1": {
+        "topic_id": "addon.kubejs-tfc.sample-chisel",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.sample-hoe.example1": {
+        "topic_id": "addon.kubejs-tfc.sample-hoe",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.sample-prop.example1": {
+        "topic_id": "addon.kubejs-tfc.sample-prop",
+        "blocks": 1
+      },
+      "addon.kubejs-tfmg.casting.example1": {
+        "topic_id": "addon.kubejs-tfmg.casting",
+        "blocks": 1
+      },
+      "addon.kubejs-thermal.augment.example1": {
+        "topic_id": "addon.kubejs-thermal.augment",
+        "blocks": 1
+      },
+      "addon.kubejs-thermal-augments.speed.example1": {
+        "topic_id": "addon.kubejs-thermal-augments.speed",
+        "blocks": 1
+      },
+      "addon.kubejsminestuck.empty.example1": {
+        "topic_id": "addon.kubejsminestuck.empty",
+        "blocks": 1
+      },
+      "addon.kubeloader.pack.example1": {
+        "topic_id": "addon.kubeloader.pack",
+        "blocks": 1
+      },
+      "addon.lootjs.block-drops.example1": {
+        "topic_id": "addon.lootjs.block-drops",
+        "blocks": 1
+      },
+      "addon.lycheejs.bounds.example1": {
+        "topic_id": "addon.lycheejs.bounds",
+        "blocks": 1
+      },
+      "addon.machineryjs.ports.example1": {
+        "topic_id": "addon.machineryjs.ports",
+        "blocks": 1
+      },
+      "addon.malumjs.spirit.example1": {
+        "topic_id": "addon.malumjs.spirit",
+        "blocks": 1
+      },
+      "addon.mantlejs.books.example1": {
+        "topic_id": "addon.mantlejs.books",
+        "blocks": 1
+      },
+      "addon.merchantjs.offer.example1": {
+        "topic_id": "addon.merchantjs.offer",
+        "blocks": 1
+      },
+      "addon.modifyjs.basic.example1": {
+        "topic_id": "addon.modifyjs.basic",
+        "blocks": 1
+      },
+      "addon.more-gt-material-flags.coin.example1": {
+        "topic_id": "addon.more-gt-material-flags.coin",
+        "blocks": 1
+      },
+      "addon.moreeventsjs.item.example1": {
+        "topic_id": "addon.moreeventsjs.item",
+        "blocks": 1
+      },
+      "addon.morejs.brewing.example1": {
+        "topic_id": "addon.morejs.brewing",
+        "blocks": 1
+      },
+      "addon.musicjs.timing.example1": {
+        "topic_id": "addon.musicjs.timing",
+        "blocks": 1
+      },
+      "addon.netjs-kubejs-addon.gist.example1": {
+        "topic_id": "addon.netjs-kubejs-addon.gist",
+        "blocks": 1
+      },
+      "addon.occultism-kubejs.ritual.example1": {
+        "topic_id": "addon.occultism-kubejs.ritual",
+        "blocks": 1
+      },
+      "addon.opticaljs.focus.example1": {
+        "topic_id": "addon.opticaljs.focus",
+        "blocks": 1
+      },
+      "addon.opticaljs.mirror.example1": {
+        "topic_id": "addon.opticaljs.mirror",
+        "blocks": 1
+      },
+      "addon.originjs.actions.example1": {
+        "topic_id": "addon.originjs.actions",
+        "blocks": 1
+      },
+      "addon.pmmo-js.mining.example1": {
+        "topic_id": "addon.pmmo-js.mining",
+        "blocks": 1
+      },
+      "addon.ponder-kjs.scenes.example1": {
+        "topic_id": "addon.ponder-kjs.scenes",
+        "blocks": 1
+      },
+      "addon.pops.message.example1": {
+        "topic_id": "addon.pops.message",
+        "blocks": 1
+      },
+      "addon.presencejs.activity.example1": {
+        "topic_id": "addon.presencejs.activity",
+        "blocks": 1
+      },
+      "addon.pufferfishskillsjs.experience.example1": {
+        "topic_id": "addon.pufferfishskillsjs.experience",
+        "blocks": 1
+      },
+      "addon.questjs.chapter.example1": {
+        "topic_id": "addon.questjs.chapter",
+        "blocks": 1
+      },
+      "addon.randomjs.support.example1": {
+        "topic_id": "addon.randomjs.support",
+        "blocks": 1
+      },
+      "addon.rangedjs.bows.example1": {
+        "topic_id": "addon.rangedjs.bows",
+        "blocks": 1
+      },
+      "addon.recipe-stages-js.item.example1": {
+        "topic_id": "addon.recipe-stages-js.item",
+        "blocks": 1
+      },
+      "addon.recipe-stages-js.items.example1": {
+        "topic_id": "addon.recipe-stages-js.items",
+        "blocks": 1
+      },
+      "addon.recipe-stages-js.recipe.example1": {
+        "topic_id": "addon.recipe-stages-js.recipe",
+        "blocks": 1
+      },
+      "addon.recipe-stages-js.recipes.example1": {
+        "topic_id": "addon.recipe-stages-js.recipes",
+        "blocks": 1
+      },
+      "addon.render-js.triangle.example1": {
+        "topic_id": "addon.render-js.triangle",
+        "blocks": 1
+      },
+      "addon.revelationaryjs.cloak-item.example1": {
+        "topic_id": "addon.revelationaryjs.cloak-item",
+        "blocks": 1
+      },
+      "addon.revelationaryjs.json-disguise.example1": {
+        "topic_id": "addon.revelationaryjs.json-disguise",
+        "blocks": 1
+      },
+      "addon.revelationaryjs.registration.example1": {
+        "topic_id": "addon.revelationaryjs.registration",
+        "blocks": 1
+      },
+      "addon.slashblade-js.combo.example1": {
+        "topic_id": "addon.slashblade-js.combo",
+        "blocks": 1
+      },
+      "addon.startres.camera.example1": {
+        "topic_id": "addon.startres.camera",
+        "blocks": 1
+      },
+      "addon.tactical-js.melee.example1": {
+        "topic_id": "addon.tactical-js.melee",
+        "blocks": 1
+      },
+      "addon.tacz-js.hand.example1": {
+        "topic_id": "addon.tacz-js.hand",
+        "blocks": 1
+      },
+      "addon.tconstructjs.materials.example1": {
+        "topic_id": "addon.tconstructjs.materials",
+        "blocks": 1
+      },
+      "addon.tconstructjs.modifiers.example1": {
+        "topic_id": "addon.tconstructjs.modifiers",
+        "blocks": 1
+      },
+      "addon.tetra-data-kubejs.queue.example1": {
+        "topic_id": "addon.tetra-data-kubejs.queue",
+        "blocks": 1
+      },
+      "addon.tetra-data-kubejs.register.example1": {
+        "topic_id": "addon.tetra-data-kubejs.register",
+        "blocks": 1
+      },
+      "addon.theurgy-kubejs.niter.example1": {
+        "topic_id": "addon.theurgy-kubejs.niter",
+        "blocks": 1
+      },
+      "addon.theurgy-kubejs.sulfur.example1": {
+        "topic_id": "addon.theurgy-kubejs.sulfur",
+        "blocks": 1
+      },
+      "addon.tooltipjs.item.example1": {
+        "topic_id": "addon.tooltipjs.item",
+        "blocks": 1
+      },
+      "addon.vintage-kubejs.spring.example1": {
+        "topic_id": "addon.vintage-kubejs.spring",
+        "blocks": 1
+      },
+      "addon.worldjs-kubejs-addon.colors.example1": {
+        "topic_id": "addon.worldjs-kubejs-addon.colors",
         "blocks": 1
       }
     }

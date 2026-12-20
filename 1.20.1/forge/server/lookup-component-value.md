@@ -93,4 +93,4 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-ComponentValueMap.getValue takes the recipe and its key. A missing required key raised a missing-value error. A missing optional key returned null, even with a default declared.
+ComponentValueMap.getValue takes the recipe and its key. A missing required key raised a missing-value error. A missing optional key returned null, even with a default declared. Copying a RecipeComponentValue kept the index and the value. Calling `setValue` on the copy returned the old value without changing the original. Calling `write()` switched `shouldWrite()` from false to true.

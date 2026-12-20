@@ -22,4 +22,4 @@ ServerEvents.entityLootTables(event=>{
 
 ## What it does
 
-The apple dropped for both player kills and stayed absent after generic damage.
+The apple dropped for both player kills and stayed absent after generic damage. Calling the same condition on the table and pool builders wrote `minecraft:killed_by_player` in each condition list. This checks serialization only.

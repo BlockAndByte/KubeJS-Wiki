@@ -59,4 +59,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-The test mob had four effects. After `mob.potionEffects.clear()`, its effect collection was empty, the duration check returned zero and the individual lookup returned null.
+The test mob had four effects. After `mob.potionEffects.clear()`, its effect collection was empty, the duration check returned zero and the individual lookup returned null. After clearing, the speed check returned false and the other view’s effect map was empty.

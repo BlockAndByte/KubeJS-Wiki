@@ -93,4 +93,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Passing a block at (3, 80, 4) to `pig.setPosition` placed the pig at those coordinates. The three-number form also worked in the spawn check.
+Passing a block at (3, 80, 4) to `pig.setPosition` placed the pig at those coordinates. The three-number form also worked in the spawn check. The Forge test player accepted fractional coordinates. Passing a block at (3, 100, 4) then placed the player at exactly (3, 100, 4). A dropped item moved to (3, 110, 4) when given that block. An item frame on the same block ended up at (3.5, 110.5, 4.03125) in the tested orientation. The client player accepted a small local coordinate change and returned to its original coordinates. The block form failed on the client where the server reference was absent. Use the server script for a block destination. Assigning player coordinates of 3.5, 102 and 2.5 placed the feet in the block at X 3 and Z 2 on both sides.

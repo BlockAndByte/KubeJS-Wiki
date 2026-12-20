@@ -22,4 +22,4 @@ ServerEvents.compostableRecipes(event => {
 
 ## What it does
 
-A chance of 1.25 was capped at 1. The apple entry was absent from the composting map.
+A chance of 1.25 was capped at 1. The apple entry was absent from the composting map. `removeAll()` cleared the entire composting list. Adding one apple at 0.5 then removing it worked. The test restored the original list and verified every entry.

@@ -93,7 +93,7 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Calling `Text.join` with three components joined their contents directly. Using a dash as the separator produced A-B.
+Calling `Text.join` with three components joined their contents directly. Using a dash as the separator produced A-B. With no arguments, `Text.join()` produced empty text. Passing one component kept its text unchanged. Minecraft’s `FormattedText.composite` accepted separate components or a Java list and kept the supplied order. The Minecraft method `Component.nullToEmpty` produced an empty component for `null` and preserved the contents of a supplied string. `FormattedText.of` accepted a string by itself or a string and a base style. The styled text retained its red color during traversal. The Minecraft component factories kept the jump translation key, the points objective and the all-players selector.
 
 ## Issues
 

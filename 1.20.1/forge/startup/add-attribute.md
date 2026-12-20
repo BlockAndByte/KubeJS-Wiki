@@ -23,4 +23,4 @@ ItemEvents.modification(event => {
 
 ## What it does
 
-The diamond hoe gained a luck modifier of three. The same amount appeared on its main-hand stack.
+The diamond hoe gained a luck modifier of three. The same amount appeared on its main-hand stack. `removeAttribute` takes the attribute and modifier UUID. Removing the same UUID twice left the second luck modifier intact. The held hoe still supplied its four-point bonus.

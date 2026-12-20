@@ -11,15 +11,21 @@ examples:
 Save this in `kubejs/startup_scripts/smithing-icons.js`. Restart the server.
 
 ```javascript
-// Select the item registry and provide the callback.
+// Register a smithing template in the item registry.
 StartupEvents.registry('item', event => {
-	// Give the ID and smithing template type, then set its name.
-	event.create('pattern','smithing_template').displayName('Garden')
-		.appliesTo('Tools').ingredients('Gems').appliesToSlotDescription('Place a tool').ingredientsSlotDescription('Place a gem')
-		.hoeIcon().pickaxeIcon().diamondIcon().emeraldIcon()
+	// Give the template an ID, an item type and a vanilla texture.
+	event.create('pattern', 'smithing_template')
+		.texture('minecraft:item/netherite_upgrade_smithing_template')
+		.displayName('Garden')
+		.appliesTo('Tools')
+		.ingredients('Gems')
+		.appliesToSlotDescription('Place a tool')
+		.ingredientsSlotDescription('Place a gem')
+		.hoeIcon().pickaxeIcon()
+		.diamondIcon().emeraldIcon()
 })
 ```
 
 ## What it does
 
-The template stored two icons for the base slot and two for the addition. This check counted the entries and did not assess their appearance.
+The template stored the hoe and pickaxe icons for the base slot and the diamond and emerald icons for the addition slot. The inventory model resolved to the vanilla netherite upgrade template sprite. `displayName` set the Garden line in the tooltip. The item’s standard name stayed separate. `appliesTo` and `ingredients` supplied Tools and Gems, and the two slot descriptions read Place a tool and Place a gem. The language generator added five entries, including the display name, the target and the ingredient label.

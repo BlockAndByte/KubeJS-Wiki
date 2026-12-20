@@ -58,4 +58,4 @@ NetworkEvents.dataReceived('messages', event => {
 
 ## What it does
 
-Both `player.setStatusMessage('Personal overlay')` and `server.setStatusMessage('Broadcast overlay')` reached the connected client with the overlay flag on.
+Both `player.setStatusMessage('Personal overlay')` and `server.setStatusMessage('Broadcast overlay')` reached the connected client with the overlay flag on. Calling `setStatusMessage` on a list containing the player and three non-player entities sent one overlay to the player. No overlay reached the test client when only the item, frame and pig were addressed. The server level and the local client level both sent status messages that the client received as overlays.

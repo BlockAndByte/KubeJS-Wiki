@@ -25,4 +25,4 @@ ClientEvents.highPriorityAssets(event=>{
 
 ## What it does
 
-The north state named the stone model. The east state used the log model with rotations of 90 degrees around X and 180 around Y, with UV lock enabled. This creates a resource definition without registering a block.
+The north state named the stone model. The east state used the log model with rotations of 90 degrees around X and 180 around Y, with UV lock enabled. This creates a resource definition without registering a block. Two models on one variant serialized as an array in insertion order. A single model retained both rotations and the UV lock flag.

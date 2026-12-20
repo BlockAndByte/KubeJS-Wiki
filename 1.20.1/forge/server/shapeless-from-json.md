@@ -55,4 +55,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-The shapeless KubeJS serializer decoded a birch log tag as one ingredient and kept the four-plank result and wood stage. Without an actions array the recipe had zero ingredient actions.
+The shapeless KubeJS serializer decoded a birch log tag as one ingredient and kept the four-plank result and wood stage. Without an actions array the recipe had zero ingredient actions. Pass Forge’s empty condition context as a third argument to `fromJson` when needed. Both forms preserved the recipe ID and two ingredients for one granite block. Registration rejected an identifier containing spaces and uppercase letters.

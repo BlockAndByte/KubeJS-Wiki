@@ -31,4 +31,4 @@ StartupEvents.registry('block', event => {
 
 ## What it does
 
-The steppedOn callback returned false from `ctx.isSuppressingBounce()` for an ordinary step and true when the pig's shift flag was set.
+The steppedOn callback returned false from `ctx.isSuppressingBounce()` for an ordinary step and true when the pig's shift flag was set. The same step context reported false for a standing pig and true when it crouched. It retained the original entity, position, level and block state.

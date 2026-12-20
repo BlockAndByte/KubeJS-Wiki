@@ -80,4 +80,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Calling `Object.keys(ServerEvents)` included recipes and tick. The invented name fake was absent. Use this to inspect a group before choosing a listener.
+Calling `Object.keys(ServerEvents)` included recipes and tick. The invented name fake was absent. Use this to inspect a group before choosing a listener. Creating an event object directly lets you inspect its methods. Construction alone does not demonstrate that the game dispatched that event.

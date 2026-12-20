@@ -34,4 +34,4 @@ ServerEvents.chestLootTables(event => {
 
 ## What it does
 
-When rolling a chest table with an entity, `entityProperties('this', {type:'minecraft:pig'})` allowed the apple for a pig and excluded it for a cow.
+When rolling a chest table with an entity, `entityProperties('this', {type:'minecraft:pig'})` allowed the apple for a pig and excluded it for a cow. The table and pool builders both serialized the target as `this` and the type as `minecraft:pig`.

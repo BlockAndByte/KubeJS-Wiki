@@ -27,4 +27,4 @@ ClientEvents.paintScreen(event => {
 
 ## What it does
 
-Read `event.width` and `event.height` in the client listener. Both were positive during ordinary gameplay with the inventory closed and debug view off. This verifies the callback and dimensions only.
+Read `event.width` and `event.height` in the client listener. Both were positive during ordinary gameplay with the inventory closed and debug view off. This verifies the callback and dimensions only. A manually constructed `PaintEventJS` shared the graphics object and matrix passed to it. Its `width` and `height` were undefined, while the live event supplied both dimensions. The in-game draw route delivered a callback without a screen. Passing an inventory screen to the GUI draw route set `inventory` to true. The callbacks preserved the supplied frame deltas of `0.25` and `0.75`.

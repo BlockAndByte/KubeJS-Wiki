@@ -24,4 +24,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-This writes an apple count and a stock list to `kubejs/fruit.json` each time the server starts. It replaces any existing file at that path.
+This writes an apple count and a stock list to `kubejs/fruit.json` each time the server starts. It replaces any existing file at that path. An in-memory resource generator added the .json extension. The compact object `{"n":5}` used seven bytes.

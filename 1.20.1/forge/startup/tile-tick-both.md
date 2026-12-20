@@ -51,4 +51,4 @@ StartupEvents.registry('block', event => {
 
 ## What it does
 
-Inside a block entity builder, `info.tick(callback)` advanced the server and client tick counters. The form `info.tick(4, 1, callback)` also ran on both sides. Its server callback sent the value 73 on tick 9.
+Inside a block entity builder, `info.tick(callback)` advanced the server and client tick counters. The form `info.tick(4, 1, callback)` also ran on both sides. Its server callback sent the value 73 on tick 9. On the server, the first three calls of `tick(callback)` occurred on ticks 0, 1 and 2. Passing interval three and offset two before the callback moved them to ticks 2, 5 and 8. The same interval and offset also produced ticks 2, 5 and 8 on the client.

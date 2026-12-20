@@ -29,7 +29,7 @@ StartupEvents.registry('item', event => {
 
 ## What it does
 
-`ForgeEvents.eventBus()` and `ForgeModEvents.eventBus()` returned separate bus instances during startup. Use `ForgeEvents` for gameplay events and `ForgeModEvents` for mod lifecycle callbacks.
+`ForgeEvents.eventBus()` and `ForgeModEvents.eventBus()` returned separate bus instances during startup. Use `ForgeEvents` for gameplay events and `ForgeModEvents` for mod lifecycle callbacks. In single player, both the regular and generic consumers called the original listener before the listener added with `andThen()`.
 
 ## Issues
 

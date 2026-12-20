@@ -92,4 +92,4 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-A builder containing material and product rejected an object with only material when checking priority. The copied builder's `hasPriority(keys => keys.contains('material'))` accepted that partial object and rejected an empty one.
+A builder containing material and product rejected an object with only material when checking priority. The copied builder's `hasPriority(keys => keys.contains('material'))` accepted that partial object and rejected an empty one. With the tested values, a string, string array, mapped string and named object received priority. A string and boolean pair and a boolean or string choice did not.

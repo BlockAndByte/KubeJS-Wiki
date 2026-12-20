@@ -68,4 +68,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-An oak log `BlockIDPredicate` with `with('axis', 'x')` matched a log along the X axis and rejected the default vertical log. The string `minecraft:oak_log[axis=x]` passed to `BlockStatePredicate.fromString()` gave the same result. The classes are in the predicate and state subpackages of `dev.latvian.mods.kubejs.block`.
+An oak log `BlockIDPredicate` with `with('axis', 'x')` matched a log along the X axis and rejected the default vertical log. The string `minecraft:oak_log[axis=x]` passed to `BlockStatePredicate.fromString()` gave the same result. The classes are in the predicate and state subpackages of `dev.latvian.mods.kubejs.block`. Rebuilding a PropertyObject from the oak log’s property and value preserved the axis name and X value. The new pair compared equal to the original. For stone, dirt and sand, `and` kept only the shared matches and `or` accepted either match. `negate()` and `BlockStatePredicate.not` inverted the results. `BlockStatePredicate.isEqual` matched the specified state. When a stone ore target produced dirt, `check` matched dirt, rejected stone and returned false for an empty list.

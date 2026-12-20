@@ -43,6 +43,153 @@ filesjs:
     Modrinth: https://modrinth.com/mod/filesjs
     Source code: https://github.com/xiaoliziawa/Files-JS
     Documentation: https://github.com/xiaoliziawa/Files-JS/blob/main/README-EN.md
+worldjs-kubejs-addon:
+  name: WorldJS
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/worldjs-kubejs-addon
+capejs:
+  name: CapeJS
+  links:
+    Modrinth: https://modrinth.com/mod/capejs
+musicjs:
+  name: MusicJS
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/musicjs
+auratip:
+  name: AuraTip
+  links:
+    Modrinth: https://modrinth.com/mod/auratip
+pops:
+  name: Pop
+  links:
+    Modrinth: https://modrinth.com/mod/pops
+tooltipjs:
+  name: TooltipJS
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/tooltipjs
+webkit:
+  name: WebKit
+  links:
+    Modrinth: https://modrinth.com/mod/webkit
+kubejs-assets-override:
+  name: KubeJS Assets Override
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/kubejs-assets-override
+kube-packages:
+  name: KubePackages
+  links:
+    Modrinth: https://modrinth.com/mod/kube_packages
+kubeloader:
+  name: KubeLoader
+  links:
+    Modrinth: https://modrinth.com/mod/kubeloader
+guijs:
+  name: GuiJS
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/guijs
+chatjs:
+  name: ChatJS
+  links:
+    Modrinth: https://modrinth.com/mod/chatjs
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/chatjs
+netjs-kubejs-addon:
+  name: NetJS
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/netjs-kubejs-addon
+moreeventsjs:
+  name: MoreEventsJS
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/moreeventsjs
+presencejs:
+  name: PresenceJS
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/presencejs
+startres:
+  name: Startres
+  links:
+    Modrinth: https://modrinth.com/mod/startres
+machineryjs:
+  name: MachineryJS
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/machineryjs
+render-js:
+  name: RenderJS (Forge)
+  links:
+    Modrinth: https://modrinth.com/mod/render-js
+modifyjs:
+  name: ModifyJS
+  links:
+    Modrinth: https://modrinth.com/mod/modifyjs
+kubejs-structure-preview:
+  name: KubeJS Structure Preview
+  links:
+    Modrinth: https://modrinth.com/mod/kubejs_structure_preview
+javascriptjs:
+  name: JavaScriptJS
+  links:
+    Modrinth: https://modrinth.com/mod/javascriptjs
+classjs:
+  name: ClassJS
+  links:
+    Modrinth: https://modrinth.com/mod/classjs
+kubejs-additions:
+  name: KubeJS Additions
+  links:
+    Modrinth: https://modrinth.com/mod/kubejs-additions
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/kubejs-additions
+keyboardjs:
+  name: KeyboardJS
+  links:
+    Modrinth: https://modrinth.com/mod/keyboardjs
+merchantjs:
+  name: MerchantJS
+  links:
+    Modrinth: https://modrinth.com/mod/merchantjs
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/merchantjs
+custom-rarity:
+  name: RarityJS
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/custom-rarity
+kubejs-eyejs:
+  name: EyeJS
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/kubejs-eyejs
+kube-utils:
+  name: Kube Utils
+  links:
+    Modrinth: https://modrinth.com/mod/kube-utils
+advancementjs:
+  name: AdvancementJS
+  links:
+    Modrinth: https://modrinth.com/mod/advancementjs
+eventjs:
+  name: EventJS
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/eventjs
+    Modrinth: https://modrinth.com/mod/eventjs
+enchantjs:
+  name: EnchantJS
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/enchantjs
+configjs:
+  name: ConfigJS
+  links:
+    Modrinth: https://modrinth.com/mod/configjs
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/configjs
+randomjs:
+  name: RandomJS
+  links:
+    Modrinth: https://modrinth.com/mod/randomjs
+rangedjs:
+  name: RangedJS
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/rangedjs-kubejs-addon
+    Modrinth: https://modrinth.com/mod/rangedjs
+morejs:
+  name: MoreJS
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/morejs
+    Modrinth: https://modrinth.com/mod/morejs
 gatewaysjs:
   name: GatewaysJS
   links:
@@ -186,3 +333,363 @@ theurgy-kubejs:
     CurseForge: https://www.curseforge.com/minecraft/mc-mods/theurgy-kubejs
     Modrinth: https://modrinth.com/mod/theurgy-kubejs
     Source code: https://github.com/klikli-dev/theurgy-kubejs
+
+probejs:
+  name: ProbeJS
+  links:
+    Modrinth: https://modrinth.com/mod/probejs
+
+easy-recipes-kubejs:
+  name: Easy Recipes (KubeJS)
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/easy-recipes-kubejs
+
+kjsgen:
+  name: KubeJS Generator
+  links:
+    Modrinth: https://modrinth.com/mod/kjsgen
+
+kubejs-studio:
+  name: KubeJS Studio
+  links:
+    Modrinth: https://modrinth.com/mod/kubejs-studio
+
+kubejs-aisle-tool:
+  name: KubeJS Aisle Tool
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/kubejs-aisle-tool
+
+kubejs-gui:
+  name: KubeJS GUI Overhauled
+  links:
+    Modrinth: https://modrinth.com/mod/kubejs-gui
+
+kubejs-lab:
+  name: KubeJS Lab
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/kubejs-lab
+
+jei-kubejs:
+  name: JEI KubeJS
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/jei-kubejs
+
+geckojs:
+  name: GeckoJS
+  links:
+    Modrinth: https://modrinth.com/mod/geckojs
+
+kubejs-delight:
+  name: KubeJS Delight
+  links:
+    Modrinth: https://modrinth.com/mod/kubejs-delight
+
+applied-kubejs:
+  name: Applied KubeJS
+  links:
+    Modrinth: https://modrinth.com/mod/applied-kubejs
+
+custommeteorjs:
+  name: CustomMeteorJS
+  links:
+    Modrinth: https://modrinth.com/mod/custommeteorjs
+
+mantlejs:
+  name: MantleJS
+  links:
+    Modrinth: https://modrinth.com/mod/mantlejs
+
+createjs:
+  name: CreateJS
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/createjs
+
+kubejs-create:
+  name: KubeJS Create
+  links:
+    Modrinth: https://modrinth.com/mod/kubejs-create
+
+kubejs-create-automation:
+  name: KubeJS Create Automation
+  links:
+    Modrinth: https://modrinth.com/mod/kubejs-create-automation
+
+ponder-kjs:
+  name: PonderJS
+  links:
+    Modrinth: https://modrinth.com/mod/ponder-kjs
+
+tconstructjs:
+  name: TConstructJS
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/tconstructjs
+
+cucumberjs:
+  name: CucumberJS
+  links:
+    Modrinth: https://modrinth.com/mod/cucumberjs
+
+animationjs:
+  name: AnimationJS
+  links:
+    Modrinth: https://modrinth.com/mod/animationjs
+
+kubejs-botania:
+  name: KubeJS Botania
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/kubejs-botania
+
+kubejs-immersive-engineering-unofficial:
+  name: KubeJS Immersive Engineering (Unofficial)
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/kubejs-immersive-engineering-unofficial
+
+kubejs-thermal:
+  name: KubeJS Thermal
+  links:
+    Modrinth: https://modrinth.com/mod/kubejs-thermal
+
+kubejs-thermal-augments:
+  name: KubeJS Thermal Augments
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/kubejs-thermal-augments
+
+kubejs-mystical-agriculture:
+  name: KubeJS Mystical Agriculture
+  links:
+    Modrinth: https://modrinth.com/mod/kubejs-mystical-agriculture
+
+arsjs:
+  name: ArsJS
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/arsjs
+
+kubejs-cca:
+  name: KubeJS Create Crafts & Additions
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/kubejs-cca
+
+kubejs-addon-blood-magic:
+  name: KubeJS Blood Magic
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/kubejs-addon-blood-magic
+
+kubejs-pneumaticcraft:
+  name: KubeJS PneumaticCraft
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/kubejs-pneumaticcraft
+
+kubejs-botany-pots:
+  name: KubeJS Botany Pots
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/kubejs-botany-pots
+
+kubejs-pluscc-tweaked:
+  name: KubeJS + CC Tweaked
+  links:
+    Modrinth: https://modrinth.com/mod/kubejs-pluscc-tweaked
+
+kubejs-projecte-fork:
+  name: KubeJS ProjectE Fork
+  links:
+    Modrinth: https://modrinth.com/mod/kubejs-projecte-fork
+
+kubejs-powah:
+  name: KubeJS Powah
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/kubejs-powah
+
+kubejs-powah-reborn:
+  name: KubeJS Powah Reborn
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/kubejs-powah-reborn
+
+kubejs-extended-crafting:
+  name: KubeJS Extended Crafting
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/kubejs-extended-crafting
+
+kubejs-natures-aura:
+  name: KubeJS Nature’s Aura
+  links:
+    Modrinth: https://modrinth.com/mod/kubejs-natures-aura
+
+forbidden-arcanus-js:
+  name: Forbidden Arcanus JS
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/forbidden-arcanus-js
+
+isskjs:
+  name: Iron’s Spells JS
+  links:
+    Modrinth: https://modrinth.com/mod/isskjs
+
+tacz-js:
+  name: TaCZ JS
+  links:
+    Modrinth: https://modrinth.com/mod/tacz-js
+
+tactical-js:
+  name: Tactical JS
+  links:
+    Modrinth: https://modrinth.com/mod/tactical-js
+
+pufferfishskillsjs:
+  name: Pufferfish Skills JS
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/pufferfishskillsjs
+
+tetra-data-kubejs:
+  name: Tetra Data KubeJS
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/tetra-data-kubejs
+
+kubejs-diesel-generators:
+  name: KubeJS Diesel Generators
+  links:
+    Modrinth: https://modrinth.com/mod/kubejs-diesel-generators
+
+lycheejs:
+  name: LycheeJS
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/lycheejs
+
+pmmo-js:
+  name: PMMO JS
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/pmmo-js
+
+kubejs-gt-dynamic-render:
+  name: KubeJS GT Dynamic Render
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/kubejs-gt-dynamic-render
+
+more-gt-material-flags:
+  name: More GT Material Flags
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/more-gt-material-flags
+
+kubejs-alchemistry-chemlib:
+  name: KubeJS Alchemistry and ChemLib
+  links:
+    Modrinth: https://modrinth.com/mod/kubejs-alchemistry-chemlib
+
+kubejs-easynpc:
+  name: KubeJS Easy NPC
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/kubejs-easynpc
+
+kubejs-sanity:
+  name: KubeJS Sanity
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/kubejs-sanity
+
+kubejs-kaleidoscope:
+  name: KubeJS Kaleidoscope
+  links:
+    Modrinth: https://modrinth.com/mod/kubejs-kaleidoscope
+
+kubejs-goety:
+  name: KubeJS Goety
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/kubejs-goety
+
+alloy-smelter-js:
+  name: Alloy Smelter JS
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/alloy-smelter-js
+
+buddycardsjs:
+  name: BuddycardsJS
+  links:
+    Modrinth: https://modrinth.com/mod/buddycardsjs
+
+kubejsminestuck:
+  name: KubeJS Minestuck
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/kubejsminestuck
+
+kubejs-figura:
+  name: KubeJS Figura
+  links:
+    Modrinth: https://modrinth.com/mod/kubejs-figura
+
+kubejs-tfc:
+  name: KubeJS TFC
+  links:
+    Modrinth: https://modrinth.com/mod/kubejs-tfc
+
+originjs:
+  name: OriginJS
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/originjs
+
+garnished-kubejs:
+  name: Garnished KubeJS
+  links:
+    Modrinth: https://modrinth.com/mod/garnished-kubejs
+
+opticaljs:
+  name: OpticalJS
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/opticaljs
+
+ender-io-custom-capacitors:
+  name: Ender IO Custom Capacitors
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/ender-io-custom-capacitors
+
+slashblade-js:
+  name: SlashBlade JS
+  links:
+    Modrinth: https://modrinth.com/mod/slashblade-js
+
+kubejs-tfmg:
+  name: KubeJS TFMG
+  links:
+    Modrinth: https://modrinth.com/mod/kubejs-tfmg
+
+probejs-legacy:
+  name: ProbeJS Legacy
+  links:
+    Modrinth: https://modrinth.com/mod/probejs-legacy
+
+malumjs:
+  name: MalumJS
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/malumjs
+
+kubejs-industrial-foregoing:
+  name: KubeJS Industrial Foregoing
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/kubejs-industrial-foregoing
+
+create-heat-js:
+  name: Create Heat JS
+  links:
+    Modrinth: https://modrinth.com/mod/create-heat-js
+
+vintage-kubejs:
+  name: Vintage KubeJS
+  links:
+    Modrinth: https://modrinth.com/mod/vintage-kubejs
+
+visual-recipe-editor:
+  name: Visual Recipe Editor
+  links:
+    Modrinth: https://modrinth.com/mod/visual-recipe-editor
+
+revelationaryjs:
+  name: RevelationaryJS
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/revelationaryjs
+
+recipe-stages-js:
+  name: Recipe Stages JS
+  links:
+    Modrinth: https://modrinth.com/mod/recipe-stages-js
+
+kubejs-mna:
+  name: KubeJS MNA
+  links:
+    CurseForge: https://www.curseforge.com/minecraft/mc-mods/kubejs-mna

@@ -23,4 +23,4 @@ BlockEvents.farmlandTrampled(event =>
 
 ## What it does
 
-The farmland listener received a fall distance of three through `event.distance`. Looking up the position after the fall returned dirt.
+The farmland listener received a fall distance of three through `event.distance`. Looking up the position after the fall returned dirt. The event retained a fractional fall distance of 3.5 and identified the farmland and entity.

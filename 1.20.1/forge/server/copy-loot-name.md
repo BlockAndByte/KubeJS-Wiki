@@ -30,4 +30,4 @@ ServerEvents.chestLootTables(event => {
 
 ## What it does
 
-With a pig named Truffles as the loot context entity, `entry.copyName('this')` gave the dropped paper the name Truffles.
+With a pig named Truffles as the loot context entity, `entry.copyName('this')` gave the dropped paper the name Truffles. Applying this function to a table, a pool or a conditional function copied the name Harvest onto paper. The name remained when Looting raised the stack to four.

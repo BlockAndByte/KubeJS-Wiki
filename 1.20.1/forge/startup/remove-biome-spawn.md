@@ -27,4 +27,4 @@ WorldgenEvents.remove(event => {
 
 ## What it does
 
-Set `settings.biomes` to `'minecraft:forest'` and `settings.mobs` to `'minecraft:pig'` in the `event.removeSpawns` callback. The original forest listed pigs and sheep. After the change the forest still listed sheep but no pigs.
+Set `settings.biomes` to `'minecraft:forest'` and `settings.mobs` to `'minecraft:pig'` in the `event.removeSpawns` callback. The original forest listed pigs and sheep. After the change the forest still listed sheep but no pigs. The removal settings began with all biomes and mobs eligible. Limit both filters before applying the change.

@@ -20,4 +20,4 @@ ItemEvents.tooltip(event => {
 
 ## What it does
 
-The stick tooltip ended with the added line when queried on the client.
+The stick tooltip ended with the added line when queried on the client. Writing a static tooltip for the diamond hoe populated only its entry in a separate handler map.

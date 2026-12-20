@@ -39,4 +39,4 @@ Hooks.removed(e => checkStage(e, 'removed'))
 
 ## What it does
 
-The Java `Stages.removed` listener ran after removal. A duplicate removal returned false. Neither the duplicate nor `removeNoUpdate` fired the listener.
+The Java `Stages.removed` listener ran after removal. A duplicate removal returned false. Neither the duplicate nor `removeNoUpdate` fired the listener. Calling `Stages.invokeRemoved` directly delivered the callback while the player still had the stage. Use the stage collection to remove membership.

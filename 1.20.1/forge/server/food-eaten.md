@@ -23,4 +23,4 @@ ItemEvents.foodEaten('minecraft:apple', event =>
 
 ## What it does
 
-Filter `ItemEvents.foodEaten` by `minecraft:apple`. Finishing the apple increased hunger from 10 to 14 and left one apple from the original two.
+Filter `ItemEvents.foodEaten` by `minecraft:apple`. Finishing the apple increased hunger from 10 to 14 and left one apple from the original two. Calling `player.foodEaten` with a stack of two apples also triggered the event. The callback reported the connected player and the full stack count. That count alone does not tell you how many apples were consumed. The event kept both the player and the apple stack. Calling foodEaten with an apple on the local player returned without an exception. The check did not simulate eating or measure hunger.

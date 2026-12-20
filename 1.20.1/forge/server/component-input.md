@@ -82,4 +82,4 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-In a two-key component, `isInput()` matched the diamond and rejected a stick. The `replaceInput()` call changed the serialized material to an iron ingot. This check operated on the component value only.
+In a two-key component, `isInput()` matched the diamond and rejected a stick. The `replaceInput()` call changed the serialized material to an iron ingot. This check operated on the component value only. An item, array, choice, mapped value and named field matched a diamond and ignored an iron ingot. Replacing the diamond yielded iron. A pair built with `and()` and a boolean left the diamond unchanged. A RecipeComponentValue holding a diamond matched the diamond, rejected an iron ingot and matched the ingot after replacement.

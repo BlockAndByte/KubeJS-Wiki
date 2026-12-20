@@ -27,4 +27,4 @@ StartupEvents.registry('block', event => {
 
 ## What it does
 
-`builder.registryType.key.location()` identified the block as `minecraft:block` and its held item as `minecraft:item`. Both used the `block` translation group.
+`builder.registryType.key.location()` identified the block as `minecraft:block` and its held item as `minecraft:item`. Both used the `block` translation group. The tested armor, tool, record and smithing template builders reported the item registry. The tested crop, button, fence, slab, stair and wall builders reported the block registry. Creating a builder for inspection is separate from registering content. The builder for a villager profession reported `minecraft:villager_profession`. The villager type builder reported `minecraft:villager_type`. The point of interest builder used `minecraft:point_of_interest_type`. The registered item retained its tag. Passing the built item through `transformObject()` returned that same item.

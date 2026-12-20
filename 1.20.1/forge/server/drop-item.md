@@ -23,4 +23,4 @@ ItemEvents.dropped('minecraft:diamond', event =>
 
 ## What it does
 
-Listen for `ItemEvents.dropped` with `minecraft:diamond` as the filter. Dropping the only diamond left the inventory empty and reported the diamond through `event.item.id`.
+Listen for `ItemEvents.dropped` with `minecraft:diamond` as the filter. Dropping the only diamond left the inventory empty and reported the diamond through `event.item.id`. The drop event returned the original item entity and the apple stack it carried.

@@ -1,0 +1,25 @@
+---
+title: "Choose a block render layer"
+topic_id: core.startup.block-render-layer
+kind: guide
+folders:
+  - startup_scripts
+examples:
+  - core.startup.block-render-layer.example1
+---
+
+Save this in `kubejs/startup_scripts/block-render-layer.js`. Restart the server.
+
+```javascript
+// Choose the block registry and provide a registration callback.
+StartupEvents.registry('block',event=>{
+	// Use the oak planks model on the cutout layer.
+	event.create('layer_oak').model('minecraft:block/oak_planks').renderType('cutout')
+	// Use the diamond block model on the translucent layer.
+	event.create('layer_gem').model('minecraft:block/diamond_block').renderType('translucent')
+})
+```
+
+## What it does
+
+The client selected the oak planks sprite for the cutout model and the diamond block sprite for the translucent model. Each model included its requested layer and excluded the other. This check reads the model settings.

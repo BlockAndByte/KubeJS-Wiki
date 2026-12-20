@@ -83,4 +83,4 @@ ServerEvents.commandRegistry(event => {
 
 ## What it does
 
-The dedicated server reported false for `event.isForSinglePlayer()` and true for `event.isForMultiPlayer()`. Its `registry` property exposed the same command build context as `context`.
+The dedicated server reported false for `event.isForSinglePlayer()` and true for `event.isForMultiPlayer()`. Its `registry` property exposed the same command build context as `context`. In the single-player test, the server player and server level both ran plain and silent commands as the player. All four calls returned the handler’s result of three.

@@ -93,4 +93,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-The six arguments of `teleportTo` are the dimension ID, x, y, z, yaw and pitch. In the overworld the pig arrived at (1, 81, 2) with yaw 45 and pitch 20. A missing dimension, x of 35 million and NaN for yaw each raised an error.
+The six arguments of `teleportTo` are the dimension ID, x, y, z, yaw and pitch. In the overworld the pig arrived at (1, 81, 2) with yaw 45 and pitch 20. A missing dimension, x of 35 million and NaN for yaw each raised an error. Within the Overworld, the item and frame moved from block coordinates (3, 95, 4) to (4, 96, 5) before spawning. A connected player teleported within the Overworld to (5.5, 80, 3.5) with yaw 75 and pitch 20. The server reported all five values immediately after the call. Run the six-argument teleport on the server. Calling it on the local client player raised a null-pointer exception in this build.

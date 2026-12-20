@@ -63,7 +63,7 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-TinyMap.ofMap accepted an object with two properties and produced two entries. Passing an empty object produced an empty map.
+TinyMap.ofMap accepted an object with two properties and produced two entries. Passing an empty object produced an empty map. With the class loaded as `Tiny`, use `Tiny['(dev.latvian.mods.kubejs.util.TinyMap)']` to select the copy constructor. After replacing the original entry, the copy still contained oak. The constructor taking a `TinyMap$Entry[]` shared the original array and reflected the change to iron. The `java.util.Collection` form accepted a list of entries. Two entries with equal keys and values compared equal. Two maps compared equal when they shared the same underlying entry array. A separate map with the same contents compared unequal.
 
 ## Issues
 

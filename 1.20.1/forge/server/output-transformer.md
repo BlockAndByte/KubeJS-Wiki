@@ -96,4 +96,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-OutputReplacement.transform called the supplied function for the matching pickaxe. Returning the proposed replacement produced an iron pickaxe. Pair it with a direct ingredient replacement to change both sides of the recipe.
+OutputReplacement.transform called the supplied function for the matching pickaxe. Returning the proposed replacement produced an iron pickaxe. Pair it with a direct ingredient replacement to change both sides of the recipe. In a direct check of the fluid output wrapper, `replaceOutput` called the transformer once with 1,000 mB of water as the original and 250 mB of lava as the replacement. It returned the replacement. No recipe was edited. Calling `replaceOutput` on an output item retained the original count, chance and roll bounds while changing the item. Without an original, the result had no chance or roll bounds. Calling the transformer directly also let the callback copy the count. Calling `replaceOutput()` directly on the output record invoked the callback once and returned the replacement supplied by the callback.

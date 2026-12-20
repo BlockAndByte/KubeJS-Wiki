@@ -22,4 +22,4 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-A birch log returned four planks only while the player had the wood stage. Grant it separately with `player.stages.add('wood')`.
+A birch log returned four planks only while the player had the wood stage. Grant it separately with `player.stages.add('wood')`. In an integrated player check, a copy of the birch plank recipe matched the log before the stage was granted. Assembly returned four planks only while the player held the stage.

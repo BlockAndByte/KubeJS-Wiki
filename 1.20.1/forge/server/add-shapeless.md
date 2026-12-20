@@ -22,4 +22,4 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-Place an iron ingot and flint in any two slots. Both tested arrangements produced flint and steel after a reload. Coal in place of iron gave no output.
+Place an iron ingot and flint in any two slots. Both tested arrangements produced flint and steel after a reload. Coal in place of iron gave no output. A granite recipe with diorite and quartz fit a 2×2 or 3×3 grid. A 1×1 grid lacked room for both ingredients. The recipe reported a crafting table icon and enabled notifications.

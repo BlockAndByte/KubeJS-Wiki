@@ -40,4 +40,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-The water ID passed `Fluid.exists`. A missing ID failed. The list `Fluid.types` contained lava, and `Fluid.getId(Fluid.getType('minecraft:lava'))` returned the original ID.
+The water ID passed `Fluid.exists`. A missing ID failed. The list `Fluid.types` contained lava, and `Fluid.getId(Fluid.getType('minecraft:lava'))` returned the original ID. Flowing water retained the distinct ID `minecraft:flowing_water`. The empty stack had ID `minecraft:empty`, amount zero and `isEmpty()` true.

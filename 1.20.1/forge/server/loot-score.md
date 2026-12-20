@@ -34,4 +34,4 @@ ServerEvents.chestLootTables(event => {
 
 ## What it does
 
-The carrot entry used `entityScores('this', {harvest:3})`. It appeared for the pig with score three. It was absent before the pig had a score and for a cow with score four.
+The carrot entry used `entityScores('this', {harvest:3})`. It appeared for the pig with score three. It was absent before the pig had a score and for a cow with score four. At both the table and pool levels, a score of `3` serialized with `min` and `max` both set to `3`. This checks the generated condition before the table loads.

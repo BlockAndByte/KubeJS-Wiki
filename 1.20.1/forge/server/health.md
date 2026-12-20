@@ -84,4 +84,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Setting `mob.maxHealth` to 45 changed the base maximum health attribute to 45. The current health was set separately to 40.
+Setting `mob.maxHealth` to 45 changed the base maximum health attribute to 45. The current health was set separately to 40. The client received a server maximum of 24. Raising it to 30 on the client left the server maximum at 24.

@@ -60,4 +60,4 @@ ClientEvents.paintScreen(event => {
 
 ## What it does
 
-Use `event.push()` before changing the drawing matrix and `event.pop()` in a finally block to restore it. Translating by four and five, scaling by two and three and multiplying by a unit translation produced offsets of six and eight. Popping restored the original matrix.
+Use `event.push()` before changing the drawing matrix and `event.pop()` in a finally block to restore it. Translating by four and five, scaling by two and three and multiplying by a unit translation produced offsets of six and eight. Popping restored the original matrix. A quaternion rotation of `1.5707963267948966` radians turned the XY axes by a quarter turn. In this callback `Math.PI` was undefined. Popping the transform restored the original matrix.

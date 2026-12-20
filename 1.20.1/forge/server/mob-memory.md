@@ -37,4 +37,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Use a disposable flat world with the chunk at x = 3, z = 4 loaded and a floor at y = −61. The script spawns two mobs and removes them after the check. After 60 ticks in a loaded chunk, `villager.canEntityBeSeen(cow)` returned true. The reverse call returned false. The result depends on which mob you ask, so avoid using this as a general test for an unobstructed path.
+Use a disposable flat world with the chunk at x = 3, z = 4 loaded and a floor at y = −61. The script spawns two mobs and removes them after the check. After 60 ticks in a loaded chunk, `villager.canEntityBeSeen(cow)` returned true. The reverse call returned false. The result depends on which mob you ask, so avoid using this as a general test for an unobstructed path. On the client and server, a player had a clear line of sight to an unspawned pig one block away. The player’s brain had no registered visible-mobs memory. `canEntityBeSeen()` returned false while `hasLineOfSight()` returned true.

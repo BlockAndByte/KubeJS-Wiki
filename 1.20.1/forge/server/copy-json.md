@@ -65,4 +65,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Changing the fruit field of `JsonIO.copy(raw)` to pear left the original fruit set to apple.
+Changing the fruit field of `JsonIO.copy(raw)` to pear left the original fruit set to apple. The JSON hash helpers returned bytes and a base-36 string. The original object and its copy returned the same string. The server class filter rejected direct loading of the Java byte array output stream.

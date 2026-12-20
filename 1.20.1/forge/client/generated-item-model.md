@@ -20,4 +20,4 @@ ClientEvents.highPriorityAssets(event=>{
 
 ## What it does
 
-The generated JSON used the Minecraft generated-item parent and the layer zero texture path kubejs:item/token. This only creates a model definition. Supply the matching texture and item separately.
+The generated JSON used the Minecraft generated-item parent and the layer zero texture path kubejs:item/token. This only creates a model definition. Supply the matching texture and item separately. Adding JSON at `kubejs:models/item/test_asset` through a separate asset event produced one `models/item/test_asset.json` entry in the supplied map.

@@ -51,4 +51,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-The object returned by `server.getReloadableResources()` was present on server load. The server's inventory restoration map was empty on the fresh test world.
+The object returned by `server.getReloadableResources()` was present on server load. The server's inventory restoration map was empty on the fresh test world. On the integrated server, `server.name` was a function. Read `server.getName().string` or `server.displayName.string` for the text. Both returned the same name. The level lookup returned the player’s level, and the server entity list included the player.

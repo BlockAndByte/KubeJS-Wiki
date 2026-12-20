@@ -1,0 +1,29 @@
+---
+title: "Recreate the blazing crystal recipe with Reborn"
+topic_id: addon.kubejs-powah-reborn.crystal
+kind: guide
+addon_id: kubejs-powah-reborn
+section: Addons
+folders:
+  - server_scripts
+examples:
+  - addon.kubejs-powah-reborn.crystal.example1
+---
+
+Requires [KubeJS Powah Reborn 1.20.1-1.0.0](https://www.curseforge.com/minecraft/mc-mods/kubejs-powah-reborn/files/6685291).
+
+`kubejs/server_scripts/kubejs-powah-reborn_crystal.js`
+
+## What it does
+
+The original single-rod recipe was replaced by `kubejs:blazing_crystal` with Powah 5.0.11. This check used the Reborn integration alone.
+
+```javascript
+// Recreate the blaze rod recipe in the Energizing Orb.
+ServerEvents.recipes(event => {
+	// Remove the original recipe.
+	event.remove({ id: 'powah:energizing/blazing_crystal_2' })
+	// Use one blaze rod as input, one blazing crystal as output and 90,000 FE as the energy cost.
+	event.recipes.powah.energizing(['minecraft:blaze_rod'], 'powah:crystal_blazing', 90000).id('kubejs:blazing_crystal')
+})
+```

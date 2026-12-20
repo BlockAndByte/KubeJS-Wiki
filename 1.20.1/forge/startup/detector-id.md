@@ -20,4 +20,4 @@ StartupEvents.registry('block',event=>{
 
 ## What it does
 
-The bell detector sent its powered and unpowered transitions to the alarm listener. The bell listener received neither event.
+The bell detector sent its powered and unpowered transitions to the alarm listener. The bell listener received neither event. The detector builder generated a blockstate and an item model under its own ID.

@@ -65,4 +65,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Use `JsonIO.toString(saved)` for a compact string or `JsonIO.toPrettyString(saved)` to insert line breaks. Both accepted a JSON element read from disk.
+Use `JsonIO.toString(saved)` for a compact string or `JsonIO.toPrettyString(saved)` to insert line breaks. Both accepted a JSON element read from disk. `JsonIO.of` converted an object containing a number, a boolean and an array into JSON. Passing an existing JSON element returned the same element.

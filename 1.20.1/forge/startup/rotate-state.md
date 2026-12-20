@@ -26,4 +26,4 @@ StartupEvents.registry('block', event => {
 
 ## What it does
 
-The block began with `lit` set to false. A clockwise quarter turn toggled the property on. A left-right mirror set it back to false. The property alone does not establish a light level.
+The block began with `lit` set to false. A clockwise quarter turn toggled the property on. A left-right mirror set it back to false. The property alone does not establish a light level. With a north-facing furnace, a 90-degree clockwise rotation returned east for the direction and the state. Cycling the lit flag changed only the working state.

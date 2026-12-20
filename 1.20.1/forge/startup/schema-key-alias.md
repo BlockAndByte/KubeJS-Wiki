@@ -64,7 +64,7 @@ StartupEvents.recipeSchemaRegistry(event => {
 
 ## What it does
 
-Use `key['alt(java.lang.String)']('title')` for one alias or `key.alt('label', 'caption')` for two. The primary name remained name. Calling `preferred('text')` also added text to the accepted names.
+Use `key['alt(java.lang.String)']('title')` for one alias or `key.alt('label', 'caption')` for two. The primary name remained name. Calling `preferred('text')` also added text to the accepted names. A directly constructed recipe key retained its component and name. It had the same hash code as a key created with the same name through the component.
 
 ## Issues
 

@@ -55,4 +55,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-The result of `Block.getTaggedIds('minecraft:logs')` included the resource location for oak logs and excluded oak planks. To look up a string ID across registered block types, use `Block.getTypeList()`.
+The result of `Block.getTaggedIds('minecraft:logs')` included the resource location for oak logs and excluded oak planks. To look up a string ID across registered block types, use `Block.getTypeList()`. The block and fluid lookup wrappers could also be instantiated directly on this server.

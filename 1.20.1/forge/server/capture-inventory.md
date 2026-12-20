@@ -66,4 +66,4 @@ NetworkEvents.dataReceived('done', event => {
 
 ## What it does
 
-Calling `player.captureInventory(false)` removed three diamonds from slot four and returned them in the same slot of a separate container. Save that return value before making other changes.
+Calling `player.captureInventory(false)` removed three diamonds from slot four and returned them in the same slot of a separate container. Save that return value before making other changes. Hotbar slots start at zero. With an empty inventory, setting `player.selectedSlot = 4` and calling `player.giveInHand('minecraft:diamond_hoe')` placed the hoe in slot 4. Both the inventory and the main hand reported the same item. Give permanent items on the server. In a client script, `giveInHand()` showed a diamond hoe and `give()` showed two sticks, but the server inventory stayed empty. Calling `sendInventoryUpdate()` did not remove the local copies in this test. A full broadcast from the server inventory menu cleared them. Calling `spawn()` on the connected client player kept the same player and did not create a second one.

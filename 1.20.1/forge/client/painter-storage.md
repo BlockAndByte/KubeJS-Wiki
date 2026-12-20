@@ -64,4 +64,8 @@ ClientEvents.tick(event => {
 
 ## What it does
 
-A PainterObjectStorage created for the current Painter kept its objects separate from the main display. Its createScreenObjects method returned an array of the current objects. The array kept its length after entries were removed from the collection.
+A PainterObjectStorage created for the current Painter kept its objects separate from the main display. Its createScreenObjects method returned an array of the current objects. The array kept its length after entries were removed from the collection. The `ALWAYS` mode allowed both views. `GUI` and `INGAME` each allowed only their own view. Two objects with the same ID compared equal even when their types differed.
+
+## Issues
+
+In this build, `specialEquals("different", false)` returned true for an object named `tile`. Compare the ID directly when checking a name.

@@ -20,7 +20,7 @@ ClientEvents.lang('en_us', event => {
 
 ## What it does
 
-The English client resolved `test.forge.hello` to `Verified`. Save this in the client installation and restart Minecraft.
+The English client resolved `test.forge.hello` to `Verified`. Save this in the client installation and restart Minecraft. The two-argument form accepted a translation key and its English text. The three-argument form also accepted a namespace before the key. Both labels resolved when the client loaded.
 
 ## Issues
 

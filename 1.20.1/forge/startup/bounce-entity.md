@@ -44,4 +44,4 @@ StartupEvents.registry('block', event => {
 
 ## What it does
 
-In the afterFallenOn callback, `ctx.velocity.y()` was -2. Calling `ctx.bounce(0.5)` changed vertical motion to 1.
+In the afterFallenOn callback, `ctx.velocity.y()` was -2. Calling `ctx.bounce(0.5)` changed vertical motion to 1. A landing context with fall height six reported six. In a separate after-landing context, a vertical velocity of −2 and bounce factor 0.5 gave +1 on the entity and the context.

@@ -22,4 +22,4 @@ ServerEvents.chestLootTables(event=>{
 
 ## What it does
 
-Calling `furnaceSmelt()` on a raw iron entry produced an iron ingot.
+Calling `furnaceSmelt()` on a raw iron entry produced an iron ingot. The same smelting function turned raw iron into an iron ingot on a whole table, a pool and a conditional function.

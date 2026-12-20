@@ -52,9 +52,882 @@
       "JSON files",
       "Math",
       "NBT"
+    ],
+    "Use mod integrations": [
+      "Game Stages",
+      "Just Enough Items (JEI)",
+      "Roughly Enough Items (REI)"
+    ],
+    "Use addons": [
+      "AdvancementJS",
+      "Alloy Smelter JS",
+      "AnimationJS",
+      "ApotheosisJS",
+      "Applied KubeJS",
+      "ArsJS",
+      "AuraTip",
+      "BuddycardsJS",
+      "CapeJS",
+      "ChatJS",
+      "ClassJS",
+      "ConfigJS",
+      "Create Heat JS",
+      "CreateJS",
+      "CucumberJS",
+      "CustomMeteorJS",
+      "Easy Recipes (KubeJS)",
+      "EnchantJS",
+      "Ender IO Custom Capacitors",
+      "EntityJS",
+      "EventJS",
+      "ExDeorumKJS",
+      "EyeJS",
+      "FTB Quests KubeJS Events",
+      "FilesJS",
+      "Forbidden Arcanus JS",
+      "Garnished KubeJS",
+      "GeckoJS",
+      "GuiJS",
+      "Iron’s Spells JS",
+      "JEI KubeJS",
+      "JavaScriptJS",
+      "KeyBindJS",
+      "KeyboardJS",
+      "Kube Utils",
+      "KubeJS + CC Tweaked",
+      "KubeJS Additions",
+      "KubeJS Aisle Tool",
+      "KubeJS Alchemistry and ChemLib",
+      "KubeJS Assets Override",
+      "KubeJS Blood Magic",
+      "KubeJS Botania",
+      "KubeJS Botany Pots",
+      "KubeJS CSV",
+      "KubeJS Create",
+      "KubeJS Create Automation",
+      "KubeJS Create Crafts & Additions",
+      "KubeJS Delight",
+      "KubeJS Diesel Generators",
+      "KubeJS Easy NPC",
+      "KubeJS Ender IO",
+      "KubeJS Extended Crafting",
+      "KubeJS Figura",
+      "KubeJS GT Dynamic Render",
+      "KubeJS GUI Overhauled",
+      "KubeJS Generator",
+      "KubeJS Goety",
+      "KubeJS Immersive Engineering (Unofficial)",
+      "KubeJS Industrial Foregoing",
+      "KubeJS Kaleidoscope",
+      "KubeJS Lab",
+      "KubeJS MNA",
+      "KubeJS Minestuck",
+      "KubeJS Mystical Agriculture",
+      "KubeJS Nature’s Aura",
+      "KubeJS PneumaticCraft",
+      "KubeJS Powah",
+      "KubeJS Powah Reborn",
+      "KubeJS ProjectE Fork",
+      "KubeJS Sanity",
+      "KubeJS Structure Preview",
+      "KubeJS Studio",
+      "KubeJS TFC",
+      "KubeJS TFMG",
+      "KubeJS Thermal",
+      "KubeJS Thermal Augments",
+      "KubeJSCurios",
+      "KubeLoader",
+      "KubePackages",
+      "LootJS",
+      "LycheeJS",
+      "MachineryJS",
+      "MalumJS",
+      "MantleJS",
+      "MerchantJS",
+      "ModifyJS",
+      "More GT Material Flags",
+      "MoreEventsJS",
+      "MoreJS",
+      "MusicJS",
+      "NetJS",
+      "Occultism KubeJS",
+      "OpticalJS",
+      "OriginJS",
+      "PMMO JS",
+      "PonderJS",
+      "Pop",
+      "PresenceJS",
+      "ProbeJS",
+      "ProbeJS Legacy",
+      "Pufferfish Skills JS",
+      "RandomJS",
+      "RangedJS",
+      "RarityJS",
+      "Recipe Stages JS",
+      "RenderJS (Forge)",
+      "RevelationaryJS",
+      "SlashBlade JS",
+      "Startres",
+      "TConstructJS",
+      "TaCZ JS",
+      "Tactical JS",
+      "Tetra Data KubeJS",
+      "Theurgy KubeJS",
+      "TooltipJS",
+      "Vintage KubeJS",
+      "Visual Recipe Editor",
+      "WebKit",
+      "WorldJS"
     ]
   },
-  "addons": {},
+  "addons": {
+    "AdvancementJS": {
+      "id": "advancementjs",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/advancementjs"
+      }
+    },
+    "Alloy Smelter JS": {
+      "id": "alloy-smelter-js",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/alloy-smelter-js"
+      }
+    },
+    "AnimationJS": {
+      "id": "animationjs",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/animationjs"
+      }
+    },
+    "ApotheosisJS": {
+      "id": "apotheosisjs",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/apotheosisjs",
+        "Source code": "https://github.com/hp3081925122/ApotheosisJS",
+        "Documentation": "https://github.com/hp3081925122/ApotheosisJS/wiki"
+      }
+    },
+    "Applied KubeJS": {
+      "id": "applied-kubejs",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/applied-kubejs"
+      }
+    },
+    "ArsJS": {
+      "id": "arsjs",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/arsjs"
+      }
+    },
+    "AuraTip": {
+      "id": "auratip",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/auratip"
+      }
+    },
+    "BuddycardsJS": {
+      "id": "buddycardsjs",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/buddycardsjs"
+      }
+    },
+    "CapeJS": {
+      "id": "capejs",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/capejs"
+      }
+    },
+    "ChatJS": {
+      "id": "chatjs",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/chatjs",
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/chatjs"
+      }
+    },
+    "ClassJS": {
+      "id": "classjs",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/classjs"
+      }
+    },
+    "ConfigJS": {
+      "id": "configjs",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/configjs",
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/configjs"
+      }
+    },
+    "Create Heat JS": {
+      "id": "create-heat-js",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/create-heat-js"
+      }
+    },
+    "CreateJS": {
+      "id": "createjs",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/createjs"
+      }
+    },
+    "CucumberJS": {
+      "id": "cucumberjs",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/cucumberjs"
+      }
+    },
+    "CustomMeteorJS": {
+      "id": "custommeteorjs",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/custommeteorjs"
+      }
+    },
+    "Easy Recipes (KubeJS)": {
+      "id": "easy-recipes-kubejs",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/easy-recipes-kubejs"
+      }
+    },
+    "EnchantJS": {
+      "id": "enchantjs",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/enchantjs"
+      }
+    },
+    "Ender IO Custom Capacitors": {
+      "id": "ender-io-custom-capacitors",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/ender-io-custom-capacitors"
+      }
+    },
+    "EntityJS": {
+      "id": "entityjs",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/entityjs",
+        "Modrinth": "https://modrinth.com/mod/entityjs",
+        "Source code": "https://github.com/liopyu/EntityJS",
+        "Documentation": "https://github.com/liopyu/EntityJS/wiki"
+      }
+    },
+    "EventJS": {
+      "id": "eventjs",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/eventjs",
+        "Modrinth": "https://modrinth.com/mod/eventjs"
+      }
+    },
+    "ExDeorumKJS": {
+      "id": "kubejs-ex-deorum",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/kubejs-ex-deorum",
+        "Source code": "https://github.com/NadienDevMC/KubeJS-Ex-Deorum"
+      }
+    },
+    "EyeJS": {
+      "id": "kubejs-eyejs",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/kubejs-eyejs"
+      }
+    },
+    "FilesJS": {
+      "id": "filesjs",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/filesjs",
+        "Modrinth": "https://modrinth.com/mod/filesjs",
+        "Source code": "https://github.com/xiaoliziawa/Files-JS",
+        "Documentation": "https://github.com/xiaoliziawa/Files-JS/blob/main/README-EN.md"
+      }
+    },
+    "Forbidden Arcanus JS": {
+      "id": "forbidden-arcanus-js",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/forbidden-arcanus-js"
+      }
+    },
+    "FTB Quests KubeJS Events": {
+      "id": "questjs",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/questjs"
+      }
+    },
+    "Garnished KubeJS": {
+      "id": "garnished-kubejs",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/garnished-kubejs"
+      }
+    },
+    "GeckoJS": {
+      "id": "geckojs",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/geckojs"
+      }
+    },
+    "GuiJS": {
+      "id": "guijs",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/guijs"
+      }
+    },
+    "Iron’s Spells JS": {
+      "id": "isskjs",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/isskjs"
+      }
+    },
+    "JavaScriptJS": {
+      "id": "javascriptjs",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/javascriptjs"
+      }
+    },
+    "JEI KubeJS": {
+      "id": "jei-kubejs",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/jei-kubejs"
+      }
+    },
+    "KeyBindJS": {
+      "id": "keybindjs",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/keybindjs",
+        "Modrinth": "https://modrinth.com/mod/keybindjs",
+        "Source code": "https://github.com/yiran1457/KeyBindJS",
+        "Documentation": "https://github.com/yiran1457/KeyBindJS/blob/neoforge-26.1.2/README_EN.md"
+      }
+    },
+    "KeyboardJS": {
+      "id": "keyboardjs",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/keyboardjs"
+      }
+    },
+    "Kube Utils": {
+      "id": "kube-utils",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/kube-utils"
+      }
+    },
+    "KubeJS + CC Tweaked": {
+      "id": "kubejs-pluscc-tweaked",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/kubejs-pluscc-tweaked"
+      }
+    },
+    "KubeJS Additions": {
+      "id": "kubejs-additions",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/kubejs-additions",
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/kubejs-additions"
+      }
+    },
+    "KubeJS Aisle Tool": {
+      "id": "kubejs-aisle-tool",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/kubejs-aisle-tool"
+      }
+    },
+    "KubeJS Alchemistry and ChemLib": {
+      "id": "kubejs-alchemistry-chemlib",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/kubejs-alchemistry-chemlib"
+      }
+    },
+    "KubeJS Assets Override": {
+      "id": "kubejs-assets-override",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/kubejs-assets-override"
+      }
+    },
+    "KubeJS Blood Magic": {
+      "id": "kubejs-addon-blood-magic",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/kubejs-addon-blood-magic"
+      }
+    },
+    "KubeJS Botania": {
+      "id": "kubejs-botania",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/kubejs-botania"
+      }
+    },
+    "KubeJS Botany Pots": {
+      "id": "kubejs-botany-pots",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/kubejs-botany-pots"
+      }
+    },
+    "KubeJS Create": {
+      "id": "kubejs-create",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/kubejs-create"
+      }
+    },
+    "KubeJS Create Automation": {
+      "id": "kubejs-create-automation",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/kubejs-create-automation"
+      }
+    },
+    "KubeJS Create Crafts & Additions": {
+      "id": "kubejs-cca",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/kubejs-cca"
+      }
+    },
+    "KubeJS CSV": {
+      "id": "kubejs-csv",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/kubejs-csv",
+        "Source code": "https://github.com/ChloePrime/KubeJS-CSV",
+        "Documentation": "https://github.com/ChloePrime/KubeJS-CSV/blob/master/src/main/resources/docs/usage.md"
+      }
+    },
+    "KubeJS Delight": {
+      "id": "kubejs-delight",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/kubejs-delight"
+      }
+    },
+    "KubeJS Diesel Generators": {
+      "id": "kubejs-diesel-generators",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/kubejs-diesel-generators"
+      }
+    },
+    "KubeJS Easy NPC": {
+      "id": "kubejs-easynpc",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/kubejs-easynpc"
+      }
+    },
+    "KubeJS Ender IO": {
+      "id": "kubejs-enderio",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/kubejs-enderio",
+        "Modrinth": "https://modrinth.com/mod/kubejs-enderio",
+        "Source code": "https://github.com/AlmostReliable/kubejs-enderio",
+        "Documentation": "https://docs.almostreliable.com/kubejs-enderio/"
+      }
+    },
+    "KubeJS Extended Crafting": {
+      "id": "kubejs-extended-crafting",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/kubejs-extended-crafting"
+      }
+    },
+    "KubeJS Figura": {
+      "id": "kubejs-figura",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/kubejs-figura"
+      }
+    },
+    "KubeJS Generator": {
+      "id": "kjsgen",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/kjsgen"
+      }
+    },
+    "KubeJS Goety": {
+      "id": "kubejs-goety",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/kubejs-goety"
+      }
+    },
+    "KubeJS GT Dynamic Render": {
+      "id": "kubejs-gt-dynamic-render",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/kubejs-gt-dynamic-render"
+      }
+    },
+    "KubeJS GUI Overhauled": {
+      "id": "kubejs-gui",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/kubejs-gui"
+      }
+    },
+    "KubeJS Immersive Engineering (Unofficial)": {
+      "id": "kubejs-immersive-engineering-unofficial",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/kubejs-immersive-engineering-unofficial"
+      }
+    },
+    "KubeJS Industrial Foregoing": {
+      "id": "kubejs-industrial-foregoing",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/kubejs-industrial-foregoing"
+      }
+    },
+    "KubeJS Kaleidoscope": {
+      "id": "kubejs-kaleidoscope",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/kubejs-kaleidoscope"
+      }
+    },
+    "KubeJS Lab": {
+      "id": "kubejs-lab",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/kubejs-lab"
+      }
+    },
+    "KubeJS Minestuck": {
+      "id": "kubejsminestuck",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/kubejsminestuck"
+      }
+    },
+    "KubeJS MNA": {
+      "id": "kubejs-mna",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/kubejs-mna"
+      }
+    },
+    "KubeJS Mystical Agriculture": {
+      "id": "kubejs-mystical-agriculture",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/kubejs-mystical-agriculture"
+      }
+    },
+    "KubeJS Nature’s Aura": {
+      "id": "kubejs-natures-aura",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/kubejs-natures-aura"
+      }
+    },
+    "KubeJS PneumaticCraft": {
+      "id": "kubejs-pneumaticcraft",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/kubejs-pneumaticcraft"
+      }
+    },
+    "KubeJS Powah": {
+      "id": "kubejs-powah",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/kubejs-powah"
+      }
+    },
+    "KubeJS Powah Reborn": {
+      "id": "kubejs-powah-reborn",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/kubejs-powah-reborn"
+      }
+    },
+    "KubeJS ProjectE Fork": {
+      "id": "kubejs-projecte-fork",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/kubejs-projecte-fork"
+      }
+    },
+    "KubeJS Sanity": {
+      "id": "kubejs-sanity",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/kubejs-sanity"
+      }
+    },
+    "KubeJS Structure Preview": {
+      "id": "kubejs-structure-preview",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/kubejs_structure_preview"
+      }
+    },
+    "KubeJS Studio": {
+      "id": "kubejs-studio",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/kubejs-studio"
+      }
+    },
+    "KubeJS TFC": {
+      "id": "kubejs-tfc",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/kubejs-tfc"
+      }
+    },
+    "KubeJS TFMG": {
+      "id": "kubejs-tfmg",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/kubejs-tfmg"
+      }
+    },
+    "KubeJS Thermal": {
+      "id": "kubejs-thermal",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/kubejs-thermal"
+      }
+    },
+    "KubeJS Thermal Augments": {
+      "id": "kubejs-thermal-augments",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/kubejs-thermal-augments"
+      }
+    },
+    "KubeJSCurios": {
+      "id": "kubejs-curios",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/kubejs-curios",
+        "Source code": "https://github.com/zhaijineet/KubeJS-Curios"
+      }
+    },
+    "KubeLoader": {
+      "id": "kubeloader",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/kubeloader"
+      }
+    },
+    "KubePackages": {
+      "id": "kube-packages",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/kube_packages"
+      }
+    },
+    "LootJS": {
+      "id": "lootjs",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/lootjs",
+        "Modrinth": "https://modrinth.com/mod/lootjs",
+        "Source code": "https://github.com/AlmostReliable/lootjs",
+        "Documentation": "https://docs.almostreliable.com/lootjs/"
+      }
+    },
+    "LycheeJS": {
+      "id": "lycheejs",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/lycheejs"
+      }
+    },
+    "MachineryJS": {
+      "id": "machineryjs",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/machineryjs"
+      }
+    },
+    "MalumJS": {
+      "id": "malumjs",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/malumjs"
+      }
+    },
+    "MantleJS": {
+      "id": "mantlejs",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/mantlejs"
+      }
+    },
+    "MerchantJS": {
+      "id": "merchantjs",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/merchantjs",
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/merchantjs"
+      }
+    },
+    "ModifyJS": {
+      "id": "modifyjs",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/modifyjs"
+      }
+    },
+    "More GT Material Flags": {
+      "id": "more-gt-material-flags",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/more-gt-material-flags"
+      }
+    },
+    "MoreEventsJS": {
+      "id": "moreeventsjs",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/moreeventsjs"
+      }
+    },
+    "MoreJS": {
+      "id": "morejs",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/morejs",
+        "Modrinth": "https://modrinth.com/mod/morejs"
+      }
+    },
+    "MusicJS": {
+      "id": "musicjs",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/musicjs"
+      }
+    },
+    "NetJS": {
+      "id": "netjs-kubejs-addon",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/netjs-kubejs-addon"
+      }
+    },
+    "Occultism KubeJS": {
+      "id": "occultism-kubejs",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/occultism-kubejs",
+        "Modrinth": "https://modrinth.com/mod/occultism-kubejs",
+        "Source code": "https://github.com/klikli-dev/occultism-kubejs"
+      }
+    },
+    "OpticalJS": {
+      "id": "opticaljs",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/opticaljs"
+      }
+    },
+    "OriginJS": {
+      "id": "originjs",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/originjs"
+      }
+    },
+    "PMMO JS": {
+      "id": "pmmo-js",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/pmmo-js"
+      }
+    },
+    "PonderJS": {
+      "id": "ponder-kjs",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/ponder-kjs"
+      }
+    },
+    "Pop": {
+      "id": "pops",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/pops"
+      }
+    },
+    "PresenceJS": {
+      "id": "presencejs",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/presencejs"
+      }
+    },
+    "ProbeJS": {
+      "id": "probejs",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/probejs"
+      }
+    },
+    "ProbeJS Legacy": {
+      "id": "probejs-legacy",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/probejs-legacy"
+      }
+    },
+    "Pufferfish Skills JS": {
+      "id": "pufferfishskillsjs",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/pufferfishskillsjs"
+      }
+    },
+    "RandomJS": {
+      "id": "randomjs",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/randomjs"
+      }
+    },
+    "RangedJS": {
+      "id": "rangedjs",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/rangedjs-kubejs-addon",
+        "Modrinth": "https://modrinth.com/mod/rangedjs"
+      }
+    },
+    "RarityJS": {
+      "id": "custom-rarity",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/custom-rarity"
+      }
+    },
+    "Recipe Stages JS": {
+      "id": "recipe-stages-js",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/recipe-stages-js"
+      }
+    },
+    "RenderJS (Forge)": {
+      "id": "render-js",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/render-js"
+      }
+    },
+    "RevelationaryJS": {
+      "id": "revelationaryjs",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/revelationaryjs"
+      }
+    },
+    "SlashBlade JS": {
+      "id": "slashblade-js",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/slashblade-js"
+      }
+    },
+    "Startres": {
+      "id": "startres",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/startres"
+      }
+    },
+    "Tactical JS": {
+      "id": "tactical-js",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/tactical-js"
+      }
+    },
+    "TaCZ JS": {
+      "id": "tacz-js",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/tacz-js"
+      }
+    },
+    "TConstructJS": {
+      "id": "tconstructjs",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/tconstructjs"
+      }
+    },
+    "Tetra Data KubeJS": {
+      "id": "tetra-data-kubejs",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/tetra-data-kubejs"
+      }
+    },
+    "Theurgy KubeJS": {
+      "id": "theurgy-kubejs",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/theurgy-kubejs",
+        "Modrinth": "https://modrinth.com/mod/theurgy-kubejs",
+        "Source code": "https://github.com/klikli-dev/theurgy-kubejs"
+      }
+    },
+    "TooltipJS": {
+      "id": "tooltipjs",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/tooltipjs"
+      }
+    },
+    "Vintage KubeJS": {
+      "id": "vintage-kubejs",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/vintage-kubejs"
+      }
+    },
+    "Visual Recipe Editor": {
+      "id": "visual-recipe-editor",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/visual-recipe-editor"
+      }
+    },
+    "WebKit": {
+      "id": "webkit",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/webkit"
+      }
+    },
+    "WorldJS": {
+      "id": "worldjs-kubejs-addon",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/worldjs-kubejs-addon"
+      }
+    }
+  },
   "pages": {
     "credits.html": {
       "goal": "Directory",
@@ -626,6 +1499,141 @@
       "issues": false,
       "examples": 1
     },
+    "client/jei-add-fluids.html": {
+      "goal": "Use mod integrations",
+      "topic": "Just Enough Items (JEI)",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [
+        "JEIEvents.addFluids"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "client/jei-add-items.html": {
+      "goal": "Use mod integrations",
+      "topic": "Just Enough Items (JEI)",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [
+        "JEIEvents.addItems"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "client/jei-hide-custom.html": {
+      "goal": "Use mod integrations",
+      "topic": "Just Enough Items (JEI)",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [
+        "JEIEvents.hideCustom"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "client/jei-hide-fluids.html": {
+      "goal": "Use mod integrations",
+      "topic": "Just Enough Items (JEI)",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [
+        "JEIEvents.hideFluids"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "client/jei-hide-items.html": {
+      "goal": "Use mod integrations",
+      "topic": "Just Enough Items (JEI)",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [
+        "JEIEvents.hideItems"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "client/jei-information.html": {
+      "goal": "Use mod integrations",
+      "topic": "Just Enough Items (JEI)",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [
+        "JEIEvents.information"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "client/jei-remove-categories.html": {
+      "goal": "Use mod integrations",
+      "topic": "Just Enough Items (JEI)",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [
+        "JEIEvents.removeCategories"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "client/jei-remove-recipes.html": {
+      "goal": "Use mod integrations",
+      "topic": "Just Enough Items (JEI)",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [
+        "JEIEvents.removeRecipes"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "client/jei-subtypes.html": {
+      "goal": "Use mod integrations",
+      "topic": "Just Enough Items (JEI)",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [
+        "JEIEvents.subtypes"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
     "client/language-entry.html": {
       "goal": "Customize the client",
       "topic": "Language and resources",
@@ -773,6 +1781,21 @@
       ],
       "events": [
         "ClientEvents.loggedOut"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "client/lookup-block.html": {
+      "goal": "Customize the client",
+      "topic": "Client lifecycle",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [
+        "ClientEvents.loggedIn"
       ],
       "status": "Example",
       "mod": "General",
@@ -1188,7 +2211,7 @@
       ],
       "status": "Example",
       "mod": "General",
-      "issues": false,
+      "issues": true,
       "examples": 1
     },
     "client/painter-storage.html": {
@@ -1203,7 +2226,7 @@
       ],
       "status": "Example",
       "mod": "General",
-      "issues": false,
+      "issues": true,
       "examples": 1
     },
     "client/painter-text-lines.html": {
@@ -1322,6 +2345,96 @@
       ],
       "events": [
         "ClientEvents.tick"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "client/rei-add.html": {
+      "goal": "Use mod integrations",
+      "topic": "Roughly Enough Items (REI)",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [
+        "REIEvents.add"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "client/rei-group-entries.html": {
+      "goal": "Use mod integrations",
+      "topic": "Roughly Enough Items (REI)",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [
+        "REIEvents.groupEntries"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "client/rei-hide.html": {
+      "goal": "Use mod integrations",
+      "topic": "Roughly Enough Items (REI)",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [
+        "REIEvents.hide"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "client/rei-information.html": {
+      "goal": "Use mod integrations",
+      "topic": "Roughly Enough Items (REI)",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [
+        "REIEvents.information"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "client/rei-remove-categories.html": {
+      "goal": "Use mod integrations",
+      "topic": "Roughly Enough Items (REI)",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [
+        "REIEvents.removeCategories"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "client/rei-remove-recipes.html": {
+      "goal": "Use mod integrations",
+      "topic": "Roughly Enough Items (REI)",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [
+        "REIEvents.removeRecipes"
       ],
       "status": "Example",
       "mod": "General",
@@ -1724,6 +2837,21 @@
       "issues": false,
       "examples": 1
     },
+    "client/window-title.html": {
+      "goal": "Customize the client",
+      "topic": "Client lifecycle",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [
+        "ClientEvents.tick"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
     "server/action-priority.html": {
       "goal": "Craft and change recipes",
       "topic": "Crafting remainders",
@@ -2028,6 +3156,21 @@
       "mod": "General",
       "issues": false,
       "examples": 2
+    },
+    "server/attached-map.html": {
+      "goal": "Work with data",
+      "topic": "Utilities",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.loaded"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
     },
     "server/attachment-inventory.html": {
       "goal": "Change items and blocks",
@@ -3983,7 +5126,7 @@
       ],
       "status": "Example",
       "mod": "General",
-      "issues": false,
+      "issues": true,
       "examples": 1
     },
     "server/console-group.html": {
@@ -4253,7 +5396,7 @@
       ],
       "status": "Example",
       "mod": "General",
-      "issues": false,
+      "issues": true,
       "examples": 1
     },
     "server/counting-map.html": {
@@ -4518,6 +5661,21 @@
       ],
       "events": [
         "ServerEvents.loaded"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/damage-entity.html": {
+      "goal": "Manage world events",
+      "topic": "Entities and explosions",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "EntityEvents.spawned"
       ],
       "status": "Example",
       "mod": "General",
@@ -5689,6 +6847,36 @@
       "issues": false,
       "examples": 1
     },
+    "server/gamestages-stage-added.html": {
+      "goal": "Use mod integrations",
+      "topic": "Game Stages",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "GameStageEvents.stageAdded"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/gamestages-stage-removed.html": {
+      "goal": "Use mod integrations",
+      "topic": "Game Stages",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "GameStageEvents.stageRemoved"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
     "server/generate-a-loot-table.html": {
       "goal": "Manage loot and data",
       "topic": "Loot tables",
@@ -6419,6 +7607,21 @@
       "issues": false,
       "examples": 2
     },
+    "server/item-count-map.html": {
+      "goal": "Work with data",
+      "topic": "Utilities",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.loaded"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
     "server/item-delay.html": {
       "goal": "Manage world events",
       "topic": "Entities and explosions",
@@ -6445,6 +7648,21 @@
         "ItemEvents.dropped",
         "ItemEvents.canPickUp",
         "ItemEvents.pickedUp"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/item-error-flag.html": {
+      "goal": "Craft and change recipes",
+      "topic": "Finding recipes",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.recipes"
       ],
       "status": "Example",
       "mod": "General",
@@ -7164,7 +8382,7 @@
       ],
       "status": "Example",
       "mod": "General",
-      "issues": false,
+      "issues": true,
       "examples": 1
     },
     "server/match-one.html": {
@@ -7283,6 +8501,21 @@
       ],
       "events": [
         "ServerEvents.loaded"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/merge-entity-nbt.html": {
+      "goal": "Manage world events",
+      "topic": "Entities and explosions",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "EntityEvents.spawned"
       ],
       "status": "Example",
       "mod": "General",
@@ -7776,6 +9009,21 @@
       "issues": false,
       "examples": 1
     },
+    "server/nbt-text.html": {
+      "goal": "Work with data",
+      "topic": "Text",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.loaded"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
     "server/nbt-to-json.html": {
       "goal": "Work with data",
       "topic": "NBT",
@@ -7815,6 +9063,21 @@
       ],
       "events": [
         "ServerEvents.loaded"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/nearby-players.html": {
+      "goal": "Manage world events",
+      "topic": "Players",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "PlayerEvents.loggedIn"
       ],
       "status": "Example",
       "mod": "General",
@@ -9712,6 +10975,21 @@
       "issues": false,
       "examples": 2
     },
+    "server/seeded-choice.html": {
+      "goal": "Work with data",
+      "topic": "Utilities",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.loaded"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
     "server/self-reference.html": {
       "goal": "Work with data",
       "topic": "Utilities",
@@ -10045,6 +11323,21 @@
       ],
       "events": [
         "ServerEvents.recipes"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/spawn-at-block.html": {
+      "goal": "Manage world events",
+      "topic": "Entities and explosions",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "BlockEvents.rightClicked"
       ],
       "status": "Example",
       "mod": "General",
@@ -10448,6 +11741,21 @@
       "status": "Example",
       "mod": "General",
       "issues": true,
+      "examples": 1
+    },
+    "server/system-time.html": {
+      "goal": "Work with data",
+      "topic": "Utilities",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.loaded"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
       "examples": 1
     },
     "server/tab-icon.html": {
@@ -11688,6 +12996,21 @@
       "issues": false,
       "examples": 1
     },
+    "startup/block-blast-resistance.html": {
+      "goal": "Change items and blocks",
+      "topic": "Blocks",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "BlockEvents.modification"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
     "startup/block-bounce.html": {
       "goal": "Change items and blocks",
       "topic": "Blocks",
@@ -11810,6 +13133,21 @@
       "issues": false,
       "examples": 1
     },
+    "startup/block-label.html": {
+      "goal": "Change items and blocks",
+      "topic": "Blocks",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "StartupEvents.registry"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
     "startup/block-movement.html": {
       "goal": "Change items and blocks",
       "topic": "Blocks",
@@ -11819,6 +13157,21 @@
       ],
       "events": [
         "StartupEvents.registry"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "startup/block-name-key.html": {
+      "goal": "Change items and blocks",
+      "topic": "Blocks",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "BlockEvents.modification"
       ],
       "status": "Example",
       "mod": "General",
@@ -11851,6 +13204,21 @@
       "events": [
         "StartupEvents.registry",
         "ServerEvents.loaded"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "startup/block-render-layer.html": {
+      "goal": "Change items and blocks",
+      "topic": "Blocks",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "StartupEvents.registry"
       ],
       "status": "Example",
       "mod": "General",
@@ -12255,6 +13623,21 @@
       "issues": true,
       "examples": 1
     },
+    "startup/crafting-remainder.html": {
+      "goal": "Change items and blocks",
+      "topic": "Items",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "StartupEvents.registry"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
     "startup/create-tab.html": {
       "goal": "Customize the client",
       "topic": "Item display",
@@ -12424,6 +13807,21 @@
       "issues": false,
       "examples": 1
     },
+    "startup/disable-collision.html": {
+      "goal": "Change items and blocks",
+      "topic": "Blocks",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "StartupEvents.registry"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
     "startup/disc-sound-event.html": {
       "goal": "Change items and blocks",
       "topic": "Items",
@@ -12512,7 +13910,7 @@
       ],
       "status": "Example",
       "mod": "General",
-      "issues": false,
+      "issues": true,
       "examples": 1
     },
     "startup/edit-tier.html": {
@@ -12803,6 +14201,21 @@
       "examples": 1
     },
     "startup/finish-using.html": {
+      "goal": "Change items and blocks",
+      "topic": "Using items",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "StartupEvents.registry"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "startup/fire-resistant.html": {
       "goal": "Change items and blocks",
       "topic": "Using items",
       "also": [],
@@ -13270,6 +14683,21 @@
     "startup/item-modifier.html": {
       "goal": "Change items and blocks",
       "topic": "Equipment",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "StartupEvents.registry"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "startup/item-tooltip.html": {
+      "goal": "Change items and blocks",
+      "topic": "Items",
       "also": [],
       "sides": [
         "startup"
@@ -15072,6 +16500,3419 @@
       "issues": false,
       "examples": 1
     },
+    "addons/advancementjs/overview.html": {
+      "goal": "Use addons",
+      "topic": "AdvancementJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "AdvancementJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/advancementjs/root.html": {
+      "goal": "Use addons",
+      "topic": "AdvancementJS",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "AdvancementJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/alloy-smelter-js/controller.html": {
+      "goal": "Use addons",
+      "topic": "Alloy Smelter JS",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "Alloy Smelter JS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/alloy-smelter-js/overview.html": {
+      "goal": "Use addons",
+      "topic": "Alloy Smelter JS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "Alloy Smelter JS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/animationjs/hand.html": {
+      "goal": "Use addons",
+      "topic": "AnimationJS",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "AnimationJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/animationjs/overview.html": {
+      "goal": "Use addons",
+      "topic": "AnimationJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "AnimationJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/apotheosisjs/categories.html": {
+      "goal": "Use addons",
+      "topic": "ApotheosisJS",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "ApotheosisJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/apotheosisjs/overview.html": {
+      "goal": "Use addons",
+      "topic": "ApotheosisJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "ApotheosisJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/apotheosisjs/stats.html": {
+      "goal": "Use addons",
+      "topic": "ApotheosisJS",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "ApotheosisJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/applied-kubejs/checks.html": {
+      "goal": "Use addons",
+      "topic": "Applied KubeJS",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "Applied KubeJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/applied-kubejs/overview.html": {
+      "goal": "Use addons",
+      "topic": "Applied KubeJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "Applied KubeJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/arsjs/boots.html": {
+      "goal": "Use addons",
+      "topic": "ArsJS",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "ArsJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/arsjs/hood.html": {
+      "goal": "Use addons",
+      "topic": "ArsJS",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "ArsJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/arsjs/leggings.html": {
+      "goal": "Use addons",
+      "topic": "ArsJS",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "ArsJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/arsjs/overview.html": {
+      "goal": "Use addons",
+      "topic": "ArsJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "ArsJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/arsjs/robes.html": {
+      "goal": "Use addons",
+      "topic": "ArsJS",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "ArsJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/auratip/overview.html": {
+      "goal": "Use addons",
+      "topic": "AuraTip",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "AuraTip",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/auratip/tip.html": {
+      "goal": "Use addons",
+      "topic": "AuraTip",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "AuraTip",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/buddycardsjs/folders.html": {
+      "goal": "Use addons",
+      "topic": "BuddycardsJS",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "BuddycardsJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/buddycardsjs/overview.html": {
+      "goal": "Use addons",
+      "topic": "BuddycardsJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "BuddycardsJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/capejs/cape.html": {
+      "goal": "Use addons",
+      "topic": "CapeJS",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "CapeJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/capejs/overview.html": {
+      "goal": "Use addons",
+      "topic": "CapeJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "CapeJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/chatjs/overview.html": {
+      "goal": "Use addons",
+      "topic": "ChatJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "ChatJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/chatjs/provider.html": {
+      "goal": "Use addons",
+      "topic": "ChatJS",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "ChatJS",
+      "issues": true,
+      "examples": 1
+    },
+    "addons/classjs/class.html": {
+      "goal": "Use addons",
+      "topic": "ClassJS",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "ClassJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/classjs/field-descriptor.html": {
+      "goal": "Use addons",
+      "topic": "ClassJS",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "ClassJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/classjs/overview.html": {
+      "goal": "Use addons",
+      "topic": "ClassJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "ClassJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/classjs/stack-name.html": {
+      "goal": "Use addons",
+      "topic": "ClassJS",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "ClassJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/classjs/type-variable.html": {
+      "goal": "Use addons",
+      "topic": "ClassJS",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "ClassJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/configjs/common.html": {
+      "goal": "Use addons",
+      "topic": "ConfigJS",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "ConfigJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/configjs/overview.html": {
+      "goal": "Use addons",
+      "topic": "ConfigJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "ConfigJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/create-heat-js/heat.html": {
+      "goal": "Use addons",
+      "topic": "Create Heat JS",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "Create Heat JS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/create-heat-js/overview.html": {
+      "goal": "Use addons",
+      "topic": "Create Heat JS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "Create Heat JS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/createjs/overview.html": {
+      "goal": "Use addons",
+      "topic": "CreateJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "CreateJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/createjs/parcel.html": {
+      "goal": "Use addons",
+      "topic": "CreateJS",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "CreateJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/cucumberjs/overview.html": {
+      "goal": "Use addons",
+      "topic": "CucumberJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "CucumberJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/cucumberjs/sickle.html": {
+      "goal": "Use addons",
+      "topic": "CucumberJS",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "CucumberJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/custom-rarity/assign.html": {
+      "goal": "Use addons",
+      "topic": "RarityJS",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "RarityJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/custom-rarity/overview.html": {
+      "goal": "Use addons",
+      "topic": "RarityJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "RarityJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/custommeteorjs/overview.html": {
+      "goal": "Use addons",
+      "topic": "CustomMeteorJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "CustomMeteorJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/custommeteorjs/shell.html": {
+      "goal": "Use addons",
+      "topic": "CustomMeteorJS",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "CustomMeteorJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/easy-recipes-kubejs/categories.html": {
+      "goal": "Use addons",
+      "topic": "Easy Recipes (KubeJS)",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "Easy Recipes (KubeJS)",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/easy-recipes-kubejs/overview.html": {
+      "goal": "Use addons",
+      "topic": "Easy Recipes (KubeJS)",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "Easy Recipes (KubeJS)",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/enchantjs/limits.html": {
+      "goal": "Use addons",
+      "topic": "EnchantJS",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "EnchantJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/enchantjs/overview.html": {
+      "goal": "Use addons",
+      "topic": "EnchantJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "EnchantJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/ender-io-custom-capacitors/overview.html": {
+      "goal": "Use addons",
+      "topic": "Ender IO Custom Capacitors",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "Ender IO Custom Capacitors",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/ender-io-custom-capacitors/register.html": {
+      "goal": "Use addons",
+      "topic": "Ender IO Custom Capacitors",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "Ender IO Custom Capacitors",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/entityjs/animal.html": {
+      "goal": "Use addons",
+      "topic": "EntityJS",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "EntityJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/entityjs/overview.html": {
+      "goal": "Use addons",
+      "topic": "EntityJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "EntityJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/eventjs/bus.html": {
+      "goal": "Use addons",
+      "topic": "EventJS",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "EventJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/eventjs/capability.html": {
+      "goal": "Use addons",
+      "topic": "EventJS",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "EventJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/eventjs/genericbus.html": {
+      "goal": "Use addons",
+      "topic": "EventJS",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "EventJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/eventjs/genericpriority.html": {
+      "goal": "Use addons",
+      "topic": "EventJS",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "EventJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/eventjs/join.html": {
+      "goal": "Use addons",
+      "topic": "EventJS",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "EventJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/eventjs/overview.html": {
+      "goal": "Use addons",
+      "topic": "EventJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "EventJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/eventjs/priority.html": {
+      "goal": "Use addons",
+      "topic": "EventJS",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "EventJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/filesjs/backup.html": {
+      "goal": "Use addons",
+      "topic": "FilesJS",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "FilesJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/filesjs/catalog.html": {
+      "goal": "Use addons",
+      "topic": "FilesJS",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "FilesJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/filesjs/content.html": {
+      "goal": "Use addons",
+      "topic": "FilesJS",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "FilesJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/filesjs/merge.html": {
+      "goal": "Use addons",
+      "topic": "FilesJS",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "FilesJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/filesjs/overview.html": {
+      "goal": "Use addons",
+      "topic": "FilesJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "FilesJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/filesjs/relative-watch.html": {
+      "goal": "Use addons",
+      "topic": "FilesJS",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "FilesJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/filesjs/text-files.html": {
+      "goal": "Use addons",
+      "topic": "FilesJS",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "FilesJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/forbidden-arcanus-js/clibano.html": {
+      "goal": "Use addons",
+      "topic": "Forbidden Arcanus JS",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "Forbidden Arcanus JS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/forbidden-arcanus-js/overview.html": {
+      "goal": "Use addons",
+      "topic": "Forbidden Arcanus JS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "Forbidden Arcanus JS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/garnished-kubejs/hatchet.html": {
+      "goal": "Use addons",
+      "topic": "Garnished KubeJS",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "Garnished KubeJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/garnished-kubejs/overview.html": {
+      "goal": "Use addons",
+      "topic": "Garnished KubeJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "Garnished KubeJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/geckojs/hoe.html": {
+      "goal": "Use addons",
+      "topic": "GeckoJS",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "GeckoJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/geckojs/item.html": {
+      "goal": "Use addons",
+      "topic": "GeckoJS",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "GeckoJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/geckojs/overview.html": {
+      "goal": "Use addons",
+      "topic": "GeckoJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "GeckoJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/guijs/overview.html": {
+      "goal": "Use addons",
+      "topic": "GuiJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "GuiJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/guijs/register.html": {
+      "goal": "Use addons",
+      "topic": "GuiJS",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "GuiJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/guijs/screen.html": {
+      "goal": "Use addons",
+      "topic": "GuiJS",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "GuiJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/isskjs/overview.html": {
+      "goal": "Use addons",
+      "topic": "Iron’s Spells JS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "Iron’s Spells JS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/isskjs/spellbook.html": {
+      "goal": "Use addons",
+      "topic": "Iron’s Spells JS",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "Iron’s Spells JS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/javascriptjs/overview.html": {
+      "goal": "Use addons",
+      "topic": "JavaScriptJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "JavaScriptJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/javascriptjs/write.html": {
+      "goal": "Use addons",
+      "topic": "JavaScriptJS",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "JavaScriptJS",
+      "issues": true,
+      "examples": 1
+    },
+    "addons/jei-kubejs/hooks.html": {
+      "goal": "Use addons",
+      "topic": "JEI KubeJS",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "JEI KubeJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/jei-kubejs/overview.html": {
+      "goal": "Use addons",
+      "topic": "JEI KubeJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "JEI KubeJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/keybindjs/overview.html": {
+      "goal": "Use addons",
+      "topic": "KeyBindJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KeyBindJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/keybindjs/register.html": {
+      "goal": "Use addons",
+      "topic": "KeyBindJS",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "KeyBindJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/keyboardjs/overview.html": {
+      "goal": "Use addons",
+      "topic": "KeyboardJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KeyboardJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/keyboardjs/state.html": {
+      "goal": "Use addons",
+      "topic": "KeyboardJS",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "KeyboardJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kjsgen/editor.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Generator",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS Generator",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kjsgen/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Generator",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS Generator",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kube-packages/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubePackages",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubePackages",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kube-packages/package.html": {
+      "goal": "Use addons",
+      "topic": "KubePackages",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "KubePackages",
+      "issues": true,
+      "examples": 1
+    },
+    "addons/kube-utils/empty.html": {
+      "goal": "Use addons",
+      "topic": "Kube Utils",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "Kube Utils",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kube-utils/overview.html": {
+      "goal": "Use addons",
+      "topic": "Kube Utils",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "Kube Utils",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-additions/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Additions",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS Additions",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-additions/travel.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Additions",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "KubeJS Additions",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-addon-blood-magic/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Blood Magic",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS Blood Magic",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-addon-blood-magic/slate.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Blood Magic",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "KubeJS Blood Magic",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-aisle-tool/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Aisle Tool",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS Aisle Tool",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-aisle-tool/position.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Aisle Tool",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS Aisle Tool",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-alchemistry-chemlib/element.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Alchemistry and ChemLib",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "KubeJS Alchemistry and ChemLib",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-alchemistry-chemlib/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Alchemistry and ChemLib",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS Alchemistry and ChemLib",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-assets-override/label.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Assets Override",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "KubeJS Assets Override",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-assets-override/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Assets Override",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS Assets Override",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-botania/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Botania",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS Botania",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-botania/rune.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Botania",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "KubeJS Botania",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-botany-pots/dirt.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Botany Pots",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "KubeJS Botany Pots",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-botany-pots/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Botany Pots",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS Botany Pots",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-cca/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Create Crafts & Additions",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS Create Crafts & Additions",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-cca/rods.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Create Crafts & Additions",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "KubeJS Create Crafts & Additions",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-create/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Create",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS Create",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-create/sandpaper.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Create",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "KubeJS Create",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-create-automation/fans.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Create Automation",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "KubeJS Create Automation",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-create-automation/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Create Automation",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS Create Automation",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-csv/format.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS CSV",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "KubeJS CSV",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-csv/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS CSV",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS CSV",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-csv/parse.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS CSV",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "KubeJS CSV",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-csv/temporary-file.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS CSV",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "KubeJS CSV",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-curios/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJSCurios",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJSCurios",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-curios/slot.html": {
+      "goal": "Use addons",
+      "topic": "KubeJSCurios",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "KubeJSCurios",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-delight/knife.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Delight",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "KubeJS Delight",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-delight/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Delight",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS Delight",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-diesel-generators/cutter.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Diesel Generators",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "KubeJS Diesel Generators",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-diesel-generators/hammer.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Diesel Generators",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "KubeJS Diesel Generators",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-diesel-generators/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Diesel Generators",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS Diesel Generators",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-easynpc/objective.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Easy NPC",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "KubeJS Easy NPC",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-easynpc/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Easy NPC",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS Easy NPC",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-enderio/bonus.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Ender IO",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "KubeJS Ender IO",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-enderio/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Ender IO",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS Ender IO",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-ex-deorum/double-hammer.html": {
+      "goal": "Use addons",
+      "topic": "ExDeorumKJS",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "ExDeorumKJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-ex-deorum/overview.html": {
+      "goal": "Use addons",
+      "topic": "ExDeorumKJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "ExDeorumKJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-ex-deorum/sieve-hammer.html": {
+      "goal": "Use addons",
+      "topic": "ExDeorumKJS",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "ExDeorumKJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-ex-deorum/sieve-mesh.html": {
+      "goal": "Use addons",
+      "topic": "ExDeorumKJS",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "ExDeorumKJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-extended-crafting/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Extended Crafting",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS Extended Crafting",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-extended-crafting/pickaxe.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Extended Crafting",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "KubeJS Extended Crafting",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-eyejs/overview.html": {
+      "goal": "Use addons",
+      "topic": "EyeJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "EyeJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-eyejs/register.html": {
+      "goal": "Use addons",
+      "topic": "EyeJS",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "EyeJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-figura/avatar.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Figura",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "KubeJS Figura",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-figura/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Figura",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS Figura",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-goety/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Goety",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS Goety",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-goety/scroll.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Goety",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "KubeJS Goety",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-gt-dynamic-render/models.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS GT Dynamic Render",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "KubeJS GT Dynamic Render",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-gt-dynamic-render/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS GT Dynamic Render",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS GT Dynamic Render",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-gui/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS GUI Overhauled",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS GUI Overhauled",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-gui/service.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS GUI Overhauled",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS GUI Overhauled",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-immersive-engineering-unofficial/crusher.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Immersive Engineering (Unofficial)",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "KubeJS Immersive Engineering (Unofficial)",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-immersive-engineering-unofficial/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Immersive Engineering (Unofficial)",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS Immersive Engineering (Unofficial)",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-industrial-foregoing/crusher.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Industrial Foregoing",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "KubeJS Industrial Foregoing",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-industrial-foregoing/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Industrial Foregoing",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS Industrial Foregoing",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-kaleidoscope/chef-knife.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Kaleidoscope",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "KubeJS Kaleidoscope",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-kaleidoscope/harvest-sickle.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Kaleidoscope",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "KubeJS Kaleidoscope",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-kaleidoscope/kitchen-spatula.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Kaleidoscope",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "KubeJS Kaleidoscope",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-kaleidoscope/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Kaleidoscope",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS Kaleidoscope",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-lab/connection.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Lab",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS Lab",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-lab/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Lab",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS Lab",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-mna/mana-battery.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS MNA",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "KubeJS MNA",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-mna/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS MNA",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS MNA",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-mystical-agriculture/crop.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Mystical Agriculture",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "KubeJS Mystical Agriculture",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-mystical-agriculture/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Mystical Agriculture",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS Mystical Agriculture",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-natures-aura/cache.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Nature’s Aura",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "KubeJS Nature’s Aura",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-natures-aura/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Nature’s Aura",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS Nature’s Aura",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-pluscc-tweaked/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS + CC Tweaked",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS + CC Tweaked",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-pluscc-tweaked/pair.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS + CC Tweaked",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "KubeJS + CC Tweaked",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-pluscc-tweaked/peripheral.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS + CC Tweaked",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "KubeJS + CC Tweaked",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-pneumaticcraft/iron.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS PneumaticCraft",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "KubeJS PneumaticCraft",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-pneumaticcraft/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS PneumaticCraft",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS PneumaticCraft",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-powah/crystal.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Powah",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "KubeJS Powah",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-powah/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Powah",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS Powah",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-powah-reborn/crystal.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Powah Reborn",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "KubeJS Powah Reborn",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-powah-reborn/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Powah Reborn",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS Powah Reborn",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-projecte-fork/emc.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS ProjectE Fork",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "KubeJS ProjectE Fork",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-projecte-fork/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS ProjectE Fork",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS ProjectE Fork",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-sanity/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Sanity",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS Sanity",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-sanity/quiet-boots.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Sanity",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "KubeJS Sanity",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-sanity/quiet-coat.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Sanity",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "KubeJS Sanity",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-sanity/quiet-hood.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Sanity",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "KubeJS Sanity",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-sanity/quiet-leggings.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Sanity",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "KubeJS Sanity",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-structure-preview/igloo.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Structure Preview",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "KubeJS Structure Preview",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-structure-preview/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Structure Preview",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS Structure Preview",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-studio/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Studio",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS Studio",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-studio/recipes.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Studio",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS Studio",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-tfc/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS TFC",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS TFC",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-tfc/sample-chisel.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS TFC",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "KubeJS TFC",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-tfc/sample-hoe.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS TFC",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "KubeJS TFC",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-tfc/sample-prop.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS TFC",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "KubeJS TFC",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-tfmg/casting.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS TFMG",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "KubeJS TFMG",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-tfmg/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS TFMG",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS TFMG",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-thermal/augment.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Thermal",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "KubeJS Thermal",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-thermal/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Thermal",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS Thermal",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-thermal-augments/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Thermal Augments",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS Thermal Augments",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-thermal-augments/speed.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Thermal Augments",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "KubeJS Thermal Augments",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejsminestuck/empty.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Minestuck",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "KubeJS Minestuck",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejsminestuck/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Minestuck",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS Minestuck",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubeloader/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeLoader",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeLoader",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubeloader/pack.html": {
+      "goal": "Use addons",
+      "topic": "KubeLoader",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "KubeLoader",
+      "issues": true,
+      "examples": 1
+    },
+    "addons/lootjs/block-drops.html": {
+      "goal": "Use addons",
+      "topic": "LootJS",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "LootJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/lootjs/overview.html": {
+      "goal": "Use addons",
+      "topic": "LootJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "LootJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/lycheejs/bounds.html": {
+      "goal": "Use addons",
+      "topic": "LycheeJS",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "LycheeJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/lycheejs/overview.html": {
+      "goal": "Use addons",
+      "topic": "LycheeJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "LycheeJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/machineryjs/overview.html": {
+      "goal": "Use addons",
+      "topic": "MachineryJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "MachineryJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/machineryjs/ports.html": {
+      "goal": "Use addons",
+      "topic": "MachineryJS",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "MachineryJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/malumjs/overview.html": {
+      "goal": "Use addons",
+      "topic": "MalumJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "MalumJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/malumjs/spirit.html": {
+      "goal": "Use addons",
+      "topic": "MalumJS",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "MalumJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/mantlejs/books.html": {
+      "goal": "Use addons",
+      "topic": "MantleJS",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "MantleJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/mantlejs/overview.html": {
+      "goal": "Use addons",
+      "topic": "MantleJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "MantleJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/merchantjs/offer.html": {
+      "goal": "Use addons",
+      "topic": "MerchantJS",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "MerchantJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/merchantjs/overview.html": {
+      "goal": "Use addons",
+      "topic": "MerchantJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "MerchantJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/modifyjs/basic.html": {
+      "goal": "Use addons",
+      "topic": "ModifyJS",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "ModifyJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/modifyjs/overview.html": {
+      "goal": "Use addons",
+      "topic": "ModifyJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "ModifyJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/more-gt-material-flags/coin.html": {
+      "goal": "Use addons",
+      "topic": "More GT Material Flags",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "More GT Material Flags",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/more-gt-material-flags/overview.html": {
+      "goal": "Use addons",
+      "topic": "More GT Material Flags",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "More GT Material Flags",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/moreeventsjs/item.html": {
+      "goal": "Use addons",
+      "topic": "MoreEventsJS",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "MoreEventsJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/moreeventsjs/overview.html": {
+      "goal": "Use addons",
+      "topic": "MoreEventsJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "MoreEventsJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/morejs/brewing.html": {
+      "goal": "Use addons",
+      "topic": "MoreJS",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "MoreJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/morejs/overview.html": {
+      "goal": "Use addons",
+      "topic": "MoreJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "MoreJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/musicjs/overview.html": {
+      "goal": "Use addons",
+      "topic": "MusicJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "MusicJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/musicjs/timing.html": {
+      "goal": "Use addons",
+      "topic": "MusicJS",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "MusicJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/netjs-kubejs-addon/gist.html": {
+      "goal": "Use addons",
+      "topic": "NetJS",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "NetJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/netjs-kubejs-addon/overview.html": {
+      "goal": "Use addons",
+      "topic": "NetJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "NetJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/occultism-kubejs/overview.html": {
+      "goal": "Use addons",
+      "topic": "Occultism KubeJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "Occultism KubeJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/occultism-kubejs/ritual.html": {
+      "goal": "Use addons",
+      "topic": "Occultism KubeJS",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "Occultism KubeJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/opticaljs/focus.html": {
+      "goal": "Use addons",
+      "topic": "OpticalJS",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "OpticalJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/opticaljs/mirror.html": {
+      "goal": "Use addons",
+      "topic": "OpticalJS",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "OpticalJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/opticaljs/overview.html": {
+      "goal": "Use addons",
+      "topic": "OpticalJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "OpticalJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/originjs/actions.html": {
+      "goal": "Use addons",
+      "topic": "OriginJS",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "OriginJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/originjs/overview.html": {
+      "goal": "Use addons",
+      "topic": "OriginJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "OriginJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/pmmo-js/mining.html": {
+      "goal": "Use addons",
+      "topic": "PMMO JS",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "PMMO JS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/pmmo-js/overview.html": {
+      "goal": "Use addons",
+      "topic": "PMMO JS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "PMMO JS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/ponder-kjs/overview.html": {
+      "goal": "Use addons",
+      "topic": "PonderJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "PonderJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/ponder-kjs/scenes.html": {
+      "goal": "Use addons",
+      "topic": "PonderJS",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "PonderJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/pops/message.html": {
+      "goal": "Use addons",
+      "topic": "Pop",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "Pop",
+      "issues": true,
+      "examples": 1
+    },
+    "addons/pops/overview.html": {
+      "goal": "Use addons",
+      "topic": "Pop",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "Pop",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/presencejs/activity.html": {
+      "goal": "Use addons",
+      "topic": "PresenceJS",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "PresenceJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/presencejs/overview.html": {
+      "goal": "Use addons",
+      "topic": "PresenceJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "PresenceJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/probejs/builders.html": {
+      "goal": "Use addons",
+      "topic": "ProbeJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "ProbeJS",
+      "issues": true,
+      "examples": 0
+    },
+    "addons/probejs/constructors.html": {
+      "goal": "Use addons",
+      "topic": "ProbeJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "ProbeJS",
+      "issues": true,
+      "examples": 0
+    },
+    "addons/probejs/globals.html": {
+      "goal": "Use addons",
+      "topic": "ProbeJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "ProbeJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/probejs/listeners.html": {
+      "goal": "Use addons",
+      "topic": "ProbeJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "ProbeJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/probejs/overview.html": {
+      "goal": "Use addons",
+      "topic": "ProbeJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "ProbeJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/probejs/types.html": {
+      "goal": "Use addons",
+      "topic": "ProbeJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "ProbeJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/probejs-legacy/bindings.html": {
+      "goal": "Use addons",
+      "topic": "ProbeJS Legacy",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "ProbeJS Legacy",
+      "issues": true,
+      "examples": 0
+    },
+    "addons/probejs-legacy/overview.html": {
+      "goal": "Use addons",
+      "topic": "ProbeJS Legacy",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "ProbeJS Legacy",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/pufferfishskillsjs/experience.html": {
+      "goal": "Use addons",
+      "topic": "Pufferfish Skills JS",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "Pufferfish Skills JS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/pufferfishskillsjs/overview.html": {
+      "goal": "Use addons",
+      "topic": "Pufferfish Skills JS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "Pufferfish Skills JS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/questjs/chapter.html": {
+      "goal": "Use addons",
+      "topic": "FTB Quests KubeJS Events",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "FTB Quests KubeJS Events",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/questjs/overview.html": {
+      "goal": "Use addons",
+      "topic": "FTB Quests KubeJS Events",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "FTB Quests KubeJS Events",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/randomjs/overview.html": {
+      "goal": "Use addons",
+      "topic": "RandomJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "RandomJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/randomjs/support.html": {
+      "goal": "Use addons",
+      "topic": "RandomJS",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "RandomJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/rangedjs/bows.html": {
+      "goal": "Use addons",
+      "topic": "RangedJS",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "RangedJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/rangedjs/overview.html": {
+      "goal": "Use addons",
+      "topic": "RangedJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "RangedJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/recipe-stages-js/item.html": {
+      "goal": "Use addons",
+      "topic": "Recipe Stages JS",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "Recipe Stages JS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/recipe-stages-js/items.html": {
+      "goal": "Use addons",
+      "topic": "Recipe Stages JS",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "Recipe Stages JS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/recipe-stages-js/overview.html": {
+      "goal": "Use addons",
+      "topic": "Recipe Stages JS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "Recipe Stages JS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/recipe-stages-js/recipe.html": {
+      "goal": "Use addons",
+      "topic": "Recipe Stages JS",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "Recipe Stages JS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/recipe-stages-js/recipes.html": {
+      "goal": "Use addons",
+      "topic": "Recipe Stages JS",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "Recipe Stages JS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/render-js/overview.html": {
+      "goal": "Use addons",
+      "topic": "RenderJS (Forge)",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "RenderJS (Forge)",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/render-js/triangle.html": {
+      "goal": "Use addons",
+      "topic": "RenderJS (Forge)",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "RenderJS (Forge)",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/revelationaryjs/cloak-item.html": {
+      "goal": "Use addons",
+      "topic": "RevelationaryJS",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "RevelationaryJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/revelationaryjs/json-disguise.html": {
+      "goal": "Use addons",
+      "topic": "RevelationaryJS",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "RevelationaryJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/revelationaryjs/overview.html": {
+      "goal": "Use addons",
+      "topic": "RevelationaryJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "RevelationaryJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/revelationaryjs/registration.html": {
+      "goal": "Use addons",
+      "topic": "RevelationaryJS",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "RevelationaryJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/slashblade-js/combo.html": {
+      "goal": "Use addons",
+      "topic": "SlashBlade JS",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "SlashBlade JS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/slashblade-js/overview.html": {
+      "goal": "Use addons",
+      "topic": "SlashBlade JS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "SlashBlade JS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/startres/camera.html": {
+      "goal": "Use addons",
+      "topic": "Startres",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "Startres",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/startres/overview.html": {
+      "goal": "Use addons",
+      "topic": "Startres",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "Startres",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/tactical-js/melee.html": {
+      "goal": "Use addons",
+      "topic": "Tactical JS",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "Tactical JS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/tactical-js/overview.html": {
+      "goal": "Use addons",
+      "topic": "Tactical JS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "Tactical JS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/tacz-js/hand.html": {
+      "goal": "Use addons",
+      "topic": "TaCZ JS",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "TaCZ JS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/tacz-js/overview.html": {
+      "goal": "Use addons",
+      "topic": "TaCZ JS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "TaCZ JS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/tconstructjs/materials.html": {
+      "goal": "Use addons",
+      "topic": "TConstructJS",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "TConstructJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/tconstructjs/modifiers.html": {
+      "goal": "Use addons",
+      "topic": "TConstructJS",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "TConstructJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/tconstructjs/overview.html": {
+      "goal": "Use addons",
+      "topic": "TConstructJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "TConstructJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/tetra-data-kubejs/overview.html": {
+      "goal": "Use addons",
+      "topic": "Tetra Data KubeJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "Tetra Data KubeJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/tetra-data-kubejs/queue.html": {
+      "goal": "Use addons",
+      "topic": "Tetra Data KubeJS",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "Tetra Data KubeJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/tetra-data-kubejs/register.html": {
+      "goal": "Use addons",
+      "topic": "Tetra Data KubeJS",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "Tetra Data KubeJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/theurgy-kubejs/niter.html": {
+      "goal": "Use addons",
+      "topic": "Theurgy KubeJS",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "Theurgy KubeJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/theurgy-kubejs/overview.html": {
+      "goal": "Use addons",
+      "topic": "Theurgy KubeJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "Theurgy KubeJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/theurgy-kubejs/sulfur.html": {
+      "goal": "Use addons",
+      "topic": "Theurgy KubeJS",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "Theurgy KubeJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/tooltipjs/item.html": {
+      "goal": "Use addons",
+      "topic": "TooltipJS",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "TooltipJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/tooltipjs/overview.html": {
+      "goal": "Use addons",
+      "topic": "TooltipJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "TooltipJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/vintage-kubejs/overview.html": {
+      "goal": "Use addons",
+      "topic": "Vintage KubeJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "Vintage KubeJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/vintage-kubejs/spring.html": {
+      "goal": "Use addons",
+      "topic": "Vintage KubeJS",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "Vintage KubeJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/visual-recipe-editor/menu.html": {
+      "goal": "Use addons",
+      "topic": "Visual Recipe Editor",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "Visual Recipe Editor",
+      "issues": true,
+      "examples": 0
+    },
+    "addons/visual-recipe-editor/overview.html": {
+      "goal": "Use addons",
+      "topic": "Visual Recipe Editor",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "Visual Recipe Editor",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/webkit/overview.html": {
+      "goal": "Use addons",
+      "topic": "WebKit",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "WebKit",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/webkit/requests.html": {
+      "goal": "Use addons",
+      "topic": "WebKit",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "WebKit",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/worldjs-kubejs-addon/colors.html": {
+      "goal": "Use addons",
+      "topic": "WorldJS",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "WorldJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/worldjs-kubejs-addon/overview.html": {
+      "goal": "Use addons",
+      "topic": "WorldJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "WorldJS",
+      "issues": false,
+      "examples": 0
+    },
     "tasks/craft-and-change-recipes.html": {
       "goal": "Directory",
       "topic": "Directory",
@@ -15123,6 +19964,16 @@
       "examples": 0
     },
     "tasks/work-with-data.html": {
+      "goal": "Directory",
+      "topic": "Directory",
+      "sides": [],
+      "also": [],
+      "events": [],
+      "mod": "Core",
+      "status": "Reference",
+      "examples": 0
+    },
+    "tasks/use-mod-integrations.html": {
       "goal": "Directory",
       "topic": "Directory",
       "sides": [],

@@ -93,6 +93,6 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-The following helpers set the expected named colors on text components.
+The following helpers set the expected named colors on text components. Calling `color('gold')` serialized the color as `#FFAA00`, matching Minecraft’s gold value.
 
 `black`, `darkBlue`, `darkGreen`, `darkAqua`, `darkRed`, `darkPurple`, `gold`, `gray`, `darkGray`, `blue`, `green`, `aqua`, `red`, `lightPurple`, `yellow` and `white`. Use a helper such as `Text.gold('Sample')`. The check inspected the style name.

@@ -67,4 +67,4 @@ ClientEvents.tick(event => {
 
 ## What it does
 
-Use `Client.level` inside callbacks from `Client.scheduleInTicks()` and `setTimeout()`. Both callbacks had a live level through `Client`. Their argument’s `client` field was undefined. The tick callback reported `ofTicks` as true and the 100-millisecond timeout reported false with `timer` equal to 100.
+Use `Client.level` inside callbacks from `Client.scheduleInTicks()` and `setTimeout()`. Both callbacks had a live level through `Client`. Their argument’s `client` field was undefined. The tick callback reported `ofTicks` as true and the 100-millisecond timeout reported false with `timer` equal to 100. The client’s `scheduledEvents` property and its getter returned the same queue.

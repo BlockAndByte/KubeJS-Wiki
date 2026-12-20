@@ -58,4 +58,4 @@ NetworkEvents.dataReceived('messages', event => {
 
 ## What it does
 
-Calling `server.getPlayer(player.username)` returned the same UUID as the sender. An unknown name returned null.
+Calling `server.getPlayer(player.username)` returned the same UUID as the sender. An unknown name returned null. The player’s profile name matched the plain text of their name and display name on both sides. A player without a scoreboard team returned an empty `teamId`. On the local client, the player supplied a stats object, stages, an inventory listener and a positive reach value. The player’s `server` reference was null.

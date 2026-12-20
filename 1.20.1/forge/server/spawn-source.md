@@ -79,4 +79,4 @@ NetworkEvents.dataReceived('end', event => {
 
 ## What it does
 
-When a pig spawned from a spawner, `event.type` identified a spawner spawn and `event.spawner` matched the source block entity's spawner. The block at `event.block` was air at the spawn position. Use the spawner property to identify the source.
+When a pig spawned from a spawner, `event.type` identified a spawner spawn and `event.spawner` matched the source block entity's spawner. The block at `event.block` was air at the spawn position. Use the spawner property to identify the source. A manually constructed natural spawn check had no spawner and preserved its level and block height. This checks the event data only.

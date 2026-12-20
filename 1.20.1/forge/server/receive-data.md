@@ -31,4 +31,4 @@ NetworkEvents.dataReceived('request', event => {
 
 ## What it does
 
-The client sent `request` with a message of `ping`. A server listener filtered to that channel read it with `event.data.getString('message')`. The server used `event.player.sendData('reply', {message: 'pong'})` and the client received `pong`.
+The client sent `request` with a message of `ping`. A server listener filtered to that channel read it with `event.data.getString('message')`. The server used `event.player.sendData('reply', {message: 'pong'})` and the client received `pong`. A constructed event preserved the player, the channel name and a numeric field with value 3.

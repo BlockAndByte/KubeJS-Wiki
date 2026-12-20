@@ -112,4 +112,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-The helpers `clickRunCommand`, `clickSuggestCommand`, `clickCopy`, `clickChangePage`, `clickOpenUrl` and `clickOpenFile` produced the corresponding click metadata. The check inspected the stored actions only.
+The helpers `clickRunCommand`, `clickSuggestCommand`, `clickCopy`, `clickChangePage`, `clickOpenUrl` and `clickOpenFile` produced the corresponding click metadata. The check inspected the stored actions only. Passing a suggestion to `click()` preserved the action and the text `/help`.

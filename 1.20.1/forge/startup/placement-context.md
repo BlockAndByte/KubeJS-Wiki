@@ -52,4 +52,4 @@ StartupEvents.registry('block', event => {
 
 ## What it does
 
-In the `placementState` callback, `ctx.clickedPos` identified the destination above the stone base. Both placements returned up for `ctx.clickedFace`, the grate for `ctx.item.id`, a player for `ctx.player` and six entries in `ctx.nearestLookingDirections`.
+In the `placementState` callback, `ctx.clickedPos` identified the destination above the stone base. Both placements returned up for `ctx.clickedFace`, the grate for `ctx.item.id`, a player for `ctx.player` and six entries in `ctx.nearestLookingDirections`. With the player crouching, both callback objects reported secondary use, the top face and a target at Y 80. The player, level, six directions and held birch planks matched in both.

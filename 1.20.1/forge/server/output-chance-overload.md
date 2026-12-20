@@ -56,4 +56,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-OutputItem.of with a diamond hoe stack and the number 0.5 retained both the item and the chance value. This checks the output object only.
+OutputItem.of with a diamond hoe stack and the number 0.5 retained both the item and the chance value. This checks the output object only. Calling `withChance(0.25)` on a two-stick stack produced an output with a chance of 0.25. Calling `withCount(4).withChance(0.75)` on that output retained the NBT and left the first output at two sticks and 0.25. This checks the stored values only. The output’s `toString()` returned `'2x minecraft:stick'`. Read the chance and roll bounds separately because they were absent from that string.

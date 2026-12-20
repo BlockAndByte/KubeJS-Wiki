@@ -24,4 +24,8 @@ ServerEvents.afterRecipes(event => {
 
 ## What it does
 
-The vanilla diamond hoe recipe matches both filters. The server logs `Matching recipes 1` after loading the recipes.
+The vanilla diamond hoe recipe matches both filters. The server logs `Matching recipes 1` after loading the recipes. The late event counted the wooden hoe once and visited it once with `forEachRecipe()`.
+
+## Issues
+
+Calling `event.remove()` for the wooden hoe in `ServerEvents.afterRecipes` raised `UnsupportedOperationException` while removing from an immutable map. The recipe remained available. A missing ID returned zero. Remove recipes during `ServerEvents.recipes` instead.

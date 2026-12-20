@@ -21,4 +21,4 @@ StartupEvents.registry('block', event => {
 
 ## What it does
 
-The target block returned a diamond hoe when the game requested its clone stack. This does not change its loot table.
+The target block returned a diamond hoe when the game requested its clone stack. This does not change its loot table. The callback retained its original level, position and state after the picked item was changed to a diamond hoe.

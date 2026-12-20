@@ -57,4 +57,4 @@ NetworkEvents.dataReceived('close', event => event.player.closeMenu())
 
 ## What it does
 
-Calling `gui.button` with the column, row, stack, display name and left-click callback registered a button. Clicking the diamond hoe returned its display name Garden in the callback.
+Calling `gui.button` with the column, row, stack, display name and left-click callback registered a button. Clicking the diamond hoe returned its display name Garden in the callback. In a separate inventory callback, setting a stick through the click event also changed slot 1 in the backing inventory.

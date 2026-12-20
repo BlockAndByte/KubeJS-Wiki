@@ -93,4 +93,4 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-With title registered as an alias for name, both JSON and map readers accepted title. When both keys were present the primary name won. Writing the component removed title, kept name and left an unrelated numeric field intact.
+With title registered as an alias for name, both JSON and map readers accepted title. When both keys were present the primary name won. Writing the component removed title, kept name and left an unrelated numeric field intact. The same JSON and map operations worked with strings, arrays, pairs, alternatives, mapped strings and custom objects. Rewriting the selected field kept a separate numeric field unchanged.

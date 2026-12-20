@@ -49,4 +49,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-On a fresh integrated instance, `DevProperties.get()` enabled `logErroringRecipes`, `logInvalidRecipeHandlers` and `logSkippedPlugins`. It disabled `logAddedRecipes`, `logRemovedRecipes`, `logModifiedRecipes`, `logSkippedRecipes`, `logSkippedTags` and `logGeneratedData`. The other disabled flags were `debugInfo`, `dataPackOutput`, `strictTags` and `alwaysCaptureErrors`. These are the observed defaults before local configuration changes.
+On a fresh integrated instance, `DevProperties.get()` enabled `logErroringRecipes`, `logInvalidRecipeHandlers` and `logSkippedPlugins`. It disabled `logAddedRecipes`, `logRemovedRecipes`, `logModifiedRecipes`, `logSkippedRecipes`, `logSkippedTags` and `logGeneratedData`. The other disabled flags were `debugInfo`, `dataPackOutput`, `strictTags` and `alwaysCaptureErrors`. These are the observed defaults before local configuration changes. The log types on this build are `INIT`, `DEBUG`, `INFO`, `WARN` and `ERROR`.

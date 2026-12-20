@@ -32,4 +32,4 @@ StartupEvents.registry('potion', event => {
 
 ## What it does
 
-The one-argument form stored a duration of zero. Add the duration in ticks and optionally an amplifier. The longer forms store ambient status, particle visibility, icon visibility and a hidden effect. The five-argument form used the particle setting for the icon too.
+The one-argument form stored a duration of zero. Add the duration in ticks and optionally an amplifier. The longer forms store ambient status, particle visibility, icon visibility and a hidden effect. The five-argument form used the particle setting for the icon too. The seventh argument accepts a hidden `MobEffectInstance`. A 40-tick speed effect saved a 200-tick speed effect inside it. Calling `addEffect` with a haste instance added a second, independent effect. When the stronger speed effect expired at tick 40, the weaker effect took over with 160 ticks left. It expired at tick 200. The hidden effect’s duration counts down while the stronger effect is active.

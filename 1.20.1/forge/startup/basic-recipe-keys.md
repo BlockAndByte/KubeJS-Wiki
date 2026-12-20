@@ -22,4 +22,4 @@ StartupEvents.recipeSchemaRegistry(event=>{
 
 ## What it does
 
-The product and material keys created one constructor with a required output and input. This registers a schema only.
+The product and material keys created one constructor with a required output and input. This registers a schema only. A standalone `RecipeNamespace` held five entries after registering shaped, shapeless, special, copied and basic schemas. Copying one entry into a second namespace kept the original resource ID. This checks the namespace map only.

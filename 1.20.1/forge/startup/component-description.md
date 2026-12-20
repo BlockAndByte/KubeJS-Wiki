@@ -36,4 +36,4 @@ StartupEvents.recipeSchemaRegistry(event => {
 
 ## What it does
 
-Pass DescriptionContext.DISPLAY or DescriptionContext.DEFAULT to constructorDescription on a RecipeComponentBuilder. Both descriptions listed material first and marked the optional label as label?. The question mark belongs to the description. The recipe key remains label.
+Pass DescriptionContext.DISPLAY or DescriptionContext.DEFAULT to constructorDescription on a RecipeComponentBuilder. Both descriptions listed material first and marked the optional label as label?. The question mark belongs to the description. The recipe key remains label. String, array, pair, choice, mapped and custom components all returned a component class, a nonempty type and a constructor description using `DescriptionContext.DEFAULT`. The anyString factory was callable and returned a component whose orSelf method returned that same component.

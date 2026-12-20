@@ -23,4 +23,4 @@ PlayerEvents.inventoryOpened('minecraft:generic_9x3', event =>
 
 ## What it does
 
-The `minecraft:generic_9x3` menu exposed 63 slots via `event.inventoryContainer.slots.size()`. The client and server agreed. The total includes the player inventory.
+The `minecraft:generic_9x3` menu exposed 63 slots via `event.inventoryContainer.slots.size()`. The client and server agreed. The total includes the player inventory. The inventory event returned the same menu that the chest used.

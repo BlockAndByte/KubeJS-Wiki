@@ -35,4 +35,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Water stacks of 250 and 1,000 mB matched with `equals` and `matches`. Calling `strongEquals` distinguished the amounts and accepted an identical copy. Different NBT prevented a match.
+Water stacks of 250 and 1,000 mB matched with `equals` and `matches`. Calling `strongEquals` distinguished the amounts and accepted an identical copy. Different NBT prevented a match. Both `FluidLike.of()` and `ReplacementMatch.of()` retained the original water stack.

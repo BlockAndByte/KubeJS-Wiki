@@ -58,4 +58,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-When `console.debugEnabled` was false, `console.debug` returned null. After enabling it, `console.debugf` returned a formatted log entry. Save the previous setting and restore it when finished.
+When `console.debugEnabled` was false, `console.debug` returned null. After enabling it, `console.debugf` returned a formatted log entry. Save the previous setting and restore it when finished. Calling `Platform.breakpoint()` with two strings wrote both to the log, separated by a comma and a space.

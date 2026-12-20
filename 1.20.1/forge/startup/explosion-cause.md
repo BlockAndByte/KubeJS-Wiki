@@ -37,4 +37,4 @@ StartupEvents.registry('block', event => {
 
 ## What it does
 
-The exploded callback received an explosion object, a damage source and a radius of two. Its `ctx.cause.type` identified the pig supplied by the explosion builder.
+The exploded callback received an explosion object, a damage source and a radius of two. Its `ctx.cause.type` identified the pig supplied by the explosion builder. A constructed explosion context reported the pig as both cause and igniter and a radius of three. The saved `blockState` retained stone after the live `block` changed to granite. The context did not detonate the explosion.

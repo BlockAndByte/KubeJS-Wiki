@@ -80,8 +80,8 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Use `Utils.getStat(Java.loadClass('net.minecraft.stats.Stats').JUMP)` to get the registered jump statistic. Its value was `minecraft:jump`.
+Use `Utils.getStat(Java.loadClass('net.minecraft.stats.Stats').JUMP)` to get the registered jump statistic. Its value was `minecraft:jump`. `PlayerStatsJS.statOf` accepted the registered `Stats.JUMP` constant and the resulting statistic object.
 
 ## Issues
 
-Passing the string `'minecraft:jump'` directly to `Utils.getStat` threw an exception in this Forge build.
+Passing the string `'minecraft:jump'` directly to `Utils.getStat` threw an exception in this Forge build. The same string and a freshly created `Utils.id('minecraft:jump')` each raised a NullPointerException in `PlayerStatsJS.statOf`. Use the registered constant.

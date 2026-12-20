@@ -84,4 +84,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-The head, chest, legs and feet armor properties returned the iron pieces assigned to them. Using `setEquipment('offhand', 'minecraft:shield')` replaced the torch in the offhand.
+The head, chest, legs and feet armor properties returned the iron pieces assigned to them. Using `setEquipment('offhand', 'minecraft:shield')` replaced the torch in the offhand. Assigning a torch to `offHandItem` and reading it back worked on both a pig and a zombie. After the server equipped a diamond hoe, a torch and iron armor, the client and server reported the same six items. Both found the torch with `isHoldingInAnyHand()` and rejected a stick. When the client selected hotbar slot 3, the server also reported slot 3. After client-only equipment changes, the server retained its stone axe and shield and still reported an empty helmet slot.

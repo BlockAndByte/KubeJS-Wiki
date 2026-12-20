@@ -26,4 +26,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Combining the logs tag with an oak ID pattern accepted oak logs and rejected both birch logs and oak planks.
+Combining the logs tag with an oak ID pattern accepted oak logs and rejected both birch logs and oak planks. The intersection of logs and oak accepted oak logs and rejected birch logs and iron ingots. A separate pattern for `minecraft:birch_log` accepted only birch in the same set.

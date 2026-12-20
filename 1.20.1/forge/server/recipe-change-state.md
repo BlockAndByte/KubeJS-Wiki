@@ -71,4 +71,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-The original diamond hoe began with `newRecipe` and `changed` both false. Setting the group to `tools` changed the second flag and `hasChanged()` returned true. The loaded recipe had the new group. `originalJson` was null with the tested settings.
+The original diamond hoe began with `newRecipe` and `changed` both false. Setting the group to `tools` changed the second flag and `hasChanged()` returned true. The loaded recipe had the new group. `originalJson` was null with the tested settings. Calling `save()` changed the flag from false to true. Assigning the existing result through `set` returned the same recipe. After loading, the diamond hoe still had its two-column, three-row pattern.

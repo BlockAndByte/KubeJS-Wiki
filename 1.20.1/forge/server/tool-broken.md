@@ -23,4 +23,4 @@ ItemEvents.destroyed('minecraft:wooden_pickaxe', event =>
 
 ## What it does
 
-A wooden pickaxe with one use remaining broke when the player mined stone. The callback reported the original item ID and `MAIN_HAND`. The hand was empty after the break.
+A wooden pickaxe with one use remaining broke when the player mined stone. The callback reported the original item ID and `MAIN_HAND`. The hand was empty after the break. The Forge wrapper preserved both the diamond hoe and the main hand supplied in the destruction event.

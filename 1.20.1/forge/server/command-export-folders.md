@@ -45,4 +45,4 @@ NetworkEvents.dataReceived('export', event => {
 
 ## What it does
 
-`/kjs export pack_folders` wrote four pack folders to `local/kubejs/exported_packs`. The generated item tag appeared in the high-priority virtual data pack.
+`/kjs export pack_folders` wrote four pack folders to `local/kubejs/exported_packs`. The generated item tag appeared in the high-priority virtual data pack. To supply a generated file, use `event.add()` with a JSON string and a `.json` path or `event.addJson()` with an object and a path without the suffix. Each produced a separate item tag. The server class filter blocked direct loading of the data event and pack classes. The resource manager returned distinct packs for high and low priority data. Each pack contained its own tag file. Both virtual packs provided `pack.mcmeta` as a root file. Asking for a parsed pack metadata section returned `null`. The high-priority data event exposed neither the backing virtual pack nor its addData, export or close methods.

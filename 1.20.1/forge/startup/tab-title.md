@@ -20,4 +20,4 @@ StartupEvents.modifyCreativeTab('minecraft:tools_and_utilities',event=>{
 
 ## What it does
 
-The tools tab reported the title Useful Tools.
+The tools tab reported the title Useful Tools. The event changed a test tab’s title to Farm and its icon to a diamond hoe.

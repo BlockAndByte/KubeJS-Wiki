@@ -23,4 +23,4 @@ ItemEvents.rightClicked('minecraft:apple', event =>
 
 ## What it does
 
-The apple listener received `event.item.id` when the player started using an apple. At that point `player.isUsingItem()` was true. Wait for the food event to track consumption.
+The apple listener received `event.item.id` when the player started using an apple. At that point `player.isUsingItem()` was true. Wait for the food event to track consumption. The click event exposed the held diamond hoe, the main hand and a ray trace result.

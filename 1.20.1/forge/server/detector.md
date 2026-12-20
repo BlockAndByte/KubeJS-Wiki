@@ -43,6 +43,6 @@ BlockEvents.detectorUnpowered('gate', event =>
 
 ## What it does
 
-Register a block with `event.create('gate_detector', 'detector')` in the startup block registry. Listen for `'gate'` in server scripts. The suffix is stripped from the detector ID.
+Register a block with `event.create('gate_detector', 'detector')` in the startup block registry. Listen for `'gate'` in server scripts. The suffix is stripped from the detector ID. A detector event created with power on retained its detector ID, block position and level.
 
 Placing stone alongside the detector caused no transition. A redstone block triggered `detectorChanged` and `detectorPowered` with `event.powered` true. Removing it triggered `detectorChanged` and `detectorUnpowered` with false.

@@ -30,4 +30,4 @@ StartupEvents.registry('block', event => {
 
 ## What it does
 
-For a basic custom block, the placement callback's minecraftBlock matched the block read through blockState.block after placement. Its blockBuilder and the item builder's blockBuilder both pointed to the original builder.
+For a basic custom block, the placement callback's minecraftBlock matched the block read through blockState.block after placement. Its blockBuilder and the item builder's blockBuilder both pointed to the original builder. A block item made with `BlockItemBuilder.createObject()` returned its associated block, even when that block had no automatic item. Generating assets directly on the block item builder left the output map empty. Generating block data separately produced one loot table for the block. Calling createAdditionalObjects on a temporary block builder without an item or block entity added neither to its registry.

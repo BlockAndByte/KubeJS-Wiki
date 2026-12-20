@@ -22,4 +22,4 @@ ClientEvents.lang('en_us',event=>{
 
 ## What it does
 
-The client resolved all three keys. The first call supplies a map and the second includes an explicit namespace.
+The client resolved all three keys. The first call supplies a map and the second includes an explicit namespace. The key for the diamond hoe retained `minecraft`, `en_us` and `item.minecraft.diamond_hoe`. Constructing another key with the same parts retrieved the same text.

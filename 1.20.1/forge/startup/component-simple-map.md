@@ -85,7 +85,7 @@ StartupEvents.recipeSchemaRegistry(event => {
 
 ## What it does
 
-On a string map component, `simpleMap({ore: 'material'})` read the ore field as material and wrote it back as ore. An extra field survived the round trip.
+On a string map component, `simpleMap({ore: 'material'})` read the ore field as material and wrote it back as ore. An extra field survived the round trip. The simple map wrapper retained a reference to its parent in all six tested forms.
 
 ## Issues
 

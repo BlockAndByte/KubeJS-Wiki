@@ -30,4 +30,4 @@ StartupEvents.registry('block',event=>{
 
 ## What it does
 
-The client returned green for the first block's tint at index zero and blue for the second block at index one. A model needs a matching tint index to show the color. These checks read the color provider directly.
+The client returned green for the first block's tint at index zero and blue for the second block at index one. A model needs a matching tint index to show the color. These checks read the color provider directly. A fixed tint returned the same red on layers zero and one. Two fixed tints using the same color compared equal. A blue tint compared unequal. These checks read the color values without inspecting the rendered block.

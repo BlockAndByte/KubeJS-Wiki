@@ -56,4 +56,4 @@ StartupEvents.recipeSchemaRegistry(event => {
 
 ## What it does
 
-`text.map(before, after)` applied the first callback before reading and the second after writing. The combined result was raw_diamond_saved. Calling `parentComponent()` returned the original string component.
+`text.map(before, after)` applied the first callback before reading and the second after writing. The combined result was raw_diamond_saved. Calling `parentComponent()` returned the original string component. A MappingRecipeComponent constructed with the string component and two callbacks added a prefix while reading and a suffix while writing. Each mapping wrapper retained the component it wrapped, including an already mapped component. Each new mapping kept the previous component as its parent. With two input prefixes and an output suffix, the outer input mapping ran first, the inner input mapping ran next and the suffix was added when writing. The round trip turned `oak` into `first_second_oak_last`.

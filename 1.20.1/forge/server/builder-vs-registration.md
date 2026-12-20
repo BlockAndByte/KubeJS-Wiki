@@ -66,4 +66,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-The default factory’s `createBuilder(id)` returned a builder carrying the requested ID. That ID was absent from both the builder map and the live item registry. An item created through `StartupEvents.registry('item', …)` appeared in both and the registrar returned the builder’s item.
+The default factory’s `createBuilder(id)` returned a builder carrying the requested ID. That ID was absent from both the builder map and the live item registry. An item created through `StartupEvents.registry('item', …)` appeared in both and the registrar returned the builder’s item. A builder added with `RegistryInfo.ITEM.addBuilder()` during item registration produced the same item in the vanilla and Architectury registries. `forEach()`, `iterator()` and `spliterator()` all visited both test builders.

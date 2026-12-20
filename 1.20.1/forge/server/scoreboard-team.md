@@ -66,4 +66,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-The pig's `teamId` was initially an empty string. After adding `String(pig.uuid)` to the sample team, `pig.isOnScoreboardTeam('sample')` returned true while a different team name returned false.
+The pig's `teamId` was initially an empty string. After adding `String(pig.uuid)` to the sample team, `pig.isOnScoreboardTeam('sample')` returned true while a different team name returned false. An item, an item frame and a pig each matched their assigned team and rejected a different team. All three had no passengers.

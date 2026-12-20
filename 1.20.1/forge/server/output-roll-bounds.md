@@ -50,4 +50,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-On an `OutputItem` loaded from `dev.latvian.mods.kubejs.item.OutputItem`, `withRolls(2, 5)` set a lower bound of 2 and upper bound of 5. Passing 3 alone set both bounds to 3. The copy retained its diamond hoe and 0.5 chance. This verifies the data stored on the output.
+On an `OutputItem` loaded from `dev.latvian.mods.kubejs.item.OutputItem`, `withRolls(2, 5)` set a lower bound of 2 and upper bound of 5. Passing 3 alone set both bounds to 3. The copy retained its diamond hoe and 0.5 chance. This verifies the data stored on the output. `OutputItem.of` preserved `chance`, `minRolls` and `maxRolls` when given a JSON object from `JsonIO.parseRaw`. The diamond hoe retained a chance of 0.25 and a range of two to five rolls. A plain JavaScript object with the same fields kept the item but left the chance and range unset.

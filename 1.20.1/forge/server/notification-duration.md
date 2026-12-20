@@ -20,4 +20,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-A notification built with `Notification.make()` retained the text Oak and a two-second duration. This example only builds the notification.
+A notification built with `Notification.make()` retained the text Oak and a two-second duration. This example only builds the notification. A new `NotificationBuilder()` used 5,000 milliseconds with text shadow enabled.

@@ -1,0 +1,30 @@
+---
+title: "Name a dropped apple"
+topic_id: addon.moreeventsjs.item
+kind: guide
+addon_id: moreeventsjs
+section: Addons
+folders:
+  - server_scripts
+examples:
+  - addon.moreeventsjs.item.example1
+---
+
+Requires [MoreEventsJS 1.1.0](https://www.curseforge.com/minecraft/mc-mods/moreeventsjs/files/7583222).
+
+`kubejs/server_scripts/moreeventsjs_item.js`
+
+## What it does
+
+The server gives an apple entity the name Orchard after ten ticks. A stick dropped at the same time kept its name.
+
+```javascript
+// Give dropped apples a name once they have been on the ground for ten ticks.
+ItemEntityEvents.tick(event => {
+	// Read the dropped entity before checking its item.
+	const drop = event.itemEntity
+	if (event.age === 10 && drop.item.id === 'minecraft:apple') {
+		drop.customName = Text.of('Orchard')
+	}
+})
+```

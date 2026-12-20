@@ -22,4 +22,4 @@ ClientEvents.highPriorityAssets(event => {
 
 ## What it does
 
-The call `event.stencil('kubejs:item/sample', 'sample', {'#ff0000':'#00ff00'})` takes the target texture ID, source stencil name and replacement color map. With a PNG at `kubejs/assets/kubejs/textures/stencil/sample.png`, the client generated a texture at `kubejs:textures/item/sample.png`. Red became green. Blue and transparency were preserved.
+The call `event.stencil('kubejs:item/sample', 'sample', {'#ff0000':'#00ff00'})` takes the target texture ID, source stencil name and replacement color map. With a PNG at `kubejs/assets/kubejs/textures/stencil/sample.png`, the client generated a texture at `kubejs:textures/item/sample.png`. Red became green. Blue and transparency were preserved. Calling `event.generator.stencil()` directly replaced red with yellow in a second image while preserving blue and transparent pixels.

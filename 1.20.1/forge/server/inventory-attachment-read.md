@@ -75,4 +75,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-writeAttachment recorded the diamond hoe in slot two. readAttachment cleared the existing contents before restoring that slot and skipped the out-of-range slot 99. Removing the block emptied the inventory and spawned one hoe.
+writeAttachment recorded the diamond hoe in slot two. readAttachment cleared the existing contents before restoring that slot and skipped the out-of-range slot 99. Removing the block emptied the inventory and spawned one hoe. Calling onRemove with air as the replacement state emptied the attached inventory and dropped its single diamond hoe.

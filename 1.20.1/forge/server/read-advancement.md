@@ -23,4 +23,4 @@ PlayerEvents.advancement('minecraft:story/root', event =>
 
 ## What it does
 
-Use `event.advancement.id()` in the advancement callback. Granting the root story advancement returned `minecraft:story/root`. Reading `id` without parentheses returned a function.
+Use `event.advancement.id()` in the advancement callback. Granting the root story advancement returned `minecraft:story/root`. Reading `id` without parentheses returned a function. Call `event.advancement.id()` to read the ID. Reading `id` without parentheses returned the function itself.

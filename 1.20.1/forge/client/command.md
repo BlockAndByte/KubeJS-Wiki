@@ -60,4 +60,4 @@ ClientEvents.tick(event => {
 
 ## What it does
 
-Both `Client.runCommand` and `Client.runCommandSilent` sent a command name without a leading slash. The server ran both commands. Each helper returned zero on the client, so use the server response to check what ran.
+Both `Client.runCommand` and `Client.runCommandSilent` sent a command name without a leading slash. The server ran both commands. Each helper returned zero on the client, so use the server response to check what ran. In single-player, calling `runCommand` or `runCommandSilent` on the client player or level returned zero. The server received none of those commands. Calling the same methods on `Client` delivered all four commands.

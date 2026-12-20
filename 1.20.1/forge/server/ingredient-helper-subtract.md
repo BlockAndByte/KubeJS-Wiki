@@ -105,4 +105,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-With a base that accepted apples and logs, `IngredientHelper.subtract(base, apple)` kept logs and excluded apples.
+With a base that accepted apples and logs, `IngredientHelper.subtract(base, apple)` kept logs and excluded apples. Subtracting oak logs from the logs tag left birch logs eligible and excluded iron ingots.

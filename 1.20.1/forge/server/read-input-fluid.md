@@ -64,4 +64,4 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-The recipe helper `r.writeInputFluid(r.readInputFluid(Fluid.water(250)))` preserved the water amount of 250. This checks the helper without adding a fluid input to a crafting recipe.
+The recipe helper `r.writeInputFluid(r.readInputFluid(Fluid.water(250)))` preserved the water amount of 250. This checks the helper without adding a fluid input to a crafting recipe. The input fluid helper matched 125 mB and 375 mB of water and rejected lava. With water as the replacement for 500 mB of lava, the returned stack held 500 mB of water. This checks the replacement helper directly.

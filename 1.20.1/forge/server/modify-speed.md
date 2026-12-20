@@ -84,4 +84,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Starting from 0.25, adding 0.25 produced 0.5. Setting the base multiplier to 0.5 then gave 0.375. Setting the total multiplier to 1 gave 0.5. The three helpers replace the same modifier.
+Starting from 0.25, adding 0.25 produced 0.5. Setting the base multiplier to 0.5 then gave 0.375. Setting the total multiplier to 1 gave 0.5. The three helpers replace the same modifier. For a player with a base speed of 0.125, the same three calls gave 0.375, 0.1875 and 0.25 on both sides.

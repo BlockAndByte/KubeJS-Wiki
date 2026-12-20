@@ -1,0 +1,31 @@
+---
+title: "Build a screen layout"
+topic_id: addon.guijs.screen
+kind: guide
+addon_id: guijs
+section: Addons
+folders:
+  - client_scripts
+examples:
+  - addon.guijs.screen.example1
+---
+
+Requires [GuiJS 1.0](https://www.curseforge.com/minecraft/mc-mods/guijs/files/7894604).
+
+`kubejs/client_scripts/guijs_screen.js`
+
+## What it does
+
+First [register the screen](register.md). Call `GuiJS.open('example:orchard')` in a client script after joining a world. The test built one label and one button and closed the screen with `GuiJS.close()`.
+
+```javascript
+// Pick the screen ID and define its content.
+GUIEvents.createUI('example:orchard', event => {
+	event.setTitle('Orchard')
+	// Place the label at x 12 and y 20.
+	event.label('Harvest', 12, 20)
+	// Give the button text, x and y position, width and height.
+	event.button('Apples', 12, 44, 80, 20)
+	console.info('Built ' + event.title + '/' + event.labels.size() + '/' + event.buttons.size())
+})
+```

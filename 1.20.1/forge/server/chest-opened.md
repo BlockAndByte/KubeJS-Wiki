@@ -23,4 +23,4 @@ PlayerEvents.chestOpened(event =>
 
 ## What it does
 
-Open a single chest and read `event.inventory.containerSize`. The chest opened with 27 slots. The corresponding complete menu had 63 slots.
+Open a single chest and read `event.inventory.containerSize`. The chest opened with 27 slots. The corresponding complete menu had 63 slots. With a single chest, the event identified both the chest block and its block entity inventory.

@@ -47,7 +47,7 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-The partial ingredient accepted a copied stick with the requested grade and a stack with an extra field. It rejected another grade.
+The partial ingredient accepted a copied stick with the requested grade and a stack with an extra field. It rejected another grade. A partial match on a stick with `grade:1` allowed an extra key and rejected a missing grade or `grade:2`. The platform helper accepted an extra field when the required grade matched. A plain hoe failed.
 
 ## Issues
 

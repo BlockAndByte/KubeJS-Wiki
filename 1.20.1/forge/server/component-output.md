@@ -82,4 +82,4 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-The product matched the diamond hoe and rejected the iron hoe before replacement. Calling `replaceOutput()` changed the product to an iron hoe. The component reported that the value had changed.
+The product matched the diamond hoe and rejected the iron hoe before replacement. Calling `replaceOutput()` changed the product to an iron hoe. The component reported that the value had changed. An item, array, choice, mapped value and named field all matched and replaced a diamond hoe with an iron hoe. A pair built with `and()` and a boolean left the diamond hoe unchanged. An output entry matched the diamond hoe and rejected the iron hoe until the replacement ran.

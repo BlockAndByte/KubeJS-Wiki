@@ -60,4 +60,4 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-With matchJsonRecipes enabled, a JsonRecipeJS copy of the birch planks recipe matched the birch log input and plank output. Disabling the option stopped both matches. Turning it back on restored them. This recipe wrapper returned false for both direct replacement calls.
+With matchJsonRecipes enabled, a JsonRecipeJS copy of the birch planks recipe matched the birch log input and plank output. Disabling the option stopped both matches. Turning it back on restored them. This recipe wrapper returned false for both direct replacement calls. Calling deserialize followed by serialize left the same JSON object and its original test value in place.

@@ -64,4 +64,4 @@ ServerEvents.chestLootTables(event => {
 
 ## What it does
 
-Calling `table.clearPools()` removed the original potato pool. Separate calls to `clearFunctions()` and `clearConditions()` removed the corresponding sections from the serialized table.
+Calling `table.clearPools()` removed the original potato pool. Separate calls to `clearFunctions()` and `clearConditions()` removed the corresponding sections from the serialized table. After removing the original conditions and pools and adding a single apple pool, a chest roll returned only one apple.

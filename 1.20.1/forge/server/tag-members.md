@@ -45,4 +45,4 @@ ServerEvents.tags('item', event => {
 
 ## What it does
 
-Calling `event.get('kubejs:nested').getObjectIds()` resolved both items from the nested food tag. The item registry IDs from `event.getElementIds()` also included sticks.
+Calling `event.get('kubejs:nested').getObjectIds()` resolved both items from the nested food tag. The item registry IDs from `event.getElementIds()` also included sticks. A tag wrapper for axes printed both the item registry and the tag ID as `<minecraft:item / #minecraft:axes>`.

@@ -30,4 +30,4 @@ ServerEvents.chestLootTables(event => {
 
 ## What it does
 
-The call `entry.name('Twigs', 'this')` supplied a fixed name and selected the current entity as the context. The stick was named Twigs.
+The call `entry.name('Twigs', 'this')` supplied a fixed name and selected the current entity as the context. The stick was named Twigs. With `this` as the second argument, the table, pool and conditional function each applied the supplied name to a rolled stick.

@@ -64,4 +64,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Use `dev.latvian.mods.kubejs.client.ModelGenerator` through `Java.loadClass()` to build model JSON. In `model.element()`, passing a box from (0, 0, 0) to (1, 0.5, 1) into `el.box()` wrote an upper Y coordinate of 8 in model units.
+Use `dev.latvian.mods.kubejs.client.ModelGenerator` through `Java.loadClass()` to build model JSON. In `model.element()`, passing a box from (0, 0, 0) to (1, 0.5, 1) into `el.box()` wrote an upper Y coordinate of 8 in model units. A half-height box ended at Y 8 in the generated model. Its upper face kept the `#top` texture reference.

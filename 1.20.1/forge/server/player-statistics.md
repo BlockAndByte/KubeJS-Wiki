@@ -108,4 +108,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-On `player.stats`, use `playTime`, `timeSinceDeath`, `timeSinceRest` and `timeCrouchTime` for the time counters. Movement counters include `jumps`, `walkDistance`, `sprintDistance`, `swimDistance` and `crouchDistance`. The player also exposes `deaths`, `mobKills`, `animalsBred`, `playerKills` and `fishCaught`.
+On `player.stats`, use `playTime`, `timeSinceDeath`, `timeSinceRest` and `timeCrouchTime` for the time counters. Movement counters include `jumps`, `walkDistance`, `sprintDistance`, `swimDistance` and `crouchDistance`. The player also exposes `deaths`, `mobKills`, `animalsBred`, `playerKills` and `fishCaught`. Two PlayerStatsJS wrappers created with the same StatsCounter shared a jump count of seven. A separate counter and the player’s own counter both stayed at zero.

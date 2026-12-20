@@ -66,4 +66,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Assigning `pig.x`, `pig.y` and `pig.z` separately before spawning preserved all three coordinates, including half-block positions.
+Assigning `pig.x`, `pig.y` and `pig.z` separately before spawning preserved all three coordinates, including half-block positions. Setting X, Y and Z separately on an unspawned item and an unspawned frame moved both to the requested block coordinates.

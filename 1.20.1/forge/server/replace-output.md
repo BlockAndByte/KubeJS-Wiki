@@ -48,4 +48,4 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-Use `event.replaceOutput` with a recipe filter, the old result and the new result. The existing ingredients still matched after replacement and assembly returned the new result.
+Use `event.replaceOutput` with a recipe filter, the old result and the new result. The existing ingredients still matched after replacement and assembly returned the new result. Make this change during `ServerEvents.recipes`. Calling `replaceOutput()` on the already loaded pickaxe and plank recipes returned `false` and left both results unchanged.

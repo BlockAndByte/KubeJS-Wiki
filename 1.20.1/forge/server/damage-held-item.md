@@ -52,4 +52,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-On a zombie, `damageHeldItem()` took one durability from a diamond hoe. Calling `damageHeldItem('main_hand', 3)` took three more. Supplying a break callback as the third argument ran it when the tool broke and left the hand empty.
+On a zombie, `damageHeldItem()` took one durability from a diamond hoe. Calling `damageHeldItem('main_hand', 3)` took three more. Supplying a break callback as the third argument ran it when the tool broke and left the hand empty. On a Forge test player the no-argument call damaged the main hand by one. The offhand form took three points from a shovel. Breaking that shovel called the supplied callback once and left the main hand unchanged. Apply durability changes on the server. On a local client player with temporary equipment, all three forms left damage unchanged and no break callback fired. The server inventory stayed empty.

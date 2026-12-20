@@ -20,4 +20,4 @@ ClientEvents.highPriorityAssets(event => {
 
 ## What it does
 
-The client resource manager found `kubejs:checks/probe.json` after loading. The generator adds the JSON extension.
+The client resource manager found `kubejs:checks/probe.json` after loading. The generator adds the JSON extension. For a raw resource, `event.generator.add` takes an ID and a supplier of Java bytes. Two reads returned the same bytes by default and with the optional third argument set to `false`. With `true`, each read called the supplier again. A plain JavaScript array failed the byte-array conversion.

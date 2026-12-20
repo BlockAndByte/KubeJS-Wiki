@@ -85,4 +85,4 @@ StartupEvents.recipeSchemaRegistry(event => {
 
 ## What it does
 
-Calling `asArrayOrSelf()` on a string component wrote a single oak value as a string. Two values stayed in an array, and an empty array stayed empty.
+Calling `asArrayOrSelf()` on a string component wrote a single oak value as a string. Two values stayed in an array, and an empty array stayed empty. The ArrayRecipeComponent constructor accepted a string component, a true flag allowing scalar output, the array class and an empty array. A one-element array containing oak then wrote as the string oak. Calling `orSelf()` on an existing array returned the same object. It still wrote one value as an array. To write a single string directly, call `asArrayOrSelf()` on the string component instead.

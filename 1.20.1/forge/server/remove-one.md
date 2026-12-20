@@ -20,4 +20,4 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-Calling `r.remove()` removed the selected recipe. The recipe manager no longer had the diamond hoe recipe after loading.
+Calling `r.remove()` removed the selected recipe. The recipe manager no longer had the diamond hoe recipe after loading. In `ServerEvents.recipes`, removing the stone pickaxe by ID took its match count from one to zero. After loading, the stone axe was still present and the stone pickaxe was absent.

@@ -81,4 +81,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-A value written to one oak log's `typeData` was available on another oak log facing a different direction. Two stick stacks also shared a value while coal did not. This test did not check persistence across restarts.
+A value written to one oak log's `typeData` was available on another oak log facing a different direction. Two stick stacks also shared a value while coal did not. This test did not check persistence across restarts. The diamond hoe stack read the value written to the underlying item’s `typeData`. Data stored on the stone block type was still present when the block was looked up again. Granite had no entry for the same key. For stone, `id` and `idLocation` both represented minecraft:stone, and `mod` returned minecraft.

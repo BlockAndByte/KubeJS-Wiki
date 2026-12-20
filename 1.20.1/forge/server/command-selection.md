@@ -23,4 +23,4 @@ ServerEvents.commandRegistry(event =>
 
 ## What it does
 
-Read event.selection during ServerEvents.commandRegistry. It reported INTEGRATED when the player opened a single-player world.
+Read event.selection during ServerEvents.commandRegistry. It reported INTEGRATED when the player opened a single-player world. On the dedicated server, `isForMultiPlayer()` returned true and `isForSinglePlayer()` returned false. The event supplied commands, arguments, a registry context and built-in suggestions.

@@ -25,7 +25,7 @@ ClientEvents.highPriorityAssets(event=>{
 
 ## What it does
 
-The first part always adds stone. The second adds a log rotated 90 degrees around Y when north is true and east is false.
+The first part always adds stone. The second adds a log rotated 90 degrees around Y when north is true and east is false. Create the part through the generator. Calling `toJson()` on a standalone part failed because the condition was missing. The generator supplied the condition and preserved the model and UV lock.
 
 ## Issues
 

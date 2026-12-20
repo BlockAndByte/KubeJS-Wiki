@@ -22,4 +22,4 @@ BlockEvents.modification(event => {
 
 ## What it does
 
-Stone reported a destroy speed of four.
+Stone reported a destroy speed of four. On the server, changing the stone state’s destroy speed to 3 and removing its tool requirement changed both readings. Restoring them returned the speed to 1.5 and reinstated the tool requirement.

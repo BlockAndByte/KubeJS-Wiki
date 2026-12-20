@@ -1,0 +1,23 @@
+---
+title: "Name a block and its item"
+topic_id: core.startup.block-label
+kind: guide
+folders:
+  - startup_scripts
+examples:
+  - core.startup.block-label.example1
+---
+
+Save this in `kubejs/startup_scripts/block-label.js`. Restart the server.
+
+```javascript
+// Select the block registry and supply the callback.
+StartupEvents.registry('block',event=>{
+	// Name the tile and tag both the block and its item.
+	event.create('sample_tile').displayName('Amber Tile').tag('kubejs:amber_tiles')
+})
+```
+
+## What it does
+
+The client displayed Amber Tile for both the block translation and its held item. Calling `tag()` added both forms to the amber tiles tag. Neither belonged to the logs tag.

@@ -92,4 +92,4 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-Using the diamond hoe recipe as context, the component builder read a diamond material and a diamond hoe product. Writing the value, reading its JSON and writing again preserved both IDs.
+Using the diamond hoe recipe as context, the component builder read a diamond material and a diamond hoe product. Writing the value, reading its JSON and writing again preserved both IDs. The nonempty samples passed `checkEmpty` with an empty message. The string, array, pair, choice and mapped string reported a change when given the second sample.

@@ -50,4 +50,4 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-On the shapeless recipe, both `recipe.getSchema()` and `recipe.getSerializationTypeFunction()` returned objects. The assigned vanilla ID was available through `recipe.getOrCreateId()`.
+On the shapeless recipe, both `recipe.getSchema()` and `recipe.getSerializationTypeFunction()` returned objects. The assigned vanilla ID was available through `recipe.getOrCreateId()`. The diamond hoe reported the namespace minecraft, path diamond_hoe and type minecraft:crafting_shaped. Constructing a blank RecipeJS twice produced distinct objects. On the loaded pickaxe and plank recipes, `getType()` matched the registered serializer IDs `kubejs:shaped` and `kubejs:shapeless`. Both recipes had a schema and retained their `minecraft` recipe IDs. A new schema type with the same namespace, identifier and schema returned the registered crafting serializer. Both shaped and shapeless recipe classes could be constructed directly.

@@ -24,4 +24,4 @@ ServerEvents.chestLootTables(event=>{
 
 ## What it does
 
-The rolled stack had five sticks, the name Oak and the NBT field rank set to three.
+The rolled stack had five sticks, the name Oak and the NBT field rank set to three. The same name setter worked on a whole loot table, on one pool and inside a conditional function. Each test returned a stick with the name from the selected location.

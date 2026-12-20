@@ -39,4 +39,4 @@ Hooks.removed(e => checkStage(e, 'removed'))
 
 ## What it does
 
-The Java `Stages.added` listener saw `event.stage` equal to `potter` and found the stage present through `event.playerStages`. A duplicate add returned false. Neither the duplicate nor `addNoUpdate` fired the listener.
+The Java `Stages.added` listener saw `event.stage` equal to `potter` and found the stage present through `event.playerStages`. A duplicate add returned false. Neither the duplicate nor `addNoUpdate` fired the listener. Calling `Stages.invokeAdded` directly delivered the callback while the stage was still absent. Use the stage collection to grant membership. The added callback returned the same server player who had received the stage.

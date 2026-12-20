@@ -93,4 +93,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-The expression `a.specialEquals(b, false)` matched four sticks with two plain sticks and rejected a stick with a rank tag. The short string stick also matched the plain stack.
+The expression `a.specialEquals(b, false)` matched four sticks with two plain sticks and rejected a stick with a rank tag. The short string stick also matched the plain stack. The static `ItemStackKJS.checkSpecialEquality` helper matched a single stick with a stack of three sticks. It rejected stone with either value of the shallow flag. For `ItemStackKey`, changing the number of apples kept the key equal. Changing the NBT value made it different.

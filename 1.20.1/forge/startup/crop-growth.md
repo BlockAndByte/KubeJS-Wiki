@@ -30,4 +30,4 @@ StartupEvents.registry('block', event => {
 
 ## What it does
 
-On a random tick the first crop gained one age level. Bonemeal added two levels at a time, stopping at age four. Returning zero in both callbacks kept the second crop at age zero. The survival callbacks always allow the first crop and always reject the second.
+On a random tick the first crop gained one age level. Bonemeal added two levels at a time, stopping at age four. Returning zero in both callbacks kept the second crop at age zero. The survival callbacks always allow the first crop and always reject the second. Calling randomTick returned the crop builder unchanged. The log directed the script to growTick instead.

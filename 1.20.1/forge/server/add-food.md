@@ -66,4 +66,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Starting with 12 food points and two saturation points, `player.addFood(3, 0.5)` raised food to 15 and saturation to five on the Forge test player.
+Starting with 12 food points and two saturation points, `player.addFood(3, 0.5)` raised food to 15 and saturation to five on the Forge test player. Change food on the server. Client-only edits raised local food to 16 and saturation to six while the server still reported 20 and five. Calling `addExhaustion(1)` increased exhaustion by one on the survival server. The same call on the client left exhaustion unchanged.

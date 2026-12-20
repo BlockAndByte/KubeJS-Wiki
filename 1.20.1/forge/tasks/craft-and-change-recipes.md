@@ -145,6 +145,7 @@ directory: true
 - [Replace a recipe input](../server/replace-input.md)
 - [Replace a recipe output](../server/replace-output.md)
 - [Reserve a recipe identifier](../server/reserve-id.md)
+- [Set the recipe item error flag](../server/item-error-flag.md)
 - [Stream matching recipes](../server/recipe-stream.md)
 - [Tell whether a recipe was edited](../server/recipe-change-state.md)
 - [Visit each matching recipe](../server/for-each-recipe.md)

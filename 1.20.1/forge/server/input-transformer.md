@@ -96,7 +96,7 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Pass the replacement directly to replaceInput. The loaded pickaxe recipe accepted iron ingots and returned an iron pickaxe.
+Pass the replacement directly to replaceInput. The loaded pickaxe recipe accepted iron ingots and returned an iron pickaxe. Calling the fluid input wrapper’s `replaceInput` directly returned that wrapper. The callback never ran. This check exercised the wrapper without editing a recipe. Calling `replaceInput` on a single iron input with a three-diamond original returned three iron ingots. The replacement template stayed at one. Calling the transformer directly also passed the original count to its callback. Calling `replaceInput()` directly on the transformer record returned the same record without invoking the callback. This differs from passing the record to the recipe component as in the example.
 
 ## Issues
 

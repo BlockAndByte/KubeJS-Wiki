@@ -39,4 +39,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Use `areItemsEqual` for shared item identity. A plain stick and a tagged stick matched, while `isNBTEqual` distinguished their tags. `equalsIgnoringCount` matched two stacks carrying the same data at different counts.
+Use `areItemsEqual` for shared item identity. A plain stick and a tagged stick matched, while `isNBTEqual` distinguished their tags. `equalsIgnoringCount` matched two stacks carrying the same data at different counts. Two distinct sticks with the same NBT but counts of two and five compared equal with `===`. Changing the count of the copy left the original at two. Compare `.count` separately when quantity matters.

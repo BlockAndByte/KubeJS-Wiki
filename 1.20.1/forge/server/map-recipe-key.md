@@ -57,4 +57,8 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-`SimpleMappingRecipeComponent.to(source, {first: 'second'})` moved the value to `second` in the original Java map, overwriting the previous value. A missing source key created nothing. Use a copy if you need the original keys.
+`SimpleMappingRecipeComponent.to(source, {first: 'second'})` moved the value to `second` in the original Java map, overwriting the previous value. A missing source key created nothing. Use a copy if you need the original keys. Reading a mutable LinkedHashMap through a SimpleMappingRecipeComponent changed the key metal to name in the supplied map. Writing the component restored metal in the JSON output.
+
+## Issues
+
+Passing a plain JavaScript object as the input to this read operation raised `UnsupportedOperationException`. Supply a mutable Java map for the input. The mapping rules themselves can use a JavaScript object.

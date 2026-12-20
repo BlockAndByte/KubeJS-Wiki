@@ -66,4 +66,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-An item frame passed `isFrame()` and a bat passed `isAmbientCreature()`. A squid passed `isWaterCreature()` while a cod did not. Use that check for the specific spawn category, rather than every aquatic mob.
+An item frame passed `isFrame()` and a bat passed `isAmbientCreature()`. A squid passed `isWaterCreature()` while a cod did not. Use that check for the specific spawn category, rather than every aquatic mob. `isAnimal()` checks whether Minecraft marks the entity category as persistent. A pig, dropped item, item frame and Forge test player all returned true. A zombie returned false. Use `isLiving()` to exclude items and frames, and `isPlayer()` to distinguish players. For a specific species, compare the entity type ID. `isUndead()` returned true for a zombie and false for a pig. The local player counted as living and peaceful on both sides. `isAnimal()` also returned true for the player, so use `isPlayer()` when you need to distinguish players.

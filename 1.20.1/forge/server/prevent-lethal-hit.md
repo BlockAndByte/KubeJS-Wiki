@@ -71,4 +71,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Set event.entity.health to a positive value and cancel EntityEvents.death. The pig survived with four health and produced no drops. The next lethal hit with the protection disabled killed it and fired the drops event.
+Set event.entity.health to a positive value and cancel EntityEvents.death. The pig survived with four health and produced no drops. The next lethal hit with the protection disabled killed it and fired the drops event. When the hit went through, the hurt and death callbacks carried the same pig and fall damage source. Health reached zero.

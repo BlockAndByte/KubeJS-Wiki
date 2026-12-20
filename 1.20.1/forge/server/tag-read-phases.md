@@ -64,4 +64,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Reading `getObjectIds()` on a tag during preparation returned an empty list. At that point `event.vanillaRegistry` was null. The callback ran again with the item registry available. Read the tag before checking for the registry. Returning early on an empty `getElementIds()` alone skipped the edits in the initial test.
+Reading `getObjectIds()` on a tag during preparation returned an empty list. At that point `event.vanillaRegistry` was null. The callback ran again with the item registry available. Read the tag before checking for the registry. Returning early on an empty `getElementIds()` alone skipped the edits in the initial test. After reading the members, checking `event.vanillaRegistry` allowed the edit to run with the item registry ready. Passing a stick and a carrot together to `event.remove()` left only the apple, including after loading.

@@ -58,4 +58,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-With the player facing south at rest, `player.boostElytraFlight()` left forward motion at zero. During elytra flight the same call increased it to 0.85.
+With the player facing south at rest, `player.boostElytraFlight()` left forward motion at zero. During elytra flight the same call increased it to 0.85. The local player’s velocity also stayed the same when the player was not gliding.

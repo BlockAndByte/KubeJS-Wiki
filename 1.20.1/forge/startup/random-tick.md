@@ -20,4 +20,4 @@ StartupEvents.registry('block', event => {
 
 ## What it does
 
-The block changed into a gold block when its random tick ran. This does not set a fixed delay.
+The block changed into a gold block when its random tick ran. This does not set a fixed delay. The callback’s level and server matched the original block’s level and server. It retained the supplied block and random source.

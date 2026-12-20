@@ -55,4 +55,4 @@ StartupEvents.recipeSchemaRegistry(event => {
 
 ## What it does
 
-`RegistryInfo.ITEM.autoWrap` and `RegistryInfo.CUSTOM_STAT.autoWrap` were false. `RegistryInfo.BLOCK.autoWrap` was true. The item registry used `item` as its language key prefix and the effect registry used `effect`.
+`RegistryInfo.ITEM.autoWrap` and `RegistryInfo.CUSTOM_STAT.autoWrap` were false. `RegistryInfo.BLOCK.autoWrap` was true. The item registry used `item` as its language key prefix and the effect registry used `effect`. On an isolated registry, `fireRegistryEvent()` delivered one additional callback. `registerObjects()` visited zero entries before a builder was added and one afterward. A `for...of` loop saw that same ID. This checks the callback and builder collection only.

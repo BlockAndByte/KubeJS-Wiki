@@ -24,4 +24,4 @@ PlayerEvents.inventoryChanged(event => {
 
 ## What it does
 
-Taking a crafting result and collecting a furnace result both delivered the matching `event.item.id` with `event.slot` equal to -1. Check the slot before using it as an inventory index.
+Taking a crafting result and collecting a furnace result both delivered the matching `event.item.id` with `event.slot` equal to -1. Check the slot before using it as an inventory index. The change event reported slot 5 and the apple supplied for that slot. An inventory listener reported one change when the stack changed. A data-only update left the count at zero.

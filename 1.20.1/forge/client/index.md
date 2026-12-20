@@ -62,6 +62,7 @@ Folder: `kubejs/client_scripts/`
 - [Cancel a client timeout](cancel-timeout.md)
 - [Count client ticks](tick.md)
 - [Detect a client login](login.md)
+- [Find a client block by position](lookup-block.md)
 - [Handle a client disconnect](logout.md)
 - [List the names in an event group](list-event-names.md)
 - [Open and close the inventory screen](current-screen.md)
@@ -71,6 +72,7 @@ Folder: `kubejs/client_scripts/`
 - [Repeat a client callback in ticks](repeat-ticks.md)
 - [Request a notification from the server](request-toast.md)
 - [Send a command from the client](command.md)
+- [Set the window title](window-title.md)
 - [Stop a repeating client timer](clear-interval.md)
 - [Write a JSON resource through the generator](asset-generator-json.md)
 
@@ -152,3 +154,24 @@ Folder: `kubejs/client_scripts/`
 - [Use a texture for a toast icon](toast-texture.md)
 - [Use an atlas sprite for a toast](toast-atlas.md)
 - [Write a local chat line](local-chat.md)
+
+### Just Enough Items (JEI)
+
+- [Add a tagged item in JEI](jei-add-items.md)
+- [Add an information page in JEI](jei-information.md)
+- [Distinguish JEI items by NBT](jei-subtypes.md)
+- [Filter JEI entries by unique ID](jei-hide-custom.md)
+- [Hide a crafting recipe in JEI](jei-remove-recipes.md)
+- [Hide a recipe category in JEI](jei-remove-categories.md)
+- [Hide an item in JEI](jei-hide-items.md)
+- [Hide fluids in JEI](jei-hide-fluids.md)
+- [Restore a fluid entry in JEI](jei-add-fluids.md)
+
+### Roughly Enough Items (REI)
+
+- [Add an information display in REI](rei-information.md)
+- [Add an item to REI](rei-add.md)
+- [Group related items in REI](rei-group-entries.md)
+- [Hide a crafting recipe in REI](rei-remove-recipes.md)
+- [Hide a recipe category in REI](rei-remove-categories.md)
+- [Hide an item in REI](rei-hide.md)

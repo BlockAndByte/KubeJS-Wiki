@@ -59,4 +59,4 @@ NetworkEvents.dataReceived('finish', event => {
 
 ## What it does
 
-With the player's own inventory menu active, assigning three sticks to `player.mouseItem` and calling `player.sendInventoryUpdate()` showed the same stack on the client. Assigning `Item.empty` cleared the cursor.
+With the player's own inventory menu active, assigning three sticks to `player.mouseItem` and calling `player.sendInventoryUpdate()` showed the same stack on the client. Assigning `Item.empty` cleared the cursor. Putting paper on the client cursor left the server cursor empty.

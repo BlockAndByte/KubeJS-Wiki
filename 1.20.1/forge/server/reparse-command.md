@@ -41,4 +41,4 @@ ServerEvents.command('time', event => {
 
 ## What it does
 
-A time command handler replaced the original parse results with a new parse using the same command source. The input changed from time set day to time set noon. The server clock confirmed 6000 ticks. The handler's exception was null.
+A time command handler replaced the original parse results with a new parse using the same command source. The input changed from time set day to time set noon. The server clock confirmed 6000 ticks. The handler's exception was null. Wrapping a parsed time query in CommandEventJS preserved the server and the command name. A lazy success message on a server command source called its supplier once.

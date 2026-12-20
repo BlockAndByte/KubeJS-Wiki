@@ -1,0 +1,26 @@
+---
+title: "Detect EMC registration"
+topic_id: addon.kubejs-projecte-fork.emc
+kind: guide
+addon_id: kubejs-projecte-fork
+section: Addons
+folders:
+  - server_scripts
+examples:
+  - addon.kubejs-projecte-fork.emc.example1
+---
+
+Requires [KubeJS ProjectE Fork 1.0](https://modrinth.com/mod/kubejs-projecte-fork/version/KLeYooZr).
+
+`kubejs/server_scripts/kubejs-projecte-fork_emc.js`
+
+## What it does
+
+The callback sets `global.emcReady` to true while ProjectE collects EMC settings.
+
+```javascript
+// Record when ProjectE collects EMC settings.
+ProjectEEvents.setEMC(event => {
+	global.emcReady = true
+})
+```

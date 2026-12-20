@@ -33,7 +33,7 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-The registry check `Item.exists('minecraft:stick')` returned true and a missing ID returned false.
+The registry check `Item.exists('minecraft:stick')` returned true and a missing ID returned false. `Item.isItem()` returned false for the raw diamond hoe and for the stack returned by `Item.of()`. Use `Item.exists()` to check a registry ID.
 
 ## Issues
 

@@ -63,4 +63,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-The Java helper `RegistryInfo.ITEM.hasValue(Utils.id('minecraft:diamond_hoe'))` returned true. The same ID was absent from the block registry. The item lookup returned the original ID when converted back.
+The Java helper `RegistryInfo.ITEM.hasValue(Utils.id('minecraft:diamond_hoe'))` returned true. The same ID was absent from the block registry. The item lookup returned the original ID when converted back. Wrapping an item already in the registry returned that same object. Wrapping `null` returned `null`. The item registry printed as `minecraft:item` and compared unequal to the block registry.

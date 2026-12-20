@@ -84,4 +84,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Calling `mob.setAttributeBaseValue('minecraft:generic.follow_range', 60)` on the test zombie produced a total follow range of 60.
+Calling `mob.setAttributeBaseValue('minecraft:generic.follow_range', 60)` on the test zombie produced a total follow range of 60. Setting the player’s knockback resistance base to 0.25 produced a total of 0.25 on both sides.

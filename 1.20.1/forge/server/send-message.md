@@ -58,4 +58,4 @@ NetworkEvents.dataReceived('messages', event => {
 
 ## What it does
 
-The connected client received both `player.tell('Personal check')` and `server.tell('Broadcast check')` as chat messages with the overlay flag off.
+The connected client received both `player.tell('Personal check')` and `server.tell('Broadcast check')` as chat messages with the overlay flag off. An entity list containing a player, a dropped item, an item frame and a pig delivered one chat message to the player. Messages addressed only to those three non-player entities did not reach the test client. The list’s name was `EntityList`, while its display name included the entries. The server, level and a pig all returned nonempty names and display names. With nobody online, only the server returned player-list text from `runCommand("list")`. With one player in the level, `level.tell()` delivered chat and both command methods returned 1 for `list`.

@@ -64,4 +64,4 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-The iron smelting ingredient matched raw iron as an input and rejected an output test. The result matched the iron ingot as an output and rejected raw iron. These checks used `isInput` and `isOutput` on copied component values.
+The iron smelting ingredient matched raw iron as an input and rejected an output test. The result matched the iron ingot as an output and rejected raw iron. These checks used `isInput` and `isOutput` on copied component values. The three role names are `INPUT`, `OUTPUT` and `OTHER`. Each resolved to the matching role.

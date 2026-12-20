@@ -21,4 +21,4 @@ StartupEvents.registry('fluid', event => {
 
 ## What it does
 
-The client returned the vanilla still and flowing water textures for this fluid with a blue tint. The check inspected resource names and tint values.
+The client returned the vanilla still and flowing water textures for this fluid with a blue tint. The check inspected resource names and tint values. The client selected the translucent layer for both the source and flowing forms after `translucent()`. Calling `renderType('cutout')` selected the cutout layer on a second source fluid.

@@ -20,4 +20,4 @@ StartupEvents.registry('block', event => {
 
 ## What it does
 
-The crop had four possible ages, zero through three. The check read the registered age range only.
+The crop had four possible ages, zero through three. In a separate drop check with seeds disabled, an immature crop dropped nothing. At age three, `crop` with a carrot alone and `crop` with a potato and chance `1` both produced their items. A beetroot with chance `0` never dropped. A shape builder with maximum age 3 returned four entries. Heights 4 and 16 corresponded to one quarter of a block and one full block. Copy the returned list into a Java `ArrayList` if direct access fails in Rhino. The texture key `2.0` selected the image for growth stage 2.

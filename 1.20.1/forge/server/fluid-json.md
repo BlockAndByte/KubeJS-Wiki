@@ -65,7 +65,7 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-The water stack serialized with an amount of 250, an NBT rank of three and a chance of 0.75. The fluid ID, amount and rank survived the round trip.
+The water stack serialized with an amount of 250, an NBT rank of three and a chance of 0.75. The fluid ID, amount and rank survived the round trip. For a 375 mB water stack, `toNBT()` retained the water ID, amount and custom rank key. The string representation included the amount.
 
 ## Issues
 

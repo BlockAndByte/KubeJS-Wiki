@@ -27,4 +27,4 @@ WorldgenEvents.remove(event=>{
 
 ## What it does
 
-The birch forest lost its regular diamond ore feature and retained its middle iron feature. The same diamond filter on the vegetation layer in forest left its ore feature intact. These checks examined the loaded biome generation settings.
+The birch forest lost its regular diamond ore feature and retained its middle iron feature. The same diamond filter on the vegetation layer in forest left its ore feature intact. These checks examined the loaded biome generation settings. A new removal configuration used `UNDERGROUND_ORES` and an unrestricted biome predicate. Its initial block filter rejected stone.

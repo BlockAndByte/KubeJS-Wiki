@@ -24,4 +24,4 @@ StartupEvents.registry('item', event => {
 
 ## What it does
 
-The armor preset stored four base icons, tools stored five and equipment combined all nine. The crystal preset provided six additional slot icons and the ingot and crystal preset provided seven. The individual icon helpers produced the same sets.
+The armor preset stored four base icons, tools stored five and equipment combined all nine. The crystal preset provided six additional slot icons and the ingot and crystal preset provided seven. The individual icon helpers produced the same sets. The helmet, chestplate, leggings, boots and five tool helpers each supplied one base-slot icon. The seven material helpers each supplied one additional-slot icon. `dustIcon()` selected redstone dust, `shardIcon()` selected amethyst and `lapisIcon()` selected lapis lazuli.

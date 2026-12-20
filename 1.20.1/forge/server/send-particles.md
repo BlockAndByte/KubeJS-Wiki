@@ -29,4 +29,4 @@ NetworkEvents.dataReceived('particle', event => {
 
 ## What it does
 
-The server sent 17 flames near a player. The client particle count rose from zero to 17 and returned to zero. In `level.spawnParticles`, pass the particle ID, the override flag, three position coordinates, three spread values, the count and speed. The check used zero spread and speed.
+The server sent 17 flames near a player. The client particle count rose from zero to 17 and returned to zero. In `level.spawnParticles`, pass the particle ID, the override flag, three position coordinates, three spread values, the count and speed. The check used zero spread and speed. On the client, calls with counts of 19 and 0 together produced 20 flame particles. The particle count returned to zero after the effect ended.

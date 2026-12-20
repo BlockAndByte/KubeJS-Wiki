@@ -1,0 +1,33 @@
+---
+title: "Build a one-page tip"
+topic_id: addon.auratip.tip
+kind: guide
+addon_id: auratip
+section: Addons
+folders:
+  - client_scripts
+examples:
+  - addon.auratip.tip.example1
+---
+
+Requires [AuraTip 1.1.0-beta](https://modrinth.com/mod/auratip/version/zhA7Cizu).
+
+`kubejs/client_scripts/auratip_tip.js`
+
+## What it does
+
+Requires OELib 0.2.4.1. This builds a tip and logs its ID and page count. The example does not display the tip.
+
+```javascript
+// priority: 20
+// Create a one-page tip during client registration.
+TipEvents.register(event => {
+	// Set the ID and add the first page with a title.
+	const tip = event.create('example:harvest')
+	// Select page zero and supply the title in a callback.
+	tip.page(0, page => page.title(Text.of('Harvest')))
+	// Inspect the built tip.
+	const data = tip.build()
+	console.info('Tip ' + data.id() + '/' + data.pages().size())
+})
+```

@@ -31,4 +31,4 @@ StartupEvents.registry('block',event=>{
 
 ## What it does
 
-After enabling synchronization, the server changed signal to 42 and sent the update. The client read 42 from the block entity.
+After enabling synchronization, the server changed signal to 42 and sent the update. The client read 42 from the block entity. After loading a signal of 42, tick 7 and cycle 2, `updateTag` and `updatePacket.tag` carried all three values. The packet position matched the block. A block without sync enabled omitted the custom data from its update tag. Loading an empty compound removed all three fields.

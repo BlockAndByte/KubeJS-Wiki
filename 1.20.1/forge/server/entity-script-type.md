@@ -51,4 +51,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Calling `pig.getScriptType()` on the server returned the server script type. Neither `getScriptType` nor `kjs$getScriptType` was available on the overworld level object in this test.
+Calling `pig.getScriptType()` on the server returned the server script type. Neither `getScriptType` nor `kjs$getScriptType` was available on the overworld level object in this test. On a server entity, `isServer()` returned true while `isClient()` and `isStartup()` returned false. The type matched itself with `test`. Its `validTypes` contained one entry. The predicate from `negate()` accepted the other two types. Combining the original with its inverse using `and` rejected the server type, while `or` accepted it. The server class filter rejected loading `dev.latvian.mods.kubejs.script.ScriptType` directly. This limits static lookups through `Java.loadClass()`. The server type returned itself from `kjs$getScriptType()`. Both the original predicate and its inverse supported `isEqual()` and `not()`. A call to `getCurrent()` without a context failed.

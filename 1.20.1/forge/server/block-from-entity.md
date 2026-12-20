@@ -75,7 +75,7 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Use `level.getBlock(tile.blockPos)` to reach a chest from its block entity. The returned block pointed to the original chest. A diamond hoe inserted through this lookup was present in the same slot through coordinate lookup.
+Use `level.getBlock(tile.blockPos)` to reach a chest from its block entity. The returned block pointed to the original chest. A diamond hoe inserted through this lookup was present in the same slot through coordinate lookup. The Java class `dev.latvian.mods.kubejs.level.BlockContainerJS` also accepts a block entity directly or a level and position. Both wrappers accessed the same chest. Flint placed through one was visible through the other. A separate client check confirmed that passing the position also works on `Client.level`.
 
 ## Issues
 

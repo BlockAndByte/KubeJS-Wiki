@@ -23,7 +23,7 @@ BlockEvents.broken('minecraft:oak_planks', event =>
 
 ## What it does
 
-In the break callback, `event.block.id` identified the oak planks. A new `level.getBlock(0, 80, 0).id` lookup after destruction returned air.
+In the break callback, `event.block.id` identified the oak planks. A new `level.getBlock(0, 80, 0).id` lookup after destruction returned air. Setting the XP on a constructed break event changed both the event and its backing value from 2 to 7. This checks the value before any orbs spawn.
 
 ## Issues
 

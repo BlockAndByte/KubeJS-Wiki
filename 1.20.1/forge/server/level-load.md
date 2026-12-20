@@ -32,7 +32,7 @@ LevelEvents.loaded('minecraft:overworld', event => {
 
 ## What it does
 
-Filter `LevelEvents.loaded` by `minecraft:overworld`. Compare `event.level` with the saved level before repeating setup.
+Filter `LevelEvents.loaded` by `minecraft:overworld`. Compare `event.level` with the saved level before repeating setup. A level event preserved the original level reference. The server event likewise returned the same server. The event and its level returned the same server. The overworld callback ran twice in the dedicated test, so avoid assuming one call per dimension.
 
 ## Issues
 

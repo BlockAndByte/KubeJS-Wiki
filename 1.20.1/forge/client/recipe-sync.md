@@ -43,4 +43,4 @@ ClientEvents.tick(event => {
 
 ## What it does
 
-The client received the mining stage on a shaped pickaxe and the wood stage on shapeless planks. Each recipe retained its ingredient action. The result callbacks were present on the dedicated server and absent from both client copies. Keep result-changing logic on the server.
+The client received the mining stage on a shaped pickaxe and the wood stage on shapeless planks. Each recipe retained its ingredient action. The result callbacks were present on the dedicated server and absent from both client copies. Keep result-changing logic on the server. A direct serializer check on a diamond pickaxe and birch planks preserved the stage and one ingredient action on each recipe. The original result callback was absent from both decoded copies.

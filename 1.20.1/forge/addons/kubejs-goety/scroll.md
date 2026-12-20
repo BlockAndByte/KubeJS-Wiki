@@ -1,0 +1,27 @@
+---
+title: "Register a Goety research scroll"
+topic_id: addon.kubejs-goety.scroll
+kind: guide
+addon_id: kubejs-goety
+section: Addons
+folders:
+  - startup_scripts
+examples:
+  - addon.kubejs-goety.scroll.example1
+---
+
+Requires [KubeJS Goety 1.1.1+1.20.1](https://www.curseforge.com/minecraft/mc-mods/kubejs-goety).
+
+`kubejs/startup_scripts/kubejs-goety_scroll.js`
+
+## What it does
+
+The item registry contains `kubejs:research_notes`. The builder requires a research ID. This example registers the item only.
+
+```javascript
+// Register a research scroll with a research ID.
+StartupEvents.registry('item', event => {
+	// Use research_notes as the item ID and goety_research_scroll for its type.
+	event.create('research_notes', 'goety_research_scroll').research('field_notes')
+})
+```

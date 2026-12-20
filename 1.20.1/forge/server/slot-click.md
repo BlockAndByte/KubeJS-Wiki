@@ -57,4 +57,4 @@ NetworkEvents.dataReceived('close', event => event.player.closeMenu())
 
 ## What it does
 
-On a custom chest slot, the left and right handlers received pickup buttons 0 and 1. The shift variants received quick-move buttons 0 and 1. The middle click used clone button 2. Swap, throw and double-click handlers also ran.
+On a custom chest slot, the left and right handlers received pickup buttons 0 and 1. The shift variants received quick-move buttons 0 and 1. The middle click used clone button 2. Swap, throw and double-click handlers also ran. The callback read the diamond hoe from slot 11, at column 2 and row 1 using zero-based coordinates. Resetting the slot removed its only handler.

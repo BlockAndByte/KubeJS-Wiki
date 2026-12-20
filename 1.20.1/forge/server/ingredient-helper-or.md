@@ -105,4 +105,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Passing an apple ingredient and a logs ingredient in an array to `IngredientHelper.or()` matched both an apple and an oak log.
+Passing an apple ingredient and a logs ingredient in an array to `IngredientHelper.or()` matched both an apple and an oak log. An oak log or iron ingot filter accepted each of those stacks and rejected a birch log.

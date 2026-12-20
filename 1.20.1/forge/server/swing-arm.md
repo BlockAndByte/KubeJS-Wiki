@@ -58,4 +58,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Calling `entity.swing()` selected the main hand. Calling `entity.swing('off_hand')` selected the off hand. Both pigs entered the swinging state.
+Calling `entity.swing()` selected the main hand. Calling `entity.swing('off_hand')` selected the off hand. Both pigs entered the swinging state. On the local client player, the no-argument form selected the main hand and passing `off_hand` selected the offhand. The same two calls selected the expected hands on a connected server player.

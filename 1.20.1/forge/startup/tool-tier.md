@@ -29,4 +29,4 @@ StartupEvents.registry('item', event => {
 
 ## What it does
 
-The pickaxe reports 321 durability, speed 7 and mining level 2.
+The pickaxe reports 321 durability, speed 7 and mining level 2. A MutableToolTier built from diamond copied its mining level, attack bonus, speed, durability, enchantability and repair ingredient. Read that ingredient with `vanillaRepairIngredient`. Changing the copy to 400 uses and speed 6 left diamond at 1,561 uses and speed 8. Iron and diamond tier copies kept mining levels 2 and 3. `getTag()` returned null on both copies, even though the original tiers exposed `minecraft:needs_iron_tool` and `minecraft:needs_diamond_tool`. With durability changed to 500 uses, both iron and diamond pickaxes recovered a gold block. Only the diamond pickaxe recovered obsidian. Each matched its vanilla counterpart for these two blocks.

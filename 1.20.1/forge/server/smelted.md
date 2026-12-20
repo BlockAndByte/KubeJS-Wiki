@@ -23,4 +23,4 @@ ItemEvents.smelted('minecraft:iron_ingot', event =>
 
 ## What it does
 
-Filter `ItemEvents.smelted` by `minecraft:iron_ingot`. The output slot started empty. Taking the finished ingot from the furnace delivered the event and added one ingot to the inventory.
+Filter `ItemEvents.smelted` by `minecraft:iron_ingot`. The output slot started empty. Taking the finished ingot from the furnace delivered the event and added one ingot to the inventory. The event kept both the player and the iron ingot result.

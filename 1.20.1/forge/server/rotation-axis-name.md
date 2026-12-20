@@ -56,4 +56,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-RotationAxis.values() returned six entries. RotationAxis.valueOf('ZP') returned the same positive Z axis as RotationAxis.ZP.
+RotationAxis.values() returned six entries. RotationAxis.valueOf('ZP') returned the same positive Z axis as RotationAxis.ZP. Each of `XN`, `XP`, `YN`, `YP`, `ZN` and `ZP` resolved back to its original rotation axis.

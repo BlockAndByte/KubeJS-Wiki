@@ -62,4 +62,4 @@ ClientEvents.tick(event => {
 
 ## What it does
 
-Returning null from the block and item tint callbacks produced white, the neutral tint. For a different layer, the block callback returned red and the item callback returned blue.
+Returning null from the block and item tint callbacks produced white, the neutral tint. For a different layer, the block callback returned red and the item callback returned blue. Passing a null value to the block or item tint factory returned null. Passing a color produced a tint function with that color.

@@ -34,4 +34,4 @@ StartupEvents.registry('block', event => {
 
 ## What it does
 
-The block with `notSolid()` returned false from `canOcclude()` while the control returned true.
+The block with `notSolid()` returned false from `canOcclude()` while the control returned true. Tested separately, `notSolid()` disabled occlusion and solid rendering while keeping a full collision shape. Neither `opaque(false)` nor `fullBlock(false)` alone changed those three checks. With `transparent(true)` the shade brightness reached one.

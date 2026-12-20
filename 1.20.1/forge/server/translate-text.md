@@ -93,4 +93,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-The single-key forms of `Text.translate` and `Text.translatable` produced English item names. Both also accepted a chat translation key followed by a player name and message.
+The single-key forms of `Text.translate` and `Text.translatable` produced English item names. Both also accepted a chat translation key followed by a player name and message. With the key `multiplayer.player.joined`, a single player name filled the placeholder. The name worked as a string with `Text.translate` and as a text component with `Text.translatable`. Minecraft’s `Component.translatableWithFallback` is accessible through `Java.loadClass('net.minecraft.network.chat.Component')`. The first argument is the translation key and the second is the fallback. For a missing key, `Hello %s` with `Alex` as the third argument produced `Hello Alex`. An existing item key used its translation. The Minecraft `Component.translatable` forms also resolved a single item key and a player join message with one string argument.

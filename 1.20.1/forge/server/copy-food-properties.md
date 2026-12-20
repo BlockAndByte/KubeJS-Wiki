@@ -60,4 +60,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Construct a FoodBuilder from existing food properties before changing them. The copy kept its saturation, fast eating and always-edible flags. Changing hunger and meat status on the copy left the original food unchanged.
+Construct a FoodBuilder from existing food properties before changing them. The copy kept its saturation, fast eating and always-edible flags. Changing hunger and meat status on the copy left the original food unchanged. With a null context and existing food properties, the two-argument FoodBuilder.of call returned the original apple properties. A string and null each returned null.

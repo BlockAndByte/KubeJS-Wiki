@@ -50,4 +50,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-The Forge inventory reported itself mutable and accepted an apple. Its `asContainer()` returned null. For this single chest, `block.entity.asContainer()` returned the 27-slot vanilla container.
+The Forge inventory reported itself mutable and accepted an apple. Its `asContainer()` returned null. For this single chest, `block.entity.asContainer()` returned the 27-slot vanilla container. For a vanilla chest, the inventory wrapper returned null from `getBlock(level)`. Calling `setChanged()` on that wrapper left the chunk unmarked. Calling it on the chest block entity marked the chunk for saving.

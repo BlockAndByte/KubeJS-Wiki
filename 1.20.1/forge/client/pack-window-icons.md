@@ -39,4 +39,4 @@ ClientEvents.tick(event => {
 
 ## What it does
 
-Place your PNG at `kubejs/config/packicon.png`. The client icon loader returned square PNGs at 16, 24, 32, 48, 128 and 256 pixels per side. These sizes came from decoding the six generated streams. The operating system can choose which one to show.
+Place your PNG at `kubejs/config/packicon.png`. The client icon loader returned square PNGs at 16, 24, 32, 48, 128 and 256 pixels per side. These sizes came from decoding the six generated streams. The operating system can choose which one to show. With no custom pack icon, the icon loader returned the original list unchanged.

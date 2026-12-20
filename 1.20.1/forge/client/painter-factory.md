@@ -92,4 +92,4 @@ ClientEvents.tick(event => {
 
 ## What it does
 
-`Painter.make(type)` returned an object for `screen_group`, `rectangle`, `text`, `atlas_texture`, `gradient`, `item` and `line`. The unknown name missing returned null.
+`Painter.make(type)` returned an object for `screen_group`, `rectangle`, `text`, `atlas_texture`, `gradient`, `item` and `line`. The unknown name missing returned null. A separate Painter instance returned no text object before `registerBuiltinObjects()`. After registration it created text, and `clear()` removed the stored label.

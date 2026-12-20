@@ -60,4 +60,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-The set returned two entries from both `toList()` and `toArray()`. Clearing the returned list left both entries in the set.
+The set returned two entries from both `toList()` and `toArray()`. Clearing the returned list left both entries in the set. Calling `iterator()`, `forEach()` or `spliterator().forEachRemaining()` visited the same two distinct items. Sort the IDs if order matters.

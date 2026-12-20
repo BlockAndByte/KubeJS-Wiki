@@ -27,4 +27,4 @@ StartupEvents.registry('mob_effect', event => {
 
 ## What it does
 
-A pig with this effect for eight ticks accumulated eight pulses. The callback received amplifier one on the tested effect.
+A pig with this effect for eight ticks accumulated eight pulses. The callback received amplifier one on the tested effect. The registered effect kept the harmful category selected by its builder.

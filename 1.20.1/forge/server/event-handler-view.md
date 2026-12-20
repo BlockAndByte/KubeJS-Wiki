@@ -70,4 +70,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-The `loaded` entry in `EventGroup.getGroups().get('ServerEvents').getHandlers()` was the same function as `ServerEvents.loaded`. Its Java methods `getHasResult` and `hasListeners` were undefined in the script.
+The `loaded` entry in `EventGroup.getGroups().get('ServerEvents').getHandlers()` was the same function as `ServerEvents.loaded`. Its Java methods `getHasResult` and `hasListeners` were undefined in the script. Two handlers in the same container ran in insertion order. The container returned a pass result after both finished. In a separate check, an exception handler received the event, the failing listener and its error. Returning null allowed the next listener to run.

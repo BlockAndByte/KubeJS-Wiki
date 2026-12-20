@@ -52,4 +52,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Calling `modifyAttribute('minecraft:generic.max_health', 'kubejs:bonus', 5, 'addition')` raised a zombie's maximum health from 20 to 25. Calling `removeAttribute('minecraft:generic.max_health', 'kubejs:bonus')` restored 20.
+Calling `modifyAttribute('minecraft:generic.max_health', 'kubejs:bonus', 5, 'addition')` raised a zombie's maximum health from 20 to 25. Calling `removeAttribute('minecraft:generic.max_health', 'kubejs:bonus')` restored 20. A three-point bonus raised a player’s maximum from 24 to 27 on the server. Removing it restored 24.

@@ -93,4 +93,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-The motion properties `motionX`, `motionY` and `motionZ` read back as 0.25, 0.5 and -0.25 after assignment. These were immediate readings before physics advanced.
+The motion properties `motionX`, `motionY` and `motionZ` read back as 0.25, 0.5 and -0.25 after assignment. These were immediate readings before physics advanced. The same three velocity values were readable on an item and an item frame before spawning them. The player’s X, Y and Z motion values read back as 0.125, 0.25 and −0.5 on both sides within the same tick.

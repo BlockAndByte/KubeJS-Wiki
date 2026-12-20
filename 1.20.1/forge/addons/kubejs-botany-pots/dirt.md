@@ -1,0 +1,29 @@
+---
+title: "Recreate the dirt soil recipe"
+topic_id: addon.kubejs-botany-pots.dirt
+kind: guide
+addon_id: kubejs-botany-pots
+section: Addons
+folders:
+  - server_scripts
+examples:
+  - addon.kubejs-botany-pots.dirt.example1
+---
+
+Requires [KubeJS Botany Pots 1.2.2](https://www.curseforge.com/minecraft/mc-mods/kubejs-botany-pots/files/4920458).
+
+`kubejs/server_scripts/kubejs-botany-pots_dirt.js`
+
+## What it does
+
+The soil recipe loaded with a display object containing a block ID. The original recipe ID was absent.
+
+```javascript
+// Restore the default dirt soil recipe under a new ID.
+ServerEvents.recipes(event => {
+	// Remove the original dirt recipe.
+	event.remove({ id: 'botanypots:minecraft/soil/dirt' })
+	// Use dirt as the input and displayed block, and assign the dirt soil category.
+	event.recipes.botanypots.soil('minecraft:dirt', { block: 'minecraft:dirt' }, ['dirt']).growthModifier(1).id('kubejs:soil')
+})
+```

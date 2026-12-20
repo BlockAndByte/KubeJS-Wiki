@@ -83,4 +83,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Passing true to the simulation parameter left an empty chest unchanged during insertion. Simulating extraction of four from a stack of 12 returned four while the stored stack stayed at 12. Passing false removed four.
+Passing true to the simulation parameter left an empty chest unchanged during insertion. Simulating extraction of four from a stack of 12 returned four while the stored stack stayed at 12. Passing false removed four. The two-argument form `inv.insertItem(stack, true)` checks the entire inventory. With space for two sticks, offering four returned two leftovers and left the original 62 in place. Passing `false` filled the stack to 64 and returned the same two leftovers.

@@ -49,4 +49,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-The lookup returned Stone Age for `minecraft:story/mine_stone` and null for a missing ID. The parent was the story root. Read the identifier with `child.parent.id()` because `id` is a method on this wrapper.
+The lookup returned Stone Age for `minecraft:story/mine_stone` and null for a missing ID. The parent was the story root. Read the identifier with `child.parent.id()` because `id` is a method on this wrapper. Wrapping the same advancement again preserved its ID, equality and hash. The story and adventure roots compared unequal.

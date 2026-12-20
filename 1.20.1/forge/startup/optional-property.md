@@ -39,4 +39,4 @@ StartupEvents.registry('block', event => {
 
 ## What it does
 
-Inside the mirror callback, `ctx.getOptionalValue(face)` held the horizontal direction and `ctx.getOptionalValue(Props.LIT).isPresent()` was false. The state values map included the facing key.
+Inside the mirror callback, `ctx.getOptionalValue(face)` held the horizontal direction and `ctx.getOptionalValue(Props.LIT).isPresent()` was false. The state values map included the facing key. The furnace supplied its facing property and no optional power value. The existing furnace state already had its property transitions. Calling `populateNeighbours()` again raised IllegalStateException. Setting the facing to east through the callback still worked and left the original facing north.

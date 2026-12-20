@@ -79,7 +79,7 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-Copy schema.constructors() into a java.util.LinkedHashMap and iterate its values. The one-key constructor returned its schema and key. Its factory created a recipe with the name oak. Calling setValues with a changed map replaced that value with birch.
+Copy schema.constructors() into a java.util.LinkedHashMap and iterate its values. The one-key constructor returned its schema and key. Its factory created a recipe with the name oak. Calling setValues with a changed map replaced that value with birch. A copy of the vanilla shapeless constructor with the same keys, schema and factory compared equal to the original. Supplying a different factory made the comparison fail.
 
 ## Issues
 

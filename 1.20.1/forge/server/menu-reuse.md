@@ -57,4 +57,4 @@ NetworkEvents.dataReceived('close', event => {
 
 ## What it does
 
-Opening the same title and row count again changed the first slot from a stick to an apple on the same menu. Changing the row count created a different menu and ran the previous close callback.
+Opening the same title and row count again changed the first slot from a stick to an apple on the same menu. Changing the row count created a different menu and ran the previous close callback. Calling sync on the chest menu data changed the state ID of the player inventory menu.

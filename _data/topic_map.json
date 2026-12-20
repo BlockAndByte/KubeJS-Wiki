@@ -135,7 +135,8 @@
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/apotheosisjs/apotheosisjs-stat.html"
   },
   "addon.apotheosisjs.overview": {
-    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/apotheosisjs/overview.html"
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/apotheosisjs/overview.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/apotheosisjs/overview.html"
   },
   "addon.appliedjs.appliedjs-charger": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/appliedjs/appliedjs-charger.html"
@@ -246,7 +247,8 @@
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/entityjs/entityjs-water-route.html"
   },
   "addon.entityjs.overview": {
-    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/entityjs/entityjs.html"
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/entityjs/entityjs.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/entityjs/overview.html"
   },
   "addon.entityjs.handle-removal-of-an-existing-entity": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/entityjs/handle-removal-of-an-existing-entity.html"
@@ -288,7 +290,8 @@
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/filesjs/filesjs-portable-watch.html"
   },
   "addon.filesjs.overview": {
-    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/filesjs/filesjs.html"
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/filesjs/filesjs.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/filesjs/overview.html"
   },
   "addon.filesjs.handle-file-and-directory-events": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/filesjs/handle-file-and-directory-events.html"
@@ -399,7 +402,8 @@
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/keybindjs/keybindjs-mouse.html"
   },
   "addon.keybindjs.overview": {
-    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/keybindjs/keybindjs.html"
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/keybindjs/keybindjs.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/keybindjs/overview.html"
   },
   "addon.kubecurios.assign-and-validate-the-ring-slot": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubecurios/assign-and-validate-the-ring-slot.html"
@@ -495,7 +499,8 @@
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-csv/kubejs-csv-values.html"
   },
   "addon.kubejs-csv.overview": {
-    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-csv/kubejs-csv.html"
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-csv/kubejs-csv.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-csv/overview.html"
   },
   "addon.kubejs-csv.parse-and-serialize-csv-rows": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-csv/parse-and-serialize-csv-rows.html"
@@ -543,7 +548,8 @@
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-curios/kubejs-curios-sync.html"
   },
   "addon.kubejs-curios.overview": {
-    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-curios/kubejs-curios.html"
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-curios/kubejs-curios.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-curios/overview.html"
   },
   "addon.kubejs-curios.look-up-a-newly-equipped-item": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-curios/look-up-a-newly-equipped-item.html"
@@ -591,7 +597,8 @@
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-enderio/enderio-vat.html"
   },
   "addon.kubejs-enderio.overview": {
-    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-enderio/overview.html"
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-enderio/overview.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-enderio/overview.html"
   },
   "addon.kubejs-ex-deorum.exdeorumkjs-barrel": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-ex-deorum/exdeorumkjs-barrel.html"
@@ -621,7 +628,8 @@
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-ex-deorum/exdeorumkjs-snow.html"
   },
   "addon.kubejs-ex-deorum.overview": {
-    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-ex-deorum/overview.html"
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-ex-deorum/overview.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-ex-deorum/overview.html"
   },
   "addon.kubejs-industrial-foregoing-neoforge.industrialforegoing-tiers": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-industrial-foregoing-neoforge/industrialforegoing-tiers.html"
@@ -1017,7 +1025,8 @@
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/lootjs/lootjs-weight-floor.html"
   },
   "addon.lootjs.overview": {
-    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/lootjs/lootjs.html"
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/lootjs/lootjs.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/lootjs/overview.html"
   },
   "addon.lootjs.modify-a-rolled-stack": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/lootjs/modify-a-rolled-stack.html"
@@ -1086,7 +1095,8 @@
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/occultism-kubejs/occultism-weight-result.html"
   },
   "addon.occultism-kubejs.overview": {
-    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/occultism-kubejs/overview.html"
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/occultism-kubejs/overview.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/occultism-kubejs/overview.html"
   },
   "addon.powahjs.overview": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/powahjs/overview.html"
@@ -1188,7 +1198,8 @@
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/productivebeesjs/productivebees-upgrades-handler.html"
   },
   "addon.questjs.overview": {
-    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/questjs/overview.html"
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/questjs/overview.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/questjs/overview.html"
   },
   "addon.questjs.questjs-chapter": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/questjs/questjs-chapter.html"
@@ -1320,7 +1331,8 @@
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/summoningrituals/summoningrituals-stop-start.html"
   },
   "addon.theurgy-kubejs.overview": {
-    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/theurgy-kubejs/overview.html"
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/theurgy-kubejs/overview.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/theurgy-kubejs/overview.html"
   },
   "addon.theurgy-kubejs.theurgy-count": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/theurgy-kubejs/theurgy-count.html"
@@ -1412,7 +1424,8 @@
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/client/recipes/recipe-viewer/jei-hide-recipes.html"
   },
   "core.client.jei-information": {
-    "mc_26_1_2_neoforge": "/26.1.2/neoforge/client/recipes/recipe-viewer/jei-information.html"
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/client/recipes/recipe-viewer/jei-information.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/client/jei-information.html"
   },
   "core.client.jei-item-entries": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/client/recipes/recipe-viewer/jei-item-entries.html"
@@ -5195,7 +5208,8 @@
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/startup/items/item-registration/item-stack.html"
   },
   "core.startup.item-tooltip": {
-    "mc_26_1_2_neoforge": "/26.1.2/neoforge/startup/items/item-registration/item-tooltip.html"
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/startup/items/item-registration/item-tooltip.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/startup/item-tooltip.html"
   },
   "core.startup.item-width": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/startup/items/item-registration/item-width.html"
@@ -5532,6 +5546,30 @@
   "core.client.item-center": {
     "mc_1_20_1_forge": "/1.20.1/forge/client/item-center.html"
   },
+  "core.client.jei-add-fluids": {
+    "mc_1_20_1_forge": "/1.20.1/forge/client/jei-add-fluids.html"
+  },
+  "core.client.jei-add-items": {
+    "mc_1_20_1_forge": "/1.20.1/forge/client/jei-add-items.html"
+  },
+  "core.client.jei-hide-custom": {
+    "mc_1_20_1_forge": "/1.20.1/forge/client/jei-hide-custom.html"
+  },
+  "core.client.jei-hide-fluids": {
+    "mc_1_20_1_forge": "/1.20.1/forge/client/jei-hide-fluids.html"
+  },
+  "core.client.jei-hide-items": {
+    "mc_1_20_1_forge": "/1.20.1/forge/client/jei-hide-items.html"
+  },
+  "core.client.jei-remove-categories": {
+    "mc_1_20_1_forge": "/1.20.1/forge/client/jei-remove-categories.html"
+  },
+  "core.client.jei-remove-recipes": {
+    "mc_1_20_1_forge": "/1.20.1/forge/client/jei-remove-recipes.html"
+  },
+  "core.client.jei-subtypes": {
+    "mc_1_20_1_forge": "/1.20.1/forge/client/jei-subtypes.html"
+  },
   "core.client.language-entry": {
     "mc_1_20_1_forge": "/1.20.1/forge/client/language-entry.html"
   },
@@ -5552,6 +5590,9 @@
   },
   "core.client.local-overlay": {
     "mc_1_20_1_forge": "/1.20.1/forge/client/local-overlay.html"
+  },
+  "core.client.lookup-block": {
+    "mc_1_20_1_forge": "/1.20.1/forge/client/lookup-block.html"
   },
   "core.client.menu-values": {
     "mc_1_20_1_forge": "/1.20.1/forge/client/menu-values.html"
@@ -5661,6 +5702,24 @@
   "core.client.rectangle-uv": {
     "mc_1_20_1_forge": "/1.20.1/forge/client/rectangle-uv.html"
   },
+  "core.client.rei-add": {
+    "mc_1_20_1_forge": "/1.20.1/forge/client/rei-add.html"
+  },
+  "core.client.rei-group-entries": {
+    "mc_1_20_1_forge": "/1.20.1/forge/client/rei-group-entries.html"
+  },
+  "core.client.rei-hide": {
+    "mc_1_20_1_forge": "/1.20.1/forge/client/rei-hide.html"
+  },
+  "core.client.rei-information": {
+    "mc_1_20_1_forge": "/1.20.1/forge/client/rei-information.html"
+  },
+  "core.client.rei-remove-categories": {
+    "mc_1_20_1_forge": "/1.20.1/forge/client/rei-remove-categories.html"
+  },
+  "core.client.rei-remove-recipes": {
+    "mc_1_20_1_forge": "/1.20.1/forge/client/rei-remove-recipes.html"
+  },
   "core.client.rename-biome": {
     "mc_1_20_1_forge": "/1.20.1/forge/client/rename-biome.html"
   },
@@ -5733,6 +5792,9 @@
   "core.client.vertex-buffer": {
     "mc_1_20_1_forge": "/1.20.1/forge/client/vertex-buffer.html"
   },
+  "core.client.window-title": {
+    "mc_1_20_1_forge": "/1.20.1/forge/client/window-title.html"
+  },
   "core.server.action-priority": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/action-priority.html"
   },
@@ -5783,6 +5845,9 @@
   },
   "core.server.armor-material-lookup": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/armor-material-lookup.html"
+  },
+  "core.server.attached-map": {
+    "mc_1_20_1_forge": "/1.20.1/forge/server/attached-map.html"
   },
   "core.server.attachment-inventory": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/attachment-inventory.html"
@@ -6255,6 +6320,9 @@
   "core.server.custom-nbt": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/custom-nbt.html"
   },
+  "core.server.damage-entity": {
+    "mc_1_20_1_forge": "/1.20.1/forge/server/damage-entity.html"
+  },
   "core.server.damage-equipment": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/damage-equipment.html"
   },
@@ -6465,6 +6533,12 @@
   "core.server.function-proxy": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/function-proxy.html"
   },
+  "core.server.gamestages-stage-added": {
+    "mc_1_20_1_forge": "/1.20.1/forge/server/gamestages-stage-added.html"
+  },
+  "core.server.gamestages-stage-removed": {
+    "mc_1_20_1_forge": "/1.20.1/forge/server/gamestages-stage-removed.html"
+  },
   "core.server.get-version": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/get-version.html"
   },
@@ -6597,11 +6671,17 @@
   "core.server.item-builder-reference": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/item-builder-reference.html"
   },
+  "core.server.item-count-map": {
+    "mc_1_20_1_forge": "/1.20.1/forge/server/item-count-map.html"
+  },
   "core.server.item-delay": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/item-delay.html"
   },
   "core.server.item-entity-identity": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/item-entity-identity.html"
+  },
+  "core.recipes.item-error-flag": {
+    "mc_1_20_1_forge": "/1.20.1/forge/server/item-error-flag.html"
   },
   "core.server.item-exists": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/item-exists.html"
@@ -6768,6 +6848,9 @@
   "core.server.merge-block-data": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/merge-block-data.html"
   },
+  "core.server.merge-entity-nbt": {
+    "mc_1_20_1_forge": "/1.20.1/forge/server/merge-entity-nbt.html"
+  },
   "core.recipes.merge": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/merge.html"
   },
@@ -6861,6 +6944,9 @@
   "core.server.nbt-tag-collection": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/nbt-tag-collection.html"
   },
+  "core.server.nbt-text": {
+    "mc_1_20_1_forge": "/1.20.1/forge/server/nbt-text.html"
+  },
   "core.server.nbt-to-json": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/nbt-to-json.html"
   },
@@ -6869,6 +6955,9 @@
   },
   "core.server.nbtio-write": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/nbtio-write.html"
+  },
+  "core.server.nearby-players": {
+    "mc_1_20_1_forge": "/1.20.1/forge/server/nearby-players.html"
   },
   "core.server.nested-delay": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/nested-delay.html"
@@ -7221,6 +7310,9 @@
   "core.server.script-log-file": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/script-log-file.html"
   },
+  "core.server.seeded-choice": {
+    "mc_1_20_1_forge": "/1.20.1/forge/server/seeded-choice.html"
+  },
   "core.server.self-reference": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/self-reference.html"
   },
@@ -7283,6 +7375,9 @@
   },
   "core.server.smithing-trim-function": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/smithing-trim-function.html"
+  },
+  "core.server.spawn-at-block": {
+    "mc_1_20_1_forge": "/1.20.1/forge/server/spawn-at-block.html"
   },
   "core.server.spawn-check-sides": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/spawn-check-sides.html"
@@ -7361,6 +7456,9 @@
   },
   "core.server.sync-stages": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/sync-stages.html"
+  },
+  "core.server.system-time": {
+    "mc_1_20_1_forge": "/1.20.1/forge/server/system-time.html"
   },
   "core.server.tab-icon": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/tab-icon.html"
@@ -7599,6 +7697,9 @@
   "core.startup.blast-resistance": {
     "mc_1_20_1_forge": "/1.20.1/forge/startup/blast-resistance.html"
   },
+  "core.startup.block-blast-resistance": {
+    "mc_1_20_1_forge": "/1.20.1/forge/startup/block-blast-resistance.html"
+  },
   "core.startup.block-bounce": {
     "mc_1_20_1_forge": "/1.20.1/forge/startup/block-bounce.html"
   },
@@ -7614,14 +7715,23 @@
   "core.startup.block-item-translation-key": {
     "mc_1_20_1_forge": "/1.20.1/forge/startup/block-item-translation-key.html"
   },
+  "core.startup.block-label": {
+    "mc_1_20_1_forge": "/1.20.1/forge/startup/block-label.html"
+  },
   "core.startup.block-movement": {
     "mc_1_20_1_forge": "/1.20.1/forge/startup/block-movement.html"
+  },
+  "core.startup.block-name-key": {
+    "mc_1_20_1_forge": "/1.20.1/forge/startup/block-name-key.html"
   },
   "core.startup.block-occlusion": {
     "mc_1_20_1_forge": "/1.20.1/forge/startup/block-occlusion.html"
   },
   "core.startup.block-owner": {
     "mc_1_20_1_forge": "/1.20.1/forge/startup/block-owner.html"
+  },
+  "core.startup.block-render-layer": {
+    "mc_1_20_1_forge": "/1.20.1/forge/startup/block-render-layer.html"
   },
   "core.startup.block-right-click": {
     "mc_1_20_1_forge": "/1.20.1/forge/startup/block-right-click.html"
@@ -7701,6 +7811,9 @@
   "core.startup.component-simple-map": {
     "mc_1_20_1_forge": "/1.20.1/forge/startup/component-simple-map.html"
   },
+  "core.startup.crafting-remainder": {
+    "mc_1_20_1_forge": "/1.20.1/forge/startup/crafting-remainder.html"
+  },
   "core.startup.create-tab": {
     "mc_1_20_1_forge": "/1.20.1/forge/startup/create-tab.html"
   },
@@ -7733,6 +7846,9 @@
   },
   "core.startup.dig-speed": {
     "mc_1_20_1_forge": "/1.20.1/forge/startup/dig-speed.html"
+  },
+  "core.startup.disable-collision": {
+    "mc_1_20_1_forge": "/1.20.1/forge/startup/disable-collision.html"
   },
   "core.startup.disc-sound-event": {
     "mc_1_20_1_forge": "/1.20.1/forge/startup/disc-sound-event.html"
@@ -7811,6 +7927,9 @@
   },
   "core.startup.finish-using": {
     "mc_1_20_1_forge": "/1.20.1/forge/startup/finish-using.html"
+  },
+  "core.startup.fire-resistant": {
+    "mc_1_20_1_forge": "/1.20.1/forge/startup/fire-resistant.html"
   },
   "core.startup.float-recipe-range": {
     "mc_1_20_1_forge": "/1.20.1/forge/startup/float-recipe-range.html"
@@ -8253,6 +8372,819 @@
   "core.startup.waterlogging": {
     "mc_1_20_1_forge": "/1.20.1/forge/startup/waterlogging.html"
   },
+  "addon.advancementjs.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/advancementjs/overview.html"
+  },
+  "addon.advancementjs.root": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/advancementjs/root.html"
+  },
+  "addon.alloy-smelter-js.controller": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/alloy-smelter-js/controller.html"
+  },
+  "addon.alloy-smelter-js.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/alloy-smelter-js/overview.html"
+  },
+  "addon.animationjs.hand": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/animationjs/hand.html"
+  },
+  "addon.animationjs.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/animationjs/overview.html"
+  },
+  "addon.apotheosisjs.categories": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/apotheosisjs/categories.html"
+  },
+  "addon.apotheosisjs.stats": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/apotheosisjs/stats.html"
+  },
+  "addon.applied-kubejs.checks": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/applied-kubejs/checks.html"
+  },
+  "addon.applied-kubejs.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/applied-kubejs/overview.html"
+  },
+  "addon.arsjs.boots": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/arsjs/boots.html"
+  },
+  "addon.arsjs.hood": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/arsjs/hood.html"
+  },
+  "addon.arsjs.leggings": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/arsjs/leggings.html"
+  },
+  "addon.arsjs.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/arsjs/overview.html"
+  },
+  "addon.arsjs.robes": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/arsjs/robes.html"
+  },
+  "addon.auratip.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/auratip/overview.html"
+  },
+  "addon.auratip.tip": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/auratip/tip.html"
+  },
+  "addon.buddycardsjs.folders": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/buddycardsjs/folders.html"
+  },
+  "addon.buddycardsjs.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/buddycardsjs/overview.html"
+  },
+  "addon.capejs.cape": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/capejs/cape.html"
+  },
+  "addon.capejs.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/capejs/overview.html"
+  },
+  "addon.chatjs.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/chatjs/overview.html"
+  },
+  "addon.chatjs.provider": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/chatjs/provider.html"
+  },
+  "addon.classjs.class": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/classjs/class.html"
+  },
+  "addon.classjs.field-descriptor": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/classjs/field-descriptor.html"
+  },
+  "addon.classjs.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/classjs/overview.html"
+  },
+  "addon.classjs.stack-name": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/classjs/stack-name.html"
+  },
+  "addon.classjs.type-variable": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/classjs/type-variable.html"
+  },
+  "addon.configjs.common": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/configjs/common.html"
+  },
+  "addon.configjs.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/configjs/overview.html"
+  },
+  "addon.create-heat-js.heat": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/create-heat-js/heat.html"
+  },
+  "addon.create-heat-js.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/create-heat-js/overview.html"
+  },
+  "addon.createjs.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/createjs/overview.html"
+  },
+  "addon.createjs.parcel": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/createjs/parcel.html"
+  },
+  "addon.cucumberjs.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/cucumberjs/overview.html"
+  },
+  "addon.cucumberjs.sickle": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/cucumberjs/sickle.html"
+  },
+  "addon.custom-rarity.assign": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/custom-rarity/assign.html"
+  },
+  "addon.custom-rarity.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/custom-rarity/overview.html"
+  },
+  "addon.custommeteorjs.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/custommeteorjs/overview.html"
+  },
+  "addon.custommeteorjs.shell": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/custommeteorjs/shell.html"
+  },
+  "addon.easy-recipes-kubejs.categories": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/easy-recipes-kubejs/categories.html"
+  },
+  "addon.easy-recipes-kubejs.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/easy-recipes-kubejs/overview.html"
+  },
+  "addon.enchantjs.limits": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/enchantjs/limits.html"
+  },
+  "addon.enchantjs.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/enchantjs/overview.html"
+  },
+  "addon.ender-io-custom-capacitors.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/ender-io-custom-capacitors/overview.html"
+  },
+  "addon.ender-io-custom-capacitors.register": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/ender-io-custom-capacitors/register.html"
+  },
+  "addon.entityjs.animal": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/entityjs/animal.html"
+  },
+  "addon.eventjs.bus": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/eventjs/bus.html"
+  },
+  "addon.eventjs.capability": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/eventjs/capability.html"
+  },
+  "addon.eventjs.genericbus": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/eventjs/genericbus.html"
+  },
+  "addon.eventjs.genericpriority": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/eventjs/genericpriority.html"
+  },
+  "addon.eventjs.join": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/eventjs/join.html"
+  },
+  "addon.eventjs.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/eventjs/overview.html"
+  },
+  "addon.eventjs.priority": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/eventjs/priority.html"
+  },
+  "addon.filesjs.backup": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/filesjs/backup.html"
+  },
+  "addon.filesjs.catalog": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/filesjs/catalog.html"
+  },
+  "addon.filesjs.content": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/filesjs/content.html"
+  },
+  "addon.filesjs.merge": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/filesjs/merge.html"
+  },
+  "addon.filesjs.relative-watch": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/filesjs/relative-watch.html"
+  },
+  "addon.filesjs.text-files": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/filesjs/text-files.html"
+  },
+  "addon.forbidden-arcanus-js.clibano": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/forbidden-arcanus-js/clibano.html"
+  },
+  "addon.forbidden-arcanus-js.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/forbidden-arcanus-js/overview.html"
+  },
+  "addon.garnished-kubejs.hatchet": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/garnished-kubejs/hatchet.html"
+  },
+  "addon.garnished-kubejs.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/garnished-kubejs/overview.html"
+  },
+  "addon.geckojs.hoe": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/geckojs/hoe.html"
+  },
+  "addon.geckojs.item": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/geckojs/item.html"
+  },
+  "addon.geckojs.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/geckojs/overview.html"
+  },
+  "addon.guijs.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/guijs/overview.html"
+  },
+  "addon.guijs.register": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/guijs/register.html"
+  },
+  "addon.guijs.screen": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/guijs/screen.html"
+  },
+  "addon.isskjs.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/isskjs/overview.html"
+  },
+  "addon.isskjs.spellbook": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/isskjs/spellbook.html"
+  },
+  "addon.javascriptjs.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/javascriptjs/overview.html"
+  },
+  "addon.javascriptjs.write": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/javascriptjs/write.html"
+  },
+  "addon.jei-kubejs.hooks": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/jei-kubejs/hooks.html"
+  },
+  "addon.jei-kubejs.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/jei-kubejs/overview.html"
+  },
+  "addon.keybindjs.register": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/keybindjs/register.html"
+  },
+  "addon.keyboardjs.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/keyboardjs/overview.html"
+  },
+  "addon.keyboardjs.state": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/keyboardjs/state.html"
+  },
+  "addon.kjsgen.editor": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kjsgen/editor.html"
+  },
+  "addon.kjsgen.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kjsgen/overview.html"
+  },
+  "addon.kube-packages.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kube-packages/overview.html"
+  },
+  "addon.kube-packages.package": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kube-packages/package.html"
+  },
+  "addon.kube-utils.empty": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kube-utils/empty.html"
+  },
+  "addon.kube-utils.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kube-utils/overview.html"
+  },
+  "addon.kubejs-additions.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-additions/overview.html"
+  },
+  "addon.kubejs-additions.travel": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-additions/travel.html"
+  },
+  "addon.kubejs-addon-blood-magic.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-addon-blood-magic/overview.html"
+  },
+  "addon.kubejs-addon-blood-magic.slate": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-addon-blood-magic/slate.html"
+  },
+  "addon.kubejs-aisle-tool.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-aisle-tool/overview.html"
+  },
+  "addon.kubejs-aisle-tool.position": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-aisle-tool/position.html"
+  },
+  "addon.kubejs-alchemistry-chemlib.element": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-alchemistry-chemlib/element.html"
+  },
+  "addon.kubejs-alchemistry-chemlib.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-alchemistry-chemlib/overview.html"
+  },
+  "addon.kubejs-assets-override.label": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-assets-override/label.html"
+  },
+  "addon.kubejs-assets-override.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-assets-override/overview.html"
+  },
+  "addon.kubejs-botania.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-botania/overview.html"
+  },
+  "addon.kubejs-botania.rune": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-botania/rune.html"
+  },
+  "addon.kubejs-botany-pots.dirt": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-botany-pots/dirt.html"
+  },
+  "addon.kubejs-botany-pots.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-botany-pots/overview.html"
+  },
+  "addon.kubejs-cca.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-cca/overview.html"
+  },
+  "addon.kubejs-cca.rods": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-cca/rods.html"
+  },
+  "addon.kubejs-create.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-create/overview.html"
+  },
+  "addon.kubejs-create.sandpaper": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-create/sandpaper.html"
+  },
+  "addon.kubejs-create-automation.fans": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-create-automation/fans.html"
+  },
+  "addon.kubejs-create-automation.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-create-automation/overview.html"
+  },
+  "addon.kubejs-csv.format": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-csv/format.html"
+  },
+  "addon.kubejs-csv.parse": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-csv/parse.html"
+  },
+  "addon.kubejs-csv.temporary-file": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-csv/temporary-file.html"
+  },
+  "addon.kubejs-curios.slot": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-curios/slot.html"
+  },
+  "addon.kubejs-delight.knife": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-delight/knife.html"
+  },
+  "addon.kubejs-delight.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-delight/overview.html"
+  },
+  "addon.kubejs-diesel-generators.cutter": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-diesel-generators/cutter.html"
+  },
+  "addon.kubejs-diesel-generators.hammer": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-diesel-generators/hammer.html"
+  },
+  "addon.kubejs-diesel-generators.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-diesel-generators/overview.html"
+  },
+  "addon.kubejs-easynpc.objective": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-easynpc/objective.html"
+  },
+  "addon.kubejs-easynpc.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-easynpc/overview.html"
+  },
+  "addon.kubejs-enderio.bonus": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-enderio/bonus.html"
+  },
+  "addon.kubejs-ex-deorum.double-hammer": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-ex-deorum/double-hammer.html"
+  },
+  "addon.kubejs-ex-deorum.sieve-hammer": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-ex-deorum/sieve-hammer.html"
+  },
+  "addon.kubejs-ex-deorum.sieve-mesh": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-ex-deorum/sieve-mesh.html"
+  },
+  "addon.kubejs-extended-crafting.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-extended-crafting/overview.html"
+  },
+  "addon.kubejs-extended-crafting.pickaxe": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-extended-crafting/pickaxe.html"
+  },
+  "addon.kubejs-eyejs.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-eyejs/overview.html"
+  },
+  "addon.kubejs-eyejs.register": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-eyejs/register.html"
+  },
+  "addon.kubejs-figura.avatar": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-figura/avatar.html"
+  },
+  "addon.kubejs-figura.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-figura/overview.html"
+  },
+  "addon.kubejs-goety.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-goety/overview.html"
+  },
+  "addon.kubejs-goety.scroll": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-goety/scroll.html"
+  },
+  "addon.kubejs-gt-dynamic-render.models": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-gt-dynamic-render/models.html"
+  },
+  "addon.kubejs-gt-dynamic-render.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-gt-dynamic-render/overview.html"
+  },
+  "addon.kubejs-gui.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-gui/overview.html"
+  },
+  "addon.kubejs-gui.service": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-gui/service.html"
+  },
+  "addon.kubejs-immersive-engineering-unofficial.crusher": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-immersive-engineering-unofficial/crusher.html"
+  },
+  "addon.kubejs-immersive-engineering-unofficial.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-immersive-engineering-unofficial/overview.html"
+  },
+  "addon.kubejs-industrial-foregoing.crusher": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-industrial-foregoing/crusher.html"
+  },
+  "addon.kubejs-industrial-foregoing.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-industrial-foregoing/overview.html"
+  },
+  "addon.kubejs-kaleidoscope.chef-knife": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-kaleidoscope/chef-knife.html"
+  },
+  "addon.kubejs-kaleidoscope.harvest-sickle": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-kaleidoscope/harvest-sickle.html"
+  },
+  "addon.kubejs-kaleidoscope.kitchen-spatula": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-kaleidoscope/kitchen-spatula.html"
+  },
+  "addon.kubejs-kaleidoscope.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-kaleidoscope/overview.html"
+  },
+  "addon.kubejs-lab.connection": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-lab/connection.html"
+  },
+  "addon.kubejs-lab.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-lab/overview.html"
+  },
+  "addon.kubejs-mna.mana-battery": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-mna/mana-battery.html"
+  },
+  "addon.kubejs-mna.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-mna/overview.html"
+  },
+  "addon.kubejs-mystical-agriculture.crop": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-mystical-agriculture/crop.html"
+  },
+  "addon.kubejs-mystical-agriculture.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-mystical-agriculture/overview.html"
+  },
+  "addon.kubejs-natures-aura.cache": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-natures-aura/cache.html"
+  },
+  "addon.kubejs-natures-aura.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-natures-aura/overview.html"
+  },
+  "addon.kubejs-pluscc-tweaked.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-pluscc-tweaked/overview.html"
+  },
+  "addon.kubejs-pluscc-tweaked.pair": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-pluscc-tweaked/pair.html"
+  },
+  "addon.kubejs-pluscc-tweaked.peripheral": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-pluscc-tweaked/peripheral.html"
+  },
+  "addon.kubejs-pneumaticcraft.iron": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-pneumaticcraft/iron.html"
+  },
+  "addon.kubejs-pneumaticcraft.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-pneumaticcraft/overview.html"
+  },
+  "addon.kubejs-powah.crystal": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-powah/crystal.html"
+  },
+  "addon.kubejs-powah.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-powah/overview.html"
+  },
+  "addon.kubejs-powah-reborn.crystal": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-powah-reborn/crystal.html"
+  },
+  "addon.kubejs-powah-reborn.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-powah-reborn/overview.html"
+  },
+  "addon.kubejs-projecte-fork.emc": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-projecte-fork/emc.html"
+  },
+  "addon.kubejs-projecte-fork.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-projecte-fork/overview.html"
+  },
+  "addon.kubejs-sanity.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-sanity/overview.html"
+  },
+  "addon.kubejs-sanity.quiet-boots": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-sanity/quiet-boots.html"
+  },
+  "addon.kubejs-sanity.quiet-coat": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-sanity/quiet-coat.html"
+  },
+  "addon.kubejs-sanity.quiet-hood": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-sanity/quiet-hood.html"
+  },
+  "addon.kubejs-sanity.quiet-leggings": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-sanity/quiet-leggings.html"
+  },
+  "addon.kubejs-structure-preview.igloo": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-structure-preview/igloo.html"
+  },
+  "addon.kubejs-structure-preview.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-structure-preview/overview.html"
+  },
+  "addon.kubejs-studio.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-studio/overview.html"
+  },
+  "addon.kubejs-studio.recipes": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-studio/recipes.html"
+  },
+  "addon.kubejs-tfc.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-tfc/overview.html"
+  },
+  "addon.kubejs-tfc.sample-chisel": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-tfc/sample-chisel.html"
+  },
+  "addon.kubejs-tfc.sample-hoe": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-tfc/sample-hoe.html"
+  },
+  "addon.kubejs-tfc.sample-prop": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-tfc/sample-prop.html"
+  },
+  "addon.kubejs-tfmg.casting": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-tfmg/casting.html"
+  },
+  "addon.kubejs-tfmg.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-tfmg/overview.html"
+  },
+  "addon.kubejs-thermal.augment": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-thermal/augment.html"
+  },
+  "addon.kubejs-thermal.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-thermal/overview.html"
+  },
+  "addon.kubejs-thermal-augments.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-thermal-augments/overview.html"
+  },
+  "addon.kubejs-thermal-augments.speed": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-thermal-augments/speed.html"
+  },
+  "addon.kubejsminestuck.empty": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejsminestuck/empty.html"
+  },
+  "addon.kubejsminestuck.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejsminestuck/overview.html"
+  },
+  "addon.kubeloader.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubeloader/overview.html"
+  },
+  "addon.kubeloader.pack": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubeloader/pack.html"
+  },
+  "addon.lootjs.block-drops": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/lootjs/block-drops.html"
+  },
+  "addon.lycheejs.bounds": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/lycheejs/bounds.html"
+  },
+  "addon.lycheejs.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/lycheejs/overview.html"
+  },
+  "addon.machineryjs.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/machineryjs/overview.html"
+  },
+  "addon.machineryjs.ports": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/machineryjs/ports.html"
+  },
+  "addon.malumjs.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/malumjs/overview.html"
+  },
+  "addon.malumjs.spirit": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/malumjs/spirit.html"
+  },
+  "addon.mantlejs.books": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/mantlejs/books.html"
+  },
+  "addon.mantlejs.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/mantlejs/overview.html"
+  },
+  "addon.merchantjs.offer": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/merchantjs/offer.html"
+  },
+  "addon.merchantjs.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/merchantjs/overview.html"
+  },
+  "addon.modifyjs.basic": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/modifyjs/basic.html"
+  },
+  "addon.modifyjs.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/modifyjs/overview.html"
+  },
+  "addon.more-gt-material-flags.coin": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/more-gt-material-flags/coin.html"
+  },
+  "addon.more-gt-material-flags.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/more-gt-material-flags/overview.html"
+  },
+  "addon.moreeventsjs.item": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/moreeventsjs/item.html"
+  },
+  "addon.moreeventsjs.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/moreeventsjs/overview.html"
+  },
+  "addon.morejs.brewing": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/morejs/brewing.html"
+  },
+  "addon.morejs.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/morejs/overview.html"
+  },
+  "addon.musicjs.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/musicjs/overview.html"
+  },
+  "addon.musicjs.timing": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/musicjs/timing.html"
+  },
+  "addon.netjs-kubejs-addon.gist": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/netjs-kubejs-addon/gist.html"
+  },
+  "addon.netjs-kubejs-addon.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/netjs-kubejs-addon/overview.html"
+  },
+  "addon.occultism-kubejs.ritual": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/occultism-kubejs/ritual.html"
+  },
+  "addon.opticaljs.focus": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/opticaljs/focus.html"
+  },
+  "addon.opticaljs.mirror": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/opticaljs/mirror.html"
+  },
+  "addon.opticaljs.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/opticaljs/overview.html"
+  },
+  "addon.originjs.actions": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/originjs/actions.html"
+  },
+  "addon.originjs.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/originjs/overview.html"
+  },
+  "addon.pmmo-js.mining": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/pmmo-js/mining.html"
+  },
+  "addon.pmmo-js.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/pmmo-js/overview.html"
+  },
+  "addon.ponder-kjs.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/ponder-kjs/overview.html"
+  },
+  "addon.ponder-kjs.scenes": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/ponder-kjs/scenes.html"
+  },
+  "addon.pops.message": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/pops/message.html"
+  },
+  "addon.pops.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/pops/overview.html"
+  },
+  "addon.presencejs.activity": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/presencejs/activity.html"
+  },
+  "addon.presencejs.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/presencejs/overview.html"
+  },
+  "addon.probejs.builders": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/probejs/builders.html"
+  },
+  "addon.probejs.constructors": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/probejs/constructors.html"
+  },
+  "addon.probejs.globals": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/probejs/globals.html"
+  },
+  "addon.probejs.listeners": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/probejs/listeners.html"
+  },
+  "addon.probejs.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/probejs/overview.html"
+  },
+  "addon.probejs.types": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/probejs/types.html"
+  },
+  "addon.probejs-legacy.bindings": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/probejs-legacy/bindings.html"
+  },
+  "addon.probejs-legacy.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/probejs-legacy/overview.html"
+  },
+  "addon.pufferfishskillsjs.experience": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/pufferfishskillsjs/experience.html"
+  },
+  "addon.pufferfishskillsjs.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/pufferfishskillsjs/overview.html"
+  },
+  "addon.questjs.chapter": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/questjs/chapter.html"
+  },
+  "addon.randomjs.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/randomjs/overview.html"
+  },
+  "addon.randomjs.support": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/randomjs/support.html"
+  },
+  "addon.rangedjs.bows": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/rangedjs/bows.html"
+  },
+  "addon.rangedjs.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/rangedjs/overview.html"
+  },
+  "addon.recipe-stages-js.item": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/recipe-stages-js/item.html"
+  },
+  "addon.recipe-stages-js.items": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/recipe-stages-js/items.html"
+  },
+  "addon.recipe-stages-js.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/recipe-stages-js/overview.html"
+  },
+  "addon.recipe-stages-js.recipe": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/recipe-stages-js/recipe.html"
+  },
+  "addon.recipe-stages-js.recipes": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/recipe-stages-js/recipes.html"
+  },
+  "addon.render-js.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/render-js/overview.html"
+  },
+  "addon.render-js.triangle": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/render-js/triangle.html"
+  },
+  "addon.revelationaryjs.cloak-item": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/revelationaryjs/cloak-item.html"
+  },
+  "addon.revelationaryjs.json-disguise": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/revelationaryjs/json-disguise.html"
+  },
+  "addon.revelationaryjs.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/revelationaryjs/overview.html"
+  },
+  "addon.revelationaryjs.registration": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/revelationaryjs/registration.html"
+  },
+  "addon.slashblade-js.combo": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/slashblade-js/combo.html"
+  },
+  "addon.slashblade-js.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/slashblade-js/overview.html"
+  },
+  "addon.startres.camera": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/startres/camera.html"
+  },
+  "addon.startres.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/startres/overview.html"
+  },
+  "addon.tactical-js.melee": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/tactical-js/melee.html"
+  },
+  "addon.tactical-js.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/tactical-js/overview.html"
+  },
+  "addon.tacz-js.hand": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/tacz-js/hand.html"
+  },
+  "addon.tacz-js.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/tacz-js/overview.html"
+  },
+  "addon.tconstructjs.materials": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/tconstructjs/materials.html"
+  },
+  "addon.tconstructjs.modifiers": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/tconstructjs/modifiers.html"
+  },
+  "addon.tconstructjs.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/tconstructjs/overview.html"
+  },
+  "addon.tetra-data-kubejs.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/tetra-data-kubejs/overview.html"
+  },
+  "addon.tetra-data-kubejs.queue": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/tetra-data-kubejs/queue.html"
+  },
+  "addon.tetra-data-kubejs.register": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/tetra-data-kubejs/register.html"
+  },
+  "addon.theurgy-kubejs.niter": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/theurgy-kubejs/niter.html"
+  },
+  "addon.theurgy-kubejs.sulfur": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/theurgy-kubejs/sulfur.html"
+  },
+  "addon.tooltipjs.item": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/tooltipjs/item.html"
+  },
+  "addon.tooltipjs.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/tooltipjs/overview.html"
+  },
+  "addon.vintage-kubejs.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/vintage-kubejs/overview.html"
+  },
+  "addon.vintage-kubejs.spring": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/vintage-kubejs/spring.html"
+  },
+  "addon.visual-recipe-editor.menu": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/visual-recipe-editor/menu.html"
+  },
+  "addon.visual-recipe-editor.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/visual-recipe-editor/overview.html"
+  },
+  "addon.webkit.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/webkit/overview.html"
+  },
+  "addon.webkit.requests": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/webkit/requests.html"
+  },
+  "addon.worldjs-kubejs-addon.colors": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/worldjs-kubejs-addon/colors.html"
+  },
+  "addon.worldjs-kubejs-addon.overview": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/worldjs-kubejs-addon/overview.html"
+  },
   "tasks.change-items-and-blocks": {
     "mc_1_20_1_forge": "/1.20.1/forge/tasks/change-items-and-blocks.html"
   },
@@ -8264,5 +9196,8 @@
   },
   "tasks.work-with-data": {
     "mc_1_20_1_forge": "/1.20.1/forge/tasks/work-with-data.html"
+  },
+  "tasks.use-mod-integrations": {
+    "mc_1_20_1_forge": "/1.20.1/forge/tasks/use-mod-integrations.html"
   }
 }

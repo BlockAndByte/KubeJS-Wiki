@@ -71,4 +71,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Canceling EntityEvents.spawned for a pig made the level reject it. A lookup by UUID found only the pig whose spawn was allowed.
+Canceling EntityEvents.spawned for a pig made the level reject it. A lookup by UUID found only the pig whose spawn was allowed. With the spawn allowed, the callback received the same pig and reported the overworld. For a cow, the event returned the cow and its level. `getPlayer()` returned null.

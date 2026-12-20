@@ -66,4 +66,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Calling `block.createExplosion()` on the block at 0, 80, 0 placed the center at 0.5, 80.5, 0.5. The builder accepted an exploder, strength 2, fire disabled and block interaction mode. Calling `explode()` destroyed the zero-resistance target.
+Calling `block.createExplosion()` on the block at 0, 80, 0 placed the center at 0.5, 80.5, 0.5. The builder accepted an exploder, strength 2, fire disabled and block interaction mode. Calling `explode()` destroyed the zero-resistance target. For a center at `-2.25, 80.5, 2.75`, the event reported the block at `-3, 80, 2`. Negative coordinates round down to the containing block. Canceling the event left the wool intact. A separate builder passed a strength of 1 and the triggering pig to the before-explosion callback. Constructed before and after events also kept the supplied level and source. The client level also returned an explosion builder. This check did not trigger a client explosion.

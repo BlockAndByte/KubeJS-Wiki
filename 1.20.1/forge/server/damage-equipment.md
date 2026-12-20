@@ -52,4 +52,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Calling `damageEquipment('head')` and then `damageEquipment('head', 2)` took three durability from an iron helmet. A third argument can handle breakage. The break callback ran once and the head slot was empty afterward.
+Calling `damageEquipment('head')` and then `damageEquipment('head', 2)` took three durability from an iron helmet. A third argument can handle breakage. The break callback ran once and the head slot was empty afterward. On a Forge test player the helmet lost one point by default, then two more with an explicit amount. Breaking it called the callback once. A second call on the empty slot did not trigger it again. On the local client, calling the three forms on a temporary helmet did not change its damage or trigger a break callback. The server confirmed the slot remained empty.

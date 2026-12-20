@@ -69,4 +69,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-On this installation, `Platform.getInfo('kubejs').version` and `Platform.getModVersion()` returned `2001.6.5-build.26`. The Minecraft version string was `1.20.1` and `Platform.getMinecraftVersion()` returned the number 2001.
+On this installation, `Platform.getInfo('kubejs').version` and `Platform.getModVersion()` returned `2001.6.5-build.26`. The Minecraft version string was `1.20.1` and `Platform.getMinecraftVersion()` returned the number 2001. Calling `setName()` on a temporary mod entry changed its display name and custom name. Its version stayed the same.

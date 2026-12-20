@@ -105,4 +105,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Pass the ID without a hash to `IngredientHelper.tag('minecraft:logs')`. The resulting ingredient matched an oak log. Passing the ingredient and 2 to `IngredientHelper.stack()` produced a counted input.
+Pass the ID without a hash to `IngredientHelper.tag('minecraft:logs')`. The resulting ingredient matched an oak log. Passing the ingredient and 2 to `IngredientHelper.stack()` produced a counted input. On Forge, the logs tag accepted oak and birch logs and rejected an iron ingot. A separate `minecraft` namespace check accepted all three. The global `IngredientHelper` was the same object returned by the platform lookup on Forge. A separately constructed Forge helper matched an apple and rejected a stick with an apple-only pattern.

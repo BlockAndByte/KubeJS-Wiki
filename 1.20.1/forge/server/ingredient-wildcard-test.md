@@ -105,4 +105,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-`IngredientHelper.isWildcard()` returned true for the result of `IngredientHelper.wildcard()` and false for the logs tag.
+`IngredientHelper.isWildcard()` returned true for the result of `IngredientHelper.wildcard()` and false for the logs tag. The wildcard accepted oak logs, birch logs and an iron ingot. The logs tag did not count as a wildcard. A stick ingredient returned itself from `asIngredient()`. It matched the stick item and rejected the apple. Only the all-items ingredient reported a wildcard. Forge already had the KubeJS wildcard, custom, custom predicate, mod, regex and creative tab serializers at server startup. They do not need to be registered again.

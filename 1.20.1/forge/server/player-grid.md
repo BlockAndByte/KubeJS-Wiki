@@ -51,4 +51,4 @@ NetworkEvents.dataReceived('close', event => {
 
 ## What it does
 
-The properties `player.craftingGrid.width`, `height` and `slots` reported two columns, two rows and four slots for the personal grid.
+The properties `player.craftingGrid.width`, `height` and `slots` reported two columns, two rows and four slots for the personal grid. The client reported a two-by-two grid with four slots and the current player menu open.

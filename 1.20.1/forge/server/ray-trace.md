@@ -85,8 +85,8 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-With water in front of stone, `zombie.rayTrace(6)` hit the water. Calling `zombie.rayTrace(6, false)` ignored the water and hit stone at Z 4. The result's `distance` remained six, the requested range. A closer zombie became the target when added. A miss returned `NaN` for all three hit coordinates.
+With water in front of stone, `zombie.rayTrace(6)` hit the water. Calling `zombie.rayTrace(6, false)` ignored the water and hit stone at Z 4. The result's `distance` remained six, the requested range. A closer zombie became the target when added. A miss returned `NaN` for all three hit coordinates. On a Forge test player, both `rayTrace()` and `rayTrace(6)` hit the water. Passing `false` as the second argument hit the stone behind it. On the client, `Client.player.rayTrace()` reported the player’s reach. Both explicit distance forms reported the supplied range. Dropped items and item frames also accepted a distance alone or a distance and a fluid flag. Both reported the requested range. The Forge player’s `reachDistance` matched the registered entity reach value.
 
 ## Issues
 
-The no-argument call worked on a player but threw an exception on the zombie when the reach attribute was absent. Pass the range explicitly for that mob.
+The no-argument call worked on a player but threw an exception on the zombie when the reach attribute was absent. Reading `reachDistance` on the zombie or a pig raised a NullPointerException. Both lacked the entity reach attribute. Supply an explicit range when tracing from a mob without that attribute.

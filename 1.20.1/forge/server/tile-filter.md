@@ -50,4 +50,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-The predicate `Block.entity('minecraft:chest')` matched the chest and rejected the air above it. Adding `.data(n => n.Items.size() === 1)` rejected the empty chest and matched after inserting an apple.
+The predicate `Block.entity('minecraft:chest')` matched the chest and rejected the air above it. Adding `.data(n => n.Items.size() === 1)` rejected the empty chest and matched after inserting an apple. A BlockEntityPredicate constructed for the chest ID ran its data callback once for the chest. After replacing the chest with a barrel and then stone, neither replacement invoked the callback. The chest predicate rejected an oak log.

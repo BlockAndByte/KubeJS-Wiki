@@ -66,4 +66,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-MobFilter interpreted #creature as a mob category. A pair of mob IDs under or remained grouped when a separate not condition was present.
+MobFilter interpreted #creature as a mob category. A pair of mob IDs under or remained grouped when a separate not condition was present. For a cow spawn entry in the creature category, `*` matched and `-` rejected. `and()` required both filters to match, `or()` accepted either, and `negate()` reversed each result.

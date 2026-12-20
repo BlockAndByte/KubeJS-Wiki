@@ -24,4 +24,4 @@ StartupEvents.registry('item',event=>{
 
 ## What it does
 
-The callback stored the attacker's entity type on the target. It returned true for a player attacker and false for a pig attacker.
+The callback stored the attacker's entity type on the target. It returned true for a player attacker and false for a pig attacker. A constructed context retained the tool and distinguished the target pig from the attacking cow. Swapping those roles changed equality.

@@ -83,4 +83,4 @@ ServerEvents.commandRegistry(event => {
 
 ## What it does
 
-The `TIME` argument converted `3s` into 60 ticks. The same command read `hotbar.3` as slot index three and retained a UUID and a resource location.
+The `TIME` argument converted `3s` into 60 ticks. The same command read `hotbar.3` as slot index three and retained a UUID and a resource location. With a minimum of 10 ticks, the command rejected 9t and accepted 1s as 20 ticks. A registry argument resolved minecraft:apple to the apple item.

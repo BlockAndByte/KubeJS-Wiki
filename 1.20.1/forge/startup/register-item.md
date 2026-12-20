@@ -20,4 +20,4 @@ StartupEvents.registry('item', event => {
 
 ## What it does
 
-The token stacks to 13. The vanilla stick still stacks to 64.
+The token stacks to 13. The vanilla stick still stacks to 64. Each call to `builder.createItemProperties()` returned a fresh properties object. Its `itemBuilder` field pointed back to the original builder.

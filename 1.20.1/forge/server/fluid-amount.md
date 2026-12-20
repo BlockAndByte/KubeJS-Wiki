@@ -50,4 +50,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Calling `withAmount(400)` on 250 mB of water returned a 400 mB stack. The original stayed at 250. A zero amount produced an empty stack.
+Calling `withAmount(400)` on 250 mB of water returned a 400 mB stack. The original stayed at 250. A zero amount produced an empty stack. When replacing 1,000 mB of water using a 250 mB lava stack, both `replaceInput` and `replaceOutput` returned new lava stacks containing 1,000 mB. Neither source stack changed.

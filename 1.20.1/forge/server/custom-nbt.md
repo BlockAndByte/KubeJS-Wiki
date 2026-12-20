@@ -34,4 +34,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Use `Ingredient.customNBT('minecraft:stick', nbt => nbt.grade === 1)`. The predicate accepted grade one and rejected an untagged stick, grade two and coal with the right grade.
+Use `Ingredient.customNBT('minecraft:stick', nbt => nbt.grade === 1)`. The predicate accepted grade one and rejected an untagged stick, grade two and coal with the right grade. An NBT predicate matched the marked diamond hoe with value 7 and rejected the same tool with value 8.

@@ -63,4 +63,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Load dev.latvian.mods.kubejs.util.Lazy with Java.loadClass. Lazy.of with a supplier cached its result until forget() was called. For a supplier given a 100 millisecond expiry, three reads after expiry invoked the supplier three times.
+Load dev.latvian.mods.kubejs.util.Lazy with Java.loadClass. Lazy.of with a supplier cached its result until forget() was called. For a supplier given a 100 millisecond expiry, three reads after expiry invoked the supplier three times. The ingredient platform service returned the same instance on consecutive reads. Calling `forget()` caused the next read to return a new instance.

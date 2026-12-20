@@ -85,4 +85,4 @@ StartupEvents.recipeSchemaRegistry(event => {
 
 ## What it does
 
-`text.asPatternKey()` kept D mapped to diamond and set `patternKey()` to true.
+`text.asPatternKey()` kept D mapped to diamond and set `patternKey()` to true. For each tested component, `asPatternKey()` set the pattern flag. A map keyed by the string component left it unset.

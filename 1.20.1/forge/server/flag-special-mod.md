@@ -21,4 +21,4 @@ ServerEvents.specialRecipeSerializers(event => {
 
 ## What it does
 
-Calling `event.addSpecialMod('minecraft')` made the serializer manager report the diamond hoe, armor dyeing and iron smelting recipes as special.
+Calling `event.addSpecialMod('minecraft')` made the serializer manager report the diamond hoe, armor dyeing and iron smelting recipes as special. Applying the namespace flag on a separate manager affected both recipes without changing the active manager.

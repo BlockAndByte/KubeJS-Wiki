@@ -19,4 +19,4 @@ EntityEvents.hurt('minecraft:pig', event => {
 
 ## What it does
 
-Hits of three damage or less are canceled. A pig stayed at ten health after a hit of three. A subsequent hit of 40 killed it.
+Hits of three damage or less are canceled. A pig stayed at ten health after a hit of three. A subsequent hit of 40 killed it. A pig with 10 health received 12 points of fall damage. With no cancellation, the event reported the full incoming amount, including damage beyond the remaining health.

@@ -54,4 +54,4 @@ ClientEvents.tick(event => {
 
 ## What it does
 
-The client logged Local message in its chat after `Client.tell('Local message')`.
+The client logged Local message in its chat after `Client.tell('Local message')`. The local player and level accepted tell, and the player accepted setStatusMessage. This check covers calling these methods without errors. It does not establish what appeared on screen.

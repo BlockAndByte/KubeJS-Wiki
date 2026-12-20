@@ -86,4 +86,4 @@ ServerEvents.tick(event => {
 
 ## What it does
 
-With the destination chunk loaded, `pig.teleportTo('minecraft:the_nether', 5.5, 80, 3.5, 75, 20)` moved the pig to those coordinates with yaw 75 and pitch 20. The old entity object was removed. Find the new entity by UUID before using it. Passing an Overworld block to `setPosition` moved the pig back and preserved the angles and persistent data.
+With the destination chunk loaded, `pig.teleportTo('minecraft:the_nether', 5.5, 80, 3.5, 75, 20)` moved the pig to those coordinates with yaw 75 and pitch 20. The old entity object was removed. Find the new entity by UUID before using it. Passing an Overworld block to `setPosition` moved the pig back and preserved the angles and persistent data. In the Overworld, the dimension ID, level name and display name all read minecraft:overworld on both sides. The `side` property distinguished client from server.

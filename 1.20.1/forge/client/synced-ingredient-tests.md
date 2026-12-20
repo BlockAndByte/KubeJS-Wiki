@@ -52,7 +52,7 @@ ClientEvents.tick(event => {
 
 ## What it does
 
-On a separate client, the wildcard and Minecraft namespace filters matched a diamond hoe and an apple. The diamond ID pattern and Tools and Utilities tab matched only the hoe. All six ingredient IDs reached the client.
+On a separate client, the wildcard and Minecraft namespace filters matched a diamond hoe and an apple. The diamond ID pattern and Tools and Utilities tab matched only the hoe. All six ingredient IDs reached the client. In a separate buffer check, the decoded ingredient matched a stick or diamond and rejected an apple. An empty ingredient remained empty.
 
 ## Issues
 

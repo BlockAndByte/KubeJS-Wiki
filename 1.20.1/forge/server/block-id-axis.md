@@ -68,4 +68,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Block.id('minecraft:oak_log') matched the log without checking orientation. Adding `{axis:'x'}` as the second argument matched a sideways log on the X axis. Using `{axis:'y'}` rejected the same block.
+Block.id('minecraft:oak_log') matched the log without checking orientation. Adding `{axis:'x'}` as the second argument matched a sideways log on the X axis. Using `{axis:'y'}` rejected the same block. The predicate matched both a block and a block state with axis X, rejected axis Z, and matched its own generated state.

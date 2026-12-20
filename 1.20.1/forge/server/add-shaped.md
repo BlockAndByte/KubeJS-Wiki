@@ -25,4 +25,4 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-The top row takes two diamonds. Place one stick below the right diamond and another directly below it. The original recipe ID is removed and the new ID produces a diamond hoe. The diamond pickaxe recipe stays available.
+The top row takes two diamonds. Place one stick below the right diamond and another directly below it. The original recipe ID is removed and the new ID produces a diamond hoe. The diamond pickaxe recipe stays available. For a diamond pickaxe with three diamonds across the top and two sticks down the center, `canCraftInDimensions(3, 3)` returned true. A 2×2 grid was too small. The recipe reported a crafting table icon and enabled notifications.

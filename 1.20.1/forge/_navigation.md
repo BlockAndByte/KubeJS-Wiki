@@ -142,6 +142,7 @@
 - [Replace a recipe input](server/replace-input.md)
 - [Replace a recipe output](server/replace-output.md)
 - [Reserve a recipe identifier](server/reserve-id.md)
+- [Set the recipe item error flag](server/item-error-flag.md)
 - [Stream matching recipes](server/recipe-stream.md)
 - [Tell whether a recipe was edited](server/recipe-change-state.md)
 - [Visit each matching recipe](server/for-each-recipe.md)
@@ -210,6 +211,7 @@
 
 ### Items
 
+- [Add tooltip lines during registration](startup/item-tooltip.md)
 - [Change a creative tab icon in memory](server/tab-icon.md)
 - [Change a creative tab title in memory](server/tab-title.md)
 - [Change a stack limit](startup/stack-size.md)
@@ -229,6 +231,7 @@
 - [Read an item builder translation key](startup/builder-translation-key.md)
 - [Register a furnace fuel](startup/furnace-fuel.md)
 - [Register an item](startup/register-item.md)
+- [Set a crafting remainder on an item](startup/crafting-remainder.md)
 - [Set the durability bar color](startup/item-bar-color.md)
 - [Set the durability bar width](startup/item-bar-width.md)
 - [Set tool durability](startup/max-damage.md)
@@ -241,6 +244,8 @@
 - [Bounce entities after a fall](startup/block-bounce.md)
 - [Cancel block placement](server/cancel-block-place.md)
 - [Change a block on a random tick](startup/random-tick.md)
+- [Change a block’s blast resistance](startup/block-blast-resistance.md)
+- [Change a block’s translation key](startup/block-name-key.md)
 - [Change a jump factor](startup/jump-factor.md)
 - [Change a movement factor](startup/speed-factor.md)
 - [Change a property on rotation](startup/rotate-state.md)
@@ -254,6 +259,7 @@
 - [Check waterlogging support](startup/legacy-waterlogged.md)
 - [Check whether a block is replaceable](startup/default-replacement.md)
 - [Check whether an entity suppresses bouncing](startup/suppress-bounce.md)
+- [Choose a block render layer](startup/block-render-layer.md)
 - [Choose a block type](startup/block-types.md)
 - [Choose a block's map color](startup/map-color.md)
 - [Choose a detector event ID](startup/detector-id.md)
@@ -295,6 +301,7 @@
 - [Match one log orientation](server/predicate-state-match.md)
 - [Merge chest data](server/merge-block-data.md)
 - [Mirror a horizontal facing property](startup/mirror-facing.md)
+- [Name a block and its item](startup/block-label.md)
 - [Prevent a block from breaking](server/cancel-block-break.md)
 - [Prevent placement on a clicked block](server/cancel-block-click.md)
 - [Read a block after breaking it](server/read-broken-block.md)
@@ -313,6 +320,7 @@
 - [Recognize an obsolete block material setting](startup/legacy-material.md)
 - [Refresh cached block state](server/clear-cache.md)
 - [Register a block without an item](startup/no-item.md)
+- [Register a block without collision](startup/disable-collision.md)
 - [Remove block collision](startup/remove-collision.md)
 - [Select a block sound type](startup/sound-type.md)
 - [Send block entity data to the client](startup/tile-sync.md)
@@ -358,6 +366,7 @@
 - [Identify who used an item to attack](startup/hurt-enemy-attacker.md)
 - [Make an existing item edible](startup/change-food.md)
 - [Prevent an animal from being fed](server/cancel-feeding.md)
+- [Protect a dropped item from fire](startup/fire-resistant.md)
 - [Record the item used to hit a target](startup/hurt-enemy.md)
 - [Remove a food effect](startup/food-effects.md)
 - [Remove food properties](startup/remove-food.md)
@@ -551,11 +560,13 @@
 - [Clear the entities affected by an explosion](server/explosion-clear-entities.md)
 - [Control pickup delay](server/item-delay.md)
 - [Create an explosion at a block](server/block-explosion.md)
+- [Deal damage to an entity](server/damage-entity.md)
 - [Disable age-based item despawning](server/item-unlimited.md)
 - [Drop a stack from a block](server/pop-item.md)
 - [Filter a list of entities](server/filter-entities.md)
 - [Find entities inside a box](server/entities-in-box.md)
 - [Handle entity drops](server/handle-entity-drops.md)
+- [Merge a name into entity NBT](server/merge-entity-nbt.md)
 - [Play a sound at an entity](server/entity-sound.md)
 - [Prevent an explosion from breaking blocks](server/explosion-clear-blocks.md)
 - [Protect one block from an explosion](server/explosion-exclude-block.md)
@@ -564,6 +575,7 @@
 - [Set elapsed game time](server/set-world-time.md)
 - [Set the lifetime of a dropped item](server/item-lifespan.md)
 - [Spawn a firework](server/fireworks.md)
+- [Spawn a pig above a hay bale](server/spawn-at-block.md)
 - [Spawn lightning](server/lightning.md)
 
 ### Biome spawns
@@ -605,6 +617,7 @@
 - [Fill a range of menu slots](server/gui-slots.md)
 - [Find a player by part of a name](server/player-selector-fuzzy.md)
 - [Find an online player by name](server/player-lookup.md)
+- [Find players near a block](server/nearby-players.md)
 - [Grant a player a stage](server/add-stage.md)
 - [Handle a chest button](server/chest-button.md)
 - [Handle a chest closing](server/chest-closed.md)
@@ -862,6 +875,7 @@
 - [Check the vanilla pig renderer provider](startup/pig-renderer.md)
 - [Count client ticks](client/tick.md)
 - [Detect a client login](client/login.md)
+- [Find a client block by position](client/lookup-block.md)
 - [Handle a client disconnect](client/logout.md)
 - [Handle client initialization](startup/client-init.md)
 - [List the names in an event group](client/list-event-names.md)
@@ -875,6 +889,7 @@
 - [Repeat a client callback in ticks](client/repeat-ticks.md)
 - [Request a notification from the server](client/request-toast.md)
 - [Send a command from the client](client/command.md)
+- [Set the window title](client/window-title.md)
 - [Stop a repeating client timer](client/clear-interval.md)
 - [Write a JSON resource through the generator](client/asset-generator-json.md)
 
@@ -987,6 +1002,7 @@
 - [Format NBT as text](server/pretty-nbt.md)
 - [Join text components](server/join-text.md)
 - [Look up a translated item name](server/translate-item.md)
+- [Read NBT into a text component](server/nbt-text.md)
 - [Read a number with a fallback](server/parse-number.md)
 - [Read older text component scripts](server/legacy-component.md)
 - [Read the JSON of a component](server/component-json.md)
@@ -1018,6 +1034,7 @@
 - [Count values by key](server/counting-map.md)
 - [Create a TinyMap from an object](server/tiny-map.md)
 - [Create a biome tag key](server/tags-biome-key.md)
+- [Create a data map with a parent](server/attached-map.md)
 - [Create a notification builder from text](server/notification-from-text.md)
 - [Distinguish resource paths from file paths](server/path-overloads.md)
 - [Distinguish the two Forge event buses](startup/forge-bus-identity.md)
@@ -1057,8 +1074,10 @@
 - [Read tag keys from an entity](server/tags-by-entity.md)
 - [Read the installed mod version](server/get-version.md)
 - [Read the six directions](server/direction-alias.md)
+- [Read the system clock](server/system-time.md)
 - [Read time constants in milliseconds](server/time-constants.md)
 - [Refresh a cached value](server/lazy-cache.md)
+- [Repeat a random choice with a seed](server/seeded-choice.md)
 - [Resolve a script file path](server/file-resolution.md)
 - [Reuse an entity selector](server/entity-selector-identity.md)
 - [Run a callback for matching values](server/on-match-do.md)
@@ -1066,6 +1085,7 @@
 - [Set a notification duration](server/notification-duration.md)
 - [Set integer bounds](server/integer-provider.md)
 - [Split a resource location](server/id-parts.md)
+- [Store item counts in a map](server/item-count-map.md)
 - [Wrap a value as a list](server/java-list-fallback.md)
 - [Write a console line to a log file](server/console-write.md)
 - [Write to a named console](server/custom-console.md)
@@ -1104,6 +1124,34 @@
 - [Remove an NBT file](server/nbt-null-write.md)
 - [Save a compressed NBT file](server/nbtio-write.md)
 - [Unwrap a tag value](server/nbt-from-tag.md)
+
+## Use mod integrations
+
+### Game Stages
+
+- [Detect a Game Stages grant](server/gamestages-stage-added.md)
+- [Detect a Game Stages removal](server/gamestages-stage-removed.md)
+
+### Just Enough Items (JEI)
+
+- [Add a tagged item in JEI](client/jei-add-items.md)
+- [Add an information page in JEI](client/jei-information.md)
+- [Distinguish JEI items by NBT](client/jei-subtypes.md)
+- [Filter JEI entries by unique ID](client/jei-hide-custom.md)
+- [Hide a crafting recipe in JEI](client/jei-remove-recipes.md)
+- [Hide a recipe category in JEI](client/jei-remove-categories.md)
+- [Hide an item in JEI](client/jei-hide-items.md)
+- [Hide fluids in JEI](client/jei-hide-fluids.md)
+- [Restore a fluid entry in JEI](client/jei-add-fluids.md)
+
+### Roughly Enough Items (REI)
+
+- [Add an information display in REI](client/rei-information.md)
+- [Add an item to REI](client/rei-add.md)
+- [Group related items in REI](client/rei-group-entries.md)
+- [Hide a crafting recipe in REI](client/rei-remove-recipes.md)
+- [Hide a recipe category in REI](client/rei-remove-categories.md)
+- [Hide an item in REI](client/rei-hide.md)
 
 # Browse by folder
 

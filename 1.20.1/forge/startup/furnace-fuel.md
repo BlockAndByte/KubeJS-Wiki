@@ -20,4 +20,4 @@ StartupEvents.registry('item', event => {
 
 ## What it does
 
-The furnace accepted the ember as fuel and rejected the charge item. The fuel setting requests 400 ticks. The check verified acceptance only.
+The furnace accepted the ember as fuel and rejected the charge item. Forge reported 400 ticks of smelting fuel for the ember and zero for an unconfigured item. The ember with `unstackable()` stacked to one and the control stacked to 64.

@@ -22,4 +22,4 @@ ServerEvents.chestLootTables(event=>{
 
 ## What it does
 
-The diamond hoe rolled with 780 points of damage when the damage function received 0.5.
+The diamond hoe rolled with 780 points of damage when the damage function received 0.5. Applying `damage(0.5)` at the table, pool or conditional level gave a diamond hoe with 780 damage.

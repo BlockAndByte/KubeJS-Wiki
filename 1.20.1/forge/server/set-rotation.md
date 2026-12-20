@@ -93,4 +93,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Read the resulting rotation through `yaw` and `pitch`. A yaw of 90 faced west. Calling `setRotation(180, 0)` changed the yaw to 180.
+Read the resulting rotation through `yaw` and `pitch`. A yaw of 90 faced west. Calling `setRotation(180, 0)` changed the yaw to 180. With an unspawned item, yaw 90 and −90 gave west and east. An unspawned item frame reported south at both yaw values even though the yaw changed. Pitch 60 gave down and −60 gave up on both entities. Setting the player’s yaw to 90 gave west. A second rotation set the yaw to 180 and pitch to zero.

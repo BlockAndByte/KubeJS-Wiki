@@ -54,4 +54,4 @@ NetworkEvents.dataReceived('signal', event => {
 
 ## What it does
 
-The Forge sound event reported volume 1 and pitch 1 for `pig.playSound('minecraft:block.anvil.land')`. Calling `pig.playSound('minecraft:block.anvil.land', 0.5, 1.5)` set the volume to 0.5 and pitch to 1.5. The test measured the event while muted.
+The Forge sound event reported volume 1 and pitch 1 for `pig.playSound('minecraft:block.anvil.land')`. Calling `pig.playSound('minecraft:block.anvil.land', 0.5, 1.5)` set the volume to 0.5 and pitch to 1.5. The test measured the event while muted. The item and the item frame both emitted a Forge sound event with volume and pitch 1 by default. Supplying the volume and pitch explicitly changed those event values. Calling `playSound` on a list containing a cow and a player produced one event for each member. A call on the player alone produced a single event. Explicit volume and pitch applied to every member. On the local player, both forms reached Forge’s client `PlaySoundEvent`. This confirmed submission for playback. The test did not measure audible volume or pitch.

@@ -32,4 +32,4 @@ PlayerEvents.respawned(event => {
 
 ## What it does
 
-The event supplied different objects in `event.oldPlayer` and `event.player`. The old player was dead and the new one alive. Their UUIDs matched.
+The event supplied different objects in `event.oldPlayer` and `event.player`. The old player was dead and the new one alive. Their UUIDs matched. A constructed event retained the supplied previous player and a true keep-data flag.

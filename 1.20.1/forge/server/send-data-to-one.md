@@ -56,4 +56,4 @@ NetworkEvents.dataReceived('report', event => {
 
 ## What it does
 
-Calling `player.sendData('personal', {value: 47})` sent 47 to the selected player. A second connected client listening on the same channel received no personal value. Each client reported its own result back to the server.
+Calling `player.sendData('personal', {value: 47})` sent 47 to the selected player. A second connected client listening on the same channel received no personal value. Each client reported its own result back to the server. The player received both a channel-only message and a message with a numeric payload. A list containing the player and a cow also delivered each message to the player exactly once.

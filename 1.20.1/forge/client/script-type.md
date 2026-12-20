@@ -54,4 +54,4 @@ ClientEvents.tick(event => {
 
 ## What it does
 
-Calling `Client.player.getScriptType()` returned the client type. The client level did not expose that getter.
+Calling `Client.player.getScriptType()` returned the client type. The client level did not expose that getter. On the Minecraft client, `Client.name` was a function. Both `Client.getName().string` and `Client.displayName.string` returned the same name.

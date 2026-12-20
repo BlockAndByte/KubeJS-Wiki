@@ -27,4 +27,4 @@ ClientEvents.leftDebugInfo(event => {
 
 ## What it does
 
-With the debug overlay enabled, `event.getShowDebug()` returned true in the left debug information callback.
+With the debug overlay enabled, `event.getShowDebug()` returned true in the left debug information callback. A test debug event returned a mutable line list and a Boolean visibility flag. In the same client, the client event returned the active player.

@@ -44,4 +44,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Use `Item.of('minecraft:stick')` for one stick. The second argument can be a count or NBT. For both, pass the count first and the compound last. The check produced stacks of one, two and three without altering the original.
+Use `Item.of('minecraft:stick')` for one stick. The second argument can be a count or NBT. For both, pass the count first and the compound last. The check produced stacks of one, two and three without altering the original. Passing an existing stack by itself reused the original. Adding a count, NBT or both produced a separate stack. The new NBT merged with nested data and replaced a matching field. A count of zero returned an empty stack.

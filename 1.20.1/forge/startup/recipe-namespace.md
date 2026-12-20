@@ -43,4 +43,4 @@ StartupEvents.recipeSchemaRegistry(event => {
 
 ## What it does
 
-Inside the registry callback, `event.namespace('minecraft').get('crafting_shapeless').schema` returned the vanilla shapeless schema. The namespace helpers `shaped()`, `shapeless()` and `special()` registered entries under new names.
+Inside the registry callback, `event.namespace('minecraft').get('crafting_shapeless').schema` returned the vanilla shapeless schema. The namespace helpers `shaped()`, `shapeless()` and `special()` registered entries under new names. A separate schema event exposed its components and created a namespace in an initially empty map.

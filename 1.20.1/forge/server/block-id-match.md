@@ -49,4 +49,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-The expression `block == 'minecraft:glowstone'` matched glowstone. Its `specialEquals()` method accepted both the string and the resource identifier and rejected a neighboring stone block.
+The expression `block == 'minecraft:glowstone'` matched glowstone. Its `specialEquals()` method accepted both the string and the resource identifier and rejected a neighboring stone block. The static `BlockContainerJS.checkSpecialEquality` helper matched glowstone by string ID and by resource identifier. It rejected stone with either flag setting. `block.toString()` returned `minecraft:stone` for stone and `minecraft:oak_log[axis=x]` for an oak log facing along X. Use `block.id` to compare just the identifier.

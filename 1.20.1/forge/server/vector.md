@@ -45,4 +45,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-The Minecraft vector from `KMath.v3(1, 2, 3)` returned three through `z()`. The double and float three-dimensional vectors and the four-dimensional float vector each retained the tested coordinate.
+The Minecraft vector from `KMath.v3(1, 2, 3)` returned three through `z()`. The double and float three-dimensional vectors and the four-dimensional float vector each retained the tested coordinate. The math helpers are available through the existing KMath binding. Constructing the Java helper twice produced separate objects.

@@ -23,4 +23,4 @@ ItemEvents.pickedUp('minecraft:diamond', event =>
 
 ## What it does
 
-Using `ItemEvents.pickedUp` with the diamond filter reported one pickup. The previously empty inventory contained one diamond afterward.
+Using `ItemEvents.pickedUp` with the diamond filter reported one pickup. The previously empty inventory contained one diamond afterward. A constructed pickup event retained the item entity and the supplied stack separately. When they differed, `event.item` returned the supplied stack.

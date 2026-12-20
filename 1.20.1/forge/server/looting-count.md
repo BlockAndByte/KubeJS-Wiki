@@ -23,4 +23,4 @@ ServerEvents.entityLootTables(event=>{
 
 ## What it does
 
-The pig dropped one stick without Looting. With Looting III the stack reached the cap of four.
+The pig dropped one stick without Looting. With Looting III the stack reached the cap of four. A whole table, a pool and a conditional function each produced one sheet of paper without Looting and four with Looting III when the bonus was 2 and the limit was 4.

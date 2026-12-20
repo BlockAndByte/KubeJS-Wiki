@@ -24,4 +24,4 @@ ServerEvents.recipes(event=>{
 
 ## What it does
 
-The rebuilt vanilla flint-and-steel recipe retained two ingredients and the tools group after loading.
+The rebuilt vanilla flint-and-steel recipe retained two ingredients and the tools group after loading. The loaded birch planks recipe returned `planks` from `getGroup()`. The shaped diamond pickaxe recipe returned `tools`. Calling `setGroup()` after the recipes had loaded left the original groups intact. Both tested recipes reported `MISC` as their recipe book category.

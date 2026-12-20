@@ -39,4 +39,4 @@ StartupEvents.registry('block', event => {
 
 ## What it does
 
-For a north-facing block, `ctx.mirror(d)` returned south during the left-right mirror. Writing that direction with `ctx.setValue(face, ctx.mirror(d))` changed the resulting state. Mirroring south front-to-back kept it pointing south.
+For a north-facing block, `ctx.mirror(d)` returned south during the left-right mirror. Writing that direction with `ctx.setValue(face, ctx.mirror(d))` changed the resulting state. Mirroring south front-to-back kept it pointing south. Mirroring a north-facing furnace with LEFT_RIGHT gave south. The reported rotation for north was 180 degrees.

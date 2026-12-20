@@ -46,4 +46,4 @@ StartupEvents.registry('block', event => {
 
 ## What it does
 
-The replacement callback read `ctx.canBeReplaced()` as false on the support block. Returning that value left the support in place and put the new block above it.
+The replacement callback read `ctx.canBeReplaced()` as false on the support block. Returning that value left the support in place and put the new block above it. The replacement test reads the current block at the target position. The same context returned false with stone there and true after the target became air.

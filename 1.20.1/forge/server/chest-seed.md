@@ -28,7 +28,7 @@ ServerEvents.chestLootTables(event=>{
 
 ## What it does
 
-Rolling this table produced a chest item with the simple dungeon loot table and seed 42 in its block entity data.
+Rolling this table produced a chest item with the simple dungeon loot table and seed 42 in its block entity data. When a table or pool builder serialized `lootTable()`, seed 42 appeared in the generated function. A zero seed omitted the field. This checks the generated data only.
 
 ## Issues
 

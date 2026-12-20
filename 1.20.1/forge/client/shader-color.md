@@ -60,4 +60,4 @@ ClientEvents.paintScreen(event => {
 
 ## What it does
 
-In the paint callback, `event.setShaderColor(1, 0.5, 0, 0.25)` set the red, green, blue and alpha channels. Calling `event.resetShaderColor()` returned all four to one.
+In the paint callback, `event.setShaderColor(1, 0.5, 0, 0.25)` set the red, green, blue and alpha channels. Calling `event.resetShaderColor()` returned all four to one. The client reported blending disabled after `blend(false)` and enabled after `blend(true)`. Selecting the plain and textured shaders returned different shader objects. Supplying the plain shader again restored it.

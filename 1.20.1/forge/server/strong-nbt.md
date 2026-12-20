@@ -32,4 +32,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-The `strongNBT()` ingredient accepted the original tagged stick. Adding an extra field or removing the tag made it fail.
+The `strongNBT()` ingredient accepted the original tagged stick. Adding an extra field or removing the tag made it fail. An exact match on a stick with `grade:1` rejected an additional key, a missing grade and `grade:2`. The platform helper rejected both a hoe with an additional field and one without the required field.

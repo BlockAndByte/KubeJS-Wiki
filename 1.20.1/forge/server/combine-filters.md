@@ -53,4 +53,4 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-An array of two ID filters matched either the iron hoe or the diamond hoe. A single object containing both `output` and `input` required both to match. The diamond hoe matched diamond as input and rejected gold ingots. Adding `not` excluded one of the two hoe IDs.
+An array of two ID filters matched either the iron hoe or the diamond hoe. A single object containing both `output` and `input` required both to match. The diamond hoe matched diamond as input and rejected gold ingots. Adding `not` excluded one of the two hoe IDs. Against the diamond hoe recipe, a diamond hoe ID predicate matched and a diamond axe predicate failed. Their `and()` combination failed, `or()` matched, and negating the axe predicate matched. A RecipeFilterParseEvent object with a parse method received the active server script context while counting a group with no matches. The recipe filter supplied a context that could wrap a shapeless recipe for JavaScript. With this configuration, the shorthand used kubejs:shapeless. Removing the temporary recipe restored the original queue size.

@@ -22,4 +22,4 @@ StartupEvents.registry('fluid', event => {
 
 ## What it does
 
-The syrup builder exposed `flowingFluid`, `block` and `bucketItem` for flowing syrup, the syrup block and the syrup bucket. The flowing and bucket builders both referenced the original builder. Repeated access to `createAttributes()` returned the stored attributes.
+The syrup builder exposed `flowingFluid`, `block` and `bucketItem` for flowing syrup, the syrup block and the syrup bucket. The flowing and bucket builders both referenced the original builder. Repeated access to `createAttributes()` returned the stored attributes. A separate FluidBuilder created with the same ID was a distinct object with the same fluid registry type. With automatic bucket creation disabled, a separately registered `FluidBucketItemBuilder` produced a bucket pointing to the source fluid. The bucket builder generated an item model under `models/item/spring_water_bucket.json` in the test namespace. The flowing variant used the flowing_ prefix. The block kept the original fluid ID, generated a particle texture and rejected a block item callback.

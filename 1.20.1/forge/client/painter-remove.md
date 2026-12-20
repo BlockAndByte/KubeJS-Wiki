@@ -92,4 +92,8 @@ ClientEvents.tick(event => {
 
 ## What it does
 
-`Painter.paint({a: {remove: true}})` removed the text object a and left rectangle b in place. The wildcard update `Painter.paint({'*': {remove: true}})` cleared the remaining object.
+`Painter.paint({a: {remove: true}})` removed the text object a and left rectangle b in place. The wildcard update `Painter.paint({'*': {remove: true}})` cleared the remaining object. Check the object ID with `String(object.id) === 'first'` before removing the object. A player paint call on the client placed one label and a server call placed another. Removing the local label left the server label in place. A later server call removed that remaining label.
+
+## Issues
+
+Both `PainterObject.checkSpecialEquality` and `ScreenPainterObject.checkSpecialEquality` returned true when the object named `first` was compared with the string `second`. Comparing the two objects directly or checking their ID strings told them apart.

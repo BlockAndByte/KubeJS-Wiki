@@ -85,4 +85,4 @@ StartupEvents.recipeSchemaRegistry(event => {
 
 ## What it does
 
-For a string component named text, `text.asMap(text)` kept the ore and rod keys with their diamond and stick values. Its `patternKey()` flag was false.
+For a string component named text, `text.asMap(text)` kept the ore and rod keys with their diamond and stick values. Its `patternKey()` flag was false. The simple mapping component returned `simple_mapping` as its type.

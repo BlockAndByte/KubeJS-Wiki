@@ -22,4 +22,4 @@ ServerEvents.specialRecipeSerializers(event => {
 
 ## What it does
 
-KubeJS treated iron smelting as special and armor dyeing as ordinary. The diamond hoe stayed ordinary. The original Minecraft flags did not change.
+KubeJS treated iron smelting as special and armor dyeing as ordinary. The diamond hoe stayed ordinary. The original Minecraft flags did not change. On an isolated manager, flagging `minecraft:crafting_shaped` affected the diamond hoe and left flint and steel unchanged. Ignoring the flag reversed the change.

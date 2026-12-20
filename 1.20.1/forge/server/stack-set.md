@@ -60,4 +60,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Create an `ItemStackSet` with `Java.loadClass('dev.latvian.mods.kubejs.item.ItemStackSet')` and a constructor call. Adding one stick and four identical sticks kept the first count. A stick with different NBT created another entry. Empty stacks were ignored.
+Create an `ItemStackSet` with `Java.loadClass('dev.latvian.mods.kubejs.item.ItemStackSet')` and a constructor call. Adding one stick and four identical sticks kept the first count. A stick with different NBT created another entry. Empty stacks were ignored. Adding the same item twice with `addItem` created a single entry. Removing four sticks with `remove` removed the stick entry regardless of count. A for-of loop visited one apple and one stick in a two-item set.

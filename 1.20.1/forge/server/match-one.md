@@ -59,4 +59,4 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-For the diamond pickaxe, `r.hasInput('minecraft:stick')` returned true and gold ingots did not match. The output matched a diamond pickaxe and rejected a diamond hoe.
+For the diamond pickaxe, `r.hasInput('minecraft:stick')` returned true and gold ingots did not match. The output matched a diamond pickaxe and rejected a diamond hoe. On the loaded recipes, `hasInput()` recognized a diamond for the pickaxe and a birch log for the planks. `hasOutput()` recognized their results. Both checks rejected an apple.

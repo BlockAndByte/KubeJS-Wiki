@@ -56,4 +56,4 @@ StartupEvents.recipeSchemaRegistry(event => {
 
 ## What it does
 
-Call `role()` on a component in the schema registry. The input item passed `isInput()`, the output item passed `isOutput()`, and the string component passed `isOther()` but failed `isOutput()`.
+Call `role()` on a component in the schema registry. The input item passed `isInput()`, the output item passed `isOutput()`, and the string component passed `isOther()` but failed `isOutput()`. The string, array, pair, choice, mapped string and custom object had no ingredient or result role. Each reported `role().isOther()`.

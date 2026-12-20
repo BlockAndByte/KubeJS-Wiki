@@ -97,4 +97,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-The Java helper `IngredientAction.parseList` read keep, damage, replace, consume and custom actions from a JSON array. It skipped an unknown action and returned an empty list for an object. The keep action retained its slot and ingredient checks.
+The Java helper `IngredientAction.parseList` read keep, damage, replace, consume and custom actions from a JSON array. It skipped an unknown action and returned an empty list for an object. The keep action retained its slot and ingredient checks. For a damage action, `toJson()` included the action type, slot index, bow filter and damage. The parser read that object back as one action. `toJson(existingObject)` only wrote the damage and preserved unrelated fields. Without the type, the parser skipped that object.

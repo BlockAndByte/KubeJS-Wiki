@@ -51,4 +51,4 @@ StartupEvents.registry('block', event => {
 
 ## What it does
 
-With only `info.clientTick(callback)`, the client counter advanced and the server counter stayed at zero. The three-argument form `info.clientTick(3, 1, callback)` also advanced the client counter.
+With only `info.clientTick(callback)`, the client counter advanced and the server counter stayed at zero. The three-argument form `info.clientTick(3, 1, callback)` also advanced the client counter. The callback-only form ran on client ticks 0, 1 and 2. Interval four and offset one produced ticks 1, 5 and 9. Interval three and offset three produced no calls in the test.

@@ -23,7 +23,7 @@ ClientEvents.atlasSpriteRegistry('minecraft:textures/atlas/blocks.png', event =>
 
 ## What it does
 
-The Forge client created the block atlas during resource loading.
+The Forge client created the block atlas during resource loading. When called on a manually constructed event, register forwarded minecraft:item/diamond_hoe to its supplied consumer. Automatic client delivery is a separate check.
 
 ## Issues
 

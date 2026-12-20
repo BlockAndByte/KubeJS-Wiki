@@ -93,4 +93,4 @@ NetworkEvents.dataReceived('stagecheck', event => {
 
 ## What it does
 
-Calling `player.stages.add('mining')` returned true the first time and false when already present. Calling `player.stages.remove('mining')` removed the stage.
+Calling `player.stages.add('mining')` returned true the first time and false when already present. Calling `player.stages.remove('mining')` removed the stage. `Stages.get(player)` returned `player.stages`. A second object from `Stages.create(player)` saw the same stage changes. `stages.set('wood', true)` added the stage and returned true. Repeating the call returned false. Passing false removed the stage once, with the same return pattern. On a connected player, `event.addGameStage()` updated both `event.hasGameStage()` and the player’s stages. Calling `event.removeGameStage()` cleared both.

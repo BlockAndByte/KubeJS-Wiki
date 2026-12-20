@@ -64,4 +64,4 @@ ClientEvents.paintScreen(event => {
 
 ## What it does
 
-The seven-argument overload takes a matrix, X, Y, Z, packed color, U and V. The client accepted four vertices with UV coordinates from zero to one in a POSITION_COLOR_TEX quad buffer and closed it successfully.
+The seven-argument overload takes a matrix, X, Y, Z, packed color, U and V. The client accepted four vertices with UV coordinates from zero to one in a POSITION_COLOR_TEX quad buffer and closed it successfully. Binding the diamond hoe texture for setup and setting the stick as the shader texture selected two different texture IDs. Both matched the texture manager.

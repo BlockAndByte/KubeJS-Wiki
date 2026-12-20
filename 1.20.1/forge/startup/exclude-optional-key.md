@@ -64,4 +64,4 @@ StartupEvents.recipeSchemaRegistry(event => {
 
 ## What it does
 
-The optional group key made with `.optional('tools').exclude()` returned false from `includeInAutoConstructors()`. A required key stayed in the constructor even after `.exclude()` set its `excluded` flag. An optional key made with `defaultOptional()` also stayed in the constructors. The resulting schema had one required argument and two constructor forms.
+The optional group key made with `.optional('tools').exclude()` returned false from `includeInAutoConstructors()`. A required key stayed in the constructor even after `.exclude()` set its `excluded` flag. An optional key made with `defaultOptional()` also stayed in the constructors. The resulting schema had one required argument and two constructor forms. The key was included in automatic constructors before `exclude()` and excluded afterward. `allowEmpty()`, `alwaysWrite()`, `noBuilders()`, `defaultOptional()` and `exclude()` each returned the same key.

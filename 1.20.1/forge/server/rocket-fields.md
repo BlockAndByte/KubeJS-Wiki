@@ -52,4 +52,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-`Item.fireworks({})` started with flight 2, lifetime -1 and a single small-ball explosion with one color. Changing flight to 1 and lifetime to 26 and enabling trail and flicker on the explosion changed all four values in the created rocket’s NBT.
+`Item.fireworks({})` started with flight 2, lifetime -1 and a single small-ball explosion with one color. Changing flight to 1 and lifetime to 26 and enabling trail and flicker on the explosion changed all four values in the created rocket’s NBT. A directly constructed `FireworksJS` object started with no explosions. `Item.fireworks({})` supplied one. Parsing a single star with flight 1 produced one explosion of type 2. A flight value of 3 passed to `Item.fireworks()` was preserved.

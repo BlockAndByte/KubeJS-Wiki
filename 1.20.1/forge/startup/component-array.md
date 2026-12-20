@@ -85,4 +85,4 @@ StartupEvents.recipeSchemaRegistry(event => {
 
 ## What it does
 
-Calling `asArray()` on a string component kept a single value inside a JSON array. Calling `orSelf()` on that array component still left `canWriteSelf()` false.
+Calling `asArray()` on a string component kept a single value inside a JSON array. Calling `orSelf()` on that array component still left `canWriteSelf()` false. For all six tested component types, the array wrapper kept its parent. Only the wrapper from `asArrayOrSelf()` allowed writing a single value directly. Adding one entry or several returned a new array and left the earlier arrays intact. Removing index 1 dropped the second entry and kept the order of the rest.

@@ -58,4 +58,8 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Both `console.infof` and `console.warnf` accepted a format string followed by values. Each `%s` took the next value in order.
+Both `console.infof` and `console.warnf` accepted a format string followed by values. Each `%s` took the next value in order. To print the number 2 with no decimal places, `debugf` accepted `%.0f`.
+
+## Issues
+
+With the same JavaScript number, `%d` raised IllegalFormatConversionException because the value arrived as a Java Double.

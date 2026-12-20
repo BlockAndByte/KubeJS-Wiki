@@ -34,4 +34,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Load `const Tags = Java.loadClass('dev.latvian.mods.kubejs.util.Tags')`. Calling `Tags.byItemStack(stack).toList()` on an oak log included the logs item tag. Passing its item to `Tags.byItem()` or passing that item and its registry to `Tags.forType()` gave the same match.
+Load `const Tags = Java.loadClass('dev.latvian.mods.kubejs.util.Tags')`. Calling `Tags.byItemStack(stack).toList()` on an oak log included the logs item tag. Passing its item to `Tags.byItem()` or passing that item and its registry to `Tags.forType()` gave the same match. For a stack, `stack.tags` returned a Java stream. Use `stack.hasTag('minecraft:logs')` for a direct check. An oak log matched, and a stick did not. `stack.getTags()` also returned a stream. To check for logs, use `stack.tags.anyMatch(tag => String(tag.location()) === 'minecraft:logs')`.

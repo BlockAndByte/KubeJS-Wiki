@@ -22,7 +22,7 @@ WorldgenEvents.add(event => {
 
 ## What it does
 
-The string gives the entity ID, minimum and maximum group sizes, and weight. The forest received mooshrooms in groups of two to four at weight 37. The second call added pigs in groups of one to two at weight 11 in both forest and plains. The isolated test cleared the existing spawn lists first. This example leaves existing entries intact.
+The string gives the entity ID, minimum and maximum group sizes, and weight. The forest received mooshrooms in groups of two to four at weight 37. The second call added pigs in groups of one to two at weight 11 in both forest and plains. The isolated test cleared the existing spawn lists first. This example leaves existing entries intact. In a separate settings object, `setInner()` selected water for the lake fluid and `setOuter()` selected stone for the barrier. This only checks the settings. The lake event still fails during startup.
 
 ## Issues
 

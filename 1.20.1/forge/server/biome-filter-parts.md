@@ -66,4 +66,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-BiomeFilter interpreted #minecraft:is_forest as a biome tag. Combining an or list of two biome IDs with a not condition produced two conditions, one of which retained both alternatives.
+BiomeFilter interpreted #minecraft:is_forest as a biome tag. Combining an or list of two biome IDs with a not condition produced two conditions, one of which retained both alternatives. With a test biome context, `*` matched and `-` rejected. Combining the two with `and()` rejected the context, while `or()` accepted it. `negate()` reversed each result.

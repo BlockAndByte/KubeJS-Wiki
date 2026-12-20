@@ -29,4 +29,4 @@ StartupEvents.registry('item', event => {
 
 ## What it does
 
-The helmet reports 220 durability, four defense points and two toughness points.
+The helmet reports 220 durability, four defense points and two toughness points. Omitting the parent used iron. With no adjustments, the default and explicit iron helmets each had 165 durability, 2 defense and zero toughness. An explicit diamond parent gave 363 durability, 3 defense and 2 toughness. The four entries in `slotProtections` apply to boots, leggings, chestplate and helmet, in that order. A durability multiplier of 20 gave those pieces 260, 300, 320 and 220 durability respectively. A MutableArmorTier created from diamond inherited its equip sound and diamond repair ingredient. Changing the copy to 4 toughness and 0.25 knockback resistance left the original values at 2 and 0.

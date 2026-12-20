@@ -1,0 +1,31 @@
+---
+title: "Replace the cinderblock casting recipe"
+topic_id: addon.kubejs-tfmg.casting
+kind: guide
+addon_id: kubejs-tfmg
+section: Addons
+folders:
+  - server_scripts
+examples:
+  - addon.kubejs-tfmg.casting.example1
+---
+
+Requires [KubeJS TFMG 1.20.1-1.3.2](https://modrinth.com/mod/kubejs-tfmg/version/eydRRf0X).
+
+`kubejs/server_scripts/kubejs-tfmg_casting.js`
+
+## What it does
+
+The recipe manager contained `kubejs:cinderblock` and no longer contained `tfmg:casting/cinderblock`. Both runs logged the same TFMG model and tag errors. The check covered recipe registration only.
+
+```javascript
+// Recreate the casting recipe for a cinderblock.
+ServerEvents.recipes(event => {
+	// Remove the original casting recipe.
+	event.remove({ id: 'tfmg:casting/cinderblock' })
+	// Use liquid concrete as the fluid and 144 millibuckets as the amount.
+	const concrete = Fluid.of('tfmg:liquid_concrete', 144)
+	// Set the liquid concrete input, cinderblock output and processing time of 50 ticks.
+	event.recipes.tfmg.casting([concrete], ['tfmg:cinderblock'], 50).id('kubejs:cinderblock')
+})
+```

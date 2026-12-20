@@ -22,4 +22,4 @@ StartupEvents.registry('sound_event', event => {
 
 ## What it does
 
-The supplier created a sound event with the ID `kubejs:manual` and a fixed range of 24. A null supplier was rejected. Registering the sound event alone does not supply an audio file.
+The supplier created a sound event with the ID `kubejs:manual` and a fixed range of 24. A null supplier was rejected. Registering the sound event alone does not supply an audio file. Using `createObject()` inside a custom supplier returned the same instance later found under the registered ID for eight item builders, nine block builders and a mob effect builder. A custom sound supplier retained its resource ID and a fixed range of 20. For unregistered item and block builders, `get()` returned no object. `createObject()` called each supplier once but did not register the preview ID or change what `get()` returned.

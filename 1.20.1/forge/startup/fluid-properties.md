@@ -20,4 +20,4 @@ StartupEvents.registry('fluid', event => {
 
 ## What it does
 
-Syrup reported density 1,400, temperature 355, viscosity 2,300, light emission 7 and rare rarity. The source and flowing fluids shared the tag. The bucket and block both existed.
+Syrup reported density 1,400, temperature 355, viscosity 2,300, light emission 7 and rare rarity. The source and flowing fluids shared the tag. The bucket and block both existed. Setting `displayName('Amber Syrup')` gave the block the name Amber Syrup and the bucket the name Amber Syrup Bucket.

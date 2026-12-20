@@ -30,4 +30,4 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-For the diamond pickaxe recipe, the client received the keep action followed by the consume action. The keep filter matched sticks and rejected diamonds. The consume filter matched diamonds. These results cover transmission of the actions to a separate client.
+For the diamond pickaxe recipe, the client received the keep action followed by the consume action. The keep filter matched sticks and rejected diamonds. The consume filter matched diamonds. These results cover transmission of the actions to a separate client. Writing and reading an empty list returned no actions. A list with keep, damage and consume actions retained its slot filter, damage amount and final action type.

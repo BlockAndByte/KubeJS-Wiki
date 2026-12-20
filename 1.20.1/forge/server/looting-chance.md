@@ -23,4 +23,4 @@ ServerEvents.entityLootTables(event=>{
 
 ## What it does
 
-The carrot did not appear without Looting. With Looting III it dropped alongside the other items.
+The carrot did not appear without Looting. With Looting III it dropped alongside the other items. Both table and pool builders recorded a base chance of `0.25` and a looting multiplier of `0.5`. This checks the stored values.

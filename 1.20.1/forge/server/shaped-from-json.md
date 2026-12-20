@@ -55,4 +55,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-The shaped KubeJS serializer kept nine ingredient slots for a padded diamond hoe pattern with kubejs:shrink set to false. The decoded recipe retained its garden stage and one ingredient action.
+The shaped KubeJS serializer kept nine ingredient slots for a padded diamond hoe pattern with kubejs:shrink set to false. The decoded recipe retained its garden stage and one ingredient action. Pass Forge’s empty condition context as a third argument to `fromJson` when needed. Both forms preserved the recipe ID and nine slots for one diamond pickaxe. Registration rejected an identifier containing spaces and uppercase letters.

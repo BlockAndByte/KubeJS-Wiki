@@ -23,4 +23,4 @@ PlayerEvents.decorateChat(event =>
 
 ## What it does
 
-The decorator received `Hello Forge` in `event.message` before the chat listener ran. This check left the message unchanged.
+The decorator received `Hello Forge` in `event.message` before the chat listener ran. This check left the message unchanged. Writing the message changed the component text. Writing the component then changed the underlying message again. The reported username matched the player profile.

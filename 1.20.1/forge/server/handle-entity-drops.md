@@ -24,4 +24,4 @@ EntityEvents.drops('minecraft:pig', event => {
 
 ## What it does
 
-The lethal hit on a pig triggered `EntityEvents.death` followed by the Forge `EntityEvents.drops` callback. Both exposed `minecraft:pig` through `event.entity.type`.
+The lethal hit on a pig triggered `EntityEvents.death` followed by the Forge `EntityEvents.drops` callback. Both exposed `minecraft:pig` through `event.entity.type`. A Forge drop event with one apple entity retained that entity, the damage source, a looting level of 2 and the recent-hit flag.

@@ -93,4 +93,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-The custom bead had an item builder and the vanilla stick returned null from `getItemBuilder()`. The legacy `getCreativeTab()` returned the item namespace in each case, minecraft for the stick and kubejs for the bead.
+The custom bead had an item builder and the vanilla stick returned null from `getItemBuilder()`. The legacy `getCreativeTab()` returned the item namespace in each case, minecraft for the stick and kubejs for the bead. Temporarily assigning a builder to a vanilla stick changed the builder returned by the getter. Restoring the original null value removed the link. A basic custom item continued to return its original builder after the same attempted reassignment.

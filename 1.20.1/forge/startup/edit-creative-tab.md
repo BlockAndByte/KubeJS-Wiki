@@ -27,3 +27,7 @@ StartupEvents.modifyCreativeTab('minecraft:tools_and_utilities', event => {
 ## What it does
 
 The Tools and Utilities tab gained an apple and lost the diamond hoe. A carrot and potato appeared immediately before and after the iron hoe. The Food and Drinks tab kept its apple.
+
+## Issues
+
+Using the old `.group()` method on an item builder stopped the server during startup. Use `StartupEvents.modifyCreativeTab` as shown above. This restriction concerns item registration. Recipe grouping is a separate operation.

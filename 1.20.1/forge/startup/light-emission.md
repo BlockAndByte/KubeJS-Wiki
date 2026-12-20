@@ -22,4 +22,4 @@ BlockEvents.modification(event => {
 
 ## What it does
 
-The stone block state reported a light emission of nine.
+The stone block state reported a light emission of nine. Setting the stone state to 9 changed its reported emission from zero to 9. Restoring the value returned it to zero. This checks the state value only.

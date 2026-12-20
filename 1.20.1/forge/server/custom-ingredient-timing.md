@@ -54,7 +54,7 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-A stick ingredient with the predicate `stack => stack.count > 1` accepted two sticks and rejected one in both phases.
+A stick ingredient with the predicate `stack => stack.count > 1` accepted two sticks and rejected one in both phases. During the recipe event, a registered count predicate with a stick parent accepted two sticks and rejected both one stick and two pieces of coal. The matching UUID restored the same behavior in the event.
 
 ## Issues
 

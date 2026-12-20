@@ -105,7 +105,7 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-The predicate overload of `IngredientHelper.custom()` accepted a stick and rejected an oak log.
+The predicate overload of `IngredientHelper.custom()` accepted a stick and rejected an oak log. The UUID form behaved differently. Reusing a registered predicate ID and the stick parent matched two sticks. It rejected a single stick and two pieces of coal. An unknown UUID matched nothing. The direct predicate form accepted both two-stick and two-coal stacks because the callback checked only the count.
 
 ## Issues
 

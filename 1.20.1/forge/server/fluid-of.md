@@ -61,4 +61,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Use `Fluid.of('minecraft:water', 500, {test: 7})` for a 500 mB stack with a data field. The ID alone, ID with amount and ID with NBT also resolved.
+Use `Fluid.of('minecraft:water', 500, {test: 7})` for a 500 mB stack with a data field. The ID alone, ID with amount and ID with NBT also resolved. When you pass an existing stack, `Fluid.of` can change it in place. Adding NBT changed the original, and passing 500 as the amount resized the same stack to 500 mB. Use `Fluid.of(original.copy(), 750, {rank: 7})` to keep the original unchanged. The Java helper `FluidStackJS.of` also reused an existing stack and accepted `minecraft:water 125` for 125 mB.

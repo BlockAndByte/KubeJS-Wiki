@@ -94,4 +94,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-In open air above the test log, `skyLight` returned 15 and `blockLight` returned zero. Both sky visibility checks returned true.
+In open air above the test log, `skyLight` returned 15 and `blockLight` returned zero. Both sky visibility checks returned true. A stone block one block overhead reduced sky light to 14 and both visibility checks returned false. Removing it restored the original readings. Allow time for lighting to update before reading it again.

@@ -77,4 +77,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-On a block hit, `result.hit.x()`, `y()` and `z()` exposed the contact vector. The ray entered the stone block on its north face at z = 4. A closer entity supplied a hit vector with no block or facing. A miss returned null for the vector, block, entity and facing.
+On a block hit, `result.hit.x()`, `y()` and `z()` exposed the contact vector. The ray entered the stone block on its north face at z = 4. A closer entity supplied a hit vector with no block or facing. A miss returned null for the vector, block, entity and facing. A block hit at `2.25, 81, -2.75` retained all three coordinates. These values describe the hit point, including the fractional part.

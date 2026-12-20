@@ -27,4 +27,4 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-The grid still matched without the mining stage, but the result was empty. After the player gained mining, the result was a diamond pickaxe. Removing the stage blocked the output again. This script sets the requirement. Grant the stage separately with `player.stages.add('mining')`.
+The grid still matched without the mining stage, but the result was empty. After the player gained mining, the result was a diamond pickaxe. Removing the stage blocked the output again. This script sets the requirement. Grant the stage separately with `player.stages.add('mining')`. In a separate integrated player check, a copy of the diamond pickaxe recipe matched the grid before the required stage was granted. Assembly returned an empty stack before the grant, a pickaxe while the player held the stage and an empty stack after removal.

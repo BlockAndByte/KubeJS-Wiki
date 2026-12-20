@@ -74,4 +74,4 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-On a 3 by 3 grid, `grid.findAll()` returned nine stacks including five empty slots. Passing `'minecraft:stick'` returned two sticks. With the same two diamonds present, `grid.find('minecraft:diamond', 1)` found the second and skipping two returned an empty stack.
+On a 3 by 3 grid, `grid.findAll()` returned nine stacks including five empty slots. Passing `'minecraft:stick'` returned two sticks. With the same two diamonds present, `grid.find('minecraft:diamond', 1)` found the second and skipping two returned an empty stack. The 3×3 view kept the original menu and player. Reading slot 4 returned the center stick.

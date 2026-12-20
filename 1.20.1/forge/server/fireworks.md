@@ -40,4 +40,4 @@ EntityEvents.spawned('minecraft:item', event => {
 
 ## What it does
 
-Build the settings with `Item.fireworks({flight: 1, lifetime: 37})`. Both `block.spawnFireworks(settings)` and the level helper with coordinates spawned rocket entities with flight 1 and lifetime 37.
+Build the settings with `Item.fireworks({flight: 1, lifetime: 37})`. Both `block.spawnFireworks(settings)` and the level helper with coordinates spawned rocket entities with flight 1 and lifetime 37. The client level also accepted spawnFireworks. This call alone did not establish that a rocket appeared or replicated to other players.

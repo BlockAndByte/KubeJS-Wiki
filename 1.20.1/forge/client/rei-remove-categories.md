@@ -1,0 +1,24 @@
+---
+title: "Hide a recipe category in REI"
+topic_id: core.client.rei-remove-categories
+kind: guide
+folders:
+  - client_scripts
+examples:
+  - core.client.rei-remove-categories.example1
+---
+
+Requires Roughly Enough Items 12.1.785 and Cloth Config 11.1.165. Disable JEI and REI Plugin Compatibilities for this setup.
+
+Save this in `kubejs/client_scripts/rei-remove-categories.js`. Restart Minecraft.
+
+```javascript
+// Hide the REI smelting category.
+REIEvents.removeCategories(event => {
+	event.remove('minecraft:plugins/smelting')
+})
+```
+
+## What it does
+
+REI reported smelting as hidden and crafting as visible. The callback fired twice during the tested load, so avoid using its call count as a world-load counter.

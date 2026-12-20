@@ -40,4 +40,4 @@ EntityEvents.spawned('minecraft:item', event => {
 
 ## What it does
 
-The level helper accepted coordinates and an effect-only flag, with or without a final null player argument. The block helper accepted no arguments, the flag alone or the flag with a null player. Each call produced one lightning entity. Damage was outside this check.
+The level helper accepted coordinates and an effect-only flag, with or without a final null player argument. The block helper accepted no arguments, the flag alone or the flag with a null player. Each call produced one lightning entity. Damage was outside this check. Calling `block.spawnLightning()` damaged a nearby cow, as did passing `false` to the level helper. Passing `true` made the strike visual only. Both helpers recorded the supplied player as the cause.

@@ -63,7 +63,7 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-The 14 registries checked all defaulted to `basic`. The item registry also offered `axe`, `boots`, `chestplate`, `helmet`, `hoe`, `leggings`, `music_disc`, `pickaxe`, `shears`, `shovel`, `smithing_template` and `sword`.
+The 14 registries checked all defaulted to `basic`. The item registry also offered `axe`, `boots`, `chestplate`, `helmet`, `hoe`, `leggings`, `music_disc`, `pickaxe`, `shears`, `shovel`, `smithing_template` and `sword`. On a temporary registry, `RegistryInfo.of(key, itemClass)` and `RegistryInfo.of(key)` returned the same object. Passing the name `basic`, a builder class and a factory to `addType` set the default. A fourth argument of `true` selected a new default, while `false` left it unchanged. On that registry, `noAutoWrap()` cleared the automatic wrapping flag and `bypassServerOnly()` enabled its flag. `languageKeyPrefix` replaced the generated prefix. Each call returned the same registry. The default item type was `basic`. Its factory created an item builder without registering the item. Wrapping the builder class exposed its constructor to JavaScript, without exposing the wrapper methods. A temporary registry with one builder invoked its registration callback once and passed the expected identifier.
 
 The block registry also offered `button`, `cardinal`, `carpet`, `crop`, `detector`, `falling`, `fence`, `fence_gate`, `pressure_plate`, `slab`, `stairs` and `wall`.
 

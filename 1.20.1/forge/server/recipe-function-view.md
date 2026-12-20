@@ -63,4 +63,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-`event.getRecipeFunction("minecraft:crafting_shaped")` produced a callable function. Its `idString` and `schemaType` fields were undefined. The shaped diamond pickaxe returned by `event.shaped()` exposed a `result` function and reported `kubejs:shaped` from `getType()`. The loaded recipe retained its three rows, three columns and diamond pickaxe output.
+`event.getRecipeFunction("minecraft:crafting_shaped")` produced a callable function. Its `idString` and `schemaType` fields were undefined. The shaped diamond pickaxe returned by `event.shaped()` exposed a `result` function and reported `kubejs:shaped` from `getType()`. The loaded recipe retained its three rows, three columns and diamond pickaxe output. Both a newly constructed recipe function and the function from `getRecipeFunction()` were callable. Sixteen Java members, including `createRecipe`, `getMod` and `toString`, were undefined on both. Calling the constructed function produced the nine-slot diamond pickaxe recipe.

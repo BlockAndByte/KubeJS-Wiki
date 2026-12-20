@@ -70,4 +70,4 @@ ClientEvents.tick(event => {
 
 ## What it does
 
-ScreenDrawMode.ALWAYS enabled both the in-game and GUI flags. INGAME enabled only the in-game flag. GUI enabled only the GUI flag.
+ScreenDrawMode.ALWAYS enabled both the in-game and GUI flags. INGAME enabled only the in-game flag. GUI enabled only the GUI flag. The three draw modes are `ALWAYS`, `INGAME` and `GUI`. Each name resolved back to its value.

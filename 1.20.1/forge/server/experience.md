@@ -66,4 +66,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Seven experience points yielded level one. Adding nine gave level two and 16 points. Assigning level four and adding two levels gave level six with zero total points on the Forge test player.
+Seven experience points yielded level one. Adding nine gave level two and 16 points. Assigning level four and adding two levels gave level six with zero total points on the Forge test player. Changing `xp` and `xpLevel` on the client raised the local level to three. The server still reported level zero. On the client, adding seven experience points from zero gave level one and seven total points locally.

@@ -20,4 +20,4 @@ StartupEvents.modifyCreativeTab('minecraft:tools_and_utilities',event=>{
 
 ## What it does
 
-The carrot appeared directly before the iron hoe in the tools tab and was absent from its search list.
+The carrot appeared directly before the iron hoe in the tools tab and was absent from its search list. The insertion callbacks kept the iron hoe as their anchor. The display and search removal callbacks received separate flags. Removing from both set both flags.

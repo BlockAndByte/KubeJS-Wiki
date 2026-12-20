@@ -31,4 +31,4 @@ StartupEvents.registry('block', event => {
 
 ## What it does
 
-Place the counter block in a loaded chunk. Its counter starts at three and increases as the server ticks. The block entity also exposes a six-slot inventory that accepts sticks and rejects coal. Event 7 stores its numeric payload under `signal`.
+Place the counter block in a loaded chunk. Its counter starts at three and increases as the server ticks. The block entity also exposes a six-slot inventory that accepts sticks and rejects coal. Event 7 stores its numeric payload under `signal`. The callback-only `serverTick` form ran on ticks 0, 1 and 2. With an interval of four and offset one, the first calls were on ticks 1, 5 and 9. A negative offset acted like zero. Keep the offset below the interval. With interval three and offset three the callback never ran during the check. Calling `save()` marked the containing chunk for saving. A second block entity built with the same information kept the supplied position and configuration.

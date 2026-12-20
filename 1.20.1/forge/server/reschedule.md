@@ -99,4 +99,4 @@ ServerEvents.tick(event => {
 
 ## What it does
 
-Calling `reschedule(12)` before a one-tick timer fired delayed its callback. Calling `reschedule()` from inside a one-shot callback did not cause a second call.
+Calling `reschedule(12)` before a one-tick timer fired delayed its callback. Calling `reschedule()` from inside a one-shot callback did not cause a second call. On a repeating task, `reschedule(5)` changed the interval to five ticks. Calling `reschedule()` on the next callback kept that interval. A cleared task stayed canceled after `reschedule(1)`.

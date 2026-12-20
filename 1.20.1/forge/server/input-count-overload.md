@@ -56,4 +56,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-InputItem.of with a stick ingredient and a count of two returned an input carrying that count.
+InputItem.of with a stick ingredient and a count of two returned an input carrying that count. Passing a single stick stack to `InputItem.of` produced a count of one. Passing a stick ingredient and `3` produced a count of three. Calling `unwrap()` on a three-count input returned three entries, each with count one. Passing its current count to `withCount` returned the same input.

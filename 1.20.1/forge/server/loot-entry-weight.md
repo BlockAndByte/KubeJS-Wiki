@@ -64,4 +64,4 @@ ServerEvents.chestLootTables(event => {
 
 ## What it does
 
-The chain `entry.weight(4).quality(2)` wrote four and two to the entry's weight and quality fields. This checked the saved values without measuring drop frequencies.
+The chain `entry.weight(4).quality(2)` wrote four and two to the entry's weight and quality fields. This checked the saved values without measuring drop frequencies. A pool containing only `addEmpty(5)` stored a weight of five and returned no stacks.

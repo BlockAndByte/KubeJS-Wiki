@@ -35,4 +35,4 @@ NetworkEvents.dataReceived('icon', event => {
 
 ## What it does
 
-Use `player.notify('Welcome', 'Look here')` to supply a title followed by a message. The receiving client's toast measured 32 pixels high.
+Use `player.notify('Welcome', 'Look here')` to supply a title followed by a message. The receiving client's toast measured 32 pixels high. On the local client player, supplying a title and a message also created a notification in the toast manager.

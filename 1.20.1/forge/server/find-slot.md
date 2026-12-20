@@ -83,4 +83,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-The stick stack was in slot one. Filtering `inv.find` by the stick ID returned one. After emptying the chest, the no-argument form returned -1.
+The stick stack was in slot one. Filtering `inv.find` by the stick ID returned one. After emptying the chest, the no-argument form returned -1. With sticks in slot 4 and stone in slot 6, `inv.find()` returned 4, `inv.find('minecraft:stone')` returned 6 and a search for diamonds returned `-1`.

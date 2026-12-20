@@ -31,4 +31,4 @@ ServerEvents.command('time', event => {
 
 ## What it does
 
-Both `event.exit()` and `event.exit('Exit')` skipped the rest of the handler. The underlying time commands still changed the clock.
+Both `event.exit()` and `event.exit('Exit')` skipped the rest of the handler. The underlying time commands still changed the clock. An explicit true interrupt retained its supplied result value.

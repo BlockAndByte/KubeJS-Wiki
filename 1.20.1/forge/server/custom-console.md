@@ -22,4 +22,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-The server log showed Fixture wrappers ok under the AuditCore logger. The two placeholders take the following arguments in order.
+The server log showed Fixture wrappers ok under the AuditCore logger. The two placeholders take the following arguments in order. Two consoles using the same logger kept separate mute and debug settings. Use `getWriteToFile()` to read the flag. The name `writeToFile` resolves to a function. With file logging enabled, `flush(true)` wrote queued messages. After `resetFile()` and a 20-tick wait, the KubeJS server log retained the later marker and omitted the earlier one. The main server log still contained both. Resetting the file can erase earlier messages from the same script type.

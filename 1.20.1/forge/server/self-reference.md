@@ -47,4 +47,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-self() returned the original item stack, ingredient, text, server, level and tested entities. The raw item from the stick stack did not expose self(). The client, its level and its player also returned themselves.
+self() returned the original item stack, ingredient, text, server, level and tested entities. The raw item from the stick stack did not expose self(). The client, its level and its player also returned themselves. The diamond hoe stack returned itself. The underlying hoe and a basic custom item both reported `typeof item.self` as `undefined`.

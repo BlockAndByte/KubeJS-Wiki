@@ -64,4 +64,4 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-The recipe helper `r.writeOutputFluid(r.readOutputFluid(Fluid.lava(500)))` preserved the amount of 500. Both fluid priority helpers recognized their corresponding fluid JSON and rejected item JSON.
+The recipe helper `r.writeOutputFluid(r.readOutputFluid(Fluid.lava(500)))` preserved the amount of 500. Both fluid priority helpers recognized their corresponding fluid JSON and rejected item JSON. The output fluid helper matched 125 mB and 375 mB of water and rejected lava. With water as the replacement for 500 mB of lava, the returned stack held 500 mB of water. This checks the replacement helper directly.
