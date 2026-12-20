@@ -12,25 +12,22 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/refresh-block-view.js`
 
 ```javascript
 // Read a block after it changes.
 ServerEvents.commandRegistry(event =>
-	console.info('CORE1201 mode ' + event.selection + ' END')
+	console.info('mode ' + event.selection)
 )
 ServerEvents.recipes(event => {
 	console.info(
-		'CORE1201 functions ' +
+		'functions ' +
 			[
 				typeof event.vanillaShaped,
 				typeof event.vanillaShapeless,
 				typeof event.smithingTrim,
 				event.smithingTrim === event.recipes.minecraft.smithing_trim
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ServerEvents.loaded(event => {
@@ -44,7 +41,7 @@ ServerEvents.loaded(event => {
 	const chest = view.entity
 	b.set('minecraft:stone')
 	console.info(
-		'CORE1201 stale ' +
+		'stale ' +
 			[
 				view.minecraftLevel === level,
 				id,
@@ -53,8 +50,7 @@ ServerEvents.loaded(event => {
 				level.getBlock(0, 80, 0).id,
 				view.cachedState != null,
 				view.cachedEntity != null
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

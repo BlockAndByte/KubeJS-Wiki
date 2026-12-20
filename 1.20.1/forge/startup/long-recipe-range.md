@@ -8,7 +8,7 @@ examples:
   - core.startup.long-recipe-range.example1
 ---
 
-Look for `CORE1201 long-recipe-range` in the log.
+Look for `long-recipe-range` in the log.
 
 Save this in `kubejs/startup_scripts/long-recipe-range.js`. Restart the server.
 
@@ -20,7 +20,7 @@ StartupEvents.recipeSchemaRegistry(event => {
 	function check(id, original) {
 		const limited = original.min(3).max(7)
 		console.info(
-			'CORE1201 long-recipe-range ' +
+			'long-recipe-range ' +
 				id +
 				' ' +
 				[
@@ -34,8 +34,7 @@ StartupEvents.recipeSchemaRegistry(event => {
 					Number(limited.read(null, 12)),
 					// Adjust a recipe long range.
 					Number(limited.read(null, 4.5))
-				].join('/') +
-				' END'
+				].join('/')
 		)
 	}
 	// Adjust a recipe long range.

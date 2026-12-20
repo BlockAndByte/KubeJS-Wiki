@@ -14,12 +14,10 @@ examples:
 
 Save the following files before starting Minecraft. Restart after changing startup scripts.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/startup_scripts/block-placer-id.js`
 
 ```javascript
-// Pass the registry ID and registration callback.
+// The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('block', event => {
 	// Prepare the startup bindings for this example.
 	event.create('record_box').blockEntity(info => info.inventory(2, 2, 'minecraft:stick'))
@@ -48,7 +46,7 @@ ServerEvents.loaded(event => {
 	const Vec = Java.loadClass('net.minecraft.world.phys.Vec3')
 	const up = Java.loadClass('net.minecraft.core.Direction').UP
 	const stack = Item.of('kubejs:record_box')
-	// Pass the hand and item stack.
+	// Select the hand and give it the specified stack.
 	p.setItemInHand(Hand, stack)
 	const result = stack.useOn(
 		// Identify who placed a custom block.
@@ -62,26 +60,24 @@ ServerEvents.loaded(event => {
 	const saved = be.saveWithFullMetadata()
 
 	console.info(
-		'CORE1201 owner ' +
+		'owner ' +
 			[
 				result.consumesAction(),
 				b.id,
 				be.placerId.equals(p.uuid),
 				saved.getUUID('placer').equals(p.uuid),
 				control.entity.placerId == null
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 inventory ' +
+		'inventory ' +
 			[
 				be.attachments.length,
 				be.inventory.slots,
 				b.inventory == null,
 				be.attachments[0] === be.inventory,
 				p.getInventory().isEmpty()
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

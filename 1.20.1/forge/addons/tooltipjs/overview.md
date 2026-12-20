@@ -6,7 +6,9 @@ addon_id: tooltipjs
 section: Addons
 ---
 
-Item tooltips with [TooltipJS 1.0.1](https://www.curseforge.com/minecraft/mc-mods/tooltipjs/files/7453582) on Minecraft 1.20.1 Forge.
+TooltipJS 1.0.1 for Minecraft 1.20.1 Forge.
+
+[CurseForge](https://www.curseforge.com/minecraft/mc-mods/tooltipjs/files/7453582)
 
 ## Examples
 

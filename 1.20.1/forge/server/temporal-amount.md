@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/temporal-amount.js`
 
 ```javascript
@@ -24,24 +22,22 @@ ServerEvents.loaded(event => {
 	const time = Helpers.getTemporalAmount('1m 3s')
 	const ticks = Helpers.getTemporalAmount('8t')
 	console.info(
-		'CORE1201 cache ' +
+		'cache ' +
 			[
 				states.contains(B.OAK_LOG.defaultBlockState()),
 				states.contains(B.AIR.defaultBlockState()),
 				keys.size() > 0,
 				keys.containsKey(Utils.id('minecraft:diamond_hoe'))
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 time ' +
+		'time ' +
 			[
 				time.toMillis(),
 				ticks.ticks(),
 				Helpers.getTemporalAmount(50).toMillis(),
 				Helpers.getTickDuration('1m 3s')
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

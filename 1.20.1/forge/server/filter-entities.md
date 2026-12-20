@@ -12,8 +12,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/filter-entities.js`
 
 ```javascript
@@ -23,7 +21,7 @@ ServerEvents.loaded(event => {
 	const AABB = Java.loadClass('net.minecraft.world.phys.AABB')
 	function spawn(type, x) {
 		const e = l.createEntity('minecraft:' + type)
-		// Pass the x, y and z coordinates.
+		// Move to the given X, Y and Z coordinates. Y sets the height.
 		e.setPosition(x, 80, 1)
 		e.spawn()
 		return e
@@ -45,7 +43,7 @@ ServerEvents.loaded(event => {
 	copy.addAllIterable(cows)
 	pigs.kill()
 	console.info(
-		'CORE1201 found ' +
+		'found ' +
 			[
 				nearby.size(),
 				nearby.contains(outside),
@@ -53,20 +51,17 @@ ServerEvents.loaded(event => {
 				pigs.first === pig,
 				cows.size(),
 				cows.first === cow
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 copy ' +
+		'copy ' +
 			[empty.first == null, copy.size(), copy.contains(pig), copy.contains(cow)].join(
 				'/'
-			) +
-			' END'
+			)
 	)
 	console.info(
-		'CORE1201 kill ' +
-			[pig.isAlive(), cow.isAlive(), outside.isAlive()].join('/') +
-			' END'
+		'kill ' +
+			[pig.isAlive(), cow.isAlive(), outside.isAlive()].join('/')
 	)
 })
 ```

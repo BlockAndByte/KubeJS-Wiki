@@ -12,8 +12,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/compare-blocks.js`
 
 ```javascript
@@ -35,15 +33,14 @@ ServerEvents.loaded(event => {
 	const cached = copy.id
 	copy.clearCache()
 	console.info(
-		'CORE1201 pos ' + [b.x, b.y, b.z, b.pos.x, b.dimension, b.biomeId].join('/') + ' END'
+		'pos ' + [b.x, b.y, b.z, b.pos.x, b.dimension, b.biomeId].join('/')
 	)
 	console.info(
-		'CORE1201 dir ' +
-			[b.down.y, b.up.y, b.north.z, b.south.z, b.west.x, b.east.x].join('/') +
-			' END'
+		'dir ' +
+			[b.down.y, b.up.y, b.north.z, b.south.z, b.west.x, b.east.x].join('/')
 	)
 	console.info(
-		'CORE1201 offset ' +
+		'offset ' +
 			[
 				b.offset('up').y,
 				pair.x,
@@ -54,40 +51,36 @@ ServerEvents.loaded(event => {
 				copy.pos.equals(b.pos),
 				copy.equals('minecraft:birch_log'),
 				copy.equals(copy)
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 cache ' + [prior, cached, copy.id, b.properties.axis].join('/') + ' END'
+		'cache ' + [prior, cached, copy.id, b.properties.axis].join('/')
 	)
 	console.info(
-		'CORE1201 tags ' +
+		'tags ' +
 			[
 				b.hasTag('minecraft:logs'),
 				b.hasTag('minecraft:planks'),
 				b.tags.size() > 0,
 				b.item.id
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 sky ' +
+		'sky ' +
 			[
 				b.up.canSeeSky,
 				b.up.canSeeSkyFromBelowWater(),
 				b.up.skyLight,
 				b.up.blockLight
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 world ' +
+		'world ' +
 			[
 				level.isOverworld(),
 				event.server.getLevel('minecraft:the_nether').isOverworld(),
 				level.players.size()
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

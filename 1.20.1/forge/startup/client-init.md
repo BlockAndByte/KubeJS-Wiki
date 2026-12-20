@@ -10,13 +10,11 @@ examples:
 
 Save the following script before starting Minecraft. Restart after changing startup scripts.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/startup_scripts/client-init.js`
 
 ```javascript
 // Handle client initialization.
-ClientEvents.init(event => console.info('CORE1201 init END'))
+ClientEvents.init(event => console.info('init'))
 ```
 
 ## What it does

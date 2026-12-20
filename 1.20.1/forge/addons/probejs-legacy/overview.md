@@ -6,7 +6,9 @@ addon_id: probejs-legacy
 section: Addons
 ---
 
-Editor declarations with [ProbeJS Legacy 6.3.4](https://modrinth.com/mod/probejs-legacy/version/SxXTcfMD) on Minecraft 1.20.1 Forge.
+ProbeJS Legacy 6.3.4 for Minecraft 1.20.1 Forge.
+
+[Modrinth](https://modrinth.com/mod/probejs-legacy/version/SxXTcfMD) · [Source](https://github.com/ZZZank/ProbeJS-Legacy)
 
 ## Examples
 

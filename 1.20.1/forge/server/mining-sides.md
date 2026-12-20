@@ -18,7 +18,7 @@ let placed = 0,
 	left = 0,
 	broken = 0,
 	tools = 0
-// Pass the event filter and callback.
+// The first argument selects the block. The function handles matching events.
 BlockEvents.leftClicked('minecraft:stone', event => left++)
 ```
 

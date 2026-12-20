@@ -8,7 +8,7 @@ examples:
   - core.server.fluid-check.example1
 ---
 
-Look for `CORE1201 fluid-check` in the log.
+Look for `fluid-check` in the log.
 
 Save this in `kubejs/server_scripts/fluid-check.js`. Start the server.
 
@@ -17,23 +17,21 @@ Save this in `kubejs/server_scripts/fluid-check.js`. Start the server.
 ServerEvents.loaded(event => {
 	const water = Fluid.water()
 	console.info(
-		'CORE1201 fluid-check id ' +
+		'fluid-check id ' +
 			[
 				water.id,
 				Fluid.getId(Fluid.getType('minecraft:lava')),
 				Fluid.of('minecraft:lava').id
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 fluid-check exists ' +
+		'fluid-check exists ' +
 			[
 				Fluid.exists('minecraft:water'),
 				Fluid.exists('kubejs:absent'),
 				Fluid.types.contains('minecraft:lava'),
 				Fluid.empty.isEmpty()
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

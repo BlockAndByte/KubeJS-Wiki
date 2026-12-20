@@ -12,15 +12,13 @@ examples:
 
 Save the following files before starting Minecraft. Restart after changing startup scripts.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/startup_scripts/armor-material-lookup.js`
 
 ```javascript
-// Pass the registry ID and registration callback.
+// The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('item', event => {
 	global.disc = event
-		// Pass the entry ID and builder type.
+		// The first argument names the entry. The second selects its builder.
 		.create('sample_record', 'music_disc')
 		// Prepare the startup bindings for this example.
 		.song('minecraft:music_disc.cat', 185)
@@ -40,40 +38,36 @@ ServerEvents.loaded(event => {
 	).SOUND_EVENT
 	const groups = Object.keys(ServerEvents)
 	console.info(
-		'CORE1201 armor ' +
+		'armor ' +
 			[
 				armor.getName(),
 				Builders.toArmorMaterial('missing').getName(),
 				Builders.toArmorMaterial(armor) === armor
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 tools ' +
+		'tools ' +
 			[
 				tool.getUses(),
 				Builders.toToolTier('missing').getUses(),
 				Builders.toToolTier(tool) === tool
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 record ' +
+		'record ' +
 			[
 				sounds.getKey(global.disc.getSoundEvent()),
 				global.disc.getSoundEvent() === global.disc.getSoundEvent()
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 groups ' +
+		'groups ' +
 			[
 				groups.includes('recipes'),
 				groups.includes('tick'),
 				groups.includes('fake'),
 				String(event.server.overworld().side).toLowerCase()
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

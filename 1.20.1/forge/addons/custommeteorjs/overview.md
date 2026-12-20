@@ -6,7 +6,9 @@ addon_id: custommeteorjs
 section: Addons
 ---
 
-Meteorite palettes with [CustomMeteorJS 0.0.3](https://modrinth.com/mod/custommeteorjs/version/xrrhEODx) on Minecraft 1.20.1 Forge.
+CustomMeteorJS 0.0.3 for Minecraft 1.20.1 Forge.
+
+[Modrinth](https://modrinth.com/mod/custommeteorjs/version/xrrhEODx) · [Source](https://github.com/xiaoliziawa/CustomMeteor)
 
 ## Examples
 

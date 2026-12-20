@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/attribute-map-restore.js`
 
 ```javascript
@@ -33,14 +31,13 @@ ServerEvents.loaded(event => {
 		}
 	}
 	console.info(
-		'CORE1201 map ' +
+		'map ' +
 			[
 				check('diamond_hoe'),
 				check('diamond_sword'),
 				check('diamond_chestplate'),
 				check('trident')
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

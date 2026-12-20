@@ -12,9 +12,7 @@ examples:
 
 Load this server script before opening the test world.
 
-The server listens for `spawner`, `end`. The matching sender must send these messages to trigger the callbacks.
-
-Look for `CORE1201` in the log to find the values printed by the script.
+After joining, send `Client.player.sendData('spawner')` once from a client tick handler. Use the same method for `end`, allowing each step to finish.
 
 `kubejs/server_scripts/spawn-source.js`
 
@@ -23,24 +21,23 @@ Look for `CORE1201` in the log to find the values printed by the script.
 let active = false
 let source
 let seen = 0
-// Pass the event filter and callback.
+// The first argument selects the entity type. The function handles matching events.
 EntityEvents.checkSpawn('minecraft:pig', event => {
 	if (!active) return
 	seen++
 	if (seen === 1) {
 		console.info(
-			'CORE1201 spawner ' +
+			'spawner ' +
 				[
 					String(event.type).toLowerCase(),
 					event.spawner != null,
 					event.spawner === source,
 					event.block.id
-				].join('/') +
-				' END'
+				].join('/')
 		)
 	}
 })
-// Pass the message channel and handler.
+// The channel selects which messages reach this function.
 NetworkEvents.dataReceived('spawner', event => {
 	const p = event.player
 
@@ -68,12 +65,12 @@ NetworkEvents.dataReceived('spawner', event => {
 	// Identify a mob spawner.
 	source = p.level.getBlock(x + 3, y, z).entity.getSpawner()
 	active = true
-	console.info('CORE1201 ready ' + [result, source != null].join('/') + ' END')
+	console.info('ready ' + [result, source != null].join('/'))
 })
-// Pass the message channel and handler.
+// The channel selects which messages reach this function.
 NetworkEvents.dataReceived('end', event => {
 	active = false
-	console.info('CORE1201 count ' + seen + ' END')
+	console.info('count ' + seen)
 })
 ```
 

@@ -8,7 +8,7 @@ examples:
   - core.server.contains-recipe.example1
 ---
 
-Look for `CORE1201 contains-recipe` in the log.
+Look for `contains-recipe` in the log.
 
 Save this in `kubejs/server_scripts/contains-recipe.js`. Start the server.
 
@@ -17,11 +17,10 @@ Save this in `kubejs/server_scripts/contains-recipe.js`. Start the server.
 ServerEvents.recipes(event => {
 	const exact = { id: 'minecraft:diamond_hoe' }
 	console.info(
-		'CORE1201 contains-recipe contains ' +
+		'contains-recipe contains ' +
 			event.containsRecipe(exact) +
 			'/' +
-			event.containsRecipe({ id: 'kubejs:absent' }) +
-			' END'
+			event.containsRecipe({ id: 'kubejs:absent' })
 	)
 })
 ```

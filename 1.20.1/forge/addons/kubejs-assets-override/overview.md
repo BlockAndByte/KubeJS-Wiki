@@ -6,7 +6,9 @@ addon_id: kubejs-assets-override
 section: Addons
 ---
 
-Client resources with [KubeJS Assets Override 1.0](https://www.curseforge.com/minecraft/mc-mods/kubejs-assets-override/files/8712360) on Minecraft 1.20.1 Forge.
+KubeJS Assets Override 1.0 for Minecraft 1.20.1 Forge.
+
+[CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs-assets-override/files/8712360)
 
 ## Examples
 

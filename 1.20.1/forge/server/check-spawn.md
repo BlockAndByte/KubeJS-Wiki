@@ -10,16 +10,14 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/check-spawn.js`
 
 ```javascript
 // Check spawn cancellation.
 let action = 'pass'
-// Pass the event filter and callback.
+// The first argument selects the entity type. The function handles matching events.
 EntityEvents.checkSpawn('minecraft:pig', event => {
-	console.info('CORE1201 spawn ' + event.type + '/' + event.entity.type + ' END')
+	console.info('spawn ' + event.type + '/' + event.entity.type)
 	if (action === 'cancel') event.cancel()
 	if (action === 'success') event.success()
 })

@@ -12,47 +12,44 @@ examples:
 
 Load this server script before opening the test world.
 
-The server listens for `start`, `finish`. The matching sender must send these messages to trigger the callbacks.
-
-Look for `CORE1201` in the log to find the values printed by the script.
+After joining, send `Client.player.sendData('start')` once from a client tick handler. Use the same method for `finish`, allowing each step to finish.
 
 `kubejs/server_scripts/cursor-stack.js`
 
 ```javascript
-// Pass the message channel and handler.
+// The channel selects which messages reach this function.
 NetworkEvents.dataReceived('start', event => {
 	const p = event.player
 
 	p.creativeMode = true
 	const c = p.isCreative()
 	p.creativeMode = false
-	console.info('CORE1201 mode ' + c + '/' + p.isCreative() + ' END')
+	console.info('mode ' + c + '/' + p.isCreative())
 	// Set the item on the cursor.
 	p.spawnLocation = p.level.getBlock(2, 80, 3)
 	const b = p.spawnLocation
 	console.info(
-		'CORE1201 respawn ' + [b.x, b.y, b.z, p.isRespawnForced()].join('/') + ' END'
+		'respawn ' + [b.x, b.y, b.z, p.isRespawnForced()].join('/')
 	)
-	// Pass the item and count or data.
+	// Build a stack from the item and the requested count.
 	p.mouseItem = Item.of('minecraft:stick', 3)
 	p.sendInventoryUpdate()
 	console.info(
-		'CORE1201 cursor ' +
+		'cursor ' +
 			p.mouseItem.id +
 			'/' +
 			p.mouseItem.count +
 			'/' +
-			(p.openInventory === p.containerMenu) +
-			' END'
+			(p.openInventory === p.containerMenu)
 	)
 })
-// Pass the message channel and handler.
+// The channel selects which messages reach this function.
 NetworkEvents.dataReceived('finish', event => {
 	const p = event.player
 	p.mouseItem = Item.empty
 
 	console.info(
-		'CORE1201 clear ' + p.mouseItem.isEmpty() + '/' + p.getInventory().isEmpty() + ' END'
+		'clear ' + p.mouseItem.isEmpty() + '/' + p.getInventory().isEmpty()
 	)
 })
 ```

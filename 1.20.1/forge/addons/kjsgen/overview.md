@@ -6,7 +6,9 @@ addon_id: kjsgen
 section: Addons
 ---
 
-Recipe editor with [KubeJS Generator 2.0.6+forge-1.20.1](https://modrinth.com/mod/kjsgen/version/9lKeoXzg) on Minecraft 1.20.1 Forge.
+KubeJS Generator 2.0.6+forge-1.20.1 for Minecraft 1.20.1 Forge.
+
+[Modrinth](https://modrinth.com/mod/kjsgen/version/9lKeoXzg) · [Source](https://github.com/Zizazar/kjsgen)
 
 ## Examples
 

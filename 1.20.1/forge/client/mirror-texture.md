@@ -10,8 +10,6 @@ examples:
 
 Load this client script before joining the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/client_scripts/mirror-texture.js`
 
 ```javascript
@@ -74,7 +72,7 @@ ClientEvents.paintScreen(event => {
 				if (v !== rgb(71 + 2 * i, 11 + 2 * j)) scale = false
 			}
 		console.info(
-			'CORE1201 texture ' + [n > 0, blank > 0, mirror, scale].join('/') + ' END'
+			'texture ' + [n > 0, blank > 0, mirror, scale].join('/')
 		)
 	} finally {
 		img.close()

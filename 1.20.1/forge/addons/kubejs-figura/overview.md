@@ -6,7 +6,9 @@ addon_id: kubejs-figura
 section: Addons
 ---
 
-Avatar status with [KubeJS Figura 0.0.7](https://modrinth.com/mod/kubejs-figura/version/tX9ea1hM) on Minecraft 1.20.1 Forge.
+KubeJS Figura 0.0.7 for Minecraft 1.20.1 Forge.
+
+[Modrinth](https://modrinth.com/mod/kubejs-figura/version/tX9ea1hM) · [Source](https://github.com/confect1ondev/KubeJS-Figura/)
 
 ## Examples
 

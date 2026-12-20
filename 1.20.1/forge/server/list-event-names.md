@@ -10,22 +10,20 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/list-event-names.js`
 
 ```javascript
 // List event names in a group.
 ServerEvents.loaded(event => {
 	const names = x => Object.keys(x).sort().join(',')
-	console.info('CORE1201 BlockEvents ' + [names(BlockEvents)].join('/') + ' END')
-	console.info('CORE1201 EntityEvents ' + [names(EntityEvents)].join('/') + ' END')
-	console.info('CORE1201 ItemEvents ' + [names(ItemEvents)].join('/') + ' END')
-	console.info('CORE1201 LevelEvents ' + [names(LevelEvents)].join('/') + ' END')
-	console.info('CORE1201 NetworkEvents ' + [names(NetworkEvents)].join('/') + ' END')
-	console.info('CORE1201 PlayerEvents ' + [names(PlayerEvents)].join('/') + ' END')
-	console.info('CORE1201 ServerEvents ' + [names(ServerEvents)].join('/') + ' END')
-	console.info('CORE1201 WorldgenEvents ' + [names(WorldgenEvents)].join('/') + ' END')
+	console.info('BlockEvents ' + [names(BlockEvents)].join('/'))
+	console.info('EntityEvents ' + [names(EntityEvents)].join('/'))
+	console.info('ItemEvents ' + [names(ItemEvents)].join('/'))
+	console.info('LevelEvents ' + [names(LevelEvents)].join('/'))
+	console.info('NetworkEvents ' + [names(NetworkEvents)].join('/'))
+	console.info('PlayerEvents ' + [names(PlayerEvents)].join('/'))
+	console.info('ServerEvents ' + [names(ServerEvents)].join('/'))
+	console.info('WorldgenEvents ' + [names(WorldgenEvents)].join('/'))
 })
 ```
 

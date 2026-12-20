@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/tiny-map.js`
 
 ```javascript
@@ -24,19 +22,17 @@ ServerEvents.loaded(event => {
 	const second = cached.get()
 	cached.forget()
 	console.info(
-		'CORE1201 cache ' +
-			[first, second, cached.get(), cached.get()].map(Number).join('/') +
-			' END'
+		'cache ' +
+			[first, second, cached.get(), cached.get()].map(Number).join('/')
 	)
 	let n = 0
 	// Create a TinyMap from an object.
 	const timed = Lazy.of(() => ++n, 100)
-	// Pass the delay in ticks and callback.
+	// The delay is in ticks. The function runs when the delay expires.
 	event.server.scheduleInTicks(8, () => {
 		console.info(
-			'CORE1201 expired ' +
-				[timed.get(), timed.get(), timed.get()].map(Number).join('/') +
-				' END'
+			'expired ' +
+				[timed.get(), timed.get(), timed.get()].map(Number).join('/')
 		)
 	})
 	const MapType = Java.loadClass('dev.latvian.mods.kubejs.util.TinyMap')
@@ -48,15 +44,14 @@ ServerEvents.loaded(event => {
 		ambiguous = String(err).includes('ambiguous')
 	}
 	console.info(
-		'CORE1201 map ' +
+		'map ' +
 			[
 				MapType.ofMap({}).isEmpty(),
 				values.isEmpty(),
 				values.entries().length,
 				ambiguous,
 				values.entries()[0].key() != null
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

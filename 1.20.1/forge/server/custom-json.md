@@ -15,13 +15,13 @@ Load this server script before opening the test world.
 ```javascript
 // Load a recipe from JSON.
 ServerEvents.recipes(event => {
-	// Pass the recipe filter, old input and replacement.
+	// Select recipes by filter, then give the input to match and its replacement.
 	event.replaceInput(
 		{ id: 'minecraft:diamond_hoe' },
 		'minecraft:diamond',
 		'minecraft:emerald'
 	)
-	// Pass the recipe filter, old result and replacement.
+	// Select recipes by filter, then give the output to match and its replacement.
 	event.replaceOutput(
 		{ id: 'minecraft:iron_hoe' },
 		'minecraft:iron_hoe',

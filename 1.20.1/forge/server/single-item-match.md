@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/single-item-match.js`
 
 ```javascript
@@ -27,27 +25,24 @@ ServerEvents.loaded(event => {
 	const hasItem = x => m['contains(net.minecraft.world.level.ItemLike)'](x)
 	const accepts = x => m['contains(net.minecraft.world.item.crafting.Ingredient)'](x)
 	console.info(
-		'CORE1201 stack ' +
+		'stack ' +
 			[
 				hasStack(tagged),
 				hasStack(stick),
 				tagged.count,
 				tagged.nbt.getString('label')
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 item ' +
-			[hasItem(apple.item), hasItem(stick.item), m.stack().id].join('/') +
-			' END'
+		'item ' +
+			[hasItem(apple.item), hasItem(stick.item), m.stack().id].join('/')
 	)
 	console.info(
-		'CORE1201 ingredient ' +
+		'ingredient ' +
 			[
 				accepts(Ingredient.of(['minecraft:apple', 'minecraft:melon_slice'])),
 				accepts(Ingredient.of('minecraft:stick'))
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

@@ -20,7 +20,7 @@ let cow = null,
 	hits = 0,
 	deaths = 0,
 	drops = 0
-// Pass the event filter and callback.
+// The first argument selects the item. The function handles matching events.
 ItemEvents.entityInteracted('minecraft:wheat', event => feed++)
 ```
 

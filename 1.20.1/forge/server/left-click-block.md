@@ -10,14 +10,12 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/left-click-block.js`
 
 ```javascript
-// Pass the event filter and callback.
+// The first argument selects the block. The function handles matching events.
 BlockEvents.leftClicked('minecraft:stone', event =>
-	console.info('CORE1201 hit ' + event.block.id + ' END')
+	console.info('hit ' + event.block.id)
 )
 ```
 

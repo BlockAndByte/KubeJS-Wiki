@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/explosion-knockback.js`
 
 ```javascript
@@ -22,9 +20,8 @@ LevelEvents.afterExplosion(event => {
 	const hit = event.affectedEntities.contains(target)
 	event.removeKnockback()
 	console.info(
-		'CORE1201 callback ' +
-			[hit, target.getDeltaMovement().length() === 0].join('/') +
-			' END'
+		'callback ' +
+			[hit, target.getDeltaMovement().length() === 0].join('/')
 	)
 })
 ```

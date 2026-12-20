@@ -12,8 +12,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/block-facing-map.js`
 
 ```javascript
@@ -33,35 +31,32 @@ ServerEvents.loaded(event => {
 		block => block.id === 'minecraft:oak_log' && block.properties.axis === 'x'
 	)
 	console.info(
-		'CORE1201 matches ' +
+		'matches ' +
 			[
 				plain.check(b),
 				x.check(b),
 				y.check(b),
 				custom.check(b),
 				x.getBlockProperties().get(0).property().name
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 facing ' +
+		'facing ' +
 			[
 				Block.facing.size(),
 				Block.facing.get('north') === Direction.north,
 				Block.facing.get('up') === Direction.up
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 state ' +
+		'state ' +
 			[
 				BlockStatePredicate.fromString('minecraft:oak_log[axis=x]').test(
 					b.blockState
 				),
 				// Look up a direction by name.
 				BlockStatePredicate.ruleTestOf('#minecraft:logs').test(b.blockState, l.random)
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

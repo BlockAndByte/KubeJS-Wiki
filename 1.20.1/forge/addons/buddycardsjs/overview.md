@@ -6,7 +6,9 @@ addon_id: buddycardsjs
 section: Addons
 ---
 
-Content folders with [BuddycardsJS 0.3.0](https://modrinth.com/mod/buddycardsjs/version/djpU1an3) on Minecraft 1.20.1 Forge.
+BuddycardsJS 0.3.0 for Minecraft 1.20.1 Forge.
+
+[Modrinth](https://modrinth.com/mod/buddycardsjs/version/djpU1an3)
 
 ## Examples
 

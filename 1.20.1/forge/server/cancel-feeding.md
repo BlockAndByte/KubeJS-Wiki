@@ -12,8 +12,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/cancel-feeding.js`
 
 ```javascript
@@ -24,11 +22,11 @@ function check(e, key) {
 	calls.push(key)
 	if (blocked) e.cancel()
 }
-// Pass the event filter and callback.
+// The first argument selects the item. The function handles matching events.
 ItemEvents.rightClicked('minecraft:apple', e => check(e, 'click'))
-// Pass the event filter and callback.
+// The first argument selects the item. The function handles matching events.
 ItemEvents.foodEaten('minecraft:apple', e => check(e, 'eat'))
-// Pass the event filter and callback.
+// The first argument selects the item. The function handles matching events.
 ItemEvents.entityInteracted('minecraft:wheat', e => check(e, 'feed'))
 // Prevent an animal from being fed.
 BlockEvents.farmlandTrampled(e => check(e, 'soil'))
@@ -38,14 +36,14 @@ ServerEvents.loaded(event => {
 		l
 	)
 	const hand = Java.loadClass('net.minecraft.world.InteractionHand').MAIN_HAND
-	// Pass the x, y and z coordinates.
+	// Move to the given X, Y and Z coordinates. Y sets the height.
 	p.setPosition(0, 80, 0)
 	event.server.runCommandSilent('gamerule mobGriefing true')
 	function trial(cancel) {
 		blocked = cancel
 
 		p.foodData.foodLevel = 10
-		// Pass the hand and item stack.
+		// Select the hand and give it the specified stack.
 		p.setItemInHand(hand, Item.of('minecraft:apple', 2))
 		// Prevent an animal from being fed.
 		p.gameMode.useItem(p, l, p.mainHandItem, hand)
@@ -55,10 +53,10 @@ ServerEvents.loaded(event => {
 		p.stopUsingItem()
 		const food = [using, p.foodData.foodLevel, p.mainHandItem.count]
 		const cow = l.createEntity('minecraft:cow')
-		// Pass the x, y and z coordinates.
+		// Move to the given X, Y and Z coordinates. Y sets the height.
 		cow.setPosition(1, 80, 0)
 		cow.spawn()
-		// Pass the hand and item stack.
+		// Select the hand and give it the specified stack.
 		p.setItemInHand(hand, Item.of('minecraft:wheat', 2))
 		// Prevent an animal from being fed.
 		p.interactOn(cow, hand)
@@ -70,19 +68,18 @@ ServerEvents.loaded(event => {
 		// Prevent an animal from being fed.
 		state.block.fallOn(l, state, soil.pos, p, 5)
 		console.info(
-			'CORE1201 trial ' +
+			'trial ' +
 				food
 					// Prevent an animal from being fed.
 					.concat([cow.isInLove(), p.mainHandItem.count, l.getBlock(0, 79, 0).id])
-					.join('/') +
-				' END'
+					.join('/')
 		)
 
 		cow.discard()
 	}
 	trial(true)
 	trial(false)
-	console.info('CORE1201 calls ' + calls.join('/') + ' END')
+	console.info('calls ' + calls.join('/'))
 })
 ```
 

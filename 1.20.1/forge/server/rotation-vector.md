@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/rotation-vector.js`
 
 ```javascript
@@ -25,7 +23,7 @@ ServerEvents.loaded(event => {
 	const match = new Match(wood, true)
 	const oak = Item.of('minecraft:oak_planks')
 	console.info(
-		'CORE1201 ingredient ' +
+		'ingredient ' +
 			[
 				pair.ingredient === wood,
 				match.ingredient === wood,
@@ -33,8 +31,7 @@ ServerEvents.loaded(event => {
 				match.ingredient.test(Item.of('minecraft:stone')),
 				// Read a rotation axis vector.
 				InputItem.of(wood, 0) === InputItem.EMPTY
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	const axes = [
 		RotationAxis.XN,
@@ -45,9 +42,8 @@ ServerEvents.loaded(event => {
 		RotationAxis.ZP
 	]
 	console.info(
-		'CORE1201 axes ' +
-			axes.map(a => [a.vec.x(), a.vec.y(), a.vec.z()].join(',')).join('/') +
-			' END'
+		'axes ' +
+			axes.map(a => [a.vec.x(), a.vec.y(), a.vec.z()].join(',')).join('/')
 	)
 })
 ```

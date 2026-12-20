@@ -12,8 +12,6 @@ examples:
 
 Save the following files before starting Minecraft. Restart after changing startup scripts.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/startup_scripts/output-count-field.js`
 
 ```javascript
@@ -54,7 +52,7 @@ ServerEvents.recipes(event => {
 		const b = output()
 		// Store the output count beside the item ID.
 		c.readFromMap(r, h, { result: 'minecraft:diamond_hoe' })
-		console.info('CORE1201 count ' + [a, b, output()].join('/') + ' END')
+		console.info('count ' + [a, b, output()].join('/'))
 	})
 })
 ```

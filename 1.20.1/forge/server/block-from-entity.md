@@ -12,8 +12,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/block-from-entity.js`
 
 ```javascript
@@ -30,7 +28,7 @@ ServerEvents.loaded(event => {
 	} catch (err) {
 		ambiguous = String(err).includes('ambiguous')
 	}
-	console.info('CORE1201 overload ' + ambiguous + ' END')
+	console.info('overload ' + ambiguous)
 	function explicit(signature) {
 		try {
 			l[signature](tile)
@@ -41,12 +39,11 @@ ServerEvents.loaded(event => {
 		}
 	}
 	console.info(
-		'CORE1201 names ' +
+		'names ' +
 			[
 				explicit('getBlock(net.minecraft.world.level.block.entity.BlockEntity)'),
 				explicit('kjs$getBlock(net.minecraft.world.level.block.entity.BlockEntity)')
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	const linked = l.getBlock(tile.blockPos)
 	// Find a block from its block entity.
@@ -54,21 +51,19 @@ ServerEvents.loaded(event => {
 	// Find a block from its block entity.
 	const fromPos = l.getBlock(5, 80, 5)
 	console.info(
-		'CORE1201 tile ' +
+		'tile ' +
 			[
 				linked.id,
 				linked.pos.equals(b.pos),
 				linked.entity === tile,
 				fromPos.entity === tile
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 change ' +
+		'change ' +
 			[b.inventory.getStackInSlot(2).id, fromPos.inventory.getStackInSlot(2).id].join(
 				'/'
-			) +
-			' END'
+			)
 	)
 })
 ```

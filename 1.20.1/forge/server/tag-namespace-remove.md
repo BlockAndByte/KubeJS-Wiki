@@ -15,7 +15,7 @@ Save the following files before starting Minecraft. Restart after changing start
 `kubejs/startup_scripts/tag-namespace-remove.js`
 
 ```javascript
-// Pass the registry ID and registration callback.
+// The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('item', event => event.create('marker'))
 ```
 

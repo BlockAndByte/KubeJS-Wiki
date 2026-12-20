@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/item-registry-lookup.js`
 
 ```javascript
@@ -27,15 +25,14 @@ ServerEvents.loaded(event => {
 		}
 	}
 	console.info(
-		'CORE1201 binding ' +
+		'binding ' +
 			[
 				present(() => Item.getRawItem),
 				present(() => Ingredient.ofNetwork),
 				Item.getItem('stick') === stick.item,
 				Item.getItem('minecraft:diamond') === diamond.item,
 				Item.getId(stick.item).toString()
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

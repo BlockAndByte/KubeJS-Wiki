@@ -13,29 +13,29 @@ Save the following script before starting Minecraft. Restart after changing star
 `kubejs/startup_scripts/block-types.js`
 
 ```javascript
-// Pass the registry ID and registration callback.
+// The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('block', event => {
-	// Pass the entry ID and builder type.
+	// The first argument names the entry. The second selects its builder.
 	event.create('trial_slab', 'slab')
-	// Pass the entry ID and builder type.
+	// The first argument names the entry. The second selects its builder.
 	event.create('trial_stairs', 'stairs')
-	// Pass the entry ID and builder type.
+	// The first argument names the entry. The second selects its builder.
 	event.create('trial_fence', 'fence')
-	// Pass the entry ID and builder type.
+	// The first argument names the entry. The second selects its builder.
 	event.create('trial_wall', 'wall')
-	// Pass the entry ID and builder type.
+	// The first argument names the entry. The second selects its builder.
 	event.create('trial_fence_gate', 'fence_gate')
-	// Pass the entry ID and builder type.
+	// The first argument names the entry. The second selects its builder.
 	event.create('trial_pressure_plate', 'pressure_plate')
-	// Pass the entry ID and builder type.
+	// The first argument names the entry. The second selects its builder.
 	event.create('trial_button', 'button').ticksToStayPressed(12).arrowsCanPress(true)
-	// Pass the entry ID and builder type.
+	// The first argument names the entry. The second selects its builder.
 	event.create('trial_falling', 'falling')
-	// Pass the entry ID and builder type.
+	// The first argument names the entry. The second selects its builder.
 	event.create('trial_crop', 'crop').age(3).crop('minecraft:carrot').dropSeed(false)
-	// Pass the entry ID and builder type.
+	// The first argument names the entry. The second selects its builder.
 	event.create('trial_cardinal', 'cardinal')
-	// Pass the entry ID and builder type.
+	// The first argument names the entry. The second selects its builder.
 	event.create('trial_carpet', 'carpet')
 })
 ```

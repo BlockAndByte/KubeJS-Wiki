@@ -10,8 +10,6 @@ examples:
 
 Save the following script before starting Minecraft. Restart after changing startup scripts.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/startup_scripts/enum-conversion.js`
 
 ```javascript
@@ -25,7 +23,7 @@ StartupEvents.recipeSchemaRegistry(event=>{
 	const second=c.registryObject({registry:first}).registry()
 	const third=c.registryObject({registry:first.key}).registry()
 	// Convert a direction to a recipe value.
-	console.info('CORE1201 enum '+[dir.toStringFunc().apply(north),dir.toEnumFunc().apply(dir.enumType(),'north')===north,first===second,first===third].join('/')+' END')
+	console.info('enum '+[dir.toStringFunc().apply(north),dir.toEnumFunc().apply(dir.enumType(),'north')===north,first===second,first===third].join('/'))
 	const D=Java.loadClass('dev.latvian.mods.kubejs.typings.desc.DescriptionContext')
 	const type=Item.of('minecraft:stick').getClass()
 	global.typesChecked=[D.DISPLAY.typeName(type),D.DEFAULT.typeName(type),D.DISPLAY.javaType(type).build(),D.DEFAULT.javaType(null).build(),c.bool().constructorDescription(D.DEFAULT).build()].join('/')

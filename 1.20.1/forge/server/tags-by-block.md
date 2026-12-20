@@ -8,7 +8,7 @@ examples:
   - core.server.tags-by-block.example1
 ---
 
-Look for `CORE1201 tags-by-block` in the log.
+Look for `tags-by-block` in the log.
 
 Save this in `kubejs/server_scripts/tags-by-block.js`. Start the server.
 
@@ -21,13 +21,12 @@ ServerEvents.loaded(event => {
 	const logs = Tags.item(Utils.id('minecraft:logs'))
 	const wood = Tags.block(Utils.id('minecraft:logs'))
 	console.info(
-		'CORE1201 tags-by-block blocks ' +
+		'tags-by-block blocks ' +
 			[
 				Tags.byBlock(block).toList().contains(wood),
 				Tags.byBlockState(block.defaultBlockState()).toList().contains(wood),
 				wood.equals(logs)
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

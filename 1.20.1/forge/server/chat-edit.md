@@ -10,17 +10,14 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/chat-edit.js`
 
 ```javascript
 // Change a chat message before delivery.
 PlayerEvents.chat(event => {
 	console.info(
-		'CORE1201 read ' +
-			[event.component.string, typeof event.setMessage].join('/') +
-			' END'
+		'read ' +
+			[event.component.string, typeof event.setMessage].join('/')
 	)
 })
 PlayerEvents.decorateChat(event => {
@@ -28,7 +25,7 @@ PlayerEvents.decorateChat(event => {
 	event.setMessage(Text.of('First edit'))
 	const now = event.message
 	event.setComponent(Text.of('Second edit'))
-	console.info('CORE1201 message ' + [orig, now, event.component.string].join('/') + ' END')
+	console.info('message ' + [orig, now, event.component.string].join('/'))
 })
 ```
 

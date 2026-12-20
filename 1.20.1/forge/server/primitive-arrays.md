@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/primitive-arrays.js`
 
 ```javascript
@@ -25,7 +23,7 @@ ServerEvents.loaded(event => {
 	const tag = NBT.toTagCompound({ values: NBT.ia([6, 9]) })
 	const list = L.ofArray(tag.getIntArray('values'))
 	console.info(
-		'CORE1201 integral ' +
+		'integral ' +
 			[
 				// Convert a Java array to a list.
 				convert('byte', [3, -2]),
@@ -35,11 +33,10 @@ ServerEvents.loaded(event => {
 				convert('int', [40000, -9]),
 				// Convert a Java array to a list.
 				convert('long', [45000, -21])
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 fraction ' +
+		'fraction ' +
 			[
 				// Convert a Java array to a list.
 				convert('float', [1.25, 2.5]),
@@ -47,18 +44,16 @@ ServerEvents.loaded(event => {
 				convert('double', [2.25, -0.5]),
 				// Convert a Java array to a list.
 				convert('char', ['a', 'b'])
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 raw ' +
+		'raw ' +
 			[
 				list.size(),
 				list.get(1),
 				L['of(java.lang.Object)'](list).size(),
 				L.ofArray('abc') == null
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

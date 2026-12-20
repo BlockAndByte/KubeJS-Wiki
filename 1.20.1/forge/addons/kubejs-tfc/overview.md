@@ -6,7 +6,9 @@ addon_id: kubejs-tfc
 section: Addons
 ---
 
-Tool builders with [KubeJS TFC 1.3.6](https://modrinth.com/mod/kubejs-tfc/version/8SZRYO65) on Minecraft 1.20.1 Forge.
+KubeJS TFC 1.3.6 for Minecraft 1.20.1 Forge.
+
+[Modrinth](https://modrinth.com/mod/kubejs-tfc/version/8SZRYO65) · [Source](https://github.com/Notenoughmail/KubeJS-TFC)
 
 ## Examples
 

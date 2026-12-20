@@ -12,9 +12,7 @@ examples:
 
 Load this server script before opening the test world.
 
-The server listens for `export`. The matching sender must send the message to trigger the callbacks.
-
-Look for `CORE1201` in the log to find the values printed by the script.
+After joining, send `Client.player.sendData('export')` once from a client tick handler.
 
 `kubejs/server_scripts/command-export-zips.js`
 
@@ -27,17 +25,17 @@ ServerEvents.highPriorityData(event => {
 		values: ['minecraft:apple']
 	})
 })
-// Pass the message channel and handler.
+// The channel selects which messages reach this function.
 NetworkEvents.dataReceived('export', event => {
 	const run = cmd => event.server.runCommandSilent('kjs ' + cmd)
 	const dump = run('dump_internals events')
 	const folders = run('export pack_folders')
 	const files = run('export pack_zips')
 	console.info(
-		'CORE1201 export ' + [dump > 0, folders > 0, files === folders].join('/') + ' END'
+		'export ' + [dump > 0, folders > 0, files === folders].join('/')
 	)
 	console.info(
-		'CORE1201 tag ' + Item.of('minecraft:apple').hasTag('kubejs:harvest') + ' END'
+		'tag ' + Item.of('minecraft:apple').hasTag('kubejs:harvest')
 	)
 	event.player.sendData('finish')
 })

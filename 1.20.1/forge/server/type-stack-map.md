@@ -10,14 +10,12 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/type-stack-map.js`
 
 ```javascript
 // Find stacks by item ID.
 ServerEvents.loaded(event => {
-	// Pass the item and count or data.
+	// Build a stack from the item and the requested count.
 	const s = Item.of('minecraft:stick', 4)
 	const json = s.toJson()
 	const Stack = Java.loadClass('dev.latvian.mods.kubejs.item.ItemStackJS')
@@ -27,14 +25,13 @@ ServerEvents.loaded(event => {
 	const stats = Java.loadClass('dev.latvian.mods.kubejs.player.PlayerStatsJS')
 	const jump = stats.statOf(Java.loadClass('net.minecraft.stats.Stats').JUMP)
 	const other = stats.statOf(jump)
-	console.info('CORE1201 json ' + [parsed.id, parsed.count, text].join('/') + ' END')
-	console.info('CORE1201 lookup ' + [found != null, found.size() > 0].join('/') + ' END')
+	console.info('json ' + [parsed.id, parsed.count, text].join('/'))
+	console.info('lookup ' + [found != null, found.size() > 0].join('/'))
 	console.info(
-		'CORE1201 stat ' +
+		'stat ' +
 			[jump === other, stats.statOf(jump) === jump, stats.statOf(null) == null].join(
 				'/'
-			) +
-			' END'
+			)
 	)
 })
 ```

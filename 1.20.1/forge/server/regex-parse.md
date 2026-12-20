@@ -8,7 +8,7 @@ examples:
   - core.server.regex-parse.example1
 ---
 
-Look for `CORE1201 regex-parse` in the log.
+Look for `regex-parse` in the log.
 
 Save this in `kubejs/server_scripts/regex-parse.js`. Start the server.
 
@@ -18,9 +18,8 @@ ServerEvents.loaded(event => {
 	const Helpers = Java.loadClass('dev.latvian.mods.kubejs.util.UtilsJS')
 	const pattern = Helpers.parseRegex('/stone/i')
 	console.info(
-		'CORE1201 regex-parse regex ' +
-			[pattern.matcher('STONE').matches(), Helpers.toRegexString(pattern)].join('/') +
-			' END'
+		'regex-parse regex ' +
+			[pattern.matcher('STONE').matches(), Helpers.toRegexString(pattern)].join('/')
 	)
 })
 ```

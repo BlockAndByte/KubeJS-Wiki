@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/parallel-java.js`
 
 ```javascript
@@ -28,9 +26,8 @@ ServerEvents.loaded(event => {
 		Calls.returning('finished')
 	)
 	console.info(
-		'CORE1201 native ' +
-			[before, done, done ? job.get() : 'pending', answer].join('/') +
-			' END'
+		'native ' +
+			[before, done, done ? job.get() : 'pending', answer].join('/')
 	)
 })
 ```

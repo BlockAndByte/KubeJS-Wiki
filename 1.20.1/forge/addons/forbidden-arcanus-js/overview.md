@@ -6,7 +6,9 @@ addon_id: forbidden-arcanus-js
 section: Addons
 ---
 
-Clibano recipes with [Forbidden Arcanus JS 2001.1.1](https://www.curseforge.com/minecraft/mc-mods/forbidden-arcanus-js/files/7779109) on Minecraft 1.20.1 Forge.
+Forbidden Arcanus JS 2001.1.1 for Minecraft 1.20.1 Forge.
+
+[CurseForge](https://www.curseforge.com/minecraft/mc-mods/forbidden-arcanus-js/files/7779109)
 
 ## Examples
 

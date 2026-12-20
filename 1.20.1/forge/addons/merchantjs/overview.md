@@ -6,7 +6,9 @@ addon_id: merchantjs
 section: Addons
 ---
 
-Trade offers with [MerchantJS 1.0.0](https://modrinth.com/mod/merchantjs/version/BMGVgRXu) on Minecraft 1.20.1 Forge.
+MerchantJS 1.0.0 for Minecraft 1.20.1 Forge.
+
+[Modrinth](https://modrinth.com/mod/merchantjs/version/BMGVgRXu) · [Source](https://github.com/Tower-of-Sighs/MerchantJS)
 
 ## Examples
 

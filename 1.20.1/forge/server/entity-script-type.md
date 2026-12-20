@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/entity-script-type.js`
 
 ```javascript
@@ -27,24 +25,22 @@ ServerEvents.loaded(event => {
 	const resources = s.getReloadableResources()
 	const restore = s.restoreInventories()
 	console.info(
-		'CORE1201 env ' +
+		'env ' +
 			[
 				l === s.overworld(),
 				typeof l.getScriptType,
 				typeof l.kjs$getScriptType,
 				String(pig.getScriptType()).toLowerCase(),
 				typeof pig.kjs$getScriptType
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 resources ' +
+		'resources ' +
 			[
 				resources != null,
 				restore.isEmpty(),
 				p.getInventoryChangeListener() != null
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

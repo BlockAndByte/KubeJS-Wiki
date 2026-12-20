@@ -10,8 +10,6 @@ examples:
 
 Load this client script before joining the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/client_scripts/paint-frame-fields.js`
 
 ```javascript
@@ -22,20 +20,18 @@ ClientEvents.paintScreen(event => {
 	if (tick < 30 || event.inventory || checked) return
 	checked = true
 	console.info(
-		'CORE1201 paint ' +
+		'paint ' +
 			[
 				event.mc === Client,
 				event.font === Client.font,
 				event.matrices === event.graphics.pose(),
 				event.buffer === event.tesselator.getBuilder(),
 				event.painter === Painter
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 frame ' +
-			[event.delta >= 0, event.delta <= 1, event.screen === Client.screen].join('/') +
-			' END'
+		'frame ' +
+			[event.delta >= 0, event.delta <= 1, event.screen === Client.screen].join('/')
 	)
 })
 ```

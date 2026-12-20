@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/explosion-exclude-block.js`
 
 ```javascript
@@ -32,15 +30,14 @@ LevelEvents.afterExplosion(event => {
 		event.removeAllAffectedBlocks()
 	}
 	console.info(
-		'CORE1201 filter ' +
+		'filter ' +
 			[
 				mode,
 				found,
 				!event.affectedEntities.contains(pig),
 				!event.affectedBlocks.some(b => b.pos.equals(near.pos)),
 				event.affectedBlocks.size() === 0
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

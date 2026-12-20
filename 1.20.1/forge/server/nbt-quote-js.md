@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/nbt-quote-js.js`
 
 ```javascript
@@ -24,19 +22,17 @@ ServerEvents.loaded(event => {
 	NBT.quoteAndEscapeForJS(sb, 'a"b')
 	const list = NBT.toTagCollection(data.get('values'))
 	console.info(
-		'CORE1201 list ' +
-			[data.getString('name'), list.size(), list.get(1).asString].join('/') +
-			' END'
+		'list ' +
+			[data.getString('name'), list.size(), list.get(1).asString].join('/')
 	)
 	console.info(
-		'CORE1201 types ' +
+		'types ' +
 			[
 				NBT.convertType(data.getType()) == NBT.COMPOUND_TYPE,
 				NBT.convertType(list.getType()) == NBT.LIST_TYPE
-			].join('/') +
-			' END'
+			].join('/')
 	)
-	console.info('CORE1201 escape ' + [sb.toString()].join('/') + ' END')
+	console.info('escape ' + [sb.toString()].join('/'))
 })
 ```
 

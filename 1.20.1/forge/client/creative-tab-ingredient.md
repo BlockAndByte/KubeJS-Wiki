@@ -10,8 +10,6 @@ examples:
 
 Load this client script before joining the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/client_scripts/creative-tab-ingredient.js`
 
 ```javascript
@@ -31,13 +29,12 @@ ClientEvents.tick(event => {
 		var tab = Reg.CREATIVE_MODE_TAB.get(Utils.id('minecraft:tools_and_utilities'))
 		var ing = IngredientHelper.creativeTab(tab)
 		console.info(
-			'CORE1201 creative ' +
+			'creative ' +
 				[
 					ing.test(Item.of('minecraft:diamond_hoe')),
 					ing.test(Item.of('minecraft:apple')),
 					ing.itemIds.contains('minecraft:diamond_hoe')
-				].join('/') +
-				' END'
+				].join('/')
 		)
 	}
 })

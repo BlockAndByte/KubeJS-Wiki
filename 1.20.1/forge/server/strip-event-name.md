@@ -8,7 +8,7 @@ examples:
   - core.server.strip-event-name.example1
 ---
 
-Look for `CORE1201 strip-event-name` in the log.
+Look for `strip-event-name` in the log.
 
 Save this in `kubejs/server_scripts/strip-event-name.js`. Start the server.
 
@@ -18,9 +18,8 @@ ServerEvents.loaded(event => {
 	const Helpers = Java.loadClass('dev.latvian.mods.kubejs.util.UtilsJS')
 	const key = 'minecraft:tools/diamond-hoe'
 	console.info(
-		'CORE1201 strip-event-name events ' +
-			[Helpers.stripEventName(key), Helpers.stripIdForEvent(Utils.id(key))].join('/') +
-			' END'
+		'strip-event-name events ' +
+			[Helpers.stripEventName(key), Helpers.stripIdForEvent(Utils.id(key))].join('/')
 	)
 })
 ```

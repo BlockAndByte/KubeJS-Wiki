@@ -10,8 +10,6 @@ examples:
 
 Load this client script before joining the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/client_scripts/painter-draw-mode.js`
 
 ```javascript
@@ -33,7 +31,7 @@ ClientEvents.tick(event => {
 		// Choose where Painter draws.
 		var v = p.getUnit('v', null)
 		console.info(
-			'CORE1201 typed ' +
+			'typed ' +
 				[
 					p.hasAny('v'),
 					// Choose where Painter draws.
@@ -46,23 +44,20 @@ ClientEvents.tick(event => {
 					p.getResourceLocation('id', null),
 					// Choose where Painter draws.
 					p.getResourceLocation('blank', null) == null
-				].join('/') +
-				' END'
+				].join('/')
 		)
 		console.info(
-			'CORE1201 units ' +
+			'units ' +
 				// Choose where Painter draws.
 				[u.getInt(Painter), v.getInt(Painter), p.getUnit('missing', u) === u].join(
 					'/'
-				) +
-				' END'
+				)
 		)
 		console.info(
-			'CORE1201 modes ' +
+			'modes ' +
 				[Mode.ALWAYS, Mode.INGAME, Mode.GUI]
 					.map(m => [m.ingame(), m.gui()].join('/'))
-					.join(',') +
-				' END'
+					.join(',')
 		)
 	}
 })

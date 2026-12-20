@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/persist-pack-mode.js`
 
 ```javascript
@@ -20,7 +18,7 @@ ServerEvents.loaded(event => {
 	const C = Java.loadClass('dev.latvian.mods.kubejs.CommonProperties')
 	const c = C.get()
 	console.info(
-		'CORE1201 flags ' +
+		'flags ' +
 			[
 				c.hideServerScriptErrors,
 				c.serverOnly,
@@ -30,22 +28,20 @@ ServerEvents.loaded(event => {
 				c.matchJsonRecipes,
 				c.ignoreCustomUniqueRecipeIds,
 				c.startupErrorGUI
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 defaults ' +
+		'defaults ' +
 			[c.packMode === '', c.startupErrorReportUrl === '', c.creativeModeTabIcon].join(
 				'/'
-			) +
-			' END'
+			)
 	)
 	c.setPackMode('orchard')
 	C.reload()
 	const saved = C.get().packMode
 	C.get().setPackMode('')
 	C.reload()
-	console.info('CORE1201 persisted ' + [saved, C.get().packMode === ''].join('/') + ' END')
+	console.info('persisted ' + [saved, C.get().packMode === ''].join('/'))
 })
 ```
 

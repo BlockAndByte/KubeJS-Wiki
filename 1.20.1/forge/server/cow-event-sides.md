@@ -20,7 +20,7 @@ let cow = null,
 	hits = 0,
 	deaths = 0,
 	drops = 0
-// Pass the event filter and callback.
+// The first argument selects the entity type. The function handles matching events.
 EntityEvents.spawned('minecraft:cow', event => {
 	cow = event.entity
 	spawn++

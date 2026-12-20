@@ -6,8 +6,11 @@ addon_id: entityjs
 section: Addons
 ---
 
-Custom animals with [EntityJS 0.7.6](https://modrinth.com/mod/entityjs/version/Jvo8lbqP) on Minecraft 1.20.1 Forge.
+EntityJS 0.7.6 for Minecraft 1.20.1 Forge.
+
+[Modrinth](https://modrinth.com/mod/entityjs/version/Jvo8lbqP) · [Source](https://github.com/liopyu/EntityJS)
 
 ## Examples
 
+- [Set animal properties](animal-properties.md)
 - [Register an animal](animal.md)

@@ -12,8 +12,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/set-world-time.js`
 
 ```javascript
@@ -27,13 +25,12 @@ ServerEvents.loaded(event => {
 	const day = event.server.runCommandSilent('time query daytime')
 	l.setTime(7000)
 	console.info(
-		'CORE1201 time ' +
+		'time ' +
 			event.server.runCommandSilent('time query gametime') +
 			'/' +
 			day +
 			'/' +
-			event.server.runCommandSilent('time query daytime') +
-			' END'
+			event.server.runCommandSilent('time query daytime')
 	)
 	checking = true
 	b.spawnLightning()

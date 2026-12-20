@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/pretty-nbt.js`
 
 ```javascript
@@ -26,13 +24,12 @@ ServerEvents.loaded(event => {
 	} catch (e) {
 		ambiguous = String(e).includes('ambiguous')
 	}
-	// Pass the item and NBT.
+	// The first argument identifies the item. The second supplies its NBT.
 	const nbt = Item.of('minecraft:stick', { rank: 3 }).nbt
-	console.info('CORE1201 ambiguity ' + ambiguous + ' END')
+	console.info('ambiguity ' + ambiguous)
 	console.info(
-		'CORE1201 formatted ' +
-			String(Text.prettyPrintNbt(nbt).string).includes('rank') +
-			' END'
+		'formatted ' +
+			String(Text.prettyPrintNbt(nbt).string).includes('rank')
 	)
 })
 ```

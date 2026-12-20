@@ -10,8 +10,6 @@ examples:
 
 Save the following script before starting Minecraft. Restart after changing startup scripts.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/startup_scripts/pig-renderer.js`
 
 ```javascript
@@ -31,7 +29,7 @@ ClientEvents.init(event => {
 	// Check the vanilla pig renderer provider.
 	event.registerBlockEntityRenderer(Tile.CHEST, ctx => {
 		const renderer = new Chest(ctx)
-		console.info('CORE1201 renderer chest END')
+		console.info('renderer chest')
 		return renderer
 	})
 })

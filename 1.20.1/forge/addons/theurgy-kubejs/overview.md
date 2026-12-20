@@ -6,7 +6,9 @@ addon_id: theurgy-kubejs
 section: Addons
 ---
 
-Alchemical items with [Theurgy KubeJS 1.20.1-1.1.0](https://modrinth.com/mod/theurgy-kubejs/version/LPIkHMSA) on Minecraft 1.20.1 Forge.
+Theurgy KubeJS 1.20.1-1.1.0 for Minecraft 1.20.1 Forge.
+
+[Modrinth](https://modrinth.com/mod/theurgy-kubejs/version/LPIkHMSA) · [Source](https://github.com/klikli-dev/theurgy-kubejs)
 
 ## Examples
 

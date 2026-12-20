@@ -10,14 +10,12 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/loot-directories.js`
 
 ```javascript
 // Read a loot table directory.
 ServerEvents.genericLootTables(event => {
-	console.info('CORE1201 generic [' + event.getDirectory() + '] END')
+	console.info('generic [' + event.getDirectory() + ']')
 })
 ```
 

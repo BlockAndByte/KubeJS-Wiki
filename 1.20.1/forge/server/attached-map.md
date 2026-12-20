@@ -26,7 +26,7 @@ ServerEvents.loaded(event=>{
  // Add the same key and value to the other map.
  y.add('fruit','apple')
  // Check the parent, value and comparisons.
- console.info('CORE1201 attached '+[x.getParent()===p,x.get('fruit'),diff,x.equals(y),x.hashCode()===y.hashCode()].join('/')+' END')
+ console.info('attached '+[x.getParent()===p,x.get('fruit'),diff,x.equals(y),x.hashCode()===y.hashCode()].join('/'))
 })
 ```
 

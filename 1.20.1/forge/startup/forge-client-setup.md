@@ -15,7 +15,7 @@ Save the following script before starting Minecraft. Restart after changing star
 ```javascript
 // Listen for Forge client setup.
 global.phases = []
-// Pass the event filter and callback.
+// The first argument selects the Forge event class. The function handles matching events.
 ForgeModEvents.onEvent('net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent', e =>
 	global.phases.push('client')
 )

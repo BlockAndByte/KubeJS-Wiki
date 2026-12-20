@@ -21,5 +21,5 @@ The leading `L` and final semicolon mark an object type. The result is the dotte
 ```javascript
 // Decode the Java field descriptor for an item stack.
 const descriptorResult = DescriptorUtils.fromFieldDescriptor('Lnet/minecraft/world/item/ItemStack;')
-console.info('CORE1201 descriptor ' + descriptorResult + ' END')
+console.info('descriptor ' + descriptorResult)
 ```

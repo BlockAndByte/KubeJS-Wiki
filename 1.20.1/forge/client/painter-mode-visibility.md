@@ -10,8 +10,6 @@ examples:
 
 Load this client script before joining the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/client_scripts/painter-mode-visibility.js`
 
 ```javascript
@@ -63,15 +61,14 @@ ClientEvents.tick(event => {
 				return [v & 255, (v >> 8) & 255, (v >> 16) & 255].join(',')
 			}
 			console.info(
-				'CORE1201 frame ' +
+				'frame ' +
 					[
 						t,
 						Client.screen != null,
 						rgb(17) === '0,255,0',
 						rgb(42) === '255,0,0',
 						rgb(67) === '0,0,255'
-					].join('/') +
-					' END'
+					].join('/')
 			)
 		} finally {
 			img.close()

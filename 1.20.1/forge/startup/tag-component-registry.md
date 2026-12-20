@@ -10,8 +10,6 @@ examples:
 
 Save the following script before starting Minecraft. Restart after changing startup scripts.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/startup_scripts/tag-component-registry.js`
 
 ```javascript
@@ -25,7 +23,7 @@ StartupEvents.recipeSchemaRegistry(event => {
 	const ab = a.and(b)
 	const either = b.or(a)
 	console.info(
-		'CORE1201 order ' +
+		'order ' +
 			[
 				ab.a() === a,
 				ab.b() === b,
@@ -34,21 +32,19 @@ StartupEvents.recipeSchemaRegistry(event => {
 				arr.emptyArray().length,
 				arr.arrayClass() != null,
 				C.builder().keys.size()
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	const state = c.inputBlockState()
 	const text = c.inputBlockStateString()
 	console.info(
-		'CORE1201 forms ' +
+		'forms ' +
 			[
 				state.preferObjectForm(),
 				text.preferObjectForm(),
 				state.crole() === state.role(),
 				c.otherBlock().crole() === c.otherBlock().role(),
 				a.predicate() != null
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	const tags = [c.blockTag(), c.itemTag(), c.fluidTag(), c.entityTypeTag(), c.biomeTag()]
 	global.registrySummary =

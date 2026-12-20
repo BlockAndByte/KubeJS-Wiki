@@ -6,7 +6,9 @@ addon_id: geckojs
 section: Addons
 ---
 
-Animated item types with [GeckoJS 2001forge-1.5.0](https://modrinth.com/mod/geckojs/version/xiAPrqOU) on Minecraft 1.20.1 Forge.
+GeckoJS 2001forge-1.5.0 for Minecraft 1.20.1 Forge.
+
+[Modrinth](https://modrinth.com/mod/geckojs/version/xiAPrqOU) · [Source](https://github.com/westernat/GeckoJS)
 
 ## Examples
 

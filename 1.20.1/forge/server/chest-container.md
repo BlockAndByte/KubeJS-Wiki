@@ -12,8 +12,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/chest-container.js`
 
 ```javascript
@@ -33,17 +31,16 @@ ServerEvents.loaded(event => {
 	const c = inv.asContainer()
 	const full = check.check(b)
 	console.info(
-		'CORE1201 tile ' + [type.check(b), type.check(b.up), empty, full].join('/') + ' END'
+		'tile ' + [type.check(b), type.check(b.up), empty, full].join('/')
 	)
 	console.info(
-		'CORE1201 inv ' +
+		'inv ' +
 			[
 				inv.isMutable(),
 				c == null,
 				inv.getStackInSlot(0).id,
 				b.entity.asContainer().getContainerSize()
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

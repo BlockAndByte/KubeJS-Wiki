@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/recipe-type-exposure.js`
 
 ```javascript
@@ -19,7 +17,7 @@ Look for `CORE1201` in the log to find the values printed by the script.
 ServerEvents.recipes(event => {
 	const f = event.getRecipeFunction('minecraft:crafting_shapeless')
 	const create = typeof f.createRecipe === 'function'
-	console.info('CORE1201 api ' + create + ' END')
+	console.info('api ' + create)
 	if (create) {
 		event.remove({ id: 'minecraft:birch_planks' })
 		f.createRecipe(['4x minecraft:birch_planks', ['#minecraft:birch_logs']])
@@ -32,14 +30,13 @@ ServerEvents.loaded(event => {
 	const r = s.recipeManager.byKey(Utils.id('minecraft:birch_planks')).get()
 	const result = r.getResultItem(s.registryAccess())
 	console.info(
-		'CORE1201 boards ' +
+		'boards ' +
 			[
 				result.id,
 				result.count,
 				r.group,
 				r.ingredients.get(0).test(Item.of('minecraft:birch_log'))
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

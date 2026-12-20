@@ -10,12 +10,10 @@ examples:
 
 Save the following script before starting Minecraft. Restart after changing startup scripts.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/startup_scripts/placement-angles.js`
 
 ```javascript
-// Pass the registry ID and registration callback.
+// The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('block', event => {
 	const Water = Java.loadClass('net.minecraft.world.level.material.Fluids').WATER
 	function details(ctx) {
@@ -35,7 +33,7 @@ StartupEvents.registry('block', event => {
 	event.create('pad').canBeReplaced(ctx => {
 		if (first) {
 			first = false
-			console.info('CORE1201 pad ' + details(ctx) + ' END')
+			console.info('pad ' + details(ctx))
 		}
 		return false
 	})
@@ -44,11 +42,10 @@ StartupEvents.registry('block', event => {
 		.waterlogged()
 		.placementState(ctx => {
 			console.info(
-				'CORE1201 grate ' +
+				'grate ' +
 					details(ctx) +
 					'/' +
-					ctx.replacingClickedOnBlock() +
-					' END'
+					ctx.replacingClickedOnBlock()
 			)
 			ctx.waterlogged(true)
 		})

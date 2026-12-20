@@ -10,8 +10,6 @@ examples:
 
 Load this client script before joining the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/client_scripts/opaque-black.js`
 
 ```javascript
@@ -51,12 +49,11 @@ ClientEvents.paintScreen(event => {
 			return [v & 255, (v >> 8) & 255, (v >> 16) & 255].join(',')
 		}
 		console.info(
-			'CORE1201 blacks ' +
+			'blacks ' +
 				// Draw an opaque black rectangle.
 				[rgb(15, 18), rgb(35, 18), rgb(55, 18), rgb(75, 18), opacity.join(',')].join(
 					'/'
-				) +
-				' END'
+				)
 		)
 	} finally {
 		img.close()

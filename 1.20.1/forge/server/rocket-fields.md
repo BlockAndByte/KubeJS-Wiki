@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/rocket-fields.js`
 
 ```javascript
@@ -36,16 +34,15 @@ ServerEvents.loaded(event => {
 	// Adjust firework settings before creating a rocket.
 	const entity = fire.createFireworkRocket(event.server.overworld(), 4, 80, 4)
 	const data = entity.nbt.FireworksItem.tag.Fireworks
-	console.info('CORE1201 defaults ' + [defaults].join('/') + ' END')
+	console.info('defaults ' + [defaults].join('/'))
 	console.info(
-		'CORE1201 modified ' +
+		'modified ' +
 			[
 				data.Flight,
 				entity.nbt.LifeTime,
 				data.Explosions[0].Trail,
 				data.Explosions[0].Flicker
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

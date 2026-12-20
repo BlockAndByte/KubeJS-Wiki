@@ -19,10 +19,10 @@ ClientEvents.loggedIn(event => {
 	const block = Client.level.getBlock(pos)
 	// Pass the east-west coordinate, height and north-south coordinate separately.
 	const other = Client.level.getBlock(pos.x, pos.y, pos.z)
-	console.info('CORE1201 same ' + block.pos.equals(other.pos) + ' END')
+	console.info('same ' + block.pos.equals(other.pos))
 })
 ```
 
 ## What it does
 
-Join a world and look for `CORE1201 same true` in the client log. Passing one block position or its three coordinates returned blocks at the same location. A separate check after joining also confirmed that both lookups returned the same block ID. When starting from a chest block entity, pass `tile.blockPos`. Passing the block entity directly was ambiguous on the client. Passing its position returned the chest and the same block entity.
+Join a world and look for `same true` in the client log. Passing one block position or its three coordinates returned blocks at the same location. A separate check after joining also confirmed that both lookups returned the same block ID. When starting from a chest block entity, pass `tile.blockPos`. Passing the block entity directly was ambiguous on the client. Passing its position returned the chest and the same block entity.

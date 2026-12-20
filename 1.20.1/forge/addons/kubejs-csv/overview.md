@@ -6,7 +6,9 @@ addon_id: kubejs-csv
 section: Addons
 ---
 
-CSV columns with [KubeJS CSV 1.0.0](https://www.curseforge.com/minecraft/mc-mods/kubejs-csv/files/6985835) on Minecraft 1.20.1 Forge.
+KubeJS CSV 1.0.0 for Minecraft 1.20.1 Forge.
+
+[CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs-csv/files/6985835)
 
 ## Examples
 

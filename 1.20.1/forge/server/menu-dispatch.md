@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/menu-dispatch.js`
 
 ```javascript
@@ -78,15 +76,14 @@ ServerEvents.loaded(event => {
 	menu.handleClick(1, 'pickup', 0)
 	const handlers = slot.clickHandlers
 	console.info(
-		'CORE1201 order ' +
+		'order ' +
 			[
 				outside,
 				calls,
 				handlers.get(3).button(),
 				handlers.get(0).autoHandle(),
 				handlers.get(1).autoHandle()
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

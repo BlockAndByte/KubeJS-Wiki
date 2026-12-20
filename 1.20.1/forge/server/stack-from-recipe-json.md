@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/stack-from-recipe-json.js`
 
 ```javascript
@@ -29,20 +27,18 @@ ServerEvents.loaded(event => {
 		Json.parseString('{"item":"minecraft:birch_planks","count":4}')
 	)
 	console.info(
-		'CORE1201 inputs ' +
+		'inputs ' +
 			[
 				one.test(Item.of('minecraft:stick')),
 				either.test(Item.of('minecraft:coal')),
 				either.test(Item.of('minecraft:diamond')),
 				either.test(Item.of('minecraft:stick')),
 				empty.isEmpty()
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 output ' +
-			[output.id, output.count, Stacks.toItemString(output)].join('/') +
-			' END'
+		'output ' +
+			[output.id, output.count, Stacks.toItemString(output)].join('/')
 	)
 })
 ```

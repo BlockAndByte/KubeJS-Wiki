@@ -12,14 +12,12 @@ examples:
 
 Load this server script before opening the test world.
 
-The server listens for `start`, `remove`. The matching sender must send these messages to trigger the callbacks.
-
-Look for `CORE1201` in the log to find the values printed by the script.
+After joining, send `Client.player.sendData('start')` once from a client tick handler. Wait for the server’s `see` message before sending `remove`.
 
 `kubejs/server_scripts/command-stage-remove.js`
 
 ```javascript
-// Pass the message channel and handler.
+// The channel selects which messages reach this function.
 NetworkEvents.dataReceived('start', event => {
 	const p = event.player
 
@@ -28,11 +26,11 @@ NetworkEvents.dataReceived('start', event => {
 	const duplicate = run('add @p gardener')
 	const list = run('list @p')
 	console.info(
-		'CORE1201 add ' + [add, duplicate, list, p.stages.has('gardener')].join('/') + ' END'
+		'add ' + [add, duplicate, list, p.stages.has('gardener')].join('/')
 	)
 	p.sendData('see')
 })
-// Pass the message channel and handler.
+// The channel selects which messages reach this function.
 NetworkEvents.dataReceived('remove', event => {
 	const s = event.server
 	const p = event.player
@@ -42,15 +40,14 @@ NetworkEvents.dataReceived('remove', event => {
 	p.stages.add('potter')
 	const cleared = s.runCommandSilent('kjs stages clear @p')
 	console.info(
-		'CORE1201 clear ' +
+		'clear ' +
 			[
 				removed,
 				first,
 				cleared,
 				p.stages.has('potter'),
 				p.getTags().contains('sample_tag')
-			].join('/') +
-			' END'
+			].join('/')
 	)
 
 	p.sendData('finish')

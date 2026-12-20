@@ -10,8 +10,6 @@ examples:
 
 Load this client script before joining the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/client_scripts/rectangle-pixels.js`
 
 ```javascript
@@ -48,10 +46,9 @@ ClientEvents.paintScreen(event => {
 			return [v & 255, (v >> 8) & 255, (v >> 16) & 255].join(',')
 		}
 		console.info(
-			'CORE1201 colors ' +
+			'colors ' +
 				// Position adjacent rectangles.
-				[rgb(15, 25), rgb(30, 25), rgb(45, 25), rgb(65, 25), rgb(30, 55)].join('/') +
-				' END'
+				[rgb(15, 25), rgb(30, 25), rgb(45, 25), rgb(65, 25), rgb(30, 55)].join('/')
 		)
 	} finally {
 		img.close()

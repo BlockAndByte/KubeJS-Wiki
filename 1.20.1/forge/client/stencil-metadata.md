@@ -10,8 +10,6 @@ examples:
 
 Load this client script before joining the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/client_scripts/stencil-metadata.js`
 
 ```javascript
@@ -43,7 +41,7 @@ ClientEvents.tick(event => {
 				meta.close()
 			}
 		}
-		console.info('CORE1201 resources ' + read('first') + '/' + read('second') + ' END')
+		console.info('resources ' + read('first') + '/' + read('second'))
 	}
 })
 ```

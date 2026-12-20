@@ -6,7 +6,9 @@ addon_id: classjs
 section: Addons
 ---
 
-Class creation with [ClassJS 0.1-alpha.6](https://modrinth.com/mod/classjs/version/5Ofxu8pt) on Minecraft 1.20.1 Forge.
+ClassJS 0.1-alpha.6 for Minecraft 1.20.1 Forge.
+
+[Modrinth](https://modrinth.com/mod/classjs/version/5Ofxu8pt) · [Source](https://github.com/Pelemenguin/ClassJS)
 
 ## Examples
 

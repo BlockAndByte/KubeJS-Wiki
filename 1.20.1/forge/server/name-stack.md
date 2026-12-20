@@ -8,7 +8,7 @@ examples:
   - core.server.name-stack.example1
 ---
 
-Look for `CORE1201 name-stack` in the log.
+Look for `name-stack` in the log.
 
 Save this in `kubejs/server_scripts/name-stack.js`. Start the server.
 
@@ -21,14 +21,13 @@ ServerEvents.loaded(event => {
 	const named = tool.withName('Garden')
 	const lore = named.withLore(['First', 'Second'])
 	console.info(
-		'CORE1201 name-stack name ' +
+		'name-stack name ' +
 			[
 				named.hoverName.string,
 				tool.hasCustomHoverName(),
 				lore.hoverName.string,
 				lore.nbt.display.Lore.size()
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

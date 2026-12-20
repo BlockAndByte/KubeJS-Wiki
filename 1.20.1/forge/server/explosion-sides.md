@@ -15,7 +15,7 @@ Save the following files before starting Minecraft. Restart after changing start
 `kubejs/startup_scripts/explosion-sides.js`
 
 ```javascript
-// Pass the registry ID and registration callback.
+// The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('block', event => event.create('signal_detector', 'detector'))
 ```
 

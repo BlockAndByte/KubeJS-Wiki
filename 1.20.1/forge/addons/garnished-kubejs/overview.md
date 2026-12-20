@@ -6,7 +6,9 @@ addon_id: garnished-kubejs
 section: Addons
 ---
 
-Hatchet items with [Garnished KubeJS 0.2.2-neoforged](https://modrinth.com/mod/garnished-kubejs/version/dd9cSCss) on Minecraft 1.20.1 Forge.
+Garnished KubeJS 0.2.2-neoforged for Minecraft 1.20.1 Forge.
+
+[Modrinth](https://modrinth.com/mod/garnished-kubejs/version/dd9cSCss) · [Source](https://github.com/DakotaPride/Garnished-Kubejs)
 
 ## Examples
 

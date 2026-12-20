@@ -14,16 +14,14 @@ examples:
 
 Save the following files before starting Minecraft. Restart after changing startup scripts.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/startup_scripts/command-client-errors.js`
 
 ```javascript
-// Pass the event filter and callback.
+// The first argument selects the Forge event class. The function handles matching events.
 ForgeEvents.onEvent('net.minecraftforge.client.event.ScreenEvent$Init$Post', e => {
 	const Diagnostic = Java.loadClass('dev.latvian.mods.kubejs.client.KubeJSErrorScreen')
 	if (e.screen instanceof Diagnostic) {
-		console.info('CORE1201 diagnostics ' + (Client.screen === e.screen) + ' END')
+		console.info('diagnostics ' + (Client.screen === e.screen))
 		Client.tell(() => Client.setScreen(null))
 	}
 })
@@ -44,12 +42,11 @@ ClientEvents.tick(event => {
 		Client.setScreen(null)
 	if (ticks === 70)
 		console.info(
-			'CORE1201 closed ' +
+			'closed ' +
 				!(
 					Client.screen instanceof
 					Java.loadClass('dev.latvian.mods.kubejs.client.KubeJSErrorScreen')
-				) +
-				' END'
+				)
 		)
 })
 ```

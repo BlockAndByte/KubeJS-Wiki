@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/action-transform.js`
 
 ```javascript
@@ -45,9 +43,9 @@ ServerEvents.loaded(event => {
 	const replacement = run(2, Item.of('minecraft:coal'))
 	replacement.count = 7
 	console.info(
-		'CORE1201 transforms ' +
+		'transforms ' +
 			[
-				// Pass the item and count or data.
+				// Use slot 0 and an apple stack with a count of 3.
 				run(0, Item.of('minecraft:apple', 3)).count,
 				near,
 				broken,
@@ -57,8 +55,7 @@ ServerEvents.loaded(event => {
 				run(3, hoe).isEmpty(),
 				// Check how an action changes a remainder.
 				run(4, hoe).isEmpty()
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

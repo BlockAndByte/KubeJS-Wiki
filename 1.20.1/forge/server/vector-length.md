@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/vector-length.js`
 
 ```javascript
@@ -35,22 +33,20 @@ ServerEvents.loaded(event => {
 	// Measure a vector length.
 	const other = RotationAxis.ZP.rad(JavaMath.PI / 2).transform(new Vec3f(1, 0, 0))
 	console.info(
-		'CORE1201 position ' + [v.length(), pos.x, pos.y, pos.z, ints.z].join('/') + ' END'
+		'position ' + [v.length(), pos.x, pos.y, pos.z, ints.z].join('/')
 	)
 	console.info(
-		'CORE1201 rotate ' +
+		'rotate ' +
 			[
 				JavaMath.round(rotated.x()),
 				JavaMath.round(rotated.y()),
 				JavaMath.round(other.y()),
 				q.w()
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 translate ' +
-			[shifted.x(), shifted.y(), shifted.z(), shifted.w()].join('/') +
-			' END'
+		'translate ' +
+			[shifted.x(), shifted.y(), shifted.z(), shifted.w()].join('/')
 	)
 })
 ```

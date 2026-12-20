@@ -12,8 +12,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/clear-effects.js`
 
 ```javascript
@@ -37,22 +35,21 @@ ServerEvents.loaded(event => {
 	const ok = effects.isApplicable(lev)
 	effects.clear()
 	console.info(
-		'CORE1201 time ' + [speed, jump, str, lev.duration, lev.amplifier].join('/') + ' END'
+		'time ' + [speed, jump, str, lev.duration, lev.amplifier].join('/')
 	)
 	console.info(
-		'CORE1201 flags ' + [lev.isAmbient(), lev.isVisible(), ok].join('/') + ' END'
+		'flags ' + [lev.isAmbient(), lev.isVisible(), ok].join('/')
 	)
 	console.info(
-		'CORE1201 active ' + [count, mapSize, effects.getActive().size()].join('/') + ' END'
+		'active ' + [count, mapSize, effects.getActive().size()].join('/')
 	)
 	console.info(
-		'CORE1201 cleared ' +
+		'cleared ' +
 			[
 				effects.isActive('minecraft:speed'),
 				effects.getDuration('minecraft:jump_boost'),
 				effects.getActive('minecraft:haste') == null
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

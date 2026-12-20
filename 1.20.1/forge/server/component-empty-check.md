@@ -12,8 +12,6 @@ examples:
 
 Save the following files before starting Minecraft. Restart after changing startup scripts.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/startup_scripts/component-empty-check.js`
 
 ```javascript
@@ -43,28 +41,25 @@ ServerEvents.recipes(event => {
 			return [msg.includes("can't be empty"), ok === ''].join('/')
 		}
 		console.info(
-			'CORE1201 item ' +
+			'item ' +
 				['inputItem', 'outputItem']
 					// Check a recipe component for empty values.
 					.map(n => test(n, 'minecraft:air', 'minecraft:stick'))
-					.join(',') +
-				' END'
+					.join(',')
 		)
 		console.info(
-			'CORE1201 fluid ' +
+			'fluid ' +
 				['inputFluid', 'outputFluid']
 					// Check a recipe component for empty values.
 					.map(n => test(n, Fluid.water(0), Fluid.water(250)))
-					.join(',') +
-				' END'
+					.join(',')
 		)
 		console.info(
-			'CORE1201 block ' +
+			'block ' +
 				['otherBlock', 'otherBlockState']
 					// Check a recipe component for empty values.
 					.map(n => test(n, 'minecraft:air', 'minecraft:stone'))
-					.join(',') +
-				' END'
+					.join(',')
 		)
 	})
 })

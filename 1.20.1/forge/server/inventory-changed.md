@@ -10,15 +10,13 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/inventory-changed.js`
 
 ```javascript
 // Read inventory changes.
 PlayerEvents.inventoryChanged(event => {
 	if (event.slot === -1)
-		console.info('CORE1201 changed ' + event.slot + '/' + event.item.id + ' END')
+		console.info('changed ' + event.slot + '/' + event.item.id)
 })
 ```
 

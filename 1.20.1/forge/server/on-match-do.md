@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/on-match-do.js`
 
 ```javascript
@@ -26,19 +24,18 @@ ServerEvents.loaded(event => {
 	)
 	const checks = [filter.test(1), filter.test(3), filter.test(5), values.join(',')]
 	U.tryIO(() => values.push('io'))
-	console.info('CORE1201 test ' + checks.concat([values.join(',')]).join('/') + ' END')
+	console.info('test ' + checks.concat([values.join(',')]).join('/'))
 	const id = Utils.id('minecraft:stick')
 	const selector = U.entitySelector('@e[type=minecraft:pig,limit=1]')
 	console.info(
-		'CORE1201 same ' +
+		'same ' +
 			[
 				U.cast(id) === id,
 				U.entitySelector(null) === U.entitySelector(' '),
 				U.entitySelector(selector) === selector,
 				U.entitySelector('@e[type=minecraft:pig,limit=1]') === selector,
 				selector.maxResults
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

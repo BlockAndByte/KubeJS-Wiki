@@ -6,8 +6,11 @@ addon_id: createjs
 section: Addons
 ---
 
-Package items with [CreateJS 1.1.0](https://www.curseforge.com/minecraft/mc-mods/createjs/files/10268737) on Minecraft 1.20.1 Forge.
+CreateJS 1.1.0 for Minecraft 1.20.1 Forge.
+
+[CurseForge](https://www.curseforge.com/minecraft/mc-mods/createjs/files/10268737)
 
 ## Examples
 
+- [Check millstone output](millstone-output.md)
 - [Register a package item](parcel.md)

@@ -10,8 +10,6 @@ examples:
 
 Load this client script before joining the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/client_scripts/group-layout.js`
 
 ```javascript
@@ -63,7 +61,7 @@ ClientEvents.paintScreen(event => {
 				if (one !== two) equal = false
 			}
 		console.info(
-			'CORE1201 layout ' +
+			'layout ' +
 				[
 					// Scale a group of screen objects.
 					rgb(17, 17),
@@ -78,8 +76,7 @@ ClientEvents.paintScreen(event => {
 					a > 0,
 					b > 0,
 					equal
-				].join('/') +
-				' END'
+				].join('/')
 		)
 	} finally {
 		img.close()

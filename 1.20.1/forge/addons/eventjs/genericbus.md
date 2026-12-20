@@ -31,7 +31,7 @@ const EventClass4 = Java.loadClass('net.minecraftforge.event.AttachCapabilitiesE
 NativeEvents.onGenericEventTyped(EntityType4, Priority4.LOW, false, Bus4.FORGE, EventClass4, event => {
 	// Restrict the check to the server copy of each pig.
 	if (!event.object.level.isClientSide() && event.object.type === 'minecraft:pig') {
-		console.info('CORE1201 genericbus pig END')
+		console.info('genericbus pig')
 	}
 })
 ```

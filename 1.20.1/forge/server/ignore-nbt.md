@@ -8,7 +8,7 @@ examples:
   - core.server.ignore-nbt.example1
 ---
 
-Look for `CORE1201 ignore-nbt` in the log.
+Look for `ignore-nbt` in the log.
 
 Save this in `kubejs/server_scripts/ignore-nbt.js`. Start the server.
 
@@ -22,13 +22,12 @@ ServerEvents.loaded(event => {
 	const marked = plain.withNBT({ grade: 1 })
 	const extra = marked.withNBT({ counted: 2 })
 	console.info(
-		'CORE1201 ignore-nbt ignore ' +
+		'ignore-nbt ignore ' +
 			[
 				marked.ignoreNBT().test(plain),
 				marked.ignoreNBT().test(extra),
 				marked.ignoreNBT().test(tool)
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

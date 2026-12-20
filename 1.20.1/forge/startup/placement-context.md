@@ -10,12 +10,10 @@ examples:
 
 Save the following script before starting Minecraft. Restart after changing startup scripts.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/startup_scripts/placement-context.js`
 
 ```javascript
-// Pass the registry ID and registration callback.
+// The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('block', event => {
 	event
 		.create('grate')
@@ -23,7 +21,7 @@ StartupEvents.registry('block', event => {
 		.placementState(ctx => {
 			ctx.waterlogged()
 			console.info(
-				'CORE1201 context ' +
+				'context ' +
 					[
 						ctx.clickedPos.x,
 						ctx.clickedPos.y,
@@ -32,19 +30,17 @@ StartupEvents.registry('block', event => {
 						ctx.player != null,
 						ctx.isInside(),
 						ctx.isInWater()
-					].join('/') +
-					' END'
+					].join('/')
 			)
 			console.info(
-				'CORE1201 placement ' +
+				'placement ' +
 					[
 						ctx.clickedPos.x,
 						ctx.canPlace(),
 						ctx.isReplacingSelf(),
 						ctx.isSecondaryUseActive(),
 						ctx.nearestLookingDirections.length
-					].join('/') +
-					' END'
+					].join('/')
 			)
 		})
 })

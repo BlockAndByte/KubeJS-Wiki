@@ -8,7 +8,7 @@ examples:
   - core.server.tags-by-entity.example1
 ---
 
-Look for `CORE1201 tags-by-entity` in the log.
+Look for `tags-by-entity` in the log.
 
 Save this in `kubejs/server_scripts/tags-by-entity.js`. Start the server.
 
@@ -21,7 +21,7 @@ ServerEvents.loaded(event => {
 	const arrow = event.server.overworld().createEntity('minecraft:arrow')
 	const arrows = Tags.entityType(Utils.id('minecraft:arrows'))
 	console.info(
-		'CORE1201 tags-by-entity more ' +
+		'tags-by-entity more ' +
 			[
 				Tags.byFluid(water)
 					.toList()
@@ -29,8 +29,7 @@ ServerEvents.loaded(event => {
 				Tags.byEntity(arrow).toList().contains(arrows),
 				Tags.byEntityType(arrow.getType()).toList().contains(arrows),
 				Tags.biome(Utils.id('minecraft:is_forest')).location()
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

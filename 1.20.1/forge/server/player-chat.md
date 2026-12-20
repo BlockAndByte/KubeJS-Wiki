@@ -10,13 +10,11 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/player-chat.js`
 
 ```javascript
 // Read a chat message.
-PlayerEvents.chat(event => console.info('CORE1201 chat ' + event.message + ' END'))
+PlayerEvents.chat(event => console.info('chat ' + event.message))
 ```
 
 ## What it does

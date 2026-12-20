@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/constant-filter.js`
 
 ```javascript
@@ -20,7 +18,7 @@ ServerEvents.loaded(event => {
 	const F = Java.loadClass('dev.latvian.mods.kubejs.recipe.filter.ConstantFilter')
 	const hoe = event.server.recipeManager.byKey(Utils.id('minecraft:diamond_hoe')).get()
 	console.info(
-		'CORE1201 constant ' +
+		'constant ' +
 			[
 				F.TRUE.filter(),
 				F.FALSE.filter(),
@@ -28,8 +26,7 @@ ServerEvents.loaded(event => {
 				F.FALSE.test(hoe),
 				String(F.TRUE),
 				String(F.FALSE)
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

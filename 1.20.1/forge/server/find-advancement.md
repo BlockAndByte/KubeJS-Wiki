@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/find-advancement.js`
 
 ```javascript
@@ -23,27 +21,25 @@ ServerEvents.loaded(event => {
 	const missing = s.getAdvancement('kubejs:no_such_goal')
 	const hidden = s.getAdvancement('minecraft:recipes/tools/diamond_hoe')
 	console.info(
-		'CORE1201 tree ' +
+		'tree ' +
 			[
 				root.getId(),
 				child.parent.id(),
 				root.children.contains(child),
 				root.parent == null,
 				missing == null
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 display ' +
+		'display ' +
 			[
 				child.hasDisplay(),
 				child.title.string,
 				child.description.string,
 				child.displayText.string.includes('Stone Age')
-			].join('/') +
-			' END'
+			].join('/')
 	)
-	console.info('CORE1201 hidden ' + [hidden.hasDisplay()].join('/') + ' END')
+	console.info('hidden ' + [hidden.hasDisplay()].join('/'))
 })
 ```
 

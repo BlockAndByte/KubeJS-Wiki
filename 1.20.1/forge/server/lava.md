@@ -8,7 +8,7 @@ examples:
   - core.server.lava.example1
 ---
 
-Look for `CORE1201 lava` in the log.
+Look for `lava` in the log.
 
 Save this in `kubejs/server_scripts/lava.js`. Start the server.
 
@@ -24,7 +24,7 @@ ServerEvents.loaded(event => {
 	// Pass the fluid and amount in millibuckets.
 	const named = Fluid.of('minecraft:lava', { hot: 1 })
 	console.info(
-		'CORE1201 lava amount ' +
+		'lava amount ' +
 			[
 				water.amount,
 				small.amount,
@@ -34,27 +34,24 @@ ServerEvents.loaded(event => {
 				tagged.amount,
 				// Pass the fluid and amount in millibuckets.
 				Fluid.of('minecraft:water', 90).amount
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 lava id ' +
+		'lava id ' +
 			[
 				water.id,
 				Fluid.getId(Fluid.getType('minecraft:lava')),
 				Fluid.of('minecraft:lava').id
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 lava tag ' +
+		'lava tag ' +
 			[
 				tagged.nbt.test,
 				named.nbt.hot,
 				water.hasTag('minecraft:water'),
 				water.hasTag('minecraft:lava')
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

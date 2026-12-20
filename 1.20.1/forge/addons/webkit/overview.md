@@ -6,7 +6,9 @@ addon_id: webkit
 section: Addons
 ---
 
-Local HTTP requests with [WebKit 1.0](https://modrinth.com/mod/webkit/version/dYKqTPU4) on Minecraft 1.20.1 Forge.
+WebKit 1.0 for Minecraft 1.20.1 Forge.
+
+[Modrinth](https://modrinth.com/mod/webkit/version/dYKqTPU4)
 
 ## Examples
 

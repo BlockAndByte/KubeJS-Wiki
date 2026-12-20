@@ -12,8 +12,6 @@ examples:
 
 Save the following files before starting Minecraft. Restart after changing startup scripts.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/startup_scripts/add-deserialized-recipe.js`
 
 ```javascript
@@ -39,15 +37,14 @@ ServerEvents.recipes(event => {
 	// Add a deserialized shaped recipe.
 	const added = event.addRecipe(recipe, true).id('minecraft:diamond_hoe')
 	console.info(
-		'CORE1201 added ' +
-			[added === recipe, added.getId(), added.getType()].join('/') +
-			' END'
+		'added ' +
+			[added === recipe, added.getId(), added.getType()].join('/')
 	)
 })
 ServerEvents.loaded(event => {
 	const r = event.server.recipeManager.byKey(Utils.id('minecraft:diamond_hoe')).get()
 	console.info(
-		'CORE1201 recipe ' +
+		'recipe ' +
 			[
 				r.getResultItem(event.server.registryAccess()).id,
 				r.width,
@@ -56,8 +53,7 @@ ServerEvents.loaded(event => {
 				r.ingredients.get(1).test(Item.of('minecraft:diamond')),
 				r.ingredients.get(5).test(Item.of('minecraft:stick')),
 				r.ingredients.get(2).isEmpty()
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

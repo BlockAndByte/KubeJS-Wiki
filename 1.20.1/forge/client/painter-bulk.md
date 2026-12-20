@@ -10,8 +10,6 @@ examples:
 
 Load this client script before joining the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/client_scripts/painter-bulk.js`
 
 ```javascript
@@ -42,12 +40,11 @@ ClientEvents.tick(event => {
 			'line'
 		]
 		console.info(
-			'CORE1201 types ' +
+			'types ' +
 				[
 					types.filter(t => Painter.make(t) != null).length,
 					Painter.make('missing') == null
-				].join('/') +
-				' END'
+				].join('/')
 		)
 		Painter.paint({
 			bulk: [
@@ -58,34 +55,31 @@ ClientEvents.tick(event => {
 	}
 	if (count === 40) {
 		console.info(
-			'CORE1201 objects ' +
+			'objects ' +
 				[
 					Painter.getObject('a').id,
 					Painter.getObject('b').id,
 					['a', 'b'].filter(id => Painter.getObject(id) != null).length
-				].join('/') +
-				' END'
+				].join('/')
 		)
 		Painter.paint({ a: { remove: true } })
 	}
 	if (count === 55) {
 		console.info(
-			'CORE1201 remove ' +
-				[Painter.getObject('a') == null, Painter.getObject('b') != null].join('/') +
-				' END'
+			'remove ' +
+				[Painter.getObject('a') == null, Painter.getObject('b') != null].join('/')
 		)
 		Painter.paint({ '*': { remove: true } })
 	}
 	if (count === 85)
 		console.info(
-			'CORE1201 final ' +
+			'final ' +
 				[
 					['a', 'b'].filter(id => Painter.getObject(id) != null).length,
 					once,
 					intervals,
 					blocked
-				].join('/') +
-				' END'
+				].join('/')
 		)
 })
 ```

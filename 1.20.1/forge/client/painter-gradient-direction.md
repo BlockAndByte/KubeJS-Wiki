@@ -10,8 +10,6 @@ examples:
 
 Load this client script before joining the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/client_scripts/painter-gradient-direction.js`
 
 ```javascript
@@ -53,7 +51,7 @@ ClientEvents.paintScreen(event => {
 		// Choose a gradient direction.
 		var end = rgb(70, 45).split(',').map(Number)
 		console.info(
-			'CORE1201 paint ' +
+			'paint ' +
 				[
 					// Choose a gradient direction.
 					rgb(15, 25),
@@ -65,8 +63,7 @@ ClientEvents.paintScreen(event => {
 					rgb(30, 50),
 					start[0] > start[2],
 					end[2] > end[0]
-				].join('/') +
-				' END'
+				].join('/')
 		)
 	} finally {
 		img.close()

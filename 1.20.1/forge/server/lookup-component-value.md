@@ -12,8 +12,6 @@ examples:
 
 Save the following files before starting Minecraft. Restart after changing startup scripts.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/startup_scripts/lookup-component-value.js`
 
 ```javascript
@@ -56,15 +54,14 @@ ServerEvents.recipes(event => {
 		// Look up a recipe component value.
 		c.writeToJson(r, holder, json)
 		console.info(
-			'CORE1201 alias ' +
+			'alias ' +
 				[
 					a,
 					b,
 					json.get('name').asString,
 					json.has('title'),
 					json.get('untouched').asInt
-				].join('/') +
-				' END'
+				].join('/')
 		)
 		const map = new Values(2)
 		let required = false
@@ -77,15 +74,14 @@ ServerEvents.recipes(event => {
 		// Look up a recipe component value.
 		map.put(k, 'garden')
 		console.info(
-			'CORE1201 keys ' +
+			'keys ' +
 				[
 					required,
 					// Look up a recipe component value.
 					map.getValue(r, k),
 					// Look up a recipe component value.
 					map.getValue(r, global.optionalKey) == null
-				].join('/') +
-				' END'
+				].join('/')
 		)
 	})
 })

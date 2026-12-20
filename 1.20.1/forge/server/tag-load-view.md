@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/tag-load-view.js`
 
 ```javascript
@@ -20,9 +18,9 @@ ServerEvents.loaded(event => {
 	const Context = Java.loadClass('dev.latvian.mods.kubejs.item.ingredient.TagContext')
 	const TagKey = Java.loadClass('net.minecraft.tags.TagKey')
 	const R = Java.loadClass('net.minecraft.core.registries.Registries')
-	// Pass the entry ID and builder type.
+	// Combine the registry key and tag ID to identify the tag.
 	const key = TagKey.create(R.ITEM, Utils.id('minecraft:planks'))
-	// Pass the entry ID and builder type.
+	// Combine the registry key and tag ID to identify the tag.
 	const missing = TagKey.create(R.ITEM, Utils.id('kubejs:no_planks'))
 	const registry = Context.usingRegistry(event.server.registryAccess())
 	const holders = registry.getTag(key)
@@ -38,7 +36,7 @@ ServerEvents.loaded(event => {
 	const copied = Context.fromLoadResult(results)
 	const P = Java.loadClass('dev.latvian.mods.kubejs.KubeJSPaths')
 	console.info(
-		'CORE1201 tags ' +
+		'tags ' +
 			[
 				list.size() > 0,
 				copied.getTag(key).size() === list.size(),
@@ -48,19 +46,17 @@ ServerEvents.loaded(event => {
 				registry.isEmpty(missing),
 				copied.areTagsBound(),
 				registry.areTagsBound()
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 location ' +
+		'location ' +
 			[
 				P.getLocalDevProperties().equals(P.LOCAL_DEV_PROPERTIES),
 				P.dir(P.CONFIG).equals(P.CONFIG),
 				// Compare loaded tag entries to the live registry.
 				P.dir(P.ASSETS, false).equals(P.ASSETS),
 				P.PACKICON.fileName.toString()
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

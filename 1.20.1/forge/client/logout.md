@@ -10,14 +10,12 @@ examples:
 
 Load this client script before joining the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/client_scripts/logout.js`
 
 ```javascript
 // Handle a client disconnect.
 let joined = false
-ClientEvents.loggedOut(event => console.info('CORE1201 client left ' + joined + ' END'))
+ClientEvents.loggedOut(event => console.info('client left ' + joined))
 ```
 
 ## What it does

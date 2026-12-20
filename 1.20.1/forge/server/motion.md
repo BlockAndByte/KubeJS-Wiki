@@ -12,8 +12,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/motion.js`
 
 ```javascript
@@ -50,7 +48,7 @@ ServerEvents.loaded(event => {
 		}
 	}
 	console.info(
-		'CORE1201 types ' +
+		'types ' +
 			[
 				pig.isLiving(),
 				pig.isPlayer(),
@@ -59,24 +57,22 @@ ServerEvents.loaded(event => {
 				pig.isPeacefulCreature(),
 				zombie.isUndead(),
 				zombie.isMonster()
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
 		// Set entity velocity.
-		'CORE1201 distance ' + [dist, dist2, pig.getDistance(4, 81, 6)].join('/') + ' END'
+		'distance ' + [dist, dist2, pig.getDistance(4, 81, 6)].join('/')
 	)
 	console.info(
-		'CORE1201 position ' +
-			[location.x, location.y, location.z, pig.x, pig.y, pig.z].join('/') +
-			' END'
+		'position ' +
+			[location.x, location.y, location.z, pig.x, pig.y, pig.z].join('/')
 	)
-	console.info('CORE1201 angle ' + [dir, rotation, pig.yaw, pig.pitch].join('/') + ' END')
+	console.info('angle ' + [dir, rotation, pig.yaw, pig.pitch].join('/'))
 	console.info(
-		'CORE1201 motion ' + [pig.motionX, pig.motionY, pig.motionZ].join('/') + ' END'
+		'motion ' + [pig.motionX, pig.motionY, pig.motionZ].join('/')
 	)
 	console.info(
-		'CORE1201 invalid ' +
+		'invalid ' +
 			[
 				// Set entity velocity.
 				reject('kubejs:missing', 0, 0),
@@ -85,8 +81,7 @@ ServerEvents.loaded(event => {
 				// Set entity velocity.
 				reject('minecraft:overworld', 0, NaN),
 				pig.x
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

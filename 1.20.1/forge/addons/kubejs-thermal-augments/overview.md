@@ -6,7 +6,9 @@ addon_id: kubejs-thermal-augments
 section: Addons
 ---
 
-Machine upgrades with [KubeJS Thermal Augments 1.20.1-1.0.0](https://www.curseforge.com/minecraft/mc-mods/kubejs-thermal-augments/files/6039588) on Minecraft 1.20.1 Forge.
+KubeJS Thermal Augments 1.20.1-1.0.0 for Minecraft 1.20.1 Forge.
+
+[CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs-thermal-augments/files/6039588)
 
 ## Examples
 

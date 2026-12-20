@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/command-entities.js`
 
 ```javascript
@@ -38,7 +36,7 @@ ServerEvents.commandRegistry(event => {
 							// Read entity selectors.
 							const v3 = A.ITEM_PREDICATE.getResult(ctx, 'val3')
 							console.info(
-								'CORE1201 blocks ' +
+								'blocks ' +
 									[
 										String(v0.state).includes('axis=x'),
 										v1 != null,
@@ -46,8 +44,7 @@ ServerEvents.commandRegistry(event => {
 										v2.createItemStack(1, false).id,
 										v3.test(Item.of('minecraft:stick')),
 										v3.test(Item.of('minecraft:coal'))
-									].join('/') +
-									' END'
+									].join('/')
 							)
 							return 1
 						})
@@ -75,11 +72,10 @@ ServerEvents.commandRegistry(event => {
 							// Read entity selectors.
 							const v3 = A.OBJECTIVE.getResult(ctx, 'val3')
 							console.info(
-								'CORE1201 target ' +
+								'target ' +
 									[v0.type, v1.size(), v2.writeToString(), v3.name].join(
 										'/'
-									) +
-									' END'
+									)
 							)
 							return 1
 						})

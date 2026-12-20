@@ -14,20 +14,18 @@ examples:
 
 Save the following files before starting Minecraft. Restart after changing startup scripts.
 
-The server listens for `messages`. The matching sender must send the message to trigger the callbacks.
-
-Look for `CORE1201` in the log to find the values printed by the script.
+After joining, send `Client.player.sendData('messages')` once from a client tick handler.
 
 `kubejs/startup_scripts/status-message.js`
 
 ```javascript
-// Pass the event filter and callback.
+// The first argument selects the Forge event class. The function handles matching events.
 ForgeEvents.onEvent(
 	'net.minecraftforge.client.event.ClientChatReceivedEvent$System',
 	event => {
 		const msg = event.message.string
 		if (msg.startsWith('Personal ') || msg.startsWith('Broadcast '))
-			console.info('CORE1201 system ' + msg + '/' + event.isOverlay() + ' END')
+			console.info('system ' + msg + '/' + event.isOverlay())
 	}
 )
 ```
@@ -35,19 +33,18 @@ ForgeEvents.onEvent(
 `kubejs/server_scripts/status-message.js`
 
 ```javascript
-// Pass the message channel and handler.
+// The channel selects which messages reach this function.
 NetworkEvents.dataReceived('messages', event => {
 	const p = event.player
 	const s = p.server
 
 	console.info(
-		'CORE1201 lookup ' +
+		'lookup ' +
 			[
 				s.getPlayer(p.username).uuid.equals(p.uuid),
 				s.getPlayer('NoSuchAudit') == null,
 				p.getProfile().name
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	p.tell('Personal check')
 	s.tell('Broadcast check')

@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/reparse-command.js`
 
 ```javascript
@@ -27,14 +25,13 @@ ServerEvents.command('time', event => {
 	event.setException(null)
 	event.setParseResults(replacement)
 	console.info(
-		'CORE1201 parse ' +
+		'parse ' +
 			[
 				result.reader.string,
 				event.input,
 				initial == null,
 				event.exception == null
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

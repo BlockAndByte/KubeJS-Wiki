@@ -10,18 +10,16 @@ examples:
 
 Save the following script before starting Minecraft. Restart after changing startup scripts.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/startup_scripts/builder-translation-key.js`
 
 ```javascript
-// Pass the registry ID and registration callback.
+// The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('item', event => {
 	const lamp = event.create('lamp').formattedDisplayName(Text.gold('Brass Lamp'))
 	event.create('lantern').formattedDisplayName().displayName('Old Lantern')
 	const gem = event.create('gem').translationKey('custom.audit.gem')
 	console.info(
-		'CORE1201 keys ' +
+		'keys ' +
 			[
 				lamp.builderTranslationKey,
 				gem.builderTranslationKey,
@@ -29,8 +27,7 @@ StartupEvents.registry('item', event => {
 				gem.newID('cut_', '_piece'),
 				// Read an item builder translation key.
 				gem.newID('', '')
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

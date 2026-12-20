@@ -8,7 +8,7 @@ examples:
   - core.server.combine-filters.example1
 ---
 
-Look for `CORE1201 combine-filters` in the log.
+Look for `combine-filters` in the log.
 
 Save this in `kubejs/server_scripts/combine-filters.js`. Start the server.
 
@@ -17,7 +17,7 @@ Save this in `kubejs/server_scripts/combine-filters.js`. Start the server.
 ServerEvents.recipes(event => {
 	const exact = { id: 'minecraft:diamond_hoe' }
 	console.info(
-		'CORE1201 combine-filters filter ' +
+		'combine-filters filter ' +
 			event.countRecipes({
 				output: 'minecraft:diamond_hoe',
 				input: 'minecraft:diamond'
@@ -26,27 +26,23 @@ ServerEvents.recipes(event => {
 			event.countRecipes({
 				output: 'minecraft:diamond_hoe',
 				input: 'minecraft:gold_ingot'
-			}) +
-			' END'
+			})
 	)
 	console.info(
-		'CORE1201 combine-filters or ' +
-			event.countRecipes([{ id: 'minecraft:iron_hoe' }, exact]) +
-			' END'
+		'combine-filters or ' +
+			event.countRecipes([{ id: 'minecraft:iron_hoe' }, exact])
 	)
 	console.info(
-		'CORE1201 combine-filters negate ' +
-			event.countRecipes({ id: /^minecraft:(iron|diamond)_hoe$/, not: exact }) +
-			' END'
+		'combine-filters negate ' +
+			event.countRecipes({ id: /^minecraft:(iron|diamond)_hoe$/, not: exact })
 	)
 	console.info(
-		'CORE1201 combine-filters type ' +
+		'combine-filters type ' +
 			event.countRecipes({
 				id: 'minecraft:diamond_hoe',
 				type: 'minecraft:crafting_shaped',
 				mod: 'minecraft'
-			}) +
-			' END'
+			})
 	)
 })
 ```

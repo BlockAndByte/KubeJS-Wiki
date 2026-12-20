@@ -6,7 +6,9 @@ addon_id: worldjs-kubejs-addon
 section: Addons
 ---
 
-Sky and fog with [WorldJS 1.0.0](https://www.curseforge.com/minecraft/mc-mods/worldjs-kubejs-addon/files/8047974) on Minecraft 1.20.1 Forge.
+WorldJS 1.0.0 for Minecraft 1.20.1 Forge.
+
+[CurseForge](https://www.curseforge.com/minecraft/mc-mods/worldjs-kubejs-addon/files/8047974)
 
 ## Examples
 

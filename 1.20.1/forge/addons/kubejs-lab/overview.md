@@ -6,7 +6,9 @@ addon_id: kubejs-lab
 section: Addons
 ---
 
-Editor availability with [KubeJS Lab 1.0.0-1.20.1](https://www.curseforge.com/minecraft/mc-mods/kubejs-lab/files/10173061) on Minecraft 1.20.1 Forge.
+KubeJS Lab 1.0.0-1.20.1 for Minecraft 1.20.1 Forge.
+
+[CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs-lab/files/10173061)
 
 ## Examples
 

@@ -12,24 +12,22 @@ examples:
 
 Load this server script before opening the test world.
 
-The server listens for `paint`, `erase`. The matching sender must send these messages to trigger the callbacks.
-
-Look for `CORE1201` in the log to find the values printed by the script.
+After joining, send `Client.player.sendData('paint')` once from a client tick handler. Wait for the drawing to appear before sending `erase`.
 
 `kubejs/server_scripts/command-painter.js`
 
 ```javascript
-// Pass the message channel and handler.
+// The channel selects which messages reach this function.
 NetworkEvents.dataReceived('paint', event => {
 	const add = event.server.runCommandSilent(
 		'kjs painter @p {orchard:{type:"text",text:"Harvest",x:11,y:17}}'
 	)
-	console.info('CORE1201 add ' + add + ' END')
+	console.info('add ' + add)
 })
-// Pass the message channel and handler.
+// The channel selects which messages reach this function.
 NetworkEvents.dataReceived('erase', event => {
 	const remove = event.server.runCommandSilent('kjs painter @p {orchard:{remove:1b}}')
-	console.info('CORE1201 remove ' + remove + ' END')
+	console.info('remove ' + remove)
 })
 ```
 

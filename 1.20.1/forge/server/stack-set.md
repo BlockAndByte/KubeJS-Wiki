@@ -12,8 +12,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/stack-set.js`
 
 ```javascript
@@ -22,7 +20,7 @@ ServerEvents.loaded(event => {
 	const Stacks = Java.loadClass('dev.latvian.mods.kubejs.item.ItemStackSet')
 	const set = new Stacks()
 	const plain = Item.of('minecraft:stick')
-	// Pass the item and NBT.
+	// The first argument identifies the item. The second supplies its NBT.
 	const named = Item.of('minecraft:stick', { kind: 'test' })
 	const count = Item.of('4x minecraft:stick')
 	const empty = set.isEmpty() && set.getFirst().isEmpty()
@@ -38,7 +36,7 @@ ServerEvents.loaded(event => {
 	const sized = new Stacks(5)
 	sized.add(plain)
 	console.info(
-		'CORE1201 contents ' +
+		'contents ' +
 			[
 				empty,
 				size,
@@ -47,13 +45,11 @@ ServerEvents.loaded(event => {
 				set.contains(count),
 				set.contains(named),
 				set.contains(Item.empty)
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 copies ' +
-			[single.size(), single.getFirst().count, sized.size(), copy.size()].join('/') +
-			' END'
+		'copies ' +
+			[single.size(), single.getFirst().count, sized.size(), copy.size()].join('/')
 	)
 })
 ```

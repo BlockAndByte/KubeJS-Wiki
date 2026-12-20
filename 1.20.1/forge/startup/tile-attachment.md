@@ -13,7 +13,7 @@ Save the following script before starting Minecraft. Restart after changing star
 `kubejs/startup_scripts/tile-attachment.js`
 
 ```javascript
-// Pass the registry ID and registration callback.
+// The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('block', event => {
 	event.create('timer_0').blockEntity(info => {
 		info.enableSync()
@@ -21,7 +21,7 @@ StartupEvents.registry('block', event => {
 		info.inventory(3, 2)
 		info.tick(be => {
 			if (!be.level.clientSide && be.tick === 10) {
-				// Pass the key and integer value.
+				// Store the integer under the specified key.
 				be.data.putInt('signal', 42)
 				be.sync()
 			}
@@ -34,7 +34,7 @@ StartupEvents.registry('block', event => {
 		// Attach a block inventory.
 		info.tick(4, 1, be => {
 			if (!be.level.clientSide && be.tick === 9) {
-				// Pass the key and integer value.
+				// Store the integer under the specified key.
 				be.data.putInt('signal', 73)
 				be.sync()
 			}

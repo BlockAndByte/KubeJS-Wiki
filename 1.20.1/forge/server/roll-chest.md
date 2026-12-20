@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/roll-chest.js`
 
 ```javascript
@@ -22,15 +20,14 @@ ServerEvents.loaded(event => {
 		var tally = {}
 		list.forEach(stack => (tally[stack.id] = (tally[stack.id] || 0) + stack.count))
 		console.info(
-			'CORE1201 ' +
+			'' +
 				key +
 				' ' +
 				tally['minecraft:carrot'] +
 				'/' +
 				tally['minecraft:apple'] +
 				'/' +
-				(tally['minecraft:potato'] || 0) +
-				' END'
+				(tally['minecraft:potato'] || 0)
 		)
 	}
 	// Roll a chest table from a script.

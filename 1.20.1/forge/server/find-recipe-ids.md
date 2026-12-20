@@ -8,7 +8,7 @@ examples:
   - core.server.find-recipe-ids.example1
 ---
 
-Look for `CORE1201 find-recipe-ids` in the log.
+Look for `find-recipe-ids` in the log.
 
 Save this in `kubejs/server_scripts/find-recipe-ids.js`. Start the server.
 
@@ -17,7 +17,7 @@ Save this in `kubejs/server_scripts/find-recipe-ids.js`. Start the server.
 ServerEvents.recipes(event => {
 	const exact = { id: 'minecraft:diamond_hoe' }
 	console.info(
-		'CORE1201 find-recipe-ids ids ' + event.findRecipeIds(exact).toString() + ' END'
+		'find-recipe-ids ids ' + event.findRecipeIds(exact).toString()
 	)
 })
 ```

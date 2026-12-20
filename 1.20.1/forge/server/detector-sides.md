@@ -15,7 +15,7 @@ Save the following files before starting Minecraft. Restart after changing start
 `kubejs/startup_scripts/detector-sides.js`
 
 ```javascript
-// Pass the registry ID and registration callback.
+// The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('block', event => event.create('signal_detector', 'detector'))
 ```
 
@@ -28,11 +28,11 @@ let changed = 0,
 	off = 0,
 	before = 0,
 	after = 0
-// Pass the event filter and callback.
+// The first argument selects the detector ID. The function handles matching events.
 BlockEvents.detectorChanged('signal', event => changed++)
-// Pass the event filter and callback.
+// The first argument selects the detector ID. The function handles matching events.
 BlockEvents.detectorPowered('signal', event => on++)
-// Pass the event filter and callback.
+// The first argument selects the detector ID. The function handles matching events.
 BlockEvents.detectorUnpowered('signal', event => off++)
 ```
 

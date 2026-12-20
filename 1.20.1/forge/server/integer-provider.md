@@ -8,7 +8,7 @@ examples:
   - core.server.integer-provider.example1
 ---
 
-Look for `CORE1201 integer-provider` in the log.
+Look for `integer-provider` in the log.
 
 Save this in `kubejs/server_scripts/integer-provider.js`. Start the server.
 
@@ -20,11 +20,10 @@ ServerEvents.loaded(event => {
 	const b = H.intProviderOf([2, 6])
 	const c = H.intProviderOf({ min: 3, max: 5 })
 	console.info(
-		'CORE1201 integer-provider ints ' +
+		'integer-provider ints ' +
 			[a.minValue, a.maxValue, b.minValue, b.maxValue, c.minValue, c.maxValue].join(
 				'/'
-			) +
-			' END'
+			)
 	)
 })
 ```

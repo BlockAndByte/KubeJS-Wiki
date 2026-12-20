@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/read-output-fluid.js`
 
 ```javascript
@@ -28,35 +26,32 @@ ServerEvents.recipes(event => {
 		const c = r.writeInputFluid(r.readInputFluid(water))
 		const d = r.writeOutputFluid(r.readOutputFluid(lava))
 		console.info(
-			'CORE1201 item ' +
+			'item ' +
 				[
 					r.inputItemHasPriority(input),
 					r.outputItemHasPriority(output),
 					a.get('item').asString,
 					b.get('item').asString,
 					b.get('count').asInt
-				].join('/') +
-				' END'
+				].join('/')
 		)
 		console.info(
-			'CORE1201 fluid ' +
+			'fluid ' +
 				[
 					r.inputFluidHasPriority(water),
 					r.outputFluidHasPriority(lava),
 					c.get('amount').asInt,
 					d.get('amount').asInt
-				].join('/') +
-				' END'
+				].join('/')
 		)
 		console.info(
-			'CORE1201 mixed ' +
+			'mixed ' +
 				[
 					r.inputFluidHasPriority(a),
 					r.outputFluidHasPriority(b),
 					r.inputFluidHasPriority(c),
 					r.outputFluidHasPriority(d)
-				].join('/') +
-				' END'
+				].join('/')
 		)
 	})
 })

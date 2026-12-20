@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/console-context.js`
 
 ```javascript
@@ -20,9 +18,8 @@ ServerEvents.loaded(event => {
 	const C = Java.loadClass('dev.latvian.mods.kubejs.util.ConsoleJS')
 	const log = C['getCurrent(dev.latvian.mods.rhino.Context)'](null)
 	console.info(
-		'CORE1201 server ' +
-			[log === C.STARTUP, log.scriptType.isStartup(), console === C.SERVER].join('/') +
-			' END'
+		'server ' +
+			[log === C.STARTUP, log.scriptType.isStartup(), console === C.SERVER].join('/')
 	)
 })
 ```

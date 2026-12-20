@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/explosion-size.js`
 
 ```javascript
@@ -20,7 +18,7 @@ let pig, near, mode
 LevelEvents.beforeExplosion(event => {
 	if (!mode) return
 	event.size = 4
-	console.info('CORE1201 size ' + mode + '/' + event.size + ' END')
+	console.info('size ' + mode + '/' + event.size)
 })
 ```
 

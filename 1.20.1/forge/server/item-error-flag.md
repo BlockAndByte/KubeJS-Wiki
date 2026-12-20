@@ -24,7 +24,7 @@ ServerEvents.recipes(event=>{
 	// Restore the previous setting.
 	event.setItemErrors(original)
 	// Print the flag and whether restoration succeeded.
-	console.info('CORE1201 strict '+[strict,Recipe.itemErrors===original].join('/')+' END')
+	console.info('strict '+[strict,Recipe.itemErrors===original].join('/'))
 })
 ```
 

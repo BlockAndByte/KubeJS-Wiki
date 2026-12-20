@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/result-key.js`
 
 ```javascript
@@ -30,14 +28,13 @@ ServerEvents.recipes(event => {
 		r.deserialize(true)
 		const rebuilt = r.createRecipe()
 		console.info(
-			'CORE1201 recipe ' +
+			'recipe ' +
 				[
 					a.get('item').asString,
 					b.get('item').asString,
 					rebuilt.id,
 					rebuilt.ingredients.size()
-				].join('/') +
-				' END'
+				].join('/')
 		)
 	})
 })
@@ -46,12 +43,11 @@ ServerEvents.loaded(event => {
 		.byKey(Utils.id('minecraft:flint_and_steel'))
 		.get()
 	console.info(
-		'CORE1201 final ' +
+		'final ' +
 			[
 				loaded.ingredients.size(),
 				loaded.getResultItem(event.server.registryAccess()).id
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

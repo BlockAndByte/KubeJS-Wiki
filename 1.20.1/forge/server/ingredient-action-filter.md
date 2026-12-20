@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/ingredient-action-filter.js`
 
 ```javascript
@@ -35,7 +33,7 @@ ServerEvents.loaded(event => {
 	const stick = Item.of('minecraft:stick')
 	const coal = Item.of('minecraft:coal')
 	console.info(
-		'CORE1201 copy ' +
+		'copy ' +
 			[
 				filter.filterIndex,
 				// Filter a crafting action by slot and item.
@@ -49,12 +47,11 @@ ServerEvents.loaded(event => {
 				direct.checkFilter(3, stick),
 				// Filter a crafting action by slot and item.
 				direct.checkFilter(2, coal)
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	const serialized = actions.get(0).toJson()
 	console.info(
-		'CORE1201 filters ' +
+		'filters ' +
 			[
 				// Filter a crafting action by slot and item.
 				cloned.checkFilter(2, stick),
@@ -66,11 +63,10 @@ ServerEvents.loaded(event => {
 				F.filterOf(2).checkFilter(2, coal),
 				// Filter a crafting action by slot and item.
 				F.filterOf('minecraft:stick').checkFilter(0, stick)
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 parse ' +
+		'parse ' +
 			[
 				actions.size(),
 				serialized.get('filter_index').asInt,
@@ -79,18 +75,16 @@ ServerEvents.loaded(event => {
 				// Filter a crafting action by slot and item.
 				actions.get(0).checkFilter(2, coal),
 				A.parseList(JsonIO.parseRaw('{}')).size()
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 write ' +
+		'write ' +
 			[
 				actions.get(1).toJson().get('damage').asInt,
 				actions.get(2).getType(),
 				actions.get(3).getType(),
 				actions.get(4).toJson().get('id').asString
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

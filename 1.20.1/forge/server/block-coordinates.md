@@ -8,7 +8,7 @@ examples:
   - core.server.block-coordinates.example1
 ---
 
-Look for `CORE1201 block-coordinates` in the log.
+Look for `block-coordinates` in the log.
 
 Save this in `kubejs/server_scripts/block-coordinates.js`. Start the server.
 
@@ -21,7 +21,7 @@ ServerEvents.loaded(event => {
 	// Round coordinates to a block position.
 	const vec = k.v3(1, 2, 3)
 	console.info(
-		'CORE1201 block-coordinates vectors ' +
+		'block-coordinates vectors ' +
 			[
 				point.x,
 				point.y,
@@ -32,8 +32,7 @@ ServerEvents.loaded(event => {
 				k.v3f(1, 2, 3).y(),
 				// Round coordinates to a block position.
 				k.v4f(1, 2, 3, 4).w()
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

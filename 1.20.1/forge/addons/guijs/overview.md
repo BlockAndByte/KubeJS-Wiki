@@ -6,7 +6,9 @@ addon_id: guijs
 section: Addons
 ---
 
-Custom screens with [GuiJS 1.0](https://www.curseforge.com/minecraft/mc-mods/guijs/files/7894604) on Minecraft 1.20.1 Forge.
+GuiJS 1.0 for Minecraft 1.20.1 Forge.
+
+[CurseForge](https://www.curseforge.com/minecraft/mc-mods/guijs/files/7894604)
 
 ## Examples
 

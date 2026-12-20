@@ -15,7 +15,7 @@ Save this in `kubejs/server_scripts/command-registry.js`. Start the server.
 ServerEvents.commandRegistry(event => {
 	// Run the callback when the command is entered.
 	event.register(event.commands.literal('probecheck').executes(ctx => {
-		console.info('CORE1201 executed 17 END')
+		console.info('executed 17')
 		return 17
 	}))
 })

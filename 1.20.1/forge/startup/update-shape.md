@@ -10,19 +10,17 @@ examples:
 
 Save the following script before starting Minecraft. Restart after changing startup scripts.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/startup_scripts/update-shape.js`
 
 ```javascript
-// Pass the registry ID and registration callback.
+// The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('block', event => {
 	let first = true
 	event.create('pad').canBeReplaced(ctx => {
 		const replace = ctx.canBeReplaced()
 		if (first) {
 			first = false
-			console.info('CORE1201 replace ' + replace + ' END')
+			console.info('replace ' + replace)
 		}
 		return replace
 	})
@@ -36,9 +34,8 @@ StartupEvents.registry('block', event => {
 			// Update a block shape during placement.
 			ctx.updateShape('down', base.blockState, ctx.level, pos, base.pos)
 			console.info(
-				'CORE1201 shape ' +
-					[ctx.state.getFluidState().isEmpty(), base.id].join('/') +
-					' END'
+				'shape ' +
+					[ctx.state.getFluidState().isEmpty(), base.id].join('/')
 			)
 		})
 })

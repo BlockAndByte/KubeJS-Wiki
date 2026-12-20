@@ -10,12 +10,10 @@ examples:
 
 Save the following script before starting Minecraft. Restart after changing startup scripts.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/startup_scripts/attachment-index.js`
 
 ```javascript
-// Pass the registry ID and registration callback.
+// The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('item', event => {
 	event.create('registered_token')
 	const T = Java.loadClass('dev.latvian.mods.kubejs.block.entity.BlockEntityAttachmentType')
@@ -26,9 +24,8 @@ StartupEvents.registry('item', event => {
 	// Read an attachment holder index.
 	const holder = new H(3, factory)
 	console.info(
-		'CORE1201 holder ' +
-			[holder.index(), String(holder), holder.factory() === factory].join('/') +
-			' END'
+		'holder ' +
+			[holder.index(), String(holder), holder.factory() === factory].join('/')
 	)
 })
 ```

@@ -8,7 +8,7 @@ examples:
   - core.server.vector-center.example1
 ---
 
-Look for `CORE1201 vector-center` in the log.
+Look for `vector-center` in the log.
 
 Save this in `kubejs/server_scripts/vector-center.js`. Start the server.
 
@@ -20,9 +20,8 @@ ServerEvents.loaded(event => {
 	const center = H.vec3Of(box)
 	const point = H.blockPosOf(H.vec3Of([-1.25, 3.75, 9.25]))
 	console.info(
-		'CORE1201 vector-center position ' +
-			[center.x(), center.y(), center.z(), point.x, point.y, point.z].join('/') +
-			' END'
+		'vector-center position ' +
+			[center.x(), center.y(), center.z(), point.x, point.y, point.z].join('/')
 	)
 })
 ```

@@ -21,5 +21,5 @@ The letter E names the type variable. The log shows `TypeVarBuilder`, the class 
 ```javascript
 // Create a type variable called E and inspect the returned builder.
 const typevarResult = SignatureUtils.typeVariableBuilder('E').getClass().getSimpleName()
-console.info('CORE1201 typevar ' + typevarResult + ' END')
+console.info('typevar ' + typevarResult)
 ```

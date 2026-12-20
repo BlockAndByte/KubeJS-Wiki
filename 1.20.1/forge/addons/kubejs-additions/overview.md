@@ -6,7 +6,9 @@ addon_id: kubejs-additions
 section: Addons
 ---
 
-Dimension changes with [KubeJS Additions 4.3.4](https://modrinth.com/mod/kubejs-additions/version/6D8WV9Cf) on Minecraft 1.20.1 Forge.
+KubeJS Additions 4.3.4 for Minecraft 1.20.1 Forge.
+
+[Modrinth](https://modrinth.com/mod/kubejs-additions/version/6D8WV9Cf) · [Source](https://github.com/Hunter19823/kubejsadditions/)
 
 ## Examples
 

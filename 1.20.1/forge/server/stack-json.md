@@ -12,12 +12,10 @@ examples:
 
 Save the following files before starting Minecraft. Restart after changing startup scripts.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/startup_scripts/stack-json.js`
 
 ```javascript
-// Pass the registry ID and registration callback.
+// The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('item', event => {
 	event.create('bead').texture('minecraft:item/diamond')
 })
@@ -41,18 +39,18 @@ ItemEvents.modification(event => {
 ```javascript
 // Read an item stack as JSON.
 ServerEvents.loaded(event => {
-	// Pass the item and count or data.
+	// Build a stack from the item and the requested count.
 	const a = Item.of('minecraft:stick', 4)
-	// Pass the item and count or data.
+	// Build a stack from the item and the requested count.
 	const b = Item.of('minecraft:stick', 2)
-	// Pass the item and NBT.
+	// The first argument identifies the item. The second supplies its NBT.
 	const c = Item.of('minecraft:stick', { rank: 1 })
 	const own = Item.of('kubejs:bead').item
 	const hoe = Item.of('minecraft:diamond_hoe').item
 	const t = hoe.getTier()
 	const json = JSON.parse(String(c.toJson()))
 	console.info(
-		'CORE1201 identity ' +
+		'identity ' +
 			[
 				// Read an item stack as JSON.
 				a.specialEquals('stick', true),
@@ -61,22 +59,20 @@ ServerEvents.loaded(event => {
 				// Read an item stack as JSON.
 				a.specialEquals(c, false),
 				a.item.getTypeItemStackKey() != null
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 info ' +
+		'info ' +
 			[
 				a.item.getCreativeTab(),
 				own.getCreativeTab(),
 				a.item.getItemBuilder() == null,
 				own.getItemBuilder() != null
-			].join('/') +
-			' END'
+			].join('/')
 	)
-	console.info('CORE1201 data ' + [json.item, json.count, json.nbt].join('/') + ' END')
+	console.info('data ' + [json.item, json.count, json.nbt].join('/'))
 	console.info(
-		'CORE1201 tier ' +
+		'tier ' +
 			[
 				t.getUses(),
 				t.getSpeed(),
@@ -85,8 +81,7 @@ ServerEvents.loaded(event => {
 				t.getEnchantmentValue(),
 				// Read an item stack as JSON.
 				hoe.isValidRepairItem(Item.of('minecraft:diamond_hoe'), a)
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

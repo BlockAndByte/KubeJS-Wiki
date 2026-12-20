@@ -6,7 +6,9 @@ addon_id: kubejs-extended-crafting
 section: Addons
 ---
 
-Crafting tables with [KubeJS Extended Crafting 2001.5](https://www.curseforge.com/minecraft/mc-mods/kubejs-extended-crafting/files/4999728) on Minecraft 1.20.1 Forge.
+KubeJS Extended Crafting 2001.5 for Minecraft 1.20.1 Forge.
+
+[CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs-extended-crafting/files/4999728)
 
 ## Examples
 

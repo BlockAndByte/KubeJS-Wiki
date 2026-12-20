@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/path-overloads.js`
 
 ```javascript
@@ -22,20 +20,18 @@ ServerEvents.loaded(event => {
 	const id = x => H['getPath(java.lang.String)'](x)
 	const path = file('kubejs/server_scripts/probe.js')
 	console.info(
-		'CORE1201 resource ' +
-			[id('minecraft:tools/hoe'), id('stick'), id('')].join('/') +
-			' END'
+		'resource ' +
+			[id('minecraft:tools/hoe'), id('stick'), id('')].join('/')
 	)
 	console.info(
-		'CORE1201 file ' +
+		'file ' +
 			[
 				path.isAbsolute(),
 				path.fileName.toString(),
 				path.parent.fileName.toString(),
 				file(path).equals(path),
 				file('') == null
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

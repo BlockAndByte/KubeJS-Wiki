@@ -10,22 +10,19 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/respawn-old.js`
 
 ```javascript
 // Read the previous player after respawn.
 PlayerEvents.respawned(event => {
 	console.info(
-		'CORE1201 old ' +
+		'old ' +
 			[
 				event.oldPlayer !== event.player,
 				event.oldPlayer.uuid.equals(event.player.uuid),
 				event.oldPlayer.isAlive(),
 				event.player.isAlive()
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

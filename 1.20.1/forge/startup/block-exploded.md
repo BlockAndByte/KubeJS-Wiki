@@ -10,30 +10,27 @@ examples:
 
 Save the following script before starting Minecraft. Restart after changing startup scripts.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/startup_scripts/block-exploded.js`
 
 ```javascript
-// Pass the registry ID and registration callback.
+// The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('block', event => {
 	event
 		.create('target')
 		.resistance(0)
 		.pickBlock(ctx => ctx.setPickBlockItem('minecraft:diamond_hoe'))
 		.rightClick(e =>
-			console.info('CORE1201 click ' + e.block.id + '/' + e.facing + ' END')
+			console.info('click ' + e.block.id + '/' + e.facing)
 		)
 		.exploded(ctx =>
 			console.info(
-				'CORE1201 blast ' +
+				'blast ' +
 					[
 						ctx.radius,
 						ctx.cause == null,
 						ctx.igniter == null,
 						ctx.affectedPlayers.size()
-					].join('/') +
-					' END'
+					].join('/')
 			)
 		)
 })

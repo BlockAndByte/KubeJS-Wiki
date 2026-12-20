@@ -12,8 +12,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/change-dimension.js`
 
 ```javascript
@@ -30,9 +28,9 @@ ServerEvents.tick(event => {
 	// Move a mob to another dimension.
 	n.getChunk(0, 0)
 	const pig = l.createEntity('minecraft:pig')
-	// Pass the x, y and z coordinates.
+	// Move to the given X, Y and Z coordinates. Y sets the height.
 	pig.setPosition(0, 80, 0)
-	// Pass the key and integer value.
+	// Store the integer under the specified key.
 	pig.persistentData.putInt('marker', 13)
 	pig.spawn()
 	const uuid = String(pig.uuid)
@@ -67,10 +65,10 @@ ServerEvents.tick(event => {
 	// Move a mob to another dimension.
 	dest.setPosition(l.getBlock(2, 80, 4))
 	const returned = find(l)
-	console.info('CORE1201 transfer ' + [arrived.join('/')].join('/') + ' END')
-	console.info('CORE1201 coords ' + [coords.join('/')].join('/') + ' END')
+	console.info('transfer ' + [arrived.join('/')].join('/'))
+	console.info('coords ' + [coords.join('/')].join('/'))
 	console.info(
-		'CORE1201 back ' +
+		'back ' +
 			[
 				returned.x,
 				returned.y,
@@ -78,8 +76,7 @@ ServerEvents.tick(event => {
 				returned.yaw,
 				returned.pitch,
 				returned.persistentData.getInt('marker')
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

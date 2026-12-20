@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/rule-read.js`
 
 ```javascript
@@ -34,25 +32,23 @@ ServerEvents.loaded(event => {
 	// Read typed game rules.
 	rules.set('missingRule', 'true')
 	console.info(
-		'CORE1201 rule ' +
+		'rule ' +
 			[
 				flag,
 				now,
 				wrong,
 				rules.kjs$getString('keepInventory') === old,
 				rules.kjs$getInt('randomTickSpeed') === speed
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 unknown ' +
+		'unknown ' +
 			[
 				rules.get('missingRule') == null,
 				rules.kjs$getBoolean('missingRule'),
 				rules.kjs$getInt('missingRule'),
 				rules.kjs$getString('missingRule') === ''
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

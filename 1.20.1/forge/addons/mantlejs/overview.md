@@ -6,7 +6,9 @@ addon_id: mantlejs
 section: Addons
 ---
 
-Book registration with [MantleJS 0.1-alpha.3](https://modrinth.com/mod/mantlejs/version/IxdcqMaC) on Minecraft 1.20.1 Forge.
+MantleJS 0.1-alpha.3 for Minecraft 1.20.1 Forge.
+
+[Modrinth](https://modrinth.com/mod/mantlejs/version/IxdcqMaC) · [Source](https://github.com/Pelemenguin/MantleJS)
 
 ## Examples
 

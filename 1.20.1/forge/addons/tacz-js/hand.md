@@ -24,3 +24,9 @@ PlayerEvents.loggedIn(event => {
 	console.info(TaCZJSUtils.mainHandHoldGun(event.player))
 })
 ```
+
+## Check the held gun
+
+Use an unfiltered client callback. The TaCZ hand and swap events supply no gun key.
+
+Check `Client.player.mainHandItem` and read the gun ID with `IGun.getIGunOrNull(stack)` followed by `gun.getGunId(stack)`. Guard against a missing player or gun. The five rendering callbacks and the simulated offhand swap matched `tacz:ak47`. This identifies the held item only.

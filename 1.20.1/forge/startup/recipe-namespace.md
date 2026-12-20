@@ -10,8 +10,6 @@ examples:
 
 Save the following script before starting Minecraft. Restart after changing startup scripts.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/startup_scripts/recipe-namespace.js`
 
 ```javascript
@@ -24,14 +22,13 @@ StartupEvents.recipeSchemaRegistry(event => {
 	event.register(Utils.id('audit:boards'), original.schema)
 	test.shaped('tool').shapeless('mix').special('other')
 	console.info(
-		'CORE1201 schema ' +
+		'schema ' +
 			[
 				test.get('boards').schema === original.schema,
 				test.get('tool').schema === base.get('crafting_shaped').schema,
 				test.get('mix').schema === original.schema,
 				test.get('other').id
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	// Look up a recipe namespace.
 	event['mapRecipe(java.lang.String,net.minecraft.resources.ResourceLocation)'](

@@ -14,19 +14,17 @@ examples:
 
 Save the following files before starting Minecraft. Restart after changing startup scripts.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/startup_scripts/queued-block-event.js`
 
 ```javascript
-// Pass the registry ID and registration callback.
+// The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('block', event => {
-	// Pass the entry ID and builder type.
+	// The first argument names the entry. The second selects its builder.
 	event.create('bell_detector', 'detector').detectorId('alarm')
 	event.create('receiver').blockEntity(info => {
-		// Pass the key and integer value.
+		// Store the integer under the specified key.
 		info.serverTick(1, 0, be => be.data.putInt('count', be.data.getInt('count') + 1))
-		// Pass the key and integer value.
+		// Store the integer under the specified key.
 		info.eventHandler(7, (tile, value) => tile.data.putInt('value', value))
 	})
 })
@@ -53,12 +51,12 @@ ServerEvents.tick(event => {
 		tile.set('kubejs:receiver')
 		// Check a queued block entity event.
 		tile.entity.sendEvent(7, 34)
-		console.info('CORE1201 now ' + tile.entity.data.getInt('value') + ' END')
+		console.info('now ' + tile.entity.data.getInt('value'))
 	}
 	if (n === 92) {
 		console.info(
 			// Check a queued block entity event.
-			'CORE1201 later ' + level.getBlock(3, 80, 1).entity.data.getInt('value') + ' END'
+			'later ' + level.getBlock(3, 80, 1).entity.data.getInt('value')
 		)
 		// Check a queued block entity event.
 		var b = level.getBlock(3, 80, 1)
@@ -67,14 +65,13 @@ ServerEvents.tick(event => {
 		// Check a queued block entity event.
 		var direct = b.entity.triggerEvent(7, 52)
 		console.info(
-			'CORE1201 direct ' +
+			'direct ' +
 				[
 					forward,
 					direct,
 					b.entity.data.getInt('value'),
 					b.entity.data.getInt('count') > 40
-				].join('/') +
-				' END'
+				].join('/')
 		)
 	}
 })

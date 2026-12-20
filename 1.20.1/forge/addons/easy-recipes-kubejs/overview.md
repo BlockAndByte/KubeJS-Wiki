@@ -6,7 +6,9 @@ addon_id: easy-recipes-kubejs
 section: Addons
 ---
 
-Recipe categories with [Easy Recipes (KubeJS) 1.1.0](https://www.curseforge.com/minecraft/mc-mods/easy-recipes-kubejs/files/8873873) on Minecraft 1.20.1 Forge.
+Easy Recipes (KubeJS) 1.1.0 for Minecraft 1.20.1 Forge.
+
+[CurseForge](https://www.curseforge.com/minecraft/mc-mods/easy-recipes-kubejs/files/8873873)
 
 ## Examples
 

@@ -10,8 +10,6 @@ examples:
 
 Save the following script before starting Minecraft. Restart after changing startup scripts.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/startup_scripts/schema-block-state.js`
 
 ```javascript
@@ -28,26 +26,23 @@ StartupEvents.recipeSchemaRegistry(event => {
 	const roles = ['input', 'output', 'other']
 	const log = 'minecraft:oak_log[axis=x]'
 	console.info(
-		'CORE1201 plain ' +
+		'plain ' +
 			roles
 				// Write a block state in a recipe schema.
 				.map(k => round(k + 'Block', 'minecraft:stone').includes('minecraft:stone'))
-				.join('/') +
-			' END'
+				.join('/')
 	)
 	console.info(
-		'CORE1201 structured ' +
+		'structured ' +
 			roles
 				// Write a block state in a recipe schema.
 				.map(k => JSON.parse(round(k + 'BlockState', log)).Properties.axis)
-				.join('/') +
-			' END'
+				.join('/')
 	)
 	console.info(
-		'CORE1201 text ' +
+		'text ' +
 			// Write a block state in a recipe schema.
-			roles.map(k => JSON.parse(round(k + 'BlockStateString', log)) === log).join('/') +
-			' END'
+			roles.map(k => JSON.parse(round(k + 'BlockStateString', log)) === log).join('/')
 	)
 })
 ```

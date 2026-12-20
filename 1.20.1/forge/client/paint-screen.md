@@ -10,8 +10,6 @@ examples:
 
 Load this client script before joining the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/client_scripts/paint-screen.js`
 
 ```javascript
@@ -21,7 +19,7 @@ let seen = false
 ClientEvents.paintScreen(event => {
 	if (ticks < 35 || ticks > 80 || seen || event.inventory) return
 	seen = true
-	console.info('CORE1201 active ' + (event.width > 0 && event.height > 0) + ' END')
+	console.info('active ' + (event.width > 0 && event.height > 0))
 })
 ```
 

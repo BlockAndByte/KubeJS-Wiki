@@ -6,7 +6,9 @@ addon_id: kubejs-aisle-tool
 section: Addons
 ---
 
-Structure selection with [KubeJS Aisle Tool 1.0.3](https://www.curseforge.com/minecraft/mc-mods/kubejs-aisle-tool/files/7543948) on Minecraft 1.20.1 Forge.
+KubeJS Aisle Tool 1.0.3 for Minecraft 1.20.1 Forge.
+
+[CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs-aisle-tool/files/7543948)
 
 ## Examples
 

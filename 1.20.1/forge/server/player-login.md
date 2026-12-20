@@ -10,14 +10,12 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/player-login.js`
 
 ```javascript
 // Read a joining player.
 PlayerEvents.loggedIn(event => {
-	console.info('CORE1201 join ' + event.player.username + ' END')
+	console.info('join ' + event.player.username)
 })
 ```
 

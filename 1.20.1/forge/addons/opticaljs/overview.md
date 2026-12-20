@@ -6,7 +6,9 @@ addon_id: opticaljs
 section: Addons
 ---
 
-Focusing recipes with [OpticalJS 1.1.1](https://www.curseforge.com/minecraft/mc-mods/opticaljs/files/6145406) on Minecraft 1.20.1 Forge.
+OpticalJS 1.1.1 for Minecraft 1.20.1 Forge.
+
+[CurseForge](https://www.curseforge.com/minecraft/mc-mods/opticaljs/files/6145406)
 
 ## Examples
 

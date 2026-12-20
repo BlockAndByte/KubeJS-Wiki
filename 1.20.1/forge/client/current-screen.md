@@ -12,8 +12,6 @@ examples:
 
 Load this client script before joining the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/client_scripts/current-screen.js`
 
 ```javascript
@@ -23,21 +21,19 @@ ClientEvents.tick(event => {
 	n++
 	if (n === 30) {
 		console.info(
-			'CORE1201 screen ' +
+			'screen ' +
 				[
 					Client.currentWorldName,
 					Client.currentScreen == null,
 					Platform.isClientEnvironment()
-				].join('/') +
-				' END'
+				].join('/')
 		)
 		console.info(
-			'CORE1201 commands ' +
+			'commands ' +
 				[
 					Client.runCommand('checkfirst'),
 					Client.runCommandSilent('checksecond')
-				].join('/') +
-				' END'
+				].join('/')
 		)
 		var Screen = Java.loadClass(
 			'net.minecraft.client.gui.screens.inventory.InventoryScreen'
@@ -46,15 +42,14 @@ ClientEvents.tick(event => {
 	}
 	if (n === 50) {
 		console.info(
-			'CORE1201 opened ' +
+			'opened ' +
 				[Client.currentScreen != null, Client.currentScreen === Client.screen].join(
 					'/'
-				) +
-				' END'
+				)
 		)
 		Client.currentScreen = null
 	}
-	if (n === 75) console.info('CORE1201 closed ' + (Client.currentScreen == null) + ' END')
+	if (n === 75) console.info('closed ' + (Client.currentScreen == null))
 })
 ```
 

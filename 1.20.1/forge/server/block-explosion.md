@@ -14,26 +14,23 @@ examples:
 
 Save the following files before starting Minecraft. Restart after changing startup scripts.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/startup_scripts/block-explosion.js`
 
 ```javascript
-// Pass the registry ID and registration callback.
+// The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('block', event => {
 	event
 		.create('fragile')
 		.resistance(0)
 		.exploded(ctx => {
 			console.info(
-				'CORE1201 cause ' +
+				'cause ' +
 					[
 						ctx.explosion != null,
 						ctx.damageSource != null,
 						ctx.radius,
 						ctx.cause.type
-					].join('/') +
-					' END'
+					].join('/')
 			)
 		})
 })
@@ -46,7 +43,7 @@ StartupEvents.registry('block', event => {
 LevelEvents.beforeExplosion(event => {
 	const v = event.position
 	console.info(
-		'CORE1201 center ' + [v.x(), v.y(), v.z(), event.exploder.type].join('/') + ' END'
+		'center ' + [v.x(), v.y(), v.z(), event.exploder.type].join('/')
 	)
 })
 ServerEvents.loaded(event => {
@@ -55,12 +52,12 @@ ServerEvents.loaded(event => {
 	const b = l.getBlock(0, 80, 0)
 	b.set('kubejs:fragile')
 	const pig = l.createEntity('minecraft:pig')
-	// Pass the x, y and z coordinates.
+	// Move to the given X, Y and Z coordinates. Y sets the height.
 	pig.setPosition(6, 80, 0)
 	const blast = b.createExplosion()
 	blast.exploder(pig).strength(2).causesFire(false).explosionMode('block').explode()
 	// Create an explosion at a block.
-	console.info('CORE1201 gone ' + l.getBlock(0, 80, 0).id + ' END')
+	console.info('gone ' + l.getBlock(0, 80, 0).id)
 })
 ```
 

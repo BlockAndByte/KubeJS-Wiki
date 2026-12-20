@@ -10,8 +10,6 @@ examples:
 
 Load this client script before joining the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/client_scripts/toast-style.js`
 
 ```javascript
@@ -36,12 +34,11 @@ ClientEvents.tick(event => {
 		// Style a notification.
 		var full = new Toast(Client, icon)
 		console.info(
-			'CORE1201 defaults ' +
-				[base.iconSize, base.duration.toMillis(), base.textShadow].join('/') +
-				' END'
+			'defaults ' +
+				[base.iconSize, base.duration.toMillis(), base.textShadow].join('/')
 		)
 		console.info(
-			'CORE1201 style ' +
+			'style ' +
 				[
 					icon.iconSize,
 					icon.duration.toMillis(),
@@ -49,13 +46,11 @@ ClientEvents.tick(event => {
 					icon.backgroundColor === Color.DARK_BLUE,
 					icon.borderColor === Color.YELLOW,
 					icon.outlineColor === Color.BLACK
-				].join('/') +
-				' END'
+				].join('/')
 		)
 		console.info(
-			'CORE1201 layout ' +
-				[tiny.width(), tiny.height(), full.width() > 36, full.height()].join('/') +
-				' END'
+			'layout ' +
+				[tiny.width(), tiny.height(), full.width() > 36, full.height()].join('/')
 		)
 	}
 })

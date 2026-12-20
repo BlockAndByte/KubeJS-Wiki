@@ -10,14 +10,12 @@ examples:
 
 Load this client script before joining the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/client_scripts/first-left.js`
 
 ```javascript
-// Pass the event filter and callback.
+// The first argument selects the item. The function handles matching events.
 ItemEvents.firstLeftClicked('minecraft:stick', event =>
-	console.info('CORE1201 client left ' + event.hand + ' END')
+	console.info('client left ' + event.hand)
 )
 ```
 

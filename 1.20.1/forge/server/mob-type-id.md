@@ -8,7 +8,7 @@ examples:
   - core.server.mob-type-id.example1
 ---
 
-Look for `CORE1201 mob-type-id` in the log.
+Look for `mob-type-id` in the log.
 
 Save this in `kubejs/server_scripts/mob-type-id.js`. Start the server.
 
@@ -18,13 +18,12 @@ ServerEvents.loaded(event => {
 	const H = Java.loadClass('dev.latvian.mods.kubejs.util.UtilsJS')
 	const Mob = Java.loadClass('net.minecraft.world.entity.MobType')
 	console.info(
-		'CORE1201 mob-type-id mob ' +
+		'mob-type-id mob ' +
 			[
 				H.getMobTypeId(Mob.UNDEAD),
 				H.getMobTypeId(Mob.ARTHROPOD),
 				H.mobCategoryByName('monster').getName()
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

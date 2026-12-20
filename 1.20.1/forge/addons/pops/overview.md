@@ -6,7 +6,9 @@ addon_id: pops
 section: Addons
 ---
 
-Screen messages with [Pop 20.1.0](https://modrinth.com/mod/pops/version/fOm3bCGF) on Minecraft 1.20.1 Forge.
+Pop 20.1.0 for Minecraft 1.20.1 Forge.
+
+[Modrinth](https://modrinth.com/mod/pops/version/fOm3bCGF) · [Source](https://github.com/nanite/pop)
 
 ## Examples
 

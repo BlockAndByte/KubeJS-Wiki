@@ -13,7 +13,7 @@ Save the following script before starting Minecraft. Restart after changing star
 `kubejs/startup_scripts/block-item-limit.js`
 
 ```javascript
-// Pass the registry ID and registration callback.
+// The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('block', event => {
 	event
 		.create('fern_tile')

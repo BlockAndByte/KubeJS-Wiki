@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/map-json-key.js`
 
 ```javascript
@@ -34,7 +32,7 @@ ServerEvents.loaded(event => {
 	// Rename a JSON output key.
 	const changed = M.from(obj, { old: 'current' })
 	console.info(
-		'CORE1201 map ' +
+		'map ' +
 			[
 				src.containsKey('first'),
 				src.get('second'),
@@ -42,15 +40,13 @@ ServerEvents.loaded(event => {
 				res.containsKey('other'),
 				// Rename a JSON output key.
 				M.to('word', { a: 'b' })
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 json ' +
+		'json ' +
 			[obj.has('old'), obj.get('current').asInt, changed.get('preserve').asInt].join(
 				'/'
-			) +
-			' END'
+			)
 	)
 })
 ```

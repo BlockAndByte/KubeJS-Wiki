@@ -14,29 +14,26 @@ examples:
 
 Save the following files before starting Minecraft. Restart after changing startup scripts.
 
-The server listens for `ready`, `checked`. The matching sender must send these messages to trigger the callbacks.
+Both clients send `ready` after joining. On receiving `inspect`, each waits for the inventory update, checks its first slot and stage, then sends `checked`.
 
 The test used the player name `ForgeAudit` and a second player named `ForgeGuest`.
-
-Look for `CORE1201` in the log to find the values printed by the script.
 
 `kubejs/startup_scripts/message-audience.js`
 
 ```javascript
-// Pass the event filter and callback.
+// The first argument selects the Forge event class. The function handles matching events.
 ForgeEvents.onEvent(
 	'net.minecraftforge.client.event.ClientChatReceivedEvent$System',
 	event => {
 		const msg = event.message.string
 		if (msg.startsWith('Individual ') || msg.startsWith('General '))
 			console.info(
-				'CORE1201 ' +
+				'' +
 					Client.player.username +
 					' ' +
 					msg +
 					'/' +
-					event.isOverlay() +
-					' END'
+					event.isOverlay()
 			)
 	}
 )
@@ -48,7 +45,7 @@ ForgeEvents.onEvent(
 // Choose who receives a message.
 let ready = 0,
 	received = 0
-// Pass the message channel and handler.
+// The channel selects which messages reach this function.
 NetworkEvents.dataReceived('ready', event => {
 	const p = event.player
 
@@ -60,25 +57,24 @@ NetworkEvents.dataReceived('ready', event => {
 	a.stages.sync()
 	a.give('minecraft:diamond_hoe')
 	b.give('minecraft:apple')
-	// Pass the key and integer value.
+	// Store the integer under the specified key.
 	a.persistentData.putInt('audit', 73)
 	a.tell('Individual message')
 	s.tell('General message')
 	a.setStatusMessage('Individual overlay')
 	s.setStatusMessage('General overlay')
 	console.info(
-		'CORE1201 isolated ' +
+		'isolated ' +
 			[
 				a.stages.has('gardener'),
 				b.stages.has('gardener'),
 				a.persistentData.getInt('audit'),
 				b.persistentData.getInt('audit')
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	s.sendData('inspect')
 })
-// Pass the message channel and handler.
+// The channel selects which messages reach this function.
 NetworkEvents.dataReceived('checked', event => {
 	const p = event.player
 

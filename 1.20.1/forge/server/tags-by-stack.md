@@ -8,7 +8,7 @@ examples:
   - core.server.tags-by-stack.example1
 ---
 
-Look for `CORE1201 tags-by-stack` in the log.
+Look for `tags-by-stack` in the log.
 
 Save this in `kubejs/server_scripts/tags-by-stack.js`. Start the server.
 
@@ -20,14 +20,13 @@ ServerEvents.loaded(event => {
 	const stack = Item.of('minecraft:oak_log')
 	const logs = Tags.item(Utils.id('minecraft:logs'))
 	console.info(
-		'CORE1201 tags-by-stack items ' +
+		'tags-by-stack items ' +
 			[
 				Tags.byItemStack(stack).toList().contains(logs),
 				Tags.byItem(stack.item).toList().contains(logs),
 				// Read tag keys from a stack.
 				Tags.forType(stack.item, Reg.ITEM).toList().contains(logs)
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

@@ -10,14 +10,12 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/detect-placement.js`
 
 ```javascript
-// Pass the event filter and callback.
+// The first argument selects the block. The function handles matching events.
 BlockEvents.placed('minecraft:oak_planks', event =>
-	console.info('CORE1201 placed ' + event.block.id + ' END')
+	console.info('placed ' + event.block.id)
 )
 ```
 

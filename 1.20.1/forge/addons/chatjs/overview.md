@@ -6,7 +6,9 @@ addon_id: chatjs
 section: Addons
 ---
 
-Provider configuration with [ChatJS 1.0.2](https://modrinth.com/mod/chatjs/version/Ho6RPEzN) on Minecraft 1.20.1 Forge.
+ChatJS 1.0.2 for Minecraft 1.20.1 Forge.
+
+[Modrinth](https://modrinth.com/mod/chatjs/version/Ho6RPEzN) · [Source](https://github.com/gizmo-ds/chatjs-mod)
 
 ## Examples
 

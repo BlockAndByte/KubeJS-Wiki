@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/input-match-valid.js`
 
 ```javascript
@@ -26,7 +24,7 @@ ServerEvents.loaded(event => {
 	const fixed = initial.withRolls(3)
 	const input = Input.of('2x minecraft:stick')
 	console.info(
-		'CORE1201 roll ' +
+		'roll ' +
 			[
 				initial.rolls == null,
 				range.rolls.minValue,
@@ -35,15 +33,13 @@ ServerEvents.loaded(event => {
 				fixed.rolls.maxValue,
 				range.chance,
 				range.item.id
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 valid ' +
+		'valid ' +
 			[input.validForMatching(), input.count, Input.EMPTY.validForMatching()].join(
 				'/'
-			) +
-			' END'
+			)
 	)
 })
 ```

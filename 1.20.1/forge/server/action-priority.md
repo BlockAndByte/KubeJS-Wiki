@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/action-priority.js`
 
 ```javascript
@@ -43,15 +41,14 @@ ServerEvents.loaded(event => {
 	)
 	const none = A.parseList(JsonIO.parseRaw('[]'))
 	console.info(
-		'CORE1201 priority ' +
+		'priority ' +
 			// Choose which remainder rule runs.
 			[A.getRemaining(g, 0, a).id, A.getRemaining(g, 0, b).id, g.getItem(0).id].join(
 				'/'
-			) +
-			' END'
+			)
 	)
 	console.info(
-		'CORE1201 default ' +
+		'default ' +
 			[
 				// Choose which remainder rule runs.
 				A.getRemaining(g, 0, none).id,
@@ -59,8 +56,7 @@ ServerEvents.loaded(event => {
 				A.getRemaining(g, 1, a).id,
 				// Choose which remainder rule runs.
 				A.getRemaining(g, 2, a).id
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

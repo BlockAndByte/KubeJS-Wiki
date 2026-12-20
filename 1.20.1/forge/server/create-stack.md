@@ -8,7 +8,7 @@ examples:
   - core.server.create-stack.example1
 ---
 
-Look for `CORE1201 create-stack` in the log.
+Look for `create-stack` in the log.
 
 Save this in `kubejs/server_scripts/create-stack.js`. Start the server.
 
@@ -16,14 +16,14 @@ Save this in `kubejs/server_scripts/create-stack.js`. Start the server.
 // Create an item stack.
 ServerEvents.loaded(event => {
 	const s = Item.of('minecraft:stick')
-	// Pass the item and count or data.
+	// Build a stack from the item and the requested count.
 	const pair = Item.of(s, 2)
-	// Pass the item and NBT.
+	// The first argument identifies the item. The second supplies its NBT.
 	const tagged = Item.of(s, { test: 1 })
 	// Pass the item, count and NBT.
 	const stack = Item.of(s, 3, { test: 1 })
 	console.info(
-		'CORE1201 create-stack count ' +
+		'create-stack count ' +
 			[
 				s.count,
 				pair.count,
@@ -31,13 +31,11 @@ ServerEvents.loaded(event => {
 				stack.count,
 				stack.withCount(0).isEmpty(),
 				stack.withCount(4).count
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 create-stack id ' +
-			[s.mod, s.id, s.idLocation, Item.getId(Item.getItem(s.id))].join('/') +
-			' END'
+		'create-stack id ' +
+			[s.mod, s.id, s.idLocation, Item.getId(Item.getItem(s.id))].join('/')
 	)
 })
 ```

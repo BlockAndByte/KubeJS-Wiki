@@ -6,7 +6,9 @@ addon_id: keyboardjs
 section: Addons
 ---
 
-Keyboard state with [KeyboardJS 1.0.0](https://modrinth.com/mod/keyboardjs/version/vFkhlsru) on Minecraft 1.20.1 Forge.
+KeyboardJS 1.0.0 for Minecraft 1.20.1 Forge.
+
+[Modrinth](https://modrinth.com/mod/keyboardjs/version/vFkhlsru) · [Source](https://github.com/xiaoliziawa/keyboardJS)
 
 ## Examples
 

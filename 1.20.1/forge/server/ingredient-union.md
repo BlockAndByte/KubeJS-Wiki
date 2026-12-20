@@ -8,7 +8,7 @@ examples:
   - core.server.ingredient-union.example1
 ---
 
-Look for `CORE1201 ingredient-union` in the log.
+Look for `ingredient-union` in the log.
 
 Save this in `kubejs/server_scripts/ingredient-union.js`. Start the server.
 
@@ -20,7 +20,7 @@ ServerEvents.loaded(event => {
 	const simple = Ingredient.of('minecraft:stick')
 	const pair = simple.or('minecraft:coal')
 	console.info(
-		'CORE1201 ingredient-union sets ' +
+		'ingredient-union sets ' +
 			[
 				pair.test(stick),
 				pair.test(coal),
@@ -28,19 +28,17 @@ ServerEvents.loaded(event => {
 				pair.and(simple).test(coal),
 				pair.subtract(simple).test(coal),
 				pair.subtract(simple).test(stick)
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 ingredient-union lists ' +
+		'ingredient-union lists ' +
 			[
 				simple.first.id,
 				pair.stacks.size(),
 				pair.displayStacks.size(),
 				pair.itemTypes.size(),
 				pair.itemIds.size()
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

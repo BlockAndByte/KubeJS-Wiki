@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/type-description.js`
 
 ```javascript
@@ -29,24 +27,22 @@ ServerEvents.loaded(event => {
 	// Format a type description.
 	const o = T.object(2).add('name', s).add('enabled', T.BOOLEAN, true)
 	console.info(
-		'CORE1201 values ' +
+		'values ' +
 			[s.build(), s.asArray().build(), f.build(), u.build(), s.or(n).build()].join(
 				'/'
-			) +
-			' END'
+			)
 	)
 	console.info(
-		'CORE1201 maps ' +
+		'maps ' +
 			[
 				m.build(),
 				s.asMap(n).build(),
 				n.asMap().build(),
 				T.ANY.asMap() === T.ANY_MAP
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 obj ' +
+		'obj ' +
 			[
 				o.build(),
 				T.object().build(),
@@ -54,8 +50,7 @@ ServerEvents.loaded(event => {
 				u.types().length,
 				f.types().length,
 				m.types().length
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

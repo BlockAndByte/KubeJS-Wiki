@@ -10,31 +10,28 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/pop-item.js`
 
 ```javascript
 // Drop a stack from a block.
 let checking = false
-// Pass the event filter and callback.
+// The first argument selects the entity type. The function handles matching events.
 EntityEvents.spawned('minecraft:lightning_bolt', event => {
-	if (checking) console.info('CORE1201 lightning ' + event.entity.type + ' END')
+	if (checking) console.info('lightning ' + event.entity.type)
 })
-// Pass the event filter and callback.
+// The first argument selects the entity type. The function handles matching events.
 EntityEvents.spawned('minecraft:firework_rocket', event => {
 	if (checking)
 		console.info(
-			'CORE1201 rocket ' +
+			'rocket ' +
 				event.entity.nbt.LifeTime +
 				'/' +
-				event.entity.nbt.FireworksItem.tag.Fireworks.Flight +
-				' END'
+				event.entity.nbt.FireworksItem.tag.Fireworks.Flight
 		)
 })
-// Pass the event filter and callback.
+// The first argument selects the entity type. The function handles matching events.
 EntityEvents.spawned('minecraft:item', event => {
-	if (checking) console.info('CORE1201 pop ' + event.entity.item.id + ' END')
+	if (checking) console.info('pop ' + event.entity.item.id)
 })
 ```
 

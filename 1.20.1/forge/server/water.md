@@ -8,7 +8,7 @@ examples:
   - core.server.water.example1
 ---
 
-Look for `CORE1201 water` in the log.
+Look for `water` in the log.
 
 Save this in `kubejs/server_scripts/water.js`. Start the server.
 
@@ -22,7 +22,7 @@ ServerEvents.loaded(event => {
 	const clone = water.copy()
 	clone.amount = 125
 	console.info(
-		'CORE1201 water amount ' +
+		'water amount ' +
 			[
 				water.amount,
 				small.amount,
@@ -32,17 +32,15 @@ ServerEvents.loaded(event => {
 				tagged.amount,
 				// Pass the fluid and amount in millibuckets.
 				Fluid.of('minecraft:water', 90).amount
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 water id ' +
+		'water id ' +
 			[
 				water.id,
 				Fluid.getId(Fluid.getType('minecraft:lava')),
 				Fluid.of('minecraft:lava').id
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

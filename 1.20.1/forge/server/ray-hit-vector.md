@@ -12,8 +12,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/ray-hit-vector.js`
 
 ```javascript
@@ -40,28 +38,26 @@ ServerEvents.loaded(event => {
 	// Read the point hit by a ray.
 	const entity = viewer.rayTrace(6, false)
 	console.info(
-		'CORE1201 absent ' +
+		'absent ' +
 			[
 				miss.hit == null,
 				miss.block == null,
 				miss.entity == null,
 				miss.facing == null
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 surface ' +
+		'surface ' +
 			[
 				block.hit.z(),
 				block.hit.x() === block.hitX,
 				block.hit.y() === block.hitY,
 				block.facing.toString(),
 				block.entity == null
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 mob ' +
+		'mob ' +
 			[
 				entity.hit != null,
 				entity.hit.z() === entity.hitZ,
@@ -69,8 +65,7 @@ ServerEvents.loaded(event => {
 				entity.entity === target,
 				entity.block == null,
 				entity.facing == null
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

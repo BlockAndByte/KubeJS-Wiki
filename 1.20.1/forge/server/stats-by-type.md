@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/stats-by-type.js`
 
 ```javascript
@@ -44,7 +42,7 @@ ServerEvents.loaded(event => {
 	s.set(S.ENTITY_KILLED_BY.get(zombie), 8)
 
 	console.info(
-		'CORE1201 types ' +
+		'types ' +
 			[
 				s.getBlocksMined(stone),
 				s.getItemsCrafted(tool),
@@ -54,13 +52,11 @@ ServerEvents.loaded(event => {
 				s.getItemsDropped(tool),
 				s.getKilled(zombie),
 				s.getKilledBy(zombie)
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 control ' +
-			[s.getItemsUsed(Item.of('minecraft:iron_hoe').item)].join('/') +
-			' END'
+		'control ' +
+			[s.getItemsUsed(Item.of('minecraft:iron_hoe').item)].join('/')
 	)
 })
 ```

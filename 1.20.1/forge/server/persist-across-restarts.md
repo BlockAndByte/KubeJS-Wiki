@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/persist-across-restarts.js`
 
 ```javascript
@@ -22,22 +20,20 @@ ServerEvents.tick(event => {
 	const s = event.server
 	const l = s.overworld()
 	const nether = s.getLevel('minecraft:the_nether')
-	console.info('CORE1201 server ' + s.persistentData.getInt('testVisits') + ' END')
+	console.info('server ' + s.persistentData.getInt('testVisits'))
 	console.info(
-		'CORE1201 levels ' +
+		'levels ' +
 			l.persistentData.getString('testSite') +
 			'/' +
-			nether.persistentData.getString('testSite') +
-			' END'
+			nether.persistentData.getString('testSite')
 	)
 	l.entities.forEach(pig => {
 		if (pig.type === 'minecraft:pig')
 			console.info(
-				'CORE1201 pig ' +
+				'pig ' +
 					pig.persistentData.getInt('testAge') +
 					'/' +
-					pig.isNoAi() +
-					' END'
+					pig.isNoAi()
 			)
 	})
 })

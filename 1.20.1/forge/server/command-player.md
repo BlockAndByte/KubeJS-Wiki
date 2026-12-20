@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/command-player.js`
 
 ```javascript
@@ -34,14 +32,13 @@ ServerEvents.commandRegistry(event => {
 						// Resolve player arguments.
 						const profiles = A.GAME_PROFILE.getResult(ctx, 'profiles')
 						console.info(
-							'CORE1201 selected ' +
+							'selected ' +
 								[
 									many.size(),
 									many.contains(first),
 									profiles.size(),
 									profiles.iterator().next().id.equals(first.uuid)
-								].join('/') +
-								' END'
+								].join('/')
 						)
 						return 1
 					})

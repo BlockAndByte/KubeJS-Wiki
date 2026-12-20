@@ -10,8 +10,6 @@ examples:
 
 Save the following script before starting Minecraft. Restart after changing startup scripts.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/startup_scripts/dynamic-component.js`
 
 ```javascript
@@ -37,14 +35,13 @@ StartupEvents.recipeSchemaRegistry(event => {
 	// Choose a component from an option.
 	registry.registerDynamic('choose', dynamic)
 	console.info(
-		'CORE1201 choice ' +
+		'choice ' +
 			[
 				c.word() === a,
 				c.choose({ text: true }) === a,
 				c.choose({ text: false }) === b,
 				dynamic.desc().build() === '{text: boolean}'
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	// Choose a component from an option.
 	event['mapRecipe(java.lang.String,java.lang.String)'](

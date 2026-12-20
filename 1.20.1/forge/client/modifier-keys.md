@@ -12,21 +12,18 @@ examples:
 
 Save the following files before starting Minecraft. Restart after changing startup scripts.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/startup_scripts/modifier-keys.js`
 
 ```javascript
-// Pass the event filter and callback.
+// The first argument selects the Forge event class. The function handles matching events.
 ForgeEvents.onEvent('net.minecraftforge.event.PlayLevelSoundEvent$AtPosition', event => {
 	if (
 		!event.level.isClientSide() &&
 		String(event.sound.value().location) === 'minecraft:block.anvil.land'
 	) {
 		console.info(
-			'CORE1201 audio ' +
-				[Number(event.newVolume), Number(event.newPitch)].join('/') +
-				' END'
+			'audio ' +
+				[Number(event.newVolume), Number(event.newPitch)].join('/')
 		)
 	}
 })
@@ -42,7 +39,7 @@ ClientEvents.tick(event => {
 	if (ticks === 30) Client.player.sendData('signal')
 	if (ticks === 50) {
 		console.info(
-			'CORE1201 local ' +
+			'local ' +
 				[
 					Client.player.isSelf(),
 					Client.player.isMiningBlock(),
@@ -50,8 +47,7 @@ ClientEvents.tick(event => {
 					Client.isShiftDown(),
 					Client.isCtrlDown(),
 					Client.isAltDown()
-				].join('/') +
-				' END'
+				].join('/')
 		)
 	}
 })

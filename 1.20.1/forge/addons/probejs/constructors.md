@@ -10,6 +10,7 @@ Requires [ProbeJS 7.0.0](https://modrinth.com/mod/probejs/version/oiljyqSe).
 
 ## What it does
 
+Find the mod namespace and recipe type before choosing a constructor. These checks cover building the recipe. Machine operation also depends on its inputs, power and processing time.
 
 ## Recipe constructors by namespace
 

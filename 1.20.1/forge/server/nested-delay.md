@@ -12,8 +12,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/nested-delay.js`
 
 ```javascript
@@ -37,7 +35,7 @@ ServerEvents.loaded(event => {
 	// Schedule a task from a running callback.
 	const b = q.schedule(Duration.ofMillis(20000), false, t => seen.push('late'))
 	console.info(
-		'CORE1201 timers ' +
+		'timers ' +
 			[
 				a.ofTicks,
 				a.repeating,
@@ -47,23 +45,20 @@ ServerEvents.loaded(event => {
 				b.repeating,
 				b.endTime - q.currentMillis,
 				q.nextId.get() === b.id
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	q.clear(b.id)
 	q.tickAll(102)
 	console.info(
-		'CORE1201 first ' +
-			[q.events.size(), q.futureEvents.size(), a.endTime, seen.join(',')].join('/') +
-			' END'
+		'first ' +
+			[q.events.size(), q.futureEvents.size(), a.endTime, seen.join(',')].join('/')
 	)
 	q.tickAll(103)
 	q.tickAll(104)
 	q.tickAll(105)
 	console.info(
-		'CORE1201 final ' +
-			[seen.join(','), q.events.size(), q.futureEvents.size()].join('/') +
-			' END'
+		'final ' +
+			[seen.join(','), q.events.size(), q.futureEvents.size()].join('/')
 	)
 })
 ```

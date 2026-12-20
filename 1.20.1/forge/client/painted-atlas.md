@@ -10,8 +10,6 @@ examples:
 
 Load this client script before joining the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/client_scripts/painted-atlas.js`
 
 ```javascript
@@ -24,7 +22,7 @@ ClientEvents.paintScreen(event => {
 	const p = event.painter
 	const tool = Painter.getObject('tool')
 	console.info(
-		'CORE1201 units ' +
+		'units ' +
 			[
 				p.unitContext != null,
 				p.deltaUnit.getFloat(event) === event.delta,
@@ -33,16 +31,14 @@ ClientEvents.paintScreen(event => {
 				p.mouseXUnit.getFloat(event) === event.width / 2,
 				p.mouseYUnit.getFloat(event) === event.height / 2,
 				p.defaultLineSizeUnit.getFloat(event) >= 2.5
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 atlas ' +
+		'atlas ' +
 			[
 				tool.textureAtlas != null,
 				tool.textureAtlas === Client.modelManager.getAtlas(tool.atlas)
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

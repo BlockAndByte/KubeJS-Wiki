@@ -29,7 +29,7 @@ const EventClass1 = Java.loadClass('net.minecraftforge.event.entity.EntityJoinLe
 NativeEvents.onEventTyped(Priority1.LOW, false, Bus1.FORGE, EventClass1, event => {
 	// Restrict the check to the server copy of each pig.
 	if (!event.entity.level.isClientSide() && event.entity.type === 'minecraft:pig') {
-		console.info('CORE1201 bus pig END')
+		console.info('bus pig')
 	}
 })
 ```

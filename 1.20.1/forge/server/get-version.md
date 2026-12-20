@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/get-version.js`
 
 ```javascript
@@ -27,7 +25,7 @@ ServerEvents.loaded(event => {
 	const custom = unknown.customName
 	Platform.getMods().remove(id)
 	console.info(
-		'CORE1201 loader ' +
+		'loader ' +
 			[
 				Platform.getName(),
 				Platform.isForge(),
@@ -35,34 +33,30 @@ ServerEvents.loaded(event => {
 				Platform.isDevelopmentEnvironment(),
 				Platform.isClientEnvironment(),
 				Platform.isGeneratingData()
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 version ' +
+		'version ' +
 			[
 				Platform.getMinecraftVersion(),
 				Platform.getMinecraftVersionString(),
 				Platform.getMcVersion(),
 				Platform.getModVersion()
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 info ' +
+		'info ' +
 			[
 				Platform.getList().contains('minecraft'),
 				Platform.isLoaded('kubejs'),
 				info.id,
 				info.name,
 				info.version
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 unknown ' +
-			[absent, changed, unknown.version, custom, Platform.isLoaded(id)].join('/') +
-			' END'
+		'unknown ' +
+			[absent, changed, unknown.version, custom, Platform.isLoaded(id)].join('/')
 	)
 })
 ```

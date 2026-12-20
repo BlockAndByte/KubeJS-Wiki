@@ -13,11 +13,11 @@ Save the following script before starting Minecraft. Restart after changing star
 `kubejs/startup_scripts/equipment-builder-fields.js`
 
 ```javascript
-// Pass the registry ID and registration callback.
+// The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('item', event => {
-	// Pass the entry ID and builder type.
+	// The first argument names the entry. The second selects its builder.
 	global.cap = event.create('garden_cap', 'helmet').tier('diamond')
-	// Pass the entry ID and builder type.
+	// The first argument names the entry. The second selects its builder.
 	global.spade = event.create('garden_spade', 'shovel').tier('iron')
 })
 ```

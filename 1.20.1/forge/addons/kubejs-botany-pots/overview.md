@@ -6,7 +6,9 @@ addon_id: kubejs-botany-pots
 section: Addons
 ---
 
-Soil recipes with [KubeJS Botany Pots 1.2.2](https://www.curseforge.com/minecraft/mc-mods/kubejs-botany-pots/files/4920458) on Minecraft 1.20.1 Forge.
+KubeJS Botany Pots 1.2.2 for Minecraft 1.20.1 Forge.
+
+[CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs-botany-pots/files/4920458)
 
 ## Examples
 

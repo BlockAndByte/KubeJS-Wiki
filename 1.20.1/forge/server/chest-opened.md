@@ -10,14 +10,12 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/chest-opened.js`
 
 ```javascript
 // Read the chest size.
 PlayerEvents.chestOpened(event =>
-	console.info('CORE1201 chest open ' + event.inventory.containerSize + ' END')
+	console.info('chest open ' + event.inventory.containerSize)
 )
 ```
 

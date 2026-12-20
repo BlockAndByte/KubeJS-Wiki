@@ -6,7 +6,9 @@ addon_id: machineryjs
 section: Addons
 ---
 
-Machine blocks with [MachineryJS 1.0.0](https://www.curseforge.com/minecraft/mc-mods/machineryjs/files/10209358) on Minecraft 1.20.1 Forge.
+MachineryJS 1.0.0 for Minecraft 1.20.1 Forge.
+
+[CurseForge](https://www.curseforge.com/minecraft/mc-mods/machineryjs/files/10209358)
 
 ## Examples
 

@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/console-warning.js`
 
 ```javascript
@@ -34,11 +32,10 @@ ServerEvents.loaded(event => {
 	// Include an exception in a warning.
 	custom.writeToFile(Kind.INFO, 0, 'Epoch message')
 	custom.flush(true)
-	console.info('CORE1201 problem ' + cause.error().toString() + ' END')
+	console.info('problem ' + cause.error().toString())
 	console.info(
-		'CORE1201 warn ' +
-			[w.message, short.message, Logger.getCurrent(console) === console].join('/') +
-			' END'
+		'warn ' +
+			[w.message, short.message, Logger.getCurrent(console) === console].join('/')
 	)
 })
 ```

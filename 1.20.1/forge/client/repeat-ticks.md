@@ -12,8 +12,6 @@ examples:
 
 Load this client script before joining the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/client_scripts/repeat-ticks.js`
 
 ```javascript
@@ -28,7 +26,7 @@ let tick = 0,
 ClientEvents.tick(event => {
 	tick++
 	if (tick === 12) {
-		// Pass the delay in ticks and callback.
+		// The delay is in ticks. The function runs when the delay expires.
 		Client.scheduleInTicks(2, e => {
 			single++
 			seen =
@@ -58,9 +56,8 @@ ClientEvents.tick(event => {
 	}
 	if (tick === 50)
 		console.info(
-			'CORE1201 timing ' +
-				[single, loop, duration, seen, canceled, proxy].join('/') +
-				' END'
+			'timing ' +
+				[single, loop, duration, seen, canceled, proxy].join('/')
 		)
 })
 ```

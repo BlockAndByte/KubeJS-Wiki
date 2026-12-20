@@ -29,7 +29,7 @@ const EventClass3 = Java.loadClass('net.minecraftforge.event.AttachCapabilitiesE
 NativeEvents.onGenericEvent(EntityType3, Priority3.HIGH, false, EventClass3, event => {
 	// Restrict the check to the server copy of each pig.
 	if (!event.object.level.isClientSide() && event.object.type === 'minecraft:pig') {
-		console.info('CORE1201 genericpriority pig END')
+		console.info('genericpriority pig')
 	}
 })
 ```

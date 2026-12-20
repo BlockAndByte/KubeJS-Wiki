@@ -6,7 +6,9 @@ addon_id: kubejs-structure-preview
 section: Addons
 ---
 
-Structure previews with [KubeJS Structure Preview 1.0.0](https://modrinth.com/mod/kubejs_structure_preview/version/snT5G9ek) on Minecraft 1.20.1 Forge.
+KubeJS Structure Preview 1.0.0 for Minecraft 1.20.1 Forge.
+
+[Modrinth](https://modrinth.com/mod/kubejs_structure_preview/version/snT5G9ek)
 
 ## Examples
 

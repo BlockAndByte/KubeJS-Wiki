@@ -6,8 +6,11 @@ addon_id: tacz-js
 section: Addons
 ---
 
-Held item checks with [TaCZ JS 1.5.0+mc1.20.1](https://modrinth.com/mod/tacz-js/version/lejyYcrK) on Minecraft 1.20.1 Forge.
+TaCZ JS 1.5.0+mc1.20.1 for Minecraft 1.20.1 Forge.
+
+[Modrinth](https://modrinth.com/mod/tacz-js/version/lejyYcrK) · [Source](https://github.com/gizmo-ds/taczjs-mod)
 
 ## Examples
 
+- [Aim and fire a gun](aim-shoot.md)
 - [Check for an empty main hand with TaCZ](hand.md)

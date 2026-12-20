@@ -15,7 +15,7 @@ Save this in `kubejs/server_scripts/gamestages-stage-removed.js`. Start the serv
 ```javascript
 // Listen for a player losing the gardener stage.
 GameStageEvents.stageRemoved('gardener', event => {
-	console.info('CORE1201 removed ' + event.stage + '/' + event.player.username + ' END')
+	console.info('removed ' + event.stage + '/' + event.player.username)
 })
 ```
 

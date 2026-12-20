@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/model-element.js`
 
 ```javascript
@@ -38,17 +36,16 @@ ServerEvents.loaded(event => {
 	const up = piece.getAsJsonObject('faces').getAsJsonObject('up')
 	const north = piece.getAsJsonObject('faces').getAsJsonObject('north')
 	console.info(
-		'CORE1201 model ' +
+		'model ' +
 			[
 				original,
 				json.has('parent'),
 				json.getAsJsonObject('textures').size(),
 				piece.getAsJsonArray('to').get(1).asInt
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 face ' +
+		'face ' +
 			[
 				up.get('texture').asString,
 				up.get('cullface').asString,
@@ -56,8 +53,7 @@ ServerEvents.loaded(event => {
 				up.getAsJsonArray('uv').get(3).asInt,
 				north.get('cullface').asString,
 				north.has('uv')
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

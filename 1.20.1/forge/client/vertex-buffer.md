@@ -10,8 +10,6 @@ examples:
 
 Load this client script before joining the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/client_scripts/vertex-buffer.js`
 
 ```javascript
@@ -37,7 +35,7 @@ ClientEvents.paintScreen(event => {
 		event.vertex(m, 20, 20, 0, -1)
 		// Start a vertex buffer.
 		event.vertex(m, 20, 4, 0, -1)
-		console.info('CORE1201 plain ' + event.buffer.building() + ' END')
+		console.info('plain ' + event.buffer.building())
 	} finally {
 		event.end()
 	}
@@ -54,11 +52,11 @@ ClientEvents.paintScreen(event => {
 		event.vertex(m, 40, 20, 0, -1, 1, 1)
 		// Start a vertex buffer.
 		event.vertex(m, 40, 4, 0, -1, 1, 0)
-		console.info('CORE1201 textured ' + event.buffer.building() + ' END')
+		console.info('textured ' + event.buffer.building())
 	} finally {
 		event.end()
 	}
-	console.info('CORE1201 finished ' + event.buffer.building() + ' END')
+	console.info('finished ' + event.buffer.building())
 })
 ```
 

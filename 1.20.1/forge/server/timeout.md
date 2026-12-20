@@ -14,8 +14,6 @@ Load this server script before opening the test world.
 
 Run `/reload` after the first `RELOAD1201` message. This resets the script counter and starts the timer checks on the next pass.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/timeout.js`
 
 ```javascript
@@ -33,7 +31,7 @@ ServerEvents.tick(event => {
 	n++
 	if (n === 5) {
 		console.info(
-			'CORE1201 globals ' + typeof setTimeout + '/' + typeof setInterval + ' END'
+			'globals ' + typeof setTimeout + '/' + typeof setInterval
 		)
 		if (!global.second) {
 			global.second = true
@@ -42,18 +40,18 @@ ServerEvents.tick(event => {
 		}
 		var s = event.server
 		var time = Java.loadClass('java.time.Duration')
-		// Pass the delay in ticks and callback.
+		// The delay is in ticks. The function runs when the delay expires.
 		s.scheduleInTicks(2, t => one++)
-		// Pass the delay in ticks and callback.
+		// The delay is in ticks. The function runs when the delay expires.
 		s.scheduleInTicks(4, t => canceled++).clear()
 		// Check timer availability.
 		s.scheduleRepeatingInTicks(2, t => {
 			repeating++
 			if (repeating === 3) t.clear()
 		})
-		// Pass the delay in ticks and callback.
+		// The delay is in ticks. The function runs when the delay expires.
 		s.scheduleInTicks(1, t => deferred++).reschedule(12)
-		// Pass the delay in ticks and callback.
+		// The delay is in ticks. The function runs when the delay expires.
 		s.scheduleInTicks(2, t => {
 			onceAgain++
 			t.reschedule()
@@ -75,10 +73,10 @@ ServerEvents.tick(event => {
 		}, time.ofMillis(10))
 	}
 	if (typeof setTimeout === 'undefined') return
-	if (n === 12) console.info('CORE1201 early ' + one + '/' + deferred + ' END')
+	if (n === 12) console.info('early ' + one + '/' + deferred)
 	if (n === 36) {
 		console.info(
-			'CORE1201 ticks ' +
+			'ticks ' +
 				one +
 				'/' +
 				repeating +
@@ -87,11 +85,10 @@ ServerEvents.tick(event => {
 				'/' +
 				deferred +
 				'/' +
-				onceAgain +
-				' END'
+				onceAgain
 		)
 		console.info(
-			'CORE1201 durations ' + ordinary + '/' + duration + '/' + intervals + ' END'
+			'durations ' + ordinary + '/' + duration + '/' + intervals
 		)
 	}
 })

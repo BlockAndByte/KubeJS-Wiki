@@ -14,17 +14,15 @@ examples:
 
 Save the following files before starting Minecraft. Restart after changing startup scripts.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/startup_scripts/block-builder-reference.js`
 
 ```javascript
-// Pass the registry ID and registration callback.
+// The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('block', event => {
 	global.firstTile = event.create('first_tile')
 	global.secondTile = event.create('second_tile')
 })
-// Pass the registry ID and registration callback.
+// The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('item', event => {
 	global.firstTool = event.create('first_tool')
 	global.secondTool = event.create('second_tool')
@@ -61,24 +59,22 @@ ServerEvents.loaded(event => {
 		stone.setBlockBuilder(b)
 		stick.setItemBuilder(global.secondTool)
 		console.info(
-			'CORE1201 plain ' +
+			'plain ' +
 				[
 					stone.getBlockBuilder() === b,
 					stick.getItemBuilder() === global.secondTool
-				].join('/') +
-				' END'
+				].join('/')
 		)
 		block.setBlockBuilder(b)
 		tool.setItemBuilder(global.secondTool)
 		console.info(
-			'CORE1201 changed ' +
+			'changed ' +
 				[
 					block.getBlockBuilder() === b,
 					tool.getItemBuilder() === global.secondTool,
 					block.id,
 					tool.id
-				].join('/') +
-				' END'
+				].join('/')
 		)
 	} finally {
 		stone.setBlockBuilder(originalBlock)
@@ -87,7 +83,7 @@ ServerEvents.loaded(event => {
 		tool.setItemBuilder(global.firstTool)
 	}
 	console.info(
-		'CORE1201 source ' +
+		'source ' +
 			before
 				.concat([
 					stone.getBlockBuilder() === originalBlock,
@@ -95,8 +91,7 @@ ServerEvents.loaded(event => {
 					block.getBlockBuilder() === a,
 					tool.getItemBuilder() === global.firstTool
 				])
-				.join('/') +
-			' END'
+				.join('/')
 	)
 })
 ```

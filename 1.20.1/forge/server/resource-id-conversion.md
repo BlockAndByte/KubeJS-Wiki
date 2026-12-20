@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/resource-id-conversion.js`
 
 ```javascript
@@ -32,7 +30,7 @@ ServerEvents.loaded(event => {
 	U.appendTimestamp(out, c)
 	const file = U.getFileFromPath('kubejs/server_scripts/probe.js')
 	console.info(
-		'CORE1201 format ' +
+		'format ' +
 			[
 				String(out),
 				// Convert a dimension to a resource ID.
@@ -41,17 +39,15 @@ ServerEvents.loaded(event => {
 				U.getMCID(null, event.server.overworld().dimension),
 				// Convert a dimension to a resource ID.
 				U.getMCID(null, null) == null
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 paths ' +
+		'paths ' +
 			[
 				U.getFileFromPath('') == null,
 				U.getFileFromPath(null) == null,
 				String(file).endsWith('probe.js')
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

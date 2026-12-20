@@ -6,7 +6,9 @@ addon_id: probejs
 section: Addons
 ---
 
-Editor declarations with [ProbeJS 7.0.0](https://modrinth.com/mod/probejs/version/oiljyqSe) on Minecraft 1.20.1 Forge.
+ProbeJS 7.0.0 for Minecraft 1.20.1 Forge.
+
+[Modrinth](https://modrinth.com/mod/probejs/version/oiljyqSe) · [Source](https://github.com/Prunoideae/ProbeJS)
 
 ## Examples
 

@@ -11,6 +11,7 @@ Choose an addon for its verified examples.
 <summary>AdvancementJS<span>Custom advancements</span></summary>
 
 - [AdvancementJS](advancementjs/overview.md)
+- [Check an advancement criterion](advancementjs/criterion.md)
 - [Register a root advancement](advancementjs/root.md)
 
 </details>
@@ -35,6 +36,12 @@ Choose an addon for its verified examples.
 <summary>ApotheosisJS<span>Startup events with a test mapping resource</span></summary>
 
 - [ApotheosisJS](apotheosisjs/overview.md)
+- [Set spawner delays and counts](apotheosisjs/spawner-delay.md)
+- [Check whether an item is a gem](apotheosisjs/gem-validation.md)
+- [Assign a registered rarity](apotheosisjs/affix-rarity.md)
+- [Read and set enchantment library points](apotheosisjs/library-points.md)
+- [Enable and disable potion charms](apotheosisjs/charm-state.md)
+- [Observe the socket count](apotheosisjs/socket-count.md)
 - [Detect loot category registration](apotheosisjs/categories.md)
 - [Detect spawner stat registration](apotheosisjs/stats.md)
 
@@ -44,6 +51,9 @@ Choose an addon for its verified examples.
 <summary>Applied KubeJS<span>AE2 compatibility</span></summary>
 
 - [Applied KubeJS](applied-kubejs/overview.md)
+- [Find a network after chunk loading](applied-kubejs/discover-grid.md)
+- [Read the amount in ME storage](applied-kubejs/storage-snapshot.md)
+- [Select an inscriber overload](applied-kubejs/inscriber-arguments.md)
 - [Check AE2 and KubeJS availability](applied-kubejs/checks.md)
 
 </details>
@@ -52,6 +62,13 @@ Choose an addon for its verified examples.
 <summary>ArsJS<span>Armor builders</span></summary>
 
 - [ArsJS](arsjs/overview.md)
+- [Change player mana](arsjs/mana.md)
+- [Transfer source to and from a jar](arsjs/source-jar.md)
+- [Cast a self-healing spell](arsjs/self-heal.md)
+- [Check glyph and familiar unlocks](arsjs/glyph-progress.md)
+- [Resolve a spell on a target](arsjs/target-spell.md)
+- [Remove a potion effect](arsjs/dispel.md)
+- [Change mana for two players](arsjs/multiplayer-mana.md)
 - [Register a helmet with Ars Nouveau](arsjs/hood.md)
 - [Register boots with Ars Nouveau](arsjs/boots.md)
 - [Register a chestplate with Ars Nouveau](arsjs/robes.md)
@@ -122,6 +139,7 @@ Choose an addon for its verified examples.
 <summary>CreateJS<span>Package items</span></summary>
 
 - [CreateJS](createjs/overview.md)
+- [Check millstone output](createjs/millstone-output.md)
 - [Register a package item](createjs/parcel.md)
 
 </details>
@@ -178,6 +196,7 @@ Choose an addon for its verified examples.
 <summary>EntityJS<span>Custom animals</span></summary>
 
 - [EntityJS](entityjs/overview.md)
+- [Set animal properties](entityjs/animal-properties.md)
 - [Register an animal](entityjs/animal.md)
 
 </details>
@@ -199,6 +218,7 @@ Choose an addon for its verified examples.
 <summary>FilesJS<span>Text files</span></summary>
 
 - [FilesJS](filesjs/overview.md)
+- [Check file and directory notifications](filesjs/notifications.md)
 - [Work with text files](filesjs/text-files.md)
 - [Archive a directory of files](filesjs/catalog.md)
 - [Merge two text files](filesjs/merge.md)
@@ -270,6 +290,7 @@ Choose an addon for its verified examples.
 <summary>KeyBindJS<span>Client shortcuts</span></summary>
 
 - [KeyBindJS](keybindjs/overview.md)
+- [Handle the jump key in an open screen](keybindjs/jump-events.md)
 - [Register a shortcut](keybindjs/register.md)
 
 </details>
@@ -400,6 +421,7 @@ Choose an addon for its verified examples.
 <summary>KubeJSCurios<span>Equipment slots</span></summary>
 
 - [KubeJSCurios](kubejs-curios/overview.md)
+- [Check a ring slot after removal](kubejs-curios/slot-state.md)
 - [Define a Curios slot type](kubejs-curios/slot.md)
 
 </details>
@@ -591,6 +613,7 @@ Choose an addon for its verified examples.
 
 - [KubeJS ProjectE Fork](kubejs-projecte-fork/overview.md)
 - [Detect EMC registration](kubejs-projecte-fork/emc.md)
+- [Change a player’s EMC balance](kubejs-projecte-fork/balance.md)
 
 </details>
 
@@ -598,6 +621,8 @@ Choose an addon for its verified examples.
 <summary>KubeJS Sanity<span>Armor types</span></summary>
 
 - [KubeJS Sanity](kubejs-sanity/overview.md)
+- [Adjust player sanity](kubejs-sanity/sanity-level.md)
+- [Compare sanity values for two players](kubejs-sanity/multiplayer-precision.md)
 - [Register a sanity helmet](kubejs-sanity/quiet-hood.md)
 - [Register sanity boots](kubejs-sanity/quiet-boots.md)
 - [Register a sanity chestplate](kubejs-sanity/quiet-coat.md)
@@ -643,6 +668,7 @@ Choose an addon for its verified examples.
 <summary>KubeJS Thermal<span>Augment items</span></summary>
 
 - [KubeJS Thermal](kubejs-thermal/overview.md)
+- [Check pulverizer energy use](kubejs-thermal/pulverizer-energy.md)
 - [Register a Thermal augment](kubejs-thermal/augment.md)
 
 </details>
@@ -747,6 +773,7 @@ Choose an addon for its verified examples.
 <summary>MoreJS<span>Brewing recipes</span></summary>
 
 - [MoreJS](morejs/overview.md)
+- [Look up farmer trades](morejs/farmer-trades.md)
 - [Change a brewing ingredient](morejs/brewing.md)
 
 </details>
@@ -788,6 +815,7 @@ Choose an addon for its verified examples.
 <summary>OriginJS<span>Action registries</span></summary>
 
 - [OriginJS](originjs/overview.md)
+- [Choose a side for power callbacks](originjs/power-callbacks.md)
 - [Inspect OriginJS action registries](originjs/actions.md)
 
 </details>
@@ -796,6 +824,8 @@ Choose an addon for its verified examples.
 <summary>PMMO JS<span>Skill experience</span></summary>
 
 - [PMMO JS](pmmo-js/overview.md)
+- [Adjust mining experience](pmmo-js/mining-xp.md)
+- [Share XP with a party](pmmo-js/party-invite.md)
 - [Read mining experience](pmmo-js/mining.md)
 
 </details>
@@ -848,6 +878,8 @@ Choose an addon for its verified examples.
 <summary>Pufferfish Skills JS<span>Experience lookup</span></summary>
 
 - [Pufferfish Skills JS](pufferfishskillsjs/overview.md)
+- [Set and spend skill points](pufferfishskillsjs/garden-points.md)
+- [Read experience costs by level](pufferfishskillsjs/level-cost.md)
 - [Check for an experience ID](pufferfishskillsjs/experience.md)
 
 </details>
@@ -899,6 +931,7 @@ Choose an addon for its verified examples.
 <summary>RevelationaryJS<span>Item disguises</span></summary>
 
 - [RevelationaryJS](revelationaryjs/overview.md)
+- [Reveal disguised item icons](revelationaryjs/disguise-icons.md)
 - [Detect revelation registration](revelationaryjs/registration.md)
 - [Register an item disguise](revelationaryjs/cloak-item.md)
 - [Register an item disguise from JSON](revelationaryjs/json-disguise.md)
@@ -933,6 +966,7 @@ Choose an addon for its verified examples.
 <summary>TaCZ JS<span>Held item checks</span></summary>
 
 - [TaCZ JS](tacz-js/overview.md)
+- [Aim and fire a gun](tacz-js/aim-shoot.md)
 - [Check for an empty main hand with TaCZ](tacz-js/hand.md)
 
 </details>

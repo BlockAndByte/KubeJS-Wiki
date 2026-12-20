@@ -10,8 +10,6 @@ examples:
 
 Load this client script before joining the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/client_scripts/left-debug.js`
 
 ```javascript
@@ -25,7 +23,7 @@ ClientEvents.leftDebugInfo(event => {
 	if (left || !watch) return
 	left = true
 	event.lines.add('Left check')
-	console.info('CORE1201 left ' + event.lines.contains('Left check') + ' END')
+	console.info('left ' + event.lines.contains('Left check'))
 })
 ```
 

@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/json-match-config.js`
 
 ```javascript
@@ -36,20 +34,18 @@ ServerEvents.recipes(event => {
 		}
 		try {
 			console.info(
-				'CORE1201 match ' +
-					[match(true), match(false), match(true)].join(',') +
-					' END'
+				'match ' +
+					[match(true), match(false), match(true)].join(',')
 			)
 			console.info(
-				'CORE1201 change ' +
+				'change ' +
 					[
-						// Pass the recipe filter, old input and replacement.
+						// Supply the input to match and its replacement.
 						r.replaceInput('minecraft:birch_log', 'minecraft:oak_log'),
-						// Pass the recipe filter, old result and replacement.
+						// Supply the output to match and its replacement.
 						r.replaceOutput('minecraft:birch_planks', 'minecraft:oak_planks'),
 						r.originalRecipeResult.id
-					].join('/') +
-					' END'
+					].join('/')
 			)
 		} finally {
 			C.matchJsonRecipes = before

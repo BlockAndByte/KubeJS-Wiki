@@ -10,8 +10,6 @@ examples:
 
 Save the following script before starting Minecraft. Restart after changing startup scripts.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/startup_scripts/remove-biome-spawn.js`
 
 ```javascript
@@ -21,7 +19,7 @@ WorldgenEvents.remove(event => {
 		settings.biomes = 'minecraft:forest'
 		settings.mobs = 'minecraft:pig'
 	})
-	console.info('CORE1201 removed END')
+	console.info('removed')
 })
 ```
 

@@ -10,8 +10,6 @@ examples:
 
 Load this client script before joining the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/client_scripts/pack-window-icons.js`
 
 ```javascript
@@ -32,7 +30,7 @@ ClientEvents.tick(event => {
 				stream.close()
 			}
 		})
-		console.info('CORE1201 sizes ' + sizes.join('/') + ' END')
+		console.info('sizes ' + sizes.join('/'))
 	}
 })
 ```

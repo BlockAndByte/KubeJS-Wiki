@@ -15,7 +15,7 @@ Save the following script before starting Minecraft. Restart after changing star
 ```javascript
 // Check the creative tab permission flag.
 global.tabFlags = ''
-// Pass the event filter and callback.
+// The first argument selects the creative tab. The function handles matching events.
 StartupEvents.modifyCreativeTab('minecraft:combat', event => {
 	global.tabFlags +=
 		(event.showRestrictedItems ? 'yes' : 'no') +

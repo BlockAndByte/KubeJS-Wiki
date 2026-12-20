@@ -16500,6 +16500,17 @@
       "issues": false,
       "examples": 1
     },
+    "addons/advancementjs/criterion.html": {
+      "goal": "Use addons",
+      "topic": "AdvancementJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "AdvancementJS",
+      "issues": false,
+      "examples": 0
+    },
     "addons/advancementjs/overview.html": {
       "goal": "Use addons",
       "topic": "AdvancementJS",
@@ -16572,6 +16583,17 @@
       "issues": false,
       "examples": 0
     },
+    "addons/apotheosisjs/affix-rarity.html": {
+      "goal": "Use addons",
+      "topic": "ApotheosisJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "ApotheosisJS",
+      "issues": false,
+      "examples": 0
+    },
     "addons/apotheosisjs/categories.html": {
       "goal": "Use addons",
       "topic": "ApotheosisJS",
@@ -16585,7 +16607,62 @@
       "issues": false,
       "examples": 1
     },
+    "addons/apotheosisjs/charm-state.html": {
+      "goal": "Use addons",
+      "topic": "ApotheosisJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "ApotheosisJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/apotheosisjs/gem-validation.html": {
+      "goal": "Use addons",
+      "topic": "ApotheosisJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "ApotheosisJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/apotheosisjs/library-points.html": {
+      "goal": "Use addons",
+      "topic": "ApotheosisJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "ApotheosisJS",
+      "issues": false,
+      "examples": 0
+    },
     "addons/apotheosisjs/overview.html": {
+      "goal": "Use addons",
+      "topic": "ApotheosisJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "ApotheosisJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/apotheosisjs/socket-count.html": {
+      "goal": "Use addons",
+      "topic": "ApotheosisJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "ApotheosisJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/apotheosisjs/spawner-delay.html": {
       "goal": "Use addons",
       "topic": "ApotheosisJS",
       "also": [],
@@ -16622,7 +16699,40 @@
       "issues": false,
       "examples": 1
     },
+    "addons/applied-kubejs/discover-grid.html": {
+      "goal": "Use addons",
+      "topic": "Applied KubeJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "Applied KubeJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/applied-kubejs/inscriber-arguments.html": {
+      "goal": "Use addons",
+      "topic": "Applied KubeJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "Applied KubeJS",
+      "issues": true,
+      "examples": 0
+    },
     "addons/applied-kubejs/overview.html": {
+      "goal": "Use addons",
+      "topic": "Applied KubeJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "Applied KubeJS",
+      "issues": true,
+      "examples": 0
+    },
+    "addons/applied-kubejs/storage-snapshot.html": {
       "goal": "Use addons",
       "topic": "Applied KubeJS",
       "also": [],
@@ -16645,6 +16755,28 @@
       "mod": "ArsJS",
       "issues": false,
       "examples": 1
+    },
+    "addons/arsjs/dispel.html": {
+      "goal": "Use addons",
+      "topic": "ArsJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "ArsJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/arsjs/glyph-progress.html": {
+      "goal": "Use addons",
+      "topic": "ArsJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "ArsJS",
+      "issues": false,
+      "examples": 0
     },
     "addons/arsjs/hood.html": {
       "goal": "Use addons",
@@ -16672,6 +16804,28 @@
       "issues": false,
       "examples": 1
     },
+    "addons/arsjs/mana.html": {
+      "goal": "Use addons",
+      "topic": "ArsJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "ArsJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/arsjs/multiplayer-mana.html": {
+      "goal": "Use addons",
+      "topic": "ArsJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "ArsJS",
+      "issues": false,
+      "examples": 0
+    },
     "addons/arsjs/overview.html": {
       "goal": "Use addons",
       "topic": "ArsJS",
@@ -16695,6 +16849,39 @@
       "mod": "ArsJS",
       "issues": false,
       "examples": 1
+    },
+    "addons/arsjs/self-heal.html": {
+      "goal": "Use addons",
+      "topic": "ArsJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "ArsJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/arsjs/source-jar.html": {
+      "goal": "Use addons",
+      "topic": "ArsJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "ArsJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/arsjs/target-spell.html": {
+      "goal": "Use addons",
+      "topic": "ArsJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "ArsJS",
+      "issues": false,
+      "examples": 0
     },
     "addons/auratip/overview.html": {
       "goal": "Use addons",
@@ -16903,6 +17090,17 @@
       "issues": false,
       "examples": 0
     },
+    "addons/createjs/millstone-output.html": {
+      "goal": "Use addons",
+      "topic": "CreateJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "CreateJS",
+      "issues": false,
+      "examples": 0
+    },
     "addons/createjs/overview.html": {
       "goal": "Use addons",
       "topic": "CreateJS",
@@ -17069,6 +17267,17 @@
       "issues": false,
       "examples": 1
     },
+    "addons/entityjs/animal-properties.html": {
+      "goal": "Use addons",
+      "topic": "EntityJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "EntityJS",
+      "issues": false,
+      "examples": 0
+    },
     "addons/entityjs/animal.html": {
       "goal": "Use addons",
       "topic": "EntityJS",
@@ -17234,6 +17443,19 @@
       "issues": false,
       "examples": 1
     },
+    "addons/filesjs/notifications.html": {
+      "goal": "Use addons",
+      "topic": "FilesJS",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "FilesJS",
+      "issues": true,
+      "examples": 1
+    },
     "addons/filesjs/overview.html": {
       "goal": "Use addons",
       "topic": "FilesJS",
@@ -17255,7 +17477,7 @@
       "events": [],
       "status": "Example",
       "mod": "FilesJS",
-      "issues": false,
+      "issues": true,
       "examples": 1
     },
     "addons/filesjs/text-files.html": {
@@ -17462,6 +17684,17 @@
       "events": [],
       "status": "Reference",
       "mod": "JEI KubeJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/keybindjs/jump-events.html": {
+      "goal": "Use addons",
+      "topic": "KeyBindJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KeyBindJS",
       "issues": false,
       "examples": 0
     },
@@ -17872,6 +18105,17 @@
       "examples": 1
     },
     "addons/kubejs-curios/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJSCurios",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJSCurios",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-curios/slot-state.html": {
       "goal": "Use addons",
       "topic": "KubeJSCurios",
       "also": [],
@@ -18497,6 +18741,19 @@
       "issues": false,
       "examples": 0
     },
+    "addons/kubejs-projecte-fork/balance.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS ProjectE Fork",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "KubeJS ProjectE Fork",
+      "issues": false,
+      "examples": 1
+    },
     "addons/kubejs-projecte-fork/emc.html": {
       "goal": "Use addons",
       "topic": "KubeJS ProjectE Fork",
@@ -18518,6 +18775,17 @@
       "events": [],
       "status": "Reference",
       "mod": "KubeJS ProjectE Fork",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-sanity/multiplayer-precision.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Sanity",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS Sanity",
       "issues": false,
       "examples": 0
     },
@@ -18583,6 +18851,17 @@
       "mod": "KubeJS Sanity",
       "issues": false,
       "examples": 1
+    },
+    "addons/kubejs-sanity/sanity-level.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Sanity",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS Sanity",
+      "issues": false,
+      "examples": 0
     },
     "addons/kubejs-structure-preview/igloo.html": {
       "goal": "Use addons",
@@ -18718,6 +18997,17 @@
       "examples": 1
     },
     "addons/kubejs-thermal/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Thermal",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS Thermal",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-thermal/pulverizer-energy.html": {
       "goal": "Use addons",
       "topic": "KubeJS Thermal",
       "also": [],
@@ -19013,7 +19303,7 @@
       "events": [],
       "status": "Reference",
       "mod": "MoreEventsJS",
-      "issues": false,
+      "issues": true,
       "examples": 0
     },
     "addons/morejs/brewing.html": {
@@ -19028,6 +19318,17 @@
       "mod": "MoreJS",
       "issues": false,
       "examples": 1
+    },
+    "addons/morejs/farmer-trades.html": {
+      "goal": "Use addons",
+      "topic": "MoreJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "MoreJS",
+      "issues": false,
+      "examples": 0
     },
     "addons/morejs/overview.html": {
       "goal": "Use addons",
@@ -19173,6 +19474,28 @@
       "issues": false,
       "examples": 0
     },
+    "addons/originjs/power-callbacks.html": {
+      "goal": "Use addons",
+      "topic": "OriginJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "OriginJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/pmmo-js/mining-xp.html": {
+      "goal": "Use addons",
+      "topic": "PMMO JS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "PMMO JS",
+      "issues": false,
+      "examples": 0
+    },
     "addons/pmmo-js/mining.html": {
       "goal": "Use addons",
       "topic": "PMMO JS",
@@ -19187,6 +19510,17 @@
       "examples": 1
     },
     "addons/pmmo-js/overview.html": {
+      "goal": "Use addons",
+      "topic": "PMMO JS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "PMMO JS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/pmmo-js/party-invite.html": {
       "goal": "Use addons",
       "topic": "PMMO JS",
       "also": [],
@@ -19369,6 +19703,28 @@
       "mod": "Pufferfish Skills JS",
       "issues": false,
       "examples": 1
+    },
+    "addons/pufferfishskillsjs/garden-points.html": {
+      "goal": "Use addons",
+      "topic": "Pufferfish Skills JS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "Pufferfish Skills JS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/pufferfishskillsjs/level-cost.html": {
+      "goal": "Use addons",
+      "topic": "Pufferfish Skills JS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "Pufferfish Skills JS",
+      "issues": false,
+      "examples": 0
     },
     "addons/pufferfishskillsjs/overview.html": {
       "goal": "Use addons",
@@ -19553,6 +19909,17 @@
       "issues": false,
       "examples": 1
     },
+    "addons/revelationaryjs/disguise-icons.html": {
+      "goal": "Use addons",
+      "topic": "RevelationaryJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "RevelationaryJS",
+      "issues": false,
+      "examples": 0
+    },
     "addons/revelationaryjs/json-disguise.html": {
       "goal": "Use addons",
       "topic": "RevelationaryJS",
@@ -19659,6 +20026,17 @@
       "events": [],
       "status": "Reference",
       "mod": "Tactical JS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/tacz-js/aim-shoot.html": {
+      "goal": "Use addons",
+      "topic": "TaCZ JS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "TaCZ JS",
       "issues": false,
       "examples": 0
     },

@@ -12,8 +12,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/count-items.js`
 
 ```javascript
@@ -23,12 +21,12 @@ ServerEvents.loaded(event => {
 	const b = event.server.overworld().getBlock(0, 80, 0)
 	b.set('minecraft:chest')
 	const inv = b.inventory
-	// Pass the item and count or data.
+	// Simulate inserting the stack in slot 1 using the item ID and count. The final flag controls simulation.
 	const sim = inv.insertItem(1, Item.of('minecraft:stick', 12), true)
 	const empty = inv.isEmpty()
-	// Pass the item and count or data.
+	// Insert the stack in slot 1 using the item ID and count. The final flag controls simulation.
 	const remain = inv.insertItem(1, Item.of('minecraft:stick', 12), false)
-	// Pass the item and count or data.
+	// Insert the stack using the item ID and count. The final flag controls simulation.
 	inv.insertItem(Item.of('minecraft:flint', 3), false)
 	// Count items and occupied slots.
 	const sample = inv.extractItem(1, 4, true)
@@ -54,7 +52,7 @@ ServerEvents.loaded(event => {
 	// Count items and occupied slots.
 	for (let i = inv.slots - 1; i >= 0; i--) inv.setStackInSlot(i, Item.empty)
 	console.info(
-		'CORE1201 limits ' +
+		'limits ' +
 			[
 				inv.slots,
 				inv.width,
@@ -62,21 +60,19 @@ ServerEvents.loaded(event => {
 				inv.getSlotLimit(1),
 				// Count items and occupied slots.
 				inv.isItemValid(1, Item.of('minecraft:stick'))
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 simulation ' +
+		'simulation ' +
 			[empty, sim.isEmpty(), remain.isEmpty(), sample.count, before, taken.count].join(
 				'/'
-			) +
-			' END'
+			)
 	)
 	console.info(
-		'CORE1201 count ' + [count, found, amount, used, stacks, matched].join('/') + ' END'
+		'count ' + [count, found, amount, used, stacks, matched].join('/')
 	)
 	console.info(
-		'CORE1201 clear ' + [plain, filtered, inv.isEmpty(), inv.find()].join('/') + ' END'
+		'clear ' + [plain, filtered, inv.isEmpty(), inv.find()].join('/')
 	)
 })
 ```

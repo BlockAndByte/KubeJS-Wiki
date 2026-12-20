@@ -10,8 +10,6 @@ examples:
 
 Load this client script before joining the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/client_scripts/ingredient-json.js`
 
 ```javascript
@@ -50,15 +48,14 @@ ClientEvents.tick(event => {
 			const serializer = i.getSerializer()
 			const read = serializer['parse(com.google.gson.JsonObject)'](json)
 			console.info(
-				'CORE1201 ' +
+				'' +
 					[
 						json.get('type').asString,
 						sample(i),
 						sample(read),
 						serializer.fromJson() != null,
 						serializer.fromNet() != null
-					].join('/') +
-					' END'
+					].join('/')
 			)
 		})
 	}

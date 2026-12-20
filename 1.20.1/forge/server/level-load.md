@@ -10,21 +10,18 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/level-load.js`
 
 ```javascript
 // Handle a level loading.
 let firstLevel = null
-// Pass the event filter and callback.
+// The first argument selects the dimension. The function handles matching events.
 LevelEvents.loaded('minecraft:overworld', event => {
 	console.info(
-		'CORE1201 levelLoaded ' +
+		'levelLoaded ' +
 			event.level.dimension +
 			'/' +
-			(firstLevel === null ? 'first' : firstLevel.equals(event.level)) +
-			' END'
+			(firstLevel === null ? 'first' : firstLevel.equals(event.level))
 	)
 	firstLevel = event.level
 })

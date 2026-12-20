@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/custom-filter.js`
 
 ```javascript
@@ -22,25 +20,23 @@ ServerEvents.recipes(event => {
 	const single = event.customFilter(r => String(r.id) === 'minecraft:diamond_chestplate')
 	const all = event.countRecipes('*')
 	console.info(
-		'CORE1201 filters ' +
+		'filters ' +
 			[
 				all > 100,
 				event.countRecipes(reject) === all,
 				event.countRecipes(single) === all,
 				event.countRecipes('-')
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	const make = event.getRecipeFunction('minecraft:crafting_shaped')
 	const missing = event.getRecipeFunction('kubejs:no_such_type')
 	console.info(
-		'CORE1201 lookup ' +
+		'lookup ' +
 			event.countRecipes(exact) +
 			'/' +
 			(make != null) +
 			'/' +
-			(missing == null) +
-			' END'
+			(missing == null)
 	)
 	event.remove(exact)
 	// Check a filter before removing recipes.

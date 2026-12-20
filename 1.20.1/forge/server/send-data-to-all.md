@@ -12,11 +12,9 @@ examples:
 
 Load this server script before opening the test world.
 
-The server listens for `ready`, `report`. The matching sender must send these messages to trigger the callbacks.
+Both clients send `ready` after joining. Each records its own `personal` messages, then sends `report` with the accumulated values `own` and `all` after receiving `all_players`.
 
 The test used the player name `ForgeAudit` and a second player named `ForgeGuest`.
-
-Look for `CORE1201` in the log to find the values printed by the script.
 
 `kubejs/server_scripts/send-data-to-all.js`
 
@@ -24,30 +22,28 @@ Look for `CORE1201` in the log to find the values printed by the script.
 // Send data to every connected player.
 let ready = 0
 let replies = 0
-// Pass the message channel and handler.
+// The channel selects which messages reach this function.
 NetworkEvents.dataReceived('ready', event => {
 	if (++ready !== 2) return
 	const s = event.server
 	const first = s.getPlayer('ForgeAudit')
 	const other = s.getPlayer('ForgeGuest')
 	console.info(
-		'CORE1201 pair ' +
-			[s.players.size(), first !== other, first.username, other.username].join('/') +
-			' END'
+		'pair ' +
+			[s.players.size(), first !== other, first.username, other.username].join('/')
 	)
 	// Pass the message channel and payload.
 	first.sendData('personal', { value: 47 })
 	// Pass the message channel and payload.
 	s.sendData('all_players', { value: 14 })
 })
-// Pass the message channel and handler.
+// The channel selects which messages reach this function.
 NetworkEvents.dataReceived('report', event => {
 	console.info(
-		'CORE1201 report ' +
+		'report ' +
 			[event.player.username, event.data.getInt('own'), event.data.getInt('all')].join(
 				'/'
-			) +
-			' END'
+			)
 	)
 
 	if (++replies === 2) event.server.sendData('finish')

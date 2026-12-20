@@ -8,7 +8,7 @@ examples:
   - core.server.recipe-stream.example1
 ---
 
-Look for `CORE1201 recipe-stream` in the log.
+Look for `recipe-stream` in the log.
 
 Save this in `kubejs/server_scripts/recipe-stream.js`. Start the server.
 
@@ -17,11 +17,10 @@ Save this in `kubejs/server_scripts/recipe-stream.js`. Start the server.
 ServerEvents.recipes(event => {
 	const picks = { id: /^minecraft:(diamond|iron)_pickaxe$/ }
 	console.info(
-		'CORE1201 recipe-stream find ' +
+		'recipe-stream find ' +
 			event.findRecipes(picks).size() +
 			'/' +
-			event.recipeStream(picks).count() +
-			' END'
+			event.recipeStream(picks).count()
 	)
 })
 ```

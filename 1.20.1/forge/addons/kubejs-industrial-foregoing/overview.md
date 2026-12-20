@@ -6,7 +6,9 @@ addon_id: kubejs-industrial-foregoing
 section: Addons
 ---
 
-Crusher recipes with [KubeJS Industrial Foregoing 1.0](https://www.curseforge.com/minecraft/mc-mods/kubejs-industrial-foregoing/files/5636455) on Minecraft 1.20.1 Forge.
+KubeJS Industrial Foregoing 1.0 for Minecraft 1.20.1 Forge.
+
+[CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs-industrial-foregoing/files/5636455)
 
 ## Examples
 

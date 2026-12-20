@@ -12,22 +12,20 @@ examples:
 
 Load this server script before opening the test world.
 
-The server listens for `disconnect`. The matching sender must send the message to trigger the callbacks.
+After joining, send `Client.player.sendData('disconnect')` once from a client tick handler.
 
 The test used the player name `ForgeAudit`.
-
-Look for `CORE1201` in the log to find the values printed by the script.
 
 `kubejs/server_scripts/disconnect-player.js`
 
 ```javascript
-// Pass the message channel and handler.
+// The channel selects which messages reach this function.
 NetworkEvents.dataReceived('disconnect', event => {
 	const p = event.player
 
 	const profile = p.gameProfile
 	if (String(profile.name) !== 'ForgeAudit') return
-	console.info('CORE1201 selected ' + profile.name + ' END')
+	console.info('selected ' + profile.name)
 	p.kick(Text.of('Session finished'))
 })
 ```

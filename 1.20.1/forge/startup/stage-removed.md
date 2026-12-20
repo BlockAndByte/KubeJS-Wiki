@@ -10,8 +10,6 @@ examples:
 
 Save the following script before starting Minecraft. Restart after changing startup scripts.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/startup_scripts/stage-removed.js`
 
 ```javascript
@@ -23,12 +21,12 @@ Hooks.overrideCreation(e => {
 	const blank = e.playerStages == null
 	const stages = new TagStages(e.player)
 	e.playerStages = stages
-	console.info('CORE1201 create ' + [blank, stages === e.playerStages].join('/') + ' END')
+	console.info('create ' + [blank, stages === e.playerStages].join('/'))
 })
 function checkStage(e, label) {
 	if (e.stage !== 'potter' || e.playerStages.player.level.isClientSide()) return
 	console.info(
-		'CORE1201 ' + label + ' ' + [e.stage, e.playerStages.has(e.stage)].join('/') + ' END'
+		'' + label + ' ' + [e.stage, e.playerStages.has(e.stage)].join('/')
 	)
 }
 // React when a stage is removed.

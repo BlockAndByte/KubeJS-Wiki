@@ -12,11 +12,9 @@ examples:
 
 Load this server script before opening the test world.
 
-The server listens for `prepare`, `jump`, `end`. The matching sender must send these messages to trigger the callbacks.
+After joining, send `Client.player.sendData('prepare')` once from a client tick handler. Wait for setup, send `jump`, then send `end` after the landing.
 
 The test used the player name `ForgeAudit`.
-
-Look for `CORE1201` in the log to find the values printed by the script.
 
 `kubejs/server_scripts/spawn-check-sides.js`
 
@@ -25,22 +23,22 @@ Look for `CORE1201` in the log to find the values printed by the script.
 let check = 0,
 	joined = 0,
 	soil = 0
-// Pass the event filter and callback.
+// The first argument selects the entity type. The function handles matching events.
 EntityEvents.checkSpawn('minecraft:pig', event => check++)
-// Pass the event filter and callback.
+// The first argument selects the entity type. The function handles matching events.
 EntityEvents.spawned('minecraft:pig', event => joined++)
 BlockEvents.farmlandTrampled(event => soil++)
 function counts() {
 	return [check, joined, soil].join('/')
 }
-// Pass the message channel and handler.
+// The channel selects which messages reach this function.
 NetworkEvents.dataReceived('prepare', event => {
 	const p = event.player
 	const l = p.level
 
 	event.server.runCommandSilent('gamerule doMobSpawning false')
 	const pig = l.createEntity('minecraft:pig')
-	// Pass the x, y and z coordinates.
+	// Move to the given X, Y and Z coordinates. Y sets the height.
 	pig.setPosition(3.5, -59, 0.5)
 	const type = Java.loadClass('net.minecraft.world.entity.MobSpawnType')
 	const factory = Java.loadClass('net.minecraftforge.event.ForgeEventFactory')
@@ -58,19 +56,18 @@ NetworkEvents.dataReceived('prepare', event => {
 	// Distinguish spawn checks from spawned entities.
 	l.getBlock(0, -60, 0).set('minecraft:farmland')
 })
-// Pass the message channel and handler.
+// The channel selects which messages reach this function.
 NetworkEvents.dataReceived('jump', event =>
 	event.server.runCommandSilent('tp ForgeAudit 0.5 -53 0.5')
 )
-// Pass the message channel and handler.
+// The channel selects which messages reach this function.
 NetworkEvents.dataReceived('end', event => {
 	console.info(
-		'CORE1201 server ' +
+		'server ' +
 			counts() +
 			'/' +
 			// Distinguish spawn checks from spawned entities.
-			event.player.level.getBlock(0, -60, 0).id +
-			' END'
+			event.player.level.getBlock(0, -60, 0).id
 	)
 })
 ```

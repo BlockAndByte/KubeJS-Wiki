@@ -12,8 +12,6 @@ examples:
 
 Save the following files before starting Minecraft. Restart after changing startup scripts.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/startup_scripts/script-log-file.js`
 
 ```javascript
@@ -21,7 +19,7 @@ Look for `CORE1201` in the log to find the values printed by the script.
 const kind = console.scriptType
 const list = new (Java.loadClass('java.util.ArrayList'))(kind.getValidTypes())
 console.info(
-	'CORE1201 folder ' +
+	'folder ' +
 		[
 			kind.path.fileName.toString(),
 			kind.getLogFile().fileName.toString(),
@@ -30,8 +28,7 @@ console.info(
 			kind.isClient(),
 			list.size(),
 			kind.negate().test(kind)
-		].join('/') +
-		' END'
+		].join('/')
 )
 ```
 
@@ -43,7 +40,7 @@ ServerEvents.loaded(event => {
 	const kind = console.scriptType
 	const list = new (Java.loadClass('java.util.ArrayList'))(kind.getValidTypes())
 	console.info(
-		'CORE1201 folder ' +
+		'folder ' +
 			[
 				kind.path.fileName.toString(),
 				kind.getLogFile().fileName.toString(),
@@ -52,8 +49,7 @@ ServerEvents.loaded(event => {
 				kind.isClient(),
 				list.size(),
 				kind.negate().test(kind)
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

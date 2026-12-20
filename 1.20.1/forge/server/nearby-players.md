@@ -19,10 +19,10 @@ PlayerEvents.loggedIn(event => {
 	const nearby = target.getPlayersInRadius()
 	// Narrow the search to a four-block margin.
 	const close = target.getPlayersInRadius(4)
-	console.info('CORE1201 nearby ' + nearby.size() + '/' + close.size() + ' END')
+	console.info('nearby ' + nearby.size() + '/' + close.size())
 })
 ```
 
 ## What it does
 
-Join a world and look for `CORE1201 nearby` in the server log. In a single-player world, a block eight blocks east of the player reported one player with the default range and zero with a four-block margin. The search box extends along each axis. A diagonal offset of seven blocks east and seven south still included the player at the default range. A block ten blocks east needed a larger range, such as twelve.
+Join a world and look for `nearby` in the server log. In a single-player world, a block eight blocks east of the player reported one player with the default range and zero with a four-block margin. The search box extends along each axis. A diagonal offset of seven blocks east and seven south still included the player at the default range. A block ten blocks east needed a larger range, such as twelve.

@@ -6,7 +6,9 @@ addon_id: occultism-kubejs
 section: Addons
 ---
 
-Ritual items with [Occultism KubeJS 1.20.1-1.0.0](https://modrinth.com/mod/occultism-kubejs/version/BhOa2fom) on Minecraft 1.20.1 Forge.
+Occultism KubeJS 1.20.1-1.0.0 for Minecraft 1.20.1 Forge.
+
+[Modrinth](https://modrinth.com/mod/occultism-kubejs/version/BhOa2fom) · [Source](https://github.com/klikli-dev/occultism-kubejs)
 
 ## Examples
 

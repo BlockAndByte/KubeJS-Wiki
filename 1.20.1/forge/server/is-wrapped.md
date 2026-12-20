@@ -12,8 +12,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/is-wrapped.js`
 
 ```javascript
@@ -35,30 +33,27 @@ ServerEvents.loaded(event => {
 	const qty = map.get('stick')
 	const keys = map.keys.size()
 	map.clear()
-	console.info('CORE1201 count ' + [total, qty, keys, map.size].join('/') + ' END')
+	console.info('count ' + [total, qty, keys, map.size].join('/'))
 	const ing = Ingredient.of('minecraft:stick')
 	const tag = Ingredient.of('#minecraft:planks')
 	console.info(
-		'CORE1201 classes ' +
-			[loaded != null, absent == null, map.getSize() === 0].join('/') +
-			' END'
+		'classes ' +
+			[loaded != null, absent == null, map.getSize() === 0].join('/')
 	)
 	console.info(
-		'CORE1201 wrapped ' +
+		'wrapped ' +
 			[Utils.isWrapped(Text.of('X')), Utils.isWrapped('X'), Utils.isWrapped(null)].join(
 				'/'
-			) +
-			' END'
+			)
 	)
 	console.info(
-		'CORE1201 match ' +
+		'match ' +
 			[
 				ing.canBeUsedForMatching(),
 				tag.canBeUsedForMatching(),
 				String(ing.toJson()),
 				String(tag.toJson())
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

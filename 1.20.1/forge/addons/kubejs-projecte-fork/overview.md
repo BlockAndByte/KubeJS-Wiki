@@ -6,8 +6,11 @@ addon_id: kubejs-projecte-fork
 section: Addons
 ---
 
-EMC registration with [KubeJS ProjectE Fork 1.0](https://modrinth.com/mod/kubejs-projecte-fork/version/KLeYooZr) on Minecraft 1.20.1 Forge.
+KubeJS ProjectE Fork 1.0 for Minecraft 1.20.1 Forge.
+
+[Modrinth](https://modrinth.com/mod/kubejs-projecte-fork/version/KLeYooZr) · [Source](https://github.com/BlatFan/kjsprojecte)
 
 ## Examples
 
 - [Detect EMC registration](emc.md)
+- [Change a player’s EMC balance](balance.md)

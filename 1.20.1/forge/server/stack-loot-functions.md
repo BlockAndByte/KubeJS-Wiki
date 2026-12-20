@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/stack-loot-functions.js`
 
 ```javascript
@@ -27,11 +25,10 @@ ServerEvents.chestLootTables(event => {
 		table.clearConditions()
 		const clean = table.toJson()
 		console.info(
-			'CORE1201 clean ' +
+			'clean ' +
 				[clean.has('pools'), clean.has('functions'), clean.has('conditions')].join(
 					'/'
-				) +
-				' END'
+				)
 		)
 		table.addPool(pool => {
 			pool.addEntry({ type: 'minecraft:item', name: 'minecraft:apple' })
@@ -49,14 +46,13 @@ ServerEvents.chestLootTables(event => {
 		table.addFunction({ function: 'minecraft:set_count', count: 4, add: true })
 		const data = JSON.parse(String(table.toJson())).pools[0].entries[0]
 		console.info(
-			'CORE1201 entry ' +
+			'entry ' +
 				[
 					data.weight,
 					data.quality,
 					data.conditions.length,
 					data.functions.length
-				].join('/') +
-				' END'
+				].join('/')
 		)
 	})
 })

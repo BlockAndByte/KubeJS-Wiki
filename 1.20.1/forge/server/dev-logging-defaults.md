@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/dev-logging-defaults.js`
 
 ```javascript
@@ -20,7 +18,7 @@ ServerEvents.loaded(event => {
 	const D = Java.loadClass('dev.latvian.mods.kubejs.DevProperties')
 	const d = D.get()
 	console.info(
-		'CORE1201 disabled ' +
+		'disabled ' +
 			[
 				d.debugInfo,
 				d.dataPackOutput,
@@ -32,18 +30,16 @@ ServerEvents.loaded(event => {
 				d.logGeneratedData,
 				d.strictTags,
 				d.alwaysCaptureErrors
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 enabled ' +
+		'enabled ' +
 			[d.logErroringRecipes, d.logInvalidRecipeHandlers, d.logSkippedPlugins].join(
 				'/'
-			) +
-			' END'
+			)
 	)
 	const C = Java.loadClass('dev.latvian.mods.kubejs.client.ClientProperties')
-	console.info('CORE1201 blur ' + C.get().blurScaledPackIcon + ' END')
+	console.info('blur ' + C.get().blurScaledPackIcon)
 })
 ```
 

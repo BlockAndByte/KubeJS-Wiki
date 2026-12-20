@@ -10,14 +10,12 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/respawn.js`
 
 ```javascript
 // Read a respawned player.
 PlayerEvents.respawned(event =>
-	console.info('CORE1201 respawn ' + event.keepData + '/' + event.player.health + ' END')
+	console.info('respawn ' + event.keepData + '/' + event.player.health)
 )
 ```
 

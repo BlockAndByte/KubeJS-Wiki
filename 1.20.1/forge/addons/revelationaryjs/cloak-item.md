@@ -16,7 +16,7 @@ Requires [RevelationaryJS 2001forge-1.1.0](https://www.curseforge.com/minecraft/
 
 ## What it does
 
-Tested with Revelationary 1.3.9, Sinytra Connector 1.0.0-beta.49 and Forgified Fabric API 0.92.6+1.11.15. The registry associated the diamond hoe with the wooden hoe and the Diamonds! advancement. This checks the registered item pair. The appearance in the inventory has not been checked.
+Tested with Revelationary 1.3.9, Sinytra Connector 1.0.0-beta.49 and Forgified Fabric API 0.92.6+1.11.15. The registry associated the diamond hoe with the wooden hoe and the Diamonds! advancement. This checks the registered item pair. See the separate icon comparison for the rendered result.
 
 ```javascript
 // Register a disguise for an item.

@@ -8,7 +8,7 @@ examples:
   - core.server.with-nbt.example1
 ---
 
-Look for `CORE1201 with-nbt` in the log.
+Look for `with-nbt` in the log.
 
 Save this in `kubejs/server_scripts/with-nbt.js`. Start the server.
 
@@ -20,7 +20,7 @@ ServerEvents.loaded(event => {
 	const stack = Item.of(s, 3, { test: 1 })
 	const merged = stack.withNBT({ more: 2 })
 	console.info(
-		'CORE1201 with-nbt nbt ' +
+		'with-nbt nbt ' +
 			[
 				merged.nbt.test,
 				merged.nbt.more,
@@ -28,8 +28,7 @@ ServerEvents.loaded(event => {
 				s.nbt != null,
 				// Pass the base stack and NBT data.
 				Item.withNBT(s, { x: 5 }).nbt.x
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

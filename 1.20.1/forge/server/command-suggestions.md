@@ -10,14 +10,12 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/command-suggestions.js`
 
 ```javascript
 // Access built-in command suggestions.
 ServerEvents.commandRegistry(event => {
-	console.info('CORE1201 suggestions ' + (event.builtinSuggestions != null) + ' END')
+	console.info('suggestions ' + (event.builtinSuggestions != null))
 })
 ```
 

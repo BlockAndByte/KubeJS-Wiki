@@ -12,33 +12,30 @@ examples:
 
 Load this server script before opening the test world.
 
-The server listens for `disconnect`. The matching sender must send the message to trigger the callbacks.
+After joining, send `Client.player.sendData('disconnect')` once from a client tick handler.
 
 The test used the player name `ForgeAudit`.
-
-Look for `CORE1201` in the log to find the values printed by the script.
 
 `kubejs/server_scripts/temporary-ban.js`
 
 ```javascript
-// Pass the message channel and handler.
+// The channel selects which messages reach this function.
 NetworkEvents.dataReceived('disconnect', event => {
 	const p = event.player
 
 	const profile = p.gameProfile
 	if (String(profile.name) !== 'ForgeAudit') return
-	console.info('CORE1201 selected ' + profile.name + ' END')
+	console.info('selected ' + profile.name)
 	const bans = p.server.playerList.bans
 	// Pass the issuer, reason and duration in milliseconds.
 	p.ban('Local audit', 'Temporary test', 10000)
 	const entry = bans.get(profile)
 	console.info(
-		'CORE1201 entry ' +
-			[entry.source, entry.reason, entry.expires.time - entry.created.time].join('/') +
-			' END'
+		'entry ' +
+			[entry.source, entry.reason, entry.expires.time - entry.created.time].join('/')
 	)
 	bans.remove(profile)
-	console.info('CORE1201 cleanup ' + (bans.get(profile) == null) + ' END')
+	console.info('cleanup ' + (bans.get(profile) == null))
 })
 ```
 

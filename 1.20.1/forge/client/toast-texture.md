@@ -12,8 +12,6 @@ examples:
 
 Load this client script before joining the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/client_scripts/toast-texture.js`
 
 ```javascript
@@ -47,7 +45,7 @@ ClientEvents.tick(event => {
 		})
 		var atlas = width()
 		console.info(
-			'CORE1201 width ' + [base > 12, plain - base, atlas - base].join('/') + ' END'
+			'width ' + [base > 12, plain - base, atlas - base].join('/')
 		)
 	}
 })

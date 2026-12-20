@@ -12,14 +12,12 @@ examples:
 
 Load this server script before opening the test world.
 
-The server listens for `stagecheck`. The matching sender must send the message to trigger the callbacks.
-
-Look for `CORE1201` in the log to find the values printed by the script.
+After joining, send `Client.player.sendData('stagecheck')` once from a client tick handler.
 
 `kubejs/server_scripts/add-stage.js`
 
 ```javascript
-// Pass the message channel and handler.
+// The channel selects which messages reach this function.
 NetworkEvents.dataReceived('stagecheck', event => {
 	const s = event.player.server
 	const Grid = Java.loadClass('net.minecraft.world.inventory.TransientCraftingContainer')
@@ -38,7 +36,7 @@ NetworkEvents.dataReceived('stagecheck', event => {
 		// Grant a player a stage.
 		const result = () => r.assemble(grid, s.registryAccess())
 		console.info(
-			'CORE1201 ' +
+			'' +
 				key +
 				' ' +
 				[
@@ -51,8 +49,7 @@ NetworkEvents.dataReceived('stagecheck', event => {
 					result().count,
 					stages.remove(key),
 					result().isEmpty()
-				].join('/') +
-				' END'
+				].join('/')
 		)
 	}
 	// Grant a player a stage.
@@ -75,7 +72,7 @@ NetworkEvents.dataReceived('stagecheck', event => {
 	const prev = stages.has('two') && !stages.has('one')
 	stages.replace(['three', 'four'])
 	console.info(
-		'CORE1201 stages ' +
+		'stages ' +
 			[
 				prev,
 				stages.has('two'),
@@ -83,8 +80,7 @@ NetworkEvents.dataReceived('stagecheck', event => {
 				stages.has('four'),
 				stages.clear(),
 				stages.clear()
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	stages.replace(['mine', 'fish'])
 	stages.sync()

@@ -6,7 +6,9 @@ addon_id: kubejs-enderio
 section: Addons
 ---
 
-Bonus types with [KubeJS Ender IO 1.20.1-0.6.1+forge](https://modrinth.com/mod/kubejs-enderio/version/hvLlNI2P) on Minecraft 1.20.1 Forge.
+KubeJS Ender IO 1.20.1-0.6.1+forge for Minecraft 1.20.1 Forge.
+
+[Modrinth](https://modrinth.com/mod/kubejs-enderio/version/hvLlNI2P) · [Source](https://github.com/AlmostReliable/kubejs-enderio)
 
 ## Examples
 

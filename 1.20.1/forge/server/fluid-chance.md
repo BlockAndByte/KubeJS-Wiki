@@ -8,7 +8,7 @@ examples:
   - core.server.fluid-chance.example1
 ---
 
-Look for `CORE1201 fluid-chance` in the log.
+Look for `fluid-chance` in the log.
 
 Save this in `kubejs/server_scripts/fluid-chance.js`. Start the server.
 
@@ -18,9 +18,8 @@ ServerEvents.loaded(event => {
 	const small = Fluid.water(250)
 	const c = small.withChance(0.25)
 	console.info(
-		'CORE1201 fluid-chance chance ' +
-			[small.hasChance(), c.hasChance(), c.chance, c.amount].join('/') +
-			' END'
+		'fluid-chance chance ' +
+			[small.hasChance(), c.hasChance(), c.chance, c.amount].join('/')
 	)
 })
 ```

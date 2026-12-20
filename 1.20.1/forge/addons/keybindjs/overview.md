@@ -6,8 +6,11 @@ addon_id: keybindjs
 section: Addons
 ---
 
-Client shortcuts with [KeyBindJS 2.2.3](https://modrinth.com/mod/keybindjs/version/Qwt5yk9k) on Minecraft 1.20.1 Forge.
+KeyBindJS 2.2.3 for Minecraft 1.20.1 Forge.
+
+[Modrinth](https://modrinth.com/mod/keybindjs/version/Qwt5yk9k) · [Source](https://github.com/yiran1457/KeyBindJS.git)
 
 ## Examples
 
+- [Handle the jump key in an open screen](jump-events.md)
 - [Register a shortcut](register.md)

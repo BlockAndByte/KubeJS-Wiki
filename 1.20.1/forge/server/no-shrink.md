@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/no-shrink.js`
 
 ```javascript
@@ -72,11 +70,11 @@ ServerEvents.loaded(event => {
 	}
 	console.info(
 		// Keep empty columns in a pattern.
-		'CORE1201 fixed ' + check('minecraft:diamond_hoe', 'minecraft:diamond') + ' END'
+		'fixed ' + check('minecraft:diamond_hoe', 'minecraft:diamond')
 	)
 	console.info(
 		// Keep empty columns in a pattern.
-		'CORE1201 padded ' + check('kubejs:iron_control', 'minecraft:iron_ingot') + ' END'
+		'padded ' + check('kubejs:iron_control', 'minecraft:iron_ingot')
 	)
 })
 ```

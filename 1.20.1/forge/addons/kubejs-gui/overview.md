@@ -6,7 +6,9 @@ addon_id: kubejs-gui
 section: Addons
 ---
 
-Local editor service with [KubeJS GUI Overhauled 2.0.1](https://modrinth.com/mod/kubejs-gui/version/70CEdLOI) on Minecraft 1.20.1 Forge.
+KubeJS GUI Overhauled 2.0.1 for Minecraft 1.20.1 Forge.
+
+[Modrinth](https://modrinth.com/mod/kubejs-gui/version/70CEdLOI)
 
 ## Examples
 

@@ -8,7 +8,7 @@ examples:
   - core.server.parse-long.example1
 ---
 
-Look for `CORE1201 parse-long` in the log.
+Look for `parse-long` in the log.
 
 Save this in `kubejs/server_scripts/parse-long.js`. Start the server.
 
@@ -17,7 +17,7 @@ Save this in `kubejs/server_scripts/parse-long.js`. Start the server.
 ServerEvents.loaded(event => {
 	const Helpers = Java.loadClass('dev.latvian.mods.kubejs.util.UtilsJS')
 	console.info(
-		'CORE1201 parse-long duration ' +
+		'parse-long duration ' +
 			[
 				// Parse a number with a fallback.
 				Helpers.parseLong('52', 5),
@@ -25,8 +25,7 @@ ServerEvents.loaded(event => {
 				Helpers.parseLong('invalid', 5),
 				Helpers.getTickDuration(45),
 				Helpers.getTickDuration('3s')
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

@@ -6,10 +6,13 @@ addon_id: filesjs
 section: Addons
 ---
 
-Text files with [FilesJS 1.3](https://modrinth.com/mod/filesjs/version/E3cCzPpn) on Minecraft 1.20.1 Forge.
+FilesJS 1.3 for Minecraft 1.20.1 Forge.
+
+[Modrinth](https://modrinth.com/mod/filesjs/version/E3cCzPpn) · [Source](https://github.com/xiaoliziawa/Files-JS)
 
 ## Examples
 
+- [Check file and directory notifications](notifications.md)
 - [Work with text files](text-files.md)
 - [Archive a directory of files](catalog.md)
 - [Merge two text files](merge.md)

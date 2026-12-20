@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/json-null-write.js`
 
 ```javascript
@@ -26,9 +24,8 @@ ServerEvents.loaded(event => {
 	// Remove a JSON file.
 	NBTIO.write(nbt, NBT.compoundTag({ n: 21 }))
 	console.info(
-		'CORE1201 created ' +
-			[JsonIO.readJson(json).get('n').asInt, NBTIO.read(nbt).getInt('n')].join('/') +
-			' END'
+		'created ' +
+			[JsonIO.readJson(json).get('n').asInt, NBTIO.read(nbt).getInt('n')].join('/')
 	)
 	// Remove a JSON file.
 	JsonIO.write(json, null)
@@ -40,9 +37,8 @@ ServerEvents.loaded(event => {
 	// Remove a JSON file.
 	NBTIO.write(nbt, null)
 	console.info(
-		'CORE1201 removed ' +
-			[JsonIO.readJson(json) == null, other, NBTIO.read(nbt) == null].join('/') +
-			' END'
+		'removed ' +
+			[JsonIO.readJson(json) == null, other, NBTIO.read(nbt) == null].join('/')
 	)
 })
 ```

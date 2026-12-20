@@ -12,8 +12,6 @@ examples:
 
 Save the following files before starting Minecraft. Restart after changing startup scripts.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/startup_scripts/component-priority.js`
 
 ```javascript
@@ -49,32 +47,30 @@ ServerEvents.recipes(event => {
 		// Select a component by its keys.
 		const decoded = JSON.parse(String(b.write(recipe, again)))
 		console.info(
-			'CORE1201 parts ' +
+			'parts ' +
 				[
 					b.componentType(),
 					b.role().name(),
 					c.role().name(),
 					c.keys.size(),
 					b.componentClass() != null
-				].join('/') +
-				' END'
+				].join('/')
 		)
 		console.info(
-			'CORE1201 json ' +
+			'json ' +
 				[
 					decoded.material.item,
 					decoded.product.item,
 					// Select a component by its keys.
 					b.checkValueHasChanged(value, again)
-				].join('/') +
-				' END'
+				].join('/')
 		)
 		const partial = { material: 'minecraft:diamond' }
 		// Select a component by its keys.
 		const prior = b.hasPriority(recipe, partial)
 		c.hasPriority(keys => keys.contains('material'))
 		console.info(
-			'CORE1201 priority ' +
+			'priority ' +
 				[
 					prior,
 					// Select a component by its keys.
@@ -83,8 +79,7 @@ ServerEvents.recipes(event => {
 					c.hasPriority(recipe, partial),
 					// Select a component by its keys.
 					c.hasPriority(recipe, {})
-				].join('/') +
-				' END'
+				].join('/')
 		)
 	})
 })

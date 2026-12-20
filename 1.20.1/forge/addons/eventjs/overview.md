@@ -6,7 +6,9 @@ addon_id: eventjs
 section: Addons
 ---
 
-Forge events with [EventJS 1.4.0](https://modrinth.com/mod/eventjs/version/oKpBaHUI) on Minecraft 1.20.1 Forge.
+EventJS 1.4.0 for Minecraft 1.20.1 Forge.
+
+[Modrinth](https://modrinth.com/mod/eventjs/version/oKpBaHUI) · [Source](https://github.com/ZZZank/EventJS)
 
 ## Examples
 

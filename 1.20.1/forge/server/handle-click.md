@@ -12,14 +12,12 @@ examples:
 
 Load this server script before opening the test world.
 
-The server listens for `menu`, `close`. The matching sender must send these messages to trigger the callbacks.
-
-Look for `CORE1201` in the log to find the values printed by the script.
+After joining, send `Client.player.sendData('menu')` once from a client tick handler. Use the same method for `close`, allowing each step to finish.
 
 `kubejs/server_scripts/handle-click.js`
 
 ```javascript
-// Pass the message channel and handler.
+// The channel selects which messages reach this function.
 NetworkEvents.dataReceived('menu', event => {
 	const p = event.player
 
@@ -27,15 +25,15 @@ NetworkEvents.dataReceived('menu', event => {
 	p.openChestGUI('Clicks', 1, gui => {
 		// Stop fallback click handling.
 		gui.button(0, 0, 'minecraft:diamond_hoe', 'Garden', e =>
-			console.info('CORE1201 button ' + e.slot.item.hoverName.string + ' END')
+			console.info('button ' + e.slot.item.hoverName.string)
 		)
 		// Stop fallback click handling.
 		gui.slot(1, 0, slot => {
 			slot.setItem(Item.of('minecraft:stick'))
-			slot.setLeftClicked(e => console.info('CORE1201 wrong END'))
+			slot.setLeftClicked(e => console.info('wrong'))
 			slot.resetClickHandlers()
 			function hit(e) {
-				console.info('CORE1201 ' + e.type + '/' + e.button + ' END')
+				console.info('' + e.type + '/' + e.button)
 			}
 			slot.setLeftClicked(hit)
 			slot.setRightClicked(hit)
@@ -46,12 +44,12 @@ NetworkEvents.dataReceived('menu', event => {
 			slot.setShiftRightClicked(hit)
 			slot.setDoubleClicked(hit)
 		})
-		gui.anyClicked = e => console.info('CORE1201 catch ' + e.slot.index + ' END')
+		gui.anyClicked = e => console.info('catch ' + e.slot.index)
 		// Stop fallback click handling.
 		gui.getSlot(2, 0).clicked('pickup', 0, e => e.setHandled(), false)
 	})
 })
-// Pass the message channel and handler.
+// The channel selects which messages reach this function.
 NetworkEvents.dataReceived('close', event => event.player.closeMenu())
 ```
 

@@ -6,7 +6,9 @@ addon_id: ender-io-custom-capacitors
 section: Addons
 ---
 
-Capacitor items with [Ender IO Custom Capacitors 1.0.0](https://www.curseforge.com/minecraft/mc-mods/ender-io-custom-capacitors/files/7433686) on Minecraft 1.20.1 Forge.
+Ender IO Custom Capacitors 1.0.0 for Minecraft 1.20.1 Forge.
+
+[CurseForge](https://www.curseforge.com/minecraft/mc-mods/ender-io-custom-capacitors/files/7433686)
 
 ## Examples
 

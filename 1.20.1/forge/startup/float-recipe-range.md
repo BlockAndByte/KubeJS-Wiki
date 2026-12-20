@@ -8,7 +8,7 @@ examples:
   - core.startup.float-recipe-range.example1
 ---
 
-Look for `CORE1201 float-recipe-range` in the log.
+Look for `float-recipe-range` in the log.
 
 Save this in `kubejs/startup_scripts/float-recipe-range.js`. Restart the server.
 
@@ -20,7 +20,7 @@ StartupEvents.recipeSchemaRegistry(event => {
 	function check(id, original) {
 		const limited = original.min(3).max(7)
 		console.info(
-			'CORE1201 float-recipe-range ' +
+			'float-recipe-range ' +
 				id +
 				' ' +
 				[
@@ -34,8 +34,7 @@ StartupEvents.recipeSchemaRegistry(event => {
 					Number(limited.read(null, 12)),
 					// Adjust a recipe float range.
 					Number(limited.read(null, 4.5))
-				].join('/') +
-				' END'
+				].join('/')
 		)
 	}
 	// Adjust a recipe float range.

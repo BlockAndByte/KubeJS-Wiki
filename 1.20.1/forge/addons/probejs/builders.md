@@ -10,6 +10,7 @@ Requires [ProbeJS 7.0.0](https://modrinth.com/mod/probejs/version/oiljyqSe).
 
 ## What it does
 
+Look up a registry ID to see which builder the game returned. A successful lookup tells you which object you can configure. Check its behavior separately after registration.
 
 ## Builder types checked at startup
 

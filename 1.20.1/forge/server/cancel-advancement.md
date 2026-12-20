@@ -16,12 +16,12 @@ Load this server script before opening the test world.
 // Stop later advancement listeners.
 let block = true
 let events = []
-// Pass the event filter and callback.
+// The first argument selects the advancement. The function handles matching events.
 PlayerEvents.advancement('minecraft:story/root', e => {
 	events.push('grant')
 	if (block) e.cancel()
 })
-// Pass the event filter and callback.
+// The first argument selects the advancement. The function handles matching events.
 PlayerEvents.advancement('minecraft:story/root', e => events.push('second'))
 ```
 

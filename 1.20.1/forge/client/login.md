@@ -10,8 +10,6 @@ examples:
 
 Load this client script before joining the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/client_scripts/login.js`
 
 ```javascript
@@ -19,7 +17,7 @@ Look for `CORE1201` in the log to find the values printed by the script.
 let joined = false
 ClientEvents.loggedIn(event => {
 	joined = true
-	console.info('CORE1201 client join END')
+	console.info('client join')
 })
 ```
 

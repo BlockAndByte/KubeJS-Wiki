@@ -6,7 +6,9 @@ addon_id: configjs
 section: Addons
 ---
 
-Forge configuration with [ConfigJS 1.0.3](https://modrinth.com/mod/configjs/version/YdXVW2FK) on Minecraft 1.20.1 Forge.
+ConfigJS 1.0.3 for Minecraft 1.20.1 Forge.
+
+[Modrinth](https://modrinth.com/mod/configjs/version/YdXVW2FK) · [Source](https://github.com/Notenoughmail/ConfigJS)
 
 ## Examples
 

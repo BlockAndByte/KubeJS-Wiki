@@ -8,7 +8,7 @@ examples:
   - core.server.custom-ingredient.example1
 ---
 
-Look for `CORE1201 custom-ingredient` in the log.
+Look for `custom-ingredient` in the log.
 
 Save this in `kubejs/server_scripts/custom-ingredient.js`. Start the server.
 
@@ -21,15 +21,14 @@ ServerEvents.loaded(event => {
 	const extra = Ingredient.custom('minecraft:stick', stack => stack.count > 1)
 	const custom = Ingredient.custom(stack => stack.id === 'minecraft:coal')
 	console.info(
-		'CORE1201 custom-ingredient custom ' +
+		'custom-ingredient custom ' +
 			[
 				extra.test(stick),
 				extra.test(stick.withCount(2)),
 				extra.test(coal.withCount(2)),
 				custom.test(coal),
 				custom.test(stick)
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

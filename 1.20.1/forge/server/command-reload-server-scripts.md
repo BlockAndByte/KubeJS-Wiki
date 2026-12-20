@@ -12,9 +12,7 @@ examples:
 
 Load this server script before opening the test world.
 
-The server listens for `read`. The matching sender must send the message to trigger the callbacks.
-
-Look for `CORE1201` in the log to find the values printed by the script.
+From the client, send `Client.player.sendData('read')` once before and once after `/kjs reload server_scripts`.
 
 `kubejs/server_scripts/command-reload-server-scripts.js`
 
@@ -24,18 +22,17 @@ global.serverPass = (global.serverPass || 0) + 1
 ServerEvents.recipes(event => {
 	global.recipePass = (global.recipePass || 0) + 1
 })
-// Pass the message channel and handler.
+// The channel selects which messages reach this function.
 NetworkEvents.dataReceived('read', event => {
 	console.info(
-		'CORE1201 passes ' +
+		'passes ' +
 			[
 				Number(global.serverPass),
 				Number(global.recipePass),
 				event.server.recipeManager
 					.byKey(Utils.id('minecraft:diamond_hoe'))
 					.isPresent()
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

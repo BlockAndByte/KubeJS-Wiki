@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/fill-forge-tank.js`
 
 ```javascript
@@ -41,17 +39,15 @@ ServerEvents.loaded(event => {
 		'drain(int,net.minecraftforge.fluids.capability.IFluidHandler$FluidAction)'
 	](300, Action.EXECUTE)
 	console.info(
-		'CORE1201 fill ' +
-			[sim, before, accepted, state.amount, state.tag.getInt('grade')].join('/') +
-			' END'
+		'fill ' +
+			[sim, before, accepted, state.amount, state.tag.getInt('grade')].join('/')
 	)
 	console.info(
-		'CORE1201 filter ' + [incompatible, plain, remainder, water.amount].join('/') + ' END'
+		'filter ' + [incompatible, plain, remainder, water.amount].join('/')
 	)
 	console.info(
-		'CORE1201 drain ' +
-			[drained.amount, drained.tag.getInt('grade'), tank.fluidAmount].join('/') +
-			' END'
+		'drain ' +
+			[drained.amount, drained.tag.getInt('grade'), tank.fluidAmount].join('/')
 	)
 })
 ```

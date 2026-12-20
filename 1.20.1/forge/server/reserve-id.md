@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/reserve-id.js`
 
 ```javascript
@@ -35,13 +33,12 @@ ServerEvents.recipes(event => {
 		// Reserve a recipe identifier.
 		const b = event.takeId(recipe, 'kubejs:', 'tool')
 		console.info(
-			'CORE1201 reserved ' +
-				[a, b, recipe.json.get('kubejs:stage').asString].join('/') +
-				' END'
+			'reserved ' +
+				[a, b, recipe.json.get('kubejs:stage').asString].join('/')
 		)
 	})
 	console.info(
-		'CORE1201 strict ' + [strict, Recipe.itemErrors === original].join('/') + ' END'
+		'strict ' + [strict, Recipe.itemErrors === original].join('/')
 	)
 })
 ```

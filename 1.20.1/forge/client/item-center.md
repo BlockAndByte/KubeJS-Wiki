@@ -10,8 +10,6 @@ examples:
 
 Load this client script before joining the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/client_scripts/item-center.js`
 
 ```javascript
@@ -63,9 +61,8 @@ ClientEvents.paintScreen(event => {
 				if (p(84) !== '0,0,0') stone++
 			}
 		console.info(
-			'CORE1201 sprites ' +
-				[count > 0, same, item, stone > count, stone < 256].join('/') +
-				' END'
+			'sprites ' +
+				[count > 0, same, item, stone > count, stone < 256].join('/')
 		)
 	} finally {
 		img.close()

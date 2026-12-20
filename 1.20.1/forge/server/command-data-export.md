@@ -12,8 +12,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/command-data-export.js`
 
 ```javascript
@@ -26,7 +24,7 @@ ServerEvents.loaded(event => {
 	const more = run('kjs persistent_data server merge {garden:{wheat:6}}')
 	const garden = s.persistentData.getCompound('garden')
 	console.info(
-		'CORE1201 merge ' +
+		'merge ' +
 			[
 				merge,
 				more,
@@ -34,18 +32,16 @@ ServerEvents.loaded(event => {
 				garden.getInt('wheat'),
 				run('kjs persistent_data server get garden'),
 				run('kjs persistent_data server get *')
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	const area = run('kjs persistent_data dimension minecraft:overworld merge {harvest:32}')
 	console.info(
-		'CORE1201 scope ' +
+		'scope ' +
 			[
 				area,
 				l.persistentData.getInt('harvest'),
 				s.persistentData.getInt('harvest')
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	run('scoreboard objectives add orchard dummy')
 	const write = run('kjs persistent_data server scoreboard export harvest Farmer orchard')
@@ -55,22 +51,20 @@ ServerEvents.loaded(event => {
 		'kjs persistent_data dimension minecraft:overworld scoreboard import harvest Farmer orchard'
 	)
 	console.info(
-		'CORE1201 scores ' +
-			[write, count, read, l.persistentData.getInt('harvest')].join('/') +
-			' END'
+		'scores ' +
+			[write, count, read, l.persistentData.getInt('harvest')].join('/')
 	)
 	run('scoreboard objectives remove orchard')
 	const clear = run('kjs persistent_data server remove garden')
 	run('kjs persistent_data dimension minecraft:overworld remove harvest')
 	console.info(
-		'CORE1201 clear ' +
+		'clear ' +
 			[
 				clear,
 				s.persistentData.contains('garden'),
 				s.persistentData.getInt('harvest'),
 				l.persistentData.contains('harvest')
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	run('kjs persistent_data server remove harvest')
 })

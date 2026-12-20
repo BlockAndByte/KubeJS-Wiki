@@ -6,7 +6,9 @@ addon_id: kubejs-eyejs
 section: Addons
 ---
 
-Structure eyes with [EyeJS 1.0.0](https://www.curseforge.com/minecraft/mc-mods/kubejs-eyejs/files/8508438) on Minecraft 1.20.1 Forge.
+EyeJS 1.0.0 for Minecraft 1.20.1 Forge.
+
+[CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs-eyejs/files/8508438)
 
 ## Examples
 

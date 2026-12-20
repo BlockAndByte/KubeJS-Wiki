@@ -6,7 +6,9 @@ addon_id: malumjs
 section: Addons
 ---
 
-Spirit items with [MalumJS 0.8.0](https://www.curseforge.com/minecraft/mc-mods/malumjs/files/10266457) on Minecraft 1.20.1 Forge.
+MalumJS 0.8.0 for Minecraft 1.20.1 Forge.
+
+[CurseForge](https://www.curseforge.com/minecraft/mc-mods/malumjs/files/10266457)
 
 ## Examples
 

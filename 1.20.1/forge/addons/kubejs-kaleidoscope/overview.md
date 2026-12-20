@@ -6,7 +6,9 @@ addon_id: kubejs-kaleidoscope
 section: Addons
 ---
 
-Cooking tools with [KubeJS Kaleidoscope 1.1.0-mc1.20.1-forge](https://modrinth.com/mod/kubejs-kaleidoscope/version/jQEViu5y) on Minecraft 1.20.1 Forge.
+KubeJS Kaleidoscope 1.1.0-mc1.20.1-forge for Minecraft 1.20.1 Forge.
+
+[Modrinth](https://modrinth.com/mod/kubejs-kaleidoscope/version/jQEViu5y) · [Source](https://github.com/WitherRedstone/Kubejs-Kaleidoscope)
 
 ## Examples
 

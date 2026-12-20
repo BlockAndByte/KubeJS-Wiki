@@ -6,7 +6,9 @@ addon_id: kubejs-addon-blood-magic
 section: Addons
 ---
 
-Blood Altar recipes with [KubeJS Blood Magic 1.20.1-1.0.3](https://www.curseforge.com/minecraft/mc-mods/kubejs-addon-blood-magic/files/9840001) on Minecraft 1.20.1 Forge.
+KubeJS Blood Magic 1.20.1-1.0.3 for Minecraft 1.20.1 Forge.
+
+[CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs-addon-blood-magic/files/9840001)
 
 ## Examples
 

@@ -6,10 +6,13 @@ addon_id: revelationaryjs
 section: Addons
 ---
 
-Item disguises with [RevelationaryJS 2001forge-1.1.0](https://www.curseforge.com/minecraft/mc-mods/revelationaryjs/files/5109611) on Minecraft 1.20.1 Forge.
+RevelationaryJS 2001forge-1.1.0 for Minecraft 1.20.1 Forge.
+
+[CurseForge](https://www.curseforge.com/minecraft/mc-mods/revelationaryjs/files/5109611)
 
 ## Examples
 
+- [Reveal disguised item icons](disguise-icons.md)
 - [Detect revelation registration](registration.md)
 - [Register an item disguise](cloak-item.md)
 - [Register an item disguise from JSON](json-disguise.md)

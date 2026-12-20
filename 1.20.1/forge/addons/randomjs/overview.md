@@ -6,7 +6,9 @@ addon_id: randomjs
 section: Addons
 ---
 
-Block support rules with [RandomJS 1.0.0-A](https://modrinth.com/mod/randomjs/version/Ra4rZuly) on Minecraft 1.20.1 Forge.
+RandomJS 1.0.0-A for Minecraft 1.20.1 Forge.
+
+[Modrinth](https://modrinth.com/mod/randomjs/version/Ra4rZuly) · [Source](https://github.com/skyraah/RandomJS)
 
 ## Examples
 

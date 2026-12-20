@@ -12,8 +12,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/passengers.js`
 
 ```javascript
@@ -26,7 +24,7 @@ ServerEvents.loaded(event => {
 	pig.y = 80
 	pig.z = 2.5
 	pig.spawn()
-	// Pass the x, y and z coordinates.
+	// Move to the given X, Y and Z coordinates. Y sets the height.
 	z.setPosition(2, 80, 2)
 	z.spawn()
 	const board = l.scoreboard
@@ -39,27 +37,25 @@ ServerEvents.loaded(event => {
 	const mounted = z.startRiding(pig, true)
 	const size = pig.passengers.size()
 	z.stopRiding()
-	console.info('CORE1201 pos ' + [location.join('/')].join('/') + ' END')
+	console.info('pos ' + [location.join('/')].join('/'))
 	console.info(
-		'CORE1201 member ' +
+		'member ' +
 			[
 				prior === '',
 				pig.teamId,
 				pig.isOnScoreboardTeam('sample'),
 				pig.isOnScoreboardTeam('other')
-			].join('/') +
-			' END'
+			].join('/')
 	)
-	console.info('CORE1201 ride ' + [mounted, size, pig.passengers.size()].join('/') + ' END')
+	console.info('ride ' + [mounted, size, pig.passengers.size()].join('/'))
 	console.info(
-		'CORE1201 types ' +
+		'types ' +
 			[
 				l.createEntity('minecraft:item_frame').isFrame(),
 				l.createEntity('minecraft:bat').isAmbientCreature(),
 				l.createEntity('minecraft:squid').isWaterCreature(),
 				l.createEntity('minecraft:cod').isWaterCreature()
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

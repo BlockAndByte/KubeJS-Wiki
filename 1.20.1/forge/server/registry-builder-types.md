@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/registry-builder-types.js`
 
 ```javascript
@@ -37,26 +35,24 @@ ServerEvents.loaded(event => {
 	ids.forEach(id => {
 		const info = R[id]
 		console.info(
-			'CORE1201 ' +
+			'' +
 				id +
 				' ' +
 				[info.getDefaultType().type(), Object.keys(info.types).sort().join(',')].join(
 					'/'
-				) +
-				' END'
+				)
 		)
 	})
 	const hoe = Utils.id('minecraft:diamond_hoe')
 	console.info(
-		'CORE1201 lookup ' +
+		'lookup ' +
 			[
 				R.ITEM.hasValue(hoe),
 				R.BLOCK.hasValue(hoe),
 				R.ITEM.hasValue(Utils.id('minecraft:absent_tool')),
 				R.ITEM.getId(R.ITEM.getValue(hoe)),
 				R.ITEM.entrySet().size() > 500
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

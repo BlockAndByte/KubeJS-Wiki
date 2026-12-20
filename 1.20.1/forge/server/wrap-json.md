@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/wrap-json.js`
 
 ```javascript
@@ -23,7 +21,7 @@ ServerEvents.loaded(event => {
 	const b = JsonIO.parseRaw('{"wood":"oak"}')
 	const types = [T.ANY, T.MAP, T.LIST]
 	console.info(
-		'CORE1201 gates ' +
+		'gates ' +
 			types
 				.map(t =>
 					[
@@ -35,11 +33,10 @@ ServerEvents.loaded(event => {
 						U.wrap(b, t) != null
 					].join('/')
 				)
-				.join(',') +
-			' END'
+				.join(',')
 	)
 	console.info(
-		'CORE1201 data ' +
+		'data ' +
 			[
 				// Choose a JSON conversion mode.
 				U.wrap(a, T.LIST).size(),
@@ -49,14 +46,12 @@ ServerEvents.loaded(event => {
 				U.wrap(Utils.id('minecraft:oak_log'), T.ANY),
 				// Choose a JSON conversion mode.
 				U.wrap(JsonIO.parseRaw('null'), T.ANY) == null
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	const item = Item.of('minecraft:stick').getClass()
 	console.info(
-		'CORE1201 type ' +
-			[U.getRawType(item) === item, U.toMappedTypeString(item)].join('/') +
-			' END'
+		'type ' +
+			[U.getRawType(item) === item, U.toMappedTypeString(item)].join('/')
 	)
 })
 ```

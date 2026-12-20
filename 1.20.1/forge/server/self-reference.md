@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/self-reference.js`
 
 ```javascript
@@ -38,9 +36,8 @@ ServerEvents.loaded(event => {
 		Text.of('oak')
 	]
 	console.info(
-		'CORE1201 server ' +
-			objects.map(o => typeof o.self === 'function' && o.self() === o).join('/') +
-			' END'
+		'server ' +
+			objects.map(o => typeof o.self === 'function' && o.self() === o).join('/')
 	)
 })
 ```

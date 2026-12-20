@@ -29,3 +29,9 @@ GUIEvents.createUI('example:orchard', event => {
 	console.info('Built ' + event.title + '/' + event.labels.size() + '/' + event.buttons.size())
 })
 ```
+
+## Recognize an inventory screen
+
+Neither form of `GUIEvents.createInventoryUI` fired when the player inventory or a chest opened.
+
+At a client tick, check `Client.screen` against `InventoryScreen` or `ContainerScreen` with `instanceof`. The player inventory and a chest were distinguishable. This detects screens without creating a custom inventory.

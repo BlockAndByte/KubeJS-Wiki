@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/filter-tag-reference.js`
 
 ```javascript
@@ -46,9 +44,9 @@ ServerEvents.tags('item', event => {
 			.map(v => (v ? 1 : 0))
 			.join('')
 	}
-	console.info('CORE1201 cases ' + [a, b, c, d, e, all].map(result).join('/') + ' END')
+	console.info('cases ' + [a, b, c, d, e, all].map(result).join('/'))
 	console.info(
-		'CORE1201 refs ' +
+		'refs ' +
 			[
 				b.namespace(),
 				c.pattern().pattern(),
@@ -56,8 +54,7 @@ ServerEvents.tags('item', event => {
 				all.filters().size(),
 				all.unwrap().count(),
 				a.unwrap().count()
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/recipe-component-roles.js`
 
 ```javascript
@@ -25,7 +23,7 @@ ServerEvents.recipes(event => {
 		const a = r.getAllValueMap().get('ingredient').copy()
 		const b = r.getAllValueMap().get('result').copy()
 		console.info(
-			'CORE1201 roles ' +
+			'roles ' +
 				[
 					// Test an individual recipe component.
 					a.isInput(r, input),
@@ -37,8 +35,7 @@ ServerEvents.recipes(event => {
 					b.isOutput(r, output),
 					// Test an individual recipe component.
 					b.isOutput(r, input)
-				].join('/') +
-				' END'
+				].join('/')
 		)
 		const initial = b.shouldWrite()
 		const old = b.setValue(null)
@@ -47,7 +44,7 @@ ServerEvents.recipes(event => {
 		const reset = b.shouldWrite()
 		b.write()
 		console.info(
-			'CORE1201 copy ' +
+			'copy ' +
 				[
 					initial,
 					invalid,
@@ -55,8 +52,7 @@ ServerEvents.recipes(event => {
 					b.shouldWrite(),
 					b.checkEmpty() === '',
 					r.getAllValueMap().get('result').shouldWrite()
-				].join('/') +
-				' END'
+				].join('/')
 		)
 	})
 })

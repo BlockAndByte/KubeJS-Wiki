@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/console-debug.js`
 
 ```javascript
@@ -20,11 +18,11 @@ ServerEvents.loaded(event => {
 	const before = console.debugEnabled
 	const line = console.getScriptLine()
 	// Control debug output.
-	console.log('CORE1201 first END', 'CORE1201 second END')
+	console.log('first', 'second')
 	// Control debug output.
-	console.infof('CORE1201 %s %s END', 'info', 'oak')
+	console.infof('%s %s', 'info', 'oak')
 	// Control debug output.
-	console.warnf('CORE1201 %s %s END', 'warn', 'birch')
+	console.warnf('%s %s', 'warn', 'birch')
 	console.group()
 	const grouped = console.info('nested')
 	console.groupEnd()
@@ -36,22 +34,20 @@ ServerEvents.loaded(event => {
 	const on = console.debugf('value %s', 'spruce')
 	console.debugEnabled = before
 	console.info(
-		'CORE1201 group ' +
+		'group ' +
 			grouped.group.length() +
 			'/' +
 			normal.group.length() +
 			'/' +
-			line +
-			' END'
+			line
 	)
 	console.info(
-		'CORE1201 debug ' +
+		'debug ' +
 			(off == null) +
 			'/' +
 			on.message +
 			'/' +
-			(console.debugEnabled === before) +
-			' END'
+			(console.debugEnabled === before)
 	)
 })
 ```

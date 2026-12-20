@@ -10,8 +10,6 @@ examples:
 
 Load this client script before joining the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/client_scripts/toast-icon-offset.js`
 
 ```javascript
@@ -51,9 +49,8 @@ ClientEvents.paintScreen(event => {
 	c.draw(Client, event.graphics, 68, 20, 16)
 	event.graphics.flush()
 	console.info(
-		'CORE1201 ids ' +
-			[a.texture(), b.sprite().contents().name(), c.stack().id].join(',') +
-			' END'
+		'ids ' +
+			[a.texture(), b.sprite().contents().name(), c.stack().id].join(',')
 	)
 	const img = Shot.takeScreenshot(Client.mainRenderTarget)
 	try {
@@ -81,7 +78,7 @@ ClientEvents.paintScreen(event => {
 					item = false
 			}
 		console.info(
-			'CORE1201 icons ' + [count > 0, same, item && !original].join('/') + ' END'
+			'icons ' + [count > 0, same, item && !original].join('/')
 		)
 	} finally {
 		img.close()

@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/fluid-json.js`
 
 ```javascript
@@ -28,37 +26,33 @@ ServerEvents.loaded(event => {
 	water.removeChance()
 	water.nbt = null
 	console.info(
-		'CORE1201 raw ' +
+		'raw ' +
 			[data.fluid, data.amount, data.chance, String(data.nbt).includes('rank')].join(
 				'/'
-			) +
-			' END'
+			)
 	)
 	console.info(
-		'CORE1201 restored ' +
+		'restored ' +
 			[
 				restored.id,
 				restored.amount,
 				restored.hasChance(),
 				restored.nbt.rank,
 				restored.withChance(data.chance).chance
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 clear ' +
+		'clear ' +
 			[
 				has,
 				water.hasChance(),
 				water.toJson().has('chance'),
 				water.toJson().has('nbt')
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 backing ' +
-			[Fluid.getId(water.fluid), water.fluidStack.amount].join('/') +
-			' END'
+		'backing ' +
+			[Fluid.getId(water.fluid), water.fluidStack.amount].join('/')
 	)
 })
 ```

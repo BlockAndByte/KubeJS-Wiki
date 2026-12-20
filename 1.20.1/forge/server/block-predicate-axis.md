@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/block-predicate-axis.js`
 
 ```javascript
@@ -29,29 +27,27 @@ ServerEvents.loaded(event => {
 	const both = P.of(['minecraft:oak_log', 'minecraft:stone'])
 	const exact = P.fromString('minecraft:oak_log[axis=x]')
 	console.info(
-		'CORE1201 axes ' +
+		'axes ' +
 			[
 				a.getBlockProperties().size(),
 				a.checkState(x),
 				a.checkState(y),
 				exact.test(x),
 				exact.test(y)
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 sets ' +
+		'sets ' +
 			[
 				both.getBlockIds().size(),
 				both.getBlocks().size(),
 				both.getBlockStates().size(),
 				both.testBlock(B.STONE),
 				both.testBlock(B.DIRT)
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 rule ' +
+		'rule ' +
 			[
 				tag.test(x),
 				// Match a block property.
@@ -60,8 +56,7 @@ ServerEvents.loaded(event => {
 				P.ruleTestOf('minecraft:stone').test(y, l.random),
 				P.fromString('*').test(x),
 				P.fromString('-').test(x)
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

@@ -10,8 +10,6 @@ examples:
 
 Save the following script before starting Minecraft. Restart after changing startup scripts.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/startup_scripts/recipe-computed-default.js`
 
 ```javascript
@@ -37,13 +35,12 @@ StartupEvents.recipeSchemaRegistry(event => {
 	n.registerBasic('defaults', a, b, fixed, d)
 	global.defaultSchema = n.get('defaults').schema
 	console.info(
-		'CORE1201 option ' +
+		'option ' +
 			[
 				d['optional()'](),
 				a['optional()'](),
 				d.includeInAutoConstructors() === false
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

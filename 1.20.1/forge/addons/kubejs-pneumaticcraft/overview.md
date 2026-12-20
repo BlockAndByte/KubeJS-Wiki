@@ -6,7 +6,9 @@ addon_id: kubejs-pneumaticcraft
 section: Addons
 ---
 
-Explosion crafting with [KubeJS PneumaticCraft 201.0.1](https://www.curseforge.com/minecraft/mc-mods/kubejs-pneumaticcraft/files/8973756) on Minecraft 1.20.1 Forge.
+KubeJS PneumaticCraft 201.0.1 for Minecraft 1.20.1 Forge.
+
+[CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs-pneumaticcraft/files/8973756)
 
 ## Examples
 

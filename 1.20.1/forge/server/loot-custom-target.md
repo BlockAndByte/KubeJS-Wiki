@@ -12,8 +12,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/loot-custom-target.js`
 
 ```javascript
@@ -39,7 +37,7 @@ ServerEvents.loaded(event => {
 	function check(id) {
 		const n = s.runCommandSilent('loot replace block 0 80 0 container.0 loot ' + id)
 		console.info(
-			'CORE1201 ' + id + ' ' + [n, inv.getStackInSlot(0).id].join('/') + ' END'
+			'' + id + ' ' + [n, inv.getStackInSlot(0).id].join('/')
 		)
 		// Keep a block's original loot table.
 		inv.setStackInSlot(0, Item.empty)

@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/chest-slot-backing.js`
 
 ```javascript
@@ -45,9 +43,9 @@ ServerEvents.loaded(event => {
 			shape.playerSlotsX,
 			shape.playerSlotsY
 		].join('/')
-	console.info('CORE1201 default ' + size() + ' END')
+	console.info('default ' + size())
 	shape.setInventory(inv)
-	console.info('CORE1201 bound ' + size() + ' END')
+	console.info('bound ' + size())
 	// Link a chest slot to an inventory.
 	const menu = new Menu(null, Text.of('Slots'), 2)
 	// Link a chest slot to an inventory.
@@ -63,7 +61,7 @@ ServerEvents.loaded(event => {
 	const shown = slot.getItem().id
 	slot.inventorySlot = -1
 	console.info(
-		'CORE1201 backing ' + [index, hoe, shown, slot.getItem().id].join('/') + ' END'
+		'backing ' + [index, hoe, shown, slot.getItem().id].join('/')
 	)
 })
 ```

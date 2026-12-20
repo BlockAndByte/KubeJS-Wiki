@@ -10,8 +10,6 @@ examples:
 
 Load this client script before joining the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/client_scripts/null-tint.js`
 
 ```javascript
@@ -29,7 +27,7 @@ ClientEvents.tick(event => {
 		var block = new Block((s, l, p, i) => (i === 1 ? Color.of(0xff0000) : null))
 		var item = new ItemTint((s, i) => (i === 1 ? Color.of(0x0000ff) : null))
 		console.info(
-			'CORE1201 default ' +
+			'default ' +
 				[
 					// Leave a tint layer unchanged.
 					block.getColor(state, null, null, 0),
@@ -37,24 +35,21 @@ ClientEvents.tick(event => {
 					item.getColor(stick, 0),
 					block.function() != null,
 					item.function() != null
-				].join('/') +
-				' END'
+				].join('/')
 		)
 		console.info(
-			'CORE1201 custom ' +
+			'custom ' +
 				[
 					// Leave a tint layer unchanged.
 					block.getColor(state, null, null, 1) & 0xffffff,
 					// Leave a tint layer unchanged.
 					item.getColor(stick, 1) & 0xffffff
-				].join('/') +
-				' END'
+				].join('/')
 		)
 		var vector = Maps.NAME_MAP.get('grass').rgb()
 		console.info(
-			'CORE1201 grass ' +
-				[vector.x(), vector.y(), vector.z()].map(v => Math.round(v * 255)).join('/') +
-				' END'
+			'grass ' +
+				[vector.x(), vector.y(), vector.z()].map(v => Math.round(v * 255)).join('/')
 		)
 	}
 })

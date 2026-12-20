@@ -12,9 +12,7 @@ examples:
 
 Load this server script before opening the test world.
 
-The server listens for `give`, `check`. The matching sender must send these messages to trigger the callbacks.
-
-Look for `CORE1201` in the log to find the values printed by the script.
+After joining, send `Client.player.sendData('give')` once from a client tick handler. Use the food until the player finishes eating, then send `check`.
 
 `kubejs/server_scripts/eating-sides.js`
 
@@ -22,31 +20,30 @@ Look for `CORE1201` in the log to find the values printed by the script.
 // Choose where to listen for eating.
 let clicks = 0,
 	eats = 0
-// Pass the event filter and callback.
+// The first argument selects the item. The function handles matching events.
 ItemEvents.rightClicked('minecraft:apple', event => clicks++)
-// Pass the event filter and callback.
+// The first argument selects the item. The function handles matching events.
 ItemEvents.foodEaten('minecraft:apple', event => eats++)
-// Pass the message channel and handler.
+// The channel selects which messages reach this function.
 NetworkEvents.dataReceived('give', event => {
 	const p = event.player
 
 	event.server.runCommandSilent('gamerule doMobSpawning false')
 	event.server.runCommandSilent('difficulty normal')
 	p.foodData.foodLevel = 10
-	// Pass the hand and item stack.
+	// Select the hand and give it the specified stack.
 	p.setItemInHand(
 		Java.loadClass('net.minecraft.world.InteractionHand').MAIN_HAND,
-		// Pass the item and count or data.
+		// Build a stack from the item and the requested count.
 		Item.of('minecraft:apple', 2)
 	)
 })
-// Pass the message channel and handler.
+// The channel selects which messages reach this function.
 NetworkEvents.dataReceived('check', event => {
 	const p = event.player
 	console.info(
-		'CORE1201 server ' +
-			[clicks > 0, eats, p.mainHandItem.count, p.foodData.foodLevel].join('/') +
-			' END'
+		'server ' +
+			[clicks > 0, eats, p.mainHandItem.count, p.foodData.foodLevel].join('/')
 	)
 })
 ```

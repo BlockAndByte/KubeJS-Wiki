@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/output-transformer.js`
 
 ```javascript
@@ -33,22 +31,21 @@ ServerEvents.recipes(event => {
 			return value
 		})
 		console.info(
-			'CORE1201 records ' +
+			'records ' +
 				[
 					a.with() === iron,
 					b.with() === tool,
 					a.transformer() != null,
 					b.transformer() != null,
 					seen.length
-				].join('/') +
-				' END'
+				].join('/')
 		)
 		const input = r.getAllValueMap().get('key').copy()
 		const output = r.getAllValueMap().get('result').copy()
-		// Pass the recipe filter, old input and replacement.
+		// Supply the recipe, then the input to match and its replacement.
 		const x = input.replaceInput(r, 'minecraft:diamond', a)
 		console.info(
-			'CORE1201 input ' +
+			'input ' +
 				[
 					x,
 					seen.length,
@@ -56,13 +53,12 @@ ServerEvents.recipes(event => {
 					input.isInput(r, 'minecraft:iron_ingot'),
 					// Transform a replacement output.
 					input.isInput(r, 'minecraft:diamond')
-				].join('/') +
-				' END'
+				].join('/')
 		)
-		// Pass the recipe filter, old result and replacement.
+		// Supply the recipe, then the output to match and its replacement.
 		const y = output.replaceOutput(r, 'minecraft:diamond_pickaxe', b)
 		console.info(
-			'CORE1201 output ' +
+			'output ' +
 				[
 					y,
 					seen.join(','),
@@ -70,26 +66,24 @@ ServerEvents.recipes(event => {
 					output.isOutput(r, 'minecraft:iron_pickaxe'),
 					// Transform a replacement output.
 					output.isOutput(r, 'minecraft:diamond_pickaxe')
-				].join('/') +
-				' END'
+				].join('/')
 		)
-		// Pass the recipe filter, old input and replacement.
+		// Supply the input to match and its replacement.
 		const direct = r.replaceInput('minecraft:diamond', iron)
-		// Pass the recipe filter, old result and replacement.
+		// Supply the output to match and its replacement.
 		const result = r.replaceOutput('minecraft:diamond_pickaxe', b)
-		console.info('CORE1201 live ' + [direct, result, seen.join(',')].join('/') + ' END')
+		console.info('live ' + [direct, result, seen.join(',')].join('/'))
 	})
 })
 ServerEvents.loaded(event => {
 	const s = event.server
 	const r = s.recipeManager.byKey(Utils.id('minecraft:diamond_pickaxe')).get()
 	console.info(
-		'CORE1201 saved ' +
+		'saved ' +
 			[
 				r.getResultItem(s.registryAccess()).id,
 				r.ingredients.get(0).test(Item.of('minecraft:iron_ingot'))
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

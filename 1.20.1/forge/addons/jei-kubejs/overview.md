@@ -6,7 +6,9 @@ addon_id: jei-kubejs
 section: Addons
 ---
 
-JEI registration with [JEI KubeJS 1.1.0](https://www.curseforge.com/minecraft/mc-mods/jei-kubejs/files/9414954) on Minecraft 1.20.1 Forge.
+JEI KubeJS 1.1.0 for Minecraft 1.20.1 Forge.
+
+[CurseForge](https://www.curseforge.com/minecraft/mc-mods/jei-kubejs/files/9414954)
 
 ## Examples
 

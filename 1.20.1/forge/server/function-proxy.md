@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/function-proxy.js`
 
 ```javascript
@@ -23,9 +21,8 @@ ServerEvents.loaded(event => {
 	// Adapt a callback to a Java supplier.
 	const proxy = U.makeFunctionProxy(console.scriptType, Supplier, () => ++count)
 	console.info(
-		'CORE1201 calls ' +
-			[count, Number(proxy.get()), Number(proxy.get()), count].join('/') +
-			' END'
+		'calls ' +
+			[count, Number(proxy.get()), Number(proxy.get()), count].join('/')
 	)
 })
 ```

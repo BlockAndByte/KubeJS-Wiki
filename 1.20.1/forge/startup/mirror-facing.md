@@ -13,7 +13,7 @@ Save the following script before starting Minecraft. Restart after changing star
 `kubejs/startup_scripts/mirror-facing.js`
 
 ```javascript
-// Pass the registry ID and registration callback.
+// The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('block', event => {
 	const Props = Java.loadClass(
 		'net.minecraft.world.level.block.state.properties.BlockStateProperties'

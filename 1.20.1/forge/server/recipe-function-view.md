@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/recipe-function-view.js`
 
 ```javascript
@@ -22,14 +20,13 @@ ServerEvents.recipes(event => {
 	const NS = Java.loadClass('dev.latvian.mods.kubejs.recipe.schema.RecipeNamespace')
 	const schema = NS.getAll().get('minecraft').get('crafting_shaped').schema
 	console.info(
-		'CORE1201 callable ' +
+		'callable ' +
 			[
 				typeof type,
 				typeof type.idString,
 				typeof type.schemaType,
 				schema.recipeType != null
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	event.remove({ id: 'minecraft:diamond_pickaxe' })
 	const recipe = event
@@ -40,23 +37,21 @@ ServerEvents.recipes(event => {
 		})
 		.id('minecraft:diamond_pickaxe')
 	console.info(
-		'CORE1201 access ' +
+		'access ' +
 			[
 				typeof recipe.builderFunctions,
 				typeof recipe.result,
 				typeof recipe.result.componentValue,
 				typeof recipe.result.recipe,
 				recipe.getType()
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ServerEvents.loaded(event => {
 	const r = event.server.recipeManager.byKey(Utils.id('minecraft:diamond_pickaxe')).get()
 	console.info(
-		'CORE1201 actual ' +
-			[r.width, r.height, r.getResultItem(event.server.registryAccess()).id].join('/') +
-			' END'
+		'actual ' +
+			[r.width, r.height, r.getResultItem(event.server.registryAccess()).id].join('/')
 	)
 })
 ```

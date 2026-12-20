@@ -21,5 +21,5 @@ A diamond pickaxe stack reports `net.minecraft.world.item.ItemStack`. The class 
 ```javascript
 // Read the Java class name of a diamond pickaxe stack.
 const stackResult = ClassJSUtils.getClassName(Item.of('minecraft:diamond_pickaxe').getClass())
-console.info('CORE1201 stack ' + stackResult + ' END')
+console.info('stack ' + stackResult)
 ```

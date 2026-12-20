@@ -8,7 +8,7 @@ examples:
   - core.server.for-each-recipe.example1
 ---
 
-Look for `CORE1201 for-each-recipe` in the log.
+Look for `for-each-recipe` in the log.
 
 Save this in `kubejs/server_scripts/for-each-recipe.js`. Start the server.
 
@@ -19,7 +19,7 @@ ServerEvents.recipes(event => {
 	let ids = []
 	// Visit each matching recipe.
 	event.forEachRecipe(picks, r => ids.push(String(r.id)))
-	console.info('CORE1201 for-each-recipe loop ' + ids.sort().join(',') + ' END')
+	console.info('for-each-recipe loop ' + ids.sort().join(','))
 })
 ```
 

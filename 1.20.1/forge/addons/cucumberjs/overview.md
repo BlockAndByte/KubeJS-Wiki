@@ -6,7 +6,9 @@ addon_id: cucumberjs
 section: Addons
 ---
 
-Sickle items with [CucumberJS 0.0.4-1.20.1](https://modrinth.com/mod/cucumberjs/version/9AooV7W5) on Minecraft 1.20.1 Forge.
+CucumberJS 0.0.4-1.20.1 for Minecraft 1.20.1 Forge.
+
+[Modrinth](https://modrinth.com/mod/cucumberjs/version/9AooV7W5) · [Source](https://github.com/Bluemethyst/CucumberJS)
 
 ## Examples
 

@@ -8,7 +8,7 @@ examples:
   - core.server.angle-difference.example1
 ---
 
-Look for `CORE1201 angle-difference` in the log.
+Look for `angle-difference` in the log.
 
 Save this in `kubejs/server_scripts/angle-difference.js`. Start the server.
 
@@ -17,7 +17,7 @@ Save this in `kubejs/server_scripts/angle-difference.js`. Start the server.
 ServerEvents.loaded(event => {
 	const k = KMath
 	console.info(
-		'CORE1201 angle-difference degrees ' +
+		'angle-difference degrees ' +
 			[
 				k.deg(k.PI),
 				k.rad(180) === k.PI,
@@ -28,8 +28,7 @@ ServerEvents.loaded(event => {
 				k.rotateIfNecessary(0, 50, 20),
 				// Find the shortest angular difference.
 				k.approachDegrees(170, -170, 5)
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

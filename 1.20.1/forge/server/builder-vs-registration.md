@@ -12,12 +12,10 @@ examples:
 
 Save the following files before starting Minecraft. Restart after changing startup scripts.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/startup_scripts/builder-vs-registration.js`
 
 ```javascript
-// Pass the registry ID and registration callback.
+// The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('item', event => {
 	event.create('registered_token')
 	const T = Java.loadClass('dev.latvian.mods.kubejs.block.entity.BlockEntityAttachmentType')
@@ -28,9 +26,8 @@ StartupEvents.registry('item', event => {
 	// Prepare the startup bindings for this example.
 	const holder = new H(3, factory)
 	console.info(
-		'CORE1201 holder ' +
-			[holder.index(), String(holder), holder.factory() === factory].join('/') +
-			' END'
+		'holder ' +
+			[holder.index(), String(holder), holder.factory() === factory].join('/')
 	)
 })
 ```
@@ -49,7 +46,7 @@ ServerEvents.loaded(event => {
 	const preview = type.factory().createBuilder(temp)
 	const reg = info.getArchitecturyRegistrar()
 	console.info(
-		'CORE1201 factory ' +
+		'factory ' +
 			[
 				type.builderClass() != null,
 				info.objectBaseClass != null,
@@ -58,8 +55,7 @@ ServerEvents.loaded(event => {
 				info.objects.containsKey(temp),
 				reg.contains(temp),
 				reg.get(token) === entry.get()
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

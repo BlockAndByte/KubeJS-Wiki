@@ -14,15 +14,13 @@ examples:
 
 Use separate files with the names shown. The first file initializes the shared list.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/probe.js`
 
 ```javascript
 // priority: 100
 global.extensions=[]
 ServerEvents.loaded(event=>{
-	console.info('CORE1201 scripts '+global.extensions.sort().join(',')+' END')
+	console.info('scripts '+global.extensions.sort().join(','))
 })
 ```
 

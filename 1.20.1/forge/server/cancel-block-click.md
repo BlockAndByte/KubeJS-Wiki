@@ -12,25 +12,23 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/cancel-block-click.js`
 
 ```javascript
 // Prevent placement on a clicked block.
 let modeName = ''
 let calls = []
-// Pass the event filter and callback.
+// The first argument selects the block. The function handles matching events.
 BlockEvents.placed('minecraft:oak_planks', event => {
 	calls.push('placed')
 	if (modeName === 'place') event.cancel()
 })
-// Pass the event filter and callback.
+// The first argument selects the block. The function handles matching events.
 BlockEvents.broken('minecraft:oak_planks', event => {
 	calls.push('broken')
 	if (modeName === 'break') event.cancel()
 })
-// Pass the event filter and callback.
+// The first argument selects the block. The function handles matching events.
 BlockEvents.rightClicked('minecraft:stone', event => {
 	calls.push('click')
 	if (modeName === 'click') event.cancel()
@@ -48,9 +46,9 @@ ServerEvents.loaded(event => {
 	base.set('minecraft:stone')
 	base.up.set('minecraft:air')
 
-	// Pass the x, y and z coordinates.
+	// Move to the given X, Y and Z coordinates. Y sets the height.
 	p.setPosition(2, 80, 0)
-	// Pass the hand and item stack.
+	// Select the hand and give it the specified stack.
 	p.setItemInHand(Hand, Item.of('minecraft:oak_planks', 3))
 	function place(name) {
 		modeName = name
@@ -71,12 +69,11 @@ ServerEvents.loaded(event => {
 		return [success, base.up.id].join(':')
 	}
 	console.info(
-		'CORE1201 place ' +
-			[place('click'), place('place'), place('allow')].join('/') +
-			' END'
+		'place ' +
+			[place('click'), place('place'), place('allow')].join('/')
 	)
-	console.info('CORE1201 break ' + [destroy('break'), destroy('allow')].join('/') + ' END')
-	console.info('CORE1201 callbacks ' + calls.join(',') + ' END')
+	console.info('break ' + [destroy('break'), destroy('allow')].join('/'))
+	console.info('callbacks ' + calls.join(','))
 })
 ```
 

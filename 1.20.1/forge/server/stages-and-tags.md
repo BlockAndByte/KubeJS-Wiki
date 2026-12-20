@@ -12,14 +12,12 @@ examples:
 
 Load this server script before opening the test world.
 
-The server listens for `prepare`, `finish`. The matching sender must send these messages to trigger the callbacks.
-
-Look for `CORE1201` in the log to find the values printed by the script.
+After joining, send `Client.player.sendData('prepare')` once from a client tick handler. Wait for `check` from the server before sending `finish`.
 
 `kubejs/server_scripts/stages-and-tags.js`
 
 ```javascript
-// Pass the message channel and handler.
+// The channel selects which messages reach this function.
 NetworkEvents.dataReceived('prepare', event => {
 	const p = event.player
 
@@ -27,17 +25,16 @@ NetworkEvents.dataReceived('prepare', event => {
 	p.addTag('vanilla_marker')
 	stages.addNoUpdate('trial')
 	console.info(
-		'CORE1201 shared ' +
+		'shared ' +
 			[
 				stages.has('vanilla_marker'),
 				p.getTags().contains('trial'),
 				stages.getAll().contains('vanilla_marker')
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	p.sendData('check')
 })
-// Pass the message channel and handler.
+// The channel selects which messages reach this function.
 NetworkEvents.dataReceived('finish', event => {
 	const p = event.player
 	const stages = p.stages
@@ -47,11 +44,10 @@ NetworkEvents.dataReceived('finish', event => {
 	p.addTag('another_marker')
 	stages.clear()
 	console.info(
-		'CORE1201 destructive ' +
+		'destructive ' +
 			[removed, old, p.getTags().contains('another_marker'), stages.has('first')].join(
 				'/'
-			) +
-			' END'
+			)
 	)
 })
 ```

@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/base-attribute.js`
 
 ```javascript
@@ -41,43 +39,38 @@ ServerEvents.loaded(event => {
 	const mult = mob.totalMovementSpeed
 	mob.setTotalMovementSpeedMultiplier(1)
 	console.info(
-		'CORE1201 health ' +
+		'health ' +
 			[
 				mob.maxHealth,
 				mob.health,
 				mob.getAttributeBaseValue('minecraft:generic.max_health')
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 armor ' +
+		'armor ' +
 			[
 				mob.headArmorItem.id,
 				mob.chestArmorItem.id,
 				mob.legsArmorItem.id,
 				mob.feetArmorItem.id
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 equip ' +
+		'equip ' +
 			[
 				initial,
 				mob.mainHandItem.id,
 				mob.offHandItem.id,
 				mob.getEquipment('head').id
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 range ' +
-			[mob.getAttributeTotalValue('minecraft:generic.follow_range')].join('/') +
-			' END'
+		'range ' +
+			[mob.getAttributeTotalValue('minecraft:generic.follow_range')].join('/')
 	)
 	console.info(
-		'CORE1201 speed ' +
-			[mob.defaultMovementSpeed, add, mult, mob.totalMovementSpeed].join('/') +
-			' END'
+		'speed ' +
+			[mob.defaultMovementSpeed, add, mult, mob.totalMovementSpeed].join('/')
 	)
 })
 ```

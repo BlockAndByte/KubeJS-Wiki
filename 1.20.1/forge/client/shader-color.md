@@ -10,8 +10,6 @@ examples:
 
 Load this client script before joining the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/client_scripts/shader-color.js`
 
 ```javascript
@@ -36,25 +34,24 @@ ClientEvents.paintScreen(event => {
 		event.multiplyWithMatrix(new Matrix().translation(1, 1, 0))
 		const m = event.matrix
 		console.info(
-			'CORE1201 matrix ' +
+			'matrix ' +
 				[
 					m.m30() - original.m30(),
 					m.m31() - original.m31(),
 					m.m00() / original.m00(),
 					m.m11() / original.m11()
-				].join('/') +
-				' END'
+				].join('/')
 		)
 	} finally {
 		event.pop()
 	}
-	console.info('CORE1201 restored ' + (event.matrix === original) + ' END')
+	console.info('restored ' + (event.matrix === original))
 	// Set and reset the shader tint.
 	event.setShaderColor(1, 0.5, 0, 0.25)
 	const tint = Render.getShaderColor()
-	console.info('CORE1201 color ' + [tint[0], tint[1], tint[2], tint[3]].join('/') + ' END')
+	console.info('color ' + [tint[0], tint[1], tint[2], tint[3]].join('/'))
 	event.resetShaderColor()
-	console.info('CORE1201 reset ' + [tint[0], tint[1], tint[2], tint[3]].join('/') + ' END')
+	console.info('reset ' + [tint[0], tint[1], tint[2], tint[3]].join('/'))
 })
 ```
 

@@ -28,7 +28,7 @@ ClientEvents.tick(event=>{
 		var label=config.title
 		// Restore the previous title.
 		Client.title=saved
-		console.info('CORE1201 setting '+[label,config.title===saved].join('/')+' END')
+		console.info('setting '+[label,config.title===saved].join('/'))
 	}
 })
 ```

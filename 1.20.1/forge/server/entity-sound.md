@@ -14,23 +14,20 @@ examples:
 
 Save the following files before starting Minecraft. Restart after changing startup scripts.
 
-The server listens for `signal`. The matching sender must send the message to trigger the callbacks.
-
-Look for `CORE1201` in the log to find the values printed by the script.
+After joining, send `Client.player.sendData('signal')` once from a client tick handler.
 
 `kubejs/startup_scripts/entity-sound.js`
 
 ```javascript
-// Pass the event filter and callback.
+// The first argument selects the Forge event class. The function handles matching events.
 ForgeEvents.onEvent('net.minecraftforge.event.PlayLevelSoundEvent$AtPosition', event => {
 	if (
 		!event.level.isClientSide() &&
 		String(event.sound.value().location) === 'minecraft:block.anvil.land'
 	) {
 		console.info(
-			'CORE1201 audio ' +
-				[Number(event.newVolume), Number(event.newPitch)].join('/') +
-				' END'
+			'audio ' +
+				[Number(event.newVolume), Number(event.newPitch)].join('/')
 		)
 	}
 })
@@ -39,12 +36,12 @@ ForgeEvents.onEvent('net.minecraftforge.event.PlayLevelSoundEvent$AtPosition', e
 `kubejs/server_scripts/entity-sound.js`
 
 ```javascript
-// Pass the message channel and handler.
+// The channel selects which messages reach this function.
 NetworkEvents.dataReceived('signal', event => {
 	const p = event.player
 
 	const pig = p.level.createEntity('minecraft:pig')
-	// Pass the x, y and z coordinates.
+	// Move to the given X, Y and Z coordinates. Y sets the height.
 	pig.setPosition(p.x, p.y, p.z)
 	pig.playSound('minecraft:block.anvil.land')
 	// Play a sound at an entity.

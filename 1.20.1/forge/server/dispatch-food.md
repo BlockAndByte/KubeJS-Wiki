@@ -10,29 +10,26 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/dispatch-food.js`
 
 ```javascript
-// Pass the event filter and callback.
+// The first argument selects the item. The function handles matching events.
 ItemEvents.foodEaten('minecraft:apple', event => {
 	console.info(
-		'CORE1201 apple ' +
-			[event.entity.type, event.item.id, event.item.count].join('/') +
-			' END'
+		'apple ' +
+			[event.entity.type, event.item.id, event.item.count].join('/')
 	)
 })
-// Pass the event filter and callback.
+// The first argument selects the item. The function handles matching events.
 ItemEvents.foodEaten('minecraft:bread', event => {
-	console.info('CORE1201 unexpected bread END')
+	console.info('unexpected bread')
 })
 ServerEvents.loaded(event => {
 	const pig = event.server.overworld().createEntity('minecraft:pig')
-	// Pass the item and count or data.
+	// Build a stack from the item and the requested count.
 	const apples = Item.of('minecraft:apple', 3)
 	pig.foodEaten(apples)
-	console.info('CORE1201 after ' + apples.count + ' END')
+	console.info('after ' + apples.count)
 })
 ```
 

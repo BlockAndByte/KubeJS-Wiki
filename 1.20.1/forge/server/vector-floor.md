@@ -8,7 +8,7 @@ examples:
   - core.server.vector-floor.example1
 ---
 
-Look for `CORE1201 vector-floor` in the log.
+Look for `vector-floor` in the log.
 
 Save this in `kubejs/server_scripts/vector-floor.js`. Start the server.
 
@@ -20,9 +20,8 @@ ServerEvents.loaded(event => {
 	const center = H.vec3Of(box)
 	const point = H.blockPosOf(H.vec3Of([-1.25, 3.75, 9.25]))
 	console.info(
-		'CORE1201 vector-floor position ' +
-			[center.x(), center.y(), center.z(), point.x, point.y, point.z].join('/') +
-			' END'
+		'vector-floor position ' +
+			[center.x(), center.y(), center.z(), point.x, point.y, point.z].join('/')
 	)
 })
 ```

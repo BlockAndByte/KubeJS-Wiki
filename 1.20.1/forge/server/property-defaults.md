@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/property-defaults.js`
 
 ```javascript
@@ -39,7 +37,7 @@ ServerEvents.loaded(event => {
 			flag('sampleCase', true)
 		].join(',')
 	}
-	console.info('CORE1201 defaults ' + [test(C.get()), test(D.get())].join('/') + ' END')
+	console.info('defaults ' + [test(C.get()), test(D.get())].join('/'))
 })
 ```
 

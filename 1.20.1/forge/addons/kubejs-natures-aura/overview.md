@@ -6,7 +6,9 @@ addon_id: kubejs-natures-aura
 section: Addons
 ---
 
-Aura cache items with [KubeJS Nature’s Aura 1.0.2](https://modrinth.com/mod/kubejs-natures-aura/version/2lP5cCFP) on Minecraft 1.20.1 Forge.
+KubeJS Nature’s Aura 1.0.2 for Minecraft 1.20.1 Forge.
+
+[Modrinth](https://modrinth.com/mod/kubejs-natures-aura/version/2lP5cCFP) · [Source](https://github.com/FalAut/KubeJS-Natures-Aura)
 
 ## Examples
 

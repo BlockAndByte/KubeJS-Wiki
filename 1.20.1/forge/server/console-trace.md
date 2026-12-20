@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/console-trace.js`
 
 ```javascript
@@ -26,7 +24,7 @@ ServerEvents.loaded(event => {
 	log.printObject(null)
 	// Print the current stack trace.
 	log.printObject(Utils.id('minecraft:diamond'), false)
-	console.info('CORE1201 debug ' + log.getLogger().getName() + ' END')
+	console.info('debug ' + log.getLogger().getName())
 })
 ```
 

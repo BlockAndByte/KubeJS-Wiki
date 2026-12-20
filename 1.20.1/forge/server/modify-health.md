@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/modify-health.js`
 
 ```javascript
@@ -40,13 +38,12 @@ ServerEvents.loaded(event => {
 	const added = z.maxHealth
 	// Apply a temporary health modifier.
 	z.removeAttribute('minecraft:generic.max_health', 'kubejs:bonus')
-	console.info('CORE1201 wear ' + [held, hand, head].join('/') + ' END')
+	console.info('wear ' + [held, hand, head].join('/'))
 	console.info(
-		'CORE1201 broken ' +
-			[broken, z.headArmorItem.empty, z.mainHandItem.empty].join('/') +
-			' END'
+		'broken ' +
+			[broken, z.headArmorItem.empty, z.mainHandItem.empty].join('/')
 	)
-	console.info('CORE1201 bonus ' + [before, added, z.maxHealth].join('/') + ' END')
+	console.info('bonus ' + [before, added, z.maxHealth].join('/'))
 })
 ```
 

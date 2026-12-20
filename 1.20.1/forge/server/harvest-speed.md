@@ -10,7 +10,7 @@ examples:
 
 > Use a disposable test world. The example replaces the block at (0, 80, 0) with stone.
 
-Look for `CORE1201 harvest-speed` in the log.
+Look for `harvest-speed` in the log.
 
 Save this in `kubejs/server_scripts/harvest-speed.js`. Start the server.
 
@@ -23,13 +23,12 @@ ServerEvents.loaded(event => {
 	stone.set('minecraft:stone')
 	const pick = Item.of('minecraft:diamond_pickaxe')
 	console.info(
-		'CORE1201 harvest-speed speed ' +
+		'harvest-speed speed ' +
 			[
 				pick.getHarvestSpeed(),
 				pick.getHarvestSpeed(stone),
 				s.getHarvestSpeed(stone)
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

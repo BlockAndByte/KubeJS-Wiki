@@ -6,7 +6,9 @@ addon_id: kubejs-pluscc-tweaked
 section: Addons
 ---
 
-ComputerCraft integration with [KubeJS + CC Tweaked 1.0.1-beta](https://modrinth.com/mod/kubejs-pluscc-tweaked/version/lgxMlIXC) on Minecraft 1.20.1 Forge.
+KubeJS + CC Tweaked 1.0.1-beta for Minecraft 1.20.1 Forge.
+
+[Modrinth](https://modrinth.com/mod/kubejs-pluscc-tweaked/version/lgxMlIXC) · [Source](https://github.com/wolfieboy09/KubeJS-CC-Tweaked)
 
 ## Examples
 

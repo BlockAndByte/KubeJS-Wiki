@@ -12,8 +12,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/tab-icon.js`
 
 ```javascript
@@ -31,23 +29,21 @@ ServerEvents.loaded(event => {
 	const l = event.server.overworld()
 	const a = l.createEntity('minecraft:pig')
 	const b = l.createEntity('minecraft:cow')
-	// Pass the x, y and z coordinates.
+	// Move to the given X, Y and Z coordinates. Y sets the height.
 	a.setPosition(0, 80, 0)
-	// Pass the x, y and z coordinates.
+	// Move to the given X, Y and Z coordinates. Y sets the height.
 	b.setPosition(1, 80, 0)
 	console.info(
-		'CORE1201 tab ' +
-			[title, item, tab.displayName.string, tab.iconItem.id === icon.id].join('/') +
-			' END'
+		'tab ' +
+			[title, item, tab.displayName.string, tab.iconItem.id === icon.id].join('/')
 	)
 	console.info(
-		'CORE1201 profile ' +
+		'profile ' +
 			[
 				a.getProfile().id.equals(a.uuid),
 				a.getProfile().name === String(a.uuid),
 				a.canEntityBeSeen(b)
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

@@ -8,7 +8,7 @@ examples:
   - core.server.vector.example1
 ---
 
-Look for `CORE1201 vector` in the log.
+Look for `vector` in the log.
 
 Save this in `kubejs/server_scripts/vector.js`. Start the server.
 
@@ -23,7 +23,7 @@ ServerEvents.loaded(event => {
 	// Create a vector.
 	const q = k.quaternion(0, 0, 0, 1)
 	console.info(
-		'CORE1201 vector vectors ' +
+		'vector vectors ' +
 			[
 				point.x,
 				point.y,
@@ -34,11 +34,10 @@ ServerEvents.loaded(event => {
 				k.v3f(1, 2, 3).y(),
 				// Create a vector.
 				k.v4f(1, 2, 3, 4).w()
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 vector matrix ' + [k.m3f().m00(), k.m4f().m33(), q.w()].join('/') + ' END'
+		'vector matrix ' + [k.m3f().m00(), k.m4f().m33(), q.w()].join('/')
 	)
 })
 ```

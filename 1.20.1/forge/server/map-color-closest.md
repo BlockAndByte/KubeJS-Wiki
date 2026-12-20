@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/map-color-closest.js`
 
 ```javascript
@@ -49,14 +47,13 @@ ServerEvents.loaded(event => {
 		if (Maps.findClosest(raw.col).color() === raw) nearest++
 		if (helper.apply(Blocks.STONE.defaultBlockState()) === raw) matches++
 	})
-	console.info('CORE1201 dyes ' + [round, nearest, matches].join('/') + ' END')
+	console.info('dyes ' + [round, nearest, matches].join('/'))
 	console.info(
-		'CORE1201 unknown ' +
+		'unknown ' +
 			[
 				Maps.reverse(Maps.of('unknown')).name(),
 				Maps.reverse(Maps.of('COLOR_RED')).name()
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/tag-action-queue.js`
 
 ```javascript
@@ -22,15 +20,14 @@ ServerEvents.tags('item', event => {
 		const before = event.actions.size()
 		tag.add('minecraft:stick')
 		console.info(
-			'CORE1201 queue ' +
-				[tag.preEvent === event, event.actions.size() - before].join('/') +
-				' END'
+			'queue ' +
+				[tag.preEvent === event, event.actions.size() - before].join('/')
 		)
 	} else tag.add('minecraft:stick')
 })
 ServerEvents.loaded(event =>
 	console.info(
-		'CORE1201 applied ' + Item.of('minecraft:stick').hasTag('kubejs:sticks') + ' END'
+		'applied ' + Item.of('minecraft:stick').hasTag('kubejs:sticks')
 	)
 )
 ```

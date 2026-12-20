@@ -8,7 +8,7 @@ examples:
   - core.server.find-recipes.example1
 ---
 
-Look for `CORE1201 find-recipes` in the log.
+Look for `find-recipes` in the log.
 
 Save this in `kubejs/server_scripts/find-recipes.js`. Start the server.
 
@@ -17,11 +17,10 @@ Save this in `kubejs/server_scripts/find-recipes.js`. Start the server.
 ServerEvents.recipes(event => {
 	const picks = { id: /^minecraft:(diamond|iron)_pickaxe$/ }
 	console.info(
-		'CORE1201 find-recipes find ' +
+		'find-recipes find ' +
 			event.findRecipes(picks).size() +
 			'/' +
-			event.recipeStream(picks).count() +
-			' END'
+			event.recipeStream(picks).count()
 	)
 })
 ```

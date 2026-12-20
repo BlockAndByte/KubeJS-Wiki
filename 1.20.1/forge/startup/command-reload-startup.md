@@ -18,7 +18,7 @@ global.startupCounter = (global.startupCounter || 0) + 1
 StartupEvents.init(event => {
 	global.lifecycleCounter = (global.lifecycleCounter || 0) + 1
 })
-// Pass the registry ID and registration callback.
+// The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('item', event => {
 	global.registrations = (global.registrations || 0) + 1
 	event.create('small_hammer')

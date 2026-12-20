@@ -10,8 +10,6 @@ examples:
 
 Save the following script before starting Minecraft. Restart after changing startup scripts.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/startup_scripts/component-map-both.js`
 
 ```javascript
@@ -31,25 +29,23 @@ StartupEvents.recipeSchemaRegistry(event => {
 		return component.write(null, component.read(null, 'diamond')).asString
 	}
 	console.info(
-		'CORE1201 maps ' +
+		'maps ' +
 			[
 				convert(text),
 				convert(incoming),
 				convert(outgoing),
 				convert(both),
 				both.parentComponent() === text
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 roles ' +
+		'roles ' +
 			[
 				c.inputItem().role().isInput(),
 				c.outputItem().role().isOutput(),
 				text.role().isOther(),
 				text.role().isOutput()
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

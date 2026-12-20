@@ -6,7 +6,9 @@ addon_id: kubejs-create
 section: Addons
 ---
 
-Sandpaper items with [KubeJS Create 2001.3.0-build.8+forge](https://modrinth.com/mod/kubejs-create/version/5vppyenb) on Minecraft 1.20.1 Forge.
+KubeJS Create 2001.3.0-build.8+forge for Minecraft 1.20.1 Forge.
+
+[Modrinth](https://modrinth.com/mod/kubejs-create/version/5vppyenb) · [Source](https://github.com/KubeJS-Mods/KubeJS-Create)
 
 ## Examples
 

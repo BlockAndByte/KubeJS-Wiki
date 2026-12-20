@@ -12,16 +12,14 @@ examples:
 
 Load this server script before opening the test world.
 
-The server listens for `open`, `close`. The matching sender must send these messages to trigger the callbacks.
-
-Look for `CORE1201` in the log to find the values printed by the script.
+After joining, send `Client.player.sendData('open')` once from a client tick handler. Use the same method for `close`, allowing each step to finish.
 
 `kubejs/server_scripts/menu-row-range.js`
 
 ```javascript
 // Choose a chest menu row count.
 let seen = []
-// Pass the message channel and handler.
+// The channel selects which messages reach this function.
 NetworkEvents.dataReceived('open', event => {
 	const p = event.player
 
@@ -43,15 +41,14 @@ NetworkEvents.dataReceived('open', event => {
 	// Choose a chest menu row count.
 	const c = show('Tools', 9, 'minecraft:diamond_hoe')
 	console.info(
-		'CORE1201 identity ' +
-			[first, a === b, active, b === c, c.slots.size()].join('/') +
-			' END'
+		'identity ' +
+			[first, a === b, active, b === c, c.slots.size()].join('/')
 	)
 })
-// Pass the message channel and handler.
+// The channel selects which messages reach this function.
 NetworkEvents.dataReceived('close', event => {
 	event.player.closeMenu()
-	console.info('CORE1201 closed ' + seen.join('/') + ' END')
+	console.info('closed ' + seen.join('/'))
 })
 ```
 

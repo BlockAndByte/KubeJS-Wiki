@@ -10,14 +10,12 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/read-advancement.js`
 
 ```javascript
-// Pass the event filter and callback.
+// The first argument selects the advancement. The function handles matching events.
 PlayerEvents.advancement('minecraft:story/root', event =>
-	console.info('CORE1201 root ' + event.advancement.id() + ' END')
+	console.info('root ' + event.advancement.id())
 )
 ```
 

@@ -10,8 +10,6 @@ examples:
 
 Load this client script before joining the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/client_scripts/read-config.js`
 
 ```javascript
@@ -30,7 +28,7 @@ ClientEvents.tick(event => {
 		// Read a client setting.
 		var f = p['get(java.lang.String,double)']('sampleRatio', 0.5)
 		console.info(
-			'CORE1201 config ' +
+			'config ' +
 				[
 					str,
 					flag,
@@ -39,12 +37,11 @@ ClientEvents.tick(event => {
 					p.getShowTagNames(),
 					p.getDisableRecipeBook(),
 					p.getExportAtlases()
-				].join('/') +
-				' END'
+				].join('/')
 		)
 		var rgb = p.getColor3f(0xff0000)
 		console.info(
-			'CORE1201 defaults ' +
+			'defaults ' +
 				[
 					p.getMenuBackgroundBrightness(),
 					p.getMenuInnerBackgroundBrightness(),
@@ -52,11 +49,10 @@ ClientEvents.tick(event => {
 					p.getBackgroundColor().isPresent(),
 					p.getBarColor(128),
 					p.getBarBorderColor(32)
-				].join('/') +
-				' END'
+				].join('/')
 		)
 		console.info(
-			'CORE1201 channels ' +
+			'channels ' +
 				[
 					rgb[0],
 					rgb[1],
@@ -65,16 +61,14 @@ ClientEvents.tick(event => {
 					p.getLogColor(rgb)[1],
 					// Read a client setting.
 					p.getColor('sampleColor', 255)
-				].join('/') +
-				' END'
+				].join('/')
 		)
 		p.save()
 		C.reload()
 		console.info(
-			'CORE1201 saved ' +
+			'saved ' +
 				// Read a client setting.
-				C.get()['get(java.lang.String,int)']('sampleAmount', 0) +
-				' END'
+				C.get()['get(java.lang.String,int)']('sampleAmount', 0)
 		)
 	}
 })

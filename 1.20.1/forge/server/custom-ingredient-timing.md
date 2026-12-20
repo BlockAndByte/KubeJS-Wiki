@@ -12,8 +12,6 @@ examples:
 
 Save the following files before starting Minecraft. Restart after changing startup scripts.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/startup_scripts/custom-ingredient-timing.js`
 
 ```javascript
@@ -34,20 +32,19 @@ ServerEvents.loaded(event => {
 	const late = Ingredient.custom('minecraft:stick', stack => stack.count > 1)
 	const early = global.earlyIngredient
 	const a = Item.of('minecraft:stick')
-	// Pass the item and count or data.
+	// Build a stack from the item and the requested count.
 	const b = Item.of('minecraft:stick', 2)
-	// Pass the item and count or data.
+	// Build a stack from the item and the requested count.
 	const c = Item.of('minecraft:coal', 2)
 	function result(i) {
 		return [i.test(a), i.test(b), i.test(c)].join(',')
 	}
-	console.info('CORE1201 when ' + [result(early), result(late)].join('/') + ' END')
+	console.info('when ' + [result(early), result(late)].join('/'))
 	console.info(
-		'CORE1201 copy ' +
+		'copy ' +
 			[result(api.ofJson(early.toJson())), result(api.ofJson(late.toJson()))].join(
 				'/'
-			) +
-			' END'
+			)
 	)
 })
 ```

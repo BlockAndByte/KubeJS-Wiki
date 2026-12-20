@@ -60,3 +60,13 @@ ServerEvents.loaded(event => {
 	})
 })
 ```
+
+## Stop checking a file safely
+
+Read the text periodically and compare it with the previous value.
+
+Use an enabled flag to skip further reads in the tick callback. Polling every five ticks saw one change and ignored a later write after polling stopped. Short-lived changes can be missed.
+
+## Issues
+
+In FilesJS 1.3, stopping a relative path left the watcher running. With a canonical directory path, stopping the watcher produced `ClosedWatchServiceException`. With the canonical path, `fileWatchStopped` did fire, but the watcher thread failed.

@@ -13,18 +13,18 @@ Save the following script before starting Minecraft. Restart after changing star
 `kubejs/startup_scripts/profession-tag.js`
 
 ```javascript
-// Pass the registry ID and registration callback.
+// The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('point_of_interest_type', event => {
 	const Blocks = Java.loadClass('net.minecraft.world.level.block.Blocks')
 	event
 		.create('studio')
 		.blocks([Blocks.RED_WOOL.defaultBlockState(), Blocks.BLUE_WOOL.defaultBlockState()])
 })
-// Pass the registry ID and registration callback.
+// The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('villager_profession', event => {
 	event.create('artist').poiTypeTag('kubejs:stations')
 })
-// Pass the registry ID and registration callback.
+// The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('potion', event => {
 	const Effects = Java.loadClass('net.minecraft.world.effect.MobEffects')
 	const Instance = Java.loadClass('net.minecraft.world.effect.MobEffectInstance')

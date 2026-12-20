@@ -12,8 +12,6 @@ examples:
 
 Save the following files before starting Minecraft. Restart after changing startup scripts.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/startup_scripts/recipe-component-key-identity.js`
 
 ```javascript
@@ -42,7 +40,7 @@ ServerEvents.recipes(event => {
 		const alt = global.otherKey
 		const entries = new (Java.loadClass('java.util.ArrayList'))(map.entrySet())
 		console.info(
-			'CORE1201 names ' +
+			'names ' +
 				[
 					entries.size(),
 					map.get(k),
@@ -50,8 +48,7 @@ ServerEvents.recipes(event => {
 					map.getOrDefault(alt, 'absent'),
 					map.getHolder(k).index,
 					map.getHolder(alt) == null
-				].join('/') +
-				' END'
+				].join('/')
 		)
 		let blocked = false
 		try {
@@ -65,7 +62,7 @@ ServerEvents.recipes(event => {
 		// Reuse the original component key.
 		const json = JSON.parse(String(b.write(r, map)))
 		console.info(
-			'CORE1201 write ' + [blocked, previous, json.label, json.group].join('/') + ' END'
+			'write ' + [blocked, previous, json.label, json.group].join('/')
 		)
 	})
 })

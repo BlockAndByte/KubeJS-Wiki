@@ -10,12 +10,10 @@ examples:
 
 Save the following script before starting Minecraft. Restart after changing startup scripts.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/startup_scripts/registry-wrapper-flags.js`
 
 ```javascript
-// Pass the registry ID and registration callback.
+// The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('item', event => {
 	const R = Java.loadClass('dev.latvian.mods.kubejs.registry.RegistryInfo')
 	const b = event.create('oak_token')
@@ -23,7 +21,7 @@ StartupEvents.registry('item', event => {
 	const before = info.hasDefaultTags
 	b.tag('kubejs:materials')
 	console.info(
-		'CORE1201 flags ' +
+		'flags ' +
 			[
 				before,
 				info.hasDefaultTags,
@@ -32,8 +30,7 @@ StartupEvents.registry('item', event => {
 				info.autoWrap,
 				R.CUSTOM_STAT.autoWrap,
 				R.BLOCK.autoWrap
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 StartupEvents.recipeSchemaRegistry(event => {
@@ -41,14 +38,13 @@ StartupEvents.recipeSchemaRegistry(event => {
 	const required = c.anyString().key('name').exclude()
 	const optional = c.anyString().key('kind').optional('wood').exclude()
 	console.info(
-		'CORE1201 keys ' +
+		'keys ' +
 			[
 				required.excluded,
 				required.includeInAutoConstructors(),
 				optional.excluded,
 				optional.includeInAutoConstructors()
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

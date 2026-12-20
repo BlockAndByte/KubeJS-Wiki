@@ -10,28 +10,25 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/item-entity-identity.js`
 
 ```javascript
 // Track a dropped item through pickup.
 let tracked
-// Pass the event filter and callback.
+// The first argument selects the item. The function handles matching events.
 ItemEvents.dropped('minecraft:diamond', event => {
 	tracked = event.itemEntity.uuid
-	console.info('CORE1201 drop ' + event.itemEntity.type + ' END')
+	console.info('drop ' + event.itemEntity.type)
 })
-// Pass the event filter and callback.
+// The first argument selects the item. The function handles matching events.
 ItemEvents.canPickUp('minecraft:diamond', event =>
-	console.info('CORE1201 allowed ' + tracked.equals(event.itemEntity.uuid) + ' END')
+	console.info('allowed ' + tracked.equals(event.itemEntity.uuid))
 )
-// Pass the event filter and callback.
+// The first argument selects the item. The function handles matching events.
 ItemEvents.pickedUp('minecraft:diamond', event =>
 	console.info(
-		'CORE1201 pickup ' +
-			[tracked.equals(event.itemEntity.uuid), event.item.id].join('/') +
-			' END'
+		'pickup ' +
+			[tracked.equals(event.itemEntity.uuid), event.item.id].join('/')
 	)
 )
 ```

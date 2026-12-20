@@ -10,12 +10,10 @@ examples:
 
 Save the following script before starting Minecraft. Restart after changing startup scripts.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/startup_scripts/menu-screen.js`
 
 ```javascript
-// Pass the registry ID and registration callback.
+// The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('menu', event => {
 	const Type = Java.loadClass('net.minecraft.world.inventory.MenuType')
 	const Flags = Java.loadClass('net.minecraft.world.flag.FeatureFlags')
@@ -34,7 +32,7 @@ ClientEvents.init(event => {
 	const Chest = Java.loadClass('net.minecraft.client.gui.screens.inventory.ContainerScreen')
 	// Register a menu screen factory.
 	event.registerMenuScreen(global.menuProbe, (menu, inv, title) => {
-		console.info('CORE1201 provider ' + menu.containerId + '/' + title.string + ' END')
+		console.info('provider ' + menu.containerId + '/' + title.string)
 		// Register a menu screen factory.
 		return new Chest(menu, inv, title)
 	})

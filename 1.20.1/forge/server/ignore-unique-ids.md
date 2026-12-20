@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/ignore-unique-ids.js`
 
 ```javascript
@@ -45,27 +43,25 @@ ServerEvents.recipes(event => {
 		}
 	}
 	console.info(
-		'CORE1201 strategy ' +
+		'strategy ' +
 			[
 				// Skip a custom recipe ID rule.
 				add('birch', false),
 				// Skip a custom recipe ID rule.
 				add('oak', true),
 				settings.ignoreCustomUniqueRecipeIds === prior
-			].join(',') +
-			' END'
+			].join(',')
 	)
 })
 ServerEvents.loaded(event => {
 	const s = event.server
 	console.info(
-		'CORE1201 products ' +
+		'products ' +
 			generated
 				.map(
 					id => s.recipeManager.byKey(id).get().getResultItem(s.registryAccess()).id
 				)
-				.join('/') +
-			' END'
+				.join('/')
 	)
 })
 ```

@@ -14,8 +14,6 @@ examples:
 
 Save the following files before starting Minecraft. Restart after changing startup scripts.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/startup_scripts/type-data.js`
 
 ```javascript
@@ -47,34 +45,32 @@ ServerEvents.loaded(event => {
 	s.randomTick(l, b.pos, l.random)
 	const log = b.up
 	log.set('minecraft:oak_log')
-	// Pass the key and integer value.
+	// Store the integer under the specified key.
 	log.typeData.putInt('sample', 42)
 	const other = log.east
 	// Share data across a block or item type.
 	other.set('minecraft:oak_log', { axis: 'x' })
 	const stick = Item.of('minecraft:stick')
-	// Pass the key and integer value.
+	// Store the integer under the specified key.
 	stick.typeData.putInt('key', 22)
 	console.info(
-		'CORE1201 stone ' +
+		'stone ' +
 			[
 				s.block.id,
 				s.isRandomlyTicking(),
 				sound === T.WOOD,
 				// Share data across a block or item type.
 				l.getBlock(1, 80, 0).id
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 types ' +
+		'types ' +
 			[
 				other.typeData.getInt('sample'),
 				other.blockState.block.blockStates.size(),
 				Item.of('minecraft:stick').typeData.getInt('key'),
 				Item.of('minecraft:coal').typeData.contains('key')
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

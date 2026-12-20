@@ -12,8 +12,6 @@ examples:
 
 Save the following files before starting Minecraft. Restart after changing startup scripts.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/startup_scripts/component-input.js`
 
 ```javascript
@@ -54,9 +52,9 @@ ServerEvents.recipes(event => {
 			// Replace a compound component input.
 			b.isOutput(recipe, value, 'minecraft:iron_hoe')
 		]
-		// Pass the recipe filter, old input and replacement.
+		// Supply the recipe and current value, then the input to match and its replacement.
 		const mid = b.replaceInput(recipe, value, 'minecraft:diamond', 'minecraft:iron_ingot')
-		// Pass the recipe filter, old result and replacement.
+		// Supply the recipe and current value, then the output to match and its replacement.
 		const after = b.replaceOutput(
 			recipe,
 			mid,
@@ -65,16 +63,15 @@ ServerEvents.recipes(event => {
 		)
 		// Replace a compound component input.
 		const data = JSON.parse(String(b.write(recipe, after)))
-		console.info('CORE1201 matches ' + before.join('/') + ' END')
+		console.info('matches ' + before.join('/'))
 		console.info(
-			'CORE1201 replaced ' +
+			'replaced ' +
 				[
 					data.material.item,
 					data.product.item,
 					// Replace a compound component input.
 					b.checkValueHasChanged(value, after)
-				].join('/') +
-				' END'
+				].join('/')
 		)
 	})
 })

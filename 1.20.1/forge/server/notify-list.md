@@ -14,20 +14,18 @@ examples:
 
 Save the following files before starting Minecraft. Restart after changing startup scripts.
 
-The server listens for `listtest`. The matching sender must send the message to trigger the callbacks.
-
-Look for `CORE1201` in the log to find the values printed by the script.
+After joining, send `Client.player.sendData('listtest')` once from a client tick handler.
 
 `kubejs/startup_scripts/notify-list.js`
 
 ```javascript
-// Pass the event filter and callback.
+// The first argument selects the Forge event class. The function handles matching events.
 ForgeEvents.onEvent(
 	'net.minecraftforge.client.event.ClientChatReceivedEvent$System',
 	event => {
 		const msg = event.message.string
 		if (msg.startsWith('Group ') || msg.startsWith('Local '))
-			console.info('CORE1201 system ' + msg + '/' + event.isOverlay() + ' END')
+			console.info('system ' + msg + '/' + event.isOverlay())
 	}
 )
 ```
@@ -35,13 +33,13 @@ ForgeEvents.onEvent(
 `kubejs/server_scripts/notify-list.js`
 
 ```javascript
-// Pass the message channel and handler.
+// The channel selects which messages reach this function.
 NetworkEvents.dataReceived('listtest', event => {
 	const list = event.server.players
 	list.tell('Group check')
 	list.setStatusMessage('Group status')
 	console.info(
-		'CORE1201 players ' + [list.size(), event.player.username].join('/') + ' END'
+		'players ' + [list.size(), event.player.username].join('/')
 	)
 })
 ```

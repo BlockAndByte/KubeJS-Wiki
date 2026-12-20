@@ -8,7 +8,7 @@ examples:
   - core.server.weak-nbt.example1
 ---
 
-Look for `CORE1201 weak-nbt` in the log.
+Look for `weak-nbt` in the log.
 
 Save this in `kubejs/server_scripts/weak-nbt.js`. Start the server.
 
@@ -19,28 +19,26 @@ ServerEvents.loaded(event => {
 	const marked = plain.withNBT({ grade: 1 })
 	const extra = marked.withNBT({ counted: 2 })
 	const weak = marked.weakNBT()
-	// Pass the item and NBT.
+	// The first argument identifies the item. The second supplies its NBT.
 	const identical = Item.of('minecraft:stick', { grade: 1 })
 	console.info(
-		'CORE1201 weak-nbt repeated ' +
+		'weak-nbt repeated ' +
 			[
 				weak.test(marked),
 				weak.test(marked.copy()),
 				weak.test(identical),
 				weak.test(extra),
-				// Pass the item and NBT.
+				// The first argument identifies the item. The second supplies its NBT.
 				weak.test(Item.of('minecraft:stick', { grade: 2 }))
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 weak-nbt weak ' +
+		'weak-nbt weak ' +
 			[
 				marked.weakNBT().test(marked),
 				marked.weakNBT().test(extra),
 				marked.weakNBT().test(plain)
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/player-tick.js`
 
 ```javascript
@@ -20,7 +18,7 @@ let playerSeen = false
 PlayerEvents.tick(event => {
 	if (playerSeen) return
 	playerSeen = true
-	console.info('CORE1201 player tick END')
+	console.info('player tick')
 })
 ```
 

@@ -8,7 +8,7 @@ examples:
   - core.server.ingredient-count.example1
 ---
 
-Look for `CORE1201 ingredient-count` in the log.
+Look for `ingredient-count` in the log.
 
 Save this in `kubejs/server_scripts/ingredient-count.js`. Start the server.
 
@@ -17,14 +17,13 @@ Save this in `kubejs/server_scripts/ingredient-count.js`. Start the server.
 ServerEvents.loaded(event => {
 	const simple = Ingredient.of('minecraft:stick')
 	console.info(
-		'CORE1201 ingredient-count count ' +
+		'ingredient-count count ' +
 			[
 				simple.asStack().count,
 				simple.withCount(3).count,
 				// Set the ingredient count.
 				Ingredient.of('minecraft:coal', 2).count
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

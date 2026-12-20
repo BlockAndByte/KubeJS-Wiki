@@ -6,7 +6,9 @@ addon_id: tconstructjs
 section: Addons
 ---
 
-Modifier and material events with [TConstructJS 1.0.6](https://www.curseforge.com/minecraft/mc-mods/tconstructjs/files/8352452) on Minecraft 1.20.1 Forge.
+TConstructJS 1.0.6 for Minecraft 1.20.1 Forge.
+
+[CurseForge](https://www.curseforge.com/minecraft/mc-mods/tconstructjs/files/8352452)
 
 ## Examples
 

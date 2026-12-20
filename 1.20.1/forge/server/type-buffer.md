@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/type-buffer.js`
 
 ```javascript
@@ -36,7 +34,7 @@ ServerEvents.loaded(event => {
 		t.build(out)
 		out.append(';')
 	})
-	console.info('CORE1201 text ' + String(out) + ' END')
+	console.info('text ' + String(out))
 })
 ```
 

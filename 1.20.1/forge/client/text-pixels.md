@@ -10,8 +10,6 @@ examples:
 
 Load this client script before joining the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/client_scripts/text-pixels.js`
 
 ```javascript
@@ -67,7 +65,7 @@ ClientEvents.paintScreen(event => {
 				if (ink === '0,0,0' && rgb(50 + x, 12 + y) !== '0,0,0') extra++
 			}
 		console.info(
-			'CORE1201 letters ' + [a > 0, b > 0, match, extra > 0].join('/') + ' END'
+			'letters ' + [a > 0, b > 0, match, extra > 0].join('/')
 		)
 	} finally {
 		img.close()

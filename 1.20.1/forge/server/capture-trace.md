@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/capture-trace.js`
 
 ```javascript
@@ -27,14 +25,13 @@ ServerEvents.loaded(event => {
 	const reason = String(line.stackTrace).includes('reason')
 	log.resetFile()
 	console.info(
-		'CORE1201 trace ' +
+		'trace ' +
 			[
 				trace > 0,
 				reason,
 				line.message,
 				log.errorsComponent('/help').string.includes('[0]')
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

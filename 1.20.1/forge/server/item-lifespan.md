@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/item-lifespan.js`
 
 ```javascript
@@ -29,9 +27,9 @@ ServerEvents.loaded(event => {
 	drop.setNoPickUpDelay()
 	drop.setNoDespawn()
 	console.info(
-		'CORE1201 life ' + [drop.getLifespan(), left, drop.nbt.Age].join('/') + ' END'
+		'life ' + [drop.getLifespan(), left, drop.nbt.Age].join('/')
 	)
-	console.info('CORE1201 delays ' + [def, inf, drop.nbt.PickupDelay].join('/') + ' END')
+	console.info('delays ' + [def, inf, drop.nbt.PickupDelay].join('/'))
 })
 ```
 

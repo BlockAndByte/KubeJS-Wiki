@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/recipe-values.js`
 
 ```javascript
@@ -26,24 +24,22 @@ ServerEvents.recipes(event => {
 	const data = recipe.getAllValueMap()
 	const view = recipe.getFromToString()
 	console.info(
-		'CORE1201 meta ' +
+		'meta ' +
 			[
 				recipe.getOrCreateId(),
 				recipe.getSchema() != null,
 				recipe.getSerializationTypeFunction() != null,
 				recipe.getGroup()
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 values ' +
+		'values ' +
 			[
 				data.containsKey('ingredients'),
 				data.containsKey('result'),
 				view.includes('flint'),
 				view.includes(' -> ')
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

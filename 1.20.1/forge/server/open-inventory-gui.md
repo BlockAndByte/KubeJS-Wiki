@@ -12,37 +12,35 @@ examples:
 
 Load this server script before opening the test world.
 
-The server listens for `open`, `close`. The matching sender must send these messages to trigger the callbacks.
-
-Look for `CORE1201` in the log to find the values printed by the script.
+After joining, send `Client.player.sendData('open')` once from a client tick handler. Use the same method for `close`, allowing each step to finish.
 
 `kubejs/server_scripts/open-inventory-gui.js`
 
 ```javascript
-// Pass the message channel and handler.
+// The channel selects which messages reach this function.
 NetworkEvents.dataReceived('open', event => {
 	const p = event.player
 
 	const grid = p.craftingGrid
 	console.info(
-		'CORE1201 grid ' + grid.width + '/' + grid.height + '/' + grid.slots + ' END'
+		'grid ' + grid.width + '/' + grid.height + '/' + grid.slots
 	)
 	// Open an inventory with a custom title.
 	const b = p.level.getBlock(1, 80, 1)
 	b.set('minecraft:chest')
 	const inventory = b.inventory
-	// Pass the item and count or data.
+	// Choose a slot, then build its stack from the item ID and count.
 	inventory.setStackInSlot(0, Item.of('minecraft:apple', 4))
 	// Open an inventory with a custom title.
 	p.openInventoryGUI(inventory, Text.of('Fruit'))
 })
-// Pass the message channel and handler.
+// The channel selects which messages reach this function.
 NetworkEvents.dataReceived('close', event => {
 	const p = event.player
 	p.closeMenu()
 	// Open an inventory with a custom title.
 	const b = p.level.getBlock(1, 80, 1)
-	console.info('CORE1201 saved ' + b.inventory.getStackInSlot(0).count + ' END')
+	console.info('saved ' + b.inventory.getStackInSlot(0).count)
 	// Open an inventory with a custom title.
 	b.inventory.setStackInSlot(0, Item.empty)
 	b.set('minecraft:air')

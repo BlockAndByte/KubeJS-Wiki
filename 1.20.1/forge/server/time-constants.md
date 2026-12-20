@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/time-constants.js`
 
 ```javascript
@@ -26,7 +24,7 @@ ServerEvents.loaded(event => {
 	})
 	const result = OutputItem.of('minecraft:diamond_hoe')
 	console.info(
-		'CORE1201 base ' +
+		'base ' +
 			[
 				key,
 				UUID.toString(id),
@@ -38,11 +36,10 @@ ServerEvents.loaded(event => {
 				HOUR,
 				note.text.string,
 				note.duration.toMillis()
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 fluid ' +
+		'fluid ' +
 			[
 				FluidAmounts.BUCKET,
 				FluidAmounts.MILLIBUCKET,
@@ -52,11 +49,10 @@ ServerEvents.loaded(event => {
 				FluidAmounts.NUGGET,
 				FluidAmounts.METAL_BLOCK,
 				FluidAmounts.BOTTLE
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 types ' +
+		'types ' +
 			[
 				Item.of(Items.STICK).id,
 				BlockStatePredicate.of('minecraft:stone').testBlock(Blocks.STONE),
@@ -68,8 +64,7 @@ ServerEvents.loaded(event => {
 				DamageSource != null,
 				InputItem.of('minecraft:stick').count,
 				result.item.id
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

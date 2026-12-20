@@ -12,19 +12,19 @@ examples:
 
 Load this server script before opening the test world.
 
-The server listens for `title`, `icon`. The matching sender must send these messages to trigger the callbacks.
+After joining, send `Client.player.sendData('title')` once from a client tick handler. The test sent `icon` 35 ticks after `title`.
 
 `kubejs/server_scripts/toast-title.js`
 
 ```javascript
-// Pass the message channel and handler.
+// The channel selects which messages reach this function.
 NetworkEvents.dataReceived('title', event => {
 	const p = event.player
 
 	// Send a two-line notification.
 	p.notify('Welcome', 'Look here')
 })
-// Pass the message channel and handler.
+// The channel selects which messages reach this function.
 NetworkEvents.dataReceived('icon', event => {
 	event.player.notify(n => {
 		n.text = Text.of('Diamond')

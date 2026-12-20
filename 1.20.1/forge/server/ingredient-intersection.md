@@ -8,7 +8,7 @@ examples:
   - core.server.ingredient-intersection.example1
 ---
 
-Look for `CORE1201 ingredient-intersection` in the log.
+Look for `ingredient-intersection` in the log.
 
 Save this in `kubejs/server_scripts/ingredient-intersection.js`. Start the server.
 
@@ -20,7 +20,7 @@ ServerEvents.loaded(event => {
 	const simple = Ingredient.of('minecraft:stick')
 	const pair = simple.or('minecraft:coal')
 	console.info(
-		'CORE1201 ingredient-intersection sets ' +
+		'ingredient-intersection sets ' +
 			[
 				pair.test(stick),
 				pair.test(coal),
@@ -28,8 +28,7 @@ ServerEvents.loaded(event => {
 				pair.and(simple).test(coal),
 				pair.subtract(simple).test(coal),
 				pair.subtract(simple).test(stick)
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

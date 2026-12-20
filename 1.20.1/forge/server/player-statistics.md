@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/player-statistics.js`
 
 ```javascript
@@ -69,12 +67,11 @@ ServerEvents.loaded(event => {
 	s.add(Utils.getStat(S.JUMP), 8)
 
 	console.info(
-		'CORE1201 time ' +
-			[s.playTime, s.timeSinceDeath, s.timeSinceRest, s.timeCrouchTime].join('/') +
-			' END'
+		'time ' +
+			[s.playTime, s.timeSinceDeath, s.timeSinceRest, s.timeCrouchTime].join('/')
 	)
 	console.info(
-		'CORE1201 movement ' +
+		'movement ' +
 			[
 				s.jumps,
 				s.get(Utils.getStat(S.JUMP)),
@@ -82,11 +79,10 @@ ServerEvents.loaded(event => {
 				s.sprintDistance,
 				s.swimDistance,
 				s.crouchDistance
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 damage ' +
+		'damage ' +
 			[
 				s.damageDealt,
 				s.damageDealt_absorbed,
@@ -95,13 +91,11 @@ ServerEvents.loaded(event => {
 				s.damageBlocked_by_shield,
 				s.damageAbsorbed,
 				s.damageResisted
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 counts ' +
-			[s.deaths, s.mobKills, s.animalsBred, s.playerKills, s.fishCaught].join('/') +
-			' END'
+		'counts ' +
+			[s.deaths, s.mobKills, s.animalsBred, s.playerKills, s.fishCaught].join('/')
 	)
 })
 ```

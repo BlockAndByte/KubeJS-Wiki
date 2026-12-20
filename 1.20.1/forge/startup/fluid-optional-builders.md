@@ -13,7 +13,7 @@ Save the following script before starting Minecraft. Restart after changing star
 `kubejs/startup_scripts/fluid-optional-builders.js`
 
 ```javascript
-// Pass the registry ID and registration callback.
+// The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('fluid', event => {
 	global.syrupBuilder = event.create('syrup')
 	global.vaporBuilder = event.create('vapor').gaseous().noBlock().noBucket()

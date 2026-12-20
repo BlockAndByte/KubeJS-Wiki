@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/command-vectors.js`
 
 ```javascript
@@ -38,7 +36,7 @@ ServerEvents.commandRegistry(event => {
 							// Choose centered command coordinates.
 							const v3 = A.VEC2_CENTERED.getResult(ctx, 'val3')
 							console.info(
-								'CORE1201 vectors ' +
+								'vectors ' +
 									[
 										v0.x(),
 										v0.y(),
@@ -50,8 +48,7 @@ ServerEvents.commandRegistry(event => {
 										v2.y,
 										v3.x,
 										v3.y
-									].join('/') +
-									' END'
+									].join('/')
 							)
 							return 1
 						})
@@ -79,7 +76,7 @@ ServerEvents.commandRegistry(event => {
 							// Choose centered command coordinates.
 							const v3 = A.BLOCK_POS_LOADED.getResult(ctx, 'val3')
 							console.info(
-								'CORE1201 range ' +
+								'range ' +
 									[
 										v0.matches(2),
 										v0.matches(6),
@@ -87,8 +84,7 @@ ServerEvents.commandRegistry(event => {
 										v1.matches(2),
 										v2.isOverworld(),
 										v3.y
-									].join('/') +
-									' END'
+									].join('/')
 							)
 							return 1
 						})
@@ -112,11 +108,10 @@ ServerEvents.commandRegistry(event => {
 						// Choose centered command coordinates.
 						const v2 = A.NBT_PATH.getResult(ctx, 'val2')
 						console.info(
-							'CORE1201 data ' +
+							'data ' +
 								[v0.getInt('rank'), v1.asInt, v2.get(v0).get(0).asInt].join(
 									'/'
-								) +
-								' END'
+								)
 						)
 						return 1
 					})
@@ -129,10 +124,9 @@ ServerEvents.commandRegistry(event => {
 			// Choose centered command coordinates.
 			C.argument('label', A.COMPONENT.create(event)).executes(ctx => {
 				console.info(
-					'CORE1201 component ' +
+					'component ' +
 						// Choose centered command coordinates.
-						A.COMPONENT.getResult(ctx, 'label').string +
-						' END'
+						A.COMPONENT.getResult(ctx, 'label').string
 				)
 				return 1
 			})
@@ -144,7 +138,7 @@ ServerEvents.commandRegistry(event => {
 			C.argument('text', A.MESSAGE.create(event)).executes(ctx => {
 				console.info(
 					// Choose centered command coordinates.
-					'CORE1201 message ' + A.MESSAGE.getResult(ctx, 'text').string + ' END'
+					'message ' + A.MESSAGE.getResult(ctx, 'text').string
 				)
 				return 1
 			})

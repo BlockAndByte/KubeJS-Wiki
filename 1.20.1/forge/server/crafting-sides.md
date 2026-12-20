@@ -12,9 +12,7 @@ examples:
 
 Load this server script before opening the test world.
 
-The server listens for `craft`, `cook`, `end`. The matching sender must send these messages to trigger the callbacks.
-
-Look for `CORE1201` in the log to find the values printed by the script.
+After joining, send `Client.player.sendData('craft')` once from a client tick handler. Take the crafting output before sending `cook`. Wait for the furnace output, take it and send `end`.
 
 `kubejs/server_scripts/crafting-sides.js`
 
@@ -22,11 +20,11 @@ Look for `CORE1201` in the log to find the values printed by the script.
 // Choose where to handle a crafted result.
 let crafted = 0,
 	smelted = 0
-// Pass the event filter and callback.
+// The first argument selects the item. The function handles matching events.
 ItemEvents.crafted('minecraft:flint_and_steel', event => crafted++)
-// Pass the event filter and callback.
+// The first argument selects the item. The function handles matching events.
 ItemEvents.smelted('minecraft:iron_ingot', event => smelted++)
-// Pass the message channel and handler.
+// The channel selects which messages reach this function.
 NetworkEvents.dataReceived('craft', event => {
 	const p = event.player
 
@@ -34,13 +32,12 @@ NetworkEvents.dataReceived('craft', event => {
 	p.inventoryMenu.getSlot(2).set(Item.of('minecraft:iron_ingot'))
 	p.inventoryMenu.broadcastFullState()
 })
-// Pass the message channel and handler.
+// The channel selects which messages reach this function.
 NetworkEvents.dataReceived('cook', event => {
 	const p = event.player
 	console.info(
-		'CORE1201 tools ' +
-			p.getInventory().countItem(Item.of('minecraft:flint_and_steel').item) +
-			' END'
+		'tools ' +
+			p.getInventory().countItem(Item.of('minecraft:flint_and_steel').item)
 	)
 
 	const pos = p.blockPosition().east(2)
@@ -53,17 +50,16 @@ NetworkEvents.dataReceived('cook', event => {
 	be.setItem(1, Item.of('minecraft:coal'))
 	p.openMenu(be)
 })
-// Pass the message channel and handler.
+// The channel selects which messages reach this function.
 NetworkEvents.dataReceived('end', event => {
 	const p = event.player
 	console.info(
-		'CORE1201 server ' +
+		'server ' +
 			[
 				crafted,
 				smelted,
 				p.getInventory().countItem(Item.of('minecraft:iron_ingot').item)
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	p.closeMenu()
 })

@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/create-voxel-shape.js`
 
 ```javascript
@@ -27,14 +25,13 @@ ServerEvents.loaded(event => {
 	const left = Builder.createShape([a])
 	const pair = Builder.createShape([a, b])
 	console.info(
-		'CORE1201 boxes ' +
+		'boxes ' +
 			[
 				all.bounds().getXsize(),
 				left.bounds().getXsize(),
 				pair.toAabbs().size(),
 				pair.bounds().getXsize()
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	const Food = Java.loadClass('dev.latvian.mods.kubejs.item.FoodBuilder')
 	const first = new Food()
@@ -54,7 +51,7 @@ ServerEvents.loaded(event => {
 			f.isMeat()
 		].join('/')
 	}
-	console.info('CORE1201 food ' + [info(first), info(copy)].join(',') + ' END')
+	console.info('food ' + [info(first), info(copy)].join(','))
 })
 ```
 

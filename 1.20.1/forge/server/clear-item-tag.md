@@ -12,8 +12,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/clear-item-tag.js`
 
 ```javascript
@@ -26,13 +24,12 @@ ServerEvents.tags('item', event => {
 	const ids = event.get('kubejs:nested').getObjectIds()
 	if (event.getElementIds().size() > 0) {
 		console.info(
-			'CORE1201 nested ' +
+			'nested ' +
 				[
 					ids.size(),
 					ids.contains(Utils.id('minecraft:carrot')),
 					event.getElementIds().contains(Utils.id('minecraft:stick'))
-				].join('/') +
-				' END'
+				].join('/')
 		)
 	}
 	event.removeAllTagsFrom('minecraft:carrot')

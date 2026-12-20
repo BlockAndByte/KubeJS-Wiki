@@ -8,7 +8,7 @@ examples:
   - core.server.item-exists.example1
 ---
 
-Look for `CORE1201 item-exists` in the log.
+Look for `item-exists` in the log.
 
 Save this in `kubejs/server_scripts/item-exists.js`. Start the server.
 
@@ -17,7 +17,7 @@ Save this in `kubejs/server_scripts/item-exists.js`. Start the server.
 ServerEvents.loaded(event => {
 	const s = Item.of('minecraft:stick')
 	console.info(
-		'CORE1201 item-exists exists ' +
+		'item-exists exists ' +
 			[
 				Item.exists(s.id),
 				Item.exists('kubejs:missing'),
@@ -25,8 +25,7 @@ ServerEvents.loaded(event => {
 				Item.isItem(s.item),
 				s.isEmpty(),
 				Item.empty.isEmpty()
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

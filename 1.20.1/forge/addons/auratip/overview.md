@@ -6,7 +6,9 @@ addon_id: auratip
 section: Addons
 ---
 
-Custom tips with [AuraTip 1.1.0-beta](https://modrinth.com/mod/auratip/version/zhA7Cizu) on Minecraft 1.20.1 Forge.
+AuraTip 1.1.0-beta for Minecraft 1.20.1 Forge.
+
+[Modrinth](https://modrinth.com/mod/auratip/version/zhA7Cizu) · [Source](https://github.com/Tower-of-Sighs/AuraTip)
 
 ## Examples
 

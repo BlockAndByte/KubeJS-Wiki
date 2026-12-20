@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/run-async.js`
 
 ```javascript
@@ -31,11 +29,10 @@ ServerEvents.loaded(event => {
 ServerEvents.tick(event => {
 	if (!jobA || !jobA.isDone() || !jobB.isDone()) return
 	console.info(
-		'CORE1201 tasks ' +
+		'tasks ' +
 			[immediate, count.get(), Number(jobB.join()), jobA.isDone(), jobB.isDone()].join(
 				'/'
-			) +
-			' END'
+			)
 	)
 	jobA = null
 })

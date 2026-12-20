@@ -10,8 +10,6 @@ examples:
 
 Save the following script before starting Minecraft. Restart after changing startup scripts.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/startup_scripts/filtered-string.js`
 
 ```javascript
@@ -31,7 +29,7 @@ StartupEvents.recipeSchemaRegistry(event => {
 		filter: s => String(s) === 'yes'
 	})
 	console.info(
-		'CORE1201 empty ' +
+		'empty ' +
 			[
 				// Apply a custom string rule.
 				accepts(c.anyString(), ''),
@@ -43,11 +41,10 @@ StartupEvents.recipeSchemaRegistry(event => {
 				accepts(c.nonBlankString(), ' '),
 				// Apply a custom string rule.
 				accepts(c.nonBlankString(), 'apple')
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 id ' +
+		'id ' +
 			[
 				// Apply a custom string rule.
 				accepts(c.id(), 'minecraft:apple'),
@@ -57,11 +54,10 @@ StartupEvents.recipeSchemaRegistry(event => {
 				accepts(custom, 'yes'),
 				// Apply a custom string rule.
 				accepts(custom, 'no')
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 flag ' +
+		'flag ' +
 			[
 				// Apply a custom string rule.
 				c.bool().read(null, true),
@@ -69,8 +65,7 @@ StartupEvents.recipeSchemaRegistry(event => {
 				c.bool().read(null, false),
 				// Apply a custom string rule.
 				c.character().read(null, 'AB')
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

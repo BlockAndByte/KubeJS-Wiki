@@ -12,8 +12,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/block-local-light.js`
 
 ```javascript
@@ -28,7 +26,7 @@ ServerEvents.loaded(event => {
 	other.set('minecraft:stone')
 	const id = Utils.id('minecraft:glowstone')
 	console.info(
-		'CORE1201 eq ' +
+		'eq ' +
 			[
 				// Read local brightness.
 				b.specialEquals(id, false),
@@ -37,12 +35,11 @@ ServerEvents.loaded(event => {
 				// Read local brightness.
 				b.specialEquals(other, true),
 				b == 'minecraft:glowstone'
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
 		// Read local brightness.
-		'CORE1201 light ' + [b.getLight(), l.getBlock(0, 95, 0).getLight()].join('/') + ' END'
+		'light ' + [b.getLight(), l.getBlock(0, 95, 0).getLight()].join('/')
 	)
 })
 ```

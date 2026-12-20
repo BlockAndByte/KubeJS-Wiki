@@ -6,7 +6,9 @@ addon_id: kubejs-botania
 section: Addons
 ---
 
-Rune items with [KubeJS Botania 1.4.0](https://www.curseforge.com/minecraft/mc-mods/kubejs-botania/files/4948244) on Minecraft 1.20.1 Forge.
+KubeJS Botania 1.4.0 for Minecraft 1.20.1 Forge.
+
+[CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs-botania/files/4948244)
 
 ## Examples
 

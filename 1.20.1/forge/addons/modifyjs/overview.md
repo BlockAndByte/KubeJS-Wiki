@@ -6,7 +6,9 @@ addon_id: modifyjs
 section: Addons
 ---
 
-Rendered items with [ModifyJS 1.1.0.2-fix0.7](https://modrinth.com/mod/modifyjs/version/RRehGXwz) on Minecraft 1.20.1 Forge.
+ModifyJS 1.1.0.2-fix0.7 for Minecraft 1.20.1 Forge.
+
+[Modrinth](https://modrinth.com/mod/modifyjs/version/RRehGXwz) · [Source](https://github.com/AnNingUI/ModifyJs)
 
 ## Examples
 

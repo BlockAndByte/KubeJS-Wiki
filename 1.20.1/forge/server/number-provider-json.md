@@ -8,7 +8,7 @@ examples:
   - core.server.number-provider-json.example1
 ---
 
-Look for `CORE1201 number-provider-json` in the log.
+Look for `number-provider-json` in the log.
 
 Save this in `kubejs/server_scripts/number-provider-json.js`. Start the server.
 
@@ -19,20 +19,18 @@ ServerEvents.loaded(event => {
 	const range = H.numberProviderOf({ min: 2, max: 6 })
 	const loot = H.numberProviderJson({ min: 2, max: 6 })
 	console.info(
-		'CORE1201 number-provider-json nested ' +
+		'number-provider-json nested ' +
 			[range.getClass().getSimpleName(), H.numberProviderJson(range).toString()].join(
 				'/'
-			) +
-			' END'
+			)
 	)
 	console.info(
-		'CORE1201 number-provider-json provider ' +
+		'number-provider-json provider ' +
 			[
 				loot.get('type').asString,
 				loot.get('min').asFloat,
 				loot.get('max').asFloat
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

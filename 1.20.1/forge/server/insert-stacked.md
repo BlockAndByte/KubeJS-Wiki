@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/insert-stacked.js`
 
 ```javascript
@@ -28,10 +26,10 @@ ServerEvents.loaded(event => {
 		const view = new Main(inv)
 		const stick = Item.of('minecraft:stick')
 		const hoe = Item.of('minecraft:diamond_hoe')
-		// Pass the item and NBT.
+		// The first argument identifies the item. The second supplies its NBT.
 		const marked = Item.of('minecraft:stick', { test: 1 })
 		console.info(
-			'CORE1201 match ' +
+			'match ' +
 				[
 					// Fill matching stacks before empty slots.
 					U.canItemStacksStack(stick, stick.copy()),
@@ -43,30 +41,27 @@ ServerEvents.loaded(event => {
 					U.canItemStacksStackRelaxed(hoe, hoe.copy()),
 					// Fill matching stacks before empty slots.
 					U.canItemStacksStackRelaxed(stick, stick.copy())
-				].join('/') +
-				' END'
+				].join('/')
 		)
 		// Fill matching stacks before empty slots.
 		U.giveItemToPlayer(player, Item.of('62x minecraft:stick'), 4)
 		// Fill matching stacks before empty slots.
 		const result = U.insertItemStacked(view, Item.of('4x minecraft:stick'), true)
 		console.info(
-			'CORE1201 simulated ' +
+			'simulated ' +
 				[
 					view.inventoryPlayer === inv,
 					view.slots,
 					inv.getItem(4).count,
 					inv.getItem(0).count,
 					result.isEmpty()
-				].join('/') +
-				' END'
+				].join('/')
 		)
 		// Fill matching stacks before empty slots.
 		const leftover = U.insertItemStacked(view, Item.of('4x minecraft:stick'), false)
 		console.info(
-			'CORE1201 actual ' +
-				[inv.getItem(4).count, inv.getItem(0).count, leftover.isEmpty()].join('/') +
-				' END'
+			'actual ' +
+				[inv.getItem(4).count, inv.getItem(0).count, leftover.isEmpty()].join('/')
 		)
 	} finally {
 	}

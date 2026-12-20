@@ -12,52 +12,47 @@ examples:
 
 Load this server script before opening the test world.
 
-The server listens for `open`, `close`, `clear`. The matching sender must send these messages to trigger the callbacks.
-
-Look for `CORE1201` in the log to find the values printed by the script.
+After joining, send `Client.player.sendData('open')` once from a client tick handler. The test right-clicked slot 40, sent `close` and then sent `clear`.
 
 `kubejs/server_scripts/chest-player-click.js`
 
 ```javascript
-// Pass the message channel and handler.
+// The channel selects which messages reach this function.
 NetworkEvents.dataReceived('open', event => {
 	const p = event.player
 	const inv = p.getInventory()
 
-	// Pass the item and count or data.
+	// Choose a slot, then build its stack from the item ID and count.
 	inv.setItem(4, Item.of('minecraft:stick', 2))
 	// Handle a click in the player inventory.
 	p.openChestGUI('Tools', 1, gui => {
 		gui.playerSlots = true
 		gui.inventoryClicked = e => {
 			console.info(
-				'CORE1201 click ' +
-					[e.index, e.type, e.button, e.item.id, e.item.count].join('/') +
-					' END'
+				'click ' +
+					[e.index, e.type, e.button, e.item.id, e.item.count].join('/')
 			)
 			e.item = Item.of('minecraft:diamond_hoe')
 		}
 		gui.closed = () =>
 			console.info(
-				'CORE1201 close ' +
-					[gui.rows, gui.capturedInventory.getItem(4).id].join('/') +
-					' END'
+				'close ' +
+					[gui.rows, gui.capturedInventory.getItem(4).id].join('/')
 			)
 	})
 })
-// Pass the message channel and handler.
+// The channel selects which messages reach this function.
 NetworkEvents.dataReceived('close', event => event.player.closeMenu())
-// Pass the message channel and handler.
+// The channel selects which messages reach this function.
 NetworkEvents.dataReceived('clear', event => {
 	const inv = event.player.getInventory()
 	console.info(
-		'CORE1201 restored ' +
+		'restored ' +
 			[
 				inv.getItem(4).id,
 				inv.getItem(4).count,
 				inv.countItem(Item.of('minecraft:diamond_hoe').item)
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

@@ -12,8 +12,6 @@ examples:
 
 Save the following files before starting Minecraft. Restart after changing startup scripts.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/startup_scripts/recipe-mapping-lookup.js`
 
 ```javascript
@@ -39,14 +37,13 @@ StartupEvents.recipeSchemaRegistry(event => {
 	// Prepare the startup bindings for this example.
 	registry.registerDynamic('choose', dynamic)
 	console.info(
-		'CORE1201 choice ' +
+		'choice ' +
 			[
 				c.word() === a,
 				c.choose({ text: true }) === a,
 				c.choose({ text: false }) === b,
 				dynamic.desc().build() === '{text: boolean}'
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	// Prepare the startup bindings for this example.
 	event['mapRecipe(java.lang.String,java.lang.String)'](
@@ -64,13 +61,12 @@ ServerEvents.recipes(event => {
 	const NS = Java.loadClass('dev.latvian.mods.kubejs.recipe.schema.RecipeNamespace')
 	const id = NS.getMappedRecipes().get('tiles')
 	console.info(
-		'CORE1201 alias ' +
+		'alias ' +
 			[
 				id,
 				NS.getAll().get('minecraft').get(id.path).id,
 				event.recipes.tiles === event.recipes.minecraft.crafting_shaped
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

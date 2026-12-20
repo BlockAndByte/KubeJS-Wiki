@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/custom-ingredient-recipe.js`
 
 ```javascript
@@ -44,16 +42,16 @@ ServerEvents.loaded(event => {
 	grid.setItem(0, Item.of('minecraft:diamond'))
 	// Check a custom ingredient after recipe loading.
 	grid.setItem(1, Item.of('minecraft:diamond'))
-	// Pass the item and count or data.
+	// Choose a slot, then build its stack from the item ID and count.
 	grid.setItem(4, Item.of('minecraft:stick', 2))
 	function match(id, n) {
-		// Pass the item and count or data.
+		// Choose a slot, then build its stack from the item ID and count.
 		grid.setItem(7, Item.of(id, n))
 		// Check a custom ingredient after recipe loading.
 		return r.matches(grid, s.overworld())
 	}
 	console.info(
-		'CORE1201 handle ' +
+		'handle ' +
 			[
 				// Check a custom ingredient after recipe loading.
 				match('minecraft:stick', 1),
@@ -61,20 +59,18 @@ ServerEvents.loaded(event => {
 				match('minecraft:coal', 2),
 				// Check a custom ingredient after recipe loading.
 				match('minecraft:stick', 2)
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	const stack = grid.getItem(7)
 	console.info(
-		'CORE1201 control ' +
+		'control ' +
 			[
 				// Check a custom ingredient after recipe loading.
 				vanilla.matches(grid, s.overworld()),
 				global.testHandle.test(stack),
 				r.ingredients.get(5).test(stack),
 				r.ingredients.get(5).toJson().has('uuid')
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

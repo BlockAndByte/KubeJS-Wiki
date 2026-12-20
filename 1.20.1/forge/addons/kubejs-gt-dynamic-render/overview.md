@@ -6,7 +6,9 @@ addon_id: kubejs-gt-dynamic-render
 section: Addons
 ---
 
-Model registration with [KubeJS GT Dynamic Render 0.2.2](https://www.curseforge.com/minecraft/mc-mods/kubejs-gt-dynamic-render/files/7454120) on Minecraft 1.20.1 Forge.
+KubeJS GT Dynamic Render 0.2.2 for Minecraft 1.20.1 Forge.
+
+[CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs-gt-dynamic-render/files/7454120)
 
 ## Examples
 

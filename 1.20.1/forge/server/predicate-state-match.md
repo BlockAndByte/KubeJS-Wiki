@@ -12,8 +12,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/predicate-state-match.js`
 
 ```javascript
@@ -32,19 +30,17 @@ ServerEvents.loaded(event => {
 	const tag = P.of('#minecraft:logs')
 	const pair = P.of(['minecraft:stone', state])
 	console.info(
-		'CORE1201 parts ' +
+		'parts ' +
 			[
 				block.block() === x.block,
 				state.state() === x,
 				tag.tag().location(),
 				pair.list().size()
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 matches ' +
-			[block, state, tag, pair].map(p => [p.test(x), p.test(y)].join('/')).join(',') +
-			' END'
+		'matches ' +
+			[block, state, tag, pair].map(p => [p.test(x), p.test(y)].join('/')).join(',')
 	)
 })
 ```

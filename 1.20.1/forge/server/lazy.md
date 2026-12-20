@@ -10,15 +10,13 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/lazy.js`
 
 ```javascript
 // Cache a calculated value.
 ServerEvents.loaded(event => {
 	const block = Utils.parseBlockState('minecraft:oak_log[axis=x]')
-	// Pass the item and count or data.
+	// Build a stack from the item and the requested count.
 	const stack = Item.of('minecraft:apple', 3)
 	const independent = stack.copy()
 	const copy = Utils.copy(stack)
@@ -37,7 +35,7 @@ ServerEvents.loaded(event => {
 	// Cache a calculated value.
 	const ttl = Utils.expiringLazy(() => ++calls, 60000)
 	console.info(
-		'CORE1201 lazy ' +
+		'lazy ' +
 			[
 				calls,
 				Number(once.get()),
@@ -45,35 +43,30 @@ ServerEvents.loaded(event => {
 				Number(ttl.get()),
 				Number(ttl.get()),
 				calls
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 lookup ' +
-			[sound.location, stat.value, p.writeToString(), rejected].join('/') +
-			' END'
+		'lookup ' +
+			[sound.location, stat.value, p.writeToString(), rejected].join('/')
 	)
 	console.info(
-		'CORE1201 blocks ' +
+		'blocks ' +
 			[String(block).includes('axis=x'), Utils.parseBlockState(null).isAir()].join(
 				'/'
-			) +
-			' END'
+			)
 	)
 	console.info(
-		'CORE1201 copy ' +
-			[stack.count === 1, independent.count, copy.count].join('/') +
-			' END'
+		'copy ' +
+			[stack.count === 1, independent.count, copy.count].join('/')
 	)
 	console.info(
-		'CORE1201 server ' +
+		'server ' +
 			[
 				Utils.getServer() === event.server,
 				Utils.getRandom() === Utils.getRandom(),
 				// Cache a calculated value.
 				Utils.randomOf(Utils.getRandom(), Utils.emptyList()) == null
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

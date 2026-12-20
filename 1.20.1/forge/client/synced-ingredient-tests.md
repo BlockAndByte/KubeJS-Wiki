@@ -10,8 +10,6 @@ examples:
 
 Load this client script before joining the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/client_scripts/synced-ingredient-tests.js`
 
 ```javascript
@@ -23,14 +21,13 @@ function inspect(manager) {
 		const i = recipe.ingredients.get(0)
 		const type = i.toJson().get('type').asString
 		console.info(
-			'CORE1201 ' +
+			'' +
 				[
 					name,
 					type,
 					i.test(Item.of('minecraft:diamond_hoe')),
 					i.test(Item.of('minecraft:apple'))
-				].join('/') +
-				' END'
+				].join('/')
 		)
 	})
 }

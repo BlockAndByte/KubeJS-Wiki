@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/nbtio-read.js`
 
 ```javascript
@@ -20,7 +18,7 @@ ServerEvents.loaded(event => {
 	const data = NBT.compoundTag({ name: 'Oak' })
 	const path = 'kubejs/audit-compound.dat'
 	const missing = NBTIO.read(path) == null
-	// Pass the key and integer value.
+	// Store the integer under the specified key.
 	data.putInt('value', 42)
 	// Read a compressed NBT file.
 	NBTIO.write(path, data)
@@ -31,24 +29,22 @@ ServerEvents.loaded(event => {
 	const b = NBT.longArrayTag([6, 8])
 	const d = NBT.byteArrayTag([10, 12])
 	console.info(
-		'CORE1201 file ' +
+		'file ' +
 			[missing, copy.getString('name'), copy.getInt('value'), blank.isEmpty()].join(
 				'/'
-			) +
-			' END'
+			)
 	)
 	console.info(
-		'CORE1201 list ' +
+		'list ' +
 			[
 				list.size(),
 				list.getString(1),
 				NBT.listTag().size(),
 				NBT.toTagList(['a', 'b']).size()
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 arrays ' +
+		'arrays ' +
 			[
 				a.getId(),
 				b.getId(),
@@ -56,11 +52,10 @@ ServerEvents.loaded(event => {
 				NBT.ia([1]).getId(),
 				NBT.la([1]).getId(),
 				NBT.ba([1]).getId()
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 values ' +
+		'values ' +
 			[
 				NBT.byteTag(1).getId(),
 				NBT.shortTag(2).getId(),
@@ -69,11 +64,10 @@ ServerEvents.loaded(event => {
 				NBT.floatTag(5).getId(),
 				NBT.doubleTag(6).getId(),
 				NBT.stringTag('x').getId()
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 short ' +
+		'short ' +
 			[
 				NBT.b(1).getId(),
 				NBT.s(2).getId(),
@@ -81,8 +75,7 @@ ServerEvents.loaded(event => {
 				NBT.l(4).getId(),
 				NBT.f(5).getId(),
 				NBT.d(6).getId()
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

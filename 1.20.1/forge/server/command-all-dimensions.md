@@ -12,21 +12,19 @@ examples:
 
 Load this server script before opening the test world.
 
-The server listens for `start`. The matching sender must send the message to trigger the callbacks.
-
-Look for `CORE1201` in the log to find the values printed by the script.
+After joining, send `Client.player.sendData('start')` once from a client tick handler.
 
 `kubejs/server_scripts/command-all-dimensions.js`
 
 ```javascript
-// Pass the message channel and handler.
+// The channel selects which messages reach this function.
 NetworkEvents.dataReceived('start', event => {
 	const s = event.server
 	const p = event.player
 
 	const run = x => s.runCommandSilent('kjs persistent_data ' + x)
 	const entity = p.level.createEntity('minecraft:armor_stand')
-	// Pass the x, y and z coordinates.
+	// Move to the given X, Y and Z coordinates. Y sets the height.
 	entity.setPosition(p.x + 1, p.y, p.z)
 	entity.addTag('harvest_target')
 	entity.spawn()
@@ -35,7 +33,7 @@ NetworkEvents.dataReceived('start', event => {
 	const read = run(prefix + 'get fruit')
 	const remove = run(prefix + 'remove fruit')
 	console.info(
-		'CORE1201 stand ' +
+		'stand ' +
 			[
 				count,
 				read,
@@ -43,12 +41,11 @@ NetworkEvents.dataReceived('start', event => {
 				entity.persistentData.contains('fruit'),
 				entity.persistentData.getInt('grain'),
 				p.persistentData.contains('grain')
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	const wipe = run(prefix + 'remove *')
 	console.info(
-		'CORE1201 wipe ' + [wipe, entity.persistentData.isEmpty()].join('/') + ' END'
+		'wipe ' + [wipe, entity.persistentData.isEmpty()].join('/')
 	)
 	entity.discard()
 	const worlds = run('dimension * merge {orchard:7}')
@@ -59,9 +56,8 @@ NetworkEvents.dataReceived('start', event => {
 	})
 	const clear = run('dimension * remove orchard')
 	console.info(
-		'CORE1201 cross ' +
-			[worlds, n, clear, p.level.persistentData.contains('orchard')].join('/') +
-			' END'
+		'cross ' +
+			[worlds, n, clear, p.level.persistentData.contains('orchard')].join('/')
 	)
 })
 ```

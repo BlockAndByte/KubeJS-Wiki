@@ -12,8 +12,6 @@ examples:
 
 Save the following files before starting Minecraft. Restart after changing startup scripts.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/startup_scripts/recipe-optional-default.js`
 
 ```javascript
@@ -36,7 +34,7 @@ ServerEvents.recipes(event => {
 	const st = global.auditType
 	const schema = st.schema
 	const copy = new (Java.loadClass('java.util.LinkedHashMap'))(schema.constructors())
-	console.info('CORE1201 map ' + (copy.size() === 1) + ' END')
+	console.info('map ' + (copy.size() === 1))
 	const ctor = copy.values().iterator().next()
 	const keys = ctor.keys()
 	const factory = ctor.factory()
@@ -54,25 +52,23 @@ ServerEvents.recipes(event => {
 	// Identify the built-in recipe default.
 	factory.setValues(r, st, keys, map)
 	console.info(
-		'CORE1201 construct ' +
+		'construct ' +
 			[ctor.schema() === schema, keys.length, keys[0].name, a, r.get('name')].join(
 				'/'
-			) +
-			' END'
+			)
 	)
 	const opt = Java.loadClass('dev.latvian.mods.kubejs.recipe.schema.RecipeOptional')
 	const label = new (Java.loadClass(
 		'dev.latvian.mods.kubejs.recipe.schema.RecipeOptional$Constant'
 	))('garden')
 	console.info(
-		'CORE1201 optional ' +
+		'optional ' +
 			[
 				opt.DEFAULT.isDefault(),
 				opt.DEFAULT.getDefaultValue(st) == null,
 				label.isDefault(),
 				label.getDefaultValue(st)
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

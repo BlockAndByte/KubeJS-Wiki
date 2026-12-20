@@ -16,7 +16,7 @@ Requires [RevelationaryJS 2001forge-1.1.0](https://www.curseforge.com/minecraft/
 
 ## What it does
 
-Tested with Revelationary 1.3.9, Sinytra Connector 1.0.0-beta.49 and Forgified Fabric API 0.92.6+1.11.15. The registry returned a stone pickaxe as the disguise for the iron pickaxe and linked it to Acquire Hardware. The stick remained undisguised. The appearance in the inventory has not been checked.
+Tested with Revelationary 1.3.9, Sinytra Connector 1.0.0-beta.49 and Forgified Fabric API 0.92.6+1.11.15. The registry returned a stone pickaxe as the disguise for the iron pickaxe and linked it to Acquire Hardware. The stick remained undisguised. See the separate icon comparison for the rendered result.
 
 ```javascript
 // Register a pickaxe disguise using a JSON object.

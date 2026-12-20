@@ -10,8 +10,6 @@ examples:
 
 Load this client script before joining the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/client_scripts/debug-visible.js`
 
 ```javascript
@@ -21,7 +19,7 @@ let captured = false
 ClientEvents.leftDebugInfo(event => {
 	if (ticks < 30 || captured) return
 	captured = true
-	console.info('CORE1201 debug ' + event.getShowDebug() + ' END')
+	console.info('debug ' + event.getShowDebug())
 })
 ```
 

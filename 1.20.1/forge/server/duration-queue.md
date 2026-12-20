@@ -12,8 +12,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/duration-queue.js`
 
 ```javascript
@@ -41,7 +39,7 @@ ServerEvents.tick(event => {
 	}
 	if (n === 7) queue.clear(activeId)
 	if (n === 20) {
-		console.info('CORE1201 schedule ' + [runs, stray, activeId > 0].join('/') + ' END')
+		console.info('schedule ' + [runs, stray, activeId > 0].join('/'))
 	}
 })
 ```

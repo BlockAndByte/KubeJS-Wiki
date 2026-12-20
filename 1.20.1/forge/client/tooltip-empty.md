@@ -10,8 +10,6 @@ examples:
 
 Load this client script before joining the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/client_scripts/tooltip-empty.js`
 
 ```javascript
@@ -40,22 +38,21 @@ ClientEvents.tick(event => {
 		one.tooltip(Item.empty, false, rows)
 		// Check tooltip handling for empty stacks.
 		two.tooltip(Item.empty, false, rows)
-		console.info('CORE1201 skip ' + [rows.size(), count].join('/') + ' END')
+		console.info('skip ' + [rows.size(), count].join('/'))
 		var hoe = Item.of('minecraft:diamond_hoe')
 		// Check tooltip handling for empty stacks.
 		one.tooltip(hoe, false, rows)
 		// Check tooltip handling for empty stacks.
 		two.tooltip(hoe, true, rows)
 		console.info(
-			'CORE1201 rows ' +
-				[rows.size(), rows.get(0).string, rows.get(1).string, count].join('/') +
-				' END'
+			'rows ' +
+				[rows.size(), rows.get(0).string, rows.get(1).string, count].join('/')
 		)
 		var tag = new Tag(Utils.id('minecraft:logs'))
 		tag.registries.add(Reg.ITEM)
 		tag.registries.add(Reg.BLOCK)
 		tag.registries.add(Reg.ITEM)
-		console.info('CORE1201 tags ' + String(tag.toText().string).trim() + ' END')
+		console.info('tags ' + String(tag.toText().string).trim())
 	}
 })
 ```

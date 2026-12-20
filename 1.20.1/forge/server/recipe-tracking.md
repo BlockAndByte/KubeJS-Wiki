@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/recipe-tracking.js`
 
 ```javascript
@@ -21,21 +19,19 @@ ServerEvents.recipes(event => {
 	const orig = event.originalRecipes.get(key)
 	const start = event.addedRecipes.size()
 	console.info(
-		'CORE1201 original ' +
+		'original ' +
 			[
 				orig.newRecipe,
 				orig.changed,
 				orig.originalJson == null,
 				event.takenIds.containsKey(key),
 				event.failedCount.get()
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	orig.group('tools')
 	console.info(
-		'CORE1201 edit ' +
-			[orig.newRecipe, orig.changed, orig.hasChanged()].join('/') +
-			' END'
+		'edit ' +
+			[orig.newRecipe, orig.changed, orig.hasChanged()].join('/')
 	)
 	event.remove({ id: 'minecraft:birch_planks' })
 	const added = event
@@ -43,28 +39,26 @@ ServerEvents.recipes(event => {
 		.shapeless('4x minecraft:birch_planks', ['#minecraft:birch_logs'])
 		.id('minecraft:birch_planks')
 	console.info(
-		'CORE1201 added ' +
+		'added ' +
 			[
 				added.newRecipe,
 				added.changed,
 				event.addedRecipes.size() - start,
 				event.originalRecipes.containsKey(Utils.id('minecraft:birch_planks'))
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ServerEvents.loaded(event => {
 	const recipes = event.server.recipeManager
 	console.info(
-		'CORE1201 read ' +
+		'read ' +
 			[
 				recipes.byKey(Utils.id('minecraft:diamond_hoe')).get().group,
 				recipes
 					.byKey(Utils.id('minecraft:birch_planks'))
 					.get()
 					.getResultItem(event.server.registryAccess()).count
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

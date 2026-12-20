@@ -10,19 +10,16 @@ examples:
 
 Save the following script before starting Minecraft. Restart after changing startup scripts.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/startup_scripts/forge-bus-identity.js`
 
 ```javascript
-// Pass the registry ID and registration callback.
+// The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('item', event => {
 	const regular = ForgeEvents.eventBus()
 	const lifecycle = ForgeModEvents.eventBus()
 	console.info(
-		'CORE1201 buses ' +
-			[regular != null, lifecycle != null, regular !== lifecycle].join('/') +
-			' END'
+		'buses ' +
+			[regular != null, lifecycle != null, regular !== lifecycle].join('/')
 	)
 })
 ```

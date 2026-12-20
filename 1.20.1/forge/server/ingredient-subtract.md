@@ -8,7 +8,7 @@ examples:
   - core.server.ingredient-subtract.example1
 ---
 
-Look for `CORE1201 ingredient-subtract` in the log.
+Look for `ingredient-subtract` in the log.
 
 Save this in `kubejs/server_scripts/ingredient-subtract.js`. Start the server.
 
@@ -20,7 +20,7 @@ ServerEvents.loaded(event => {
 	const simple = Ingredient.of('minecraft:stick')
 	const pair = simple.or('minecraft:coal')
 	console.info(
-		'CORE1201 ingredient-subtract sets ' +
+		'ingredient-subtract sets ' +
 			[
 				pair.test(stick),
 				pair.test(coal),
@@ -28,8 +28,7 @@ ServerEvents.loaded(event => {
 				pair.and(simple).test(coal),
 				pair.subtract(simple).test(coal),
 				pair.subtract(simple).test(stick)
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

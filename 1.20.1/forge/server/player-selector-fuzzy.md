@@ -14,16 +14,14 @@ examples:
 
 Save the following files before starting Minecraft. Restart after changing startup scripts.
 
-The server listens for `selectors`. The matching sender must send the message to trigger the callbacks.
+After joining, send `Client.player.sendData('selectors')` once from a client tick handler.
 
 The test used the player name `ForgeAudit`.
-
-Look for `CORE1201` in the log to find the values printed by the script.
 
 `kubejs/startup_scripts/player-selector-fuzzy.js`
 
 ```javascript
-// Pass the event filter and callback.
+// The first argument selects the creative tab. The function handles matching events.
 StartupEvents.modifyCreativeTab('minecraft:tools_and_utilities', event => {
 	event.displayName = Text.of('Useful Tools')
 	event.removeDisplay('minecraft:diamond_hoe')
@@ -46,7 +44,7 @@ StartupEvents.modifyCreativeTab('minecraft:tools_and_utilities', event => {
 `kubejs/server_scripts/player-selector-fuzzy.js`
 
 ```javascript
-// Pass the message channel and handler.
+// The channel selects which messages reach this function.
 NetworkEvents.dataReceived('selectors', event => {
 	const p = event.player
 
@@ -54,7 +52,7 @@ NetworkEvents.dataReceived('selectors', event => {
 	const s = p.server
 	const missing = S.name('MissingUser')
 	console.info(
-		'CORE1201 selectors ' +
+		'selectors ' +
 			[
 				S.identity(p).getPlayer(s) === p,
 				S.uuid(p.uuid).getPlayer(s) === p,
@@ -64,8 +62,7 @@ NetworkEvents.dataReceived('selectors', event => {
 				missing.getPlayer(s) == null,
 				missing.or(S.identity(p)).getPlayer(s) == null,
 				missing.or('ForgeAudit').getPlayer(s) === p
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

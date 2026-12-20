@@ -8,7 +8,7 @@ examples:
   - core.server.strong-nbt.example1
 ---
 
-Look for `CORE1201 strong-nbt` in the log.
+Look for `strong-nbt` in the log.
 
 Save this in `kubejs/server_scripts/strong-nbt.js`. Start the server.
 
@@ -19,13 +19,12 @@ ServerEvents.loaded(event => {
 	const marked = plain.withNBT({ grade: 1 })
 	const extra = marked.withNBT({ counted: 2 })
 	console.info(
-		'CORE1201 strong-nbt strong ' +
+		'strong-nbt strong ' +
 			[
 				marked.strongNBT().test(marked),
 				marked.strongNBT().test(extra),
 				marked.strongNBT().test(plain)
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

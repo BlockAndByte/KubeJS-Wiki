@@ -10,8 +10,6 @@ examples:
 
 Load this client script before joining the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/client_scripts/paint-align.js`
 
 ```javascript
@@ -26,13 +24,12 @@ ClientEvents.paintScreen(event => {
 	// Align an overlay with the screen.
 	const y = event.alignY(4, 16, 'end')
 	console.info(
-		'CORE1201 align ' +
+		'align ' +
 			[
 				x === (event.width - 10) / 2 + 3,
 				y === event.height - 12,
 				event.variables != null
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	event.push()
 	try {
@@ -48,14 +45,13 @@ ClientEvents.paintScreen(event => {
 		console.info('after radians ' + event.matrix)
 		const m = event.matrix
 		console.info(
-			'CORE1201 transform ' +
+			'transform ' +
 				[
 					Math.round(m.m00()),
 					Math.round(m.m11()),
 					Math.round(m.m30()),
 					Math.round(m.m31())
-				].join('/') +
-				' END'
+				].join('/')
 		)
 	} finally {
 		event.pop()
@@ -84,9 +80,8 @@ ClientEvents.paintScreen(event => {
 	// Align an overlay with the screen.
 	event.rawText(Text.of('Two').visualOrderText, 5, 36, -1, true)
 	console.info(
-		'CORE1201 draw ' +
-			[event.buffer.building(), event.mouseX, event.mouseY].join('/') +
-			' END'
+		'draw ' +
+			[event.buffer.building(), event.mouseX, event.mouseY].join('/')
 	)
 })
 ```

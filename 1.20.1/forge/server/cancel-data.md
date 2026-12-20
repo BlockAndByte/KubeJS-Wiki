@@ -12,7 +12,7 @@ examples:
 
 Load this server script before opening the test world.
 
-The server listens for `try`. The matching sender must send the message to trigger the callbacks.
+From a client tick handler, send `Client.player.sendData('try', {cancel:true})` once. Send the same message with `cancel:false` 15 ticks later.
 
 `kubejs/server_scripts/cancel-data.js`
 
@@ -20,7 +20,7 @@ The server listens for `try`. The matching sender must send the message to trigg
 // Stop later packet listeners.
 let block = true
 let events = []
-// Pass the message channel and handler.
+// The channel selects which messages reach this function.
 NetworkEvents.dataReceived('try', e => {
 	block = e.data.getBoolean('cancel')
 	events.push('packet')
@@ -30,7 +30,7 @@ NetworkEvents.dataReceived('try', e => {
 
 	if (block) e.cancel()
 })
-// Pass the message channel and handler.
+// The channel selects which messages reach this function.
 NetworkEvents.dataReceived('try', e => events.push('next'))
 ```
 

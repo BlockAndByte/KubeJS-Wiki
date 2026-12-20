@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/java-list-fallback.js`
 
 ```javascript
@@ -23,32 +21,29 @@ ServerEvents.loaded(event => {
 	const data = Maps.json('{"name":"diamond"}')
 	const unique = Lists.ofSet([2, 2, 3])
 	console.info(
-		'CORE1201 fallback ' +
+		'fallback ' +
 			[
 				Lists.orEmpty(null).size(),
 				Number(Lists.orSelf(7).get(0)),
 				Maps.orEmpty(null).size()
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 list ' +
+		'list ' +
 			[
 				values.size(),
 				values.get(1).asInt,
 				Lists.json('bad') == null,
 				unique.size()
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 map ' +
+		'map ' +
 			[
 				data.get('name').asString,
 				Maps.json('bad') == null,
 				Maps.of(data).get('name')
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

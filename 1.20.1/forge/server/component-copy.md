@@ -12,8 +12,6 @@ examples:
 
 Save the following files before starting Minecraft. Restart after changing startup scripts.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/startup_scripts/component-copy.js`
 
 ```javascript
@@ -49,32 +47,30 @@ ServerEvents.recipes(event => {
 		// Copy a recipe component builder.
 		const decoded = JSON.parse(String(b.write(recipe, again)))
 		console.info(
-			'CORE1201 parts ' +
+			'parts ' +
 				[
 					b.componentType(),
 					b.role().name(),
 					c.role().name(),
 					c.keys.size(),
 					b.componentClass() != null
-				].join('/') +
-				' END'
+				].join('/')
 		)
 		console.info(
-			'CORE1201 json ' +
+			'json ' +
 				[
 					decoded.material.item,
 					decoded.product.item,
 					// Copy a recipe component builder.
 					b.checkValueHasChanged(value, again)
-				].join('/') +
-				' END'
+				].join('/')
 		)
 		const partial = { material: 'minecraft:diamond' }
 		// Copy a recipe component builder.
 		const prior = b.hasPriority(recipe, partial)
 		c.hasPriority(keys => keys.contains('material'))
 		console.info(
-			'CORE1201 priority ' +
+			'priority ' +
 				[
 					prior,
 					// Copy a recipe component builder.
@@ -83,8 +79,7 @@ ServerEvents.recipes(event => {
 					c.hasPriority(recipe, partial),
 					// Copy a recipe component builder.
 					c.hasPriority(recipe, {})
-				].join('/') +
-				' END'
+				].join('/')
 		)
 	})
 })

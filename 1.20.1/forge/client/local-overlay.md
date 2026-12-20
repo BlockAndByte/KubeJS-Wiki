@@ -12,18 +12,16 @@ examples:
 
 Save the following files before starting Minecraft. Restart after changing startup scripts.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/startup_scripts/local-overlay.js`
 
 ```javascript
-// Pass the event filter and callback.
+// The first argument selects the Forge event class. The function handles matching events.
 ForgeEvents.onEvent(
 	'net.minecraftforge.client.event.ClientChatReceivedEvent$System',
 	event => {
 		const msg = event.message.string
 		if (msg.startsWith('Group ') || msg.startsWith('Local '))
-			console.info('CORE1201 system ' + msg + '/' + event.isOverlay() + ' END')
+			console.info('system ' + msg + '/' + event.isOverlay())
 	}
 )
 ```
@@ -40,13 +38,12 @@ ClientEvents.tick(event => {
 		Client.tell('Local message')
 		Client.setStatusMessage('Local overlay')
 		console.info(
-			'CORE1201 side ' +
+			'side ' +
 				[
 					typeof Client.level.getScriptType,
 					typeof Client.level.kjs$getScriptType,
 					String(Client.player.getScriptType()).toLowerCase()
-				].join('/') +
-				' END'
+				].join('/')
 		)
 	}
 })

@@ -12,12 +12,10 @@ examples:
 
 Save the following files before starting Minecraft. Restart after changing startup scripts.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/startup_scripts/ticker-frequency.js`
 
 ```javascript
-// Pass the registry ID and registration callback.
+// The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('block', event => {
 	event.create('clock_tile').blockEntity(info => {
 		global.slotInfo = info
@@ -44,17 +42,16 @@ ServerEvents.loaded(event => {
 	// Choose the first block entity tick.
 	for (var i = 0; i < 9; i++) ticker.tick(l, b.pos, b.blockState, be)
 	console.info(
-		'CORE1201 metadata ' +
+		'metadata ' +
 			[
 				ticker.info() === global.slotInfo,
 				ticker.frequency(),
 				ticker.offset(),
 				ticker.server(),
 				ticker.callback() != null
-			].join('/') +
-			' END'
+			].join('/')
 	)
-	console.info('CORE1201 ticks ' + [start, calls.join(','), be.tick].join('/') + ' END')
+	console.info('ticks ' + [start, calls.join(','), be.tick].join('/'))
 })
 ```
 

@@ -12,14 +12,12 @@ examples:
 
 Save the following files before starting Minecraft. Restart after changing startup scripts.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/startup_scripts/detector.js`
 
 ```javascript
-// Pass the registry ID and registration callback.
+// The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('block', event => {
-	// Pass the entry ID and builder type.
+	// The first argument names the entry. The second selects its builder.
 	event.create('gate_detector', 'detector')
 })
 ```
@@ -27,17 +25,17 @@ StartupEvents.registry('block', event => {
 `kubejs/server_scripts/detector.js`
 
 ```javascript
-// Pass the event filter and callback.
+// The first argument selects the detector ID. The function handles matching events.
 BlockEvents.detectorChanged('gate', event =>
-	console.info('CORE1201 change ' + event.detectorId + '/' + event.powered + ' END')
+	console.info('change ' + event.detectorId + '/' + event.powered)
 )
-// Pass the event filter and callback.
+// The first argument selects the detector ID. The function handles matching events.
 BlockEvents.detectorPowered('gate', event =>
-	console.info('CORE1201 on ' + event.powered + ' END')
+	console.info('on ' + event.powered)
 )
-// Pass the event filter and callback.
+// The first argument selects the detector ID. The function handles matching events.
 BlockEvents.detectorUnpowered('gate', event =>
-	console.info('CORE1201 off ' + event.powered + ' END')
+	console.info('off ' + event.powered)
 )
 ```
 

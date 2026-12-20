@@ -10,22 +10,19 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/smithing-trim-function.js`
 
 ```javascript
 // Find the smithing trim function.
 ServerEvents.recipes(event => {
 	console.info(
-		'CORE1201 functions ' +
+		'functions ' +
 			[
 				typeof event.vanillaShaped,
 				typeof event.vanillaShapeless,
 				typeof event.smithingTrim,
 				event.smithingTrim === event.recipes.minecraft.smithing_trim
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

@@ -6,8 +6,12 @@ addon_id: pmmo-js
 section: Addons
 ---
 
-Skill experience with [PMMO JS 0.5.2](https://www.curseforge.com/minecraft/mc-mods/pmmo-js/files/7993300) on Minecraft 1.20.1 Forge.
+PMMO JS 0.5.2 for Minecraft 1.20.1 Forge.
+
+[CurseForge](https://www.curseforge.com/minecraft/mc-mods/pmmo-js/files/7993300)
 
 ## Examples
 
+- [Adjust mining experience](mining-xp.md)
+- [Share XP with a party](party-invite.md)
 - [Read mining experience](mining.md)

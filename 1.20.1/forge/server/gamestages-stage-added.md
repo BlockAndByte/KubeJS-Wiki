@@ -15,7 +15,7 @@ Save this in `kubejs/server_scripts/gamestages-stage-added.js`. Start the server
 ```javascript
 // Listen for a player receiving the gardener stage.
 GameStageEvents.stageAdded('gardener', event => {
-	console.info('CORE1201 added ' + event.stage + '/' + event.player.username + ' END')
+	console.info('added ' + event.stage + '/' + event.player.username)
 })
 ```
 

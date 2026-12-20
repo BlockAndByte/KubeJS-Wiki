@@ -12,8 +12,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/ray-trace.js`
 
 ```javascript
@@ -53,32 +51,28 @@ ServerEvents.loaded(event => {
 	// Trace what an entity is looking at.
 	const hit = z.rayTrace(6, false)
 	console.info(
-		'CORE1201 miss ' +
+		'miss ' +
 			[
 				String(short.type).toLowerCase(),
 				isNaN(short.hitX),
 				isNaN(short.hitY),
 				isNaN(short.hitZ)
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 fluid ' +
-			[wet.block.id, solid.block.id, solid.hitZ, solid.distance].join('/') +
-			' END'
+		'fluid ' +
+			[wet.block.id, solid.block.id, solid.hitZ, solid.distance].join('/')
 	)
 	console.info(
-		'CORE1201 reach ' +
+		'reach ' +
 			[
 				rejected && def.distance === player.reachDistance,
 				def.fromEntity === player
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 entity ' +
-			[String(hit.type).toLowerCase(), hit.entity === other].join('/') +
-			' END'
+		'entity ' +
+			[String(hit.type).toLowerCase(), hit.entity === other].join('/')
 	)
 })
 ```

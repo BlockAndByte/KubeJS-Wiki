@@ -12,8 +12,6 @@ examples:
 
 Load this client script before joining the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/client_scripts/painter-storage.js`
 
 ```javascript
@@ -35,28 +33,26 @@ ClientEvents.tick(event => {
 		var tile = s.getObject('tile')
 		tile.update(NBT.compoundTag({ moveX: 4, expandW: 2 }))
 		console.info(
-			'CORE1201 local ' +
+			'local ' +
 				[
 					before.length,
 					tile.x.getInt(Painter),
 					tile.w.getInt(Painter),
 					Painter.getObject('tile') == null
-				].join('/') +
-				' END'
+				].join('/')
 		)
 		s.remove('tile')
 		var after = s.createScreenObjects()
 		s.clear()
 		console.info(
-			'CORE1201 snapshot ' +
+			'snapshot ' +
 				[
 					before.length,
 					after.length,
 					after[0].id,
 					s.createScreenObjects().length,
 					s.getObjects().size()
-				].join('/') +
-				' END'
+				].join('/')
 		)
 	}
 })

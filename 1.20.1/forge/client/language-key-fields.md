@@ -10,8 +10,6 @@ examples:
 
 Load this client script before joining the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/client_scripts/language-key-fields.js`
 
 ```javascript
@@ -25,16 +23,15 @@ ClientEvents.tick(event => {
 		tag.registries.add(R.ITEM)
 		tag.registries.add(R.BLOCK)
 		tag.registries.add(R.ITEM)
-		console.info('CORE1201 tag ' + tag.toText().string.trim() + ' END')
+		console.info('tag ' + tag.toText().string.trim())
 		var K = Java.loadClass('dev.latvian.mods.kubejs.client.LangEventJS$Key')
 		// Read the parts of a language key.
 		var a = new K('minecraft', 'en_us', 'item.minecraft.diamond_hoe')
 		// Read the parts of a language key.
 		var b = new K('minecraft', 'en_us', 'item.minecraft.diamond_hoe')
 		console.info(
-			'CORE1201 key ' +
-				[a.namespace(), a.lang(), a.key(), a.equals(b)].join('/') +
-				' END'
+			'key ' +
+				[a.namespace(), a.lang(), a.key(), a.equals(b)].join('/')
 		)
 	}
 })

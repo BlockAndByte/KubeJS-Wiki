@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/reset-special-flags.js`
 
 ```javascript
@@ -27,11 +25,10 @@ ServerEvents.loaded(event => {
 	const smelt = get('iron_ingot_from_smelting_raw_iron')
 	function report(name) {
 		console.info(
-			'CORE1201 ' +
+			'' +
 				name +
 				' ' +
-				[M.isSpecial(hoe), M.isSpecial(dye), M.isSpecial(smelt)].join('/') +
-				' END'
+				[M.isSpecial(hoe), M.isSpecial(dye), M.isSpecial(smelt)].join('/')
 		)
 	}
 	report('all')

@@ -11163,6 +11163,10 @@
         "topic_id": "addon.filesjs.merge",
         "blocks": 1
       },
+      "addon.filesjs.notifications.example1": {
+        "topic_id": "addon.filesjs.notifications",
+        "blocks": 1
+      },
       "addon.filesjs.relative-watch.example1": {
         "topic_id": "addon.filesjs.relative-watch",
         "blocks": 1
@@ -11377,6 +11381,10 @@
       },
       "addon.kubejs-powah-reborn.crystal.example1": {
         "topic_id": "addon.kubejs-powah-reborn.crystal",
+        "blocks": 1
+      },
+      "addon.kubejs-projecte-fork.balance.example1": {
+        "topic_id": "addon.kubejs-projecte-fork.balance",
         "blocks": 1
       },
       "addon.kubejs-projecte-fork.emc.example1": {

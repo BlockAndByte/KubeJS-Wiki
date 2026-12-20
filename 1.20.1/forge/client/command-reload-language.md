@@ -14,8 +14,6 @@ examples:
 
 Save the following files before starting Minecraft. Restart after changing startup scripts.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/startup_scripts/command-reload-language.js`
 
 ```javascript
@@ -33,7 +31,7 @@ ClientEvents.tick(event => {
 	global.age = (global.age || 0) + 1
 	var t = Number(global.age)
 	if (t === 30 || t === 70 || t === 120 || t === 180) {
-		console.info('CORE1201 phase ' + [t, Number(global.loadPass)].join('/') + ' END')
+		console.info('phase ' + [t, Number(global.loadPass)].join('/'))
 	}
 	if (t === 35) Client.player.connection.sendCommand('kjs reload client_scripts')
 	if (t === 78) Client.player.connection.sendCommand('kjs reload lang')

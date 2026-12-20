@@ -10,8 +10,6 @@ examples:
 
 Load this client script before joining the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/client_scripts/button-texture.js`
 
 ```javascript
@@ -35,7 +33,7 @@ ClientEvents.tick(event => {
 			else if (typeof child.getButtonTexture === 'function')
 				textures.push(String(child.getButtonTexture()))
 		})
-		console.info('CORE1201 button ' + textures.join(',') + ' END')
+		console.info('button ' + textures.join(','))
 		Client.setScreen(null)
 	}
 })

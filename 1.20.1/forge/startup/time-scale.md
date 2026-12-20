@@ -8,7 +8,7 @@ examples:
   - core.startup.time-scale.example1
 ---
 
-Look for `CORE1201 time-scale` in the log.
+Look for `time-scale` in the log.
 
 Save this in `kubejs/startup_scripts/time-scale.js`. Restart the server.
 
@@ -18,15 +18,14 @@ StartupEvents.recipeSchemaRegistry(event => {
 	const c = event.components
 	const unit = c.time({ name: 'pair', scale: 2 })
 	console.info(
-		'CORE1201 time-scale scale ' +
+		'time-scale scale ' +
 			[
 				unit.scale(),
 				// Write a scaled recipe duration.
 				Number(unit.write(null, 5).asLong),
 				// Write a scaled recipe duration.
 				Number(unit.write(null, 6).asLong)
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/registry-id.js`
 
 ```javascript
@@ -27,28 +25,26 @@ ServerEvents.loaded(event => {
 	// Build a registry ID.
 	const id = Utils.id('minecraft', 'diamond_hoe')
 	console.info(
-		'CORE1201 collections ' +
+		'collections ' +
 			[
 				list.size(),
 				map.size(),
 				map.get('key'),
 				Utils.emptyList().size(),
 				Utils.emptyMap().size()
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 random ' +
+		'random ' +
 			[
 				seed.nextInt() === other.nextInt(),
 				// Build a registry ID.
 				Utils.randomOf(seed, list),
 				Utils.getSystemTime() > 0
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 parse ' +
+		'parse ' +
 			[
 				// Build a registry ID.
 				Utils.parseInt('42', -1),
@@ -58,21 +54,19 @@ ServerEvents.loaded(event => {
 				Utils.parseDouble('0.25', -1),
 				// Build a registry ID.
 				Utils.parseDouble(null, -2)
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 ids ' +
+		'ids ' +
 			[
 				id,
 				Utils.id('minecraft:stick'),
 				Utils.getRegistryIds('minecraft:item').contains(id),
 				Utils.getRegistry('minecraft:item') != null
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 names ' +
+		'names ' +
 			[
 				Utils.snakeCaseToCamelCase('diamond_hoe'),
 				Utils.snakeCaseToTitleCase('iron_hoe'),
@@ -82,18 +76,16 @@ ServerEvents.loaded(event => {
 				Utils.toTitleCase('of'),
 				// Build a registry ID.
 				Utils.toTitleCase('of', true)
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 regex ' +
+		'regex ' +
 			[
 				Utils.regex('^a').matcher('apple').find(),
 				// Build a registry ID.
 				Utils.regex('^a', 2).matcher('Apple').find(),
 				Utils.regex('^a').matcher('Apple').find()
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

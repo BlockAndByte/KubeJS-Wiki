@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/advancement-child.js`
 
 ```javascript
@@ -26,7 +24,7 @@ ServerEvents.loaded(event => {
 	const after = root.children.size()
 	root.addChild(other)
 	console.info(
-		'CORE1201 tree ' +
+		'tree ' +
 			[
 				absent,
 				after - before,
@@ -34,8 +32,7 @@ ServerEvents.loaded(event => {
 				root.children.contains(other),
 				other.parent == null,
 				other.hashCode() === s.getAdvancement('minecraft:adventure/root').hashCode()
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

@@ -6,7 +6,9 @@ addon_id: capejs
 section: Addons
 ---
 
-Cape resources with [CapeJS 1.0.0](https://modrinth.com/mod/capejs/version/MVU7hNMg) on Minecraft 1.20.1 Forge.
+CapeJS 1.0.0 for Minecraft 1.20.1 Forge.
+
+[Modrinth](https://modrinth.com/mod/capejs/version/MVU7hNMg) · [Source](https://github.com/TheStaticVoid/CapeJS)
 
 ## Examples
 

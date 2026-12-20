@@ -6,7 +6,9 @@ addon_id: tetra-data-kubejs
 section: Addons
 ---
 
-Data registration with [Tetra Data KubeJS 1.3.3](https://www.curseforge.com/minecraft/mc-mods/tetra-data-kubejs/files/9752675) on Minecraft 1.20.1 Forge.
+Tetra Data KubeJS 1.3.3 for Minecraft 1.20.1 Forge.
+
+[CurseForge](https://www.curseforge.com/minecraft/mc-mods/tetra-data-kubejs/files/9752675)
 
 ## Examples
 

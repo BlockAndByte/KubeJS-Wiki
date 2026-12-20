@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/rotation-axis-name.js`
 
 ```javascript
@@ -23,33 +21,30 @@ ServerEvents.loaded(event => {
 	const o = OutputItem.of(Item.of('minecraft:diamond_hoe'), 0.5)
 	const j = JsonIO.of({ a: 4, tag: 'birch' })
 	console.info(
-		'CORE1201 pair ' +
+		'pair ' +
 			[
 				i.count,
 				o.item.id,
 				o.chance,
 				j.asJsonObject.get('a').asInt,
 				j.asJsonObject.get('tag').asString
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 axes ' +
+		'axes ' +
 			[
 				RotationAxis.values().length,
 				RotationAxis.valueOf('ZP') === RotationAxis.ZP
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	// Look up a rotation axis by name.
 	const a = Notification.of(null, 'Tools')
 	// Look up a rotation axis by name.
 	const b = Notification.of(null, { text: 'Garden' })
 	console.info(
-		'CORE1201 toast ' +
+		'toast ' +
 			// Look up a rotation axis by name.
-			[a.text.string, Notification.of(null, a) === a, b == null].join('/') +
-			' END'
+			[a.text.string, Notification.of(null, a) === a, b == null].join('/')
 	)
 })
 ```

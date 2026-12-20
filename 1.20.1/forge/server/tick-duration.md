@@ -8,7 +8,7 @@ examples:
   - core.server.tick-duration.example1
 ---
 
-Look for `CORE1201 tick-duration` in the log.
+Look for `tick-duration` in the log.
 
 Save this in `kubejs/server_scripts/tick-duration.js`. Start the server.
 
@@ -17,7 +17,7 @@ Save this in `kubejs/server_scripts/tick-duration.js`. Start the server.
 ServerEvents.loaded(event => {
 	const Helpers = Java.loadClass('dev.latvian.mods.kubejs.util.UtilsJS')
 	console.info(
-		'CORE1201 tick-duration duration ' +
+		'tick-duration duration ' +
 			[
 				// Convert seconds to ticks.
 				Helpers.parseLong('52', 5),
@@ -25,8 +25,7 @@ ServerEvents.loaded(event => {
 				Helpers.parseLong('invalid', 5),
 				Helpers.getTickDuration(45),
 				Helpers.getTickDuration('3s')
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/legacy-bindings.js`
 
 ```javascript
@@ -41,9 +39,9 @@ ServerEvents.loaded(event => {
 	}
 	const current = G.getGroups().get('ServerEvents').getHandlers().get('loaded')
 	const hold = t => t.exit('oak').result
-	console.info('CORE1201 flags ' + [list.map(shape).join(',')].join('/') + ' END')
+	console.info('flags ' + [list.map(shape).join(',')].join('/'))
 	console.info(
-		'CORE1201 values ' +
+		'values ' +
 			[
 				list.every(t => hold(t).value() === 'oak' && hold(t).type() === t),
 				list.every(t => t.exit(null).result === t.defaultResult),
@@ -52,18 +50,16 @@ ServerEvents.loaded(event => {
 						hold(t).arch() === t.defaultArchResult &&
 						hold(t).archCompound() != null
 				)
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 group ' +
+		'group ' +
 			[
 				typeof current,
 				current === ServerEvents.loaded,
 				typeof current.getHasResult,
 				typeof current.hasListeners
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

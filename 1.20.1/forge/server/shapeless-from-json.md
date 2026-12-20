@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/shapeless-from-json.js`
 
 ```javascript
@@ -48,8 +46,8 @@ ServerEvents.loaded(event => {
 			r.kjs$getIngredientActions().size()
 		].join('/')
 	}
-	console.info('CORE1201 shaped ' + report(tool) + ' END')
-	console.info('CORE1201 shapeless ' + report(wood) + ' END')
+	console.info('shaped ' + report(tool))
+	console.info('shapeless ' + report(wood))
 })
 ```
 

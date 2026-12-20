@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/nbt-from-tag.js`
 
 ```javascript
@@ -25,30 +23,27 @@ ServerEvents.loaded(event => {
 	const codec = Java.loadClass('com.mojang.serialization.Codec')
 	const raw = JsonIO.parseRaw('"oak"')
 	console.info(
-		'CORE1201 compound ' +
+		'compound ' +
 			[
 				NBT.isTagCompound(obj),
 				NBT.isTagCollection(list),
 				NBT.isTagCollection(obj),
 				NBT.fromTag(primitive),
 				NBT.accessTagMap(obj).size()
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 data ' +
-			[json.get('name').asString, json.get('amount').asInt, list.size()].join('/') +
-			' END'
+		'data ' +
+			[json.get('name').asString, json.get('amount').asInt, list.size()].join('/')
 	)
 	console.info(
-		'CORE1201 identity ' +
+		'identity ' +
 			[
 				JsonIO.getJsonHashBytes(raw).length > 0,
 				JsonIO.getJsonHashString(raw) === ID.getUniqueId(raw),
 				// Unwrap a tag value.
 				ID.getUniqueId('oak', codec.STRING) === ID.getUniqueId(raw)
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

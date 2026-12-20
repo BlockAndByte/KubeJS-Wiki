@@ -13,7 +13,7 @@ Save the following script before starting Minecraft. Restart after changing star
 `kubejs/startup_scripts/legacy-material.js`
 
 ```javascript
-// Pass the registry ID and registration callback.
+// The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('block', event => {
 	event
 		.create('old_tile')
@@ -23,7 +23,7 @@ StartupEvents.registry('block', event => {
 		.transparent(true)
 		.steppedOn(ctx => {
 			const tag = ctx.entity.persistentData
-			// Pass the key and integer value.
+			// Store the integer under the specified key.
 			tag.putInt('steps', tag.getInt('steps') + (ctx.isSuppressingBounce() ? 2 : 1))
 		})
 })

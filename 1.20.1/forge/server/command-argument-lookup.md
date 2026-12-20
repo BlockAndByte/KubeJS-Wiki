@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/command-argument-lookup.js`
 
 ```javascript
@@ -29,15 +27,14 @@ ServerEvents.commandRegistry(event => {
 		}
 	}
 	console.info(
-		'CORE1201 lookup ' +
+		'lookup ' +
 			[
 				outcome(() => args.byName('brigadier:integer')),
 				outcome(() => args.printAll())
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 named ' +
+		'named ' +
 			[
 				args.INTEGER.create(event).parse(
 					new (Java.loadClass('com.mojang.brigadier.StringReader'))('27')
@@ -45,8 +42,7 @@ ServerEvents.commandRegistry(event => {
 				args.BOOLEAN.create(event).parse(
 					new (Java.loadClass('com.mojang.brigadier.StringReader'))('true')
 				)
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

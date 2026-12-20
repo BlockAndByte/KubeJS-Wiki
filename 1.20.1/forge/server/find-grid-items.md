@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/find-grid-items.js`
 
 ```javascript
@@ -19,7 +17,7 @@ Look for `CORE1201` in the log to find the values printed by the script.
 ServerEvents.recipes(event => {
 	// Find ingredients on the grid.
 	Ingredient.registerCustomIngredientAction('return_stick', (old, index, grid) => {
-		console.info('CORE1201 action ' + old.id + '/' + index + ' END')
+		console.info('action ' + old.id + '/' + index)
 		return old.copy()
 	})
 	event.remove({ id: 'minecraft:diamond_hoe' })
@@ -33,18 +31,17 @@ ServerEvents.recipes(event => {
 		.customIngredientAction({ item: 'minecraft:stick', index: 4 }, 'return_stick')
 		.modifyResult((grid, result) => {
 			console.info(
-				'CORE1201 size ' +
+				'size ' +
 					grid.width +
 					'/' +
 					grid.height +
 					'/' +
 					(grid.menu != null) +
 					'/' +
-					(grid.player != null) +
-					' END'
+					(grid.player != null)
 			)
 			console.info(
-				'CORE1201 find ' +
+				'find ' +
 					grid.get(0).id +
 					'/' +
 					grid.find('minecraft:stick').id +
@@ -53,17 +50,15 @@ ServerEvents.recipes(event => {
 					grid.find('minecraft:diamond', 1).id +
 					'/' +
 					// Find ingredients on the grid.
-					grid.find('minecraft:diamond', 2).isEmpty() +
-					' END'
+					grid.find('minecraft:diamond', 2).isEmpty()
 			)
 			console.info(
-				'CORE1201 all ' +
+				'all ' +
 					grid.findAll().size() +
 					'/' +
 					grid.findAll().filter(x => x.isEmpty()).length +
 					'/' +
-					grid.findAll('minecraft:stick').size() +
-					' END'
+					grid.findAll('minecraft:stick').size()
 			)
 			result.damageValue = 3
 			return result

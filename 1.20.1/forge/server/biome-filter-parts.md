@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/biome-filter-parts.js`
 
 ```javascript
@@ -34,9 +32,9 @@ ServerEvents.loaded(event => {
 			f.list().get(1).original() != null
 		].join('/')
 	}
-	console.info('CORE1201 groups ' + [parts(a), parts(b)].join(',') + ' END')
+	console.info('groups ' + [parts(a), parts(b)].join(','))
 	console.info(
-		'CORE1201 targets ' +
+		'targets ' +
 			[
 				biome.tag().location(),
 				mob.category().getName(),
@@ -44,11 +42,10 @@ ServerEvents.loaded(event => {
 				B.idFilter(null, '/forest$/').pattern().pattern(),
 				// Inspect nested biome filters.
 				M.idFilter(null, '/cow$/').pattern().pattern()
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 wild ' +
+		'wild ' +
 			[
 				// Inspect nested biome filters.
 				B.idFilter(null, '*') === B.ALWAYS_TRUE,
@@ -58,8 +55,7 @@ ServerEvents.loaded(event => {
 				M.idFilter(null, '*') === M.ALWAYS_TRUE,
 				// Inspect nested biome filters.
 				M.idFilter(null, '-') === M.ALWAYS_TRUE
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

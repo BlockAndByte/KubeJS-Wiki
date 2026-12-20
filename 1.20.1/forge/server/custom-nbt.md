@@ -8,7 +8,7 @@ examples:
   - core.server.custom-nbt.example1
 ---
 
-Look for `CORE1201 custom-nbt` in the log.
+Look for `custom-nbt` in the log.
 
 Save this in `kubejs/server_scripts/custom-nbt.js`. Start the server.
 
@@ -20,14 +20,13 @@ ServerEvents.loaded(event => {
 	// Filter an ingredient by NBT.
 	const graded = Ingredient.customNBT('minecraft:stick', nbt => nbt.grade === 1)
 	console.info(
-		'CORE1201 custom-nbt tagged ' +
+		'custom-nbt tagged ' +
 			[
 				graded.test(stick),
 				graded.test(stick.withNBT({ grade: 1 })),
 				graded.test(coal.withNBT({ grade: 1 })),
 				graded.test(stick.withNBT({ grade: 2 }))
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

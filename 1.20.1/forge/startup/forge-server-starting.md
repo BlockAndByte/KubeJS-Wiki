@@ -15,20 +15,20 @@ Save the following script before starting Minecraft. Restart after changing star
 ```javascript
 // Compare Forge server startup with KubeJS loading.
 global.observedBuses = []
-// Pass the event filter and callback.
+// The first argument selects the Forge event class. The function handles matching events.
 ForgeModEvents.onEvent('net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent', event =>
 	global.observedBuses.push('common')
 )
-// Pass the event filter and callback.
+// The first argument selects the Forge event class. The function handles matching events.
 ForgeModEvents.onEvent(
 	'net.minecraftforge.fml.event.lifecycle.FMLDedicatedServerSetupEvent',
 	event => global.observedBuses.push('dedicated')
 )
-// Pass the event filter and callback.
+// The first argument selects the Forge event class. The function handles matching events.
 ForgeModEvents.onEvent('net.minecraftforge.fml.event.lifecycle.FMLLoadCompleteEvent', event =>
 	global.observedBuses.push('complete')
 )
-// Pass the event filter and callback.
+// The first argument selects the Forge event class. The function handles matching events.
 ForgeEvents.onEvent('net.minecraftforge.event.server.ServerStartingEvent', event =>
 	global.observedBuses.push('starting')
 )

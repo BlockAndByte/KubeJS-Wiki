@@ -10,8 +10,6 @@ examples:
 
 Save the following script before starting Minecraft. Restart after changing startup scripts.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/startup_scripts/schema-normalize-id.js`
 
 ```javascript
@@ -22,7 +20,7 @@ StartupEvents.recipeSchemaRegistry(event => {
 	const s = t.schema
 	const Schema = Java.loadClass('dev.latvian.mods.kubejs.recipe.schema.RecipeSchema')
 	console.info(
-		'CORE1201 schema ' +
+		'schema ' +
 			[
 				s.minRequiredArguments(),
 				s.inputCount(),
@@ -30,17 +28,15 @@ StartupEvents.recipeSchemaRegistry(event => {
 				Object.keys(s.constructors()).length,
 				s.uuid().equals(s.uuid()),
 				t.getSerializer() != null
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 ids ' +
+		'ids ' +
 			[
 				Schema.normalizeId('minecraft:stick'),
 				Schema.normalizeId('kubejs:stone'),
 				Schema.normalizeId('example:sky')
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	const n = event.namespace('audit')
 	// Normalize a recipe ID.
@@ -51,14 +47,13 @@ StartupEvents.recipeSchemaRegistry(event => {
 	)
 	const pair = n.get('pair').schema
 	console.info(
-		'CORE1201 basic ' +
+		'basic ' +
 			[
 				pair.minRequiredArguments(),
 				pair.inputCount(),
 				pair.outputCount(),
 				Object.keys(pair.constructors()).length
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

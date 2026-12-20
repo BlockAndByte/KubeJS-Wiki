@@ -10,8 +10,6 @@ examples:
 
 Save the following script before starting Minecraft. Restart after changing startup scripts.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/startup_scripts/exclude-optional-key.js`
 
 ```javascript
@@ -39,25 +37,23 @@ StartupEvents.recipeSchemaRegistry(event => {
 	n.registerBasic('entry', a, b, d)
 	const s = n.get('entry').schema
 	console.info(
-		'CORE1201 names ' +
+		'names ' +
 			[
 				a.names.size(),
 				a.names.contains('text'),
 				a.name,
 				a.names.contains('caption')
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 options ' +
+		'options ' +
 			[
 				a.includeInAutoConstructors(),
 				b.includeInAutoConstructors(),
 				d.includeInAutoConstructors(),
 				s.minRequiredArguments(),
 				Object.keys(s.constructors()).length
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/swing-arm.js`
 
 ```javascript
@@ -39,19 +37,16 @@ ServerEvents.loaded(event => {
 	a.swing()
 	b.swing('off_hand')
 	console.info(
-		'CORE1201 flight ' +
-			[ground, flying, Math.round(boost * 100), p.isFallFlying()].join('/') +
-			' END'
+		'flight ' +
+			[ground, flying, Math.round(boost * 100), p.isFallFlying()].join('/')
 	)
 	console.info(
-		'CORE1201 swing ' +
-			[a.swinging, b.swinging, a.swingingArm.name(), b.swingingArm.name()].join('/') +
-			' END'
+		'swing ' +
+			[a.swinging, b.swinging, a.swingingArm.name(), b.swingingArm.name()].join('/')
 	)
 	console.info(
-		'CORE1201 status ' +
-			[p.isMiningBlock(), p.isOp(), p.getInventory().isEmpty()].join('/') +
-			' END'
+		'status ' +
+			[p.isMiningBlock(), p.isOp(), p.getInventory().isEmpty()].join('/')
 	)
 })
 ```

@@ -6,7 +6,9 @@ addon_id: javascriptjs
 section: Addons
 ---
 
-Script files with [JavaScriptJS 1.0.1](https://modrinth.com/mod/javascriptjs/version/fK7QpiD4) on Minecraft 1.20.1 Forge.
+JavaScriptJS 1.0.1 for Minecraft 1.20.1 Forge.
+
+[Modrinth](https://modrinth.com/mod/javascriptjs/version/fK7QpiD4) · [Source](https://github.com/yiran1457/JavaScriptJS-JSJS-.git)
 
 ## Examples
 

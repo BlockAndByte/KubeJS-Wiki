@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/command-context.js`
 
 ```javascript
@@ -20,13 +18,12 @@ ServerEvents.commandRegistry(event => {
 	const C = event.commands
 	const A = event.arguments
 	console.info(
-		'CORE1201 side ' +
+		'side ' +
 			[
 				event.isForSinglePlayer(),
 				event.isForMultiPlayer(),
 				event.registry === event.context
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	function add(id, types) {
 		const keys = types.split(' ')
@@ -49,7 +46,7 @@ ServerEvents.commandRegistry(event => {
 					var col = values[1]
 					console.info('args ' + values.length)
 					console.info(
-						'CORE1201 position ' +
+						'position ' +
 							[
 								pos.x,
 								pos.y,
@@ -60,12 +57,11 @@ ServerEvents.commandRegistry(event => {
 								values[3].size(),
 								values[4].name(),
 								values[5] != null
-							].join('/') +
-							' END'
+							].join('/')
 					)
 				} else {
 					if (id === 'types') values[3] = values[3].getName()
-					console.info('CORE1201 ' + id + ' ' + values.join('/') + ' END')
+					console.info('' + id + ' ' + values.join('/'))
 				}
 				return 1
 			})

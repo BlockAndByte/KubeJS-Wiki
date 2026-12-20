@@ -10,8 +10,6 @@ examples:
 
 Load this client script before joining the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/client_scripts/painter-updated.js`
 
 ```javascript
@@ -24,7 +22,7 @@ let left = false,
 ClientEvents.painterUpdated(event => {
 	if (!watch || updated) return
 	updated = true
-	console.info('CORE1201 updated END')
+	console.info('updated')
 })
 ```
 

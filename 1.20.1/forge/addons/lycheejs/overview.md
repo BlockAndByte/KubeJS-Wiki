@@ -6,7 +6,9 @@ addon_id: lycheejs
 section: Addons
 ---
 
-Integer bounds with [LycheeJS 0.2.1-1.20.1](https://www.curseforge.com/minecraft/mc-mods/lycheejs/files/8031347) on Minecraft 1.20.1 Forge.
+LycheeJS 0.2.1-1.20.1 for Minecraft 1.20.1 Forge.
+
+[CurseForge](https://www.curseforge.com/minecraft/mc-mods/lycheejs/files/8031347)
 
 ## Examples
 

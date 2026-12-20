@@ -6,7 +6,9 @@ addon_id: kubejs-cca
 section: Addons
 ---
 
-Rolling mill recipes with [KubeJS Create Crafts & Additions 1.20.1](https://www.curseforge.com/minecraft/mc-mods/kubejs-cca/files/6798970) on Minecraft 1.20.1 Forge.
+KubeJS Create Crafts & Additions 1.20.1 for Minecraft 1.20.1 Forge.
+
+[CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs-cca/files/6798970)
 
 ## Examples
 

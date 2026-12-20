@@ -10,13 +10,11 @@ examples:
 
 Load this client script before joining the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/client_scripts/list-event-names.js`
 
 ```javascript
 // List the names in an event group.
-console.info('CORE1201 ClientEvents ' + Object.keys(ClientEvents).sort().join(',') + ' END')
+console.info('ClientEvents ' + Object.keys(ClientEvents).sort().join(','))
 ```
 
 ## What it does

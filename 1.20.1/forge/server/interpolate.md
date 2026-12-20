@@ -8,7 +8,7 @@ examples:
   - core.server.interpolate.example1
 ---
 
-Look for `CORE1201 interpolate` in the log.
+Look for `interpolate` in the log.
 
 Save this in `kubejs/server_scripts/interpolate.js`. Start the server.
 
@@ -17,7 +17,7 @@ Save this in `kubejs/server_scripts/interpolate.js`. Start the server.
 ServerEvents.loaded(event => {
 	const k = KMath
 	console.info(
-		'CORE1201 interpolate linear ' +
+		'interpolate linear ' +
 			[
 				// Interpolate between numbers.
 				k.lerp(1.5, 0, 10),
@@ -27,8 +27,7 @@ ServerEvents.loaded(event => {
 				k.clampedLerp(-1, 0, 10),
 				// Interpolate between numbers.
 				k.map(5, 0, 10, 10, 30)
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

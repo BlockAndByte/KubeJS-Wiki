@@ -12,12 +12,12 @@ examples:
 
 Load this server script before opening the test world.
 
-The server listens for `particle`. The matching sender must send the message to trigger the callbacks.
+After joining, send `Client.player.sendData('particle')` once from a client tick handler.
 
 `kubejs/server_scripts/send-particles.js`
 
 ```javascript
-// Pass the message channel and handler.
+// The channel selects which messages reach this function.
 NetworkEvents.dataReceived('particle', event => {
 	const p = event.player
 

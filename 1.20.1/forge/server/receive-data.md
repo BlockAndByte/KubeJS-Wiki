@@ -12,17 +12,15 @@ examples:
 
 Load this server script before opening the test world.
 
-The server listens for `request`. The matching sender must send the message to trigger the callbacks.
-
-Look for `CORE1201` in the log to find the values printed by the script.
+After joining, send `Client.player.sendData('request',{message:'ping'})` once from a client tick handler.
 
 `kubejs/server_scripts/receive-data.js`
 
 ```javascript
-// Pass the message channel and handler.
+// The channel selects which messages reach this function.
 NetworkEvents.dataReceived('request', event => {
 	const p = event.player
-	console.info('CORE1201 received ' + event.data.getString('message') + ' END')
+	console.info('received ' + event.data.getString('message'))
 
 	// Pass the message channel and payload.
 	p.sendData('reply', { message: 'pong' })

@@ -12,8 +12,6 @@ examples:
 
 Load this client script before joining the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/client_scripts/gradient-precedence.js`
 
 ```javascript
@@ -63,32 +61,29 @@ ClientEvents.tick(event => {
 		var s = Painter.getObject('s')
 		var n = v => v.getInt(Painter)
 		console.info(
-			'CORE1201 edges ' +
+			'edges ' +
 				[
 					n(g.colorTL) !== n(g.colorBL),
 					n(g.colorBL) === n(r.color),
 					n(g.colorTR) === n(g.colorBR),
 					n(g.colorTR) === n(s.color)
-				].join('/') +
-				' END'
+				].join('/')
 		)
 		console.info(
-			'CORE1201 uv ' +
-				[n(g.u0), n(g.v0), n(g.u1), n(g.v1), r.texture, n(r.u0), n(r.v1)].join('/') +
-				' END'
+			'uv ' +
+				[n(g.u0), n(g.v0), n(g.u1), n(g.v1), r.texture, n(r.u0), n(r.v1)].join('/')
 		)
-		console.info('CORE1201 atlas ' + [s.atlas, s.texture].join('/') + ' END')
+		console.info('atlas ' + [s.atlas, s.texture].join('/'))
 		Painter.paint({ g: { color: 'blue', colorTL: 'red' } })
 	}
 	if (t === 65) {
 		var h = Painter.getObject('g')
 		console.info(
-			'CORE1201 uniform ' +
+			'uniform ' +
 				[h.colorTL, h.colorTR, h.colorBL, h.colorBR].every(
 					unit =>
 						unit.getInt(Painter) === Painter.getObject('r').color.getInt(Painter)
-				) +
-				' END'
+				)
 		)
 		Painter.clear()
 	}

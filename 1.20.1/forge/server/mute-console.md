@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/mute-console.js`
 
 ```javascript
@@ -39,18 +37,17 @@ ServerEvents.loaded(event => {
 	log.setMuted(false)
 	log.flush(true)
 	console.info(
-		'CORE1201 debug ' +
+		'debug ' +
 			[
 				debug != null,
 				formatted != null,
 				log.getDebugEnabled(),
 				log.getWriteToFile(),
 				log.getScriptLine() > 0
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 warn ' +
+		'warn ' +
 			[
 				before.string.includes('[0]'),
 				before.style.clickEvent.value,
@@ -58,8 +55,7 @@ ServerEvents.loaded(event => {
 				muted,
 				quietDebug,
 				log.shouldPrintDebug()
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

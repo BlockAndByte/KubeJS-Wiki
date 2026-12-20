@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/kubejs-command-tree.js`
 
 ```javascript
@@ -26,20 +24,18 @@ ServerEvents.loaded(event => {
 		return list.sort().join(',')
 	}
 	console.info(
-		'CORE1201 root ' +
-			[root.getChild('kjs').redirect === main, children(main)].join('/') +
-			' END'
+		'root ' +
+			[root.getChild('kjs').redirect === main, children(main)].join('/')
 	)
 	console.info(
-		'CORE1201 branches ' +
+		'branches ' +
 			[
 				children(main.getChild('reload')),
 				children(main.getChild('errors')),
 				children(main.getChild('stages')),
 				children(main.getChild('persistent_data')),
 				children(main.getChild('export'))
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

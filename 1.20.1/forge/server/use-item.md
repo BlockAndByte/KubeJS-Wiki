@@ -10,14 +10,12 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/use-item.js`
 
 ```javascript
-// Pass the event filter and callback.
+// The first argument selects the item. The function handles matching events.
 ItemEvents.rightClicked('minecraft:apple', event =>
-	console.info('CORE1201 use ' + event.item.id + ' END')
+	console.info('use ' + event.item.id)
 )
 ```
 

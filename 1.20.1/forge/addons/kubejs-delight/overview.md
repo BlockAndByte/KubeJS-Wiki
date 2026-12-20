@@ -6,7 +6,9 @@ addon_id: kubejs-delight
 section: Addons
 ---
 
-Knife items with [KubeJS Delight 1.20.1-1.1.2](https://modrinth.com/mod/kubejs-delight/version/NNnpTXLw) on Minecraft 1.20.1 Forge.
+KubeJS Delight 1.20.1-1.1.2 for Minecraft 1.20.1 Forge.
+
+[Modrinth](https://modrinth.com/mod/kubejs-delight/version/NNnpTXLw) · [Source](https://github.com/QinomeD/kubejsdelight)
 
 ## Examples
 

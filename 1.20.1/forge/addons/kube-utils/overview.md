@@ -6,7 +6,9 @@ addon_id: kube-utils
 section: Addons
 ---
 
-Empty values with [Kube Utils 20.1.1](https://modrinth.com/mod/kube-utils/version/uQXgPO5v) on Minecraft 1.20.1 Forge.
+Kube Utils 20.1.1 for Minecraft 1.20.1 Forge.
+
+[Modrinth](https://modrinth.com/mod/kube-utils/version/uQXgPO5v) · [Source](https://github.com/Nanite/KubeUtils)
 
 ## Examples
 

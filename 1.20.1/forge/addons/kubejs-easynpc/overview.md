@@ -6,7 +6,9 @@ addon_id: kubejs-easynpc
 section: Addons
 ---
 
-Objective registration with [KubeJS Easy NPC 1.0.0](https://www.curseforge.com/minecraft/mc-mods/kubejs-easynpc/files/9353729) on Minecraft 1.20.1 Forge.
+KubeJS Easy NPC 1.0.0 for Minecraft 1.20.1 Forge.
+
+[CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs-easynpc/files/9353729)
 
 ## Examples
 

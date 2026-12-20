@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/tick-duration-arithmetic.js`
 
 ```javascript
@@ -24,18 +22,17 @@ ServerEvents.loaded(event => {
 	const units = new List(ticks.units)
 	const u = units.get(0)
 	console.info(
-		'CORE1201 units ' +
+		'units ' +
 			[
 				units.size(),
 				u.duration.toMillis(),
 				u.isTimeBased(),
 				u.isDateBased(),
 				u.isDurationEstimated()
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 arithmetic ' +
+		'arithmetic ' +
 			[
 				ticks.addTo(instant).toEpochMilli(),
 				ticks.subtractFrom(instant).toEpochMilli(),
@@ -43,10 +40,9 @@ ServerEvents.loaded(event => {
 				u.addTo(instant, 3).toEpochMilli(),
 				// Add ticks to a timestamp.
 				u.between(instant, instant.plusMillis(149))
-			].join('/') +
-			' END'
+			].join('/')
 	)
-	console.info('CORE1201 read ' + [ticks.ticks(), ticks.get(u)].join('/') + ' END')
+	console.info('read ' + [ticks.ticks(), ticks.get(u)].join('/'))
 })
 ```
 

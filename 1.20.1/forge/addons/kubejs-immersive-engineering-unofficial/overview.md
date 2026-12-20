@@ -6,7 +6,9 @@ addon_id: kubejs-immersive-engineering-unofficial
 section: Addons
 ---
 
-Crusher recipes with [KubeJS Immersive Engineering (Unofficial) 2001.5.29-build.23](https://www.curseforge.com/minecraft/mc-mods/kubejs-immersive-engineering-unofficial/files/6593605) on Minecraft 1.20.1 Forge.
+KubeJS Immersive Engineering (Unofficial) 2001.5.29-build.23 for Minecraft 1.20.1 Forge.
+
+[CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs-immersive-engineering-unofficial/files/6593605)
 
 ## Examples
 

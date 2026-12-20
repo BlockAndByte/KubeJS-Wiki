@@ -10,8 +10,6 @@ examples:
 
 Save the following script before starting Minecraft. Restart after changing startup scripts.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/startup_scripts/schema-range.js`
 
 ```javascript
@@ -28,7 +26,7 @@ StartupEvents.recipeSchemaRegistry(event => {
 		return [1, 5, 9].map(x => Number(comp.read(null, x))).join(',')
 	}
 	console.info(
-		'CORE1201 time ' +
+		'time ' +
 			[
 				// Limit a recipe number to a range.
 				read('ticks', 2),
@@ -40,31 +38,27 @@ StartupEvents.recipeSchemaRegistry(event => {
 				read('ticks', '3s'),
 				// Limit a recipe number to a range.
 				Number(c.time({ name: 'pair', scale: 2 }).read(null, 5))
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 clamp ' +
+		'clamp ' +
 			['intNumberRange', 'longNumberRange', 'floatNumberRange', 'doubleNumberRange']
 				.map(range)
-				.join('/') +
-			' END'
+				.join('/')
 	)
 	console.info(
-		'CORE1201 negative ' +
+		'negative ' +
 			['anyIntNumber', 'anyLongNumber', 'anyFloatNumber', 'anyDoubleNumber']
 				// Limit a recipe number to a range.
 				.map(k => read(k, -3))
-				.join('/') +
-			' END'
+				.join('/')
 	)
 	console.info(
-		'CORE1201 positive ' +
+		'positive ' +
 			['intNumber', 'longNumber', 'floatNumber', 'doubleNumber']
 				// Limit a recipe number to a range.
 				.map(k => read(k, 3))
-				.join('/') +
-			' END'
+				.join('/')
 	)
 })
 ```

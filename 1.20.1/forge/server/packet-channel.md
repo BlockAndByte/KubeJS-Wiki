@@ -12,16 +12,14 @@ examples:
 
 Load this server script before opening the test world.
 
-The server listens for `nextlife`. The matching sender must send the message to trigger the callbacks.
-
-Look for `CORE1201` in the log to find the values printed by the script.
+The test sent `Start` in chat and called `Client.player.sendData('nextlife')` 50 ticks later.
 
 `kubejs/server_scripts/packet-channel.js`
 
 ```javascript
-// Pass the message channel and handler.
+// The channel selects which messages reach this function.
 NetworkEvents.dataReceived('nextlife', event => {
-	console.info('CORE1201 channel ' + event.channel + ' END')
+	console.info('channel ' + event.channel)
 })
 ```
 

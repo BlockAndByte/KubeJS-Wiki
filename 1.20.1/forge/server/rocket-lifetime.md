@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/rocket-lifetime.js`
 
 ```javascript
@@ -41,7 +39,7 @@ ServerEvents.loaded(event => {
 	const list = rocket.nbt.FireworksItem.tag.Fireworks.Explosions
 	const star = list[0]
 	console.info(
-		'CORE1201 rocket ' +
+		'rocket ' +
 			[
 				first,
 				rocket.nbt.LifeTime,
@@ -49,24 +47,21 @@ ServerEvents.loaded(event => {
 				rocket.x,
 				rocket.y,
 				rocket.z
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 shapes ' +
-			[star.Type, list[1].Type, list[2].Type, list[3].Type, list[4].Type].join('/') +
-			' END'
+		'shapes ' +
+			[star.Type, list[1].Type, list[2].Type, list[3].Type, list[4].Type].join('/')
 	)
 	console.info(
-		'CORE1201 flags ' +
+		'flags ' +
 			[
 				star.Trail,
 				star.Flicker,
 				star.Colors.length,
 				star.FadeColors.length,
 				list[4].Colors.length
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

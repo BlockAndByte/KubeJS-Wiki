@@ -6,8 +6,11 @@ addon_id: morejs
 section: Addons
 ---
 
-Brewing recipes with [MoreJS 0.10.1](https://modrinth.com/mod/morejs/version/KsTniWUD) on Minecraft 1.20.1 Forge.
+MoreJS 0.10.1 for Minecraft 1.20.1 Forge.
+
+[Modrinth](https://modrinth.com/mod/morejs/version/KsTniWUD) · [Source](https://github.com/AlmostReliable/morejs)
 
 ## Examples
 
+- [Look up farmer trades](farmer-trades.md)
 - [Change a brewing ingredient](brewing.md)

@@ -12,8 +12,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/prevent-lethal-hit.js`
 
 ```javascript
@@ -21,13 +19,13 @@ Look for `CORE1201` in the log to find the values printed by the script.
 let blocked = false
 let active = false
 let hits = []
-// Pass the event filter and callback.
+// The first argument selects the entity type. The function handles matching events.
 EntityEvents.spawned('minecraft:pig', event => {
 	if (!active) return
 	hits.push('spawn')
 	if (blocked) event.cancel()
 })
-// Pass the event filter and callback.
+// The first argument selects the entity type. The function handles matching events.
 EntityEvents.death('minecraft:pig', event => {
 	if (!active) return
 	hits.push('death')
@@ -36,7 +34,7 @@ EntityEvents.death('minecraft:pig', event => {
 		event.cancel()
 	}
 })
-// Pass the event filter and callback.
+// The first argument selects the entity type. The function handles matching events.
 EntityEvents.drops('minecraft:pig', event => {
 	if (active) hits.push('drops')
 })
@@ -46,11 +44,11 @@ ServerEvents.loaded(event => {
 	function spawn(stop) {
 		blocked = stop
 		const pig = l.createEntity('minecraft:pig')
-		// Pass the x, y and z coordinates.
+		// Move to the given X, Y and Z coordinates. Y sets the height.
 		pig.setPosition(3, 80, 0)
 		const added = l.addFreshEntity(pig)
 		console.info(
-			'CORE1201 join ' + [added, l.getEntity(pig.uuid) != null].join('/') + ' END'
+			'join ' + [added, l.getEntity(pig.uuid) != null].join('/')
 		)
 		return pig
 	}
@@ -60,12 +58,12 @@ ServerEvents.loaded(event => {
 		blocked = stop
 		pig.invulnerableTime = 0
 		pig.attack(40)
-		console.info('CORE1201 lethal ' + [pig.isAlive(), pig.health].join('/') + ' END')
+		console.info('lethal ' + [pig.isAlive(), pig.health].join('/'))
 	}
 	hit(true)
 	hit(false)
 	active = false
-	console.info('CORE1201 order ' + hits.join('/') + ' END')
+	console.info('order ' + hits.join('/'))
 })
 ```
 

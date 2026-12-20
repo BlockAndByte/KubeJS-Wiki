@@ -8,7 +8,7 @@ examples:
   - core.server.enchant.example1
 ---
 
-Look for `CORE1201 enchant` in the log.
+Look for `enchant` in the log.
 
 Save this in `kubejs/server_scripts/enchant.js`. Start the server.
 
@@ -20,7 +20,7 @@ ServerEvents.loaded(event => {
 	const tool = basic.enchant('minecraft:unbreaking', 2)
 	const other = basic.enchant({ 'minecraft:efficiency': 3 })
 	console.info(
-		'CORE1201 enchant enchant ' +
+		'enchant enchant ' +
 			[
 				// Pass the enchantment and required level.
 				tool.hasEnchantment('minecraft:unbreaking', 1),
@@ -30,17 +30,15 @@ ServerEvents.loaded(event => {
 				tool.hasEnchantment('minecraft:unbreaking', 3),
 				// Pass the enchantment and required level.
 				basic.hasEnchantment('minecraft:unbreaking', 1)
-			].join('/') +
-			' END'
+			].join('/')
 	)
 	console.info(
-		'CORE1201 enchant map ' +
+		'enchant map ' +
 			[
 				// Pass the enchantment and required level.
 				other.hasEnchantment('minecraft:efficiency', 3),
 				other.enchantments.get('minecraft:efficiency')
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

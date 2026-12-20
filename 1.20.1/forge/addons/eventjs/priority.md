@@ -27,7 +27,7 @@ const EventClass0 = Java.loadClass('net.minecraftforge.event.entity.EntityJoinLe
 NativeEvents.onEvent(Priority0.HIGH, false, EventClass0, event => {
 	// Restrict the check to the server copy of each pig.
 	if (!event.entity.level.isClientSide() && event.entity.type === 'minecraft:pig') {
-		console.info('CORE1201 priority pig END')
+		console.info('priority pig')
 	}
 })
 ```

@@ -10,8 +10,6 @@ examples:
 
 Load this server script before opening the test world.
 
-Look for `CORE1201` in the log to find the values printed by the script.
-
 `kubejs/server_scripts/add-food.js`
 
 ```javascript
@@ -40,26 +38,23 @@ ServerEvents.loaded(event => {
 	const held = p.mainHandItem.id
 
 	console.info(
-		'CORE1201 who ' + [p.isPlayer(), p.isFake(), p.isLiving()].join('/') + ' END'
+		'who ' + [p.isPlayer(), p.isFake(), p.isLiving()].join('/')
 	)
 	console.info(
-		'CORE1201 food ' +
-			[p.foodLevel, p.saturation, p.foodData.exhaustionLevel].join('/') +
-			' END'
+		'food ' +
+			[p.foodLevel, p.saturation, p.foodData.exhaustionLevel].join('/')
 	)
-	console.info('CORE1201 xp ' + [first, second, total, p.xpLevel, p.xp].join('/') + ' END')
+	console.info('xp ' + [first, second, total, p.xpLevel, p.xp].join('/'))
 	console.info(
-		'CORE1201 slot ' +
-			[p.selectedSlot, held, p.getInventory().isEmpty()].join('/') +
-			' END'
+		'slot ' +
+			[p.selectedSlot, held, p.getInventory().isEmpty()].join('/')
 	)
 	console.info(
-		'CORE1201 cool ' +
+		'cool ' +
 			[
 				p.cooldowns.isOnCooldown(Item.of('minecraft:stick').item),
 				p.cooldowns.isOnCooldown(Item.of('minecraft:coal').item)
-			].join('/') +
-			' END'
+			].join('/')
 	)
 })
 ```

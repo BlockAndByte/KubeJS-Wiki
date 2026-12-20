@@ -12,12 +12,12 @@ examples:
 
 Load this server script before opening the test world.
 
-The server listens for `open`, `close`. The matching sender must send these messages to trigger the callbacks.
+After joining, send `Client.player.sendData('open')` once from a client tick handler. Use the same method for `close`, allowing each step to finish.
 
 `kubejs/server_scripts/custom-menu.js`
 
 ```javascript
-// Pass the message channel and handler.
+// The channel selects which messages reach this function.
 NetworkEvents.dataReceived('open', event => {
 	const p = event.player
 
@@ -41,7 +41,7 @@ NetworkEvents.dataReceived('open', event => {
 		gui.setInventory(inv)
 	})
 })
-// Pass the message channel and handler.
+// The channel selects which messages reach this function.
 NetworkEvents.dataReceived('close', event => event.player.closeMenu())
 ```
 

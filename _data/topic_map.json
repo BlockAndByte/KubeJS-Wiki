@@ -8372,6 +8372,9 @@
   "core.startup.waterlogging": {
     "mc_1_20_1_forge": "/1.20.1/forge/startup/waterlogging.html"
   },
+  "addon.advancementjs.criterion": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/advancementjs/criterion.html"
+  },
   "addon.advancementjs.overview": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/advancementjs/overview.html"
   },
@@ -8390,8 +8393,26 @@
   "addon.animationjs.overview": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/animationjs/overview.html"
   },
+  "addon.apotheosisjs.affix-rarity": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/apotheosisjs/affix-rarity.html"
+  },
   "addon.apotheosisjs.categories": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/apotheosisjs/categories.html"
+  },
+  "addon.apotheosisjs.charm-state": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/apotheosisjs/charm-state.html"
+  },
+  "addon.apotheosisjs.gem-validation": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/apotheosisjs/gem-validation.html"
+  },
+  "addon.apotheosisjs.library-points": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/apotheosisjs/library-points.html"
+  },
+  "addon.apotheosisjs.socket-count": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/apotheosisjs/socket-count.html"
+  },
+  "addon.apotheosisjs.spawner-delay": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/apotheosisjs/spawner-delay.html"
   },
   "addon.apotheosisjs.stats": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/apotheosisjs/stats.html"
@@ -8399,11 +8420,26 @@
   "addon.applied-kubejs.checks": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/applied-kubejs/checks.html"
   },
+  "addon.applied-kubejs.discover-grid": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/applied-kubejs/discover-grid.html"
+  },
+  "addon.applied-kubejs.inscriber-arguments": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/applied-kubejs/inscriber-arguments.html"
+  },
   "addon.applied-kubejs.overview": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/applied-kubejs/overview.html"
   },
+  "addon.applied-kubejs.storage-snapshot": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/applied-kubejs/storage-snapshot.html"
+  },
   "addon.arsjs.boots": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/arsjs/boots.html"
+  },
+  "addon.arsjs.dispel": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/arsjs/dispel.html"
+  },
+  "addon.arsjs.glyph-progress": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/arsjs/glyph-progress.html"
   },
   "addon.arsjs.hood": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/arsjs/hood.html"
@@ -8411,11 +8447,26 @@
   "addon.arsjs.leggings": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/arsjs/leggings.html"
   },
+  "addon.arsjs.mana": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/arsjs/mana.html"
+  },
+  "addon.arsjs.multiplayer-mana": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/arsjs/multiplayer-mana.html"
+  },
   "addon.arsjs.overview": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/arsjs/overview.html"
   },
   "addon.arsjs.robes": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/arsjs/robes.html"
+  },
+  "addon.arsjs.self-heal": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/arsjs/self-heal.html"
+  },
+  "addon.arsjs.source-jar": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/arsjs/source-jar.html"
+  },
+  "addon.arsjs.target-spell": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/arsjs/target-spell.html"
   },
   "addon.auratip.overview": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/auratip/overview.html"
@@ -8468,6 +8519,9 @@
   "addon.create-heat-js.overview": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/create-heat-js/overview.html"
   },
+  "addon.createjs.millstone-output": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/createjs/millstone-output.html"
+  },
   "addon.createjs.overview": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/createjs/overview.html"
   },
@@ -8510,6 +8564,9 @@
   "addon.ender-io-custom-capacitors.register": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/ender-io-custom-capacitors/register.html"
   },
+  "addon.entityjs.animal-properties": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/entityjs/animal-properties.html"
+  },
   "addon.entityjs.animal": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/entityjs/animal.html"
   },
@@ -8545,6 +8602,9 @@
   },
   "addon.filesjs.merge": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/filesjs/merge.html"
+  },
+  "addon.filesjs.notifications": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/filesjs/notifications.html"
   },
   "addon.filesjs.relative-watch": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/filesjs/relative-watch.html"
@@ -8599,6 +8659,9 @@
   },
   "addon.jei-kubejs.overview": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/jei-kubejs/overview.html"
+  },
+  "addon.keybindjs.jump-events": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/keybindjs/jump-events.html"
   },
   "addon.keybindjs.register": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/keybindjs/register.html"
@@ -8695,6 +8758,9 @@
   },
   "addon.kubejs-csv.temporary-file": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-csv/temporary-file.html"
+  },
+  "addon.kubejs-curios.slot-state": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-curios/slot-state.html"
   },
   "addon.kubejs-curios.slot": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-curios/slot.html"
@@ -8843,11 +8909,17 @@
   "addon.kubejs-powah-reborn.overview": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-powah-reborn/overview.html"
   },
+  "addon.kubejs-projecte-fork.balance": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-projecte-fork/balance.html"
+  },
   "addon.kubejs-projecte-fork.emc": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-projecte-fork/emc.html"
   },
   "addon.kubejs-projecte-fork.overview": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-projecte-fork/overview.html"
+  },
+  "addon.kubejs-sanity.multiplayer-precision": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-sanity/multiplayer-precision.html"
   },
   "addon.kubejs-sanity.overview": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-sanity/overview.html"
@@ -8863,6 +8935,9 @@
   },
   "addon.kubejs-sanity.quiet-leggings": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-sanity/quiet-leggings.html"
+  },
+  "addon.kubejs-sanity.sanity-level": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-sanity/sanity-level.html"
   },
   "addon.kubejs-structure-preview.igloo": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-structure-preview/igloo.html"
@@ -8899,6 +8974,9 @@
   },
   "addon.kubejs-thermal.overview": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-thermal/overview.html"
+  },
+  "addon.kubejs-thermal.pulverizer-energy": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-thermal/pulverizer-energy.html"
   },
   "addon.kubejs-thermal-augments.overview": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-thermal-augments/overview.html"
@@ -8972,6 +9050,9 @@
   "addon.morejs.brewing": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/morejs/brewing.html"
   },
+  "addon.morejs.farmer-trades": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/morejs/farmer-trades.html"
+  },
   "addon.morejs.overview": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/morejs/overview.html"
   },
@@ -9005,11 +9086,20 @@
   "addon.originjs.overview": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/originjs/overview.html"
   },
+  "addon.originjs.power-callbacks": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/originjs/power-callbacks.html"
+  },
+  "addon.pmmo-js.mining-xp": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/pmmo-js/mining-xp.html"
+  },
   "addon.pmmo-js.mining": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/pmmo-js/mining.html"
   },
   "addon.pmmo-js.overview": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/pmmo-js/overview.html"
+  },
+  "addon.pmmo-js.party-invite": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/pmmo-js/party-invite.html"
   },
   "addon.ponder-kjs.overview": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/ponder-kjs/overview.html"
@@ -9056,6 +9146,12 @@
   "addon.pufferfishskillsjs.experience": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/pufferfishskillsjs/experience.html"
   },
+  "addon.pufferfishskillsjs.garden-points": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/pufferfishskillsjs/garden-points.html"
+  },
+  "addon.pufferfishskillsjs.level-cost": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/pufferfishskillsjs/level-cost.html"
+  },
   "addon.pufferfishskillsjs.overview": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/pufferfishskillsjs/overview.html"
   },
@@ -9098,6 +9194,9 @@
   "addon.revelationaryjs.cloak-item": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/revelationaryjs/cloak-item.html"
   },
+  "addon.revelationaryjs.disguise-icons": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/revelationaryjs/disguise-icons.html"
+  },
   "addon.revelationaryjs.json-disguise": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/revelationaryjs/json-disguise.html"
   },
@@ -9124,6 +9223,9 @@
   },
   "addon.tactical-js.overview": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/tactical-js/overview.html"
+  },
+  "addon.tacz-js.aim-shoot": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/tacz-js/aim-shoot.html"
   },
   "addon.tacz-js.hand": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/tacz-js/hand.html"

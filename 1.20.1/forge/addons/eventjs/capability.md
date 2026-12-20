@@ -27,7 +27,7 @@ const EventClass2 = Java.loadClass('net.minecraftforge.event.AttachCapabilitiesE
 NativeEvents.onGenericEvent(EntityType2, EventClass2, event => {
 	// Restrict the check to the server copy of each pig.
 	if (!event.object.level.isClientSide() && event.object.type === 'minecraft:pig') {
-		console.info('CORE1201 capability pig END')
+		console.info('capability pig')
 	}
 })
 ```
