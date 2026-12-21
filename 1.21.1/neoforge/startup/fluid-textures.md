@@ -44,3 +44,5 @@ The builder uses the two water sprites as inputs. `tint(0x0000FF)` selects blue.
 | Flowing | `kubejs:block/generated/blue_stream_flow` |
 
 The source and generated IDs differ even when the fluid uses vanilla textures.
+
+In the world, the blue source spread across a sandstone platform. Both the source and the flowing surface showed the blue tint.

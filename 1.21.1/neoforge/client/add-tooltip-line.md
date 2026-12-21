@@ -32,3 +32,5 @@ ItemEvents.modifyTooltips(event => {
 ## What it does
 
 The diamond hoe shows a farming hint at the bottom of its normal tooltip.
+
+The rendered tooltip placed the new line below attack damage and attack speed.

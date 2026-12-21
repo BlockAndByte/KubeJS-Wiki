@@ -107663,7 +107663,7 @@
         "issues": false,
         "examples": 1
       },
-      "source_hash": "b13b10cfea3bed6806d72882ce864d1c1bca1ee00712141f24ef47d3dbf8f5ac",
+      "source_hash": "a6a4166ec3ca4b558f76b4c24d623dcb540ff0c419e0d05e04b4d10f81ecddaa",
       "code_hashes": [
         "482704ac7bb74f0dd5a442816c5348ae66c95fc1a58c33b0a73f52ed639db75d"
       ],
@@ -107875,7 +107875,7 @@
         "issues": false,
         "examples": 1
       },
-      "source_hash": "3d94b82f890ffdaf50ae506d0fffd39d3a25c0bc7a8421f1223e04d9ccccc362",
+      "source_hash": "87fd9df5ef6423d08984d188f309d642fd1a3bbdc56b3f55ac6f57a8be0e255a",
       "code_hashes": [
         "349a0e7abd66e483e7151c3eef76642447c804a8e6d6428aaf3fb9dfb542ece5"
       ],
@@ -108164,7 +108164,7 @@
         "issues": false,
         "examples": 0
       },
-      "source_hash": "eabd3c70964f27f835a5b147c9eecba0c228da0ccf5608cd06c38cd7207bba21",
+      "source_hash": "c5e2fb10722ae09148b1eeda5e18bd90b8670d50387f73095bc99edddb367d34",
       "code_hashes": [],
       "menu": "customize-the-client-recipe-viewers",
       "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/client/recipe-viewer-events.html\"",
@@ -108179,7 +108179,7 @@
       },
       "overview": null,
       "style": "",
-      "outline": "<a href=\"#registration\">Registration</a><a href=\"#inside-the-callback\">Inside the callback</a><a href=\"#related-guides\">Related guides</a>",
+      "outline": "<a href=\"#registration\">Registration</a><a href=\"#inside-the-callback\">Inside the callback</a><a href=\"#what-players-see\">What players see</a><a href=\"#removing-recipes-and-categories\">Removing recipes and categories</a><a href=\"#related-guides\">Related guides</a>",
       "show_run": true,
       "related": [
         {
@@ -113425,7 +113425,7 @@
         "issues": false,
         "examples": 0
       },
-      "source_hash": "5de8a7599685c34542c55aa64c5e31a913d6c2744c5ef66e9374a5e266560dbc",
+      "source_hash": "50f2ce111834512d842ed3bea3e02d559400399d2fcd6b84a4c6da9103942b3b",
       "code_hashes": [],
       "menu": "manage-world-events-players",
       "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/server/send-data.html\"",
@@ -113440,7 +113440,7 @@
       },
       "overview": null,
       "style": "",
-      "outline": "<a href=\"#related-guides\">Related guides</a>",
+      "outline": "<a href=\"#sending-a-private-reply\">Sending a private reply</a><a href=\"#related-guides\">Related guides</a>",
       "show_run": true,
       "related": [
         {
@@ -113668,7 +113668,7 @@
         "issues": true,
         "examples": 0
       },
-      "source_hash": "4401821fac227c12be215b775e2c7d36b4764ad23b221efe2531d37201fbf777",
+      "source_hash": "7b59fcae1d56f165f1dd9622ba65726d8511f90a6cf1236f83faa8f31b6e14e7",
       "code_hashes": [],
       "menu": "manage-world-events-players",
       "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/server/stage-callbacks.html\"",
@@ -113683,7 +113683,7 @@
       },
       "overview": null,
       "style": "",
-      "outline": "<a href=\"#issues\">Issues</a><a href=\"#related-guides\">Related guides</a>",
+      "outline": "<a href=\"#watching-for-a-change\">Watching for a change</a><a href=\"#issues\">Issues</a><a href=\"#related-guides\">Related guides</a>",
       "show_run": true,
       "related": [
         {
@@ -115087,7 +115087,7 @@
         "issues": false,
         "examples": 1
       },
-      "source_hash": "b05d1f24c94e5ce98f1b8aa75fed3d835dc58554e36142737b0fb5cf0b5e2d42",
+      "source_hash": "27110cb12414e4ad09d18879cb6a0638634a03fe764e70bd16949a8baa5b3c46",
       "code_hashes": [
         "c480dacac35cc3f69e63016bd47fc07fe5bc561b1ee377e625e3405dcba4f867"
       ],
