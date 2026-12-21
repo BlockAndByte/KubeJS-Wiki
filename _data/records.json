@@ -107563,7 +107563,7 @@
         "issues": false,
         "examples": 0
       },
-      "source_hash": "87edf094f85d264e44b37aea16179f909a03556121437eed4dab77b03003a3c5",
+      "source_hash": "f946ea8721d8549548ee6c518c97243a1809fcc06caa1209754f1c87ce0b5892",
       "code_hashes": [],
       "menu": "main",
       "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/credits.html\"",
@@ -107578,7 +107578,7 @@
       },
       "overview": null,
       "style": "",
-      "outline": "<a href=\"#kubejs\">KubeJS</a><a href=\"#documentation-tools\">Documentation tools</a>",
+      "outline": "<a href=\"#kubejs\">KubeJS</a><a href=\"#documentation-tools\">Documentation tools</a><a href=\"#addons\">Addons</a>",
       "show_run": true,
       "related": [],
       "source": "1.21.1/neoforge/credits.md"
@@ -107627,7 +107627,7 @@
         "issues": false,
         "examples": 0
       },
-      "source_hash": "0a1159070aec166861667f4ded6f3aae1e93034be7849a0badf2aa3ce90b72be",
+      "source_hash": "be8ed670d9a34bef9392db7de3b39a8e0ed6d1594fe8890698e37f8ffebfbae8",
       "code_hashes": [],
       "menu": "addons",
       "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/index.html\"",
@@ -115983,6 +115983,2162 @@
         }
       ],
       "source": "1.21.1/neoforge/startup/worn-hoe.md"
+    },
+    "addon.applied-kubejs.logic-processor": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "Applied KubeJS",
+        "also": [],
+        "sides": [
+          "server"
+        ],
+        "events": [
+          "AE2Recipes.inscriber"
+        ],
+        "status": "Example",
+        "mod": "Applied KubeJS",
+        "issues": false,
+        "examples": 1
+      },
+      "source_hash": "2906ee4f7d998e103e82e1931de483a41f04665a422d678f4fa3323f3f88967f",
+      "code_hashes": [
+        "58eea2dcf0e87a7544a598b8a4b6cac28f6333dd10a5f2e60125c2b6bbe4c095"
+      ],
+      "addon_scope": "AE2 inscriber",
+      "menu": "applied-kubejs",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/applied-kubejs/logic-processor.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/applied-kubejs/logic-processor.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": "addons/applied-kubejs/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a><a href=\"#related-guides\">Related guides</a>",
+      "show_run": false,
+      "related": [
+        {
+          "url": "/1.21.1/neoforge/addons/applied-kubejs/overview.html",
+          "title": "Applied KubeJS"
+        }
+      ],
+      "source": "1.21.1/neoforge/addons/applied-kubejs/logic-processor.md"
+    },
+    "addon.applied-kubejs.overview": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "Applied KubeJS",
+        "also": [],
+        "sides": [],
+        "events": [],
+        "status": "Reference",
+        "mod": "Applied KubeJS",
+        "issues": false,
+        "examples": 0
+      },
+      "source_hash": "d042d41daa1f10c4488b48ea09e706e8cfd555e472c3044cb2d276cb774c0a17",
+      "code_hashes": [],
+      "addon_scope": "AE2 inscriber",
+      "menu": "applied-kubejs",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/applied-kubejs/overview.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/applied-kubejs/overview.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": null,
+      "style": "",
+      "outline": "<a href=\"#examples\">Examples</a>",
+      "show_run": true,
+      "related": [],
+      "source": "1.21.1/neoforge/addons/applied-kubejs/overview.md"
+    },
+    "addon.cobblemon-kubejs.overview": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "Cobblemon KubeJS",
+        "also": [],
+        "sides": [],
+        "events": [],
+        "status": "Reference",
+        "mod": "Cobblemon KubeJS",
+        "issues": false,
+        "examples": 0
+      },
+      "source_hash": "89271aaf26e17fed426fe9fd6980b33a0b15ff0d085d3d5c4694891aab8add90",
+      "code_hashes": [],
+      "addon_scope": "Species registry",
+      "menu": "cobblemon-kubejs",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/cobblemon-kubejs/overview.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/cobblemon-kubejs/overview.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": null,
+      "style": "",
+      "outline": "<a href=\"#examples\">Examples</a>",
+      "show_run": true,
+      "related": [],
+      "source": "1.21.1/neoforge/addons/cobblemon-kubejs/overview.md"
+    },
+    "addon.cobblemon-kubejs.species-lookup": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "Cobblemon KubeJS",
+        "also": [],
+        "sides": [
+          "server"
+        ],
+        "events": [
+          "CobblemonJS.species.exists"
+        ],
+        "status": "Example",
+        "mod": "Cobblemon KubeJS",
+        "issues": false,
+        "examples": 1
+      },
+      "source_hash": "e5f0d1c3e8fb944560ab16ebd9e5c81b79ca1696bf753858772c044f784494b8",
+      "code_hashes": [
+        "709ced1e3b1f24bca70c9f8e051faa23764910ad78da0adec30d0843dfbd1043"
+      ],
+      "addon_scope": "Species registry",
+      "menu": "cobblemon-kubejs",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/cobblemon-kubejs/species-lookup.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/cobblemon-kubejs/species-lookup.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": "addons/cobblemon-kubejs/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a><a href=\"#related-guides\">Related guides</a>",
+      "show_run": false,
+      "related": [
+        {
+          "url": "/1.21.1/neoforge/addons/cobblemon-kubejs/overview.html",
+          "title": "Cobblemon KubeJS"
+        }
+      ],
+      "source": "1.21.1/neoforge/addons/cobblemon-kubejs/species-lookup.md"
+    },
+    "addon.entityjs.overview": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "EntityJS",
+        "also": [],
+        "sides": [],
+        "events": [],
+        "status": "Reference",
+        "mod": "EntityJS",
+        "issues": false,
+        "examples": 0
+      },
+      "source_hash": "b78f68dddb9be68a0a24a656b815d55b28a2495dc7ad48cfbfc6ecfa8278024a",
+      "code_hashes": [],
+      "addon_scope": "Mob attributes",
+      "menu": "entityjs",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/entityjs/overview.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/entityjs/overview.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": null,
+      "style": "",
+      "outline": "<a href=\"#examples\">Examples</a>",
+      "show_run": true,
+      "related": [],
+      "source": "1.21.1/neoforge/addons/entityjs/overview.md"
+    },
+    "addon.entityjs.pig-health": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "EntityJS",
+        "also": [],
+        "sides": [
+          "startup"
+        ],
+        "events": [
+          "EntityJSEvents.attributes"
+        ],
+        "status": "Example",
+        "mod": "EntityJS",
+        "issues": false,
+        "examples": 1
+      },
+      "source_hash": "84065b2226a580660c00e2009207599a508987018cad632f66d0315f2009d08c",
+      "code_hashes": [
+        "6e9f33e4c63f9ce8d12bf94ba7ede160fa25f66517c190d84774fbff333722bc"
+      ],
+      "addon_scope": "Mob attributes",
+      "menu": "entityjs",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/entityjs/pig-health.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/entityjs/pig-health.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": "addons/entityjs/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a><a href=\"#related-guides\">Related guides</a>",
+      "show_run": false,
+      "related": [
+        {
+          "url": "/1.21.1/neoforge/addons/entityjs/overview.html",
+          "title": "EntityJS"
+        }
+      ],
+      "source": "1.21.1/neoforge/addons/entityjs/pig-health.md"
+    },
+    "addon.isskjs.mana-gain": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "Iron’s Spells JS",
+        "also": [],
+        "sides": [
+          "server"
+        ],
+        "events": [
+          "ISSEvents.changeMana"
+        ],
+        "status": "Example",
+        "mod": "Iron’s Spells JS",
+        "issues": false,
+        "examples": 1
+      },
+      "source_hash": "3c31293c55defe1dcb0b80358d50bbbb07e1528e82699480c4e82f7ee6d0e918",
+      "code_hashes": [
+        "ea79c21f31360929d55c3fcb98c61db5aa567ba481f6368b52942feba46a6501"
+      ],
+      "addon_scope": "Spell events",
+      "menu": "isskjs",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/isskjs/mana-gain.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/isskjs/mana-gain.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": "addons/isskjs/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a><a href=\"#related-guides\">Related guides</a>",
+      "show_run": false,
+      "related": [
+        {
+          "url": "/1.21.1/neoforge/addons/isskjs/overview.html",
+          "title": "Iron’s Spells JS"
+        }
+      ],
+      "source": "1.21.1/neoforge/addons/isskjs/mana-gain.md"
+    },
+    "addon.isskjs.overview": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "Iron’s Spells JS",
+        "also": [],
+        "sides": [],
+        "events": [],
+        "status": "Reference",
+        "mod": "Iron’s Spells JS",
+        "issues": false,
+        "examples": 0
+      },
+      "source_hash": "562992706d0a6a62e04adae595f5c3a9dd9354bba718819dc821ea65d1bea33f",
+      "code_hashes": [],
+      "addon_scope": "Spell events",
+      "menu": "isskjs",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/isskjs/overview.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/isskjs/overview.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": null,
+      "style": "",
+      "outline": "<a href=\"#examples\">Examples</a>",
+      "show_run": true,
+      "related": [],
+      "source": "1.21.1/neoforge/addons/isskjs/overview.md"
+    },
+    "addon.keybindjs.overview": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "KeyBindJS",
+        "also": [],
+        "sides": [],
+        "events": [],
+        "status": "Reference",
+        "mod": "KeyBindJS",
+        "issues": false,
+        "examples": 0
+      },
+      "source_hash": "8bd8bb9cf64fda542ff1b6fd956f8a7b0cfe0be52c4fa48bbff1ce93950d84e3",
+      "code_hashes": [],
+      "addon_scope": "Client controls",
+      "menu": "keybindjs",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/keybindjs/overview.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/keybindjs/overview.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": null,
+      "style": "",
+      "outline": "<a href=\"#examples\">Examples</a>",
+      "show_run": true,
+      "related": [],
+      "source": "1.21.1/neoforge/addons/keybindjs/overview.md"
+    },
+    "addon.keybindjs.sprint-key": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "KeyBindJS",
+        "also": [],
+        "sides": [
+          "client"
+        ],
+        "events": [
+          "KeyBindJSEvents.modify"
+        ],
+        "status": "Example",
+        "mod": "KeyBindJS",
+        "issues": false,
+        "examples": 1
+      },
+      "source_hash": "e1cb24bbd7b3446bc0c765458f9a7d516488d6d2d167e3b8de774df6d6e976e7",
+      "code_hashes": [
+        "bed6e3d27c37ea8bbf40f218079a34fc10b61634b09886bb19ce011462b4515b"
+      ],
+      "addon_scope": "Client controls",
+      "menu": "keybindjs",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/keybindjs/sprint-key.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/keybindjs/sprint-key.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": "addons/keybindjs/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a><a href=\"#related-guides\">Related guides</a>",
+      "show_run": false,
+      "related": [
+        {
+          "url": "/1.21.1/neoforge/addons/keybindjs/overview.html",
+          "title": "KeyBindJS"
+        }
+      ],
+      "source": "1.21.1/neoforge/addons/keybindjs/sprint-key.md"
+    },
+    "addon.kubejs-actually-additions.crystalize-diamatine-crystal": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "KubeJS Actually Additions",
+        "also": [],
+        "sides": [
+          "server"
+        ],
+        "events": [
+          "event.recipes.actuallyadditions.laser"
+        ],
+        "status": "Example",
+        "mod": "KubeJS Actually Additions",
+        "issues": false,
+        "examples": 1
+      },
+      "source_hash": "46bfcb6da4a1824d57547d7de8a9d913e511061466814496b88215b6bcc8dcb1",
+      "code_hashes": [
+        "b17c58e123196329c28f0ed475bf18887807c04244306f5645c753dba7a002ad"
+      ],
+      "addon_scope": "Atomic reconstructor",
+      "menu": "kubejs-actually-additions",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubejs-actually-additions/crystalize-diamatine-crystal.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubejs-actually-additions/crystalize-diamatine-crystal.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": "addons/kubejs-actually-additions/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a><a href=\"#related-guides\">Related guides</a>",
+      "show_run": false,
+      "related": [
+        {
+          "url": "/1.21.1/neoforge/addons/kubejs-actually-additions/overview.html",
+          "title": "KubeJS Actually Additions"
+        }
+      ],
+      "source": "1.21.1/neoforge/addons/kubejs-actually-additions/crystalize-diamatine-crystal.md"
+    },
+    "addon.kubejs-actually-additions.overview": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "KubeJS Actually Additions",
+        "also": [],
+        "sides": [],
+        "events": [],
+        "status": "Reference",
+        "mod": "KubeJS Actually Additions",
+        "issues": false,
+        "examples": 0
+      },
+      "source_hash": "4c2776bd25e8026bf9cf5a6a1e370810f2dfb770a39ada27016b9caef55e35c3",
+      "code_hashes": [],
+      "addon_scope": "Atomic reconstructor",
+      "menu": "kubejs-actually-additions",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubejs-actually-additions/overview.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubejs-actually-additions/overview.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": null,
+      "style": "",
+      "outline": "<a href=\"#examples\">Examples</a>",
+      "show_run": true,
+      "related": [],
+      "source": "1.21.1/neoforge/addons/kubejs-actually-additions/overview.md"
+    },
+    "addon.kubejs-additions.dimension-change": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "KubeJS Additions",
+        "also": [],
+        "sides": [
+          "server"
+        ],
+        "events": [
+          "CommonAddedEvents.playerChangeDimension"
+        ],
+        "status": "Example",
+        "mod": "KubeJS Additions",
+        "issues": false,
+        "examples": 1
+      },
+      "source_hash": "7da056668a440a962a6c0f312fe65e79f3306d85116d79be548a4911fbdd896c",
+      "code_hashes": [
+        "9de02dcd4808adef5ea648521bb382654e566091c1b0fd762ee5f0dec0620b6b"
+      ],
+      "addon_scope": "Player travel",
+      "menu": "kubejs-additions",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubejs-additions/dimension-change.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubejs-additions/dimension-change.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": "addons/kubejs-additions/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a><a href=\"#related-guides\">Related guides</a>",
+      "show_run": false,
+      "related": [
+        {
+          "url": "/1.21.1/neoforge/addons/kubejs-additions/overview.html",
+          "title": "KubeJS Additions"
+        }
+      ],
+      "source": "1.21.1/neoforge/addons/kubejs-additions/dimension-change.md"
+    },
+    "addon.kubejs-additions.overview": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "KubeJS Additions",
+        "also": [],
+        "sides": [],
+        "events": [],
+        "status": "Reference",
+        "mod": "KubeJS Additions",
+        "issues": false,
+        "examples": 0
+      },
+      "source_hash": "494c56399b4fffe7c6248ba9bd5698e31387c6cd96f345521f42f526ed404cba",
+      "code_hashes": [],
+      "addon_scope": "Player travel",
+      "menu": "kubejs-additions",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubejs-additions/overview.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubejs-additions/overview.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": null,
+      "style": "",
+      "outline": "<a href=\"#examples\">Examples</a>",
+      "show_run": true,
+      "related": [],
+      "source": "1.21.1/neoforge/addons/kubejs-additions/overview.md"
+    },
+    "addon.kubejs-create.iron-ingot": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "KubeJS Create",
+        "also": [],
+        "sides": [
+          "server"
+        ],
+        "events": [
+          "event.recipes.create.pressing"
+        ],
+        "status": "Example",
+        "mod": "KubeJS Create",
+        "issues": false,
+        "examples": 1
+      },
+      "source_hash": "ec1ba0cec7fda659f6d23b242d0ad3de227a64104f3c91a66237fb55c1bc9713",
+      "code_hashes": [
+        "a73dd65bbee8a9875cf60905514f22e5d78f84dea91305d1706f4a82d7602e01"
+      ],
+      "addon_scope": "Mechanical press",
+      "menu": "kubejs-create",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubejs-create/iron-ingot.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubejs-create/iron-ingot.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": "addons/kubejs-create/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a><a href=\"#related-guides\">Related guides</a>",
+      "show_run": false,
+      "related": [
+        {
+          "url": "/1.21.1/neoforge/addons/kubejs-create/overview.html",
+          "title": "KubeJS Create"
+        }
+      ],
+      "source": "1.21.1/neoforge/addons/kubejs-create/iron-ingot.md"
+    },
+    "addon.kubejs-create.overview": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "KubeJS Create",
+        "also": [],
+        "sides": [],
+        "events": [],
+        "status": "Reference",
+        "mod": "KubeJS Create",
+        "issues": false,
+        "examples": 0
+      },
+      "source_hash": "f9bad7f1b6a017a32088dabb9a2d6ede91bdd650be796f4778c77c6e8af6ca4d",
+      "code_hashes": [],
+      "addon_scope": "Mechanical press",
+      "menu": "kubejs-create",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubejs-create/overview.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubejs-create/overview.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": null,
+      "style": "",
+      "outline": "<a href=\"#examples\">Examples</a>",
+      "show_run": true,
+      "related": [],
+      "source": "1.21.1/neoforge/addons/kubejs-create/overview.md"
+    },
+    "addon.kubejs-curios.count-accessory-slots": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "KubeJSCurios",
+        "also": [],
+        "sides": [
+          "server"
+        ],
+        "events": [
+          "curiosSlotCount"
+        ],
+        "status": "Example",
+        "mod": "KubeJSCurios",
+        "issues": false,
+        "examples": 1
+      },
+      "source_hash": "a6575f68a000ccdf3606992600b8eeccd9c45abe20cdea9031ae7db6b0f2898c",
+      "code_hashes": [
+        "4fada47967b3264196f755ef6c0ae0bbb238b2ec8171702399e8985f7ad36fcf"
+      ],
+      "addon_scope": "Accessory slots",
+      "menu": "kubejs-curios",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubejs-curios/count-accessory-slots.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubejs-curios/count-accessory-slots.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": "addons/kubejs-curios/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a><a href=\"#related-guides\">Related guides</a>",
+      "show_run": false,
+      "related": [
+        {
+          "url": "/1.21.1/neoforge/addons/kubejs-curios/overview.html",
+          "title": "KubeJSCurios"
+        }
+      ],
+      "source": "1.21.1/neoforge/addons/kubejs-curios/count-accessory-slots.md"
+    },
+    "addon.kubejs-curios.overview": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "KubeJSCurios",
+        "also": [],
+        "sides": [],
+        "events": [],
+        "status": "Reference",
+        "mod": "KubeJSCurios",
+        "issues": false,
+        "examples": 0
+      },
+      "source_hash": "75558dceff48ddc34dc21426d822c917b590528b27078f7fd1ccb436e8c2f6cf",
+      "code_hashes": [],
+      "addon_scope": "Accessory slots",
+      "menu": "kubejs-curios",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubejs-curios/overview.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubejs-curios/overview.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": null,
+      "style": "",
+      "outline": "<a href=\"#examples\">Examples</a>",
+      "show_run": true,
+      "related": [],
+      "source": "1.21.1/neoforge/addons/kubejs-curios/overview.md"
+    },
+    "addon.kubejs-delight.field-knife": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "KubeJS Delight",
+        "also": [],
+        "sides": [
+          "startup"
+        ],
+        "events": [
+          "farmersdelight:knife"
+        ],
+        "status": "Example",
+        "mod": "KubeJS Delight",
+        "issues": false,
+        "examples": 1
+      },
+      "source_hash": "0800f5234cfeb08369f76673e5995d5b47c690b40b9dbf734dd3a2f92de08080",
+      "code_hashes": [
+        "a3be59fe3f169d5a8d23ef92547a39f3ab5e9d8269b04e5903cbd32aa6e9fc04"
+      ],
+      "addon_scope": "Knife builder",
+      "menu": "kubejs-delight",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubejs-delight/field-knife.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubejs-delight/field-knife.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": "addons/kubejs-delight/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a><a href=\"#related-guides\">Related guides</a>",
+      "show_run": false,
+      "related": [
+        {
+          "url": "/1.21.1/neoforge/addons/kubejs-delight/overview.html",
+          "title": "KubeJS Delight"
+        }
+      ],
+      "source": "1.21.1/neoforge/addons/kubejs-delight/field-knife.md"
+    },
+    "addon.kubejs-delight.overview": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "KubeJS Delight",
+        "also": [],
+        "sides": [],
+        "events": [],
+        "status": "Reference",
+        "mod": "KubeJS Delight",
+        "issues": false,
+        "examples": 0
+      },
+      "source_hash": "2d04f83fce12ebafabe2227fe8077c9c8d300dd5e5de9471371decdf9fedd195",
+      "code_hashes": [],
+      "addon_scope": "Knife builder",
+      "menu": "kubejs-delight",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubejs-delight/overview.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubejs-delight/overview.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": null,
+      "style": "",
+      "outline": "<a href=\"#examples\">Examples</a>",
+      "show_run": true,
+      "related": [],
+      "source": "1.21.1/neoforge/addons/kubejs-delight/overview.md"
+    },
+    "addon.kubejs-enderio.clear-glass": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "KubeJS Ender IO",
+        "also": [],
+        "sides": [
+          "server"
+        ],
+        "events": [
+          "event.recipes.enderio.alloy_smelting"
+        ],
+        "status": "Example",
+        "mod": "KubeJS Ender IO",
+        "issues": false,
+        "examples": 1
+      },
+      "source_hash": "572a0e6768f97694841197e90f5c39bbdef39d0905c00c56a5c9558c640dc3bc",
+      "code_hashes": [
+        "2dd0292f21f291e15a1ad9e6f8e940602f7f1cfe9c4527741d44434792f79481"
+      ],
+      "addon_scope": "Alloy smelter",
+      "menu": "kubejs-enderio",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubejs-enderio/clear-glass.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubejs-enderio/clear-glass.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": "addons/kubejs-enderio/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a><a href=\"#related-guides\">Related guides</a>",
+      "show_run": false,
+      "related": [
+        {
+          "url": "/1.21.1/neoforge/addons/kubejs-enderio/overview.html",
+          "title": "KubeJS Ender IO"
+        }
+      ],
+      "source": "1.21.1/neoforge/addons/kubejs-enderio/clear-glass.md"
+    },
+    "addon.kubejs-enderio.overview": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "KubeJS Ender IO",
+        "also": [],
+        "sides": [],
+        "events": [],
+        "status": "Reference",
+        "mod": "KubeJS Ender IO",
+        "issues": false,
+        "examples": 0
+      },
+      "source_hash": "92d7da3adcc1762314937c045484a5f1f410ad7428ff8c0b42e255f21108a26d",
+      "code_hashes": [],
+      "addon_scope": "Alloy smelter",
+      "menu": "kubejs-enderio",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubejs-enderio/overview.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubejs-enderio/overview.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": null,
+      "style": "",
+      "outline": "<a href=\"#examples\">Examples</a>",
+      "show_run": true,
+      "related": [],
+      "source": "1.21.1/neoforge/addons/kubejs-enderio/overview.md"
+    },
+    "addon.kubejs-gui.overview": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "KubeJS GUI Overhauled",
+        "also": [],
+        "sides": [],
+        "events": [],
+        "status": "Reference",
+        "mod": "KubeJS GUI Overhauled",
+        "issues": false,
+        "examples": 0
+      },
+      "source_hash": "7b3f7d6172f7357cbcb6f5e22d836b689624624cf34aeecdfd48db0c59be7312",
+      "code_hashes": [],
+      "addon_scope": "Recipe editor",
+      "menu": "kubejs-gui",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubejs-gui/overview.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubejs-gui/overview.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": null,
+      "style": "",
+      "outline": "<a href=\"#examples\">Examples</a>",
+      "show_run": true,
+      "related": [],
+      "source": "1.21.1/neoforge/addons/kubejs-gui/overview.md"
+    },
+    "addon.kubejs-gui.select-chest": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "KubeJS GUI Overhauled",
+        "also": [],
+        "sides": [
+          "server"
+        ],
+        "events": [
+          "PlayerEvents.loggedIn"
+        ],
+        "status": "Example",
+        "mod": "KubeJS GUI Overhauled",
+        "issues": false,
+        "examples": 1
+      },
+      "source_hash": "eda431cd5c50825438128d5288d7a2bcb9ea37a395342facbb530b3f60ded924",
+      "code_hashes": [
+        "710df910f44077ce03ae319096d306c1d991bd92ca920cc7f0eae4b2b88ae206"
+      ],
+      "addon_scope": "Recipe editor",
+      "menu": "kubejs-gui",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubejs-gui/select-chest.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubejs-gui/select-chest.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": "addons/kubejs-gui/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a><a href=\"#related-guides\">Related guides</a>",
+      "show_run": false,
+      "related": [
+        {
+          "url": "/1.21.1/neoforge/addons/kubejs-gui/overview.html",
+          "title": "KubeJS GUI Overhauled"
+        }
+      ],
+      "source": "1.21.1/neoforge/addons/kubejs-gui/select-chest.md"
+    },
+    "addon.kubejs-mekanism.clay-ball": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "KubeJS Mekanism",
+        "also": [],
+        "sides": [
+          "server"
+        ],
+        "events": [
+          "event.recipes.mekanism.enriching"
+        ],
+        "status": "Example",
+        "mod": "KubeJS Mekanism",
+        "issues": false,
+        "examples": 1
+      },
+      "source_hash": "3ce7054e625b9bf9613ed1792634ee63193715cfff1a39b0e2212de4b80cb8ea",
+      "code_hashes": [
+        "a2a199a8372e5d2514ba40c858c938b23247d35c1b1c6ad94564c99d187deed8"
+      ],
+      "addon_scope": "Enrichment chamber",
+      "menu": "kubejs-mekanism",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubejs-mekanism/clay-ball.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubejs-mekanism/clay-ball.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": "addons/kubejs-mekanism/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a><a href=\"#related-guides\">Related guides</a>",
+      "show_run": false,
+      "related": [
+        {
+          "url": "/1.21.1/neoforge/addons/kubejs-mekanism/overview.html",
+          "title": "KubeJS Mekanism"
+        }
+      ],
+      "source": "1.21.1/neoforge/addons/kubejs-mekanism/clay-ball.md"
+    },
+    "addon.kubejs-mekanism.overview": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "KubeJS Mekanism",
+        "also": [],
+        "sides": [],
+        "events": [],
+        "status": "Reference",
+        "mod": "KubeJS Mekanism",
+        "issues": false,
+        "examples": 0
+      },
+      "source_hash": "6852fa5474d8fa56c0424cca232b9b1a1165e8cb8843633491d003592645df46",
+      "code_hashes": [],
+      "addon_scope": "Enrichment chamber",
+      "menu": "kubejs-mekanism",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubejs-mekanism/overview.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubejs-mekanism/overview.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": null,
+      "style": "",
+      "outline": "<a href=\"#examples\">Examples</a>",
+      "show_run": true,
+      "related": [],
+      "source": "1.21.1/neoforge/addons/kubejs-mekanism/overview.md"
+    },
+    "addon.kubejs-natures-aura.infused-iron": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "KubeJS Nature’s Aura",
+        "also": [],
+        "sides": [
+          "server"
+        ],
+        "events": [
+          "event.recipes.naturesaura.altar"
+        ],
+        "status": "Example",
+        "mod": "KubeJS Nature’s Aura",
+        "issues": false,
+        "examples": 1
+      },
+      "source_hash": "448e65b56ae710c4f8e5de775c18a6a2d626888fd8dbb98b316c5ae229c32c29",
+      "code_hashes": [
+        "8c21b5e2ac33ffae25ac081ed3c46dd15041a25fd32259883a3bd111ddc93b98"
+      ],
+      "addon_scope": "Natural altar",
+      "menu": "kubejs-natures-aura",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubejs-natures-aura/infused-iron.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubejs-natures-aura/infused-iron.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": "addons/kubejs-natures-aura/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a><a href=\"#related-guides\">Related guides</a>",
+      "show_run": false,
+      "related": [
+        {
+          "url": "/1.21.1/neoforge/addons/kubejs-natures-aura/overview.html",
+          "title": "KubeJS Nature’s Aura"
+        }
+      ],
+      "source": "1.21.1/neoforge/addons/kubejs-natures-aura/infused-iron.md"
+    },
+    "addon.kubejs-natures-aura.overview": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "KubeJS Nature’s Aura",
+        "also": [],
+        "sides": [],
+        "events": [],
+        "status": "Reference",
+        "mod": "KubeJS Nature’s Aura",
+        "issues": false,
+        "examples": 0
+      },
+      "source_hash": "272fc3f9897e49548ed62f86862a274e4f020f46d690e35fdfdb3b9fad356877",
+      "code_hashes": [],
+      "addon_scope": "Natural altar",
+      "menu": "kubejs-natures-aura",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubejs-natures-aura/overview.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubejs-natures-aura/overview.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": null,
+      "style": "",
+      "outline": "<a href=\"#examples\">Examples</a>",
+      "show_run": true,
+      "related": [],
+      "source": "1.21.1/neoforge/addons/kubejs-natures-aura/overview.md"
+    },
+    "addon.kubejs-oritech.iron": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "KubeJS Oritech",
+        "also": [],
+        "sides": [
+          "server"
+        ],
+        "events": [
+          "event.recipes.oritech.grinder"
+        ],
+        "status": "Example",
+        "mod": "KubeJS Oritech",
+        "issues": false,
+        "examples": 1
+      },
+      "source_hash": "f71dd7437d934ce1ff336a8ae6bf9b41197fe5f5a85bf131478384e5c3ad6860",
+      "code_hashes": [
+        "2b9ad5121897e30ee8ac6be456e7b17bf13c9e95462390af8a6ba875470efede"
+      ],
+      "addon_scope": "Grinder",
+      "menu": "kubejs-oritech",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubejs-oritech/iron.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubejs-oritech/iron.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": "addons/kubejs-oritech/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a><a href=\"#related-guides\">Related guides</a>",
+      "show_run": false,
+      "related": [
+        {
+          "url": "/1.21.1/neoforge/addons/kubejs-oritech/overview.html",
+          "title": "KubeJS Oritech"
+        }
+      ],
+      "source": "1.21.1/neoforge/addons/kubejs-oritech/iron.md"
+    },
+    "addon.kubejs-oritech.overview": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "KubeJS Oritech",
+        "also": [],
+        "sides": [],
+        "events": [],
+        "status": "Reference",
+        "mod": "KubeJS Oritech",
+        "issues": false,
+        "examples": 0
+      },
+      "source_hash": "fcba52de0045d79d84031813d308da41ca049d7633fe81decfa5c9bde72f9647",
+      "code_hashes": [],
+      "addon_scope": "Grinder",
+      "menu": "kubejs-oritech",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubejs-oritech/overview.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubejs-oritech/overview.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": null,
+      "style": "",
+      "outline": "<a href=\"#examples\">Examples</a>",
+      "show_run": true,
+      "related": [],
+      "source": "1.21.1/neoforge/addons/kubejs-oritech/overview.md"
+    },
+    "addon.kubejs-tfc.bone-meal": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "KubeJS TFC",
+        "also": [],
+        "sides": [
+          "server"
+        ],
+        "events": [
+          "event.recipes.tfc.quern"
+        ],
+        "status": "Example",
+        "mod": "KubeJS TFC",
+        "issues": false,
+        "examples": 1
+      },
+      "source_hash": "8dec890e5208bc80720fcbd6ac0bbbb013383e44ec319505ec12089db2279cee",
+      "code_hashes": [
+        "f7a93441945cf4c35abd01f7225f127040ec4abfe956cec6bc1ccaf2ba43196d"
+      ],
+      "addon_scope": "Quern",
+      "menu": "kubejs-tfc",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubejs-tfc/bone-meal.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubejs-tfc/bone-meal.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": "addons/kubejs-tfc/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a><a href=\"#related-guides\">Related guides</a>",
+      "show_run": false,
+      "related": [
+        {
+          "url": "/1.21.1/neoforge/addons/kubejs-tfc/overview.html",
+          "title": "KubeJS TFC"
+        }
+      ],
+      "source": "1.21.1/neoforge/addons/kubejs-tfc/bone-meal.md"
+    },
+    "addon.kubejs-tfc.overview": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "KubeJS TFC",
+        "also": [],
+        "sides": [],
+        "events": [],
+        "status": "Reference",
+        "mod": "KubeJS TFC",
+        "issues": false,
+        "examples": 0
+      },
+      "source_hash": "5bf5aca173f1ab2e1d3bca8cb4c1e647ca199b9c9865b9e508718eeb55e5821f",
+      "code_hashes": [],
+      "addon_scope": "Quern",
+      "menu": "kubejs-tfc",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubejs-tfc/overview.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubejs-tfc/overview.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": null,
+      "style": "",
+      "outline": "<a href=\"#examples\">Examples</a>",
+      "show_run": true,
+      "related": [],
+      "source": "1.21.1/neoforge/addons/kubejs-tfc/overview.md"
+    },
+    "addon.lootjs.dungeon-loot": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "LootJS",
+        "also": [],
+        "sides": [
+          "server"
+        ],
+        "events": [
+          "LootJS.modifiers"
+        ],
+        "status": "Example",
+        "mod": "LootJS",
+        "issues": false,
+        "examples": 1
+      },
+      "source_hash": "b2b621745244732cff43c8b0e2201ae483d08aff230f2c72f112c4ca4561179b",
+      "code_hashes": [
+        "fbd42b2a48ab8dff8a3f66319362cc5d8abf10e8248324bd559441def41ecf28"
+      ],
+      "addon_scope": "Chest loot",
+      "menu": "lootjs",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/lootjs/dungeon-loot.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/lootjs/dungeon-loot.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": "addons/lootjs/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a><a href=\"#related-guides\">Related guides</a>",
+      "show_run": false,
+      "related": [
+        {
+          "url": "/1.21.1/neoforge/addons/lootjs/overview.html",
+          "title": "LootJS"
+        }
+      ],
+      "source": "1.21.1/neoforge/addons/lootjs/dungeon-loot.md"
+    },
+    "addon.lootjs.overview": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "LootJS",
+        "also": [],
+        "sides": [],
+        "events": [],
+        "status": "Reference",
+        "mod": "LootJS",
+        "issues": false,
+        "examples": 0
+      },
+      "source_hash": "95e0f9b011441ed3c07c87d70c6fa023eedb86bf832349ecfd831e0600f1ac46",
+      "code_hashes": [],
+      "addon_scope": "Chest loot",
+      "menu": "lootjs",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/lootjs/overview.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/lootjs/overview.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": null,
+      "style": "",
+      "outline": "<a href=\"#examples\">Examples</a>",
+      "show_run": true,
+      "related": [],
+      "source": "1.21.1/neoforge/addons/lootjs/overview.md"
+    },
+    "addon.modifyjs.item-lookup": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "ModifyJS",
+        "also": [],
+        "sides": [
+          "server"
+        ],
+        "events": [
+          "MJSUtils.getItemById"
+        ],
+        "status": "Example",
+        "mod": "ModifyJS",
+        "issues": false,
+        "examples": 1
+      },
+      "source_hash": "cbd114420aa4f67a9907ce8efbc46b2790080a20392cadbe7ebaddba2e3921d2",
+      "code_hashes": [
+        "7312e8f105c0a0494780beee1ef6fc4d9c2818de3762d5a0f65cb1419e271d1c"
+      ],
+      "addon_scope": "Registry utilities",
+      "menu": "modifyjs",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/modifyjs/item-lookup.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/modifyjs/item-lookup.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": "addons/modifyjs/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a><a href=\"#related-guides\">Related guides</a>",
+      "show_run": false,
+      "related": [
+        {
+          "url": "/1.21.1/neoforge/addons/modifyjs/overview.html",
+          "title": "ModifyJS"
+        }
+      ],
+      "source": "1.21.1/neoforge/addons/modifyjs/item-lookup.md"
+    },
+    "addon.modifyjs.overview": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "ModifyJS",
+        "also": [],
+        "sides": [],
+        "events": [],
+        "status": "Reference",
+        "mod": "ModifyJS",
+        "issues": false,
+        "examples": 0
+      },
+      "source_hash": "d45e3fe90702d53fee96df320412edb3b60ac05b105584dec3b4654b835d41ca",
+      "code_hashes": [],
+      "addon_scope": "Registry utilities",
+      "menu": "modifyjs",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/modifyjs/overview.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/modifyjs/overview.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": null,
+      "style": "",
+      "outline": "<a href=\"#examples\">Examples</a>",
+      "show_run": true,
+      "related": [],
+      "source": "1.21.1/neoforge/addons/modifyjs/overview.md"
+    },
+    "addon.morejs.experience-gain": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "MoreJS",
+        "also": [],
+        "sides": [
+          "server"
+        ],
+        "events": [
+          "MoreJS.playerXpChange"
+        ],
+        "status": "Example",
+        "mod": "MoreJS",
+        "issues": false,
+        "examples": 1
+      },
+      "source_hash": "d51bc1f8e27c8b9725a436157b90b82622ddd01bbdf39d2321c1218e21add7f4",
+      "code_hashes": [
+        "777a82d70881ff71ad822058f036fa20b5ab85fcc6eb328854452e5552553495"
+      ],
+      "addon_scope": "Player experience",
+      "menu": "morejs",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/morejs/experience-gain.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/morejs/experience-gain.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": "addons/morejs/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a><a href=\"#related-guides\">Related guides</a>",
+      "show_run": false,
+      "related": [
+        {
+          "url": "/1.21.1/neoforge/addons/morejs/overview.html",
+          "title": "MoreJS"
+        }
+      ],
+      "source": "1.21.1/neoforge/addons/morejs/experience-gain.md"
+    },
+    "addon.morejs.overview": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "MoreJS",
+        "also": [],
+        "sides": [],
+        "events": [],
+        "status": "Reference",
+        "mod": "MoreJS",
+        "issues": false,
+        "examples": 0
+      },
+      "source_hash": "b9dc7f57864260f1e977bc6e86e3315007611b84f8f41ff35c74b4654865eb7e",
+      "code_hashes": [],
+      "addon_scope": "Player experience",
+      "menu": "morejs",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/morejs/overview.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/morejs/overview.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": null,
+      "style": "",
+      "outline": "<a href=\"#examples\">Examples</a>",
+      "show_run": true,
+      "related": [],
+      "source": "1.21.1/neoforge/addons/morejs/overview.md"
+    },
+    "addon.networkjs-reloaded.health-check": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "NetworkJS-Reloaded",
+        "also": [],
+        "sides": [
+          "server"
+        ],
+        "events": [
+          "fetch("
+        ],
+        "status": "Example",
+        "mod": "NetworkJS-Reloaded",
+        "issues": false,
+        "examples": 1
+      },
+      "source_hash": "bf26c7641ef2464a51e89d73327158f0bd33bbfad7376073f705bb5bddd4591e",
+      "code_hashes": [
+        "f878159cca2d11c1d43a32ae621597594d0fda05630927ef3ca2e722f79392c2"
+      ],
+      "addon_scope": "Local HTTP requests",
+      "menu": "networkjs-reloaded",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/networkjs-reloaded/health-check.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/networkjs-reloaded/health-check.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": "addons/networkjs-reloaded/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a><a href=\"#related-guides\">Related guides</a>",
+      "show_run": false,
+      "related": [
+        {
+          "url": "/1.21.1/neoforge/addons/networkjs-reloaded/overview.html",
+          "title": "NetworkJS-Reloaded"
+        }
+      ],
+      "source": "1.21.1/neoforge/addons/networkjs-reloaded/health-check.md"
+    },
+    "addon.networkjs-reloaded.overview": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "NetworkJS-Reloaded",
+        "also": [],
+        "sides": [],
+        "events": [],
+        "status": "Reference",
+        "mod": "NetworkJS-Reloaded",
+        "issues": false,
+        "examples": 0
+      },
+      "source_hash": "1e2f911697f095bb516d705a366f6e1a37cedc0e4c4e3771260a011d9c07e84d",
+      "code_hashes": [],
+      "addon_scope": "Local HTTP requests",
+      "menu": "networkjs-reloaded",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/networkjs-reloaded/overview.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/networkjs-reloaded/overview.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": null,
+      "style": "",
+      "outline": "<a href=\"#examples\">Examples</a>",
+      "show_run": true,
+      "related": [],
+      "source": "1.21.1/neoforge/addons/networkjs-reloaded/overview.md"
+    },
+    "addon.occultism-kubejs.chalk-lime": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "Occultism KubeJS",
+        "also": [],
+        "sides": [
+          "server"
+        ],
+        "events": [
+          "event.recipes.occultism.spirit_fire"
+        ],
+        "status": "Example",
+        "mod": "Occultism KubeJS",
+        "issues": false,
+        "examples": 1
+      },
+      "source_hash": "045117b4728b483a919499fccbbe68e67499886ea6694800b4d49f09166ec5cb",
+      "code_hashes": [
+        "22e85d0e3a830ee9c2b286be03c5f3fe0bc98881f06aced7896084eba10f1fb5"
+      ],
+      "addon_scope": "Spirit fire",
+      "menu": "occultism-kubejs",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/occultism-kubejs/chalk-lime.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/occultism-kubejs/chalk-lime.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": "addons/occultism-kubejs/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a><a href=\"#related-guides\">Related guides</a>",
+      "show_run": false,
+      "related": [
+        {
+          "url": "/1.21.1/neoforge/addons/occultism-kubejs/overview.html",
+          "title": "Occultism KubeJS"
+        }
+      ],
+      "source": "1.21.1/neoforge/addons/occultism-kubejs/chalk-lime.md"
+    },
+    "addon.occultism-kubejs.overview": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "Occultism KubeJS",
+        "also": [],
+        "sides": [],
+        "events": [],
+        "status": "Reference",
+        "mod": "Occultism KubeJS",
+        "issues": false,
+        "examples": 0
+      },
+      "source_hash": "e32223aa0784281e1c562d1dc828de3b16e08647a3a1c01829cfe69a823b5261",
+      "code_hashes": [],
+      "addon_scope": "Spirit fire",
+      "menu": "occultism-kubejs",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/occultism-kubejs/overview.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/occultism-kubejs/overview.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": null,
+      "style": "",
+      "outline": "<a href=\"#examples\">Examples</a>",
+      "show_run": true,
+      "related": [],
+      "source": "1.21.1/neoforge/addons/occultism-kubejs/overview.md"
+    },
+    "addon.ponder-kjs.hoe-scene": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "PonderJS",
+        "also": [],
+        "sides": [
+          "client"
+        ],
+        "events": [
+          "Ponder.registry"
+        ],
+        "status": "Example",
+        "mod": "PonderJS",
+        "issues": false,
+        "examples": 1
+      },
+      "source_hash": "9fde03271aeff87c7408c5cdba8686d0177fd0bc01cbd547f6f0373c12410fcb",
+      "code_hashes": [
+        "f548d55d411006dbb4a1a8c8951f1bcf7bf9047bbadfc07f4b532122513bc755"
+      ],
+      "addon_scope": "Ponder scenes",
+      "menu": "ponder-kjs",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/ponder-kjs/hoe-scene.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/ponder-kjs/hoe-scene.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": "addons/ponder-kjs/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a><a href=\"#related-guides\">Related guides</a>",
+      "show_run": false,
+      "related": [
+        {
+          "url": "/1.21.1/neoforge/addons/ponder-kjs/overview.html",
+          "title": "PonderJS"
+        }
+      ],
+      "source": "1.21.1/neoforge/addons/ponder-kjs/hoe-scene.md"
+    },
+    "addon.ponder-kjs.overview": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "PonderJS",
+        "also": [],
+        "sides": [],
+        "events": [],
+        "status": "Reference",
+        "mod": "PonderJS",
+        "issues": false,
+        "examples": 0
+      },
+      "source_hash": "edd830f3e35768dec21a9fd76857d0f3d733eed83581324b2f8fb9a840c26468",
+      "code_hashes": [],
+      "addon_scope": "Ponder scenes",
+      "menu": "ponder-kjs",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/ponder-kjs/overview.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/ponder-kjs/overview.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": null,
+      "style": "",
+      "outline": "<a href=\"#examples\">Examples</a>",
+      "show_run": true,
+      "related": [],
+      "source": "1.21.1/neoforge/addons/ponder-kjs/overview.md"
+    },
+    "addon.portaljs.glowstone-frame": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "PortalJS",
+        "also": [],
+        "sides": [
+          "startup"
+        ],
+        "events": [
+          "PortalEvents.register"
+        ],
+        "status": "Example",
+        "mod": "PortalJS",
+        "issues": false,
+        "examples": 1
+      },
+      "source_hash": "e4bc2db436f5039978e4594e08edd95143031262820faeb8d33e4756aa8367af",
+      "code_hashes": [
+        "dc8236b70d459f3e82b41f240521c39e456579b615a3c8745e45b4426325ab67"
+      ],
+      "addon_scope": "Custom portals",
+      "menu": "portaljs",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/portaljs/glowstone-frame.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/portaljs/glowstone-frame.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": "addons/portaljs/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a><a href=\"#related-guides\">Related guides</a>",
+      "show_run": false,
+      "related": [
+        {
+          "url": "/1.21.1/neoforge/addons/portaljs/overview.html",
+          "title": "PortalJS"
+        }
+      ],
+      "source": "1.21.1/neoforge/addons/portaljs/glowstone-frame.md"
+    },
+    "addon.portaljs.overview": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "PortalJS",
+        "also": [],
+        "sides": [],
+        "events": [],
+        "status": "Reference",
+        "mod": "PortalJS",
+        "issues": false,
+        "examples": 0
+      },
+      "source_hash": "97860a19ee614b6ca7695caa3bf06bb1f279cd577f78147deb30e17d88002106",
+      "code_hashes": [],
+      "addon_scope": "Custom portals",
+      "menu": "portaljs",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/portaljs/overview.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/portaljs/overview.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": null,
+      "style": "",
+      "outline": "<a href=\"#examples\">Examples</a>",
+      "show_run": true,
+      "related": [],
+      "source": "1.21.1/neoforge/addons/portaljs/overview.md"
+    },
+    "addon.progressivestages.login-count": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "ProgressiveStages",
+        "also": [],
+        "sides": [
+          "server"
+        ],
+        "events": [
+          "ProgressiveStages.addCounter"
+        ],
+        "status": "Example",
+        "mod": "ProgressiveStages",
+        "issues": false,
+        "examples": 1
+      },
+      "source_hash": "52287f72d7b465f3c522922bfe7567c32956b5e8803d675cde254f065804925e",
+      "code_hashes": [
+        "0e9a89330f2a2be2be26aa27c1e33bb6d06f70f42706ba44a5e8032798fa41d2"
+      ],
+      "addon_scope": "Player counters",
+      "menu": "progressivestages",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/progressivestages/login-count.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/progressivestages/login-count.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": "addons/progressivestages/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a><a href=\"#related-guides\">Related guides</a>",
+      "show_run": false,
+      "related": [
+        {
+          "url": "/1.21.1/neoforge/addons/progressivestages/overview.html",
+          "title": "ProgressiveStages"
+        }
+      ],
+      "source": "1.21.1/neoforge/addons/progressivestages/login-count.md"
+    },
+    "addon.progressivestages.overview": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "ProgressiveStages",
+        "also": [],
+        "sides": [],
+        "events": [],
+        "status": "Reference",
+        "mod": "ProgressiveStages",
+        "issues": false,
+        "examples": 0
+      },
+      "source_hash": "d1b7d28b09fdb3b58b333228b975b7d3e5a49c9b04c43e9a5ef2fd383a53dfb1",
+      "code_hashes": [],
+      "addon_scope": "Player counters",
+      "menu": "progressivestages",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/progressivestages/overview.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/progressivestages/overview.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": null,
+      "style": "",
+      "outline": "<a href=\"#examples\">Examples</a>",
+      "show_run": true,
+      "related": [],
+      "source": "1.21.1/neoforge/addons/progressivestages/overview.md"
+    },
+    "addon.rangedjs.bow-model": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "RangedJS",
+        "also": [],
+        "sides": [
+          "client"
+        ],
+        "events": [
+          "easyBowModel"
+        ],
+        "status": "Example",
+        "mod": "RangedJS",
+        "issues": true,
+        "examples": 1
+      },
+      "source_hash": "2461c7edb01abd31de4145f99aa162e4ab1084f553dd8c8de318b0a55c69c2fe",
+      "code_hashes": [
+        "39817f7615ad6d8db18443436cd24f756f3d820c75888ce4cc731a37d73d768e"
+      ],
+      "addon_scope": "Bow assets",
+      "menu": "rangedjs",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/rangedjs/bow-model.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/rangedjs/bow-model.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": "addons/rangedjs/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a><a href=\"#issues\">Issues</a><a href=\"#related-guides\">Related guides</a>",
+      "show_run": false,
+      "related": [
+        {
+          "url": "/1.21.1/neoforge/addons/rangedjs/overview.html",
+          "title": "RangedJS"
+        }
+      ],
+      "source": "1.21.1/neoforge/addons/rangedjs/bow-model.md"
+    },
+    "addon.rangedjs.overview": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "RangedJS",
+        "also": [],
+        "sides": [],
+        "events": [],
+        "status": "Reference",
+        "mod": "RangedJS",
+        "issues": false,
+        "examples": 0
+      },
+      "source_hash": "d6d49d3d8ed99e04b2428b3bb631e241e56957abad8294e74ab1c30df02aae9f",
+      "code_hashes": [],
+      "addon_scope": "Bow assets",
+      "menu": "rangedjs",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/rangedjs/overview.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/rangedjs/overview.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": null,
+      "style": "",
+      "outline": "<a href=\"#examples\">Examples</a>",
+      "show_run": true,
+      "related": [],
+      "source": "1.21.1/neoforge/addons/rangedjs/overview.md"
+    },
+    "addon.renderjs.hud-frame": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "RenderJS",
+        "also": [],
+        "sides": [
+          "client"
+        ],
+        "events": [
+          "RenderJSClientEvents.renderGuiEvent"
+        ],
+        "status": "Example",
+        "mod": "RenderJS",
+        "issues": false,
+        "examples": 1
+      },
+      "source_hash": "936b4124351a38635396de5199749e38f9d41d3d6800c87f6eacbb9dd13f9566",
+      "code_hashes": [
+        "69d500975ad7e87ee4df98250d46c991b232cd0f29230966399002ce8b5d51a4"
+      ],
+      "addon_scope": "HUD rendering",
+      "menu": "renderjs",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/renderjs/hud-frame.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/renderjs/hud-frame.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": "addons/renderjs/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a><a href=\"#related-guides\">Related guides</a>",
+      "show_run": false,
+      "related": [
+        {
+          "url": "/1.21.1/neoforge/addons/renderjs/overview.html",
+          "title": "RenderJS"
+        }
+      ],
+      "source": "1.21.1/neoforge/addons/renderjs/hud-frame.md"
+    },
+    "addon.renderjs.overview": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "RenderJS",
+        "also": [],
+        "sides": [],
+        "events": [],
+        "status": "Reference",
+        "mod": "RenderJS",
+        "issues": false,
+        "examples": 0
+      },
+      "source_hash": "c306d9ea13516f3d899d99cc782adf82cc51d2205a37f6b16f3796db7efdef33",
+      "code_hashes": [],
+      "addon_scope": "HUD rendering",
+      "menu": "renderjs",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/renderjs/overview.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/renderjs/overview.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": null,
+      "style": "",
+      "outline": "<a href=\"#examples\">Examples</a>",
+      "show_run": true,
+      "related": [],
+      "source": "1.21.1/neoforge/addons/renderjs/overview.md"
+    },
+    "addon.toolsjs.dusting-brush": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "ToolsJS",
+        "also": [],
+        "sides": [
+          "startup"
+        ],
+        "events": [
+          "dusting_brush"
+        ],
+        "status": "Example",
+        "mod": "ToolsJS",
+        "issues": false,
+        "examples": 1
+      },
+      "source_hash": "9900bf5ee15c08fb022aafe8a0edd2ac47632416f061151e58ee73152d6b7dba",
+      "code_hashes": [
+        "5553dc04868df3d88e318fee0f58fd89bc8ab1f597b2b18fb147d7690254501d"
+      ],
+      "addon_scope": "Tool builders",
+      "menu": "toolsjs",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/toolsjs/dusting-brush.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/toolsjs/dusting-brush.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": "addons/toolsjs/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a><a href=\"#related-guides\">Related guides</a>",
+      "show_run": false,
+      "related": [
+        {
+          "url": "/1.21.1/neoforge/addons/toolsjs/overview.html",
+          "title": "ToolsJS"
+        }
+      ],
+      "source": "1.21.1/neoforge/addons/toolsjs/dusting-brush.md"
+    },
+    "addon.toolsjs.overview": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "ToolsJS",
+        "also": [],
+        "sides": [],
+        "events": [],
+        "status": "Reference",
+        "mod": "ToolsJS",
+        "issues": false,
+        "examples": 0
+      },
+      "source_hash": "e900100f427a1165a7e5785758d4c93b2ff1ace433581983d07857ad0ce84c69",
+      "code_hashes": [],
+      "addon_scope": "Tool builders",
+      "menu": "toolsjs",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/toolsjs/overview.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/toolsjs/overview.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": null,
+      "style": "",
+      "outline": "<a href=\"#examples\">Examples</a>",
+      "show_run": true,
+      "related": [],
+      "source": "1.21.1/neoforge/addons/toolsjs/overview.md"
+    },
+    "addon.worldjs.delta-feature": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "WorldJS",
+        "also": [],
+        "sides": [
+          "server"
+        ],
+        "events": [
+          "ServerEvents.registry"
+        ],
+        "status": "Example",
+        "mod": "WorldJS",
+        "issues": false,
+        "examples": 1
+      },
+      "source_hash": "efe683cf1fce2cfec052e2d44ec4b4bf193ad745c8186f204fe26a869a448bcc",
+      "code_hashes": [
+        "899cde75b10222819d8513d88a7fe60485fe35111d91677d2e75e766e1fcdfed"
+      ],
+      "addon_scope": "Configured features",
+      "menu": "worldjs",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/worldjs/delta-feature.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/worldjs/delta-feature.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": "addons/worldjs/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a><a href=\"#related-guides\">Related guides</a>",
+      "show_run": false,
+      "related": [
+        {
+          "url": "/1.21.1/neoforge/addons/worldjs/overview.html",
+          "title": "WorldJS"
+        }
+      ],
+      "source": "1.21.1/neoforge/addons/worldjs/delta-feature.md"
+    },
+    "addon.worldjs.overview": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "WorldJS",
+        "also": [],
+        "sides": [],
+        "events": [],
+        "status": "Reference",
+        "mod": "WorldJS",
+        "issues": false,
+        "examples": 0
+      },
+      "source_hash": "0b643925ecbe24043280063729d9026167664c80900d5b513d6a7ac34928221a",
+      "code_hashes": [],
+      "addon_scope": "Configured features",
+      "menu": "worldjs",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/worldjs/overview.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/worldjs/overview.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": null,
+      "style": "",
+      "outline": "<a href=\"#examples\">Examples</a>",
+      "show_run": true,
+      "related": [],
+      "source": "1.21.1/neoforge/addons/worldjs/overview.md"
     },
     "tasks.change-items-and-blocks": {
       "guide": {

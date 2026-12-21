@@ -7050,6 +7050,118 @@
       "core.startup.worn-hoe.example1": {
         "topic_id": "core.startup.worn-hoe",
         "blocks": 1
+      },
+      "addon.applied-kubejs.logic-processor.example1": {
+        "topic_id": "addon.applied-kubejs.logic-processor",
+        "blocks": 1
+      },
+      "addon.cobblemon-kubejs.species-lookup.example1": {
+        "topic_id": "addon.cobblemon-kubejs.species-lookup",
+        "blocks": 1
+      },
+      "addon.entityjs.pig-health.example1": {
+        "topic_id": "addon.entityjs.pig-health",
+        "blocks": 1
+      },
+      "addon.isskjs.mana-gain.example1": {
+        "topic_id": "addon.isskjs.mana-gain",
+        "blocks": 1
+      },
+      "addon.keybindjs.sprint-key.example1": {
+        "topic_id": "addon.keybindjs.sprint-key",
+        "blocks": 1
+      },
+      "addon.kubejs-actually-additions.crystalize-diamatine-crystal.example1": {
+        "topic_id": "addon.kubejs-actually-additions.crystalize-diamatine-crystal",
+        "blocks": 1
+      },
+      "addon.kubejs-additions.dimension-change.example1": {
+        "topic_id": "addon.kubejs-additions.dimension-change",
+        "blocks": 1
+      },
+      "addon.kubejs-create.iron-ingot.example1": {
+        "topic_id": "addon.kubejs-create.iron-ingot",
+        "blocks": 1
+      },
+      "addon.kubejs-curios.count-accessory-slots.example1": {
+        "topic_id": "addon.kubejs-curios.count-accessory-slots",
+        "blocks": 1
+      },
+      "addon.kubejs-delight.field-knife.example1": {
+        "topic_id": "addon.kubejs-delight.field-knife",
+        "blocks": 1
+      },
+      "addon.kubejs-enderio.clear-glass.example1": {
+        "topic_id": "addon.kubejs-enderio.clear-glass",
+        "blocks": 1
+      },
+      "addon.kubejs-gui.select-chest.example1": {
+        "topic_id": "addon.kubejs-gui.select-chest",
+        "blocks": 1
+      },
+      "addon.kubejs-mekanism.clay-ball.example1": {
+        "topic_id": "addon.kubejs-mekanism.clay-ball",
+        "blocks": 1
+      },
+      "addon.kubejs-natures-aura.infused-iron.example1": {
+        "topic_id": "addon.kubejs-natures-aura.infused-iron",
+        "blocks": 1
+      },
+      "addon.kubejs-oritech.iron.example1": {
+        "topic_id": "addon.kubejs-oritech.iron",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.bone-meal.example1": {
+        "topic_id": "addon.kubejs-tfc.bone-meal",
+        "blocks": 1
+      },
+      "addon.lootjs.dungeon-loot.example1": {
+        "topic_id": "addon.lootjs.dungeon-loot",
+        "blocks": 1
+      },
+      "addon.modifyjs.item-lookup.example1": {
+        "topic_id": "addon.modifyjs.item-lookup",
+        "blocks": 1
+      },
+      "addon.morejs.experience-gain.example1": {
+        "topic_id": "addon.morejs.experience-gain",
+        "blocks": 1
+      },
+      "addon.networkjs-reloaded.health-check.example1": {
+        "topic_id": "addon.networkjs-reloaded.health-check",
+        "blocks": 1
+      },
+      "addon.occultism-kubejs.chalk-lime.example1": {
+        "topic_id": "addon.occultism-kubejs.chalk-lime",
+        "blocks": 1
+      },
+      "addon.ponder-kjs.hoe-scene.example1": {
+        "topic_id": "addon.ponder-kjs.hoe-scene",
+        "blocks": 1
+      },
+      "addon.portaljs.glowstone-frame.example1": {
+        "topic_id": "addon.portaljs.glowstone-frame",
+        "blocks": 1
+      },
+      "addon.progressivestages.login-count.example1": {
+        "topic_id": "addon.progressivestages.login-count",
+        "blocks": 1
+      },
+      "addon.rangedjs.bow-model.example1": {
+        "topic_id": "addon.rangedjs.bow-model",
+        "blocks": 1
+      },
+      "addon.renderjs.hud-frame.example1": {
+        "topic_id": "addon.renderjs.hud-frame",
+        "blocks": 1
+      },
+      "addon.toolsjs.dusting-brush.example1": {
+        "topic_id": "addon.toolsjs.dusting-brush",
+        "blocks": 1
+      },
+      "addon.worldjs.delta-feature.example1": {
+        "topic_id": "addon.worldjs.delta-feature",
+        "blocks": 1
       }
     }
   },

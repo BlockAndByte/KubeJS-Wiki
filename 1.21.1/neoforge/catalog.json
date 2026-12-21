@@ -60,7 +60,212 @@
       "Verification tools"
     ]
   },
-  "addons": {},
+  "addons": {
+    "Applied KubeJS": {
+      "id": "applied-kubejs",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/applied-kubejs"
+      }
+    },
+    "Cobblemon KubeJS": {
+      "id": "cobblemon-kubejs",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/cobblemon-kubejs",
+        "Source code": "https://github.com/RapidMesck/cobblemon_kubejs",
+        "Documentation": "https://rapidmesck.gitbook.io/cobblemon-kubejs"
+      }
+    },
+    "EntityJS": {
+      "id": "entityjs",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/entityjs",
+        "Modrinth": "https://modrinth.com/mod/entityjs",
+        "Source code": "https://github.com/liopyu/EntityJS",
+        "Documentation": "https://github.com/liopyu/EntityJS/wiki"
+      }
+    },
+    "Iron’s Spells JS": {
+      "id": "isskjs",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/isskjs"
+      }
+    },
+    "KeyBindJS": {
+      "id": "keybindjs",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/keybindjs",
+        "Modrinth": "https://modrinth.com/mod/keybindjs",
+        "Source code": "https://github.com/yiran1457/KeyBindJS",
+        "Documentation": "https://github.com/yiran1457/KeyBindJS/blob/neoforge-26.1.2/README_EN.md"
+      }
+    },
+    "KubeJS Actually Additions": {
+      "id": "kubejs-actually-additions",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/kubejs-actually-additions",
+        "Source code": "https://github.com/AlmostReliable/kubejs-actuallyadditions",
+        "Documentation": "https://docs.almostreliable.com/kubejs-actuallyadditions/"
+      }
+    },
+    "KubeJS Additions": {
+      "id": "kubejs-additions",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/kubejs-additions",
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/kubejs-additions"
+      }
+    },
+    "KubeJS Create": {
+      "id": "kubejs-create",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/kubejs-create"
+      }
+    },
+    "KubeJS Delight": {
+      "id": "kubejs-delight",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/kubejs-delight"
+      }
+    },
+    "KubeJS Ender IO": {
+      "id": "kubejs-enderio",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/kubejs-enderio",
+        "Modrinth": "https://modrinth.com/mod/kubejs-enderio",
+        "Source code": "https://github.com/AlmostReliable/kubejs-enderio",
+        "Documentation": "https://docs.almostreliable.com/kubejs-enderio/"
+      }
+    },
+    "KubeJS GUI Overhauled": {
+      "id": "kubejs-gui",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/kubejs-gui"
+      }
+    },
+    "KubeJS Mekanism": {
+      "id": "kubejs-mekanism",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/kubejs-mekanism",
+        "Documentation": "https://kubejs.com/wiki/addons/mekanism"
+      }
+    },
+    "KubeJS Nature’s Aura": {
+      "id": "kubejs-natures-aura",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/kubejs-natures-aura"
+      }
+    },
+    "KubeJS Oritech": {
+      "id": "kubejs-oritech",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/kubejs-oritech",
+        "Modrinth": "https://modrinth.com/mod/kjs-oritech",
+        "Source code": "https://github.com/AlmostReliable/kubejs-oritech",
+        "Documentation": "https://docs.almostreliable.com/kubejs-oritech/"
+      }
+    },
+    "KubeJS TFC": {
+      "id": "kubejs-tfc",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/kubejs-tfc"
+      }
+    },
+    "KubeJSCurios": {
+      "id": "kubejs-curios",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/kubejs-curios",
+        "Source code": "https://github.com/zhaijineet/KubeJS-Curios"
+      }
+    },
+    "LootJS": {
+      "id": "lootjs",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/lootjs",
+        "Modrinth": "https://modrinth.com/mod/lootjs",
+        "Source code": "https://github.com/AlmostReliable/lootjs",
+        "Documentation": "https://docs.almostreliable.com/lootjs/"
+      }
+    },
+    "ModifyJS": {
+      "id": "modifyjs",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/modifyjs"
+      }
+    },
+    "MoreJS": {
+      "id": "morejs",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/morejs",
+        "Modrinth": "https://modrinth.com/mod/morejs"
+      }
+    },
+    "NetworkJS-Reloaded": {
+      "id": "networkjs-reloaded",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/networkjs-reloaded",
+        "Source code": "https://github.com/initialfox/NetworkJS-Reloaded"
+      }
+    },
+    "Occultism KubeJS": {
+      "id": "occultism-kubejs",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/occultism-kubejs",
+        "Modrinth": "https://modrinth.com/mod/occultism-kubejs",
+        "Source code": "https://github.com/klikli-dev/occultism-kubejs"
+      }
+    },
+    "PonderJS": {
+      "id": "ponder-kjs",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/ponder-kjs"
+      }
+    },
+    "PortalJS": {
+      "id": "portaljs",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/portaljs",
+        "Source code": "https://github.com/wolfieboy09/PortalJS/",
+        "Documentation": "https://github.com/wolfieboy09/PortalJS/wiki/"
+      }
+    },
+    "ProgressiveStages": {
+      "id": "progressivestages",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/progressivestages",
+        "Source code": "https://github.com/EnVisione/ProgressiveStages"
+      }
+    },
+    "RangedJS": {
+      "id": "rangedjs",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/rangedjs-kubejs-addon",
+        "Modrinth": "https://modrinth.com/mod/rangedjs"
+      }
+    },
+    "RenderJS": {
+      "id": "renderjs",
+      "links": {
+        "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/renderjs",
+        "Modrinth": "https://modrinth.com/mod/renderjs",
+        "Source code": "https://github.com/ch1335/RenderJS",
+        "Documentation": "https://github.com/ch1335/RenderJS/wiki"
+      }
+    },
+    "ToolsJS": {
+      "id": "toolsjs",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/toolsjs",
+        "Source code": "https://github.com/Bluemethyst/ToolsJS"
+      }
+    },
+    "WorldJS": {
+      "id": "worldjs",
+      "links": {
+        "Modrinth": "https://modrinth.com/mod/worldjs",
+        "Source code": "https://github.com/Notenoughmail/WorldJS",
+        "Documentation": "https://notenoughmail.github.io/worldjs/"
+      }
+    }
+  },
   "pages": {
     "credits.html": {
       "goal": "Directory",
@@ -3018,6 +3223,734 @@
       "mod": "General",
       "issues": false,
       "examples": 1
+    },
+    "addons/applied-kubejs/logic-processor.html": {
+      "goal": "Use addons",
+      "topic": "Applied KubeJS",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "AE2Recipes.inscriber"
+      ],
+      "status": "Example",
+      "mod": "Applied KubeJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/applied-kubejs/overview.html": {
+      "goal": "Use addons",
+      "topic": "Applied KubeJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "Applied KubeJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/cobblemon-kubejs/overview.html": {
+      "goal": "Use addons",
+      "topic": "Cobblemon KubeJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "Cobblemon KubeJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/cobblemon-kubejs/species-lookup.html": {
+      "goal": "Use addons",
+      "topic": "Cobblemon KubeJS",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "CobblemonJS.species.exists"
+      ],
+      "status": "Example",
+      "mod": "Cobblemon KubeJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/entityjs/overview.html": {
+      "goal": "Use addons",
+      "topic": "EntityJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "EntityJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/entityjs/pig-health.html": {
+      "goal": "Use addons",
+      "topic": "EntityJS",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "EntityJSEvents.attributes"
+      ],
+      "status": "Example",
+      "mod": "EntityJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/isskjs/mana-gain.html": {
+      "goal": "Use addons",
+      "topic": "Iron’s Spells JS",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ISSEvents.changeMana"
+      ],
+      "status": "Example",
+      "mod": "Iron’s Spells JS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/isskjs/overview.html": {
+      "goal": "Use addons",
+      "topic": "Iron’s Spells JS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "Iron’s Spells JS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/keybindjs/overview.html": {
+      "goal": "Use addons",
+      "topic": "KeyBindJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KeyBindJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/keybindjs/sprint-key.html": {
+      "goal": "Use addons",
+      "topic": "KeyBindJS",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [
+        "KeyBindJSEvents.modify"
+      ],
+      "status": "Example",
+      "mod": "KeyBindJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-actually-additions/crystalize-diamatine-crystal.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Actually Additions",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "event.recipes.actuallyadditions.laser"
+      ],
+      "status": "Example",
+      "mod": "KubeJS Actually Additions",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-actually-additions/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Actually Additions",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS Actually Additions",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-additions/dimension-change.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Additions",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "CommonAddedEvents.playerChangeDimension"
+      ],
+      "status": "Example",
+      "mod": "KubeJS Additions",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-additions/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Additions",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS Additions",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-create/iron-ingot.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Create",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "event.recipes.create.pressing"
+      ],
+      "status": "Example",
+      "mod": "KubeJS Create",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-create/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Create",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS Create",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-curios/count-accessory-slots.html": {
+      "goal": "Use addons",
+      "topic": "KubeJSCurios",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "curiosSlotCount"
+      ],
+      "status": "Example",
+      "mod": "KubeJSCurios",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-curios/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJSCurios",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJSCurios",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-delight/field-knife.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Delight",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "farmersdelight:knife"
+      ],
+      "status": "Example",
+      "mod": "KubeJS Delight",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-delight/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Delight",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS Delight",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-enderio/clear-glass.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Ender IO",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "event.recipes.enderio.alloy_smelting"
+      ],
+      "status": "Example",
+      "mod": "KubeJS Ender IO",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-enderio/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Ender IO",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS Ender IO",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-gui/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS GUI Overhauled",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS GUI Overhauled",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-gui/select-chest.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS GUI Overhauled",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "PlayerEvents.loggedIn"
+      ],
+      "status": "Example",
+      "mod": "KubeJS GUI Overhauled",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-mekanism/clay-ball.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Mekanism",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "event.recipes.mekanism.enriching"
+      ],
+      "status": "Example",
+      "mod": "KubeJS Mekanism",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-mekanism/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Mekanism",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS Mekanism",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-natures-aura/infused-iron.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Nature’s Aura",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "event.recipes.naturesaura.altar"
+      ],
+      "status": "Example",
+      "mod": "KubeJS Nature’s Aura",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-natures-aura/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Nature’s Aura",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS Nature’s Aura",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-oritech/iron.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Oritech",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "event.recipes.oritech.grinder"
+      ],
+      "status": "Example",
+      "mod": "KubeJS Oritech",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-oritech/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS Oritech",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS Oritech",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/kubejs-tfc/bone-meal.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS TFC",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "event.recipes.tfc.quern"
+      ],
+      "status": "Example",
+      "mod": "KubeJS TFC",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/kubejs-tfc/overview.html": {
+      "goal": "Use addons",
+      "topic": "KubeJS TFC",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "KubeJS TFC",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/lootjs/dungeon-loot.html": {
+      "goal": "Use addons",
+      "topic": "LootJS",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "LootJS.modifiers"
+      ],
+      "status": "Example",
+      "mod": "LootJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/lootjs/overview.html": {
+      "goal": "Use addons",
+      "topic": "LootJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "LootJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/modifyjs/item-lookup.html": {
+      "goal": "Use addons",
+      "topic": "ModifyJS",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "MJSUtils.getItemById"
+      ],
+      "status": "Example",
+      "mod": "ModifyJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/modifyjs/overview.html": {
+      "goal": "Use addons",
+      "topic": "ModifyJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "ModifyJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/morejs/experience-gain.html": {
+      "goal": "Use addons",
+      "topic": "MoreJS",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "MoreJS.playerXpChange"
+      ],
+      "status": "Example",
+      "mod": "MoreJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/morejs/overview.html": {
+      "goal": "Use addons",
+      "topic": "MoreJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "MoreJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/networkjs-reloaded/health-check.html": {
+      "goal": "Use addons",
+      "topic": "NetworkJS-Reloaded",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "fetch("
+      ],
+      "status": "Example",
+      "mod": "NetworkJS-Reloaded",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/networkjs-reloaded/overview.html": {
+      "goal": "Use addons",
+      "topic": "NetworkJS-Reloaded",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "NetworkJS-Reloaded",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/occultism-kubejs/chalk-lime.html": {
+      "goal": "Use addons",
+      "topic": "Occultism KubeJS",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "event.recipes.occultism.spirit_fire"
+      ],
+      "status": "Example",
+      "mod": "Occultism KubeJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/occultism-kubejs/overview.html": {
+      "goal": "Use addons",
+      "topic": "Occultism KubeJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "Occultism KubeJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/ponder-kjs/hoe-scene.html": {
+      "goal": "Use addons",
+      "topic": "PonderJS",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [
+        "Ponder.registry"
+      ],
+      "status": "Example",
+      "mod": "PonderJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/ponder-kjs/overview.html": {
+      "goal": "Use addons",
+      "topic": "PonderJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "PonderJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/portaljs/glowstone-frame.html": {
+      "goal": "Use addons",
+      "topic": "PortalJS",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "PortalEvents.register"
+      ],
+      "status": "Example",
+      "mod": "PortalJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/portaljs/overview.html": {
+      "goal": "Use addons",
+      "topic": "PortalJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "PortalJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/progressivestages/login-count.html": {
+      "goal": "Use addons",
+      "topic": "ProgressiveStages",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ProgressiveStages.addCounter"
+      ],
+      "status": "Example",
+      "mod": "ProgressiveStages",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/progressivestages/overview.html": {
+      "goal": "Use addons",
+      "topic": "ProgressiveStages",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "ProgressiveStages",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/rangedjs/bow-model.html": {
+      "goal": "Use addons",
+      "topic": "RangedJS",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [
+        "easyBowModel"
+      ],
+      "status": "Example",
+      "mod": "RangedJS",
+      "issues": true,
+      "examples": 1
+    },
+    "addons/rangedjs/overview.html": {
+      "goal": "Use addons",
+      "topic": "RangedJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "RangedJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/renderjs/hud-frame.html": {
+      "goal": "Use addons",
+      "topic": "RenderJS",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [
+        "RenderJSClientEvents.renderGuiEvent"
+      ],
+      "status": "Example",
+      "mod": "RenderJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/renderjs/overview.html": {
+      "goal": "Use addons",
+      "topic": "RenderJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "RenderJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/toolsjs/dusting-brush.html": {
+      "goal": "Use addons",
+      "topic": "ToolsJS",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "dusting_brush"
+      ],
+      "status": "Example",
+      "mod": "ToolsJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/toolsjs/overview.html": {
+      "goal": "Use addons",
+      "topic": "ToolsJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "ToolsJS",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/worldjs/delta-feature.html": {
+      "goal": "Use addons",
+      "topic": "WorldJS",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.registry"
+      ],
+      "status": "Example",
+      "mod": "WorldJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/worldjs/overview.html": {
+      "goal": "Use addons",
+      "topic": "WorldJS",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "WorldJS",
+      "issues": false,
+      "examples": 0
     },
     "tasks/change-items-and-blocks.html": {
       "goal": "Directory",

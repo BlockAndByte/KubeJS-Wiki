@@ -254,6 +254,7 @@
   },
   "addon.entityjs.overview": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/entityjs/entityjs.html",
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/overview.html",
     "mc_1_20_1_forge": "/1.20.1/forge/addons/entityjs/overview.html"
   },
   "addon.entityjs.handle-removal-of-an-existing-entity": {
@@ -409,6 +410,7 @@
   },
   "addon.keybindjs.overview": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/keybindjs/keybindjs.html",
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/keybindjs/overview.html",
     "mc_1_20_1_forge": "/1.20.1/forge/addons/keybindjs/overview.html"
   },
   "addon.kubecurios.assign-and-validate-the-ring-slot": {
@@ -555,6 +557,7 @@
   },
   "addon.kubejs-curios.overview": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-curios/kubejs-curios.html",
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-curios/overview.html",
     "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-curios/overview.html"
   },
   "addon.kubejs-curios.look-up-a-newly-equipped-item": {
@@ -604,6 +607,7 @@
   },
   "addon.kubejs-enderio.overview": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-enderio/overview.html",
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-enderio/overview.html",
     "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-enderio/overview.html"
   },
   "addon.kubejs-ex-deorum.exdeorumkjs-barrel": {
@@ -689,7 +693,8 @@
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-oritech/oritech-source.html"
   },
   "addon.kubejs-oritech.overview": {
-    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-oritech/overview.html"
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-oritech/overview.html",
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-oritech/overview.html"
   },
   "addon.kubejs-thaumaturge.overview": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubejs-thaumaturge/overview.html"
@@ -1032,6 +1037,7 @@
   },
   "addon.lootjs.overview": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/lootjs/lootjs.html",
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/lootjs/overview.html",
     "mc_1_20_1_forge": "/1.20.1/forge/addons/lootjs/overview.html"
   },
   "addon.lootjs.modify-a-rolled-stack": {
@@ -1102,6 +1108,7 @@
   },
   "addon.occultism-kubejs.overview": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/occultism-kubejs/overview.html",
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/occultism-kubejs/overview.html",
     "mc_1_20_1_forge": "/1.20.1/forge/addons/occultism-kubejs/overview.html"
   },
   "addon.powahjs.overview": {
@@ -1235,7 +1242,8 @@
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/refined-storage-kubejs-compat-custom-disks-js/overview.html"
   },
   "addon.renderjs.overview": {
-    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/renderjs/overview.html"
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/renderjs/overview.html",
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/renderjs/overview.html"
   },
   "addon.renderjs.renderjs-camera": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/renderjs/renderjs-camera.html"
@@ -6043,6 +6051,162 @@
   "core.startup.worn-hoe": {
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/startup/worn-hoe.html"
   },
+  "addon.applied-kubejs.logic-processor": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/applied-kubejs/logic-processor.html"
+  },
+  "addon.applied-kubejs.overview": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/applied-kubejs/overview.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/applied-kubejs/overview.html"
+  },
+  "addon.cobblemon-kubejs.overview": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/cobblemon-kubejs/overview.html"
+  },
+  "addon.cobblemon-kubejs.species-lookup": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/cobblemon-kubejs/species-lookup.html"
+  },
+  "addon.entityjs.pig-health": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/pig-health.html"
+  },
+  "addon.isskjs.mana-gain": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/isskjs/mana-gain.html"
+  },
+  "addon.isskjs.overview": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/isskjs/overview.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/isskjs/overview.html"
+  },
+  "addon.keybindjs.sprint-key": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/keybindjs/sprint-key.html"
+  },
+  "addon.kubejs-actually-additions.crystalize-diamatine-crystal": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-actually-additions/crystalize-diamatine-crystal.html"
+  },
+  "addon.kubejs-actually-additions.overview": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-actually-additions/overview.html"
+  },
+  "addon.kubejs-additions.dimension-change": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-additions/dimension-change.html"
+  },
+  "addon.kubejs-additions.overview": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-additions/overview.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-additions/overview.html"
+  },
+  "addon.kubejs-create.iron-ingot": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-create/iron-ingot.html"
+  },
+  "addon.kubejs-create.overview": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-create/overview.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-create/overview.html"
+  },
+  "addon.kubejs-curios.count-accessory-slots": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-curios/count-accessory-slots.html"
+  },
+  "addon.kubejs-delight.field-knife": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-delight/field-knife.html"
+  },
+  "addon.kubejs-delight.overview": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-delight/overview.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-delight/overview.html"
+  },
+  "addon.kubejs-enderio.clear-glass": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-enderio/clear-glass.html"
+  },
+  "addon.kubejs-gui.overview": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-gui/overview.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-gui/overview.html"
+  },
+  "addon.kubejs-gui.select-chest": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-gui/select-chest.html"
+  },
+  "addon.kubejs-mekanism.clay-ball": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-mekanism/clay-ball.html"
+  },
+  "addon.kubejs-mekanism.overview": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-mekanism/overview.html"
+  },
+  "addon.kubejs-natures-aura.infused-iron": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-natures-aura/infused-iron.html"
+  },
+  "addon.kubejs-natures-aura.overview": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-natures-aura/overview.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-natures-aura/overview.html"
+  },
+  "addon.kubejs-oritech.iron": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-oritech/iron.html"
+  },
+  "addon.kubejs-tfc.bone-meal": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/bone-meal.html"
+  },
+  "addon.kubejs-tfc.overview": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/overview.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-tfc/overview.html"
+  },
+  "addon.lootjs.dungeon-loot": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/lootjs/dungeon-loot.html"
+  },
+  "addon.modifyjs.item-lookup": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/modifyjs/item-lookup.html"
+  },
+  "addon.modifyjs.overview": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/modifyjs/overview.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/modifyjs/overview.html"
+  },
+  "addon.morejs.experience-gain": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/morejs/experience-gain.html"
+  },
+  "addon.morejs.overview": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/morejs/overview.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/morejs/overview.html"
+  },
+  "addon.networkjs-reloaded.health-check": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/networkjs-reloaded/health-check.html"
+  },
+  "addon.networkjs-reloaded.overview": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/networkjs-reloaded/overview.html"
+  },
+  "addon.occultism-kubejs.chalk-lime": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/occultism-kubejs/chalk-lime.html"
+  },
+  "addon.ponder-kjs.hoe-scene": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/ponder-kjs/hoe-scene.html"
+  },
+  "addon.ponder-kjs.overview": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/ponder-kjs/overview.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/ponder-kjs/overview.html"
+  },
+  "addon.portaljs.glowstone-frame": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/portaljs/glowstone-frame.html"
+  },
+  "addon.portaljs.overview": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/portaljs/overview.html"
+  },
+  "addon.progressivestages.login-count": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/progressivestages/login-count.html"
+  },
+  "addon.progressivestages.overview": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/progressivestages/overview.html"
+  },
+  "addon.rangedjs.bow-model": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/rangedjs/bow-model.html"
+  },
+  "addon.rangedjs.overview": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/rangedjs/overview.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/rangedjs/overview.html"
+  },
+  "addon.renderjs.hud-frame": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/renderjs/hud-frame.html"
+  },
+  "addon.toolsjs.dusting-brush": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/toolsjs/dusting-brush.html"
+  },
+  "addon.toolsjs.overview": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/toolsjs/overview.html"
+  },
+  "addon.worldjs.delta-feature": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/worldjs/delta-feature.html"
+  },
+  "addon.worldjs.overview": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/worldjs/overview.html"
+  },
   "tasks.change-items-and-blocks": {
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/tasks/change-items-and-blocks.html",
     "mc_1_20_1_forge": "/1.20.1/forge/tasks/change-items-and-blocks.html"
@@ -8959,9 +9123,6 @@
   "addon.applied-kubejs.inscriber-arguments": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/applied-kubejs/inscriber-arguments.html"
   },
-  "addon.applied-kubejs.overview": {
-    "mc_1_20_1_forge": "/1.20.1/forge/addons/applied-kubejs/overview.html"
-  },
   "addon.applied-kubejs.storage-snapshot": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/applied-kubejs/storage-snapshot.html"
   },
@@ -9175,9 +9336,6 @@
   "addon.guijs.screen": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/guijs/screen.html"
   },
-  "addon.isskjs.overview": {
-    "mc_1_20_1_forge": "/1.20.1/forge/addons/isskjs/overview.html"
-  },
   "addon.isskjs.spellbook": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/isskjs/spellbook.html"
   },
@@ -9222,9 +9380,6 @@
   },
   "addon.kube-utils.overview": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/kube-utils/overview.html"
-  },
-  "addon.kubejs-additions.overview": {
-    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-additions/overview.html"
   },
   "addon.kubejs-additions.travel": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-additions/travel.html"
@@ -9271,9 +9426,6 @@
   "addon.kubejs-cca.rods": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-cca/rods.html"
   },
-  "addon.kubejs-create.overview": {
-    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-create/overview.html"
-  },
   "addon.kubejs-create.sandpaper": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-create/sandpaper.html"
   },
@@ -9300,9 +9452,6 @@
   },
   "addon.kubejs-delight.knife": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-delight/knife.html"
-  },
-  "addon.kubejs-delight.overview": {
-    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-delight/overview.html"
   },
   "addon.kubejs-diesel-generators.cutter": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-diesel-generators/cutter.html"
@@ -9361,9 +9510,6 @@
   "addon.kubejs-gt-dynamic-render.overview": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-gt-dynamic-render/overview.html"
   },
-  "addon.kubejs-gui.overview": {
-    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-gui/overview.html"
-  },
   "addon.kubejs-gui.service": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-gui/service.html"
   },
@@ -9411,9 +9557,6 @@
   },
   "addon.kubejs-natures-aura.cache": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-natures-aura/cache.html"
-  },
-  "addon.kubejs-natures-aura.overview": {
-    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-natures-aura/overview.html"
   },
   "addon.kubejs-pluscc-tweaked.overview": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-pluscc-tweaked/overview.html"
@@ -9483,9 +9626,6 @@
   },
   "addon.kubejs-studio.recipes": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-studio/recipes.html"
-  },
-  "addon.kubejs-tfc.overview": {
-    "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-tfc/overview.html"
   },
   "addon.kubejs-tfc.sample-chisel": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-tfc/sample-chisel.html"
@@ -9565,9 +9705,6 @@
   "addon.modifyjs.basic": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/modifyjs/basic.html"
   },
-  "addon.modifyjs.overview": {
-    "mc_1_20_1_forge": "/1.20.1/forge/addons/modifyjs/overview.html"
-  },
   "addon.more-gt-material-flags.coin": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/more-gt-material-flags/coin.html"
   },
@@ -9585,9 +9722,6 @@
   },
   "addon.morejs.farmer-trades": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/morejs/farmer-trades.html"
-  },
-  "addon.morejs.overview": {
-    "mc_1_20_1_forge": "/1.20.1/forge/addons/morejs/overview.html"
   },
   "addon.musicjs.overview": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/musicjs/overview.html"
@@ -9633,9 +9767,6 @@
   },
   "addon.pmmo-js.party-invite": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/pmmo-js/party-invite.html"
-  },
-  "addon.ponder-kjs.overview": {
-    "mc_1_20_1_forge": "/1.20.1/forge/addons/ponder-kjs/overview.html"
   },
   "addon.ponder-kjs.scenes": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/ponder-kjs/scenes.html"
@@ -9699,9 +9830,6 @@
   },
   "addon.rangedjs.bows": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/rangedjs/bows.html"
-  },
-  "addon.rangedjs.overview": {
-    "mc_1_20_1_forge": "/1.20.1/forge/addons/rangedjs/overview.html"
   },
   "addon.recipe-stages-js.item": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/recipe-stages-js/item.html"

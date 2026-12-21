@@ -1,0 +1,15 @@
+---
+title: "Occultism KubeJS"
+topic_id: addon.occultism-kubejs.overview
+kind: addon
+addon_id: occultism-kubejs
+section: Addons
+---
+
+Occultism KubeJS 1.21.1-neoforge-1.11.0 for Minecraft 1.21.1 NeoForge.
+
+[CurseForge](https://www.curseforge.com/minecraft/mc-mods/occultism-kubejs) · [Modrinth](https://modrinth.com/mod/occultism-kubejs) · [Source code](https://github.com/klikli-dev/occultism-kubejs)
+
+## Examples
+
+- [Purify lime chalk in spirit fire](chalk-lime.md)

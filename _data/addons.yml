@@ -693,3 +693,47 @@ kubejs-mna:
   name: KubeJS MNA
   links:
     CurseForge: https://www.curseforge.com/minecraft/mc-mods/kubejs-mna
+worldjs:
+  name: "WorldJS"
+  links:
+    Modrinth: https://modrinth.com/mod/worldjs
+    Source code: https://github.com/Notenoughmail/WorldJS
+    Documentation: https://notenoughmail.github.io/worldjs/
+kubejs-mekanism:
+  name: "KubeJS Mekanism"
+  links:
+    Modrinth: https://modrinth.com/mod/kubejs-mekanism
+    Documentation: https://kubejs.com/wiki/addons/mekanism
+progressivestages:
+  name: "ProgressiveStages"
+  links:
+    Modrinth: https://modrinth.com/mod/progressivestages
+    Source code: https://github.com/EnVisione/ProgressiveStages
+toolsjs:
+  name: "ToolsJS"
+  links:
+    Modrinth: https://modrinth.com/mod/toolsjs
+    Source code: https://github.com/Bluemethyst/ToolsJS
+portaljs:
+  name: "PortalJS"
+  links:
+    Modrinth: https://modrinth.com/mod/portaljs
+    Source code: https://github.com/wolfieboy09/PortalJS/
+    Documentation: https://github.com/wolfieboy09/PortalJS/wiki/
+kubejs-actually-additions:
+  name: "KubeJS Actually Additions"
+  links:
+    Modrinth: https://modrinth.com/mod/kubejs-actually-additions
+    Source code: https://github.com/AlmostReliable/kubejs-actuallyadditions
+    Documentation: https://docs.almostreliable.com/kubejs-actuallyadditions/
+cobblemon-kubejs:
+  name: "Cobblemon KubeJS"
+  links:
+    Modrinth: https://modrinth.com/mod/cobblemon-kubejs
+    Source code: https://github.com/RapidMesck/cobblemon_kubejs
+    Documentation: https://rapidmesck.gitbook.io/cobblemon-kubejs
+networkjs-reloaded:
+  name: "NetworkJS-Reloaded"
+  links:
+    Modrinth: https://modrinth.com/mod/networkjs-reloaded
+    Source code: https://github.com/initialfox/NetworkJS-Reloaded

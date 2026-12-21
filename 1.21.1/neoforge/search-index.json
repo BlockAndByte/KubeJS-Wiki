@@ -2,7 +2,7 @@
   {
     "title": "Credits",
     "path": "credits.html",
-    "text": "\n## KubeJS\n\n[Source code](https://github.com/kube-mods/kubejs/tree/2101) · [Official wiki](https://kubejs.com/wiki) · [Legacy wiki](https://wiki.latvian.dev/books/kubejs)\n\nThe official wiki informed our code formatting and syntax layout.\n\n## Documentation tools\n\n[ProbeJS](https://www.curseforge.com/minecraft/mc-mods/probejs) and [KubeJS Offline Documentation](https://www.curseforge.com/minecraft/mc-mods/kubejs-offline) help identify APIs to test.\n",
+    "text": "\n## KubeJS\n\n[Source code](https://github.com/kube-mods/kubejs/tree/2101) · [Official wiki](https://kubejs.com/wiki) · [Legacy wiki](https://wiki.latvian.dev/books/kubejs)\n\nThe official wiki informed our code formatting and syntax layout.\n\n## Documentation tools\n\n[ProbeJS](https://www.curseforge.com/minecraft/mc-mods/probejs) and [KubeJS Offline Documentation](https://www.curseforge.com/minecraft/mc-mods/kubejs-offline) help identify APIs to test.\n\n## Addons\n\n| Project | Version | Links |\n| --- | --- | --- |\n| Applied KubeJS | v1.0.0 | [Modrinth](https://modrinth.com/mod/applied-kubejs) |\n| Cobblemon KubeJS | 1.0.2 | [Modrinth](https://modrinth.com/mod/cobblemon-kubejs) · [Source code](https://github.com/RapidMesck/cobblemon_kubejs) · [Documentation](https://rapidmesck.gitbook.io/cobblemon-kubejs) |\n| EntityJS | 1.5.4 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/entityjs) · [Modrinth](https://modrinth.com/mod/entityjs) · [Source code](https://github.com/liopyu/EntityJS) · [Documentation](https://github.com/liopyu/EntityJS/wiki) |\n| Iron’s Spells JS | 7.2-3.16-r2 | [Modrinth](https://modrinth.com/mod/isskjs) · [Source code](https://github.com/sentwayfarer/irons_spells_js) · [Documentation](https://kubejs.com/wiki/addons/irons-spells) |\n| KeyBindJS | 2101-1.0.1 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/keybindjs) · [Modrinth](https://modrinth.com/mod/keybindjs) · [Source code](https://github.com/yiran1457/KeyBindJS) · [Documentation](https://github.com/yiran1457/KeyBindJS/blob/neoforge-1.21.1/README_EN.md) |\n| KubeJS Actually Additions | 1.21.1-0.4.0+neoforge | [Modrinth](https://modrinth.com/mod/kubejs-actually-additions) · [Source code](https://github.com/AlmostReliable/kubejs-actuallyadditions) · [Documentation](https://docs.almostreliable.com/kubejs-actuallyadditions/) |\n| KubeJS Additions | kubejsadditions-neoforge-6.0.0 | [Modrinth](https://modrinth.com/mod/kubejs-additions) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs-additions) · [Source code](https://github.com/Hunter19823/kubejsadditions/) |\n| KubeJS Create | 2101.3.1-build.18 | [Modrinth](https://modrinth.com/mod/kubejs-create) · [Source code](https://github.com/KubeJS-Mods/KubeJS-Create) · [Documentation](https://kubejs.com/wiki/addons/create) |\n| KubeJS Delight | 1.21.1-1.1.6 | [Modrinth](https://modrinth.com/mod/kubejs-delight) · [Source code](https://github.com/QinomeD/kubejsdelight) · [Documentation](https://kubejs.com/wiki/addons/farmers-delight) |\n| KubeJS Ender IO | 1.21.1-0.14.0+neoforge | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs-enderio) · [Modrinth](https://modrinth.com/mod/kubejs-enderio) · [Source code](https://github.com/AlmostReliable/kubejs-enderio) · [Documentation](https://docs.almostreliable.com/kubejs-enderio/1.21.1/) |\n| KubeJS GUI Overhauled | 2.0.1 | [Modrinth](https://modrinth.com/mod/kubejs-gui) · [Documentation](https://github.com/StreetCan/kubejsgui-2) |\n| KubeJS Mekanism | 2101.1.7-build.18 | [Modrinth](https://modrinth.com/mod/kubejs-mekanism) · [Documentation](https://kubejs.com/wiki/addons/mekanism) · [Source code](https://github.com/KubeJS-Mods/KubeJS-Mekanism) |\n| KubeJS Nature’s Aura | 1.0.3 | [Modrinth](https://modrinth.com/mod/kubejs-natures-aura) · [Source code](https://github.com/FalAut/KubeJS-Natures-Aura) · [Documentation](https://github.com/FalAut/KubeJS-Natures-Aura/wiki) |\n| KubeJS Oritech | 1.0.0 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs-oritech) · [Modrinth](https://modrinth.com/mod/kubejs-oritech) · [Source code](https://github.com/AlmostReliable/kubejs-oritech) · [Documentation](https://docs.almostreliable.com/kubejs-oritech/) |\n| KubeJS TFC | 2.1.0 | [Modrinth](https://modrinth.com/mod/kubejs-tfc) · [Source code](https://github.com/Notenoughmail/KubeJS-TFC) · [Documentation](https://notenoughmail.github.io/kubejs_tfc/) |\n| KubeJSCurios | 2.0.0 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs-curios) · [Source code](https://github.com/zhaijineet/KubeJS-Curios) · [Documentation](https://github.com/zhaijineet/KubeJS-Curios/wiki/NeoForge-1.21.1-Index-EN) |\n| LootJS | 1.21.1-3.7.0+neoforge | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/lootjs) · [Modrinth](https://modrinth.com/mod/lootjs) · [Source code](https://github.com/AlmostReliable/lootjs) · [Documentation](https://docs.almostreliable.com/lootjs/) |\n| ModifyJS | 1.1.0.3-neoforge | [Modrinth](https://modrinth.com/mod/modifyjs) · [Source code](https://github.com/AnNingUI/ModifyJs) |\n| MoreJS | 1.21.1-0.16.0+neoforge | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/morejs) · [Modrinth](https://modrinth.com/mod/morejs) · [Source code](https://github.com/AlmostReliable/morejs) · [Documentation](https://docs.almostreliable.com/morejs/) |\n| NetworkJS-Reloaded | 1.2.0 | [Modrinth](https://modrinth.com/mod/networkjs-reloaded) · [Source code](https://github.com/initialfox/NetworkJS-Reloaded) |\n| Occultism KubeJS | 1.21.1-neoforge-1.11.0 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/occultism-kubejs) · [Modrinth](https://modrinth.com/mod/occultism-kubejs) · [Source code](https://github.com/klikli-dev/occultism-kubejs) |\n| PonderJS | 1.21.1-2.4.0+neoforge | [Modrinth](https://modrinth.com/mod/ponder-kjs) · [Source code](https://github.com/AlmostReliable/ponderjs) · [Documentation](https://github.com/AlmostReliable/ponderjs/wiki) |\n| PortalJS | 1.21.1-1.2.0 | [Modrinth](https://modrinth.com/mod/portaljs) · [Source code](https://github.com/wolfieboy09/PortalJS/) · [Documentation](https://github.com/wolfieboy09/PortalJS/wiki/) |\n| ProgressiveStages | 3.2.0 | [Modrinth](https://modrinth.com/mod/progressivestages) · [Source code](https://github.com/EnVisione/ProgressiveStages) |\n| RangedJS | 1.3.1-neoforge-1.21.1 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/rangedjs-kubejs-addon) · [Modrinth](https://modrinth.com/mod/rangedjs) · [Source code](https://github.com/vomiter-scp-zh/RangedJS) · [Documentation](https://github.com/vomiter-scp-zh/RangedJS/wiki) |\n| RenderJS | Renderjs-neoforge1.21-20240928 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/renderjs) · [Modrinth](https://modrinth.com/mod/renderjs) · [Source code](https://github.com/ch1335/RenderJS/tree/main) · [Documentation](https://github.com/ch1335/RenderJS/wiki) |\n| ToolsJS | 0.1.1 | [Modrinth](https://modrinth.com/mod/toolsjs) · [Source code](https://github.com/Bluemethyst/ToolsJS) |\n| WorldJS | 1.1.1 | [Modrinth](https://modrinth.com/mod/worldjs) · [Source code](https://github.com/Notenoughmail/WorldJS) · [Documentation](https://notenoughmail.github.io/worldjs/) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/worldjs-kubejs-addon) |\n",
     "folder": "credits.html"
   },
   {
@@ -14,7 +14,7 @@
   {
     "title": "Addons",
     "path": "addons/index.html",
-    "text": "\nThis edition covers core KubeJS and its built-in [recipe viewer integrations](../client/recipe-viewer-events.md). [Browse core examples](../index.md).\n",
+    "text": "\nChoose an addon for its examples and installation links.\n\n<details class=\"addon-group\" id=\"applied-kubejs\" markdown=\"1\">\n<summary>Applied KubeJS<span>AE2 inscriber</span></summary>\n\n- [Applied KubeJS](applied-kubejs/overview.md)\n- [Press a logic processor](applied-kubejs/logic-processor.md)\n\n</details>\n\n<details class=\"addon-group\" id=\"cobblemon-kubejs\" markdown=\"1\">\n<summary>Cobblemon KubeJS<span>Species registry</span></summary>\n\n- [Cobblemon KubeJS](cobblemon-kubejs/overview.md)\n- [Check whether a Pokémon species exists](cobblemon-kubejs/species-lookup.md)\n\n</details>\n\n<details class=\"addon-group\" id=\"entityjs\" markdown=\"1\">\n<summary>EntityJS<span>Mob attributes</span></summary>\n\n- [EntityJS](entityjs/overview.md)\n- [Change the maximum health of pigs](entityjs/pig-health.md)\n\n</details>\n\n<details class=\"addon-group\" id=\"isskjs\" markdown=\"1\">\n<summary>Iron’s Spells JS<span>Spell events</span></summary>\n\n- [Iron’s Spells JS](isskjs/overview.md)\n- [Detect the first increase in mana](isskjs/mana-gain.md)\n\n</details>\n\n<details class=\"addon-group\" id=\"keybindjs\" markdown=\"1\">\n<summary>KeyBindJS<span>Client controls</span></summary>\n\n- [KeyBindJS](keybindjs/overview.md)\n- [Set the default sprint key to H](keybindjs/sprint-key.md)\n\n</details>\n\n<details class=\"addon-group\" id=\"kubejs-actually-additions\" markdown=\"1\">\n<summary>KubeJS Actually Additions<span>Atomic reconstructor</span></summary>\n\n- [KubeJS Actually Additions](kubejs-actually-additions/overview.md)\n- [Convert diamonds to Diamatine Crystals](kubejs-actually-additions/crystalize-diamatine-crystal.md)\n\n</details>\n\n<details class=\"addon-group\" id=\"kubejs-additions\" markdown=\"1\">\n<summary>KubeJS Additions<span>Player travel</span></summary>\n\n- [KubeJS Additions](kubejs-additions/overview.md)\n- [Log travel between dimensions](kubejs-additions/dimension-change.md)\n\n</details>\n\n<details class=\"addon-group\" id=\"kubejs-create\" markdown=\"1\">\n<summary>KubeJS Create<span>Mechanical press</span></summary>\n\n- [KubeJS Create](kubejs-create/overview.md)\n- [Press iron ingots into sheets](kubejs-create/iron-ingot.md)\n\n</details>\n\n<details class=\"addon-group\" id=\"kubejs-delight\" markdown=\"1\">\n<summary>KubeJS Delight<span>Knife builder</span></summary>\n\n- [KubeJS Delight](kubejs-delight/overview.md)\n- [Register a diamond-tier field knife](kubejs-delight/field-knife.md)\n\n</details>\n\n<details class=\"addon-group\" id=\"kubejs-enderio\" markdown=\"1\">\n<summary>KubeJS Ender IO<span>Alloy smelter</span></summary>\n\n- [KubeJS Ender IO](kubejs-enderio/overview.md)\n- [Smelt clear glass](kubejs-enderio/clear-glass.md)\n\n</details>\n\n<details class=\"addon-group\" id=\"kubejs-gui\" markdown=\"1\">\n<summary>KubeJS GUI Overhauled<span>Recipe editor</span></summary>\n\n- [KubeJS GUI Overhauled](kubejs-gui/overview.md)\n- [Select a recipe chest with bedrock](kubejs-gui/select-chest.md)\n\n</details>\n\n<details class=\"addon-group\" id=\"kubejs-mekanism\" markdown=\"1\">\n<summary>KubeJS Mekanism<span>Enrichment chamber</span></summary>\n\n- [KubeJS Mekanism](kubejs-mekanism/overview.md)\n- [Enrich a clay block](kubejs-mekanism/clay-ball.md)\n\n</details>\n\n<details class=\"addon-group\" id=\"kubejs-natures-aura\" markdown=\"1\">\n<summary>KubeJS Nature’s Aura<span>Natural altar</span></summary>\n\n- [KubeJS Nature’s Aura](kubejs-natures-aura/overview.md)\n- [Infuse iron at a natural altar](kubejs-natures-aura/infused-iron.md)\n\n</details>\n\n<details class=\"addon-group\" id=\"kubejs-oritech\" markdown=\"1\">\n<summary>KubeJS Oritech<span>Grinder</span></summary>\n\n- [KubeJS Oritech](kubejs-oritech/overview.md)\n- [Grind iron ingots into dust](kubejs-oritech/iron.md)\n\n</details>\n\n<details class=\"addon-group\" id=\"kubejs-tfc\" markdown=\"1\">\n<summary>KubeJS TFC<span>Quern</span></summary>\n\n- [KubeJS TFC](kubejs-tfc/overview.md)\n- [Grind bones in a quern](kubejs-tfc/bone-meal.md)\n\n</details>\n\n<details class=\"addon-group\" id=\"kubejs-curios\" markdown=\"1\">\n<summary>KubeJSCurios<span>Accessory slots</span></summary>\n\n- [KubeJSCurios](kubejs-curios/overview.md)\n- [Count accessory slots at login](kubejs-curios/count-accessory-slots.md)\n\n</details>\n\n<details class=\"addon-group\" id=\"lootjs\" markdown=\"1\">\n<summary>LootJS<span>Chest loot</span></summary>\n\n- [LootJS](lootjs/overview.md)\n- [Add an item to dungeon chest loot](lootjs/dungeon-loot.md)\n\n</details>\n\n<details class=\"addon-group\" id=\"modifyjs\" markdown=\"1\">\n<summary>ModifyJS<span>Registry utilities</span></summary>\n\n- [ModifyJS](modifyjs/overview.md)\n- [Look up an item by registry ID](modifyjs/item-lookup.md)\n\n</details>\n\n<details class=\"addon-group\" id=\"morejs\" markdown=\"1\">\n<summary>MoreJS<span>Player experience</span></summary>\n\n- [MoreJS](morejs/overview.md)\n- [Double positive experience gains](morejs/experience-gain.md)\n\n</details>\n\n<details class=\"addon-group\" id=\"networkjs-reloaded\" markdown=\"1\">\n<summary>NetworkJS-Reloaded<span>Local HTTP requests</span></summary>\n\n- [NetworkJS-Reloaded](networkjs-reloaded/overview.md)\n- [Read a local HTTP status](networkjs-reloaded/health-check.md)\n\n</details>\n\n<details class=\"addon-group\" id=\"occultism-kubejs\" markdown=\"1\">\n<summary>Occultism KubeJS<span>Spirit fire</span></summary>\n\n- [Occultism KubeJS](occultism-kubejs/overview.md)\n- [Purify lime chalk in spirit fire](occultism-kubejs/chalk-lime.md)\n\n</details>\n\n<details class=\"addon-group\" id=\"ponder-kjs\" markdown=\"1\">\n<summary>PonderJS<span>Ponder scenes</span></summary>\n\n- [PonderJS](ponder-kjs/overview.md)\n- [Attach a Ponder scene to a hoe](ponder-kjs/hoe-scene.md)\n\n</details>\n\n<details class=\"addon-group\" id=\"portaljs\" markdown=\"1\">\n<summary>PortalJS<span>Custom portals</span></summary>\n\n- [PortalJS](portaljs/overview.md)\n- [Register a glowstone portal frame](portaljs/glowstone-frame.md)\n\n</details>\n\n<details class=\"addon-group\" id=\"progressivestages\" markdown=\"1\">\n<summary>ProgressiveStages<span>Player counters</span></summary>\n\n- [ProgressiveStages](progressivestages/overview.md)\n- [Count player logins](progressivestages/login-count.md)\n\n</details>\n\n<details class=\"addon-group\" id=\"rangedjs\" markdown=\"1\">\n<summary>RangedJS<span>Bow assets</span></summary>\n\n- [RangedJS](rangedjs/overview.md)\n- [Generate bow pulling models](rangedjs/bow-model.md)\n\n</details>\n\n<details class=\"addon-group\" id=\"renderjs\" markdown=\"1\">\n<summary>RenderJS<span>HUD rendering</span></summary>\n\n- [RenderJS](renderjs/overview.md)\n- [Log the first HUD frame](renderjs/hud-frame.md)\n\n</details>\n\n<details class=\"addon-group\" id=\"toolsjs\" markdown=\"1\">\n<summary>ToolsJS<span>Tool builders</span></summary>\n\n- [ToolsJS](toolsjs/overview.md)\n- [Register a custom brush](toolsjs/dusting-brush.md)\n\n</details>\n\n<details class=\"addon-group\" id=\"worldjs\" markdown=\"1\">\n<summary>WorldJS<span>Configured features</span></summary>\n\n- [WorldJS](worldjs/overview.md)\n- [Register a lava delta feature](worldjs/delta-feature.md)\n\n</details>\n",
     "folder": "addons"
   },
   {
@@ -1228,6 +1228,342 @@
     "path": "startup/worn-hoe.html",
     "text": "\nSave this in `kubejs/startup_scripts/worn-hoe.js`. Restart Minecraft and open a world.\n\n## Syntax\n\n`event.register(ingredient, id, callback)`\n\n| Argument | Value in this example | Purpose |\n| --- | --- | --- |\n| `ingredient` | `minecraft:diamond_hoe` | Only the diamond hoe gets this property. |\n| `id` | `kubejs:worn` | The property name a model can check. |\n| `callback` | `stack => stack.damageValue > 0 ? 1 : 0` | Return 1 when damaged and 0 otherwise. |\n\n## Example\n\n```javascript\n// Register a model property when the client prepares item models.\nItemEvents.modelProperties(event => {\n\t// For diamond hoes, expose kubejs:worn as 1 when damaged and 0 otherwise.\n\tevent.register('minecraft:diamond_hoe', 'kubejs:worn', stack => stack.damageValue > 0 ? 1 : 0)\n})\n```\n\n## What it does\n\nA new or repaired diamond hoe returns 0. A hoe with one point of damage returns 1. The property was absent on a stick. This script supplies a value. To see a texture change, the item model also needs to use that property.\n",
     "folder": "startup"
+  },
+  {
+    "title": "Press a logic processor",
+    "path": "addons/applied-kubejs/logic-processor.html",
+    "text": "\nRequires [Applied KubeJS v1.0.0](overview.md).\n\nSave this in `kubejs/server_scripts/applied-kubejs_logic-processor.js`. Restart Minecraft.\n\n## Syntax\n\n`AE2Recipes.inscriber(event, mode, middle, top, bottom, result, id)` lists the center slot before the two outside slots.\n\n## Example\n\n```javascript\n// Replace an existing machine recipe during recipe loading.\nServerEvents.recipes(event => {\n\t// Remove the original recipe by its exact ID.\n\tevent.remove({ id: 'ae2:inscriber/logic_processor' })\n\t// Pass the recipe event, press mode, middle redstone, top circuit, bottom silicon, finished processor and new recipe ID.\n\tAE2Recipes.inscriber(event, 'press', 'minecraft:redstone', 'ae2:printed_logic_processor', 'ae2:printed_silicon', 'ae2:logic_processor', 'kubejs:inscriber/logic_processor')\n})\n```\n\n## What it does\n\nThe replacement inscriber recipe registered in press mode with redstone between a printed logic circuit and printed silicon. Its output was a logic processor.\n",
+    "folder": "addons"
+  },
+  {
+    "title": "Applied KubeJS",
+    "path": "addons/applied-kubejs/overview.html",
+    "text": "\nApplied KubeJS v1.0.0 for Minecraft 1.21.1 NeoForge.\n\n[Modrinth](https://modrinth.com/mod/applied-kubejs)\n\n## Examples\n\n- [Press a logic processor](logic-processor.md)\n",
+    "folder": "addons"
+  },
+  {
+    "title": "Cobblemon KubeJS",
+    "path": "addons/cobblemon-kubejs/overview.html",
+    "text": "\nCobblemon KubeJS 1.0.2 for Minecraft 1.21.1 NeoForge.\n\n[Modrinth](https://modrinth.com/mod/cobblemon-kubejs) · [Source code](https://github.com/RapidMesck/cobblemon_kubejs) · [Documentation](https://rapidmesck.gitbook.io/cobblemon-kubejs)\n\n## Examples\n\n- [Check whether a Pokémon species exists](species-lookup.md)\n",
+    "folder": "addons"
+  },
+  {
+    "title": "Check whether a Pokémon species exists",
+    "path": "addons/cobblemon-kubejs/species-lookup.html",
+    "text": "\nRequires [Cobblemon KubeJS 1.0.2](overview.md).\n\nSave this in `kubejs/server_scripts/cobblemon-kubejs_species-lookup.js`. Restart Minecraft.\n\n## Syntax\n\n`CobblemonJS.species.exists(id)` accepts a short species name or a namespaced ID.\n\n## Example\n\n```javascript\n// Check the species registry after the server loads.\nServerEvents.loaded(event => {\n\t// Look up Charizard by its fully qualified species ID.\n\tconst found = CobblemonJS.species.exists('cobblemon:charizard')\n\tconsole.info('Charizard registered: ' + found)\n})\n```\n\n## What it does\n\nBoth `charizard` and `cobblemon:charizard` returned true. An unknown species returned false.\n",
+    "folder": "addons"
+  },
+  {
+    "title": "EntityJS",
+    "path": "addons/entityjs/overview.html",
+    "text": "\nEntityJS 1.5.4 for Minecraft 1.21.1 NeoForge.\n\n[CurseForge](https://www.curseforge.com/minecraft/mc-mods/entityjs) · [Modrinth](https://modrinth.com/mod/entityjs) · [Source code](https://github.com/liopyu/EntityJS) · [Documentation](https://github.com/liopyu/EntityJS/wiki)\n\n## Examples\n\n- [Change the maximum health of pigs](pig-health.md)\n",
+    "folder": "addons"
+  },
+  {
+    "title": "Change the maximum health of pigs",
+    "path": "addons/entityjs/pig-health.html",
+    "text": "\nRequires [EntityJS 1.5.4](overview.md).\n\nSave this in `kubejs/startup_scripts/entityjs_pig-health.js`. Restart Minecraft.\n\n## Syntax\n\n`EntityJSEvents.attributes(callback)` lets you select an entity type with `modify(type, callback)`. Pass the attribute ID and its base value to `add`.\n\n## Example\n\n```javascript\n// Edit the default attributes used by newly created mobs.\nEntityJSEvents.attributes(event => {\n\t// Select pigs and pass their attribute builder to the callback.\n\tevent.modify('minecraft:pig', attributes => {\n\t\t// Set the maximum health attribute to 30 health points.\n\t\tattributes.add('minecraft:generic.max_health', 30)\n\t})\n})\n```\n\n## What it does\n\nA newly created pig had 30 maximum health points. A cow still had 10.\n",
+    "folder": "addons"
+  },
+  {
+    "title": "Detect the first increase in mana",
+    "path": "addons/isskjs/mana-gain.html",
+    "text": "\nRequires [Iron’s Spells JS 7.2-3.16-r2](overview.md).\n\nSave this in `kubejs/server_scripts/isskjs_mana-gain.js`. Restart Minecraft.\n\n## Syntax\n\n`ISSEvents.changeMana(callback)` exposes `oldMana` and `newMana`. The flag limits logging to the first increase across all players since script load.\n\n## Example\n\n```javascript\n// Watch for the first increase in mana after the server starts.\nlet loggedMana = false\n\n// Read both mana amounts from the spell event.\nISSEvents.changeMana(event => {\n\tif (loggedMana || event.newMana <= event.oldMana) return\n\tloggedMana = true\n\tconsole.info('Mana increased for ' + event.player.username)\n})\n```\n\n## What it does\n\nThe player regenerated mana after it was emptied. The server logged one increase with the player’s name.\n",
+    "folder": "addons"
+  },
+  {
+    "title": "Iron’s Spells JS",
+    "path": "addons/isskjs/overview.html",
+    "text": "\nIron’s Spells JS 7.2-3.16-r2 for Minecraft 1.21.1 NeoForge.\n\n[Modrinth](https://modrinth.com/mod/isskjs) · [Source code](https://github.com/sentwayfarer/irons_spells_js) · [Documentation](https://kubejs.com/wiki/addons/irons-spells)\n\n## Examples\n\n- [Detect the first increase in mana](mana-gain.md)\n",
+    "folder": "addons"
+  },
+  {
+    "title": "KeyBindJS",
+    "path": "addons/keybindjs/overview.html",
+    "text": "\nKeyBindJS 2101-1.0.1 for Minecraft 1.21.1 NeoForge.\n\n[CurseForge](https://www.curseforge.com/minecraft/mc-mods/keybindjs) · [Modrinth](https://modrinth.com/mod/keybindjs) · [Source code](https://github.com/yiran1457/KeyBindJS) · [Documentation](https://github.com/yiran1457/KeyBindJS/blob/neoforge-1.21.1/README_EN.md)\n\n## Examples\n\n- [Set the default sprint key to H](sprint-key.md)\n",
+    "folder": "addons"
+  },
+  {
+    "title": "Set the default sprint key to H",
+    "path": "addons/keybindjs/sprint-key.html",
+    "text": "\nRequires [KeyBindJS 2101-1.0.1](overview.md).\n\nSave this in `kubejs/client_scripts/keybindjs_sprint-key.js`. Restart Minecraft.\n\n## Syntax\n\n`modifyKey(translationKey, keyCode)` changes the default key. Use Reset on the sprint control to apply it to an existing binding.\n\n## Example\n\n```javascript\n// Change a control on the client.\nKeyBindJSEvents.modify(event => {\n\t// Select the sprint action and assign the H key.\n\tevent.modifyKey('key.sprint', GLFW.GLFW_KEY_H)\n})\n```\n\n## What it does\n\nThe default changed to H (72). The active binding stayed on Left Ctrl (341) until reset, then became H. Jump’s default remained Space.\n",
+    "folder": "addons"
+  },
+  {
+    "title": "Convert diamonds to Diamatine Crystals",
+    "path": "addons/kubejs-actually-additions/crystalize-diamatine-crystal.html",
+    "text": "\nRequires [KubeJS Actually Additions 1.21.1-0.4.0+neoforge](overview.md).\n\nSave this in `kubejs/server_scripts/kubejs-actually-additions_crystalize-diamatine-crystal.js`. Restart Minecraft.\n\n## Syntax\n\n`laser(output, input, energy)` accepts an item tag as the second argument.\n\n## Example\n\n```javascript\n// Replace an existing machine recipe during recipe loading.\nServerEvents.recipes(event => {\n\t// Remove the original recipe by its exact ID.\n\tevent.remove({ id: 'actuallyadditions:laser/crystalize_diamatine_crystal' })\n\t// Set the Diamatine Crystal output, diamond ingredient tag and energy cost of 60.\n\tevent.recipes.actuallyadditions.laser('actuallyadditions:diamatine_crystal', '#c:gems/diamond', 60).id('kubejs:laser/crystalize_diamatine_crystal')\n})\n```\n\n## What it does\n\nThe replacement recipe registered the diamond tag as input, a Diamatine Crystal as output and 60 as the energy cost.\n",
+    "folder": "addons"
+  },
+  {
+    "title": "KubeJS Actually Additions",
+    "path": "addons/kubejs-actually-additions/overview.html",
+    "text": "\nKubeJS Actually Additions 1.21.1-0.4.0+neoforge for Minecraft 1.21.1 NeoForge.\n\n[Modrinth](https://modrinth.com/mod/kubejs-actually-additions) · [Source code](https://github.com/AlmostReliable/kubejs-actuallyadditions) · [Documentation](https://docs.almostreliable.com/kubejs-actuallyadditions/)\n\n## Examples\n\n- [Convert diamonds to Diamatine Crystals](crystalize-diamatine-crystal.md)\n",
+    "folder": "addons"
+  },
+  {
+    "title": "Log travel between dimensions",
+    "path": "addons/kubejs-additions/dimension-change.html",
+    "text": "\nRequires [KubeJS Additions kubejsadditions-neoforge-6.0.0](overview.md).\n\nSave this in `kubejs/server_scripts/kubejs-additions_dimension-change.js`. Restart Minecraft.\n\n## Syntax\n\n`CommonAddedEvents.playerChangeDimension(callback)` supplies the old and new dimension keys. Call `location()` on each key to read its ID.\n\n## Example\n\n```javascript\n// Report the old and new dimensions when a player travels.\nCommonAddedEvents.playerChangeDimension(event => {\n\tconsole.info('Travel ' + event.oldWorldKey.location() + ' to ' + event.newWorldKey.location())\n})\n```\n\n## What it does\n\nThe log showed the overworld as the starting dimension on the trip to the Nether. On the return trip, the two IDs were reversed.\n",
+    "folder": "addons"
+  },
+  {
+    "title": "KubeJS Additions",
+    "path": "addons/kubejs-additions/overview.html",
+    "text": "\nKubeJS Additions kubejsadditions-neoforge-6.0.0 for Minecraft 1.21.1 NeoForge.\n\n[Modrinth](https://modrinth.com/mod/kubejs-additions) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs-additions) · [Source code](https://github.com/Hunter19823/kubejsadditions/)\n\n## Examples\n\n- [Log travel between dimensions](dimension-change.md)\n",
+    "folder": "addons"
+  },
+  {
+    "title": "Press iron ingots into sheets",
+    "path": "addons/kubejs-create/iron-ingot.html",
+    "text": "\nRequires [KubeJS Create 2101.3.1-build.18](overview.md).\n\nSave this in `kubejs/server_scripts/kubejs-create_iron-ingot.js`. Restart Minecraft.\n\n## Syntax\n\n`pressing(output, input)` takes the sheet first and the ingredient second. The leading `#` selects an item tag. Wrap the tag in `Ingredient.of` to specify an item ingredient.\n\n## Example\n\n```javascript\n// Replace an existing machine recipe during recipe loading.\nServerEvents.recipes(event => {\n\t// Remove the original recipe by its exact ID.\n\tevent.remove({ id: 'create:pressing/iron_ingot' })\n\t// Press one iron sheet from an ingot in the iron tag.\n\tevent.recipes.create.pressing('create:iron_sheet', Ingredient.of('#c:ingots/iron')).id('kubejs:pressing/iron_ingot')\n})\n```\n\n## What it does\n\nThe replacement recipe registered with the iron ingot tag as its input and Create’s iron sheet as its result.\n",
+    "folder": "addons"
+  },
+  {
+    "title": "KubeJS Create",
+    "path": "addons/kubejs-create/overview.html",
+    "text": "\nKubeJS Create 2101.3.1-build.18 for Minecraft 1.21.1 NeoForge.\n\n[Modrinth](https://modrinth.com/mod/kubejs-create) · [Source code](https://github.com/KubeJS-Mods/KubeJS-Create) · [Documentation](https://kubejs.com/wiki/addons/create)\n\n## Examples\n\n- [Press iron ingots into sheets](iron-ingot.md)\n",
+    "folder": "addons"
+  },
+  {
+    "title": "Count accessory slots at login",
+    "path": "addons/kubejs-curios/count-accessory-slots.html",
+    "text": "\nRequires [KubeJSCurios 2.0.0](overview.md).\n\nSave this in `kubejs/server_scripts/kubejs-curios_count-accessory-slots.js`. Restart Minecraft.\n\n## Syntax\n\n`player.curiosSlotCount` reads the total number of available Curios slots. The count depends on the slot definitions in your pack.\n\n## Example\n\n```javascript\n// Read the player's Curios inventory when they join.\nPlayerEvents.loggedIn(event => {\n\t// Count all available accessory slots, including empty ones.\n\tconst slots = event.player.curiosSlotCount\n\tconsole.info('Accessory slots: ' + slots)\n})\n```\n\n## What it does\n\nThe player had two empty ring slots and the log showed 2. An unknown slot type returned 0. Without configured slots the login message showed 0.\n",
+    "folder": "addons"
+  },
+  {
+    "title": "KubeJSCurios",
+    "path": "addons/kubejs-curios/overview.html",
+    "text": "\nKubeJSCurios 2.0.0 for Minecraft 1.21.1 NeoForge.\n\n[CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs-curios) · [Source code](https://github.com/zhaijineet/KubeJS-Curios) · [Documentation](https://github.com/zhaijineet/KubeJS-Curios/wiki/NeoForge-1.21.1-Index-EN)\n\n## Examples\n\n- [Count accessory slots at login](count-accessory-slots.md)\n",
+    "folder": "addons"
+  },
+  {
+    "title": "Register a diamond-tier field knife",
+    "path": "addons/kubejs-delight/field-knife.html",
+    "text": "\nRequires [KubeJS Delight 1.21.1-1.1.6](overview.md).\n\nSave this in `kubejs/startup_scripts/kubejs-delight_field-knife.js`. Restart Minecraft.\n\n## Syntax\n\n`create(id, type)` selects the knife builder. `tier(material)` sets its tool tier. Supply a matching item texture for a finished resource pack.\n\n## Example\n\n```javascript\n// Register an item and configure it through the item builder.\nStartupEvents.registry('item', event => {\n\t// Give the knife its own ID and use the Farmer's Delight knife type.\n\tevent.create('kubejs:field_knife', 'farmersdelight:knife')\n\t\t.displayName('Field Knife')\n\t\t.tier('diamond')\n})\n```\n\n## What it does\n\nThe field knife registered as a Farmer’s Delight knife with 1,561 durability.\n",
+    "folder": "addons"
+  },
+  {
+    "title": "KubeJS Delight",
+    "path": "addons/kubejs-delight/overview.html",
+    "text": "\nKubeJS Delight 1.21.1-1.1.6 for Minecraft 1.21.1 NeoForge.\n\n[Modrinth](https://modrinth.com/mod/kubejs-delight) · [Source code](https://github.com/QinomeD/kubejsdelight) · [Documentation](https://kubejs.com/wiki/addons/farmers-delight)\n\n## Examples\n\n- [Register a diamond-tier field knife](field-knife.md)\n",
+    "folder": "addons"
+  },
+  {
+    "title": "Smelt clear glass",
+    "path": "addons/kubejs-enderio/clear-glass.html",
+    "text": "\nRequires [KubeJS Ender IO 1.21.1-0.14.0+neoforge](overview.md).\n\nSave this in `kubejs/server_scripts/kubejs-enderio_clear-glass.js`. Restart Minecraft.\n\n## Syntax\n\n`alloy_smelting(output, input)` accepts a glass tag. Chain `energy(cost)` and `experience(points)` to set the processing cost and reward.\n\n## Example\n\n```javascript\n// Replace an existing machine recipe during recipe loading.\nServerEvents.recipes(event => {\n\t// Remove the original recipe by its exact ID.\n\tevent.remove({ id: 'enderio:alloy_smelting/clear_glass' })\n\t// Set clear glass as output and colorless glass as input, then set the energy cost and experience reward.\n\tevent.recipes.enderio.alloy_smelting('enderio:clear_glass', '#c:glass_blocks/colorless').energy(3200).experience(0.3).id('kubejs:alloy_smelting/clear_glass')\n})\n```\n\n## What it does\n\nThe replacement recipe registered the colorless glass tag and clear glass result with 3,200 energy and 0.3 experience.\n",
+    "folder": "addons"
+  },
+  {
+    "title": "KubeJS Ender IO",
+    "path": "addons/kubejs-enderio/overview.html",
+    "text": "\nKubeJS Ender IO 1.21.1-0.14.0+neoforge for Minecraft 1.21.1 NeoForge.\n\n[CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs-enderio) · [Modrinth](https://modrinth.com/mod/kubejs-enderio) · [Source code](https://github.com/AlmostReliable/kubejs-enderio) · [Documentation](https://docs.almostreliable.com/kubejs-enderio/1.21.1/)\n\n## Examples\n\n- [Smelt clear glass](clear-glass.md)\n",
+    "folder": "addons"
+  },
+  {
+    "title": "KubeJS GUI Overhauled",
+    "path": "addons/kubejs-gui/overview.html",
+    "text": "\nKubeJS GUI Overhauled 2.0.1 for Minecraft 1.21.1 NeoForge.\n\n[Modrinth](https://modrinth.com/mod/kubejs-gui) · [Documentation](https://github.com/StreetCan/kubejsgui-2)\n\n## Examples\n\n- [Select a recipe chest with bedrock](select-chest.md)\n",
+    "folder": "addons"
+  },
+  {
+    "title": "Select a recipe chest with bedrock",
+    "path": "addons/kubejs-gui/select-chest.html",
+    "text": "\nRequires [KubeJS GUI Overhauled 2.0.1](overview.md).\n\nSave this in `kubejs/server_scripts/kubejs-gui_select-chest.js`. Restart Minecraft.\n\n## Syntax\n\nIn an isolated creative test world, hold the bedrock in your main hand and use a normal chest. The login handler supplies one block each time a player joins.\n\n## Example\n\n```javascript\n// Give the player the item used to select a recipe chest.\nPlayerEvents.loggedIn(event => {\n\t// Hold this block in the main hand when using a chest.\n\tevent.player.give('minecraft:bedrock')\n})\n```\n\n## What it does\n\nThe test player held bedrock and used a chest. KubeJS GUI changed from having no selected chest to tracking one.\n",
+    "folder": "addons"
+  },
+  {
+    "title": "Enrich a clay block",
+    "path": "addons/kubejs-mekanism/clay-ball.html",
+    "text": "\nRequires [KubeJS Mekanism 2101.1.7-build.18](overview.md).\n\nSave this in `kubejs/server_scripts/kubejs-mekanism_clay-ball.js`. Restart Minecraft.\n\n## Syntax\n\n`enriching(output, input)` takes an item stack and the ingredient to process. The `4x` prefix sets the output count.\n\n## Example\n\n```javascript\n// Replace an existing machine recipe during recipe loading.\nServerEvents.recipes(event => {\n\t// Remove the original recipe by its exact ID.\n\tevent.remove({ id: 'mekanism:enriching/clay_ball' })\n\t// Produce four clay balls from one clay block.\n\tevent.recipes.mekanism.enriching('4x minecraft:clay_ball', 'minecraft:clay').id('kubejs:enriching/clay_ball')\n})\n```\n\n## What it does\n\nThe replacement enrichment recipe used clay as input and had a result of four clay balls.\n",
+    "folder": "addons"
+  },
+  {
+    "title": "KubeJS Mekanism",
+    "path": "addons/kubejs-mekanism/overview.html",
+    "text": "\nKubeJS Mekanism 2101.1.7-build.18 for Minecraft 1.21.1 NeoForge.\n\n[Modrinth](https://modrinth.com/mod/kubejs-mekanism) · [Documentation](https://kubejs.com/wiki/addons/mekanism) · [Source code](https://github.com/KubeJS-Mods/KubeJS-Mekanism)\n\n## Examples\n\n- [Enrich a clay block](clay-ball.md)\n",
+    "folder": "addons"
+  },
+  {
+    "title": "Infuse iron at a natural altar",
+    "path": "addons/kubejs-natures-aura/infused-iron.html",
+    "text": "\nRequires [KubeJS Nature’s Aura 1.0.3](overview.md).\n\nSave this in `kubejs/server_scripts/kubejs-natures-aura_infused-iron.js`. Restart Minecraft.\n\n## Syntax\n\n`altar(output, input, aura, time)` sets the cost in aura and the duration in game ticks.\n\n## Example\n\n```javascript\n// Replace an existing machine recipe during recipe loading.\nServerEvents.recipes(event => {\n\t// Remove the original recipe by its exact ID.\n\tevent.remove({ id: 'naturesaura:altar/infused_iron' })\n\t// Set the infused iron output, iron ingot input, aura cost of 15,000 and duration of 80 ticks.\n\tevent.recipes.naturesaura.altar('naturesaura:infused_iron', 'minecraft:iron_ingot', 15000, 80).id('kubejs:altar/infused_iron')\n})\n```\n\n## What it does\n\nThe replacement altar recipe registered an iron ingot as input and infused iron as output at a cost of 15,000 aura over 80 ticks.\n",
+    "folder": "addons"
+  },
+  {
+    "title": "KubeJS Nature’s Aura",
+    "path": "addons/kubejs-natures-aura/overview.html",
+    "text": "\nKubeJS Nature’s Aura 1.0.3 for Minecraft 1.21.1 NeoForge.\n\n[Modrinth](https://modrinth.com/mod/kubejs-natures-aura) · [Source code](https://github.com/FalAut/KubeJS-Natures-Aura) · [Documentation](https://github.com/FalAut/KubeJS-Natures-Aura/wiki)\n\n## Examples\n\n- [Infuse iron at a natural altar](infused-iron.md)\n",
+    "folder": "addons"
+  },
+  {
+    "title": "Grind iron ingots into dust",
+    "path": "addons/kubejs-oritech/iron.html",
+    "text": "\nRequires [KubeJS Oritech 1.0.0](overview.md).\n\nSave this in `kubejs/server_scripts/kubejs-oritech_iron.js`. Restart Minecraft.\n\n## Syntax\n\n`grinder(results, ingredients, time)` accepts two arrays followed by the duration in ticks.\n\n## Example\n\n```javascript\n// Replace an existing machine recipe during recipe loading.\nServerEvents.recipes(event => {\n\t// Remove the original recipe by its exact ID.\n\tevent.remove({ id: 'oritech:grinder/dust/iron' })\n\t// Specify the iron dust outputs, iron ingot inputs and processing time of 40 ticks.\n\tevent.recipes.oritech.grinder(['oritech:iron_dust'], ['#c:ingots/iron'], 40).id('kubejs:grinder/dust/iron')\n})\n```\n\n## What it does\n\nThe registered grinder recipe produced iron dust from the iron ingot tag with a processing time of 40 ticks.\n",
+    "folder": "addons"
+  },
+  {
+    "title": "KubeJS Oritech",
+    "path": "addons/kubejs-oritech/overview.html",
+    "text": "\nKubeJS Oritech 1.0.0 for Minecraft 1.21.1 NeoForge.\n\n[CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejs-oritech) · [Modrinth](https://modrinth.com/mod/kubejs-oritech) · [Source code](https://github.com/AlmostReliable/kubejs-oritech) · [Documentation](https://docs.almostreliable.com/kubejs-oritech/)\n\n## Examples\n\n- [Grind iron ingots into dust](iron.md)\n",
+    "folder": "addons"
+  },
+  {
+    "title": "Grind bones in a quern",
+    "path": "addons/kubejs-tfc/bone-meal.html",
+    "text": "\nRequires [KubeJS TFC 2.1.0](overview.md).\n\nSave this in `kubejs/server_scripts/kubejs-tfc_bone-meal.js`. Restart Minecraft.\n\n## Syntax\n\n`quern(result, ingredient)` takes the output stack before the item to grind.\n\n## Example\n\n```javascript\n// Replace an existing machine recipe during recipe loading.\nServerEvents.recipes(event => {\n\t// Remove the original recipe by its exact ID.\n\tevent.remove({ id: 'tfc:quern/bone_meal' })\n\t// Grind one bone into three bone meal.\n\tevent.recipes.tfc.quern('3x minecraft:bone_meal', 'minecraft:bone').id('kubejs:quern/bone_meal')\n})\n```\n\n## What it does\n\nThe registered quern recipe converted one bone into three bone meal in its recipe data.\n",
+    "folder": "addons"
+  },
+  {
+    "title": "KubeJS TFC",
+    "path": "addons/kubejs-tfc/overview.html",
+    "text": "\nKubeJS TFC 2.1.0 for Minecraft 1.21.1 NeoForge.\n\n[Modrinth](https://modrinth.com/mod/kubejs-tfc) · [Source code](https://github.com/Notenoughmail/KubeJS-TFC) · [Documentation](https://notenoughmail.github.io/kubejs_tfc/)\n\n## Examples\n\n- [Grind bones in a quern](bone-meal.md)\n",
+    "folder": "addons"
+  },
+  {
+    "title": "Add an item to dungeon chest loot",
+    "path": "addons/lootjs/dungeon-loot.html",
+    "text": "\nRequires [LootJS 1.21.1-3.7.0+neoforge](overview.md).\n\nSave this in `kubejs/server_scripts/lootjs_dungeon-loot.js`. Restart Minecraft.\n\n## Syntax\n\n`event.addTableModifier(id)` selects a loot table. Chain `addLoot(item)` to add one stack to the generated loot.\n\n## Example\n\n```javascript\n// Change loot after the table has rolled.\nLootJS.modifiers(event => {\n\t// Add a diamond hoe to the simple dungeon chest table.\n\tevent.addTableModifier('minecraft:chests/simple_dungeon').addLoot('minecraft:diamond_hoe')\n})\n```\n\n## What it does\n\nRolling `minecraft:chests/simple_dungeon` produced one diamond hoe. A plains village house roll did not include the hoe.\n",
+    "folder": "addons"
+  },
+  {
+    "title": "LootJS",
+    "path": "addons/lootjs/overview.html",
+    "text": "\nLootJS 1.21.1-3.7.0+neoforge for Minecraft 1.21.1 NeoForge.\n\n[CurseForge](https://www.curseforge.com/minecraft/mc-mods/lootjs) · [Modrinth](https://modrinth.com/mod/lootjs) · [Source code](https://github.com/AlmostReliable/lootjs) · [Documentation](https://docs.almostreliable.com/lootjs/)\n\n## Examples\n\n- [Add an item to dungeon chest loot](dungeon-loot.md)\n",
+    "folder": "addons"
+  },
+  {
+    "title": "Look up an item by registry ID",
+    "path": "addons/modifyjs/item-lookup.html",
+    "text": "\nRequires [ModifyJS 1.1.0.3-neoforge](overview.md).\n\nSave this in `kubejs/server_scripts/modifyjs_item-lookup.js`. Restart Minecraft.\n\n## Syntax\n\n`MJSUtils.getItemById(id)` returns an item. `MJSUtils.getItemId(item)` reads its registry ID. Use `getItemIdByItemStack(stack)` for stacks.\n\n## Example\n\n```javascript\n// Resolve an item from its registry ID when the server starts.\nServerEvents.loaded(event => {\n\t// Look up the diamond hoe as an item.\n\tconst hoe = MJSUtils.getItemById('minecraft:diamond_hoe')\n\t// Read its namespaced registry ID back from the item.\n\tconst id = MJSUtils.getItemId(hoe)\n\tconsole.info('Registry item: ' + id)\n})\n```\n\n## What it does\n\nThe diamond hoe lookup returned `minecraft:diamond_hoe`. The stack lookup returned `minecraft:stick`.\n",
+    "folder": "addons"
+  },
+  {
+    "title": "ModifyJS",
+    "path": "addons/modifyjs/overview.html",
+    "text": "\nModifyJS 1.1.0.3-neoforge for Minecraft 1.21.1 NeoForge.\n\n[Modrinth](https://modrinth.com/mod/modifyjs) · [Source code](https://github.com/AnNingUI/ModifyJs)\n\n## Examples\n\n- [Look up an item by registry ID](item-lookup.md)\n",
+    "folder": "addons"
+  },
+  {
+    "title": "Double positive experience gains",
+    "path": "addons/morejs/experience-gain.html",
+    "text": "\nRequires [MoreJS 1.21.1-0.16.0+neoforge](overview.md).\n\nSave this in `kubejs/server_scripts/morejs_experience-gain.js`. Restart Minecraft.\n\n## Syntax\n\n`MoreJS.playerXpChange(callback)` exposes the signed point change through `event.amount`. Only positive amounts pass the condition.\n\n## Example\n\n```javascript\n// Double positive experience gains and leave deductions alone.\nMoreJS.playerXpChange(event => {\n\tif (event.amount > 0) event.amount *= 2\n})\n```\n\n## What it does\n\nA gain of three points became six. Removing one point then left a net gain of five.\n",
+    "folder": "addons"
+  },
+  {
+    "title": "MoreJS",
+    "path": "addons/morejs/overview.html",
+    "text": "\nMoreJS 1.21.1-0.16.0+neoforge for Minecraft 1.21.1 NeoForge.\n\n[CurseForge](https://www.curseforge.com/minecraft/mc-mods/morejs) · [Modrinth](https://modrinth.com/mod/morejs) · [Source code](https://github.com/AlmostReliable/morejs) · [Documentation](https://docs.almostreliable.com/morejs/)\n\n## Examples\n\n- [Double positive experience gains](experience-gain.md)\n",
+    "folder": "addons"
+  },
+  {
+    "title": "Read a local HTTP status",
+    "path": "addons/networkjs-reloaded/health-check.html",
+    "text": "\nRequires [NetworkJS-Reloaded 1.2.0](overview.md).\n\nSave this in `kubejs/server_scripts/networkjs-reloaded_health-check.js`. Restart Minecraft.\n\n## Syntax\n\n`fetch(url)` performs a synchronous GET. Use only a trusted, responsive endpoint. This example requires a local service listening on port 18761 with a `/health` route. In singleplayer an operator must enable NetworkJS with `/networkjs enable` before the check. Review all installed scripts first. Use `/networkjs disable` when finished.\n\n## Example\n\n```javascript\n// Check a local HTTP endpoint when a player joins.\nPlayerEvents.loggedIn(event => {\n\t// Send a GET request to the local health check.\n\tconst response = fetch('http://127.0.0.1:18761/health')\n\tconsole.info('Health status: ' + response.status)\n})\n```\n\n## What it does\n\nA loopback service returned status 200 for the health route. A missing route returned 404 and `isOk()` was false.\n",
+    "folder": "addons"
+  },
+  {
+    "title": "NetworkJS-Reloaded",
+    "path": "addons/networkjs-reloaded/overview.html",
+    "text": "\nNetworkJS-Reloaded 1.2.0 for Minecraft 1.21.1 NeoForge.\n\n[Modrinth](https://modrinth.com/mod/networkjs-reloaded) · [Source code](https://github.com/initialfox/NetworkJS-Reloaded)\n\n## Examples\n\n- [Read a local HTTP status](health-check.md)\n",
+    "folder": "addons"
+  },
+  {
+    "title": "Purify lime chalk in spirit fire",
+    "path": "addons/occultism-kubejs/chalk-lime.html",
+    "text": "\nRequires [Occultism KubeJS 1.21.1-neoforge-1.11.0](overview.md).\n\nSave this in `kubejs/server_scripts/occultism-kubejs_chalk-lime.js`. Restart Minecraft.\n\n## Syntax\n\n`spirit_fire(result, ingredient)` puts the purified item first.\n\n## Example\n\n```javascript\n// Replace an existing machine recipe during recipe loading.\nServerEvents.recipes(event => {\n\t// Remove the original recipe by its exact ID.\n\tevent.remove({ id: 'occultism:spirit_fire/chalk_lime' })\n\t// Specify purified lime chalk as the result and impure lime chalk as the ingredient.\n\tevent.recipes.occultism.spirit_fire('occultism:chalk_lime', 'occultism:chalk_lime_impure').id('kubejs:spirit_fire/chalk_lime')\n})\n```\n\n## What it does\n\nThe replacement spirit fire recipe registered impure lime chalk as its input and lime chalk as its output.\n",
+    "folder": "addons"
+  },
+  {
+    "title": "Occultism KubeJS",
+    "path": "addons/occultism-kubejs/overview.html",
+    "text": "\nOccultism KubeJS 1.21.1-neoforge-1.11.0 for Minecraft 1.21.1 NeoForge.\n\n[CurseForge](https://www.curseforge.com/minecraft/mc-mods/occultism-kubejs) · [Modrinth](https://modrinth.com/mod/occultism-kubejs) · [Source code](https://github.com/klikli-dev/occultism-kubejs)\n\n## Examples\n\n- [Purify lime chalk in spirit fire](chalk-lime.md)\n",
+    "folder": "addons"
+  },
+  {
+    "title": "Attach a Ponder scene to a hoe",
+    "path": "addons/ponder-kjs/hoe-scene.html",
+    "text": "\nRequires [PonderJS 1.21.1-2.4.0+neoforge](overview.md).\n\nSave this in `kubejs/client_scripts/ponder-kjs_hoe-scene.js`. Restart Minecraft.\n\n## Syntax\n\n`create(ingredient)` selects the item. `scene(id, title, callback)` supplies the storyboard. The callback shows the base plate and waits 20 ticks.\n\n## Example\n\n```javascript\n// Attach a scene to the diamond hoe.\nPonder.registry(event => {\n\t// Supply a scene ID, its title and the animation callback.\n\tevent.create('minecraft:diamond_hoe').scene('tilling', 'Tilling soil', (scene, util) => {\n\t\tscene.showBasePlate()\n\t\tscene.idle(20)\n\t})\n})\n```\n\n## What it does\n\nThe scene index contained a scene for the diamond hoe. The stone hoe had none. This check covered registration only.\n",
+    "folder": "addons"
+  },
+  {
+    "title": "PonderJS",
+    "path": "addons/ponder-kjs/overview.html",
+    "text": "\nPonderJS 1.21.1-2.4.0+neoforge for Minecraft 1.21.1 NeoForge.\n\n[Modrinth](https://modrinth.com/mod/ponder-kjs) · [Source code](https://github.com/AlmostReliable/ponderjs) · [Documentation](https://github.com/AlmostReliable/ponderjs/wiki)\n\n## Examples\n\n- [Attach a Ponder scene to a hoe](hoe-scene.md)\n",
+    "folder": "addons"
+  },
+  {
+    "title": "Register a glowstone portal frame",
+    "path": "addons/portaljs/glowstone-frame.html",
+    "text": "\nRequires [PortalJS 1.21.1-1.2.0](overview.md).\n\nSave this in `kubejs/startup_scripts/portaljs_glowstone-frame.js`. Restart Minecraft.\n\n## Syntax\n\n`frameBlock(id)` selects the frame material. `lightWithWater()` chooses the ignition source and `setDestination(id)` specifies the dimension.\n\n## Example\n\n```javascript\n// Register a glowstone portal to the Nether.\nPortalEvents.register(event => {\n\t// Use water to light the glowstone frame.\n\tevent.create()\n\t\t.frameBlock('minecraft:glowstone')\n\t\t.lightWithWater()\n\t\t.setDestination('minecraft:the_nether')\n})\n```\n\n## What it does\n\nThe portal registry linked glowstone to the Nether and had no frame entry for dirt. This check covered registration only.\n",
+    "folder": "addons"
+  },
+  {
+    "title": "PortalJS",
+    "path": "addons/portaljs/overview.html",
+    "text": "\nPortalJS 1.21.1-1.2.0 for Minecraft 1.21.1 NeoForge.\n\n[Modrinth](https://modrinth.com/mod/portaljs) · [Source code](https://github.com/wolfieboy09/PortalJS/) · [Documentation](https://github.com/wolfieboy09/PortalJS/wiki/)\n\n## Examples\n\n- [Register a glowstone portal frame](glowstone-frame.md)\n",
+    "folder": "addons"
+  },
+  {
+    "title": "Count player logins",
+    "path": "addons/progressivestages/login-count.html",
+    "text": "\nRequires [ProgressiveStages 3.2.0](overview.md).\n\nSave this in `kubejs/server_scripts/progressivestages_login-count.js`. Restart Minecraft.\n\n## Syntax\n\n`ProgressiveStages.addCounter(player, name, delta)` increments a named counter. Read it with `counter(player, name)` or clear it with `resetCounter(player, name)`.\n\n## Example\n\n```javascript\n// Count logins separately for each player.\nPlayerEvents.loggedIn(event => {\n\t// Increment this player's login counter by one.\n\tProgressiveStages.addCounter(event.player, 'logins', 1)\n})\n```\n\n## What it does\n\nOne login set the counter to 1 while a separate counter read 0. Adding two more and resetting returned 3 and then 0.\n",
+    "folder": "addons"
+  },
+  {
+    "title": "ProgressiveStages",
+    "path": "addons/progressivestages/overview.html",
+    "text": "\nProgressiveStages 3.2.0 for Minecraft 1.21.1 NeoForge.\n\n[Modrinth](https://modrinth.com/mod/progressivestages) · [Source code](https://github.com/EnVisione/ProgressiveStages)\n\n## Examples\n\n- [Count player logins](login-count.md)\n",
+    "folder": "addons"
+  },
+  {
+    "title": "Generate bow pulling models",
+    "path": "addons/rangedjs/bow-model.html",
+    "text": "\nRequires [RangedJS 1.3.1-neoforge-1.21.1](overview.md).\n\nSave this in `kubejs/client_scripts/rangedjs_bow-model.js`. Restart Minecraft.\n\n## Syntax\n\n`easyBowModel(id)` generates model data for a bow ID. Provide the matching item, base texture and pulling textures separately. This example only generates assets.\n\n## Example\n\n```javascript\n// Generate client assets after mod resources using this callback.\nClientEvents.generateAssets('after_mods', event => {\n\t// Build the item model for the field bow.\n\tevent.easyBowModel('kubejs:field_bow')\n})\n```\n\n## What it does\n\nThe generated field bow model had three pulling overrides. The last referenced the third pulling model, ending in `bow_pulling_2`.\n\n## Issues\n\n> Registering a new bow with the `bow` item builder stopped Minecraft during startup on RangedJS 1.3.1 with KubeJS 2101.7.2-build.381. Both a bare bow and a bow with custom durability failed because `ProjectileWeaponItemBuilder` expected a missing `UseAnim anim` field. The client model helper worked independently.\n",
+    "folder": "addons"
+  },
+  {
+    "title": "RangedJS",
+    "path": "addons/rangedjs/overview.html",
+    "text": "\nRangedJS 1.3.1-neoforge-1.21.1 for Minecraft 1.21.1 NeoForge.\n\n[CurseForge](https://www.curseforge.com/minecraft/mc-mods/rangedjs-kubejs-addon) · [Modrinth](https://modrinth.com/mod/rangedjs) · [Source code](https://github.com/vomiter-scp-zh/RangedJS) · [Documentation](https://github.com/vomiter-scp-zh/RangedJS/wiki)\n\n## Examples\n\n- [Generate bow pulling models](bow-model.md)\n",
+    "folder": "addons"
+  },
+  {
+    "title": "Log the first HUD frame",
+    "path": "addons/renderjs/hud-frame.html",
+    "text": "\nRequires [RenderJS Renderjs-neoforge1.21-20240928](overview.md).\n\nSave this in `kubejs/client_scripts/renderjs_hud-frame.js`. Restart Minecraft.\n\n## Syntax\n\n`renderGuiEvent` exposes `post(callback)` for work after the HUD draws. `guiWidth()` reads the scaled width.\n\n## Example\n\n```javascript\n// Remember whether this client has already logged the first HUD frame.\nlet seenHud = false\n\n// Listen for the game overlay to finish drawing.\nRenderJSClientEvents.renderGuiEvent(event => {\n\t// Run the callback after the overlay.\n\tevent.post(frame => {\n\t\tif (seenHud || !Client.player) return\n\t\tseenHud = true\n\t\tconsole.info('HUD width positive: ' + (frame.guiGraphics.guiWidth() > 0))\n\t})\n})\n```\n\n## What it does\n\nThe client logged a positive width once when the player’s HUD rendered.\n",
+    "folder": "addons"
+  },
+  {
+    "title": "RenderJS",
+    "path": "addons/renderjs/overview.html",
+    "text": "\nRenderJS Renderjs-neoforge1.21-20240928 for Minecraft 1.21.1 NeoForge.\n\n[CurseForge](https://www.curseforge.com/minecraft/mc-mods/renderjs) · [Modrinth](https://modrinth.com/mod/renderjs) · [Source code](https://github.com/ch1335/RenderJS/tree/main) · [Documentation](https://github.com/ch1335/RenderJS/wiki)\n\n## Examples\n\n- [Log the first HUD frame](hud-frame.md)\n",
+    "folder": "addons"
+  },
+  {
+    "title": "Register a custom brush",
+    "path": "addons/toolsjs/dusting-brush.html",
+    "text": "\nRequires [ToolsJS 0.1.1](overview.md).\n\nSave this in `kubejs/startup_scripts/toolsjs_dusting-brush.js`. Restart Minecraft.\n\n## Syntax\n\n`create(id, type)` selects the brush builder. Set its durability with `maxDamage(points)`. Supply an item texture in your resource pack.\n\n## Example\n\n```javascript\n// Register an item with the supplied item builder.\nStartupEvents.registry('item', event => {\n\t// Use this registry ID and the brush builder.\n\tevent.create('kubejs:dusting_brush', 'brush')\n\t\t.displayName('Dusting Brush')\n\t\t.maxDamage(120)\n})\n```\n\n## What it does\n\nThe registered item was a Minecraft brush with 120 durability.\n",
+    "folder": "addons"
+  },
+  {
+    "title": "ToolsJS",
+    "path": "addons/toolsjs/overview.html",
+    "text": "\nToolsJS 0.1.1 for Minecraft 1.21.1 NeoForge.\n\n[Modrinth](https://modrinth.com/mod/toolsjs) · [Source code](https://github.com/Bluemethyst/ToolsJS)\n\n## Examples\n\n- [Register a custom brush](dusting-brush.md)\n",
+    "folder": "addons"
+  },
+  {
+    "title": "Register a lava delta feature",
+    "path": "addons/worldjs/delta-feature.html",
+    "text": "\nRequires [WorldJS 1.1.1](overview.md).\n\nSave this in `kubejs/server_scripts/worldjs_delta-feature.js`. Restart Minecraft.\n\n## Syntax\n\n`create(id, type)` names the feature and chooses the delta builder. `size` and `rimSize` accept integer providers. `contents` and `rim` set block states.\n\n## Example\n\n```javascript\n// Register a configured feature and supply its builder callback.\nServerEvents.registry('worldgen/configured_feature', event => {\n\t// Give the feature an ID and use the delta feature type.\n\tevent.create('kubejs:lava_pool', 'delta_feature')\n\t\t.size(5)\n\t\t.rimSize(1)\n\t\t.rim('minecraft:calcite')\n\t\t.contents('minecraft:lava')\n})\n```\n\n## What it does\n\nThe configured feature registry contained lava and a calcite rim with size settings of 5 and 1. Placing the feature in a biome requires a separate placement rule.\n",
+    "folder": "addons"
+  },
+  {
+    "title": "WorldJS",
+    "path": "addons/worldjs/overview.html",
+    "text": "\nWorldJS 1.1.1 for Minecraft 1.21.1 NeoForge.\n\n[Modrinth](https://modrinth.com/mod/worldjs) · [Source code](https://github.com/Notenoughmail/WorldJS) · [Documentation](https://notenoughmail.github.io/worldjs/) · [CurseForge](https://www.curseforge.com/minecraft/mc-mods/worldjs-kubejs-addon)\n\n## Examples\n\n- [Register a lava delta feature](delta-feature.md)\n",
+    "folder": "addons"
   },
   {
     "title": "Change items and blocks",
