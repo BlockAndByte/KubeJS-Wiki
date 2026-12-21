@@ -12,14 +12,30 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/block-tag-ids.js`
 
+## Syntax
+
+`ServerEvents.loaded(callback)`
+
+Runs when the server finishes loading.
+
+`Block.getTaggedIds('minecraft:logs')`
+
+## Example
+
 ```javascript
 // List block IDs in a tag.
 ServerEvents.loaded(event => {
+	// Create a diamond hoe stack.
 	const item = Item.of('minecraft:diamond_hoe')
+	// Build its resource ID.
 	const id = Utils.id('minecraft:diamond_hoe')
+	// Get the item to stack mapping.
 	const map = Item.getTypeToStackMap()
+	// List the hoe variants.
 	const list = Item.getVariants(item)
+	// List block IDs in the logs tag.
 	const logs = Block.getTaggedIds('minecraft:logs')
+	// Look up the oak log block.
 	const block = Block.getBlock('minecraft:oak_log')
 	console.info(
 		'types ' +

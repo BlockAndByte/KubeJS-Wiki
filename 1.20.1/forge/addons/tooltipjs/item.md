@@ -14,9 +14,13 @@ Requires [TooltipJS 1.0.1](https://www.curseforge.com/minecraft/mc-mods/tooltipj
 
 `kubejs/client_scripts/tooltipjs_item.js`
 
-## What it does
+## Syntax
 
-Create a tooltip component for a diamond hoe and log its height. The client reported 24 pixels.
+`tjs$TooltipUtil.itemTooltip(stack, size)` builds the item tooltip. Read `height` to check its size in pixels.
+
+## Example
+
+Create a tooltip component for a diamond hoe and log its height.
 
 ```javascript
 // Prepare an item icon for a tooltip.
@@ -26,3 +30,7 @@ ClientEvents.loggedIn(event => {
 	console.info(icon.height)
 })
 ```
+
+## What it does
+
+The client reported 24 pixels.

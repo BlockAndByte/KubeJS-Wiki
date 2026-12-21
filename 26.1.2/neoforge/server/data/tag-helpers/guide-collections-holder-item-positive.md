@@ -18,6 +18,12 @@ related:
 
 Read the result in the server log.
 
+## Syntax
+
+`obj.hasTag(id)` checks the item against a tag ID without the `#` prefix. Compare the known tag with a missing one.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {

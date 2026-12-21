@@ -12,6 +12,14 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/first-left.js`
 
+## Syntax
+
+`ItemEvents.firstLeftClicked(target, callback)`
+
+Hold a stick in the main hand and press the attack button. The target selects the stick and the callback logs the hand. This file registers only the client listener. The server observation used a separate listener.
+
+## Example
+
 ```javascript
 // The first argument selects the item. The function handles matching events.
 ItemEvents.firstLeftClicked('minecraft:stick', event =>

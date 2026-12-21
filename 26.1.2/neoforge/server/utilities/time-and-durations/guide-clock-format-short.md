@@ -19,6 +19,16 @@ related:
 
 Compare the labels for half a second and one and a half seconds in the server log.
 
+## Syntax
+
+`ServerEvents.loaded(callback)`
+
+Runs when the server finishes loading.
+
+`Time.msToString(500)`
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {

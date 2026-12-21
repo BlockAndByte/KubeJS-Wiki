@@ -16,6 +16,21 @@ related:
 
 Use a spare, empty barrel and right-click it with your main hand. Read the result in the server log.
 
+## Syntax
+
+Read `block.entityData` before merging a name so the script can restore the original data.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:barrel'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`block.mergeEntityData({ CustomName: 'Pantry' })`
+
+## Example
+
 ```javascript
 // Match minecraft:barrel, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:barrel', event => {

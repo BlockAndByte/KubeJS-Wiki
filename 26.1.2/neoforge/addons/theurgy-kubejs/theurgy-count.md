@@ -14,6 +14,12 @@ section: Addons
 
 Select the Theurgy class explicitly when Occultism is installed too.
 
+## Syntax
+
+`theurgyResult.of(stack, count)` uses the supplied count. Load the Theurgy class explicitly when Occultism is also present.
+
+## Example
+
 ```javascript
 // Run after the player enters the world.
 PlayerEvents.loggedIn(event => {
@@ -28,8 +34,8 @@ PlayerEvents.loggedIn(event => {
 
 ## What it does
 
-The stack contains seven sticks. With both integrations installed, the global RecipeResult name resolved to Occultism.
+The stack contains seven sticks. With both integrations installed, the global `RecipeResult` name resolved to Occultism.
 
 ## Stack results
 
-A stack of three sticks retained count three. Passing a single stick stack and an explicit count of seven produced seven sticks. The explicit Theurgy wrapper selected the correct helper with Occultism installed.
+A stack of three sticks retained count three. See [how to preserve the original stack count](theurgy-stack-wrapper.md).

@@ -16,6 +16,14 @@ After joining, send `Client.player.sendData('begin')` once from a client tick ha
 
 `kubejs/server_scripts/cancel-toss.js`
 
+Start with an empty inventory and a safe platform under (0, 80, 0) in the Overworld. The test moves the player, replaces the held stack and discards nearby dropped items.
+
+## Syntax
+
+`ItemEvents.dropped(item, callback)` receives the tossed item. Compare the world entity count with the player inventory after cancellation.
+
+## Example
+
 ```javascript
 // Check a canceled item drop.
 let mode = ''
@@ -34,12 +42,16 @@ ItemEvents.canPickUp('minecraft:diamond', event => {
 ItemEvents.pickedUp('minecraft:diamond', event => calls.push('got'))
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('begin', event => {
+	// Select the Overworld.
 	const l = event.server.overworld()
+	// Use the message sender.
 	const p = event.player
+	// Read their inventory.
 	const inv = p.getInventory()
 
 	// Move to the given X, Y and Z coordinates. Y sets the height.
 	p.setPosition(0, 80, 0)
+	// Identify the diamond item.
 	const diamond = Item.of('minecraft:diamond').item
 	function toss(block) {
 		mode = block
@@ -48,7 +60,9 @@ NetworkEvents.dataReceived('begin', event => {
 			Java.loadClass('net.minecraft.world.InteractionHand').MAIN_HAND,
 			Item.of('minecraft:diamond')
 		)
+		// Attempt the drop.
 		const ok = p.drop(false)
+		// Collect nearby item entities.
 		const found = l
 			// Check a canceled item drop.
 			.getEntities(null, p.boundingBox.inflate(4))
@@ -61,6 +75,7 @@ NetworkEvents.dataReceived('begin', event => {
 	}
 	toss('drop')
 
+	// Keep the allowed drop for the pickup check.
 	const item = toss('allow')
 	function touch(block) {
 		mode = block
@@ -82,4 +97,4 @@ ItemEvents.dropped ran when the player threw a diamond from their hand.
 
 ## Issues
 
-Calling event.cancel() still left one diamond entity in the world and none in the inventory. Do not rely on this handler to keep a thrown item in the player's hand.
+> Calling event.cancel() still left one diamond entity in the world and none in the inventory. Do not rely on this handler to keep a thrown item in the player's hand.

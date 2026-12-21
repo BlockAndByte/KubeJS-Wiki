@@ -12,14 +12,27 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/attribute-map-original.js`
 
+Use an isolated game. This temporarily edits the shared item definitions, affecting more than one stack.
+
+## Syntax
+
+`item.kjs$getAttributeMap()` reads the item definition’s attribute map. The test assumes it has at least one entry.
+
+## Example
+
 ```javascript
 // Read an item attribute map.
 ServerEvents.loaded(event => {
 	function check(id) {
+		// Select the underlying item definition.
 		const item = Item.of('minecraft:' + id).item
+		// Save its original attribute map.
 		const original = item.kjs$getAttributeMap()
+		// Record the initial number of entries.
 		const count = original.size()
+		// Request the editable map.
 		const map = item.kjs$getMutableAttributeMap()
+		// Choose one entry to remove.
 		const first = map.entries().iterator().next()
 		try {
 			// Read an item attribute map.

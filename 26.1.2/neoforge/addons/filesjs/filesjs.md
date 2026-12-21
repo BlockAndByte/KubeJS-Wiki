@@ -10,7 +10,7 @@ Read and write files, watch directories and create backups. Use a dedicated exam
 
 ## Dependencies
 
-Use KubeJS with Better Advanced Tooltips on Minecraft 26.1.2 NeoForge. The examples use FilesJS 1.1.0.
+FilesJS 1.1.0 requires KubeJS and Better Advanced Tooltips on both the client and server. Use Better Advanced Tooltips `2601.1.0-build.10` or newer for Minecraft 26.1.2 NeoForge.
 
 ## Guides
 

@@ -14,9 +14,13 @@ Requires [Tactical JS 1.0.0](https://modrinth.com/mod/tactical-js/version/Ssb53n
 
 `kubejs/startup_scripts/tactical-js_melee.js`
 
-## What it does
+## Syntax
 
-The startup callback set `global.hasMeleeEntry` to true when an entry loaded.
+`TacticalJSEvents.meleeIndexLoad(callback)`
+
+Runs when `TacticalJSEvents.meleeIndexLoad` fires.
+
+## Example
 
 ```javascript
 // Record whether a melee index entry was loaded.
@@ -24,3 +28,7 @@ TacticalJSEvents.meleeIndexLoad(event => {
 	global.hasMeleeEntry = true
 })
 ```
+
+## What it does
+
+The startup callback set `global.hasMeleeEntry` to true when an entry loaded.

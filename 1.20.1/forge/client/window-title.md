@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/client_scripts/window-title.js`. Restart Minecraft.
 
+## Syntax
+
+`Client.title = text`
+
+Assign the temporary title, read it from the client settings and restore the previous title.
+
+## Example
+
 ```javascript
 // Count ticks with an active player and level.
 let ticks=0

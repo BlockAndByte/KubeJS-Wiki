@@ -14,9 +14,16 @@ Requires [KubeJS Nature’s Aura 1.0.2](https://modrinth.com/mod/kubejs-natures-
 
 `kubejs/startup_scripts/kubejs-natures-aura_cache.js`
 
-## What it does
+## Syntax
 
-Registers `kubejs:spare_cache` on the integrated server. Storage capacity was not measured.
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'spare_cache'` | The registry name for the new entry. |
+| `type` | `'naturesaura:aura_cache'` | Selects the builder type. |
+
+## Example
 
 ```javascript
 // Register a new aura cache item.
@@ -25,3 +32,7 @@ StartupEvents.registry('item', event => {
 	event.create('spare_cache', 'naturesaura:aura_cache')
 })
 ```
+
+## What it does
+
+Registers `kubejs:spare_cache` on the integrated server. Storage capacity was not measured.

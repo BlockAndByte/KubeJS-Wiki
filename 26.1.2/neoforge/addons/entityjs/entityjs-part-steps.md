@@ -14,6 +14,12 @@ section: Addons
 
 Stand on a level sandstone floor with five clear blocks to the east. Reload the scripts and check the server log.
 
+## Syntax
+
+Use `nextStep` to supply a step distance and `playStepSound` to count calls. The local helper compares distances of 1 and 20 over three identical moves.
+
+## Example
+
 ```javascript
 // Count step callbacks while a detached part moves over a flat floor.
 function countPartSteps(player, distance) {

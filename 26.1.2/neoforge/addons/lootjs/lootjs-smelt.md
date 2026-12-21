@@ -14,6 +14,14 @@ section: Addons
 
 This example replaces the contents of the vanilla bonus chest. Use it on its own.
 
+This example replaces all original bonus chest loot. Run it separately from other examples that clear the same table.
+
+## Syntax
+
+Use `.smelt()` on the iron ore entry to return the smelting result.
+
+## Example
+
 ```javascript
 // Edit the bonus chest with LootJS
 LootJS.lootTables(event => {

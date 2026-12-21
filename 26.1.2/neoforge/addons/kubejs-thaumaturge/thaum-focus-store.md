@@ -14,6 +14,14 @@ section: Addons
 
 Write a spell to a focus and check the saved value.
 
+## Syntax
+
+`Spells.setSpell(focus, spell)` stores the chain. Compare the value returned by `Spells.spellOf(focus)` with the original.
+
+This runs once per script load for the first player whose tick reaches the callback.
+
+## Example
+
 ```javascript
 // Run once on the first player tick after the script loads.
 let focusstoreChecked = false

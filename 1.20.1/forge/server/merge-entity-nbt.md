@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/server_scripts/merge-entity-nbt.js`. Start the server.
 
+## Syntax
+
+`event.entity.mergeNbt(data)`
+
+Supply the name as JSON text and enable its visibility. The listener skips pigs that already have a name.
+
+## Example
+
 ```javascript
 // Name newly spawned pigs that have no custom name.
 EntityEvents.spawned('minecraft:pig', event => {

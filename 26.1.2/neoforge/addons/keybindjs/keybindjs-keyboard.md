@@ -14,6 +14,12 @@ section: Addons
 
 Register a Shift shortcut in the movement category with KeyBindJS.
 
+## Syntax
+
+`event.create(name, keyCode, category)` defines the mapping. Chain `.addModifier(KeyModifier.SHIFT)` to require Shift.
+
+## Example
+
 ```javascript
 // Add a keyboard mapping with the Shift modifier
 KeyBindJSEvents.register(event => {

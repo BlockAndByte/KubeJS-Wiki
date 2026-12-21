@@ -18,20 +18,35 @@ related:
 
 Use a spare, empty barrel and right-click it with your main hand. Read the result in the server log.
 
+## Syntax
+
+`inv.count()` totals individual items. Compare `inv.countNonEmpty()` for occupied slots.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:barrel'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`inv.count()`
+
+## Example
+
 ```javascript
 // Match minecraft:barrel, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:barrel', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.
 	const block = event.block
-	// Store the inventory result in inv.
+	// Read the clicked block inventory.
 	const inv = block.inventory
 	if (!inv.empty) return
 	// inv.insertItem: index, stack, simulate only. Item.of: item, count.
 	inv.insertItem(2, Item.of('minecraft:stick', 3), false)
 	// Index, stack, simulate only.
 	inv.insertItem(4, Item.of('minecraft:diamond_hoe'), false)
-	// Set the initial counts value.
+	// Compare slot indices, item counts and occupied slots before cleanup.
 	const counts = [
 		inv.find(),
 		inv.find('minecraft:diamond_hoe'),

@@ -14,6 +14,18 @@ section: Addons
 
 Register an Eye of Ender as an extender and insert it into the extender slot of a basic Ender Cell.
 
+## Syntax
+
+`event.add(item, capacity, stored)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `'minecraft:ender_eye'` | The extender item consumed by the Ender Cell. |
+| `capacity` | `10000` | Capacity added to the channel, in FE. |
+| `stored` | `500` | Energy added to the channel, in FE. |
+
+## Example
+
 ```javascript
 // Register an item that increases an Ender channel's capacity.
 PowahEvents.registerEnderExtenders(event => {

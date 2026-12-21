@@ -12,15 +12,25 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/regex.js`
 
+## Syntax
+
+`Utils.regex(pattern, flags)` builds the pattern. Omit the flags for the default comparison.
+
+## Example
+
 ```javascript
 // Build a regular expression.
 ServerEvents.loaded(event => {
+	// Create a list for sampling.
 	const list = Utils.newList()
 	list.add('one')
+	// Prepare a key-value lookup.
 	const map = Utils.newMap()
 	// Build a regular expression.
 	map.put('key', 'value')
+	// Seed the first generator.
 	const seed = Utils.newRandom(42)
+	// Repeat the seed for comparison.
 	const other = Utils.newRandom(42)
 	// Build a regular expression.
 	const id = Utils.id('minecraft', 'diamond_hoe')

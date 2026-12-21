@@ -14,6 +14,12 @@ section: Addons
 
 Rebuild the AE2 matter ball recipe using its original ID and weight.
 
+## Syntax
+
+`event.recipes.ae2.matter_cannon(item, weight)` takes the ammunition ID and weight. Set the original recipe ID on the replacement.
+
+## Example
+
 ```javascript
 // Recreate the existing ammunition recipe.
 ServerEvents.recipes(event => {

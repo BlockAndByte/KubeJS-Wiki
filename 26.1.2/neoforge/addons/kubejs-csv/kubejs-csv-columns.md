@@ -14,6 +14,12 @@ section: Addons
 
 Use KubeJS CSV to combine the fields from two records.
 
+## Syntax
+
+`CsvIO.toString(rows)` builds a header from the keys across both objects. A missing key leaves an empty cell.
+
+## Example
+
 ```javascript
 // Build a CSV string from rows with different fields
 const text = CsvIO.toString([

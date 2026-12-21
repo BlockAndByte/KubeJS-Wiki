@@ -16,6 +16,16 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`ServerEvents.loaded(callback)`
+
+Runs when the server finishes loading.
+
+`KMath.lerp(0.25, 10, 30)` Fraction, start, end.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {

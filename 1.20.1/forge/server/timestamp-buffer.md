@@ -12,13 +12,24 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/timestamp-buffer.js`
 
+## Syntax
+
+`U.appendTimestamp(buffer, calendar)` appends the time without replacing the existing prefix.
+
+## Example
+
 ```javascript
 // Append a clock time.
 ServerEvents.loaded(event => {
+	// Load utility functions.
 	const U = Java.loadClass('dev.latvian.mods.kubejs.util.UtilsJS')
+	// Load a text buffer.
 	const B = Java.loadClass('java.lang.StringBuilder')
+	// Load the calendar class.
 	const Calendar = Java.loadClass('java.util.Calendar')
+	// Start the buffer with a prefix.
 	const out = new B('tick ')
+	// Read a calendar instance.
 	const c = Calendar.getInstance()
 	// Append a clock time.
 	c.set(2022, 0, 1, 1, 5, 9)
@@ -28,6 +39,7 @@ ServerEvents.loaded(event => {
 	c.set(2022, 0, 1, 23, 42, 12)
 	// Append a clock time.
 	U.appendTimestamp(out, c)
+	// Resolve the example file.
 	const file = U.getFileFromPath('kubejs/server_scripts/probe.js')
 	console.info(
 		'format ' +

@@ -14,6 +14,12 @@ section: Addons
 
 Change one field while keeping the other fields.
 
+## Syntax
+
+`CommonSync.assign(stock, { apples: 5 })` Target, properties to copy.
+
+## Example
+
 ```javascript
 // Store two counts under the same key.
 // Key, initial value.

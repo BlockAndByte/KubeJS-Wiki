@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/client_scripts/language-map.js`. Restart Minecraft.
 
+## Syntax
+
+`event.addAll(namespace, map)` imports translations for a namespace. The first call demonstrates the form with only a map.
+
+## Example
+
 ```javascript
 // Use the English locale and its language event.
 ClientEvents.lang('en_us',event=>{

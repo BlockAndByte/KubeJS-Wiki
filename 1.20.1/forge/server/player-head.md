@@ -12,10 +12,18 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/player-head.js`
 
+## Syntax
+
+`Item.playerHead(name)` creates a named head. The UUID examples inspect stored owner data.
+
+## Example
+
 ```javascript
 // Create a named player head.
 ServerEvents.loaded(event => {
+	// Use a player name first.
 	const named = Item.playerHead('Alex')
+	// Prepare the test owner UUID.
 	const uuid = Java.loadClass('java.util.UUID').fromString(
 		'00000000-0000-0000-0000-000000000001'
 	)
@@ -23,7 +31,9 @@ ServerEvents.loaded(event => {
 	const custom = Item.playerHead(uuid, 'e30=')
 	// Create a named player head.
 	const blank = Item.playerHead(uuid, '')
+	// Use a texture URL.
 	const byUrl = Item.playerHeadFromUrl('https://textures.minecraft.net/texture/abcd')
+	// Compare the hash-only form.
 	const byHash = Item.playerHeadFromSkinHash('abcd')
 	function data(s) {
 		return s.nbt.getCompound('SkullOwner')

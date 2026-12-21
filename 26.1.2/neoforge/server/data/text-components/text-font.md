@@ -16,6 +16,12 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`.font(id)` selects a font by its resource ID. The example reads the selection from `style.font`.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {

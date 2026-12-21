@@ -12,14 +12,23 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/damage-statistics.js`
 
+## Syntax
+
+`p.stats` exposes separate damage counters. The example reads the Forge test player’s values.
+
+## Example
+
 ```javascript
 // Read damage counters.
 ServerEvents.loaded(event => {
+	// Get a Forge test player.
 	const p = Java.loadClass('net.minecraftforge.common.util.FakePlayerFactory').getMinecraft(
 		event.server.overworld()
 	)
 
+	// Load vanilla statistics.
 	const S = Java.loadClass('net.minecraft.stats.Stats')
+	// Access the player counters.
 	const s = p.stats
 	// Read damage counters.
 	s.set(Utils.getStat(S.PLAY_TIME), 1)

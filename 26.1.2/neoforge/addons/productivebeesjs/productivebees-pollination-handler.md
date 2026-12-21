@@ -15,6 +15,12 @@ section: Addons
 
 Cancel pollination for the diamond bee only.
 
+## Syntax
+
+Match `event.beeId` before calling `event.cancel()` inside `ProductiveBeesEvents.beePollination`.
+
+## Example
+
 ```javascript
 // Cancel pollination for the diamond bee only.
 ProductiveBeesEvents.beePollination(event => {

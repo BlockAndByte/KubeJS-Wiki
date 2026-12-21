@@ -16,6 +16,19 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`LevelEvents.loaded(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:overworld'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `LevelEvents.loaded` fires. |
+
+`event.level.server.persistentData.putBoolean('audit_overworld_loaded', true)` Key, value.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 // Dimension, event handler.

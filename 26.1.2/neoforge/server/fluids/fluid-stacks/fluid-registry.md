@@ -16,10 +16,16 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+Read `mod` for the namespace, `idLocation` for the fluid ID, `key` for the entry and `registryId` for its registry.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the water result in water.
+	// Create a water stack with an amount of 250.
 	const water = Fluid.water(250)
 	console.info(
 		'fluid-registry ' +

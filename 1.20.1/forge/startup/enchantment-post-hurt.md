@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/startup_scripts/enchantment-post-hurt.js`. Restart the server.
 
+Run one example per registry ID. Other articles reuse this ID with different callbacks.
+
+## Syntax
+
+`.postHurt(callback)` supplies the user, other entity and level. The callback writes the level on the user.
+
+## Example
+
 ```javascript
 // Select the enchantment registry and supply a callback.
 StartupEvents.registry('enchantment', event => {

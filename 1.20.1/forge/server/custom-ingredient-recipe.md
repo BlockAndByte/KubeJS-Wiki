@@ -12,6 +12,14 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/custom-ingredient-recipe.js`
 
+## Syntax
+
+`Ingredient.custom(parent, predicate)`
+
+Supply a stick as the parent and test the stack count. Compare the original filter with the ingredient in the loaded hoe recipe.
+
+## Example
+
 ```javascript
 // Check a custom ingredient after recipe loading.
 ServerEvents.recipes(event => {
@@ -27,11 +35,17 @@ ServerEvents.recipes(event => {
 		})
 		.id('kubejs:counted_hoe')
 })
+// Compare both recipes after loading.
 ServerEvents.loaded(event => {
+	// Access the recipe manager through the server.
 	const s = event.server
+	// Load the vanilla hoe for comparison.
 	const vanilla = s.recipeManager.byKey(Utils.id('minecraft:diamond_hoe')).get()
+	// Find the hoe with the custom handle.
 	const r = s.recipeManager.byKey(Utils.id('kubejs:counted_hoe')).get()
+	// Load a temporary crafting grid.
 	const Grid = Java.loadClass('net.minecraft.world.inventory.TransientCraftingContainer')
+	// Use a simulated player for the grid menu.
 	const p = Java.loadClass('net.minecraftforge.common.util.FakePlayerFactory').getMinecraft(
 		s.overworld()
 	)
@@ -61,6 +75,7 @@ ServerEvents.loaded(event => {
 				match('minecraft:stick', 2)
 			].join('/')
 	)
+	// Inspect the final stack in the lower handle slot.
 	const stack = grid.getItem(7)
 	console.info(
 		'control ' +
@@ -81,4 +96,4 @@ A custom stick ingredient required a count above one. The original ingredient ac
 
 ## Issues
 
-The ingredient stored in the loaded shaped recipe rejected the two sticks even though its JSON retained a UUID. The recipe failed to match with one stick, two sticks or two coal in the lower handle slot. A standalone predicate test alone does not establish that the loaded recipe works.
+> The ingredient stored in the loaded shaped recipe rejected the two sticks even though its JSON retained a UUID. The recipe failed to match with one stick, two sticks or two coal in the lower handle slot. A standalone predicate test alone does not establish that the loaded recipe works.

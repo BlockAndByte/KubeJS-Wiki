@@ -18,6 +18,21 @@ related:
 
 Right-click an oak log with your main hand. Read the result in the server log.
 
+## Syntax
+
+Compare `block.playersInRadius` with `block.getPlayersInRadius(4)` for a four-block search.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:oak_log'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`block.getPlayersInRadius(4)`
+
+## Example
+
 ```javascript
 // Match minecraft:oak_log, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:oak_log', event => {

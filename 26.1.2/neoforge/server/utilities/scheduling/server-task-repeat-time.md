@@ -16,6 +16,12 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`server.scheduleRepeating(delay, callback)` repeats the callback every 50 milliseconds. The callback receives its task handle.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {

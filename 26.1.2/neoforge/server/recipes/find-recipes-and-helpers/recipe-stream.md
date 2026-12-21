@@ -16,6 +16,18 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`event.recipeStream(filter).count()` consumes the stream and returns the number of matches.
+
+`ServerEvents.recipes(callback)`
+
+Runs while recipes are being built.
+
+`event.recipeStream({ id: 'minecraft:glass' })`
+
+## Example
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {

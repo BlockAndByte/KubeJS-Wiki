@@ -17,6 +17,21 @@ related:
 
 Right-click a red wool with your main hand. Read the result in the server log.
 
+## Syntax
+
+`player.notify(data)` takes a message object. The `duration` field is in milliseconds, so `3000` requests three seconds.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:red_wool'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+The hand check skips offhand clicks.
+
+## Example
+
 ```javascript
 // Match minecraft:red_wool, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:red_wool', event => {

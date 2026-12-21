@@ -12,6 +12,14 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `kubejs/startup_scripts/client-init.js`
 
+## Syntax
+
+`ClientEvents.init(callback)`
+
+Register the callback in startup scripts and look for `init` during client initialization.
+
+## Example
+
 ```javascript
 // Handle client initialization.
 ClientEvents.init(event => console.info('init'))

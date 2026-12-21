@@ -16,18 +16,24 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`Components.mapToString(builder, ops, map)` writes the supplied map into a string builder using NBT operations.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Load the DataComponentWrapper Java class.
 	const Components = Java.loadClass('dev.latvian.mods.kubejs.component.DataComponentWrapper')
-	// Load the NbtOps Java class.
+	// Use the shared NBT operations instance.
 	const ops = Java.loadClass('net.minecraft.nbt.NbtOps').INSTANCE
 	// Load the StringBuilder Java class.
 	const Builder = Java.loadClass('java.lang.StringBuilder')
 	console.info(
 		'data-component-map-text ' +
-			// Builder, ops, map.
+			// Pass the destination builder, NBT operations and damage map.
 			Components.mapToString(
 				new Builder(),
 				ops,

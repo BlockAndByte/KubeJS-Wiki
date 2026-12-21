@@ -14,6 +14,12 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+Read `iron.incorrectBlocksForDropsTag` on a local copy of the iron material.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {

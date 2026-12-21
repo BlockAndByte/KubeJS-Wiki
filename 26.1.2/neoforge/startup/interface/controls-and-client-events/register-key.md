@@ -14,6 +14,12 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+Inside `KeyBindEvents.registry`, use `event.register(id).inGame().defaultKey(key)` or `event.register(id, key).inGame()`. The client listener uses the binding ID, not the key name.
+
+## Examples
+
 ```javascript
 // Register the content below during startup.
 KeyBindEvents.registry(event => {

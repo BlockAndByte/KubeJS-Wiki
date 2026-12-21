@@ -16,10 +16,16 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`Ingredient.isIngredientLike(value)` checks the object as supplied. A string ID can be converted by `Ingredient.of` even though this check returns false.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the of result in ingredient.
+	// Match a diamond.
 	const ingredient = Ingredient.of('minecraft:diamond')
 	console.info(
 		'ingredient-like ' +

@@ -12,9 +12,16 @@ Look for `with-count` in the log.
 
 Save this in `kubejs/server_scripts/with-count.js`. Start the server.
 
+## Syntax
+
+`stack.withCount(count)` returns a stack with the specified quantity.
+
+## Example
+
 ```javascript
 // Copy a stack with a different count.
 ServerEvents.loaded(event => {
+	// Start with one plain stick.
 	const s = Item.of('minecraft:stick')
 	// Build a stack from the item and the requested count.
 	const pair = Item.of(s, 2)

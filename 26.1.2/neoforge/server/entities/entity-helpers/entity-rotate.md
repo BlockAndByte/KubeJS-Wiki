@@ -18,6 +18,19 @@ related:
 
 Right-click an oak log with your main hand. The example uses an unspawned entity. Read the result in the server log.
 
+## Syntax
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:oak_log'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`mob.setRotation(90, 15)` Yaw, pitch.
+
+## Example
+
 ```javascript
 // Match minecraft:oak_log, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:oak_log', event => {
@@ -29,7 +42,7 @@ BlockEvents.rightClicked('minecraft:oak_log', event => {
 	mob.setPosition(block)
 	// Yaw, pitch.
 	mob.setRotation(90, 15)
-	// Store the facing result in facing.
+	// Read the direction the mob faces.
 	const facing = mob.facing
 	// X, y, z, yaw, pitch.
 	mob.setPositionAndRotation(block.x, block.y, block.z, 180, 30)

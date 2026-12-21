@@ -14,9 +14,22 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/command-export-registries.js`
 
+The timed example needs a connected player when the command runs. You can also run the command directly from in-game chat.
+
+## Syntax
+
+`ClientEvents.tick(callback)`
+
+Runs on each client tick.
+
+`Client.player.connection.sendCommand('kjs export')`
+
+## Example
+
 ```javascript
 // Export registry and mod data.
 let ticks = 0
+// Send the scheduled command from the connected client.
 ClientEvents.tick(event => {
 	if (++ticks === 30) Client.player.connection.sendCommand('kjs export')
 })

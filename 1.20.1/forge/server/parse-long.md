@@ -12,9 +12,16 @@ Look for `parse-long` in the log.
 
 Save this in `kubejs/server_scripts/parse-long.js`. Start the server.
 
+## Syntax
+
+`Helpers.parseLong(text, fallback)` uses the second value when the text cannot be parsed.
+
+## Example
+
 ```javascript
 // Parse a number with a fallback.
 ServerEvents.loaded(event => {
+	// Load number and duration helpers.
 	const Helpers = Java.loadClass('dev.latvian.mods.kubejs.util.UtilsJS')
 	console.info(
 		'parse-long duration ' +

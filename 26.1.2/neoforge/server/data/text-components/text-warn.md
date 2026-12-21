@@ -16,6 +16,12 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+Compare `Text.info(message)` and `Text.warn(message)` by reading the resulting component strings.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {

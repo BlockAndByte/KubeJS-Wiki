@@ -18,6 +18,21 @@ related:
 
 In a test world, place a fresh block in an empty space with `/setblock ~ ~ ~1 kubejs:block_hook_storage_limit`. Right-click it while holding stone and check the server log.
 
+## Syntax
+
+`inv.getSlotLimit(index)` reports the slot limit. The item’s own stack limit can be lower.
+
+`StartupEvents.registry(registry, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `registry` | `'block'` | Selects the registry to work with. |
+| `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
+
+`inv.getSlotLimit(0)` Store the slot limit result in result.
+
+## Example
+
 ```javascript
 // Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {

@@ -14,6 +14,12 @@ section: Addons
 
 Read the weight assigned to an item string.
 
+## Syntax
+
+`WeightedRecipeResult.ofString(itemId)` creates an output with the default weight. Read it with `.weight()`.
+
+## Example
+
 ```javascript
 // Run once on the first player tick after the script loads.
 let weightdefaultChecked = false

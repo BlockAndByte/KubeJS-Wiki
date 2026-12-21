@@ -12,16 +12,28 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/get-version.js`
 
+## Syntax
+
+`Platform.getInfo(id).version` reads one mod’s version. Check the ID before requesting metadata.
+
+## Example
+
 ```javascript
 // Read the installed mod version.
 ServerEvents.loaded(event => {
+	// Read KubeJS metadata.
 	const info = Platform.getInfo('kubejs')
+	// Select a missing mod ID.
 	const id = 'audit_missing_mod'
+	// Check before lookup.
 	const absent = Platform.isLoaded(id)
+	// Request metadata for the missing ID.
 	const unknown = Platform.getInfo(id)
+	// Check again after lookup.
 	const changed = Platform.isLoaded(id)
 	// Read the installed mod version.
 	Platform.setModName(id, 'Sample')
+	// Read the custom display name.
 	const custom = unknown.customName
 	Platform.getMods().remove(id)
 	console.info(

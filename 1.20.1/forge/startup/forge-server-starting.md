@@ -12,6 +12,19 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `kubejs/startup_scripts/forge-server-starting.js`
 
+## Syntax
+
+`ForgeModEvents.onEvent(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `ForgeModEvents.onEvent` fires. |
+
+`global.observedBuses.push('common')`
+
+## Example
+
 ```javascript
 // Compare Forge server startup with KubeJS loading.
 global.observedBuses = []

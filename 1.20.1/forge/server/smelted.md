@@ -12,6 +12,19 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/smelted.js`
 
+## Syntax
+
+`ItemEvents.smelted(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:iron_ingot'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `ItemEvents.smelted` fires. |
+
+The example reads `event.item` from the callback parameter.
+
+## Example
+
 ```javascript
 // The first argument selects the item. The function handles matching events.
 ItemEvents.smelted('minecraft:iron_ingot', event =>
@@ -21,4 +34,4 @@ ItemEvents.smelted('minecraft:iron_ingot', event =>
 
 ## What it does
 
-Filter `ItemEvents.smelted` by `minecraft:iron_ingot`. The output slot started empty. Taking the finished ingot from the furnace delivered the event and added one ingot to the inventory. The event kept both the player and the iron ingot result.
+Take the finished iron ingot from the furnace to trigger the listener. It logs `smelted minecraft:iron_ingot`. The output slot started empty and the inventory gained one ingot.

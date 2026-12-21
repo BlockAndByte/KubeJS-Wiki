@@ -12,6 +12,12 @@ Requires Just Enough Items 15.75.0.244 and MezzConfig 0.7.5. Disable REI for thi
 
 Save this in `kubejs/client_scripts/jei-information.js`. Restart Minecraft.
 
+## Syntax
+
+`event.addItem(item, lines)` attaches a list of text lines to an item in JEI.
+
+## Example
+
 ```javascript
 // Register a description for JEI.
 JEIEvents.information(event => {

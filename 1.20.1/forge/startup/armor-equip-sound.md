@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/startup_scripts/armor-equip-sound.js`. Restart the server.
 
+## Syntax
+
+`ItemEvents.armorTierRegistry(callback)`
+
+Runs when `ItemEvents.armorTierRegistry` fires.
+
+## Example
+
 ```javascript
 // Define an armor tier at startup.
 ItemEvents.armorTierRegistry(event=>{

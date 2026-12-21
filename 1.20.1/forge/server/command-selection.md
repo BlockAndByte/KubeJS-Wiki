@@ -12,6 +12,16 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/command-selection.js`
 
+## Syntax
+
+`ServerEvents.commandRegistry(callback)`
+
+Runs when `ServerEvents.commandRegistry` fires.
+
+The example reads `event.selection` from the callback parameter.
+
+## Example
+
 ```javascript
 // Identify an integrated command registry.
 ServerEvents.commandRegistry(event =>

@@ -12,6 +12,12 @@ Requires Roughly Enough Items 12.1.785 and Cloth Config 11.1.165. Disable JEI an
 
 Save this in `kubejs/client_scripts/rei-group-entries.js`. Restart Minecraft.
 
+## Syntax
+
+`event.groupItems(id, label, ingredient)` groups entries under a collapsible label. The ingredient selects the two hoes.
+
+## Example
+
 ```javascript
 // Create a collapsible group for two hoes.
 REIEvents.groupEntries(event => {

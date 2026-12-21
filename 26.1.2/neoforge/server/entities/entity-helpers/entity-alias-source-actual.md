@@ -16,6 +16,12 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`mob.damageSources().mobAttack(mob)` builds a damage source. Read `source.actual` for the entity responsible.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {

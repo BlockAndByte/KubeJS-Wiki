@@ -18,6 +18,21 @@ related:
 
 Right-click a white wool with your main hand. Read the result in the server log.
 
+## Syntax
+
+`player.mouseItem` reads or replaces the stack on the menu cursor.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:white_wool'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`event.hand.name()`
+
+## Example
+
 ```javascript
 // Match minecraft:white_wool, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:white_wool', event => {

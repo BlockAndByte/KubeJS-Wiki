@@ -12,10 +12,18 @@ Look for `regex-parse` in the log.
 
 Save this in `kubejs/server_scripts/regex-parse.js`. Start the server.
 
+## Syntax
+
+`Helpers.parseRegex(text)` reads a slash-delimited pattern. The `i` flag requests case-insensitive matching.
+
+## Example
+
 ```javascript
 // Parse a case-insensitive pattern.
 ServerEvents.loaded(event => {
+	// Load the regex parser.
 	const Helpers = Java.loadClass('dev.latvian.mods.kubejs.util.UtilsJS')
+	// Build a case-insensitive pattern.
 	const pattern = Helpers.parseRegex('/stone/i')
 	console.info(
 		'regex-parse regex ' +

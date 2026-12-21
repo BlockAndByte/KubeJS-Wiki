@@ -14,9 +14,11 @@ Requires [OpticalJS 1.1.1](https://www.curseforge.com/minecraft/mc-mods/opticalj
 
 `kubejs/server_scripts/opticaljs_mirror.js`
 
-## What it does
+## Syntax
 
-The existing recipe matched the filter and reported `create_optical:focusing`. This example uses the core recipe filter with Create Optical installed. It does not test the OpticalJS recipe constructor.
+`event.forEachRecipe(filter, callback)` finds the original recipe by ID. Run this lookup before replacing the mirror recipe because the replacement has a different ID.
+
+## Example
 
 ```javascript
 // Look up the existing mirror recipe instead of replacing it.
@@ -27,3 +29,7 @@ ServerEvents.recipes(event => {
 	})
 })
 ```
+
+## What it does
+
+The existing recipe matched the filter and reported `create_optical:focusing`. This example uses the core recipe filter with Create Optical installed. It does not test the OpticalJS recipe constructor.

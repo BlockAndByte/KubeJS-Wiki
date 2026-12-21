@@ -47,6 +47,7 @@ directory: true
 
 ## Item tags
 
+- [Change item tag membership](../server/add-item-tag-entries.md)
 - [Check a queued tag change](../server/tag-action-queue.md)
 - [Clear an item tag](../server/clear-item-tag.md)
 - [Combine a pattern and a list in a tag filter](../server/tag-regex-list.md)

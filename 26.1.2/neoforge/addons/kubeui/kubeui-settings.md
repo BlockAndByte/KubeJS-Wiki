@@ -24,6 +24,8 @@ For a settings screen, start with a schema. Both forms of `configScreen` built t
 
 Calling onboarding twice with the same ID ran the callback once. Registering a section added one entry. The test profile appeared in the profile list. Clearing the sidebar removed the item entry, while clearing the HUD emptied both the label and bar collections.
 
+To restore a setting later, export a profile with `KubeUISettingsHub` before changing it. Importing the profile restored the original value.
+
 ## Follow another player
 
 Adding a friend affected only the caller's list. A duplicate addition returned false. With activity notifications enabled, the player received an alert when the friend joined. Setting a custom presence and resetting it to `online` changed the reported status. The client block list accepted and removed the same player ID.

@@ -14,6 +14,12 @@ section: Addons
 
 Build a negated condition for stage one.
 
+## Syntax
+
+`Thaumaturge.gate(entryId, stage, negate)` records the stage and negates the condition when the last value is true.
+
+## Example
+
 ```javascript
 // Build a negated condition for stage one.
 PlayerEvents.loggedIn(event => {

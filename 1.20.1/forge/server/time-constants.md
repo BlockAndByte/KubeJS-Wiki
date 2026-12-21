@@ -12,16 +12,25 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/time-constants.js`
 
+## Syntax
+
+`SECOND` represents a second in milliseconds. The minute and hour constants use the same unit.
+
+## Example
+
 ```javascript
 // Read time constants in milliseconds.
 ServerEvents.loaded(event => {
 	// Read time constants in milliseconds.
 	const key = new ResourceLocation('minecraft', 'stone')
+	// Parse the example UUID.
 	const id = UUID.fromString('12345678-1234-1234-1234-123456789abc')
+	// Build a timed notification.
 	const note = Notification.make(n => {
 		n.text = Component.of('Oak')
 		n.duration = Duration.ofSeconds(2)
 	})
+	// Prepare the example output.
 	const result = OutputItem.of('minecraft:diamond_hoe')
 	console.info(
 		'base ' +

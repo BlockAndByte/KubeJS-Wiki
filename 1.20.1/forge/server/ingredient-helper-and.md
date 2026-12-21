@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/server_scripts/ingredient-helper-and.js`. Start the server.
 
+## Syntax
+
+`IngredientHelper.and([pattern, wood])`
+
+Both filters must match. This example constructs the filter without logging a result.
+
+## Example
+
 ```javascript
 // Prepare the filter after server startup.
 ServerEvents.loaded(event => {

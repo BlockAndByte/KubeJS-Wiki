@@ -12,12 +12,24 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `kubejs/startup_scripts/component-simple-map.js`
 
+## Syntax
+
+`map.simpleMap({ ore: 'material' })`
+
+The object maps the external field name to the internal key. Read the `rename` line.
+
+## Example
+
 ```javascript
 // Rename a recipe field on read and write.
 StartupEvents.recipeSchemaRegistry(event => {
+	// Access the recipe component factories.
 	const c = event.components
+	// Use strings as the example values.
 	const t = c.anyString()
+	// Keep even one value inside an array.
 	const a = t.asArray()
+	// Allow one value to be written without brackets.
 	const b = t.asArrayOrSelf()
 	function round(comp, value) {
 		// Rename a recipe field on read and write.
@@ -39,7 +51,9 @@ StartupEvents.recipeSchemaRegistry(event => {
 				a.orSelf().canWriteSelf()
 			].join('/')
 	)
+	// Build a map with string keys and values.
 	const map = t.asMap(t)
+	// Create a map for pattern symbols.
 	const pattern = t.asPatternKey()
 	// Rename a recipe field on read and write.
 	const obj = round(map, { ore: 'diamond', rod: 'stick' })
@@ -55,7 +69,9 @@ StartupEvents.recipeSchemaRegistry(event => {
 				map.patternKey()
 			].join('/')
 	)
+	// Read ore as material and restore the original name on write.
 	const renamed = map.simpleMap({ ore: 'material' })
+	// Parse a Gson object with one mapped key and one extra key.
 	const source = Java.loadClass('com.google.gson.JsonParser').parseString(
 		'{"ore":"diamond","extra":"stick"}'
 	)
@@ -84,4 +100,4 @@ On a string map component, `simpleMap({ore: 'material'})` read the ore field as 
 
 ## Issues
 
-Passing a plain JavaScript object into this read caused an UnsupportedOperationException in Rhino. Passing a Gson object from `JsonParser.parseString()` worked.
+> Passing a plain JavaScript object into this read caused an UnsupportedOperationException in Rhino. Passing a Gson object from `JsonParser.parseString()` worked.

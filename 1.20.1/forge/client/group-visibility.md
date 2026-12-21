@@ -12,9 +12,18 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/group-visibility.js`
 
+## Syntax
+
+`visible: false`
+
+Compare the hidden child and the separate rectangle on the HUD.
+
+## Example
+
 ```javascript
 // Hide a Painter object independently.
 let t = 0
+// Run the drawing check at the specified client tick.
 ClientEvents.tick(event => {
 	t++
 	if (t === 12)
@@ -86,4 +95,4 @@ Keep a rectangle outside the screen group when it needs its own visibility setti
 
 ## Issues
 
-During normal in-game rendering a rectangle inside a visible screen group still appeared even though the child had `visible: false`.
+> During normal in-game rendering a rectangle inside a visible screen group still appeared even though the child had `visible: false`.

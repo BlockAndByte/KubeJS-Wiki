@@ -14,6 +14,12 @@ section: Addons
 
 Build an enabled Speed charm with Apotheosis installed.
 
+## Syntax
+
+`ApothAffix.createCustomPotionCharm(effectId, durationTicks, amplifier, enabled)` builds a Speed charm with 300 ticks, amplifier 1 and the enabled flag set.
+
+## Example
+
 ```javascript
 // Build a custom potion charm when a player joins.
 PlayerEvents.loggedIn(event => {

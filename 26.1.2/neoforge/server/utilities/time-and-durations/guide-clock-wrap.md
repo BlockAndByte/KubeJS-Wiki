@@ -19,6 +19,16 @@ related:
 
 Use `wrapDuration` to read the duration and `toMillis` to express it in milliseconds. Compare [wrapTemporalAmount()](guide-clock-temporal.md).
 
+## Syntax
+
+`ServerEvents.loaded(callback)`
+
+Runs when the server finishes loading.
+
+`Time.wrapDuration('2s')`
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {

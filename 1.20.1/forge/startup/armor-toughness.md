@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/armor-toughness.js`. Restart the server.
 
+## Syntax
+
+`item.setArmorToughness(points)` sets toughness independently of armor points.
+
+## Example
+
 ```javascript
 // Change an existing armor item.
 ItemEvents.modification(event => {

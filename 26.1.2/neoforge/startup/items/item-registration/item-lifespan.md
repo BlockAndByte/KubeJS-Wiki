@@ -16,6 +16,12 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+`.getEntityLifespan(ticks)` sets a fixed lifetime on the builder. See [the callback form](item-dynamic-life.md) for a lifetime based on stack size.
+
+## Example
+
 ```javascript
 // Target the item registry and use the callback to register entries.
 StartupEvents.registry('item', event => {

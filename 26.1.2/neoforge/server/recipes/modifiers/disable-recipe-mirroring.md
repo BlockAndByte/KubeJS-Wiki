@@ -18,6 +18,20 @@ related:
 
 Use `.noMirror()` or `.kjsMirror(false)` on an asymmetric shaped recipe. A diamond hoe makes the difference visible. A pickaxe looks the same in either orientation.
 
+## Syntax
+
+`.noMirror()` requires the given orientation. The pattern can still move within the grid.
+
+`event.shaped(output, pattern, key)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `output` | `'minecraft:diamond_hoe'` | The item or stack produced by the recipe. |
+| `pattern` | `[ 'DD', ' S', ' S' ]` | Rows from top to bottom. Each space leaves a slot empty. |
+| `key` | `{ D: '#minecraft:diamond_tool_materials', S: 'minecraft:stick' }` | Maps each letter in the pattern to an ingredient. |
+
+## Example
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {

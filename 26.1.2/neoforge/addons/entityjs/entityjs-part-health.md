@@ -14,6 +14,12 @@ section: Addons
 
 The first player tick after a script reload prints both measurements to the server log. No mob is spawned.
 
+## Syntax
+
+`onPartHurt(callback)` intercepts damage to the part. Calling `EntityJSUtils.superCall()` inside the callback lets the default handling run.
+
+## Example
+
 ```javascript
 // Measure one point of generic damage on a temporary cow part.
 function partDamage(level, passThrough) {
@@ -44,6 +50,7 @@ function partDamage(level, passThrough) {
 
 // Run once on the first player tick after scripts load.
 let partResult = ''
+// Measure both hit paths once, on the first player tick.
 PlayerEvents.tick(event => {
 	if (partResult !== '') return
 	partResult = 'running'

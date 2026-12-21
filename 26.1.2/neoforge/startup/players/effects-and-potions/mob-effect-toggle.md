@@ -14,6 +14,19 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+`StartupEvents.registry(registry, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `registry` | `'mob_effect'` | Selects the registry to work with. |
+| `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
+
+`entity.addTag('effect_tick')`
+
+## Example
+
 ```javascript
 // Target the mob_effect registry and use the callback to register entries.
 StartupEvents.registry('mob_effect', event => {

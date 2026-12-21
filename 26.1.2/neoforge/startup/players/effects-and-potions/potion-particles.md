@@ -16,6 +16,12 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+`.effect(id, ticks, amplifier, ambient, particles)` sets ambient mode and disables particles here. This overload also left the icon disabled.
+
+## Example
+
 ```javascript
 // Target the potion registry and use the callback to register entries.
 StartupEvents.registry('potion', event => {

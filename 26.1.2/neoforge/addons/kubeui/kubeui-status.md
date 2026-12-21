@@ -16,6 +16,19 @@ With KubeUI 0.4.0 installed, run `/warmup` as a player and check the server log.
 
 **Folder** [`kubejs/server_scripts/`](../../server/index.md)
 
+## Syntax
+
+`ServerEvents.basicCommand(command, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `command` | `'warmup'` | The command name without a leading slash. |
+| `callback` | `event => { … }` | Runs when someone enters this command. The example requires a player. |
+
+`KubeUIActions.applyStatus(event.player, 'example:warm', 100)` Apply the named status to this player for 100 ticks.
+
+## Example
+
 ```javascript
 // Register /warmup and run this handler for each command.
 ServerEvents.basicCommand('warmup', event => {

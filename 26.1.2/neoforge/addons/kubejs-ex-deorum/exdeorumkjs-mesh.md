@@ -14,6 +14,12 @@ section: Addons
 
 Use the ExDeorumKJS mesh builder to register an item and leave its recipe to a separate script.
 
+## Syntax
+
+`ExDeorumEvents.registry('mesh', callback)` Set the material and binder on the builder. Use `.noRecipe()` to disable automatic recipe generation.
+
+## Example
+
 ```javascript
 // Register a new mesh after restarting Minecraft.
 // Target the mesh registry and use the callback to register entries.

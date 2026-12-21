@@ -15,6 +15,12 @@ section: Addons
 
 Keep the ingredients and pentacle of the existing allay resurrection ritual. Change the entity data that Occultism applies when it summons the allay.
 
+## Syntax
+
+Set `data.entity_nbt.Glowing` to true on the copied ritual data and use `event.custom(data).id(id)` after removing the original entry.
+
+## Example
+
 ```javascript
 // Give the allay a visible outline when the ritual summons it.
 ServerEvents.recipes(event => {

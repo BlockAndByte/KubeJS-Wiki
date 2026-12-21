@@ -16,6 +16,18 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+`.notSolid()` changes the occlusion check. To remove collision, see [noCollision](block-collision.md).
+
+`event.create(id)`
+
+`id` — The registry name for the new entry.
+
+Builder calls in order — `.notSolid()`.
+
+## Example
+
 ```javascript
 // Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {

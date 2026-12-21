@@ -14,6 +14,12 @@ section: Addons
 
 Read the original recipe data without changing the recipe.
 
+## Syntax
+
+Check the original infusion JSON for `catalyst_patch` and the absence of `result` before selecting a schema.
+
+## Example
+
 ```javascript
 // Inspect the recipe before any script replacements.
 ServerEvents.recipes(event => {

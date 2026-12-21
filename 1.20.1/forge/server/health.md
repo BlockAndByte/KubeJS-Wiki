@@ -12,10 +12,18 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/health.js`
 
+## Syntax
+
+`mob.maxHealth` sets the maximum. Set `mob.health` separately for the current value.
+
+## Example
+
 ```javascript
 // Change maximum health.
 ServerEvents.loaded(event => {
+	// Select the Overworld.
 	const l = event.server.overworld()
+	// Prepare a zombie.
 	const mob = l.createEntity('minecraft:zombie')
 	mob.maxHealth = 45
 	mob.health = 40
@@ -25,6 +33,7 @@ ServerEvents.loaded(event => {
 	mob.feetArmorItem = 'minecraft:iron_boots'
 	mob.mainHandItem = 'minecraft:diamond_hoe'
 	mob.offHandItem = 'minecraft:torch'
+	// Save its original main-hand item.
 	const initial = mob.getHeldItem('main_hand').id
 	// Change maximum health.
 	mob.setHeldItem('main_hand', 'minecraft:stick')
@@ -34,8 +43,10 @@ ServerEvents.loaded(event => {
 	mob.setAttributeBaseValue('minecraft:generic.follow_range', 60)
 	mob.defaultMovementSpeed = 0.25
 	mob.setMovementSpeedAddition(0.25)
+	// Read the speed after addition.
 	const add = mob.totalMovementSpeed
 	mob.setDefaultMovementSpeedMultiplier(0.5)
+	// Read speed after multiplication.
 	const mult = mob.totalMovementSpeed
 	mob.setTotalMovementSpeedMultiplier(1)
 	console.info(

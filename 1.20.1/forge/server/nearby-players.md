@@ -10,6 +10,16 @@ examples:
 
 Save this in `kubejs/server_scripts/nearby-players.js`. Start the server.
 
+## Syntax
+
+`PlayerEvents.loggedIn(callback)`
+
+Receives the login event for the player who joined.
+
+`target.getPlayersInRadius()` Count players in the default search box.
+
+## Example
+
 ```javascript
 // Check who is near a block when a player joins.
 PlayerEvents.loggedIn(event => {

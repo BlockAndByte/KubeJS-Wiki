@@ -17,6 +17,21 @@ related:
 
 Right-click an emerald block with your main hand. Read the result in the server log.
 
+## Syntax
+
+`player.modifyAttribute(key, id, amount, operation)` adds a modifier to the selected attribute. Use the same ID to remove it before restoring the original base value.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:emerald_block'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`player.getAttributeBaseValue(key)` Store the attribute base value result in original.
+
+## Example
+
 ```javascript
 // Match minecraft:emerald_block, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:emerald_block', event => {

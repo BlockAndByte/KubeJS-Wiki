@@ -18,13 +18,28 @@ related:
 
 Right-click an oak log with your main hand. Read the result in the server log.
 
+## Syntax
+
+Use `block.offset(direction)` for one step, `block.offset(direction, distance)` for several steps or `block.offset(dx, dy, dz)` for coordinate offsets.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:oak_log'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`block.offset('up')` Move one block up.
+
+## Example
+
 ```javascript
 // Match minecraft:oak_log, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:oak_log', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.
 	const block = event.block
-	// Store the offset result in a.
+	// Move one block up.
 	const a = block.offset('up')
 	// Direction, distance.
 	const b = block.offset('up', 3)

@@ -12,9 +12,16 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/generator-multipart.js`
 
+## Syntax
+
+`g.multipartState(id, callback)` adds parts to a blockstate. The empty condition applies the part unconditionally.
+
+## Example
+
 ```javascript
 // Write a multipart blockstate.
 ClientEvents.highPriorityAssets(event => {
+	// Get the resource generator for this event.
 	const g = event.generator
 	// Write a multipart blockstate.
 	g.blockModel('kubejs:tile', m => m.parent('minecraft:block/stone'))

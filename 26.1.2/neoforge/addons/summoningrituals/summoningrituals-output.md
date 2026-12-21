@@ -14,6 +14,12 @@ section: Addons
 
 Prepare a stack of two diamonds for an altar recipe.
 
+## Syntax
+
+`SummoningItem.of(item, count)` builds the output stack. Supply an array of X, Y and Z offsets to `.offset`.
+
+## Example
+
 ```javascript
 // Prepare two diamonds as a single altar output.
 // Item, count.

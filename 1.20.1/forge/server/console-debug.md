@@ -12,10 +12,18 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/console-debug.js`
 
+## Syntax
+
+`console.debugEnabled` controls debug output. Save the previous setting before changing it.
+
+## Example
+
 ```javascript
 // Control debug output.
 ServerEvents.loaded(event => {
+	// Save the current debug flag.
 	const before = console.debugEnabled
+	// Record the script line.
 	const line = console.getScriptLine()
 	// Control debug output.
 	console.log('first', 'second')
@@ -24,10 +32,13 @@ ServerEvents.loaded(event => {
 	// Control debug output.
 	console.warnf('%s %s', 'warn', 'birch')
 	console.group()
+	// Read an indented entry.
 	const grouped = console.info('nested')
 	console.groupEnd()
+	// Compare normal indentation.
 	const normal = console.info('normal')
 	console.debugEnabled = false
+	// Check the disabled debug result.
 	const off = console.debug('not logged')
 	console.debugEnabled = true
 	// Control debug output.

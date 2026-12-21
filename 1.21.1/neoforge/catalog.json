@@ -1,0 +1,3073 @@
+{
+  "version": "2101.7.2-build.381",
+  "goals": {
+    "Craft and change recipes": [
+      "Cooking",
+      "Crafting",
+      "Ingredients",
+      "Inspect recipes",
+      "Recipe components",
+      "Recipe lookup",
+      "Recipe modifiers",
+      "Recipe viewers",
+      "Workstations"
+    ],
+    "Manage loot and data": [
+      "Block drops",
+      "Collections",
+      "Composting",
+      "Data conversion",
+      "Dynamic registries",
+      "Item tags",
+      "NBT",
+      "NeoForge data maps",
+      "Registries",
+      "Text"
+    ],
+    "Change items and blocks": [
+      "Attributes",
+      "Block behavior",
+      "Blocks",
+      "Creative tabs",
+      "Crops",
+      "Fluids",
+      "Item stacks",
+      "Items",
+      "Tool tiers"
+    ],
+    "Manage world events": [
+      "Advancements",
+      "Block behavior",
+      "Blocks",
+      "Commands",
+      "Coordinates",
+      "Entities",
+      "Game rules",
+      "Players",
+      "Scheduling",
+      "Verification tools",
+      "World effects"
+    ],
+    "Customize the client": [
+      "Client lifecycle",
+      "Client resources",
+      "Item models",
+      "Item tooltips",
+      "Key bindings",
+      "Particles",
+      "Recipe viewers",
+      "Rendering",
+      "Verification tools"
+    ]
+  },
+  "addons": {},
+  "pages": {
+    "credits.html": {
+      "goal": "Directory",
+      "topic": "Directory",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "index.html": {
+      "goal": "Directory",
+      "topic": "Directory",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "addons/index.html": {
+      "goal": "Directory",
+      "topic": "Directory",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "client/add-tooltip-line.html": {
+      "goal": "Customize the client",
+      "topic": "Item tooltips",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [
+        "ItemEvents.modifyTooltips"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "client/clear-tooltip-lines.html": {
+      "goal": "Customize the client",
+      "topic": "Item tooltips",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [
+        "ItemEvents.modifyTooltips"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "client/client-logged-in.html": {
+      "goal": "Customize the client",
+      "topic": "Client lifecycle",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [
+        "ClientEvents.loggedIn"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "client/draw-icon.html": {
+      "goal": "Customize the client",
+      "topic": "Rendering",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "client/dynamic-tooltip-line.html": {
+      "goal": "Customize the client",
+      "topic": "Item tooltips",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [
+        "ItemEvents.modifyTooltips",
+        "ItemEvents.dynamicTooltips"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "client/hide-viewer-entry.html": {
+      "goal": "Customize the client",
+      "topic": "Recipe viewers",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [
+        "RecipeViewerEvents.removeEntries"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "client/index.html": {
+      "goal": "Directory",
+      "topic": "Directory",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "client/insert-tooltip-line.html": {
+      "goal": "Customize the client",
+      "topic": "Item tooltips",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [
+        "ItemEvents.modifyTooltips"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "client/key-labels.html": {
+      "goal": "Customize the client",
+      "topic": "Key bindings",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [
+        "ClientEvents.lang"
+      ],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "client/particle-opacity.html": {
+      "goal": "Customize the client",
+      "topic": "Particles",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [
+        "ClientEvents.particleProviderRegistry"
+      ],
+      "status": "Reference",
+      "mod": "General",
+      "issues": true,
+      "examples": 0
+    },
+    "client/particle-speed.html": {
+      "goal": "Customize the client",
+      "topic": "Particles",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [
+        "ClientEvents.particleProviderRegistry"
+      ],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "client/particle-tick.html": {
+      "goal": "Customize the client",
+      "topic": "Particles",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [
+        "ClientEvents.particleProviderRegistry"
+      ],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "client/recipe-viewer-events.html": {
+      "goal": "Customize the client",
+      "topic": "Recipe viewers",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [
+        "RecipeViewerEvents.addEntries",
+        "RecipeViewerEvents.addInformation",
+        "RecipeViewerEvents.groupEntries",
+        "RecipeViewerEvents.registerSubtypes",
+        "RecipeViewerEvents.removeCategories",
+        "RecipeViewerEvents.removeEntries",
+        "RecipeViewerEvents.removeEntriesCompletely",
+        "RecipeViewerEvents.removeRecipes"
+      ],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "client/stack-count-format.html": {
+      "goal": "Customize the client",
+      "topic": "Item tooltips",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "client/stick-model.html": {
+      "goal": "Customize the client",
+      "topic": "Item models",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [
+        "ClientEvents.generateAssets"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "client/texture-atlas.html": {
+      "goal": "Customize the client",
+      "topic": "Client resources",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": true,
+      "examples": 0
+    },
+    "client/web-image-formats.html": {
+      "goal": "Customize the client",
+      "topic": "Verification tools",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/add-blasting.html": {
+      "goal": "Craft and change recipes",
+      "topic": "Cooking",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.recipes"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/add-campfire.html": {
+      "goal": "Craft and change recipes",
+      "topic": "Cooking",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.recipes"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/add-effect.html": {
+      "goal": "Manage world events",
+      "topic": "Entities",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/add-item-tag.html": {
+      "goal": "Manage loot and data",
+      "topic": "Item tags",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.tags"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/add-shaped.html": {
+      "goal": "Craft and change recipes",
+      "topic": "Crafting",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.recipes"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/add-shapeless.html": {
+      "goal": "Craft and change recipes",
+      "topic": "Crafting",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.recipes"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/add-smelting.html": {
+      "goal": "Craft and change recipes",
+      "topic": "Cooking",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.recipes"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/add-smithing.html": {
+      "goal": "Craft and change recipes",
+      "topic": "Workstations",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.recipes"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/add-smoking.html": {
+      "goal": "Craft and change recipes",
+      "topic": "Cooking",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.recipes"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/add-stonecutting.html": {
+      "goal": "Craft and change recipes",
+      "topic": "Workstations",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.recipes"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/advancement-parent.html": {
+      "goal": "Manage world events",
+      "topic": "Advancements",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/all-recipe-types.html": {
+      "goal": "Craft and change recipes",
+      "topic": "Inspect recipes",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.recipes"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/append-ingredient.html": {
+      "goal": "Craft and change recipes",
+      "topic": "Recipe components",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.recipes"
+      ],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/block-position.html": {
+      "goal": "Manage world events",
+      "topic": "Blocks",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "PlayerEvents.loggedIn"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": true,
+      "examples": 1
+    },
+    "server/block-states.html": {
+      "goal": "Manage world events",
+      "topic": "Blocks",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/box-size.html": {
+      "goal": "Manage world events",
+      "topic": "Coordinates",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.loaded"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/cancel-chat-message.html": {
+      "goal": "Manage world events",
+      "topic": "Players",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "PlayerEvents.chat"
+      ],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/capture-inventory.html": {
+      "goal": "Manage world events",
+      "topic": "Players",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/chain-map-callback.html": {
+      "goal": "Manage loot and data",
+      "topic": "NeoForge data maps",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.generateData"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/character-recipe-value.html": {
+      "goal": "Craft and change recipes",
+      "topic": "Recipe components",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.recipes"
+      ],
+      "status": "Reference",
+      "mod": "General",
+      "issues": true,
+      "examples": 0
+    },
+    "server/chat-message.html": {
+      "goal": "Manage world events",
+      "topic": "Players",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/check-mod.html": {
+      "goal": "Manage world events",
+      "topic": "Verification tools",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/chest-callback-order.html": {
+      "goal": "Manage world events",
+      "topic": "Players",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "PlayerEvents.inventoryOpened",
+        "PlayerEvents.inventoryClosed",
+        "PlayerEvents.chestOpened",
+        "PlayerEvents.chestClosed"
+      ],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/chest-clicks.html": {
+      "goal": "Manage world events",
+      "topic": "Players",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/chest-pickup.html": {
+      "goal": "Manage world events",
+      "topic": "Players",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/command-arguments.html": {
+      "goal": "Manage world events",
+      "topic": "Commands",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.commandRegistry"
+      ],
+      "status": "Reference",
+      "mod": "General",
+      "issues": true,
+      "examples": 0
+    },
+    "server/command-permissions.html": {
+      "goal": "Manage world events",
+      "topic": "Commands",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.command"
+      ],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/compare-fluids.html": {
+      "goal": "Change items and blocks",
+      "topic": "Fluids",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/component-ingredient.html": {
+      "goal": "Craft and change recipes",
+      "topic": "Ingredients",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/compost-chance.html": {
+      "goal": "Manage loot and data",
+      "topic": "Composting",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.compostableRecipes"
+      ],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/compost-map.html": {
+      "goal": "Manage loot and data",
+      "topic": "NeoForge data maps",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": true,
+      "examples": 0
+    },
+    "server/compost-sticks.html": {
+      "goal": "Manage loot and data",
+      "topic": "NeoForge data maps",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.generateData"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/consume-ingredient.html": {
+      "goal": "Craft and change recipes",
+      "topic": "Recipe modifiers",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.recipes"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/control-event-listeners.html": {
+      "goal": "Manage world events",
+      "topic": "Verification tools",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/count-death-returns.html": {
+      "goal": "Manage world events",
+      "topic": "Players",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "PlayerEvents.cloned"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/count-recipes.html": {
+      "goal": "Craft and change recipes",
+      "topic": "Inspect recipes",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.afterRecipes"
+      ],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/counting-map.html": {
+      "goal": "Manage loot and data",
+      "topic": "Collections",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/creative-ingredient-matching.html": {
+      "goal": "Craft and change recipes",
+      "topic": "Recipe components",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/damage-equipment.html": {
+      "goal": "Manage world events",
+      "topic": "Entities",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/damage-ingredient.html": {
+      "goal": "Craft and change recipes",
+      "topic": "Recipe modifiers",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.recipes"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/detector-signal.html": {
+      "goal": "Manage world events",
+      "topic": "Block behavior",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "BlockEvents.detectorPowered",
+        "BlockEvents.detectorUnpowered"
+      ],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/double-number.html": {
+      "goal": "Manage world events",
+      "topic": "Commands",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.commandRegistry"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/drop-delay.html": {
+      "goal": "Manage world events",
+      "topic": "Entities",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/dump-events.html": {
+      "goal": "Manage world events",
+      "topic": "Verification tools",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/dump-registry.html": {
+      "goal": "Manage world events",
+      "topic": "Verification tools",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/dungeon-weight.html": {
+      "goal": "Manage loot and data",
+      "topic": "NeoForge data maps",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.generateData"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/edit-block-drops.html": {
+      "goal": "Manage loot and data",
+      "topic": "Block drops",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "BlockEvents.drops"
+      ],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/entity-distance.html": {
+      "goal": "Manage world events",
+      "topic": "Entities",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/entity-type-filter.html": {
+      "goal": "Manage world events",
+      "topic": "Entities",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": true,
+      "examples": 0
+    },
+    "server/explosion-location.html": {
+      "goal": "Manage world events",
+      "topic": "Entities",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "LevelEvents.beforeExplosion",
+        "LevelEvents.afterExplosion"
+      ],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/extra-entity-drop.html": {
+      "goal": "Manage world events",
+      "topic": "Entities",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "EntityEvents.drops"
+      ],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/extract-items.html": {
+      "goal": "Manage world events",
+      "topic": "Players",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/false-recipe-filter.html": {
+      "goal": "Craft and change recipes",
+      "topic": "Recipe modifiers",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.recipes"
+      ],
+      "status": "Reference",
+      "mod": "General",
+      "issues": true,
+      "examples": 0
+    },
+    "server/filter-planks.html": {
+      "goal": "Manage loot and data",
+      "topic": "Item tags",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.tags"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/find-entity.html": {
+      "goal": "Manage world events",
+      "topic": "Entities",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/finish-crafting-result.html": {
+      "goal": "Craft and change recipes",
+      "topic": "Recipe modifiers",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.modifyRecipeResult"
+      ],
+      "status": "Reference",
+      "mod": "General",
+      "issues": true,
+      "examples": 0
+    },
+    "server/first-click-hands.html": {
+      "goal": "Manage world events",
+      "topic": "Players",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ItemEvents.firstLeftClicked",
+        "ItemEvents.firstRightClicked"
+      ],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/fluid-amounts.html": {
+      "goal": "Craft and change recipes",
+      "topic": "Recipe components",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/fluid-lava.html": {
+      "goal": "Change items and blocks",
+      "topic": "Fluids",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.loaded"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/fluid-water.html": {
+      "goal": "Change items and blocks",
+      "topic": "Fluids",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.loaded"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/format-uuid.html": {
+      "goal": "Manage loot and data",
+      "topic": "Data conversion",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "PlayerEvents.loggedIn"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/fuel-map-overloads.html": {
+      "goal": "Manage loot and data",
+      "topic": "NeoForge data maps",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.generateData"
+      ],
+      "status": "Reference",
+      "mod": "General",
+      "issues": true,
+      "examples": 0
+    },
+    "server/function-proxy.html": {
+      "goal": "Manage world events",
+      "topic": "Verification tools",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "PlayerEvents.loggedIn"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/ignore-count.html": {
+      "goal": "Change items and blocks",
+      "topic": "Item stacks",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.loaded"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/index.html": {
+      "goal": "Directory",
+      "topic": "Directory",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/ingredient-and.html": {
+      "goal": "Craft and change recipes",
+      "topic": "Ingredients",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.loaded"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/ingredient-count.html": {
+      "goal": "Craft and change recipes",
+      "topic": "Ingredients",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.loaded"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/ingredient-except.html": {
+      "goal": "Craft and change recipes",
+      "topic": "Ingredients",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.loaded"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/ingredient-or.html": {
+      "goal": "Craft and change recipes",
+      "topic": "Ingredients",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.loaded"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/inventory-gui.html": {
+      "goal": "Manage world events",
+      "topic": "Players",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/inventory-limits.html": {
+      "goal": "Manage world events",
+      "topic": "Players",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "PlayerEvents.loggedIn"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/item-output-chance.html": {
+      "goal": "Craft and change recipes",
+      "topic": "Recipe components",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/item-pickup-stack.html": {
+      "goal": "Manage world events",
+      "topic": "Players",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ItemEvents.canPickUp",
+        "ItemEvents.pickedUp",
+        "PlayerEvents.inventoryChanged"
+      ],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/item-stack-sets.html": {
+      "goal": "Change items and blocks",
+      "topic": "Item stacks",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": true,
+      "examples": 0
+    },
+    "server/keep-ingredient.html": {
+      "goal": "Craft and change recipes",
+      "topic": "Recipe modifiers",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.recipes"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": true,
+      "examples": 1
+    },
+    "server/lightning.html": {
+      "goal": "Manage world events",
+      "topic": "World effects",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/list-recipe-types.html": {
+      "goal": "Craft and change recipes",
+      "topic": "Inspect recipes",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.recipes"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/loaded-recipe-match.html": {
+      "goal": "Craft and change recipes",
+      "topic": "Recipe lookup",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/log-values.html": {
+      "goal": "Manage world events",
+      "topic": "Verification tools",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "PlayerEvents.loggedIn"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/modify-damage-before-hit.html": {
+      "goal": "Manage world events",
+      "topic": "Entities",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "EntityEvents.beforeHurt",
+        "EntityEvents.afterHurt"
+      ],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/movement-speed.html": {
+      "goal": "Manage world events",
+      "topic": "Entities",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/notification-defaults.html": {
+      "goal": "Manage world events",
+      "topic": "Players",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/number-priority.html": {
+      "goal": "Craft and change recipes",
+      "topic": "Recipe components",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/number-provider-json.html": {
+      "goal": "Manage loot and data",
+      "topic": "Data conversion",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/numeric-range.html": {
+      "goal": "Craft and change recipes",
+      "topic": "Recipe components",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": true,
+      "examples": 0
+    },
+    "server/oxidation-stage.html": {
+      "goal": "Manage loot and data",
+      "topic": "NeoForge data maps",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.generateData"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/painting-json.html": {
+      "goal": "Manage loot and data",
+      "topic": "Dynamic registries",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.registry"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/painting-size.html": {
+      "goal": "Manage loot and data",
+      "topic": "Dynamic registries",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.registry"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/parrot-sound.html": {
+      "goal": "Manage loot and data",
+      "topic": "NeoForge data maps",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.generateData"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/player-by-uuid.html": {
+      "goal": "Manage world events",
+      "topic": "Players",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "PlayerEvents.loggedIn"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": true,
+      "examples": 1
+    },
+    "server/player-food.html": {
+      "goal": "Manage world events",
+      "topic": "Players",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/player-logged-in.html": {
+      "goal": "Manage world events",
+      "topic": "Players",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "PlayerEvents.loggedIn"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/player-stats.html": {
+      "goal": "Manage world events",
+      "topic": "Players",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": true,
+      "examples": 0
+    },
+    "server/player-xp.html": {
+      "goal": "Manage world events",
+      "topic": "Players",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/prevent-drop.html": {
+      "goal": "Manage world events",
+      "topic": "Players",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ItemEvents.dropped"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": true,
+      "examples": 1
+    },
+    "server/prevent-feeding.html": {
+      "goal": "Manage world events",
+      "topic": "Players",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ItemEvents.entityInteracted"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/prevent-pickup.html": {
+      "goal": "Manage world events",
+      "topic": "Players",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ItemEvents.canPickUp"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/print-class.html": {
+      "goal": "Manage world events",
+      "topic": "Verification tools",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "PlayerEvents.loggedIn"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/print-object.html": {
+      "goal": "Manage world events",
+      "topic": "Verification tools",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "PlayerEvents.loggedIn"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/print-recipe-samples.html": {
+      "goal": "Craft and change recipes",
+      "topic": "Inspect recipes",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.recipes"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/raid-gift.html": {
+      "goal": "Manage loot and data",
+      "topic": "NeoForge data maps",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.generateData"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/read-buffer-nbt.html": {
+      "goal": "Manage loot and data",
+      "topic": "NBT",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": true,
+      "examples": 0
+    },
+    "server/read-game-rule.html": {
+      "goal": "Manage world events",
+      "topic": "Game rules",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": true,
+      "examples": 0
+    },
+    "server/recipe-helper-names.html": {
+      "goal": "Craft and change recipes",
+      "topic": "Workstations",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.recipes"
+      ],
+      "status": "Reference",
+      "mod": "General",
+      "issues": true,
+      "examples": 0
+    },
+    "server/recipe-holder.html": {
+      "goal": "Craft and change recipes",
+      "topic": "Recipe lookup",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/recipe-key-names.html": {
+      "goal": "Craft and change recipes",
+      "topic": "Recipe components",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": true,
+      "examples": 0
+    },
+    "server/recipe-original-grid.html": {
+      "goal": "Craft and change recipes",
+      "topic": "Recipe components",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/recipe-result-key.html": {
+      "goal": "Craft and change recipes",
+      "topic": "Recipe modifiers",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.recipes"
+      ],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/recipe-schema-keys.html": {
+      "goal": "Craft and change recipes",
+      "topic": "Recipe components",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/recipe-stage.html": {
+      "goal": "Craft and change recipes",
+      "topic": "Recipe modifiers",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.recipes"
+      ],
+      "status": "Reference",
+      "mod": "General",
+      "issues": true,
+      "examples": 0
+    },
+    "server/refresh-block-cache.html": {
+      "goal": "Manage world events",
+      "topic": "Block behavior",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/register-song.html": {
+      "goal": "Manage loot and data",
+      "topic": "Dynamic registries",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.registry"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/registry-filter.html": {
+      "goal": "Manage loot and data",
+      "topic": "Registries",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/registry-lookup.html": {
+      "goal": "Manage loot and data",
+      "topic": "Registries",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/remove-after-loading.html": {
+      "goal": "Craft and change recipes",
+      "topic": "Recipe modifiers",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.afterRecipes"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/remove-apple-compost.html": {
+      "goal": "Manage loot and data",
+      "topic": "NeoForge data maps",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.generateData"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/remove-barrel-sticks.html": {
+      "goal": "Manage world events",
+      "topic": "Blocks",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "BlockEvents.rightClicked"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": true,
+      "examples": 1
+    },
+    "server/remove-coal-fuel.html": {
+      "goal": "Manage loot and data",
+      "topic": "NeoForge data maps",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.generateData"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/repeat-callback.html": {
+      "goal": "Manage world events",
+      "topic": "Scheduling",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "PlayerEvents.loggedIn"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/replace-ingredient.html": {
+      "goal": "Craft and change recipes",
+      "topic": "Recipe modifiers",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.recipes"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/resolve-bundle.html": {
+      "goal": "Craft and change recipes",
+      "topic": "Recipe components",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/return-first-diamond.html": {
+      "goal": "Craft and change recipes",
+      "topic": "Recipe modifiers",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.recipes",
+        "ServerEvents.modifyRecipeIngredient"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": true,
+      "examples": 1
+    },
+    "server/right-click-main-hand.html": {
+      "goal": "Manage world events",
+      "topic": "Players",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ItemEvents.firstRightClicked"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/send-data.html": {
+      "goal": "Manage world events",
+      "topic": "Players",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/sized-json.html": {
+      "goal": "Craft and change recipes",
+      "topic": "Ingredients",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": true,
+      "examples": 0
+    },
+    "server/spawn-entity.html": {
+      "goal": "Manage world events",
+      "topic": "Entities",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/spawn-particles.html": {
+      "goal": "Manage world events",
+      "topic": "Players",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/special-recipe-flags.html": {
+      "goal": "Craft and change recipes",
+      "topic": "Recipe modifiers",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.specialRecipeSerializers"
+      ],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/stack-count.html": {
+      "goal": "Change items and blocks",
+      "topic": "Item stacks",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.loaded"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/stage-callbacks.html": {
+      "goal": "Manage world events",
+      "topic": "Players",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "PlayerEvents.stageAdded",
+        "PlayerEvents.stageRemoved"
+      ],
+      "status": "Reference",
+      "mod": "General",
+      "issues": true,
+      "examples": 0
+    },
+    "server/status-message.html": {
+      "goal": "Manage world events",
+      "topic": "Players",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "PlayerEvents.loggedIn"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/stick-fuel.html": {
+      "goal": "Manage loot and data",
+      "topic": "NeoForge data maps",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.generateData"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/text-component-wrappers.html": {
+      "goal": "Manage loot and data",
+      "topic": "Text",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/tick-duration.html": {
+      "goal": "Manage world events",
+      "topic": "Scheduling",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/trace-fluid.html": {
+      "goal": "Manage world events",
+      "topic": "Players",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/vibration-level.html": {
+      "goal": "Manage loot and data",
+      "topic": "NeoForge data maps",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.generateData"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/viewer-component-subtypes.html": {
+      "goal": "Craft and change recipes",
+      "topic": "Recipe viewers",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "RecipeViewerEvents.registerSubtypes"
+      ],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "server/viewer-hide-fluid.html": {
+      "goal": "Craft and change recipes",
+      "topic": "Recipe viewers",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "RecipeViewerEvents.removeEntries"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/viewer-item-info.html": {
+      "goal": "Craft and change recipes",
+      "topic": "Recipe viewers",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "RecipeViewerEvents.addInformation"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/villager-style.html": {
+      "goal": "Manage loot and data",
+      "topic": "NeoForge data maps",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.generateData"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": true,
+      "examples": 1
+    },
+    "server/wax-block.html": {
+      "goal": "Manage loot and data",
+      "topic": "NeoForge data maps",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.generateData"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "startup/add-to-tab.html": {
+      "goal": "Change items and blocks",
+      "topic": "Creative tabs",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "StartupEvents.modifyCreativeTab"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": true,
+      "examples": 1
+    },
+    "startup/attack-modifiers.html": {
+      "goal": "Change items and blocks",
+      "topic": "Item stacks",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "ItemEvents.modification"
+      ],
+      "status": "Reference",
+      "mod": "General",
+      "issues": true,
+      "examples": 0
+    },
+    "startup/attribute-range.html": {
+      "goal": "Change items and blocks",
+      "topic": "Attributes",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "StartupEvents.registry"
+      ],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "startup/attribute-sentiment.html": {
+      "goal": "Change items and blocks",
+      "topic": "Attributes",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "StartupEvents.registry"
+      ],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "startup/attribute-tooltip.html": {
+      "goal": "Change items and blocks",
+      "topic": "Item stacks",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "ItemEvents.modification"
+      ],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "startup/bar-color.html": {
+      "goal": "Change items and blocks",
+      "topic": "Item stacks",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "ItemEvents.modification"
+      ],
+      "status": "Reference",
+      "mod": "General",
+      "issues": true,
+      "examples": 0
+    },
+    "startup/block-entity-frequency.html": {
+      "goal": "Change items and blocks",
+      "topic": "Block behavior",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "StartupEvents.registry"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "startup/block-entity-sync.html": {
+      "goal": "Change items and blocks",
+      "topic": "Block behavior",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "StartupEvents.registry"
+      ],
+      "status": "Reference",
+      "mod": "General",
+      "issues": true,
+      "examples": 0
+    },
+    "startup/building-material.html": {
+      "goal": "Change items and blocks",
+      "topic": "Blocks",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "StartupEvents.registry"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "startup/coal-lifespan.html": {
+      "goal": "Change items and blocks",
+      "topic": "Item stacks",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "ItemEvents.modification"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": true,
+      "examples": 1
+    },
+    "startup/component-default.html": {
+      "goal": "Change items and blocks",
+      "topic": "Item stacks",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "ItemEvents.modification"
+      ],
+      "status": "Reference",
+      "mod": "General",
+      "issues": true,
+      "examples": 0
+    },
+    "startup/crafting-remainder.html": {
+      "goal": "Change items and blocks",
+      "topic": "Item stacks",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "ItemEvents.modification"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "startup/crop-seed-drops.html": {
+      "goal": "Change items and blocks",
+      "topic": "Crops",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "StartupEvents.registry"
+      ],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "startup/energy-cost.html": {
+      "goal": "Change items and blocks",
+      "topic": "Block behavior",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "StartupEvents.registry"
+      ],
+      "status": "Reference",
+      "mod": "General",
+      "issues": true,
+      "examples": 0
+    },
+    "startup/farming-tab.html": {
+      "goal": "Change items and blocks",
+      "topic": "Creative tabs",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "StartupEvents.registry"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "startup/farming-tier.html": {
+      "goal": "Change items and blocks",
+      "topic": "Tool tiers",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "ItemEvents.toolTierRegistry",
+        "StartupEvents.registry"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "startup/fence-gate-waterlogging.html": {
+      "goal": "Change items and blocks",
+      "topic": "Block behavior",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "StartupEvents.registry"
+      ],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "startup/field-crop.html": {
+      "goal": "Change items and blocks",
+      "topic": "Crops",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "StartupEvents.registry"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "startup/fire-resistant.html": {
+      "goal": "Change items and blocks",
+      "topic": "Item stacks",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "StartupEvents.registry"
+      ],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "startup/fluid-behavior.html": {
+      "goal": "Change items and blocks",
+      "topic": "Fluids",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "StartupEvents.registry"
+      ],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "startup/fluid-flow-distance.html": {
+      "goal": "Change items and blocks",
+      "topic": "Fluids",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "StartupEvents.registry"
+      ],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "startup/fluid-properties.html": {
+      "goal": "Change items and blocks",
+      "topic": "Fluids",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "StartupEvents.registry"
+      ],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "startup/fluid-textures.html": {
+      "goal": "Change items and blocks",
+      "topic": "Fluids",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "StartupEvents.registry"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "startup/fuel-time.html": {
+      "goal": "Change items and blocks",
+      "topic": "Item stacks",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "ItemEvents.modification"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "startup/index.html": {
+      "goal": "Directory",
+      "topic": "Directory",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "startup/instant-effect.html": {
+      "goal": "Manage world events",
+      "topic": "Entities",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "StartupEvents.registry"
+      ],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "startup/inventory-block.html": {
+      "goal": "Change items and blocks",
+      "topic": "Block behavior",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "StartupEvents.registry"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "startup/item-component-fallback.html": {
+      "goal": "Change items and blocks",
+      "topic": "Item stacks",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "ItemEvents.modification"
+      ],
+      "status": "Reference",
+      "mod": "General",
+      "issues": true,
+      "examples": 0
+    },
+    "startup/item-lore.html": {
+      "goal": "Change items and blocks",
+      "topic": "Item stacks",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "ItemEvents.modification"
+      ],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "startup/item-texture-layers.html": {
+      "goal": "Change items and blocks",
+      "topic": "Items",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "StartupEvents.registry"
+      ],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "startup/key-names.html": {
+      "goal": "Customize the client",
+      "topic": "Key bindings",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "KeyBindEvents.registry"
+      ],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "startup/placement-water.html": {
+      "goal": "Change items and blocks",
+      "topic": "Block behavior",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "StartupEvents.registry"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "startup/quick-shears.html": {
+      "goal": "Change items and blocks",
+      "topic": "Tool tiers",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "StartupEvents.registry"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "startup/register-item.html": {
+      "goal": "Change items and blocks",
+      "topic": "Items",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "StartupEvents.registry"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "startup/reset-modified-components.html": {
+      "goal": "Change items and blocks",
+      "topic": "Item stacks",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "ItemEvents.modification"
+      ],
+      "status": "Reference",
+      "mod": "General",
+      "issues": true,
+      "examples": 0
+    },
+    "startup/rotate-block-state.html": {
+      "goal": "Change items and blocks",
+      "topic": "Block behavior",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "StartupEvents.registry"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "startup/sided-inventories.html": {
+      "goal": "Change items and blocks",
+      "topic": "Block behavior",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "StartupEvents.registry"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "startup/smithing-template-icons.html": {
+      "goal": "Change items and blocks",
+      "topic": "Item stacks",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "StartupEvents.registry"
+      ],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "startup/smithing-template-text.html": {
+      "goal": "Change items and blocks",
+      "topic": "Item stacks",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "StartupEvents.registry"
+      ],
+      "status": "Reference",
+      "mod": "General",
+      "issues": true,
+      "examples": 0
+    },
+    "startup/stack-size-property.html": {
+      "goal": "Customize the client",
+      "topic": "Item models",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "ItemEvents.modelProperties"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "startup/tool-action-callback.html": {
+      "goal": "Change items and blocks",
+      "topic": "Item stacks",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "ItemEvents.modification"
+      ],
+      "status": "Reference",
+      "mod": "General",
+      "issues": true,
+      "examples": 0
+    },
+    "startup/unbreakable-item.html": {
+      "goal": "Change items and blocks",
+      "topic": "Item stacks",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "ItemEvents.modification"
+      ],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "startup/waterlogged-refill.html": {
+      "goal": "Change items and blocks",
+      "topic": "Block behavior",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "StartupEvents.registry"
+      ],
+      "status": "Reference",
+      "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "startup/worn-hoe.html": {
+      "goal": "Customize the client",
+      "topic": "Item models",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "ItemEvents.modelProperties"
+      ],
+      "status": "Example",
+      "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "tasks/change-items-and-blocks.html": {
+      "goal": "Directory",
+      "topic": "Directory",
+      "sides": [],
+      "also": [],
+      "events": [],
+      "mod": "Core",
+      "status": "Reference",
+      "examples": 0
+    },
+    "tasks/craft-and-change-recipes.html": {
+      "goal": "Directory",
+      "topic": "Directory",
+      "sides": [],
+      "also": [],
+      "events": [],
+      "mod": "Core",
+      "status": "Reference",
+      "examples": 0
+    },
+    "tasks/customize-the-client.html": {
+      "goal": "Directory",
+      "topic": "Directory",
+      "sides": [],
+      "also": [],
+      "events": [],
+      "mod": "Core",
+      "status": "Reference",
+      "examples": 0
+    },
+    "tasks/manage-loot-and-data.html": {
+      "goal": "Directory",
+      "topic": "Directory",
+      "sides": [],
+      "also": [],
+      "events": [],
+      "mod": "Core",
+      "status": "Reference",
+      "examples": 0
+    },
+    "tasks/manage-world-events.html": {
+      "goal": "Directory",
+      "topic": "Directory",
+      "sides": [],
+      "also": [],
+      "events": [],
+      "mod": "Core",
+      "status": "Reference",
+      "examples": 0
+    }
+  }
+}

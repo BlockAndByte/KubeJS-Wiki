@@ -12,6 +12,12 @@ section: Addons
 
 **Folder** [`kubejs/server_scripts/`](../../server/index.md)
 
+## Syntax
+
+`CsvIO.write(path, rows)` stores an array of rows in a CSV file. Pass the same path to `CsvIO.read(path)` and use `.get(0)` to access the first row.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
@@ -23,7 +29,11 @@ ServerEvents.loaded(event => {
 })
 ```
 
-This uses an example file that is rewritten on each server start. `CsvIO.delete(path)` deletes the specified CSV file. On the headless server, the file was gone after deletion.
+## What it does
+
+The example overwrites `kubejs/addon-example.csv` on each server start and logs `minecraft:torch`. It leaves the file in place.
+
+In a separate check, `CsvIO.delete(path)` removed the file.
 
 Reading a missing file returned `null`. For repeated headers, see [Read duplicate CSV column names](kubejs-csv-duplicate.md).
 

@@ -17,6 +17,14 @@ related:
 
 Recreate the vanilla `minecraft:crafting_special_mapextending` recipe under its original ID.
 
+## Syntax
+
+`event.custom({ type: … })` selects the vanilla serializer. Supply its fields with `.merge(fields)` and set the recipe ID with `.id(id)`.
+
+`map` selects the filled map and `material` selects the paper used to extend it.
+
+## Example
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {

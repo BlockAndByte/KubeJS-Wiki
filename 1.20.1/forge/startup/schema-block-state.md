@@ -12,18 +12,30 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `kubejs/startup_scripts/schema-block-state.js`
 
+## Syntax
+
+`comp.write(null, value)`
+
+The helper reads a block state and writes it back using the selected component. Compare the `structured` and `text` lines.
+
+## Example
+
 ```javascript
 // Write a block state in a recipe schema.
 StartupEvents.recipeSchemaRegistry(event => {
+	// Access the recipe component factories.
 	const c = event.components
 	function round(name, source) {
+		// Select the component by its factory name.
 		const comp = c[name]()
 		// Write a block state in a recipe schema.
 		const value = comp.read(null, source)
 		// Write a block state in a recipe schema.
 		return String(comp.write(null, value))
 	}
+	// Check input, output and other roles.
 	const roles = ['input', 'output', 'other']
+	// Use a horizontal log to make the axis easy to check.
 	const log = 'minecraft:oak_log[axis=x]'
 	console.info(
 		'plain ' +

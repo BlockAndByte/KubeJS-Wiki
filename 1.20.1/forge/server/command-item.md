@@ -12,11 +12,22 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/command-item.js`
 
+Use `/probeblocks` for the block and item arguments. `/probetarget` takes a single entity, an entity selection, a particle and an existing scoreboard objective.
+
+## Syntax
+
+`A.ITEM_STACK` parses a stack argument. The following predicate checks a candidate item.
+
+## Example
+
 ```javascript
 // Read an item argument.
 ServerEvents.commandRegistry(event => {
+	// Get command builders.
 	const C = event.commands
+	// Get the argument helpers.
 	const A = event.arguments
+	// Parse blocks and items.
 	event.register(
 		C.literal('probeblocks').then(
 			// Read an item argument.
@@ -53,6 +64,7 @@ ServerEvents.commandRegistry(event => {
 			)
 		)
 	)
+	// Parse selectors and a particle.
 	event.register(
 		C.literal('probetarget').then(
 			// Read an item argument.

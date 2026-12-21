@@ -18,6 +18,18 @@ related:
 
 `event.findRecipeIds(filter)` returns a Java collection of identifiers. Use `String()` to get a comparable text ID.
 
+## Syntax
+
+`event.findRecipeIds(filter)` returns matching identifiers. Check for an empty collection before taking the first.
+
+`ServerEvents.recipes(callback)`
+
+Runs while recipes are being built.
+
+`event.findRecipeIds({ id: 'minecraft:glass' })` Store the find recipe ids result in ids.
+
+## Example
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {

@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/block-box.js`. Restart the server.
 
+## Syntax
+
+`.box(x1, y1, z1, x2, y2, z2)` takes opposite corners in sixteenths of a block. Height 8 reaches halfway up.
+
+## Example
+
 ```javascript
 // Select the block registry and provide a builder callback.
 StartupEvents.registry('block', event => {

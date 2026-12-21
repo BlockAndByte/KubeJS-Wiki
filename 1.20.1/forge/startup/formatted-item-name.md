@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/formatted-item-name.js`. Restart the server.
 
+## Syntax
+
+`.formattedDisplayName(text)` supplies styled text directly. The lantern uses the no-argument form followed by `displayName`.
+
+## Example
+
 ```javascript
 // Register items at startup.
 StartupEvents.registry('item',event=>{

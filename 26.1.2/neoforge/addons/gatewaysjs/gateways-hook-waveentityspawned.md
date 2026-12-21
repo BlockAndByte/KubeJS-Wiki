@@ -14,6 +14,12 @@ section: Addons
 
 Print the entity type as the gateway creates it.
 
+## Syntax
+
+`GatewaysEvents.waveEntitySpawned(callback)` Read `event.waveEntityId` from each spawn event.
+
+## Example
+
 ```javascript
 // Print the entity type as the gateway creates it.
 GatewaysEvents.waveEntitySpawned(event => {

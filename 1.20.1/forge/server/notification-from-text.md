@@ -12,6 +12,12 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/notification-from-text.js`
 
+## Syntax
+
+`Notification.of(null, text)` constructs a notification without sending it.
+
+## Example
+
 ```javascript
 // Create a notification builder from text.
 ServerEvents.loaded(event => {
@@ -19,6 +25,7 @@ ServerEvents.loaded(event => {
 	const i = InputItem.of(Ingredient.of('minecraft:stick'), 2)
 	// Create a notification builder from text.
 	const o = OutputItem.of(Item.of('minecraft:diamond_hoe'), 0.5)
+	// Convert the sample data to JSON.
 	const j = JsonIO.of({ a: 4, tag: 'birch' })
 	console.info(
 		'pair ' +
@@ -55,4 +62,4 @@ The two-argument Notification.of call with a null context and the string Tools c
 
 ## Issues
 
-A plain object containing a text field returned null in this overload.
+> A plain object containing a text field returned null in this overload.

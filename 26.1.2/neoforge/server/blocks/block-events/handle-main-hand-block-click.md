@@ -18,6 +18,19 @@ related:
 
 Use `BlockEvents.rightClicked` with a block ID and check the hand in the callback. Run this in a server script.
 
+## Syntax
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:crafting_table'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`event.entity.inventory.add(Item.of('minecraft:diamond_hoe'))` Adds a diamond hoe to the interacting entity’s inventory.
+
+## Example
+
 ```javascript
 // Match minecraft:crafting_table, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:crafting_table', event => {

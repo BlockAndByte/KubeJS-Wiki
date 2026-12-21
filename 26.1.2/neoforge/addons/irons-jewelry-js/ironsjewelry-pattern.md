@@ -14,6 +14,12 @@ section: Addons
 
 Inspect a sample ring without giving it to the player.
 
+## Syntax
+
+`IronsJewelry.createExample(server, patternId)` builds the ring stack. Pass that stack to `IronsJewelry.getPatternId` to read the pattern.
+
+## Example
+
 ```javascript
 // Inspect a sample when a player joins.
 PlayerEvents.loggedIn(event => {

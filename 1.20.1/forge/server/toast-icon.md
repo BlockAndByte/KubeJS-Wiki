@@ -10,6 +10,16 @@ examples:
 
 Save this in `kubejs/server_scripts/toast-icon.js`. Start the server.
 
+The server listener requires a client packet named `icon`. Loading this script alone does not send a notification.
+
+## Syntax
+
+`n.setItemIcon(item)`
+
+Supply the diamond item ID in the notification callback.
+
+## Example
+
 ```javascript
 // Listen for the icon packet from a client.
 NetworkEvents.dataReceived('icon',event=>{

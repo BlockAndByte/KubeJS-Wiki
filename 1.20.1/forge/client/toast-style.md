@@ -12,9 +12,18 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/toast-style.js`
 
+## Syntax
+
+`Notification.make(callback)`
+
+Set the icon size, duration, shadow and colors in the callback. The script measures the toast without displaying it.
+
+## Example
+
 ```javascript
 // Style a notification.
 let ticks = 0
+// Run the drawing check at the specified client tick.
 ClientEvents.tick(event => {
 	if (++ticks === 35) {
 		var Toast = Java.loadClass('dev.latvian.mods.kubejs.client.NotificationToast')

@@ -10,7 +10,15 @@ examples:
   - core.server.header-priority.example3
 ---
 
-Use separate files with the names shown. The first file initializes the shared list.
+Use separate files with the names shown. The first file initializes `global.files`. Run this example on its own because the other header examples reuse that list and some filenames.
+
+## Syntax
+
+`// priority: 100`
+
+Higher priorities run first. The example also uses `// priority=30`. If a file has two priority directives, the later one sets the priority.
+
+## Examples
 
 `kubejs/server_scripts/z_init.js`
 
@@ -37,4 +45,4 @@ global.files.push('late')
 
 ## What it does
 
-A file using `// priority: 100` initialized a shared list before a file using `// priority=30`. Default priority ran next, followed by `// priority: -2`. With two priority headers, the later value won.
+The priority 100 file creates the list. The priority 30 file adds `present`, then the priority −2 file adds `late`. The final list is `["present", "late"]`. A default-priority file would run between those last two files.

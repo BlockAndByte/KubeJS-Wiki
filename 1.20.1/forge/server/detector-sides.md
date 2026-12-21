@@ -14,6 +14,26 @@ Save the following files before starting Minecraft. Restart after changing start
 
 `kubejs/startup_scripts/detector-sides.js`
 
+The counters stay in memory. The excerpt does not print or reproduce the separate client measurements.
+
+## Syntax
+
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'signal_detector'` | The registry name for the new entry. |
+| `type` | `'detector'` | Selects the builder type. |
+
+`BlockEvents.detectorChanged(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'signal'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `BlockEvents.detectorChanged` fires. |
+
+## Examples
+
 ```javascript
 // The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('block', event => event.create('signal_detector', 'detector'))

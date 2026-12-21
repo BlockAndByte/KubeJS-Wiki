@@ -16,6 +16,19 @@ From a client tick handler, send `Client.player.sendData('try', {cancel:true})` 
 
 `kubejs/server_scripts/cancel-data.js`
 
+## Syntax
+
+`NetworkEvents.dataReceived(channel, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `channel` | `'try'` | The message name that the sender and receiver must share. |
+| `callback` | `e => { … }` | Handles a message on the named channel. |
+
+`e.data.getBoolean('cancel')`
+
+## Example
+
 ```javascript
 // Stop later packet listeners.
 let block = true
@@ -24,8 +37,10 @@ let events = []
 NetworkEvents.dataReceived('try', e => {
 	block = e.data.getBoolean('cancel')
 	events.push('packet')
+	// Identify the sender.
 	const p = e.player
 
+	// Read the server receiving the packet.
 	const s = e.server
 
 	if (block) e.cancel()

@@ -18,6 +18,14 @@ related:
 
 Read the result in the server log. The example assumes the vanilla recipe is present.
 
+## Syntax
+
+`recipe.schema.keys.size()` counts the fields available on the recipe schema.
+
+The example takes the first match for `minecraft:glass` during `ServerEvents.recipes`. It requires that recipe to be present.
+
+## Example
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {

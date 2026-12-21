@@ -12,6 +12,12 @@ section: Addons
 
 Put this example in `kubejs/server_scripts/`. The provider hook supplies the memory and sensor registrations for the replacement brain.
 
+## Syntax
+
+`EntityJSEvents.buildBrainProvider(type, callback)` registers memories and sensors. Use `EntityJSEvents.buildBrain(type, callback)` for the behavior. The idle activity takes a priority and a list of behaviors.
+
+## Example
+
 ```javascript
 // Handle EntityJSEvents.buildBrainProvider with the callback below.
 // Type, configuration callback.
@@ -37,5 +43,7 @@ EntityJSEvents.buildBrain('minecraft:pig', event => {
 	event.idleActivity(7, [event.behaviors.doNothing(20, 20)])
 })
 ```
+
+## What it does
 
 The pig's brain registers the look-target memory and nearest-living-entities sensor and stores the idle behavior at priority 7. The behavior starts when the server selects the idle activity and ticks the brain.

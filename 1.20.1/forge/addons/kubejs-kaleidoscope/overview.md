@@ -12,6 +12,6 @@ KubeJS Kaleidoscope 1.1.0-mc1.20.1-forge for Minecraft 1.20.1 Forge.
 
 ## Examples
 
+- [Register a harvest sickle](harvest-sickle.md)
 - [Register a kitchen knife](chef-knife.md)
 - [Register a kitchen shovel](kitchen-spatula.md)
-- [Register a harvest sickle](harvest-sickle.md)

@@ -14,6 +14,12 @@ section: Addons
 
 Add a bonus to clay ball smelting without changing the brick recipe.
 
+## Syntax
+
+`Thaumaturge.infernalBonus(event, input, output, count, chance)` adds a possible brick result to clay ball processing during data generation.
+
+## Example
+
 ```javascript
 // Apply the bonus after the installed mods have supplied their data.
 // Phase, generation callback.

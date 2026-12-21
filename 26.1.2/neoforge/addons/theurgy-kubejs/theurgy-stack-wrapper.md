@@ -14,6 +14,12 @@ section: Addons
 
 Pass a stack to the Theurgy result helper.
 
+## Syntax
+
+`helper.wrap(stack)` takes an existing item stack. Construct the stack with its full item ID and count before passing it to the wrapper.
+
+## Example
+
 ```javascript
 // Run once on the first player tick after the script loads.
 let stackwrapperChecked = false

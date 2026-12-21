@@ -14,9 +14,16 @@ Requires [ArsJS 1.0.0](https://www.curseforge.com/minecraft/mc-mods/arsjs/files/
 
 `kubejs/startup_scripts/arsjs_hood.js`
 
-## What it does
+## Syntax
 
-The helmet builder registered `kubejs:scribe_hood`. The check covers the item ID only.
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'scribe_hood'` | The registry name for the new entry. |
+| `type` | `'ars_nouveau:helmet'` | Selects the builder type. |
+
+## Example
 
 ```javascript
 // Add the item during startup.
@@ -25,3 +32,7 @@ StartupEvents.registry('item', event => {
 	event.create('scribe_hood', 'ars_nouveau:helmet')
 })
 ```
+
+## What it does
+
+The helmet builder registered `kubejs:scribe_hood`. The check covers the item ID only.

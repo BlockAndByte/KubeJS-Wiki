@@ -12,10 +12,18 @@ Look for `id-defaults` in the log.
 
 Save this in `kubejs/server_scripts/id-defaults.js`. Start the server.
 
+## Syntax
+
+`Helpers.getID(value)` converts the supplied value to an ID. Compare an unqualified name with null.
+
+## Example
+
 ```javascript
 // Complete a Minecraft ID.
 ServerEvents.loaded(event => {
+	// Load the ID helpers.
 	const Helpers = Java.loadClass('dev.latvian.mods.kubejs.util.UtilsJS')
+	// Use a path with a slash and hyphen.
 	const key = 'minecraft:tools/diamond-hoe'
 	console.info(
 		'id-defaults parts ' +

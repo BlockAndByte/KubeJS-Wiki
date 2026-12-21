@@ -14,6 +14,12 @@ section: Addons
 
 Compare the same numeric cell using two access styles.
 
+## Syntax
+
+`row.quantity` reads the numeric property. Use `Number(row.get('quantity'))` to convert the map value before strict comparison.
+
+## Example
+
 ```javascript
 // Run once on the first player tick after the script loads.
 let compareChecked = false

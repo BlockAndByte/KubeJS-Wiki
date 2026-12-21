@@ -14,6 +14,12 @@ section: Addons
 
 Process a vanilla honeycomb in a standard centrifuge with this server script installed.
 
+## Syntax
+
+Set `event.fluidOutput` in `ProductiveBeesEvents.centrifugeComplete`. Pass the honey fluid ID and amount to `Fluid.of`.
+
+## Example
+
 ```javascript
 // Change the amount of honey from processing a vanilla honeycomb.
 ProductiveBeesEvents.centrifugeComplete(event => {

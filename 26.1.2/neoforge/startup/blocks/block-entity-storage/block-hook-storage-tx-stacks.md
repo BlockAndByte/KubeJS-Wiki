@@ -18,6 +18,19 @@ related:
 
 In a test world, place a fresh block in an empty space with `/setblock ~ ~ ~1 kubejs:block_hook_storage_tx_stacks`. Right-click it while holding stone and check the server log. Each click resets the example value, so use a disposable block.
 
+## Syntax
+
+`StartupEvents.registry(registry, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `registry` | `'block'` | Selects the registry to work with. |
+| `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
+
+`info.inventory('garden', ['up'], 3, 2, 'minecraft:stick')` ID, accessible sides, columns, rows, item filter.
+
+## Example
+
 ```javascript
 // Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {
@@ -33,7 +46,7 @@ StartupEvents.registry('block', event => {
 			const inv = be.inventoryWrappers.get('garden')
 			// Index, stack.
 			inv.setStackInSlot(0, Item.of('3x minecraft:stick'))
-			// Store the count result in result.
+			// Compare the stack list size with the first stack’s count.
 			const result = String(inv.stacks().size() + ' / ' + inv.stacks().get(0).getCount())
 			// Key, value.
 			be.data.putString('last_check', result)

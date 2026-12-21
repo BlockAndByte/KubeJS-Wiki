@@ -10,6 +10,16 @@ examples:
 
 Save this in `kubejs/startup_scripts/sound-type.js`. Restart the server.
 
+## Syntax
+
+`event.create(id)`
+
+`id` — The registry name for the new entry.
+
+Builder calls in order — `.soundType('metal')`.
+
+## Example
+
 ```javascript
 // Choose the block registry and provide a callback.
 StartupEvents.registry('block', event => {
@@ -38,4 +48,4 @@ The registered blocks reported the sound types for metal, wood, stone, gravel, g
 
 ## Issues
 
-Calling `noSoundType()` logged `Invalid sound type!` during startup. This build passes the empty sound type to a setter that rejects it.
+> Calling `noSoundType()` logged `Invalid sound type!` during startup. This build passes the empty sound type to a setter that rejects it.

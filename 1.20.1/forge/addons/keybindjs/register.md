@@ -14,9 +14,17 @@ Requires [KeyBindJS 2.2.3](https://modrinth.com/mod/keybindjs/version/Qwt5yk9k).
 
 `kubejs/startup_scripts/keybindjs_register.js`
 
-## What it does
+## Syntax
 
-Install on the client. The shortcut uses F8 in the Miscellaneous category. Registering a key does not attach an action.
+`KeyBindEvents.register(callback)`
+
+Runs when `KeyBindEvents.register` fires.
+
+`event.create('inspect', 'Inspect block', 297, 'key.categories.misc')` Set the shortcut ID, label, F8 key code and Controls category.
+
+## Example
+
+Install on the client.
 
 ```javascript
 // Register a shortcut when the client starts.
@@ -25,3 +33,7 @@ KeyBindEvents.register(event => {
 	event.create('inspect', 'Inspect block', 297, 'key.categories.misc')
 })
 ```
+
+## What it does
+
+The shortcut uses F8 in the Miscellaneous category. Registering a key does not attach an action.

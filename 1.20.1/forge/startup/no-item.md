@@ -10,6 +10,16 @@ examples:
 
 Save this in `kubejs/startup_scripts/no-item.js`. Restart the server.
 
+## Syntax
+
+`event.create(id)`
+
+`id` — The registry name for the new entry.
+
+Builder calls in order — `.noItem()`, `.noDrops()`, `.noCollision()`.
+
+## Example
+
 ```javascript
 // Select the block registry and supply its callback.
 StartupEvents.registry('block', event => {

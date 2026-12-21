@@ -16,12 +16,18 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`node.displayText.string` reads the formatted label as text. The lookup assumes that Stone Age is present in the server advancement tree.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the tree result in tree.
+	// Read the server advancement tree.
 	const tree = event.server.advancements.tree()
-	// Read node for use below.
+	// Look up Stone Age by its resource identifier.
 	const node = tree['get(net.minecraft.resources.Identifier)']('minecraft:story/mine_stone')
 	console.info('server-advancement-text ' + node.displayText.string)
 })

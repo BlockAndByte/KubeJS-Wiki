@@ -18,6 +18,21 @@ related:
 
 Right-click a polished diorite with your main hand. Read the result in the server log.
 
+## Syntax
+
+`level.spawnParticles(type, overrideLimiter, x, y, z, dx, dy, dz, count, speed)` sets the particle and limiter flag first. The position and spread come before the particle count and speed.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:polished_diorite'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+The example reads `event.hand` from the callback parameter.
+
+## Example
+
 ```javascript
 // Match minecraft:polished_diorite, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:polished_diorite', event => {
@@ -26,13 +41,13 @@ BlockEvents.rightClicked('minecraft:polished_diorite', event => {
 	const player = event.player
 	// Get level from this event.
 	const level = event.level
-	// Store the above result in pos.
+	// Choose the space above the clicked block.
 	const pos = event.block.pos.above()
-	// Store the x result in x.
+	// Center the X coordinate within the block.
 	const x = pos.x + 0.5
-	// Store the y result in y.
+	// Use the height of the space above the block.
 	const y = pos.y
-	// Store the z result in z.
+	// Center the Z coordinate within the block.
 	const z = pos.z + 0.5
 	// Load the ParticleTypes Java class.
 	const types = Java.loadClass('net.minecraft.core.particles.ParticleTypes')

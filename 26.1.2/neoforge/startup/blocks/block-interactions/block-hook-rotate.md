@@ -16,6 +16,21 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+`.rotateState(callback)` cycles the boolean `LIT` property on rotation. The example checks a clockwise quarter turn.
+
+`StartupEvents.registry(registry, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `registry` | `'block'` | Selects the registry to work with. |
+| `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
+
+`ctx.cycle(P.LIT)`
+
+## Example
+
 ```javascript
 // Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {

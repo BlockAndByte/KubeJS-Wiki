@@ -14,6 +14,12 @@ section: Addons
 
 Request one unit more than the capacity of a normal jar.
 
+## Syntax
+
+Read `Essentia.itemCapacity(stack, aspectId)` and request one unit more with `Essentia.fillItem`. Compare the amount moved with the capacity.
+
+## Example
+
 ```javascript
 // Request one unit more than the capacity of a normal jar.
 PlayerEvents.loggedIn(event => {

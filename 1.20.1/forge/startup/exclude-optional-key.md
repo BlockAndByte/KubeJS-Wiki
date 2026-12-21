@@ -12,10 +12,20 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `kubejs/startup_scripts/exclude-optional-key.js`
 
+## Syntax
+
+`key.optional(defaultValue).exclude()`
+
+The group key defaults to `tools`. Exclude it from automatically generated constructors. Compare the first three flags on the `options` line.
+
+## Example
+
 ```javascript
 // Exclude an optional recipe argument.
 StartupEvents.recipeSchemaRegistry(event => {
+	// Access the recipe component factories.
 	const c = event.components
+	// Assign alternative names to the required name key.
 	const a = c
 		.anyString()
 		.key('name')
@@ -23,6 +33,7 @@ StartupEvents.recipeSchemaRegistry(event => {
 		// Exclude an optional recipe argument.
 		.alt('label', 'caption')
 		.preferred('text')
+	// Exclude the optional group from automatic constructors.
 	const b = c
 		.anyString()
 		.key('group')
@@ -31,10 +42,13 @@ StartupEvents.recipeSchemaRegistry(event => {
 		.noBuilders()
 		.alwaysWrite()
 		.allowEmpty()
+	// Keep the description optional with its default settings.
 	const d = c.anyString().key('desc').defaultOptional()
+	// Select the audit namespace.
 	const n = event.namespace('audit')
 	// Exclude an optional recipe argument.
 	n.registerBasic('entry', a, b, d)
+	// Inspect the registered entry schema.
 	const s = n.get('entry').schema
 	console.info(
 		'names ' +
@@ -60,4 +74,4 @@ StartupEvents.recipeSchemaRegistry(event => {
 
 ## What it does
 
-The optional group key made with `.optional('tools').exclude()` returned false from `includeInAutoConstructors()`. A required key stayed in the constructor even after `.exclude()` set its `excluded` flag. An optional key made with `defaultOptional()` also stayed in the constructors. The resulting schema had one required argument and two constructor forms. The key was included in automatic constructors before `exclude()` and excluded afterward. `allowEmpty()`, `alwaysWrite()`, `noBuilders()`, `defaultOptional()` and `exclude()` each returned the same key.
+The required name and default-optional description remained available to automatic constructors. The optional group was excluded. The schema had one required argument and two constructor forms.

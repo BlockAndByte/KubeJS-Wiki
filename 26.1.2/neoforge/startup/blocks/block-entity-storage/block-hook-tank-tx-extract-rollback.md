@@ -18,6 +18,21 @@ related:
 
 In a test world, place a fresh block in an empty space with `/setblock ~ ~ ~1 kubejs:block_hook_tank_tx_extract_rollback`. Right-click it while holding stone and check the server log. Each click resets the example value, so use a disposable block.
 
+## Syntax
+
+`extract(index, resource, amount, transaction)` returns the amount accepted inside the transaction. Closing without `commit()` restores the original amount.
+
+`StartupEvents.registry(registry, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `registry` | `'block'` | Selects the registry to work with. |
+| `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
+
+`info.fluidTank('tank', ['north'], 1000, 'minecraft:water')` ID, accessible sides, capacity, fluid filter.
+
+## Example
+
 ```javascript
 // Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {

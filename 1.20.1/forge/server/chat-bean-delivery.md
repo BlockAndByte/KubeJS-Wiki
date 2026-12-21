@@ -10,6 +10,16 @@ examples:
 
 Save this in `kubejs/server_scripts/chat-bean-delivery.js`. Start the server.
 
+## Syntax
+
+`PlayerEvents.decorateChat(callback)`
+
+Runs when `PlayerEvents.decorateChat` fires.
+
+`Text.of('Visible fruit')` Replace the matching message with a text component.
+
+## Example
+
 ```javascript
 // Decorate chat messages before delivery.
 PlayerEvents.decorateChat(event=>{

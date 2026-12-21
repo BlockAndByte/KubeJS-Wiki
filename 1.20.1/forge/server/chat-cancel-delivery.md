@@ -10,6 +10,16 @@ examples:
 
 Save this in `kubejs/server_scripts/chat-cancel-delivery.js`. Start the server.
 
+## Syntax
+
+`PlayerEvents.chat(callback)`
+
+Runs when `PlayerEvents.chat` fires.
+
+`event.cancel()` Cancel only this exact message.
+
+## Example
+
 ```javascript
 // Inspect player chat before delivery.
 PlayerEvents.chat(event=>{

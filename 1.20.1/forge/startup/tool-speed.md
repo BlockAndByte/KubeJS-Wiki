@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/tool-speed.js`. Restart the server.
 
+## Syntax
+
+`.speed(value)` sets mining speed. The example keeps the attack speed baseline separate.
+
+## Example
+
 ```javascript
 // Choose the item registry and provide its callback.
 StartupEvents.registry('item', event => {

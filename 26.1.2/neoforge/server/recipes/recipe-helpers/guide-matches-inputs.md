@@ -18,6 +18,12 @@ related:
 
 Read the result in the server log. The example assumes the vanilla recipe is present.
 
+## Syntax
+
+`recipe.inputValues().length` counts input values. Compare that with the number of input fields declared by the schema.
+
+## Example
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {

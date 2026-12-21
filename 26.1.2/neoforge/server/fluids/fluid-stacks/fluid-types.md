@@ -16,10 +16,16 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+Look up a fluid type by ID with `Fluid.getType(id)`. `Fluid.getId(type)` returns its ID and `Fluid.exists(id)` checks registration.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the type result in id.
+	// Look up the ID of water.
 	const id = Fluid.getId(Fluid.getType('minecraft:water'))
 	console.info(
 		'fluid-types ' +

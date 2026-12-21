@@ -14,6 +14,12 @@ section: Addons
 
 Save this script and load the world. In the commonjs folder under config, open `orchard_sample_368.json`. Change apples to 7, save the file and run `/commonjs reload`.
 
+## Syntax
+
+`CommonConfig.define(id, defaults)` supplies the settings object. Register `$onChange` on that object to read the updated values.
+
+## Example
+
 ```javascript
 // Create the orchard configuration with a default harvest size.
 // Config ID, default settings.

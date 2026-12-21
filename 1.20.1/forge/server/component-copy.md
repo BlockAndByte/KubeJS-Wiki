@@ -12,12 +12,22 @@ examples:
 
 Save the following files before starting Minecraft. Restart after changing startup scripts.
 
+## Syntax
+
+`b.createCopy().outputRole()`
+
+Copy the builder from the startup script before changing its role. Read the `parts` line.
+
+## Examples
+
 `kubejs/startup_scripts/component-copy.js`
 
 ```javascript
 // Prepare the startup bindings for this example.
 StartupEvents.recipeSchemaRegistry(event => {
+	// Access the input and output component factories.
 	const parts = event.components
+	// Load the builder for a two-field component.
 	const Builder = Java.loadClass(
 		'dev.latvian.mods.kubejs.recipe.component.RecipeComponentBuilder'
 	)
@@ -35,8 +45,11 @@ StartupEvents.recipeSchemaRegistry(event => {
 ServerEvents.recipes(event => {
 	// Copy a recipe component builder.
 	event.forEachRecipe({ id: 'minecraft:diamond_hoe' }, recipe => {
+		// Reuse the material and product builder from startup.
 		const b = global.pair
+		// Change the role on a copy only.
 		const c = b.createCopy().outputRole()
+		// Supply a diamond input and a diamond hoe output.
 		const source = { material: 'minecraft:diamond', product: 'minecraft:diamond_hoe' }
 		// Copy a recipe component builder.
 		const value = b.read(recipe, source)
@@ -65,6 +78,7 @@ ServerEvents.recipes(event => {
 					b.checkValueHasChanged(value, again)
 				].join('/')
 		)
+		// Omit the product to test a partial match.
 		const partial = { material: 'minecraft:diamond' }
 		// Copy a recipe component builder.
 		const prior = b.hasPriority(recipe, partial)
@@ -87,4 +101,4 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-The two-key input builder retained its input role after `createCopy().outputRole()` assigned the output role to the copy. The copy retained both keys. `RecipeComponentBuilderMap` accepted a builder, a key array or a holder array when the constructor signature was selected explicitly. All three produced two holders. Copying holders preserved oak when the source value changed to stone. The builder checks the change flag on the second object. Two independently decoded objects with different strings reported no change. Replacing ingredients and the result through the builder set the flag.
+The original builder kept its input role. The copy had the output role and retained both the material and product keys.

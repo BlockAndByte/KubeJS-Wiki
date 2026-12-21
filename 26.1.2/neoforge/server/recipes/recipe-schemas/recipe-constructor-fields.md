@@ -16,6 +16,14 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`schema.constructors().get(2).keys` lists the keys for a call with two arguments. The number selects the argument count.
+
+The example takes the first match for `minecraft:glass` during `ServerEvents.recipes`. It requires that recipe to be present.
+
+## Example
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {

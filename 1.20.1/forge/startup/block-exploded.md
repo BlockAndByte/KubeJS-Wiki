@@ -12,6 +12,14 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `kubejs/startup_scripts/block-exploded.js`
 
+Use one registration per block ID. Other examples reuse the same ID with different settings.
+
+## Syntax
+
+`.exploded(callback)` supplies the explosion context. Check for missing entities before reading the cause or igniter.
+
+## Example
+
 ```javascript
 // The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('block', event => {

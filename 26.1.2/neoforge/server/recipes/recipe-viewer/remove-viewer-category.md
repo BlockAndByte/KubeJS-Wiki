@@ -16,6 +16,16 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`RecipeViewerEvents.removeCategories(callback)`
+
+Runs when `RecipeViewerEvents.removeCategories` fires.
+
+`event.remove(['minecraft:smelting'])` Handle RecipeViewerEvents.removeCategories with the callback below.
+
+## Example
+
 ```javascript
 // Handle RecipeViewerEvents.removeCategories with the callback below.
 RecipeViewerEvents.removeCategories(event => event.remove(['minecraft:smelting']))

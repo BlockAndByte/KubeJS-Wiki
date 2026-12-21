@@ -12,27 +12,44 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/toast-icon-offset.js`
 
+## Syntax
+
+`icon.draw(client, graphics, x, y, size)`
+
+Supply the client, drawing context, center coordinates and icon size. Compare the three icon implementations.
+
+## Example
+
 ```javascript
 // Align a notification item icon.
 let t = 0,
 	done = false
+// Sample a HUD frame after the tick delay.
 ClientEvents.paintScreen(event => {
 	if (done || event.inventory || t < 26) return
 	done = true
+	// Load the screenshot helper.
 	const Shot = Java.loadClass('net.minecraft.client.Screenshot')
 	event.graphics.flush()
+	// Enable blending for the background.
 	event.blend(true)
+	// Select the solid color shader.
 	event.setPositionColorShader()
 	event['beginQuads(boolean)'](false)
 	try {
 		// Align a notification item icon.
 		event.rectangle(5, 5, 0, 114, 70, -16777216)
 	} finally {
+		// Finish the background quad buffer.
 		event.end()
 	}
+	// Disable blending after the background.
 	event.blend(false)
+	// Load the texture icon class.
 	const Tex = Java.loadClass('dev.latvian.mods.kubejs.client.NotificationToast$TextureIcon')
+	// Load the atlas icon class.
 	const Atlas = Java.loadClass('dev.latvian.mods.kubejs.client.NotificationToast$AtlasIcon')
+	// Load the item icon class.
 	const Icon = Java.loadClass('dev.latvian.mods.kubejs.client.NotificationToast$ItemIcon')
 	// Align a notification item icon.
 	const a = new Tex(Client, 'minecraft:textures/item/diamond_hoe.png')
@@ -40,6 +57,7 @@ ClientEvents.paintScreen(event => {
 	const b = Atlas.of(Client, 'minecraft:item/diamond_hoe')
 	// Align a notification item icon.
 	const c = new Icon(Client, 'minecraft:diamond_hoe')
+	// Enable blending for all three icons.
 	event.blend(true)
 	// Align a notification item icon.
 	a.draw(Client, event.graphics, 20, 20, 16)
@@ -52,6 +70,7 @@ ClientEvents.paintScreen(event => {
 		'ids ' +
 			[a.texture(), b.sprite().contents().name(), c.stack().id].join(',')
 	)
+	// Capture the rendered frame for pixel sampling.
 	const img = Shot.takeScreenshot(Client.mainRenderTarget)
 	try {
 		var rgb = (x, y) => {
@@ -83,6 +102,11 @@ ClientEvents.paintScreen(event => {
 	} finally {
 		img.close()
 	}
+})
+
+// Advance the counter that enables the HUD check.
+ClientEvents.tick(event => {
+	++t
 })
 ```
 

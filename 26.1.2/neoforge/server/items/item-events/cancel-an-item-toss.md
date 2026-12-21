@@ -14,6 +14,21 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+The player loses the stick. Cancelling the toss prevents the ground item from appearing after the stick has left the inventory.
+
+## Syntax
+
+`ItemEvents.dropped(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:stick'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `ItemEvents.dropped` fires. |
+
+`event.cancel()` Cancel this event.
+
+## Example
+
 ```javascript
 // Handle ItemEvents.dropped with the callback below.
 // Filter, event handler.

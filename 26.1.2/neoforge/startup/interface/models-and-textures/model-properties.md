@@ -16,6 +16,12 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+Inside `ItemEvents.modelProperties`, pass the property ID and a function returning a boolean to `register` or `registerAll`.
+
+## Example
+
 ```javascript
 // Handle ItemEvents.modelProperties with the callback below.
 ItemEvents.modelProperties(event => {

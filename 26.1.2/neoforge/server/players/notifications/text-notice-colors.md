@@ -16,10 +16,16 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+Create a notification with `Notification.ofText(component)`. Check `.present` on the outline, border and background color options before reading a value.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the of result in note.
+	// Build a notification to inspect without sending it.
 	const note = Notification.ofText(Text.of('Ready'))
 	console.info(
 		'text-notice-colors ' +

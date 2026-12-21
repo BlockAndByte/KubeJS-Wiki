@@ -14,6 +14,14 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/timer-context.js`
 
+## Syntax
+
+`Client.scheduleInTicks(delay, callback)`
+
+Pass the delay in ticks. Access the active world through `Client.level` inside the callback.
+
+## Example
+
 ```javascript
 // Access the client in a timer.
 let tick = 0,
@@ -23,6 +31,7 @@ let tick = 0,
 	seen = false,
 	canceled = 0,
 	proxy = 0
+// Compare the timer argument with the global client.
 ClientEvents.tick(event => {
 	tick++
 	if (tick === 12) {

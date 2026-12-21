@@ -16,6 +16,12 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+`.item(callback)` gives access to the block’s item builder. `.maxStackSize(16)` sets the inventory stack limit.
+
+## Example
+
 ```javascript
 // Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {

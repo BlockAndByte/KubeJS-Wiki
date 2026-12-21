@@ -12,13 +12,22 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/parse-state.js`
 
+## Syntax
+
+`Utils.parseBlockState(text)` accepts an identifier with bracketed state properties.
+
+## Example
+
 ```javascript
 // Parse a block state.
 ServerEvents.loaded(event => {
+	// Parse a horizontal log.
 	const block = Utils.parseBlockState('minecraft:oak_log[axis=x]')
 	// Build a stack from the item and the requested count.
 	const stack = Item.of('minecraft:apple', 3)
+	// Copy the apple stack.
 	const independent = stack.copy()
+	// Compare the utility copy.
 	const copy = Utils.copy(stack)
 	copy.count = 1
 	var rejected = false
@@ -27,10 +36,14 @@ ServerEvents.loaded(event => {
 	} catch (e) {
 		rejected = true
 	}
+	// Resolve the harp sound.
 	const sound = Utils.getSound('minecraft:block.note_block.harp')
+	// Prepare the flame particle.
 	const p = Utils.particleOptions('minecraft:flame')
+	// Resolve the jump statistic.
 	const stat = Utils.getStat(Java.loadClass('net.minecraft.stats.Stats').JUMP)
 	let calls = 0
+	// Cache one counter increment.
 	const once = Utils.lazy(() => ++calls)
 	// Parse a block state.
 	const ttl = Utils.expiringLazy(() => ++calls, 60000)

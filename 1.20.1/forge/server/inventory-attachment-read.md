@@ -16,6 +16,14 @@ Save the following files before starting Minecraft. Restart after changing start
 
 `kubejs/startup_scripts/inventory-attachment-read.js`
 
+Reserve (0, 80, 0) in the Overworld. This script replaces the block there on server load.
+
+## Syntax
+
+`inv.readAttachment(data)` reloads saved slots after the script adds an invalid slot to the sample data.
+
+## Examples
+
 ```javascript
 // The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('block', event => {
@@ -33,18 +41,24 @@ let drops = []
 EntityEvents.spawned('minecraft:item', event => {
 	if (event.entity.item.id === 'minecraft:diamond_hoe') drops.push(event.entity.item.count)
 })
+// Test restoration after the world loads.
 ServerEvents.loaded(event => {
+	// Use the Overworld.
 	const l = event.server.overworld()
 	// Restore a block inventory from saved data.
 	const b = l.getBlock(0, 80, 0)
 	b.set('kubejs:tool_case')
+	// Read the tool case block entity.
 	const tile = b.entity
+	// Get its inventory attachment.
 	const inv = tile.attachments[0]
 	// Restore a block inventory from saved data.
 	inv.setItem(2, Item.of('minecraft:diamond_hoe'))
+	// Save the current slots.
 	const data = inv.writeAttachment()
 	// Restore a block inventory from saved data.
 	const items = data.getList('items', 10)
+	// Make a copy for the invalid slot check.
 	const err = items.getCompound(0).copy()
 	// Restore a block inventory from saved data.
 	err.putByte('Slot', 99)

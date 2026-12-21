@@ -12,23 +12,34 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/format-text.js`
 
+## Syntax
+
+`component.bold(false)` turns bold off. Omit the argument to enable it.
+
+## Example
+
 ```javascript
 // Toggle text styles.
 ServerEvents.loaded(event => {
+	// Enable the five styles.
 	const msg = Text.literal('Hello')
 		.bold()
 		.italic()
 		.underlined()
 		.strikethrough()
 		.obfuscated()
+	// Save the enabled style for comparison.
 	const active = msg.style
+	// Disable each style.
 	const off = msg
 		.bold(false)
 		.italic(false)
 		.underlined(false)
 		.strikethrough(false)
 		.obfuscated(false).style
+	// Attach the font, insertion and hover text.
 	const label = Text.of('Hi').font('minecraft:uniform').insertion('insert').hover('note')
+	// List the named colors.
 	const colors = [
 		'black',
 		'darkBlue',
@@ -47,6 +58,7 @@ ServerEvents.loaded(event => {
 		'yellow',
 		'white'
 	]
+	// Compare the instance and static color helpers.
 	const same = colors.every(
 		k =>
 			Text.of('name')[k]().style.color.serialize() ===

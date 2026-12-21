@@ -16,6 +16,12 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`pending.scheduledEvents.clear(pending.id)` removes the selected task by its numeric ID. The second callback checks the result after six ticks.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
@@ -27,8 +33,7 @@ ServerEvents.loaded(event => {
 		fired = true
 	})
 	pending.scheduledEvents.clear(pending.id)
-	// Server using the values below.
-	// Ticks, callback.
+	// Pass the interval in ticks and a callback to run when due.
 	event.server.scheduleInTicks(6, () => {
 		console.info('server-task-cancel-id ' + fired)
 	})
@@ -37,4 +42,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Cancels the callback by ID through its own scheduler. A check six ticks later logged `false`. Use the scheduler on the task because the server getter can return a different queue.
+Cancels the callback by ID through its own scheduler. A check six ticks later logged `false`. The task handle identifies its own queue.

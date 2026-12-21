@@ -14,11 +14,24 @@ section: Addons
 
 Use this example alone to replace the default catalyst rules for both reactor slots.
 
+## Syntax
+
+`PowahEvents.registerReactorCatalysts(callback)`
+
+Runs when `PowahEvents.registerReactorCatalysts` fires.
+
+`event.disableDefaultCarbon()` clears the default carbon choices. `event.disableDefaultRedstone()` clears the default redstone choices.
+
+Both `addCarbon` and `addRedstone` take an item ID, the catalyst amount and the temperature bonus in degrees Celsius.
+
+## Example
+
 ```javascript
 // Restrict reactor catalysts to two blocks.
 PowahEvents.registerReactorCatalysts(event => {
 	// Turn off the default carbon and redstone rules.
 	event.disableDefaultCarbon()
+	// Remove the default redstone choices before adding the block.
 	event.disableDefaultRedstone()
 
 	// Accept a coal block for carbon and a redstone block for redstone.

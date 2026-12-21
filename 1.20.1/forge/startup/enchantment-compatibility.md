@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/startup_scripts/enchantment-compatibility.js`. Restart the server.
 
+Run one example per registry ID. Other articles reuse this ID with different callbacks.
+
+## Syntax
+
+`.checkCompatibility(callback)` receives the other enchantment ID and returns whether to allow it.
+
+## Example
+
 ```javascript
 // Select the enchantment registry and supply a callback.
 StartupEvents.registry('enchantment', event => {

@@ -18,6 +18,21 @@ related:
 
 Right-click tuff with your main hand and check the server log.
 
+## Syntax
+
+`manager.isSpecial(recipe)` checks a local manager. Supply a serializer ID to `addSpecialFlag` or a namespace to `addSpecialMod`. Both the pickaxe and glass recipes must be present.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:tuff'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`manager.isSpecial(r)` Print one digit per recipe in the same order.
+
+## Example
+
 ```javascript
 // Run the example when a player right-clicks tuff.
 // Match minecraft:tuff, then run the callback on right-click.

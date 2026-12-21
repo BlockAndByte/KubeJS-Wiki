@@ -14,6 +14,12 @@ section: Addons
 
 Adapt the four-snowball crafting recipe for the incubator. This adds a custom machine recipe.
 
+## Syntax
+
+`incubation(result, input)` sets the output and required item. `.inputCount(4)` requires four snowballs and `.energy(0)` removes the power cost.
+
+## Example
+
 ```javascript
 // Adapt the four-snowball crafting recipe for the incubator.
 ServerEvents.recipes(event => {

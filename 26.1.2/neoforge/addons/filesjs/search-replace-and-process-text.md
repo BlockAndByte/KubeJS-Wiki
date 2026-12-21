@@ -12,6 +12,12 @@ section: Addons
 
 **Folder** [`kubejs/server_scripts/`](../../server/index.md)
 
+## Syntax
+
+`FilesJS.replaceInFile(path, search, replacement)` substitutes spruce for oak. `FilesJS.processLargeFile(path, callback)` then passes each resulting line to the callback.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
@@ -27,5 +33,7 @@ ServerEvents.loaded(event => {
 	FilesJS.processLargeFile(path, line => console.info(String(line)))
 })
 ```
+
+## What it does
 
 The search finds two lines. The replacement changes both oak entries to spruce and leaves the birch entry intact. The callback receives each resulting line.

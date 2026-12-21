@@ -19,12 +19,18 @@ related:
 
 Get the unit from the duration before passing it to `get`. For the tick count alone, use [ticks()](guide-clock-count.md).
 
+## Syntax
+
+`span.units.get(0)` selects the first unit. Pass it to `span.get(unit)` to read the count in that unit.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Load the TickDuration Java class.
 	const Ticks = Java.loadClass('dev.latvian.mods.kubejs.util.TickDuration')
-	// Store the of result in span.
+	// Create a duration of 40 ticks.
 	const span = Ticks.of(40)
 	console.info('Read a duration in its own unit (units) = ' + span.units.size())
 })
@@ -33,9 +39,9 @@ ServerEvents.loaded(event => {
 ServerEvents.loaded(event => {
 	// Load the TickDuration Java class.
 	const Ticks = Java.loadClass('dev.latvian.mods.kubejs.util.TickDuration')
-	// Store the of result in span.
+	// Create a duration of 40 ticks.
 	const span = Ticks.of(40)
-	// Store the get result in unit.
+	// Read the tick unit from the duration.
 	const unit = span.units.get(0)
 	console.info('Read a duration in its own unit (get) = ' + span.get(unit))
 })

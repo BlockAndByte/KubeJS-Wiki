@@ -16,6 +16,14 @@ Run `/reload` after the first `RELOAD1201` message. This resets the script count
 
 `kubejs/server_scripts/reschedule.js`
 
+## Syntax
+
+`task.reschedule(ticks)`
+
+Change a pending delay using the task handle. The script compares a deferred callback with a one-shot callback that calls `reschedule()` while running.
+
+## Example
+
 ```javascript
 // Change a pending delay.
 let n = 0
@@ -27,6 +35,7 @@ let deferred = 0
 let onceAgain = 0
 let ordinary = 0
 let intervals = 0
+// Start the timers on tick five after the reload and log the counters on later ticks.
 ServerEvents.tick(event => {
 	n++
 	if (n === 5) {

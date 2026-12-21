@@ -18,6 +18,14 @@ related:
 
 Recreate the vanilla `minecraft:crafting_dye` recipe under its original ID.
 
+## Syntax
+
+`event.custom({ type: … })` selects the vanilla serializer. Supply its fields with `.merge(fields)` and set the recipe ID with `.id(id)`.
+
+`target` selects the boots and `dye` allows items from the dye tag. `group` controls recipe book grouping.
+
+## Example
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {

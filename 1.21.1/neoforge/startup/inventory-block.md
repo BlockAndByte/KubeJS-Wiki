@@ -1,0 +1,35 @@
+---
+title: "Open a block inventory on right-click"
+topic_id: core.startup.inventory-block
+kind: guide
+folders:
+  - startup_scripts
+examples:
+  - core.startup.inventory-block.example1
+---
+
+Save this in `kubejs/startup_scripts/inventory-block.js`. Restart Minecraft and open a world.
+
+## Syntax
+
+`entity.rightClickOpensInventory(id)`
+
+The ID must match the inventory created on the block entity. `supplies` has nine columns and one row. The direction list allows access from above.
+
+## Example
+
+```javascript
+// Register a block that opens a small inventory.
+StartupEvents.registry('block', event => {
+	// Give the block one row of storage.
+	event.create('supply_box').blockEntity(entity => {
+		// Name the inventory, allow top access and set nine columns by one row.
+		entity.inventory('supplies', ['up'], 9, 1)
+		entity.rightClickOpensInventory('supplies')
+	})
+})
+```
+
+## What it does
+
+Right-clicking the supply box opens a menu with nine storage slots plus 36 player inventory slots.

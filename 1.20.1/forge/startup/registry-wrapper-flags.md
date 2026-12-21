@@ -12,12 +12,22 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `kubejs/startup_scripts/registry-wrapper-flags.js`
 
+## Syntax
+
+`builder.getRegistryType()` exposes the registry flags. The second callback separately checks recipe keys and is independent of the item flags.
+
+## Example
+
 ```javascript
 // The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('item', event => {
+	// Load the registry metadata.
 	const R = Java.loadClass('dev.latvian.mods.kubejs.registry.RegistryInfo')
+	// Register an oak token.
 	const b = event.create('oak_token')
+	// Read the item registry metadata.
 	const info = b.getRegistryType()
+	// Record the flag before adding the tag.
 	const before = info.hasDefaultTags
 	b.tag('kubejs:materials')
 	console.info(
@@ -33,9 +43,13 @@ StartupEvents.registry('item', event => {
 			].join('/')
 	)
 })
+// Check recipe key exclusion separately.
 StartupEvents.recipeSchemaRegistry(event => {
+	// Get the schema components.
 	const c = event.components
+	// Exclude a required name.
 	const required = c.anyString().key('name').exclude()
+	// Exclude a kind with a default value.
 	const optional = c.anyString().key('kind').optional('wood').exclude()
 	console.info(
 		'keys ' +

@@ -10,7 +10,15 @@ examples:
   - core.server.header-ignore.example3
 ---
 
-Use separate files with the names shown. The first file initializes the shared list.
+Use separate files with the names shown. The first file initializes `global.files`. Run this example on its own because the other header examples reuse that list and some filenames.
+
+## Syntax
+
+`// ignore: true` or `// ignored: true`
+
+Either directive skips the entire file. Put it at the top so it is easy to spot.
+
+## Examples
 
 `kubejs/server_scripts/z_init.js`
 
@@ -35,4 +43,4 @@ global.files.push('ignored')
 
 ## What it does
 
-Both `// ignore: true` and `// ignored: true` prevented the script from running. One of those comments appeared below executable code and still skipped the whole file. Put it at the top so readers see it.
+Neither `ignore.js` nor `ignored.js` adds a value to `global.files`. In the last file, even the line above the directive is skipped.

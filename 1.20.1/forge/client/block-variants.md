@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/client_scripts/block-variants.js`. Restart Minecraft.
 
+## Syntax
+
+`state.variant(selector, callback)` configures one state. The east variant rotates the log model around X and Y and locks the texture coordinates.
+
+## Example
+
 ```javascript
 // Generate client assets at high priority.
 ClientEvents.highPriorityAssets(event=>{

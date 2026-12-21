@@ -14,6 +14,12 @@ section: Addons
 
 Use EntityJS to keep existing zombies when the difficulty changes to Peaceful.
 
+## Syntax
+
+Call `builder.shouldDespawnInPeaceful(false)` on the zombie builder to change the Peaceful difficulty check.
+
+## Example
+
 ```javascript
 // Apply the EntityJS change during startup
 EntityJSEvents.modifyEntity(event => {

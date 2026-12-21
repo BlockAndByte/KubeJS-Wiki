@@ -16,6 +16,12 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`JsonUtils.copy(original)` gives the example a separate object. Changing its `count` field leaves the source object alone.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
@@ -23,7 +29,7 @@ ServerEvents.loaded(event => {
 	const raw = '{"item":"minecraft:diamond_hoe","count":1}'
 	// Store the from string result in original.
 	const original = JsonUtils.fromString(raw)
-	// Store the copy result in copy.
+	// Copy the object before editing the count.
 	const copy = JsonUtils.copy(original)
 	// Property, value.
 	copy.addProperty('count', 2)

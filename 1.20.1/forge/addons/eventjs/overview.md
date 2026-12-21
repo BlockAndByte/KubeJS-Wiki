@@ -12,9 +12,9 @@ EventJS 1.4.0 for Minecraft 1.20.1 Forge.
 
 ## Examples
 
-- [Name pigs when they enter a level](join.md)
-- [Set a priority for an entity join listener](priority.md)
-- [Select the Forge bus for a join listener](bus.md)
 - [Listen for entity capability attachment](capability.md)
-- [Set a priority for capability attachment](genericpriority.md)
+- [Name pigs when they enter a level](join.md)
 - [Select the bus for capability attachment](genericbus.md)
+- [Select the Forge bus for a join listener](bus.md)
+- [Set a priority for an entity join listener](priority.md)
+- [Set a priority for capability attachment](genericpriority.md)

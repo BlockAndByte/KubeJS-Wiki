@@ -16,6 +16,12 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+`.makesPiglinsNeutral(callback)` passes the stack and entity. The example checks the stack count before returning a boolean.
+
+## Example
+
 ```javascript
 // Target the item registry and use the callback to register entries.
 StartupEvents.registry('item', event => {

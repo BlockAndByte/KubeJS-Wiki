@@ -10,6 +10,21 @@ examples:
 
 Save this in `kubejs/server_scripts/add-blasting.js`. Start the server.
 
+## Syntax
+
+`event.blasting(output, input, experience, ticks)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `output` | `'minecraft:gold_ingot'` | The item or stack produced by the recipe. |
+| `input` | `'minecraft:raw_gold'` | The ingredient to process. |
+| `experience` | `1` | Experience value stored on the recipe. |
+| `ticks` | `100` | Processing time in game ticks. |
+
+`.id('kubejs:gold')` — Sets the recipe ID.
+
+## Example
+
 ```javascript
 // Register a blast furnace recipe.
 ServerEvents.recipes(event => {
@@ -20,4 +35,4 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-Raw gold matched and produced one gold ingot. The recipe stores one XP and 100 ticks. Dirt did not match.
+This script adds a recipe under a new ID and leaves the vanilla recipe in place. Raw gold matched and produced one gold ingot. The recipe stores one XP and 100 ticks. Dirt did not match.

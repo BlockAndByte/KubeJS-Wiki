@@ -14,6 +14,12 @@ section: Addons
 
 Compare listed blood orbs with the ones accepted by the ingredient.
 
+## Syntax
+
+`new Orb(6)` sets the minimum tier. `ingredient.items()` lists candidates. Run `ingredient.test(stack)` on each default stack to count the matches.
+
+## Example
+
 ```javascript
 // Run once on the first player tick after the script loads.
 let orbtierChecked = false
@@ -38,4 +44,4 @@ The ingredient lists six orbs at tier six, but none pass its test. At tier five,
 
 ## Orb tier matching
 
-The tier ingredient rejected an Apprentice orb at minimum tier two and accepted a Magician orb. The ingredient belongs to the base mod integration. At tier six the list included six orbs, yet none passed the ingredient test.
+For a lower threshold, [compare the Apprentice and Magician orbs at tier two](neovitae-orb.md).

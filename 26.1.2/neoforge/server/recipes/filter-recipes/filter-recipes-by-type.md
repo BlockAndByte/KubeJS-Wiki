@@ -17,6 +17,16 @@ related:
 
 Add `type` to match a recipe serializer. Both the ID and type must match.
 
+## Syntax
+
+`type` narrows the match by serializer ID.
+
+`event.countRecipes(filter)`
+
+`filter` — Selects the recipes this call applies to.
+
+## Example
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {

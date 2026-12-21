@@ -12,9 +12,16 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/language-key-fields.js`
 
+## Syntax
+
+`new K(namespace, language, key)` identifies a translation. The first log line is a separate tag check. Look for the line beginning with `key`.
+
+## Example
+
 ```javascript
 // Read the parts of a language key.
 let ticks = 0
+// Inspect a tag and compare two translation keys at tick 25.
 ClientEvents.tick(event => {
 	if (++ticks === 25) {
 		var R = Java.loadClass('net.minecraft.core.registries.Registries')

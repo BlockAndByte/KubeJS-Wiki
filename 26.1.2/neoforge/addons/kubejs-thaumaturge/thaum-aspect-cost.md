@@ -14,6 +14,14 @@ section: Addons
 
 Build a cost of three Aer and four Ignis.
 
+## Syntax
+
+Read the two aspect lists with `Essentia.itemContents`. Select the `add` overload that takes an `AspectList` before reading the combined size and total.
+
+This runs once per script load for the first player whose tick reaches the callback.
+
+## Example
+
 ```javascript
 // Run once on the first player tick after the script loads.
 let aspectcostChecked = false

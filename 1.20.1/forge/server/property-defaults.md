@@ -12,11 +12,20 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/property-defaults.js`
 
+## Syntax
+
+`properties.get(key, fallback)` can populate a missing key. Run this on fresh configuration files if comparing defaults.
+
+## Example
+
 ```javascript
 // Read a configuration fallback.
 ServerEvents.loaded(event => {
+	// Load common settings.
 	const C = Java.loadClass('dev.latvian.mods.kubejs.CommonProperties')
+	// Load developer settings.
 	const D = Java.loadClass('dev.latvian.mods.kubejs.DevProperties')
+	// Compare successive defaults.
 	const test = p => {
 		// Read a configuration fallback.
 		const str = (k, v) => p['get(java.lang.String,java.lang.String)'](k, v)

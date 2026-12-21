@@ -16,6 +16,14 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`key.names` lists field names. For builder methods, inspect `validFunctionNames` instead.
+
+The example takes the first match for `minecraft:glass` during `ServerEvents.recipes`. It requires that recipe to be present.
+
+## Example
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {

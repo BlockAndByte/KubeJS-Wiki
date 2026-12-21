@@ -14,6 +14,12 @@ section: Addons
 
 Use FilesJS to read the new text when a script writes to a specific file.
 
+## Syntax
+
+`Files.fileChanged(callback)` supplies the path and updated content. The example accepts only changes to `kubejs/fjs_payload_temp.txt`.
+
+## Example
+
 ```javascript
 // Listen for writes to the sample file
 Files.fileChanged(event => {

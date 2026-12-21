@@ -10,6 +10,19 @@ examples:
 
 Save this in `kubejs/server_scripts/add-stonecutting.js`. Start the server.
 
+## Syntax
+
+`event.stonecutting(output, input)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `output` | `'2x minecraft:stone_slab'` | The item or stack produced by the recipe. |
+| `input` | `'minecraft:stone'` | The ingredient to process. |
+
+`.id('kubejs:slab')` — Sets the recipe ID.
+
+## Example
+
 ```javascript
 // Register a stonecutter recipe.
 ServerEvents.recipes(event => {
@@ -20,4 +33,4 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-One stone matched and produced two stone slabs. Dirt did not match.
+This script adds a recipe under a new ID and leaves the vanilla recipe in place. One stone matched and produced two stone slabs. Dirt did not match.

@@ -18,6 +18,21 @@ related:
 
 Right-click brown concrete with your main hand. The example uses a temporary container and writes its results to the server log.
 
+## Syntax
+
+`slot.mayPlace(stack)` and `slot.mayPickup(player)` check permissions. Only `slot.remove(amount)` takes items out here.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:brown_concrete'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`event.hand.name()`
+
+## Example
+
 ```javascript
 // Run the check when a player uses brown concrete.
 // Match minecraft:brown_concrete, then run the callback on right-click.

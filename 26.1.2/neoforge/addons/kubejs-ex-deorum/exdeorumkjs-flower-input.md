@@ -14,6 +14,12 @@ section: Addons
 
 Read the original recipe data without changing the recipe.
 
+## Syntax
+
+`recipe.json.get('ingredient').asString` Read the original compost ingredient before editing it. This does not repair the missing tag.
+
+## Example
+
 ```javascript
 // Inspect the recipe before any script replacements.
 ServerEvents.recipes(event => {
@@ -29,4 +35,8 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-The compost recipe names a tag. In the tested installation the ingredient reader rejected this tag for both compost and water crucible recipes. An individual sunflower parsed successfully on copies, but that narrows the ingredient.
+The compost recipe names a tag.
+
+## Issues
+
+> In the tested installation the ingredient reader rejected this tag for both compost and water crucible recipes. An individual sunflower parsed successfully on copies, but that narrows the ingredient.

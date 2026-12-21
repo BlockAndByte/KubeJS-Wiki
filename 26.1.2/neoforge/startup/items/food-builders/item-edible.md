@@ -16,6 +16,12 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+Use `.food(callback)` on the item builder. `.alwaysEdible(enabled)` controls whether a full player can eat the item. The last call wins.
+
+## Example
+
 ```javascript
 // Target the item registry and use the callback to register entries.
 StartupEvents.registry('item', event => {

@@ -16,6 +16,12 @@ section: Addons
 
 Use one momentum and consume only the item at obsidian.
 
+## Syntax
+
+`OritechEvents.particleImpact(target, callback)` selects the block that triggers the handler. `event.handle(cost, consumeItem, consumeParticle)` sets the momentum cost and two independent consumption flags.
+
+## Example
+
 ```javascript
 // Use one momentum and consume only the item at obsidian.
 // ID, impact handler.

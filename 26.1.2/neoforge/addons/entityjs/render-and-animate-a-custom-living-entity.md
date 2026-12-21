@@ -12,6 +12,12 @@ section: Addons
 
 Put this example in `kubejs/startup_scripts/`. It uses the wyrm assets bundled with EntityJS.
 
+## Syntax
+
+Use the model, texture and animation resources bundled in EntityJS 2.4.6. `.addAnimationController(name, transitionTicks, callback)` registers the idle controller. The callback loops the named animation.
+
+## Example
+
 ```javascript
 // Target the entity_type registry and use the callback to register entries.
 StartupEvents.registry('entity_type', event => {
@@ -30,6 +36,8 @@ StartupEvents.registry('entity_type', event => {
 		})
 })
 ```
+
+## What it does
 
 After restarting, `/summon kubejs:visual_wyrm` spawns the wyrm. Its idle animation moves its tail, and the added layer renders with the red wool texture.
 

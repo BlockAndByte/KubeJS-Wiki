@@ -12,6 +12,12 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `kubejs/startup_scripts/creative-tab-restrictions.js`
 
+## Syntax
+
+`event.showRestrictedItems` exposes the current visibility setting during tab modification.
+
+## Example
+
 ```javascript
 // Check the creative tab permission flag.
 global.tabFlags = ''

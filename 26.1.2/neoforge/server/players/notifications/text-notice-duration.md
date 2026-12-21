@@ -16,10 +16,20 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`ServerEvents.loaded(callback)`
+
+Runs when the server finishes loading.
+
+`note.duration()`
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the of result in note.
+	// Build a notification to inspect without sending it.
 	const note = Notification.ofText(Text.of('Ready'))
 	console.info('text-notice-duration ' + note.duration().toMillis())
 })

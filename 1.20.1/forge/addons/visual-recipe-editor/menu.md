@@ -14,4 +14,4 @@ With commands enabled, run `/visualrecipeeditor maingui` as a player. The comman
 
 ## Issues
 
-The mod logged a backup failure during startup, even when the menu stayed closed. The backup procedure points to a developer workspace. Do not rely on it to protect your scripts.
+> The mod logged a backup failure during startup, even when the menu stayed closed. The backup procedure points to a developer workspace. Do not rely on it to protect your scripts.

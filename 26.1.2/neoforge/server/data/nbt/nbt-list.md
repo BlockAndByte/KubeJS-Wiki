@@ -15,6 +15,12 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`NBT.listTag(values)` keeps the supplied strings in order. Use `NBT.listTag()` to start empty.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {

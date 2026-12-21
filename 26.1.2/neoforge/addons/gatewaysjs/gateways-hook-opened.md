@@ -14,6 +14,12 @@ section: Addons
 
 Print the gateway display name when it opens.
 
+## Syntax
+
+`GatewaysEvents.opened(callback)` Read `event.gatewayName` when the gateway opens.
+
+## Example
+
 ```javascript
 // Print the gateway display name when it opens.
 GatewaysEvents.opened(event => {

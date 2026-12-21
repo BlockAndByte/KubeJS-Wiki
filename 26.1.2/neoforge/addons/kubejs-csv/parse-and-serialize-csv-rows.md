@@ -12,10 +12,16 @@ section: Addons
 
 **Folder** [`kubejs/server_scripts/`](../../server/index.md)
 
+## Syntax
+
+`CsvIO.parse(text)` turns the header and data into rows. `CsvIO.toString(rows)` converts an array of row objects back to CSV text.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the parse result in rows.
+	// Read the item and count columns from the CSV string.
 	const rows = CsvIO.parse('item,count\nminecraft:torch,4\n')
 	console.info(rows.get(0).get('item'))
 	console.info(CsvIO.toString([{ item: 'minecraft:torch', count: 4 }]))

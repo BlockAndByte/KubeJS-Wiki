@@ -18,6 +18,23 @@ related:
 
 Use `recipe.merge(fields)` to replace top-level fields in the recipe JSON. The keys must match the recipe serializer. This example targets the furnace recipe by its exact ID.
 
+## Syntax
+
+`.merge(fields)` applies several fields together. Use the names expected by the selected serializer.
+
+`event.forEachRecipe(filter, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `filter` | `{ id: 'minecraft:dried_kelp_from_smelting' }` | Selects the recipes this call applies to. |
+| `callback` | `recipe => { … }` | Runs once for each matching recipe. |
+
+`event.custom(recipe)`
+
+`recipe` — The recipe definition, including its type.
+
+## Examples
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {

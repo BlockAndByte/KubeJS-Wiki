@@ -16,6 +16,16 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`ServerEvents.loaded(callback)`
+
+Runs when the server finishes loading.
+
+`Fluid.ingredientOfString('minecraft:missing_fluid')` Store the ingredient of string result in parsed.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
@@ -27,4 +37,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Parsing an unregistered fluid ID returns an unsuccessful result. Check `isSuccess()` before calling `getOrThrow()`.
+Parsing an unregistered fluid ID returns an unsuccessful result. Check `.success` before reading `.orThrow`.

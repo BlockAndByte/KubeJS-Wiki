@@ -14,9 +14,18 @@ Requires [RandomJS 1.0.0-A](https://modrinth.com/mod/randomjs/version/Ra4rZuly).
 
 `kubejs/startup_scripts/randomjs_support.js`
 
-## What it does
+## Syntax
 
-The marker stays in place on stone. Replacing the block below it with dirt removes the marker.
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'example:stone_marker'` | The registry name for the new entry. |
+| `type` | `'super_block'` | Selects the builder type. |
+
+Builder calls in order — `.surviveType('custom')`, `.customSurviveRule({ setBelowBlock: ['minecraft:stone'] })`.
+
+## Example
 
 ```javascript
 // Add a block that needs a stone base.
@@ -27,3 +36,7 @@ StartupEvents.registry('block', event => {
 		.customSurviveRule({ setBelowBlock: ['minecraft:stone'] })
 })
 ```
+
+## What it does
+
+The marker stays in place on stone. Replacing the block below it with dirt removes the marker.

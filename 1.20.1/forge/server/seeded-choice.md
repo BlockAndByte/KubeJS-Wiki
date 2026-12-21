@@ -10,6 +10,16 @@ examples:
 
 Save this in `kubejs/server_scripts/seeded-choice.js`. Start the server.
 
+## Syntax
+
+`ServerEvents.loaded(callback)`
+
+Runs when the server finishes loading.
+
+`Utils.newRandom(42)` Reuse the same seed to repeat a sequence of choices.
+
+## Example
+
 ```javascript
 // Compare two generators when the server loads.
 ServerEvents.loaded(event => {

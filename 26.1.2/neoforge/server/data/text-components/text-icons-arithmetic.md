@@ -16,10 +16,16 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+Read `.string` on the components returned by `TextIcons.plus()`, `TextIcons.minus()`, `TextIcons.tilde()`. The log shows the underlying characters.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Set the initial icons value.
+	// Collect the icon components in log order.
 	const icons = [TextIcons.plus(), TextIcons.minus(), TextIcons.tilde()]
 	console.info('text-icons-arithmetic ' + icons.map(icon => icon.string).join(' '))
 })

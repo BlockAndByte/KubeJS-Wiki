@@ -12,9 +12,18 @@ Look for `block-coordinates` in the log.
 
 Save this in `kubejs/server_scripts/block-coordinates.js`. Start the server.
 
+## Syntax
+
+`KMath.block(x, y, z)`
+
+Round each coordinate down to the block containing the point. This matters for negative values.
+
+## Example
+
 ```javascript
 // Round coordinates to a block position.
 ServerEvents.loaded(event => {
+	// Use k as a short name for KMath.
 	const k = KMath
 	// Round coordinates to a block position.
 	const point = k.block(-1.2, 1.8, 3)
@@ -39,4 +48,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Calling `KMath.block(-1.2, 1.8, 3)` returned X minus two and Y one. Flooring minus 1.2 gave minus two and taking its ceiling gave minus one.
+The block containing `(-1.2, 1.8, 3)` has X coordinate `-2` and Y coordinate `1`.

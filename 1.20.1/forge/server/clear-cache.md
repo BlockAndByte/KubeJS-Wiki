@@ -14,22 +14,32 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/clear-cache.js`
 
+## Syntax
+
+`copy.clearCache()` refreshes a previously read wrapper on its next lookup.
+
+## Example
+
 ```javascript
 // Refresh cached block state.
 ServerEvents.loaded(event => {
+	// Select the Overworld.
 	const level = event.server.overworld()
 	// Refresh cached block state.
 	const b = level.getBlock(2, 80, 3)
 	// Refresh cached block state.
 	b.set('minecraft:oak_log', { axis: 'x' })
+	// Get a second wrapper for the position.
 	const copy = level.getBlock(b.pos)
 	// Refresh cached block state.
 	const pair = b.offset('east', 2)
 	// Refresh cached block state.
 	const other = b.offset(1, 2, 3)
+	// Read the ID before replacement.
 	const prior = copy.id
 	// Refresh cached block state.
 	b.set('minecraft:birch_log', { axis: 'z' }, 3)
+	// Read the cached ID before clearing.
 	const cached = copy.id
 	copy.clearCache()
 	console.info(

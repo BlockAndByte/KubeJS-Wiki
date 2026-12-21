@@ -18,6 +18,14 @@ related:
 
 Recreate the vanilla `minecraft:crafting_decorated_pot` recipe under its original ID.
 
+## Syntax
+
+`event.custom({ type: … })` selects the vanilla serializer. Supply its fields with `.merge(fields)` and set the recipe ID with `.id(id)`.
+
+`back`, `front`, `left` and `right` each select an ingredient for one side of the pot.
+
+## Example
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {

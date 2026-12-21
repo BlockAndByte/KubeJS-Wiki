@@ -14,9 +14,11 @@ Requires [Pufferfish Skills JS 1.3.0](https://www.curseforge.com/minecraft/mc-mo
 
 `kubejs/server_scripts/pufferfishskillsjs_experience.js`
 
-## What it does
+## Syntax
 
-The lookup returns an optional value. The presence check returned false for the missing ID.
+`SkillExperience.getExperience(id).isPresent()` checks whether the experience ID resolves without reading a missing value.
+
+## Example
 
 ```javascript
 // Look up an unregistered experience ID after startup.
@@ -24,3 +26,7 @@ ServerEvents.loaded(event => {
 	console.info(SkillExperience.getExperience('example:missing').isPresent())
 })
 ```
+
+## What it does
+
+The lookup returns an optional value. The presence check returned false for the missing ID.

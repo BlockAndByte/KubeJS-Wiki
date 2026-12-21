@@ -18,6 +18,12 @@ related:
 
 Read the result in the server log. The example assumes the vanilla recipe is present.
 
+## Syntax
+
+`context.recipe()` returns the recipe supplied to the match context.
+
+## Example
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {

@@ -12,18 +12,34 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/read-output-fluid.js`
 
+## Syntax
+
+`r.writeOutputFluid(r.readOutputFluid(lava))`
+
+Read the fourth value on the fluid line. The diamond hoe recipe supplies the context for the conversion.
+
+## Example
+
 ```javascript
 // Serialize an output fluid.
 ServerEvents.recipes(event => {
 	// Serialize an output fluid.
 	event.forEachRecipe({ id: 'minecraft:diamond_hoe' }, r => {
+		// Use a diamond as the input.
 		const input = 'minecraft:diamond'
+		// Create the hoe output stack.
 		const output = Item.of('minecraft:diamond_hoe')
+		// Prepare 250 mB of water for the input.
 		const water = Fluid.water(250)
+		// Prepare 500 mB of lava for the output.
 		const lava = Fluid.lava(500)
+		// Serialize the diamond ingredient.
 		const a = r.writeInputItem(r.readInputItem(input))
+		// Serialize the hoe result.
 		const b = r.writeOutputItem(r.readOutputItem(output))
+		// Serialize the water input.
 		const c = r.writeInputFluid(r.readInputFluid(water))
+		// Serialize the lava output.
 		const d = r.writeOutputFluid(r.readOutputFluid(lava))
 		console.info(
 			'item ' +
@@ -59,4 +75,4 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-The recipe helper `r.writeOutputFluid(r.readOutputFluid(Fluid.lava(500)))` preserved the amount of 500. Both fluid priority helpers recognized their corresponding fluid JSON and rejected item JSON. The output fluid helper matched 125 mB and 375 mB of water and rejected lava. With water as the replacement for 500 mB of lava, the returned stack held 500 mB of water. This checks the replacement helper directly.
+The output retained 500 mB of lava. The fluid priority checks recognized fluid JSON and rejected item JSON.

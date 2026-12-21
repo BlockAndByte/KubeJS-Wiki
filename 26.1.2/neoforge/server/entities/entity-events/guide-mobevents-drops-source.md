@@ -18,6 +18,19 @@ related:
 
 Save this script before starting the world. Read the server log when a cow drops loot.
 
+## Syntax
+
+`EntityEvents.drops(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:cow'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `EntityEvents.drops` fires. |
+
+`event.source.getType()`
+
+## Example
+
 ```javascript
 // Handle EntityEvents.drops with the callback below.
 // Entity type, drop handler.

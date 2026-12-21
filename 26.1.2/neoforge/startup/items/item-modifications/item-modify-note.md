@@ -16,10 +16,22 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+Set `item.noteBlockSound` to `'minecraft:block.note_block.bell'` inside the modification callback to change the default for new stacks.
+
+`event.modify(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:zombie_head'` | Selects the entries to modify. |
+| `callback` | `item => { … }` | Receives the selected entry so its properties can be changed. |
+
+## Example
+
 ```javascript
-// Modify the registered content configured below.
+// Change item defaults during startup.
 ItemEvents.modification(event => {
-	// Modify the matching content using the callback below.
 	// Select minecraft:zombie_head and apply the changes in the callback.
 	event.modify('minecraft:zombie_head', item => {
 		item.noteBlockSound = 'minecraft:block.note_block.bell'

@@ -14,6 +14,12 @@ section: Addons
 
 Inspect the first registered normal gateway without opening it.
 
+## Syntax
+
+Pass a registered gateway ID to `Gateway.getGatewayType(id)`. The example selects the first normal gateway after checking the list.
+
+## Example
+
 ```javascript
 // Wait until a player has entered the world.
 PlayerEvents.loggedIn(event => {

@@ -12,11 +12,20 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/text-colors.js`
 
+## Syntax
+
+`Text[colorName](text)` selects a named color helper. The example reads its serialized color.
+
+## Example
+
 ```javascript
 // Choose a named text color.
 ServerEvents.loaded(event => {
+	// Start with literal A.
 	const a = Text.literal('A')
+	// Build the second component.
 	const b = Text.string('B')
+	// List the named color helpers.
 	const colors = [
 		'black',
 		'darkBlue',
@@ -35,6 +44,7 @@ ServerEvents.loaded(event => {
 		'yellow',
 		'white'
 	]
+	// Read each serialized color.
 	const actual = colors.map(k => Text[k]('Sample').style.color.serialize())
 	console.info(
 		'plain ' +

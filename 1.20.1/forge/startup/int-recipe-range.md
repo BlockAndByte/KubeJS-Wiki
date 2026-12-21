@@ -12,12 +12,23 @@ Look for `int-recipe-range` in the log.
 
 Save this in `kubejs/startup_scripts/int-recipe-range.js`. Restart the server.
 
+## Syntax
+
+`Numbers.intRange(1, 9)`
+
+The first number sets the lower bound and the second sets the upper bound. Compare the original bounds with the narrower range of 3 through 7.
+
+## Example
+
 ```javascript
 // Adjust a recipe int range.
 StartupEvents.recipeSchemaRegistry(event => {
+	// Access the recipe component factories.
 	const c = event.components
+	// Load the numeric component factories.
 	const Numbers = Java.loadClass('dev.latvian.mods.kubejs.recipe.component.NumberComponent')
 	function check(id, original) {
+		// Create a narrower range without changing the original.
 		const limited = original.min(3).max(7)
 		console.info(
 			'int-recipe-range ' +

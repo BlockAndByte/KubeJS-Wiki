@@ -18,6 +18,21 @@ related:
 
 Right-click a yellow wool with your main hand. Read the result in the server log.
 
+## Syntax
+
+Assign a text component to `player.statusMessage` to send an overlay message.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:yellow_wool'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+The hand check skips offhand clicks.
+
+## Example
+
 ```javascript
 // Match minecraft:yellow_wool, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:yellow_wool', event => {

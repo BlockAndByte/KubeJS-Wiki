@@ -15,6 +15,16 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`PlayerEvents.decorateChat(callback)`
+
+Runs when `PlayerEvents.decorateChat` fires.
+
+`Text.of('[decorateChat] ' + event.message)` Prefixes the message with [decorateChat] and creates a text component.
+
+## Example
+
 ```javascript
 // Handle PlayerEvents.decorateChat with the callback below.
 PlayerEvents.decorateChat(event => {

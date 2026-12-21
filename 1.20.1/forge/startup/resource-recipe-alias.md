@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/startup_scripts/resource-recipe-alias.js`. Restart the server.
 
+## Syntax
+
+`event['mapRecipe(java.lang.String,net.minecraft.resources.ResourceLocation)'](alias, type)`
+
+Pass the name `boards` first and the resource ID from `Utils.id` second. Register the alias at startup before using it in a server recipe script.
+
+## Example
+
 ```javascript
 // Define a recipe alias at startup.
 StartupEvents.recipeSchemaRegistry(event=>{

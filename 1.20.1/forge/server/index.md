@@ -13,7 +13,6 @@ Folder: `kubejs/server_scripts/`
 
 - [Add a shaped recipe](add-shaped.md)
 - [Add a shapeless recipe](add-shapeless.md)
-- [Change item tag membership](add-item-tag-entries.md)
 - [Change the crafted stack](modify-result.md)
 - [Count matching recipes](count-recipes.md)
 - [Find ingredients on the grid](find-grid-items.md)
@@ -582,6 +581,7 @@ Folder: `kubejs/server_scripts/`
 
 ### Item tags
 
+- [Change item tag membership](add-item-tag-entries.md)
 - [Check a queued tag change](tag-action-queue.md)
 - [Clear an item tag](clear-item-tag.md)
 - [Combine a pattern and a list in a tag filter](tag-regex-list.md)

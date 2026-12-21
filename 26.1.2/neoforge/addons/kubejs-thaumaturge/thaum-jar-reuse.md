@@ -14,6 +14,12 @@ section: Addons
 
 Switch a normal jar from Aer to Ignis after emptying it.
 
+## Syntax
+
+Chain `Essentia.fillItem`, `Essentia.drainItem` and another fill. Use `resultingStack()` between transfers to carry the changed contents forward.
+
+## Example
+
 ```javascript
 // Switch a normal jar from Aer to Ignis after emptying it.
 PlayerEvents.loggedIn(event => {

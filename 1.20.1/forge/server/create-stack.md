@@ -12,9 +12,16 @@ Look for `create-stack` in the log.
 
 Save this in `kubejs/server_scripts/create-stack.js`. Start the server.
 
+## Syntax
+
+`Item.of(item, count, nbt)` takes an item, a quantity and a compound. The two-argument examples supply either quantity or data.
+
+## Example
+
 ```javascript
 // Create an item stack.
 ServerEvents.loaded(event => {
+	// Start with one plain stick.
 	const s = Item.of('minecraft:stick')
 	// Build a stack from the item and the requested count.
 	const pair = Item.of(s, 2)

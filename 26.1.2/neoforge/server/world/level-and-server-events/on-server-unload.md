@@ -14,6 +14,14 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`ServerEvents.unloaded(callback)`
+
+Runs when `ServerEvents.unloaded` fires.
+
+## Example
+
 ```javascript
 // Handle ServerEvents.unloaded with the callback below.
 ServerEvents.unloaded(event => console.info('Server unloading'))

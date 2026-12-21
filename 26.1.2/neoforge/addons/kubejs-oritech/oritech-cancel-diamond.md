@@ -14,6 +14,12 @@ section: Addons
 
 Stop the accelerator from turning two coal dust inputs into a diamond.
 
+## Syntax
+
+In `OritechEvents.particleCollided`, check `event.recipeId` before calling `event.cancel()`. Skip collisions without an ID.
+
+## Example
+
 ```javascript
 // Cancel only the installed diamond collision recipe.
 OritechEvents.particleCollided(event => {

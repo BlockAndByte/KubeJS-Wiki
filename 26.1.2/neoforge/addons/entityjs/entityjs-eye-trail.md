@@ -14,6 +14,12 @@ section: Addons
 
 Restart Minecraft with this startup script, then run `/summon kubejs:quiet_eye ~ ~2 ~` in a world with commands enabled. The custom eye stays visible briefly without a purple trail.
 
+## Syntax
+
+Call `.disableTrailParticles()` on the new eye type. Set the texture with `.textureLocation` and supply the item stack separately with `.getItem`.
+
+## Example
+
 ```javascript
 // Register a custom eye that uses the vanilla item texture.
 // Target the entity_type registry and use the callback to register entries.

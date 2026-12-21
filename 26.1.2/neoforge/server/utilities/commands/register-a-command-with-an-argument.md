@@ -16,6 +16,18 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`commands.argument(name, type)` adds a named argument. `$IntegerArgument.integer(1, 64)` sets inclusive bounds. Read the same name with `$IntegerArgument.getInteger(ctx, name)`.
+
+`ServerEvents.commandRegistry(callback)`
+
+Runs when `ServerEvents.commandRegistry` fires.
+
+The example reads `event.commands` from the callback parameter.
+
+## Example
+
 ```javascript
 // Load the IntegerArgumentType Java class.
 const $IntegerArgument = Java.loadClass('com.mojang.brigadier.arguments.IntegerArgumentType')

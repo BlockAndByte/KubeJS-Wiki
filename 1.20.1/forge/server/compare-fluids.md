@@ -12,10 +12,18 @@ Look for `compare-fluids` in the log.
 
 Save this in `kubejs/server_scripts/compare-fluids.js`. Start the server.
 
+## Syntax
+
+`water.strongEquals(other)` compares stacks including quantity. Compare the results of `equals` and `matches` for the smaller sample.
+
+## Example
+
 ```javascript
 // Compare fluid quantities.
 ServerEvents.loaded(event => {
+	// Prepare one bucket of water.
 	const water = Fluid.water()
+	// Use a quarter bucket for comparison.
 	const small = Fluid.water(250)
 	// Pass the fluid and amount in millibuckets.
 	const tagged = Fluid.of('minecraft:water', 500, { test: 7 })

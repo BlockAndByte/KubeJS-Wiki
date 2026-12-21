@@ -10,7 +10,7 @@ directory: true
 
 Put these scripts in `kubejs/client_scripts/` inside your Minecraft instance.
 
-Runs on the Minecraft client. The verified example writes a message to the client log.
+Use client scripts for local input, tooltips and display changes. Some features also need a separate startup script.
 
 ## Articles
 

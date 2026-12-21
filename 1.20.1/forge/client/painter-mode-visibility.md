@@ -12,9 +12,18 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/painter-mode-visibility.js`
 
+## Syntax
+
+`draw: 'gui'`
+
+Compare the three markers with a menu closed, open and closed again at ticks 42, 82 and 118. The script samples the display without opening a menu.
+
+## Example
+
 ```javascript
 // Show an object only in an open menu.
 let t = 0
+// Run the drawing check at the specified client tick.
 ClientEvents.tick(event => {
 	t++
 	if (t === 12)

@@ -19,12 +19,22 @@ related:
 
 Compare the labels for one tick and 40 ticks before using this formatter in a message.
 
+## Syntax
+
+`ServerEvents.loaded(callback)`
+
+Runs when the server finishes loading.
+
+`span.toString()`
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Load the TickDuration Java class.
 	const Ticks = Java.loadClass('dev.latvian.mods.kubejs.util.TickDuration')
-	// Store the of result in span.
+	// Create a duration of 40 ticks.
 	const span = Ticks.of(40)
 	console.info('Format a duration as ticks (single) = ' + Ticks.of(1).toString())
 })
@@ -33,7 +43,7 @@ ServerEvents.loaded(event => {
 ServerEvents.loaded(event => {
 	// Load the TickDuration Java class.
 	const Ticks = Java.loadClass('dev.latvian.mods.kubejs.util.TickDuration')
-	// Store the of result in span.
+	// Create a duration of 40 ticks.
 	const span = Ticks.of(40)
 	console.info('Format a duration as ticks (multiple) = ' + span.toString())
 })

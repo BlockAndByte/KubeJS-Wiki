@@ -14,9 +14,13 @@ Requires [KubeJS + CC Tweaked 1.0.1-beta](https://modrinth.com/mod/kubejs-pluscc
 
 `kubejs/startup_scripts/kubejs-pluscc-tweaked_peripheral.js`
 
-## What it does
+## Syntax
 
-The startup callback sets `global.peripheralReady` to true.
+`ComputerCraftEvents.peripheral(callback)`
+
+Runs when `ComputerCraftEvents.peripheral` fires.
+
+## Example
 
 ```javascript
 // Record when ComputerCraft registers peripherals.
@@ -24,3 +28,7 @@ ComputerCraftEvents.peripheral(event => {
 	global.peripheralReady = true
 })
 ```
+
+## What it does
+
+The startup callback sets `global.peripheralReady` to true.

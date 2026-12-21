@@ -16,12 +16,18 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`items.getValues('#minecraft:planks')` selects a tag. Check IDs with `contains` and items with `containsValue`.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the of result in items.
+	// Open the item registry.
 	const items = Registry.of('minecraft:item')
-	// Store the values result in planks.
+	// List the items in the planks tag.
 	const planks = items.getValues('#minecraft:planks')
 	console.info(
 		'reg-tag ' +

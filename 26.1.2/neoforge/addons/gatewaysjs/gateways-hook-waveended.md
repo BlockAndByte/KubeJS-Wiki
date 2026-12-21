@@ -14,6 +14,12 @@ section: Addons
 
 Drop one diamond hoe when the first wave of any gateway ends.
 
+## Syntax
+
+`GatewaysEvents.waveEnded(callback)` Check for wave zero before calling `event.addReward(itemId, count)`.
+
+## Example
+
 ```javascript
 // Drop one diamond hoe when the first wave of any gateway ends.
 GatewaysEvents.waveEnded(event => {

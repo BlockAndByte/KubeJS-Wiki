@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/server_scripts/looting-chance.js`. Start the server.
 
+## Syntax
+
+`ServerEvents.entityLootTables(callback)`
+
+Runs when `ServerEvents.entityLootTables` fires.
+
+## Example
+
 ```javascript
 // Handle entity loot tables.
 ServerEvents.entityLootTables(event=>{

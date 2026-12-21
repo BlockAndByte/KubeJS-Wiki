@@ -12,12 +12,22 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/model-element.js`
 
+## Syntax
+
+`el.box(bounds)` sets the model element bounds. The six coordinates give the minimum and maximum corners. The check reads the resulting height from JSON.
+
+## Example
+
 ```javascript
 // Set model element bounds.
 ServerEvents.loaded(event => {
+	// Load the model generator.
 	const Model = Java.loadClass('dev.latvian.mods.kubejs.client.ModelGenerator')
+	// Load the bounding box class.
 	const Box = Java.loadClass('net.minecraft.world.phys.AABB')
+	// Start an empty model.
 	const m = new Model()
+	// Record the original parent.
 	const original = m.toJson().get('parent').asString
 	m.parent('')
 	// Set model element bounds.
@@ -31,9 +41,13 @@ ServerEvents.loaded(event => {
 		// Set model element bounds.
 		el.face('north', face => face.tex('#side').cull('south'))
 	})
+	// Serialize the model.
 	const json = m.toJson()
+	// Inspect the first element.
 	const piece = json.getAsJsonArray('elements').get(0).asJsonObject
+	// Read the upper face.
 	const up = piece.getAsJsonObject('faces').getAsJsonObject('up')
+	// Read the north face.
 	const north = piece.getAsJsonObject('faces').getAsJsonObject('north')
 	console.info(
 		'model ' +

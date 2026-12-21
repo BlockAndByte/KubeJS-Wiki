@@ -16,12 +16,18 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`planks.iterator().hasNext()` checks for a first entry without consuming it.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the of result in items.
+	// Open the item registry.
 	const items = Registry.of('minecraft:item')
-	// Store the values result in planks.
+	// List the items in the planks tag.
 	const planks = items.getValues('#minecraft:planks')
 	console.info(
 		'reg-values ' +

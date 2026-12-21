@@ -14,6 +14,18 @@ section: Addons
 
 This script replaces the standard niotic crystal recipe with the same materials, output and energy cost under a new ID.
 
+Use this example separately from changes that target the original niotic crystal ID. It replaces that ID with `kubejs:niotic_crystal`.
+
+## Syntax
+
+`ServerEvents.recipes(callback)`
+
+Runs while recipes are being built.
+
+`event.recipes.powah.energizing(['#c:gems/diamond'], 'powah:crystal_niotic', 300000)` Ingredients, output, energy in FE.
+
+## Example
+
 ```javascript
 // Rebuild Powah's niotic crystal recipe with its original ingredient and output.
 ServerEvents.recipes(event => {

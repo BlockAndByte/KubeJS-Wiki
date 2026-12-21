@@ -14,9 +14,16 @@ Requires [Garnished KubeJS 0.2.2-neoforged](https://modrinth.com/mod/garnished-k
 
 `kubejs/startup_scripts/garnished-kubejs_hatchet.js`
 
-## What it does
+## Syntax
 
-The client recognized `kubejs:wood_hatchet` after startup.
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'wood_hatchet'` | The registry name for the new entry. |
+| `type` | `'garnished:hatchet'` | Selects the builder type. |
+
+## Example
 
 ```javascript
 // Add a hatchet to the item registry.
@@ -25,3 +32,7 @@ StartupEvents.registry('item', event => {
 	event.create('wood_hatchet', 'garnished:hatchet')
 })
 ```
+
+## What it does
+
+The client recognized `kubejs:wood_hatchet` after startup.

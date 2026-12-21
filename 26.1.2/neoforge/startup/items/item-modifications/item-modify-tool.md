@@ -16,10 +16,22 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+Assign `item.tool` a list of mining rules and fallback settings. The empty rule list leaves the default mining speed in effect.
+
+`event.modify(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:wooden_shovel'` | Selects the entries to modify. |
+| `callback` | `item => { … }` | Receives the selected entry so its properties can be changed. |
+
+## Example
+
 ```javascript
-// Modify the registered content configured below.
+// Change item defaults during startup.
 ItemEvents.modification(event => {
-	// Modify the matching content using the callback below.
 	// Select minecraft:wooden_shovel and apply the changes in the callback.
 	event.modify('minecraft:wooden_shovel', item => {
 		item.tool = {

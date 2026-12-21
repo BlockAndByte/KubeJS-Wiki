@@ -16,6 +16,17 @@ Beans let a script read certain Java getters as properties. The two examples bel
 
 Choose one example. Both use the same recipe ID, so there is no need to install both.
 
+## Syntax
+
+`event.shapeless(output, ingredients)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `output` | `output` | The item or stack produced by the recipe. |
+| `ingredients` | `['#minecraft:birch_logs']` | The ingredients to consume. Their order in the grid does not matter. |
+
+`.group('planks')` — Sets the recipe book group.
+
 ## With beans
 
 Save this example as `kubejs/server_scripts/birch-beans.js`, then run `/reload`.

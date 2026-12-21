@@ -10,6 +10,22 @@ examples:
 
 Save this in `kubejs/server_scripts/pin-pattern.js`. Start the server.
 
+## Syntax
+
+`recipe.noMirror().noShrink()`
+
+The first call prevents reflection. The second keeps the blank right column so the pattern fills all three columns.
+
+`event.shaped(output, pattern, key)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `output` | `'minecraft:diamond_hoe'` | The item or stack produced by the recipe. |
+| `pattern` | `[ 'DD ', ' S ', ' S ' ]` | Rows from top to bottom. Each space leaves a slot empty. |
+| `key` | `{D:'minecraft:diamond',S:'minecraft:stick'}` | Maps each letter in the pattern to an ingredient. |
+
+## Example
+
 ```javascript
 // Handle crafting recipes.
 ServerEvents.recipes(event=>{

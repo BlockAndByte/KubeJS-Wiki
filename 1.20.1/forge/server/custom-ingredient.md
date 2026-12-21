@@ -12,13 +12,24 @@ Look for `custom-ingredient` in the log.
 
 Save this in `kubejs/server_scripts/custom-ingredient.js`. Start the server.
 
+## Syntax
+
+`Ingredient.custom(parent, predicate)`
+
+Test the parent ingredient and stack condition together. The single-argument form supplies just the predicate.
+
+## Example
+
 ```javascript
 // Filter stacks with a predicate.
 ServerEvents.loaded(event => {
+	// Prepare a single stick.
 	const stick = Item.of('minecraft:stick')
+	// Use coal to check the parent restriction.
 	const coal = Item.of('minecraft:coal')
 	// Filter stacks with a predicate.
 	const extra = Ingredient.custom('minecraft:stick', stack => stack.count > 1)
+	// Match coal by ID without a parent.
 	const custom = Ingredient.custom(stack => stack.id === 'minecraft:coal')
 	console.info(
 		'custom-ingredient custom ' +

@@ -16,6 +16,12 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`stack.finishUsingItem(level, consumer)` immediately completes one use. The example passes the Overworld and an unspawned chicken. Check `effects.isActive(id)` afterward to see whether the effect remains.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
@@ -28,7 +34,7 @@ ServerEvents.loaded(event => {
 	)
 	// Effect, duration in ticks.
 	effects.add('minecraft:poison', 120)
-	// Level, consumer.
+	// Finish using the stack in the Overworld with the chicken as the consumer.
 	Item.of('minecraft:honey_bottle').finishUsingItem(event.server.overworld(), mob)
 	console.info('entity-consume-sick ' + effects.isActive('minecraft:poison'))
 })

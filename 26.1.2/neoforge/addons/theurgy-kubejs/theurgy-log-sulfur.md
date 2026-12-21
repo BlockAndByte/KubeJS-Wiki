@@ -14,6 +14,12 @@ section: Addons
 
 Register a sulfur item with a source chosen from the vanilla logs tag. Restart Minecraft after saving.
 
+## Syntax
+
+Clear the default item with `.sourceItem(null)` before calling `.sourceTag(id)`. Use the tag ID without a leading hash.
+
+## Example
+
 ```javascript
 // Register the sulfur item during startup.
 // Target the item registry and use the callback to register entries.

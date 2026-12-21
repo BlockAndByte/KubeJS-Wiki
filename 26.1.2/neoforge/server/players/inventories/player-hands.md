@@ -18,6 +18,21 @@ related:
 
 Right-click an emerald block with your main hand. Start with an empty inventory. Read the result in the server log.
 
+## Syntax
+
+`player.setItemInHand(hand, stack)` replaces the stack in the named hand. Use `Item.empty` to clear it.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:emerald_block'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`player.setItemInHand('main_hand', Item.empty)` Hand, item.
+
+## Example
+
 ```javascript
 // Match minecraft:emerald_block, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:emerald_block', event => {

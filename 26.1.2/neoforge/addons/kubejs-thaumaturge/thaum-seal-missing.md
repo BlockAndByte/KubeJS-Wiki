@@ -14,6 +14,12 @@ section: Addons
 
 Check what happens when the requested seal does not exist.
 
+## Syntax
+
+Check `Golems.sealType(id).present` and `Golems.getSealStack(id).empty` before using an unfamiliar ID.
+
+## Example
+
 ```javascript
 // Check what happens when the requested seal does not exist.
 PlayerEvents.loggedIn(event => {

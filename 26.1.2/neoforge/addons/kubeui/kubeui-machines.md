@@ -17,6 +17,21 @@ With KubeUI 0.4.0 installed, run `/previewloot` as a player and check the server
 
 **Folder** [`kubejs/server_scripts/`](../../server/index.md)
 
+## Syntax
+
+`ServerEvents.basicCommand(command, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `command` | `'previewloot'` | The command name without a leading slash. |
+| `callback` | `event => { … }` | Runs when someone enters this command. The example requires a player. |
+
+`KubeUIActions.defineLootTable('example_sticks', [{ item: 'minecraft:stick', count: 3, weight: 1 }])` Name the table and give its only entry an item, count and selection weight.
+
+`KubeUIActions.rollLoot(tableId, rolls)` selects the named table and rolls it once when `rolls` is 1.
+
+## Example
+
 ```javascript
 // Register /previewloot and run this handler for each command.
 ServerEvents.basicCommand('previewloot', event => {

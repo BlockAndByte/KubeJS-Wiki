@@ -12,12 +12,22 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/model-textures.js`
 
+## Syntax
+
+`m.texture(key, id)` sets one texture. Use `m.textures(map)` for several. The script inspects the JSON without installing a resource pack.
+
+## Example
+
 ```javascript
 // Merge texture references.
 ServerEvents.loaded(event => {
+	// Load the model generator.
 	const Model = Java.loadClass('dev.latvian.mods.kubejs.client.ModelGenerator')
+	// Load the bounding box class.
 	const Box = Java.loadClass('net.minecraft.world.phys.AABB')
+	// Start an empty model.
 	const m = new Model()
+	// Record the original parent.
 	const original = m.toJson().get('parent').asString
 	m.parent('')
 	// Merge texture references.
@@ -31,9 +41,13 @@ ServerEvents.loaded(event => {
 		// Merge texture references.
 		el.face('north', face => face.tex('#side').cull('south'))
 	})
+	// Serialize the model.
 	const json = m.toJson()
+	// Inspect the first element.
 	const piece = json.getAsJsonArray('elements').get(0).asJsonObject
+	// Read the upper face.
 	const up = piece.getAsJsonObject('faces').getAsJsonObject('up')
+	// Read the north face.
 	const north = piece.getAsJsonObject('faces').getAsJsonObject('north')
 	console.info(
 		'model ' +

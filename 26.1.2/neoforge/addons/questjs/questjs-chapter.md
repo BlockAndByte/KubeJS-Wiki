@@ -15,6 +15,12 @@ section: Addons
 
 Log which chapter event fired and check the object it carries.
 
+## Syntax
+
+Register `FTBQuestsKubeJSEvents.openChapter` and `FTBQuestsKubeJSEvents.closeChapter` on the client. Compare `event.openedObject` or `event.closedObject` with `event.chapter` in the corresponding callback.
+
+## Example
+
 ```javascript
 // Compare the opened object with the chapter in this event.
 FTBQuestsKubeJSEvents.openChapter(event => {

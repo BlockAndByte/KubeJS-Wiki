@@ -18,6 +18,21 @@ related:
 
 Give the player visual cues for both empty input slots.
 
+## Syntax
+
+Use `.pickaxeIcon()` for the base slot and `.emeraldIcon()` for the addition slot. The two slot descriptions supply the hints.
+
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:diamond_test'` | The registry name for the new entry. |
+| `type` | `'smithing_template'` | Selects the builder type. |
+
+Builder calls in order — `.displayName('Diamond upgrade')`, `.texture('minecraft:item/diamond')`, `.appliesTo('Diamond tools')`, `.ingredients('Emerald')`, `.appliesToSlotDescription('Add a diamond tool')`, `.ingredientsSlotDescription('Add an emerald')`, `.pickaxeIcon()`, `.emeraldIcon()`.
+
+## Example
+
 ```javascript
 // Register a smithing template
 // Target the item registry and use the callback to register entries.

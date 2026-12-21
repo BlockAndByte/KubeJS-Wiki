@@ -16,12 +16,18 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+Compare `pitch` on the up, east and down direction constants.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Load the Direction Java class.
 	const D = Java.loadClass('net.minecraft.core.Direction')
-	// Read d for use below.
+	// Select the east direction.
 	const d = D.EAST
 	console.info(
 		'math-direction-pitch ' +

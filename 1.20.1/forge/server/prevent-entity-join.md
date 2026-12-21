@@ -14,6 +14,12 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/prevent-entity-join.js`
 
+## Syntax
+
+`EntityEvents.spawned(id, callback)` can reject the pig by canceling while the spawn check is active.
+
+## Example
+
 ```javascript
 // Stop an entity from joining the world.
 let blocked = false
@@ -31,6 +37,7 @@ EntityEvents.death('minecraft:pig', event => {
 	hits.push('death')
 	if (blocked) {
 		event.entity.health = 4
+		// Cancel the death after restoring health.
 		event.cancel()
 	}
 })
@@ -38,14 +45,18 @@ EntityEvents.death('minecraft:pig', event => {
 EntityEvents.drops('minecraft:pig', event => {
 	if (active) hits.push('drops')
 })
+// Run the controlled trials.
 ServerEvents.loaded(event => {
+	// Use the Overworld.
 	const l = event.server.overworld()
 	active = true
 	function spawn(stop) {
 		blocked = stop
+		// Create the test pig.
 		const pig = l.createEntity('minecraft:pig')
 		// Move to the given X, Y and Z coordinates. Y sets the height.
 		pig.setPosition(3, 80, 0)
+		// Record whether it joined.
 		const added = l.addFreshEntity(pig)
 		console.info(
 			'join ' + [added, l.getEntity(pig.uuid) != null].join('/')
@@ -53,6 +64,7 @@ ServerEvents.loaded(event => {
 		return pig
 	}
 	spawn(true)
+	// Select the pig for the death check.
 	const pig = spawn(false)
 	function hit(stop) {
 		blocked = stop

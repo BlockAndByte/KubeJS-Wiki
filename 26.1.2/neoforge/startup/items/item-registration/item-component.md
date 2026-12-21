@@ -16,6 +16,12 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+`.component(componentId, value)` sets the item’s default component. Here the boolean enables the enchantment glint.
+
+## Example
+
 ```javascript
 // Target the item registry and use the callback to register entries.
 StartupEvents.registry('item', event => {

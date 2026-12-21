@@ -16,21 +16,36 @@ related:
 
 Right-click a light gray wool with your main hand. Read the result in the server log.
 
+## Syntax
+
+`stats.add(stat, amount)` changes the jump count. `stats.set(stat, saved)` restores the value read before the change.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:light_gray_wool'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`stats.add(jump, 2)` Statistic, increment.
+
+## Example
+
 ```javascript
 // Match minecraft:light_gray_wool, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:light_gray_wool', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
 	const player = event.player
-	// Store the stats result in stats.
+	// Access the player’s statistics.
 	const stats = player.stats
 	// Load the Stats Java class.
 	const jump = Utils.getStat(Java.loadClass('net.minecraft.stats.Stats').JUMP)
-	// Store the get result in before.
+	// Read the jump statistic.
 	const before = stats.get(jump)
 	// Statistic, increment.
 	stats.add(jump, 2)
-	// Store the get result in changed.
+	// Read the jump statistic.
 	const changed = stats.get(jump)
 	// Statistic, value.
 	stats.set(jump, before)

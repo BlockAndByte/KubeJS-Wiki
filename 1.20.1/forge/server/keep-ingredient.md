@@ -10,6 +10,23 @@ examples:
 
 Save this in `kubejs/server_scripts/keep-ingredient.js`. Start the server.
 
+## Syntax
+
+`recipe.keepIngredient(filter)`
+
+Match flint by item ID to return it to the grid.
+
+`event.shapeless(output, ingredients)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `output` | `'minecraft:flint_and_steel'` | The item or stack produced by the recipe. |
+| `ingredients` | `['minecraft:iron_ingot', 'minecraft:flint']` | The ingredients to consume. Their order in the grid does not matter. |
+
+`.keepIngredient('minecraft:flint')` — Keeps the selected ingredient after crafting.
+
+## Example
+
 ```javascript
 // Replace the flint and steel recipe.
 ServerEvents.recipes(event => {
@@ -23,4 +40,4 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-Taking flint and steel left the flint in the crafting grid. The original recipe is removed so it cannot compete with the replacement. In a 3×3 grid, the pickaxe recipe returned a stick to the checked handle slot. The shapeless planks recipe returned the birch log. Empty grids matched neither recipe. The staged copies also kept the stick and birch log while the player held the required stages. A keep action limited to slot 4 left that stick as the remainder. Slot 7 also contained a stick and returned no remainder.
+Taking flint and steel left the flint in the grid. Removing the original recipe prevents it from competing with the replacement.

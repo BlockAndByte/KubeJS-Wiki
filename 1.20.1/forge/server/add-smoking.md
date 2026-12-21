@@ -10,6 +10,20 @@ examples:
 
 Save this in `kubejs/server_scripts/add-smoking.js`. Start the server.
 
+## Syntax
+
+`event.smoking(output, input, experience)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `output` | `'minecraft:cooked_beef'` | The item or stack produced by the recipe. |
+| `input` | `'minecraft:beef'` | The ingredient to process. |
+| `experience` | `0.35` | Experience value stored on the recipe. |
+
+`.cookingTime(100)` — Sets the cooking time in ticks.
+
+## Example
+
 ```javascript
 // Register a smoker recipe.
 ServerEvents.recipes(event => {
@@ -20,4 +34,4 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-Beef matched and produced cooked beef. The recipe stores 0.35 XP and 100 ticks. Dirt did not match.
+This script adds a recipe under a new ID and leaves the vanilla recipe in place. Beef matched and produced cooked beef. The recipe stores 0.35 XP and 100 ticks. Dirt did not match.

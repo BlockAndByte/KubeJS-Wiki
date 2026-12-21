@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/remove-feature-layer.js`. Restart the server.
 
+## Syntax
+
+`event.removeAllFeatures(biome, step)` targets a generation step within one biome.
+
+## Example
+
 ```javascript
 // Select the world generation removal event.
 WorldgenEvents.remove(event => {
@@ -20,4 +26,4 @@ WorldgenEvents.remove(event => {
 
 ## What it does
 
-The desert lost its regular diamond feature but retained other features. Omitting the step on the taiga call left zero features in that biome.
+The desert lost its regular diamond feature but retained other features. In a separate test, omitting the step for taiga left zero features in that biome.

@@ -14,9 +14,11 @@ Requires [MerchantJS 1.0.0](https://modrinth.com/mod/merchantjs/version/BMGVgRXu
 
 `kubejs/server_scripts/merchantjs_offer.js`
 
-## What it does
+## Syntax
 
-This creates an offer for a diamond hoe in exchange for one emerald and sets a limit of five uses. The script logs the output item ID without opening a trading screen.
+`MerchantJSUtils.createMerchantOffer(data)` reads the payment from `buy` and the result from `sell`. Supply both as item NBT. `maxUses` limits the number of trades. The script creates the offer without assigning it to a villager.
+
+## Example
 
 ```javascript
 // Construct an offer and print the item the player would receive.
@@ -30,3 +32,7 @@ ServerEvents.loaded(event => {
 	console.info(offer.result.id)
 })
 ```
+
+## What it does
+
+This creates an offer for a diamond hoe in exchange for one emerald and sets a limit of five uses. The script logs the output item ID without opening a trading screen.

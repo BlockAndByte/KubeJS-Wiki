@@ -14,22 +14,32 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/compare-blocks.js`
 
+## Syntax
+
+`copy.pos.equals(b.pos)` compares positions. Check the dimension separately for blocks from different worlds.
+
+## Example
+
 ```javascript
 // Compare block positions.
 ServerEvents.loaded(event => {
+	// Select the Overworld.
 	const level = event.server.overworld()
 	// Compare block positions.
 	const b = level.getBlock(2, 80, 3)
 	// Compare block positions.
 	b.set('minecraft:oak_log', { axis: 'x' })
+	// Get a second wrapper for the position.
 	const copy = level.getBlock(b.pos)
 	// Compare block positions.
 	const pair = b.offset('east', 2)
 	// Compare block positions.
 	const other = b.offset(1, 2, 3)
+	// Read the ID before replacement.
 	const prior = copy.id
 	// Compare block positions.
 	b.set('minecraft:birch_log', { axis: 'z' }, 3)
+	// Read the cached ID before clearing.
 	const cached = copy.id
 	copy.clearCache()
 	console.info(

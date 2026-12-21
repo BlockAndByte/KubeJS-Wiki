@@ -14,9 +14,13 @@ Requires [EventJS 1.4.0](https://modrinth.com/mod/eventjs/version/oKpBaHUI).
 
 `kubejs/server_scripts/eventjs_bus.js`
 
-## What it does
+## Syntax
 
-The listener on the Forge bus logged the pig entering the level at low priority. Summoning a pig and a cow produced exactly one pig message with the server-side check. This confirms delivery at the selected priority. Relative ordering was not measured.
+`NativeEvents.onEventTyped(Priority1.LOW, false, Bus1.FORGE, EventClass1, event => { … })`
+
+`event.entity.level.isClientSide()` Restrict the check to the server copy of each pig.
+
+## Example
 
 ```javascript
 // Read the Forge event priorities.
@@ -33,3 +37,7 @@ NativeEvents.onEventTyped(Priority1.LOW, false, Bus1.FORGE, EventClass1, event =
 	}
 })
 ```
+
+## What it does
+
+The listener on the Forge bus logged the pig entering the level at low priority. Summoning a pig and a cow produced exactly one pig message with the server-side check. This confirms delivery at the selected priority. Relative ordering was not measured.

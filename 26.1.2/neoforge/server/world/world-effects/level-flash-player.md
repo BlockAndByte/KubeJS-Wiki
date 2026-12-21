@@ -17,6 +17,21 @@ related:
 
 Right-click a polished andesite with your main hand. Read the result in the server log.
 
+## Syntax
+
+`level.spawnLightning(x, y, z, visualOnly, player)` records the supplied player as the cause of the visual bolt.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:polished_andesite'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`event.hand.name()`
+
+## Example
+
 ```javascript
 // Match minecraft:polished_andesite, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:polished_andesite', event => {
@@ -25,13 +40,13 @@ BlockEvents.rightClicked('minecraft:polished_andesite', event => {
 	const player = event.player
 	// Get level from this event.
 	const level = event.level
-	// Store the above result in pos.
+	// Choose the space above the clicked block.
 	const pos = event.block.pos.above()
-	// Store the x result in x.
+	// Center the X coordinate within the block.
 	const x = pos.x + 0.5
-	// Store the y result in y.
+	// Use the height of the space above the block.
 	const y = pos.y
-	// Store the z result in z.
+	// Center the Z coordinate within the block.
 	const z = pos.z + 0.5
 	// X, y, z, visual only, responsible player.
 	level.spawnLightning(x, y, z, true, player)

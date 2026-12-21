@@ -14,6 +14,12 @@ section: Addons
 
 Create an output definition and inspect its limits in the server log. This example does not register a recipe.
 
+## Syntax
+
+`ProductiveBees.chancedOutput(stack, min, max, chance)` supplies the product stack, both count limits and the probability as a fraction.
+
+## Example
+
 ```javascript
 // Build a possible output for a diamond bee comb.
 const diamondComb = ProductiveBees.comb('productivebees:gems/diamond')

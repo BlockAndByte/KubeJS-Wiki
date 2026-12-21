@@ -12,9 +12,16 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/tag-instance.js`
 
+## Syntax
+
+`tag.toText()` builds a display label using the registries added to this tag instance.
+
+## Example
+
 ```javascript
 // Display a tag shared by registries.
 let t = 0
+// Wait for the client tick counter before inspecting the result.
 ClientEvents.tick(event => {
 	if (++t === 24) {
 		var Static = Java.loadClass(

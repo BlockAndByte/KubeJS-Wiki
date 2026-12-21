@@ -18,6 +18,19 @@ Give an emerald a four-point armor bonus with KubeJSCurios 2.0.0. To wear it, al
 
 **Folder** [`kubejs/startup_scripts/`](../../startup/index.md)
 
+## Syntax
+
+`addAttribute(attribute, modifierId, amount, operation)` adds four armor points. `setCurioCapability` attaches that capability to the emerald.
+
+`event.modify(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:emerald'` | Selects the entries to modify. |
+| `callback` | `item => { … }` | Receives the selected entry so its properties can be changed. |
+
+## Example
+
 ```javascript
 // Change an existing item during startup.
 ItemEvents.modification(event => {

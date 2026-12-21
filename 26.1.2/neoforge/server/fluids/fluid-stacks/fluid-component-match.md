@@ -18,6 +18,21 @@ related:
 
 Right-click tuff with your main hand and check the server log.
 
+## Syntax
+
+`Fluid.ingredientOf(ids, components, strict)` takes a list of IDs and the required components. Set `strict` to `true` to reject extra components.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:tuff'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`event.hand.name()`
+
+## Example
+
 ```javascript
 // Run the example when a player right-clicks tuff.
 // Match minecraft:tuff, then run the callback on right-click.

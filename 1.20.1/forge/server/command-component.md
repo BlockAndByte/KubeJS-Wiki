@@ -12,11 +12,22 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/command-component.js`
 
+This script registers five commands. Use `/probevectors` for vectors, `/proberange` for ranges and positions, `/probedata` for NBT, `/probecomponent` for a text component and `/probemessage` for a message.
+
+## Syntax
+
+`A.COMPONENT` decodes a JSON text component. The separate message command accepts free text.
+
+## Example
+
 ```javascript
 // Read a text component argument.
 ServerEvents.commandRegistry(event => {
+	// Get the command builders.
 	const C = event.commands
+	// Get argument parsers.
 	const A = event.arguments
+	// Compare vector arguments.
 	event.register(
 		C.literal('probevectors').then(
 			// Read a text component argument.
@@ -57,6 +68,7 @@ ServerEvents.commandRegistry(event => {
 			)
 		)
 	)
+	// Parse ranges and positions.
 	event.register(
 		C.literal('proberange').then(
 			// Read a text component argument.
@@ -93,6 +105,7 @@ ServerEvents.commandRegistry(event => {
 			)
 		)
 	)
+	// Read compound, tag and path values.
 	event.register(
 		C.literal('probedata').then(
 			// Read a text component argument.
@@ -119,6 +132,7 @@ ServerEvents.commandRegistry(event => {
 			)
 		)
 	)
+	// Parse a text component.
 	event.register(
 		C.literal('probecomponent').then(
 			// Read a text component argument.
@@ -132,6 +146,7 @@ ServerEvents.commandRegistry(event => {
 			})
 		)
 	)
+	// Read a message.
 	event.register(
 		C.literal('probemessage').then(
 			// Read a text component argument.

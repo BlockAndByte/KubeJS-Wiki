@@ -16,6 +16,21 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`event.json(path, data)` writes the NeoForge data map. Each key under `values` is a biome ID and each value is a villager type.
+
+`ServerEvents.generateData(stage, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stage` | `'after_mods'` | Selects the generation stage. |
+| `callback` | `event => { … }` | Runs when `ServerEvents.generateData` fires. |
+
+`event.json('neoforge:data_maps/worldgen/biome/villager_types', { values: { 'minecraft:plains': 'minecraft:desert' } })` ID, data.
+
+## Example
+
 ```javascript
 // Generate the data files configured below.
 // Phase, generation callback.

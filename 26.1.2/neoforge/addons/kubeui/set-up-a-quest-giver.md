@@ -10,3 +10,5 @@ section: Addons
 ---
 
 `KubeUIActions.tagQuestGiver(entity, questIds)` stores the quest IDs on the entity. `tagDialogueNpc(entity, dialogueId)` stores the dialogue ID separately. A cow retained two quest IDs and one dialogue ID together.
+
+Choosing the next dialogue node added both the starting and destination nodes to `dialogueHistory` in order.

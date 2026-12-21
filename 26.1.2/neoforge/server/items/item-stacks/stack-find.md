@@ -16,6 +16,12 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`Item.findItem(id).orThrow` unwraps a successful lookup. Call `.value()` on the returned holder for the item.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
@@ -27,4 +33,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Resolves a known ID. `getOrThrow()` unwraps the result, and `value()` returns the item held by the registry entry.
+Resolves a known ID. `.orThrow` unwraps the result, and `value()` returns the item held by the registry entry.

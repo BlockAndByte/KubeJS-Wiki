@@ -16,6 +16,21 @@ related:
 
 **Use a disposable test world.** Start with an empty inventory. This creates a diamond hoe and temporarily clears your inventory. Right-click a cyan concrete with your main hand. Read the result in the server log.
 
+## Syntax
+
+`player.captureInventory(false)` **clears the inventory** and returns its contents. Restore the items yourself.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:cyan_concrete'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`player.captureInventory(false)` Move the items to a temporary container without queuing restoration.
+
+## Example
+
 ```javascript
 // Match minecraft:cyan_concrete, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:cyan_concrete', event => {
@@ -25,9 +40,9 @@ BlockEvents.rightClicked('minecraft:cyan_concrete', event => {
 	if (!player.inventory.empty) return
 	// Index, stack.
 	player.inventory.setItem(0, Item.of('minecraft:diamond_hoe'))
-	// Store the capture inventory result in contents.
+	// Move the items to a temporary container without queuing restoration.
 	const contents = player.captureInventory(false)
-	// Store the is empty result in cleared.
+	// Check whether capture emptied the inventory.
 	const cleared = player.inventory.empty
 	// Index, stack.
 	player.inventory.setItem(0, contents.removeItemNoUpdate(0))

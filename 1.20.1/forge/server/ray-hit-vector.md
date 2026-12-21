@@ -14,10 +14,20 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/ray-hit-vector.js`
 
+Use a disposable world. The example spawns a zombie and replaces blocks in its path near (0, 81, 4).
+
+## Syntax
+
+`viewer.rayTrace(distance, false)` traces without fluids. Check for a hit before reading the contact coordinates.
+
+## Example
+
 ```javascript
 // Read the point hit by a ray.
 ServerEvents.loaded(event => {
+	// Select the Overworld.
 	const l = event.server.overworld()
+	// Set up the observer.
 	const viewer = l.createEntity('minecraft:zombie')
 	// Read the point hit by a ray.
 	viewer.setPositionAndRotation(0.5, 80, 0.5, 0, 0)
@@ -31,6 +41,7 @@ ServerEvents.loaded(event => {
 	const miss = viewer.rayTrace(1, false)
 	// Read the point hit by a ray.
 	const block = viewer.rayTrace(6, false)
+	// Prepare the entity in front of the block.
 	const target = l.createEntity('minecraft:zombie')
 	// Read the point hit by a ray.
 	target.setPositionAndRotation(0.5, 80, 2.5, 0, 0)

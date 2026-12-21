@@ -17,6 +17,16 @@ related:
 
 Use `Platform.isLoaded(modId)` to guard script code that depends on an optional mod. Pass its loader mod ID.
 
+## Syntax
+
+`ServerEvents.recipes(callback)`
+
+Runs while recipes are being built.
+
+`Platform.isLoaded('betteradvancedtooltips')`
+
+## Example
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {

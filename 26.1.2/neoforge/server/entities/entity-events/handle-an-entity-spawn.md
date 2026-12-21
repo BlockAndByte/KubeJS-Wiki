@@ -18,6 +18,19 @@ related:
 
 Use `EntityEvents.spawned` with an entity type to handle spawns of that type.
 
+## Syntax
+
+`EntityEvents.spawned(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:pig'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `EntityEvents.spawned` fires. |
+
+`event.entity.addTag('kubejs_spawn_verified')` Adds this scoreboard tag to the entity.
+
+## Example
+
 ```javascript
 // Handle EntityEvents.spawned with the callback below.
 // Filter, event handler.

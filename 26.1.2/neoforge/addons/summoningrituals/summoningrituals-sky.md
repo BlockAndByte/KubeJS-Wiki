@@ -15,6 +15,12 @@ section: Addons
 
 Use only one flint and steel example at a time. Start the ritual with flint and use an iron ingot as the input.
 
+## Syntax
+
+`.conditions(callback)` passes a condition builder to the callback. Use `c.setOpenSky(required)` on that builder. Pass true to require open sky. The check covers the registered condition.
+
+## Example
+
 ```javascript
 // Adapt the flint and steel recipe for a summoning altar.
 ServerEvents.recipes(event => {

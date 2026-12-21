@@ -14,9 +14,11 @@ Requires [FilesJS 1.3](https://modrinth.com/mod/filesjs/version/E3cCzPpn).
 
 `kubejs/server_scripts/filesjs_backup.js`
 
-## What it does
+## Syntax
 
-A delay of zero creates a timestamped copy of the file under `kubejs/backups`. The backup contains `apple` and the log shows `backup/backup_created`. This example checks only the zero setting.
+`FilesJS.scheduleBackup(path, delay)` takes the source file and a delay. Use `0` for an immediate backup. The example skips a source file that already exists.
+
+## Example
 
 ```javascript
 // Log the event raised when a backup is created.
@@ -34,3 +36,7 @@ ServerEvents.loaded(event => {
 	FilesJS.scheduleBackup(path, 0)
 })
 ```
+
+## What it does
+
+A delay of zero creates a timestamped copy of the file under `kubejs/backups`. The backup contains `apple` and the log shows `backup/backup_created`. This example checks only the zero setting.

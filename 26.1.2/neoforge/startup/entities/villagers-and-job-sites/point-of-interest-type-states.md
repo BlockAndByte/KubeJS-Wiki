@@ -15,6 +15,21 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+`blocks(states)` accepts a list of block states. The example supplies just the default state.
+
+`StartupEvents.registry(registry, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `registry` | `'point_of_interest_type'` | Selects the registry to work with. |
+| `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
+
+`Block.getBlock('minecraft:emerald_block')`
+
+## Example
+
 ```javascript
 // Target the point_of_interest_type registry and use the callback to register entries.
 StartupEvents.registry('point_of_interest_type', event => {

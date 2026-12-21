@@ -14,9 +14,11 @@ Requires [KubeJS Botany Pots 1.2.2](https://www.curseforge.com/minecraft/mc-mods
 
 `kubejs/server_scripts/kubejs-botany-pots_dirt.js`
 
-## What it does
+## Syntax
 
-The soil recipe loaded with a display object containing a block ID. The original recipe ID was absent.
+`event.recipes.botanypots.soil(ingredient, display, categories)` sets the soil input, the block to display and the soil categories. `.growthModifier(1)` sets the growth modifier.
+
+## Example
 
 ```javascript
 // Restore the default dirt soil recipe under a new ID.
@@ -27,3 +29,7 @@ ServerEvents.recipes(event => {
 	event.recipes.botanypots.soil('minecraft:dirt', { block: 'minecraft:dirt' }, ['dirt']).growthModifier(1).id('kubejs:soil')
 })
 ```
+
+## What it does
+
+The soil recipe loaded with a display object containing a block ID. The original recipe ID was absent.

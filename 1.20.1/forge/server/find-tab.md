@@ -12,13 +12,24 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/find-tab.js`
 
+## Syntax
+
+`Utils.findCreativeTab(id)` resolves a tab by its resource ID. Look for the `tab` log line.
+
+## Example
+
 ```javascript
 // Find a creative tab by ID.
 ServerEvents.loaded(event => {
+	// Prepare a command suggestion.
 	const a = Text.clickEventOf({ action: 'suggest_command', value: '/help' })
+	// Prepare a clipboard action.
 	const b = Text.clickEventOf('copy_to_clipboard:minecraft:diamond')
+	// Create the URL action.
 	const c = Text.clickEventOf('https://minecraft.net/')
+	// Attach the suggestion to Help.
 	const d = Text.of({ text: 'Help', click: a, extra: ['!'] })
+	// Resolve the Combat tab.
 	const tab = Utils.findCreativeTab('minecraft:combat')
 	console.info(
 		'click ' +

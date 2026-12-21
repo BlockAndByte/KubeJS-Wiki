@@ -12,12 +12,22 @@ examples:
 
 Save the following files before starting Minecraft. Restart after changing startup scripts.
 
+## Syntax
+
+`c.hasPriority(predicate)`
+
+The predicate receives the available field names. The copy requires only `material`. Read the `priority` line.
+
+## Examples
+
 `kubejs/startup_scripts/component-priority.js`
 
 ```javascript
 // Prepare the startup bindings for this example.
 StartupEvents.recipeSchemaRegistry(event => {
+	// Access the input and output component factories.
 	const parts = event.components
+	// Load the builder for a two-field component.
 	const Builder = Java.loadClass(
 		'dev.latvian.mods.kubejs.recipe.component.RecipeComponentBuilder'
 	)
@@ -35,8 +45,11 @@ StartupEvents.recipeSchemaRegistry(event => {
 ServerEvents.recipes(event => {
 	// Select a component by its keys.
 	event.forEachRecipe({ id: 'minecraft:diamond_hoe' }, recipe => {
+		// Reuse the material and product builder from startup.
 		const b = global.pair
+		// Change the role on a copy only.
 		const c = b.createCopy().outputRole()
+		// Supply a diamond input and a diamond hoe output.
 		const source = { material: 'minecraft:diamond', product: 'minecraft:diamond_hoe' }
 		// Select a component by its keys.
 		const value = b.read(recipe, source)
@@ -65,6 +78,7 @@ ServerEvents.recipes(event => {
 					b.checkValueHasChanged(value, again)
 				].join('/')
 		)
+		// Omit the product to test a partial match.
 		const partial = { material: 'minecraft:diamond' }
 		// Select a component by its keys.
 		const prior = b.hasPriority(recipe, partial)
@@ -87,4 +101,4 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-A builder containing material and product rejected an object with only material when checking priority. The copied builder's `hasPriority(keys => keys.contains('material'))` accepted that partial object and rejected an empty one. With the tested values, a string, string array, mapped string and named object received priority. A string and boolean pair and a boolean or string choice did not.
+The original builder rejected a value missing `product`. The copy accepted a value with only `material` but rejected an empty object.

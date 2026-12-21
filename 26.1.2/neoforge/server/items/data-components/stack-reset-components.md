@@ -18,6 +18,21 @@ related:
 
 Right-click orange concrete with an empty main hand. The example creates a test hoe and a separate copy.
 
+## Syntax
+
+`resetComponents()` discards all component overrides on the receiving stack. Make a copy first if you need to keep the edited values.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:orange_concrete'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`hoe.resetComponents()`
+
+## Example
+
 ```javascript
 // Run these checks when a player uses orange concrete.
 // Match minecraft:orange_concrete, then run the callback on right-click.

@@ -12,18 +12,30 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/rule-read.js`
 
+## Syntax
+
+`rules.kjs$getInt(name)` reads a numeric rule. Use `kjs$getBoolean` for flags. The example temporarily changes and restores two rules.
+
+## Example
+
 ```javascript
 // Read typed game rules.
 ServerEvents.loaded(event => {
+	// Get the game rules.
 	const rules = event.server.gameRules
+	// Save the original inventory rule.
 	const old = rules.kjs$getString('keepInventory')
+	// Save the current tick speed.
 	const speed = rules.kjs$getInt('randomTickSpeed')
 	// Read typed game rules.
 	rules.set('keepInventory', 'true')
 	// Read typed game rules.
 	rules.set('randomTickSpeed', '7')
+	// Read the updated flag.
 	const flag = rules.kjs$getBoolean('keepInventory')
+	// Read the updated speed.
 	const now = rules.kjs$getInt('randomTickSpeed')
+	// Try the boolean accessor on a numeric rule.
 	const wrong = rules.kjs$getBoolean('randomTickSpeed')
 	// Read typed game rules.
 	rules.set('keepInventory', old)

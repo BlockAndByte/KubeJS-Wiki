@@ -12,12 +12,20 @@ Look for `enchant` in the log.
 
 Save this in `kubejs/server_scripts/enchant.js`. Start the server.
 
+## Syntax
+
+`stack.enchant(id, level)` returns an enchanted stack. The second example passes an object keyed by enchantment ID.
+
+## Example
+
 ```javascript
 // Enchant a stack.
 ServerEvents.loaded(event => {
+	// Start with an unenchanted hoe.
 	const basic = Item.of('minecraft:diamond_hoe')
 	// Pass the enchantment and level.
 	const tool = basic.enchant('minecraft:unbreaking', 2)
+	// Apply Efficiency III using a map.
 	const other = basic.enchant({ 'minecraft:efficiency': 3 })
 	console.info(
 		'enchant enchant ' +

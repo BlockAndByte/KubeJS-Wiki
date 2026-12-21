@@ -14,6 +14,12 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`NBT.compoundTag(fields)` creates a tag with named fields. Omit the argument for an empty compound.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {

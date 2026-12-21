@@ -14,9 +14,11 @@ Requires [KubeJS Immersive Engineering (Unofficial) 2001.5.29-build.23](https://
 
 `kubejs/server_scripts/kubejs-immersive-engineering-unofficial_crusher.js`
 
-## What it does
+## Syntax
 
-Replaces the original Immersive Engineering recipe with a new ID. The registered crusher input accepts a bone and the primary output is six bone meal. Keep the empty list before the energy cost to specify no secondary outputs.
+`event.recipes.immersiveengineering.crusher(output, input, secondaryOutputs, energy)` takes the primary result first. Use `[]` for no extra drops and `1600` for the energy cost.
+
+## Example
 
 ```javascript
 // Recreate the Immersive Engineering bone recipe.
@@ -27,3 +29,7 @@ ServerEvents.recipes(event => {
 	event.recipes.immersiveengineering.crusher('6x minecraft:bone_meal', 'minecraft:bone', [], 1600).id('kubejs:crush_bone')
 })
 ```
+
+## What it does
+
+Replaces the original Immersive Engineering recipe with a new ID. The registered crusher input accepts a bone and the primary output is six bone meal. Keep the empty list before the energy cost to specify no secondary outputs.

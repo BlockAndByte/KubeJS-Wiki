@@ -16,6 +16,18 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`inventory.getSlotLimit(index)` reports the slot limit. The item can have a lower stack limit.
+
+`ServerEvents.loaded(callback)`
+
+Runs when the server finishes loading.
+
+`inventory.getSlotLimit(2)`
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {

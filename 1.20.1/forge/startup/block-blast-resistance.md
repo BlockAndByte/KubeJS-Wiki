@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/block-blast-resistance.js`. Restart the server.
 
+## Syntax
+
+`block.explosionResistance` changes the existing stone block. Run only one resistance example at a time because both set the same field.
+
+## Example
+
 ```javascript
 // Change how much explosion damage stone resists.
 BlockEvents.modification(event => {

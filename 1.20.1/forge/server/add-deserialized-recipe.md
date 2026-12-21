@@ -12,6 +12,14 @@ examples:
 
 Save the following files before starting Minecraft. Restart after changing startup scripts.
 
+## Syntax
+
+`event.addRecipe(recipe, true)`
+
+Pass the deserialized recipe after calling `recipe.afterLoaded()`. The example passes `true` and assigns the vanilla ID to the returned recipe.
+
+## Examples
+
 `kubejs/startup_scripts/add-deserialized-recipe.js`
 
 ```javascript
@@ -26,8 +34,11 @@ StartupEvents.recipeSchemaRegistry(event => {
 ```javascript
 // Add a deserialized shaped recipe.
 ServerEvents.recipes(event => {
+	// Remove the original hoe recipe before reusing its ID.
 	event.remove({ id: 'minecraft:diamond_hoe' })
+	// Choose the vanilla shaped recipe function.
 	const type = event.getRecipeFunction('minecraft:crafting_shaped')
+	// Parse the two-column diamond hoe pattern.
 	const json = JsonIO.parseRaw(
 		'{"type":"minecraft:crafting_shaped","pattern":["DD"," S"," S"],"key":{"D":{"item":"minecraft:diamond"},"S":{"item":"minecraft:stick"}},"result":{"item":"minecraft:diamond_hoe"}}'
 	)
@@ -41,7 +52,9 @@ ServerEvents.recipes(event => {
 			[added === recipe, added.getId(), added.getType()].join('/')
 	)
 })
+// Inspect the recipe after the server has loaded it.
 ServerEvents.loaded(event => {
+	// Look up the restored diamond hoe recipe.
 	const r = event.server.recipeManager.byKey(Utils.id('minecraft:diamond_hoe')).get()
 	console.info(
 		'recipe ' +

@@ -12,16 +12,28 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/walk-text.js`
 
+## Syntax
+
+`node.asIterable()` visits nested components. Each component’s string includes its descendants.
+
+## Example
+
 ```javascript
 // Walk a nested text component.
 ServerEvents.loaded(event => {
+	// Nest B and C under A.
 	const node = Text.of('A').append(Text.of('B').append(Text.of('C')))
+	// Collect the text from each component.
 	const found = []
 	node.asIterable().forEach(x => found.push(x.string))
+	// Read the raw component.
 	const raw = node.rawComponent()
+	// Compare the alternative accessor.
 	const other = node.component()
+	// Copy the component before appending D.
 	const copy = node.rawCopy()
 	copy.append(Text.of('D'))
+	// Parse the serialized tree.
 	const parsed = JSON.parse(String(node.toJson()))
 	console.info(
 		'walk ' + [found.join(','), node.string, copy.string].join('/')

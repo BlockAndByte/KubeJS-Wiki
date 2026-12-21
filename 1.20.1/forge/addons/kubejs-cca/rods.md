@@ -14,9 +14,11 @@ Requires [KubeJS Create Crafts & Additions 1.20.1](https://www.curseforge.com/mi
 
 `kubejs/server_scripts/kubejs-cca_rods.js`
 
-## What it does
+## Syntax
 
-Replaces the original rolling mill recipe with `kubejs:rods`. The recipe manager contained the new ID and the old ID was absent.
+`event.recipes.createaddition.rolling(input, output)` takes an iron ingot from the Forge tag and produces two iron rods.
+
+## Example
 
 ```javascript
 // Recreate the rolling mill recipe for iron rods.
@@ -27,3 +29,7 @@ ServerEvents.recipes(event => {
 	event.recipes.createaddition.rolling('#forge:ingots/iron', '2x createaddition:iron_rod').id('kubejs:rods')
 })
 ```
+
+## What it does
+
+Replaces the original rolling mill recipe with `kubejs:rods`. The recipe manager contained the new ID and the old ID was absent.

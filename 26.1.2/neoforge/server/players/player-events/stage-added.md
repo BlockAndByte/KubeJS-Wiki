@@ -19,6 +19,19 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`PlayerEvents.stageAdded(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'example_stage'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `PlayerEvents.stageAdded` fires. |
+
+`event.playerStages.has(event.stage)`
+
+## Example
+
 ```javascript
 // Handle PlayerEvents.stageAdded with the callback below.
 // Stage, event handler.

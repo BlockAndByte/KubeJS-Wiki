@@ -10,6 +10,16 @@ examples:
 
 Save this in `kubejs/server_scripts/rule-write.js`. Start the server.
 
+## Syntax
+
+`ServerEvents.loaded(callback)`
+
+Runs when the server finishes loading.
+
+`rules.set('keepInventory', 'true')` Pass the rule name and true as a string.
+
+## Example
+
 ```javascript
 // Run this temporary change during server startup.
 ServerEvents.loaded(event => {

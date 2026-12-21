@@ -20,12 +20,26 @@ First [register the ticking block entity](../../../startup/blocks/block-entities
 
 Listen for the same block ID in a server script. The verified callback reads the event's block and entity, then writes a boolean marker to its data.
 
+## Syntax
+
+Write `callback_seen` on the block entity supplied by the event. The startup registration determines how often this runs.
+
+`BlockEvents.blockEntityTick(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'example:ticking_block'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `BlockEvents.blockEntityTick` fires. |
+
+`event.block.entity.data.putBoolean('callback_seen', true)` Key, value.
+
+## Example
+
 ```javascript
 // Handle BlockEvents.blockEntityTick with the callback below.
 // Type, tick handler.
 BlockEvents.blockEntityTick('example:ticking_block', event => {
-	// Get block using the values below.
-	// Key, value.
+	// Set the callback_seen marker to true on this block entity.
 	event.block.entity.data.putBoolean('callback_seen', true)
 })
 ```

@@ -14,9 +14,16 @@ Requires [Alloy Smelter JS 1.1.2](https://www.curseforge.com/minecraft/mc-mods/a
 
 `kubejs/startup_scripts/alloy-smelter-js_controller.js`
 
-## What it does
+## Syntax
 
-The item form of `kubejs:forge_core` registered with the controller builder. The check did not assemble a multiblock.
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'forge_core'` | The registry name for the new entry. |
+| `type` | `'forge_controller'` | Selects the builder type. |
+
+## Example
 
 ```javascript
 // Register a controller block.
@@ -25,3 +32,7 @@ StartupEvents.registry('block', event => {
 	event.create('forge_core', 'forge_controller')
 })
 ```
+
+## What it does
+
+The item form of `kubejs:forge_core` registered with the controller builder. The check did not assemble a multiblock.

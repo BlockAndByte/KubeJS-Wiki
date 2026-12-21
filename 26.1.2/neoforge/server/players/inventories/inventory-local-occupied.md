@@ -16,6 +16,18 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`inventory.countNonEmpty()` counts occupied slots regardless of stack size.
+
+`ServerEvents.loaded(callback)`
+
+Runs when the server finishes loading.
+
+`inventory.countNonEmpty()`
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {

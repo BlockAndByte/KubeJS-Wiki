@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/server_scripts/cancel-explosion.js`. Start the server.
 
+## Syntax
+
+`event.cancel()`
+
+Cancel the first explosion in `LevelEvents.beforeExplosion`. The next one can reach `LevelEvents.afterExplosion`.
+
+## Example
+
 ```javascript
 // Block the first explosion after scripts load.
 let blocked = false
@@ -19,6 +27,7 @@ LevelEvents.beforeExplosion(event => {
 	if (!blocked) {
 		blocked = true
 		console.info('Explosion canceled')
+		// Stop only the first explosion.
 		event.cancel()
 	}
 })

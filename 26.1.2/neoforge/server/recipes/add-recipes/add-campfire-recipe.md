@@ -17,6 +17,21 @@ related:
 
 Use `event.campfireCooking` with the vanilla potato recipe. The script removes the existing entry and registers it again under the same vanilla recipe ID.
 
+## Syntax
+
+`event.campfireCooking(output, input)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `output` | `'minecraft:baked_potato'` | The item or stack produced by the recipe. |
+| `input` | `'minecraft:potato'` | The ingredient to process. |
+
+`.xp(0.35)` — Sets the recipe experience value.
+
+`.cookingTime(ticks)` sets the processing time in game ticks. At normal speed, 20 ticks take one second.
+
+## Example
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {

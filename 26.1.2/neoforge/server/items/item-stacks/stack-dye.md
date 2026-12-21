@@ -16,6 +16,17 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`Item.of(item, properties)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `'minecraft:leather_chestplate'` | The item ID or stack to use. |
+| `properties` | `{ 'minecraft:dyed_color': 0x12ab34 }` | The values to apply to this stack. |
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {

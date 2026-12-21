@@ -18,6 +18,21 @@ related:
 
 Right-click a stone bricks with your main hand. Read the result in the server log.
 
+## Syntax
+
+Compare `level.mcPlayers.size()` and `level.players.size()` in the clicked block’s dimension.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:stone_bricks'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`event.hand.name()`
+
+## Example
+
 ```javascript
 // Match minecraft:stone_bricks, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:stone_bricks', event => {

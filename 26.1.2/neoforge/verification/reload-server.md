@@ -14,6 +14,14 @@ related:
 
 Use the loopback address reported in the game log. The tested instance used `127.0.0.1:61423`. The authenticated checks used the instance's configured bearer token.
 
+## Syntax
+
+`POST /api/reload/server`
+
+Send a request to reload the server scripts.
+
+## Example
+
 ```http
 POST /api/reload/server
 ```

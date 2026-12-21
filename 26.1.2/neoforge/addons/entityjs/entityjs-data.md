@@ -14,6 +14,12 @@ section: Addons
 
 Give each cow its own set of starting values with EntityJS.
 
+## Syntax
+
+In `builder.defineSyncedData`, call `mob.addSyncedData(type, key, initialValue)` for each field. The example checks initial values on the server.
+
+## Example
+
 ```javascript
 // Apply the EntityJS change during startup
 EntityJSEvents.modifyEntity(event => {

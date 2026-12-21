@@ -16,11 +16,26 @@ After joining, send `Client.player.sendData('open')` once from a client tick han
 
 `kubejs/server_scripts/custom-menu.js`
 
+## Syntax
+
+`NetworkEvents.dataReceived(channel, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `channel` | `'open'` | The message name that the sender and receiver must share. |
+| `callback` | `event => { … }` | Handles a message on the named channel. |
+
+`event.player.closeMenu()` The channel selects which messages reach this function.
+
+## Example
+
 ```javascript
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('open', event => {
+	// Identify the sender.
 	const p = event.player
 
+	// Load the container class.
 	const Slots = Java.loadClass('net.minecraft.world.SimpleContainer')
 	// Open a custom inventory menu.
 	const inv = new Slots(

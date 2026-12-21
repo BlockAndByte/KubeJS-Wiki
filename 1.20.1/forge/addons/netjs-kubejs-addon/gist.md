@@ -14,9 +14,11 @@ Requires [NetJS 1.2.0](https://www.curseforge.com/minecraft/mc-mods/netjs-kubejs
 
 `kubejs/server_scripts/netjs-kubejs-addon_gist.js`
 
-## What it does
+## Syntax
 
-The example contacts GitHub and logs the HTTP response code. The callback received 200. It does not run the returned code.
+`NetJS.getGists(id, async, callback)` contacts GitHub on server startup. The `true` flag requests asynchronous handling. Read `response_code` inside the callback.
+
+## Example
 
 ```javascript
 // Request a public Gist after the server starts.
@@ -28,3 +30,7 @@ ServerEvents.loaded(event => {
 	})
 })
 ```
+
+## What it does
+
+The example contacts GitHub and logs the HTTP response code. The callback received 200. It does not run the returned code.

@@ -14,9 +14,16 @@ Requires [CucumberJS 0.0.4-1.20.1](https://modrinth.com/mod/cucumberjs/version/9
 
 `kubejs/startup_scripts/cucumberjs_sickle.js`
 
-## What it does
+## Syntax
 
-Registers `kubejs:garden_sickle` using the sickle builder.
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'garden_sickle'` | The registry name for the new entry. |
+| `type` | `'sickle'` | Selects the builder type. |
+
+## Example
 
 ```javascript
 // Add a sickle to the item registry.
@@ -25,3 +32,7 @@ StartupEvents.registry('item', event => {
 	event.create('garden_sickle', 'sickle')
 })
 ```
+
+## What it does
+
+Registers `kubejs:garden_sickle` using the sickle builder.

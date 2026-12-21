@@ -16,6 +16,16 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`PlayerEvents.loggedIn(callback)`
+
+Receives the login event for the player who joined.
+
+The example reads `event.entity` from the callback parameter.
+
+## Example
+
 ```javascript
 // Run this handler when a player logs in.
 PlayerEvents.loggedIn(event => {

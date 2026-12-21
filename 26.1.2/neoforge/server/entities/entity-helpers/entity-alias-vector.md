@@ -16,12 +16,22 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`ServerEvents.loaded(callback)`
+
+Runs when the server finishes loading.
+
+`mob.setMotion(0.25, 0.5, -1)` Supply the X, Y and Z velocity components in order.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the entity used by this example.
 	const mob = event.server.overworld().createEntity('minecraft:chicken')
-	// Velocity, y velocity, z velocity.
+	// Supply the X, Y and Z velocity components in order.
 	mob.setMotion(0.25, 0.5, -1)
 	console.info(
 		'entity-alias-vector ' + [mob.motionX, mob.motionY, mob.motionZ].join(', ')

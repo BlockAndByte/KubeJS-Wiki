@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/server_scripts/loot-name.js`. Start the server.
 
+## Syntax
+
+`ServerEvents.chestLootTables(callback)`
+
+Runs when `ServerEvents.chestLootTables` fires.
+
+## Example
+
 ```javascript
 // Handle chest loot tables.
 ServerEvents.chestLootTables(event=>{

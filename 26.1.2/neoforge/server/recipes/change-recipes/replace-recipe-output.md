@@ -16,6 +16,18 @@ related:
 
 Use `event.replaceOutput(filter, oldOutput, newOutput)` to change the result of an existing recipe.
 
+## Syntax
+
+`event.replaceOutput(filter, original, replacement)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `filter` | `{ id: 'minecraft:wooden_pickaxe' }` | Selects the recipes this call applies to. |
+| `original` | `'minecraft:wooden_pickaxe'` | The value to match in the selected recipes. |
+| `replacement` | `'minecraft:diamond_hoe'` | The new value to use in its place. |
+
+## Example
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {

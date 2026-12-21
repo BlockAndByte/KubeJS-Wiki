@@ -14,9 +14,18 @@ Requires [EventJS 1.4.0](https://modrinth.com/mod/eventjs/version/oKpBaHUI).
 
 `kubejs/server_scripts/eventjs_join.js`
 
-## What it does
+## Syntax
 
-The Forge listener sets the name Truffle on pigs. A newly summoned cow kept its original name. The listener can also run when an entity rejoins a level.
+`NativeEvents.onEvent(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `JoinLevel` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `NativeEvents.onEvent` fires. |
+
+`Text.of('Truffle')`
+
+## Example
 
 ```javascript
 // Load the Forge event for entities entering a level.
@@ -28,3 +37,7 @@ NativeEvents.onEvent(JoinLevel, event => {
 	}
 })
 ```
+
+## What it does
+
+The Forge listener sets the name Truffle on pigs. A newly summoned cow kept its original name. The listener can also run when an entity rejoins a level.

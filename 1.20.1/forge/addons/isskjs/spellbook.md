@@ -14,9 +14,16 @@ Requires [Iron’s Spells JS 6.5-3.16-r3](https://modrinth.com/mod/isskjs/versio
 
 `kubejs/startup_scripts/isskjs_spellbook.js`
 
-## What it does
+## Syntax
 
-Registers `kubejs:field_notes` with the spell book builder. The client recognized the item ID.
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'field_notes'` | The registry name for the new entry. |
+| `type` | `'irons_spells_js:spellbook'` | Selects the builder type. |
+
+## Example
 
 ```javascript
 // Add the item during startup.
@@ -25,3 +32,7 @@ StartupEvents.registry('item', event => {
 	event.create('field_notes', 'irons_spells_js:spellbook')
 })
 ```
+
+## What it does
+
+Registers `kubejs:field_notes` with the spell book builder. The client recognized the item ID.

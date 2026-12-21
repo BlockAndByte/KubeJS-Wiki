@@ -10,9 +10,16 @@ examples:
 
 Save this in `kubejs/startup_scripts/block-entity-counter.js`. Restart the server.
 
+## Syntax
+
+`info.initialData(data)` initializes the counter on the block entity. Keep its chunk loaded to observe ticks.
+
+## Example
+
 ```javascript
 // Select the block registry and supply a callback.
 StartupEvents.registry('block', event => {
+	// Register the counter and its block entity.
 	event.create('counter').blockEntity(info=>{
 		info.initialData({n:3})
 		// Set three columns, two rows and the accepted item.

@@ -14,6 +14,14 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/repeat-ticks.js`
 
+## Syntax
+
+`Client.scheduleRepeatingInTicks(interval, callback)`
+
+Pass a delay in ticks and stop the repeating task with `e.clear()`.
+
+## Example
+
 ```javascript
 // Repeat a client callback in ticks.
 let tick = 0,
@@ -23,6 +31,7 @@ let tick = 0,
 	seen = false,
 	canceled = 0,
 	proxy = 0
+// Schedule the callbacks on tick 12 and compare counts at tick 50.
 ClientEvents.tick(event => {
 	tick++
 	if (tick === 12) {
@@ -68,4 +77,4 @@ ClientEvents.tick(event => {
 
 ## Issues
 
-`Client.scheduleRepeating(Duration.ofMillis(50), callback)` ran just once. Use the tick-based method for repetition on this build.
+> `Client.scheduleRepeating(Duration.ofMillis(50), callback)` ran just once. Use the tick-based method for repetition on this build.

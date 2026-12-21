@@ -14,6 +14,12 @@ section: Addons
 
 Restart Minecraft after saving this item registration.
 
+## Syntax
+
+`modifierValue(modifier, value)` Set the energy capacity modifier separately from the capacitor’s base value.
+
+## Example
+
 ```javascript
 // Register a custom Ender IO capacitor.
 // Target the item registry and use the callback to register entries.

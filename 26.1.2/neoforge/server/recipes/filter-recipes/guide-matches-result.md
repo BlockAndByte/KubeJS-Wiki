@@ -16,6 +16,18 @@ related:
 
 Read the result in the server log. The example assumes the vanilla recipe is present.
 
+## Syntax
+
+`recipe.hasOutput(context, item)` checks the result in the recipe’s match context.
+
+`ServerEvents.recipes(callback)`
+
+Runs while recipes are being built.
+
+`event.findRecipes({ id: 'minecraft:glass' })` Find the minecraft:glass recipe.
+
+## Example
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {

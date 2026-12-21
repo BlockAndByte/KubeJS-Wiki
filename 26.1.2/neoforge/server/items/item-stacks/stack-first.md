@@ -16,10 +16,16 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`Ingredient.first(ingredient)` returns the first matching stack. `Ingredient.tagKeyOf(ingredient)` reads the key from a tag ingredient.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the of result in sticks.
+	// Create an ingredient that matches sticks.
 	const sticks = Ingredient.of('minecraft:stick')
 	console.info(
 		'first ' +

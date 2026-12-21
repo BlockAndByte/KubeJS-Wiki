@@ -17,6 +17,17 @@ related:
 
 `event.forEachRecipe(filter, callback)` passes a matching recipe object to the callback.
 
+## Syntax
+
+`event.forEachRecipe(filter, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `filter` | `{ id: 'minecraft:glass' }` | Selects the recipes this call applies to. |
+| `callback` | `recipe => { … }` | Runs once for each matching recipe. |
+
+## Example
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {

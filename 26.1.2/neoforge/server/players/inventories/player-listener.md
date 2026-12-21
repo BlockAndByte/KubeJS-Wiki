@@ -18,6 +18,21 @@ related:
 
 Right-click a gray wool with your main hand. Read the result in the server log.
 
+## Syntax
+
+`player.inventoryChangeListener` exposes the existing listener. The null check here does not register a callback.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:gray_wool'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`event.hand.name()`
+
+## Example
+
 ```javascript
 // Match minecraft:gray_wool, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:gray_wool', event => {

@@ -18,6 +18,12 @@ related:
 
 Read the result in the server log. Changes apply only to the temporary stack.
 
+## Syntax
+
+`stack.getAttributeModifier(attributeId, modifierId)` looks for one specific entry. Check for a missing result before using the modifier.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {

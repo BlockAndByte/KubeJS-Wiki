@@ -18,20 +18,26 @@ related:
 
 Use `unit.addTo(origin, 10)` to choose the count at the call site. The 40-tick span supplies only the unit. To add all 40 ticks, [use the duration itself](guide-clock-add.md).
 
+## Syntax
+
+`unit.addTo(origin, count)` advances the timestamp by the requested number of ticks. Only the unit comes from the 40-tick span.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Load the TickDuration Java class.
 	const Ticks = Java.loadClass('dev.latvian.mods.kubejs.util.TickDuration')
-	// Store the of result in span.
+	// Create a duration of 40 ticks.
 	const span = Ticks.of(40)
-	// Store the get result in unit.
+	// Read the tick unit from the duration.
 	const unit = span.units.get(0)
 	// Load the Instant Java class.
 	const Instant = Java.loadClass('java.time.Instant')
-	// Store the of epoch milli result in origin.
+	// Start at 5,000 milliseconds after the Unix epoch.
 	const origin = Instant.ofEpochMilli(5000)
-	// Temporal, amount.
+	// Advance the starting timestamp by ten ticks.
 	console.info('Advance an instant by a tick count = ' + unit.addTo(origin, 10).toEpochMilli())
 })
 ```

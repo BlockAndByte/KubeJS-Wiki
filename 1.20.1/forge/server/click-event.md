@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/server_scripts/click-event.js`. Start the server.
 
+## Syntax
+
+`Text.clickEventOf(value)` converts an action description or URL into click metadata.
+
+## Example
+
 ```javascript
 // Prepare text when the server loads.
 ServerEvents.loaded(event => {

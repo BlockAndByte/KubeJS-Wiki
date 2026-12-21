@@ -17,6 +17,18 @@ related:
 
 Use `event.replaceInput(filter, oldInput, newInput)` to change the ingredient in a matching recipe. This example keeps the vanilla paper recipe ID and changes its ingredient.
 
+## Syntax
+
+`event.replaceInput(filter, original, replacement)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `filter` | `{ id: 'minecraft:paper' }` | Selects the recipes this call applies to. |
+| `original` | `'minecraft:sugar_cane'` | The value to match in the selected recipes. |
+| `replacement` | `'minecraft:bamboo'` | The new value to use in its place. |
+
+## Example
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {

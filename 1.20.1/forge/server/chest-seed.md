@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/server_scripts/chest-seed.js`. Start the server.
 
+## Syntax
+
+`ServerEvents.chestLootTables(callback)`
+
+Runs when `ServerEvents.chestLootTables` fires.
+
+## Example
+
 ```javascript
 // Define chest loot tables.
 ServerEvents.chestLootTables(event=>{
@@ -32,4 +40,4 @@ Rolling this table produced a chest item with the simple dungeon loot table and 
 
 ## Issues
 
-The shortcut `entry.lootTable('minecraft:chests/simple_dungeon', 42)` omitted the container type. Forge rejected that table with a missing type error. Supply the chest type explicitly as shown.
+> The shortcut `entry.lootTable('minecraft:chests/simple_dungeon', 42)` omitted the container type. Forge rejected that table with a missing type error. Supply the chest type explicitly as shown.

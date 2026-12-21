@@ -14,9 +14,17 @@ Requires [FilesJS 1.3](https://modrinth.com/mod/filesjs/version/E3cCzPpn).
 
 `kubejs/server_scripts/filesjs_relative-watch.js`
 
-## What it does
+## Syntax
 
-Run this diagnostic only in a disposable session. The log shows `before/true` followed by `after/true/0`. With this relative path, `stopWatching` leaves the callback active and no stop event arrives. Exit the game after testing to release the watcher.
+`ServerEvents.loaded(callback)`
+
+Runs when the server finishes loading.
+
+The example reads `event.type` from the callback parameter.
+
+## Example
+
+Run this diagnostic only in a disposable session. Exit the game after testing to release the watcher.
 
 ```javascript
 // Count changes to a file in a disposable test folder.
@@ -61,6 +69,10 @@ ServerEvents.loaded(event => {
 })
 ```
 
+## What it does
+
+The log shows `before/true` followed by `after/true/0`. With this relative path, `stopWatching` leaves the callback active and no stop event arrives.
+
 ## Stop checking a file safely
 
 Read the text periodically and compare it with the previous value.
@@ -69,4 +81,4 @@ Use an enabled flag to skip further reads in the tick callback. Polling every fi
 
 ## Issues
 
-In FilesJS 1.3, stopping a relative path left the watcher running. With a canonical directory path, stopping the watcher produced `ClosedWatchServiceException`. With the canonical path, `fileWatchStopped` did fire, but the watcher thread failed.
+> In FilesJS 1.3, stopping a relative path left the watcher running. With a canonical directory path, stopping the watcher produced `ClosedWatchServiceException`. With the canonical path, `fileWatchStopped` did fire, but the watcher thread failed.

@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/server_scripts/available-types.js`. Start the server.
 
+## Syntax
+
+`event.printAllTypes()`
+
+Print the available recipe serializers during recipe loading.
+
+## Example
+
 ```javascript
 // Inspect the recipes during loading.
 ServerEvents.recipes(event=>{

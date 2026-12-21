@@ -16,6 +16,21 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`author(text)` attaches an author. The example can unwrap the optional author because it sets one first.
+
+`ServerEvents.registry(registry, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `registry` | `'minecraft:painting_variant'` | Selects the registry to work with. |
+| `callback` | `event => { … }` | Runs when `ServerEvents.registry` fires. |
+
+`value.author()`
+
+## Example
+
 ```javascript
 // Target the minecraft:painting_variant registry and use the callback to register entries.
 ServerEvents.registry('minecraft:painting_variant', event => {
@@ -30,7 +45,7 @@ ServerEvents.registry('minecraft:painting_variant', event => {
 
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the get result in value.
+	// Look up the registered painting variant.
 	const value = Registry.of('minecraft:painting_variant').get('kubejs:painting_author')
 	console.info('reg-painting-author ' + value.author().get().string)
 })

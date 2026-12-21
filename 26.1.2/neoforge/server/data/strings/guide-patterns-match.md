@@ -18,6 +18,12 @@ related:
 
 Read the result in the server log.
 
+## Syntax
+
+For the known pattern `/apple/i`, `.orThrow` gives the compiled pattern. `.matcher(text).matches()` checks the entire input.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {

@@ -16,9 +16,16 @@ After joining, send `Client.player.sendData('menu')` once from a client tick han
 
 `kubejs/server_scripts/slot-click.js`
 
+## Syntax
+
+`gui.getSlot(x, y)` selects the slot. Compare the action type and button reported by its click handlers.
+
+## Example
+
 ```javascript
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('menu', event => {
+	// Open the menu for the sender.
 	const p = event.player
 
 	// Handle chest slot clicks.

@@ -14,6 +14,12 @@ section: Addons
 
 Read the weights that SchemaJS assigns to entries in a weighted entity list.
 
+## Syntax
+
+`entities.wrap(context, entries)` takes a recipe context and a list of entity entries. Supply the ID and optional weight for each entry.
+
+## Example
+
 ```javascript
 // Read weights without spawning entities.
 ServerEvents.recipes(event => {

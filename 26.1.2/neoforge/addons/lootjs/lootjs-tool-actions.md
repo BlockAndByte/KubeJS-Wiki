@@ -14,6 +14,12 @@ section: Addons
 
 Compare two LootJS filters in the server log. This example leaves chest contents unchanged.
 
+## Syntax
+
+Pass a list of action IDs to `ItemFilter.toolAction` to require all of them. Use `ItemFilter.anyToolAction` to accept any one.
+
+## Example
+
 ```javascript
 // Compare vanilla tools when LootJS loads the modifiers.
 LootJS.modifiers(event => {
@@ -24,6 +30,7 @@ LootJS.modifiers(event => {
 
 	// Check the axe first, then the shears.
 	const axe = Item.of('minecraft:iron_axe')
+	// Use shears to check the second alternative.
 	const shears = Item.of('minecraft:shears')
 	console.info('Axe: ' + both.test(axe) + '/' + either.test(axe))
 	console.info('Shears: ' + both.test(shears) + '/' + either.test(shears))

@@ -12,6 +12,19 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/cow-event-sides.js`
 
+## Syntax
+
+`EntityEvents.spawned(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:cow'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `EntityEvents.spawned` fires. |
+
+The example reads `event.entity` from the callback parameter.
+
+## Example
+
 ```javascript
 // Follow a cow on the client and server.
 let cow = null,

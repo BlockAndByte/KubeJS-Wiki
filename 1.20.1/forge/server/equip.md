@@ -12,10 +12,18 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/equip.js`
 
+## Syntax
+
+`mob.setHeldItem(hand, stack)` changes a hand stack. Equipment slot names differ from hand names.
+
+## Example
+
 ```javascript
 // Equip a living entity.
 ServerEvents.loaded(event => {
+	// Select the Overworld.
 	const l = event.server.overworld()
+	// Prepare a zombie.
 	const mob = l.createEntity('minecraft:zombie')
 	mob.maxHealth = 45
 	mob.health = 40
@@ -25,6 +33,7 @@ ServerEvents.loaded(event => {
 	mob.feetArmorItem = 'minecraft:iron_boots'
 	mob.mainHandItem = 'minecraft:diamond_hoe'
 	mob.offHandItem = 'minecraft:torch'
+	// Save its original main-hand item.
 	const initial = mob.getHeldItem('main_hand').id
 	// Equip a living entity.
 	mob.setHeldItem('main_hand', 'minecraft:stick')
@@ -34,8 +43,10 @@ ServerEvents.loaded(event => {
 	mob.setAttributeBaseValue('minecraft:generic.follow_range', 60)
 	mob.defaultMovementSpeed = 0.25
 	mob.setMovementSpeedAddition(0.25)
+	// Read the speed after addition.
 	const add = mob.totalMovementSpeed
 	mob.setDefaultMovementSpeedMultiplier(0.5)
+	// Read speed after multiplication.
 	const mult = mob.totalMovementSpeed
 	mob.setTotalMovementSpeedMultiplier(1)
 	console.info(

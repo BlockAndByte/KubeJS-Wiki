@@ -16,6 +16,21 @@ related:
 
 Right-click a smooth stone with your main hand. Read the result in the server log.
 
+## Syntax
+
+Check `player.statsCounter` for a statistics counter before reading any individual statistic.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:smooth_stone'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`event.hand.name()`
+
+## Example
+
 ```javascript
 // Match minecraft:smooth_stone, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:smooth_stone', event => {

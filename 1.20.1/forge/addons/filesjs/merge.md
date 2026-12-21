@@ -14,9 +14,11 @@ Requires [FilesJS 1.3](https://modrinth.com/mod/filesjs/version/E3cCzPpn).
 
 `kubejs/server_scripts/filesjs_merge.js`
 
-## What it does
+## Syntax
 
-The first run creates `kubejs/fruit-lists`, logs the names in input order and backs up the first list under `kubejs/backups`. The old filename disappears after the rename. Use literal paths in the input array. Concatenating each path inside that array caused a Rhino `ConsString` cast error in FilesJS 1.3.
+`FilesJS.mergeFiles(inputs, output)` combines the listed paths in order. `FilesJS.renameFile(oldPath, newPath)` then renames the merged file.
+
+## Example
 
 ```javascript
 // Combine two lists of fruit when the server loads.
@@ -49,3 +51,7 @@ ServerEvents.loaded(event => {
 	FilesJS.backupFile(dir + 'first.txt')
 })
 ```
+
+## What it does
+
+The first run creates `kubejs/fruit-lists`, logs the names in input order and backs up the first list under `kubejs/backups`. The old filename disappears after the rename. Use literal paths in the input array. Concatenating each path inside that array caused a Rhino `ConsString` cast error in FilesJS 1.3.

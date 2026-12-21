@@ -14,25 +14,39 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/stack-set.js`
 
+## Syntax
+
+`new Stacks()` creates an empty `ItemStackSet`. The example compares entries with different counts and NBT.
+
+## Example
+
 ```javascript
 // Collect distinct item stacks.
 ServerEvents.loaded(event => {
+	// Load the stack set class.
 	const Stacks = Java.loadClass('dev.latvian.mods.kubejs.item.ItemStackSet')
+	// Start with an empty set.
 	const set = new Stacks()
+	// Prepare a single stick.
 	const plain = Item.of('minecraft:stick')
 	// The first argument identifies the item. The second supplies its NBT.
 	const named = Item.of('minecraft:stick', { kind: 'test' })
+	// Change only the count.
 	const count = Item.of('4x minecraft:stick')
+	// Check the initial set and first stack.
 	const empty = set.isEmpty() && set.getFirst().isEmpty()
 	set.add(plain)
 	set.add(count)
 	set.add(named)
 	set.add(Item.empty)
+	// Copy the entries into a list.
 	const copy = set.toList()
+	// Record the size before clearing the copy.
 	const size = copy.size()
 	copy.clear()
 	// Collect distinct item stacks.
 	const single = new Stacks(plain, count)
+	// Create a set with initial capacity five.
 	const sized = new Stacks(5)
 	sized.add(plain)
 	console.info(

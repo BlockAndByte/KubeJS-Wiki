@@ -12,6 +12,14 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/output-chance-overload.js`
 
+## Syntax
+
+`OutputItem.of(stack, chance)`
+
+Pass the hoe stack and a chance of 0.5. Read fields two and three in `pair`. This checks the stored chance only.
+
+## Example
+
 ```javascript
 // Set an output item chance.
 ServerEvents.loaded(event => {
@@ -19,6 +27,7 @@ ServerEvents.loaded(event => {
 	const i = InputItem.of(Ingredient.of('minecraft:stick'), 2)
 	// Set an output item chance.
 	const o = OutputItem.of(Item.of('minecraft:diamond_hoe'), 0.5)
+	// Prepare JSON for the final two fields.
 	const j = JsonIO.of({ a: 4, tag: 'birch' })
 	console.info(
 		'pair ' +

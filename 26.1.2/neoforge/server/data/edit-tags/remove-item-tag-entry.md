@@ -18,6 +18,21 @@ related:
 
 Pass an item tag ID and the item to `event.remove`. This example changes the vanilla planks tag, which may affect recipes that use that tag.
 
+## Syntax
+
+`event.remove(tag, item)` removes one item from the named tag. Recipes that rely on the tag can lose that ingredient option.
+
+`ServerEvents.tags(registry, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `registry` | `'item'` | Selects the registry to work with. |
+| `callback` | `event => { … }` | Runs when tags for this registry are loaded. |
+
+`event.remove('minecraft:planks', 'minecraft:birch_planks')` ID, entry to remove.
+
+## Example
+
 ```javascript
 // Apply these tag changes when tags load or reload.
 // Registry, tag callback.

@@ -12,6 +12,19 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/cancel-advancement.js`
 
+## Syntax
+
+`PlayerEvents.advancement(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:story/root'` | Limits the callback to this target. |
+| `callback` | `e => { … }` | Runs when `PlayerEvents.advancement` fires. |
+
+`e.cancel()`
+
+## Example
+
 ```javascript
 // Stop later advancement listeners.
 let block = true

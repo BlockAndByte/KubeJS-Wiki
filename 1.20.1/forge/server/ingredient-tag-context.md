@@ -10,6 +10,17 @@ examples:
 
 Save this in `kubejs/server_scripts/ingredient-tag-context.js`. Start the server.
 
+## Syntax
+
+`event.add(tag, entry)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `tag` | `'forge:fruit_bowl'` | The tag to change. |
+| `entry` | `['minecraft:apple','minecraft:melon_slice']` | The entry to include in the tag. |
+
+## Example
+
 ```javascript
 // Edit item tags when server data loads.
 ServerEvents.tags('item',event=>{

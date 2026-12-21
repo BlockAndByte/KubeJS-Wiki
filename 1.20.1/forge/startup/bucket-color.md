@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/bucket-color.js`. Restart the server.
 
+## Syntax
+
+`.bucketColor(rgb)` controls the bucket tint independently of the thick fluid texture.
+
+## Example
+
 ```javascript
 // Choose the fluid registry and provide a callback.
 StartupEvents.registry('fluid', event => {

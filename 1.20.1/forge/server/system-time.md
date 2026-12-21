@@ -10,6 +10,16 @@ examples:
 
 Save this in `kubejs/server_scripts/system-time.js`. Start the server.
 
+## Syntax
+
+`ServerEvents.loaded(callback)`
+
+Runs when the server finishes loading.
+
+`Utils.getSystemTime()` Read the current time in milliseconds.
+
+## Example
+
 ```javascript
 // Read the server and compare two clocks at startup.
 ServerEvents.loaded(event => {

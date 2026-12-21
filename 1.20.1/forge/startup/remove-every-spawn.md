@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/remove-every-spawn.js`. Restart the server.
 
+## Syntax
+
+`event.removeAllSpawns()` clears spawn entries across all biomes. This script adds no replacements.
+
+## Example
+
 ```javascript
 // Handle world generation removals.
 WorldgenEvents.remove(event=>{

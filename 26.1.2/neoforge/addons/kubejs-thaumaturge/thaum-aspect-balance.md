@@ -14,6 +14,14 @@ section: Addons
 
 Tell the first player how much Aer they have.
 
+## Syntax
+
+`AspectPools.amount(player, aspectId)` reads the current amount of one aspect.
+
+This runs once per script load for the first player whose tick reaches the callback.
+
+## Example
+
 ```javascript
 // Run once on the first player tick after the script loads.
 let aspectbalanceChecked = false

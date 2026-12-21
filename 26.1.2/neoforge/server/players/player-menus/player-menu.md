@@ -18,6 +18,21 @@ related:
 
 Right-click a gray concrete with your main hand. Read the result in the server log.
 
+## Syntax
+
+Read `player.openInventory.containerId` for the current menu ID.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:gray_concrete'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`event.hand.name()`
+
+## Example
+
 ```javascript
 // Match minecraft:gray_concrete, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:gray_concrete', event => {

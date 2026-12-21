@@ -12,14 +12,25 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/painted-atlas.js`
 
+## Syntax
+
+`tool.textureAtlas`
+
+Read the painted sprite atlas and compare it with the model manager lookup.
+
+## Example
+
 ```javascript
 // Identify a painted icon’s texture atlas.
 let t = 0,
 	done = false
+// Inspect the HUD after the tool has drawn.
 ClientEvents.paintScreen(event => {
 	if (t < 36 || done || event.inventory) return
 	done = true
+	// Read the Painter for this frame.
 	const p = event.painter
+	// Find the tool sprite by ID.
 	const tool = Painter.getObject('tool')
 	console.info(
 		'units ' +
@@ -40,6 +51,22 @@ ClientEvents.paintScreen(event => {
 				tool.textureAtlas === Client.modelManager.getAtlas(tool.atlas)
 			].join('/')
 	)
+})
+
+// Advance the counter that enables the HUD check.
+ClientEvents.tick(event => {
+	t++
+	// Prepare the objects before sampling the frame.
+	if (t === 12) Painter.paint({
+		"tool": {
+			"type": "atlas_texture",
+			"texture": "minecraft:item/diamond_hoe",
+			"x": 12,
+			"y": 12,
+			"w": 16,
+			"h": 16
+		}
+	})
 })
 ```
 

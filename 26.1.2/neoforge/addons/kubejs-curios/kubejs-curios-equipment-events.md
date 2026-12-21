@@ -18,4 +18,4 @@ Use these handlers under `CuriosJSEvents`. The checks posted events on the serve
 | `dropRules` | Calling `addOverride` with an emerald predicate and the rule `always_keep` added one readable entry to `event.overrides`. |
 | `drops` | The event exposed the entity, a looting level of 2, a true `recentlyHit` flag and an empty `drops` collection. |
 
-Adding an override verifies registration. To check the final fate of the stack, observe the item after death.
+Adding an override verifies registration. To check the final fate of the stack, see [Override a death drop](override-a-death-drop.md).

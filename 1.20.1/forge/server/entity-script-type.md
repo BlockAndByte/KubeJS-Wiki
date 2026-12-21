@@ -12,17 +12,29 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/entity-script-type.js`
 
+## Syntax
+
+`pig.getScriptType()` reads the script environment from the entity.
+
+## Example
+
 ```javascript
 // Read an entity's script type.
 ServerEvents.loaded(event => {
+	// Get the server.
 	const s = event.server
+	// Select the Overworld.
 	const l = s.getOverworld()
+	// Prepare a pig.
 	const pig = l.createEntity('minecraft:pig')
+	// Get the test player.
 	const p = Java.loadClass('net.minecraftforge.common.util.FakePlayerFactory').getMinecraft(
 		l
 	)
 
+	// Access reloadable resources.
 	const resources = s.getReloadableResources()
+	// Inspect pending inventory restorations.
 	const restore = s.restoreInventories()
 	console.info(
 		'env ' +

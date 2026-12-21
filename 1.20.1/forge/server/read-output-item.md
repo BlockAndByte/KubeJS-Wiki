@@ -12,18 +12,34 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/read-output-item.js`
 
+## Syntax
+
+`r.writeOutputItem(r.readOutputItem(output))`
+
+Read the last two values on the item line. The diamond hoe recipe supplies the context for the conversion.
+
+## Example
+
 ```javascript
 // Serialize an output item.
 ServerEvents.recipes(event => {
 	// Serialize an output item.
 	event.forEachRecipe({ id: 'minecraft:diamond_hoe' }, r => {
+		// Use a diamond as the input.
 		const input = 'minecraft:diamond'
+		// Create the hoe output stack.
 		const output = Item.of('minecraft:diamond_hoe')
+		// Prepare 250 mB of water for the input.
 		const water = Fluid.water(250)
+		// Prepare 500 mB of lava for the output.
 		const lava = Fluid.lava(500)
+		// Serialize the diamond ingredient.
 		const a = r.writeInputItem(r.readInputItem(input))
+		// Serialize the hoe result.
 		const b = r.writeOutputItem(r.readOutputItem(output))
+		// Serialize the water input.
 		const c = r.writeInputFluid(r.readInputFluid(water))
+		// Serialize the lava output.
 		const d = r.writeOutputFluid(r.readOutputFluid(lava))
 		console.info(
 			'item ' +
@@ -59,4 +75,4 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-Passing the diamond hoe stack through `readOutputItem()` and `writeOutputItem()` preserved its item ID and count of one.
+The output retained the diamond hoe ID and a count of one.

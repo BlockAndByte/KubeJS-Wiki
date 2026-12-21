@@ -12,9 +12,16 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `kubejs/startup_scripts/profession-tag.js`
 
+## Syntax
+
+`builder.poiTypeTag(tag)` selects a job site by tag. In a separate file under `server_scripts` use `ServerEvents.tags('point_of_interest_type', event => { event.add('kubejs:stations', 'kubejs:studio') })` to include the studio. The potion registration is independent.
+
+## Example
+
 ```javascript
 // The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('point_of_interest_type', event => {
+	// Load the vanilla blocks.
 	const Blocks = Java.loadClass('net.minecraft.world.level.block.Blocks')
 	event
 		.create('studio')
@@ -22,11 +29,14 @@ StartupEvents.registry('point_of_interest_type', event => {
 })
 // The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('villager_profession', event => {
+	// Assign the job site tag to the artist.
 	event.create('artist').poiTypeTag('kubejs:stations')
 })
 // The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('potion', event => {
+	// Load the vanilla effects.
 	const Effects = Java.loadClass('net.minecraft.world.effect.MobEffects')
+	// Load the effect instance class.
 	const Instance = Java.loadClass('net.minecraft.world.effect.MobEffectInstance')
 	// Choose a workstation by tag.
 	event.create('swift').addEffect(new Instance(Effects.MOVEMENT_SPEED, 120, 2))

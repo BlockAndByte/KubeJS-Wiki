@@ -12,6 +12,14 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/loot-score.js`
 
+## Syntax
+
+`ServerEvents.chestLootTables(callback)`
+
+Runs when `ServerEvents.chestLootTables` fires.
+
+## Example
+
 ```javascript
 // Require an exact scoreboard value.
 ServerEvents.chestLootTables(event => {

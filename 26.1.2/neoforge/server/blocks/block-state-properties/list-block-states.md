@@ -18,6 +18,19 @@ related:
 
 Right-click an oak log with your main hand and read the server log.
 
+## Syntax
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:oak_log'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`event.hand.name()`
+
+## Example
+
 ```javascript
 // Run the check when a player uses oak log.
 // Match minecraft:oak_log, then run the callback on right-click.

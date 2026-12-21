@@ -16,6 +16,18 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`inventory.count(ingredient)` totals individual items in matching stacks.
+
+`ServerEvents.loaded(callback)`
+
+Runs when the server finishes loading.
+
+`inventory.count('minecraft:diamond')`
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {

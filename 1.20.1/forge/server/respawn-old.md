@@ -12,6 +12,16 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/respawn-old.js`
 
+## Syntax
+
+`PlayerEvents.respawned(callback)`
+
+Runs when `PlayerEvents.respawned` fires.
+
+`event.oldPlayer.uuid.equals(event.player.uuid)`
+
+## Example
+
 ```javascript
 // Read the previous player after respawn.
 PlayerEvents.respawned(event => {

@@ -18,6 +18,16 @@ related:
 
 Count calls to `ServerEvents.tick` and use the remainder operator to select every twentieth tick.
 
+## Syntax
+
+`ServerEvents.tick(callback)`
+
+Runs on each server tick.
+
+`event.server.persistentData.putInt('example_elapsed_ticks', elapsedTicks)` Key, value.
+
+## Example
+
 ```javascript
 // Set the initial elapsed ticks value.
 let elapsedTicks = 0

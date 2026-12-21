@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/client_scripts/language-entry.js`. Restart Minecraft.
 
+## Syntax
+
+`event.add(namespace, key, text)` adds one translation in the language selected by `ClientEvents.lang`.
+
+## Example
+
 ```javascript
 // Choose the en_us locale and register its callback.
 ClientEvents.lang('en_us', event => {
@@ -24,4 +30,4 @@ The English client resolved `test.forge.hello` to `Verified`. Save this in the c
 
 ## Issues
 
-Calling `event.addLang()` inside `ClientEvents.highPriorityAssets` logged an error and left the key untranslated. Use the language event shown here.
+> Calling `event.addLang()` inside `ClientEvents.highPriorityAssets` logged an error and left the key untranslated. Use the language event shown here.

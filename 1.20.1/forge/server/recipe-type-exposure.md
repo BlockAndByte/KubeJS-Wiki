@@ -12,22 +12,37 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/recipe-type-exposure.js`
 
+## Syntax
+
+`typeof f.createRecipe`
+
+Check whether the function exposes a callable `createRecipe` member before trying to replace the recipe.
+
+## Example
+
 ```javascript
 // Check a recipe function for createRecipe.
 ServerEvents.recipes(event => {
+	// Look up the shapeless crafting function.
 	const f = event.getRecipeFunction('minecraft:crafting_shapeless')
+	// Check for the Java creation method.
 	const create = typeof f.createRecipe === 'function'
 	console.info('api ' + create)
 	if (create) {
+		// Remove the original recipe only if the method exists.
 		event.remove({ id: 'minecraft:birch_planks' })
 		f.createRecipe(['4x minecraft:birch_planks', ['#minecraft:birch_logs']])
 			.group('planks')
 			.id('minecraft:birch_planks')
 	}
 })
+// Inspect the planks after loading.
 ServerEvents.loaded(event => {
+	// Read the running server.
 	const s = event.server
+	// Look up the birch planks recipe.
 	const r = s.recipeManager.byKey(Utils.id('minecraft:birch_planks')).get()
+	// Read its output stack.
 	const result = r.getResultItem(s.registryAccess())
 	console.info(
 		'boards ' +

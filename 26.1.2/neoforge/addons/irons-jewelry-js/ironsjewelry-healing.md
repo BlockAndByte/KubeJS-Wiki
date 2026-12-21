@@ -14,6 +14,12 @@ section: Addons
 
 Save this script before opening the world. Look in the exported folder under kubejs for the generated material JSON.
 
+## Syntax
+
+`action.heal(base, scalar)` configures the healing action. Call `.targetOther()` last to select the other entity.
+
+## Example
+
 ```javascript
 // Define a material and export its data for inspection.
 IronsJewelryEvents.serverData(event => {

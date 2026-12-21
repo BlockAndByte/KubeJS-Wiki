@@ -12,11 +12,20 @@ Look for `number-provider-json` in the log.
 
 Save this in `kubejs/server_scripts/number-provider-json.js`. Start the server.
 
+## Syntax
+
+`H.numberProviderJson(bounds)` serializes the range. Compare with `numberProviderOf` for the provider itself.
+
+## Example
+
 ```javascript
 // Serialize a loot number range.
 ServerEvents.loaded(event => {
+	// Load provider helpers.
 	const H = Java.loadClass('dev.latvian.mods.kubejs.util.UtilsJS')
+	// Build a range.
 	const range = H.numberProviderOf({ min: 2, max: 6 })
+	// Serialize the same limits.
 	const loot = H.numberProviderJson({ min: 2, max: 6 })
 	console.info(
 		'number-provider-json nested ' +
@@ -41,4 +50,4 @@ Load `const Helpers = Java.loadClass('dev.latvian.mods.kubejs.util.UtilsJS')` in
 
 ## Issues
 
-Passing the uniform generator from `Helpers.numberProviderOf({min: 2, max: 6})` into the same JSON helper produced `0.0`. Pass the range object directly.
+> Passing the uniform generator from `Helpers.numberProviderOf({min: 2, max: 6})` into the same JSON helper produced `0.0`. Pass the range object directly.

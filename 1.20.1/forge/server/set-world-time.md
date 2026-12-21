@@ -14,14 +14,27 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/set-world-time.js`
 
+**Use a disposable world. This script changes time and also creates lightning, fireworks and item drops around (0, 80, 0). The first lightning strike can cause damage.**
+
+## Syntax
+
+`l.setTime(ticks)`
+
+Set elapsed game time. Compare `gametime` with the two daytime readings.
+
+## Example
+
 ```javascript
 // Set elapsed game time.
 let checking = false
+// Run the time and spawn checks on server load.
 ServerEvents.loaded(event => {
+	// Select the Overworld.
 	const l = event.server.overworld()
 	// Set elapsed game time.
 	const b = l.getBlock(0, 80, 0)
 	event.server.runCommandSilent('time set 1000')
+	// Capture daytime before setting elapsed time.
 	const day = event.server.runCommandSilent('time query daytime')
 	l.setTime(7000)
 	console.info(
@@ -41,6 +54,7 @@ ServerEvents.loaded(event => {
 	l.spawnLightning(0, 81, 0, true)
 	// Set elapsed game time.
 	l.spawnLightning(0, 82, 0, true, null)
+	// Prepare two rockets for a separate check.
 	const rockets = Item.fireworks({ flight: 1, lifetime: 37 })
 	b.spawnFireworks(rockets)
 	// Set elapsed game time.

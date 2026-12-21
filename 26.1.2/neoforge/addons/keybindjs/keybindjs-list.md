@@ -14,6 +14,12 @@ section: Addons
 
 Inspect the action names available to a client script.
 
+## Syntax
+
+`KeyBindUtil.allKeyName` returns display labels paired with IDs. For exact IDs, use [the mapping list](keybindjs-ids.md).
+
+## Example
+
 ```javascript
 // Print the list once during this script load.
 let listedKeys = false
@@ -31,4 +37,4 @@ ClientEvents.tick(event => {
 
 ## What it does
 
-Each entry paired a display label with an action ID. The jump action was present, but `includes('key.jump')` returned false because it compares the entire entry. Use `getAllKeyMappings()` and `getName()` to compare bare IDs.
+Each entry paired a display label with an action ID. The jump action was present, but `includes('key.jump')` returned false because it compares the entire entry. Use `KeyBindUtil.allKeyMappings` and `mapping.name` to compare bare IDs.

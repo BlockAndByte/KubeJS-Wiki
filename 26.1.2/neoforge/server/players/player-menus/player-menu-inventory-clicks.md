@@ -18,6 +18,21 @@ related:
 
 Run this example on its own. Right-click lime concrete with your main hand. Click items in your inventory, then close the menu. Look for `menuread.slot` and `menuread.total` in the server log.
 
+## Syntax
+
+`menu.inventoryClicked` receives player inventory clicks when `menu.playerSlots` is enabled. Use the inventory index for lookups.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:lime_concrete'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+The example reads `event.hand` from the callback parameter.
+
+## Example
+
 ```javascript
 // Open a two-row menu when the player uses lime concrete.
 // Match minecraft:lime_concrete, then run the callback on right-click.

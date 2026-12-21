@@ -15,6 +15,16 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`PlayerEvents.inventoryClosed(callback)`
+
+Runs when `PlayerEvents.inventoryClosed` fires.
+
+The example reads `event.player` from the callback parameter.
+
+## Example
+
 ```javascript
 // Handle PlayerEvents.inventoryClosed with the callback below.
 PlayerEvents.inventoryClosed(event => {

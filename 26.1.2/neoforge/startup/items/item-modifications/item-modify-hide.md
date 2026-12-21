@@ -16,10 +16,19 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+`ItemEvents.modification(callback)`
+
+Runs when `ItemEvents.modification` fires.
+
+`item.setTooltipHidden()`
+
+## Example
+
 ```javascript
-// Modify the registered content configured below.
+// Change item defaults during startup.
 ItemEvents.modification(event => {
-	// Modify the matching content using the callback below.
 	// Select minecraft:kelp and apply the changes in the callback.
 	event.modify('minecraft:kelp', item => {
 		item.setTooltipHidden()

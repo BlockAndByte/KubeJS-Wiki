@@ -10,6 +10,16 @@ examples:
 
 Save this in `kubejs/startup_scripts/log-spawns.js`. Restart the server.
 
+## Syntax
+
+`WorldgenEvents.remove(callback)`
+
+Runs when `WorldgenEvents.remove` fires.
+
+`event.printSpawns()` Log all spawn categories by biome.
+
+## Example
+
 ```javascript
 // Inspect world generation settings.
 WorldgenEvents.remove(event=>{

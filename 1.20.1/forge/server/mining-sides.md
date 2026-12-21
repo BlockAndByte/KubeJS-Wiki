@@ -12,6 +12,14 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/mining-sides.js`
 
+The counters stay in memory. The excerpt does not print or reproduce the separate client measurements.
+
+## Syntax
+
+`BlockEvents.leftClicked(id, callback)` counts stone clicks in this server script. The other events and client observations were tested separately.
+
+## Example
+
 ```javascript
 // Choose where to detect a broken block.
 let placed = 0,

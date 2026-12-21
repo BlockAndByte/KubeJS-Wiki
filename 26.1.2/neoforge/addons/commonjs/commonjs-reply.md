@@ -14,6 +14,12 @@ section: Addons
 
 Pair this server script with [Request an item ID from the server](commonjs-request.md). Save both scripts before joining the world.
 
+## Syntax
+
+`fruitChannel.onServer(callback)` supplies the sender and payload. Use `fruitChannel.sendTo(player, data)` to reply to just that player.
+
+## Example
+
 ```javascript
 // Limit this request channel to two messages per player per second.
 // ID, settings.

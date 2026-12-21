@@ -14,6 +14,12 @@ section: Addons
 
 Build a perfect Ballast gem with Apotheosis installed.
 
+## Syntax
+
+`ApothGem.createGem(id, purity)` builds a gem stack. Read back the purity with `ApothGem.getGemPurity(stack)`.
+
+## Example
+
 ```javascript
 // Run after the player enters the world.
 PlayerEvents.loggedIn(event => {

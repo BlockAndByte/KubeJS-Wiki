@@ -14,6 +14,16 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+`ClientEvents.menuScreenRegistry(callback)`
+
+Runs when `ClientEvents.menuScreenRegistry` fires.
+
+The example reads `event.register` from the callback parameter.
+
+## Example
+
 ```javascript
 // Handle ClientEvents.menuScreenRegistry with the callback below.
 ClientEvents.menuScreenRegistry(event => console.info('CORE_MENU ' + typeof event.register))

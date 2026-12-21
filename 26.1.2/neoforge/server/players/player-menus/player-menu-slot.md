@@ -18,6 +18,21 @@ related:
 
 Right-click a brown concrete with your main hand. Read the result in the server log.
 
+## Syntax
+
+`menu.slot(column, row, callback)` passes one slot to the callback. Both coordinates start at zero.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:brown_concrete'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+The example reads `event.hand` from the callback parameter.
+
+## Example
+
 ```javascript
 // Match minecraft:brown_concrete, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:brown_concrete', event => {

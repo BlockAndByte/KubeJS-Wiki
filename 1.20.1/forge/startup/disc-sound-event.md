@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/disc-sound-event.js`. Restart the server.
 
+## Syntax
+
+`.song(soundId, seconds)` sets the sound and duration on the saved builder. The lookup was checked separately.
+
+## Example
+
 ```javascript
 // Register the item at startup.
 StartupEvents.registry('item',event=>{

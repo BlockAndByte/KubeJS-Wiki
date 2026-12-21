@@ -14,6 +14,17 @@ section: Addons
 
 The vanilla daylight tag lets you change which mobs burn in the sun. Reload the scripts and watch a husk without a helmet under open sky in clear daylight.
 
+## Syntax
+
+`event.add(tag, entry)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `tag` | `'minecraft:burn_in_daylight'` | The tag to change. |
+| `entry` | `'minecraft:husk'` | The entry to include in the tag. |
+
+## Example
+
 ```javascript
 // Change the entity types affected by daylight.
 // Registry, tag callback.

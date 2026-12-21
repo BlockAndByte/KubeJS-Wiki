@@ -14,6 +14,12 @@ section: Addons
 
 Adapt the coal and stick torch recipe for the incubator. This adds a custom machine recipe.
 
+## Syntax
+
+`incubation(result, input, catalyst, ticks)` specifies four torches, coal, a stick and 40 ticks of processing.
+
+## Example
+
 ```javascript
 // Adapt the coal and stick torch recipe for the incubator.
 ServerEvents.recipes(event => {

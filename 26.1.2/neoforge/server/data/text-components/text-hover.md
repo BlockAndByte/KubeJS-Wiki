@@ -15,6 +15,12 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+Pass the tooltip component to `.hover(text)` on the label. Read `style.hoverEvent` to inspect it.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {

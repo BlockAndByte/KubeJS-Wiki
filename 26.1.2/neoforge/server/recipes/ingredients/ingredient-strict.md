@@ -16,6 +16,12 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`Ingredient.withData(items, components, strict)` takes the allowed items first and the component map second. Pass `false` for the name check shown here.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
@@ -24,10 +30,10 @@ ServerEvents.loaded(event => {
 	// Create the item stack used below.
 	// Item ID, component values.
 	const hoe = Item.of('minecraft:diamond_hoe', data)
-	// Store the with data result in a.
+	// Check the requested component without strict matching.
 	// Ingredients, component requirements, strict matching.
 	const a = Ingredient.withData(['minecraft:diamond_hoe'], data, false)
-	// Store the with data result in b.
+	// Repeat with strict matching enabled.
 	// Ingredients, component requirements, strict matching.
 	const b = Ingredient.withData(['minecraft:diamond_hoe'], data, true)
 	console.info(

@@ -14,9 +14,16 @@ Requires [KubeJS Delight 1.20.1-1.1.2](https://modrinth.com/mod/kubejs-delight/v
 
 `kubejs/startup_scripts/kubejs-delight_knife.js`
 
-## What it does
+## Syntax
 
-Registers `kubejs:copper_knife` with the Farmer’s Delight knife builder. The ID alone does not select a material or crafting recipe.
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'copper_knife'` | The registry name for the new entry. |
+| `type` | `'farmersdelight:knife'` | Selects the builder type. |
+
+## Example
 
 ```javascript
 // Register a new item at startup.
@@ -25,3 +32,7 @@ StartupEvents.registry('item', event => {
 	event.create('copper_knife', 'farmersdelight:knife')
 })
 ```
+
+## What it does
+
+Registers `kubejs:copper_knife` with the Farmer’s Delight knife builder. The ID alone does not select a material or crafting recipe.

@@ -14,11 +14,21 @@ Save the following files before starting Minecraft. Restart after changing start
 
 `kubejs/startup_scripts/item-origin.js`
 
+The startup file also modifies the diamond hoe tier. Use a test instance.
+
+## Syntax
+
+`item.getItemBuilder()` can return null. The example compares a custom registration with a vanilla item.
+
+## Examples
+
 ```javascript
 // The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('item', event => {
+	// Register a bead with a diamond texture.
 	event.create('bead').texture('minecraft:item/diamond')
 })
+// Change the existing diamond hoe tier.
 ItemEvents.modification(event => {
 	// Prepare the startup bindings for this example.
 	event.modify('minecraft:diamond_hoe', item => {
@@ -45,9 +55,13 @@ ServerEvents.loaded(event => {
 	const b = Item.of('minecraft:stick', 2)
 	// The first argument identifies the item. The second supplies its NBT.
 	const c = Item.of('minecraft:stick', { rank: 1 })
+	// Read the custom item.
 	const own = Item.of('kubejs:bead').item
+	// Read the vanilla hoe.
 	const hoe = Item.of('minecraft:diamond_hoe').item
+	// Inspect the modified tier.
 	const t = hoe.getTier()
+	// Parse the tagged stack.
 	const json = JSON.parse(String(c.toJson()))
 	console.info(
 		'identity ' +

@@ -18,6 +18,12 @@ related:
 
 Read the server log during command registration.
 
+## Syntax
+
+In `ServerEvents.commandRegistry(callback)`, `event.forSinglePlayer` and `event.forMultiPlayer` describe the registration environment.
+
+## Example
+
 ```javascript
 // Handle ServerEvents.commandRegistry with the callback below.
 ServerEvents.commandRegistry(event => {

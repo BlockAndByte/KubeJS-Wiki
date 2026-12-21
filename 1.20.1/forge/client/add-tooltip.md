@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/client_scripts/add-tooltip.js`. Restart Minecraft.
 
+## Syntax
+
+`event.add(item, text)` supplies a fixed tooltip line for one item.
+
+## Example
+
 ```javascript
 // Register the item tooltip callback.
 ItemEvents.tooltip(event => {

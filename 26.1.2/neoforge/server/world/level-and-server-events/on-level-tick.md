@@ -16,6 +16,19 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`LevelEvents.tick(dimension, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `dimension` | `'minecraft:overworld'` | Only handle this dimension. |
+| `callback` | `event => { … }` | Runs when `LevelEvents.tick` fires. |
+
+`event.level.server.persistentData.putBoolean('audit_overworld_tick', true)` Key, value.
+
+## Example
+
 ```javascript
 // Run this handler on each matching game tick.
 // Dimension, event handler.

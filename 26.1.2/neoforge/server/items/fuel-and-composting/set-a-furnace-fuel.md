@@ -16,12 +16,24 @@ related:
 
 Use `event.setFurnaceFuel()` during server data generation to add a fuel entry.
 
+## Syntax
+
+`ServerEvents.generateData(stage, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stage` | `'after_mods'` | Selects the generation stage. |
+| `callback` | `event => { … }` | Runs when `ServerEvents.generateData` fires. |
+
+`event.setFurnaceFuel('minecraft:feather', '5s')` Use feathers as fuel and set the burn time to five seconds.
+
+## Example
+
 ```javascript
 // Generate the data files configured below.
 // Phase, generation callback.
 ServerEvents.generateData('after_mods', event => {
-	// Set furnace fuel using the values below.
-	// Items, ticks.
+	// Use feathers as fuel and set the burn time to five seconds.
 	event.setFurnaceFuel('minecraft:feather', '5s')
 })
 ```

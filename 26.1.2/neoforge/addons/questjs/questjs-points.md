@@ -14,6 +14,12 @@ section: Addons
 
 Set a numeric task to read `sample_quest_points` with `GREATER_THAN_OR_EQUAL` and a threshold of 5. Run `/samplepoints` as a player in a test world.
 
+## Syntax
+
+`player.persistentData.putInt(key, value)` stores the score the task reads. This command allows players to set their own score. Use it only in a test world.
+
+## Example
+
 ```javascript
 // Register a demonstration command that sets the caller's sample points.
 ServerEvents.commandRegistry(event => {
@@ -31,4 +37,4 @@ ServerEvents.commandRegistry(event => {
 
 ## What it does
 
-The command stored 5 on the player. The numeric task stayed at zero with 4 points and advanced at 5. Removing the key left a fresh task at zero. This demonstration lets players set their own score.
+The command stored 5 on the player. The numeric task stayed at zero with 4 points and advanced at 5. Removing the key left a fresh task at zero.

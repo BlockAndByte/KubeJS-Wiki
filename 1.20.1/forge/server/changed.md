@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/server_scripts/changed.js`. Start the server.
 
+## Syntax
+
+`r.hasChanged()`
+
+Read the flag on the recipe object before and after an edit. The short example performs the edits. For the complete check, see the `changed` log in [the original result example](original-result.html).
+
+## Example
+
 ```javascript
 // Handle recipe loading.
 ServerEvents.recipes(event => {
@@ -25,4 +33,4 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-The recipe's `hasChanged()` returned false before editing and true after the input and output replacements. Both replacement calls returned true.
+The example replaces the diamond pickaxe ingredients and result with their iron equivalents. Both calls returned true. The separate flag check returned false before editing and true afterward.

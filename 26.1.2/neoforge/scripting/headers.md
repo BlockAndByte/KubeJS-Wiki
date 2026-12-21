@@ -21,6 +21,12 @@ Script headers are special comments that control whether KubeJS loads a file and
 | `//requires: minecraft` | Require a loaded mod. Repeat the header to require multiple mods. |
 | `//packmode: example` | Match the `packmode` value in `kubejs/config/common.json`. |
 
+## Syntax
+
+`//requires: minecraft` and `//requires: kubejs`
+
+Place each requirement on a separate line at the top of the script. The file loads only when both mods are present.
+
 ## Require multiple mods
 
 Save the script as `kubejs/server_scripts/header-example.js` and start the server or reopen the world.

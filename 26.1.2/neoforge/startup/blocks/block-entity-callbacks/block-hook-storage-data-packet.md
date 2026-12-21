@@ -18,6 +18,21 @@ related:
 
 In a test world, place a fresh block in an empty space with `/setblock ~ ~ ~1 kubejs:block_hook_storage_data_packet`. Right-click it while holding stone and check the server log.
 
+## Syntax
+
+`info.enableSync()` enables synchronization. Reading `be.updatePacket` checks that the packet exists.
+
+`StartupEvents.registry(registry, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `registry` | `'block'` | Selects the registry to work with. |
+| `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
+
+`info.enableSync()`
+
+## Example
+
 ```javascript
 // Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {

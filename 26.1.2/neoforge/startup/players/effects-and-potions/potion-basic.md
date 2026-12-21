@@ -16,6 +16,12 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+`.effect(id)` supplies only the effect ID. The stored duration and amplifier both default to zero here.
+
+## Example
+
 ```javascript
 // Target the potion registry and use the callback to register entries.
 StartupEvents.registry('potion', event => {

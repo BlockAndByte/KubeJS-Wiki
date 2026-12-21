@@ -14,6 +14,12 @@ section: Addons
 
 Load this client script before starting the game. Display a diamond hoe in your inventory to log the first decoration callback.
 
+## Syntax
+
+In `RenderJSEvents.RegisterItemDecorations`, pass the item and callback to `event.register(item, callback)`. The callback receives the stack through `context.itemStack`.
+
+## Example
+
 ```javascript
 // Log just one frame for the diamond hoe.
 let hoeSeen = false

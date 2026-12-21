@@ -18,6 +18,19 @@ related:
 
 With JEI installed, choose which stack details count toward identity. These examples use core KubeJS without the KubeJEI addon.
 
+## Syntax
+
+`event.register(item, callback)` gives JEI a client-side way to distinguish stacks. Server scripts have different restrictions.
+
+`RecipeViewerEvents.registerSubtypes(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'item'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `RecipeViewerEvents.registerSubtypes` fires. |
+
+## Example
+
 ```javascript
 // Define the differences JEI should recognize
 // Type, viewer callback.
@@ -40,4 +53,4 @@ RecipeViewerEvents.addEntries('item', event => {
 
 ## What it does
 
-JEI distinguishes one stick from two and named paper from plain paper. The list includes the two-stick stack.
+JEI distinguishes one stick from two and named paper from plain paper. The list includes the two-stick stack. For the separate server-side restrictions, see [server subtype registration](../../../server/recipes/recipe-viewer/viewer-subtypes.md).

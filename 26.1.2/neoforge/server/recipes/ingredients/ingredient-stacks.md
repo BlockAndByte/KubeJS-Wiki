@@ -16,10 +16,16 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`ingredient.displayStacks` lists display choices. Use `test(stack)` for matching.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the of result in stick.
+	// Match a stick.
 	const stick = Ingredient.of('minecraft:stick')
 	console.info(
 		'ingredient-stacks ' +

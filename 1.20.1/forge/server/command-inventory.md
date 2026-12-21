@@ -18,6 +18,30 @@ After joining, send `Client.player.sendData('start')` once from a client tick ha
 
 `kubejs/startup_scripts/command-inventory.js`
 
+For a read-only check, type `/kjs inventory` in chat. The automated example replaces hotbar, inventory and offhand items and targets the nearest player.
+
+## Syntax
+
+`ForgeEvents.onEvent(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'net.minecraftforge.client.event.ClientChatReceivedEvent$System'` | Limits the callback to this target. |
+| `callback` | `e => { … }` | Runs when `ForgeEvents.onEvent` fires. |
+
+`global.responses.push(String(e.message.string))`
+
+`NetworkEvents.dataReceived(channel, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `channel` | `'start'` | The message name that the sender and receiver must share. |
+| `callback` | `event => { … }` | Handles a message on the named channel. |
+
+`p.getInventory()`
+
+## Examples
+
 ```javascript
 // Prepare the startup bindings for this example.
 global.responses = []
@@ -32,7 +56,9 @@ ForgeEvents.onEvent('net.minecraftforge.client.event.ClientChatReceivedEvent$Sys
 ```javascript
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('start', event => {
+	// Get the sender.
 	const p = event.player
+	// Prepare the inventory.
 	const inv = p.getInventory()
 
 	inv.selected = 0
@@ -42,6 +68,7 @@ NetworkEvents.dataReceived('start', event => {
 	inv.setItem(9, Item.of('minecraft:apple'))
 	// Select the hand and give it the specified stack.
 	p.setItemInHand('off_hand', Item.of('minecraft:water_bucket'))
+	// Run each command as the nearest player.
 	const run = cmd => event.server.runCommandSilent('execute as @p run kjs ' + cmd)
 	console.info(
 		'command ' +

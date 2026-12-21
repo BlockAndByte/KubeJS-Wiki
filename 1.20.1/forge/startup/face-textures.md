@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/face-textures.js`. Restart the server.
 
+## Syntax
+
+`.textureSide(face, id)` replaces one face of a block model after the shared texture is assigned. This example belongs in the block registry.
+
+## Example
+
 ```javascript
 // Select the block registry and supply its callback.
 StartupEvents.registry('block', event => {

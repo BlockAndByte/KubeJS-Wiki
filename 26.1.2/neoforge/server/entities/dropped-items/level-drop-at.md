@@ -18,6 +18,21 @@ related:
 
 **Use a test world.** This creates a diamond hoe on each click. Right-click a mossy stone bricks with your main hand. Read the result in the server log.
 
+## Syntax
+
+`player.spawnAtLocation(stack, offset)` drops a stack relative to the player. The vector `(0, 1, 0)` moves the drop one block up.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:mossy_stone_bricks'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`event.hand.name()`
+
+## Example
+
 ```javascript
 // Match minecraft:mossy_stone_bricks, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:mossy_stone_bricks', event => {

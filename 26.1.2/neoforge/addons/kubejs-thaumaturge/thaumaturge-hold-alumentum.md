@@ -14,6 +14,16 @@ section: Addons
 
 Use this example to prevent completion of Alumentum until a player carries a diamond hoe in their main hand.
 
+## Syntax
+
+`events.RESEARCH_COMPLETED(callback)`
+
+Runs when `events.RESEARCH_COMPLETED` fires.
+
+`event.research()`
+
+## Example
+
 ```javascript
 // Select the completion event from KubeJS Thaumaturge.
 const events = Java.loadClass('com.leclowndu93150.kubejs_thaumaturge.event.ThaumaturgeEvents')

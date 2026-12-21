@@ -18,6 +18,21 @@ related:
 
 In a test world, place a fresh block in an empty space with `/setblock ~ ~ ~1 kubejs:block_hook_tank_valid`. Right-click it while holding stone and check the server log. Each click resets the example value, so use a disposable block.
 
+## Syntax
+
+Use `tank.isValid(index, resource)` to check the filter before assigning a fluid directly.
+
+`StartupEvents.registry(registry, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `registry` | `'block'` | Selects the registry to work with. |
+| `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
+
+`info.fluidTank('tank', ['north'], 1000, 'minecraft:water')` ID, accessible sides, capacity, fluid filter.
+
+## Example
+
 ```javascript
 // Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {
@@ -33,11 +48,11 @@ StartupEvents.registry('block', event => {
 			const tank = be.fluidWrappers.get('tank')
 			// Fluid ID, amount in mB.
 			tank.fluid = Fluid.of('minecraft:water', 500)
-			// Store the resource result in water.
+			// Read the fluid resource in the first tank slot.
 			const water = tank.getResource(0)
 			// Fluid ID, amount in mB.
 			tank.fluid = Fluid.of('minecraft:lava', 500)
-			// Store the resource result in lava.
+			// Read the fluid resource in the first tank slot.
 			const lava = tank.getResource(0)
 			// Store the is valid result in result.
 			const result = String(

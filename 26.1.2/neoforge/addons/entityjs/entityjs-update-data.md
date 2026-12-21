@@ -14,6 +14,12 @@ section: Addons
 
 Use this helper to initialize a score once and increase it on each call.
 
+## Syntax
+
+Declare the field with `mob.addSyncedData(type, key, initialValue)`. Read it with `getSyncedData(key)` and update it with `setSyncedData(key, value)`. The example defines a helper. It runs when called with a mob.
+
+## Example
+
 ```javascript
 // Set a starting value for a new counter, then add one point.
 function addMobPoint(mob) {

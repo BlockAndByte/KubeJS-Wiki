@@ -12,6 +12,19 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/left-click-block.js`
 
+## Syntax
+
+`BlockEvents.leftClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:stone'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `BlockEvents.leftClicked` fires. |
+
+The example reads `event.block` from the callback parameter.
+
+## Example
+
 ```javascript
 // The first argument selects the block. The function handles matching events.
 BlockEvents.leftClicked('minecraft:stone', event =>

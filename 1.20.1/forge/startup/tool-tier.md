@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/tool-tier.js`. Restart the server.
 
+## Syntax
+
+`event.add(name, callback)` defines a named tool tier before the pickaxe registration uses it.
+
+## Example
+
 ```javascript
 // Define a tool material.
 ItemEvents.toolTierRegistry(event => {

@@ -12,6 +12,12 @@ section: Addons
 
 Put this example in `kubejs/startup_scripts/`.
 
+## Syntax
+
+In `EntityJSEvents.attributes`, select pigs and pass the attribute ID and base value to `attributes.add`.
+
+## Example
+
 ```javascript
 // Handle EntityJSEvents.attributes with the callback below.
 EntityJSEvents.attributes(event => {
@@ -23,5 +29,7 @@ EntityJSEvents.attributes(event => {
 	})
 })
 ```
+
+## What it does
 
 A spawned pig has a maximum health of 18.

@@ -14,6 +14,12 @@ section: Addons
 
 Check which physical side is running the game.
 
+## Syntax
+
+`console.info('Client installation ' + RenderJSUtil.client)`
+
+## Example
+
 ```javascript
 // Check whether the game runs in a client installation.
 console.info('Client installation ' + RenderJSUtil.client)

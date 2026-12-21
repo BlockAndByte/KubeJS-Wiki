@@ -14,6 +14,12 @@ section: Addons
 
 Use a recipe ID to change one energy cost. Run this example without the global multiplier.
 
+## Syntax
+
+`Powah.scaleEnergizingEnergy(event, filter, multiplier)` applies the factor only to matching recipes. The example selects the original niotic crystal ID.
+
+## Example
+
 ```javascript
 // Reduce the cost of one energizing recipe.
 ServerEvents.recipes(event => {

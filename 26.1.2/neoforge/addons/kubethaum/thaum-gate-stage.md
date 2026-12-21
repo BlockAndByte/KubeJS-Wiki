@@ -14,6 +14,12 @@ section: Addons
 
 Set stage one on a copy of the Alumentum recipe.
 
+## Syntax
+
+`Thaumaturge.requireResearch(copy, entryId, stage)` also records the required stage. Inspect the serialized copy.
+
+## Example
+
 ```javascript
 // Set stage one on a copy of the Alumentum recipe.
 ServerEvents.recipes(event => {

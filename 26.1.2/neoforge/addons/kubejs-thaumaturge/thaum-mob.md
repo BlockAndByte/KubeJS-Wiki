@@ -14,6 +14,12 @@ section: Addons
 
 Inspect a zombie before spawning it.
 
+## Syntax
+
+Pass the unspawned zombie to `MobTraits.isChampion`, `MobTraits.isTainted` and `MobTraits.traits`. The last check reads whether the trait list is empty.
+
+## Example
+
 ```javascript
 // Inspect a zombie before spawning it.
 PlayerEvents.loggedIn(event => {

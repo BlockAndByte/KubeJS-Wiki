@@ -14,6 +14,12 @@ section: Addons
 
 Keep the stack count and copy the custom name from emeralds to diamonds in a bonus chest.
 
+## Syntax
+
+`loot.replace(filter, replacement, keepCount, components)` keeps the original quantity when the flag is true. Include `CUSTOM_NAME` in the component list to preserve the name.
+
+## Example
+
 ```javascript
 LootJS.modifiers(event => {
 	// Change loot in the starting bonus chest.

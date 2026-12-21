@@ -14,6 +14,12 @@ section: Addons
 
 Read a count from an item string.
 
+## Syntax
+
+`helper.ofString(text)` parses a quantity followed by the namespaced item ID. The example loads the Occultism wrapper explicitly.
+
+## Example
+
 ```javascript
 // Run once on the first player tick after the script loads.
 let parseresultChecked = false

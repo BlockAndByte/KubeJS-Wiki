@@ -16,10 +16,16 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+Read `mob.scriptType.name()` to identify the script side for this entity.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the overworld result in level.
+	// Choose the overworld.
 	const level = event.server.overworld()
 	// Create the entity used by this example.
 	// X, y, z.

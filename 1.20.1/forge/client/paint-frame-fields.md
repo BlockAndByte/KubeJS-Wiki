@@ -12,10 +12,19 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/paint-frame-fields.js`
 
+## Syntax
+
+`ClientEvents.paintScreen(callback)`
+
+Read the client, font, graphics and drawing buffer from the same event.
+
+## Example
+
 ```javascript
 // Access the current drawing context.
 let tick = 0,
 	checked = false
+// Compare the current HUD frame with the client.
 ClientEvents.paintScreen(event => {
 	if (tick < 30 || event.inventory || checked) return
 	checked = true
@@ -33,6 +42,11 @@ ClientEvents.paintScreen(event => {
 		'frame ' +
 			[event.delta >= 0, event.delta <= 1, event.screen === Client.screen].join('/')
 	)
+})
+
+// Advance the counter that enables the HUD check.
+ClientEvents.tick(event => {
+	++tick
 })
 ```
 

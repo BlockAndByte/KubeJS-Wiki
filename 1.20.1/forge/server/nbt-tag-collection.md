@@ -12,14 +12,24 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/nbt-tag-collection.js`
 
+## Syntax
+
+`NBT.toTagCollection(value)` converts the saved list into a collection for indexed access.
+
+## Example
+
 ```javascript
 // Read a list from a copied compound.
 ServerEvents.loaded(event => {
+	// Prepare a compound containing two directions.
 	const tag = NBT.compoundTag({ name: 'apple', values: ['east', 'west'] })
+	// Copy it before reading the fields.
 	const data = tag.copy()
+	// Collect the quoted string.
 	const sb = new (Java.loadClass('java.lang.StringBuilder'))()
 	// Read a list from a copied compound.
 	NBT.quoteAndEscapeForJS(sb, 'a"b')
+	// Read the directions as a collection.
 	const list = NBT.toTagCollection(data.get('values'))
 	console.info(
 		'list ' +

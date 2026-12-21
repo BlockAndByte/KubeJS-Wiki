@@ -12,15 +12,23 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `kubejs/startup_scripts/command-reload-startup.js`
 
+## Syntax
+
+`/kjs reload startup_scripts` reruns top-level code. Restart Minecraft to repeat startup registration.
+
+## Example
+
 ```javascript
 // Reload startup code.
 global.startupCounter = (global.startupCounter || 0) + 1
+// Count initialization separately.
 StartupEvents.init(event => {
 	global.lifecycleCounter = (global.lifecycleCounter || 0) + 1
 })
 // The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('item', event => {
 	global.registrations = (global.registrations || 0) + 1
+	// Register the sample hammer.
 	event.create('small_hammer')
 })
 ```

@@ -14,6 +14,12 @@ section: Addons
 
 Give diamond hoes a warp value in Thaumaturge’s item data.
 
+## Syntax
+
+`ThaumaturgeData.itemWarp(event, values)` takes the data event and a map of item IDs to warp values.
+
+## Example
+
 ```javascript
 // Load this change after the installed mods supply their data.
 // Phase, generation callback.

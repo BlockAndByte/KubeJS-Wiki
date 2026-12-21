@@ -14,6 +14,12 @@ section: Addons
 
 Charge a book to make the AE2 guide.
 
+## Syntax
+
+`event.recipes.ae2.charger(result, input)` takes the guide first and the book second.
+
+## Example
+
 ```javascript
 // Replace the existing AE2 recipe without duplicating it.
 ServerEvents.recipes(event => {

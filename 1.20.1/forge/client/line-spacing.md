@@ -12,24 +12,38 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/line-spacing.js`
 
+## Syntax
+
+`lineSpacing: 14`
+
+Set the vertical separation between the two identical entries in `textLines`.
+
+## Example
+
 ```javascript
 // Set line spacing for Painter text.
 let t = 0,
 	done = false
+// Sample a HUD frame after the tick delay.
 ClientEvents.paintScreen(event => {
 	if (done || event.inventory || t < 26) return
 	done = true
+	// Load the screenshot helper.
 	const Shot = Java.loadClass('net.minecraft.client.Screenshot')
 	event.graphics.flush()
+	// Enable blending for the background.
 	event.blend(true)
+	// Select the solid color shader.
 	event.setPositionColorShader()
 	event['beginQuads(boolean)'](false)
 	try {
 		// Set line spacing for Painter text.
 		event.rectangle(5, 5, 0, 114, 70, -16777216)
 	} finally {
+		// Finish the background quad buffer.
 		event.end()
 	}
+	// Disable blending after the background.
 	event.blend(false)
 	for (var id of ['cluster', 'caption']) {
 		var obj = Painter.getObject(id)
@@ -37,6 +51,7 @@ ClientEvents.paintScreen(event => {
 		obj['draw(dev.latvian.mods.kubejs.client.painter.screen.PaintScreenEventJS)'](event)
 	}
 	event.graphics.flush()
+	// Capture the rendered frame for pixel sampling.
 	const img = Shot.takeScreenshot(Client.mainRenderTarget)
 	try {
 		var rgb = (x, y) => {
@@ -82,6 +97,7 @@ ClientEvents.paintScreen(event => {
 		img.close()
 	}
 })
+// Create the objects before the HUD sample.
 ClientEvents.tick(event => {
 	++t
 	if (t === 12)

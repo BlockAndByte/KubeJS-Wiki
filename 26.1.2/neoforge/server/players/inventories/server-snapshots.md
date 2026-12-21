@@ -16,6 +16,18 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`event.server.restoreInventories().size()` counts restoration entries. Zero also passes this check.
+
+`ServerEvents.loaded(callback)`
+
+Runs when the server finishes loading.
+
+`event.server.restoreInventories()`
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {

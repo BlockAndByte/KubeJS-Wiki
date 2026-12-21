@@ -12,6 +12,21 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `kubejs/startup_scripts/legacy-waterlogged.js`
 
+Use one registration per block ID. Other examples reuse the same ID with different settings.
+
+## Syntax
+
+`StartupEvents.registry(registry, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `registry` | `'block'` | Selects the registry to work with. |
+| `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
+
+`tag.putInt('steps', tag.getInt('steps') + (ctx.isSuppressingBounce() ? 2 : 1))` Store the integer under the specified key.
+
+## Example
+
 ```javascript
 // The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('block', event => {
@@ -22,6 +37,7 @@ StartupEvents.registry('block', event => {
 		.setWaterlogged(false)
 		.transparent(true)
 		.steppedOn(ctx => {
+			// Read persistent data for the stepping entity.
 			const tag = ctx.entity.persistentData
 			// Store the integer under the specified key.
 			tag.putInt('steps', tag.getInt('steps') + (ctx.isSuppressingBounce() ? 2 : 1))

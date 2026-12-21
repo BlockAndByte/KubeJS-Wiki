@@ -12,6 +12,12 @@ section: Addons
 
 **Folder** [`kubejs/server_scripts/`](../../server/index.md)
 
+## Syntax
+
+`FilesJS.watchDirectory(directory, callback)` supplies a changed path to the callback. The example schedules logging on the server thread.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
@@ -26,6 +32,8 @@ ServerEvents.loaded(event => {
 	})
 })
 ```
+
+## What it does
 
 When you write the file, the callback receives its path.
 

@@ -14,9 +14,18 @@ Requires [RangedJS 1.2.5](https://modrinth.com/mod/rangedjs/version/F9FuRulY).
 
 `kubejs/startup_scripts/rangedjs_bows.js`
 
-## What it does
+## Syntax
 
-The oak bow has 240 points of durability and the oak crossbow has 320. The script registers items without adding crafting recipes or textures.
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'example:oak_bow'` | The registry name for the new entry. |
+| `type` | `'bow'` | Selects the builder type. |
+
+Builder calls in order — `.maxDamage(240)`.
+
+## Example
 
 ```javascript
 // Register two ranged weapons.
@@ -27,3 +36,7 @@ StartupEvents.registry('item', event => {
 	event.create('example:oak_crossbow', 'crossbow').maxDamage(320)
 })
 ```
+
+## What it does
+
+The oak bow has 240 points of durability and the oak crossbow has 320. The script registers items without adding crafting recipes or textures.

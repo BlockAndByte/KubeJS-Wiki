@@ -14,9 +14,16 @@ Requires [GeckoJS 2001forge-1.5.0](https://modrinth.com/mod/geckojs/version/xiAP
 
 `kubejs/startup_scripts/geckojs_item.js`
 
-## What it does
+## Syntax
 
-The integrated client recognizes `kubejs:animated_gem`. This registers the item only. Models and animations require separate assets.
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'animated_gem'` | The registry name for the new entry. |
+| `type` | `'animatable'` | Selects the builder type. |
+
+## Example
 
 ```javascript
 // Register a new item at startup.
@@ -25,3 +32,7 @@ StartupEvents.registry('item', event => {
 	event.create('animated_gem', 'animatable')
 })
 ```
+
+## What it does
+
+The integrated client recognizes `kubejs:animated_gem`. This registers the item only. Models and animations require separate assets.

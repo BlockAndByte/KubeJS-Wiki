@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/client_scripts/cube-model.js`. Restart Minecraft.
 
+## Syntax
+
+`model.texture(key, texture)` fills the `all` slot of `cube_all` with the stone texture. This writes a model without registering a block.
+
+## Example
+
 ```javascript
 // Generate client assets at high priority.
 ClientEvents.highPriorityAssets(event=>{

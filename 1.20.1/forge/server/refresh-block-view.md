@@ -14,11 +14,18 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/refresh-block-view.js`
 
+## Syntax
+
+`level.getBlock(x, y, z)` obtains a fresh view. Compare it with the wrapper read before replacing the chest.
+
+## Example
+
 ```javascript
 // Read a block after it changes.
 ServerEvents.commandRegistry(event =>
 	console.info('mode ' + event.selection)
 )
+// Inspect recipe helpers during reload.
 ServerEvents.recipes(event => {
 	console.info(
 		'functions ' +
@@ -30,14 +37,18 @@ ServerEvents.recipes(event => {
 			].join('/')
 	)
 })
+// Compare block views after loading.
 ServerEvents.loaded(event => {
+	// Select the Overworld.
 	const level = event.server.overworld()
 	// Read a block after it changes.
 	const b = level.getBlock(0, 80, 0)
 	b.set('minecraft:chest')
 	// Read a block after it changes.
 	const view = level.getBlock(0, 80, 0)
+	// Cache the original ID.
 	const id = view.id
+	// Cache the original chest entity.
 	const chest = view.entity
 	b.set('minecraft:stone')
 	console.info(

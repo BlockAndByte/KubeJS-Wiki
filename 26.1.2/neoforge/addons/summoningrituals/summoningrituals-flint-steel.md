@@ -14,6 +14,12 @@ section: Addons
 
 Insert one iron ingot into a Summoning Altar. Add flint last to start the ritual.
 
+## Syntax
+
+`altar(activator)` selects flint to start the ritual. `.input(ingredient)` adds iron, `.output(result)` sets the product and `.time(ticks)` sets its duration.
+
+## Example
+
 ```javascript
 // Turn iron and flint into flint and steel at a summoning altar.
 ServerEvents.recipes(event => {

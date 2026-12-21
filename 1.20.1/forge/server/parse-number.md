@@ -12,15 +12,25 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/parse-number.js`
 
+## Syntax
+
+`Utils.parseInt(value, fallback)` returns the fallback if parsing fails. Use `parseDouble` for decimal values.
+
+## Example
+
 ```javascript
 // Read a number with a fallback.
 ServerEvents.loaded(event => {
+	// Create a list for sampling.
 	const list = Utils.newList()
 	list.add('one')
+	// Prepare a key-value lookup.
 	const map = Utils.newMap()
 	// Read a number with a fallback.
 	map.put('key', 'value')
+	// Seed the first generator.
 	const seed = Utils.newRandom(42)
+	// Repeat the seed for comparison.
 	const other = Utils.newRandom(42)
 	// Read a number with a fallback.
 	const id = Utils.id('minecraft', 'diamond_hoe')

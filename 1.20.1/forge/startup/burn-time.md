@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/burn-time.js`. Restart the server.
 
+## Syntax
+
+`item.burnTime` sets the fuel duration in ticks for the modified item.
+
+## Example
+
 ```javascript
 // Change an existing fuel at startup.
 ItemEvents.modification(event => {

@@ -14,6 +14,12 @@ section: Addons
 
 Ask for more Aer than the jar contains.
 
+## Syntax
+
+`Essentia.drainItem(stack, aspectId, requestedAmount)` returns a transfer result. Check `amountMoved()` for the actual quantity.
+
+## Example
+
 ```javascript
 // Ask for more Aer than the jar contains.
 PlayerEvents.loggedIn(event => {

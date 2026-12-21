@@ -12,14 +12,23 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/player-statistics.js`
 
+## Syntax
+
+`p.stats` exposes time and movement counters for the test player.
+
+## Example
+
 ```javascript
 // Read player statistics.
 ServerEvents.loaded(event => {
+	// Get a Forge test player.
 	const p = Java.loadClass('net.minecraftforge.common.util.FakePlayerFactory').getMinecraft(
 		event.server.overworld()
 	)
 
+	// Load vanilla statistics.
 	const S = Java.loadClass('net.minecraft.stats.Stats')
+	// Access the player counters.
 	const s = p.stats
 	// Read player statistics.
 	s.set(Utils.getStat(S.PLAY_TIME), 1)

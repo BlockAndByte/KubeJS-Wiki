@@ -14,6 +14,12 @@ section: Addons
 
 Count registered chest loot tables without changing their contents.
 
+## Syntax
+
+Read `event.modifyLootTables(LootType.CHEST).tables` to inspect the selected tables without modifying any entries.
+
+## Example
+
 ```javascript
 // Inspect the loot tables when the server loads them.
 LootJS.lootTables(event => {

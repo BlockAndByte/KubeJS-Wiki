@@ -10,6 +10,16 @@ examples:
 
 Save this in `kubejs/server_scripts/item-count-map.js`. Start the server.
 
+## Syntax
+
+`ServerEvents.loaded(callback)`
+
+Runs when the server finishes loading.
+
+`Utils.newMap()` Associate the first item ID with a stack size of four.
+
+## Example
+
 ```javascript
 // Keep a list of items and a separate map of stack sizes.
 ServerEvents.loaded(event => {

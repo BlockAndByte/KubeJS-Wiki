@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/tab-search-only.js`. Restart the server.
 
+## Syntax
+
+`event.add(items, visibility)` adds the items to the selected view after the existing entry is removed.
+
+## Example
+
 ```javascript
 // Choose the tools and utilities tab and handle its content event.
 StartupEvents.modifyCreativeTab('minecraft:tools_and_utilities',event=>{
@@ -26,4 +32,4 @@ Removing and re-adding the golden hoe placed it in the tab's search entries only
 
 ## Issues
 
-Calling `removeDisplay('minecraft:diamond_hoe')` alone left the diamond hoe in both lists on Forge. Use explicit visibility when adding the item back.
+> Calling `removeDisplay('minecraft:diamond_hoe')` alone left the diamond hoe in both lists on Forge. Use explicit visibility when adding the item back.

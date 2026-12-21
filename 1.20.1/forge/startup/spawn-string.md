@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/spawn-string.js`. Restart the server.
 
+## Syntax
+
+`event.addSpawn(biome, category, entry)` accepts the mob ID, minimum and maximum group sizes and weight in the last string. The two-argument call omits the biome.
+
+## Example
+
 ```javascript
 // Register a world generation addition callback.
 WorldgenEvents.add(event => {
@@ -22,8 +28,8 @@ WorldgenEvents.add(event => {
 
 ## What it does
 
-The string gives the entity ID, minimum and maximum group sizes, and weight. The forest received mooshrooms in groups of two to four at weight 37. The second call added pigs in groups of one to two at weight 11 in both forest and plains. The isolated test cleared the existing spawn lists first. This example leaves existing entries intact. In a separate settings object, `setInner()` selected water for the lake fluid and `setOuter()` selected stone for the barrier. This only checks the settings. The lake event still fails during startup.
+The string gives the entity ID, minimum and maximum group sizes, and weight. The forest received mooshrooms in groups of two to four at weight 37. The second call added pigs in groups of one to two at weight 11 in both forest and plains. The isolated test cleared the existing spawn lists first. This example leaves existing entries intact.
 
 ## Issues
 
-In this Forge build, `addOre()` and `addLake()` each reported an unsupported world generation error and stopped startup. The message also mentions `WorldgenEvents.add`, but the spawn helpers worked.
+> In this Forge build, a startup error from `addOre()` or `addLake()` can mention `WorldgenEvents.add`. The two `addSpawn()` calls above worked. If the error appears, check the [limits on adding world features](report-features.md#adding-features) before changing the spawn string.

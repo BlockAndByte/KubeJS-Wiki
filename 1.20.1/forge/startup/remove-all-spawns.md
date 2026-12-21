@@ -12,9 +12,16 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `kubejs/startup_scripts/remove-all-spawns.js`
 
+## Syntax
+
+`event.removeAllSpawns()` clears spawn entries across all biomes. This script adds no replacements.
+
+## Example
+
 ```javascript
 // Clear biome spawn lists.
 WorldgenEvents.remove(event => {
+	// Clear all biome spawn lists.
 	event.removeAllSpawns()
 })
 ```

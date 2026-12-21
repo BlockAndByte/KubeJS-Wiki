@@ -12,15 +12,26 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/input-ingredient.js`
 
+## Syntax
+
+`pair.ingredient`
+
+Read the underlying planks filter from the counted input. Compare it with the original ingredient and test oak planks.
+
+## Example
+
 ```javascript
 // Read the ingredient inside an input.
 ServerEvents.loaded(event => {
+	// Load the comparison matcher.
 	const Match = Java.loadClass('dev.latvian.mods.kubejs.recipe.IngredientMatch')
+	// Select the planks tag.
 	const wood = Ingredient.of('#minecraft:planks')
 	// Read the ingredient inside an input.
 	const pair = InputItem.of(wood, 3)
 	// Read the ingredient inside an input.
 	const match = new Match(wood, true)
+	// Prepare an oak plank stack.
 	const oak = Item.of('minecraft:oak_planks')
 	console.info(
 		'ingredient ' +
@@ -33,6 +44,7 @@ ServerEvents.loaded(event => {
 				InputItem.of(wood, 0) === InputItem.EMPTY
 			].join('/')
 	)
+	// Collect the six rotation axes for a separate check.
 	const axes = [
 		RotationAxis.XN,
 		RotationAxis.XP,

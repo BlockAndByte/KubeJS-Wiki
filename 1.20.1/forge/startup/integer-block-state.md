@@ -10,6 +10,19 @@ examples:
 
 Save this in `kubejs/startup_scripts/integer-block-state.js`. Restart the server.
 
+## Syntax
+
+`StartupEvents.registry(registry, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `registry` | `'block'` | Selects the registry to work with. |
+| `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
+
+`ctx.set(power, 3)` Set the default power to 3.
+
+## Example
+
 ```javascript
 // Register a block during startup.
 StartupEvents.registry('block',event=>{

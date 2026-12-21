@@ -14,6 +14,12 @@ section: Addons
 
 Register a Refined Storage item disk and change its capacity before item registration closes. Restart Minecraft to load the new disk.
 
+## Syntax
+
+`RSDisks.modify('pa_item', { capacity: K(4), name: 'Test Item' })` Disk ID, settings.
+
+## Example
+
 ```javascript
 // Define an item disk with two tooltip lines.
 // ID, settings.

@@ -14,6 +14,12 @@ section: Addons
 
 Use the dust variant of the entangled singularity recipe.
 
+## Syntax
+
+`event.recipes.ae2.transform(circumstance, result, ingredients)` uses an explosion to transform the singularity and ender pearl dust into two entangled singularities.
+
+## Example
+
 ```javascript
 // Replace the existing AE2 recipe without duplicating it.
 ServerEvents.recipes(event => {

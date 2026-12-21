@@ -16,6 +16,18 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`inventory.count()` adds the sizes of all stacks.
+
+`ServerEvents.loaded(callback)`
+
+Runs when the server finishes loading.
+
+`inventory.count()`
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {

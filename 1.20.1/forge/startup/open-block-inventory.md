@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/open-block-inventory.js`. Restart the server.
 
+## Syntax
+
+`info.rightClickOpensInventory()` links the interaction to the attached inventory. The example creates nine columns and one row.
+
+## Example
+
 ```javascript
 // Register a custom block at startup.
 StartupEvents.registry('block',event=>{

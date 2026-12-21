@@ -18,14 +18,27 @@ related:
 
 Restart the server, join as a player and run `/garden_status`. Check the server log. Use one command example at a time.
 
+## Syntax
+
+`event.respondLazily(supplier, false)` takes a function returning the message. The second argument disables broadcast to operators.
+
+`ServerEvents.basicPublicCommand(command, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `command` | `'garden_status'` | The command name without a leading slash. |
+| `callback` | `event => { … }` | Handles an invocation of the public command. |
+
+## Example
+
 ```javascript
 // Register the public command and its handler.
 // Name, command handler.
 ServerEvents.basicPublicCommand('garden_status', event => {
 	// Set the initial calls value.
 	let calls = 0
-	// Respond lazily using the values below.
-	// Text, inform admins.
+	// Count how often the message is requested.
+	// Message supplier, whether to notify administrators.
 	event.respondLazily(() => {
 		calls++
 		return Text.of('Command received')

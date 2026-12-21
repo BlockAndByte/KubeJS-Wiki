@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/inventory-size-keys.js`. Restart the server.
 
+## Syntax
+
+`info.attach('inventory', options)` sets dimensions and an input filter in an options object.
+
+## Example
+
 ```javascript
 // Register a block with an inventory.
 StartupEvents.registry('block',event=>{
@@ -27,4 +33,4 @@ Set `width` to the number of columns and `height` to the number of rows. Three c
 
 ## Issues
 
-The inventory attachment description lists `xsize` and `ysize`. Supplying those keys alone failed. Use `width` and `height` instead.
+> The inventory attachment description lists `xsize` and `ysize`. Supplying those keys alone failed. Use `width` and `height` instead.

@@ -15,6 +15,12 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+`.addEffect(instance)` accepts a constructed effect instance. The example passes the Speed ID, 180 ticks and amplifier 1 to its constructor.
+
+## Example
+
 ```javascript
 // Target the potion registry and use the callback to register entries.
 StartupEvents.registry('potion', event => {

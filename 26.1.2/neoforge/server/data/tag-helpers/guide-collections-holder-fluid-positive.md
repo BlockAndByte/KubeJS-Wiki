@@ -18,10 +18,16 @@ related:
 
 Read the result in the server log.
 
+## Syntax
+
+`obj.hasTag(id)` checks the fluid against a tag ID without the `#` prefix. Compare the known tag with a missing one.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the fluid result in obj.
+	// Get the fluid type from a water stack.
 	const obj = Fluid.water(500).fluid
 	console.info(
 		'Check tag membership for water (holder fluid positive) = ' + obj.hasTag('minecraft:water')
@@ -30,7 +36,7 @@ ServerEvents.loaded(event => {
 
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the fluid result in obj.
+	// Get the fluid type from a water stack.
 	const obj = Fluid.water(500).fluid
 	console.info(
 		'Check tag membership for water (holder fluid negative) = ' +

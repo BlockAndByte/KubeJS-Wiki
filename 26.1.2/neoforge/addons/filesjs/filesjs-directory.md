@@ -14,6 +14,12 @@ section: Addons
 
 Test whether a relative folder exists without changing its contents.
 
+## Syntax
+
+`FilesJS.exists(path)` checks a path relative to the game directory. Join the world to trigger the check.
+
+## Example
+
 ```javascript
 // Check for the folder containing this script when a player joins.
 PlayerEvents.loggedIn(event => {

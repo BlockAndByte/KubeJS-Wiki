@@ -12,6 +12,16 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/trample.js`
 
+## Syntax
+
+`BlockEvents.farmlandTrampled(callback)`
+
+Runs when `BlockEvents.farmlandTrampled` fires.
+
+The example reads `event.distance` from the callback parameter.
+
+## Example
+
 ```javascript
 // Detect trampled farmland.
 BlockEvents.farmlandTrampled(event =>

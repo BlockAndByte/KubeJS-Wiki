@@ -12,11 +12,20 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/command-player.js`
 
+## Syntax
+
+`A.PLAYER` selects one player. `/testplayers` then expects a player selection and game profiles.
+
+## Example
+
 ```javascript
 // Resolve player arguments.
 ServerEvents.commandRegistry(event => {
+	// Get command builders.
 	const C = event.commands
+	// Get player argument types.
 	const A = event.arguments
+	// Register the player selection command.
 	event.register(
 		C.literal('testplayers').then(
 			// Resolve player arguments.

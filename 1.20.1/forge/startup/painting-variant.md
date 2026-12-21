@@ -10,6 +10,16 @@ examples:
 
 Save this in `kubejs/startup_scripts/painting-variant.js`. Restart the server.
 
+## Syntax
+
+`event.create(id)`
+
+`id` — The registry name for the new entry.
+
+Builder calls in order — `.width(32)`, `.height(16)`.
+
+## Example
+
 ```javascript
 // Select the painting variant registry and supply a builder callback.
 StartupEvents.registry('painting_variant', event => {

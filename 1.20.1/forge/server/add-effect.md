@@ -14,10 +14,18 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/add-effect.js`
 
+## Syntax
+
+`effects.add(id, ticks, amplifier, ambient, visible)` applies an effect. The shorter calls omit trailing settings.
+
+## Example
+
 ```javascript
 // Apply an effect.
 ServerEvents.loaded(event => {
+	// Prepare a pig.
 	const pig = event.server.overworld().createEntity('minecraft:pig')
+	// Read the effect container.
 	const effects = pig.potionEffects
 	effects.add('minecraft:speed')
 	// Apply an effect.
@@ -26,12 +34,19 @@ ServerEvents.loaded(event => {
 	effects.add('minecraft:strength', 80, 2)
 	// Apply an effect.
 	effects.add('minecraft:haste', 60, 3, true, false)
+	// Inspect Haste.
 	const lev = effects.getActive('minecraft:haste')
+	// Count active effects.
 	const count = effects.getActive().size()
+	// Compare the effect map size.
 	const mapSize = effects.map.size()
+	// Check the default duration.
 	const speed = effects.getDuration('minecraft:speed')
+	// Read the jump duration.
 	const jump = effects.getDuration('minecraft:jump_boost')
+	// Check the Strength amplifier.
 	const str = effects.getActive('minecraft:strength').amplifier
+	// Test whether Haste is applicable.
 	const ok = effects.isApplicable(lev)
 	effects.clear()
 	console.info(
@@ -56,4 +71,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Call `mob.potionEffects.add` with the effect ID. Speed defaulted to 200 ticks. Additional arguments specify duration, amplifier, ambient status and particle visibility. The five-argument check applied Haste with 60 ticks, amplifier 3, ambient true and particles hidden. A second view of the same pig reported the same speed effect and its 75-tick duration.
+Call `mob.potionEffects.add` with the effect ID. Speed defaulted to 200 ticks. Additional arguments specify duration, amplifier, ambient status and particle visibility. The five-argument check applied Haste with 60 ticks, amplifier 3, ambient true and particles hidden. In a separate check with a different duration, a second view of the pig reported the same speed effect and its 75-tick duration.

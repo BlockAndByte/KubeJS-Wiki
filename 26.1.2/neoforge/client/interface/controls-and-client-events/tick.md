@@ -15,6 +15,16 @@ related:
 
 **Folder** [`kubejs/client_scripts/`](../../index.md)
 
+## Syntax
+
+`ClientEvents.tick(callback)`
+
+Runs on each client tick.
+
+The example reads `event.player` from the callback parameter.
+
+## Example
+
 ```javascript
 // Run this handler on each matching game tick.
 ClientEvents.tick(event => {

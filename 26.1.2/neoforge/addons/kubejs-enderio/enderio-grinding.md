@@ -14,6 +14,12 @@ section: Addons
 
 Use the grinding ball event to attach SAG mill settings to an item.
 
+## Syntax
+
+`event.add(item, output, bonus, power, durability)` Set the output, bonus and power multipliers, followed by durability.
+
+## Example
+
 ```javascript
 // Change grinding ball data when the server builds its data maps.
 EnderIOEvents.grindingBalls(event => {

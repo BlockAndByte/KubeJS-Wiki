@@ -16,10 +16,22 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+Assign `item.food` an object with nutrition, saturation points and the full-hunger flag. Here `saturation: 3` means three points.
+
+`event.modify(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:sweet_berries'` | Selects the entries to modify. |
+| `callback` | `item => { … }` | Receives the selected entry so its properties can be changed. |
+
+## Example
+
 ```javascript
-// Modify the registered content configured below.
+// Change item defaults during startup.
 ItemEvents.modification(event => {
-	// Modify the matching content using the callback below.
 	// Select minecraft:sweet_berries and apply the changes in the callback.
 	event.modify('minecraft:sweet_berries', item => {
 		item.food = { nutrition: 4, saturation: 3, canAlwaysEat: true }

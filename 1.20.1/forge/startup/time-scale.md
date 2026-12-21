@@ -12,10 +12,20 @@ Look for `time-scale` in the log.
 
 Save this in `kubejs/startup_scripts/time-scale.js`. Restart the server.
 
+## Syntax
+
+`unit.write(null, ticks)`
+
+The scale is two ticks per unit. The second argument supplies the tick count to convert.
+
+## Example
+
 ```javascript
 // Write a scaled recipe duration.
 StartupEvents.recipeSchemaRegistry(event => {
+	// Access the recipe component factories.
 	const c = event.components
+	// Define a pair as two ticks.
 	const unit = c.time({ name: 'pair', scale: 2 })
 	console.info(
 		'time-scale scale ' +

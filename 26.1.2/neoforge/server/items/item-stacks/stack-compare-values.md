@@ -18,6 +18,19 @@ related:
 
 Right-click white concrete with an empty main hand. Read the comparisons in the server log.
 
+## Syntax
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:white_concrete'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`event.hand.name()`
+
+## Example
+
 ```javascript
 // Run these checks when a player uses white concrete.
 // Match minecraft:white_concrete, then run the callback on right-click.
@@ -25,6 +38,7 @@ BlockEvents.rightClicked('minecraft:white_concrete', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Make two stacks of the same item with different counts.
 	const one = Item.of('minecraft:stick')
+	// Compare a stack of three sticks with a single stick.
 	const three = Item.of('3x minecraft:stick')
 	// Give a separate stick a custom name.
 	// Item ID, component values.

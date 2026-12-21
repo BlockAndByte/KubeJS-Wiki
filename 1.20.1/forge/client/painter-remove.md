@@ -12,12 +12,23 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/painter-remove.js`
 
+Run in isolation. The final wildcard removal clears all Painter objects.
+
+## Syntax
+
+`Painter.paint({a: {remove: true}})`
+
+Use the object ID to remove just that entry.
+
+## Example
+
 ```javascript
 // Remove a Painter object by ID.
 let count = 0,
 	intervals = 0,
 	once = 0,
 	blocked = 0
+// Run the drawing check at the specified client tick.
 ClientEvents.tick(event => {
 	count++
 	if (count === 25) {
@@ -90,4 +101,4 @@ ClientEvents.tick(event => {
 
 ## Issues
 
-Both `PainterObject.checkSpecialEquality` and `ScreenPainterObject.checkSpecialEquality` returned true when the object named `first` was compared with the string `second`. Comparing the two objects directly or checking their ID strings told them apart.
+> Both `PainterObject.checkSpecialEquality` and `ScreenPainterObject.checkSpecialEquality` returned true when the object named `first` was compared with the string `second`. Comparing the two objects directly or checking their ID strings told them apart.

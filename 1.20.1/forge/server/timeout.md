@@ -16,6 +16,14 @@ Run `/reload` after the first `RELOAD1201` message. This resets the script count
 
 `kubejs/server_scripts/timeout.js`
 
+## Syntax
+
+`setTimeout(callback, duration)`
+
+The timeout takes the callback first and a Java duration second. Save its ID for `clearTimeout(id)`. Repeating intervals have a separate `clearInterval(id)` call.
+
+## Example
+
 ```javascript
 // Check timer availability.
 let n = 0
@@ -27,6 +35,7 @@ let deferred = 0
 let onceAgain = 0
 let ordinary = 0
 let intervals = 0
+// Start the timers on tick five after the reload and log the counters on later ticks.
 ServerEvents.tick(event => {
 	n++
 	if (n === 5) {
@@ -100,4 +109,4 @@ After a full resource reload, clearing a timeout prevented the callback and clea
 
 ## Issues
 
-The timer globals `setTimeout` and `setInterval` were undefined on the first dedicated server load. They were functions after `/reload`.
+> The timer globals `setTimeout` and `setInterval` were undefined on the first dedicated server load. They were functions after `/reload`.

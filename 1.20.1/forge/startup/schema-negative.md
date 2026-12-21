@@ -12,15 +12,25 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `kubejs/startup_scripts/schema-negative.js`
 
+## Syntax
+
+`read('anyIntNumber', -3)`
+
+The local helper selects the component by name and reads the second argument with it. See the `negative` line.
+
+## Example
+
 ```javascript
 // Read negative recipe values.
 StartupEvents.recipeSchemaRegistry(event => {
+	// Access the recipe component factories.
 	const c = event.components
 	function read(name, value) {
 		// Read negative recipe values.
 		return Number(c[name]().read(null, value))
 	}
 	function range(name) {
+		// Build the requested component with bounds of 2 and 7.
 		const comp = c[name]({ min: 2, max: 7 })
 		// Read negative recipe values.
 		return [1, 5, 9].map(x => Number(comp.read(null, x))).join(',')

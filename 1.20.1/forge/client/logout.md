@@ -12,9 +12,18 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/logout.js`
 
+## Syntax
+
+`ClientEvents.loggedOut(callback)`
+
+Log each disconnect. This example initializes `joined` to false and never changes it. Use the log entry to detect the event.
+
+## Example
+
 ```javascript
 // Handle a client disconnect.
 let joined = false
+// Log each disconnect with the initial flag value.
 ClientEvents.loggedOut(event => console.info('client left ' + joined))
 ```
 

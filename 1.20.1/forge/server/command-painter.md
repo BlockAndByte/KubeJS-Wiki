@@ -16,9 +16,23 @@ After joining, send `Client.player.sendData('paint')` once from a client tick ha
 
 `kubejs/server_scripts/command-painter.js`
 
+## Syntax
+
+`NetworkEvents.dataReceived(channel, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `channel` | `'paint'` | The message name that the sender and receiver must share. |
+| `callback` | `event => { … }` | Handles a message on the named channel. |
+
+`event.server.runCommandSilent('kjs painter @p {orchard:{type:"text",text:"Harvest",x:11,y:17}}')`
+
+## Example
+
 ```javascript
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('paint', event => {
+	// Display the text overlay.
 	const add = event.server.runCommandSilent(
 		'kjs painter @p {orchard:{type:"text",text:"Harvest",x:11,y:17}}'
 	)
@@ -26,6 +40,7 @@ NetworkEvents.dataReceived('paint', event => {
 })
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('erase', event => {
+	// Remove the overlay.
 	const remove = event.server.runCommandSilent('kjs painter @p {orchard:{remove:1b}}')
 	console.info('remove ' + remove)
 })

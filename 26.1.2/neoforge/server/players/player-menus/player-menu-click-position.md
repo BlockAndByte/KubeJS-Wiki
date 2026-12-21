@@ -18,6 +18,21 @@ related:
 
 Right-click blue concrete with your main hand. Right-click the diamond hoe in the seventh column of the second row.
 
+## Syntax
+
+`click.slot` identifies the clicked slot inside the right-click callback. Read the updated item from its parent menu.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:blue_concrete'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+The example reads `event.hand` from the callback parameter.
+
+## Example
+
 ```javascript
 // Use blue concrete to open a two-row chest menu.
 // Match minecraft:blue_concrete, then run the callback on right-click.

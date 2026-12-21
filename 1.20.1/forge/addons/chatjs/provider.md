@@ -14,13 +14,13 @@ Requires [ChatJS 1.0.2](https://modrinth.com/mod/chatjs/version/Ho6RPEzN).
 
 `kubejs/server_scripts/chatjs_provider.js`
 
-## What it does
+Use server scripts in single-player for this check. The dedicated server failed during initialization.
 
-This server script logged OpenAI in single-player without sending a request.
+## Syntax
 
-## Issues
+`openai.currentProvider()` returns the configured provider name without querying it.
 
-The dedicated server could not initialize ChatJS because the class org.apache.http.client.HttpResponseException was missing. Client scripts did not expose openai.
+## Example
 
 ```javascript
 // Read the current provider name without sending a prompt.
@@ -28,3 +28,11 @@ ServerEvents.loaded(event => {
 	console.info(openai.currentProvider())
 })
 ```
+
+## What it does
+
+This server script logged OpenAI in single-player without sending a request.
+
+## Issues
+
+> The dedicated server could not initialize ChatJS because the class org.apache.http.client.HttpResponseException was missing. Client scripts did not expose openai.

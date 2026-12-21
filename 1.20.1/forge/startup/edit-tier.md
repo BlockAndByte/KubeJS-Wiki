@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/edit-tier.js`. Restart the server.
 
+## Syntax
+
+`item.setTier(callback)` exposes the tool tier settings. Set the repair ingredient separately from durability and mining speed.
+
+## Example
+
 ```javascript
 // Handle existing item modifications.
 ItemEvents.modification(event=>{

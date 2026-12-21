@@ -14,6 +14,19 @@ section: Addons
 
 This KubeCurios example uses an existing ring slot that accepts the new item.
 
+## Syntax
+
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:power_ring'` | The registry name for the new entry. |
+| `type` | `'kubecurios:curio'` | Selects the builder type. |
+
+Builder calls in order — `.slot('ring')`, `.damageBonusPercent(50)`.
+
+## Example
+
 ```javascript
 // Register a new item during startup
 // Target the item registry and use the callback to register entries.

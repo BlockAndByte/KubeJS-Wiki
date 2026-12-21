@@ -18,6 +18,12 @@ related:
 
 Read the result in the server log.
 
+## Syntax
+
+`obj.tagKeys.size()` counts the tag keys on the item. The example checks only whether the count is positive.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {

@@ -16,6 +16,21 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+`.defaultState(callback)` starts with `lit` off. `.placementState(callback)` turns it on when `ctx.player != null && ctx.level != null) ctx.set(P.LIT, true` is true.
+
+`StartupEvents.registry(registry, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `registry` | `'block'` | Selects the registry to work with. |
+| `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
+
+`ctx.set(P.LIT, false)` Property, new value.
+
+## Example
+
 ```javascript
 // Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {

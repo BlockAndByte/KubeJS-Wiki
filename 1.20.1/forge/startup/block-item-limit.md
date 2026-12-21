@@ -12,6 +12,21 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `kubejs/startup_scripts/block-item-limit.js`
 
+Use one registration per block ID. Other examples reuse the same ID with different settings.
+
+## Syntax
+
+`StartupEvents.registry(registry, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `registry` | `'block'` | Selects the registry to work with. |
+| `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
+
+`item.maxStackSize(16)`
+
+## Example
+
 ```javascript
 // The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('block', event => {

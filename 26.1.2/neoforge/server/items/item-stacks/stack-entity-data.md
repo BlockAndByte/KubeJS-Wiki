@@ -16,6 +16,17 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`Item.of(item, properties)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `'minecraft:pig_spawn_egg'` | The item ID or stack to use. |
+| `properties` | `{ 'minecraft:entity_data': { id: 'minecraft:pig', Age: -100 } }` | The values to apply to this stack. |
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {

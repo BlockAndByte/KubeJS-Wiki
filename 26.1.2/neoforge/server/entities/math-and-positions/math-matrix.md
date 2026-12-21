@@ -16,12 +16,18 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`KMath.m3f()` and `KMath.m4f()` create identity matrices. The example compares diagonal and off-diagonal entries.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the m3f result in a.
+	// Create a 3 by 3 identity matrix.
 	const a = KMath.m3f()
-	// Store the m4f result in b.
+	// Create a 4 by 4 identity matrix.
 	const b = KMath.m4f()
 	// X, y, z, w.
 	const q = KMath.quaternion(0, 0, 0, 1)

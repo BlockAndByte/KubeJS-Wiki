@@ -12,6 +12,12 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `kubejs/startup_scripts/feature-logs.js`
 
+## Syntax
+
+`event.removeFeatureById(step, ids)` has no biome restriction. The forest filter limits the printed information only.
+
+## Example
+
 ```javascript
 // Compare generation features before and after filtering.
 WorldgenEvents.remove(event => {

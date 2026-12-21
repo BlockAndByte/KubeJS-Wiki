@@ -14,6 +14,12 @@ section: Addons
 
 Use a key list to choose what an infinity cell can supply. Restart Minecraft after saving.
 
+## Syntax
+
+Pass a `KeyList` of item and fluid keys to `.setKeys(keys)` on the `meinfinitycell:infinities_cell` builder. The plural builder accepts multiple keys.
+
+## Example
+
 ```javascript
 // Register one cell that supplies two resources.
 // Target the item registry and use the callback to register entries.

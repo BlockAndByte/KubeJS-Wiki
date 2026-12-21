@@ -18,6 +18,16 @@ related:
 
 Read the result in the server log. Changes apply only to the temporary stack.
 
+## Syntax
+
+`ServerEvents.loaded(callback)`
+
+Runs when the server finishes loading.
+
+`stack.attributeModifiers.modifiers()`
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {

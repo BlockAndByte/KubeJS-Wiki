@@ -12,24 +12,38 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/item-center.js`
 
+## Syntax
+
+`type: 'item'`
+
+Position the item by its center and the texture by its upper left corner. Compare the samples at the same relative offsets.
+
+## Example
+
 ```javascript
 // Align an item with a texture.
 let t = 0,
 	done = false
+// Sample a HUD frame after the tick delay.
 ClientEvents.paintScreen(event => {
 	if (done || event.inventory || t < 26) return
 	done = true
+	// Load the screenshot helper.
 	const Shot = Java.loadClass('net.minecraft.client.Screenshot')
 	event.graphics.flush()
+	// Enable blending for the background.
 	event.blend(true)
+	// Select the solid color shader.
 	event.setPositionColorShader()
 	event['beginQuads(boolean)'](false)
 	try {
 		// Align an item with a texture.
 		event.rectangle(5, 5, 0, 114, 70, -16777216)
 	} finally {
+		// Finish the background quad buffer.
 		event.end()
 	}
+	// Disable blending after the background.
 	event.blend(false)
 	for (var id of ['atlas', 'texture', 'item', 'block']) {
 		var obj = Painter.getObject(id)
@@ -37,6 +51,7 @@ ClientEvents.paintScreen(event => {
 		obj['draw(dev.latvian.mods.kubejs.client.painter.screen.PaintScreenEventJS)'](event)
 	}
 	event.graphics.flush()
+	// Capture the rendered frame for pixel sampling.
 	const img = Shot.takeScreenshot(Client.mainRenderTarget)
 	try {
 		var rgb = (x, y) => {
@@ -67,6 +82,48 @@ ClientEvents.paintScreen(event => {
 	} finally {
 		img.close()
 	}
+})
+
+// Advance the counter that enables the HUD check.
+ClientEvents.tick(event => {
+	++t
+	// Prepare the objects before sampling the frame.
+	if (t === 12) Painter.paint({
+		"atlas": {
+			"type": "atlas_texture",
+			"texture": "minecraft:item/diamond_hoe",
+			"x": 12,
+			"y": 12,
+			"w": 16,
+			"h": 16
+		},
+		"texture": {
+			"type": "rectangle",
+			"texture": "minecraft:textures/item/diamond_hoe.png",
+			"x": 36,
+			"y": 12,
+			"w": 16,
+			"h": 16
+		},
+		"item": {
+			"type": "item",
+			"item": "minecraft:diamond_hoe",
+			"x": 68,
+			"y": 20,
+			"w": 16,
+			"h": 16,
+			"overlay": false
+		},
+		"block": {
+			"type": "item",
+			"item": "minecraft:stone",
+			"x": 92,
+			"y": 20,
+			"w": 16,
+			"h": 16,
+			"overlay": false
+		}
+	})
 })
 ```
 

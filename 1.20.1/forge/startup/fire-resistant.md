@@ -10,6 +10,16 @@ examples:
 
 Save this in `kubejs/startup_scripts/fire-resistant.js`. Restart the server.
 
+## Syntax
+
+`event.create(id)`
+
+`id` — The registry name for the new entry.
+
+Builder calls in order — `.fireResistant()`.
+
+## Example
+
 ```javascript
 // Register three items with different fire protection settings.
 StartupEvents.registry('item', event => {

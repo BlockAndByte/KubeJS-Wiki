@@ -14,9 +14,20 @@ Requires [EntityJS 0.7.6](https://modrinth.com/mod/entityjs/version/Jvo8lbqP).
 
 `kubejs/startup_scripts/entityjs_animal.js`
 
-## What it does
+Install GeckoLib 4.8.6 alongside EntityJS.
 
-Requires GeckoLib 4.8.6. Run `/summon example:field_mouse` to spawn the animal. The two size values set its width and height in blocks. This example defines the entity type and hitbox only.
+## Syntax
+
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'example:field_mouse'` | The registry name for the new entry. |
+| `type` | `'entityjs:animal'` | Selects the builder type. |
+
+`.sized(width, height)` sets the hitbox dimensions in blocks.
+
+## Example
 
 ```javascript
 // Register a new animal type.
@@ -25,3 +36,7 @@ StartupEvents.registry('entity_type', event => {
 	event.create('example:field_mouse', 'entityjs:animal').sized(0.6, 0.5)
 })
 ```
+
+## What it does
+
+Run `/summon example:field_mouse` to spawn the animal. The two size values set its width and height in blocks. This example defines the entity type and hitbox only.

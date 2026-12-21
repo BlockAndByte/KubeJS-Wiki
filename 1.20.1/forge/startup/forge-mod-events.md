@@ -10,6 +10,19 @@ examples:
 
 Save this in `kubejs/startup_scripts/forge-mod-events.js`. Restart the server.
 
+## Syntax
+
+`ForgeModEvents.onEvent(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `ForgeModEvents.onEvent` fires. |
+
+`global.observedBuses.push('common')` Listen for common setup and record its name.
+
+## Example
+
 ```javascript
 // Start an empty list of setup phases.
 global.observedBuses=[]

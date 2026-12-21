@@ -16,6 +16,16 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`ServerEvents.loaded(callback)`
+
+Runs when the server finishes loading.
+
+`Color.rgba(12, 34, 56, 128)` Red, green, blue, alpha.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
@@ -27,4 +37,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Returns `795192` for this color. Use the exact capitalization `getFireworkRGB()`.
+Returns `795192` for this color. Use the exact capitalization `fireworkRGB` for this property.

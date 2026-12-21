@@ -15,10 +15,16 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`ingredient.withCount(count)` creates a sized requirement. Read `count()` on that result for the quantity.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the of result in stick.
+	// Match a stick.
 	const stick = Ingredient.of('minecraft:stick')
 	// Store the with count result in three.
 	const three = stick.withCount(3)

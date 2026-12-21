@@ -18,6 +18,14 @@ related:
 
 Recreate the vanilla `minecraft:crafting_transmute` recipe under its original ID. The input accepts the bundles tag. Black dye is the material and the output is a black bundle.
 
+## Syntax
+
+`event.custom({ type: … })` selects the vanilla serializer. Supply its fields with `.merge(fields)` and set the recipe ID with `.id(id)`.
+
+`input` selects the bundle, `material` supplies the dye and `result` sets the new bundle color.
+
+## Example
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {

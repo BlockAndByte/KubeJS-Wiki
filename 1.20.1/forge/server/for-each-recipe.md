@@ -12,9 +12,18 @@ Look for `for-each-recipe` in the log.
 
 Save this in `kubejs/server_scripts/for-each-recipe.js`. Start the server.
 
+## Syntax
+
+`event.forEachRecipe(filter, callback)`
+
+Select recipes with the ID pattern and collect each matching ID in the callback.
+
+## Example
+
 ```javascript
 // Visit each matching recipe.
 ServerEvents.recipes(event => {
+	// Select the vanilla iron and diamond pickaxes.
 	const picks = { id: /^minecraft:(diamond|iron)_pickaxe$/ }
 	let ids = []
 	// Visit each matching recipe.

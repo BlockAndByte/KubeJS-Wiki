@@ -18,6 +18,21 @@ related:
 
 Right-click red concrete with an empty main hand and read the server log.
 
+## Syntax
+
+Call `get(nameType)` on the named stack. Reset a copy so that the original name survives.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:red_concrete'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`event.hand.name()`
+
+## Example
+
 ```javascript
 // Make a named tool when the player uses red concrete.
 // Match minecraft:red_concrete, then run the callback on right-click.

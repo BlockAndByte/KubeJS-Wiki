@@ -12,6 +12,14 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/modify-chest-loot.js`
 
+## Syntax
+
+`ServerEvents.chestLootTables(callback)`
+
+Runs when `ServerEvents.chestLootTables` fires.
+
+## Example
+
 ```javascript
 // Add a pool to a chest table.
 ServerEvents.chestLootTables(event => {

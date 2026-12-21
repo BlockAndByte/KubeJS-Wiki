@@ -12,13 +12,22 @@ Look for `fluid-amount` in the log.
 
 Save this in `kubejs/server_scripts/fluid-amount.js`. Start the server.
 
+## Syntax
+
+`stack.withAmount(amount)` returns a stack with the requested volume in millibuckets.
+
+## Example
+
 ```javascript
 // Change a fluid quantity.
 ServerEvents.loaded(event => {
+	// Start with one bucket of water.
 	const water = Fluid.water()
+	// Prepare 250 mB of water.
 	const small = Fluid.water(250)
 	// Pass the fluid and amount in millibuckets.
 	const tagged = Fluid.of('minecraft:water', 500, { test: 7 })
+	// Copy the stack before changing its volume.
 	const clone = water.copy()
 	clone.amount = 125
 	console.info(

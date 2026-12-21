@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/template-styled-labels.js`. Restart the server.
 
+## Syntax
+
+`pattern.appliesToText` sets the base label. Use `ingredientsText` for the second label.
+
+## Example
+
 ```javascript
 // Register a template during item startup.
 StartupEvents.registry('item',event=>{

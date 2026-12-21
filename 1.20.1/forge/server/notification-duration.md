@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/server_scripts/notification-duration.js`. Start the server.
 
+## Syntax
+
+`ServerEvents.loaded(callback)`
+
+Runs when the server finishes loading.
+
+## Example
+
 ```javascript
 // Build a notification on server startup.
 ServerEvents.loaded(event => {

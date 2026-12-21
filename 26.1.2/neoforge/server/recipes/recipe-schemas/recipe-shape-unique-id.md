@@ -16,21 +16,29 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`schema.uniqueId(key)` selects one field to use when deriving an ID.
+
+The example takes the first match for `minecraft:glass` during `ServerEvents.recipes`. It requires that recipe to be present.
+
+## Example
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
 	// Find the minecraft:glass recipe.
 	const recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
-	// Store the schema result in source.
+	// Read the schema attached to the glass recipe.
 	const source = recipe.schema
 	// Load the RecipeSchema Java class.
 	const Schema = Java.loadClass('dev.latvian.mods.kubejs.recipe.schema.RecipeSchema')
-	// Store the key result in result.
+	// Reuse the smelting result key.
 	const result = source.getKey('result')
-	// Store the key result in ingredient.
+	// Reuse the smelting ingredient key.
 	const ingredient = source.getKey('ingredient')
 	// Create the schema object used below.
-	// Key, ingredient key.
+	// Result key, ingredient key.
 	const schema = new Schema(result, ingredient)
 	schema.uniqueId(result)
 	console.info('recipe-shape-unique-id ' + schema.uniqueIds().get(0).name)

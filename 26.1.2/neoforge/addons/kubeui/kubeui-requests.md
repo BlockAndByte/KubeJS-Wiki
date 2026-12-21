@@ -9,7 +9,7 @@ folders:
 section: Addons
 ---
 
-To find uses for a diamond, pass `minecraft:diamond` to `KubeUI.recipesFor`. The result included the diamond hoe recipe. Passing the hoe itself did not find that recipe.
+To find uses for a diamond, pass `minecraft:diamond` as the first argument to `KubeUI.recipesFor` and supply a callback to receive the results. The result included the diamond hoe recipe. Passing the hoe itself did not find that recipe.
 
 | What you want to do | Calls in argument order |
 | --- | --- |

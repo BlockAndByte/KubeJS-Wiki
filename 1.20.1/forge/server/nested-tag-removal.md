@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/server_scripts/nested-tag-removal.js`. Start the server.
 
+## Syntax
+
+`event.remove(tagId, entry)` takes a direct item ID or a nested tag reference beginning with `#`. Removing one route can leave the other intact.
+
+## Example
+
 ```javascript
 // Edit item tags when server data loads.
 ServerEvents.tags('item',event=>{

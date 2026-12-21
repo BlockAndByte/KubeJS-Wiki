@@ -18,6 +18,17 @@ related:
 
 Read the result in the server log. Changes apply only to the temporary stack.
 
+## Syntax
+
+`Item.of(item, properties)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `'minecraft:player_head'` | The item ID or stack to use. |
+| `properties` | `{ 'minecraft:note_block_sound': 'minecraft:block.note_block.bell' }` | The values to apply to this stack. |
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {

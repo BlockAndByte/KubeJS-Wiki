@@ -10,6 +10,16 @@ examples:
 
 Save this in `kubejs/startup_scripts/profession.js`. Restart the server.
 
+## Syntax
+
+`event.create(id)`
+
+`id` — The registry name for the new entry.
+
+Builder calls in order — `.block('minecraft:oak_log')`, `.maxTickets(2)`, `.validRange(8)`.
+
+## Example
+
 ```javascript
 // Set up the job site first.
 StartupEvents.registry('point_of_interest_type', event => {

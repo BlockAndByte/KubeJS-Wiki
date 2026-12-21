@@ -12,6 +12,14 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/painter-updated.js`
 
+## Syntax
+
+`ClientEvents.painterUpdated(callback)`
+
+After 30 ticks the listener logs the first Painter update. Send a Painter update from the server after the listener is ready.
+
+## Example
+
 ```javascript
 // Detect a painter update.
 let left = false,
@@ -19,10 +27,20 @@ let left = false,
 	painted = false,
 	updated = false,
 	watch = false
+// Log the first Painter update after the wait.
 ClientEvents.painterUpdated(event => {
 	if (!watch || updated) return
 	updated = true
 	console.info('updated')
+})
+
+let ticks = 0
+// Start listening after 30 client ticks.
+ClientEvents.tick(event => {
+	ticks++
+	if (ticks === 30) {
+		watch = true
+	}
 })
 ```
 

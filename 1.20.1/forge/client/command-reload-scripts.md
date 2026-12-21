@@ -16,6 +16,18 @@ Save the following files before starting Minecraft. Restart after changing start
 
 `kubejs/startup_scripts/command-reload-scripts.js`
 
+Run one copy. The script requests client script, language and texture reloads in that order. Compare the execution counts in the phase log.
+
+The timed example needs a connected player when the command runs. You can also run the command directly from in-game chat.
+
+## Syntax
+
+`/kjs reload client_scripts`
+
+Use this command in chat to reload client scripts. The script sends it without the leading slash using `Client.player.connection.sendCommand('kjs reload client_scripts')`. It also sends two other reload commands to compare execution counts.
+
+## Examples
+
 ```javascript
 // Prepare the startup bindings for this example.
 global.age = 0
@@ -27,6 +39,7 @@ global.loadPass = 0
 ```javascript
 // Reload client scripts.
 global.loadPass = (global.loadPass || 0) + 1
+// Run the three reloads on separate ticks.
 ClientEvents.tick(event => {
 	global.age = (global.age || 0) + 1
 	var t = Number(global.age)

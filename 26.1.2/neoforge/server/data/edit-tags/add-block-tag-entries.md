@@ -14,6 +14,17 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`event.add(tag, entry)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `tag` | `'kubejs:audit_building_blocks'` | The tag to change. |
+| `entry` | `['minecraft:stone', 'minecraft:bricks']` | The entry to include in the tag. |
+
+## Example
+
 ```javascript
 // Apply these tag changes when tags load or reload.
 // Registry, tag callback.

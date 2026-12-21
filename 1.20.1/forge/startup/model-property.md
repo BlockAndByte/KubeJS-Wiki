@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/model-property.js`. Restart the server.
 
+## Syntax
+
+`event.register(item, name, callback)` registers a model property for one item. The callback supplies the number a model override can read.
+
+## Example
+
 ```javascript
 // Register the property during client startup.
 ItemEvents.modelProperties(event => {

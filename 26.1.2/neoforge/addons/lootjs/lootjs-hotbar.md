@@ -14,6 +14,12 @@ section: Addons
 
 Add one diamond hoe to the bonus chest when loot is generated for a player with a diamond in their hotbar.
 
+## Syntax
+
+`.matchAnyHotbarSlot(itemId)` checks all hotbar slots. The diamond is a condition and stays in the inventory.
+
+## Example
+
 ```javascript
 // Change only the vanilla bonus chest.
 LootJS.modifiers(event => {

@@ -14,9 +14,18 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/painter-storage.js`
 
+## Syntax
+
+`new Store(Painter)`
+
+Create a separate object store and use `createScreenObjects()` to inspect its contents.
+
+## Example
+
 ```javascript
 // Keep Painter objects in a separate collection.
 let ticks = 0
+// Run the drawing check at the specified client tick.
 ClientEvents.tick(event => {
 	if (++ticks === 23) {
 		var Store = Java.loadClass(
@@ -64,4 +73,4 @@ A PainterObjectStorage created for the current Painter kept its objects separate
 
 ## Issues
 
-In this build, `specialEquals("different", false)` returned true for an object named `tile`. Compare the ID directly when checking a name.
+> In this build, `specialEquals("different", false)` returned true for an object named `tile`. Compare the ID directly when checking a name.

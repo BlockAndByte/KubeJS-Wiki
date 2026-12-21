@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/client_scripts/multipart-state.js`. Restart Minecraft.
 
+## Syntax
+
+`state.part(condition, model)` adds a model part. The empty condition always matches. The explicit Java signature selects a callback for the conditional part.
+
+## Example
+
 ```javascript
 // Generate client assets at high priority.
 ClientEvents.highPriorityAssets(event=>{
@@ -29,4 +35,4 @@ The first part always adds stone. The second adds a log rotated 90 degrees aroun
 
 ## Issues
 
-The short callback form failed to produce the selected log model. Specify the Consumer overload as shown to preserve the model and its rotation.
+> The short callback form failed to produce the selected log model. Specify the Consumer overload as shown to preserve the model and its rotation.

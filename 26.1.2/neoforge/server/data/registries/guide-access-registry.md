@@ -18,12 +18,18 @@ related:
 
 Read the result in the server log.
 
+## Syntax
+
+`access.lookup(Keys.BLOCK).get()` assumes the block registry exists. Compare it with `access.block()`.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Load the RegistryAccessContainer Java class.
 	const Access = Java.loadClass('dev.latvian.mods.kubejs.util.RegistryAccessContainer')
-	// Store the of result in access.
+	// Get registry access.
 	const access = Access.of()
 	// Load the Registries Java class.
 	const Keys = Java.loadClass('net.minecraft.core.registries.Registries')

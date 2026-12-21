@@ -12,13 +12,29 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/persist-across-restarts.js`
 
+This is the readback half of the check. It assumes the Nether is available and reads existing values from the saved world. It does not create the pig or write the initial data.
+
+## Syntax
+
+`ServerEvents.tick(callback)`
+
+Runs on each server tick.
+
+`s.overworld()`
+
+## Example
+
 ```javascript
 // Read persistent data after a restart.
 let tick = 0
+// Read saved values on the selected tick.
 ServerEvents.tick(event => {
 	if (++tick !== 25) return
+	// Get the running server.
 	const s = event.server
+	// Read the Overworld.
 	const l = s.overworld()
+	// Look up the Nether.
 	const nether = s.getLevel('minecraft:the_nether')
 	console.info('server ' + s.persistentData.getInt('testVisits'))
 	console.info(

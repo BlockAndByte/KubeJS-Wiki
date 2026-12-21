@@ -12,6 +12,16 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/inventory-changed.js`
 
+## Syntax
+
+`PlayerEvents.inventoryChanged(callback)`
+
+Runs when `PlayerEvents.inventoryChanged` fires.
+
+The example reads `event.slot` from the callback parameter.
+
+## Example
+
 ```javascript
 // Read inventory changes.
 PlayerEvents.inventoryChanged(event => {
@@ -22,4 +32,4 @@ PlayerEvents.inventoryChanged(event => {
 
 ## What it does
 
-Taking a crafting result and collecting a furnace result both delivered the matching `event.item.id` with `event.slot` equal to -1. Check the slot before using it as an inventory index. The change event reported slot 5 and the apple supplied for that slot. An inventory listener reported one change when the stack changed. A data-only update left the count at zero.
+The script logs only changes with `event.slot` equal to `-1`. Taking crafting and furnace outputs both supplied the result ID with that value. Check for it before using the slot as an inventory index.

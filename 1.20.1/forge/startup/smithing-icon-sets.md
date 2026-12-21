@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/smithing-icon-sets.js`. Restart the server.
 
+## Syntax
+
+`.armorIcons()` selects the armor preset. The other builders compare tool and combined presets.
+
+## Example
+
 ```javascript
 // Select the item registry and supply the callback.
 StartupEvents.registry('item', event => {

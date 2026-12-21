@@ -14,6 +14,12 @@ section: Addons
 
 Assign the standard weight to a matter ball.
 
+## Syntax
+
+`event.recipes.ae2.matter_cannon(item, weight)` registers the matter ball as ammunition with a weight of 32.
+
+## Example
+
 ```javascript
 // Replace the existing AE2 recipe without duplicating it.
 ServerEvents.recipes(event => {
@@ -27,4 +33,4 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-The replacement ammunition entry reports a weight of 32. This example replaces the existing recipe with the same ingredients under a new ID.
+The replacement ammunition entry reports a weight of 32. The matter ball keeps its original weight under the new recipe ID.

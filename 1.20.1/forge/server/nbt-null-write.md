@@ -12,10 +12,20 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/nbt-null-write.js`
 
+Use unused paths. The script creates and deletes `kubejs/temp-nullwrites.json` and `kubejs/temp-nullwrites.dat`.
+
+## Syntax
+
+`NBTIO.write(path, null)` deletes the file at the supplied path.
+
+## Example
+
 ```javascript
 // Remove an NBT file.
 ServerEvents.loaded(event => {
+	// Select the temporary JSON path.
 	const json = 'kubejs/temp-nullwrites.json'
+	// Choose a separate NBT path.
 	const nbt = 'kubejs/temp-nullwrites.dat'
 	if (JsonIO.readJson(json) != null || NBTIO.read(nbt) != null)
 		throw Error('Unexpected existing data')
@@ -29,6 +39,7 @@ ServerEvents.loaded(event => {
 	)
 	// Remove an NBT file.
 	JsonIO.write(json, null)
+	// Verify that deleting the JSON file left the NBT value intact.
 	const other = NBTIO.read(nbt).getInt('n')
 	// Remove an NBT file.
 	NBTIO.write(nbt, null)

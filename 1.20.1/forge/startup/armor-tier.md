@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/armor-tier.js`. Restart the server.
 
+## Syntax
+
+`event.add(name, base, callback)` derives a tier from iron. The helmet registration uses the new tier name.
+
+## Example
+
 ```javascript
 // Define an armor material.
 ItemEvents.armorTierRegistry(event => {

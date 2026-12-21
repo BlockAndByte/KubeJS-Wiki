@@ -12,6 +12,12 @@ Requires Game Stages 15.0.2 and Bookshelf 20.2.15.
 
 Save this in `kubejs/server_scripts/gamestages-stage-removed.js`. Start the server.
 
+## Syntax
+
+`GameStageEvents.stageRemoved(stage, callback)` listens for removal. Give the player the stage before removing it.
+
+## Example
+
 ```javascript
 // Listen for a player losing the gardener stage.
 GameStageEvents.stageRemoved('gardener', event => {

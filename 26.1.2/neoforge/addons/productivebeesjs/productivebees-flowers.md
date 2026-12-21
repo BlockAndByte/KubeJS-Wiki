@@ -14,6 +14,12 @@ section: Addons
 
 Register extra flower rules for a specific bee. An entity rule checks the kind of animal. It does not turn that animal into a block.
 
+## Syntax
+
+In `ProductiveBeesEvents.registerCustomFlowers`, each helper takes the bee ID first. Pass a block tag to `addBlock` or an item, fluid or entity ID to its corresponding helper.
+
+## Example
+
 ```javascript
 // Give diamond bees more flower choices.
 ProductiveBeesEvents.registerCustomFlowers(event => {

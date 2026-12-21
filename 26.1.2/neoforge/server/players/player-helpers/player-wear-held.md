@@ -17,6 +17,21 @@ related:
 
 Right-click a blue concrete with your main hand. Read the result in the server log.
 
+## Syntax
+
+In Survival, leave the main hand empty. `player.damageHeldItem(hand, amount)` applies wear to the specified hand.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:blue_concrete'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`player.damageHeldItem()`
+
+## Example
+
 ```javascript
 // Match minecraft:blue_concrete, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:blue_concrete', event => {

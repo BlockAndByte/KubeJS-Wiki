@@ -16,10 +16,16 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`JsonIO.parseRaw(text)` reads the number as a JSON element. Compare `toPrimitive` and `toArray` on the same element.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the parse raw result in number.
+	// Read the JSON number 42.
 	const number = JsonIO.parseRaw('42')
 	console.info(
 		'json-number ' + [JsonIO.toPrimitive(number), JsonIO.toArray(number).size()].join(' / ')

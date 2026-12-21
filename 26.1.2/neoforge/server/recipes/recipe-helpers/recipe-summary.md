@@ -16,6 +16,14 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`recipe.fromToString` contains a readable conversion summary. Splitting on ` -> ` depends on its display format.
+
+This handler takes the first match for `minecraft:glass` during `ServerEvents.recipes`. Keep that recipe loaded.
+
+## Example
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {

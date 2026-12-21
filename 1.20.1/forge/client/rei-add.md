@@ -12,6 +12,12 @@ Requires Roughly Enough Items 12.1.785 and Cloth Config 11.1.165. Disable JEI an
 
 Save this in `kubejs/client_scripts/rei-add.js`. Restart Minecraft.
 
+## Syntax
+
+`REIEvents.add(type, callback)` adds entries of the selected type. The example first removes the existing barrier from REI so the addition can be observed.
+
+## Example
+
 ```javascript
 // Select the item entry type and run its registration callback.
 REIEvents.add('minecraft:item', event => {

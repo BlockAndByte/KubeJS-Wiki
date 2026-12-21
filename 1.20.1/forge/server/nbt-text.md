@@ -10,6 +10,16 @@ examples:
 
 Save this in `kubejs/server_scripts/nbt-text.js`. Start the server.
 
+## Syntax
+
+`ServerEvents.loaded(callback)`
+
+Runs when the server finishes loading.
+
+`Component.nbt('Tags[]', false, separator, new Source('@s'))` Read all tags as plain text with the chosen separator from the command sender.
+
+## Example
+
 ```javascript
 // Read two scoreboard tags from a temporary pig without spawning it.
 ServerEvents.loaded(event => {

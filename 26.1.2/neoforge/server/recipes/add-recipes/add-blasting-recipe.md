@@ -16,6 +16,21 @@ related:
 
 Use `event.blasting` with the vanilla raw iron recipe. The script removes the existing entry and registers it again under the same vanilla recipe ID.
 
+## Syntax
+
+`event.blasting(output, input)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `output` | `'minecraft:iron_ingot'` | The item or stack produced by the recipe. |
+| `input` | `'minecraft:raw_iron'` | The ingredient to process. |
+
+`.xp(0.7)` — Sets the recipe experience value.
+
+`.cookingTime(ticks)` sets the processing time in game ticks. At normal speed, 20 ticks take one second.
+
+## Example
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {

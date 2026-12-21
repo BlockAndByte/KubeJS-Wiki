@@ -16,6 +16,19 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_crop_soil'` | The registry name for the new entry. |
+| `type` | `'crop'` | Selects the builder type. |
+
+Builder calls in order — `.survive(() => true)`.
+
+## Example
+
 ```javascript
 // Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {

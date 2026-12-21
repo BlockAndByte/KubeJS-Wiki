@@ -12,11 +12,18 @@ Requires Just Enough Items 15.75.0.244 and MezzConfig 0.7.5. Disable REI for thi
 
 Save this in `kubejs/client_scripts/jei-hide-custom.js`. Restart Minecraft.
 
+## Syntax
+
+`event.get(type)` selects JEI’s ingredient type before filtering by a regular expression.
+
+## Example
+
 ```javascript
 // Select an ingredient type before filtering its IDs.
 JEIEvents.hideCustom(event => {
 	// Load the JEI constants that include the item stack type.
 	var types = Java.loadClass('mezz.jei.api.constants.VanillaTypes')
+	// Select JEI item stacks and hide matching apple entries.
 	event.get(types.ITEM_STACK).hide(/minecraft:apple$/)
 })
 ```

@@ -18,6 +18,21 @@ related:
 
 Right-click a cyan terracotta with your main hand. Use the indicated action on the diamond hoe in the first slot. Read the result in the server log.
 
+## Syntax
+
+Assign a handler to `slot.swapped` for a hotbar swap. Call `click.setHandled()` to stop later handlers for that input.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:cyan_terracotta'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+The example reads `event.hand` from the callback parameter.
+
+## Example
+
 ```javascript
 // Match minecraft:cyan_terracotta, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:cyan_terracotta', event => {

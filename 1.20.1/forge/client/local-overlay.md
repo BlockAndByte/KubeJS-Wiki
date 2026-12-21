@@ -14,11 +14,22 @@ Save the following files before starting Minecraft. Restart after changing start
 
 `kubejs/startup_scripts/local-overlay.js`
 
+The Forge listener goes in startup scripts. The client script also sends a `listtest` packet on tick 30 and requires a loaded player.
+
+## Syntax
+
+`Client.setStatusMessage(message)`
+
+Pass the local message text. Check the overlay flag on the received system message.
+
+## Examples
+
 ```javascript
 // The first argument selects the Forge event class. The function handles matching events.
 ForgeEvents.onEvent(
 	'net.minecraftforge.client.event.ClientChatReceivedEvent$System',
 	event => {
+		// Read the system message text.
 		const msg = event.message.string
 		if (msg.startsWith('Group ') || msg.startsWith('Local '))
 			console.info('system ' + msg + '/' + event.isOverlay())
@@ -31,6 +42,7 @@ ForgeEvents.onEvent(
 ```javascript
 // Send a local overlay message.
 let ticks = 0
+// Send both local messages on tick 55.
 ClientEvents.tick(event => {
 	ticks++
 	if (ticks === 30) Client.player.sendData('listtest')

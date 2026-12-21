@@ -14,6 +14,14 @@ related:
 
 Use the loopback address reported in the game log. The tested instance used `127.0.0.1:61423`. The authenticated checks used the instance's configured bearer token.
 
+## Syntax
+
+`GET /api/console/server/errors`
+
+Request the data at this path from the local KubeJS server.
+
+## Example
+
 ```http
 GET /api/console/server/errors
 ```

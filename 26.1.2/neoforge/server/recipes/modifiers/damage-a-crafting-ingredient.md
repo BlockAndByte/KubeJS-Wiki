@@ -18,6 +18,20 @@ related:
 
 Call `.damageIngredient(slotFilter, amount)` on a crafting recipe to spend durability on a matching tool. Use an item with durability as the ingredient.
 
+## Syntax
+
+`.damageIngredient(ingredient)` returns the selected tool with durability used.
+
+`event.shaped(output, pattern, key)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `output` | `'minecraft:dispenser'` | The item or stack produced by the recipe. |
+| `pattern` | `[ 'CCC', 'CBC', 'CRC' ]` | Rows from top to bottom. Each space leaves a slot empty. |
+| `key` | `{ C: 'minecraft:cobblestone', B: 'minecraft:bow', R: 'minecraft:redstone' }` | Maps each letter in the pattern to an ingredient. |
+
+## Example
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {

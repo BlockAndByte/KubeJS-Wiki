@@ -18,13 +18,28 @@ related:
 
 Use a spare, empty barrel and right-click it with your main hand. Read the result in the server log.
 
+## Syntax
+
+`inv.asContainer()` can return `null`. This example reads the size from the block entity.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:barrel'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`inv.asContainer()`
+
+## Example
+
 ```javascript
 // Match minecraft:barrel, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:barrel', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.
 	const block = event.block
-	// Store the inventory result in inv.
+	// Read the clicked block inventory.
 	const inv = block.inventory
 	console.info(
 		'inventory-container ' +

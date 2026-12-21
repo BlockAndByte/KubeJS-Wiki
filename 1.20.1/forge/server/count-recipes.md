@@ -10,6 +10,16 @@ examples:
 
 Save this in `kubejs/server_scripts/count-recipes.js`. Start the server.
 
+Run this example before replacing the vanilla recipe ID. The [shaped recipe example](add-shaped.md) changes that ID.
+
+## Syntax
+
+`event.countRecipes(filter)`
+
+Inside `ServerEvents.afterRecipes`, the `id` field selects a recipe and `output` checks what it makes. Both conditions must match.
+
+## Example
+
 ```javascript
 // Count recipes that match both the ID and the output after loading.
 ServerEvents.afterRecipes(event => {
@@ -24,8 +34,8 @@ ServerEvents.afterRecipes(event => {
 
 ## What it does
 
-The vanilla diamond hoe recipe matches both filters. The server logs `Matching recipes 1` after loading the recipes. The late event counted the wooden hoe once and visited it once with `forEachRecipe()`.
+With the vanilla recipe installed, the server logs `Matching recipes 1`. A missing recipe ID returned zero.
 
 ## Issues
 
-Calling `event.remove()` for the wooden hoe in `ServerEvents.afterRecipes` raised `UnsupportedOperationException` while removing from an immutable map. The recipe remained available. A missing ID returned zero. Remove recipes during `ServerEvents.recipes` instead.
+> Calling `event.remove()` for the wooden hoe in `ServerEvents.afterRecipes` raised `UnsupportedOperationException` while removing from an immutable map. The recipe remained available. A missing ID returned zero. Remove recipes during `ServerEvents.recipes` instead.

@@ -16,6 +16,16 @@ After joining, send `Client.player.sendData('export')` once from a client tick h
 
 `kubejs/server_scripts/command-dump-events.js`
 
+## Syntax
+
+`ServerEvents.highPriorityData(callback)`
+
+Runs when `ServerEvents.highPriorityData` fires.
+
+`event.addJson('kubejs:tags/items/harvest', { replace: false, values: ['minecraft:apple'] })` Export event descriptions.
+
+## Example
+
 ```javascript
 // Export event descriptions.
 ServerEvents.highPriorityData(event => {
@@ -27,9 +37,13 @@ ServerEvents.highPriorityData(event => {
 })
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('export', event => {
+	// Run a KubeJS command.
 	const run = cmd => event.server.runCommandSilent('kjs ' + cmd)
+	// Write event documentation.
 	const dump = run('dump_internals events')
+	// Export unpacked folders.
 	const folders = run('export pack_folders')
+	// Export archives.
 	const files = run('export pack_zips')
 	console.info(
 		'export ' + [dump > 0, folders > 0, files === folders].join('/')

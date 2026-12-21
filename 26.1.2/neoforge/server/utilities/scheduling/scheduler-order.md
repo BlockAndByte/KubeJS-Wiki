@@ -18,6 +18,19 @@ related:
 
 Right-click cyan glazed terracotta with your main hand and check the server log.
 
+## Syntax
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:cyan_glazed_terracotta'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`q.tickAll(100)`
+
+## Example
+
 ```javascript
 // Run the example when a player right-clicks cyan glazed terracotta.
 // Match minecraft:cyan_glazed_terracotta, then run the callback on right-click.

@@ -14,6 +14,12 @@ section: Addons
 
 Choose an explicit stack size for an Occultism result.
 
+## Syntax
+
+`RecipeResult.of(item, count)` creates a stack of the requested size. Omitting the count produced one stick.
+
+## Example
+
 ```javascript
 // Run after the player enters the world.
 PlayerEvents.loggedIn(event => {
@@ -30,4 +36,4 @@ The result contains five sticks. Calling the same method with just the item ID p
 
 ## Ritual results
 
-A stick result defaulted to count one. Supplying five produced a stack of five. With Theurgy present, the global RecipeResult helper created an Occultism result.
+With Theurgy present, the global `RecipeResult` helper created an Occultism result. For a Theurgy result, [select its wrapper explicitly](../theurgy-kubejs/theurgy-count.md).

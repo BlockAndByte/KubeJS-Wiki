@@ -14,6 +14,12 @@ section: Addons
 
 Use the nearest-target goal without providing a custom search box.
 
+## Syntax
+
+`event.nearestAttackableTarget(priority, targetClass, randomInterval, mustSee, mustReach, conditions)` selects cows as potential targets. This overload omits the [custom search box](entityjs-target-box.md).
+
+## Example
+
 ```javascript
 // Add a cow target selector to pigs.
 // Type, configuration callback.

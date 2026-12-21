@@ -18,6 +18,19 @@ related:
 
 With JEI installed, select fluid entries separately from item stacks. These examples use core KubeJS without the KubeJEI addon.
 
+## Syntax
+
+`RecipeViewerEvents.addEntries(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'fluid'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `RecipeViewerEvents.addEntries` fires. |
+
+`event.add([Fluid.of('minecraft:water', 250)])` Fluid ID, amount in mB.
+
+## Example
+
 ```javascript
 // Add a measured volume of water
 // Type, viewer callback.

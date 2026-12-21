@@ -18,4 +18,4 @@ Return a compound tag from `writeSyncData`. Create it with `NBT.compoundTag()`, 
 
 When the first player equipped an emerald, the server wrote 42 to the tag. Both the wearer’s client and a second player’s client received 42 through `readSyncData`. The second player saw the emerald on the wearer while their own slot stayed empty. Clearing the wearer’s slot also cleared it on the second client.
 
-See [how to restrict an item to a slot](kubejs-curios-items.md#override-item-behavior).
+See [how to restrict an item to a slot](replace-a-capability-and-restrict-equipment-slots.md).

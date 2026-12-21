@@ -8,7 +8,7 @@ related:
   - core.get-started.reload
 ---
 
-Use the game log to check when KubeJS loaded a script and whether it reported an error. Keep the script filename and the earliest relevant error together when diagnosing a problem.
+Open `logs/latest.log` in the game directory to check when KubeJS loaded a script and whether it reported an error. Keep the script filename and the earliest relevant error together when diagnosing a problem.
 
 If a page asks you to read a message, perform the described action and look for that message. A callback waiting for a click or a login will not produce its result merely because the file loaded.
 

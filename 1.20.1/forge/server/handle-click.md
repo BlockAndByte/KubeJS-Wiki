@@ -16,9 +16,16 @@ After joining, send `Client.player.sendData('menu')` once from a client tick han
 
 `kubejs/server_scripts/handle-click.js`
 
+## Syntax
+
+`e.setHandled()` marks the click as processed. Compare this with the menu-wide fallback.
+
+## Example
+
 ```javascript
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('menu', event => {
+	// Open the menu for the sender.
 	const p = event.player
 
 	// Stop fallback click handling.

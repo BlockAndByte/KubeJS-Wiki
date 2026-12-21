@@ -15,6 +15,19 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`ItemEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:stick'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `ItemEvents.rightClicked` fires. |
+
+`event.player.addTag('kubejs_stick_used')` Adds this scoreboard tag to the player.
+
+## Example
+
 ```javascript
 // Match the held item (minecraft:stick), then run the callback on right-click.
 ItemEvents.rightClicked('minecraft:stick', event => {

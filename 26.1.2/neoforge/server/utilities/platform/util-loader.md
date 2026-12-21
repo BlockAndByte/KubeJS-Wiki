@@ -16,6 +16,14 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`ServerEvents.loaded(callback)`
+
+Runs when the server finishes loading.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
@@ -25,4 +33,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-On this NeoForge build, `isForge()` returns `true` and `isFabric()` returns `false`.
+On this NeoForge build, `Platform.forge` is `true` and `Platform.fabric` is `false`.

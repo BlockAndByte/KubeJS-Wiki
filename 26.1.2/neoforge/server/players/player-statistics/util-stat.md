@@ -15,6 +15,12 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`Utils.getStat(stats.JUMP).value` reads the registered value. For a player’s jump count, use the [player statistic](stat-jump.md).
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
@@ -26,7 +32,7 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Reads the jump statistic with Minecraft’s registered `Stats.JUMP` identifier.
+This lookup identifies the jump statistic without reading any player’s count.
 
 ## Issues
 

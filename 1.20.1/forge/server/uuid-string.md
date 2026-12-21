@@ -12,16 +12,25 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/uuid-string.js`
 
+## Syntax
+
+`UUID.fromString(value)` parses the identifier. Use `UUID.toString` to read the formatted value.
+
+## Example
+
 ```javascript
 // Format and parse a UUID.
 ServerEvents.loaded(event => {
 	// Format and parse a UUID.
 	const key = new ResourceLocation('minecraft', 'stone')
+	// Parse the example UUID.
 	const id = UUID.fromString('12345678-1234-1234-1234-123456789abc')
+	// Build a timed notification.
 	const note = Notification.make(n => {
 		n.text = Component.of('Oak')
 		n.duration = Duration.ofSeconds(2)
 	})
+	// Prepare the example output.
 	const result = OutputItem.of('minecraft:diamond_hoe')
 	console.info(
 		'base ' +

@@ -14,6 +14,19 @@ section: Addons
 
 Use the value setters when you already know the required multipliers.
 
+## Syntax
+
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:direct_addon'` | The registry name for the new entry. |
+| `type` | `'industrialforegoing:addon'` | Selects the builder type. |
+
+Builder calls in order — `.speed(3)`, `.efficiency(0.8)`, `.processing(4)`, `.range(5)`.
+
+## Example
+
 ```javascript
 // Register a second addon with explicit values.
 // Target the item registry and use the callback to register entries.

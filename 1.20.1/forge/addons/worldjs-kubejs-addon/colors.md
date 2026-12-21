@@ -14,9 +14,11 @@ Requires [WorldJS 1.0.0](https://www.curseforge.com/minecraft/mc-mods/worldjs-ku
 
 `kubejs/client_scripts/worldjs-kubejs-addon_colors.js`
 
-## What it does
+## Syntax
 
-The client stores the two RGB targets as hexadecimal values. The tested file is worldjs-1.0.1.jar. Its metadata reports 1.0.0.
+`WorldJS.setSkyColor(rgb)` and `WorldJS.setFogColor(rgb)` take separate `0xRRGGBB` values on the client.
+
+## Example
 
 ```javascript
 // Set sky and fog colors when joining a world.
@@ -25,3 +27,7 @@ ClientEvents.loggedIn(event => {
 	WorldJS.setFogColor(0xAABBCC)
 })
 ```
+
+## What it does
+
+The client stores the two RGB targets as hexadecimal values. The tested file is worldjs-1.0.1.jar. Its metadata reports 1.0.0.

@@ -18,6 +18,26 @@ Install KubeUI 0.4.0 on both sides. Save both files, restart Minecraft and the s
 
 **Folder** [`kubejs/client_scripts/`](../../client/index.md)
 
+## Syntax
+
+`KubeUIRemoteScreens.register(id, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'example:workshop'` | The screen ID used when opening it from the server. |
+| `callback` | `data => { … }` | Builds the screen from the supplied data. |
+
+`ServerEvents.basicCommand(command, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `command` | `'workshop'` | The command name without a leading slash. |
+| `callback` | `event => { … }` | Runs when someone enters this command. The example requires a player. |
+
+`KubeUIActions.openRemote(event.player, 'example:workshop', {})` Send the player a screen ID and an empty data object.
+
+## Examples
+
 ```javascript
 // Match the server’s screen ID and build the form when it arrives.
 KubeUIRemoteScreens.register('example:workshop', data => {
@@ -55,8 +75,6 @@ Leave the defaults selected and click **Apply**. The client logs `Order: 3 Stone
 Add an element before calling `width` or `height`. These methods resize the most recent element. Calling either directly after `KubeUI.builder` raises an error.
 
 For forms with editable fields, read the current values from the context. In a form with a row label, text field, toggle and slider, `onOpen` ran once and `KubeUI.close()` called `onClose` once.
-
-To restore a setting later, export a profile with `KubeUISettingsHub` before changing it. Importing the profile restored the original value.
 
 ## Read a form when a player clicks a button
 

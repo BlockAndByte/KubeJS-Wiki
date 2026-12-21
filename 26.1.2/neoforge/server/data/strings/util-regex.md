@@ -16,6 +16,12 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`Utils.regex(pattern, flags)` accepts a numeric flag mask. Omit the second argument for the plain pattern or pass `2` for case-insensitive matching.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {

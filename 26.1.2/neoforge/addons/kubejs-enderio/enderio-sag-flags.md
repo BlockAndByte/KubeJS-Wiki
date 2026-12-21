@@ -14,6 +14,12 @@ section: Addons
 
 Read the chance and optional flag separately.
 
+## Syntax
+
+`SagMillOutput.of(stack, chance, optional)` Supply the result stack, chance as a fraction and optional flag.
+
+## Example
+
 ```javascript
 // Run once on the first player tick after the script loads.
 let sagflagsChecked = false

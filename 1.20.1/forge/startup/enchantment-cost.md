@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/startup_scripts/enchantment-cost.js`. Restart the server.
 
+Run one example per registry ID. Other articles reuse this ID with different callbacks.
+
+## Syntax
+
+`.minCost(callback)` and `.maxCost(callback)` each receive the enchantment level.
+
+## Example
+
 ```javascript
 // Select the enchantment registry and supply the callback.
 StartupEvents.registry('enchantment', event => {

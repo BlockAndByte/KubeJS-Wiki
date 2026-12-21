@@ -14,6 +14,12 @@ section: Addons
 
 Keep two entries from a group of three and add them to the bonus chest.
 
+## Syntax
+
+Call `cursor.next()` to reach the target, then `cursor.remove()` to remove that entry. Two calls to `next` select the gold ingot.
+
+## Example
+
 ```javascript
 // Change the bonus chest when loot modifiers load.
 LootJS.modifiers(event => {

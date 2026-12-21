@@ -12,12 +12,23 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/clear-interval.js`
 
+Use an isolated client. This timer example also clears every Painter object.
+
+## Syntax
+
+`clearInterval(loop)`
+
+Pass the handle returned by `setInterval`. Read the third field in `final` for the number of invocations.
+
+## Example
+
 ```javascript
 // Stop a repeating client timer.
 let count = 0,
 	intervals = 0,
 	once = 0,
 	blocked = 0
+// Start timers at tick 25 and report the counts at tick 85.
 ClientEvents.tick(event => {
 	count++
 	if (count === 25) {

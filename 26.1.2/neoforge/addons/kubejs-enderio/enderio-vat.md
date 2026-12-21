@@ -14,6 +14,12 @@ section: Addons
 
 Change how Ender IO scores a fire charge in the explosives reagent group.
 
+## Syntax
+
+`event.add(item, group, value)` Pass the reagent ID, an item tag for the group and its numeric value.
+
+## Example
+
 ```javascript
 // Edit the reagent data when Ender IO loads its vat settings.
 EnderIOEvents.vatReagents(event => {

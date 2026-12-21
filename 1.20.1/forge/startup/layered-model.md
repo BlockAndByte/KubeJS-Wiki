@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/layered-model.js`. Restart the server.
 
+## Syntax
+
+`.texture(layer, id)` assigns another texture above the base layer.
+
+## Example
+
 ```javascript
 // Select the item registry and supply its callback.
 StartupEvents.registry('item', event => {

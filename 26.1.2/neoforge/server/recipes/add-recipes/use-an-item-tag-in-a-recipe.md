@@ -16,6 +16,19 @@ related:
 
 Prefix a vanilla ingredient tag with `#`. The script removes the existing entry and registers it again under the same vanilla recipe ID.
 
+## Syntax
+
+`event.shapeless(output, ingredients)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `output` | `'4x minecraft:oak_planks'` | The item or stack produced by the recipe. |
+| `ingredients` | `[ '#minecraft:oak_logs' ]` | Required ingredients, in any order. Ingredient actions determine what remains after crafting. |
+
+`.group('planks')` — Sets the recipe book group.
+
+## Example
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {

@@ -19,11 +19,27 @@ related:
 
 Save the registration in the startup folder. Restart Minecraft after saving both scripts if you use the optional check below.
 
+## Syntax
+
+`event.create(id)`
+
+`id` — The registry name for the new entry.
+
+Builder calls in order — `.fullBlock(false)`, `.box(0, 0, 0, 16, 8, 16)`.
+
+`ServerEvents.loaded(callback)`
+
+Runs when the server finishes loading.
+
+`state.isCollisionShapeFullBlock(level, pos)` Level, block position.
+
+## Examples
+
 ```javascript
 // Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {
 	// Register kubejs:block_traits_thin with the settings below.
-	// X, minimum Y, minimum Z, maximum X, maximum Y, maximum Z.
+	// Minimum X, minimum Y, minimum Z, maximum X, maximum Y, maximum Z.
 	event.create('kubejs:block_traits_thin').fullBlock(false).box(0, 0, 0, 16, 8, 16)
 })
 ```
@@ -36,13 +52,13 @@ ServerEvents.loaded(event => {
 	try {
 		// Store the identifier for reuse below.
 		const id = 'kubejs:block_traits_thin'
-		// Store the overworld result in level.
+		// Use the Overworld for the state checks.
 		const level = event.server.overworld()
-		// Read pos for use below.
+		// Use the world origin as the sample position.
 		const pos = BlockPos.ZERO
-		// Store the block result in block.
+		// Look up the block registered at startup.
 		const block = Block.getBlock(id)
-		// Store the default block state result in state.
+		// Read the default state without placing the block.
 		const state = block.defaultBlockState()
 		// Level, block position.
 		console.info('block-traits-thin ' + state.isCollisionShapeFullBlock(level, pos))

@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/startup_scripts/chest-renderer.js`. Restart the server.
 
+## Syntax
+
+`event.registerBlockEntityRenderer(type, provider)`
+
+Pass the chest block entity type and construct the renderer from the supplied context.
+
+## Example
+
 ```javascript
 // Register renderers when the client initializes.
 ClientEvents.init(event=>{

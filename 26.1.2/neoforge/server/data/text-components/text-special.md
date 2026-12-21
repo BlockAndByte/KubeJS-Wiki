@@ -16,6 +16,12 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`Text.keybind(key)` identifies a control. `Text.score(name, objective)` builds a score reference. `Text.selector(selector, separator)` accepts an optional separator.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {

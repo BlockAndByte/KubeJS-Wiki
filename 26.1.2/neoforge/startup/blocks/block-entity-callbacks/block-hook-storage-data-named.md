@@ -17,6 +17,19 @@ related:
 
 In a test world, place a fresh block in an empty space with `/setblock ~ ~ ~1 kubejs:block_hook_storage_data_named`. Right-click it while holding stone and check the server log.
 
+## Syntax
+
+`StartupEvents.registry(registry, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `registry` | `'block'` | Selects the registry to work with. |
+| `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
+
+`info.initialData({})`
+
+## Example
+
 ```javascript
 // Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {
@@ -30,7 +43,7 @@ StartupEvents.registry('block', event => {
 		.rightClick(ctx => {
 			// Get the block entity used by this example.
 			const be = ctx.block.entity
-			// Store the string result in result.
+			// Read the block name as text.
 			const result = String(be.blockState.block.name.string)
 			// Key, value.
 			be.data.putString('last_check', result)

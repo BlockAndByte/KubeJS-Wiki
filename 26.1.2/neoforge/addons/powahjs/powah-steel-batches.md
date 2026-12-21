@@ -14,6 +14,12 @@ section: Addons
 
 This example replaces the energized steel recipe from Powah 7.0.4-alpha. Use it on its own when checking the costs.
 
+## Syntax
+
+`Powah.bulkEnergizing(event, ingredients, output, energy, idPrefix, maxSlots)` uses the recipe event, ingredients for one batch, result per batch, FE per batch, recipe ID prefix and slot limit. Iron and gold occupy two slots per batch.
+
+## Example
+
 ```javascript
 // Replace the original steel recipe with three batch sizes.
 ServerEvents.recipes(event => {

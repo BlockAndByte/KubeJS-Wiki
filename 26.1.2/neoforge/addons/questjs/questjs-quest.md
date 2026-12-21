@@ -14,6 +14,12 @@ section: Addons
 
 Log which quest event fired and check the object it carries.
 
+## Syntax
+
+Register `FTBQuestsKubeJSEvents.openQuest` and `FTBQuestsKubeJSEvents.closeQuest` on the client. Compare `event.openedObject` or `event.closedObject` with `event.quest` in the corresponding callback.
+
+## Example
+
 ```javascript
 // Compare the opened object with the quest in this event.
 FTBQuestsKubeJSEvents.openQuest(event => {

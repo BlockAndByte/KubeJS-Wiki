@@ -16,6 +16,19 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`BlockEvents.startedFalling(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:sand'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `BlockEvents.startedFalling` fires. |
+
+The example reads `event.block` from the callback parameter.
+
+## Example
+
 ```javascript
 // Handle BlockEvents.startedFalling with the callback below.
 // Filter, event handler.

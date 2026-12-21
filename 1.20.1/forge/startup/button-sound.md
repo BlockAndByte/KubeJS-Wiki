@@ -12,12 +12,20 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `kubejs/startup_scripts/button-sound.js`
 
+## Syntax
+
+`.behaviour(value)` accepts the string or a typed `BlockSetType` for the button. The fence gate uses `WoodType` instead.
+
+## Example
+
 ```javascript
 // The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('block', event => {
+	// Load button and plate behavior types.
 	const SetType = Java.loadClass(
 		'net.minecraft.world.level.block.state.properties.BlockSetType'
 	)
+	// Load fence gate wood types.
 	const Wood = Java.loadClass('net.minecraft.world.level.block.state.properties.WoodType')
 	// The first argument names the entry. The second selects its builder.
 	event.create('test_button', 'button').behaviour('stone')
@@ -52,4 +60,4 @@ The Forge sound event reported the wooden button click for both stone configurat
 
 ## Issues
 
-The string and explicitly typed versions of `behaviour()` accepted stone but the button builder constructed an oak button. Its activation sound stayed wooden.
+> The string and explicitly typed versions of `behaviour()` accepted stone but the button builder constructed an oak button. Its activation sound stayed wooden.

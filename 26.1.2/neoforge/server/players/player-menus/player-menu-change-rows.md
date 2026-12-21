@@ -17,6 +17,21 @@ related:
 
 Right-click green concrete with your main hand. Left-click the diamond hoe twice, then close the menu.
 
+## Syntax
+
+`player.openChestGUI(title, rows, callback)` replaces the current menu when the row count changes. Expect the previous close handler to run.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:green_concrete'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+The example reads `event.hand` from the callback parameter.
+
+## Example
+
 ```javascript
 // Start with one row when the player uses green concrete.
 // Match minecraft:green_concrete, then run the callback on right-click.

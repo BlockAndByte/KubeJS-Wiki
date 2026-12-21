@@ -14,6 +14,12 @@ Save the following files before starting Minecraft. Restart after changing start
 
 `kubejs/startup_scripts/event-list.js`
 
+## Syntax
+
+`Object.keys(ServerEvents)` lists exposed names. A name alone cannot confirm listener delivery.
+
+## Examples
+
 ```javascript
 // The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('item', event => {
@@ -30,12 +36,17 @@ StartupEvents.registry('item', event => {
 ```javascript
 // List server event names.
 ServerEvents.loaded(event => {
+	// Load the item builder.
 	const Builders = Java.loadClass('dev.latvian.mods.kubejs.item.ItemBuilder')
+	// Resolve diamond armor.
 	const armor = Builders.toArmorMaterial('diamond')
+	// Resolve the tool tier.
 	const tool = Builders.toToolTier('diamond')
+	// Look up registered sounds.
 	const sounds = Java.loadClass(
 		'net.minecraft.core.registries.BuiltInRegistries'
 	).SOUND_EVENT
+	// Read exposed server event names.
 	const groups = Object.keys(ServerEvents)
 	console.info(
 		'armor ' +

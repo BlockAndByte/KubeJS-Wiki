@@ -16,13 +16,18 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`server.scheduleRepeatingInTicks(delay, callback)` repeats the callback every two ticks. The callback receives its task handle.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Set the initial runs value.
 	let runs = 0
-	// Server using the values below.
-	// Ticks, callback.
+	// Pass the interval in ticks and a callback to run when due.
 	event.server.scheduleRepeatingInTicks(2, task => {
 		runs++
 		if (runs === 1) return

@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/client_scripts/rename-entity.js`. Restart Minecraft.
 
+## Syntax
+
+`event.renameEntity(id, name)` changes the translation for the entity type. It does not name an individual mob.
+
+## Example
+
 ```javascript
 // Use the English locale and its language event.
 ClientEvents.lang('en_us',event=>{

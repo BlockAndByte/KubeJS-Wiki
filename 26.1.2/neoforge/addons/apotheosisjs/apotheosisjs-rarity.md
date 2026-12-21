@@ -14,6 +14,12 @@ section: Addons
 
 Use the material item to look up a rarity with Apotheosis installed.
 
+## Syntax
+
+`ApothAffix.getRarityMaterial(rarityId)` returns the material. Pass its default stack to `ApothAffix.getMaterialRarity` for the reverse lookup.
+
+## Example
+
 ```javascript
 // Read the conversion in both directions when a player joins.
 PlayerEvents.loggedIn(event => {

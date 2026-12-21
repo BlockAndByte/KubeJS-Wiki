@@ -12,13 +12,23 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/run-async.js`
 
+## Syntax
+
+`Utils.runAsync(callback)`
+
+The returned future reports when the counter update finishes. Check completion on a later server tick.
+
+## Example
+
 ```javascript
 // Run work in the background.
 let jobA = null
 let jobB = null
 let count = null
 let immediate = 0
+// Start the counter checks when the server loads.
 ServerEvents.loaded(event => {
+	// Use a counter that can be updated from another thread.
 	const Counter = Java.loadClass('java.util.concurrent.atomic.AtomicInteger')
 	count = new Counter(0)
 	Utils.queueIO(() => count.incrementAndGet())
@@ -26,6 +36,7 @@ ServerEvents.loaded(event => {
 	jobA = Utils.runAsync(() => count.addAndGet(4))
 	jobB = Utils.supplyAsync(() => 21 * 2)
 })
+// Read both jobs only after they finish.
 ServerEvents.tick(event => {
 	if (!jobA || !jobA.isDone() || !jobB.isDone()) return
 	console.info(
@@ -44,4 +55,4 @@ The callback passed to `Utils.runAsync()` added four to an atomic counter. The t
 
 ## Issues
 
-Calling `join()` on unfinished work inside the same loaded callback stalled the test server until its watchdog shut it down. Return from the callback and check completion on later ticks. The Java helper `RecipesEventJS.runInParallel(Runnable)` also stalled the server when given a JavaScript callback during `ServerEvents.loaded`.
+> Calling `join()` on unfinished work inside the same loaded callback stalled the test server until its watchdog shut it down. Return from the callback and check completion on later ticks. The Java helper `RecipesEventJS.runInParallel(Runnable)` also stalled the server when given a JavaScript callback during `ServerEvents.loaded`.

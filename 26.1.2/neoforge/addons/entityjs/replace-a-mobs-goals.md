@@ -12,6 +12,12 @@ section: Addons
 
 Put this example in `kubejs/server_scripts/`.
 
+## Syntax
+
+In `EntityJSEvents.addGoalSelectors`, select pigs and call `event.removeAllGoals()` before adding the swimming goal with priority zero.
+
+## Example
+
 ```javascript
 // Handle EntityJSEvents.addGoalSelectors with the callback below.
 // Type, configuration callback.
@@ -22,5 +28,7 @@ EntityJSEvents.addGoalSelectors('minecraft:pig', event => {
 	event.floatSwim(0)
 })
 ```
+
+## What it does
 
 The spawned pig has just the float goal. The cow control retains its normal goals.

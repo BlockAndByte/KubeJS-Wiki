@@ -16,6 +16,19 @@ With KubeUI 0.4.0 installed, run `/myclaims` as a player and check the server lo
 
 **Folder** [`kubejs/server_scripts/`](../../server/index.md)
 
+## Syntax
+
+`ServerEvents.basicCommand(command, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `command` | `'myclaims'` | The command name without a leading slash. |
+| `callback` | `event => { … }` | Runs when someone enters this command. The example requires a player. |
+
+`KubeUIActions.claimsOf(event.player)` Count the land claims owned by this player.
+
+## Example
+
 ```javascript
 // Register /myclaims and run this handler for each command.
 ServerEvents.basicCommand('myclaims', event => {

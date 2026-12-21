@@ -12,9 +12,16 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `kubejs/startup_scripts/pick-block-context.js`
 
+## Syntax
+
+`ctx.blockGetter.getBlockState(position)` reads the state at the position supplied by the pick callback.
+
+## Example
+
 ```javascript
 // The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('block', event => {
+	// Register a block with a custom pick handler.
 	event.create('preview').pickBlock(ctx => {
 		global.lookup = ctx.blockGetter.getBlockState(ctx.blockPos) === ctx.state
 		ctx.setPickBlockItem('minecraft:diamond_hoe')

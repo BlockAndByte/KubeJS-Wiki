@@ -14,9 +14,11 @@ Requires [BuddycardsJS 0.3.0](https://modrinth.com/mod/buddycardsjs/version/djpU
 
 `kubejs/server_scripts/buddycardsjs_folders.js`
 
-## What it does
+## Syntax
 
-The helper returned `data` and `assets` for the two folder names in the test instance.
+Read `paths.dataRoot()` and `paths.assetsRoot()`, then use `fileName` to display only the final folder names.
+
+## Example
 
 ```javascript
 // Read the data and resource folder names.
@@ -27,3 +29,7 @@ ServerEvents.loaded(event => {
 	console.info(paths.assetsRoot().fileName.toString())
 })
 ```
+
+## What it does
+
+The helper returned `data` and `assets` for the two folder names in the test instance.

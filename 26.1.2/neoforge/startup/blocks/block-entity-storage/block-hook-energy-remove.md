@@ -18,6 +18,21 @@ related:
 
 In a test world, place a fresh block in an empty space with `/setblock ~ ~ ~1 kubejs:block_hook_energy_remove`. Right-click it while holding stone and check the server log. Each click resets the example value, so use a disposable block.
 
+## Syntax
+
+The direct `removeEnergy(amount, simulate)` call removed 150 here. Compare [transactional extraction](block-hook-energy-tx-extract.md), which was capped at 80.
+
+`StartupEvents.registry(registry, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `registry` | `'block'` | Selects the registry to work with. |
+| `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
+
+`battery.removeEnergy(150, false)` Amount, simulate only.
+
+## Example
+
 ```javascript
 // Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {

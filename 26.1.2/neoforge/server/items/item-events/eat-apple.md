@@ -15,6 +15,19 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`ItemEvents.foodEaten(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:apple'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `ItemEvents.foodEaten` fires. |
+
+`event.entity.addTag('audit_apple_eaten')` Adds this scoreboard tag to the entity.
+
+## Example
+
 ```javascript
 // Handle ItemEvents.foodEaten with the callback below.
 // Filter, event handler.

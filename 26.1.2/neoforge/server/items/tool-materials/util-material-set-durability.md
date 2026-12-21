@@ -16,6 +16,12 @@ related:
 
 Use `durability` on a `MutableToolMaterial`. For a `MutableToolTier`, use [`uses`](util-tier-set-durability.md). Read the result in the server log.
 
+## Syntax
+
+Set `iron.durability = 475`, then read `iron.durability` back on a local copy of the iron material.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {

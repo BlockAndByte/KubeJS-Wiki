@@ -18,6 +18,19 @@ related:
 
 Use `ItemEvents.crafted` with the crafted item ID to respond to that output.
 
+## Syntax
+
+`ItemEvents.crafted(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:torch'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `ItemEvents.crafted` fires. |
+
+`event.player.addTag('kubejs_crafted_verified')` Adds this scoreboard tag to the player.
+
+## Example
+
 ```javascript
 // Handle ItemEvents.crafted with the callback below.
 // Filter, event handler.

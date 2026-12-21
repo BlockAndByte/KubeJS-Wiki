@@ -12,9 +12,18 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/player-tick.js`
 
+## Syntax
+
+`PlayerEvents.tick(callback)`
+
+Runs for each player tick.
+
+## Example
+
 ```javascript
 // Listen for player ticks.
 let playerSeen = false
+// Count ticks for the connected player.
 PlayerEvents.tick(event => {
 	if (playerSeen) return
 	playerSeen = true

@@ -14,6 +14,12 @@ section: Addons
 
 Read the block at the feet of a player standing in open air.
 
+## Syntax
+
+`ProductiveBees.getHiveBeeCount(level, position)` checks the block at the given position. This example uses the player’s feet on login.
+
+## Example
+
 ```javascript
 // Ask for the bee count when a player joins.
 PlayerEvents.loggedIn(event => {

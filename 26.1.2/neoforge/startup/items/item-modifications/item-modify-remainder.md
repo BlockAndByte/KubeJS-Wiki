@@ -16,10 +16,22 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+Use `item.craftingRemainder` to change the item left by crafting. This example does not check what remains after drinking honey.
+
+`event.modify(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:honey_bottle'` | Selects the entries to modify. |
+| `callback` | `item => { … }` | Receives the selected entry so its properties can be changed. |
+
+## Example
+
 ```javascript
-// Modify the registered content configured below.
+// Change item defaults during startup.
 ItemEvents.modification(event => {
-	// Modify the matching content using the callback below.
 	// Select minecraft:honey_bottle and apply the changes in the callback.
 	event.modify('minecraft:honey_bottle', item => {
 		item.craftingRemainder = 'minecraft:bowl'

@@ -14,6 +14,12 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`Utils.newRandom(seed)` creates a seeded generator. `nextInt(bound)` excludes the upper bound. `Utils.randomOf(generator, values)` picks from a collection.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {

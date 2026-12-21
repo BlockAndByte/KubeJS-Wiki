@@ -15,6 +15,12 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`pending.clear()` cancels the task through the handle returned by `scheduleInTicks`.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
@@ -26,8 +32,7 @@ ServerEvents.loaded(event => {
 		fired = true
 	})
 	pending.clear()
-	// Server using the values below.
-	// Ticks, callback.
+	// Pass the interval in ticks and a callback to run when due.
 	event.server.scheduleInTicks(6, () => {
 		console.info('server-task-cancel ' + fired)
 	})

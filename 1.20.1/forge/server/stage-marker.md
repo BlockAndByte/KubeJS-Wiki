@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/server_scripts/stage-marker.js`. Start the server.
 
+## Syntax
+
+`event.stage(filter, stage)`
+
+Select the recipe by ID and assign the stage name. Inspect the resulting JSON for the marker.
+
+## Example
+
 ```javascript
 // Handle recipes while loading.
 ServerEvents.recipes(event=>{

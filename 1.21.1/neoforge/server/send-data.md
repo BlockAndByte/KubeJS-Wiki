@@ -1,0 +1,18 @@
+---
+title: "Send data between server and client"
+topic_id: core.server.send-data
+kind: reference
+folders:
+  - server_scripts
+---
+
+Use `sendData(channel)` for a signal or `sendData(channel, data)` for a message with a compound payload. Register `NetworkEvents.dataReceived(channel, callback)` on the receiving side with the same channel name.
+
+| Direction | Sender |
+| --- | --- |
+| Server to a player | `event.player` |
+| Server to connected players | `server` |
+| Server to a player list | `server.overworld().getPlayers()` |
+| Client to server | `Client.player` |
+
+The receiving callback read the string field with `event.data.getString('audit')`. A signal without a payload delivered no fields. Both directions were checked in a single-player world.

@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/client_scripts/handheld-model.js`. Restart Minecraft.
 
+## Syntax
+
+`event.defaultHandheldItemModel(id)` generates a model with the handheld parent. It does not create the item or its texture.
+
+## Example
+
 ```javascript
 // Generate client assets at high priority.
 ClientEvents.highPriorityAssets(event=>{

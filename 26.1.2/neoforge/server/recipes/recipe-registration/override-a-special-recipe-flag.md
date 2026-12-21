@@ -13,6 +13,18 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`event.ignoreSpecialFlag(serializerId)` changes how KubeJS treats the serializer. The original vanilla flag remains separate.
+
+`ServerEvents.specialRecipeSerializers(callback)`
+
+Runs when `ServerEvents.specialRecipeSerializers` fires.
+
+`event.ignoreSpecialFlag('minecraft:crafting_special_bookcloning')` Ignores the special flag for the book cloning recipe.
+
+## Example
+
 ```javascript
 // Handle ServerEvents.specialRecipeSerializers with the callback below.
 ServerEvents.specialRecipeSerializers(event => {

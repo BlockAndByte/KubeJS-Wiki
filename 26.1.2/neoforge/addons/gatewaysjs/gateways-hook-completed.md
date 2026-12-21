@@ -14,6 +14,12 @@ section: Addons
 
 Print the gateway name on completion.
 
+## Syntax
+
+`GatewaysEvents.completed(callback)` Read the gateway name after the final wave.
+
+## Example
+
 ```javascript
 // Print the gateway name on completion.
 GatewaysEvents.completed(event => {

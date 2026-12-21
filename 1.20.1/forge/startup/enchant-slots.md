@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/enchant-slots.js`. Restart the server.
 
+## Syntax
+
+`.slots(names)` limits the equipment slots considered by the enchantment.
+
+## Example
+
 ```javascript
 // Pass the enchantment registry and registration callback.
 StartupEvents.registry('enchantment',event=>{

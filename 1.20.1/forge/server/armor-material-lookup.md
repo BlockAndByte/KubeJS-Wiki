@@ -14,6 +14,12 @@ Save the following files before starting Minecraft. Restart after changing start
 
 `kubejs/startup_scripts/armor-material-lookup.js`
 
+## Syntax
+
+`Builders.toArmorMaterial(value)` resolves a material by name or accepts an existing material. The startup script also registers a record.
+
+## Examples
+
 ```javascript
 // The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('item', event => {
@@ -30,12 +36,17 @@ StartupEvents.registry('item', event => {
 ```javascript
 // Look up an armor material.
 ServerEvents.loaded(event => {
+	// Load the material and tier helpers.
 	const Builders = Java.loadClass('dev.latvian.mods.kubejs.item.ItemBuilder')
+	// Resolve diamond armor.
 	const armor = Builders.toArmorMaterial('diamond')
+	// Compare the diamond tool tier.
 	const tool = Builders.toToolTier('diamond')
+	// Look up registered sounds.
 	const sounds = Java.loadClass(
 		'net.minecraft.core.registries.BuiltInRegistries'
 	).SOUND_EVENT
+	// Collect exposed server event names.
 	const groups = Object.keys(ServerEvents)
 	console.info(
 		'armor ' +

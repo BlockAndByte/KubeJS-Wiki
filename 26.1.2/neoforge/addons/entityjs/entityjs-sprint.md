@@ -14,6 +14,12 @@ section: Addons
 
 Cancel a sprint request inside the EntityJS callback.
 
+## Syntax
+
+In `builder.onSprint`, call `EntityJSUtils.callbackInfo.cancel()` to cancel the current sprint attempt.
+
+## Example
+
 ```javascript
 // Apply the EntityJS change during startup
 EntityJSEvents.modifyEntity(event => {

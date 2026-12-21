@@ -22,6 +22,20 @@ related:
 
 This example **replaces the two vanilla recipes**. It removes the diamond pickaxe and chestplate recipes first so the new definitions can reuse their IDs. Use each row of the pattern as one row of the crafting grid.
 
+## Syntax
+
+`event.shaped(output, pattern, key)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `output` | `'minecraft:diamond_pickaxe'` | The item or stack produced by the recipe. |
+| `pattern` | `[ 'XXX', ' S ', ' S ' ]` | Rows from top to bottom. Each space leaves a slot empty. |
+| `key` | `{ X: '#minecraft:diamond_tool_materials', S: 'minecraft:stick' }` | Maps each letter in the pattern to an ingredient. |
+
+`.id(pickaxe)` — Sets the recipe ID.
+
+## Example
+
 ```javascript
 // Run these recipe changes when the server loads or reloads recipes.
 ServerEvents.recipes(event => {

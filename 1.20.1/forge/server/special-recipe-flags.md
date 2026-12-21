@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/server_scripts/special-recipe-flags.js`. Start the server.
 
+## Syntax
+
+`event.addSpecialFlag(serializerId)`
+
+Mark smelting as special. Use `event.ignoreSpecialFlag(serializerId)` to remove that classification from armor dyeing.
+
+## Example
+
 ```javascript
 // Select the serializers whose flags KubeJS should override.
 ServerEvents.specialRecipeSerializers(event => {

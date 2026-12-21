@@ -15,6 +15,19 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`BlockEvents.placed(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:cobblestone'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `BlockEvents.placed` fires. |
+
+The example reads `event.block` from the callback parameter.
+
+## Example
+
 ```javascript
 // Handle BlockEvents.placed with the callback below.
 // Filter, event handler.

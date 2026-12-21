@@ -12,12 +12,22 @@ examples:
 
 Save the following files before starting Minecraft. Restart after changing startup scripts.
 
+## Syntax
+
+`map.get(k)`
+
+Use the same key object you passed to the builder. Compare it with another key carrying the same name.
+
+## Examples
+
 `kubejs/startup_scripts/recipe-component-key-identity.js`
 
 ```javascript
 // Prepare the startup bindings for this example.
 StartupEvents.recipeSchemaRegistry(event => {
+	// Access the string key factory.
 	const c = event.components
+	// Load the component builder.
 	const C = Java.loadClass('dev.latvian.mods.kubejs.recipe.component.RecipeComponent')
 	global.labelKey = c.anyString().key('label')
 	global.otherKey = c.anyString().key('label')
@@ -33,11 +43,15 @@ StartupEvents.recipeSchemaRegistry(event => {
 ServerEvents.recipes(event => {
 	// Reuse the original component key.
 	event.forEachRecipe({ id: 'minecraft:diamond_hoe' }, r => {
+		// Reuse the builder from startup.
 		const b = global.labels
 		// Reuse the original component key.
 		const map = b.read(r, { label: 'tools', group: 'garden' })
+		// Keep the original label key.
 		const k = global.labelKey
+		// Select a second label key with the same spelling.
 		const alt = global.otherKey
+		// Copy the entries so they can be counted.
 		const entries = new (Java.loadClass('java.util.ArrayList'))(map.entrySet())
 		console.info(
 			'names ' +

@@ -12,6 +12,12 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/item-entity-identity.js`
 
+## Syntax
+
+`event.itemEntity.uuid` identifies one dropped entity. Drop and pick up a single diamond without other drops between the callbacks.
+
+## Example
+
 ```javascript
 // Track a dropped item through pickup.
 let tracked

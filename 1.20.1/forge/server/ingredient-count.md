@@ -12,9 +12,18 @@ Look for `ingredient-count` in the log.
 
 Save this in `kubejs/server_scripts/ingredient-count.js`. Start the server.
 
+## Syntax
+
+`simple.withCount(count)`
+
+Set the requested count on a counted ingredient. Compare this with `Ingredient.of(item, count)`.
+
+## Example
+
 ```javascript
 // Set the ingredient count.
 ServerEvents.loaded(event => {
+	// Start with an uncounted stick ingredient.
 	const simple = Ingredient.of('minecraft:stick')
 	console.info(
 		'ingredient-count count ' +

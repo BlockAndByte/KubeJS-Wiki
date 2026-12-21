@@ -16,6 +16,19 @@ With KubeUI 0.4.0 installed, run `/huntstate` as a player and check the server l
 
 **Folder** [`kubejs/server_scripts/`](../../server/index.md)
 
+## Syntax
+
+`ServerEvents.basicCommand(command, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `command` | `'huntstate'` | The command name without a leading slash. |
+| `callback` | `event => { … }` | Runs when someone enters this command. The example requires a player. |
+
+`KubeUIActions.questState(event.player, 'example_hunt')` Read this player's state for the hunt.
+
+## Example
+
 ```javascript
 // Register /huntstate and run this handler for each command.
 ServerEvents.basicCommand('huntstate', event => {

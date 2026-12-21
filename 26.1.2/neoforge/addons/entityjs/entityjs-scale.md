@@ -14,6 +14,12 @@ section: Addons
 
 Use EntityJS to set the scale value for one species.
 
+## Syntax
+
+Pass a callback to `builder.scale`. The example returns a scale factor of 1.5 for cows.
+
+## Example
+
 ```javascript
 // Apply the EntityJS change during startup
 EntityJSEvents.modifyEntity(event => {

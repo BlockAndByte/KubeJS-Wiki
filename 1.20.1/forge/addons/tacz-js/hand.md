@@ -14,9 +14,11 @@ Requires [TaCZ JS 1.5.0+mc1.20.1](https://modrinth.com/mod/tacz-js/version/lejyY
 
 `kubejs/server_scripts/tacz-js_hand.js`
 
-## What it does
+## Syntax
 
-The helper checks for a TaCZ gun. It returned false for a player with an empty main hand.
+`TaCZJSUtils.mainHandHoldGun(player)` checks the joining player’s selected item.
+
+## Example
 
 ```javascript
 // Check the player's main hand when they join.
@@ -24,6 +26,10 @@ PlayerEvents.loggedIn(event => {
 	console.info(TaCZJSUtils.mainHandHoldGun(event.player))
 })
 ```
+
+## What it does
+
+The helper checks for a TaCZ gun. It returned false for a player with an empty main hand.
 
 ## Check the held gun
 

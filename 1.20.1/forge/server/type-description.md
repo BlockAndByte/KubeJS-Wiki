@@ -12,11 +12,20 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/type-description.js`
 
+## Syntax
+
+`T.fixedArray(first, second)` describes an array with type information for each position.
+
+## Example
+
 ```javascript
 // Format a type description.
 ServerEvents.loaded(event => {
+	// Load type descriptions.
 	const T = Java.loadClass('dev.latvian.mods.kubejs.typings.desc.TypeDescJS')
+	// Select the string type.
 	const s = T.STRING
+	// Select the numeric type.
 	const n = T.NUMBER
 	// Format a type description.
 	const f = T.fixedArray(s, n)

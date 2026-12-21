@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/server_scripts/explosion-clear-entities.js`. Start the server.
 
+## Syntax
+
+`event.removeAllAffectedEntities()`
+
+Clear the affected entities inside `LevelEvents.afterExplosion`. This applies to every explosion while the script is active.
+
+## Example
+
 ```javascript
 // Handle the explosion once its targets are known.
 LevelEvents.afterExplosion(event=>{

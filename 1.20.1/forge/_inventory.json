@@ -30,8 +30,8 @@
     "examples": 1
   },
   "core.server.add-item-tag-entries": {
-    "goal": "Craft and change recipes",
-    "topic": "Crafting",
+    "goal": "Manage loot and data",
+    "topic": "Item tags",
     "also": [],
     "sides": [
       "server"
@@ -1080,7 +1080,8 @@
       "client"
     ],
     "events": [
-      "ClientEvents.leftDebugInfo"
+      "ClientEvents.leftDebugInfo",
+      "ClientEvents.tick"
     ],
     "status": "Example",
     "mod": "General",
@@ -1095,7 +1096,8 @@
       "client"
     ],
     "events": [
-      "ClientEvents.rightDebugInfo"
+      "ClientEvents.rightDebugInfo",
+      "ClientEvents.tick"
     ],
     "status": "Example",
     "mod": "General",
@@ -1110,7 +1112,8 @@
       "client"
     ],
     "events": [
-      "ClientEvents.painterUpdated"
+      "ClientEvents.painterUpdated",
+      "ClientEvents.tick"
     ],
     "status": "Example",
     "mod": "General",
@@ -1155,7 +1158,8 @@
       "client"
     ],
     "events": [
-      "ClientEvents.paintScreen"
+      "ClientEvents.paintScreen",
+      "ClientEvents.tick"
     ],
     "status": "Example",
     "mod": "General",
@@ -2175,7 +2179,8 @@
       "server"
     ],
     "events": [
-      "EntityEvents.spawned"
+      "EntityEvents.spawned",
+      "ServerEvents.loaded"
     ],
     "status": "Example",
     "mod": "General",
@@ -2190,7 +2195,8 @@
       "server"
     ],
     "events": [
-      "EntityEvents.spawned"
+      "EntityEvents.spawned",
+      "ServerEvents.loaded"
     ],
     "status": "Example",
     "mod": "General",
@@ -2205,7 +2211,8 @@
       "server"
     ],
     "events": [
-      "EntityEvents.spawned"
+      "EntityEvents.spawned",
+      "ServerEvents.loaded"
     ],
     "status": "Example",
     "mod": "General",
@@ -4620,7 +4627,8 @@
       "client"
     ],
     "events": [
-      "ClientEvents.paintScreen"
+      "ClientEvents.paintScreen",
+      "ClientEvents.tick"
     ],
     "status": "Example",
     "mod": "General",
@@ -4635,7 +4643,8 @@
       "client"
     ],
     "events": [
-      "ClientEvents.paintScreen"
+      "ClientEvents.paintScreen",
+      "ClientEvents.tick"
     ],
     "status": "Example",
     "mod": "General",
@@ -5025,7 +5034,8 @@
       "client"
     ],
     "events": [
-      "ClientEvents.paintScreen"
+      "ClientEvents.paintScreen",
+      "ClientEvents.tick"
     ],
     "status": "Example",
     "mod": "General",
@@ -5040,7 +5050,8 @@
       "client"
     ],
     "events": [
-      "ClientEvents.paintScreen"
+      "ClientEvents.paintScreen",
+      "ClientEvents.tick"
     ],
     "status": "Example",
     "mod": "General",
@@ -5055,7 +5066,8 @@
       "client"
     ],
     "events": [
-      "ClientEvents.paintScreen"
+      "ClientEvents.paintScreen",
+      "ClientEvents.tick"
     ],
     "status": "Example",
     "mod": "General",
@@ -6016,8 +6028,7 @@
       "server"
     ],
     "events": [
-      "NetworkEvents.dataReceived",
-      "ClientEvents.tick"
+      "NetworkEvents.dataReceived"
     ],
     "status": "Example",
     "mod": "General",
@@ -6032,8 +6043,7 @@
       "server"
     ],
     "events": [
-      "NetworkEvents.dataReceived",
-      "ClientEvents.tick"
+      "NetworkEvents.dataReceived"
     ],
     "status": "Example",
     "mod": "General",
@@ -6109,8 +6119,7 @@
       "server"
     ],
     "events": [
-      "NetworkEvents.dataReceived",
-      "ClientEvents.tick"
+      "NetworkEvents.dataReceived"
     ],
     "status": "Example",
     "mod": "General",
@@ -6262,8 +6271,7 @@
       "startup"
     ],
     "events": [
-      "StartupEvents.registry",
-      "ClientEvents.tick"
+      "StartupEvents.registry"
     ],
     "status": "Example",
     "mod": "General",
@@ -6278,8 +6286,7 @@
       "startup"
     ],
     "events": [
-      "StartupEvents.registry",
-      "ClientEvents.tick"
+      "StartupEvents.registry"
     ],
     "status": "Example",
     "mod": "General",
@@ -6294,8 +6301,7 @@
       "startup"
     ],
     "events": [
-      "StartupEvents.registry",
-      "ClientEvents.tick"
+      "StartupEvents.registry"
     ],
     "status": "Example",
     "mod": "General",
@@ -6386,8 +6392,8 @@
       "server"
     ],
     "events": [
-      "NetworkEvents.dataReceived",
-      "ClientEvents.tick"
+      "ForgeEvents.onEvent",
+      "NetworkEvents.dataReceived"
     ],
     "status": "Example",
     "mod": "General",
@@ -6403,8 +6409,8 @@
       "server"
     ],
     "events": [
-      "NetworkEvents.dataReceived",
-      "ClientEvents.tick"
+      "ForgeEvents.onEvent",
+      "NetworkEvents.dataReceived"
     ],
     "status": "Example",
     "mod": "General",
@@ -6783,8 +6789,7 @@
       "server"
     ],
     "events": [
-      "ServerEvents.recipes",
-      "ServerEvents.loaded"
+      "ServerEvents.recipes"
     ],
     "status": "Example",
     "mod": "General",
@@ -7025,7 +7030,8 @@
       "client"
     ],
     "events": [
-      "ClientEvents.paintScreen"
+      "ClientEvents.paintScreen",
+      "ClientEvents.tick"
     ],
     "status": "Example",
     "mod": "General",
@@ -7040,7 +7046,8 @@
       "client"
     ],
     "events": [
-      "ClientEvents.paintScreen"
+      "ClientEvents.paintScreen",
+      "ClientEvents.tick"
     ],
     "status": "Example",
     "mod": "General",
@@ -7070,8 +7077,7 @@
       "startup"
     ],
     "events": [
-      "ClientEvents.init",
-      "ClientEvents.tick"
+      "ClientEvents.init"
     ],
     "status": "Example",
     "mod": "General",
@@ -7101,8 +7107,7 @@
       "startup"
     ],
     "events": [
-      "StartupEvents.registry",
-      "ServerEvents.tags"
+      "StartupEvents.registry"
     ],
     "status": "Example",
     "mod": "General",
@@ -7132,8 +7137,7 @@
       "server"
     ],
     "events": [
-      "EntityEvents.drops",
-      "EntityEvents.spawned"
+      "EntityEvents.drops"
     ],
     "status": "Example",
     "mod": "General",
@@ -7631,8 +7635,7 @@
       "startup"
     ],
     "events": [
-      "StartupEvents.registry",
-      "ClientEvents.tick"
+      "StartupEvents.registry"
     ],
     "status": "Example",
     "mod": "General",
@@ -7861,7 +7864,8 @@
       "client"
     ],
     "events": [
-      "ClientEvents.leftDebugInfo"
+      "ClientEvents.leftDebugInfo",
+      "ClientEvents.tick"
     ],
     "status": "Example",
     "mod": "General",
@@ -8129,8 +8133,7 @@
     ],
     "events": [
       "StartupEvents.registry",
-      "ClientEvents.init",
-      "ClientEvents.tick"
+      "ClientEvents.init"
     ],
     "status": "Example",
     "mod": "General",
@@ -8190,8 +8193,7 @@
       "server"
     ],
     "events": [
-      "ServerEvents.recipes",
-      "ServerEvents.loaded"
+      "ServerEvents.recipes"
     ],
     "status": "Example",
     "mod": "General",
@@ -8270,8 +8272,7 @@
       "server"
     ],
     "events": [
-      "ServerEvents.recipes",
-      "ServerEvents.loaded"
+      "ServerEvents.recipes"
     ],
     "status": "Example",
     "mod": "General",
@@ -8286,8 +8287,7 @@
       "server"
     ],
     "events": [
-      "ServerEvents.recipes",
-      "ServerEvents.loaded"
+      "ServerEvents.recipes"
     ],
     "status": "Example",
     "mod": "General",
@@ -8423,8 +8423,7 @@
       "startup"
     ],
     "events": [
-      "StartupEvents.registry",
-      "BlockEvents.detectorChanged"
+      "StartupEvents.registry"
     ],
     "status": "Example",
     "mod": "General",
@@ -9266,7 +9265,9 @@
       "server"
     ],
     "events": [
-      "LevelEvents.beforeExplosion"
+      "LevelEvents.beforeExplosion",
+      "LevelEvents.afterExplosion",
+      "ServerEvents.loaded"
     ],
     "status": "Example",
     "mod": "General",
@@ -9281,7 +9282,9 @@
       "server"
     ],
     "events": [
-      "LevelEvents.afterExplosion"
+      "LevelEvents.afterExplosion",
+      "LevelEvents.beforeExplosion",
+      "ServerEvents.loaded"
     ],
     "status": "Example",
     "mod": "General",
@@ -9311,7 +9314,9 @@
       "server"
     ],
     "events": [
-      "LevelEvents.afterExplosion"
+      "LevelEvents.afterExplosion",
+      "LevelEvents.beforeExplosion",
+      "ServerEvents.loaded"
     ],
     "status": "Example",
     "mod": "General",
@@ -9387,7 +9392,8 @@
       "server"
     ],
     "events": [
-      "LevelEvents.afterExplosion"
+      "LevelEvents.afterExplosion",
+      "NetworkEvents.dataReceived"
     ],
     "status": "Example",
     "mod": "General",
@@ -10050,7 +10056,6 @@
       "client"
     ],
     "events": [
-      "ServerEvents.recipes",
       "ClientEvents.tick"
     ],
     "status": "Example",
@@ -10969,8 +10974,7 @@
       "startup"
     ],
     "events": [
-      "StartupEvents.registry",
-      "ServerEvents.loaded"
+      "StartupEvents.registry"
     ],
     "status": "Example",
     "mod": "General",
@@ -10985,8 +10989,7 @@
       "startup"
     ],
     "events": [
-      "StartupEvents.registry",
-      "ServerEvents.loaded"
+      "StartupEvents.registry"
     ],
     "status": "Example",
     "mod": "General",
@@ -11002,8 +11005,8 @@
       "server"
     ],
     "events": [
-      "NetworkEvents.dataReceived",
-      "ClientEvents.tick"
+      "ForgeEvents.onEvent",
+      "NetworkEvents.dataReceived"
     ],
     "status": "Example",
     "mod": "General",
@@ -11019,8 +11022,8 @@
       "server"
     ],
     "events": [
-      "NetworkEvents.dataReceived",
-      "ClientEvents.tick"
+      "ForgeEvents.onEvent",
+      "NetworkEvents.dataReceived"
     ],
     "status": "Example",
     "mod": "General",
@@ -11131,8 +11134,7 @@
       "startup"
     ],
     "events": [
-      "StartupEvents.recipeSchemaRegistry",
-      "ServerEvents.recipes"
+      "StartupEvents.recipeSchemaRegistry"
     ],
     "status": "Example",
     "mod": "General",
@@ -11147,8 +11149,9 @@
       "startup"
     ],
     "events": [
-      "NetworkEvents.dataReceived",
-      "ClientEvents.tick"
+      "Hooks.overrideCreation",
+      "Hooks.added",
+      "Hooks.removed"
     ],
     "status": "Example",
     "mod": "General",
@@ -11163,8 +11166,9 @@
       "startup"
     ],
     "events": [
-      "NetworkEvents.dataReceived",
-      "ClientEvents.tick"
+      "Hooks.added",
+      "Hooks.overrideCreation",
+      "Hooks.removed"
     ],
     "status": "Example",
     "mod": "General",
@@ -11179,8 +11183,9 @@
       "startup"
     ],
     "events": [
-      "NetworkEvents.dataReceived",
-      "ClientEvents.tick"
+      "Hooks.removed",
+      "Hooks.overrideCreation",
+      "Hooks.added"
     ],
     "status": "Example",
     "mod": "General",
@@ -11300,9 +11305,7 @@
       "server"
     ],
     "events": [
-      "ServerEvents.tags",
-      "ServerEvents.recipes",
-      "ServerEvents.loaded"
+      "ServerEvents.tags"
     ],
     "status": "Example",
     "mod": "General",
@@ -11332,8 +11335,7 @@
       "startup"
     ],
     "events": [
-      "StartupEvents.recipeSchemaRegistry",
-      "ServerEvents.recipes"
+      "StartupEvents.recipeSchemaRegistry"
     ],
     "status": "Example",
     "mod": "General",
@@ -11348,8 +11350,7 @@
       "startup"
     ],
     "events": [
-      "StartupEvents.registry",
-      "ServerEvents.loaded"
+      "StartupEvents.registry"
     ],
     "status": "Example",
     "mod": "General",
@@ -11472,8 +11473,7 @@
       "startup"
     ],
     "events": [
-      "StartupEvents.registry",
-      "ServerEvents.loaded"
+      "StartupEvents.registry"
     ],
     "status": "Example",
     "mod": "General",
@@ -11518,8 +11518,7 @@
       "startup"
     ],
     "events": [
-      "ServerEvents.loaded",
-      "ServerEvents.tick"
+      "ForgeModEvents.onEvent"
     ],
     "status": "Example",
     "mod": "General",
@@ -11534,8 +11533,8 @@
       "startup"
     ],
     "events": [
-      "ServerEvents.loaded",
-      "ServerEvents.tick"
+      "ForgeModEvents.onEvent",
+      "ForgeEvents.onEvent"
     ],
     "status": "Example",
     "mod": "General",
@@ -11550,7 +11549,7 @@
       "startup"
     ],
     "events": [
-      "ClientEvents.tick"
+      "ForgeModEvents.onEvent"
     ],
     "status": "Example",
     "mod": "General",
@@ -11739,8 +11738,7 @@
       "startup"
     ],
     "events": [
-      "StartupEvents.registry",
-      "ServerEvents.loaded"
+      "StartupEvents.registry"
     ],
     "status": "Example",
     "mod": "General",
@@ -11755,8 +11753,7 @@
       "startup"
     ],
     "events": [
-      "StartupEvents.registry",
-      "ServerEvents.loaded"
+      "StartupEvents.registry"
     ],
     "status": "Example",
     "mod": "General",
@@ -11846,8 +11843,7 @@
       "server"
     ],
     "events": [
-      "NetworkEvents.dataReceived",
-      "ClientEvents.tick"
+      "NetworkEvents.dataReceived"
     ],
     "status": "Example",
     "mod": "General",
@@ -11862,8 +11858,7 @@
       "server"
     ],
     "events": [
-      "NetworkEvents.dataReceived",
-      "ClientEvents.tick"
+      "NetworkEvents.dataReceived"
     ],
     "status": "Example",
     "mod": "General",
@@ -11878,8 +11873,7 @@
       "server"
     ],
     "events": [
-      "NetworkEvents.dataReceived",
-      "ClientEvents.tick"
+      "NetworkEvents.dataReceived"
     ],
     "status": "Example",
     "mod": "General",
@@ -11910,8 +11904,8 @@
       "server"
     ],
     "events": [
-      "NetworkEvents.dataReceived",
-      "ClientEvents.tick"
+      "ForgeEvents.onEvent",
+      "NetworkEvents.dataReceived"
     ],
     "status": "Example",
     "mod": "General",
@@ -11927,8 +11921,8 @@
       "server"
     ],
     "events": [
-      "NetworkEvents.dataReceived",
-      "ClientEvents.tick"
+      "ForgeEvents.onEvent",
+      "NetworkEvents.dataReceived"
     ],
     "status": "Example",
     "mod": "General",
@@ -11944,8 +11938,8 @@
       "server"
     ],
     "events": [
-      "NetworkEvents.dataReceived",
-      "ClientEvents.tick"
+      "ForgeEvents.onEvent",
+      "NetworkEvents.dataReceived"
     ],
     "status": "Example",
     "mod": "General",
@@ -11961,8 +11955,8 @@
       "server"
     ],
     "events": [
-      "NetworkEvents.dataReceived",
-      "ClientEvents.tick"
+      "ForgeEvents.onEvent",
+      "NetworkEvents.dataReceived"
     ],
     "status": "Example",
     "mod": "General",
@@ -11978,8 +11972,7 @@
     ],
     "events": [
       "ServerEvents.recipes",
-      "NetworkEvents.dataReceived",
-      "ClientEvents.tick"
+      "NetworkEvents.dataReceived"
     ],
     "status": "Example",
     "mod": "General",
@@ -11994,7 +11987,6 @@
       "client"
     ],
     "events": [
-      "PlayerEvents.loggedIn",
       "ClientEvents.tick"
     ],
     "status": "Example",
@@ -12010,7 +12002,6 @@
       "client"
     ],
     "events": [
-      "PlayerEvents.loggedIn",
       "ClientEvents.tick"
     ],
     "status": "Example",
@@ -12026,7 +12017,6 @@
       "client"
     ],
     "events": [
-      "PlayerEvents.loggedIn",
       "ClientEvents.tick"
     ],
     "status": "Example",
@@ -12042,7 +12032,6 @@
       "client"
     ],
     "events": [
-      "PlayerEvents.loggedIn",
       "ClientEvents.tick"
     ],
     "status": "Example",
@@ -12058,7 +12047,6 @@
       "client"
     ],
     "events": [
-      "PlayerEvents.loggedIn",
       "ClientEvents.tick"
     ],
     "status": "Example",
@@ -12074,7 +12062,6 @@
       "client"
     ],
     "events": [
-      "PlayerEvents.loggedIn",
       "ClientEvents.tick"
     ],
     "status": "Example",
@@ -12091,7 +12078,6 @@
       "client"
     ],
     "events": [
-      "PlayerEvents.loggedIn",
       "ClientEvents.tick"
     ],
     "status": "Example",
@@ -12108,7 +12094,6 @@
       "client"
     ],
     "events": [
-      "PlayerEvents.loggedIn",
       "ClientEvents.tick"
     ],
     "status": "Example",
@@ -12125,7 +12110,6 @@
       "client"
     ],
     "events": [
-      "PlayerEvents.loggedIn",
       "ClientEvents.tick"
     ],
     "status": "Example",
@@ -12142,8 +12126,7 @@
     ],
     "events": [
       "ServerEvents.highPriorityData",
-      "NetworkEvents.dataReceived",
-      "ClientEvents.tick"
+      "NetworkEvents.dataReceived"
     ],
     "status": "Example",
     "mod": "General",
@@ -12159,8 +12142,7 @@
     ],
     "events": [
       "ServerEvents.highPriorityData",
-      "NetworkEvents.dataReceived",
-      "ClientEvents.tick"
+      "NetworkEvents.dataReceived"
     ],
     "status": "Example",
     "mod": "General",
@@ -12176,8 +12158,7 @@
     ],
     "events": [
       "ServerEvents.highPriorityData",
-      "NetworkEvents.dataReceived",
-      "ClientEvents.tick"
+      "NetworkEvents.dataReceived"
     ],
     "status": "Example",
     "mod": "General",
@@ -12192,8 +12173,6 @@
       "client"
     ],
     "events": [
-      "ServerEvents.recipes",
-      "NetworkEvents.dataReceived",
       "ClientEvents.tick"
     ],
     "status": "Example",
@@ -12209,8 +12188,7 @@
       "server"
     ],
     "events": [
-      "NetworkEvents.dataReceived",
-      "ClientEvents.tick"
+      "NetworkEvents.dataReceived"
     ],
     "status": "Example",
     "mod": "General",
@@ -12225,8 +12203,7 @@
       "server"
     ],
     "events": [
-      "NetworkEvents.dataReceived",
-      "ClientEvents.tick"
+      "NetworkEvents.dataReceived"
     ],
     "status": "Example",
     "mod": "General",
@@ -12241,8 +12218,7 @@
       "server"
     ],
     "events": [
-      "NetworkEvents.dataReceived",
-      "ClientEvents.tick"
+      "NetworkEvents.dataReceived"
     ],
     "status": "Example",
     "mod": "General",
@@ -12258,9 +12234,7 @@
     ],
     "events": [
       "StartupEvents.init",
-      "StartupEvents.registry",
-      "NetworkEvents.dataReceived",
-      "ClientEvents.tick"
+      "StartupEvents.registry"
     ],
     "status": "Example",
     "mod": "General",
@@ -12276,7 +12250,7 @@
       "client"
     ],
     "events": [
-      "PlayerEvents.loggedIn",
+      "ForgeEvents.onEvent",
       "ClientEvents.tick"
     ],
     "status": "Example",
@@ -12291,10 +12265,7 @@
     "sides": [
       "server"
     ],
-    "events": [
-      "NetworkEvents.dataReceived",
-      "ClientEvents.tick"
-    ],
+    "events": [],
     "status": "Example",
     "mod": "General",
     "issues": false,
@@ -12307,10 +12278,7 @@
     "sides": [
       "server"
     ],
-    "events": [
-      "NetworkEvents.dataReceived",
-      "ClientEvents.tick"
-    ],
+    "events": [],
     "status": "Example",
     "mod": "General",
     "issues": false,
@@ -12323,10 +12291,7 @@
     "sides": [
       "server"
     ],
-    "events": [
-      "NetworkEvents.dataReceived",
-      "ClientEvents.tick"
-    ],
+    "events": [],
     "status": "Example",
     "mod": "General",
     "issues": false,
@@ -12339,10 +12304,7 @@
     "sides": [
       "server"
     ],
-    "events": [
-      "NetworkEvents.dataReceived",
-      "ClientEvents.tick"
-    ],
+    "events": [],
     "status": "Example",
     "mod": "General",
     "issues": false,
@@ -12449,8 +12411,7 @@
       "server"
     ],
     "events": [
-      "ServerEvents.loaded",
-      "ClientEvents.tick"
+      "ServerEvents.loaded"
     ],
     "status": "Example",
     "mod": "General",
@@ -12465,8 +12426,7 @@
       "startup"
     ],
     "events": [
-      "StartupEvents.registry",
-      "ServerEvents.loaded"
+      "StartupEvents.registry"
     ],
     "status": "Example",
     "mod": "General",
@@ -12481,9 +12441,7 @@
       "startup"
     ],
     "events": [
-      "StartupEvents.registry",
-      "ServerEvents.loaded",
-      "ClientEvents.tick"
+      "StartupEvents.registry"
     ],
     "status": "Example",
     "mod": "General",
@@ -12498,9 +12456,7 @@
       "server"
     ],
     "events": [
-      "PlayerEvents.chat",
-      "PlayerEvents.decorateChat",
-      "ClientEvents.tick"
+      "PlayerEvents.chat"
     ],
     "status": "Example",
     "mod": "General",
@@ -12515,9 +12471,7 @@
       "server"
     ],
     "events": [
-      "PlayerEvents.chat",
-      "PlayerEvents.decorateChat",
-      "ClientEvents.tick"
+      "PlayerEvents.decorateChat"
     ],
     "status": "Example",
     "mod": "General",
@@ -12747,9 +12701,7 @@
       "server"
     ],
     "events": [
-      "PlayerEvents.advancement",
-      "ServerEvents.customCommand",
-      "NetworkEvents.dataReceived"
+      "PlayerEvents.advancement"
     ],
     "status": "Example",
     "mod": "General",
@@ -12764,8 +12716,6 @@
       "server"
     ],
     "events": [
-      "PlayerEvents.advancement",
-      "ServerEvents.customCommand",
       "NetworkEvents.dataReceived"
     ],
     "status": "Example",
@@ -12812,8 +12762,7 @@
       "startup"
     ],
     "events": [
-      "StartupEvents.recipeSchemaRegistry",
-      "ServerEvents.loaded"
+      "StartupEvents.recipeSchemaRegistry"
     ],
     "status": "Example",
     "mod": "General",
@@ -12907,8 +12856,7 @@
       "startup"
     ],
     "events": [
-      "StartupEvents.recipeSchemaRegistry",
-      "ServerEvents.loaded"
+      "StartupEvents.recipeSchemaRegistry"
     ],
     "status": "Example",
     "mod": "General",
@@ -12924,8 +12872,7 @@
     ],
     "events": [
       "ServerEvents.tags",
-      "ServerEvents.loaded",
-      "ClientEvents.highPriorityAssets"
+      "ServerEvents.loaded"
     ],
     "status": "Example",
     "mod": "General",
@@ -12955,8 +12902,7 @@
       "startup"
     ],
     "events": [
-      "StartupEvents.registry",
-      "ServerEvents.loaded"
+      "StartupEvents.registry"
     ],
     "status": "Example",
     "mod": "General",
@@ -12971,11 +12917,7 @@
       "server"
     ],
     "events": [
-      "ServerEvents.chestLootTables",
-      "ServerEvents.genericLootTables",
-      "ServerEvents.fishingLootTables",
-      "ServerEvents.giftLootTables",
-      "ServerEvents.loaded"
+      "ServerEvents.chestLootTables"
     ],
     "status": "Example",
     "mod": "General",
@@ -13007,8 +12949,7 @@
       "startup"
     ],
     "events": [
-      "WorldgenEvents.add",
-      "ServerEvents.loaded"
+      "WorldgenEvents.add"
     ],
     "status": "Example",
     "mod": "General",
@@ -13103,9 +13044,7 @@
     "sides": [
       "client"
     ],
-    "events": [
-      "ClientEvents.tick"
-    ],
+    "events": [],
     "status": "Example",
     "mod": "General",
     "issues": false,
@@ -13119,8 +13058,7 @@
       "client"
     ],
     "events": [
-      "ClientEvents.highPriorityAssets",
-      "ClientEvents.tick"
+      "ClientEvents.highPriorityAssets"
     ],
     "status": "Example",
     "mod": "General",
@@ -13135,8 +13073,7 @@
       "client"
     ],
     "events": [
-      "ClientEvents.highPriorityAssets",
-      "ClientEvents.tick"
+      "ClientEvents.highPriorityAssets"
     ],
     "status": "Example",
     "mod": "General",
@@ -13151,8 +13088,7 @@
       "client"
     ],
     "events": [
-      "ClientEvents.highPriorityAssets",
-      "ClientEvents.tick"
+      "ClientEvents.highPriorityAssets"
     ],
     "status": "Example",
     "mod": "General",
@@ -13167,8 +13103,7 @@
       "client"
     ],
     "events": [
-      "ClientEvents.highPriorityAssets",
-      "ClientEvents.tick"
+      "ClientEvents.highPriorityAssets"
     ],
     "status": "Example",
     "mod": "General",
@@ -13217,8 +13152,7 @@
       "startup"
     ],
     "events": [
-      "StartupEvents.recipeSchemaRegistry",
-      "ServerEvents.recipes"
+      "StartupEvents.recipeSchemaRegistry"
     ],
     "status": "Example",
     "mod": "General",
@@ -13355,8 +13289,7 @@
       "server"
     ],
     "events": [
-      "ServerEvents.loaded",
-      "ClientEvents.tick"
+      "ServerEvents.loaded"
     ],
     "status": "Example",
     "mod": "General",
@@ -13794,8 +13727,7 @@
       "startup"
     ],
     "events": [
-      "StartupEvents.recipeSchemaRegistry",
-      "ServerEvents.loaded"
+      "StartupEvents.recipeSchemaRegistry"
     ],
     "status": "Example",
     "mod": "General",
@@ -13810,8 +13742,7 @@
       "startup"
     ],
     "events": [
-      "StartupEvents.recipeSchemaRegistry",
-      "ServerEvents.loaded"
+      "StartupEvents.recipeSchemaRegistry"
     ],
     "status": "Example",
     "mod": "General",
@@ -13841,8 +13772,7 @@
       "startup"
     ],
     "events": [
-      "StartupEvents.recipeSchemaRegistry",
-      "ServerEvents.loaded"
+      "StartupEvents.recipeSchemaRegistry"
     ],
     "status": "Example",
     "mod": "General",
@@ -13857,8 +13787,7 @@
       "startup"
     ],
     "events": [
-      "StartupEvents.recipeSchemaRegistry",
-      "ServerEvents.loaded"
+      "StartupEvents.recipeSchemaRegistry"
     ],
     "status": "Example",
     "mod": "General",
@@ -13966,7 +13895,6 @@
       "client"
     ],
     "events": [
-      "NetworkEvents.dataReceived",
       "ClientEvents.tick"
     ],
     "status": "Example",
@@ -13982,8 +13910,7 @@
       "server"
     ],
     "events": [
-      "NetworkEvents.dataReceived",
-      "ClientEvents.tick"
+      "NetworkEvents.dataReceived"
     ],
     "status": "Example",
     "mod": "General",
@@ -13998,8 +13925,7 @@
       "server"
     ],
     "events": [
-      "NetworkEvents.dataReceived",
-      "ClientEvents.tick"
+      "NetworkEvents.dataReceived"
     ],
     "status": "Example",
     "mod": "General",
@@ -14014,8 +13940,7 @@
       "server"
     ],
     "events": [
-      "NetworkEvents.dataReceived",
-      "ClientEvents.tick"
+      "NetworkEvents.dataReceived"
     ],
     "status": "Example",
     "mod": "General",
@@ -14060,8 +13985,7 @@
       "server"
     ],
     "events": [
-      "ServerEvents.recipes",
-      "ServerEvents.loaded"
+      "ServerEvents.recipes"
     ],
     "status": "Example",
     "mod": "General",
@@ -14122,8 +14046,7 @@
       "startup"
     ],
     "events": [
-      "StartupEvents.registry",
-      "ServerEvents.loaded"
+      "StartupEvents.registry"
     ],
     "status": "Example",
     "mod": "General",
@@ -14423,8 +14346,7 @@
       "server"
     ],
     "events": [
-      "ServerEvents.genericLootTables",
-      "ServerEvents.loaded"
+      "ServerEvents.genericLootTables"
     ],
     "status": "Example",
     "mod": "General",
@@ -14485,8 +14407,7 @@
     ],
     "events": [
       "StartupEvents.registry",
-      "StartupEvents.recipeSchemaRegistry",
-      "ServerEvents.loaded"
+      "StartupEvents.recipeSchemaRegistry"
     ],
     "status": "Example",
     "mod": "General",
@@ -14502,8 +14423,7 @@
     ],
     "events": [
       "StartupEvents.registry",
-      "StartupEvents.recipeSchemaRegistry",
-      "ServerEvents.loaded"
+      "StartupEvents.recipeSchemaRegistry"
     ],
     "status": "Example",
     "mod": "General",
@@ -14548,8 +14468,8 @@
       "client"
     ],
     "events": [
-      "ClientEvents.tick",
-      "ClientEvents.paintScreen"
+      "ClientEvents.paintScreen",
+      "ClientEvents.tick"
     ],
     "status": "Example",
     "mod": "General",
@@ -14564,8 +14484,8 @@
       "client"
     ],
     "events": [
-      "ClientEvents.tick",
-      "ClientEvents.paintScreen"
+      "ClientEvents.paintScreen",
+      "ClientEvents.tick"
     ],
     "status": "Example",
     "mod": "General",
@@ -14580,8 +14500,7 @@
       "startup"
     ],
     "events": [
-      "StartupEvents.modifyCreativeTab",
-      "ClientEvents.tick"
+      "StartupEvents.modifyCreativeTab"
     ],
     "status": "Example",
     "mod": "General",
@@ -14612,9 +14531,7 @@
       "server"
     ],
     "events": [
-      "ServerEvents.recipes",
-      "NetworkEvents.dataReceived",
-      "ClientEvents.tick"
+      "NetworkEvents.dataReceived"
     ],
     "status": "Example",
     "mod": "General",
@@ -14691,8 +14608,7 @@
       "startup"
     ],
     "events": [
-      "StartupEvents.registry",
-      "ServerEvents.loaded"
+      "StartupEvents.registry"
     ],
     "status": "Example",
     "mod": "General",
@@ -14753,8 +14669,7 @@
       "startup"
     ],
     "events": [
-      "WorldgenEvents.remove",
-      "ServerEvents.loaded"
+      "WorldgenEvents.remove"
     ],
     "status": "Example",
     "mod": "General",
@@ -14859,8 +14774,7 @@
       "server"
     ],
     "events": [
-      "ServerEvents.loaded",
-      "ClientEvents.tick"
+      "ServerEvents.loaded"
     ],
     "status": "Example",
     "mod": "General",
@@ -14890,15 +14804,7 @@
       "server"
     ],
     "events": [
-      "LevelEvents.tick",
-      "PlayerEvents.tick",
-      "EntityEvents.spawned",
-      "PlayerEvents.inventoryChanged",
-      "ItemEvents.dropped",
-      "ItemEvents.canPickUp",
-      "ItemEvents.pickedUp",
-      "NetworkEvents.dataReceived",
-      "ClientEvents.tick"
+      "PlayerEvents.inventoryChanged"
     ],
     "status": "Example",
     "mod": "General",
@@ -14913,15 +14819,7 @@
       "server"
     ],
     "events": [
-      "LevelEvents.tick",
-      "PlayerEvents.tick",
-      "EntityEvents.spawned",
-      "PlayerEvents.inventoryChanged",
-      "ItemEvents.dropped",
-      "ItemEvents.canPickUp",
-      "ItemEvents.pickedUp",
-      "NetworkEvents.dataReceived",
-      "ClientEvents.tick"
+      "LevelEvents.tick"
     ],
     "status": "Example",
     "mod": "General",
@@ -14936,13 +14834,7 @@
       "server"
     ],
     "events": [
-      "PlayerEvents.inventoryOpened",
-      "PlayerEvents.inventoryClosed",
-      "PlayerEvents.chestOpened",
-      "PlayerEvents.chestClosed",
-      "BlockEvents.rightClicked",
-      "NetworkEvents.dataReceived",
-      "ClientEvents.tick"
+      "BlockEvents.rightClicked"
     ],
     "status": "Example",
     "mod": "General",
@@ -14959,8 +14851,7 @@
     "events": [
       "ItemEvents.rightClicked",
       "ItemEvents.foodEaten",
-      "NetworkEvents.dataReceived",
-      "ClientEvents.tick"
+      "NetworkEvents.dataReceived"
     ],
     "status": "Example",
     "mod": "General",
@@ -14976,14 +14867,8 @@
       "server"
     ],
     "events": [
-      "BlockEvents.detectorChanged",
-      "BlockEvents.detectorPowered",
-      "BlockEvents.detectorUnpowered",
-      "LevelEvents.beforeExplosion",
-      "LevelEvents.afterExplosion",
-      "NetworkEvents.dataReceived",
-      "ClientEvents.tick",
-      "StartupEvents.registry"
+      "StartupEvents.registry",
+      "LevelEvents.beforeExplosion"
     ],
     "status": "Example",
     "mod": "General",
@@ -14998,13 +14883,7 @@
       "server"
     ],
     "events": [
-      "EntityEvents.spawned",
-      "ItemEvents.entityInteracted",
-      "EntityEvents.hurt",
-      "EntityEvents.death",
-      "EntityEvents.drops",
-      "NetworkEvents.dataReceived",
-      "ClientEvents.tick"
+      "EntityEvents.spawned"
     ],
     "status": "Example",
     "mod": "General",
@@ -15019,13 +14898,7 @@
       "server"
     ],
     "events": [
-      "EntityEvents.spawned",
-      "ItemEvents.entityInteracted",
-      "EntityEvents.hurt",
-      "EntityEvents.death",
-      "EntityEvents.drops",
-      "NetworkEvents.dataReceived",
-      "ClientEvents.tick"
+      "ItemEvents.entityInteracted"
     ],
     "status": "Example",
     "mod": "General",
@@ -15040,12 +14913,7 @@
       "server"
     ],
     "events": [
-      "BlockEvents.placed",
-      "BlockEvents.leftClicked",
-      "BlockEvents.broken",
-      "ItemEvents.destroyed",
-      "NetworkEvents.dataReceived",
-      "ClientEvents.tick"
+      "BlockEvents.leftClicked"
     ],
     "status": "Example",
     "mod": "General",
@@ -15063,8 +14931,7 @@
       "EntityEvents.checkSpawn",
       "EntityEvents.spawned",
       "BlockEvents.farmlandTrampled",
-      "NetworkEvents.dataReceived",
-      "ClientEvents.tick"
+      "NetworkEvents.dataReceived"
     ],
     "status": "Example",
     "mod": "General",
@@ -15081,8 +14948,7 @@
     "events": [
       "ItemEvents.crafted",
       "ItemEvents.smelted",
-      "NetworkEvents.dataReceived",
-      "ClientEvents.tick"
+      "NetworkEvents.dataReceived"
     ],
     "status": "Example",
     "mod": "General",
@@ -15099,8 +14965,7 @@
     "events": [
       "ItemEvents.crafted",
       "ItemEvents.smelted",
-      "NetworkEvents.dataReceived",
-      "ClientEvents.tick"
+      "NetworkEvents.dataReceived"
     ],
     "status": "Example",
     "mod": "General",
@@ -15163,9 +15028,7 @@
       "client"
     ],
     "events": [
-      "ServerEvents.recipes",
-      "ClientEvents.tick",
-      "PlayerEvents.loggedIn"
+      "ClientEvents.tick"
     ],
     "status": "Example",
     "mod": "General",
@@ -15225,8 +15088,6 @@
       "client"
     ],
     "events": [
-      "ServerEvents.recipes",
-      "NetworkEvents.dataReceived",
       "ClientEvents.tick"
     ],
     "status": "Example",

@@ -12,6 +12,12 @@ section: Addons
 
 **Folder** [`kubejs/server_scripts/`](../../server/index.md)
 
+## Syntax
+
+`.matchWeather(raining, thundering)` requires both flags to be false here. The JSON condition uses chance 1 and the pool rolls once.
+
+## Example
+
 ```javascript
 LootJS.modifiers(event => {
 	// Configure a modifier for matching loot tables.
@@ -26,5 +32,7 @@ LootJS.modifiers(event => {
 		})
 })
 ```
+
+## What it does
 
 The clear-weather bonus chest roll gains four bones. A separate rain-only modifier contributes nothing to that roll. The base loot table remains unchanged.

@@ -1,0 +1,46 @@
+---
+title: "Choose still and flowing fluid textures"
+topic_id: core.startup.fluid-textures
+kind: guide
+folders:
+  - startup_scripts
+examples:
+  - core.startup.fluid-textures.example1
+---
+
+Save this in `kubejs/startup_scripts/fluid-textures.js`. Restart Minecraft and open a world.
+
+## Syntax
+
+`stream.stillTexture(still).flowingTexture(flowing)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `still` | `'minecraft:block/water_still'` | Source sprite for still fluid. |
+| `flowing` | `'minecraft:block/water_flow'` | Source sprite for flowing fluid. |
+
+## Example
+
+```javascript
+// Register a fluid at startup.
+StartupEvents.registry('fluid', event => {
+	// Start a new fluid named blue_stream.
+	const stream = event.create('blue_stream')
+	// Use vanilla water sprites and tint them blue.
+	stream.stillTexture('minecraft:block/water_still')
+		.flowingTexture('minecraft:block/water_flow')
+		.tint(0x0000FF)
+		.translucent()
+})
+```
+
+## What it does
+
+The builder uses the two water sprites as inputs. `tint(0x0000FF)` selects blue. The client looks up generated sprites in the block atlas.
+
+| Fluid state | Sprite found in the atlas |
+| --- | --- |
+| Still | `kubejs:block/generated/blue_stream_still` |
+| Flowing | `kubejs:block/generated/blue_stream_flow` |
+
+The source and generated IDs differ even when the fluid uses vanilla textures.

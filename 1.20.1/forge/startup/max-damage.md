@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/max-damage.js`. Restart the server.
 
+## Syntax
+
+`item.maxDamage` sets the existing hoe’s durability limit.
+
+## Example
+
 ```javascript
 // Change an existing item at startup.
 ItemEvents.modification(event => {

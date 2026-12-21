@@ -16,6 +16,21 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+Check for coal before calling `removeItem`. After `addItem`, compare the number of item entities with the original count before increasing XP.
+
+`BlockEvents.drops(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:coal_ore'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `BlockEvents.drops` fires. |
+
+`event.containsItem('minecraft:coal')`
+
+## Example
+
 ```javascript
 // Handle BlockEvents.drops with the callback below.
 // Filter, event handler.
@@ -24,16 +39,16 @@ BlockEvents.drops('minecraft:coal_ore', event => {
 		return
 	if (event.tool.id !== 'minecraft:iron_pickaxe') return
 	if (!event.containsItem('minecraft:coal')) return
-	// Get old xp from this event.
+	// Save the original XP reward.
 	const oldXp = event.xp
-	// Store the size result in count.
+	// Count the drops before changing them.
 	const count = event.items.size()
-	// Remove item using the values below.
+	// Remove the coal from the drops.
 	event.removeItem('minecraft:coal')
-	// Add item using the values below.
+	// Drop a diamond hoe in its place.
 	event.addItem('minecraft:diamond_hoe')
 	if (!event.containsItem('minecraft:coal') && event.itemEntities.size() === count) {
-		// Set xp using the values below.
+		// Add two points to the original XP reward.
 		event.xp = oldXp + 2
 	}
 })

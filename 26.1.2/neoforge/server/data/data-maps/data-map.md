@@ -15,10 +15,16 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`compost.keys().count()` counts mapped keys. Compare it with `compost.byKey().size()` to check the backing map.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the of result in items.
+	// Open the item registry.
 	const items = Registry.of('minecraft:item')
 	// Store the data map result in compost.
 	const compost = items.getDataMap('neoforge:compostables')

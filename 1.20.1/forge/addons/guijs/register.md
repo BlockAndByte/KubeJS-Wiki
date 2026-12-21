@@ -14,13 +14,20 @@ Requires [GuiJS 1.0](https://www.curseforge.com/minecraft/mc-mods/guijs/files/78
 
 `kubejs/startup_scripts/guijs_register.js`
 
-## What it does
+## Syntax
 
-Restart Minecraft after registering the ID. Use the same ID in the client script on the [screen layout page](screen.md).
+Inside `GUIEvents.registerUI`, use `event.gui(id)` to register the ID that the client layout will use.
+
+## Example
 
 ```javascript
 // Register a named screen.
 GUIEvents.registerUI(event => {
+	// Reserve the orchard screen ID.
 	event.gui('example:orchard')
 })
 ```
+
+## What it does
+
+Restart Minecraft after registering the ID. Use the same ID in the client script on the [screen layout page](screen.md).

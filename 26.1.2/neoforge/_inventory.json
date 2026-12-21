@@ -651,7 +651,7 @@
     ],
     "status": "Example",
     "mod": "KubeJS Ender IO",
-    "issues": false,
+    "issues": true,
     "examples": 1
   },
   "addon.kubejs-enderio.enderio-sag-flags": {
@@ -1018,7 +1018,7 @@
     ],
     "status": "Example",
     "mod": "ExDeorumKJS",
-    "issues": false,
+    "issues": true,
     "examples": 1
   },
   "addon.kubejs-ex-deorum.exdeorumkjs-hammer": {
@@ -2225,7 +2225,7 @@
     "events": [],
     "status": "Reference",
     "mod": "LootJS",
-    "issues": false,
+    "issues": true,
     "examples": 0
   },
   "addon.me-infinity-cell.meinfinitycell-fluid": {
@@ -15419,8 +15419,7 @@
       "server"
     ],
     "events": [
-      "BlockEvents.rightClicked",
-      "futureEvents.isEmpty"
+      "BlockEvents.rightClicked"
     ],
     "status": "Example",
     "mod": "Core",

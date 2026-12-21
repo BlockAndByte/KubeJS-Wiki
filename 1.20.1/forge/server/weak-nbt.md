@@ -12,12 +12,22 @@ Look for `weak-nbt` in the log.
 
 Save this in `kubejs/server_scripts/weak-nbt.js`. Start the server.
 
+## Syntax
+
+`stack.weakNBT()` builds a partial NBT filter. Test the matching and extra fields separately.
+
+## Example
+
 ```javascript
 // Match part of a stack tag.
 ServerEvents.loaded(event => {
+	// Start with an untagged stick.
 	const plain = Item.of('minecraft:stick')
+	// Require grade one.
 	const marked = plain.withNBT({ grade: 1 })
+	// Add a second field.
 	const extra = marked.withNBT({ counted: 2 })
+	// Create the partial filter.
 	const weak = marked.weakNBT()
 	// The first argument identifies the item. The second supplies its NBT.
 	const identical = Item.of('minecraft:stick', { grade: 1 })
@@ -49,4 +59,4 @@ The partial ingredient accepted a copied stick with the requested grade and a st
 
 ## Issues
 
-The ingredient from `raw.weakNBT()` rejected the original stick tagged with `{grade: 1}` but accepted `raw.copy()`. The two stacks passed `isNBTEqual`. In this case, testing the copied stack avoids the mismatch. The same behavior occurred with `IngredientHelper.weakNBT()`. Equal double tags on the original ordered compound and the copied compound gave different results. Passing the matching SNBT string also worked.
+> The ingredient from `raw.weakNBT()` rejected the original stick tagged with `{grade: 1}` but accepted `raw.copy()`. The two stacks passed `isNBTEqual`. In this case, testing the copied stack avoids the mismatch. The same behavior occurred with `IngredientHelper.weakNBT()`. Equal double tags on the original ordered compound and the copied compound gave different results. Passing the matching SNBT string also worked.

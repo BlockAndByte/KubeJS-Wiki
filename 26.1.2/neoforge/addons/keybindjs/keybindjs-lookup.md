@@ -14,6 +14,12 @@ section: Addons
 
 Read the jump mapping once after joining a world.
 
+## Syntax
+
+`KeyBindUtil.getKeyMapping(id)` expects the exact action ID. Check for a mapping before reading its category.
+
+## Example
+
 ```javascript
 // Avoid printing the mapping on every tick.
 let checkedJump = false

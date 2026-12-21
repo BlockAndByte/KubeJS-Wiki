@@ -12,14 +12,28 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/tick-duration-units.js`
 
+## Syntax
+
+`UtilsJS.getTemporalAmount(text)`
+
+Pass `8t` as a string to get a duration of eight ticks. Inspect its unit to read how long one tick lasts.
+
+## Example
+
 ```javascript
 // Read a tick duration.
 ServerEvents.loaded(event => {
+	// Access the duration parser.
 	const H = Java.loadClass('dev.latvian.mods.kubejs.util.UtilsJS')
+	// Start one second after the Unix epoch.
 	const instant = Java.loadClass('java.time.Instant').ofEpochMilli(1000)
+	// Parse eight ticks.
 	const ticks = H.getTemporalAmount('8t')
+	// Load the Java list class.
 	const List = Java.loadClass('java.util.ArrayList')
+	// Copy the units into an indexed list.
 	const units = new List(ticks.units)
+	// Select the tick unit.
 	const u = units.get(0)
 	console.info(
 		'units ' +
@@ -52,4 +66,4 @@ The Java helper `UtilsJS.getTemporalAmount("8t")` returned a tick duration. Copy
 
 ## Issues
 
-For eight ticks, `ticks()` returned 8 but `get(unit)` returned 0. Use `ticks()` for the tick count.
+> For eight ticks, `ticks()` returned 8 but `get(unit)` returned 0. Use `ticks()` for the tick count.

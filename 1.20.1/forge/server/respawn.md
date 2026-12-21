@@ -12,6 +12,16 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/respawn.js`
 
+## Syntax
+
+`PlayerEvents.respawned(callback)`
+
+Runs when `PlayerEvents.respawned` fires.
+
+The example reads `event.keepData` from the callback parameter.
+
+## Example
+
 ```javascript
 // Read a respawned player.
 PlayerEvents.respawned(event =>

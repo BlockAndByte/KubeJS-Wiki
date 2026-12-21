@@ -14,6 +14,12 @@ section: Addons
 
 Give three souls for a pig and none for a cow. Leave other entities unchanged.
 
+## Syntax
+
+In `OritechEvents.soulCollection`, inspect `event.entity` before assigning a new total to `event.soulValue` or calling `event.cancel()`.
+
+## Example
+
 ```javascript
 // Choose a soul count by entity type.
 OritechEvents.soulCollection(event => {

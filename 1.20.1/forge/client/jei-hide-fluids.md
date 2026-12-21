@@ -12,10 +12,18 @@ Requires Just Enough Items 15.75.0.244 and MezzConfig 0.7.5. Disable REI for thi
 
 Save this in `kubejs/client_scripts/jei-hide-fluids.js`. Restart Minecraft.
 
+## Syntax
+
+`event.hide(id)` hides an entry in JEI’s list. The event determines whether the ID identifies an item or a fluid.
+
+## Example
+
 ```javascript
 // Select water and lava for removal from the viewer.
 JEIEvents.hideFluids(event => {
+	// Hide water.
 	event.hide('minecraft:water')
+	// Hide lava.
 	event.hide('minecraft:lava')
 })
 ```

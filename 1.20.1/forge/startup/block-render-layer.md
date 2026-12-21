@@ -10,6 +10,16 @@ examples:
 
 Save this in `kubejs/startup_scripts/block-render-layer.js`. Restart the server.
 
+## Syntax
+
+`event.create(id)`
+
+`id` — The registry name for the new entry.
+
+Builder calls in order — `.model('minecraft:block/oak_planks')`, `.renderType('cutout')`.
+
+## Example
+
 ```javascript
 // Choose the block registry and provide a registration callback.
 StartupEvents.registry('block',event=>{

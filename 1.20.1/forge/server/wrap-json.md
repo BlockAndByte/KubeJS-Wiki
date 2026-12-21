@@ -12,13 +12,26 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/wrap-json.js`
 
+## Syntax
+
+`UtilsJS.wrap(value, mode)`
+
+Choose `LIST` for an array, `MAP` for an object or `ANY` to allow either shape.
+
+## Example
+
 ```javascript
 // Choose a JSON conversion mode.
 ServerEvents.loaded(event => {
+	// Load the Java conversion helper.
 	const U = Java.loadClass('dev.latvian.mods.kubejs.util.UtilsJS')
+	// Access the conversion modes.
 	const T = Java.loadClass('dev.latvian.mods.kubejs.util.JSObjectType')
+	// Parse a two-element array.
 	const a = JsonIO.parseRaw('[1,2]')
+	// Parse an object containing the wood type.
 	const b = JsonIO.parseRaw('{"wood":"oak"}')
+	// Compare unrestricted, map and list modes.
 	const types = [T.ANY, T.MAP, T.LIST]
 	console.info(
 		'gates ' +
@@ -48,6 +61,7 @@ ServerEvents.loaded(event => {
 				U.wrap(JsonIO.parseRaw('null'), T.ANY) == null
 			].join('/')
 	)
+	// Inspect the Java class of the stick stack.
 	const item = Item.of('minecraft:stick').getClass()
 	console.info(
 		'type ' +

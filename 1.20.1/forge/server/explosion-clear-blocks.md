@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/server_scripts/explosion-clear-blocks.js`. Start the server.
 
+## Syntax
+
+`event.removeAllAffectedBlocks()`
+
+Clear the affected blocks inside `LevelEvents.afterExplosion`. This applies to every explosion while the script is active.
+
+## Example
+
 ```javascript
 // Handle the explosion after its affected blocks are known.
 LevelEvents.afterExplosion(event=>{

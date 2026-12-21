@@ -16,6 +16,16 @@ Make the game greet you in chat when you join the world.
 
 Save this script as `kubejs/server_scripts/first-script.js`. Start the server or reopen the world, then join it. If you add the file while already playing, run `/reload` and leave and rejoin the world to trigger the login event.
 
+## Syntax
+
+`PlayerEvents.loggedIn(callback)`
+
+Receives the login event for the player who joined.
+
+`event.player.tell('Hello! Welcome to the world.')` Send the greeting to the player who joined.
+
+## Example
+
 ```javascript
 // Greet the player when they join the world.
 PlayerEvents.loggedIn(event => {

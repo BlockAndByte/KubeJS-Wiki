@@ -16,10 +16,22 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+Set `item.repairCost` to the initial repair cost value. This check reads the component without using an anvil.
+
+`event.modify(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:golden_pickaxe'` | Selects the entries to modify. |
+| `callback` | `item => { … }` | Receives the selected entry so its properties can be changed. |
+
+## Example
+
 ```javascript
-// Modify the registered content configured below.
+// Change item defaults during startup.
 ItemEvents.modification(event => {
-	// Modify the matching content using the callback below.
 	// Select minecraft:golden_pickaxe and apply the changes in the callback.
 	event.modify('minecraft:golden_pickaxe', item => {
 		item.repairCost = 5

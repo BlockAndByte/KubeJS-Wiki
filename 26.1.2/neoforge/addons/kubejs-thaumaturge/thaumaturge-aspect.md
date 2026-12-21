@@ -14,6 +14,12 @@ section: Addons
 
 Create Aer crystals and identify their aspect.
 
+## Syntax
+
+`Essentia.crystalAspect(stack)` returns the aspect ID stored on the crystal stack.
+
+## Example
+
 ```javascript
 // Run after the player enters the world.
 PlayerEvents.loggedIn(event => {

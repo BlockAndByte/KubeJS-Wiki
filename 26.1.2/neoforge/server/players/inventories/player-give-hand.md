@@ -18,6 +18,21 @@ related:
 
 Right-click an iron block with an empty main hand to receive a diamond hoe. If you’re holding anything in that hand, the script does nothing. Check the server log for the item ID.
 
+## Syntax
+
+`player.giveInHand(stack)` puts the stack in the main hand. Check that the hand is empty first.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:iron_block'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`player.giveInHand(Item.of('minecraft:diamond_hoe'))`
+
+## Example
+
 ```javascript
 // Match minecraft:iron_block, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:iron_block', event => {

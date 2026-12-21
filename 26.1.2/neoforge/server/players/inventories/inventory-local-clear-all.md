@@ -16,6 +16,18 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`inventory.clear()` empties every slot.
+
+`ServerEvents.loaded(callback)`
+
+Runs when the server finishes loading.
+
+`inventory.clear()`
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {

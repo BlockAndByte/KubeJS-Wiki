@@ -10,6 +10,16 @@ examples:
 
 Save this in `kubejs/server_scripts/custom-console.js`. Start the server.
 
+## Syntax
+
+`ServerEvents.loaded(callback)`
+
+Runs when the server finishes loading.
+
+`log.infof('Fixture %s %s', 'wrappers', 'ok')` Pass the format string and the two words to insert into its placeholders.
+
+## Example
+
 ```javascript
 // Write a message during server startup.
 ServerEvents.loaded(event => {

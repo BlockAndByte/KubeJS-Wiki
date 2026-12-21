@@ -18,6 +18,21 @@ related:
 
 Attach `.modifyResult()` to the recipe and register a `ServerEvents.modifyRecipeResult` handler with the same callback ID. Use `event.exit(stack)` to supply the item stack.
 
+## Syntax
+
+`.modifyResult(callbackId)` links the recipe to its result handler. Match the callback ID in both places.
+
+`ServerEvents.modifyRecipeResult(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:double_stew'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `ServerEvents.modifyRecipeResult` fires. |
+
+`event.exit(Item.of('2x minecraft:mushroom_stew'))` Returns two bowls of mushroom stew as the crafting result.
+
+## Example
+
 ```javascript
 // Handle ServerEvents.modifyRecipeResult with the callback below.
 // ID, recipe callback.

@@ -18,6 +18,21 @@ related:
 
 Use `event.smelting` with the vanilla glass recipe. The script removes the existing entry and registers it again under the same vanilla recipe ID.
 
+## Syntax
+
+`event.smelting(output, input)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `output` | `'minecraft:glass'` | The item or stack produced by the recipe. |
+| `input` | `'#minecraft:smelts_to_glass'` | The ingredient to process. |
+
+`.xp(0.1)` — Sets the recipe experience value.
+
+`.cookingTime(ticks)` sets the processing time in game ticks. At normal speed, 20 ticks take one second.
+
+## Example
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {

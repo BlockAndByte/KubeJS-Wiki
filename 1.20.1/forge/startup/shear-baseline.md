@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/shear-baseline.js`. Restart the server.
 
+## Syntax
+
+`.speedBaseline(value)` sets the reference speed. Compare the per-block results below.
+
+## Example
+
 ```javascript
 // Pass the item registry and registration callback.
 StartupEvents.registry('item',event=>{

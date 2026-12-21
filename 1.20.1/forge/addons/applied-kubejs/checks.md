@@ -14,9 +14,11 @@ Requires [Applied KubeJS v1.0.0](https://modrinth.com/mod/applied-kubejs/version
 
 `kubejs/server_scripts/applied-kubejs_checks.js`
 
-## What it does
+## Syntax
 
-Both checks returned true on a server running AE2 15.4.12 and KubeJS.
+Use `AE2Compat.isAe2Loaded()` and `AE2Compat.isKubeJsLoaded()` when the server loads to check both mods.
+
+## Example
 
 ```javascript
 // Check the two dependencies once the server is ready.
@@ -25,3 +27,7 @@ ServerEvents.loaded(event => {
 	console.info('KubeJS loaded ' + AE2Compat.isKubeJsLoaded())
 })
 ```
+
+## What it does
+
+Both checks returned true on a server running AE2 15.4.12 and KubeJS.

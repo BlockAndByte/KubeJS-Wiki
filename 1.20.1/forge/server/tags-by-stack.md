@@ -12,12 +12,22 @@ Look for `tags-by-stack` in the log.
 
 Save this in `kubejs/server_scripts/tags-by-stack.js`. Start the server.
 
+## Syntax
+
+`Tags.byItemStack(stack)` looks up item tags for the supplied stack.
+
+## Example
+
 ```javascript
 // Read tag keys from a stack.
 ServerEvents.loaded(event => {
+	// Load tag helpers.
 	const Tags = Java.loadClass('dev.latvian.mods.kubejs.util.Tags')
+	// Access built-in registries.
 	const Reg = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
+	// Prepare a log stack.
 	const stack = Item.of('minecraft:oak_log')
+	// Create the logs item tag key.
 	const logs = Tags.item(Utils.id('minecraft:logs'))
 	console.info(
 		'tags-by-stack items ' +

@@ -17,6 +17,21 @@ related:
 
 With JEI installed, attach text to items and fluids. These examples use core KubeJS without the KubeJEI addon.
 
+## Syntax
+
+`event.add(filter, lines)` supplies the item or fluid and a list of text lines to JEI.
+
+`RecipeViewerEvents.addInformation(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'item'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `RecipeViewerEvents.addInformation` fires. |
+
+`event.add('minecraft:diamond_hoe', [Text.of('Garden notes')])` Entry, information lines.
+
+## Example
+
 ```javascript
 // Add an item information page
 // Type, viewer callback.

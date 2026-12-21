@@ -14,6 +14,12 @@ section: Addons
 
 Use a name tag to name a pig Beacon. The goal adds a command tag while that name is active.
 
+## Syntax
+
+`event.customGoal(name, priority, canUse, canContinue, interruptible, start, stop, everyTick, tick)` checks the name before starting. A null continuation check reuses the name test. The start and stop callbacks add and remove the tag.
+
+## Example
+
 ```javascript
 // Register a custom goal for pigs.
 // Type, configuration callback.

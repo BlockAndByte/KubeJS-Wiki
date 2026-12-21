@@ -16,6 +16,16 @@ Save the following files before starting Minecraft. Restart after changing start
 
 `kubejs/startup_scripts/block-explosion.js`
 
+**Use a disposable world. This replaces the block at (0, 80, 0) and triggers a block-breaking explosion.** The listener expects an explosion with a source.
+
+## Syntax
+
+`b.createExplosion()`
+
+Use the block center, specify the source, strength, fire setting and interaction mode, then call `explode()`.
+
+## Examples
+
 ```javascript
 // The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('block', event => {
@@ -41,19 +51,24 @@ StartupEvents.registry('block', event => {
 ```javascript
 // Create an explosion at a block.
 LevelEvents.beforeExplosion(event => {
+	// Read the center reported before the explosion.
 	const v = event.position
 	console.info(
 		'center ' + [v.x(), v.y(), v.z(), event.exploder.type].join('/')
 	)
 })
+// Create the test blast on server load.
 ServerEvents.loaded(event => {
+	// Select the Overworld.
 	const l = event.server.overworld()
 	// Create an explosion at a block.
 	const b = l.getBlock(0, 80, 0)
 	b.set('kubejs:fragile')
+	// Create a pig to identify the explosion source.
 	const pig = l.createEntity('minecraft:pig')
 	// Move to the given X, Y and Z coordinates. Y sets the height.
 	pig.setPosition(6, 80, 0)
+	// Start a blast centered on the block.
 	const blast = b.createExplosion()
 	blast.exploder(pig).strength(2).causesFire(false).explosionMode('block').explode()
 	// Create an explosion at a block.

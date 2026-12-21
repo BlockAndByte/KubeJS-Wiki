@@ -12,9 +12,16 @@ Look for `fluid-check` in the log.
 
 Save this in `kubejs/server_scripts/fluid-check.js`. Start the server.
 
+## Syntax
+
+`Fluid.exists(id)` checks registration by fluid ID.
+
+## Example
+
 ```javascript
 // Look up a fluid.
 ServerEvents.loaded(event => {
+	// Prepare a known fluid for the ID checks.
 	const water = Fluid.water()
 	console.info(
 		'fluid-check id ' +

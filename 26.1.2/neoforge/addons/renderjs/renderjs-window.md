@@ -14,6 +14,12 @@ section: Addons
 
 Read the scaled window dimensions in the GUI callback.
 
+## Syntax
+
+Read `event.window.guiScaledWidth` and `event.window.guiScaledHeight` before the GUI draws. These values use GUI units.
+
+## Example
+
 ```javascript
 // Limit logging to one frame after the player joins.
 let windowChecked = false

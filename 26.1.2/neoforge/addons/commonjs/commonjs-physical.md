@@ -14,6 +14,12 @@ section: Addons
 
 Check the script context separately from the physical game process.
 
+## Syntax
+
+Read `Common.isServer` for the script side and `Common.isPhysicalClient` for the host process. Join the world to log both.
+
+## Example
+
 ```javascript
 // Run after the player enters the world.
 PlayerEvents.loggedIn(event => {

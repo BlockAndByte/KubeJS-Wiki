@@ -16,10 +16,16 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`ingredient.and(other)` requires both filters to match the same stack.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the and result in both.
+	// Require oak planks that also belong to the planks tag.
 	const both = Ingredient.of('#minecraft:planks').and('minecraft:oak_planks')
 	console.info(
 		'ingredient-and ' +

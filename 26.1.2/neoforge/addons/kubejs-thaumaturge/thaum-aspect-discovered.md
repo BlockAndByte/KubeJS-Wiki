@@ -14,6 +14,14 @@ section: Addons
 
 Count the primal aspects discovered by the first player.
 
+## Syntax
+
+`AspectPools.isDiscovered(player, aspectId)` checks one ID. The example filters the six primal IDs and counts the matches.
+
+This runs once per script load for the first player whose tick reaches the callback.
+
+## Example
+
 ```javascript
 // Run once on the first player tick after the script loads.
 let aspectdiscoveredChecked = false

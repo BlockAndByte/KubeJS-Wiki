@@ -14,9 +14,11 @@ Requires [KubeJS Blood Magic 1.20.1-1.0.3](https://www.curseforge.com/minecraft/
 
 `kubejs/server_scripts/kubejs-addon-blood-magic_slate.js`
 
-## What it does
+## Syntax
 
-Replaces the original Blood Altar recipe with `kubejs:slate`. The recipe manager contained the new ID and the old ID was absent.
+`event.recipes.bloodmagic.altar(output, input, minimumTier, lpCost, consumptionRate, drainRate)` defines the altar recipe. Both rates are `5` in this example. The final `.id(...)` gives the replacement a new recipe ID.
+
+## Example
 
 ```javascript
 // Recreate the Blood Altar recipe for a blank slate.
@@ -27,3 +29,7 @@ ServerEvents.recipes(event => {
 	event.recipes.bloodmagic.altar('bloodmagic:blankslate', '#forge:stone', 0, 1000, 5, 5).id('kubejs:slate')
 })
 ```
+
+## What it does
+
+Replaces the original Blood Altar recipe with `kubejs:slate`. The recipe manager contained the new ID and the old ID was absent.

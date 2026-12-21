@@ -16,6 +16,12 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+`.canPerformAction(callback)` passes the stack and ability. Return `true` only when the ability name is `hoe_till`. This check queries the ability without tilling a block.
+
+## Example
+
 ```javascript
 // Target the item registry and use the callback to register entries.
 StartupEvents.registry('item', event => {

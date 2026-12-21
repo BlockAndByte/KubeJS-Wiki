@@ -14,9 +14,16 @@ Requires [CreateJS 1.1.0](https://www.curseforge.com/minecraft/mc-mods/createjs/
 
 `kubejs/startup_scripts/createjs_parcel.js`
 
-## What it does
+## Syntax
 
-The client recognizes `kubejs:parcel` as an item after startup with Create 6.0.8. The check covers registration only.
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'parcel'` | The registry name for the new entry. |
+| `type` | `'create:package'` | Selects the builder type. |
+
+## Example
 
 ```javascript
 // Register a package item at startup.
@@ -25,3 +32,7 @@ StartupEvents.registry('item', event => {
 	event.create('parcel', 'create:package')
 })
 ```
+
+## What it does
+
+The client recognizes `kubejs:parcel` as an item after startup with Create 6.0.8. The check covers registration only.

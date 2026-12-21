@@ -14,6 +14,14 @@ section: Addons
 
 Read the complexity budget for each of the three focus tiers.
 
+## Syntax
+
+Use `Spells.analyze(player, focus, spell).budget()` with the same spell for each focus tier.
+
+This runs once per script load for the first player whose tick reaches the callback.
+
+## Example
+
 ```javascript
 // Run once on the first player tick after the script loads.
 let budgetsChecked = false

@@ -16,6 +16,12 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+Select `getEntityLifespan(java.util.function.ToIntBiFunction)` on the item builder. The function receives the dropped stack and level and returns the lifetime in ticks.
+
+## Example
+
 ```javascript
 // Target the item registry and use the callback to register entries.
 StartupEvents.registry('item', event => {

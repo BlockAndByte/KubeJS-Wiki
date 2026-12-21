@@ -14,6 +14,12 @@ section: Addons
 
 Use a LootJS edible filter where a Minecraft item predicate is needed.
 
+## Syntax
+
+Cast `ItemFilter.EDIBLE` to the item predicate class. Call `food['test(net.minecraft.world.item.ItemInstance)'](stack)` to choose the working overload.
+
+## Example
+
 ```javascript
 // Compare an apple and a stick when LootJS loads modifiers.
 LootJS.modifiers(event => {

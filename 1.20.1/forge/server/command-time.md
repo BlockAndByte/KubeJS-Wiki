@@ -12,26 +12,40 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/command-time.js`
 
+One script registers three commands. Use `/testbasic` for numbers and text, `/testtypes` for time and identifiers, and `/testposition` for coordinates. Supply arguments in the order listed in each `add` call.
+
+## Syntax
+
+`A.TIME` converts a time argument into ticks. Read the converted value from the command context.
+
+## Example
+
 ```javascript
 // Read time in a command.
 ServerEvents.commandRegistry(event => {
+	// Get the command builders.
 	const C = event.commands
+	// Access argument types.
 	const A = event.arguments
 	console.info(
 		'side ' +
 			[
+				// Check integrated registration.
 				event.isForSinglePlayer(),
+				// Check multiplayer registration.
 				event.isForMultiPlayer(),
 				event.registry === event.context
 			].join('/')
 	)
 	function add(id, types) {
+		// Split the ordered argument types.
 		const keys = types.split(' ')
 		function branch(i) {
 			// Read time in a command.
 			const arg = C.argument('a' + i, A[keys[i]].create(event))
 			if (i + 1 < keys.length) return arg.then(branch(i + 1))
 			return arg.executes(ctx => {
+				// Resolve each named argument.
 				const values = keys.map((k, j) => {
 					try {
 						// Read time in a command.
@@ -66,6 +80,7 @@ ServerEvents.commandRegistry(event => {
 				return 1
 			})
 		}
+		// Register the assembled command.
 		event.register(C.literal('test' + id).then(branch(0)))
 	}
 	// Read time in a command.

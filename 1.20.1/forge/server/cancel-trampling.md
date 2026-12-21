@@ -12,6 +12,16 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/cancel-trampling.js`
 
+## Syntax
+
+`BlockEvents.farmlandTrampled(callback)`
+
+Runs when `BlockEvents.farmlandTrampled` fires.
+
+`e.cancel()`
+
+## Example
+
 ```javascript
 // Keep farmland from turning to dirt.
 let blocked = true

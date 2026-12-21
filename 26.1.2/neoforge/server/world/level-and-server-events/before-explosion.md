@@ -16,6 +16,19 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`LevelEvents.beforeExplosion(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:overworld'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `LevelEvents.beforeExplosion` fires. |
+
+`event.level.server.persistentData.putBoolean('queue_loot_explosion_before', true)` Key, value.
+
+## Example
+
 ```javascript
 // Handle LevelEvents.beforeExplosion with the callback below.
 // Dimension, event handler.

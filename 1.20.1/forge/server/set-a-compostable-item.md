@@ -10,6 +10,16 @@ examples:
 
 Save this in `kubejs/server_scripts/set-a-compostable-item.js`. Start the server.
 
+## Syntax
+
+`ServerEvents.compostableRecipes(callback)`
+
+Runs when `ServerEvents.compostableRecipes` fires.
+
+`event.add('minecraft:diamond', 1.25)` Set the diamond entry to a chance above the maximum.
+
+## Example
+
 ```javascript
 // Change the composting map.
 ServerEvents.compostableRecipes(event => {

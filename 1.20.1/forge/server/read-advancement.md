@@ -12,6 +12,19 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/read-advancement.js`
 
+## Syntax
+
+`PlayerEvents.advancement(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:story/root'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `PlayerEvents.advancement` fires. |
+
+`event.advancement.id()`
+
+## Example
+
 ```javascript
 // The first argument selects the advancement. The function handles matching events.
 PlayerEvents.advancement('minecraft:story/root', event =>

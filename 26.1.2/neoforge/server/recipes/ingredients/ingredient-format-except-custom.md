@@ -16,10 +16,16 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`ingredient.custom` identifies a custom ingredient implementation. The flag alone cannot tell you which stacks will match.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the except result in ingredient.
+	// Match planks other than oak.
 	const ingredient = Ingredient.of('#minecraft:planks').except('minecraft:oak_planks')
 	console.info('ingredient-format-except-custom ' + ingredient.custom)
 })

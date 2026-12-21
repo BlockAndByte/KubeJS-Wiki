@@ -17,6 +17,21 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+On build 26.1.2-8.0.8, this listener responded to a directly posted event. Ordinary pickups did not add the tag. See [Issues](#issues).
+
+## Syntax
+
+`ItemEvents.pickedUp(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:stick'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `ItemEvents.pickedUp` fires. |
+
+`event.player.addTag('kubejs_stick_picked_up')` Adds this scoreboard tag to the player.
+
+## Example
+
 ```javascript
 // Handle ItemEvents.pickedUp with the callback below.
 // Filter, event handler.

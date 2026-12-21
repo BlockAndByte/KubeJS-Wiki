@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/client_scripts/generated-item-model.js`. Restart Minecraft.
 
+## Syntax
+
+`event.defaultItemModel(id)` generates the item model JSON for a flat item. Supply the matching texture separately.
+
+## Example
+
 ```javascript
 // Generate client assets at high priority.
 ClientEvents.highPriorityAssets(event=>{

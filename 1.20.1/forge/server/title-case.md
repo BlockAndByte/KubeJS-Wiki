@@ -12,15 +12,25 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/title-case.js`
 
+## Syntax
+
+`Utils.toTitleCase(text, flag)` optionally changes how a short word is capitalized. Compare the two calls on `of`.
+
+## Example
+
 ```javascript
 // Capitalize text.
 ServerEvents.loaded(event => {
+	// Create a list for sampling.
 	const list = Utils.newList()
 	list.add('one')
+	// Prepare a key-value lookup.
 	const map = Utils.newMap()
 	// Capitalize text.
 	map.put('key', 'value')
+	// Seed the first generator.
 	const seed = Utils.newRandom(42)
+	// Repeat the seed for comparison.
 	const other = Utils.newRandom(42)
 	// Capitalize text.
 	const id = Utils.id('minecraft', 'diamond_hoe')

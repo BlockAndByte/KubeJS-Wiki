@@ -10,6 +10,22 @@ examples:
 
 Save this in `kubejs/server_scripts/consume-ingredient.js`. Start the server.
 
+## Syntax
+
+`recipe.consumeIngredient(filter)`
+
+Match the honey bottles to suppress the usual glass bottles.
+
+`event.shaped(output, pattern, key)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `output` | `'minecraft:honey_block'` | The item or stack produced by the recipe. |
+| `pattern` | `[ 'HH', 'HH' ]` | Rows from top to bottom. Each space leaves a slot empty. |
+| `key` | `{ H: 'minecraft:honey_bottle' }` | Maps each letter in the pattern to an ingredient. |
+
+## Example
+
 ```javascript
 // Replace the honey block recipe.
 ServerEvents.recipes(event => {

@@ -16,6 +16,30 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`event.useComponents(target, components)` records component choices on the server. The one-argument form omits the list.
+
+`RecipeViewerEvents.registerSubtypes(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'item'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `RecipeViewerEvents.registerSubtypes` fires. |
+
+`event.useComponents('minecraft:potion', ['minecraft:potion_contents'])` Item, components to compare.
+
+`RecipeViewerEvents.registerSubtypes(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'fluid'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `RecipeViewerEvents.registerSubtypes` fires. |
+
+`event.useComponents('minecraft:water', ['minecraft:custom_name'])` Item, components to compare.
+
+## Examples
+
 ```javascript
 // Handle RecipeViewerEvents.registerSubtypes with the callback below.
 // Type, viewer callback.
@@ -39,7 +63,7 @@ Records potion contents as the component for distinguishing potions. The enchant
 // Type, viewer callback.
 RecipeViewerEvents.registerSubtypes('fluid', event => {
 	// Use components using the values below.
-	// Item, components to compare.
+	// Fluid, components to compare.
 	event.useComponents('minecraft:water', ['minecraft:custom_name'])
 	// Use components using the values below.
 	event.useComponents('minecraft:lava')
@@ -47,6 +71,8 @@ RecipeViewerEvents.registerSubtypes('fluid', event => {
 ```
 
 Records the custom name component for water and uses the single-argument form for lava.
+
+These are server-side records. The [JEI fluid test](../../../client/recipes/recipe-viewer/jei-fluids.md) found that water subtype registration failed on the client.
 
 ## Issues
 

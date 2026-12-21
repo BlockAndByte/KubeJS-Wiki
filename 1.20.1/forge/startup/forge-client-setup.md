@@ -12,6 +12,14 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `kubejs/startup_scripts/forge-client-setup.js`
 
+## Syntax
+
+`ForgeModEvents.onEvent(target, callback)`
+
+Use the fully qualified Forge setup event name and append the client phase to `global.phases`.
+
+## Example
+
 ```javascript
 // Listen for Forge client setup.
 global.phases = []
@@ -23,4 +31,4 @@ ForgeModEvents.onEvent('net.minecraftforge.fml.event.lifecycle.FMLClientSetupEve
 
 ## What it does
 
-Startup listeners recorded common setup, `FMLClientSetupEvent`, load completion and then the integrated server start. The client script could read the recorded phases from `global` during client ticks. The Forge event wrappers themselves were undefined there.
+The listener records client setup. The full lifecycle check also recorded common setup before it and load completion after it. Only the client setup listener is shown here.

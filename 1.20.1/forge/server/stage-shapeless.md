@@ -10,6 +10,21 @@ examples:
 
 Save this in `kubejs/server_scripts/stage-shapeless.js`. Start the server.
 
+## Syntax
+
+`recipe.stage(name)`
+
+The stage name is `wood`. This call sets a requirement. [Grant the stage](add-stage.md) separately with `player.stages.add('wood')`.
+
+`event.shapeless(output, ingredients)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `output` | `'4x minecraft:birch_planks'` | The item or stack produced by the recipe. |
+| `ingredients` | `['#minecraft:birch_logs']` | The ingredients to consume. Their order in the grid does not matter. |
+
+## Example
+
 ```javascript
 // Handle recipe loading.
 ServerEvents.recipes(event => {
@@ -22,4 +37,4 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-A birch log returned four planks only while the player had the wood stage. Grant it separately with `player.stages.add('wood')`. In an integrated player check, a copy of the birch plank recipe matched the log before the stage was granted. Assembly returned four planks only while the player held the stage.
+A birch log matched the recipe before the grant. It produced four planks only while the player held `wood`.

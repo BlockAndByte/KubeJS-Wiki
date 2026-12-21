@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/dynamic-item-name.js`. Restart the server.
 
+## Syntax
+
+`.name(callback)` receives the current stack and returns the display component.
+
+## Example
+
 ```javascript
 // Choose the item registry and provide its callback.
 StartupEvents.registry('item', event => {

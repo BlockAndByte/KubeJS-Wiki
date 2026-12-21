@@ -14,6 +14,28 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`RecipeViewerEvents.addEntries(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'item'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `RecipeViewerEvents.addEntries` fires. |
+
+`event.add(['minecraft:diamond_hoe'])`
+
+`RecipeViewerEvents.addEntries(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'fluid'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `RecipeViewerEvents.addEntries` fires. |
+
+`event.add([Fluid.of('minecraft:water', 1000)])`
+
+## Examples
+
 ```javascript
 // Handle RecipeViewerEvents.addEntries with the callback below.
 // Type, viewer callback.

@@ -14,6 +14,12 @@ section: Addons
 
 This server script adds a water bucket as fuel and sets a custom energy rate for water.
 
+## Syntax
+
+`event.addFluid(fluid, energyPerTick, fluidPerTick)` sets the rates in FE and mB. `event.addItem(item, fluid, amount, remainder)` specifies the filled bucket, fluid ID, volume and returned container.
+
+## Example
+
 ```javascript
 // Allow water buckets to fuel the honey generator.
 ProductiveBeesEvents.registerGeneratorFuels(event => {

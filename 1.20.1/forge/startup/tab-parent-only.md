@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/tab-parent-only.js`. Restart the server.
 
+## Syntax
+
+`event.add(items, visibility)` adds the items to the selected view after the existing entry is removed.
+
+## Example
+
 ```javascript
 // Choose the tools and utilities tab and handle its content event.
 StartupEvents.modifyCreativeTab('minecraft:tools_and_utilities',event=>{
@@ -26,4 +32,4 @@ The wooden hoe appeared in the tools tab and was absent from that tab's search e
 
 ## Issues
 
-Calling `removeSearch('minecraft:stone_hoe')` alone left the stone hoe in both lists on Forge. Remove the entry first and then choose parent-only visibility.
+> Calling `removeSearch('minecraft:stone_hoe')` alone left the stone hoe in both lists on Forge. Remove the entry first and then choose parent-only visibility.

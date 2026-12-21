@@ -16,13 +16,18 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`server.schedule(delay, callback)` runs the callback once after 50 milliseconds. The callback receives its task handle.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Set the initial runs value.
 	let runs = 0
-	// Server using the values below.
-	// Delay, callback.
+	// Give the duration in milliseconds and a callback to run when due.
 	event.server.schedule(Java.loadClass('java.time.Duration').ofMillis(50), task => {
 		runs++
 

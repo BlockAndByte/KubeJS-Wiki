@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/attack-damage.js`. Restart the server.
 
+## Syntax
+
+`item.setAttackDamage(amount)` changes the main-hand modifier. The reported amount is the modifier value.
+
+## Example
+
 ```javascript
 // Modify the registered tool.
 ItemEvents.modification(event => {
@@ -26,4 +32,4 @@ The main-hand modifier on the hoe reported six. The offhand collection was empty
 
 ## Issues
 
-Assigning to `item.attackDamage` failed during startup on this hoe. The explicit setter worked.
+> Assigning to `item.attackDamage` failed during startup on this hoe. The explicit setter worked.

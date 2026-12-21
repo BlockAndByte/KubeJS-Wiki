@@ -16,12 +16,18 @@ related:
 
 Read the result in the server log.
 
+## Syntax
+
+`access.wrapRegistry(id)` looks up a wrapper by registry identifier.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Load the RegistryAccessContainer Java class.
 	const Access = Java.loadClass('dev.latvian.mods.kubejs.util.RegistryAccessContainer')
-	// Store the of result in access.
+	// Get registry access.
 	const access = Access.of()
 	console.info(
 		'Wrap the item registry by ID = ' + (access.wrapRegistry('minecraft:item') != null)

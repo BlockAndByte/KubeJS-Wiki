@@ -14,6 +14,19 @@ section: Addons
 
 Register a jar with room for 500 units of essentia. Restart the game after saving the startup script.
 
+## Syntax
+
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:large_jar'` | The registry name for the new entry. |
+| `type` | `'thaumaturge:jar'` | Selects the builder type. |
+
+Builder calls in order — `.capacity(500)`, `.sideTexture('minecraft:block/glass')`, `.topTexture('minecraft:block/iron_block')`, `.bottomTexture('minecraft:block/stone')`.
+
+## Example
+
 ```javascript
 // Register a custom jar block.
 // Target the block registry and use the callback to register entries.

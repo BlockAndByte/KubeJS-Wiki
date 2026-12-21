@@ -15,6 +15,12 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`Components.mapOf(values)` constructs a component map. Read its stored value with `.get(componentId)`.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {

@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/server_scripts/item-error-flag.js`. Start the server.
 
+## Syntax
+
+`event.setItemErrors(enabled)`
+
+Pass true to enable the flag. Restore the saved value after the check.
+
+## Example
+
 ```javascript
 // Read and restore the setting during recipe loading.
 ServerEvents.recipes(event=>{

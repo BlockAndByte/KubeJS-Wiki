@@ -15,12 +15,20 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`key.role.name()` looks up the role of one field by its key.
+
+The example takes the first match for `minecraft:glass` during `ServerEvents.recipes`. It requires that recipe to be present.
+
+## Example
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
 	// Find the minecraft:glass recipe.
 	const recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
-	// Store the schema result in source.
+	// Read the schema attached to the glass recipe.
 	const source = recipe.schema
 	console.info('recipe-shape-key-role ' + source.getKey('category').role.name())
 })

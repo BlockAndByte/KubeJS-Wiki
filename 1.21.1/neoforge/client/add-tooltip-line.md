@@ -1,0 +1,34 @@
+---
+title: "Add a tooltip line"
+topic_id: core.client.add-tooltip-line
+kind: guide
+folders:
+  - client_scripts
+examples:
+  - core.client.add-tooltip-line.example1
+---
+
+Save this in `kubejs/client_scripts/add-tooltip-line.js`. Restart Minecraft and open a world.
+
+## Syntax
+
+`event.add(filter, lines)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `filter` | `minecraft:diamond_hoe` | Item to match. |
+| `lines` | `[Text.of('Use on dirt to make farmland.')]` | Text to append. |
+
+## Example
+
+```javascript
+// Add a line to the diamond hoe tooltip.
+ItemEvents.modifyTooltips(event => {
+	// Choose the item ID, then supply the line to append.
+	event.add('minecraft:diamond_hoe', [Text.of('Use on dirt to make farmland.')])
+})
+```
+
+## What it does
+
+The diamond hoe shows a farming hint at the bottom of its normal tooltip.

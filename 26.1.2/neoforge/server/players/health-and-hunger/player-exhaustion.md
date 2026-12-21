@@ -16,6 +16,21 @@ related:
 
 Right-click a dried kelp block with your main hand. Read the result in the server log.
 
+## Syntax
+
+`player.addExhaustion(amount)` adds exhaustion. Check the next food tick for its effect on saturation.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:dried_kelp_block'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`player.addExhaustion(5)`
+
+## Example
+
 ```javascript
 // Match minecraft:dried_kelp_block, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:dried_kelp_block', event => {

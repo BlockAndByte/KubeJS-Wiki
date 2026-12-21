@@ -14,6 +14,12 @@ section: Addons
 
 Check for a hovered item while no screen is open.
 
+## Syntax
+
+Read `RenderJSUtil.hoveredItemStack` on the first eligible frame with no screen open. This example checks the empty state.
+
+## Example
+
 ```javascript
 // Limit logging to one frame after the player joins.
 let hoverChecked = false

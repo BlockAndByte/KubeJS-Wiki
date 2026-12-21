@@ -16,6 +16,21 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`ServerEvents.command(name, callback)` observes a command. Register the command separately before using it.
+
+`ServerEvents.basicPublicCommand(command, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `command` | `'audit_public_hoe'` | The command name without a leading slash. |
+| `callback` | `event => { … }` | Handles an invocation of the public command. |
+
+`player.inventory.add(Item.of('minecraft:diamond_hoe'))`
+
+## Example
+
 ```javascript
 // Register the public command and its handler.
 // Name, command handler.

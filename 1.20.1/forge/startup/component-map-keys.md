@@ -12,12 +12,24 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `kubejs/startup_scripts/component-map-keys.js`
 
+## Syntax
+
+`t.asMap(t)`
+
+The string component `t` supplies both the key and value types. Read the `keys` line.
+
+## Example
+
 ```javascript
 // Build a recipe component map.
 StartupEvents.recipeSchemaRegistry(event => {
+	// Access the recipe component factories.
 	const c = event.components
+	// Use strings as the example values.
 	const t = c.anyString()
+	// Keep even one value inside an array.
 	const a = t.asArray()
+	// Allow one value to be written without brackets.
 	const b = t.asArrayOrSelf()
 	function round(comp, value) {
 		// Build a recipe component map.
@@ -39,7 +51,9 @@ StartupEvents.recipeSchemaRegistry(event => {
 				a.orSelf().canWriteSelf()
 			].join('/')
 	)
+	// Build a map with string keys and values.
 	const map = t.asMap(t)
+	// Create a map for pattern symbols.
 	const pattern = t.asPatternKey()
 	// Build a recipe component map.
 	const obj = round(map, { ore: 'diamond', rod: 'stick' })
@@ -55,7 +69,9 @@ StartupEvents.recipeSchemaRegistry(event => {
 				map.patternKey()
 			].join('/')
 	)
+	// Read ore as material and restore the original name on write.
 	const renamed = map.simpleMap({ ore: 'material' })
+	// Parse a Gson object with one mapped key and one extra key.
 	const source = Java.loadClass('com.google.gson.JsonParser').parseString(
 		'{"ore":"diamond","extra":"stick"}'
 	)
@@ -80,4 +96,4 @@ StartupEvents.recipeSchemaRegistry(event => {
 
 ## What it does
 
-For a string component named text, `text.asMap(text)` kept the ore and rod keys with their diamond and stick values. Its `patternKey()` flag was false. The simple mapping component returned `simple_mapping` as its type.
+The map retained `ore` as `diamond` and `rod` as `stick`. Its `patternKey()` flag was false.

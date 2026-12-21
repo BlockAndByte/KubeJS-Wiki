@@ -14,9 +14,11 @@ Requires [PresenceJS 0.1.0](https://www.curseforge.com/minecraft/mc-mods/presenc
 
 `kubejs/client_scripts/presencejs_activity.js`
 
-## What it does
+## Syntax
 
-This creates an activity and prints the details and state as JSON. The test kept Discord disconnected and sent no updates.
+`PresenceJS.activity()` creates a local activity. Set `details` and `state` before calling `toDiscordJson()` to inspect the result.
+
+## Example
 
 ```javascript
 // Build activity data locally without connecting to Discord.
@@ -28,3 +30,7 @@ ClientEvents.loggedIn(event => {
 	console.info(activity.toDiscordJson().toString())
 })
 ```
+
+## What it does
+
+This creates an activity and prints the details and state as JSON. The test kept Discord disconnected and sent no updates.

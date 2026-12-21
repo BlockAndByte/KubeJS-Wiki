@@ -12,13 +12,22 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/flag-special-mod.js`
 
+## Syntax
+
+`event.addSpecialMod('minecraft')`
+
+Pass a namespace to classify its recipes as special. This affects the whole namespace.
+
+## Example
+
 ```javascript
 // Mark a namespace's serializers as special.
 ServerEvents.specialRecipeSerializers(event => {
+	// Mark recipes from the Minecraft namespace as special.
 	event.addSpecialMod('minecraft')
 })
 ```
 
 ## What it does
 
-Calling `event.addSpecialMod('minecraft')` made the serializer manager report the diamond hoe, armor dyeing and iron smelting recipes as special. Applying the namespace flag on a separate manager affected both recipes without changing the active manager.
+The serializer manager classified diamond hoe crafting, armor dyeing and iron smelting as special.

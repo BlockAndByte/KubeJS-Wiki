@@ -16,13 +16,24 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+`item.setLore(lines, styledLines)` takes the original lines first and their formatted versions second.
+
+`ItemEvents.modification(callback)`
+
+Runs when `ItemEvents.modification` fires.
+
+`item.setLore([Text.of('Garden')], [Text.of('Garden').gold()])` Lines, styled lines.
+
+## Example
+
 ```javascript
-// Modify the registered content configured below.
+// Change item defaults during startup.
 ItemEvents.modification(event => {
-	// Modify the matching content using the callback below.
 	// Select minecraft:fire_charge and apply the changes in the callback.
 	event.modify('minecraft:fire_charge', item => {
-		// Lines, styled lines.
+		// Supply the raw Garden line first and its gold version second.
 		item.setLore([Text.of('Garden')], [Text.of('Garden').gold()])
 	})
 })

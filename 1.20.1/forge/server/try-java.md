@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/server_scripts/try-java.js`. Start the server.
 
+## Syntax
+
+`ServerEvents.loaded(callback)`
+
+Runs when the server finishes loading.
+
+## Example
+
 ```javascript
 // Check class availability at server startup.
 ServerEvents.loaded(event => {

@@ -16,6 +16,12 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+`.effect(id, ticks, amplifier, ambient, particles, icon)` allows separate flags for particle and icon visibility.
+
+## Example
+
 ```javascript
 // Target the potion registry and use the callback to register entries.
 StartupEvents.registry('potion', event => {

@@ -12,10 +12,19 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/read-recipe-stage.js`
 
+## Syntax
+
+`r.kjs$getStage()`
+
+Read the first field for the required stage. See the [pickaxe](stage-shaped.md) and [planks](stage-shapeless.md) recipes. Use KubeJS crafting recipes registered under `minecraft:diamond_pickaxe` and `minecraft:birch_planks`. This script only reads them. It does not register the recipes or their callbacks.
+
+## Example
+
 ```javascript
 // Read a loaded recipe stage.
 ServerEvents.loaded(event => {
 	function check(name) {
+		// Find the loaded recipe using its original Minecraft ID.
 		const r = event.server.recipeManager.byKey(Utils.id('minecraft:' + name)).get()
 		console.info(
 			'' +

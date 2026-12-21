@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/startup_scripts/additional-enchantable.js`. Restart the server.
 
+Run one example per registry ID. Other articles reuse this ID with different callbacks.
+
+## Syntax
+
+`.canEnchant(callback)` checks an additional stack against the callback alongside the weapon category.
+
+## Example
+
 ```javascript
 // Select the enchantment registry and supply a callback.
 StartupEvents.registry('enchantment', event => {

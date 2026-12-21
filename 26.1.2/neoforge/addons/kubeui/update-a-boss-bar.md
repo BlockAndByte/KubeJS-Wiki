@@ -9,4 +9,4 @@ folders:
 section: Addons
 ---
 
-In an integrated world, a boss bar started at 8 out of 10. Updating it changed the client value to 4. Hiding the bar removed the entry. Hiding an area indicator changed its visibility to false and retained the previous radius.
+In an integrated world, a boss bar started at 8 out of 10. Updating it changed the client value to 4. Hiding the bar removed the entry.

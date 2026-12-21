@@ -16,6 +16,19 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`ItemEvents.entityInteracted(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:stick'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `ItemEvents.entityInteracted` fires. |
+
+`event.player.addTag('kubejs_stick_interaction')` Adds this scoreboard tag to the player.
+
+## Example
+
 ```javascript
 // Handle ItemEvents.entityInteracted with the callback below.
 // Filter, event handler.

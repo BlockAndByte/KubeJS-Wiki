@@ -14,9 +14,11 @@ Requires [CustomMeteorJS 0.0.3](https://modrinth.com/mod/custommeteorjs/version/
 
 `kubejs/startup_scripts/custommeteorjs_shell.js`
 
-## What it does
+## Syntax
 
-The shell palette contains one entry, stone with weight 5. This changes the palette for generation. The test inspected the palette before generating terrain.
+Call `event.clearShell()` before `event.shell(blockId, weight)` to replace the existing palette with weighted stone.
+
+## Example
 
 ```javascript
 // Set the outer layer of AE2 meteorites.
@@ -27,3 +29,7 @@ AE2MeteorEvent.create(event => {
 	event.shell('minecraft:stone', 5)
 })
 ```
+
+## What it does
+
+The shell palette contains one entry, stone with weight 5. This changes the palette for generation. The test inspected the palette before generating terrain.

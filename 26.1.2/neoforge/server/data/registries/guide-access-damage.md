@@ -18,12 +18,18 @@ related:
 
 Read the result in the server log.
 
+## Syntax
+
+`access.damageSources().generic()` obtains a damage source without applying it.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Load the RegistryAccessContainer Java class.
 	const Access = Java.loadClass('dev.latvian.mods.kubejs.util.RegistryAccessContainer')
-	// Store the of result in access.
+	// Get registry access.
 	const access = Access.of()
 	console.info(
 		'Read the generic damage source ID = ' + access.damageSources().generic().getType()

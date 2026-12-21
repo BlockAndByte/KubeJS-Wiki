@@ -19,6 +19,12 @@ related:
 
 Check whether the text parses before using the result. Compare the valid duration with the invalid input below.
 
+## Syntax
+
+`Time.readDuration(text)` returns a parse result. Inspect `.success` before reading `.orThrow` when the text could be invalid.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
@@ -40,7 +46,7 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-The first call converts one minute and five seconds to 65,000 milliseconds. The second checks a failed parse without unwrapping it. Use `isSuccess()` before unwrapping unfamiliar input.
+The first call converts one minute and five seconds to 65,000 milliseconds. The second checks a failed parse without unwrapping it. Use `.success` before unwrapping unfamiliar input.
 
 | Input | Milliseconds or success flag |
 | --- | --- |

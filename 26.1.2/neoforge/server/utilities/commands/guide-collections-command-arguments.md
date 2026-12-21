@@ -18,6 +18,12 @@ related:
 
 Read the server log during command registration.
 
+## Syntax
+
+In `ServerEvents.commandRegistry(callback)`, `event.arguments` exposes argument types during registration. This check only tests availability.
+
+## Example
+
 ```javascript
 // Handle ServerEvents.commandRegistry with the callback below.
 ServerEvents.commandRegistry(event => {

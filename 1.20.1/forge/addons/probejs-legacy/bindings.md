@@ -16,4 +16,4 @@ The export wrote declarations under `.probe/startup`, `.probe/server`, `.probe/c
 
 ## Issues
 
-On this Forge installation, the default forced Minecraft scan raised a filesystem error. Changing the class scanner alone left the forced scan enabled.
+> On this Forge installation, the default forced Minecraft scan raised a filesystem error. Changing the class scanner alone left the forced scan enabled.

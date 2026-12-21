@@ -14,6 +14,12 @@ section: Addons
 
 Compare three ways to set the size of a loot stack.
 
+## Syntax
+
+`.setCount(value)` accepts a fixed number, a two-element range or an object with `min` and `max`. Equal limits give a fixed count.
+
+## Example
+
 ```javascript
 // Add three different stacks to a starting bonus chest.
 LootJS.modifiers(event => {

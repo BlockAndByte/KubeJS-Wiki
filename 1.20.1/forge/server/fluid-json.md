@@ -12,16 +12,28 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/fluid-json.js`
 
+## Syntax
+
+`water.toJson()` serializes the stack. Compare its fields with the object read by `FluidStackJS.fromJson` before reapplying the chance.
+
+## Example
+
 ```javascript
 // Restore a fluid stack from JSON.
 ServerEvents.loaded(event => {
+	// Create a quarter bucket of water.
 	const water = Fluid.water(250)
 	water.nbt = { rank: 3 }
 	water.chance = 0.75
+	// Serialize the tagged stack.
 	const raw = water.toJson()
+	// Read its JSON fields.
 	const data = JSON.parse(String(raw))
+	// Load the Forge KubeJS fluid stack helper.
 	const parser = Java.loadClass('dev.latvian.mods.kubejs.fluid.FluidStackJS')
+	// Rebuild the stack from JSON.
 	const restored = parser.fromJson(raw)
+	// Record the chance flag before clearing it.
 	const has = water.hasChance()
 	water.removeChance()
 	water.nbt = null
@@ -63,4 +75,4 @@ The water stack serialized with an amount of 250, an NBT rank of three and a cha
 
 ## Issues
 
-`FluidStackJS.fromJson` did not restore the chance in this build. The test recovered it with `restored.withChance(data.chance)` using the value from the saved JSON.
+> `FluidStackJS.fromJson` did not restore the chance in this build. The test recovered it with `restored.withChance(data.chance)` using the value from the saved JSON.

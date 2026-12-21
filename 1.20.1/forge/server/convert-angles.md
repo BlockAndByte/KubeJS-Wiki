@@ -12,9 +12,18 @@ Look for `convert-angles` in the log.
 
 Save this in `kubejs/server_scripts/convert-angles.js`. Start the server.
 
+## Syntax
+
+`KMath.rad(degrees)`
+
+Convert degrees to radians. Use `KMath.deg(radians)` for the reverse conversion.
+
+## Example
+
 ```javascript
 // Convert degrees and radians.
 ServerEvents.loaded(event => {
+	// Use k as a short name for KMath.
 	const k = KMath
 	console.info(
 		'convert-angles degrees ' +
@@ -42,4 +51,4 @@ Calling `KMath.rad(180)` returned `KMath.PI`, and `KMath.deg(KMath.PI)` returned
 
 ## Issues
 
-`Math.PI` was undefined in this build. Use `KMath.PI` for the numeric constant.
+> `Math.PI` was undefined in this build. Use `KMath.PI` for the numeric constant.

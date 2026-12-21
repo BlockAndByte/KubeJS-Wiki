@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/register-item.js`. Restart the server.
 
+## Syntax
+
+`.maxStackSize(count)` limits the quantity in each stack of the new item.
+
+## Example
+
 ```javascript
 // Select the item registry and provide its registration callback.
 StartupEvents.registry('item', event => {

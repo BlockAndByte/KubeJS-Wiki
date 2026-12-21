@@ -12,6 +12,16 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/find-grid-items.js`
 
+This example also changes the hoe’s damage and registers a return action for the center stick. Use it separately from [Change the crafted stack](modify-result.md), which uses the same recipe ID.
+
+## Syntax
+
+`grid.find(ingredient, skip)`
+
+Inside `modifyResult`, pass the ingredient to find. The optional second argument skips that many matches. `grid.get(index)` reads a specific slot instead. `grid.findAll()` includes empty slots unless you supply an ingredient.
+
+## Example
+
 ```javascript
 // Find ingredients on the grid.
 ServerEvents.recipes(event => {
@@ -20,6 +30,7 @@ ServerEvents.recipes(event => {
 		console.info('action ' + old.id + '/' + index)
 		return old.copy()
 	})
+	// Remove the vanilla recipe before adding its replacement.
 	event.remove({ id: 'minecraft:diamond_hoe' })
 	event
 		// Pass the result, pattern rows and ingredient key.

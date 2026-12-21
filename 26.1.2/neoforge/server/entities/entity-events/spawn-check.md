@@ -14,6 +14,19 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`EntityEvents.checkSpawn(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:chicken'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `EntityEvents.checkSpawn` fires. |
+
+`event.entity.addTag('audit_spawn_checked')` Adds this scoreboard tag to the entity.
+
+## Example
+
 ```javascript
 // Handle EntityEvents.checkSpawn with the callback below.
 // Filter, event handler.

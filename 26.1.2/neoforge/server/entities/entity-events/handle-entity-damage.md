@@ -16,6 +16,19 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`EntityEvents.afterHurt(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:pig'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `EntityEvents.afterHurt` fires. |
+
+`event.entity.addTag('kubejs_pig_hurt')` Adds this scoreboard tag to the entity.
+
+## Example
+
 ```javascript
 // Handle EntityEvents.afterHurt with the callback below.
 // Filter, event handler.

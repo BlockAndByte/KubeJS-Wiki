@@ -14,6 +14,12 @@ section: Addons
 
 Identify the AE2 Matter Cannon schema when more than one integration is present.
 
+## Syntax
+
+Read the schema from the `ae2` namespace and compare it directly with `MatterCannonAmmoJS.SCHEMA`. Namespace alone does not identify the provider.
+
+## Example
+
 ```javascript
 // Inspect the recipe schema selected at recipe load.
 ServerEvents.recipes(event => {
@@ -27,7 +33,7 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-The installed Matter Cannon type uses the SchemaJS schema. Other recipe types can come from different integrations.
+The example logs `SchemaJS Matter Cannon true` with the tested mod set.
 
 ## Active schemas
 

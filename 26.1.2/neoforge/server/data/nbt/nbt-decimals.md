@@ -16,10 +16,16 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+Compare `NBT.floatTag(value)` with `NBT.f(value)` and `NBT.doubleTag(value)` with `NBT.d(value)` in one compound.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the d result in tag.
+	// Compare float and double tags with their short forms.
 	const tag = NBT.compoundTag({
 		float: NBT.floatTag(1.5),
 		f: NBT.f(1.5),

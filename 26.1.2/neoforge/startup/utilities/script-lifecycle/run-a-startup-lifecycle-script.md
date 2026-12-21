@@ -11,6 +11,16 @@ section: Startup scripts
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+`StartupEvents.init` sets the shared value. `StartupEvents.postInit` appends to it. Read the result after both callbacks have run.
+
+`StartupEvents.init(callback)`
+
+Runs when `StartupEvents.init` fires.
+
+## Example
+
 ```javascript
 // Run this handler during startup initialization.
 StartupEvents.init(event => {

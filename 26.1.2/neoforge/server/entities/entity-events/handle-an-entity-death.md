@@ -16,6 +16,19 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`EntityEvents.death(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:cow'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `EntityEvents.death` fires. |
+
+`event.entity.addTag('kubejs_cow_died')` Adds this scoreboard tag to the entity.
+
+## Example
+
 ```javascript
 // Handle EntityEvents.death with the callback below.
 // Filter, event handler.

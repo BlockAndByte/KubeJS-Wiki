@@ -14,6 +14,14 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/remove-item-tags.js`
 
+Use a disposable world. The shared example removes carrots from all item tags and clears two example tags.
+
+## Syntax
+
+`event.removeAllTagsFrom(item)` removes one item from every matching tag.
+
+## Example
+
 ```javascript
 // Pass the registry and tag callback.
 ServerEvents.tags('item', event => {
@@ -21,6 +29,7 @@ ServerEvents.tags('item', event => {
 	event.add('kubejs:food', ['minecraft:apple', 'minecraft:carrot'])
 	// Remove an item from all item tags.
 	event.add('kubejs:nested', '#kubejs:food')
+	// Resolve the nested food entries.
 	const ids = event.get('kubejs:nested').getObjectIds()
 	if (event.getElementIds().size() > 0) {
 		console.info(
@@ -28,14 +37,18 @@ ServerEvents.tags('item', event => {
 				[
 					ids.size(),
 					ids.contains(Utils.id('minecraft:carrot')),
+					// Check the registry for the stick identifier.
 					event.getElementIds().contains(Utils.id('minecraft:stick'))
 				].join('/')
 		)
 	}
+	// Remove the carrot from every item tag.
 	event.removeAllTagsFrom('minecraft:carrot')
 	// Remove an item from all item tags.
 	event.add('kubejs:first', 'minecraft:stick')
+	// Empty the first tag by ID.
 	event.removeAll('kubejs:first')
+	// Clear the second tag through its wrapper.
 	event.get('kubejs:second').add('minecraft:apple').removeAll()
 })
 ```

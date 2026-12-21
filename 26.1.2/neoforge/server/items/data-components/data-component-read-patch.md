@@ -16,18 +16,28 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`ServerEvents.loaded(callback)`
+
+Runs when the server finishes loading.
+
+`Components.readPatch(ops, new Reader('[minecraft:damage=4]'))` Supply NBT operations and a reader containing the bracketed component expression.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Load the DataComponentWrapper Java class.
 	const Components = Java.loadClass('dev.latvian.mods.kubejs.component.DataComponentWrapper')
-	// Load the NbtOps Java class.
+	// Use the shared NBT operations instance.
 	const ops = Java.loadClass('net.minecraft.nbt.NbtOps').INSTANCE
 	// Load the StringReader Java class.
 	const Reader = Java.loadClass('com.mojang.brigadier.StringReader')
 	console.info(
 		'data-component-read-patch ' +
-			// Registry ops, reader.
+			// Supply NBT operations and a reader containing the bracketed component expression.
 			Components.readPatch(ops, new Reader('[minecraft:damage=4]'))
 				.getPatch('minecraft:damage')
 				.get()

@@ -12,9 +12,18 @@ Look for `find-recipe-ids` in the log.
 
 Save this in `kubejs/server_scripts/find-recipe-ids.js`. Start the server.
 
+## Syntax
+
+`event.findRecipeIds(filter)`
+
+Pass a filter to collect the matching identifiers.
+
+## Example
+
 ```javascript
 // Find matching IDs.
 ServerEvents.recipes(event => {
+	// Select only the vanilla diamond hoe.
 	const exact = { id: 'minecraft:diamond_hoe' }
 	console.info(
 		'find-recipe-ids ids ' + event.findRecipeIds(exact).toString()

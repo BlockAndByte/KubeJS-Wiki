@@ -14,9 +14,20 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/export-loot-tables.js`
 
+## Syntax
+
+`ClientEvents.tick(callback)`
+
+Runs on each client tick.
+
+`Client.player.connection.sendCommand('kjs export')`
+
+## Example
+
 ```javascript
 // Find exported loot tables.
 let ticks = 0
+// Send the export command on the thirtieth client tick.
 ClientEvents.tick(event => {
 	if (++ticks === 30) Client.player.connection.sendCommand('kjs export')
 })

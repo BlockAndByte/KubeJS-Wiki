@@ -14,21 +14,36 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/tile-filter.js`
 
+Reserve (0, 80, 0) in the Overworld. This script replaces the block there on server load.
+
+## Syntax
+
+`Block.entity(id).data(predicate)` combines the block entity type with a condition on its saved data.
+
+## Example
+
 ```javascript
 // Match a block entity by type.
 ServerEvents.loaded(event => {
+	// Select the Overworld.
 	const l = event.server.overworld()
 	// Match a block entity by type.
 	const b = l.getBlock(0, 80, 0)
 	b.set('minecraft:chest')
+	// Read the chest inventory.
 	const inv = b.inventory
+	// Match the chest type.
 	const type = Block.entity('minecraft:chest')
+	// Require one saved entry.
 	const check = Block.entity('minecraft:chest').data(n => n.Items.size() === 1)
+	// Test the empty chest.
 	const empty = check.check(b)
 	// Match a block entity by type.
 	inv.setStackInSlot(0, Item.of('minecraft:apple'))
 	inv.setChanged()
+	// Try the Forge container accessor.
 	const c = inv.asContainer()
+	// Repeat after adding the apple.
 	const full = check.check(b)
 	console.info(
 		'tile ' + [type.check(b), type.check(b.up), empty, full].join('/')

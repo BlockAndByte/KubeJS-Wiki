@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/server_scripts/clear-tag.js`. Start the server.
 
+## Syntax
+
+`mark.removeTag()` clears the stack’s NBT. This concerns stack data, separate from registry tag membership.
+
+## Example
+
 ```javascript
 // Handle the server load event.
 ServerEvents.loaded(event => {

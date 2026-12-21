@@ -14,9 +14,17 @@ Requires [Recipe Stages JS 1.0.0](https://modrinth.com/mod/recipe-stages-js/vers
 
 `kubejs/server_scripts/recipe-stages-js_items.js`
 
-## What it does
+Recipe Stages JS 1.0.0 needs a resource fix on this Forge build. The stock file fails during startup. In the test launcher, a directory ahead of the game on the Java classpath supplied a copy of the bundled `recipestagesjs.refmap.json` named `recipestages.refmap.json`.
 
-Recipe Stages JS 1.0.0 needs a resource fix on this Forge build. The stock file fails during startup. In the test launcher, a directory ahead of the game on the Java classpath supplied a copy of the bundled `recipestagesjs.refmap.json` named `recipestages.refmap.json`. Both pairs of boots returned `travel`. The stick had no stage.
+## Syntax
+
+`ServerEvents.recipes(callback)`
+
+Runs while recipes are being built.
+
+`RecipeStaging.stageItems('travel', ['minecraft:iron_boots', 'minecraft:diamond_boots'])` Assign the travel stage to both boot items.
+
+## Example
 
 ```javascript
 // Set a stage for the selected items.
@@ -25,3 +33,7 @@ ServerEvents.recipes(event => {
 	RecipeStaging.stageItems('travel', ['minecraft:iron_boots', 'minecraft:diamond_boots'])
 })
 ```
+
+## What it does
+
+Both pairs of boots returned `travel`. The stick had no stage.

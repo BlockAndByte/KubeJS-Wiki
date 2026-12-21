@@ -12,9 +12,18 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/painter-unit-default.js`
 
+## Syntax
+
+`p.getUnit(key, fallback)`
+
+Supply a property name and the unit to return if it is missing.
+
+## Example
+
 ```javascript
 // Read a Painter value or expression.
 let t = 0
+// Run the drawing check at the specified client tick.
 ClientEvents.tick(event => {
 	if (++t === 22) {
 		var Props = Java.loadClass(

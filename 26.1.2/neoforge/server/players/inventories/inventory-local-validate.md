@@ -16,6 +16,18 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`inventory.isItemValid(index, stack)` checks whether a slot allows the item. Simulate insertion to check capacity.
+
+`ServerEvents.loaded(callback)`
+
+Runs when the server finishes loading.
+
+`inventory.setStackInSlot(2, Item.of('3x minecraft:diamond'))` Index, stack.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {

@@ -12,6 +12,14 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `kubejs/startup_scripts/builder-registry-type.js`
 
+## Syntax
+
+`event.create(id)`
+
+`id` — The registry name for the new entry.
+
+## Example
+
 ```javascript
 // The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('item', event => {

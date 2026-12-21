@@ -16,6 +16,19 @@ The test sent `Start` in chat and called `Client.player.sendData('nextlife')` 50
 
 `kubejs/server_scripts/packet-channel.js`
 
+## Syntax
+
+`NetworkEvents.dataReceived(channel, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `channel` | `'nextlife'` | The message name that the sender and receiver must share. |
+| `callback` | `event => { … }` | Handles a message on the named channel. |
+
+The example reads `event.channel` from the callback parameter.
+
+## Example
+
 ```javascript
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('nextlife', event => {

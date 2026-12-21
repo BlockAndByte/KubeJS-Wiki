@@ -17,13 +17,28 @@ related:
 
 Right-click an oak log with your main hand. The example uses an unspawned entity. Read the result in the server log.
 
+## Syntax
+
+`level.createEntity(type, reason)` creates the entity object. Omit the second argument for the default form.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:oak_log'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`level.createEntity('minecraft:chicken')` Create the entity used by this example.
+
+## Example
+
 ```javascript
 // Match minecraft:oak_log, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:oak_log', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.
 	const block = event.block
-	// Store the level result in level.
+	// Get the level containing the block.
 	const level = block.level
 	// Create the entity used by this example.
 	const a = level.createEntity('minecraft:chicken')

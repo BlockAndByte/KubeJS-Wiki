@@ -12,9 +12,16 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/experience.js`
 
+## Syntax
+
+`p.addXP(points)` adds individual points. `p.addXPLevels(levels)` adjusts levels instead.
+
+## Example
+
 ```javascript
 // Change player experience.
 ServerEvents.loaded(event => {
+	// Get the Forge test player.
 	const p = Java.loadClass('net.minecraftforge.common.util.FakePlayerFactory').getMinecraft(
 		event.server.overworld()
 	)
@@ -25,9 +32,12 @@ ServerEvents.loaded(event => {
 	p.addFood(3, 0.5)
 	p.addExhaustion(1)
 	p.xp = 7
+	// Read the level at seven points.
 	const first = p.xpLevel
 	p.addXP(9)
+	// Read the level after nine more points.
 	const second = p.xpLevel
+	// Save the total before adding levels.
 	const total = p.xp
 	p.xpLevel = 4
 	p.addXPLevels(2)
@@ -35,6 +45,7 @@ ServerEvents.loaded(event => {
 	p.giveInHand('minecraft:diamond_hoe')
 	// Change player experience.
 	p.addItemCooldown('minecraft:stick', 20)
+	// Check the main-hand item.
 	const held = p.mainHandItem.id
 
 	console.info(

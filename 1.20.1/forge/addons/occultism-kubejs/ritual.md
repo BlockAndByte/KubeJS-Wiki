@@ -14,9 +14,16 @@ Requires [Occultism KubeJS 1.20.1-1.0.0](https://modrinth.com/mod/occultism-kube
 
 `kubejs/startup_scripts/occultism-kubejs_ritual.js`
 
-## What it does
+## Syntax
 
-The ritual dummy builder registers `kubejs:ritual_token`. This does not define a ritual.
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'ritual_token'` | The registry name for the new entry. |
+| `type` | `'occultism:ritual_dummy'` | Selects the builder type. |
+
+## Example
 
 ```javascript
 // Add the item during startup.
@@ -25,3 +32,7 @@ StartupEvents.registry('item', event => {
 	event.create('ritual_token', 'occultism:ritual_dummy')
 })
 ```
+
+## What it does
+
+The ritual dummy builder registers `kubejs:ritual_token`. This does not define a ritual.

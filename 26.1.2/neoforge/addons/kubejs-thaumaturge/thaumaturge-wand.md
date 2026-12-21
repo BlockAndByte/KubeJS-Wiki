@@ -14,6 +14,12 @@ section: Addons
 
 Set the air charge on a copy and compare the two stacks.
 
+## Syntax
+
+`WandVis.withVis(wand, 'thaumaturge:aer', 100)` Wand, aspect, centivis.
+
+## Example
+
 ```javascript
 // Start with an uncharged wand.
 const wand = Item.of('thaumaturge:wand')

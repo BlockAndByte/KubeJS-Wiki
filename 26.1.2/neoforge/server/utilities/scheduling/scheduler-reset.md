@@ -18,6 +18,19 @@ related:
 
 Right-click blue glazed terracotta with your main hand and check the server log.
 
+## Syntax
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:blue_glazed_terracotta'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+Call `q.clear()` only on this private queue. It removes every scheduled task.
+
+## Example
+
 ```javascript
 // Run the example when a player right-clicks blue glazed terracotta.
 // Match minecraft:blue_glazed_terracotta, then run the callback on right-click.

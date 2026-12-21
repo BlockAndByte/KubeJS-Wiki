@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/global-feature.js`. Restart the server.
 
+## Syntax
+
+`event.removeFeatureById(step, ids)` has no biome restriction. The forest filter limits the printed information only.
+
+## Example
+
 ```javascript
 // Handle world generation removals.
 WorldgenEvents.remove(event=>{

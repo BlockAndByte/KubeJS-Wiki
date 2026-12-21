@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/smithing-icons.js`. Restart the server.
 
+## Syntax
+
+`.hoeIcon()` and `.pickaxeIcon()` add base choices. The diamond and emerald icons belong to the addition slot.
+
+## Example
+
 ```javascript
 // Register a smithing template in the item registry.
 StartupEvents.registry('item', event => {

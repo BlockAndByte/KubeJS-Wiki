@@ -12,13 +12,24 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/raw-item-lookup.js`
 
+## Syntax
+
+`S.getRawItem(null, id)` looks up the underlying item. The example also clears the stack helper caches.
+
+## Example
+
 ```javascript
 // Resolve a raw item.
 ServerEvents.loaded(event => {
+	// Load the item stack helpers.
 	const S = Java.loadClass('dev.latvian.mods.kubejs.item.ItemStackJS')
+	// Read cached item types.
 	const types = S.getTypeList()
+	// Read cached stacks.
 	const all = S.getList()
+	// Read the type mapping.
 	const map = S.getTypeToStacks()
+	// Prepare a hoe to compare.
 	const hoe = Item.of('minecraft:diamond_hoe')
 	// Resolve a raw item.
 	const raw = S.getRawItem(null, 'minecraft:diamond_hoe')

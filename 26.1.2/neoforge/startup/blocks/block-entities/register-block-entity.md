@@ -16,6 +16,21 @@ related:
 
 Register a block entity in a startup script. The block entity runs on the server every 20 ticks.
 
+## Syntax
+
+Enable `info.serverTicking()`, then set the interval with `info.tickFrequency(ticks)`.
+
+`StartupEvents.registry(registry, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `registry` | `'block'` | Selects the registry to work with. |
+| `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
+
+`info.serverTicking()`
+
+## Example
+
 ```javascript
 // Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {

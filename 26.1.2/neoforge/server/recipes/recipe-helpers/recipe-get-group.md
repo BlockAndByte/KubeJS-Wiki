@@ -15,6 +15,14 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`recipe.getGroup()` reads the recipe group. An empty string means no group name was supplied here.
+
+This handler takes the first match for `minecraft:glass` during `ServerEvents.recipes`. Keep that recipe loaded.
+
+## Example
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {

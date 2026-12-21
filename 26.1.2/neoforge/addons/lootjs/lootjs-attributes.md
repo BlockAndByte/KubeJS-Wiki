@@ -14,6 +14,14 @@ section: Addons
 
 This example replaces the contents of the vanilla bonus chest. Use it on its own.
 
+This example replaces all original bonus chest loot. Run it separately from other examples that clear the same table.
+
+## Syntax
+
+Apply `.jsonFunction` to the stick entry with `minecraft:set_attributes`. The modifier adds six Luck in the head slot.
+
+## Example
+
 ```javascript
 // Edit the bonus chest with LootJS
 LootJS.lootTables(event => {

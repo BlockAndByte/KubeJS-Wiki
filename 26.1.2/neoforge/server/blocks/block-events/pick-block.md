@@ -16,6 +16,19 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`BlockEvents.picked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:stone'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `BlockEvents.picked` fires. |
+
+`event.exit(Item.of('minecraft:diamond_hoe'))` Returns a diamond hoe as the pick-block result.
+
+## Example
+
 ```javascript
 // Handle BlockEvents.picked with the callback below.
 // Filter, event handler.

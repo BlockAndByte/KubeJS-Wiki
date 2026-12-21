@@ -12,6 +12,14 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `kubejs/startup_scripts/bounce-entity.js`
 
+Use one registration per block ID. Other examples reuse the same ID with different settings.
+
+## Syntax
+
+`ctx.bounce(factor)` applies a rebound inside the landing callback. Read vertical velocity before calling it.
+
+## Example
+
 ```javascript
 // The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('block', event => {
@@ -19,6 +27,7 @@ StartupEvents.registry('block', event => {
 	event
 		.create('landing')
 		.afterFallenOn(ctx => {
+			// Read vertical speed before changing the landing.
 			const v = ctx.velocity.y()
 			if (v === -2) ctx.bounce(0.5)
 			// Bounce an entity after landing.

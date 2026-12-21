@@ -12,16 +12,28 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/legacy-component.js`
 
+## Syntax
+
+`node.rawCopy()` gives a separate component that can be extended without appending to the original.
+
+## Example
+
 ```javascript
 // Read older text component scripts.
 ServerEvents.loaded(event => {
+	// Nest B and C under A.
 	const node = Text.of('A').append(Text.of('B').append(Text.of('C')))
+	// Collect the text from each component.
 	const found = []
 	node.asIterable().forEach(x => found.push(x.string))
+	// Read the raw component.
 	const raw = node.rawComponent()
+	// Compare the alternative accessor.
 	const other = node.component()
+	// Copy the component before appending D.
 	const copy = node.rawCopy()
 	copy.append(Text.of('D'))
+	// Parse the serialized tree.
 	const parsed = JSON.parse(String(node.toJson()))
 	console.info(
 		'walk ' + [found.join(','), node.string, copy.string].join('/')

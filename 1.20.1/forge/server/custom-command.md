@@ -10,6 +10,19 @@ examples:
 
 Save this in `kubejs/server_scripts/custom-command.js`. Start the server.
 
+## Syntax
+
+`ServerEvents.customCommand(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'pingprobe'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `ServerEvents.customCommand` fires. |
+
+The example reads `event.id` from the callback parameter.
+
+## Example
+
 ```javascript
 // Listen for the pingprobe command and log its ID.
 ServerEvents.customCommand('pingprobe', event => {

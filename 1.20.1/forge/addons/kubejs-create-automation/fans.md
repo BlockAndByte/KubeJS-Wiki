@@ -14,9 +14,11 @@ Requires [KubeJS Create Automation 0.9.0-forge](https://modrinth.com/mod/kubejs-
 
 `kubejs/startup_scripts/kubejs-create-automation_fans.js`
 
-## What it does
+## Syntax
 
-The startup callback sets `global.fanReady` to true when custom fan definitions are collected. The test used Create 6.0.8 without JEI.
+`KJSCAutoEvents.customFanRegistry(callback)` runs during fan registration. The script sets a flag without adding a fan.
+
+## Example
 
 ```javascript
 // Report when custom fan types can be registered.
@@ -24,3 +26,7 @@ KJSCAutoEvents.customFanRegistry(event => {
 	global.fanReady = true
 })
 ```
+
+## What it does
+
+The startup callback sets `global.fanReady` to true when custom fan definitions are collected. The test used Create 6.0.8 without JEI.

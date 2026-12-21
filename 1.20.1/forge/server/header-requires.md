@@ -10,7 +10,15 @@ examples:
   - core.server.header-requires.example3
 ---
 
-Use separate files with the names shown. The first file initializes the shared list.
+Use separate files with the names shown. The first file initializes `global.files`. Run this example on its own because the other header examples reuse that list and some filenames.
+
+## Syntax
+
+`// requires: minecraft` and `// requires: kubejs`
+
+Put each required mod ID on its own line. All listed mods must be present for the script to run.
+
+## Examples
 
 `kubejs/server_scripts/z_init.js`
 
@@ -38,4 +46,4 @@ global.files.push('missing')
 
 ## What it does
 
-Give each required mod its own line, such as `// requires: minecraft` followed by `// requires: kubejs`. The script ran with both present. Another file that also required a missing mod was skipped.
+The installed Minecraft and KubeJS mods satisfy both requirements in `require_both.js`. It adds `present`. With `absentmod` missing, `missing.js` never adds `missing`, even though Minecraft is installed.

@@ -17,6 +17,19 @@ related:
 
 Choose `basicPublicCommand` when ordinary players should be able to run the command. For a permission check on a dedicated server, use [basicCommand](add-a-player-command.md).
 
+## Syntax
+
+`ServerEvents.basicPublicCommand(command, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `command` | `'audit_public_hoe'` | The command name without a leading slash. |
+| `callback` | `event => { … }` | Handles an invocation of the public command. |
+
+`player.inventory.add(Item.of('minecraft:diamond_hoe'))`
+
+## Example
+
 ```javascript
 // Register the public command and its handler.
 // Name, command handler.

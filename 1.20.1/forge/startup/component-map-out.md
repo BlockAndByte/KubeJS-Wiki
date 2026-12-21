@@ -12,15 +12,30 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `kubejs/startup_scripts/component-map-out.js`
 
+## Syntax
+
+`text.mapOut(after)`
+
+The function receives the written JSON element. Compare the first and third entries on the `maps` line.
+
+## Example
+
 ```javascript
 // Transform a component after writing.
 StartupEvents.recipeSchemaRegistry(event => {
+	// Access the recipe component factories.
 	const c = event.components
+	// Use an unchanged string for comparison.
 	const text = c.anyString()
+	// Load the JSON value type used by the output callback.
 	const Json = Java.loadClass('com.google.gson.JsonPrimitive')
+	// Add a prefix before reading.
 	const before = v => 'raw_' + v
+	// Append a suffix to the serialized value.
 	const after = json => new Json(json.asString + '_saved')
+	// Apply only the input callback.
 	const incoming = text.mapIn(before)
+	// Apply only the output callback.
 	const outgoing = text.mapOut(after)
 	// Transform a component after writing.
 	const both = text.map(before, after)

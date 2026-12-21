@@ -16,7 +16,22 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
-**Use a disposable test world.** This grants and revokes Stone Age if it is incomplete. Right-click a purple concrete with your main hand. Read the result in the server log.
+**Use a disposable test world.** This grants and revokes Stone Age if it is incomplete. Right-click purple concrete with your main hand. Read the result in the server log.
+
+## Syntax
+
+`player.unlockAdvancement(id)` grants the advancement. Check the result before calling `player.revokeAdvancement(id)`.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:purple_concrete'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`player.revokeAdvancement(id)`
+
+## Example
 
 ```javascript
 // Match minecraft:purple_concrete, then run the callback on right-click.
@@ -28,7 +43,7 @@ BlockEvents.rightClicked('minecraft:purple_concrete', event => {
 	const id = 'minecraft:story/mine_stone'
 	if (player.isAdvancementDone(id)) return
 	player.unlockAdvancement(id)
-	// Store the is advancement done result in granted.
+	// Check completion before revoking Stone Age.
 	const granted = player.isAdvancementDone(id)
 	player.revokeAdvancement(id)
 	console.info('player-advancement-cycle ' + (granted + ' / ' + player.isAdvancementDone(id)))

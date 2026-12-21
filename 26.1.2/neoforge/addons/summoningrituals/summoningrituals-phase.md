@@ -15,6 +15,12 @@ section: Addons
 
 Use only one flint and steel example at a time. Start the ritual with flint and use an iron ingot as the input.
 
+## Syntax
+
+`.conditions(callback)` passes a condition builder to the callback. Use `c.moonPhase(name)` on that builder. Select the phase by name. The full moon is phase zero. The check covers the registered condition.
+
+## Example
+
 ```javascript
 // Adapt the flint and steel recipe for a summoning altar.
 ServerEvents.recipes(event => {

@@ -10,6 +10,17 @@ examples:
 
 Save this in `kubejs/server_scripts/tag-regex-list.js`. Start the server.
 
+## Syntax
+
+`event.add(tag, entry)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `tag` | `'kubejs:toolset'` | The tag to change. |
+| `entry` | `[/^minecraft:diamond_(hoe|pickaxe)$/,['minecraft:stick','minecraft:flint']]` | The entry to include in the tag. |
+
+## Example
+
 ```javascript
 // Edit item tags as the server loads.
 ServerEvents.tags('item',event=>{

@@ -14,6 +14,12 @@ section: Addons
 
 Prepare a scroll for the Gemset Ring pattern.
 
+## Syntax
+
+`IronsJewelry.createPatternScroll(server, patternId)` creates a scroll for the supplied pattern. Check `scroll.empty` before using it.
+
+## Example
+
 ```javascript
 // Look up a pattern after the server loads its data.
 PlayerEvents.loggedIn(event => {

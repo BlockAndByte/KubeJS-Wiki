@@ -18,6 +18,21 @@ related:
 
 Right-click a magenta wool with your main hand. Read the result in the server log.
 
+## Syntax
+
+Check `player.fallFlying` before calling `player.boostElytraFlight()`. Compare the velocity vectors before and after the call.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:magenta_wool'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`player.boostElytraFlight()`
+
+## Example
+
 ```javascript
 // Match minecraft:magenta_wool, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:magenta_wool', event => {

@@ -12,13 +12,26 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/synced-ingredient-tests.js`
 
+> This client check needs six server recipes with IDs beginning with `kubejs:check_` and ending in `wildcard`, `mod`, `regex`, `creative_tab`, `custom` and `custom_predicate`. Each must use its corresponding filter as the first ingredient. A missing recipe makes `.get()` fail.
+
+## Syntax
+
+`manager.byKey(Utils.id('kubejs:check_' + name))`
+
+Look up each synchronized recipe by ID. The log shows its name, first ingredient type, hoe match and apple match.
+
+## Example
+
 ```javascript
 // Check an ingredient after recipe synchronization.
 const names = ['wildcard', 'mod', 'regex', 'creative_tab', 'custom', 'custom_predicate']
 function inspect(manager) {
 	names.forEach(name => {
+		// Find this named server recipe.
 		const recipe = manager.byKey(Utils.id('kubejs:check_' + name)).get()
+		// Select its first ingredient.
 		const i = recipe.ingredients.get(0)
+		// Read its serialized type.
 		const type = i.toJson().get('type').asString
 		console.info(
 			'' +
@@ -32,6 +45,7 @@ function inspect(manager) {
 	})
 }
 let t = 0
+// Wait for 45 ticks with a player and level.
 ClientEvents.tick(event => {
 	if (!Client.player || !Client.level) return
 	if (++t === 45) {
@@ -53,4 +67,4 @@ On a separate client, the wildcard and Minecraft namespace filters matched a dia
 
 ## Issues
 
-`kubejs:custom` accepted both test items after synchronization. `kubejs:custom_predicate` accepted neither. Do not assume the server’s JavaScript callback is available to the client.
+> `kubejs:custom` accepted both test items after synchronization. `kubejs:custom_predicate` accepted neither. Do not assume the server’s JavaScript callback is available to the client.

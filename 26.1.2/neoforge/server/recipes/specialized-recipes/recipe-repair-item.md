@@ -16,6 +16,12 @@ related:
 
 Recreate the vanilla `minecraft:crafting_special_repairitem` recipe under its original ID. Minecraft supplies the repair rules. The vanilla recipe contains only the type. It has no ingredient list or result stack to edit.
 
+## Syntax
+
+`event.custom({ type: … }).id(id)` registers the built-in repair serializer. The definition needs no explicit ingredient list or fixed result.
+
+## Example
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {

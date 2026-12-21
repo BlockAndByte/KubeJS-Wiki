@@ -14,6 +14,16 @@ section: Addons
 
 Cancel the healing effect when it targets a pig. Other targets keep their normal healing.
 
+## Syntax
+
+`events.SPELL_EFFECT(callback)`
+
+Runs when `events.SPELL_EFFECT` fires.
+
+`event.cancel()` Prevent healing for this target.
+
+## Example
+
 ```javascript
 // Select spell effects from KubeJS Thaumaturge.
 const events = Java.loadClass('com.leclowndu93150.kubejs_thaumaturge.event.ThaumaturgeEvents')

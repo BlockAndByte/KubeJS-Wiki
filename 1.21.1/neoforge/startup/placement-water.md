@@ -1,0 +1,33 @@
+---
+title: "Waterlog a block during placement"
+topic_id: core.startup.placement-water
+kind: guide
+folders:
+  - startup_scripts
+examples:
+  - core.startup.placement-water.example1
+---
+
+Save this in `kubejs/startup_scripts/placement-water.js`. Restart Minecraft and open a world.
+
+## Syntax
+
+`block.placementState(callback)`
+
+`state.waterlogged()` reads the fluid at the placement position. Add `BlockProperties.WATERLOGGED` before the callback.
+
+## Example
+
+```javascript
+// Register a block that reads the water at its placement position.
+StartupEvents.registry('block', event => {
+	// Add the waterlogged property before setting the placement callback.
+	event.create('tidal_block')
+		.property(BlockProperties.WATERLOGGED)
+		.placementState(state => state.waterlogged())
+})
+```
+
+## What it does
+
+The tidal block was waterlogged when placed in water and dry when placed in air. The separate `waterlogged(true)` overload sets the flag even in air.

@@ -16,6 +16,12 @@ related:
 
 **Folder** [`kubejs/client_scripts/`](../../index.md)
 
+## Syntax
+
+Inside `ItemEvents.modifyTooltips`, use `event.add(filter, lines)` for fixed text. For a value that depends on the stack, use `event.modify(filter, callback)` to attach `lines.dynamic(id)`. Use that same ID in `ItemEvents.dynamicTooltips(id, callback)` and add the calculated lines there.
+
+## Examples
+
 ```javascript
 // Handle ItemEvents.modifyTooltips with the callback below.
 ItemEvents.modifyTooltips(event => {

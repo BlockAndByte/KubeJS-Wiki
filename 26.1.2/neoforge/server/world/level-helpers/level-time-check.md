@@ -16,6 +16,21 @@ related:
 
 **Use a disposable test world.** This temporarily changes the world game counter. Right-click a mossy cobblestone with your main hand. Read the result in the server log.
 
+## Syntax
+
+Assign `level.time` to change the game counter. The example saves the old value and restores it in `finally`.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:mossy_cobblestone'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`event.hand.name()`
+
+## Example
+
 ```javascript
 // Match minecraft:mossy_cobblestone, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:mossy_cobblestone', event => {

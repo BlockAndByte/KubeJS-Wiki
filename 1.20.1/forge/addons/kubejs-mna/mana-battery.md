@@ -14,9 +14,16 @@ Requires [KubeJS MNA 0.1.7-hotfix.3](https://www.curseforge.com/minecraft/mc-mod
 
 `kubejs/startup_scripts/kubejs-mna_mana-battery.js`
 
-## What it does
+## Syntax
 
-With Mana and Artifice and ProbeJS 6.0.0 installed, the item registry returned `kubejs:mana_store`. This check covers registration only. Both the test and the control logged a missing pylon model and a Forge event export error. Neither charging nor capacity was checked.
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'mana_store'` | The registry name for the new entry. |
+| `type` | `'mana_battery_item'` | Selects the builder type. |
+
+## Example
 
 ```javascript
 // Add the item during startup.
@@ -25,3 +32,7 @@ StartupEvents.registry('item', event => {
 	event.create('mana_store', 'mana_battery_item')
 })
 ```
+
+## What it does
+
+With Mana and Artifice and ProbeJS 6.0.0 installed, the item registry returned `kubejs:mana_store`. This check covers registration only. Both the test and the control logged a missing pylon model and a Forge event export error. Neither charging nor capacity was checked.

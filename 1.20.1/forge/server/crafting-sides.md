@@ -16,6 +16,16 @@ After joining, send `Client.player.sendData('craft')` once from a client tick ha
 
 `kubejs/server_scripts/crafting-sides.js`
 
+**The cook message replaces the block two blocks east of the player with a furnace.** Use only one copy of this shared server script. It logs the server side. The client comparison below used a separate listener.
+
+## Syntax
+
+`ItemEvents.crafted(target, callback)`
+
+The target is `minecraft:flint_and_steel`. The callback increments the matching server counter. The `end` message logs the crafted count, smelted count and inventory ingot count in that order.
+
+## Example
+
 ```javascript
 // Choose where to handle a crafted result.
 let crafted = 0,
@@ -26,6 +36,7 @@ ItemEvents.crafted('minecraft:flint_and_steel', event => crafted++)
 ItemEvents.smelted('minecraft:iron_ingot', event => smelted++)
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('craft', event => {
+	// Access the player who sent the craft message.
 	const p = event.player
 
 	p.inventoryMenu.getSlot(1).set(Item.of('minecraft:flint'))
@@ -34,15 +45,18 @@ NetworkEvents.dataReceived('craft', event => {
 })
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('cook', event => {
+	// Use the player who requested the furnace.
 	const p = event.player
 	console.info(
 		'tools ' +
 			p.getInventory().countItem(Item.of('minecraft:flint_and_steel').item)
 	)
 
+	// Choose the block two blocks east of the player.
 	const pos = p.blockPosition().east(2)
 	// Choose where to handle a crafted result.
 	p.level.getBlock(pos.x, pos.y, pos.z).set('minecraft:furnace')
+	// Read the new furnace block entity.
 	const be = p.level.getBlockEntity(pos)
 	// Choose where to handle a crafted result.
 	be.setItem(0, Item.of('minecraft:raw_iron'))
@@ -52,6 +66,7 @@ NetworkEvents.dataReceived('cook', event => {
 })
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('end', event => {
+	// Report the final inventory of the player who sent the end message.
 	const p = event.player
 	console.info(
 		'server ' +

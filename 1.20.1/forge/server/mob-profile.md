@@ -14,20 +14,34 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/mob-profile.js`
 
+## Syntax
+
+`entity.getProfile()` reads the entity’s profile. Look for the `profile` line after the separate tab check.
+
+## Example
+
 ```javascript
 // Read a mob profile.
 ServerEvents.loaded(event => {
+	// Find the Combat tab.
 	const tab = Utils.findCreativeTab('minecraft:combat')
+	// Save the title.
 	const prev = tab.displayName
+	// Save its icon.
 	const icon = tab.iconItem
 	tab.kjs$setDisplayName(Text.of('Equipment'))
 	tab.kjs$setIcon(Item.of('minecraft:diamond_hoe'))
+	// Read the temporary title.
 	const title = tab.displayName.string
+	// Inspect the temporary icon.
 	const item = tab.iconItem.id
 	tab.kjs$setDisplayName(prev)
 	tab.kjs$setIcon(icon)
+	// Select the Overworld.
 	const l = event.server.overworld()
+	// Prepare a pig for the profile lookup.
 	const a = l.createEntity('minecraft:pig')
+	// Prepare a comparison cow.
 	const b = l.createEntity('minecraft:cow')
 	// Move to the given X, Y and Z coordinates. Y sets the height.
 	a.setPosition(0, 80, 0)

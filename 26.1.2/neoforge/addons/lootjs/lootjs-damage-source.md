@@ -14,6 +14,12 @@ section: Addons
 
 Add a diamond hoe to cow loot when the damage source belongs to the fire tag.
 
+## Syntax
+
+Pass a predicate object to `.matchDamageSource`. Its `tags` array contains the damage tag ID without a hash and the expected Boolean.
+
+## Example
+
 ```javascript
 // Inspect the damage source when generating cow loot.
 LootJS.modifiers(event => {

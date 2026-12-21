@@ -9,7 +9,6 @@ directory: true
 
 - [Add a shaped recipe](../server/add-shaped.md)
 - [Add a shapeless recipe](../server/add-shapeless.md)
-- [Change item tag membership](../server/add-item-tag-entries.md)
 - [Change the crafted stack](../server/modify-result.md)
 - [Count matching recipes](../server/count-recipes.md)
 - [Find ingredients on the grid](../server/find-grid-items.md)

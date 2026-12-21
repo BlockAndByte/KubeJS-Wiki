@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/client_scripts/rename-item.js`. Restart Minecraft.
 
+## Syntax
+
+`event.renameItem(id, name)` changes the translated item name without setting custom NBT on each stack.
+
+## Example
+
 ```javascript
 // Use the English locale and its language event.
 ClientEvents.lang('en_us',event=>{

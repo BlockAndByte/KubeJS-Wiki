@@ -16,6 +16,21 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+`.noItem()` affects seed item registration. See [noSeeds](block-crop-no-seeds.md) to keep the seed item but suppress its drops.
+
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_crop_item'` | The registry name for the new entry. |
+| `type` | `'crop'` | Selects the builder type. |
+
+Builder calls in order — `.noItem()`.
+
+## Example
+
 ```javascript
 // Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {

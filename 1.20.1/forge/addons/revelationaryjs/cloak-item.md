@@ -14,9 +14,15 @@ Requires [RevelationaryJS 2001forge-1.1.0](https://www.curseforge.com/minecraft/
 
 `kubejs/server_scripts/revelationaryjs_cloak-item.js`
 
-## What it does
+Tested with Revelationary 1.3.9, Sinytra Connector 1.0.0-beta.49 and Forgified Fabric API 0.92.6+1.11.15.
 
-Tested with Revelationary 1.3.9, Sinytra Connector 1.0.0-beta.49 and Forgified Fabric API 0.92.6+1.11.15. The registry associated the diamond hoe with the wooden hoe and the Diamonds! advancement. This checks the registered item pair. See the separate icon comparison for the rendered result.
+## Syntax
+
+`ServerEvents.revelation(callback)`
+
+Runs when `ServerEvents.revelation` fires.
+
+## Example
 
 ```javascript
 // Register a disguise for an item.
@@ -28,3 +34,7 @@ ServerEvents.revelation(event => {
 	})
 })
 ```
+
+## What it does
+
+The registry associated the diamond hoe with the wooden hoe and the Diamonds! advancement. This checks the registered item pair. See the [icon comparison](disguise-icons.md) for the rendered result.

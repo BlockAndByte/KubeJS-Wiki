@@ -14,6 +14,12 @@ section: Addons
 
 Use a temporary listener to inspect updates to a shared value.
 
+## Syntax
+
+`score.onChange(callback)` passes the value and key, in that order. Call the returned function to unsubscribe.
+
+## Example
+
 ```javascript
 // Create a shared value starting at one.
 // Key, initial value.

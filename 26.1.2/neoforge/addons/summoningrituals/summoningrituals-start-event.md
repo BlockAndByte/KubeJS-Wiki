@@ -14,6 +14,12 @@ section: Addons
 
 Print the recipe ID when an altar ritual starts.
 
+## Syntax
+
+`SummoningRituals.start(callback)` runs when the ritual starts. Read `event.recipeInfo.recipeId` for the active recipe.
+
+## Example
+
 ```javascript
 // Log the recipe ID at the start of the ritual.
 SummoningRituals.start(event => {

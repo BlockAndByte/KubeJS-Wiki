@@ -14,6 +14,12 @@ section: Addons
 
 Change the soul data that Ender IO loads for this entity.
 
+## Syntax
+
+`event.farm(entity, boneMeal, seeds, power)` Set the bone meal, seed and power values on the pig soul entry.
+
+## Example
+
 ```javascript
 // Change one Ender IO soul entry when server data loads.
 EnderIOEvents.soulData(event => {

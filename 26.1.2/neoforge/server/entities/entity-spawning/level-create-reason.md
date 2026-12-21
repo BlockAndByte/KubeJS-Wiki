@@ -17,6 +17,21 @@ related:
 
 Right-click a bricks with your main hand. Read the result in the server log.
 
+## Syntax
+
+`level.createEntity(type, reason)` accepts `command` as a spawn reason. Check `mob.addedToLevel` to see whether the entity has entered the world.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:bricks'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`event.level.createEntity('minecraft:chicken', 'command')` Type, spawn reason.
+
+## Example
+
 ```javascript
 // Match minecraft:bricks, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:bricks', event => {
@@ -32,4 +47,4 @@ BlockEvents.rightClicked('minecraft:bricks', event => {
 
 ## What it does
 
-Creates a chicken using the command spawn reason. The entity reports `false` for `isAddedToLevel()` until it is spawned.
+Creates a chicken using the command spawn reason. The entity reports `false` for `addedToLevel` until it is spawned.

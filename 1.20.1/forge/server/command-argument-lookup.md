@@ -12,9 +12,16 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/command-argument-lookup.js`
 
+## Syntax
+
+`args.INTEGER.create(event)` creates a parser scoped to this registration event.
+
+## Example
+
 ```javascript
 // Choose a named command argument.
 ServerEvents.commandRegistry(event => {
+	// Access the named argument helpers.
 	const args = event.arguments
 	function outcome(fn) {
 		try {
@@ -53,4 +60,4 @@ In `ServerEvents.commandRegistry`, use `event.arguments.INTEGER.create(event)` f
 
 ## Issues
 
-`event.arguments.byName("brigadier:integer")` and `event.arguments.printAll()` both threw `NullPointerException` in this build. The lookup code tries to populate its cache before assigning it.
+> `event.arguments.byName("brigadier:integer")` and `event.arguments.printAll()` both threw `NullPointerException` in this build. The lookup code tries to populate its cache before assigning it.

@@ -18,6 +18,16 @@ related:
 
 With JEI installed, hide a whole category at once. These examples use core KubeJS without the KubeJEI addon.
 
+## Syntax
+
+`RecipeViewerEvents.removeCategories(callback)`
+
+Runs when `RecipeViewerEvents.removeCategories` fires.
+
+`event.remove(['minecraft:smelting'])` Hide furnace smelting
+
+## Example
+
 ```javascript
 // Choose the categories to hide
 RecipeViewerEvents.removeCategories(event => {

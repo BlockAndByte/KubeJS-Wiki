@@ -18,6 +18,21 @@ related:
 
 Right-click tuff with your main hand and check the server log.
 
+## Syntax
+
+`stack.copy(amount)` makes a stack with its own quantity. The underlying `stack.fluid` represents the fluid type.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:tuff'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`stack.copy(50)` Copy 50 units into a separate stack.
+
+## Example
+
 ```javascript
 // Run the example when a player right-clicks tuff.
 // Match minecraft:tuff, then run the callback on right-click.

@@ -14,9 +14,11 @@ Requires [MoreJS 0.10.1](https://modrinth.com/mod/morejs/version/KsTniWUD).
 
 `kubejs/startup_scripts/morejs_brewing.js`
 
-## What it does
+## Syntax
 
-Brew an awkward potion with a feather instead of sugar to make Swiftness. The potion stays awkward until brewing completes. Blaze powder still produces Strength. Restart Minecraft after changing the script.
+`event.removeByPotion(basePotion, ingredient, result)` takes the potion first. `event.addPotionBrewing(ingredient, basePotion, result)` takes the ingredient first. Keep the base and result the same to swap sugar for a feather.
+
+## Example
 
 ```javascript
 // Change the brewing registry during startup.
@@ -27,3 +29,7 @@ MoreJSEvents.registerPotionBrewing(event => {
 	event.addPotionBrewing('minecraft:feather', 'minecraft:awkward', 'minecraft:swiftness')
 })
 ```
+
+## What it does
+
+Brew an awkward potion with a feather instead of sugar to make Swiftness. The potion stays awkward until brewing completes. Blaze powder still produces Strength. Restart Minecraft after changing the script.

@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/server_scripts/server-only-serializer.js`. Start the server.
 
+## Syntax
+
+`serverOnly=true`
+
+Set this option in `kubejs/config/common.properties` before starting the dedicated server. The script replaces the two recipes. It does not change the setting.
+
+## Example
+
 ```javascript
 // Replace two vanilla recipes during recipe loading.
 ServerEvents.recipes(event=>{

@@ -12,10 +12,22 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/registry-check-id.js`
 
+## Syntax
+
+`ServerEvents.loaded(callback)`
+
+Runs when the server finishes loading.
+
+`info.getDefaultType()`
+
+## Example
+
 ```javascript
 // Check an ID in a specific registry.
 ServerEvents.loaded(event => {
+	// Load the registry metadata.
 	const R = Java.loadClass('dev.latvian.mods.kubejs.registry.RegistryInfo')
+	// Select the registries to inspect.
 	const ids = [
 		'SOUND_EVENT',
 		'BLOCK',
@@ -33,6 +45,7 @@ ServerEvents.loaded(event => {
 		'CREATIVE_MODE_TAB'
 	]
 	ids.forEach(id => {
+		// Look up this registry.
 		const info = R[id]
 		console.info(
 			'' +
@@ -43,6 +56,7 @@ ServerEvents.loaded(event => {
 				)
 		)
 	})
+	// Create the diamond hoe ID.
 	const hoe = Utils.id('minecraft:diamond_hoe')
 	console.info(
 		'lookup ' +

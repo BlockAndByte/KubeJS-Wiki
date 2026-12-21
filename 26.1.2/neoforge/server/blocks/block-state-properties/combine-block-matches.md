@@ -18,6 +18,21 @@ related:
 
 Right-click tuff with your main hand and check the server log.
 
+## Syntax
+
+`new Either(predicates)` combines the oak and birch filters. Repeating oak tests whether `.blocks` contains duplicate entries.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:tuff'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`Block.getBlock('minecraft:birch_log')`
+
+## Example
+
 ```javascript
 // Run the example when a player right-clicks tuff.
 // Match minecraft:tuff, then run the callback on right-click.

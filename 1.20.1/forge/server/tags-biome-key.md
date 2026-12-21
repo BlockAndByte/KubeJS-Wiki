@@ -12,13 +12,24 @@ Look for `tags-biome-key` in the log.
 
 Save this in `kubejs/server_scripts/tags-biome-key.js`. Start the server.
 
+## Syntax
+
+`Tags.biome(id)` constructs a biome tag key.
+
+## Example
+
 ```javascript
 // Create a biome tag key.
 ServerEvents.loaded(event => {
+	// Load tag helpers.
 	const Tags = Java.loadClass('dev.latvian.mods.kubejs.util.Tags')
+	// Access built-in registries.
 	const Reg = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
+	// Resolve water.
 	const water = Reg.FLUID.get(Utils.id('minecraft:water'))
+	// Prepare an arrow entity.
 	const arrow = event.server.overworld().createEntity('minecraft:arrow')
+	// Create the arrows tag key.
 	const arrows = Tags.entityType(Utils.id('minecraft:arrows'))
 	console.info(
 		'tags-biome-key more ' +

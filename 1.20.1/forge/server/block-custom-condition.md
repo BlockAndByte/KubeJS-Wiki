@@ -14,19 +14,28 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/block-custom-condition.js`
 
+## Syntax
+
+`Block.custom(callback)` checks the wrapper against an ID and axis in a single predicate.
+
+## Example
+
 ```javascript
 // Check a custom block condition.
 ServerEvents.loaded(event => {
+	// Select the Overworld.
 	const l = event.server.overworld()
 	// Check a custom block condition.
 	const b = l.getBlock(0, 80, 0)
 	// Check a custom block condition.
 	b.set('minecraft:oak_log', { axis: 'x' })
+	// Match the log regardless of axis.
 	const plain = Block.id('minecraft:oak_log')
 	// Check a custom block condition.
 	const x = Block.id('minecraft:oak_log', { axis: 'x' })
 	// Check a custom block condition.
 	const y = Block.id('minecraft:oak_log', { axis: 'y' })
+	// Require the expected block and orientation.
 	const custom = Block.custom(
 		block => block.id === 'minecraft:oak_log' && block.properties.axis === 'x'
 	)

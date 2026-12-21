@@ -17,13 +17,28 @@ related:
 
 Use a spare, empty barrel and right-click it with your main hand. Read the result in the server log.
 
+## Syntax
+
+`inv.insertItem(index, stack, simulate)` returns the remainder. Pass `false` to apply the insertion.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:barrel'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`inv.getStackInSlot(0)` Store the count result in count.
+
+## Example
+
 ```javascript
 // Match minecraft:barrel, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:barrel', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.
 	const block = event.block
-	// Store the inventory result in inv.
+	// Read the clicked block inventory.
 	const inv = block.inventory
 	if (!inv.empty) return
 	// inv.insertItem: index, stack, simulate only. Item.of: item, count.
@@ -32,7 +47,7 @@ BlockEvents.rightClicked('minecraft:barrel', event => {
 	const empty = inv.empty
 	// inv.insertItem: stack, simulate only. Item.of: item, count.
 	const left = inv.insertItem(Item.of('minecraft:stick', 3), false)
-	// Store the count result in count.
+	// Count the items in the first slot.
 	const count = inv.getStackInSlot(0).getCount()
 	// Index, amount, simulate only.
 	inv.extractItem(0, 3, false)

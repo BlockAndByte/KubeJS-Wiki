@@ -10,6 +10,16 @@ examples:
 
 Save this in `kubejs/server_scripts/generate-a-loot-table.js`. Start the server.
 
+## Syntax
+
+`ServerEvents.genericLootTables(callback)`
+
+Runs when `ServerEvents.genericLootTables` fires.
+
+`event.addGeneric('kubejs:general', one('minecraft:diamond_hoe'))` Pass the table ID and a pool callback that adds one diamond hoe.
+
+## Example
+
 ```javascript
 function one(item) {
 	return loot => loot.addPool(pool => pool.addItem(item))

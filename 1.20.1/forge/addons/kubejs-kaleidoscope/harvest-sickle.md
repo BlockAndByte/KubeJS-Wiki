@@ -14,9 +14,16 @@ Requires [KubeJS Kaleidoscope 1.1.0-mc1.20.1-forge](https://modrinth.com/mod/kub
 
 `kubejs/startup_scripts/kubejs-kaleidoscope_harvest-sickle.js`
 
-## What it does
+## Syntax
 
-The client recognized `kubejs:harvest_sickle` after startup. This check covers item registration.
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'harvest_sickle'` | The registry name for the new entry. |
+| `type` | `'kaleidoscope_cookery:sickle'` | Selects the builder type. |
+
+## Example
 
 ```javascript
 // Add the item during startup.
@@ -25,3 +32,7 @@ StartupEvents.registry('item', event => {
 	event.create('harvest_sickle', 'kaleidoscope_cookery:sickle')
 })
 ```
+
+## What it does
+
+The client recognized `kubejs:harvest_sickle` after startup. This check covers item registration.

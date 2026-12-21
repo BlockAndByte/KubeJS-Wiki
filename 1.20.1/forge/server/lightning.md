@@ -12,6 +12,16 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/lightning.js`
 
+Use an isolated world. This runs on server load near (0, 80, 0) in the Overworld. Keep that chunk loaded.
+
+## Syntax
+
+`b.spawnLightning(true)`
+
+Passing true requests a visual strike. The example uses the block form and the level form with explicit coordinates.
+
+## Example
+
 ```javascript
 // Spawn lightning.
 let checking = false
@@ -32,6 +42,19 @@ EntityEvents.spawned('minecraft:firework_rocket', event => {
 // The first argument selects the entity type. The function handles matching events.
 EntityEvents.spawned('minecraft:item', event => {
 	if (checking) console.info('pop ' + event.entity.item.id)
+})
+
+// Run the spawn check when the server loads.
+ServerEvents.loaded(event => {
+	// Select the Overworld.
+	const l = event.server.overworld()
+	// Choose X, Y and Z for the block.
+	const b = l.getBlock(0, 80, 0)
+	checking = true
+	b.spawnLightning(true)
+	// Supply X, Y, Z and the visual-only flag.
+	l.spawnLightning(0, 81, 0, true)
+	checking = false
 })
 ```
 

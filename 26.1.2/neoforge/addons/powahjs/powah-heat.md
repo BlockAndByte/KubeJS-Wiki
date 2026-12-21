@@ -14,6 +14,16 @@ section: Addons
 
 Assign a heat value to a block.
 
+## Syntax
+
+`PowahEvents.registerHeatSource(callback)`
+
+Runs when `PowahEvents.registerHeatSource` fires.
+
+`event.addBlock('minecraft:obsidian', 350)` Block, temperature.
+
+## Example
+
 ```javascript
 // Register a heat source for Powah.
 PowahEvents.registerHeatSource(event => {

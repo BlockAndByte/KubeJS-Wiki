@@ -16,11 +16,21 @@ After joining, send `Client.player.sendData('prepare')` once from a client tick 
 
 `kubejs/server_scripts/stages-and-tags.js`
 
+Use a disposable player. This example clears existing stages and does not restore them.
+
+## Syntax
+
+`stages.removeNoUpdate(name)` removes one stage. The sample then replaces and clears the stage set.
+
+## Example
+
 ```javascript
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('prepare', event => {
+	// Select the sender.
 	const p = event.player
 
+	// Access their current stages.
 	const stages = p.stages
 	p.addTag('vanilla_marker')
 	stages.addNoUpdate('trial')
@@ -36,10 +46,14 @@ NetworkEvents.dataReceived('prepare', event => {
 })
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('finish', event => {
+	// Recheck the sender.
 	const p = event.player
+	// Read the stage set for cleanup.
 	const stages = p.stages
+	// Remove the trial stage without updating.
 	const removed = stages.removeNoUpdate('trial')
 	stages.replace(['first'])
+	// Check the original scoreboard tag.
 	const old = p.getTags().contains('vanilla_marker')
 	p.addTag('another_marker')
 	stages.clear()
@@ -58,4 +72,4 @@ Use `player.stages.remove('mining')` to remove one known stage by name. On the c
 
 ## Issues
 
-Both `player.stages.replace(...)` and `player.stages.clear()` removed unrelated Minecraft tags in the test. Avoid bulk changes when those tags need to survive.
+> Both `player.stages.replace(...)` and `player.stages.clear()` removed unrelated Minecraft tags in the test. Avoid bulk changes when those tags need to survive.

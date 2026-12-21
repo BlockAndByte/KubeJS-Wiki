@@ -18,12 +18,18 @@ related:
 
 Read the result in the server log.
 
+## Syntax
+
+`access.itemStackParseCache()` returns the parsing cache. This check tests availability only.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Load the RegistryAccessContainer Java class.
 	const Access = Java.loadClass('dev.latvian.mods.kubejs.util.RegistryAccessContainer')
-	// Store the of result in access.
+	// Get registry access.
 	const access = Access.of()
 	console.info('Locate the item stack parsing cache = ' + (access.itemStackParseCache() != null))
 })

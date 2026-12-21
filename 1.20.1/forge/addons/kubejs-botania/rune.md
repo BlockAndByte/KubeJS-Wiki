@@ -14,9 +14,16 @@ Requires [KubeJS Botania 1.4.0](https://www.curseforge.com/minecraft/mc-mods/kub
 
 `kubejs/startup_scripts/kubejs-botania_rune.js`
 
-## What it does
+## Syntax
 
-The rune builder registers `kubejs:moon_rune`. This check covers the item ID.
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'moon_rune'` | The registry name for the new entry. |
+| `type` | `'botania:rune'` | Selects the builder type. |
+
+## Example
 
 ```javascript
 // Add a rune at startup.
@@ -25,3 +32,7 @@ StartupEvents.registry('item', event => {
 	event.create('moon_rune', 'botania:rune')
 })
 ```
+
+## What it does
+
+The rune builder registers `kubejs:moon_rune`. This check covers the item ID.

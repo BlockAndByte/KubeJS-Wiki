@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/thin-fluid.js`. Restart the server.
 
+## Syntax
+
+`.thinTexture(rgb)` selects the thin textures and supplies their tint.
+
+## Example
+
 ```javascript
 // Choose the fluid registry and provide a callback.
 StartupEvents.registry('fluid', event => {
@@ -24,4 +30,4 @@ The client selected the thin still and flow texture IDs with a green tint. Both 
 
 ## Issues
 
-The separate `builtinTextures()` helper selected missing files under `kubejs:fluid/`. The `thinTexture()` example uses the bundled files under `kubejs:block/`.
+> The separate `builtinTextures()` helper selected missing files under `kubejs:fluid/`. The `thinTexture()` example uses the bundled files under `kubejs:block/`.

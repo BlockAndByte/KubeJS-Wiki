@@ -19,18 +19,24 @@ related:
 
 Pass the earlier instant first. The example measures the gap from 5,000 to 6,000 milliseconds using the tick unit.
 
+## Syntax
+
+`unit.between(start, end)` counts whole tick units between two timestamps.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Load the TickDuration Java class.
 	const Ticks = Java.loadClass('dev.latvian.mods.kubejs.util.TickDuration')
-	// Store the of result in span.
+	// Create a duration of 40 ticks.
 	const span = Ticks.of(40)
-	// Store the get result in unit.
+	// Read the tick unit from the duration.
 	const unit = span.units.get(0)
 	// Load the Instant Java class.
 	const Instant = Java.loadClass('java.time.Instant')
-	// Store the of epoch milli result in origin.
+	// Start at 5,000 milliseconds after the Unix epoch.
 	const origin = Instant.ofEpochMilli(5000)
 	console.info(
 		// Start (inclusive), end (exclusive).

@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/server_scripts/drop-context.js`. Start the server.
 
+## Syntax
+
+`event.isRecentlyHit()` reports recent player involvement. This listener logs pig deaths. It does not attack the pig.
+
+## Example
+
 ```javascript
 // Check the looting level and whether a player recently hit this pig.
 EntityEvents.drops('minecraft:pig', event => {
@@ -20,4 +26,4 @@ EntityEvents.drops('minecraft:pig', event => {
 
 ## What it does
 
-When the script dealt lethal damage to the pig without a player attack, `event.lootingLevel` was zero and `event.isRecentlyHit()` returned false.
+In a separate test with lethal damage and no player attack, `event.lootingLevel` was zero and `event.isRecentlyHit()` returned false.

@@ -16,9 +16,16 @@ After joining, send `Client.player.sendData('request',{message:'ping'})` once fr
 
 `kubejs/server_scripts/receive-data.js`
 
+## Syntax
+
+`p.sendData(channel, payload)` replies to the sender. Read the incoming message in the separate `request` listener.
+
+## Example
+
 ```javascript
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('request', event => {
+	// Reply to the sender.
 	const p = event.player
 	console.info('received ' + event.data.getString('message'))
 

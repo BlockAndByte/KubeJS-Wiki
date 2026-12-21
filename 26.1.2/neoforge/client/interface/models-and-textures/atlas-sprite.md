@@ -15,11 +15,17 @@ related:
 
 **Folder** [`kubejs/client_scripts/`](../../index.md)
 
+## Syntax
+
+`ClientEvents.atlasSpriteRegistry(atlasId, callback)` targets the blocks atlas. Inside a directly dispatched callback, `event.register(spriteId)` passes an ID to the consumer. See [Issues](#issues) for the startup limitation.
+
+## Example
+
 ```javascript
 // Handle ClientEvents.atlasSpriteRegistry with the callback below.
 // ID, sprite handler.
 ClientEvents.atlasSpriteRegistry('minecraft:blocks', event => {
-	// Register using the values below.
+	// Send the diamond hoe sprite ID to the callback’s consumer.
 	event.register('minecraft:item/diamond_hoe')
 })
 ```

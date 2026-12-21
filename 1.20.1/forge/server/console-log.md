@@ -12,10 +12,18 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/console-log.js`
 
+## Syntax
+
+`console.log(first, second)` writes each argument separately in this build.
+
+## Example
+
 ```javascript
 // Log multiple messages.
 ServerEvents.loaded(event => {
+	// Save the current debug flag.
 	const before = console.debugEnabled
+	// Record the script line.
 	const line = console.getScriptLine()
 	// Log multiple messages.
 	console.log('first', 'second')
@@ -24,10 +32,13 @@ ServerEvents.loaded(event => {
 	// Log multiple messages.
 	console.warnf('%s %s', 'warn', 'birch')
 	console.group()
+	// Read an indented entry.
 	const grouped = console.info('nested')
 	console.groupEnd()
+	// Compare normal indentation.
 	const normal = console.info('normal')
 	console.debugEnabled = false
+	// Check the disabled debug result.
 	const off = console.debug('not logged')
 	console.debugEnabled = true
 	// Log multiple messages.

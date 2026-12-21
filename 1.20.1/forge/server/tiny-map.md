@@ -12,13 +12,23 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/tiny-map.js`
 
+## Syntax
+
+`MapType.ofMap(object)` constructs a compact map from the supplied fields.
+
+## Example
+
 ```javascript
 // Create a TinyMap from an object.
 ServerEvents.loaded(event => {
+	// Load the lazy helper.
 	const Lazy = Java.loadClass('dev.latvian.mods.kubejs.util.Lazy')
 	let counter = 0
+	// Cache a counter increment.
 	const cached = Lazy.of(() => ++counter)
+	// Read the first value.
 	const first = cached.get()
+	// Repeat before invalidating.
 	const second = cached.get()
 	cached.forget()
 	console.info(
@@ -35,7 +45,9 @@ ServerEvents.loaded(event => {
 				[timed.get(), timed.get(), timed.get()].map(Number).join('/')
 		)
 	})
+	// Load the compact map type.
 	const MapType = Java.loadClass('dev.latvian.mods.kubejs.util.TinyMap')
+	// Create the example map.
 	const values = MapType.ofMap({ wood: 'oak', metal: 'iron' })
 	let ambiguous = false
 	try {
@@ -62,4 +74,4 @@ TinyMap.ofMap accepted an object with two properties and produced two entries. P
 
 ## Issues
 
-Passing an existing TinyMap to the Java constructor raised an ambiguous constructor error.
+> Passing an existing TinyMap to the Java constructor raised an ambiguous constructor error.

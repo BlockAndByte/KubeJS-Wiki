@@ -12,15 +12,30 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `kubejs/startup_scripts/component-map-both.js`
 
+## Syntax
+
+`text.map(before, after)`
+
+The first callback transforms the input. The second transforms the serialized output.
+
+## Example
+
 ```javascript
 // Transform both sides of a recipe component.
 StartupEvents.recipeSchemaRegistry(event => {
+	// Access the recipe component factories.
 	const c = event.components
+	// Use an unchanged string for comparison.
 	const text = c.anyString()
+	// Load the JSON value type used by the output callback.
 	const Json = Java.loadClass('com.google.gson.JsonPrimitive')
+	// Add a prefix before reading.
 	const before = v => 'raw_' + v
+	// Append a suffix to the serialized value.
 	const after = json => new Json(json.asString + '_saved')
+	// Apply only the input callback.
 	const incoming = text.mapIn(before)
+	// Apply only the output callback.
 	const outgoing = text.mapOut(after)
 	// Transform both sides of a recipe component.
 	const both = text.map(before, after)
@@ -52,4 +67,4 @@ StartupEvents.recipeSchemaRegistry(event => {
 
 ## What it does
 
-`text.map(before, after)` applied the first callback before reading and the second after writing. The combined result was raw_diamond_saved. Calling `parentComponent()` returned the original string component. A MappingRecipeComponent constructed with the string component and two callbacks added a prefix while reading and a suffix while writing. Each mapping wrapper retained the component it wrapped, including an already mapped component. Each new mapping kept the previous component as its parent. With two input prefixes and an output suffix, the outer input mapping ran first, the inner input mapping ran next and the suffix was added when writing. The round trip turned `oak` into `first_second_oak_last`.
+The fourth entry on the `maps` line is `raw_diamond_saved`. The prefix was added before reading and the suffix after writing. `both.parentComponent()` returns the original string component.

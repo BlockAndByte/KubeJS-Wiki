@@ -12,12 +12,22 @@ examples:
 
 Save the following files before starting Minecraft. Restart after changing startup scripts.
 
+## Syntax
+
+`b.replaceInput(recipe, value, match, replacement)`
+
+Supply the recipe context, component value, diamond to match and iron ingot to substitute.
+
+## Examples
+
 `kubejs/startup_scripts/component-input.js`
 
 ```javascript
 // Prepare the startup bindings for this example.
 StartupEvents.recipeSchemaRegistry(event => {
+	// Access the item component factories.
 	const parts = event.components
+	// Load the component class that builds the pair.
 	const Components = Java.loadClass(
 		'dev.latvian.mods.kubejs.recipe.component.RecipeComponent'
 	)
@@ -36,12 +46,14 @@ StartupEvents.recipeSchemaRegistry(event => {
 ServerEvents.recipes(event => {
 	// Replace a compound component input.
 	event.forEachRecipe({ id: 'minecraft:diamond_hoe' }, recipe => {
+		// Use the material and product fields declared at startup.
 		const b = global.pair
 		// Replace a compound component input.
 		const value = b.read(recipe, {
 			material: 'minecraft:diamond',
 			product: 'minecraft:diamond_hoe'
 		})
+		// Compare two inputs and two outputs before changing either field.
 		const before = [
 			// Replace a compound component input.
 			b.isInput(recipe, value, 'minecraft:diamond'),
@@ -79,4 +91,4 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-In a two-key component, `isInput()` matched the diamond and rejected a stick. The `replaceInput()` call changed the serialized material to an iron ingot. This check operated on the component value only. An item, array, choice, mapped value and named field matched a diamond and ignored an iron ingot. Replacing the diamond yielded iron. A pair built with `and()` and a boolean left the diamond unchanged. A RecipeComponentValue holding a diamond matched the diamond, rejected an iron ingot and matched the ingot after replacement.
+The original material matched a diamond and rejected a stick. After replacement, the serialized material was an iron ingot. The script works on a component value without replacing the loaded recipe.

@@ -18,6 +18,21 @@ related:
 
 In a test world, place a fresh block in an empty space with `/setblock ~ ~ ~1 kubejs:block_hook_storage_insert`. Right-click it while holding stone and check the server log. Each click resets the example value, so use a disposable block.
 
+## Syntax
+
+`inv.insertItem(slot, stack, simulate)` returns the leftover stack. The second number in the log is the final slot count.
+
+`StartupEvents.registry(registry, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `registry` | `'block'` | Selects the registry to work with. |
+| `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
+
+`inv.insertItem(0, Item.of('6x minecraft:stick'), false)` Index, stack, simulate only.
+
+## Example
+
 ```javascript
 // Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {
@@ -35,7 +50,7 @@ StartupEvents.registry('block', event => {
 			inv.setStackInSlot(0, Item.of('60x minecraft:stick'))
 			// Index, stack, simulate only.
 			const rest = inv.insertItem(0, Item.of('6x minecraft:stick'), false)
-			// Store the count result in result.
+			// Count the items in the first slot.
 			const result = String(rest.getCount() + ' / ' + inv.getStackInSlot(0).getCount())
 			// Key, value.
 			be.data.putString('last_check', result)

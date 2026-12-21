@@ -10,9 +10,16 @@ examples:
 
 Save this in `kubejs/startup_scripts/food-effects.js`. Restart the server.
 
+## Syntax
+
+`food.effect(id, ticks, amplifier, probability)` adds an effect. Removing Strength leaves Speed configured.
+
+## Example
+
 ```javascript
 // Choose the item registry and supply a callback.
 StartupEvents.registry('item', event => {
+	// Register a meal and configure its food effects.
 	event.create('meal').food(food=>{
 		food.hunger(4).saturation(0.5).meat().alwaysEdible().fastToEat()
 		// Set Speed for 120 ticks at amplifier 1 with a probability of 1.

@@ -12,6 +12,12 @@ section: Addons
 
 Put this example in `kubejs/server_scripts/`.
 
+## Syntax
+
+`event.addSpawn(type, biomes, weight, minGroup, maxGroup)` adds a weighted entry with group sizes from two to three. `event.removeSpawn(type, biomes)` drops the entry from the selected biomes.
+
+## Example
+
 ```javascript
 // Handle EntityJSEvents.biomeSpawns with the callback below.
 EntityJSEvents.biomeSpawns(event => {
@@ -23,5 +29,7 @@ EntityJSEvents.biomeSpawns(event => {
 	event.removeSpawn('minecraft:pig', ['minecraft:plains'])
 })
 ```
+
+## What it does
 
 Registers a pig spawn entry with weight 7 in deserts and removes pigs from the plains spawn list. These changes were verified in the loaded biome tables.

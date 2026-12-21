@@ -18,6 +18,12 @@ related:
 
 Read the server log during command registration.
 
+## Syntax
+
+In `ServerEvents.commandRegistry(callback)`, `event.builtinSuggestions` provides access to suggestion helpers. The null check does not attach suggestions.
+
+## Example
+
 ```javascript
 // Handle ServerEvents.commandRegistry with the callback below.
 ServerEvents.commandRegistry(event => {

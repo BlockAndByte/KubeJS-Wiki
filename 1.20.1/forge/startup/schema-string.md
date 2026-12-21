@@ -12,9 +12,18 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `kubejs/startup_scripts/schema-string.js`
 
+## Syntax
+
+`c.nonBlankString()`
+
+Check the `empty` line to see the difference between an empty string and one containing a space.
+
+## Example
+
 ```javascript
 // Validate a recipe string.
 StartupEvents.recipeSchemaRegistry(event => {
+	// Access the recipe component factories.
 	const c = event.components
 	function accepts(comp, value) {
 		try {
@@ -24,6 +33,7 @@ StartupEvents.recipeSchemaRegistry(event => {
 			return false
 		}
 	}
+	// Accept only the exact string yes.
 	const custom = c.filteredString({
 		error: 'expected yes',
 		filter: s => String(s) === 'yes'

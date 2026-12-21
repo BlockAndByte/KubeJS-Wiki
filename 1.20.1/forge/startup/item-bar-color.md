@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/item-bar-color.js`. Restart the server.
 
+## Syntax
+
+`.barColor(callback)` receives the stack and returns a color for its durability bar.
+
+## Example
+
 ```javascript
 // Choose the item registry and provide its callback.
 StartupEvents.registry('item', event => {
@@ -25,4 +31,4 @@ The damaged item reported a visible bar with RGB value `0xff0000`.
 
 ## Issues
 
-Returning a bare number from the color callback caused a type error. Return a color object with `Color.of`.
+> Returning a bare number from the color callback caused a type error. Return a color object with `Color.of`.

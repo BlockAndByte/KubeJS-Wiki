@@ -18,6 +18,21 @@ related:
 
 In a test world, place a fresh block in an empty space with `/setblock ~ ~ ~1 kubejs:block_hook_storage_extract`. Right-click it while holding stone and check the server log. Each click resets the example value, so use a disposable block.
 
+## Syntax
+
+`inv.extractItem(slot, count, false)` takes items from the given slot and returns the extracted stack.
+
+`StartupEvents.registry(registry, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `registry` | `'block'` | Selects the registry to work with. |
+| `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
+
+`inv.extractItem(0, 2, false)` Index, amount, simulate only.
+
+## Example
+
 ```javascript
 // Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {
@@ -36,7 +51,7 @@ StartupEvents.registry('block', event => {
 			// Store the extract item result in taken.
 			// Index, amount, simulate only.
 			const taken = inv.extractItem(0, 2, false)
-			// Store the count result in result.
+			// Count the items in the first slot.
 			const result = String(taken.getCount() + ' / ' + inv.getStackInSlot(0).getCount())
 			// Key, value.
 			be.data.putString('last_check', result)

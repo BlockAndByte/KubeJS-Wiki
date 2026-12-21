@@ -12,12 +12,22 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/model-cull.js`
 
+## Syntax
+
+`face.cull(direction)` sets the culling direction. Omit the argument to use the current face. This server example inspects JSON only.
+
+## Example
+
 ```javascript
 // Choose a face culling direction.
 ServerEvents.loaded(event => {
+	// Load the model generator.
 	const Model = Java.loadClass('dev.latvian.mods.kubejs.client.ModelGenerator')
+	// Load the bounding box class.
 	const Box = Java.loadClass('net.minecraft.world.phys.AABB')
+	// Start an empty model.
 	const m = new Model()
+	// Record the original parent.
 	const original = m.toJson().get('parent').asString
 	m.parent('')
 	// Choose a face culling direction.
@@ -31,9 +41,13 @@ ServerEvents.loaded(event => {
 		// Choose a face culling direction.
 		el.face('north', face => face.tex('#side').cull('south'))
 	})
+	// Serialize the model.
 	const json = m.toJson()
+	// Inspect the first element.
 	const piece = json.getAsJsonArray('elements').get(0).asJsonObject
+	// Read the upper face.
 	const up = piece.getAsJsonObject('faces').getAsJsonObject('up')
+	// Read the north face.
 	const north = piece.getAsJsonObject('faces').getAsJsonObject('north')
 	console.info(
 		'model ' +

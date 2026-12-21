@@ -14,6 +14,12 @@ section: Addons
 
 Use a player as the context for generating an Apotheosis gem.
 
+## Syntax
+
+Pass the joining player to `ApothGem.createRandomGem(player)` and check the returned stack with `ApothGem.isValidGem`.
+
+## Example
+
 ```javascript
 // Generate a gem for the current player without changing the inventory.
 PlayerEvents.loggedIn(event => {

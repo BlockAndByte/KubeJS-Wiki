@@ -20,6 +20,14 @@ related:
 
 `event.countRecipes(filter)` returns the number of recipes matched by the filter.
 
+## Syntax
+
+`event.countRecipes(filter)`
+
+`filter` — Selects the recipes this call applies to.
+
+## Example
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {

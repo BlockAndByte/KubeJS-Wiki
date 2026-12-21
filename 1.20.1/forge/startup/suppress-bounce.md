@@ -12,6 +12,14 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `kubejs/startup_scripts/suppress-bounce.js`
 
+Use one registration per block ID. Other examples reuse the same ID with different settings.
+
+## Syntax
+
+`ctx.isSuppressingBounce()` reads the entity’s bounce suppression state while stepping on the block.
+
+## Example
+
 ```javascript
 // The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('block', event => {
@@ -22,6 +30,7 @@ StartupEvents.registry('block', event => {
 		.setWaterlogged(false)
 		.transparent(true)
 		.steppedOn(ctx => {
+			// Read persistent data for the stepping entity.
 			const tag = ctx.entity.persistentData
 			// Store the integer under the specified key.
 			tag.putInt('steps', tag.getInt('steps') + (ctx.isSuppressingBounce() ? 2 : 1))

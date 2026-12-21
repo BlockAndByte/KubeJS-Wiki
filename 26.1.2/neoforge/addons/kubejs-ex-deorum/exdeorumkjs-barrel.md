@@ -14,6 +14,12 @@ section: Addons
 
 Define a new barrel material and specify which tool should mine it. Restart Minecraft after saving.
 
+## Syntax
+
+`ExDeorumEvents.registry('barrel', callback)` Choose the sound, strength, map color and required tool on the barrel builder. Disable automatic crafting with `.noRecipe()`.
+
+## Example
+
 ```javascript
 // Configure an Ex Deorum barrel material.
 // Target the barrel registry and use the callback to register entries.

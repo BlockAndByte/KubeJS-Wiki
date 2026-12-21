@@ -16,6 +16,21 @@ related:
 
 Right-click a bookshelf with your main hand. Read the result in the server log.
 
+Use a test player. Each matching click changes experience and the script leaves that change in place.
+
+## Syntax
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:bookshelf'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`player.addXPLevels(2)`
+
+## Example
+
 ```javascript
 // Match minecraft:bookshelf, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:bookshelf', event => {
@@ -31,6 +46,6 @@ BlockEvents.rightClicked('minecraft:bookshelf', event => {
 
 ## What it does
 
-Adds two levels. On the fresh test player the level rose from zero to two while `getXp()` still returned zero.
+Adds two levels. On the fresh test player the level rose from zero to two while `player.xp` still returned zero.
 
 Adding levels preserved both the six stored experience points and the fractional progress toward the next level. [Setting the level](player-set-level.md) cleared both.

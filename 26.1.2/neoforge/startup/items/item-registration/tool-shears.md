@@ -16,6 +16,19 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:tool_shears'` | The registry name for the new entry. |
+| `type` | `'shears'` | Selects the builder type. |
+
+Builder calls in order — `.maxDamage(155)`.
+
+## Example
+
 ```javascript
 // Target the item registry and use the callback to register entries.
 StartupEvents.registry('item', event => {

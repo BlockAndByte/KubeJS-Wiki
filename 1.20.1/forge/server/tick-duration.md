@@ -12,9 +12,16 @@ Look for `tick-duration` in the log.
 
 Save this in `kubejs/server_scripts/tick-duration.js`. Start the server.
 
+## Syntax
+
+`Helpers.getTickDuration(value)` accepts a tick count or a duration string.
+
+## Example
+
 ```javascript
 // Convert seconds to ticks.
 ServerEvents.loaded(event => {
+	// Load number and duration helpers.
 	const Helpers = Java.loadClass('dev.latvian.mods.kubejs.util.UtilsJS')
 	console.info(
 		'tick-duration duration ' +

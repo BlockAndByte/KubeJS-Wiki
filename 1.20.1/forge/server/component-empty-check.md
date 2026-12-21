@@ -12,6 +12,14 @@ examples:
 
 Save the following files before starting Minecraft. Restart after changing startup scripts.
 
+## Syntax
+
+`part.checkEmpty(key, value)`
+
+Pass the sample key and a value read through the corresponding component. An empty message means the value passed.
+
+## Examples
+
 `kubejs/startup_scripts/component-empty-check.js`
 
 ```javascript
@@ -32,7 +40,9 @@ ServerEvents.recipes(event => {
 	// Check a recipe component for empty values.
 	event.forEachRecipe({ id: 'minecraft:diamond_hoe' }, r => {
 		function test(name, empty, valid) {
+			// Look up the component selected by the test.
 			const part = global.parts[name]
+			// Create a key for the sample value.
 			const key = part.key('sample')
 			// Check a recipe component for empty values.
 			const msg = part.checkEmpty(key, part.read(r, empty))

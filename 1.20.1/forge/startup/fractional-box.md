@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/startup_scripts/fractional-box.js`. Restart the server.
 
+Use one registration per block ID. Other examples reuse the same ID with different settings.
+
+## Syntax
+
+`.box(x1, y1, z1, x2, y2, z2, false)` uses block units for both corners. Height 0.5 reaches halfway up.
+
+## Example
+
 ```javascript
 // Select the block registry and provide the callback.
 StartupEvents.registry('block', event => {

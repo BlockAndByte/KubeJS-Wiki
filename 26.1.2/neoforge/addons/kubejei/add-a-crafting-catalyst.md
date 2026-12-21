@@ -12,6 +12,12 @@ section: Addons
 
 **Folder** [`kubejs/client_scripts/`](../../client/index.md)
 
+## Syntax
+
+In `KubeJEIEvents.registerRecipeCatalysts`, call `event.addItemCatalyst(stacks, categoryId)` with a list of stacks and the crafting category ID.
+
+## Example
+
 ```javascript
 // Load the RecipeTypes Java class.
 const $RecipeTypes = Java.loadClass('mezz.jei.api.constants.RecipeTypes')

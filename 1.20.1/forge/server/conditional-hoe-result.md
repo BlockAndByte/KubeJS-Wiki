@@ -10,6 +10,22 @@ examples:
 
 Save this in `kubejs/server_scripts/conditional-hoe-result.js`. Start the server.
 
+## Syntax
+
+`recipe.modifyResult(callback)`
+
+The callback receives the grid and the proposed result. Returning `Item.empty` hides the result when either stick stack has fewer than two sticks.
+
+`event.shaped(output, pattern, key)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `output` | `'minecraft:diamond_hoe'` | The item or stack produced by the recipe. |
+| `pattern` | `[ 'DD', ' S', ' S' ]` | Rows from top to bottom. Each space leaves a slot empty. |
+| `key` | `{D:'minecraft:diamond',S:'minecraft:stick'}` | Maps each letter in the pattern to an ingredient. |
+
+## Example
+
 ```javascript
 // Edit server recipes.
 ServerEvents.recipes(event=>{

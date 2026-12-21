@@ -16,6 +16,21 @@ related:
 
 Right-click tuff with your main hand and check the server log. This example creates and deletes a temporary JSON file in the server script directory tree. Use a test world.
 
+The script creates a file with a random name and deletes it during cleanup. Keep this path separate from any JSON file you want to keep.
+
+## Syntax
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:tuff'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`JsonIO.readJson(path)` Skip writing if the path already contains JSON.
+
+## Example
+
 ```javascript
 // Run the example when a player right-clicks tuff.
 // Match minecraft:tuff, then run the callback on right-click.

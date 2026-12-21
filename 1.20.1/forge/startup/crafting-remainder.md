@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/crafting-remainder.js`. Restart the server.
 
+## Syntax
+
+`.containerItem(id)` sets the remainder on the item definition.
+
+## Example
+
 ```javascript
 // Choose the item registry and supply the registration callback.
 StartupEvents.registry('item', event => {

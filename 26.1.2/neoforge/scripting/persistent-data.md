@@ -12,9 +12,19 @@ related:
   - core.server.entity-persistent
 ---
 
-Give a player one diamond hoe on their first visit, then remember that the reward has been given.
+Give a player one diamond hoe on their first login after the script is installed. This includes returning players who have no reward flag yet. The script records the flag before it attempts to give the hoe.
 
 Save this script as `kubejs/server_scripts/first-visit-reward.js`. Start the server or reopen the world, then join it. If you add it while connected, run `/reload` and leave and rejoin to trigger the login event.
+
+## Syntax
+
+`PlayerEvents.loggedIn(callback)`
+
+Receives the login event for the player who joined.
+
+`event.player.give('minecraft:diamond_hoe')` Give the player one diamond hoe.
+
+## Example
 
 ```javascript
 // Give each player a first-visit reward when their flag is absent.

@@ -14,6 +14,12 @@ section: Addons
 
 Request Ignis from a jar of Aer.
 
+## Syntax
+
+Pass the filled stack, the other aspect ID and the requested amount to `Essentia.drainItem`. Check `amountMoved()` for the result.
+
+## Example
+
 ```javascript
 // Request Ignis from a jar of Aer.
 PlayerEvents.loggedIn(event => {

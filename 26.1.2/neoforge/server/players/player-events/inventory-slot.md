@@ -16,6 +16,19 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`PlayerEvents.inventoryChanged(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:feather'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `PlayerEvents.inventoryChanged` fires. |
+
+The example reads `event.entity` from the callback parameter.
+
+## Example
+
 ```javascript
 // Handle PlayerEvents.inventoryChanged with the callback below.
 // Filter, event handler.

@@ -16,6 +16,19 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`ItemEvents.smelted(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:baked_potato'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `ItemEvents.smelted` fires. |
+
+`event.player.addTag('kubejs_baked_potato_smelted')` Adds this scoreboard tag to the player.
+
+## Example
+
 ```javascript
 // Handle ItemEvents.smelted with the callback below.
 // Filter, event handler.

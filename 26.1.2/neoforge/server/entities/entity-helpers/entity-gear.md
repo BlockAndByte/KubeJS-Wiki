@@ -16,10 +16,20 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`ServerEvents.loaded(callback)`
+
+Runs when the server finishes loading.
+
+`mob.setItemSlot('head', Item.of('minecraft:iron_helmet'))` Slot, stack.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the overworld result in level.
+	// Choose the overworld.
 	const level = event.server.overworld()
 	// Create the entity used by this example.
 	// X, y, z.

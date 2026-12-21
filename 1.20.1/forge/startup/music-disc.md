@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/music-disc.js`. Restart the server.
 
+## Syntax
+
+`.song(soundId, seconds)` sets the sound and playing time. `.analogOutput(7)` sets the comparator strength.
+
+## Example
+
 ```javascript
 // Select the item registry and provide a callback.
 StartupEvents.registry('item', event => {

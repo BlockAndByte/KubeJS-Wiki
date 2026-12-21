@@ -17,6 +17,21 @@ related:
 
 **Use a disposable test world.** This briefly changes your game mode. Start in Survival. Right-click a red concrete with your main hand. Read the result in the server log.
 
+## Syntax
+
+Check the starting game mode before changing `player.creativeMode`. Setting it to `false` selects Survival even if the player started in Adventure.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:red_concrete'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`event.hand.name()`
+
+## Example
+
 ```javascript
 // Match minecraft:red_concrete, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:red_concrete', event => {
@@ -40,4 +55,4 @@ BlockEvents.rightClicked('minecraft:red_concrete', event => {
 
 Runs only in Survival. It switches the player to Creative, checks the result and restores Survival in `finally`. Look for `true / SURVIVAL` in the log.
 
-The Survival guard matters. Starting in Adventure, enabling Creative and then calling `setCreativeMode(false)` left the player in Survival.
+The Survival guard matters. Starting in Adventure, enabling Creative and then calling `player.creativeMode = false` left the player in Survival.

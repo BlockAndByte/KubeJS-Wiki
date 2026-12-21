@@ -10,6 +10,16 @@ examples:
 
 Save this in `kubejs/startup_scripts/translucent-block.js`. Restart the server.
 
+## Syntax
+
+`event.create(id)`
+
+`id` — The registry name for the new entry.
+
+Builder calls in order — `.defaultTranslucent()`.
+
+## Example
+
 ```javascript
 // Select the block registry and provide the callback.
 StartupEvents.registry('block', event => {

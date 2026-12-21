@@ -16,6 +16,21 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+Use `.noSeeds()` to suppress seed drops. See [noItem](block-crop-item.md) for the separate seed registration check.
+
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_crop_no_seeds'` | The registry name for the new entry. |
+| `type` | `'crop'` | Selects the builder type. |
+
+Builder calls in order — `.crop('minecraft:carrot')`, `.noSeeds()`.
+
+## Example
+
 ```javascript
 // Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {

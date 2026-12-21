@@ -14,6 +14,12 @@ section: Addons
 
 Change the soul data that Ender IO loads for this entity.
 
+## Syntax
+
+`event.engine(entity, fluid, power, ticksPerMillibucket)` The pig entry uses water, 7 power and 22 ticks per millibucket.
+
+## Example
+
 ```javascript
 // Change one Ender IO soul entry when server data loads.
 EnderIOEvents.soulData(event => {

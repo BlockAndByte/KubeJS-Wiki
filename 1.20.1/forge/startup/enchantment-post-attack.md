@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/startup_scripts/enchantment-post-attack.js`. Restart the server.
 
+Run one example per registry ID. Other articles reuse this ID with different callbacks.
+
+## Syntax
+
+`.postAttack(callback)` supplies the user, target and level. Read the stored level on the first entity.
+
+## Example
+
 ```javascript
 // Select the enchantment registry and supply a callback.
 StartupEvents.registry('enchantment', event => {

@@ -12,13 +12,24 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/filter-tag-reference.js`
 
+## Syntax
+
+`F.of(event, filter)` builds a filter for an item ID, namespace, pattern or tag reference.
+
+## Example
+
 ```javascript
 // Pass the registry and tag callback.
 ServerEvents.tags('item', event => {
+	// Load the tag filter class.
 	const F = Java.loadClass('dev.latvian.mods.kubejs.server.tag.TagEventFilter')
+	// Load the tag or element reference type.
 	const Ref = Java.loadClass('net.minecraft.util.ExtraCodecs$TagOrElementLocation')
+	// Choose a matching item.
 	const id = Utils.id('minecraft:stick')
+	// Compare with a different item.
 	const other = Utils.id('minecraft:carrot')
+	// Prepare a tag identifier.
 	const tag = Utils.id('minecraft:planks')
 	// Distinguish a tag reference from an item.
 	const a = F.of(event, 'minecraft:stick')

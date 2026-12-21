@@ -14,4 +14,4 @@ With no bottom ingredient, use `inscriberNoBottom` with the recipe event, mode, 
 
 ## Issues
 
-The five-argument `inscriber` call with the event and four strings was ambiguous in Rhino. Selecting `inscriber(dev.latvian.mods.kubejs.recipe.RecipesEventJS,java.lang.String,java.lang.Object,java.lang.Object,java.lang.Object)` explicitly also worked.
+> The five-argument `inscriber` call with the event and four strings was ambiguous in Rhino. Selecting `inscriber(dev.latvian.mods.kubejs.recipe.RecipesEventJS,java.lang.String,java.lang.Object,java.lang.Object,java.lang.Object)` explicitly also worked.

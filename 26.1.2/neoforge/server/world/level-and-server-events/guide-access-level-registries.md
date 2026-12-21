@@ -18,6 +18,19 @@ related:
 
 Read the server log when the Overworld loads. A world can load more than once.
 
+## Syntax
+
+`LevelEvents.loaded(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:overworld'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `LevelEvents.loaded` fires. |
+
+The example reads `event.registries` from the callback parameter.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 // Dimension, event handler.

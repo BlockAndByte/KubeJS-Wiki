@@ -12,13 +12,24 @@ Look for `tags-by-fluid` in the log.
 
 Save this in `kubejs/server_scripts/tags-by-fluid.js`. Start the server.
 
+## Syntax
+
+`Tags.byFluid(fluid)` takes a registered fluid object.
+
+## Example
+
 ```javascript
 // Read tag keys from a fluid.
 ServerEvents.loaded(event => {
+	// Load tag helpers.
 	const Tags = Java.loadClass('dev.latvian.mods.kubejs.util.Tags')
+	// Access built-in registries.
 	const Reg = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
+	// Resolve water.
 	const water = Reg.FLUID.get(Utils.id('minecraft:water'))
+	// Prepare an arrow entity.
 	const arrow = event.server.overworld().createEntity('minecraft:arrow')
+	// Create the arrows tag key.
 	const arrows = Tags.entityType(Utils.id('minecraft:arrows'))
 	console.info(
 		'tags-by-fluid more ' +

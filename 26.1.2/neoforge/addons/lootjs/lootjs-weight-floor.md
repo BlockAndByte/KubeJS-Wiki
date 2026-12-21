@@ -14,6 +14,12 @@ section: Addons
 
 Inspect the values LootJS stores on a diamond entry without changing a loot table.
 
+## Syntax
+
+`.withWeight(value)` and `.withQuality(value)` set independent values. Read back `entry.weight` and `entry.quality` to see the enforced minimums.
+
+## Example
+
 ```javascript
 // Inspect the minimum weight and quality when modifiers load.
 LootJS.modifiers(event => {

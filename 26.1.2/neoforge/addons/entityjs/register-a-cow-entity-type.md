@@ -12,6 +12,17 @@ section: Addons
 
 **Folder** [`kubejs/startup_scripts/`](../../startup/index.md)
 
+## Syntax
+
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:audit_cow'` | The registry name for the new entry. |
+| `type` | `'minecraft:cow'` | Selects the builder type. |
+
+## Example
+
 ```javascript
 // Target the entity_type registry and use the callback to register entries.
 StartupEvents.registry('entity_type', event => {

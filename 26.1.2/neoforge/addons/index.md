@@ -6,7 +6,7 @@ section: Addons
 directory: true
 ---
 
-Check the name in your mod list before copying a script. Expand an addon for its guides and project links.
+Check the exact addon name before copying a script. KubeCurios and KubeJSCurios are separate projects, as are KubeThaum and KubeJS Thaumaturge. Expand an addon for its guides and project links.
 
 ## Installed addons
 

@@ -12,11 +12,20 @@ examples:
 
 Save this in `kubejs/server_scripts/mob-memory.js`. Start the server.
 
+## Syntax
+
+`viewer.canEntityBeSeen(target)` checks from the viewer’s perspective. The reverse check can differ.
+
+## Example
+
 ```javascript
 // Create a villager and a cow when the server loads.
 ServerEvents.loaded(event => {
+	// Select the Overworld.
 	const level = event.server.overworld()
+	// Prepare the villager.
 	const viewer = level.createEntity('minecraft:villager')
+	// Prepare the cow.
 	const target = level.createEntity('minecraft:cow')
 	// Position the villager using x, y and z.
 	viewer.setPosition(3.5, -60, 4.5)

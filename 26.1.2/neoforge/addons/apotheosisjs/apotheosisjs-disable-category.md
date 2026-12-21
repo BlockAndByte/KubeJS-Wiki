@@ -14,6 +14,12 @@ section: Addons
 
 Override the Apotheosis loot category for a single item in server scripts.
 
+## Syntax
+
+Call `event.disableItem(itemId)` inside `ApothEvents.lootCategoryOverride` to disable the loot category for that item.
+
+## Example
+
 ```javascript
 // Change the category for diamond hoes only.
 ApothEvents.lootCategoryOverride(event => {

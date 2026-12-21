@@ -12,6 +12,17 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/feeding-sides.js`
 
+## Syntax
+
+`ItemEvents.entityInteracted(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:wheat'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `ItemEvents.entityInteracted` fires. |
+
+## Example
+
 ```javascript
 // Choose where to listen for feeding.
 let cow = null,

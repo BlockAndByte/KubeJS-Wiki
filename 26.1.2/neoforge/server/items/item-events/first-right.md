@@ -17,6 +17,19 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`ItemEvents.firstRightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:feather'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `ItemEvents.firstRightClicked` fires. |
+
+The example reads `event.player` from the callback parameter.
+
+## Example
+
 ```javascript
 // Handle ItemEvents.firstRightClicked with the callback below.
 // Item filter, click handler.

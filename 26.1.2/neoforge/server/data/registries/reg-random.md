@@ -16,10 +16,16 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`items.getRandom(random)` uses a random source. A fresh source with the same seed repeated the choice on the same registry.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the of result in items.
+	// Open the item registry.
 	const items = Registry.of('minecraft:item')
 	console.info(
 		'reg-random ' +

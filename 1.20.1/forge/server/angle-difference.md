@@ -12,9 +12,18 @@ Look for `angle-difference` in the log.
 
 Save this in `kubejs/server_scripts/angle-difference.js`. Start the server.
 
+## Syntax
+
+`KMath.degreesDifference(start, end)`
+
+Read the signed shortest turn in degrees. `approachDegrees(start, end, step)` limits the turn to the supplied step.
+
+## Example
+
 ```javascript
 // Find the shortest angular difference.
 ServerEvents.loaded(event => {
+	// Use k as a short name for KMath.
 	const k = KMath
 	console.info(
 		'angle-difference degrees ' +

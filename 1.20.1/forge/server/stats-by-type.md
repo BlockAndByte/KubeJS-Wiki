@@ -12,17 +12,29 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/stats-by-type.js`
 
+## Syntax
+
+`s.getItemsUsed(item)` takes the underlying item. Compare the diamond hoe with the unused iron hoe.
+
+## Example
+
 ```javascript
 // Read statistics for an item or entity type.
 ServerEvents.loaded(event => {
+	// Get a Forge test player.
 	const p = Java.loadClass('net.minecraftforge.common.util.FakePlayerFactory').getMinecraft(
 		event.server.overworld()
 	)
 
+	// Load statistic types.
 	const S = Java.loadClass('net.minecraft.stats.Stats')
+	// Read their counters.
 	const s = p.stats
+	// Select stone for mining.
 	const stone = Java.loadClass('net.minecraft.world.level.block.Blocks').STONE
+	// Use the diamond hoe for item counts.
 	const tool = Item.of('minecraft:diamond_hoe').item
+	// Use zombies for kill counts.
 	const zombie = Java.loadClass('net.minecraft.world.entity.EntityType').ZOMBIE
 	// Read statistics for an item or entity type.
 	s.set(S.BLOCK_MINED.get(stone), 1)

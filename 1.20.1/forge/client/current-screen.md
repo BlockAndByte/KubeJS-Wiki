@@ -14,9 +14,20 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/current-screen.js`
 
+The example needs a loaded player on tick 30. It sends two test commands, `checkfirst` and `checksecond`, and opens and closes the inventory. Command delivery requires server handlers for those names.
+
+## Syntax
+
+`Client.currentScreen = new Screen(Client.player)`
+
+Assign the inventory screen to open it. Assign `null` to close it.
+
+## Example
+
 ```javascript
 // Open and close the inventory screen.
 let n = 0
+// Run the command checks and open the inventory before closing it.
 ClientEvents.tick(event => {
 	n++
 	if (n === 30) {

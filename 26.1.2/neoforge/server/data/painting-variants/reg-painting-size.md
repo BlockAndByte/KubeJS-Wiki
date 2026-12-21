@@ -15,6 +15,18 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`size(width, height)` takes dimensions in blocks, with width first.
+
+`event.create(id)`
+
+`id` — The registry name for the new entry.
+
+Builder calls in order — `.size(2, 2)`, `.assetId('minecraft:fire')`.
+
+## Example
+
 ```javascript
 // Target the minecraft:painting_variant registry and use the callback to register entries.
 ServerEvents.registry('minecraft:painting_variant', event => {
@@ -25,7 +37,7 @@ ServerEvents.registry('minecraft:painting_variant', event => {
 
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the get result in value.
+	// Look up the registered painting variant.
 	const value = Registry.of('minecraft:painting_variant').get('kubejs:painting_size')
 	console.info('reg-painting-size ' + (value.width() + ' / ' + value.height()))
 })

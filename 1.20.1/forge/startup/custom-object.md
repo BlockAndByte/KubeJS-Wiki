@@ -10,6 +10,17 @@ examples:
 
 Save this in `kubejs/startup_scripts/custom-object.js`. Restart the server.
 
+## Syntax
+
+`StartupEvents.registry(registry, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `registry` | `'sound_event'` | Selects the registry to work with. |
+| `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
+
+## Example
+
 ```javascript
 // Choose the sound event registry and provide a callback.
 StartupEvents.registry('sound_event', event => {

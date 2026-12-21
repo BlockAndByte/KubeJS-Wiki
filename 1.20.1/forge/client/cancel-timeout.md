@@ -12,12 +12,23 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/cancel-timeout.js`
 
+Use an isolated client. This timer example also clears every Painter object.
+
+## Syntax
+
+`clearTimeout(cancel)`
+
+Pass the handle returned by `setTimeout`. Read the last field in `final` for the canceled callback count.
+
+## Example
+
 ```javascript
 // Cancel a client timeout.
 let count = 0,
 	intervals = 0,
 	once = 0,
 	blocked = 0
+// Start timers at tick 25 and report the counts at tick 85.
 ClientEvents.tick(event => {
 	count++
 	if (count === 25) {

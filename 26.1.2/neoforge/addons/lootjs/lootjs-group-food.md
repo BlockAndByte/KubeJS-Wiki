@@ -14,6 +14,12 @@ section: Addons
 
 Add two diamonds to a starting bonus chest using a group of loot actions.
 
+## Syntax
+
+`group.containsLoot(filter, requireAll)` checks the current roll. With false, one edible stack is enough to enable the two group rolls.
+
+## Example
+
 ```javascript
 // Give the starting bonus chest a food bonus.
 LootJS.modifiers(event => {

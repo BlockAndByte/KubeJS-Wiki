@@ -14,9 +14,16 @@ Requires [KubeJS Thermal Augments 1.20.1-1.0.0](https://www.curseforge.com/minec
 
 `kubejs/startup_scripts/kubejs-thermal-augments_speed.js`
 
-## What it does
+## Syntax
 
-The speed augment builder registers `kubejs:speed_part`. The check covers registration only.
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'speed_part'` | The registry name for the new entry. |
+| `type` | `'thermal:machine_speed_augment'` | Selects the builder type. |
+
+## Example
 
 ```javascript
 // Add the item during startup.
@@ -25,3 +32,7 @@ StartupEvents.registry('item', event => {
 	event.create('speed_part', 'thermal:machine_speed_augment')
 })
 ```
+
+## What it does
+
+The speed augment builder registers `kubejs:speed_part`. The check covers registration only.

@@ -14,6 +14,19 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`BlockEvents.leftClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:stone'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `BlockEvents.leftClicked` fires. |
+
+`event.cancel()` Cancel this event.
+
+## Example
+
 ```javascript
 // Filter, click handler.
 BlockEvents.leftClicked('minecraft:stone', event => {

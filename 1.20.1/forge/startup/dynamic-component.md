@@ -12,19 +12,34 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `kubejs/startup_scripts/dynamic-component.js`
 
+## Syntax
+
+`c.choose({ text: true })`
+
+The `text` option selects the component. The example also registers `word` as a fixed string factory.
+
+## Example
+
 ```javascript
 // Choose a component from an option.
 StartupEvents.recipeSchemaRegistry(event => {
+	// Load the factory registration event.
 	const Registry = Java.loadClass(
 		'dev.latvian.mods.kubejs.recipe.schema.RecipeComponentFactoryRegistryEvent'
 	)
+	// Load the option-based component wrapper.
 	const Dynamic = Java.loadClass(
 		'dev.latvian.mods.kubejs.recipe.schema.DynamicRecipeComponent'
 	)
+	// Describe the boolean option. 
 	const T = Java.loadClass('dev.latvian.mods.kubejs.typings.desc.TypeDescJS')
+	// Access the recipe component factories.
 	const c = event.components
+	// Use strings when text is true.
 	const a = c.anyString()
+	// Use booleans when text is false.
 	const b = c.bool()
+	// Register both factories against these components.
 	const registry = new Registry(c)
 	// Choose a component from an option.
 	registry.register('word', a)

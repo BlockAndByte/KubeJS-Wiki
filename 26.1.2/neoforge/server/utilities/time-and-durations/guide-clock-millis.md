@@ -18,14 +18,24 @@ related:
 
 Read the result in the server log.
 
+## Syntax
+
+`ServerEvents.loaded(callback)`
+
+Runs when the server finishes loading.
+
+`unit.duration.toMillis()`
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Load the TickDuration Java class.
 	const Ticks = Java.loadClass('dev.latvian.mods.kubejs.util.TickDuration')
-	// Store the of result in span.
+	// Create a duration of 40 ticks.
 	const span = Ticks.of(40)
-	// Store the get result in unit.
+	// Read the tick unit from the duration.
 	const unit = span.units.get(0)
 	console.info('Convert one tick to milliseconds = ' + unit.duration.toMillis())
 })

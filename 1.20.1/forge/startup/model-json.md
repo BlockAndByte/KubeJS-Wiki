@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/model-json.js`. Restart the server.
 
+## Syntax
+
+`.modelJson(model)` supplies the parent and texture mapping together.
+
+## Example
+
 ```javascript
 // Select the item registry and supply its callback.
 StartupEvents.registry('item', event => {

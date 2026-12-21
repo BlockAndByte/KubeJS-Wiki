@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/client_scripts/lookup-block.js`. Restart Minecraft.
 
+## Syntax
+
+`Client.level.getBlock(pos)`
+
+Pass the block position or supply X, Y and Z separately. Compare the positions after login.
+
+## Example
+
 ```javascript
 // Compare two ways of looking up the player's block when joining a world.
 ClientEvents.loggedIn(event => {

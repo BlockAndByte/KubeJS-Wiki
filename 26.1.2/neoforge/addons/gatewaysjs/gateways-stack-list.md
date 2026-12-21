@@ -14,6 +14,12 @@ section: Addons
 
 Use an item array to prepare a reward for completing a gateway. This example only builds a draft.
 
+## Syntax
+
+`draft.addStackListReward(items)` Check whether the reward builder returns the original draft.
+
+## Example
+
 ```javascript
 // Prepare the completion reward when server scripts load.
 function previewGateReward() {

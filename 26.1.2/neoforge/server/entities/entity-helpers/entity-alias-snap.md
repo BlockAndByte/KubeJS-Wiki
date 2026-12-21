@@ -16,6 +16,16 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`ServerEvents.loaded(callback)`
+
+Runs when the server finishes loading.
+
+`mob.snapToBlockPos(new BlockPos(3, 66, 5), 90, 30)` mob.snapToBlockPos: position, yaw, pitch. BlockPos: x, y, z.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {

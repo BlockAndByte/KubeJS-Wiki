@@ -12,5 +12,5 @@ MoreJS 0.10.1 for Minecraft 1.20.1 Forge.
 
 ## Examples
 
-- [Look up farmer trades](farmer-trades.md)
 - [Change a brewing ingredient](brewing.md)
+- [Look up farmer trades](farmer-trades.md)

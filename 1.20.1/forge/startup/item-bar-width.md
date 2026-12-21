@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/item-bar-width.js`. Restart the server.
 
+## Syntax
+
+`.barWidth(callback)` returns the requested bar width for the stack.
+
+## Example
+
 ```javascript
 // Choose the item registry and provide its callback.
 StartupEvents.registry('item', event => {

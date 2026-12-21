@@ -377,7 +377,7 @@ Use server scripts to change recipes, respond to player actions, and control wha
 - [Add experience levels](players/experience/player-levels.md)
 - [Add experience points](players/experience/player-experience.md)
 - [Change levels after adding points](players/experience/player-xp-mix.md)
-- [Read a player\u2019s experience](players/experience/player-xp.md)
+- [Read a player’s experience](players/experience/player-xp.md)
 - [Set an experience level](players/experience/player-set-level.md)
 - [Set experience points](players/experience/player-set-points.md)
 
@@ -438,7 +438,7 @@ Use server scripts to change recipes, respond to player actions, and control wha
 
 - [Apple leaves nothing behind](items/food-and-drink/entity-consume-apple.md)
 - [Beetroot soup leaves a bowl](items/food-and-drink/entity-consume-beetroot-soup.md)
-- [Check an apple\u2019s stack and effect count](items/food-and-drink/entity-consume-default.md)
+- [Check an apple’s stack and effect count](items/food-and-drink/entity-consume-default.md)
 - [Check for a missing food component](items/food-and-drink/entity-consume-nonfood.md)
 - [Count effects after a golden apple](items/food-and-drink/entity-consume-boost.md)
 - [Dried kelp leaves nothing behind](items/food-and-drink/entity-consume-dried-kelp.md)
@@ -450,8 +450,8 @@ Use server scripts to change recipes, respond to player actions, and control wha
 - [Milk clears an active speed effect](items/food-and-drink/entity-consume-clean.md)
 - [Mushroom stew leaves a bowl](items/food-and-drink/entity-consume-mushroom-stew.md)
 - [Rabbit stew leaves a bowl](items/food-and-drink/entity-consume-rabbit-stew.md)
-- [Read an apple\u2019s nutrition](items/food-and-drink/entity-consume-nutrition.md)
-- [Read an apple\u2019s saturation](items/food-and-drink/entity-consume-saturation.md)
+- [Read an apple’s nutrition](items/food-and-drink/entity-consume-nutrition.md)
+- [Read an apple’s saturation](items/food-and-drink/entity-consume-saturation.md)
 - [Read the always-edible flag on a golden apple](items/food-and-drink/entity-consume-goldfull.md)
 - [Read the always-edible flag on an apple](items/food-and-drink/entity-consume-plainfull.md)
 - [Read the apple use animation](items/food-and-drink/entity-consume-ordinary.md)
@@ -475,10 +475,10 @@ Use server scripts to change recipes, respond to player actions, and control wha
 - [Identify the effect left after removal](items/food-builders/food-traits-remaining.md)
 - [Override a fast eating time](items/food-builders/food-traits-reset.md)
 - [Read a configured eating time](items/food-builders/food-read-seconds.md)
-- [Read a food effect\u2019s amplifier](items/food-builders/food-traits-amplifier.md)
-- [Read a food effect\u2019s duration](items/food-builders/food-traits-duration.md)
-- [Read a food effect\u2019s probability](items/food-builders/food-traits-probability.md)
-- [Read an apple\u2019s eating time](items/food-builders/food-read-apple.md)
+- [Read a food effect’s amplifier](items/food-builders/food-traits-amplifier.md)
+- [Read a food effect’s duration](items/food-builders/food-traits-duration.md)
+- [Read a food effect’s probability](items/food-builders/food-traits-probability.md)
+- [Read an apple’s eating time](items/food-builders/food-read-apple.md)
 - [Read the configured food container](items/food-builders/food-read-bowl.md)
 - [Read the container for honey](items/food-builders/food-traits-honey.md)
 - [Read the container for milk](items/food-builders/food-traits-milk.md)
@@ -498,8 +498,8 @@ Use server scripts to change recipes, respond to player actions, and control wha
 
 - [Add exhaustion](players/health-and-hunger/player-exhaustion.md)
 - [Add food and saturation](players/health-and-hunger/player-meal.md)
-- [Read a player\u2019s food level](players/health-and-hunger/player-food.md)
-- [Restore a player\u2019s health](players/health-and-hunger/player-heal.md)
+- [Read a player’s food level](players/health-and-hunger/player-food.md)
+- [Restore a player’s health](players/health-and-hunger/player-heal.md)
 
 ### Identifiers
 
@@ -835,10 +835,10 @@ Use server scripts to change recipes, respond to player actions, and control wha
 - [Read a player profile](players/player-helpers/player-profile.md)
 - [Read player movement speed](players/player-helpers/player-speed-read.md)
 - [Read player stages](players/player-helpers/player-stage.md)
-- [Search for a chicken in the player\u2019s line of sight](players/player-helpers/player-menu-ray.md)
+- [Search for a chicken in the player’s line of sight](players/player-helpers/player-menu-ray.md)
 - [Set a respawn location](players/player-helpers/player-spawn.md)
 - [Temporarily switch a Survival player to Creative](players/player-helpers/player-mode.md)
-- [Trace a player\u2019s view](players/player-helpers/player-ray.md)
+- [Trace a player’s view](players/player-helpers/player-ray.md)
 
 ### Player menus
 
@@ -1007,7 +1007,7 @@ Use server scripts to change recipes, respond to player actions, and control wha
 - [Locate the item stack parsing cache](data/registries/guide-access-cache.md)
 - [Look up a registered block](data/registries/block-lookup.md)
 - [Look up the item registry by key](data/registries/guide-access-lookup.md)
-- [Read a tag\u2019s values and keys](data/registries/reg-values.md)
+- [Read a tag’s values and keys](data/registries/reg-values.md)
 - [Read registry access](data/registries/reg-access.md)
 - [Read the generic damage source ID](data/registries/guide-access-damage.md)
 - [Read the registry behind a tag](data/registries/reg-holders.md)

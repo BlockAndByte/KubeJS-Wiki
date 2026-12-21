@@ -14,6 +14,12 @@ section: Addons
 
 Use a text value for a numeric property passed to the generic state helper. This example adds a crucible heat source for a snow block with three layers.
 
+## Syntax
+
+`state(property, value)` Use the string `'3'` for the snow layer count on the heat source predicate.
+
+## Example
+
 ```javascript
 // Register a heat source with a block state condition.
 ServerEvents.recipes(event => {

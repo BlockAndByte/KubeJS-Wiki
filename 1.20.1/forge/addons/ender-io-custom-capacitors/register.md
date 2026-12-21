@@ -14,9 +14,16 @@ Requires [Ender IO Custom Capacitors 1.0.0](https://www.curseforge.com/minecraft
 
 `kubejs/startup_scripts/ender-io-custom-capacitors_register.js`
 
-## What it does
+## Syntax
 
-The builder registers `custom_capacitors:reserve_capacitor`. Use that full ID when looking up the item. This check covered item registration only.
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'reserve_capacitor'` | The registry name for the new entry. |
+| `type` | `'custom_capacitors:capacitor'` | Selects the builder type. |
+
+## Example
 
 ```javascript
 // Register a capacitor when the item registry opens.
@@ -25,3 +32,7 @@ StartupEvents.registry('item', event => {
 	event.create('reserve_capacitor', 'custom_capacitors:capacitor')
 })
 ```
+
+## What it does
+
+The builder registers `custom_capacitors:reserve_capacitor`. Use that full ID when looking up the item. This check covered item registration only.

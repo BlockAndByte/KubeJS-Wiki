@@ -16,6 +16,12 @@ Save the following files before starting Minecraft. Restart after changing start
 
 `kubejs/startup_scripts/item-builder-reference.js`
 
+## Syntax
+
+`event.create(id)` registers each test block or item at startup. Use a disposable world. The server check writes to `1 80 1` and `0 80 0` and temporarily changes the builders on stone and sticks.
+
+## Examples
+
 ```javascript
 // The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('block', event => {
@@ -34,22 +40,33 @@ StartupEvents.registry('item', event => {
 ```javascript
 // Check an item builder reference.
 ServerEvents.loaded(event => {
+	// Get the overworld.
 	const l = event.server.overworld()
+	// Read the first tile builder.
 	const a = global.firstTile
+	// Keep the second builder for the swap.
 	const b = global.secondTile
+	// Create properties for the first tile.
 	const prop = a.createProperties()
 	// Check an item builder reference.
 	const pos = l.getBlock(1, 80, 1)
 	pos.set('kubejs:first_tile')
+	// Read the placed block.
 	const block = pos.blockState.block
+	// Look up the custom tool.
 	const tool = Item.of('kubejs:first_tool').item
 	// Check an item builder reference.
 	const plain = l.getBlock(0, 80, 0)
 	plain.set('minecraft:stone')
+	// Read the stone block.
 	const stone = plain.blockState.block
+	// Look up the stick.
 	const stick = Item.of('minecraft:stick').item
+	// Save the stone builder for restoration.
 	const originalBlock = stone.getBlockBuilder()
+	// Save the stick builder for restoration.
 	const originalItem = stick.getItemBuilder()
+	// Compare the original builder references.
 	const before = [
 		prop.blockBuilder === a,
 		block.getBlockBuilder() === a,

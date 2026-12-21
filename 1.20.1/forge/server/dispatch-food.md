@@ -12,6 +12,12 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/dispatch-food.js`
 
+## Syntax
+
+`pig.foodEaten(stack)` dispatches an eating event directly. This checks the listener without an ordinary feeding interaction.
+
+## Example
+
 ```javascript
 // The first argument selects the item. The function handles matching events.
 ItemEvents.foodEaten('minecraft:apple', event => {
@@ -24,7 +30,9 @@ ItemEvents.foodEaten('minecraft:apple', event => {
 ItemEvents.foodEaten('minecraft:bread', event => {
 	console.info('unexpected bread')
 })
+// Trigger the apple event after loading.
 ServerEvents.loaded(event => {
+	// Prepare a pig without spawning it.
 	const pig = event.server.overworld().createEntity('minecraft:pig')
 	// Build a stack from the item and the requested count.
 	const apples = Item.of('minecraft:apple', 3)

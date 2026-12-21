@@ -18,6 +18,21 @@ related:
 
 Right-click an emerald block with your main hand. Read the result in the server log.
 
+## Syntax
+
+Read `player.fake` for the synthetic player flag and `player.miningBlock` for the current mining state.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:emerald_block'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`event.hand.name()`
+
+## Example
+
 ```javascript
 // Match minecraft:emerald_block, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:emerald_block', event => {
@@ -44,4 +59,4 @@ BlockEvents.rightClicked('minecraft:emerald_block', event => {
 
 Checks the player, living, fake, server-side, client-side and mining flags in order. The isolated server used a fake player, so the third flag was true.
 
-`isMiningBlock()` returned `false` while idle, `true` after mining started and `false` after the player aborted. The target block remained in place.
+`player.miningBlock` returned `false` while idle, `true` after mining started and `false` after the player aborted. The target block remained in place.

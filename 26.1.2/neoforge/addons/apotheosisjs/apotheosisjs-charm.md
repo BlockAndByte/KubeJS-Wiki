@@ -14,6 +14,12 @@ section: Addons
 
 Prepare a Swiftness charm with Apotheosis installed.
 
+## Syntax
+
+Pass the potion ID to `ApothAffix.createPotionCharm`, then call `ApothAffix.setCharmEnabled(stack, enabled)`. Read the flag with `isCharmEnabled`.
+
+## Example
+
 ```javascript
 // Run after the player enters the world.
 PlayerEvents.loggedIn(event => {

@@ -14,6 +14,12 @@ section: Addons
 
 Configure a cow spawner with Apothic Spawners installed.
 
+## Syntax
+
+`ApothSpawner.createSpawnerItem(entityId, settings, level)` creates a cow spawner stack. Pass the stack and level to `getItemStats` to read `spawn_count`.
+
+## Example
+
 ```javascript
 // Read the spawner data after the server loads the player.
 PlayerEvents.loggedIn(event => {

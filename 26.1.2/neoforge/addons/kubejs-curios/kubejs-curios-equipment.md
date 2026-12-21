@@ -16,6 +16,19 @@ First [create the gem slot](kubejs-curios-slots.md) with KubeJSCurios 2.0.0. Equ
 
 **Folder** [`kubejs/server_scripts/`](../../server/index.md)
 
+## Syntax
+
+`getEquippedStack(slotId, index)` reads the first position in the gem slot at index zero.
+
+`ServerEvents.basicCommand(command, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `command` | `'checkgem'` | The command name without a leading slash. |
+| `callback` | `event => { … }` | Runs when `ServerEvents.basicCommand` fires. |
+
+## Example
+
 ```javascript
 // Register /checkgem and handle each invocation.
 ServerEvents.basicCommand('checkgem', event => {

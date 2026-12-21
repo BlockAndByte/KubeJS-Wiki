@@ -10,6 +10,19 @@ examples:
 
 Save this in `kubejs/server_scripts/notification-colors.js`. Start the server.
 
+## Syntax
+
+`NetworkEvents.dataReceived(channel, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `channel` | `'toast'` | The message name that the sender and receiver must share. |
+| `callback` | `event => { … }` | Handles a message on the named channel. |
+
+The example reads `event.player` from the callback parameter.
+
+## Example
+
 ```javascript
 // Handle a toast message from the client and receive the sender in the event.
 NetworkEvents.dataReceived('toast',event=>{

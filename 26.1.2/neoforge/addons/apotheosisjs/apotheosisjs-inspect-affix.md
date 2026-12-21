@@ -14,6 +14,12 @@ section: Addons
 
 Use a rare chestplate for the Adamantine affix with Apotheosis installed.
 
+## Syntax
+
+`ApothAffix.applyAffix(stack, affixId, level)` applies the affix after setting the rarity. Use `getAffixLevel(stack, affixId)` to check the stored value.
+
+## Example
+
 ```javascript
 // Run after the player enters the world.
 PlayerEvents.loggedIn(event => {

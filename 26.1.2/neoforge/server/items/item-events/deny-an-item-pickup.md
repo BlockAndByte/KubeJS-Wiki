@@ -15,6 +15,19 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`ItemEvents.canPickUp(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:feather'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `ItemEvents.canPickUp` fires. |
+
+`event.cancel()` Cancel this event.
+
+## Example
+
 ```javascript
 // Handle ItemEvents.canPickUp with the callback below.
 // Filter, event handler.

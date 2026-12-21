@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/startup_scripts/schema-add-constructor.js`. Restart the server.
 
+## Syntax
+
+`s.addConstructor(key)`
+
+The first form accepts the group key alone. The other form takes a factory followed by the group and label keys.
+
+## Example
+
 ```javascript
 // Set up the schema during startup.
 StartupEvents.recipeSchemaRegistry(event=>{

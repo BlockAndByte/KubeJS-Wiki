@@ -16,6 +16,19 @@ related:
 
 On a dedicated server, this command requires gamemaster permission. Run `/reload` to rebuild the command list, then enter `/example_hoe` as a player. To allow ordinary players, use [basicPublicCommand](add-a-public-command.md).
 
+## Syntax
+
+`ServerEvents.basicCommand(command, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `command` | `'example_hoe'` | The command name without a leading slash. |
+| `callback` | `event => { … }` | Runs when `ServerEvents.basicCommand` fires. |
+
+`player.inventory.add(Item.of('minecraft:diamond_hoe'))`
+
+## Example
+
 ```javascript
 // Handle ServerEvents.basicCommand with the callback below.
 // Name, command handler.

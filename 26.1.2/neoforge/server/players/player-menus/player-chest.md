@@ -18,6 +18,21 @@ related:
 
 Right-click a magenta concrete with your main hand. Read the result in the server log.
 
+## Syntax
+
+`player.openChestGUI(title, rows, callback)` sets the caption and number of chest rows. Configure the slots in the callback.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:magenta_concrete'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+The example reads `event.hand` from the callback parameter.
+
+## Example
+
 ```javascript
 // Match minecraft:magenta_concrete, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:magenta_concrete', event => {

@@ -14,9 +14,13 @@ Requires [JEI KubeJS 1.1.0](https://www.curseforge.com/minecraft/mc-mods/jei-kub
 
 `kubejs/client_scripts/jei-kubejs_hooks.js`
 
-## What it does
+## Syntax
 
-JEI calls the category hook before the recipe hook. Both messages appeared in the client log with JEI 15.75.0.244.
+`JEIKubeJSEvents.registerCategories(callback)`
+
+Runs when `JEIKubeJSEvents.registerCategories` fires.
+
+## Example
 
 ```javascript
 // Run when JEI asks for custom categories.
@@ -29,3 +33,7 @@ JEIKubeJSEvents.registerRecipes(event => {
 	console.info('JEI is collecting recipes')
 })
 ```
+
+## What it does
+
+JEI calls the category hook before the recipe hook. Both messages appeared in the client log with JEI 15.75.0.244.

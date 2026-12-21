@@ -18,6 +18,17 @@ related:
 
 Read the result in the server log. Changes apply only to the temporary stack.
 
+## Syntax
+
+`Item.of(item, properties)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `'minecraft:stick'` | The item ID or stack to use. |
+| `properties` | `{ 'minecraft:food': { nutrition: 3, saturation: 0.5 } }` | The values to apply to this stack. |
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {

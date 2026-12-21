@@ -17,13 +17,28 @@ related:
 
 Right-click a lapis block with your main hand. Read the result in the server log.
 
+Use a test player. Each matching click changes experience and the script leaves that change in place.
+
+## Syntax
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:lapis_block'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`player.addXP(5)`
+
+## Example
+
 ```javascript
 // Match minecraft:lapis_block, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:lapis_block', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
 	const player = event.player
-	// Store the xp result in before.
+	// Record the current experience value.
 	const before = player.xp
 	player.addXP(5)
 	console.info('player-experience ' + [before, player.xp, player.xpLevel].join(' / '))

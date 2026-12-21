@@ -12,6 +12,19 @@ section: Addons
 
 **Folder** [`kubejs/startup_scripts/`](../../startup/index.md)
 
+## Syntax
+
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:audit_ring'` | The registry name for the new entry. |
+| `type` | `'kubecurios:curio'` | Selects the builder type. |
+
+Builder calls in order — `.slot('ring')`.
+
+## Example
+
 ```javascript
 // Target the item registry and use the callback to register entries.
 StartupEvents.registry('item', event => {
@@ -26,3 +39,5 @@ StartupEvents.registry('item', event => {
 Registers a scripted Curios item with a ring slot declaration. The registered class was checked on a headless server.
 
 Next, [assign the ring slot to players](assign-and-validate-the-ring-slot.md).
+
+In a separate inventory check, a scripted ring with an emerald texture appeared once in the Curios panel beside the player. After a server reload the panel opened without accessory slots. A fresh launch showed the slots again. If your slots disappear, check them after restarting before changing your script.

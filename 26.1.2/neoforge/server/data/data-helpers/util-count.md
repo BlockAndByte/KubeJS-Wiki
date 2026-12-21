@@ -15,6 +15,12 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`counts.set(key, number)` assigns a count. `counts.add(key, number)` increases it. Compare `size` for distinct keys with `totalCount` for all items.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {

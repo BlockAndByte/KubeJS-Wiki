@@ -1,18 +1,22 @@
 {
   "wiki.credits": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/credits.html",
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/credits.html",
     "mc_1_20_1_forge": "/1.20.1/forge/credits.html"
   },
   "wiki.home": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/index.html",
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/index.html",
     "mc_1_20_1_forge": "/1.20.1/forge/index.html"
   },
   "core.addons.index": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/index.html",
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/index.html",
     "mc_1_20_1_forge": "/1.20.1/forge/addons/index.html"
   },
   "core.client.index": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/client/index.html",
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/client/index.html",
     "mc_1_20_1_forge": "/1.20.1/forge/client/index.html"
   },
   "core.get-started.first-script": {
@@ -50,10 +54,12 @@
   },
   "core.server.index": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/server/index.html",
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/index.html",
     "mc_1_20_1_forge": "/1.20.1/forge/server/index.html"
   },
   "core.startup.index": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/startup/index.html",
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/startup/index.html",
     "mc_1_20_1_forge": "/1.20.1/forge/startup/index.html"
   },
   "core.verification.check-tag": {
@@ -1354,6 +1360,7 @@
   },
   "core.client.login": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/client/interface/controls-and-client-events/login.html",
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/client/client-logged-in.html",
     "mc_1_20_1_forge": "/1.20.1/forge/client/login.html"
   },
   "core.client.logout": {
@@ -1614,6 +1621,7 @@
   },
   "core.server.add-item-tag-entries": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/server/data/edit-tags/add-item-tag-entries.html",
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/add-item-tag.html",
     "mc_1_20_1_forge": "/1.20.1/forge/server/add-item-tag-entries.html"
   },
   "core.server.guide-collections-clear-event": {
@@ -2262,7 +2270,8 @@
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/server/entities/entity-helpers/entity-alias-yaw.html"
   },
   "core.server.entity-distance": {
-    "mc_26_1_2_neoforge": "/26.1.2/neoforge/server/entities/entity-helpers/entity-distance.html"
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/server/entities/entity-helpers/entity-distance.html",
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/entity-distance.html"
   },
   "core.server.entity-gear": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/server/entities/entity-helpers/entity-gear.html"
@@ -2410,7 +2419,8 @@
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/server/fluids/fluid-stacks/compare-fluid-stacks.html"
   },
   "core.server.fluid-amounts": {
-    "mc_26_1_2_neoforge": "/26.1.2/neoforge/server/fluids/fluid-stacks/fluid-amounts.html"
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/server/fluids/fluid-stacks/fluid-amounts.html",
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/fluid-amounts.html"
   },
   "core.server.fluid-codec": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/server/fluids/fluid-stacks/fluid-codec.html"
@@ -2822,7 +2832,8 @@
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/server/items/item-stacks/stack-copy.html"
   },
   "core.server.stack-count": {
-    "mc_26_1_2_neoforge": "/26.1.2/neoforge/server/items/item-stacks/stack-count.html"
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/server/items/item-stacks/stack-count.html",
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/stack-count.html"
   },
   "core.server.stack-custom-data": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/server/items/item-stacks/stack-custom-data.html"
@@ -3065,13 +3076,15 @@
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/server/players/experience/player-xp-mix.html"
   },
   "core.server.player-xp": {
-    "mc_26_1_2_neoforge": "/26.1.2/neoforge/server/players/experience/player-xp.html"
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/server/players/experience/player-xp.html",
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/player-xp.html"
   },
   "core.server.player-exhaustion": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/server/players/health-and-hunger/player-exhaustion.html"
   },
   "core.server.player-food": {
-    "mc_26_1_2_neoforge": "/26.1.2/neoforge/server/players/health-and-hunger/player-food.html"
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/server/players/health-and-hunger/player-food.html",
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/player-food.html"
   },
   "core.server.player-heal": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/server/players/health-and-hunger/player-heal.html"
@@ -3407,7 +3420,8 @@
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/server/players/player-statistics/player-stat-add.html"
   },
   "core.server.player-stats": {
-    "mc_26_1_2_neoforge": "/26.1.2/neoforge/server/players/player-statistics/player-stats.html"
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/server/players/player-statistics/player-stats.html",
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/player-stats.html"
   },
   "core.server.stat-blocks": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/server/players/player-statistics/stat-blocks.html"
@@ -3444,10 +3458,12 @@
   },
   "core.recipes.add-shaped": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/server/recipes/add-recipes/add-shaped-recipe.html",
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/add-shaped.html",
     "mc_1_20_1_forge": "/1.20.1/forge/server/add-shaped.html"
   },
   "core.recipes.add-shapeless": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/server/recipes/add-recipes/add-shapeless-recipe.html",
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/add-shapeless.html",
     "mc_1_20_1_forge": "/1.20.1/forge/server/add-shapeless.html"
   },
   "core.server.add-smelting-recipe": {
@@ -3510,6 +3526,7 @@
   },
   "core.server.count-recipes": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/server/recipes/find-recipes-and-helpers/count-recipes.html",
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/count-recipes.html",
     "mc_1_20_1_forge": "/1.20.1/forge/server/count-recipes.html"
   },
   "core.server.find-crafting-input-tag": {
@@ -3544,17 +3561,20 @@
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/server/recipes/ingredients/combine-tool-tags.html"
   },
   "core.server.ingredient-and": {
-    "mc_26_1_2_neoforge": "/26.1.2/neoforge/server/recipes/ingredients/ingredient-and.html"
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/server/recipes/ingredients/ingredient-and.html",
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/ingredient-and.html"
   },
   "core.server.ingredient-count": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/server/recipes/ingredients/ingredient-count.html",
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/ingredient-count.html",
     "mc_1_20_1_forge": "/1.20.1/forge/server/ingredient-count.html"
   },
   "core.server.ingredient-data": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/server/recipes/ingredients/ingredient-data.html"
   },
   "core.server.ingredient-except": {
-    "mc_26_1_2_neoforge": "/26.1.2/neoforge/server/recipes/ingredients/ingredient-except.html"
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/server/recipes/ingredients/ingredient-except.html",
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/ingredient-except.html"
   },
   "core.server.ingredient-format-except-custom": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/server/recipes/ingredients/ingredient-format-except-custom.html"
@@ -3617,7 +3637,8 @@
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/server/recipes/ingredients/ingredient-like.html"
   },
   "core.server.ingredient-or": {
-    "mc_26_1_2_neoforge": "/26.1.2/neoforge/server/recipes/ingredients/ingredient-or.html"
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/server/recipes/ingredients/ingredient-or.html",
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/ingredient-or.html"
   },
   "core.server.ingredient-parse": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/server/recipes/ingredients/ingredient-parse.html"
@@ -5257,7 +5278,8 @@
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/startup/players/attributes/attribute-positive.html"
   },
   "core.startup.attribute-range": {
-    "mc_26_1_2_neoforge": "/26.1.2/neoforge/startup/players/attributes/attribute-range.html"
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/startup/players/attributes/attribute-range.html",
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/startup/attribute-range.html"
   },
   "core.startup.attribute-reference": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/startup/players/attributes/attribute-reference.html"
@@ -5417,6 +5439,7 @@
   },
   "tasks.craft-and-change-recipes": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/tasks/craft-and-change-recipes.html",
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/tasks/craft-and-change-recipes.html",
     "mc_1_20_1_forge": "/1.20.1/forge/tasks/craft-and-change-recipes.html"
   },
   "tasks.create-and-modify-items": {
@@ -5439,10 +5462,598 @@
   },
   "tasks.customize-the-client": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/tasks/customize-the-client.html",
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/tasks/customize-the-client.html",
     "mc_1_20_1_forge": "/1.20.1/forge/tasks/customize-the-client.html"
   },
   "tasks.test-and-troubleshoot": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/tasks/test-and-troubleshoot.html"
+  },
+  "core.client.add-tooltip-line": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/client/add-tooltip-line.html"
+  },
+  "core.client.clear-tooltip-lines": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/client/clear-tooltip-lines.html"
+  },
+  "core.client.draw-icon": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/client/draw-icon.html"
+  },
+  "core.client.dynamic-tooltip-line": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/client/dynamic-tooltip-line.html"
+  },
+  "core.client.hide-viewer-entry": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/client/hide-viewer-entry.html"
+  },
+  "core.client.insert-tooltip-line": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/client/insert-tooltip-line.html"
+  },
+  "core.client.key-labels": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/client/key-labels.html"
+  },
+  "core.client.particle-opacity": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/client/particle-opacity.html"
+  },
+  "core.client.particle-speed": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/client/particle-speed.html"
+  },
+  "core.client.particle-tick": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/client/particle-tick.html"
+  },
+  "core.client.viewer-events": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/client/recipe-viewer-events.html"
+  },
+  "core.client.stack-count-format": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/client/stack-count-format.html"
+  },
+  "core.client.stick-model": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/client/stick-model.html"
+  },
+  "core.client.texture-atlas": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/client/texture-atlas.html"
+  },
+  "core.client.web-image-formats": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/client/web-image-formats.html"
+  },
+  "core.recipes.add-blasting": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/add-blasting.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/server/add-blasting.html"
+  },
+  "core.recipes.add-campfire": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/add-campfire.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/server/add-campfire.html"
+  },
+  "core.server.add-effect": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/add-effect.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/server/add-effect.html"
+  },
+  "core.recipes.add-smelting": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/add-smelting.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/server/add-smelting.html"
+  },
+  "core.recipes.add-smithing": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/add-smithing.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/server/add-smithing.html"
+  },
+  "core.recipes.add-smoking": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/add-smoking.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/server/add-smoking.html"
+  },
+  "core.recipes.add-stonecutting": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/add-stonecutting.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/server/add-stonecutting.html"
+  },
+  "core.server.advancement-parent": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/advancement-parent.html"
+  },
+  "core.server.all-recipe-types": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/all-recipe-types.html"
+  },
+  "core.server.append-ingredient": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/append-ingredient.html"
+  },
+  "core.server.block-position": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/block-position.html"
+  },
+  "core.server.block-states": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/block-states.html"
+  },
+  "core.server.box-size": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/box-size.html"
+  },
+  "core.server.cancel-chat-message": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/cancel-chat-message.html"
+  },
+  "core.server.capture-inventory": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/capture-inventory.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/server/capture-inventory.html"
+  },
+  "core.server.chain-map-callback": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/chain-map-callback.html"
+  },
+  "core.server.character-recipe-value": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/character-recipe-value.html"
+  },
+  "core.server.chat-message": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/chat-message.html"
+  },
+  "core.server.check-mod": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/check-mod.html"
+  },
+  "core.server.chest-callback-order": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/chest-callback-order.html"
+  },
+  "core.server.chest-clicks": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/chest-clicks.html"
+  },
+  "core.server.chest-pickup": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/chest-pickup.html"
+  },
+  "core.server.command-arguments": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/command-arguments.html"
+  },
+  "core.server.command-permissions": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/command-permissions.html"
+  },
+  "core.server.compare-fluids": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/compare-fluids.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/server/compare-fluids.html"
+  },
+  "core.server.component-ingredient": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/component-ingredient.html"
+  },
+  "core.server.compost-chance": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/compost-chance.html"
+  },
+  "core.server.compost-map": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/compost-map.html"
+  },
+  "core.server.compost-sticks": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/compost-sticks.html"
+  },
+  "core.recipes.consume-ingredient": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/consume-ingredient.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/server/consume-ingredient.html"
+  },
+  "core.server.control-event-listeners": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/control-event-listeners.html"
+  },
+  "core.server.count-death-returns": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/count-death-returns.html"
+  },
+  "core.server.counting-map": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/counting-map.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/server/counting-map.html"
+  },
+  "core.server.creative-ingredient-matching": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/creative-ingredient-matching.html"
+  },
+  "core.server.damage-equipment": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/damage-equipment.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/server/damage-equipment.html"
+  },
+  "core.recipes.damage-ingredient": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/damage-ingredient.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/server/damage-ingredient.html"
+  },
+  "core.server.detector-signal": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/detector-signal.html"
+  },
+  "core.server.double-number": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/double-number.html"
+  },
+  "core.server.drop-delay": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/drop-delay.html"
+  },
+  "core.server.dump-events": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/dump-events.html"
+  },
+  "core.server.dump-registry": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/dump-registry.html"
+  },
+  "core.server.dungeon-weight": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/dungeon-weight.html"
+  },
+  "core.server.edit-block-drops": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/edit-block-drops.html"
+  },
+  "core.server.entity-type-filter": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/entity-type-filter.html"
+  },
+  "core.server.explosion-location": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/explosion-location.html"
+  },
+  "core.server.extra-entity-drop": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/extra-entity-drop.html"
+  },
+  "core.server.extract-items": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/extract-items.html"
+  },
+  "core.server.false-recipe-filter": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/false-recipe-filter.html"
+  },
+  "core.server.filter-planks": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/filter-planks.html"
+  },
+  "core.server.find-entity": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/find-entity.html"
+  },
+  "core.server.finish-crafting-result": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/finish-crafting-result.html"
+  },
+  "core.server.first-click-hands": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/first-click-hands.html"
+  },
+  "core.server.fluid-lava": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/fluid-lava.html"
+  },
+  "core.server.fluid-water": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/fluid-water.html"
+  },
+  "core.server.format-uuid": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/format-uuid.html"
+  },
+  "core.server.fuel-map-overloads": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/fuel-map-overloads.html"
+  },
+  "core.server.function-proxy": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/function-proxy.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/server/function-proxy.html"
+  },
+  "core.server.ignore-count": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/ignore-count.html"
+  },
+  "core.server.inventory-gui": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/inventory-gui.html"
+  },
+  "core.server.inventory-limits": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/inventory-limits.html"
+  },
+  "core.server.item-output-chance": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/item-output-chance.html"
+  },
+  "core.server.item-pickup-stack": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/item-pickup-stack.html"
+  },
+  "core.server.item-stack-sets": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/item-stack-sets.html"
+  },
+  "core.recipes.keep-ingredient": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/keep-ingredient.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/server/keep-ingredient.html"
+  },
+  "core.server.lightning": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/lightning.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/server/lightning.html"
+  },
+  "core.server.list-recipe-types": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/list-recipe-types.html"
+  },
+  "core.server.loaded-recipe-match": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/loaded-recipe-match.html"
+  },
+  "core.server.log-values": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/log-values.html"
+  },
+  "core.server.modify-damage-before-hit": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/modify-damage-before-hit.html"
+  },
+  "core.server.movement-speed": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/movement-speed.html"
+  },
+  "core.server.notification-defaults": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/notification-defaults.html"
+  },
+  "core.server.number-priority": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/number-priority.html"
+  },
+  "core.server.number-provider-json": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/number-provider-json.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/server/number-provider-json.html"
+  },
+  "core.server.numeric-range": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/numeric-range.html"
+  },
+  "core.server.oxidation-stage": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/oxidation-stage.html"
+  },
+  "core.server.painting-json": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/painting-json.html"
+  },
+  "core.server.painting-size": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/painting-size.html"
+  },
+  "core.server.parrot-sound": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/parrot-sound.html"
+  },
+  "core.server.player-by-uuid": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/player-by-uuid.html"
+  },
+  "core.server.player-login": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/player-logged-in.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/server/player-login.html"
+  },
+  "core.server.prevent-drop": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/prevent-drop.html"
+  },
+  "core.server.prevent-feeding": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/prevent-feeding.html"
+  },
+  "core.server.prevent-pickup": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/prevent-pickup.html"
+  },
+  "core.server.print-class": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/print-class.html"
+  },
+  "core.server.print-object": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/print-object.html"
+  },
+  "core.server.print-recipe-samples": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/print-recipe-samples.html"
+  },
+  "core.server.raid-gift": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/raid-gift.html"
+  },
+  "core.server.read-buffer-nbt": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/read-buffer-nbt.html"
+  },
+  "core.server.read-game-rule": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/read-game-rule.html"
+  },
+  "core.server.recipe-helper-names": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/recipe-helper-names.html"
+  },
+  "core.server.recipe-holder": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/recipe-holder.html"
+  },
+  "core.server.recipe-key-names": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/recipe-key-names.html"
+  },
+  "core.server.recipe-original-grid": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/recipe-original-grid.html"
+  },
+  "core.server.recipe-result-key": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/recipe-result-key.html"
+  },
+  "core.server.recipe-schema-keys": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/recipe-schema-keys.html"
+  },
+  "core.server.recipe-stage": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/recipe-stage.html"
+  },
+  "core.server.refresh-block-cache": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/refresh-block-cache.html"
+  },
+  "core.server.register-song": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/register-song.html"
+  },
+  "core.server.registry-filter": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/registry-filter.html"
+  },
+  "core.server.registry-lookup": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/registry-lookup.html"
+  },
+  "core.server.remove-after-loading": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/remove-after-loading.html"
+  },
+  "core.server.remove-apple-compost": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/remove-apple-compost.html"
+  },
+  "core.server.remove-barrel-sticks": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/remove-barrel-sticks.html"
+  },
+  "core.server.remove-coal-fuel": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/remove-coal-fuel.html"
+  },
+  "core.server.repeat-callback": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/repeat-callback.html"
+  },
+  "core.recipes.replace-ingredient": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/replace-ingredient.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/server/replace-ingredient.html"
+  },
+  "core.server.resolve-bundle": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/resolve-bundle.html"
+  },
+  "core.server.return-first-diamond": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/return-first-diamond.html"
+  },
+  "core.server.right-click-main-hand": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/right-click-main-hand.html"
+  },
+  "core.server.send-data": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/send-data.html"
+  },
+  "core.server.sized-json": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/sized-json.html"
+  },
+  "core.server.spawn-entity": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/spawn-entity.html"
+  },
+  "core.server.spawn-particles": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/spawn-particles.html"
+  },
+  "core.server.special-recipe-flags": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/special-recipe-flags.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/server/special-recipe-flags.html"
+  },
+  "core.server.stage-callbacks": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/stage-callbacks.html"
+  },
+  "core.server.status-message": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/status-message.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/server/status-message.html"
+  },
+  "core.server.stick-fuel": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/stick-fuel.html"
+  },
+  "core.server.text-component-wrappers": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/text-component-wrappers.html"
+  },
+  "core.server.tick-duration": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/tick-duration.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/server/tick-duration.html"
+  },
+  "core.server.trace-fluid": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/trace-fluid.html"
+  },
+  "core.server.vibration-level": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/vibration-level.html"
+  },
+  "core.server.viewer-component-subtypes": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/viewer-component-subtypes.html"
+  },
+  "core.server.viewer-hide-fluid": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/viewer-hide-fluid.html"
+  },
+  "core.server.viewer-item-info": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/viewer-item-info.html"
+  },
+  "core.server.villager-style": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/villager-style.html"
+  },
+  "core.server.wax-block": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/wax-block.html"
+  },
+  "core.startup.add-to-tab": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/startup/add-to-tab.html"
+  },
+  "core.startup.attack-modifiers": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/startup/attack-modifiers.html"
+  },
+  "core.startup.attribute-sentiment": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/startup/attribute-sentiment.html"
+  },
+  "core.startup.attribute-tooltip": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/startup/attribute-tooltip.html"
+  },
+  "core.startup.bar-color": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/startup/bar-color.html"
+  },
+  "core.startup.block-entity-frequency": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/startup/block-entity-frequency.html"
+  },
+  "core.startup.block-entity-sync": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/startup/block-entity-sync.html"
+  },
+  "core.startup.building-material": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/startup/building-material.html"
+  },
+  "core.startup.coal-lifespan": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/startup/coal-lifespan.html"
+  },
+  "core.startup.component-default": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/startup/component-default.html"
+  },
+  "core.startup.crafting-remainder": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/startup/crafting-remainder.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/startup/crafting-remainder.html"
+  },
+  "core.startup.crop-seed-drops": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/startup/crop-seed-drops.html"
+  },
+  "core.startup.energy-cost": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/startup/energy-cost.html"
+  },
+  "core.startup.farming-tab": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/startup/farming-tab.html"
+  },
+  "core.startup.farming-tier": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/startup/farming-tier.html"
+  },
+  "core.startup.fence-gate-waterlogging": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/startup/fence-gate-waterlogging.html"
+  },
+  "core.startup.field-crop": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/startup/field-crop.html"
+  },
+  "core.startup.fire-resistance": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/startup/fire-resistant.html"
+  },
+  "core.startup.fluid-behavior": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/startup/fluid-behavior.html"
+  },
+  "core.startup.fluid-flow-distance": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/startup/fluid-flow-distance.html"
+  },
+  "core.startup.fluid-properties": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/startup/fluid-properties.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/startup/fluid-properties.html"
+  },
+  "core.startup.fluid-textures": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/startup/fluid-textures.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/startup/fluid-textures.html"
+  },
+  "core.startup.fuel-time": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/startup/fuel-time.html"
+  },
+  "core.startup.instant-effect": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/startup/instant-effect.html"
+  },
+  "core.startup.inventory-block": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/startup/inventory-block.html"
+  },
+  "core.startup.item-component-fallback": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/startup/item-component-fallback.html"
+  },
+  "core.startup.item-lore": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/startup/item-lore.html"
+  },
+  "core.startup.item-texture-layers": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/startup/item-texture-layers.html"
+  },
+  "core.startup.key-names": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/startup/key-names.html"
+  },
+  "core.startup.placement-water": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/startup/placement-water.html"
+  },
+  "core.startup.quick-shears": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/startup/quick-shears.html"
+  },
+  "core.startup.register-item": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/startup/register-item.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/startup/register-item.html"
+  },
+  "core.startup.reset-modified-components": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/startup/reset-modified-components.html"
+  },
+  "core.startup.rotate-block-state": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/startup/rotate-block-state.html"
+  },
+  "core.startup.sided-inventories": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/startup/sided-inventories.html"
+  },
+  "core.startup.smithing-template-icons": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/startup/smithing-template-icons.html"
+  },
+  "core.startup.smithing-template-text": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/startup/smithing-template-text.html"
+  },
+  "core.startup.stack-size-property": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/startup/stack-size-property.html"
+  },
+  "core.startup.tool-action-callback": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/startup/tool-action-callback.html"
+  },
+  "core.startup.unbreakable-item": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/startup/unbreakable-item.html"
+  },
+  "core.startup.waterlogged-refill": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/startup/waterlogged-refill.html"
+  },
+  "core.startup.worn-hoe": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/startup/worn-hoe.html"
+  },
+  "tasks.change-items-and-blocks": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/tasks/change-items-and-blocks.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/tasks/change-items-and-blocks.html"
+  },
+  "tasks.manage-loot-and-data": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/tasks/manage-loot-and-data.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/tasks/manage-loot-and-data.html"
+  },
+  "tasks.manage-world-events": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/tasks/manage-world-events.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/tasks/manage-world-events.html"
   },
   "core.client.add-tooltip": {
     "mc_1_20_1_forge": "/1.20.1/forge/client/add-tooltip.html"
@@ -5801,38 +6412,17 @@
   "core.server.action-transform": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/action-transform.html"
   },
-  "core.recipes.add-blasting": {
-    "mc_1_20_1_forge": "/1.20.1/forge/server/add-blasting.html"
-  },
-  "core.recipes.add-campfire": {
-    "mc_1_20_1_forge": "/1.20.1/forge/server/add-campfire.html"
-  },
   "core.server.add-deserialized-recipe": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/add-deserialized-recipe.html"
   },
   "core.server.add-drop": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/add-drop.html"
   },
-  "core.server.add-effect": {
-    "mc_1_20_1_forge": "/1.20.1/forge/server/add-effect.html"
-  },
   "core.server.add-food": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/add-food.html"
   },
-  "core.recipes.add-smelting": {
-    "mc_1_20_1_forge": "/1.20.1/forge/server/add-smelting.html"
-  },
-  "core.recipes.add-smithing": {
-    "mc_1_20_1_forge": "/1.20.1/forge/server/add-smithing.html"
-  },
-  "core.recipes.add-smoking": {
-    "mc_1_20_1_forge": "/1.20.1/forge/server/add-smoking.html"
-  },
   "core.server.add-stage": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/add-stage.html"
-  },
-  "core.recipes.add-stonecutting": {
-    "mc_1_20_1_forge": "/1.20.1/forge/server/add-stonecutting.html"
   },
   "core.server.advancement-child": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/advancement-child.html"
@@ -5974,9 +6564,6 @@
   },
   "core.server.cancel-trampling": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/cancel-trampling.html"
-  },
-  "core.server.capture-inventory": {
-    "mc_1_20_1_forge": "/1.20.1/forge/server/capture-inventory.html"
   },
   "core.server.capture-trace": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/capture-trace.html"
@@ -6176,9 +6763,6 @@
   "core.server.compare-blocks": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/compare-blocks.html"
   },
-  "core.server.compare-fluids": {
-    "mc_1_20_1_forge": "/1.20.1/forge/server/compare-fluids.html"
-  },
   "core.server.compare-stacks": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/compare-stacks.html"
   },
@@ -6245,9 +6829,6 @@
   "core.server.constant-filter": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/constant-filter.html"
   },
-  "core.recipes.consume-ingredient": {
-    "mc_1_20_1_forge": "/1.20.1/forge/server/consume-ingredient.html"
-  },
   "core.server.convert-angles": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/convert-angles.html"
   },
@@ -6268,9 +6849,6 @@
   },
   "core.server.count-items": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/count-items.html"
-  },
-  "core.server.counting-map": {
-    "mc_1_20_1_forge": "/1.20.1/forge/server/counting-map.html"
   },
   "core.server.cow-event-sides": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/cow-event-sides.html"
@@ -6323,14 +6901,8 @@
   "core.server.damage-entity": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/damage-entity.html"
   },
-  "core.server.damage-equipment": {
-    "mc_1_20_1_forge": "/1.20.1/forge/server/damage-equipment.html"
-  },
   "core.server.damage-held-item": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/damage-held-item.html"
-  },
-  "core.recipes.damage-ingredient": {
-    "mc_1_20_1_forge": "/1.20.1/forge/server/damage-ingredient.html"
   },
   "core.server.damage-loot": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/damage-loot.html"
@@ -6530,9 +7102,6 @@
   "core.server.format-text": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/format-text.html"
   },
-  "core.server.function-proxy": {
-    "mc_1_20_1_forge": "/1.20.1/forge/server/function-proxy.html"
-  },
   "core.server.gamestages-stage-added": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/gamestages-stage-added.html"
   },
@@ -6722,9 +7291,6 @@
   "core.server.json-null-write": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/json-null-write.html"
   },
-  "core.recipes.keep-ingredient": {
-    "mc_1_20_1_forge": "/1.20.1/forge/server/keep-ingredient.html"
-  },
   "core.server.killed-by-player": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/killed-by-player.html"
   },
@@ -6757,9 +7323,6 @@
   },
   "core.server.light": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/light.html"
-  },
-  "core.server.lightning": {
-    "mc_1_20_1_forge": "/1.20.1/forge/server/lightning.html"
   },
   "core.server.list-event-names": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/list-event-names.html"
@@ -6983,9 +7546,6 @@
   "core.server.notify-list": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/notify-list.html"
   },
-  "core.server.number-provider-json": {
-    "mc_1_20_1_forge": "/1.20.1/forge/server/number-provider-json.html"
-  },
   "core.server.offset": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/offset.html"
   },
@@ -7060,9 +7620,6 @@
   },
   "core.server.player-head": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/player-head.html"
-  },
-  "core.server.player-login": {
-    "mc_1_20_1_forge": "/1.20.1/forge/server/player-login.html"
   },
   "core.server.player-logout": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/player-logout.html"
@@ -7244,9 +7801,6 @@
   "core.server.repeat": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/repeat.html"
   },
-  "core.recipes.replace-ingredient": {
-    "mc_1_20_1_forge": "/1.20.1/forge/server/replace-ingredient.html"
-  },
   "core.recipes.replace-input": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/replace-input.html"
   },
@@ -7385,9 +7939,6 @@
   "core.server.spawn-source": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/spawn-source.html"
   },
-  "core.server.special-recipe-flags": {
-    "mc_1_20_1_forge": "/1.20.1/forge/server/special-recipe-flags.html"
-  },
   "core.server.stack-cache": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/stack-cache.html"
   },
@@ -7435,9 +7986,6 @@
   },
   "core.server.stats-by-type": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/stats-by-type.html"
-  },
-  "core.server.status-message": {
-    "mc_1_20_1_forge": "/1.20.1/forge/server/status-message.html"
   },
   "core.server.strip-event-name": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/strip-event-name.html"
@@ -7528,9 +8076,6 @@
   },
   "core.server.tick-duration-units": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/tick-duration-units.html"
-  },
-  "core.server.tick-duration": {
-    "mc_1_20_1_forge": "/1.20.1/forge/server/tick-duration.html"
   },
   "core.server.tick-sides": {
     "mc_1_20_1_forge": "/1.20.1/forge/server/tick-sides.html"
@@ -7811,9 +8356,6 @@
   "core.startup.component-simple-map": {
     "mc_1_20_1_forge": "/1.20.1/forge/startup/component-simple-map.html"
   },
-  "core.startup.crafting-remainder": {
-    "mc_1_20_1_forge": "/1.20.1/forge/startup/crafting-remainder.html"
-  },
   "core.startup.create-tab": {
     "mc_1_20_1_forge": "/1.20.1/forge/startup/create-tab.html"
   },
@@ -7942,12 +8484,6 @@
   },
   "core.startup.fluid-optional-builders": {
     "mc_1_20_1_forge": "/1.20.1/forge/startup/fluid-optional-builders.html"
-  },
-  "core.startup.fluid-properties": {
-    "mc_1_20_1_forge": "/1.20.1/forge/startup/fluid-properties.html"
-  },
-  "core.startup.fluid-textures": {
-    "mc_1_20_1_forge": "/1.20.1/forge/startup/fluid-textures.html"
   },
   "core.startup.food-effects": {
     "mc_1_20_1_forge": "/1.20.1/forge/startup/food-effects.html"
@@ -8149,9 +8685,6 @@
   },
   "core.startup.register-crop": {
     "mc_1_20_1_forge": "/1.20.1/forge/startup/register-crop.html"
-  },
-  "core.startup.register-item": {
-    "mc_1_20_1_forge": "/1.20.1/forge/startup/register-item.html"
   },
   "core.startup.register-recipe-schema": {
     "mc_1_20_1_forge": "/1.20.1/forge/startup/register-recipe-schema.html"
@@ -9286,15 +9819,6 @@
   },
   "addon.worldjs-kubejs-addon.overview": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/worldjs-kubejs-addon/overview.html"
-  },
-  "tasks.change-items-and-blocks": {
-    "mc_1_20_1_forge": "/1.20.1/forge/tasks/change-items-and-blocks.html"
-  },
-  "tasks.manage-world-events": {
-    "mc_1_20_1_forge": "/1.20.1/forge/tasks/manage-world-events.html"
-  },
-  "tasks.manage-loot-and-data": {
-    "mc_1_20_1_forge": "/1.20.1/forge/tasks/manage-loot-and-data.html"
   },
   "tasks.work-with-data": {
     "mc_1_20_1_forge": "/1.20.1/forge/tasks/work-with-data.html"

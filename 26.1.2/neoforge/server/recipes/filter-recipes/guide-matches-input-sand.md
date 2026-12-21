@@ -18,6 +18,16 @@ related:
 
 Read the result in the server log. The example assumes the vanilla recipe is present.
 
+## Syntax
+
+`ServerEvents.recipes(callback)`
+
+Runs while recipes are being built.
+
+`event.findRecipes({ id: 'minecraft:glass' })` Find the minecraft:glass recipe.
+
+## Example
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
@@ -25,6 +35,7 @@ ServerEvents.recipes(event => {
 	const recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
 	console.info(
 		'Filter a recipe by input and output (input sand) = ' +
+			// Count glass recipes that accept sand.
 			event.findRecipes({ id: 'minecraft:glass', input: 'minecraft:sand' }).size()
 	)
 })
@@ -35,6 +46,7 @@ ServerEvents.recipes(event => {
 	const recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
 	console.info(
 		'Filter a recipe by input and output (output sand) = ' +
+			// Count glass recipes that produce sand.
 			event.findRecipes({ id: 'minecraft:glass', output: 'minecraft:sand' }).size()
 	)
 })

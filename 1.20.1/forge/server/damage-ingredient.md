@@ -10,6 +10,22 @@ examples:
 
 Save this in `kubejs/server_scripts/damage-ingredient.js`. Start the server.
 
+## Syntax
+
+`recipe.damageIngredient(filter, damage)`
+
+Select the bow first and supply the durability cost second.
+
+`event.shaped(output, pattern, key)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `output` | `'minecraft:dispenser'` | The item or stack produced by the recipe. |
+| `pattern` | `[ 'CCC', 'CBC', 'CRC' ]` | Rows from top to bottom. Each space leaves a slot empty. |
+| `key` | `{ C: 'minecraft:cobblestone', B: 'minecraft:bow', R: 'minecraft:redstone' }` | Maps each letter in the pattern to an ingredient. |
+
+## Example
+
 ```javascript
 // Replace the dispenser recipe.
 ServerEvents.recipes(event => {

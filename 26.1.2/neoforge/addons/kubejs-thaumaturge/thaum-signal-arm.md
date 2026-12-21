@@ -14,6 +14,12 @@ section: Addons
 
 Restart Minecraft to register a golem arm with melee and ranged callbacks.
 
+## Syntax
+
+`.rangedTiming(minTicks, maxTicks, range)` sets the timing bounds and range. Both attack callbacks receive the golem and target. The ranged callback also receives power.
+
+## Example
+
 ```javascript
 // Register a golem arm with a custom attack interval.
 // Target the thaumaturge:golem_arm registry and use the callback to register entries.

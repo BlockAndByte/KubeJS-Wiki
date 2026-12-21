@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/tab-visible-before.js`. Restart the server.
 
+## Syntax
+
+`event.addBefore(anchor, items, visibility)` inserts the new entries before the anchor in the parent tab.
+
+## Example
+
 ```javascript
 // Choose the tools tab and handle its content event.
 StartupEvents.modifyCreativeTab('minecraft:tools_and_utilities',event=>{

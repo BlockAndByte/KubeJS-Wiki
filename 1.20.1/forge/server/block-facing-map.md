@@ -14,19 +14,28 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/block-facing-map.js`
 
+## Syntax
+
+`Block.facing` maps direction names to the six faces.
+
+## Example
+
 ```javascript
 // Look up a direction by name.
 ServerEvents.loaded(event => {
+	// Select the Overworld.
 	const l = event.server.overworld()
 	// Look up a direction by name.
 	const b = l.getBlock(0, 80, 0)
 	// Look up a direction by name.
 	b.set('minecraft:oak_log', { axis: 'x' })
+	// Match the log regardless of axis.
 	const plain = Block.id('minecraft:oak_log')
 	// Look up a direction by name.
 	const x = Block.id('minecraft:oak_log', { axis: 'x' })
 	// Look up a direction by name.
 	const y = Block.id('minecraft:oak_log', { axis: 'y' })
+	// Require the expected block and orientation.
 	const custom = Block.custom(
 		block => block.id === 'minecraft:oak_log' && block.properties.axis === 'x'
 	)

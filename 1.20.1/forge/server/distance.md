@@ -14,24 +14,38 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/distance.js`
 
+## Syntax
+
+`pig.getDistance(position)` measures distance to the block center. The squared form omits the square root.
+
+## Example
+
 ```javascript
 // Measure entity distance.
 ServerEvents.loaded(event => {
+	// Select the Overworld.
 	const l = event.server.overworld()
+	// Prepare a pig.
 	const pig = l.createEntity('minecraft:pig')
+	// Create a comparison entity.
 	const zombie = l.createEntity('minecraft:zombie')
 	// Measure entity distance.
 	const point = l.getBlock(3, 80, 4)
 	// Measure entity distance.
 	pig.setPositionAndRotation(0.5, 80.5, 0.5, 90, 15)
 	pig.spawn()
+	// Measure the distance.
 	const dist = pig.getDistance(point.pos)
+	// Compare the squared distance.
 	const dist2 = pig.getDistanceSq(point.pos)
+	// Read the initial facing.
 	const dir = pig.facing
 	pig.setPosition(point)
+	// Read the block after moving.
 	const location = pig.block
 	// Measure entity distance.
 	pig.setRotation(180, 0)
+	// Check the new yaw.
 	const rotation = pig.yaw
 	// Measure entity distance.
 	pig.teleportTo('minecraft:overworld', 1, 81, 2, 45, 20)

@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/change-food.js`. Restart the server.
 
+## Syntax
+
+`item.setFoodProperties(callback)` supplies a food builder for the existing item.
+
+## Example
+
 ```javascript
 // Handle modifications to existing items.
 ItemEvents.modification(event => {
@@ -26,4 +32,4 @@ The stick became edible with a nutrition value of three. The same setter changed
 
 ## Issues
 
-The assignment `item.foodProperties = ...` raised a missing property error. Use the explicit setter shown here.
+> The assignment `item.foodProperties = ...` raised a missing property error. Use the explicit setter shown here.

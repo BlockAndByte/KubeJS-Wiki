@@ -28,4 +28,4 @@ In `ProjectileEvents.shoot`, check `e.projectile.type`. Keep the projectile refe
 
 ## Issues
 
-MoreEventsJS 1.1.0 omits the projectile mixin from its active configuration. Neither form of `ProjectileEvents.tick` ran for a flying snowball.
+> MoreEventsJS 1.1.0 omits the projectile mixin from its active configuration. Neither form of `ProjectileEvents.tick` ran for a flying snowball.

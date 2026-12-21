@@ -10,6 +10,16 @@ examples:
 
 Save this in `kubejs/server_scripts/command-registry.js`. Start the server.
 
+## Syntax
+
+`ServerEvents.commandRegistry(callback)`
+
+Runs when `ServerEvents.commandRegistry` fires.
+
+The example reads `event.commands` from the callback parameter.
+
+## Example
+
 ```javascript
 // Register a command during command setup.
 ServerEvents.commandRegistry(event => {

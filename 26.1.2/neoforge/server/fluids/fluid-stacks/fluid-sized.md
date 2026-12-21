@@ -16,6 +16,12 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`water.withAmount(amount)` and `Fluid.sizedIngredientOf(water, amount)` set the same minimum. Pass a sized ingredient alone to the second helper to copy it.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {

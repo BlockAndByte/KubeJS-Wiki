@@ -12,11 +12,20 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/join-text.js`
 
+## Syntax
+
+`Text.join(a, b, c)` combines three components. Use the explicit iterable overload to supply a separator.
+
+## Example
+
 ```javascript
 // Join text components.
 ServerEvents.loaded(event => {
+	// Start with literal A.
 	const a = Text.literal('A')
+	// Build the second component.
 	const b = Text.string('B')
+	// List the named color helpers.
 	const colors = [
 		'black',
 		'darkBlue',
@@ -35,6 +44,7 @@ ServerEvents.loaded(event => {
 		'yellow',
 		'white'
 	]
+	// Read each serialized color.
 	const actual = colors.map(k => Text[k]('Sample').style.color.serialize())
 	console.info(
 		'plain ' +
@@ -91,4 +101,4 @@ Calling `Text.join` with three components joined their contents directly. Using 
 
 ## Issues
 
-A separator and JavaScript array matched two overloads. The explicit form `Text['join(net.minecraft.network.chat.MutableComponent,java.lang.Iterable)'](Text.literal('-'), [a,b])` selected the separator version.
+> A separator and JavaScript array matched two overloads. The explicit form `Text['join(net.minecraft.network.chat.MutableComponent,java.lang.Iterable)'](Text.literal('-'), [a,b])` selected the separator version.

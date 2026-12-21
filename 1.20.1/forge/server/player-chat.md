@@ -12,6 +12,16 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/player-chat.js`
 
+## Syntax
+
+`PlayerEvents.chat(callback)`
+
+Runs when `PlayerEvents.chat` fires.
+
+The example reads `event.message` from the callback parameter.
+
+## Example
+
 ```javascript
 // Read a chat message.
 PlayerEvents.chat(event => console.info('chat ' + event.message))

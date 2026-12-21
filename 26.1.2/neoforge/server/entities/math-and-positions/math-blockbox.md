@@ -15,12 +15,18 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`AABB.ofBlock(position)` covers one block. `AABB.ofBlocks(start, end)` includes both corner blocks.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Position, yaw, pitch.
+	// Supply the X, Y and Z coordinates in that order.
 	const origin = KMath.block(0, 0, 0)
-	// Position, yaw, pitch.
+	// Supply the X, Y and Z coordinates in that order.
 	const end = KMath.block(2, 3, 4)
 	// Corner, second corner.
 	console.info('math-blockbox ' + (AABB.ofBlock(origin) + ' ' + AABB.ofBlocks(origin, end)))

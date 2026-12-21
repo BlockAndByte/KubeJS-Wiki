@@ -5,10 +5,22 @@ mc_26_1_2_neoforge:
   label: 26.1.2 · NeoForge
   loader_version: 26.1.2.130
   kubejs: 26.1.2-8.0.8
+  latest_tested: 26.1.2-8.0.9
   patches: "8.0.8 and 8.0.9"
   rhino: 2101.2.8-build.91
   path: /26.1.2/neoforge/
   assets: /assets/
+
+mc_1_21_1_neoforge:
+  minecraft: 1.21.1
+  loader: neoforge
+  loader_name: NeoForge
+  label: 1.21.1 · NeoForge
+  loader_version: 21.1.268
+  kubejs: 2101.7.2-build.381
+  rhino: 2101.2.8-build.91
+  path: /1.21.1/neoforge/
+  assets: /assets/1.21.1/
 
 mc_1_20_1_forge:
   minecraft: 1.20.1

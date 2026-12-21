@@ -14,9 +14,13 @@ Requires [KubeJS GT Dynamic Render 0.2.2](https://www.curseforge.com/minecraft/m
 
 `kubejs/startup_scripts/kubejs-gt-dynamic-render_models.js`
 
-## What it does
+## Syntax
 
-The startup event set `global.hasRenderModels` to true. The check establishes callback delivery only.
+`GTRenderJSEvents.registerModelsForRender(callback)`
+
+Runs when `GTRenderJSEvents.registerModelsForRender` fires.
+
+## Example
 
 ```javascript
 // Detect the model registration callback at startup.
@@ -24,3 +28,7 @@ GTRenderJSEvents.registerModelsForRender(event => {
 	global.hasRenderModels = true
 })
 ```
+
+## What it does
+
+The startup event set `global.hasRenderModels` to true. The check establishes callback delivery only.

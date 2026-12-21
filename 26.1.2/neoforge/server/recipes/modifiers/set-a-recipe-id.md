@@ -18,6 +18,19 @@ related:
 
 Use `.id()` to give a recipe a stable name. The output item and recipe ID can differ. Here the output is stone bricks and the ID identifies the stonecutter recipe.
 
+## Syntax
+
+`event.stonecutting(output, input)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `output` | `'minecraft:stone_bricks'` | The item or stack produced by the recipe. |
+| `input` | `'minecraft:stone'` | The ingredient to process. |
+
+`.id(id)` — Sets the recipe ID.
+
+## Example
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {

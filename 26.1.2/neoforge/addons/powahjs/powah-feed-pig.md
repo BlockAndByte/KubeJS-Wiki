@@ -14,6 +14,16 @@ section: Addons
 
 This custom interaction exchanges a carrot for bone meal when you use it on a pig. The survival test used a simulated player.
 
+## Syntax
+
+`PowahEvents.registerEntityTransforms(callback)`
+
+Runs when `PowahEvents.registerEntityTransforms` fires.
+
+`event.add('kubejs:feed_pig', 'minecraft:carrot', 'minecraft:pig', Item.of('minecraft:bone_meal'))` ID, input item, target entity, output item.
+
+## Example
+
 ```javascript
 // Register a transformation for pigs.
 PowahEvents.registerEntityTransforms(event => {

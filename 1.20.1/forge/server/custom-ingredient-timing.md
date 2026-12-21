@@ -12,6 +12,14 @@ examples:
 
 Save the following files before starting Minecraft. Restart after changing startup scripts.
 
+## Syntax
+
+`Ingredient.custom(parent, predicate)`
+
+Build the same count filter in `StartupEvents.init` and `ServerEvents.loaded`. Compare the original filters in `when` and the reconstructed ones in `copy`.
+
+## Examples
+
 `kubejs/startup_scripts/custom-ingredient-timing.js`
 
 ```javascript
@@ -27,10 +35,13 @@ StartupEvents.init(event => {
 ```javascript
 // Choose when to create a custom ingredient.
 ServerEvents.loaded(event => {
+	// Load the JSON reader.
 	const api = Java.loadClass('dev.latvian.mods.kubejs.item.ingredient.IngredientJS')
 	// Choose when to create a custom ingredient.
 	const late = Ingredient.custom('minecraft:stick', stack => stack.count > 1)
+	// Retrieve the startup filter.
 	const early = global.earlyIngredient
+	// Prepare one stick for the count check.
 	const a = Item.of('minecraft:stick')
 	// Build a stack from the item and the requested count.
 	const b = Item.of('minecraft:stick', 2)
@@ -55,4 +66,4 @@ A stick ingredient with the predicate `stack => stack.count > 1` accepted two st
 
 ## Issues
 
-Created in `StartupEvents.init`, it also accepted two coal. Created in `ServerEvents.loaded`, it rejected coal. After an `IngredientJS.ofJson` round trip, the startup copy accepted all three stacks and the later copy rejected all three. Recreate the predicate in the server script instead of passing it through JSON.
+> Created in `StartupEvents.init`, it also accepted two coal. Created in `ServerEvents.loaded`, it rejected coal. After an `IngredientJS.ofJson` round trip, the startup copy accepted all three stacks and the later copy rejected all three. Recreate the predicate in the server script instead of passing it through JSON.

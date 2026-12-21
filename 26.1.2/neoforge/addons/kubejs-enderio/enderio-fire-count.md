@@ -14,6 +14,12 @@ section: Addons
 
 Read the count range and chance for a fire crafting result.
 
+## Syntax
+
+`FireCraftingResult.of(stack, min, max, chance)` Supply the result stack, lower and upper counts and chance as a fraction.
+
+## Example
+
 ```javascript
 // Run once on the first player tick after the script loads.
 let firecountChecked = false

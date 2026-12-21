@@ -12,14 +12,25 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/hud-painter-units.js`
 
+## Syntax
+
+`p.screenWidthUnit.getFloat(event)`
+
+Evaluate the screen unit against this frame and compare it with the scaled width.
+
+## Example
+
 ```javascript
 // Read Painter units during HUD drawing.
 let t = 0,
 	done = false
+// Inspect the HUD after the tool has drawn.
 ClientEvents.paintScreen(event => {
 	if (t < 36 || done || event.inventory) return
 	done = true
+	// Read the Painter for this frame.
 	const p = event.painter
+	// Find the tool sprite by ID.
 	const tool = Painter.getObject('tool')
 	console.info(
 		'units ' +
@@ -40,6 +51,22 @@ ClientEvents.paintScreen(event => {
 				tool.textureAtlas === Client.modelManager.getAtlas(tool.atlas)
 			].join('/')
 	)
+})
+
+// Advance the counter that enables the HUD check.
+ClientEvents.tick(event => {
+	t++
+	// Prepare the objects before sampling the frame.
+	if (t === 12) Painter.paint({
+		"tool": {
+			"type": "atlas_texture",
+			"texture": "minecraft:item/diamond_hoe",
+			"x": 12,
+			"y": 12,
+			"w": 16,
+			"h": 16
+		}
+	})
 })
 ```
 

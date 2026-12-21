@@ -60,4 +60,4 @@ These calls returned the declared builder class and tracked the requested ID. Th
 
 ## Issues
 
-For `tfc:moss_spreading_slab`, ProbeJS listed `MossSpreadingSlabBuilder`. The startup call returned `MossGrowingSlabBlockBuilder`. The table excludes this mismatch.
+> For `tfc:moss_spreading_slab`, ProbeJS listed `MossSpreadingSlabBuilder`. The startup call returned `MossGrowingSlabBlockBuilder`. The table excludes this mismatch.

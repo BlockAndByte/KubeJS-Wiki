@@ -12,6 +12,19 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/food-eaten.js`
 
+## Syntax
+
+`ItemEvents.foodEaten(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:apple'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `ItemEvents.foodEaten` fires. |
+
+The example reads `event.item` from the callback parameter.
+
+## Example
+
 ```javascript
 // The first argument selects the item. The function handles matching events.
 ItemEvents.foodEaten('minecraft:apple', event =>

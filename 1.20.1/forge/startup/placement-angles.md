@@ -12,9 +12,18 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `kubejs/startup_scripts/placement-angles.js`
 
+Use one registration per block ID. Other examples reuse the same ID with different settings.
+
+## Syntax
+
+`ctx.horizontalDirection` reports the horizontal direction. The nearest look direction can also include the vertical axis.
+
+## Example
+
 ```javascript
 // The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('block', event => {
+	// Load water for the fluid check.
 	const Water = Java.loadClass('net.minecraft.world.level.material.Fluids').WATER
 	function details(ctx) {
 		return [
@@ -30,6 +39,7 @@ StartupEvents.registry('block', event => {
 		].join('/')
 	}
 	let first = true
+	// Record the support block placement context.
 	event.create('pad').canBeReplaced(ctx => {
 		if (first) {
 			first = false

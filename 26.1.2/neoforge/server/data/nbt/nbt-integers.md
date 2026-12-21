@@ -15,10 +15,16 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+The constructors `byteTag`, `shortTag`, `intTag` and `longTag` have the aliases `b`, `s`, `i` and `l` on `NBT`. Each pair stores the same number here.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the l result in tag.
+	// Store each integer type beside its short form.
 	const tag = NBT.compoundTag({
 		byte: NBT.byteTag(7),
 		b: NBT.b(7),

@@ -16,6 +16,12 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`PlayerEvents.tick(callback)` runs for each player. The remainder check skips tick counts that are not multiples of 100.
+
+## Example
+
 ```javascript
 // Run this handler on each matching game tick.
 PlayerEvents.tick(event => {

@@ -12,13 +12,22 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/copy-stack.js`
 
+## Syntax
+
+`stack.copy()` creates an independent stack. Compare its count with the original after the change.
+
+## Example
+
 ```javascript
 // Make an independent item stack.
 ServerEvents.loaded(event => {
+	// Parse the log with its axis along X.
 	const block = Utils.parseBlockState('minecraft:oak_log[axis=x]')
 	// Build a stack from the item and the requested count.
 	const stack = Item.of('minecraft:apple', 3)
+	// Copy the apples independently.
 	const independent = stack.copy()
+	// Compare the utility copy.
 	const copy = Utils.copy(stack)
 	copy.count = 1
 	var rejected = false
@@ -27,10 +36,14 @@ ServerEvents.loaded(event => {
 	} catch (e) {
 		rejected = true
 	}
+	// Resolve the harp sound.
 	const sound = Utils.getSound('minecraft:block.note_block.harp')
+	// Prepare the flame particle.
 	const p = Utils.particleOptions('minecraft:flame')
+	// Look up the jump statistic.
 	const stat = Utils.getStat(Java.loadClass('net.minecraft.stats.Stats').JUMP)
 	let calls = 0
+	// Count lazy evaluations.
 	const once = Utils.lazy(() => ++calls)
 	// Make an independent item stack.
 	const ttl = Utils.expiringLazy(() => ++calls, 60000)
@@ -77,4 +90,4 @@ Use `stack.copy()` to keep an independent count. A copy of three apples kept all
 
 ## Issues
 
-`Utils.copy(stack)` returned a shared stack in this test. Changing the count through that reference also changed the original.
+> `Utils.copy(stack)` returned a shared stack in this test. Changing the count through that reference also changed the original.

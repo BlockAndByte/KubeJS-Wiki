@@ -16,6 +16,21 @@ related:
 
 Right-click an orange wool with your main hand. Read the result in the server log.
 
+## Syntax
+
+`player.notify(title, body)` takes two text components. This form uses the default duration.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:orange_wool'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+The hand check skips offhand clicks.
+
+## Example
+
 ```javascript
 // Match minecraft:orange_wool, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:orange_wool', event => {

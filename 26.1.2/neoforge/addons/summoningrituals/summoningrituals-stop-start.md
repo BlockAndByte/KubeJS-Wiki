@@ -14,6 +14,12 @@ section: Addons
 
 Stop altar rituals in the overworld.
 
+## Syntax
+
+Use `event.cancel()` in `SummoningRituals.start` after checking the dimension. The filter applies to every altar in the Overworld.
+
+## Example
+
 ```javascript
 // Cancel every altar start in the overworld.
 SummoningRituals.start(event => {

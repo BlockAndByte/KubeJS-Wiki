@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/startup_scripts/generic-forge-listener.js`. Restart the server.
 
+## Syntax
+
+`ForgeEvents.onGenericEvent('net.minecraftforge.event.AttachCapabilitiesEvent', 'net.minecraft.world.entity.Entity', event => { … })`
+
+`event.getObject()` Read the entity receiving capabilities.
+
+## Example
+
 ```javascript
 // Listen for capability attachment, select Entity as the generic type and handle each event.
 ForgeEvents.onGenericEvent('net.minecraftforge.event.AttachCapabilitiesEvent','net.minecraft.world.entity.Entity',event=>{

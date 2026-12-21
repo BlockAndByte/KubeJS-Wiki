@@ -12,11 +12,20 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/farmland-sides.js`
 
+The counters stay in memory. The excerpt does not print or reproduce the separate client measurements.
+
+## Syntax
+
+`BlockEvents.farmlandTrampled(callback)` increments a server counter. The client observation came from a separate check.
+
+## Example
+
 ```javascript
 // Choose where to detect trampled farmland.
 let check = 0,
 	joined = 0,
 	soil = 0
+// Count server trample events.
 BlockEvents.farmlandTrampled(event => soil++)
 ```
 

@@ -18,6 +18,19 @@ related:
 
 In a test world, place a fresh block in an empty space with `/setblock ~ ~ ~1 kubejs:block_hook_tank_read`. Right-click it while holding stone and check the server log. Each click resets the example value, so use a disposable block.
 
+## Syntax
+
+`StartupEvents.registry(registry, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `registry` | `'block'` | Selects the registry to work with. |
+| `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
+
+`info.fluidTank('tank', ['north'], 1000, 'minecraft:water')` ID, accessible sides, capacity, fluid filter.
+
+## Example
+
 ```javascript
 // Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {
@@ -33,7 +46,7 @@ StartupEvents.registry('block', event => {
 			const tank = be.fluidWrappers.get('tank')
 			// Fluid ID, amount in mB.
 			tank.fluid = Fluid.of('minecraft:water', 250)
-			// Store the amount result in result.
+			// Format the fluid amount for display.
 			const result = String(tank.fluid.getAmount())
 			// Key, value.
 			be.data.putString('last_check', result)

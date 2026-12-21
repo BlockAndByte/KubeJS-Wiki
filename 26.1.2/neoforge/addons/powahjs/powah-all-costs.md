@@ -14,6 +14,14 @@ section: Addons
 
 Apply one multiplier to energizing recipes. Test this separately from other energy changes.
 
+To change only the niotic crystal cost, use [the filtered overload](powah-one-cost.md) instead.
+
+## Syntax
+
+`Powah.scaleEnergizingEnergy(event, multiplier)` takes the recipe event and a factor. Passing 0.5 halves every energizing cost.
+
+## Example
+
 ```javascript
 // Change the energy cost of all energizing recipes.
 ServerEvents.recipes(event => {

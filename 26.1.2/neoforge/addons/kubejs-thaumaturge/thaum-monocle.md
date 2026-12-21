@@ -14,6 +14,19 @@ section: Addons
 
 Restart Minecraft after adding this script. It registers a monocle in the eyes group.
 
+## Syntax
+
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:brass_monocle'` | The registry name for the new entry. |
+| `type` | `'thaumaturge:golem_accessory'` | Selects the builder type. |
+
+Builder calls in order — `.displayName('Brass Monocle')`, `.group('thaumaturge:eyes')`, `.health(9)`, `.armor(4)`, `.rangeFactor(1.5)`, `.speedFactor(1.25)`, `.regenFactor(2)`, `.killCredit(true)`, `.noRender()`.
+
+## Example
+
 ```javascript
 // Register a golem accessory when the game starts.
 // Target the minecraft:item registry and use the callback to register entries.

@@ -10,6 +10,20 @@ examples:
 
 Save this in `kubejs/server_scripts/add-shaped.js`. Start the server.
 
+## Syntax
+
+`event.shaped(output, pattern, key)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `output` | `'minecraft:diamond_hoe'` | The item or stack produced by the recipe. |
+| `pattern` | `['DD', ' S', ' S']` | Rows from top to bottom. Each space leaves a slot empty. |
+| `key` | `{ D: 'minecraft:diamond', S: 'minecraft:stick' }` | Maps each letter in the pattern to an ingredient. |
+
+`.id('kubejs:probe_hoe')` — Sets the recipe ID.
+
+## Example
+
 ```javascript
 // Replace the vanilla hoe recipe during recipe loading.
 ServerEvents.recipes(event => {
@@ -25,4 +39,4 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-The top row takes two diamonds. Place one stick below the right diamond and another directly below it. The original recipe ID is removed and the new ID produces a diamond hoe. The diamond pickaxe recipe stays available. For a diamond pickaxe with three diamonds across the top and two sticks down the center, `canCraftInDimensions(3, 3)` returned true. A 2×2 grid was too small. The recipe reported a crafting table icon and enabled notifications.
+Place two diamonds across the top and two sticks below the right diamond. The script replaces `minecraft:diamond_hoe` with `kubejs:probe_hoe` as the recipe ID. The output item stays `minecraft:diamond_hoe`. The diamond pickaxe recipe remains available.

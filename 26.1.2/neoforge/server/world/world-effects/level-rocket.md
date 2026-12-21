@@ -18,6 +18,21 @@ related:
 
 Right-click a diorite with your main hand. Read the result in the server log.
 
+## Syntax
+
+`level.spawnFireworks(x, y, z, data, lifetime)` uses the supplied firework data and a lifetime of 20 ticks.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:diorite'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`event.block.pos.above()` Choose the space above the clicked block.
+
+## Example
+
 ```javascript
 // Match minecraft:diorite, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:diorite', event => {
@@ -26,15 +41,15 @@ BlockEvents.rightClicked('minecraft:diorite', event => {
 	const player = event.player
 	// Get level from this event.
 	const level = event.level
-	// Store the above result in pos.
+	// Choose the space above the clicked block.
 	const pos = event.block.pos.above()
-	// Store the x result in x.
+	// Center the X coordinate within the block.
 	const x = pos.x + 0.5
-	// Store the y result in y.
+	// Use the height of the space above the block.
 	const y = pos.y
-	// Store the z result in z.
+	// Center the Z coordinate within the block.
 	const z = pos.z + 0.5
-	// Store the fireworks result in data.
+	// Build firework data with a flight duration and no explosions.
 	const data = Item.fireworks({ flight_duration: 1, explosions: [] })
 	// X, y, z, firework data, lifetime.
 	level.spawnFireworks(x, y, z, data, 20)

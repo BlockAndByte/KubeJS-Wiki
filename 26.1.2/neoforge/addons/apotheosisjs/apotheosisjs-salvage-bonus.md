@@ -14,6 +14,12 @@ section: Addons
 
 Salvage an affixed diamond chestplate at an Apotheosis salvaging table.
 
+## Syntax
+
+Filter `event.input.id` in `ApothEvents.salvageItem`. Use `event.addOutput(stack)` to keep the usual drops and add two sticks. Run only one chestplate salvage example at a time.
+
+## Example
+
 ```javascript
 // Keep the normal outputs and add a bonus for diamond chestplates.
 ApothEvents.salvageItem(event => {

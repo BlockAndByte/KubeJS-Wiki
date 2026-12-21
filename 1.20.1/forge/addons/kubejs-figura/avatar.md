@@ -14,9 +14,11 @@ Requires [KubeJS Figura 0.0.7](https://modrinth.com/mod/kubejs-figura/version/tX
 
 `kubejs/client_scripts/kubejs-figura_avatar.js`
 
-## What it does
+## Syntax
 
-The helper returned false when no avatar was loaded. It reads the client state without requesting an upload.
+Call `isAvatarLoaded()` on the loaded `AvatarTrigger` class to sample the local avatar state at login.
+
+## Example
 
 ```javascript
 // Check the local avatar when a world loads.
@@ -26,3 +28,7 @@ ClientEvents.loggedIn(event => {
 	console.info(avatars.isAvatarLoaded())
 })
 ```
+
+## What it does
+
+The helper returned false when no avatar was loaded. It reads the client state without requesting an upload.

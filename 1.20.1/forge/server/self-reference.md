@@ -12,16 +12,27 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/self-reference.js`
 
+## Syntax
+
+`value.self()` can return the original object. Check that the method exists on the specific wrapper first.
+
+## Example
+
 ```javascript
 // Check whether self returns the same object.
 ServerEvents.loaded(event => {
+	// Get the running server.
 	const s = event.server
+	// Select the Overworld.
 	const l = s.overworld()
+	// Create the Forge test player.
 	const p = Java.loadClass('net.minecraftforge.common.util.FakePlayerFactory').getMinecraft(
 		l
 	)
 
+	// Build a stick stack.
 	const stick = Item.of('minecraft:stick')
+	// Collect the wrappers for comparison.
 	const objects = [
 		s,
 		l,

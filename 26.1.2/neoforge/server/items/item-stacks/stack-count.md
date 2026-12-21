@@ -16,12 +16,18 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`single.withCount(count)` returns a stack with a new count. Compare the two counts directly before checking the item and components.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
 	const single = Item.of('minecraft:stick')
-	// Store the with count result in pair.
+	// Copy the stack with a count of two.
 	const pair = single.withCount(2)
 	console.info(
 		'counts ' +

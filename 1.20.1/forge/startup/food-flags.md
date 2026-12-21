@@ -10,9 +10,16 @@ examples:
 
 Save this in `kubejs/startup_scripts/food-flags.js`. Restart the server.
 
+## Syntax
+
+`.alwaysEdible(false)` disables eating at full hunger. Meat and fast eating have separate switches.
+
+## Example
+
 ```javascript
 // Choose the item registry and supply a callback.
 StartupEvents.registry('item', event => {
+	// Register a snack with all three optional flags off.
 	event.create('snack').food(food=>food.hunger(1).meat(false).alwaysEdible(false).fastToEat(false))
 })
 ```

@@ -12,12 +12,24 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `kubejs/startup_scripts/schema-arguments.js`
 
+## Syntax
+
+`s.minRequiredArguments()`
+
+The first value on the `schema` line gives the number of required arguments. The next two count the input and output keys.
+
+## Example
+
 ```javascript
 // Count required recipe arguments.
 StartupEvents.recipeSchemaRegistry(event => {
+	// Look up the vanilla namespace.
 	const ns = event.namespace('minecraft')
+	// Select shapeless crafting.
 	const t = ns.get('crafting_shapeless')
+	// Inspect the schema behind the recipe type.
 	const s = t.schema
+	// Load the recipe ID normalization helper.
 	const Schema = Java.loadClass('dev.latvian.mods.kubejs.recipe.schema.RecipeSchema')
 	console.info(
 		'schema ' +
@@ -38,6 +50,7 @@ StartupEvents.recipeSchemaRegistry(event => {
 				Schema.normalizeId('example:sky')
 			].join('/')
 	)
+	// Choose a namespace for the comparison schema.
 	const n = event.namespace('audit')
 	// Count required recipe arguments.
 	n.registerBasic(
@@ -45,6 +58,7 @@ StartupEvents.recipeSchemaRegistry(event => {
 		event.components.outputItem().key('product'),
 		event.components.inputItem().key('material')
 	)
+	// Read the schema with one output and one input.
 	const pair = n.get('pair').schema
 	console.info(
 		'basic ' +
@@ -60,4 +74,4 @@ StartupEvents.recipeSchemaRegistry(event => {
 
 ## What it does
 
-Inside the schema registry callback, use `event.namespace('minecraft').get('crafting_shapeless').schema`. Its `minRequiredArguments()` returned 2. Both `inputCount()` and `outputCount()` returned 1. Constructing a `RecipeSchema` with one required key and one optional key produced two keys and one required argument. The second constructor accepted the recipe class, its factory and a single required key. The supplied factory created a recipe. A recipe component map used the key object itself. A second key with the same name returned the fallback. Two maps using the original key compared equal until one value changed.
+The vanilla shapeless recipe needs two arguments. One is the output and the other is the input ingredient list. The count describes schema keys, so adding ingredients to the list does not add required arguments.

@@ -14,6 +14,12 @@ section: Addons
 
 Assign a range value to a vanilla block.
 
+## Syntax
+
+`event.add(block, range)` Set the range value for the specified block in the extender data.
+
+## Example
+
 ```javascript
 // Edit range extenders when server data loads.
 EnderIOEvents.rangeExtenders(event => {

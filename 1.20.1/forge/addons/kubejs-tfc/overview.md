@@ -12,6 +12,6 @@ KubeJS TFC 1.3.6 for Minecraft 1.20.1 Forge.
 
 ## Examples
 
+- [Register a prospecting pick](sample-prop.md)
 - [Register a TerraFirmaCraft chisel](sample-chisel.md)
 - [Register a TerraFirmaCraft hoe](sample-hoe.md)
-- [Register a prospecting pick](sample-prop.md)

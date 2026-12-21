@@ -14,6 +14,14 @@ section: Addons
 
 Use the server callback to identify which script context is running.
 
+## Syntax
+
+`Common.onServer(callback)`
+
+Runs when `Common.onServer` fires.
+
+## Example
+
 ```javascript
 // Run this callback only for server scripts.
 Common.onServer(() => {

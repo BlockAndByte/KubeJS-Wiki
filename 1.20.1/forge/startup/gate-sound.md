@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/gate-sound.js`. Restart the server.
 
+## Syntax
+
+`.behaviour(name)` chooses gate behavior by wood name. The typed comparison used `WoodType.BAMBOO`.
+
+## Example
+
 ```javascript
 // Register blocks in the block registry.
 StartupEvents.registry('block',event=>{

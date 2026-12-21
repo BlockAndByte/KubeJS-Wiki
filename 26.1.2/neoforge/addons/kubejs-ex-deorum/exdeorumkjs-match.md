@@ -14,6 +14,12 @@ section: Addons
 
 Compare two vanilla blocks with the same Ex Deorum predicate.
 
+## Syntax
+
+`ExDeorumKJS.block(id)` Pass the block ID, then call `.test(state)` on the predicate with a block state.
+
+## Example
+
 ```javascript
 // Run after the player enters the world.
 PlayerEvents.loggedIn(event => {

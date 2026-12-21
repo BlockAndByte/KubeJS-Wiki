@@ -16,10 +16,16 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+Compare `level.time` with `level.levelData.gameTime` to read the game counter.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the overworld result in level.
+	// Choose the overworld.
 	const level = event.server.overworld()
 	console.info('level-game-counter ' + (level.time === level.levelData.gameTime))
 })
@@ -27,4 +33,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-The level’s `getTime()` agrees with the game counter stored in the level data.
+The level’s `time` property agrees with the game counter stored in the level data.

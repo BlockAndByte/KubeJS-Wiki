@@ -15,6 +15,16 @@ related:
 
 **Folder** [`kubejs/client_scripts/`](../../index.md)
 
+## Syntax
+
+`ClientEvents.loggedIn(callback)`
+
+Runs when `ClientEvents.loggedIn` fires.
+
+The example reads `event.player` from the callback parameter.
+
+## Example
+
 ```javascript
 // Run this handler when a player logs in.
 ClientEvents.loggedIn(event => {

@@ -18,6 +18,19 @@ related:
 
 Right-click yellow concrete with your main hand and check the server log. The script leaves the rules unchanged.
 
+## Syntax
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:yellow_concrete'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`event.hand.name()`
+
+## Example
+
 ```javascript
 // Read the current level's game rules without changing them.
 // Match minecraft:yellow_concrete, then run the callback on right-click.
@@ -27,6 +40,7 @@ BlockEvents.rightClicked('minecraft:yellow_concrete', event => {
 	const rules = event.level.gameRules
 	// Resolve both a short ID and a full ID.
 	const keep = rules.getRule('keep_inventory')
+	// Look up the random tick speed using its full ID.
 	const speed = rules.getRule('minecraft:random_tick_speed')
 	console.info('RESULT rulelookup.keys ' + [keep != null, speed != null, rules.getRule('not_a_rule') == null].join('/'))
 	console.info('RESULT rulelookup.values ' + [rules.get(keep), rules.get(speed)].join('/'))

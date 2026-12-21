@@ -12,6 +12,19 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/right-click-block.js`
 
+## Syntax
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:stone'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+The example reads `event.block` from the callback parameter.
+
+## Example
+
 ```javascript
 // The first argument selects the block. The function handles matching events.
 BlockEvents.rightClicked('minecraft:stone', event =>

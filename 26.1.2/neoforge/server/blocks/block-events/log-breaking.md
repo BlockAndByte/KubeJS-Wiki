@@ -16,6 +16,19 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`BlockEvents.broken(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:cobblestone'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `BlockEvents.broken` fires. |
+
+The example reads `event.block` from the callback parameter.
+
+## Example
+
 ```javascript
 // Handle BlockEvents.broken with the callback below.
 // Filter, event handler.

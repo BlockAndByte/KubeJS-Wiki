@@ -12,6 +12,12 @@ section: Addons
 
 Put this example in `kubejs/startup_scripts/`.
 
+## Syntax
+
+`event.replace(type, placement, heightmap, predicate)` replaces the pig placement rule. The predicate receives the entity type, level, spawn reason, position and random source. It accepts even X coordinates.
+
+## Example
+
 ```javascript
 // Handle EntityJSEvents.spawnPlacement with the callback below.
 EntityJSEvents.spawnPlacement(event => {
@@ -25,5 +31,7 @@ EntityJSEvents.spawnPlacement(event => {
 	)
 })
 ```
+
+## What it does
 
 The server’s spawn-placement check accepts the even X coordinate and rejects the adjacent odd one. This replaces the pig predicate and does not trigger a spawn by itself.

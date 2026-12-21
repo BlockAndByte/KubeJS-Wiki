@@ -15,6 +15,16 @@ section: Addons
 
 Offer the nonempty main hand stack as an additional charging source.
 
+## Syntax
+
+`PowahEvents.chargeableItems(callback)`
+
+Runs when `PowahEvents.chargeableItems` fires.
+
+`event.addStack(stack)` Offer the held item to the charging queue.
+
+## Example
+
 ```javascript
 // Add the stack only when the player holds an item.
 PowahEvents.chargeableItems(event => {

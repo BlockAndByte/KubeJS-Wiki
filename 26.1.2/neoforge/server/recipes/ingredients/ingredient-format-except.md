@@ -16,10 +16,16 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`ingredient.canBeUsedForMatching()` checks matching support. To try a particular item, use `ingredient.test(stack)`.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the except result in ingredient.
+	// Match planks other than oak.
 	const ingredient = Ingredient.of('#minecraft:planks').except('minecraft:oak_planks')
 	console.info('ingredient-format-except ' + ingredient.canBeUsedForMatching())
 })

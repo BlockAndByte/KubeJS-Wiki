@@ -12,20 +12,33 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/result-key.js`
 
+## Syntax
+
+`r.getValue(key)`
+
+Use the key from the result entry, then pass that key and the saved stack to `r.setValue(key, saved)`.
+
+## Example
+
 ```javascript
 // Access a result by schema key.
 ServerEvents.recipes(event => {
 	// Access a result by schema key.
 	event.forEachRecipe({ id: 'minecraft:flint_and_steel' }, r => {
+		// Read the component key for the result.
 		const key = r.getAllValueMap().get('result').key
+		// Save the current output.
 		const saved = r.getValue(key)
+		// Serialize the original output.
 		const a = r.writeOutputItem(saved)
 		// Access a result by schema key.
 		r.setValue(key, saved)
 		r.serialize()
 		r.deserialize(false)
+		// Read the output after deserialization.
 		const b = r.writeOutputItem(r.get('result'))
 		r.deserialize(true)
+		// Build the flint and steel recipe again.
 		const rebuilt = r.createRecipe()
 		console.info(
 			'recipe ' +
@@ -38,7 +51,9 @@ ServerEvents.recipes(event => {
 		)
 	})
 })
+// Check the recipe after loading.
 ServerEvents.loaded(event => {
+	// Find the loaded flint and steel recipe.
 	const loaded = event.server.recipeManager
 		.byKey(Utils.id('minecraft:flint_and_steel'))
 		.get()

@@ -12,12 +12,23 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/painter-bulk.js`
 
+Run in isolation. The final wildcard removal clears all Painter objects.
+
+## Syntax
+
+`Painter.paint({bulk: updates})`
+
+Pass the named updates in an array. Inspect objects `a` and `b` before removal.
+
+## Example
+
 ```javascript
 // Submit multiple Painter updates.
 let count = 0,
 	intervals = 0,
 	once = 0,
 	blocked = 0
+// Run the drawing check at the specified client tick.
 ClientEvents.tick(event => {
 	count++
 	if (count === 25) {

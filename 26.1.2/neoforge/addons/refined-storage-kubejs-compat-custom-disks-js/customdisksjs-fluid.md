@@ -14,6 +14,12 @@ section: Addons
 
 Register a new fluid disk for Refined Storage. Restart Minecraft before checking a fresh disk.
 
+## Syntax
+
+`RSDisks.fluid('reservoir', { capacity: M(2), name: 'Reservoir', tooltip: ['Fluid storage'] })` ID, settings.
+
+## Example
+
 ```javascript
 // Create a new two-million-unit fluid disk.
 // ID, settings.

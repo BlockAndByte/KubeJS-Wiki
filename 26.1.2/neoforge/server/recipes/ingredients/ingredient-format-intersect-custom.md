@@ -16,10 +16,16 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`ingredient.custom` identifies a custom ingredient implementation. The flag alone cannot tell you which stacks will match.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the and result in ingredient.
+	// Match oak planks within the planks tag.
 	const ingredient = Ingredient.of('#minecraft:planks').and('minecraft:oak_planks')
 	console.info('ingredient-format-intersect-custom ' + ingredient.custom)
 })

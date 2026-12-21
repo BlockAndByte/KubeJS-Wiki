@@ -12,26 +12,40 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/command-context.js`
 
+One script registers three commands. Use `/testbasic` for numbers and text, `/testtypes` for time and identifiers, and `/testposition` for coordinates. Supply arguments in the order listed in each `add` call.
+
+## Syntax
+
+`event.isForSinglePlayer()` and `event.isForMultiPlayer()` describe the environment during registration.
+
+## Example
+
 ```javascript
 // Check the command registration environment.
 ServerEvents.commandRegistry(event => {
+	// Get the command builders.
 	const C = event.commands
+	// Access argument types.
 	const A = event.arguments
 	console.info(
 		'side ' +
 			[
+				// Check integrated registration.
 				event.isForSinglePlayer(),
+				// Check multiplayer registration.
 				event.isForMultiPlayer(),
 				event.registry === event.context
 			].join('/')
 	)
 	function add(id, types) {
+		// Split the ordered argument types.
 		const keys = types.split(' ')
 		function branch(i) {
 			// Check the command registration environment.
 			const arg = C.argument('a' + i, A[keys[i]].create(event))
 			if (i + 1 < keys.length) return arg.then(branch(i + 1))
 			return arg.executes(ctx => {
+				// Resolve each named argument.
 				const values = keys.map((k, j) => {
 					try {
 						// Check the command registration environment.
@@ -66,6 +80,7 @@ ServerEvents.commandRegistry(event => {
 				return 1
 			})
 		}
+		// Register the assembled command.
 		event.register(C.literal('test' + id).then(branch(0)))
 	}
 	// Check the command registration environment.

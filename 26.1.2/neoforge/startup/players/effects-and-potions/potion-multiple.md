@@ -16,6 +16,12 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+Chain `.effect(id, ticks, amplifier)` once for each effect. Each entry has its own duration and amplifier.
+
+## Example
+
 ```javascript
 // Target the potion registry and use the callback to register entries.
 StartupEvents.registry('potion', event => {

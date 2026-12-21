@@ -14,9 +14,13 @@ Requires [Startres 1.0.1](https://modrinth.com/mod/startres/version/b5nxlbhT).
 
 `kubejs/server_scripts/startres_camera.js`
 
-## What it does
+Use a private test world. Each `view` request spawns a pig. Restoring the camera leaves the pig in the world.
 
-The server reacts to the view and restore messages. On the client, send `Client.player.sendData('view')` to view the pig and `Client.player.sendData('restore')` to switch back. Each view request spawns a pig. Use the example in a private test world.
+## Syntax
+
+`NetworkEvents.dataReceived(channel, callback)` handles each client message. The `view` handler passes the player and the new pig to `View.setCamera`. The `restore` handler calls `View.resetCamera` for that player.
+
+## Example
 
 ```javascript
 // Use the server-side camera helper.
@@ -34,3 +38,7 @@ NetworkEvents.dataReceived('view', event => {
 // Restore the camera to the player.
 NetworkEvents.dataReceived('restore', event => View.resetCamera(event.player))
 ```
+
+## What it does
+
+The server reacts to the view and restore messages. On the client, send `Client.player.sendData('view')` to view the pig and `Client.player.sendData('restore')` to switch back.

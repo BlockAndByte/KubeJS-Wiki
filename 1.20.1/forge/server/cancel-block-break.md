@@ -14,6 +14,12 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/cancel-block-break.js`
 
+## Syntax
+
+`BlockEvents.broken(id, callback)` handles a break attempt. Cancel the matching attempt before checking the block again.
+
+## Example
+
 ```javascript
 // Prevent a block from breaking.
 let modeName = ''
@@ -33,13 +39,19 @@ BlockEvents.rightClicked('minecraft:stone', event => {
 	calls.push('click')
 	if (modeName === 'click') event.cancel()
 })
+// Run cancellation and comparison trials after loading.
 ServerEvents.loaded(event => {
+	// Use the Overworld.
 	const l = event.server.overworld()
+	// Get the Forge test player.
 	const p = Java.loadClass('net.minecraftforge.common.util.FakePlayerFactory').getMinecraft(
 		l
 	)
+	// Choose the main hand.
 	const Hand = Java.loadClass('net.minecraft.world.InteractionHand').MAIN_HAND
+	// Load the block directions.
 	const Dir = Java.loadClass('net.minecraft.core.Direction')
+	// Load the targeted block hit type.
 	const Hit = Java.loadClass('net.minecraft.world.phys.BlockHitResult')
 	// Prevent a block from breaking.
 	const base = l.getBlock(0, 79, 0)
@@ -65,6 +77,7 @@ ServerEvents.loaded(event => {
 	}
 	function destroy(name) {
 		modeName = name
+		// Record whether breaking succeeded.
 		const success = p.gameMode.destroyBlock(base.up.pos)
 		return [success, base.up.id].join(':')
 	}

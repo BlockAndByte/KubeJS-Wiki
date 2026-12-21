@@ -17,6 +17,12 @@ related:
 
 Read the result in the server log.
 
+## Syntax
+
+Use `.pattern()` on the parsed result to inspect the expression the reader accepted.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {

@@ -12,6 +12,16 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/clear-loot-pools.js`
 
+## Syntax
+
+`ServerEvents.chestLootTables(callback)`
+
+Runs when `ServerEvents.chestLootTables` fires.
+
+`table.clearPools()`
+
+## Example
+
 ```javascript
 // Clear a loot table's pools.
 ServerEvents.chestLootTables(event => {
@@ -23,6 +33,7 @@ ServerEvents.chestLootTables(event => {
 		table.clearPools()
 		table.clearFunctions()
 		table.clearConditions()
+		// Inspect the cleared table.
 		const clean = table.toJson()
 		console.info(
 			'clean ' +
@@ -44,6 +55,7 @@ ServerEvents.chestLootTables(event => {
 				.addCondition({ condition: 'minecraft:random_chance', chance: 0 })
 		)
 		table.addFunction({ function: 'minecraft:set_count', count: 4, add: true })
+		// Inspect the rebuilt table.
 		const data = JSON.parse(String(table.toJson())).pools[0].entries[0]
 		console.info(
 			'entry ' +

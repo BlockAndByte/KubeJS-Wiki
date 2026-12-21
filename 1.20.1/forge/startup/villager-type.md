@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/startup_scripts/villager-type.js`. Restart the server.
 
+## Syntax
+
+`event.create(id)`
+
+`id` — The registry name for the new entry.
+
+## Example
+
 ```javascript
 // Select the villager type registry and add the valley entry.
 StartupEvents.registry('villager_type', event => event.create('valley'))

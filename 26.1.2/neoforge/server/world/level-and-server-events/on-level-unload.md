@@ -15,6 +15,17 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`LevelEvents.unloaded(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:overworld'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `LevelEvents.unloaded` fires. |
+
+## Example
+
 ```javascript
 // Handle LevelEvents.unloaded with the callback below.
 // Dimension, event handler.

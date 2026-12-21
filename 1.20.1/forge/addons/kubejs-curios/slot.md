@@ -14,9 +14,11 @@ Requires [KubeJSCurios 2.0.0](https://www.curseforge.com/minecraft/mc-mods/kubej
 
 `kubejs/server_scripts/kubejs-curios_slot.js`
 
-## What it does
+## Syntax
 
-Registers `charm_pouch` with size 2. Assigning the slot to an entity is a separate step.
+`event.addCurioSlot(id).size(count)` defines a slot type and sets its size. Here `charm_pouch` has two positions.
+
+## Example
 
 ```javascript
 // Add a slot type to the Curios registry.
@@ -25,3 +27,7 @@ ServerEvents.highPriorityData(event => {
 	event.addCurioSlot('charm_pouch').size(2)
 })
 ```
+
+## What it does
+
+Registers `charm_pouch` with size 2. Assigning the slot to an entity is a separate step.

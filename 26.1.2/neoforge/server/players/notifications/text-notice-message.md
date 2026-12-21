@@ -14,10 +14,16 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`Notification.ofText(component)` creates a message. Read `note.text().string` for its plain text.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the of result in note.
+	// Build a notification to inspect without sending it.
 	const note = Notification.ofText(Text.of('Ready'))
 	console.info('text-notice-message ' + note.text().string)
 })

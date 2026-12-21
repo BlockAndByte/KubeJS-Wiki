@@ -12,10 +12,18 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/function-proxy.js`
 
+## Syntax
+
+`U.makeFunctionProxy(scriptType, interface, callback)` wraps the callback in a Java interface for that script environment.
+
+## Example
+
 ```javascript
 // Adapt a callback to a Java supplier.
 ServerEvents.loaded(event => {
+	// Load the proxy factory.
 	const U = Java.loadClass('dev.latvian.mods.kubejs.util.UtilsJS')
+	// Load the Java supplier interface.
 	const Supplier = Java.loadClass('java.util.function.Supplier')
 	let count = 0
 	// Adapt a callback to a Java supplier.

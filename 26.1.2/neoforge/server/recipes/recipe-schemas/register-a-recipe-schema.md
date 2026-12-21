@@ -14,10 +14,20 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`ServerEvents.recipeSchemaRegistry(callback)`
+
+Runs while recipe schemas are registered.
+
+`event.register('minecraft:smelting', furnace.schema)` Recipe type ID, schema.
+
+## Example
+
 ```javascript
 // Handle ServerEvents.recipeSchemaRegistry with the callback below.
 ServerEvents.recipeSchemaRegistry(event => {
-	// Store the registered or throw result in furnace.
+	// Look up the registered vanilla smelting schema.
 	const furnace = event.namespace('minecraft').getRegisteredOrThrow('smelting')
 	// Register using the values below.
 	// Recipe type ID, schema.

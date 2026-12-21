@@ -16,10 +16,16 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`Item.fireworks(data)` takes a flight duration and an explosion list. Read `flightDuration()` on the resulting component.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the fireworks result in rocket.
+	// Build firework data with a flight duration and no explosions.
 	const rocket = Item.fireworks({ flight_duration: 2, explosions: [] })
 	console.info('stack-rocket ' + rocket.flightDuration())
 })

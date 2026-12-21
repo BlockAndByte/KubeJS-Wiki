@@ -16,6 +16,12 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`.effect(id, ticks, amplifier, probability)` configures a status effect. Select the first group with `effects.get(0)` and its first effect with `.effects().get(0)`. Read `.duration` on that effect.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {

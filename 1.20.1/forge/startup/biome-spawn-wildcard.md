@@ -12,10 +12,19 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `kubejs/startup_scripts/biome-spawn-wildcard.js`
 
+## Syntax
+
+`WorldgenEvents.add(callback)`
+
+Runs when `WorldgenEvents.add` fires.
+
+## Example
+
 ```javascript
 // Select all or no biomes.
 WorldgenEvents.add(event => {
 	function add(filter, mob) {
+		// Add the given creature with the selected biome filter.
 		event.addSpawn(s => {
 			s.biomes = filter
 			s.category = 'creature'

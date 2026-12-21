@@ -16,6 +16,23 @@ related:
 
 Right-click a blue wool with your main hand. Read the result in the server log.
 
+Use a test player. Each matching click changes experience and the script leaves that change in place.
+
+## Syntax
+
+Assign `player.xp` to replace the player’s current experience with a point total.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:blue_wool'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`event.hand.name()`
+
+## Example
+
 ```javascript
 // Match minecraft:blue_wool, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:blue_wool', event => {

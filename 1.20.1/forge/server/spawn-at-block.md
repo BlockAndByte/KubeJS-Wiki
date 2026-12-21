@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/server_scripts/spawn-at-block.js`. Start the server.
 
+## Syntax
+
+`event.block.up.createEntity(type)`
+
+Create the pig one block above the clicked hay bale. Call `spawn()` to add it to the level.
+
+## Example
+
 ```javascript
 // Handle right-clicks on hay bales.
 BlockEvents.rightClicked('minecraft:hay_block', event => {

@@ -19,12 +19,22 @@ related:
 
 Read the number of ticks stored in a duration. For an integer result, see [intTicks()](guide-clock-integer.md).
 
+## Syntax
+
+`ServerEvents.loaded(callback)`
+
+Runs when the server finishes loading.
+
+`span.ticks()`
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Load the TickDuration Java class.
 	const Ticks = Java.loadClass('dev.latvian.mods.kubejs.util.TickDuration')
-	// Store the of result in span.
+	// Create a duration of 40 ticks.
 	const span = Ticks.of(40)
 	console.info('Read a duration in ticks = ' + span.ticks())
 })

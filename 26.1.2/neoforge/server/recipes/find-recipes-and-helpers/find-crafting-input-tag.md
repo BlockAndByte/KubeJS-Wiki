@@ -18,6 +18,21 @@ related:
 
 Right-click birch planks with your main hand. The script inspects a chest pattern in memory and logs the matches.
 
+## Syntax
+
+`grid.find(tag, occurrence)` counts matching slots from zero, skipping other slots.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:birch_planks'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`grid.findAll(tag)`
+
+## Example
+
 ```javascript
 // Run the check when a player uses birch planks.
 // Match minecraft:birch_planks, then run the callback on right-click.

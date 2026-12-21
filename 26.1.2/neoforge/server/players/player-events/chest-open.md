@@ -16,6 +16,16 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`PlayerEvents.chestOpened(callback)`
+
+Runs when `PlayerEvents.chestOpened` fires.
+
+The example reads `event.player` from the callback parameter.
+
+## Example
+
 ```javascript
 // Handle PlayerEvents.chestOpened with the callback below.
 PlayerEvents.chestOpened(event => {
@@ -32,4 +42,4 @@ PlayerEvents.chestOpened(event => {
 
 ## What it does
 
-Logs the player name, block ID and number of inventory slots when a chest menu opens. A placed chest returned `minecraft:chest`. A chest menu opened from a standalone inventory returned `null` for `getBlock()`, so the script checks for a block first. Both inventories held 27 slots.
+Logs the player name, block ID and number of inventory slots when a chest menu opens. A placed chest returned `minecraft:chest`. A chest menu opened from a standalone inventory returned `null` for `event.block`, so the script checks for a block first. Both inventories held 27 slots.

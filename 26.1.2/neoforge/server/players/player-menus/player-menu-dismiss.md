@@ -18,6 +18,21 @@ related:
 
 Right-click a cobblestone with your main hand. Read the result in the server log.
 
+## Syntax
+
+`player.closeMenu()` closes the active menu. Compare the current menu with `player.inventoryMenu` afterward.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:cobblestone'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`player.closeMenu()`
+
+## Example
+
 ```javascript
 // Match minecraft:cobblestone, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:cobblestone', event => {

@@ -10,6 +10,19 @@ examples:
 
 Save this in `kubejs/server_scripts/tag-loot.js`. Start the server.
 
+## Syntax
+
+`ServerEvents.tags(registry, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `registry` | `'item'` | Selects the registry to work with. |
+| `callback` | `event => { … }` | Runs when tags for this registry are loaded. |
+
+`pool.addTag('kubejs:pair', true)` Pass the tag ID and true to select one member.
+
+## Example
+
 ```javascript
 // Register item tags.
 ServerEvents.tags('item',event=>{

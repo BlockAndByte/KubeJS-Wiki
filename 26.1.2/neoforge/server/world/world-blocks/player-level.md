@@ -18,6 +18,19 @@ related:
 
 Right-click an emerald block with your main hand. Read the result in the server log.
 
+## Syntax
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:emerald_block'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`level.getBlock(block.x, block.y, block.z)`
+
+## Example
+
 ```javascript
 // Match minecraft:emerald_block, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:emerald_block', event => {
@@ -26,7 +39,7 @@ BlockEvents.rightClicked('minecraft:emerald_block', event => {
 	const block = event.block
 	// Get player from this event.
 	const player = event.player
-	// Store the level result in level.
+	// Get the player’s current level.
 	const level = player.level
 	console.info(
 		'player-level ' +

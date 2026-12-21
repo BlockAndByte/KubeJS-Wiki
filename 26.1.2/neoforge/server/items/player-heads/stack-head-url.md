@@ -15,10 +15,16 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`Item.playerHeadFromUrl(url)` receives a Minecraft texture URL. The placeholder identifies no verified skin.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the repeat result in head.
+	// Build a player head using a placeholder texture reference.
 	const head = Item.playerHeadFromUrl('https://textures.minecraft.net/texture/' + '0'.repeat(64))
 	console.info(
 		'stack-head-url ' +

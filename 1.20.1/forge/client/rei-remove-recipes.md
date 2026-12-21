@@ -12,6 +12,12 @@ Requires Roughly Enough Items 12.1.785 and Cloth Config 11.1.165. Disable JEI an
 
 Save this in `kubejs/client_scripts/rei-remove-recipes.js`. Restart Minecraft.
 
+## Syntax
+
+`event.remove(category, recipe)` hides a recipe display within the specified REI category.
+
+## Example
+
 ```javascript
 // Hide the diamond hoe crafting display.
 REIEvents.removeRecipes(event => {

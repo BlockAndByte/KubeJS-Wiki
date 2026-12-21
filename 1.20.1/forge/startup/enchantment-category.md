@@ -12,6 +12,14 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `kubejs/startup_scripts/enchantment-category.js`
 
+Run one example per registry ID. Other articles reuse this ID with different callbacks.
+
+## Syntax
+
+`.armor()` selects all armor. The other registrations compare slot-specific and tool-specific categories.
+
+## Example
+
 ```javascript
 // The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('enchantment', event => {
@@ -22,16 +30,27 @@ StartupEvents.registry('enchantment', event => {
 		.curse()
 		.minCost(level => level * 3)
 		.maxCost(level => level + 15)
+	// Target helmets.
 	event.create('type1').armorHead().veryRare()
+	// Target chest armor.
 	event.create('type2').armorChest()
+	// Target leggings.
 	event.create('type3').armorLegs()
+	// Target boots.
 	event.create('type4').armorFeet()
+	// Target fishing rods.
 	event.create('type5').fishingRod()
+	// Target tridents.
 	event.create('type6').trident()
+	// Select breakable items.
 	event.create('type7').breakable()
+	// Target bows.
 	event.create('type8').bow()
+	// Select wearable items.
 	event.create('type9').wearable()
+	// Target crossbows.
 	event.create('type10').crossbow()
+	// Select vanishable items.
 	event.create('type11').vanishable()
 })
 ```

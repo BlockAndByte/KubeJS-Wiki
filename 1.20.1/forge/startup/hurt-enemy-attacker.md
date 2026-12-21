@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/hurt-enemy-attacker.js`. Restart the server.
 
+## Syntax
+
+`.hurtEnemy(callback)` exposes the attacker and target on the same context. The example records the attacker type on the target.
+
+## Example
+
 ```javascript
 // Register an item at startup.
 StartupEvents.registry('item',event=>{

@@ -11,6 +11,8 @@ section: Addons
 
 `setGuildRoles` kept the supplied order. Passing an empty list afterward left the three existing roles in place. Use `guildRoles()` to read the current order.
 
-In a server test with two simulated players, `inviteToGuild` immediately added the second player. A second invitation failed. A party member could create a separate party only after leaving the first one.
+In a server test with two simulated players, `inviteToGuild` immediately added the second player. A second invitation failed.
 
 With a maximum level of 3 and 10 XP per level, a guild reached level 1 at 19 XP and stopped at level 3 after gaining 30 more. Setting a relation on one guild also changed the reverse relation.
+
+A guild officer could not rename the guild.

@@ -12,16 +12,28 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/recipe-schema.js`
 
+## Syntax
+
+`recipe.getSchema()`
+
+Read the second value on the `meta` line to check for a schema.
+
+## Example
+
 ```javascript
 // Read the schema of a recipe.
 ServerEvents.recipes(event => {
+	// Remove the original flint and steel recipe.
 	event.remove({ id: 'minecraft:flint_and_steel' })
+	// Rebuild it with flint and iron.
 	const recipe = event
 		// Pass the result and ingredient list.
 		.shapeless('minecraft:flint_and_steel', ['minecraft:iron_ingot', 'minecraft:flint'])
 		.id('minecraft:flint_and_steel')
 	recipe.setGroup('tools')
+	// Read all component entries.
 	const data = recipe.getAllValueMap()
+	// Get the input and output description.
 	const view = recipe.getFromToString()
 	console.info(
 		'meta ' +
@@ -46,4 +58,4 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-On the shapeless recipe, both `recipe.getSchema()` and `recipe.getSerializationTypeFunction()` returned objects. The assigned vanilla ID was available through `recipe.getOrCreateId()`. The diamond hoe reported the namespace minecraft, path diamond_hoe and type minecraft:crafting_shaped. Constructing a blank RecipeJS twice produced distinct objects. On the loaded pickaxe and plank recipes, `getType()` matched the registered serializer IDs `kubejs:shaped` and `kubejs:shapeless`. Both recipes had a schema and retained their `minecraft` recipe IDs. A new schema type with the same namespace, identifier and schema returned the registered crafting serializer. Both shaped and shapeless recipe classes could be constructed directly.
+The flint and steel recipe had a schema and a serialization function. Its ID stayed `minecraft:flint_and_steel` and its group was `tools`.

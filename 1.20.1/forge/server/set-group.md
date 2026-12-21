@@ -10,6 +10,23 @@ examples:
 
 Save this in `kubejs/server_scripts/set-group.js`. Start the server.
 
+## Syntax
+
+`recipe.setGroup(group)`
+
+Pass the group name while recipes are being built. This example uses `tools`.
+
+`event.shapeless(output, ingredients)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `output` | `'minecraft:flint_and_steel'` | The item or stack produced by the recipe. |
+| `ingredients` | `['minecraft:iron_ingot','minecraft:flint']` | The ingredients to consume. Their order in the grid does not matter. |
+
+`.id('minecraft:flint_and_steel')` — Sets the recipe ID.
+
+## Example
+
 ```javascript
 // Update crafting recipes.
 ServerEvents.recipes(event=>{
@@ -24,4 +41,4 @@ ServerEvents.recipes(event=>{
 
 ## What it does
 
-The rebuilt vanilla flint-and-steel recipe retained two ingredients and the tools group after loading. The loaded birch planks recipe returned `planks` from `getGroup()`. The shaped diamond pickaxe recipe returned `tools`. Calling `setGroup()` after the recipes had loaded left the original groups intact. Both tested recipes reported `MISC` as their recipe book category.
+The rebuilt flint and steel recipe retained both ingredients and the `tools` group. Calling `setGroup` after loading left existing recipe groups unchanged.

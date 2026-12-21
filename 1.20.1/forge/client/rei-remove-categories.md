@@ -12,9 +12,16 @@ Requires Roughly Enough Items 12.1.785 and Cloth Config 11.1.165. Disable JEI an
 
 Save this in `kubejs/client_scripts/rei-remove-categories.js`. Restart Minecraft.
 
+## Syntax
+
+`event.remove(category)` hides a display category. Use REI’s `minecraft:plugins/smelting` ID for smelting.
+
+## Example
+
 ```javascript
 // Hide the REI smelting category.
 REIEvents.removeCategories(event => {
+	// Hide the smelting category.
 	event.remove('minecraft:plugins/smelting')
 })
 ```

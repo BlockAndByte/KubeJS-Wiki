@@ -14,6 +14,12 @@ section: Addons
 
 Check for a normal gateway before creating a pearl stack.
 
+## Syntax
+
+`Gateway.createPearlItem(id)` builds a pearl for a registered gateway. Check that `Gateway.normalGatewayIds` contains an ID first.
+
+## Example
+
 ```javascript
 let pearlChecked = false
 

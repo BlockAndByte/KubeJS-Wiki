@@ -18,6 +18,12 @@ related:
 
 Read the server log during command registration.
 
+## Syntax
+
+In `ServerEvents.commandRegistry(callback)`, `event.commands.literal(name)` creates a builder for one fixed word. Registration is a separate step.
+
+## Example
+
 ```javascript
 // Handle ServerEvents.commandRegistry with the callback below.
 ServerEvents.commandRegistry(event => {

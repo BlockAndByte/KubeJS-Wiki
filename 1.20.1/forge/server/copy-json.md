@@ -12,21 +12,40 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/copy-json.js`
 
+Reserve `kubejs/fruit.json` for this example. It replaces any existing file at that path.
+
+## Syntax
+
+`JsonIO.copy(raw)`
+
+Copy the parsed JSON element before changing a field on the copy. The script writes the original object to disk.
+
+## Example
+
 ```javascript
 // Copy a JSON object.
 ServerEvents.loaded(event => {
+	// Choose the file used by all three readers.
 	const path = 'kubejs/fruit.json'
+	// Parse the fruit record as JSON.
 	const raw = JsonIO.parseRaw('{"fruit":"apple","count":3,"stock":[1,2]}')
+	// Make a separate object for editing.
 	const copy = JsonIO.copy(raw)
 	// Copy a JSON object.
 	copy.addProperty('fruit', 'pear')
 	// Copy a JSON object.
 	JsonIO.write(path, raw)
+	// Read a JSON element.
 	const saved = JsonIO.readJson(path)
+	// Read a map of fields.
 	const record = JsonIO.read(path)
+	// Read the file as text.
 	const text = String(JsonIO.readString(path))
+	// Parse the text again.
 	const obj = JsonIO.parse(text)
+	// Convert the saved element to an object.
 	const nested = JsonIO.toObject(saved)
+	// Read the stock values as an array.
 	const arr = JsonIO.toArray(raw.get('stock'))
 	console.info(
 		'file ' +
@@ -59,4 +78,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Changing the fruit field of `JsonIO.copy(raw)` to pear left the original fruit set to apple. The JSON hash helpers returned bytes and a base-36 string. The original object and its copy returned the same string. The server class filter rejected direct loading of the Java byte array output stream.
+Changing `fruit` to `pear` on the copy leaves `apple` in both the original object and the file.

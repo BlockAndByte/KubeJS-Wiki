@@ -14,9 +14,11 @@ Requires [KubeJS Extended Crafting 2001.5](https://www.curseforge.com/minecraft/
 
 `kubejs/server_scripts/kubejs-extended-crafting_pickaxe.js`
 
-## What it does
+## Syntax
 
-The extended crafting table recipe uses the vanilla diamond pickaxe pattern. The server registered `kubejs:table_pickaxe`.
+`event.recipes.extendedcrafting.shaped_table(output, rows, key)` reads the pattern from top to bottom. `D` represents a diamond, `S` a stick and each space an empty slot.
+
+## Example
 
 ```javascript
 // Add the vanilla diamond pickaxe pattern to an Extended Crafting table.
@@ -36,3 +38,7 @@ ServerEvents.recipes(event => {
 	).id('kubejs:table_pickaxe')
 })
 ```
+
+## What it does
+
+The extended crafting table recipe uses the vanilla diamond pickaxe pattern. The server registered `kubejs:table_pickaxe`.

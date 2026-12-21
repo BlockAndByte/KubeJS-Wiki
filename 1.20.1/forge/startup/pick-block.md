@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/startup_scripts/pick-block.js`. Restart the server.
 
+Use one registration per block ID. Other examples reuse the same ID with different settings.
+
+## Syntax
+
+`ctx.setPickBlockItem(item)` selects the clone stack independently of ordinary drops.
+
+## Example
+
 ```javascript
 // Select the block registry and supply a callback.
 StartupEvents.registry('block', event => {

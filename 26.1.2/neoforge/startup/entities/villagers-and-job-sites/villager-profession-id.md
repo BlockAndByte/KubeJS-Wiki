@@ -16,6 +16,18 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+`poiType(id)` selects one job site type by registry ID.
+
+`event.create(id)`
+
+`id` — The registry name for the new entry.
+
+Builder calls in order — `.poiType('minecraft:farmer')`.
+
+## Example
+
 ```javascript
 // Target the villager_profession registry and use the callback to register entries.
 StartupEvents.registry('villager_profession', event => {

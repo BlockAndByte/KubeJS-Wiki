@@ -15,6 +15,27 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+Install both files before joining. Match the channel in `sendData(channel, payload)` and `NetworkEvents.dataReceived(channel, callback)`. Treat the payload as player-supplied input.
+
+`NetworkEvents.dataReceived(channel, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `channel` | `'example:hello'` | The message name that the sender and receiver must share. |
+| `callback` | `event => { … }` | Handles a message on the named channel. |
+
+`event.data.getIntOr('number', 0)` Key, fallback.
+
+`ClientEvents.loggedIn(callback)`
+
+Runs when `ClientEvents.loggedIn` fires.
+
+`event.player.sendData('example:hello', { number: 42 })` ID, payload.
+
+## Examples
+
 ```javascript
 // Handle NetworkEvents.dataReceived with the callback below.
 // ID, message handler.

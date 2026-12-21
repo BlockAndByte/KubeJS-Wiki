@@ -16,6 +16,21 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+This listener adds a tag to the cow during drop processing. It leaves `event.drops` unchanged.
+
+`EntityEvents.drops(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:cow'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `EntityEvents.drops` fires. |
+
+`event.entity.addTag('kubejs_cow_drops')` Adds this scoreboard tag to the entity.
+
+## Example
+
 ```javascript
 // Handle EntityEvents.drops with the callback below.
 // Entity type, drop handler.
@@ -27,4 +42,4 @@ EntityEvents.drops('minecraft:cow', event => {
 
 ## What it does
 
-Tags the cow during drop processing. Normal server damage triggered the death event.
+Tags the cow during drop processing.

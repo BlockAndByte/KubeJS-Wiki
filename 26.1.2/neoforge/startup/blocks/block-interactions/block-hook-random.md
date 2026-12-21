@@ -16,6 +16,18 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+`.randomTick(callback)` changes the block to stone when invoked. The registered block is replaced at that position.
+
+`event.create(id)`
+
+`id` — The registry name for the new entry.
+
+Builder calls in order — `.randomTick(ctx => ctx.block.set('minecraft:stone'))`.
+
+## Example
+
 ```javascript
 // Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {

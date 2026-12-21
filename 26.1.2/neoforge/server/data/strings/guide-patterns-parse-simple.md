@@ -18,6 +18,12 @@ related:
 
 Read the result in the server log.
 
+## Syntax
+
+`Rx.tryRead(reader)` returns a parse result. Read `.success` before unwrapping an unfamiliar pattern.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
@@ -44,7 +50,7 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Check `isSuccess()` before unwrapping a pattern. The reader accepted `/apple` without a closing slash. Prefer paired delimiters.
+Check `.success` before unwrapping a pattern. The reader accepted `/apple` without a closing slash. Prefer paired delimiters.
 
 | Input | Result |
 | --- | --- |

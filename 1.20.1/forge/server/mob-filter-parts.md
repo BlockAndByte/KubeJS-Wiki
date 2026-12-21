@@ -12,10 +12,18 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/mob-filter-parts.js`
 
+## Syntax
+
+`M` represents the mob filter helper. The hash prefix selects a category in this context.
+
+## Example
+
 ```javascript
 // Inspect nested mob filters.
 ServerEvents.loaded(event => {
+	// Load the biome filter class.
 	const B = Java.loadClass('dev.latvian.mods.kubejs.level.gen.filter.biome.BiomeFilter')
+	// Load mob filters for comparison.
 	const M = Java.loadClass('dev.latvian.mods.kubejs.level.gen.filter.mob.MobFilter')
 	// Inspect nested mob filters.
 	const biome = B.idFilter(null, '#minecraft:is_forest')

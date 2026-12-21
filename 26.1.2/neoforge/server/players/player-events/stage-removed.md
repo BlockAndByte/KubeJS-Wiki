@@ -18,6 +18,19 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`PlayerEvents.stageRemoved(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'example_stage'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `PlayerEvents.stageRemoved` fires. |
+
+`event.playerStages.has(event.stage)`
+
+## Example
+
 ```javascript
 // Handle PlayerEvents.stageRemoved with the callback below.
 // Stage, event handler.

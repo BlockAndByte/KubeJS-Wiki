@@ -12,6 +12,12 @@ section: Addons
 
 **Folder** [`kubejs/server_scripts/`](../../server/index.md)
 
+## Syntax
+
+`FilesJS.writeLines(path, lines)` writes the supplied list to the file. Use `FilesJS.appendLine(path, text)` to add another line.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {

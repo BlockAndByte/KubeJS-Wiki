@@ -12,7 +12,13 @@ section: Addons
 
 **Folder** [`kubejs/server_scripts/`](../../server/index.md)
 
-Read the first online player's jewelry after the world has had time to load. The script logs once each time it loads.
+The counter is shared by all players. The script logs the jewelry of the player whose tick brings the count to 200. In single-player, that takes about ten seconds at normal speed.
+
+## Syntax
+
+Pass the same player to `IronsJewelry.getEquippedJewelry(player)` and `IronsJewelry.getEquippedBonuses(player)`. The shared counter runs the check on the 200th player tick across all players.
+
+## Example
 
 ```javascript
 // Wait before checking the first available player.
@@ -25,6 +31,7 @@ PlayerEvents.tick(event => {
 	const slots = Java.loadClass('top.theillusivec4.curios.api.CuriosSlotTypes')
 	// Count equipped pieces and their bonuses separately.
 	const jewelry = IronsJewelry.getEquippedJewelry(event.player)
+	// Read the bonuses separately from the equipped pieces.
 	const bonuses = IronsJewelry.getEquippedBonuses(event.player)
 	console.info('Slots ' + slots.getSlotTypes(false).size() + ', jewelry ' + jewelry.size() + ', bonuses ' + bonuses.size())
 })

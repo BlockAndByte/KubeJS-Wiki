@@ -12,6 +12,16 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/chest-opened.js`
 
+## Syntax
+
+`PlayerEvents.chestOpened(callback)`
+
+Runs when `PlayerEvents.chestOpened` fires.
+
+The example reads `event.inventory` from the callback parameter.
+
+## Example
+
 ```javascript
 // Read the chest size.
 PlayerEvents.chestOpened(event =>

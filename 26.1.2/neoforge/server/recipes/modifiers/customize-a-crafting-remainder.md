@@ -18,6 +18,21 @@ related:
 
 Attach `.customIngredientAction()` to the recipe and register a `ServerEvents.modifyRecipeIngredient` handler with the same callback ID. Use `event.exit(stack)` to supply the item stack.
 
+## Syntax
+
+`.customIngredientAction(ingredient, callbackId)` selects the slot ingredient and names the callback that supplies its remainder.
+
+`ServerEvents.modifyRecipeIngredient(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:return_bowl'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `ServerEvents.modifyRecipeIngredient` fires. |
+
+`event.exit(Item.of('minecraft:bowl'))` Returns a bowl as the crafting remainder.
+
+## Example
+
 ```javascript
 // Handle ServerEvents.modifyRecipeIngredient with the callback below.
 // ID, recipe callback.

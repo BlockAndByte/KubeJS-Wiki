@@ -14,9 +14,13 @@ Requires [KubeJS Mystical Agriculture 0.1.0](https://modrinth.com/mod/kubejs-mys
 
 `kubejs/startup_scripts/kubejs-mystical-agriculture_crop.js`
 
-## What it does
+## Syntax
 
-The crop callback sets `global.cropEvent` to true during startup.
+`MysticalAgricultureStartupEvents.crop(callback)`
+
+Runs when `MysticalAgricultureStartupEvents.crop` fires.
+
+## Example
 
 ```javascript
 // Record when crop registration runs.
@@ -24,3 +28,7 @@ MysticalAgricultureStartupEvents.crop(event => {
 	global.cropEvent = true
 })
 ```
+
+## What it does
+
+The crop callback sets `global.cropEvent` to true during startup.

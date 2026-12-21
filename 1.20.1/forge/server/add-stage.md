@@ -16,14 +16,27 @@ After joining, send `Client.player.sendData('stagecheck')` once from a client ti
 
 `kubejs/server_scripts/add-stage.js`
 
+Use a disposable player. This example clears existing stages and does not restore them.
+
+## Syntax
+
+`stages.add(name)` returns whether the stage was newly added. The script adds the same key twice to show the difference.
+
+## Example
+
 ```javascript
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('stagecheck', event => {
+	// Read the active server.
 	const s = event.player.server
+	// Load the crafting grid class.
 	const Grid = Java.loadClass('net.minecraft.world.inventory.TransientCraftingContainer')
+	// Use the sender.
 	const p = event.player
 
+	// Access their stage set.
 	const stages = p.stages
+	// Load the recipe ID class.
 	const ID = Java.loadClass('net.minecraft.resources.ResourceLocation')
 	function check(id, key, items) {
 		// Grant a player a stage.
@@ -32,6 +45,7 @@ NetworkEvents.dataReceived('stagecheck', event => {
 			// Grant a player a stage.
 			if (v) grid.setItem(i, Item.of('minecraft:' + v))
 		})
+		// Look up the vanilla recipe.
 		const r = s.recipeManager.byKey(new ID('minecraft:' + id)).get()
 		// Grant a player a stage.
 		const result = () => r.assemble(grid, s.registryAccess())
@@ -69,6 +83,7 @@ NetworkEvents.dataReceived('stagecheck', event => {
 	stages.set('one', true)
 	stages.toggle('two')
 	stages.toggle('one')
+	// Record the toggle results before replacement.
 	const prev = stages.has('two') && !stages.has('one')
 	stages.replace(['three', 'four'])
 	console.info(

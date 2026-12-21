@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/plate-sound.js`. Restart the server.
 
+## Syntax
+
+`.behaviour(name)` selects pressure plate behavior. The typed comparison used `BlockSetType.STONE`.
+
+## Example
+
 ```javascript
 // Register blocks in the block registry.
 StartupEvents.registry('block',event=>{

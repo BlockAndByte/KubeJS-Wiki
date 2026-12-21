@@ -12,9 +12,16 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `kubejs/startup_scripts/remove-biome-spawn.js`
 
+## Syntax
+
+`event.removeSpawns(callback)` narrows removal by biome and mob.
+
+## Example
+
 ```javascript
 // Remove a biome spawn.
 WorldgenEvents.remove(event => {
+	// Limit spawn removal to the requested biome and mob.
 	event.removeSpawns(settings => {
 		settings.biomes = 'minecraft:forest'
 		settings.mobs = 'minecraft:pig'

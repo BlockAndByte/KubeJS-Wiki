@@ -12,6 +12,14 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/custom-json.js`
 
+## Syntax
+
+`event.custom(json)`
+
+Supply a recipe object with its type, ingredients and result. Look for `kubejs:steel_json`. This shared script edits both hoe recipes and adds flint and steel and diamond pickaxe recipes.
+
+## Example
+
 ```javascript
 // Load a recipe from JSON.
 ServerEvents.recipes(event => {

@@ -12,6 +12,21 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/cancel-custom-command.js`
 
+The excerpt records listener calls in memory. It does not print the array or switch off cancellation.
+
+## Syntax
+
+`ServerEvents.customCommand(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'audit'` | Limits the callback to this target. |
+| `callback` | `e => { … }` | Runs when `ServerEvents.customCommand` fires. |
+
+`e.cancel()`
+
+## Example
+
 ```javascript
 // Stop later custom command listeners.
 let block = true

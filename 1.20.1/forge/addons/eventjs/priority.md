@@ -14,9 +14,13 @@ Requires [EventJS 1.4.0](https://modrinth.com/mod/eventjs/version/oKpBaHUI).
 
 `kubejs/server_scripts/eventjs_priority.js`
 
-## What it does
+## Syntax
 
-The high-priority listener logged the pig entering the level. With all five listener examples installed, `NativeEvents.handlerCount` returned five. Looking up `NativeEvents.type` with `SidedNativeEvents.byType` returned the same server event object. Summoning a pig and a cow produced exactly one pig message with the server-side check. This confirms delivery at the selected priority. Relative ordering was not measured.
+`NativeEvents.onEvent(Priority0.HIGH, false, EventClass0, event => { … })`
+
+`event.entity.level.isClientSide()` Restrict the check to the server copy of each pig.
+
+## Example
 
 ```javascript
 // Read the Forge event priorities.
@@ -31,3 +35,7 @@ NativeEvents.onEvent(Priority0.HIGH, false, EventClass0, event => {
 	}
 })
 ```
+
+## What it does
+
+The high-priority listener logged the pig entering the level. With all five listener examples installed, `NativeEvents.handlerCount` returned five. Looking up `NativeEvents.type` with `SidedNativeEvents.byType` returned the same server event object. Summoning a pig and a cow produced exactly one pig message with the server-side check. This confirms delivery at the selected priority. Relative ordering was not measured.

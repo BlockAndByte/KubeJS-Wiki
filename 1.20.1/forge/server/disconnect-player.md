@@ -18,11 +18,19 @@ The test used the player name `ForgeAudit`.
 
 `kubejs/server_scripts/disconnect-player.js`
 
+## Syntax
+
+`p.kick(message)` disconnects the sender only if their profile name matches `ForgeAudit`.
+
+## Example
+
 ```javascript
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('disconnect', event => {
+	// Identify the sender.
 	const p = event.player
 
+	// Check the target profile before disconnecting.
 	const profile = p.gameProfile
 	if (String(profile.name) !== 'ForgeAudit') return
 	console.info('selected ' + profile.name)

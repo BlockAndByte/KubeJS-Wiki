@@ -14,6 +14,12 @@ section: Addons
 
 Check the crafting category once after JEI becomes available. This client example uses internal classes from JEI 29.54.0.123 and KubeJEI 2.0.0.
 
+## Syntax
+
+Wait for `optionalJeiRuntime` to contain a runtime. Then call `types.findOptional(id)` and check `.present` before using the category.
+
+## Example
+
 ```javascript
 let checkedCrafting = false
 
@@ -27,6 +33,7 @@ ClientEvents.tick(event => {
 
 	// Use the category lookup helper provided by KubeJEI.
 	const Types = Java.loadClass('zank.mods.kube_jei.impl.helper.RecipeTypeHelper')
+	// Build the category lookup from the active JEI helpers.
 	const types = new Types(runtime.get().jeiHelpers)
 
 	// Check the vanilla crafting category without assuming it exists.

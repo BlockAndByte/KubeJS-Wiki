@@ -12,9 +12,16 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/tooltip-empty.js`
 
+## Syntax
+
+`handler.tooltip(stack, advanced, rows)` passes a stack, display mode and output list. Compare the empty stack with the hoe.
+
+## Example
+
 ```javascript
 // Check tooltip handling for empty stacks.
 let t = 0
+// Wait for the client tick counter before inspecting the result.
 ClientEvents.tick(event => {
 	if (++t === 24) {
 		var Static = Java.loadClass(

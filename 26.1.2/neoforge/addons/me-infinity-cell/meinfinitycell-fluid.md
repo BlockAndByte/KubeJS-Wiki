@@ -14,6 +14,12 @@ section: Addons
 
 Compare water keys obtained from an ID and a fluid stack.
 
+## Syntax
+
+Compare `AEKeyHelper.fluid(id)` with `AEKeyHelper.ofFluid(supplier)` for a function returning a water stack.
+
+## Example
+
 ```javascript
 // Compare fluid keys when a player enters the world.
 PlayerEvents.loggedIn(event => {

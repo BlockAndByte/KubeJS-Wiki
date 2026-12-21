@@ -18,6 +18,21 @@ related:
 
 Right-click a red terracotta with your main hand. Read the result in the server log.
 
+## Syntax
+
+`player.openInventoryGUI(inventory, title, rows)` takes the row count last. Allow nine container slots per row.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:red_terracotta'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`player.openInventoryGUI(inventory, Text.of('Garden'), 2)` Inventory, title, rows.
+
+## Example
+
 ```javascript
 // Match minecraft:red_terracotta, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:red_terracotta', event => {

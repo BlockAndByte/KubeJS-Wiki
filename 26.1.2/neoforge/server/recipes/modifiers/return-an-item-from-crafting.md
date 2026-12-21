@@ -18,6 +18,20 @@ related:
 
 Call `.replaceIngredient(slotFilter, replacement)` on a crafting recipe to leave a replacement stack in each matching input slot after crafting. The slot filter below matches milk buckets.
 
+## Syntax
+
+`.replaceIngredient(ingredient, remainder)` leaves the second item in each matching slot.
+
+`event.shaped(output, pattern, key)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `output` | `'minecraft:cake'` | The item or stack produced by the recipe. |
+| `pattern` | `[ 'MMM', 'SES', 'WWW' ]` | Rows from top to bottom. Each space leaves a slot empty. |
+| `key` | `{ M: 'minecraft:milk_bucket', S: 'minecraft:sugar', E: '#minecraft:eggs', W: 'minecraft:wheat' }` | Maps each letter in the pattern to an ingredient. |
+
+## Example
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {

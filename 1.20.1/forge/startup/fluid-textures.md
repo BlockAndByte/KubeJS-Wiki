@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/fluid-textures.js`. Restart the server.
 
+## Syntax
+
+`.stillTexture(id)` sets the stationary texture. Supply the moving texture with `.flowingTexture(id)`.
+
+## Example
+
 ```javascript
 // Choose the fluid registry and provide a callback.
 StartupEvents.registry('fluid', event => {

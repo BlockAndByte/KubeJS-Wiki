@@ -10,11 +10,18 @@ examples:
 
 Save this in `kubejs/startup_scripts/rotate-state.js`. Restart the server.
 
+## Syntax
+
+`.rotateState(callback)` cycles the registered boolean on rotation. Mirroring resets it to false.
+
+## Example
+
 ```javascript
 // Choose the block registry and supply the callback.
 StartupEvents.registry('block', event => {
 	// Get the vanilla lit property.
 	const lit=Java.loadClass('net.minecraft.world.level.block.state.properties.BlockStateProperties').LIT
+	// Register the toggle and its lit property.
 	event.create('toggle').property(lit)
 		// Give the lit property its initial false value.
 		.defaultState(ctx=>ctx.set(lit,false))

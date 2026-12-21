@@ -12,7 +12,7 @@ ClassJS 0.1-alpha.6 for Minecraft 1.20.1 Forge.
 
 ## Examples
 
+- [Create a type variable builder](type-variable.md)
+- [Decode a Java field descriptor](field-descriptor.md)
 - [Define a class at startup](class.md)
 - [Read the Java class of an item stack](stack-name.md)
-- [Decode a Java field descriptor](field-descriptor.md)
-- [Create a type variable builder](type-variable.md)

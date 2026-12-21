@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/armor-protection.js`. Restart the server.
 
+## Syntax
+
+`item.setArmorProtection(points)` sets the armor points for the chest slot.
+
+## Example
+
 ```javascript
 // Change an existing armor item.
 ItemEvents.modification(event => {

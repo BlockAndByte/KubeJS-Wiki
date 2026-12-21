@@ -14,6 +14,12 @@ section: Addons
 
 Give pigs a target selector that looks for a cow inside a box centered on the pig.
 
+## Syntax
+
+`event.nearestAttackableTarget(priority, targetClass, randomInterval, mustSee, mustReach, conditions, box)` selects cows as potential targets. The last argument limits the search to three blocks horizontally and two vertically from the pig.
+
+## Example
+
 ```javascript
 // Register a target selector for pigs.
 // Type, configuration callback.

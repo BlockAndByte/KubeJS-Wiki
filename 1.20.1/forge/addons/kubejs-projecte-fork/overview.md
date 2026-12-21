@@ -12,5 +12,5 @@ KubeJS ProjectE Fork 1.0 for Minecraft 1.20.1 Forge.
 
 ## Examples
 
-- [Detect EMC registration](emc.md)
 - [Change a player’s EMC balance](balance.md)
+- [Detect EMC registration](emc.md)

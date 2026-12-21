@@ -16,6 +16,17 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`Item.of(item, properties)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `'minecraft:potion'` | The item ID or stack to use. |
+| `properties` | `{ 'minecraft:potion_contents': { potion: 'minecraft:swiftness' } }` | The values to apply to this stack. |
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {

@@ -12,5 +12,5 @@ TConstructJS 1.0.6 for Minecraft 1.20.1 Forge.
 
 ## Examples
 
-- [Detect modifier registration](modifiers.md)
 - [Detect material definitions](materials.md)
+- [Detect modifier registration](modifiers.md)

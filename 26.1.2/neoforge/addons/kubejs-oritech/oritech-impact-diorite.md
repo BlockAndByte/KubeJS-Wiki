@@ -16,6 +16,12 @@ section: Addons
 
 Set a cost of one momentum at diorite.
 
+## Syntax
+
+`OritechEvents.particleImpact(target, callback)` selects the block that triggers the handler. `event.handle(cost)` sets the momentum cost and keeps both the item and the particle.
+
+## Example
+
 ```javascript
 // Set a cost of one momentum at diorite.
 // ID, impact handler.

@@ -16,10 +16,21 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+`item.setBlockEntityData(type, data)` takes the block entity ID and the fields to store. The item ID and block entity ID differ here.
+
+`ItemEvents.modification(callback)`
+
+Runs when `ItemEvents.modification` fires.
+
+`item.setBlockEntityData('minecraft:shulker_box', { CustomName: 'Garden' })` Type, data.
+
+## Example
+
 ```javascript
-// Modify the registered content configured below.
+// Change item defaults during startup.
 ItemEvents.modification(event => {
-	// Modify the matching content using the callback below.
 	// Select minecraft:orange_shulker_box and apply the changes in the callback.
 	event.modify('minecraft:orange_shulker_box', item => {
 		// Type, data.

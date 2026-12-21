@@ -13,5 +13,5 @@ PMMO JS 0.5.2 for Minecraft 1.20.1 Forge.
 ## Examples
 
 - [Adjust mining experience](mining-xp.md)
-- [Share XP with a party](party-invite.md)
 - [Read mining experience](mining.md)
+- [Share XP with a party](party-invite.md)

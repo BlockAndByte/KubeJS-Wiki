@@ -14,6 +14,12 @@ section: Addons
 
 Recover a Ballast gem from the first socket of a sword with Apotheosis installed.
 
+## Syntax
+
+`ApothGem.removeGem(stack, index)` returns the gem removed from the indicated socket. Index zero selects the first socket.
+
+## Example
+
 ```javascript
 // Insert and recover one gem when a player joins.
 PlayerEvents.loggedIn(event => {

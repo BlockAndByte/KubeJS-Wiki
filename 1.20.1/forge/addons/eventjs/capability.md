@@ -14,9 +14,13 @@ Requires [EventJS 1.4.0](https://modrinth.com/mod/eventjs/version/oKpBaHUI).
 
 `kubejs/server_scripts/eventjs_capability.js`
 
-## What it does
+## Syntax
 
-The listener logged the pig when Forge attached entity capabilities. Summoning a pig and a cow produced exactly one pig message with the server-side check.
+`NativeEvents.onGenericEvent(EntityType2, EventClass2, event => { … })`
+
+`event.object.level.isClientSide()` Restrict the check to the server copy of each pig.
+
+## Example
 
 ```javascript
 // Limit the capability event to entities.
@@ -31,3 +35,7 @@ NativeEvents.onGenericEvent(EntityType2, EventClass2, event => {
 	}
 })
 ```
+
+## What it does
+
+The listener logged the pig when Forge attached entity capabilities. Summoning a pig and a cow produced exactly one pig message with the server-side check.

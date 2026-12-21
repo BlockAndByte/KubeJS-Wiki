@@ -12,13 +12,24 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/find-advancement.js`
 
+## Syntax
+
+`server.getAdvancement(id)` looks up one ID. Check for null on an unknown ID.
+
+## Example
+
 ```javascript
 // Look up a server advancement.
 ServerEvents.loaded(event => {
+	// Access server advancements.
 	const s = event.server
+	// Look up the story root.
 	const root = s.getAdvancement('minecraft:story/root')
+	// Read Stone Age.
 	const child = s.getAdvancement('minecraft:story/mine_stone')
+	// Check a missing ID.
 	const missing = s.getAdvancement('kubejs:no_such_goal')
+	// Compare a recipe advancement.
 	const hidden = s.getAdvancement('minecraft:recipes/tools/diamond_hoe')
 	console.info(
 		'tree ' +

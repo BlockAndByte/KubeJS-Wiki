@@ -17,6 +17,16 @@ related:
 
 Join a world, save and quit, then reopen it and check the server log. Use a fresh save to see the first result.
 
+## Syntax
+
+`PlayerEvents.loggedIn(callback)`
+
+Receives the login event for the player who joined.
+
+`data.getStringOr('session_probe_server', 'absent')` Key, fallback.
+
+## Example
+
 ```javascript
 // Read the saved marker before changing it
 PlayerEvents.loggedIn(event => {
@@ -33,4 +43,4 @@ PlayerEvents.loggedIn(event => {
 
 ## What it does
 
-The first login prints `absent`. Restarting Minecraft and opening the same save prints `saved_726`. Separate markers also survived on the overworld and player. A dedicated development server retained a server marker between two launches.
+When the key is missing, the first login prints `absent` and saves the marker. Restarting Minecraft and opening the same save prints `saved_726`. Separate markers also survived on the overworld and player. A dedicated development server retained a server marker between two launches.

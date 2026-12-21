@@ -17,6 +17,12 @@ related:
 
 Use `setInterval(callback, delay)` for repeated callbacks and `clearInterval(handle)` to stop them.
 
+## Syntax
+
+`setInterval(callback, interval)` repeats the callback every `2t` here. Save its handle for `clearInterval(handle)`.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {

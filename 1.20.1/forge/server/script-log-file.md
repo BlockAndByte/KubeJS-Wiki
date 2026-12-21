@@ -14,9 +14,22 @@ Save the following files before starting Minecraft. Restart after changing start
 
 `kubejs/startup_scripts/script-log-file.js`
 
+## Syntax
+
+`kind.getLogFile()`
+
+`ServerEvents.loaded(callback)`
+
+Runs when the server finishes loading.
+
+`kind.getLogFile()`
+
+## Examples
+
 ```javascript
 // Prepare the startup bindings for this example.
 const kind = console.scriptType
+// Collect supported script types.
 const list = new (Java.loadClass('java.util.ArrayList'))(kind.getValidTypes())
 console.info(
 	'folder ' +
@@ -37,7 +50,9 @@ console.info(
 ```javascript
 // Find the log for a script folder.
 ServerEvents.loaded(event => {
+	// Read this script context.
 	const kind = console.scriptType
+	// Compare its valid types.
 	const list = new (Java.loadClass('java.util.ArrayList'))(kind.getValidTypes())
 	console.info(
 		'folder ' +

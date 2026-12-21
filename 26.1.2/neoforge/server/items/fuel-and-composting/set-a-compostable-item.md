@@ -17,12 +17,25 @@ related:
 
 Use `event.setCompostable()` during server data generation. The second argument is the chance as a fraction.
 
+## Syntax
+
+`ServerEvents.generateData(stage, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stage` | `'after_mods'` | Selects the generation stage. |
+| `callback` | `event => { … }` | Runs when `ServerEvents.generateData` fires. |
+
+`event.setCompostable('minecraft:feather', 0.5, true)` Select feathers, set a 50% chance and allow villagers to compost them.
+
+## Example
+
 ```javascript
 // Generate the data files configured below.
 // Phase, generation callback.
 ServerEvents.generateData('after_mods', event => {
 	// Set compostable using the values below.
-	// Items, chance, can villager compost.
+	// Select feathers, set a 50% chance and allow villagers to compost them.
 	event.setCompostable('minecraft:feather', 0.5, true)
 })
 ```

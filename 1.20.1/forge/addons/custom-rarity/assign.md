@@ -14,9 +14,13 @@ Requires [RarityJS 1.1.7](https://www.curseforge.com/minecraft/mc-mods/custom-ra
 
 `kubejs/startup_scripts/custom-rarity_assign.js`
 
-## What it does
+Install ApocalypseLib 1.2.0 for this example.
 
-Requires ApocalypseLib 1.2.0. A diamond hoe reports HARVEST as its rarity. An iron hoe stays COMMON.
+## Syntax
+
+`event.addRarity(name, color)` defines the rarity. `event.setRarity(itemId, name)` assigns it to the selected item.
+
+## Example
 
 ```javascript
 // Register a rarity and apply it to a single item.
@@ -27,3 +31,7 @@ RarityJSEvents.register(event => {
 	event.setRarity('minecraft:diamond_hoe', 'HARVEST')
 })
 ```
+
+## What it does
+
+A diamond hoe reports HARVEST as its rarity. An iron hoe stays COMMON.

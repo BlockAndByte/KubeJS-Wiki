@@ -15,6 +15,12 @@ related:
 
 Set the display name during startup. Restart the game after saving.
 
+## Syntax
+
+`Platform.getInfo('minecraft')` Give Minecraft a custom display name
+
+## Example
+
 ```javascript
 // Give Minecraft a custom display name
 Platform.getInfo('minecraft').name = 'Copper Valley'

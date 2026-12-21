@@ -14,6 +14,19 @@ section: Addons
 
 Use the tier helpers to configure an Industrial Foregoing addon item. Restart Minecraft after saving.
 
+## Syntax
+
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:combined_addon'` | The registry name for the new entry. |
+| `type` | `'industrialforegoing:addon'` | Selects the builder type. |
+
+Builder calls in order — `.speedTier(2)`, `.efficiencyTier(2)`, `.processingTier(3)`, `.rangeTier(5)`.
+
+## Example
+
 ```javascript
 // Register a machine addon with four settings.
 // Target the item registry and use the callback to register entries.

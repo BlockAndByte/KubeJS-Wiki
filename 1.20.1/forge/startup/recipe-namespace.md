@@ -12,11 +12,22 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `kubejs/startup_scripts/recipe-namespace.js`
 
+## Syntax
+
+`event.namespace(name)`
+
+Look up `minecraft` for the original schema and `audit` for the new entries.
+
+## Example
+
 ```javascript
 // Look up a recipe namespace.
 StartupEvents.recipeSchemaRegistry(event => {
+	// Find the vanilla recipe namespace.
 	const base = event.namespace('minecraft')
+	// Select the namespace for the new entries.
 	const test = event.namespace('audit')
+	// Reuse the vanilla shapeless recipe schema.
 	const original = base.get('crafting_shapeless')
 	// Look up a recipe namespace.
 	event.register(Utils.id('audit:boards'), original.schema)

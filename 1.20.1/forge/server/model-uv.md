@@ -12,12 +12,22 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/model-uv.js`
 
+## Syntax
+
+`face.uv(u1, v1, u2, v2)` sets opposite corners of the texture rectangle. The upper face uses the full 16 by 16 area. The check reads model JSON.
+
+## Example
+
 ```javascript
 // Set face texture coordinates.
 ServerEvents.loaded(event => {
+	// Load the model generator.
 	const Model = Java.loadClass('dev.latvian.mods.kubejs.client.ModelGenerator')
+	// Load the bounding box class.
 	const Box = Java.loadClass('net.minecraft.world.phys.AABB')
+	// Start an empty model.
 	const m = new Model()
+	// Record the original parent.
 	const original = m.toJson().get('parent').asString
 	m.parent('')
 	// Set face texture coordinates.
@@ -31,9 +41,13 @@ ServerEvents.loaded(event => {
 		// Set face texture coordinates.
 		el.face('north', face => face.tex('#side').cull('south'))
 	})
+	// Serialize the model.
 	const json = m.toJson()
+	// Inspect the first element.
 	const piece = json.getAsJsonArray('elements').get(0).asJsonObject
+	// Read the upper face.
 	const up = piece.getAsJsonObject('faces').getAsJsonObject('up')
+	// Read the north face.
 	const north = piece.getAsJsonObject('faces').getAsJsonObject('north')
 	console.info(
 		'model ' +

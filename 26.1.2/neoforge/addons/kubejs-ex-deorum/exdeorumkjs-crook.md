@@ -14,6 +14,12 @@ section: Addons
 
 Replace the original recipe using the values from Ex Deorum.
 
+## Syntax
+
+`crook(result, predicate, chance)` Match blocks in the leaves tag and set the silkworm chance to 0.01.
+
+## Example
+
 ```javascript
 // Recreate the existing recipe under a new ID.
 ServerEvents.recipes(event => {

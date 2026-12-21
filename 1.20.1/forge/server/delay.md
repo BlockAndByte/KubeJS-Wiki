@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/server_scripts/delay.js`. Start the server.
 
+## Syntax
+
+`server.scheduleInTicks(delay, callback)`
+
+Pass a tick count followed by the work to run once. Call `.clear()` on a pending handle to cancel it.
+
+## Example
+
 ```javascript
 // Schedule two messages when the server starts.
 ServerEvents.loaded(event => {

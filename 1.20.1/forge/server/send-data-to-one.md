@@ -18,6 +18,14 @@ The test used the player name `ForgeAudit` and a second player named `ForgeGuest
 
 `kubejs/server_scripts/send-data-to-one.js`
 
+Both named test players must be online. The server excerpt depends on client messages and does not include automated replies.
+
+## Syntax
+
+`first.sendData(channel, payload)` targets only the selected player. Compare it with the following broadcast.
+
+## Example
+
 ```javascript
 // Send data to one player.
 let ready = 0
@@ -25,8 +33,11 @@ let replies = 0
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('ready', event => {
 	if (++ready !== 2) return
+	// Access the shared server.
 	const s = event.server
+	// Select the intended recipient.
 	const first = s.getPlayer('ForgeAudit')
+	// Select the comparison account.
 	const other = s.getPlayer('ForgeGuest')
 	console.info(
 		'pair ' +

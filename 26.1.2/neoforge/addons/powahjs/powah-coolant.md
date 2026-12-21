@@ -14,6 +14,16 @@ section: Addons
 
 Register a fluid as a coolant and set its temperature.
 
+## Syntax
+
+`PowahEvents.registerCoolants(callback)`
+
+Runs when `PowahEvents.registerCoolants` fires.
+
+`event.addFluid('minecraft:water', -20)` Fluid, temperature.
+
+## Example
+
 ```javascript
 // Add a coolant when Powah builds its data maps.
 PowahEvents.registerCoolants(event => {

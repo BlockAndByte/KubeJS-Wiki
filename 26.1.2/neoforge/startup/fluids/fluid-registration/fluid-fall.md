@@ -16,6 +16,19 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+`StartupEvents.registry(registry, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `registry` | `'fluid'` | Selects the registry to work with. |
+| `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
+
+`type.fallDistanceModifier(0.25)` Register kubejs:fluid_fall with the settings below.
+
+## Example
+
 ```javascript
 // Target the fluid registry and use the callback to register entries.
 StartupEvents.registry('fluid', event => {

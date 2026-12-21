@@ -14,6 +14,12 @@ section: Addons
 
 Use EntityJS to attach a vanilla attribute to cows at startup.
 
+## Syntax
+
+Select the cow type in `event.modify`. The callback uses `attributes.add(attributeId, baseValue)` to set its block interaction range.
+
+## Example
+
 ```javascript
 // Modify existing entity attributes
 EntityJSEvents.attributes(event => {

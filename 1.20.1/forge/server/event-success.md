@@ -12,6 +12,21 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/event-success.js`
 
+Run just one copy of this handler. It intercepts successive `/time` commands. Calls 1 and 2 cancel, 3 and 4 exit, and 5 and 6 report success.
+
+## Syntax
+
+`ServerEvents.command(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'time'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `ServerEvents.command` fires. |
+
+`event.success()`
+
+## Example
+
 ```javascript
 // Signal success from a command handler.
 let called = 0

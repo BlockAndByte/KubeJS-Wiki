@@ -16,6 +16,12 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+Compare `areItemsEqual(other)` for the item type and `areComponentsEqual(other)` for stack data. Only one hoe has a custom name.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
@@ -39,7 +45,7 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Both hoes had the same item type but different components. `toItemString()` printed the full stack and `getComponentString()` printed the component changes.
+Both hoes had the same item type but different components. `toItemString()` printed the full stack and `.componentString` printed the component changes.
 
 ## Issues
 

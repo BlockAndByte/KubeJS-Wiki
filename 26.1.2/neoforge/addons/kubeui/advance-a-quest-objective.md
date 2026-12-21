@@ -9,4 +9,4 @@ folders:
 section: Addons
 ---
 
-A quest with a target of two stayed active after one scripted increment. After the second, the server allowed completion once. Choosing the next dialogue node added both the starting and destination nodes to `dialogueHistory` in order.
+A quest with a target of two stayed active after one scripted increment. After the second, the server allowed completion once.

@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/furnace-fuel.js`. Restart the server.
 
+## Syntax
+
+`.burnTime(ticks)` sets the custom item’s fuel duration.
+
+## Example
+
 ```javascript
 // Choose the item registry and provide its callback.
 StartupEvents.registry('item', event => {

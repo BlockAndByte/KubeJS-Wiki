@@ -16,9 +16,18 @@ Use separate files with the names shown. The first file initializes the shared l
 
 `kubejs/server_scripts/probe.js`
 
+## Syntax
+
+`kubejs/server_scripts/<folder>/<name>.js`
+
+The loader checks nested folders and filename extensions. The priority line in the example orders the logging setup. It does not choose the files.
+
+## Examples
+
 ```javascript
 // priority: 100
 global.extensions=[]
+// List the files that reported loading.
 ServerEvents.loaded(event=>{
 	console.info('scripts '+global.extensions.sort().join(','))
 })

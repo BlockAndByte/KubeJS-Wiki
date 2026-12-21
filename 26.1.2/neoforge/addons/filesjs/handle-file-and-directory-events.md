@@ -12,10 +12,18 @@ section: Addons
 
 **Folder** [`kubejs/server_scripts/`](../../server/index.md)
 
+## Syntax
+
+`Files.fileCreated(callback)` receives the event after file creation. Read `event.path` inside the callback.
+
+## Example
+
 ```javascript
 Files.fileCreated(event => {
 	console.info(event.path)
 })
 ```
+
+## What it does
 
 Use `createFiles` to trigger the creation event. You can also listen for `fileChanged`, `fileDeleted`, `fileCopied`, `fileMoved`, `fileRenamed`, `filesMerged`, `directoryCreated`, and `directoryDeleted` when those operations run.

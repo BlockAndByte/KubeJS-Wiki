@@ -14,9 +14,16 @@ Requires [KubeJS Diesel Generators 1.20.1-1.2.8](https://modrinth.com/mod/kubejs
 
 `kubejs/startup_scripts/kubejs-diesel-generators_hammer.js`
 
-## What it does
+## Syntax
 
-The client recognized `kubejs:shop_hammer`.
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'shop_hammer'` | The registry name for the new entry. |
+| `type` | `'cdg:hammer'` | Selects the builder type. |
+
+## Example
 
 ```javascript
 // Add the item during startup.
@@ -25,3 +32,7 @@ StartupEvents.registry('item', event => {
 	event.create('shop_hammer', 'cdg:hammer')
 })
 ```
+
+## What it does
+
+The client recognized `kubejs:shop_hammer`.

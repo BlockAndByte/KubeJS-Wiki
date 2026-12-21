@@ -14,6 +14,12 @@ section: Addons
 
 Pack red, green, blue and alpha channels into a single number.
 
+## Syntax
+
+`event.argb(red, green, blue, alpha)` takes alpha last and stores it in the high byte. The example passes 1, 2, 3 and 4 to produce `0x04010203`.
+
+## Example
+
 ```javascript
 // Limit logging to one frame after the player joins.
 let colorChecked = false

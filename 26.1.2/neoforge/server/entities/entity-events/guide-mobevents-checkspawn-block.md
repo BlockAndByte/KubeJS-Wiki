@@ -18,6 +18,19 @@ related:
 
 Save this script before starting the world. Check the server log when a chicken spawns.
 
+## Syntax
+
+`EntityEvents.checkSpawn(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:chicken'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `EntityEvents.checkSpawn` fires. |
+
+The example reads `event.block` from the callback parameter.
+
+## Example
+
 ```javascript
 // Handle EntityEvents.checkSpawn with the callback below.
 // Filter, event handler.

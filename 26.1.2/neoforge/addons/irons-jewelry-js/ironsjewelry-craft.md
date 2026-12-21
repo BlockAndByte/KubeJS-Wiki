@@ -14,6 +14,12 @@ section: Addons
 
 Select the Gemset Ring pattern at a Jewelcrafting Station. Place four gold ingots in the first slot and one diamond in the second.
 
+## Syntax
+
+In `IronsJewelryEvents.craftResult`, match the pattern ID. Copy the original jewelry data with `JewelryData.set(ring, JewelryData.get(event.originalResult))` before assigning the new ring to `event.result`.
+
+## Example
+
 ```javascript
 // Give the Gemset Ring a custom name.
 IronsJewelryEvents.craftResult(event => {

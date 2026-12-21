@@ -12,12 +12,24 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/recipe-function-view.js`
 
+## Syntax
+
+`event.getRecipeFunction(id)`
+
+Compare the callable function with the schema from the namespace. This example also replaces the diamond pickaxe recipe under its original ID.
+
+## Example
+
 ```javascript
 // Distinguish a recipe function from its schema.
 ServerEvents.recipes(event => {
+	// Select shaped crafting.
 	const id = 'minecraft:crafting_shaped'
+	// Look up its callable recipe function.
 	const type = event.getRecipeFunction(id)
+	// Load the recipe namespace class.
 	const NS = Java.loadClass('dev.latvian.mods.kubejs.recipe.schema.RecipeNamespace')
+	// Inspect the schema for the same type.
 	const schema = NS.getAll().get('minecraft').get('crafting_shaped').schema
 	console.info(
 		'callable ' +
@@ -28,7 +40,9 @@ ServerEvents.recipes(event => {
 				schema.recipeType != null
 			].join('/')
 	)
+	// Remove the existing pickaxe recipe.
 	event.remove({ id: 'minecraft:diamond_pickaxe' })
+	// Rebuild the pickaxe with the vanilla pattern.
 	const recipe = event
 		// Pass the result, pattern rows and ingredient key.
 		.shaped('minecraft:diamond_pickaxe', ['DDD', ' S ', ' S '], {
@@ -47,7 +61,9 @@ ServerEvents.recipes(event => {
 			].join('/')
 	)
 })
+// Read the loaded recipe after registration.
 ServerEvents.loaded(event => {
+	// Look up the pickaxe by its vanilla ID.
 	const r = event.server.recipeManager.byKey(Utils.id('minecraft:diamond_pickaxe')).get()
 	console.info(
 		'actual ' +
@@ -58,4 +74,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-`event.getRecipeFunction("minecraft:crafting_shaped")` produced a callable function. Its `idString` and `schemaType` fields were undefined. The shaped diamond pickaxe returned by `event.shaped()` exposed a `result` function and reported `kubejs:shaped` from `getType()`. The loaded recipe retained its three rows, three columns and diamond pickaxe output. Both a newly constructed recipe function and the function from `getRecipeFunction()` were callable. Sixteen Java members, including `createRecipe`, `getMod` and `toString`, were undefined on both. Calling the constructed function produced the nine-slot diamond pickaxe recipe.
+The function was callable, but `idString` and `schemaType` were undefined. The new recipe exposed a result function and reported `kubejs:shaped`. The loaded recipe kept its three-by-three pattern and diamond pickaxe output.

@@ -12,6 +12,14 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/chat-edit.js`
 
+This example changes every decorated message while loaded. Use an isolated test server.
+
+## Syntax
+
+`event.setComponent(text)` changes the component during decoration. Compare the intermediate message with the final component.
+
+## Example
+
 ```javascript
 // Change a chat message before delivery.
 PlayerEvents.chat(event => {
@@ -20,10 +28,15 @@ PlayerEvents.chat(event => {
 			[event.component.string, typeof event.setMessage].join('/')
 	)
 })
+// Edit during chat decoration.
 PlayerEvents.decorateChat(event => {
+	// Read the original component.
 	const orig = event.component.string
+	// Apply the first edit.
 	event.setMessage(Text.of('First edit'))
+	// Read the intermediate message.
 	const now = event.message
+	// Supply the final component.
 	event.setComponent(Text.of('Second edit'))
 	console.info('message ' + [orig, now, event.component.string].join('/'))
 })
@@ -35,4 +48,4 @@ During decoration, `event.setMessage(Text.of('First edit'))` changed the text re
 
 ## Issues
 
-Despite the event type listed in the declaration, `PlayerEvents.chat` received an object without a setMessage method. Use `PlayerEvents.decorateChat` to edit the text.
+> Despite the event type listed in the declaration, `PlayerEvents.chat` received an object without a setMessage method. Use `PlayerEvents.decorateChat` to edit the text.

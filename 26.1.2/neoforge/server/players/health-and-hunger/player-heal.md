@@ -16,6 +16,21 @@ related:
 
 Right-click a pink concrete with your main hand. Read the result in the server log.
 
+## Syntax
+
+`player.heal()` restores health and also affects food and saturation. The example compares current and maximum health.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:pink_concrete'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`event.hand.name()`
+
+## Example
+
 ```javascript
 // Match minecraft:pink_concrete, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:pink_concrete', event => {

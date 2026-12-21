@@ -14,9 +14,13 @@ Requires [KeyboardJS 1.0.0](https://modrinth.com/mod/keyboardjs/version/vFkhlsru
 
 `kubejs/client_scripts/keyboardjs_state.js`
 
-## What it does
+## Syntax
 
-Install on the client. When F8 was up, pressed returned false and released returned true. These calls read the current state, so released can be true before you press the key.
+`Keyboard.pressed(key)` and `Keyboard.released(key)` sample the key when the client joins the world. The script checks F8 just once per login.
+
+## Example
+
+Install on the client.
 
 ```javascript
 // Read F8 when the player enters the world.
@@ -25,3 +29,7 @@ ClientEvents.loggedIn(event => {
 	console.info('F8 up ' + Keyboard.released(Keys.F8))
 })
 ```
+
+## What it does
+
+When F8 was up, pressed returned false and released returned true. These calls read the current state, so released can be true before you press the key.

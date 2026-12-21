@@ -12,6 +12,14 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/loot-entity-type.js`
 
+## Syntax
+
+`ServerEvents.chestLootTables(callback)`
+
+Runs when `ServerEvents.chestLootTables` fires.
+
+## Example
+
 ```javascript
 // Check the entity in a loot context.
 ServerEvents.chestLootTables(event => {

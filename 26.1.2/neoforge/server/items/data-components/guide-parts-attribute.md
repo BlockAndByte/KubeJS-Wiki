@@ -18,6 +18,12 @@ related:
 
 Read the result in the server log. Changes apply only to the temporary stack.
 
+## Syntax
+
+Read `stack.attributeModifiers.modifiers().size()` to count the entries before comparing the result with zero.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {

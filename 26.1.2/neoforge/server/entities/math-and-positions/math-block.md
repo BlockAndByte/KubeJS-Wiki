@@ -14,10 +14,16 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`KMath.block(x, y, z)` converts three coordinates into a block position by rounding down.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Position, yaw, pitch.
+	// Supply the X, Y and Z coordinates in that order.
 	const pos = KMath.block(1.9, -2.1, 3.5)
 	console.info('math-block ' + (pos.x + ' ' + pos.y + ' ' + pos.z))
 })

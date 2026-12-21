@@ -12,6 +12,12 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/rotation-axis-name.js`
 
+## Syntax
+
+`RotationAxis.valueOf(name)` looks up a named axis such as `ZP`.
+
+## Example
+
 ```javascript
 // Look up a rotation axis by name.
 ServerEvents.loaded(event => {
@@ -19,6 +25,7 @@ ServerEvents.loaded(event => {
 	const i = InputItem.of(Ingredient.of('minecraft:stick'), 2)
 	// Look up a rotation axis by name.
 	const o = OutputItem.of(Item.of('minecraft:diamond_hoe'), 0.5)
+	// Convert the sample data to JSON.
 	const j = JsonIO.of({ a: 4, tag: 'birch' })
 	console.info(
 		'pair ' +

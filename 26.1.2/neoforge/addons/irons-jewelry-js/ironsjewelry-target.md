@@ -14,6 +14,12 @@ section: Addons
 
 Listen for the scripted action `kubejs:example`. The handler runs when that action fires.
 
+## Syntax
+
+`IronsJewelryEvents.action(id, callback)` listens for an existing action. Compare `event.target` with `event.other` and read `event.value`. The separate [extra fields example](ironsjewelry-extras.md) uses the same ID but targets the wearer.
+
+## Example
+
 ```javascript
 // Read the target and scaled value when this action fires.
 // ID, action handler.

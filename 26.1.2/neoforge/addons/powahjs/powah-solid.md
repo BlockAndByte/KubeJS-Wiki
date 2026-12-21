@@ -14,6 +14,12 @@ section: Addons
 
 Inspect the amount and temperature of blue ice.
 
+## Syntax
+
+`Powah.getSolidCoolant(itemId)` looks up a coolant by item. Read `amount()` and `temperature()` on the result.
+
+## Example
+
 ```javascript
 // Read reactor coolant data when a player joins.
 PlayerEvents.loggedIn(event => {

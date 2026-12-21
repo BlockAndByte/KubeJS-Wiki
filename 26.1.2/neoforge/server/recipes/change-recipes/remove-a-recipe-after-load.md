@@ -15,6 +15,16 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`ServerEvents.afterRecipes(callback)`
+
+Runs after the recipe manager loads its recipes.
+
+`event.remove({ id: 'minecraft:melon_seeds' })` Remove the entries matching this filter.
+
+## Example
+
 ```javascript
 // Handle ServerEvents.afterRecipes with the callback below.
 ServerEvents.afterRecipes(event => {

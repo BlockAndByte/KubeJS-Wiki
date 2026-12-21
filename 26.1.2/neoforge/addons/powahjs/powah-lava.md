@@ -14,6 +14,12 @@ section: Addons
 
 Check the configured heat of lava.
 
+## Syntax
+
+`Powah.getHeatSource(id)` reads the heat value. Compare it with [the Magmator fuel setting](powah-fuel.md).
+
+## Example
+
 ```javascript
 // Read heat source data when a player joins.
 PlayerEvents.loggedIn(event => {

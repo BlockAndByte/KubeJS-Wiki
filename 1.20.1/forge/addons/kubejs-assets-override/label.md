@@ -14,9 +14,13 @@ Requires [KubeJS Assets Override 1.0](https://www.curseforge.com/minecraft/mc-mo
 
 `kubejs/client_scripts/kubejs-assets-override_label.js`
 
-## What it does
+## Syntax
 
-Save `{"item.minecraft.diamond_hoe":"Harvest Hoe"}` in `kubejs/assets/minecraft/lang/en_us.json`. With US English selected, the example logs Harvest Hoe when the player joins. Merge the entry into any existing language file.
+`Text.translate(key).string` reads the localized name when the player joins. The language file below supplies the replacement.
+
+## Example
+
+Save `{"item.minecraft.diamond_hoe":"Harvest Hoe"}` in `kubejs/assets/minecraft/lang/en_us.json`. Merge the entry into any existing language file.
 
 ```javascript
 // Report the name supplied by the active language file.
@@ -24,3 +28,7 @@ ClientEvents.loggedIn(event => {
 	console.info(Text.translate('item.minecraft.diamond_hoe').string)
 })
 ```
+
+## What it does
+
+With US English selected, the example logs Harvest Hoe when the player joins.

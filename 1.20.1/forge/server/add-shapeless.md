@@ -10,6 +10,19 @@ examples:
 
 Save this in `kubejs/server_scripts/add-shapeless.js`. Start the server.
 
+## Syntax
+
+`event.shapeless(output, ingredients)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `output` | `'minecraft:flint_and_steel'` | The item or stack produced by the recipe. |
+| `ingredients` | `['minecraft:iron_ingot','minecraft:flint']` | The ingredients to consume. Their order in the grid does not matter. |
+
+`.id('kubejs:steel')` — Sets the recipe ID.
+
+## Example
+
 ```javascript
 // Replace the original flint and steel recipe.
 ServerEvents.recipes(event => {
@@ -22,4 +35,4 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-Place an iron ingot and flint in any two slots. Both tested arrangements produced flint and steel after a reload. Coal in place of iron gave no output. A granite recipe with diorite and quartz fit a 2×2 or 3×3 grid. A 1×1 grid lacked room for both ingredients. The recipe reported a crafting table icon and enabled notifications.
+Place one iron ingot and one flint in any two slots. Both tested arrangements produced flint and steel after a reload. Coal in place of iron gave no output.

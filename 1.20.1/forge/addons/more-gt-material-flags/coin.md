@@ -14,11 +14,19 @@ Requires [More GT Material Flags 0.1.0](https://www.curseforge.com/minecraft/mc-
 
 `kubejs/startup_scripts/more-gt-material-flags_coin.js`
 
-## What it does
+## Syntax
 
-`global.hasCoinFlag` was true at startup. Reading the flag does not apply it to any material.
+`MoreGTMaterialFlags.GENERATE_COIN != null`
+
+The expression checks whether the flag is available. The script saves the Boolean result in `global.hasCoinFlag`.
+
+## Example
 
 ```javascript
 // Check whether the coin material flag is available.
 global.hasCoinFlag = MoreGTMaterialFlags.GENERATE_COIN != null
 ```
+
+## What it does
+
+`global.hasCoinFlag` was true at startup. Reading the flag does not apply it to any material.

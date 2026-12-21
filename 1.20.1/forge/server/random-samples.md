@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/server_scripts/random-samples.js`. Start the server.
 
+## Syntax
+
+`event.printExamples('minecraft:crafting_shaped')`
+
+Pass a recipe type to sample its recipes.
+
+## Example
+
 ```javascript
 // Inspect the recipes during loading.
 ServerEvents.recipes(event=>{

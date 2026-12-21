@@ -12,6 +12,19 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/menu-opened.js`
 
+## Syntax
+
+`PlayerEvents.inventoryOpened(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:generic_9x3'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `PlayerEvents.inventoryOpened` fires. |
+
+`event.inventoryContainer.slots.size()`
+
+## Example
+
 ```javascript
 // Pass the event filter and callback.
 PlayerEvents.inventoryOpened('minecraft:generic_9x3', event =>

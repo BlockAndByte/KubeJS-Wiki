@@ -12,6 +12,12 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/target-loot-name.js`
 
+## Syntax
+
+`event.addChest(id, callback)` defines the chest table. Supply the `#kubejs:fruit` item tag for the tag pools and roll with a named entity to check the two naming functions.
+
+## Example
+
 ```javascript
 // Name loot with an entity target.
 ServerEvents.chestLootTables(event => {

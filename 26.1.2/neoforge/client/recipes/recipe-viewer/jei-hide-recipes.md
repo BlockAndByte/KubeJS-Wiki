@@ -18,6 +18,18 @@ related:
 
 With JEI installed, choose recipes by ID or narrow the search to a category. These examples use core KubeJS without the KubeJEI addon.
 
+## Syntax
+
+`event.removeFromCategory(category, ids)` limits hiding to one JEI category. Server recipes are unchanged.
+
+`RecipeViewerEvents.removeRecipes(callback)`
+
+Runs when `RecipeViewerEvents.removeRecipes` fires.
+
+`event.remove(['minecraft:torch'])` Hide the torch recipe by ID
+
+## Example
+
 ```javascript
 // Choose which recipes JEI shows
 RecipeViewerEvents.removeRecipes(event => {

@@ -14,9 +14,16 @@ Requires [ExDeorumKJS 2001.1.0.1](https://www.curseforge.com/minecraft/mc-mods/k
 
 `kubejs/startup_scripts/kubejs-ex-deorum_sieve-mesh.js`
 
-## What it does
+## Syntax
 
-The client recognized `kubejs:sieve_mesh` after startup. This check covers item registration.
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'sieve_mesh'` | The registry name for the new entry. |
+| `type` | `'exdeorum:mesh'` | Selects the builder type. |
+
+## Example
 
 ```javascript
 // Add the item during startup.
@@ -25,3 +32,7 @@ StartupEvents.registry('item', event => {
 	event.create('sieve_mesh', 'exdeorum:mesh')
 })
 ```
+
+## What it does
+
+The client recognized `kubejs:sieve_mesh` after startup. This check covers item registration.

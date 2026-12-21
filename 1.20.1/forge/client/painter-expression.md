@@ -14,9 +14,20 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/painter-expression.js`
 
+The final update moves every Painter object to X = 11.
+
+## Syntax
+
+`Painter.unitOf(console, expression)`
+
+Pass the logger and an expression that doubles `$audit`. Evaluate it against Painter.
+
+## Example
+
 ```javascript
 // Read a Painter expression.
 let age=0
+// Run the drawing check at the specified client tick.
 ClientEvents.tick(event=>{
 	age++
 	if(age===25){

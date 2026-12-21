@@ -10,6 +10,16 @@ examples:
 
 Save this in `kubejs/server_scripts/write-json.js`. Start the server.
 
+Reserve `kubejs/fruit.json` for this example. It replaces any existing file at that path.
+
+## Syntax
+
+`JsonIO.write(path, value)`
+
+Supply a path relative to the game directory and the JSON element to save.
+
+## Example
+
 ```javascript
 // Run when the server loads.
 ServerEvents.loaded(event => {
@@ -24,4 +34,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-This writes an apple count and a stock list to `kubejs/fruit.json` each time the server starts. It replaces any existing file at that path. An in-memory resource generator added the .json extension. The compact object `{"n":5}` used seven bytes.
+Each server start writes the apple count and stock list to `kubejs/fruit.json`.

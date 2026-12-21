@@ -12,17 +12,29 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/item-lifespan.js`
 
+## Syntax
+
+`drop.setTicksUntilDespawn(ticks)`
+
+Read the remaining time before disabling despawn. The example inspects an item entity without spawning it.
+
+## Example
+
 ```javascript
 // Set the lifetime of a dropped item.
 ServerEvents.loaded(event => {
+	// Create an item entity without adding it to the world.
 	const drop = event.server.overworld().createEntity('minecraft:item')
 	drop.setItem(Item.of('minecraft:stick'))
 	drop.setLifespan(900)
 	drop.setTicksUntilDespawn(150)
+	// Read the remaining time.
 	const left = drop.getTicksUntilDespawn()
 	drop.setDefaultPickUpDelay()
+	// Record the default pickup delay.
 	const def = drop.nbt.PickupDelay
 	drop.setInfinitePickUpDelay()
+	// Record the infinite pickup delay.
 	const inf = drop.nbt.PickupDelay
 	drop.setNoPickUpDelay()
 	drop.setNoDespawn()

@@ -14,9 +14,18 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/painter-item.js`
 
+## Syntax
+
+`type: 'item'`
+
+Supply the stack in `item` and set `overlay` to control its extra display. Inspect the child of `tools`.
+
+## Example
+
 ```javascript
 // Configure an item in Painter.
 let t = 0
+// Run the drawing check at the specified client tick.
 ClientEvents.tick(event => {
 	t++
 	if (t === 30) {

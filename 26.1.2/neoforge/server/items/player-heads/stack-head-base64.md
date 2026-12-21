@@ -15,11 +15,17 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`Item.playerHeadFromBase64(uuid, encodedTextures)` takes an explicit UUID and an encoded texture payload. The payload here contains an empty textures object.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Store the player head from base64 result in head.
-	// Uuid, texture base64.
+	// Supply the profile UUID followed by the Base64 texture data.
 	const head = Item.playerHeadFromBase64(
 		'00000000-0000-4000-8000-000000000001',
 		'eyJ0ZXh0dXJlcyI6e319'

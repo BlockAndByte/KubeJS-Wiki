@@ -12,13 +12,22 @@ Look for `lava` in the log.
 
 Save this in `kubejs/server_scripts/lava.js`. Start the server.
 
+## Syntax
+
+`Fluid.lava(amount)` takes millibuckets. Omit the amount for one bucket.
+
+## Example
+
 ```javascript
 // Create a lava stack.
 ServerEvents.loaded(event => {
+	// Start with one bucket of water.
 	const water = Fluid.water()
+	// Prepare 250 mB of water.
 	const small = Fluid.water(250)
 	// Pass the fluid and amount in millibuckets.
 	const tagged = Fluid.of('minecraft:water', 500, { test: 7 })
+	// Copy the stack before changing its volume.
 	const clone = water.copy()
 	clone.amount = 125
 	// Pass the fluid and amount in millibuckets.

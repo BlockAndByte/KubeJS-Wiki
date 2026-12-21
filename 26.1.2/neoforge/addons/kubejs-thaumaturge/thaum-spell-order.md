@@ -14,6 +14,14 @@ section: Addons
 
 List the parts in an instant spell.
 
+## Syntax
+
+`Spells.chain(mode, partIds)` builds an ordered spell. Read `spell.nodes()` to inspect the origin and subsequent parts.
+
+This runs once per script load for the first player whose tick reaches the callback.
+
+## Example
+
 ```javascript
 // Run once on the first player tick after the script loads.
 let spellorderChecked = false

@@ -17,6 +17,21 @@ Create a slot for an emerald with KubeJSCurios 2.0.0. Pair this with [the emeral
 
 **Folder** [`kubejs/server_scripts/`](../../server/index.md)
 
+## Syntax
+
+`addCurioEntity` assigns the slot to players. `addCurioTag(slotId, itemId)` makes the emerald eligible for it.
+
+`ServerEvents.generateData(stage, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stage` | `'after_mods'` | Selects the generation stage. |
+| `callback` | `event => { … }` | Runs when `ServerEvents.generateData` fires. |
+
+`event.addCurioSlot('gem')` Give the gem slot room for one item.
+
+## Example
+
 ```javascript
 // Generate slot data after mods load, using the data event.
 ServerEvents.generateData('after_mods', event => {

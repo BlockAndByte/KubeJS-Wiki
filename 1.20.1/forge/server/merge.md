@@ -12,6 +12,14 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/merge.js`
 
+## Syntax
+
+`recipe.merge(fields)`
+
+Pass the fields to merge into the recipe. Look for the group on `kubejs:pick`. This shared script edits both hoe recipes and adds flint and steel and diamond pickaxe recipes.
+
+## Example
+
 ```javascript
 // Merge recipe fields.
 ServerEvents.recipes(event => {

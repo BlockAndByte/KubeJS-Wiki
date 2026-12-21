@@ -12,12 +12,23 @@ Look for `double-recipe-range` in the log.
 
 Save this in `kubejs/startup_scripts/double-recipe-range.js`. Restart the server.
 
+## Syntax
+
+`Numbers.doubleRange(1, 9)`
+
+The arguments are the minimum and maximum. The example then narrows the range to 3 through 7.
+
+## Example
+
 ```javascript
 // Adjust a recipe double range.
 StartupEvents.recipeSchemaRegistry(event => {
+	// Access the recipe component factories.
 	const c = event.components
+	// Load the numeric recipe factories.
 	const Numbers = Java.loadClass('dev.latvian.mods.kubejs.recipe.component.NumberComponent')
 	function check(id, original) {
+		// Keep the original range and create a narrower one.
 		const limited = original.min(3).max(7)
 		console.info(
 			'double-recipe-range ' +

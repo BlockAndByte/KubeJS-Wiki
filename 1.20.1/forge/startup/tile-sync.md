@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/startup_scripts/tile-sync.js`. Restart the server.
 
+Use one registration per block ID. Other examples reuse the same ID with different settings.
+
+## Syntax
+
+`info.enableSync()` enables synchronization. Call `be.sync()` after writing the signal on the server.
+
+## Example
+
 ```javascript
 // Register blocks during startup.
 StartupEvents.registry('block',event=>{

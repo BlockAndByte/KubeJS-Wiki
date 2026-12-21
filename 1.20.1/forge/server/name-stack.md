@@ -12,13 +12,22 @@ Look for `name-stack` in the log.
 
 Save this in `kubejs/server_scripts/name-stack.js`. Start the server.
 
+## Syntax
+
+`tool.withName(text)` returns the renamed stack. Read the hover name on that result.
+
+## Example
+
 ```javascript
 // Name a stack.
 ServerEvents.loaded(event => {
+	// Start with an unenchanted hoe.
 	const basic = Item.of('minecraft:diamond_hoe')
 	// Pass the enchantment and level.
 	const tool = basic.enchant('minecraft:unbreaking', 2)
+	// Set the display name.
 	const named = tool.withName('Garden')
+	// Attach two lines of lore.
 	const lore = named.withLore(['First', 'Second'])
 	console.info(
 		'name-stack name ' +

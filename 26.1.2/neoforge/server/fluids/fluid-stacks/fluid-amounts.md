@@ -16,6 +16,12 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`Fluid.water(amount)`, `Fluid.lava(amount)` and `Fluid.of(id, amount)` use millibuckets. The example also checks the defaults.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {

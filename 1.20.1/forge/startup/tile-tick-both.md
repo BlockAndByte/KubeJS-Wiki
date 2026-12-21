@@ -12,9 +12,18 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `kubejs/startup_scripts/tile-tick-both.js`
 
+Use one registration per block ID. Other examples reuse the same ID with different settings.
+
+## Syntax
+
+`info.tick(callback)` runs on both sides. The `clientSide` guard restricts the write and sync to the server.
+
+## Example
+
 ```javascript
 // The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('block', event => {
+	// Register a synchronized inventory with six slots.
 	event.create('timer_0').blockEntity(info => {
 		info.enableSync()
 		// Tick a block entity on both sides.
@@ -27,6 +36,7 @@ StartupEvents.registry('block', event => {
 			}
 		})
 	})
+	// Attach four slots to a second timer.
 	event.create('timer_1').blockEntity(info => {
 		info.enableSync()
 		// Tick a block entity on both sides.
@@ -40,7 +50,9 @@ StartupEvents.registry('block', event => {
 			}
 		})
 	})
+	// Register only a client ticker.
 	event.create('timer_2').blockEntity(info => info.clientTick(be => {}))
+	// Register separate server and client tickers.
 	event.create('timer_3').blockEntity(info => {
 		info.serverTick(be => {})
 		// Tick a block entity on both sides.

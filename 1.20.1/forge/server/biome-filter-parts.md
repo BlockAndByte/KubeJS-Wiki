@@ -12,10 +12,18 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/biome-filter-parts.js`
 
+## Syntax
+
+`B` represents the biome filter helper. Compare the tag form with combined filters.
+
+## Example
+
 ```javascript
 // Inspect nested biome filters.
 ServerEvents.loaded(event => {
+	// Load the biome filter class.
 	const B = Java.loadClass('dev.latvian.mods.kubejs.level.gen.filter.biome.BiomeFilter')
+	// Load mob filters for comparison.
 	const M = Java.loadClass('dev.latvian.mods.kubejs.level.gen.filter.mob.MobFilter')
 	// Inspect nested biome filters.
 	const biome = B.idFilter(null, '#minecraft:is_forest')

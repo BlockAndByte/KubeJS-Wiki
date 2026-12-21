@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/server_scripts/block-loot-pool.js`. Start the server.
 
+## Syntax
+
+`ServerEvents.blockLootTables(callback)`
+
+Runs when `ServerEvents.blockLootTables` fires.
+
+## Example
+
 ```javascript
 // Edit block loot tables during the server reload.
 ServerEvents.blockLootTables(event=>{

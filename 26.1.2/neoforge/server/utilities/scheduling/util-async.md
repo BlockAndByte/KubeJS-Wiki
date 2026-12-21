@@ -16,10 +16,16 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`Utils.supplyAsync(callback)` returns a future. Use `thenAccept(callback)` to log the value when it becomes available.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the supply async result in task.
+	// Keep the future for the multiplication result.
 	const task = Utils.supplyAsync(() => 6 * 7)
 	task.thenAccept(result => {
 		console.info('util-async ' + result)

@@ -10,6 +10,16 @@ examples:
 
 Save this in `kubejs/server_scripts/loot-custom-id.js`. Start the server.
 
+## Syntax
+
+`ServerEvents.chestLootTables(callback)`
+
+Runs when `ServerEvents.chestLootTables` fires.
+
+`event.addChest('kubejs:old_chest', move('chest'))` Create a chest table and override its path with moved_chest.
+
+## Example
+
 ```javascript
 // Make a callback that chooses the new path.
 function move(name){

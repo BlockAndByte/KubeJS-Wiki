@@ -14,6 +14,19 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`EntityEvents.beforeHurt(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:pig'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `EntityEvents.beforeHurt` fires. |
+
+The example reads `event.damage` from the callback parameter.
+
+## Example
+
 ```javascript
 // Handle EntityEvents.beforeHurt with the callback below.
 // Filter, event handler.

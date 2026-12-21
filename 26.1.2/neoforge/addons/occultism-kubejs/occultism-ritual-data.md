@@ -14,6 +14,12 @@ section: Addons
 
 Keep the original rain ritual and add a custom data field to its summon settings. Use a compound object for `entity_nbt`.
 
+## Syntax
+
+Change `data.entity_nbt.RitualSource` on a copy of the recipe JSON. Remove the old entry and use `event.custom(data).id(id)` to register the copy under its original ID.
+
+## Example
+
 ```javascript
 // Replace the rain ritual under its existing ID.
 ServerEvents.recipes(event => {

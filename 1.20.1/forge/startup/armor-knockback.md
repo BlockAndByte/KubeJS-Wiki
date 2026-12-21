@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/armor-knockback.js`. Restart the server.
 
+## Syntax
+
+`item.setArmorKnockbackResistance(amount)` sets knockback resistance on the selected chestplate.
+
+## Example
+
 ```javascript
 // Change an existing armor item.
 ItemEvents.modification(event => {

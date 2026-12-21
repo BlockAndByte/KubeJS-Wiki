@@ -12,14 +12,14 @@ ArsJS 1.0.0 for Minecraft 1.20.1 Forge.
 
 ## Examples
 
-- [Change player mana](mana.md)
-- [Transfer source to and from a jar](source-jar.md)
 - [Cast a self-healing spell](self-heal.md)
-- [Check glyph and familiar unlocks](glyph-progress.md)
-- [Resolve a spell on a target](target-spell.md)
-- [Remove a potion effect](dispel.md)
 - [Change mana for two players](multiplayer-mana.md)
+- [Change player mana](mana.md)
+- [Check glyph and familiar unlocks](glyph-progress.md)
+- [Register a chestplate with Ars Nouveau](robes.md)
 - [Register a helmet with Ars Nouveau](hood.md)
 - [Register boots with Ars Nouveau](boots.md)
-- [Register a chestplate with Ars Nouveau](robes.md)
 - [Register leggings with Ars Nouveau](leggings.md)
+- [Remove a potion effect](dispel.md)
+- [Resolve a spell on a target](target-spell.md)
+- [Transfer source to and from a jar](source-jar.md)

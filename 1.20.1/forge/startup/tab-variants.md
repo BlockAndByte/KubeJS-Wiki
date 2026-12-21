@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/tab-variants.js`. Restart the server.
 
+## Syntax
+
+`.content(callback)` returns two stacks with different rank data.
+
+## Example
+
 ```javascript
 // Pass the creative tab registry and its callback.
 StartupEvents.registry('creative_mode_tab',event=>{
@@ -28,4 +34,4 @@ The Examples tab contained two sticks with different rank values after the clien
 
 ## Issues
 
-In a separate item registration, the `subtypes()` callback received zero calls and the creative inventory contained only the plain item. Listing variants explicitly in the tab worked. This test covers the creative inventory only.
+> In a separate item registration, the `subtypes()` callback received zero calls and the creative inventory contained only the plain item. Listing variants explicitly in the tab worked. This test covers the creative inventory only.

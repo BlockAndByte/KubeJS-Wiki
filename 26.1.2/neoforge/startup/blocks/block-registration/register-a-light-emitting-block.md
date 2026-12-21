@@ -18,6 +18,16 @@ related:
 
 Use the block registry and set light emission with `.lightLevel()`. The builder accepts a fraction from 0 to 1. Call `.noItem()` to omit the corresponding inventory item.
 
+## Syntax
+
+`event.create(id)`
+
+`id` — The registry name for the new entry.
+
+Builder calls in order — `.lightLevel(0.6)`, `.noItem()`.
+
+## Example
+
 ```javascript
 // Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {
@@ -28,4 +38,4 @@ StartupEvents.registry('block', event => {
 
 ## What it does
 
-Registers a block that emits light at level 9 and has no inventory item. In a test world, place it with `/setblock ~ ~ ~1 kubejs:audit_light`.
+Registers a block that emits light at level 9 and has no inventory item. In a test world, choose an empty space one block toward positive Z and place it with `/setblock ~ ~ ~1 kubejs:audit_light`.

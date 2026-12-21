@@ -10,6 +10,19 @@ examples:
 
 Save this in `kubejs/startup_scripts/detector-id.js`. Restart the server.
 
+## Syntax
+
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'bell_detector'` | The registry name for the new entry. |
+| `type` | `'detector'` | Selects the builder type. |
+
+Builder calls in order — `.detectorId('alarm')`.
+
+## Example
+
 ```javascript
 // Register a block through the block registry.
 StartupEvents.registry('block',event=>{

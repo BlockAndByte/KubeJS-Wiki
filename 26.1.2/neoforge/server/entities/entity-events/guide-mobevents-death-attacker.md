@@ -18,6 +18,21 @@ related:
 
 Save this script before starting the world. Read the server log when a cow dies.
 
+## Syntax
+
+Read `event.source.actual` for the responsible entity and `event.source.immediate` for the direct source. Each example logs whether its value is missing.
+
+`EntityEvents.death(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:cow'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `EntityEvents.death` fires. |
+
+The example reads `event.source` from the callback parameter.
+
+## Example
+
 ```javascript
 // Handle EntityEvents.death with the callback below.
 // Filter, event handler.

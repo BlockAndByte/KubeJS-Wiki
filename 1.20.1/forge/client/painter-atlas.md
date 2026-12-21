@@ -14,9 +14,18 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/painter-atlas.js`
 
+## Syntax
+
+`type: "atlas_texture"`
+
+Supply the atlas PNG in `atlas` and the sprite identifier in `texture`. Inspect object `s`.
+
+## Example
+
 ```javascript
 // Select an atlas texture.
 let t = 0
+// Run the drawing check at the specified client tick.
 ClientEvents.tick(event => {
 	t++
 	if (t === 30) {

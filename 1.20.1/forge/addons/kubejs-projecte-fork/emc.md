@@ -14,9 +14,13 @@ Requires [KubeJS ProjectE Fork 1.0](https://modrinth.com/mod/kubejs-projecte-for
 
 `kubejs/server_scripts/kubejs-projecte-fork_emc.js`
 
-## What it does
+## Syntax
 
-The callback sets `global.emcReady` to true while ProjectE collects EMC settings.
+`ProjectEEvents.setEMC(callback)`
+
+Runs when `ProjectEEvents.setEMC` fires.
+
+## Example
 
 ```javascript
 // Record when ProjectE collects EMC settings.
@@ -24,3 +28,7 @@ ProjectEEvents.setEMC(event => {
 	global.emcReady = true
 })
 ```
+
+## What it does
+
+The callback sets `global.emcReady` to true while ProjectE collects EMC settings.

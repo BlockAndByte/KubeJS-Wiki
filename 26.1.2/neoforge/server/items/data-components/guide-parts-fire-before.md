@@ -18,6 +18,21 @@ related:
 
 Read the result in the server log. Changes apply only to the temporary stack.
 
+On this build the old boolean setter leaves the damage resistance component in place.
+
+## Syntax
+
+The first check asks whether resistance exists. The second asks whether it is absent after setting `stack.fireResistant = false`.
+
+`Item.of(item, properties)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `'minecraft:stick'` | The item ID or stack to use. |
+| `properties` | `{ 'minecraft:damage_resistant': { types: '#minecraft:is_fire' } }` | The values to apply to this stack. |
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {

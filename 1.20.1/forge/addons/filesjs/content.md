@@ -14,9 +14,11 @@ Requires [FilesJS 1.3](https://modrinth.com/mod/filesjs/version/E3cCzPpn).
 
 `kubejs/server_scripts/filesjs_content.js`
 
-## What it does
+## Syntax
 
-The replacement triggers `fileContentChangedSignificantly` at the tested threshold. The log shows `content/true`. Use a disposable test session and close the game afterwards because the watcher can stay active.
+`FilesJS.watchContentChanges(path, threshold)` watches the selected file. This check uses a threshold of `0.1` and logs the result 100 ticks after setup.
+
+## Example
 
 ```javascript
 // Record the first significant change in a separate folder.
@@ -47,3 +49,7 @@ ServerEvents.loaded(event => {
 	})
 })
 ```
+
+## What it does
+
+The replacement triggers `fileContentChangedSignificantly` at the tested threshold. The log shows `content/true`. Use a disposable test session and close the game afterwards because the watcher can stay active.

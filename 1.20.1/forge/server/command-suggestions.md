@@ -12,6 +12,16 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/command-suggestions.js`
 
+## Syntax
+
+`ServerEvents.commandRegistry(callback)`
+
+Runs when `ServerEvents.commandRegistry` fires.
+
+The example reads `event.builtinSuggestions` from the callback parameter.
+
+## Example
+
 ```javascript
 // Access built-in command suggestions.
 ServerEvents.commandRegistry(event => {

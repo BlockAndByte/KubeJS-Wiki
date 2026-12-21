@@ -12,10 +12,18 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/head-texture.js`
 
+## Syntax
+
+`Item.playerHeadFromSkinHash(hash)` takes the texture identifier alone. The example compares owner data with the URL form. The short placeholder does not establish that the texture renders.
+
+## Example
+
 ```javascript
 // Set a head texture by skin hash.
 ServerEvents.loaded(event => {
+	// Use a player name first.
 	const named = Item.playerHead('Alex')
+	// Prepare the test owner UUID.
 	const uuid = Java.loadClass('java.util.UUID').fromString(
 		'00000000-0000-0000-0000-000000000001'
 	)
@@ -23,7 +31,9 @@ ServerEvents.loaded(event => {
 	const custom = Item.playerHead(uuid, 'e30=')
 	// Set a head texture by skin hash.
 	const blank = Item.playerHead(uuid, '')
+	// Use a texture URL.
 	const byUrl = Item.playerHeadFromUrl('https://textures.minecraft.net/texture/abcd')
+	// Compare the hash-only form.
 	const byHash = Item.playerHeadFromSkinHash('abcd')
 	function data(s) {
 		return s.nbt.getCompound('SkullOwner')

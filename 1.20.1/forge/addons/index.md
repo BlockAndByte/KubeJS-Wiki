@@ -36,14 +36,14 @@ Choose an addon for its verified examples.
 <summary>ApotheosisJS<span>Startup events with a test mapping resource</span></summary>
 
 - [ApotheosisJS](apotheosisjs/overview.md)
-- [Set spawner delays and counts](apotheosisjs/spawner-delay.md)
-- [Check whether an item is a gem](apotheosisjs/gem-validation.md)
 - [Assign a registered rarity](apotheosisjs/affix-rarity.md)
-- [Read and set enchantment library points](apotheosisjs/library-points.md)
-- [Enable and disable potion charms](apotheosisjs/charm-state.md)
-- [Observe the socket count](apotheosisjs/socket-count.md)
+- [Check whether an item is a gem](apotheosisjs/gem-validation.md)
 - [Detect loot category registration](apotheosisjs/categories.md)
 - [Detect spawner stat registration](apotheosisjs/stats.md)
+- [Enable and disable potion charms](apotheosisjs/charm-state.md)
+- [Observe the socket count](apotheosisjs/socket-count.md)
+- [Read and set enchantment library points](apotheosisjs/library-points.md)
+- [Set spawner delays and counts](apotheosisjs/spawner-delay.md)
 
 </details>
 
@@ -51,10 +51,10 @@ Choose an addon for its verified examples.
 <summary>Applied KubeJS<span>AE2 compatibility</span></summary>
 
 - [Applied KubeJS](applied-kubejs/overview.md)
+- [Check AE2 and KubeJS availability](applied-kubejs/checks.md)
 - [Find a network after chunk loading](applied-kubejs/discover-grid.md)
 - [Read the amount in ME storage](applied-kubejs/storage-snapshot.md)
 - [Select an inscriber overload](applied-kubejs/inscriber-arguments.md)
-- [Check AE2 and KubeJS availability](applied-kubejs/checks.md)
 
 </details>
 
@@ -62,17 +62,17 @@ Choose an addon for its verified examples.
 <summary>ArsJS<span>Armor builders</span></summary>
 
 - [ArsJS](arsjs/overview.md)
-- [Change player mana](arsjs/mana.md)
-- [Transfer source to and from a jar](arsjs/source-jar.md)
 - [Cast a self-healing spell](arsjs/self-heal.md)
-- [Check glyph and familiar unlocks](arsjs/glyph-progress.md)
-- [Resolve a spell on a target](arsjs/target-spell.md)
-- [Remove a potion effect](arsjs/dispel.md)
 - [Change mana for two players](arsjs/multiplayer-mana.md)
+- [Change player mana](arsjs/mana.md)
+- [Check glyph and familiar unlocks](arsjs/glyph-progress.md)
+- [Register a chestplate with Ars Nouveau](arsjs/robes.md)
 - [Register a helmet with Ars Nouveau](arsjs/hood.md)
 - [Register boots with Ars Nouveau](arsjs/boots.md)
-- [Register a chestplate with Ars Nouveau](arsjs/robes.md)
 - [Register leggings with Ars Nouveau](arsjs/leggings.md)
+- [Remove a potion effect](arsjs/dispel.md)
+- [Resolve a spell on a target](arsjs/target-spell.md)
+- [Transfer source to and from a jar](arsjs/source-jar.md)
 
 </details>
 
@@ -112,10 +112,10 @@ Choose an addon for its verified examples.
 <summary>ClassJS<span>Class creation</span></summary>
 
 - [ClassJS](classjs/overview.md)
+- [Create a type variable builder](classjs/type-variable.md)
+- [Decode a Java field descriptor](classjs/field-descriptor.md)
 - [Define a class at startup](classjs/class.md)
 - [Read the Java class of an item stack](classjs/stack-name.md)
-- [Decode a Java field descriptor](classjs/field-descriptor.md)
-- [Create a type variable builder](classjs/type-variable.md)
 
 </details>
 
@@ -196,8 +196,8 @@ Choose an addon for its verified examples.
 <summary>EntityJS<span>Custom animals</span></summary>
 
 - [EntityJS](entityjs/overview.md)
-- [Set animal properties](entityjs/animal-properties.md)
 - [Register an animal](entityjs/animal.md)
+- [Set animal properties](entityjs/animal-properties.md)
 
 </details>
 
@@ -205,12 +205,12 @@ Choose an addon for its verified examples.
 <summary>EventJS<span>Forge events</span></summary>
 
 - [EventJS](eventjs/overview.md)
-- [Name pigs when they enter a level](eventjs/join.md)
-- [Set a priority for an entity join listener](eventjs/priority.md)
-- [Select the Forge bus for a join listener](eventjs/bus.md)
 - [Listen for entity capability attachment](eventjs/capability.md)
-- [Set a priority for capability attachment](eventjs/genericpriority.md)
+- [Name pigs when they enter a level](eventjs/join.md)
 - [Select the bus for capability attachment](eventjs/genericbus.md)
+- [Select the Forge bus for a join listener](eventjs/bus.md)
+- [Set a priority for an entity join listener](eventjs/priority.md)
+- [Set a priority for capability attachment](eventjs/genericpriority.md)
 
 </details>
 
@@ -218,13 +218,13 @@ Choose an addon for its verified examples.
 <summary>FilesJS<span>Text files</span></summary>
 
 - [FilesJS](filesjs/overview.md)
-- [Check file and directory notifications](filesjs/notifications.md)
-- [Work with text files](filesjs/text-files.md)
 - [Archive a directory of files](filesjs/catalog.md)
-- [Merge two text files](filesjs/merge.md)
 - [Back up a file immediately](filesjs/backup.md)
-- [Detect a large change in a file](filesjs/content.md)
+- [Check file and directory notifications](filesjs/notifications.md)
 - [Check whether a directory watcher stopped](filesjs/relative-watch.md)
+- [Detect a large change in a file](filesjs/content.md)
+- [Merge two text files](filesjs/merge.md)
+- [Work with text files](filesjs/text-files.md)
 
 </details>
 
@@ -248,8 +248,8 @@ Choose an addon for its verified examples.
 <summary>GeckoJS<span>Animated item types</span></summary>
 
 - [GeckoJS](geckojs/overview.md)
-- [Register an animatable item](geckojs/item.md)
 - [Register an animatable hoe](geckojs/hoe.md)
+- [Register an animatable item](geckojs/item.md)
 
 </details>
 
@@ -257,8 +257,8 @@ Choose an addon for its verified examples.
 <summary>GuiJS<span>Custom screens</span></summary>
 
 - [GuiJS](guijs/overview.md)
-- [Register a screen](guijs/register.md)
 - [Build a screen layout](guijs/screen.md)
+- [Register a screen](guijs/register.md)
 
 </details>
 
@@ -411,9 +411,9 @@ Choose an addon for its verified examples.
 <summary>KubeJS CSV<span>CSV columns</span></summary>
 
 - [KubeJS CSV](kubejs-csv/overview.md)
-- [Read CSV rows](kubejs-csv/parse.md)
 - [Format rows as CSV text](kubejs-csv/format.md)
 - [Read back a temporary CSV file](kubejs-csv/temporary-file.md)
+- [Read CSV rows](kubejs-csv/parse.md)
 
 </details>
 
@@ -463,9 +463,9 @@ Choose an addon for its verified examples.
 <summary>ExDeorumKJS<span>Sieving and crushing items</span></summary>
 
 - [ExDeorumKJS](kubejs-ex-deorum/overview.md)
+- [Register a compressed hammer](kubejs-ex-deorum/double-hammer.md)
 - [Register a sieve mesh](kubejs-ex-deorum/sieve-mesh.md)
 - [Register an Ex Deorum hammer](kubejs-ex-deorum/sieve-hammer.md)
-- [Register a compressed hammer](kubejs-ex-deorum/double-hammer.md)
 
 </details>
 
@@ -537,9 +537,9 @@ Choose an addon for its verified examples.
 <summary>KubeJS Kaleidoscope<span>Cooking tools</span></summary>
 
 - [KubeJS Kaleidoscope](kubejs-kaleidoscope/overview.md)
+- [Register a harvest sickle](kubejs-kaleidoscope/harvest-sickle.md)
 - [Register a kitchen knife](kubejs-kaleidoscope/chef-knife.md)
 - [Register a kitchen shovel](kubejs-kaleidoscope/kitchen-spatula.md)
-- [Register a harvest sickle](kubejs-kaleidoscope/harvest-sickle.md)
 
 </details>
 
@@ -579,8 +579,8 @@ Choose an addon for its verified examples.
 <summary>KubeJS + CC Tweaked<span>ComputerCraft integration</span></summary>
 
 - [KubeJS + CC Tweaked](kubejs-pluscc-tweaked/overview.md)
-- [Pack multiple return values](kubejs-pluscc-tweaked/pair.md)
 - [Detect peripheral registration](kubejs-pluscc-tweaked/peripheral.md)
+- [Pack multiple return values](kubejs-pluscc-tweaked/pair.md)
 
 </details>
 
@@ -612,8 +612,8 @@ Choose an addon for its verified examples.
 <summary>KubeJS ProjectE Fork<span>EMC registration</span></summary>
 
 - [KubeJS ProjectE Fork](kubejs-projecte-fork/overview.md)
-- [Detect EMC registration](kubejs-projecte-fork/emc.md)
 - [Change a player’s EMC balance](kubejs-projecte-fork/balance.md)
+- [Detect EMC registration](kubejs-projecte-fork/emc.md)
 
 </details>
 
@@ -623,9 +623,9 @@ Choose an addon for its verified examples.
 - [KubeJS Sanity](kubejs-sanity/overview.md)
 - [Adjust player sanity](kubejs-sanity/sanity-level.md)
 - [Compare sanity values for two players](kubejs-sanity/multiplayer-precision.md)
+- [Register a sanity chestplate](kubejs-sanity/quiet-coat.md)
 - [Register a sanity helmet](kubejs-sanity/quiet-hood.md)
 - [Register sanity boots](kubejs-sanity/quiet-boots.md)
-- [Register a sanity chestplate](kubejs-sanity/quiet-coat.md)
 - [Register sanity leggings](kubejs-sanity/quiet-leggings.md)
 
 </details>
@@ -650,9 +650,9 @@ Choose an addon for its verified examples.
 <summary>KubeJS TFC<span>Tool builders</span></summary>
 
 - [KubeJS TFC](kubejs-tfc/overview.md)
+- [Register a prospecting pick](kubejs-tfc/sample-prop.md)
 - [Register a TerraFirmaCraft chisel](kubejs-tfc/sample-chisel.md)
 - [Register a TerraFirmaCraft hoe](kubejs-tfc/sample-hoe.md)
-- [Register a prospecting pick](kubejs-tfc/sample-prop.md)
 
 </details>
 
@@ -773,8 +773,8 @@ Choose an addon for its verified examples.
 <summary>MoreJS<span>Brewing recipes</span></summary>
 
 - [MoreJS](morejs/overview.md)
-- [Look up farmer trades](morejs/farmer-trades.md)
 - [Change a brewing ingredient](morejs/brewing.md)
+- [Look up farmer trades](morejs/farmer-trades.md)
 
 </details>
 
@@ -825,8 +825,8 @@ Choose an addon for its verified examples.
 
 - [PMMO JS](pmmo-js/overview.md)
 - [Adjust mining experience](pmmo-js/mining-xp.md)
-- [Share XP with a party](pmmo-js/party-invite.md)
 - [Read mining experience](pmmo-js/mining.md)
+- [Share XP with a party](pmmo-js/party-invite.md)
 
 </details>
 
@@ -858,11 +858,11 @@ Choose an addon for its verified examples.
 <summary>ProbeJS<span>Editor declarations</span></summary>
 
 - [ProbeJS](probejs/overview.md)
+- [Event registration and delivery](probejs/listeners.md)
 - [Find generated KubeJS declarations](probejs/types.md)
 - [Global names by script folder](probejs/globals.md)
-- [Registry builder types](probejs/builders.md)
-- [Event registration and delivery](probejs/listeners.md)
 - [Recipe constructor arguments](probejs/constructors.md)
+- [Registry builder types](probejs/builders.md)
 
 </details>
 
@@ -878,9 +878,9 @@ Choose an addon for its verified examples.
 <summary>Pufferfish Skills JS<span>Experience lookup</span></summary>
 
 - [Pufferfish Skills JS](pufferfishskillsjs/overview.md)
-- [Set and spend skill points](pufferfishskillsjs/garden-points.md)
-- [Read experience costs by level](pufferfishskillsjs/level-cost.md)
 - [Check for an experience ID](pufferfishskillsjs/experience.md)
+- [Read experience costs by level](pufferfishskillsjs/level-cost.md)
+- [Set and spend skill points](pufferfishskillsjs/garden-points.md)
 
 </details>
 
@@ -912,10 +912,10 @@ Choose an addon for its verified examples.
 <summary>Recipe Stages JS<span>Stage assignments with a classpath correction</span></summary>
 
 - [Recipe Stages JS](recipe-stages-js/overview.md)
-- [Assign a stage to one recipe](recipe-stages-js/recipe.md)
-- [Assign a stage to several recipes](recipe-stages-js/recipes.md)
 - [Assign a stage to one item](recipe-stages-js/item.md)
+- [Assign a stage to one recipe](recipe-stages-js/recipe.md)
 - [Assign a stage to several items](recipe-stages-js/items.md)
+- [Assign a stage to several recipes](recipe-stages-js/recipes.md)
 
 </details>
 
@@ -931,10 +931,10 @@ Choose an addon for its verified examples.
 <summary>RevelationaryJS<span>Item disguises</span></summary>
 
 - [RevelationaryJS](revelationaryjs/overview.md)
-- [Reveal disguised item icons](revelationaryjs/disguise-icons.md)
 - [Detect revelation registration](revelationaryjs/registration.md)
 - [Register an item disguise](revelationaryjs/cloak-item.md)
 - [Register an item disguise from JSON](revelationaryjs/json-disguise.md)
+- [Reveal disguised item icons](revelationaryjs/disguise-icons.md)
 
 </details>
 
@@ -975,8 +975,8 @@ Choose an addon for its verified examples.
 <summary>TConstructJS<span>Modifier and material events</span></summary>
 
 - [TConstructJS](tconstructjs/overview.md)
-- [Detect modifier registration](tconstructjs/modifiers.md)
 - [Detect material definitions](tconstructjs/materials.md)
+- [Detect modifier registration](tconstructjs/modifiers.md)
 
 </details>
 
@@ -993,8 +993,8 @@ Choose an addon for its verified examples.
 <summary>Theurgy KubeJS<span>Alchemical items</span></summary>
 
 - [Theurgy KubeJS](theurgy-kubejs/overview.md)
-- [Register alchemical sulfur](theurgy-kubejs/sulfur.md)
 - [Register alchemical niter](theurgy-kubejs/niter.md)
+- [Register alchemical sulfur](theurgy-kubejs/sulfur.md)
 
 </details>
 

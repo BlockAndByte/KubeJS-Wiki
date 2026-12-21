@@ -16,6 +16,12 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`Ingredient.withData(items, components)` tests a component requirement. The second filter adds `true` for strict matching.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
@@ -24,10 +30,10 @@ ServerEvents.loaded(event => {
 	const hoe = Item.of('minecraft:diamond_hoe', { 'minecraft:damage': 7 })
 	// Set the initial damage value.
 	const damage = { 'minecraft:damage': 7 }
-	// Store the with data result in a.
+	// Check the requested component without strict matching.
 	// Ingredients, component requirements.
 	const a = Ingredient.withData(['minecraft:diamond_hoe'], damage)
-	// Store the with data result in b.
+	// Repeat with strict matching enabled.
 	// Ingredients, component requirements, strict matching.
 	const b = Ingredient.withData(['minecraft:diamond_hoe'], damage, true)
 	console.info(

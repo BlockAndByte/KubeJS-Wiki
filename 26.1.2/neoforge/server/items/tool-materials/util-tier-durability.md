@@ -16,6 +16,12 @@ related:
 
 Use `uses` on a `MutableToolTier`. For a `MutableToolMaterial`, use [`durability`](util-material-durability.md). Read the result in the server log.
 
+## Syntax
+
+Read `iron.uses` on a local copy of the iron tier.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {

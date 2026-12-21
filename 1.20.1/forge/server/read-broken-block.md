@@ -12,6 +12,19 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/read-broken-block.js`
 
+## Syntax
+
+`BlockEvents.broken(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:oak_planks'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `BlockEvents.broken` fires. |
+
+The example reads `event.block` from the callback parameter.
+
+## Example
+
 ```javascript
 // The first argument selects the block. The function handles matching events.
 BlockEvents.broken('minecraft:oak_planks', event =>
@@ -25,4 +38,4 @@ In the break callback, `event.block.id` identified the oak planks. A new `level.
 
 ## Issues
 
-A block reference read before the break still reported planks afterward. Fetch the position again before deciding whether the space is empty.
+> A block reference read before the break still reported planks afterward. Fetch the position again before deciding whether the space is empty.

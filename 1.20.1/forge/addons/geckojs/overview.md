@@ -12,5 +12,5 @@ GeckoJS 2001forge-1.5.0 for Minecraft 1.20.1 Forge.
 
 ## Examples
 
-- [Register an animatable item](item.md)
 - [Register an animatable hoe](hoe.md)
+- [Register an animatable item](item.md)

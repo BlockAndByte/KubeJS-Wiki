@@ -14,6 +14,16 @@ section: Addons
 
 Read the KubeCurios damage filter through its Java helper.
 
+## Syntax
+
+`PlayerEvents.loggedIn(callback)`
+
+Receives the login event for the player who joined.
+
+`damageFilter.parse('#minecraft:is_fire')`
+
+## Example
+
 ```javascript
 // Check two filter forms when a player joins.
 PlayerEvents.loggedIn(event => {

@@ -14,6 +14,12 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`line.forEach(callback)` visits the root and its sibling. Reading `part.string` at the root includes the sibling text.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
@@ -28,4 +34,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Visits the root and then its sibling. The root’s `getString()` already includes the sibling, so the log reads `AB, B`.
+Visits the root and then its sibling. The root’s `.string` already includes the sibling, so the log reads `AB, B`.

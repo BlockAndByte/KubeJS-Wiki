@@ -12,6 +12,19 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/tool-broken.js`
 
+## Syntax
+
+`ItemEvents.destroyed(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:wooden_pickaxe'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `ItemEvents.destroyed` fires. |
+
+The example reads `event.item` from the callback parameter.
+
+## Example
+
 ```javascript
 // The first argument selects the item. The function handles matching events.
 ItemEvents.destroyed('minecraft:wooden_pickaxe', event =>

@@ -12,6 +12,12 @@ section: Addons
 
 **Folder** [`kubejs/server_scripts/`](../../server/index.md)
 
+## Syntax
+
+Use `table.clear()` to remove the original pools. `table.createPool(callback)` builds one replacement pool that rolls once.
+
+## Example
+
 ```javascript
 LootJS.lootTables(event => {
 	// Store the loot table result in table.

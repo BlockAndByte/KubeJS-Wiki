@@ -12,6 +12,16 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/decorate-chat.js`
 
+## Syntax
+
+`PlayerEvents.decorateChat(callback)`
+
+Runs when `PlayerEvents.decorateChat` fires.
+
+The example reads `event.message` from the callback parameter.
+
+## Example
+
 ```javascript
 // Read chat before delivery.
 PlayerEvents.decorateChat(event =>

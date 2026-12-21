@@ -16,10 +16,16 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`DataMap.of(registry, key)` retrieves the map. `DataMap.typeOf(registry, key)` retrieves its type. Both calls use the registry first.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the of result in items.
+	// Open the item registry.
 	const items = Registry.of('minecraft:item')
 	// Store the key identifier for use below.
 	const key = 'neoforge:compostables'

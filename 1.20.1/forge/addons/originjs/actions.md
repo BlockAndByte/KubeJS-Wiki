@@ -14,9 +14,11 @@ Requires [OriginJS 1.20.1-2.2](https://www.curseforge.com/minecraft/mc-mods/orig
 
 `kubejs/server_scripts/originjs_actions.js`
 
-## What it does
+## Syntax
 
-The entity, item and block action registries each contained a registered entry with Origins and Caelus installed. The example prints their sizes.
+Read `entries.size()` on each registry in `OriginjsRegisters` to count the available actions by type.
+
+## Example
 
 ```javascript
 // Inspect the action registries after the server starts.
@@ -28,3 +30,7 @@ ServerEvents.loaded(event => {
 	console.info(registries.BLOCK_ACTIONS.entries.size())
 })
 ```
+
+## What it does
+
+The entity, item and block action registries each contained a registered entry with Origins and Caelus installed. The example prints their sizes.

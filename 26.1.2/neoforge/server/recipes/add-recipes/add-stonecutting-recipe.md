@@ -17,6 +17,19 @@ related:
 
 Use `event.stonecutting` with the vanilla stone bricks recipe. The script removes the existing entry and registers it again under the same vanilla recipe ID.
 
+## Syntax
+
+`event.stonecutting(output, input)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `output` | `'minecraft:stone_bricks'` | The item or stack produced by the recipe. |
+| `input` | `'minecraft:stone'` | The ingredient to process. |
+
+`.id(id)` — Sets the recipe ID.
+
+## Example
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
@@ -39,7 +52,7 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-Cuts one stone into one stone bricks item.
+Cuts one block of stone into one block of stone bricks.
 
 ## Modifiers
 

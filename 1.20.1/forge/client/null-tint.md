@@ -12,9 +12,16 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/null-tint.js`
 
+## Syntax
+
+`item.getColor(stack, index)` queries one tint layer. Compare the null return for layer zero with the explicit color for layer one.
+
+## Example
+
 ```javascript
 // Leave a tint layer unchanged.
 let t = 0
+// Wait for the client tick counter before inspecting the result.
 ClientEvents.tick(event => {
 	if (++t === 24) {
 		var Block = Java.loadClass('dev.latvian.mods.kubejs.client.BlockTintFunctionWrapper')

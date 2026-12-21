@@ -16,6 +16,21 @@ After joining, send `Client.player.sendData('give')` once from a client tick han
 
 `kubejs/server_scripts/eating-sides.js`
 
+The setup replaces the held item, sets hunger to 10, disables mob spawning and changes the difficulty to Normal. Use a disposable world.
+
+## Syntax
+
+`ItemEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:apple'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `ItemEvents.rightClicked` fires. |
+
+`event.server.runCommandSilent('gamerule doMobSpawning false')`
+
+## Example
+
 ```javascript
 // Choose where to listen for eating.
 let clicks = 0,
@@ -26,6 +41,7 @@ ItemEvents.rightClicked('minecraft:apple', event => clicks++)
 ItemEvents.foodEaten('minecraft:apple', event => eats++)
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('give', event => {
+	// Set up the player who sent the request.
 	const p = event.player
 
 	event.server.runCommandSilent('gamerule doMobSpawning false')
@@ -40,6 +56,7 @@ NetworkEvents.dataReceived('give', event => {
 })
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('check', event => {
+	// Read the sender after eating.
 	const p = event.player
 	console.info(
 		'server ' +

@@ -10,6 +10,16 @@ examples:
 
 Save this in `kubejs/startup_scripts/particle-type.js`. Restart the server.
 
+## Syntax
+
+`event.create(id)`
+
+`id` — The registry name for the new entry.
+
+Builder calls in order — `.overrideLimiter(true)`.
+
+## Example
+
 ```javascript
 // Select the particle type registry and create a type with the override enabled.
 StartupEvents.registry('particle_type', event => event.create('puff').overrideLimiter(true))

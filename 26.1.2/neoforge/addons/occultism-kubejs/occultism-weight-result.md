@@ -14,6 +14,12 @@ section: Addons
 
 Set quantity and weight separately.
 
+## Syntax
+
+`WeightedRecipeResult.of(item, count, weight)` keeps stack size and selection weight separate. The example supplies two sticks with weight five.
+
+## Example
+
 ```javascript
 // Run once on the first player tick after the script loads.
 let weightresultChecked = false

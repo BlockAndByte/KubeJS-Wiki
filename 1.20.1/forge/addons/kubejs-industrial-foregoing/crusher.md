@@ -14,9 +14,11 @@ Requires [KubeJS Industrial Foregoing 1.0](https://www.curseforge.com/minecraft/
 
 `kubejs/server_scripts/kubejs-industrial-foregoing_crusher.js`
 
-## What it does
+## Syntax
 
-The recipe manager contained `kubejs:gravel_sand` and no longer contained the original recipe. Both tests included Patchouli and logged the same Industrial Foregoing advancement error for `forge:plastic`.
+`event.recipes.industrialforegoing.crusher(input, output)` accepts gravel from the Forge tag and returns sand.
+
+## Example
 
 ```javascript
 // Recreate the gravel-to-sand recipe in the Industrial Foregoing crusher.
@@ -27,3 +29,7 @@ ServerEvents.recipes(event => {
 	event.recipes.industrialforegoing.crusher('#forge:gravel', 'minecraft:sand').id('kubejs:gravel_sand')
 })
 ```
+
+## What it does
+
+The recipe manager contained `kubejs:gravel_sand` and no longer contained the original recipe. The separate `forge:plastic` advancement error also appeared in the control run with Patchouli installed.

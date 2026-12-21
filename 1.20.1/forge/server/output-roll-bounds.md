@@ -12,16 +12,28 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/output-roll-bounds.js`
 
+## Syntax
+
+`initial.withRolls(min, max)`
+
+Supply the lower and upper bounds or a single fixed value. Read `roll` for the stored bounds, chance and item ID.
+
+## Example
+
 ```javascript
 // Set output roll bounds.
 ServerEvents.loaded(event => {
+	// Load the output factory.
 	const Output = Java.loadClass('dev.latvian.mods.kubejs.item.OutputItem')
+	// Load the input factory.
 	const Input = Java.loadClass('dev.latvian.mods.kubejs.item.InputItem')
 	// Set output roll bounds.
 	const initial = Output.of(Item.of('minecraft:diamond_hoe'), 0.5)
 	// Set output roll bounds.
 	const range = initial.withRolls(2, 5)
+	// Set both roll bounds to three.
 	const fixed = initial.withRolls(3)
+	// Prepare a counted input.
 	const input = Input.of('2x minecraft:stick')
 	console.info(
 		'roll ' +

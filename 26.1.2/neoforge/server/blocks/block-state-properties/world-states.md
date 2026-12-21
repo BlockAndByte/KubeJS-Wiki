@@ -16,21 +16,36 @@ related:
 
 Right-click an oak log with your main hand. Read the result in the server log.
 
+## Syntax
+
+Save `block.blockState` before assigning the changed state. `block.setBlockState(state, flags)` restores the saved state.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:oak_log'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`block.setBlockState(state, 3)` State, flags.
+
+## Example
+
 ```javascript
 // Match minecraft:oak_log, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:oak_log', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.
 	const block = event.block
-	// Store the pos result in pos.
+	// Read the block position.
 	const pos = block.pos
-	// Store the level result in level.
+	// Get the level containing the block.
 	const level = block.level
-	// Store the block state result in state.
+	// Save the original log state for restoration.
 	const state = block.blockState
 	// State, properties.
 	block.blockState = Block.withProperties(state, { axis: 'x' })
-	// Store the get result in axis.
+	// Read the axis after changing the log.
 	const axis = level.getBlock(pos).properties.get('axis')
 	// State, flags.
 	block.setBlockState(state, 3)

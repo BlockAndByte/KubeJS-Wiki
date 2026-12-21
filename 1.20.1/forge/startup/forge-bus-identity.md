@@ -12,10 +12,18 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `kubejs/startup_scripts/forge-bus-identity.js`
 
+## Syntax
+
+`ForgeEvents.eventBus()` returns the regular event bus. Compare it with the mod lifecycle bus.
+
+## Example
+
 ```javascript
 // The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('item', event => {
+	// Read the runtime event bus.
 	const regular = ForgeEvents.eventBus()
+	// Compare the mod lifecycle bus.
 	const lifecycle = ForgeModEvents.eventBus()
 	console.info(
 		'buses ' +
@@ -30,4 +38,4 @@ StartupEvents.registry('item', event => {
 
 ## Issues
 
-Calling the legacy `onForgeEvent()` inside `StartupEvents.postInit` stopped the dedicated server during startup. Register gameplay listeners with `ForgeEvents.onEvent()` in a startup script.
+> Calling the legacy `onForgeEvent()` inside `StartupEvents.postInit` stopped the dedicated server during startup. Register gameplay listeners with `ForgeEvents.onEvent()` in a startup script.

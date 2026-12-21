@@ -14,6 +14,12 @@ section: Addons
 
 Register a cell that supplies two resources. Restart Minecraft after saving the script.
 
+## Syntax
+
+Pass the apple and water keys to `.setKeys(keys)` on the `meinfinitycell:infinities_cell` builder. Use `.setNeedTip(true)` for the tooltip check.
+
+## Example
+
 ```javascript
 // Register a cell that supplies an item and a fluid.
 // Target the item registry and use the callback to register entries.

@@ -14,6 +14,21 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+`.farmersCanPlant()` adds the seed to the villager planting tag. The check reads the tag without observing a farmer planting.
+
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_crop_plant'` | The registry name for the new entry. |
+| `type` | `'crop'` | Selects the builder type. |
+
+Builder calls in order — `.farmersCanPlant()`.
+
+## Example
+
 ```javascript
 // Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {

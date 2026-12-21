@@ -14,6 +14,12 @@ section: Addons
 
 Use the research handler directly when both Thaumaturge integrations are present.
 
+## Syntax
+
+Call `event.getCategory(id)` in the KubeThaum research callback when the world opens. The example checks for a non-null Alchemy category.
+
+## Example
+
 ```javascript
 // Select the KubeThaum handler by its Java class.
 const onResearch = Java.loadClass('org.bmp.kubethaum.ThaumaturgeEvents').RESEARCH

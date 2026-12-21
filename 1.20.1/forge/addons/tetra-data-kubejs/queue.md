@@ -14,9 +14,13 @@ Requires [Tetra Data KubeJS 1.3.3](https://www.curseforge.com/minecraft/mc-mods/
 
 `kubejs/server_scripts/tetra-data-kubejs_queue.js`
 
-## What it does
+## Syntax
 
-The server event sets `global.tetraQueued` to true.
+`hp_TetraDataEvents.queue(callback)`
+
+Runs when `hp_TetraDataEvents.queue` fires.
+
+## Example
 
 ```javascript
 // Detect the Tetra queue phase.
@@ -24,3 +28,7 @@ hp_TetraDataEvents.queue(event => {
 	global.tetraQueued = true
 })
 ```
+
+## What it does
+
+The server event sets `global.tetraQueued` to true.

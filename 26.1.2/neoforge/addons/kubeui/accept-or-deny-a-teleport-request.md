@@ -11,4 +11,4 @@ section: Addons
 
 Accepting a teleport request moved the connected requester to the simulated recipient’s location. Accepting the same request again returned an empty name.
 
-A denied teleport request could not be accepted. Accepting a fresh request moved the requester and consumed the request. Another request expired after a wait of more than 60 seconds.
+Denying a request removed it from the pending list, so it could no longer be accepted. Another request expired after a wait of more than 60 seconds.

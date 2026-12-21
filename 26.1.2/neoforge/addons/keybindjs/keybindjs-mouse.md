@@ -14,6 +14,16 @@ section: Addons
 
 Register a mouse button with KeyBindJS and keep the click available to another handler.
 
+## Syntax
+
+`KeyBindJSEvents.register(callback)`
+
+Runs when `KeyBindJSEvents.register` fires.
+
+`event.createMouse('key.audit.actions', 5, 'minecraft:movement', false)` Name, mouse button, category, consume click.
+
+## Example
+
 ```javascript
 // Disable automatic click consumption for this mapping
 KeyBindJSEvents.register(event => {

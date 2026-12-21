@@ -14,12 +14,18 @@ Requires [ClassJS 0.1-alpha.6](https://modrinth.com/mod/classjs/version/5Ofxu8pt
 
 `kubejs/startup_scripts/classjs_type-variable.js`
 
-## What it does
+## Syntax
 
-The letter E names the type variable. The log shows `TypeVarBuilder`, the class of the builder returned by the call.
+`SignatureUtils.typeVariableBuilder('E')` Create a type variable called E and inspect the returned builder.
+
+## Example
 
 ```javascript
 // Create a type variable called E and inspect the returned builder.
 const typevarResult = SignatureUtils.typeVariableBuilder('E').getClass().getSimpleName()
 console.info('typevar ' + typevarResult)
 ```
+
+## What it does
+
+The letter E names the type variable. The log shows `TypeVarBuilder`, the class of the builder returned by the call.

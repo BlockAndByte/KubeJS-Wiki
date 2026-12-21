@@ -18,7 +18,20 @@ related:
 
 Use `event.shapeless` to recreate two vanilla recipes. Birch planks use one ingredient slot. Mushroom stew uses three separate slots, which can be arranged in any order. Each script preserves the original recipe ID.
 
+## Syntax
+
+`event.shapeless(output, ingredients)`
+
+| Argument | Birch planks | Mushroom stew |
+| --- | --- | --- |
+| `output` | Four birch planks | One bowl of mushroom stew |
+| `ingredients` | One item in `#minecraft:birch_logs` | A brown mushroom, a red mushroom and a bowl in separate slots |
+
+Use `.group('planks')` to group the planks in the recipe book. Both examples use `.id(id)` to restore the original recipe ID.
+
 ## Birch planks
+
+### Example
 
 ```javascript
 // Run this handler when the server loads or reloads recipes.
@@ -27,8 +40,7 @@ ServerEvents.recipes(event => {
 	const id = 'minecraft:birch_planks'
 	// Remove the entries matching this filter.
 	event.remove({ id })
-	// Add a shapeless recipe using the output and ingredients below.
-	// Result, ingredients in any order.
+	// Craft four birch planks from one log in the birch logs tag.
 	event.shapeless('4x minecraft:birch_planks', ['#minecraft:birch_logs']).group('planks').id(id)
 })
 ```
@@ -43,6 +55,8 @@ Crafts four birch planks from any item in the birch logs tag.
 
 ## Mushroom stew
 
+### Example
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
@@ -50,8 +64,7 @@ ServerEvents.recipes(event => {
 	const id = 'minecraft:mushroom_stew'
 	// Remove the entries matching this filter.
 	event.remove({ id })
-	// Add a shapeless recipe using the output and ingredients below.
-	// Result, ingredients in any order.
+	// Craft one stew using both mushrooms and the bowl in any order.
 	event.shapeless(
 		'minecraft:mushroom_stew',
 		[
@@ -70,6 +83,8 @@ ServerEvents.recipes(event => {
 ### What it does
 
 Crafts one mushroom stew from one brown mushroom, one red mushroom, and one bowl.
+
+## Repeated ingredients
 
 You can specify a repeated ingredient with a count, such as `'2x minecraft:red_dye'`. The recipe requires two occupied slots for that dye. A stack of two dye in a single slot does not satisfy both slots.
 

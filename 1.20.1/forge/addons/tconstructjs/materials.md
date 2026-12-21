@@ -14,9 +14,13 @@ Requires [TConstructJS 1.0.6](https://www.curseforge.com/minecraft/mc-mods/tcons
 
 `kubejs/server_scripts/tconstructjs_materials.js`
 
-## What it does
+## Syntax
 
-The server callback sets `global.materialsReady` to true when material definitions are collected.
+`TConJSEvents.materialDefinition(callback)`
+
+Runs when `TConJSEvents.materialDefinition` fires.
+
+## Example
 
 ```javascript
 // Record when material definitions are collected.
@@ -24,3 +28,7 @@ TConJSEvents.materialDefinition(event => {
 	global.materialsReady = true
 })
 ```
+
+## What it does
+
+The server callback sets `global.materialsReady` to true when material definitions are collected.

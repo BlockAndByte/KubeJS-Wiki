@@ -10,6 +10,21 @@ examples:
 
 Save this in `kubejs/server_scripts/add-campfire.js`. Start the server.
 
+## Syntax
+
+`event.campfireCooking(output, input, experience, ticks)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `output` | `'minecraft:cooked_cod'` | The item or stack produced by the recipe. |
+| `input` | `'minecraft:cod'` | The ingredient to process. |
+| `experience` | `0.35` | Experience value stored on the recipe. |
+| `ticks` | `600` | Processing time in game ticks. |
+
+`.id('kubejs:cod')` — Sets the recipe ID.
+
+## Example
+
 ```javascript
 // Register a campfire recipe.
 ServerEvents.recipes(event => {
@@ -20,4 +35,4 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-Cod matched and produced cooked cod. The recipe stores 0.35 XP and 600 ticks. Dirt did not match.
+This script adds a recipe under a new ID and leaves the vanilla recipe in place. Cod matched and produced cooked cod. The recipe stores 0.35 XP and 600 ticks. Dirt did not match.

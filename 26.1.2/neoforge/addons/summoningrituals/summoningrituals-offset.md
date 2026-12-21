@@ -14,6 +14,12 @@ section: Addons
 
 Set the item output two blocks above the altar. Use this flint and steel example on its own.
 
+## Syntax
+
+`.offset([x, y, z])` sets the output position relative to the altar. A positive Y offset moves it up.
+
+## Example
+
 ```javascript
 // Set the item output two blocks above the altar.
 ServerEvents.recipes(event => {

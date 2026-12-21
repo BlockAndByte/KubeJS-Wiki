@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/remove-food.js`. Restart the server.
 
+## Syntax
+
+`item.overrideFood(null)` removes the existing food properties.
+
+## Example
+
 ```javascript
 // Handle modifications to existing items.
 ItemEvents.modification(event => {

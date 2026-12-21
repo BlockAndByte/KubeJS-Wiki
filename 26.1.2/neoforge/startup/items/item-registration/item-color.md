@@ -16,6 +16,12 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+`.barColor(callback)` takes a function that receives the stack and returns a KubeJS color. Here `Color.rgba(red, green, blue, alpha)` supplies opaque green.
+
+## Example
+
 ```javascript
 // Target the item registry and use the callback to register entries.
 StartupEvents.registry('item', event => {

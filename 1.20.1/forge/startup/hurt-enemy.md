@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/startup_scripts/hurt-enemy.js`. Restart the server.
 
+Run one example per registry ID. Other articles reuse this ID with different callbacks.
+
+## Syntax
+
+`.hurtEnemy(callback)` gives the handler access to the target and weapon stack.
+
+## Example
+
 ```javascript
 // Select the item registry and supply a callback.
 StartupEvents.registry('item', event => {

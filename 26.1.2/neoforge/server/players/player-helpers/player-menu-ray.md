@@ -18,6 +18,21 @@ related:
 
 Right-click a light gray concrete with your main hand. Read the result in the server log.
 
+## Syntax
+
+`player.rayTraceEntity(distance, filter)` searches up to five blocks for a chicken here. A match alone does not prove the path is unobstructed.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:light_gray_concrete'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`event.hand.name()`
+
+## Example
+
 ```javascript
 // Match minecraft:light_gray_concrete, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:light_gray_concrete', event => {

@@ -14,6 +14,19 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+`.modifyAttribute(attributeId, modifierId, amount, operation)` targets maximum health. The second ID identifies this particular modifier.
+
+`StartupEvents.registry(registry, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `registry` | `'mob_effect'` | Selects the registry to work with. |
+| `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
+
+## Example
+
 ```javascript
 // Target the mob_effect registry and use the callback to register entries.
 StartupEvents.registry('mob_effect', event => {

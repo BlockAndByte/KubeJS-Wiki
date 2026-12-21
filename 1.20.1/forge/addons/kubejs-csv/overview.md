@@ -12,6 +12,6 @@ KubeJS CSV 1.0.0 for Minecraft 1.20.1 Forge.
 
 ## Examples
 
-- [Read CSV rows](parse.md)
 - [Format rows as CSV text](format.md)
 - [Read back a temporary CSV file](temporary-file.md)
+- [Read CSV rows](parse.md)

@@ -10,6 +10,19 @@ examples:
 
 Save this in `kubejs/startup_scripts/dust-color.js`. Restart the server.
 
+## Syntax
+
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'powder'` | The registry name for the new entry. |
+| `type` | `'falling'` | Selects the builder type. |
+
+Builder calls in order — `.dustColor(0xff0000)`.
+
+## Example
+
 ```javascript
 // Register blocks in the block registry.
 StartupEvents.registry('block',event=>{

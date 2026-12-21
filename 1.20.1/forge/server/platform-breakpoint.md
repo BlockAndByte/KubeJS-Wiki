@@ -12,14 +12,25 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/platform-breakpoint.js`
 
+## Syntax
+
+`Platform.breakpoint(...values)` logs the supplied arguments together.
+
+## Example
+
 ```javascript
 // Log several values together.
 ServerEvents.loaded(event => {
+	// Load the console class.
 	const Logger = Java.loadClass('dev.latvian.mods.kubejs.util.ConsoleJS')
+	// Access log levels.
 	const Kind = Java.loadClass('dev.latvian.mods.kubejs.util.LogType')
+	// Load the sample exception type.
 	const Problem = Java.loadClass('dev.latvian.mods.kubejs.recipe.RecipeExceptionJS')
+	// Prepare an isolated logger.
 	const custom = Java.createConsole('NotesProbe')
 	custom.setCapturingErrors(true)
+	// Create the warning cause.
 	const cause = new Problem('test value')
 	// Log several values together.
 	const w = custom.warn('Missing', cause)

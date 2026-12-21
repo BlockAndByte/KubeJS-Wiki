@@ -14,9 +14,18 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/painter-children.js`
 
+## Syntax
+
+`type: 'screen_group'`
+
+Define named objects inside `children`. Here the group contains the diamond hoe.
+
+## Example
+
 ```javascript
 // Group Painter objects.
 let t = 0
+// Run the drawing check at the specified client tick.
 ClientEvents.tick(event => {
 	t++
 	if (t === 30) {

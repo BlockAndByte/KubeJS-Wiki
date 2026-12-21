@@ -12,12 +12,22 @@ examples:
 
 Save the following files before starting Minecraft. Restart after changing startup scripts.
 
+## Syntax
+
+`b.replaceOutput(recipe, mid, match, replacement)`
+
+Supply the recipe context and the value after input replacement. Match the diamond hoe and substitute an iron hoe.
+
+## Examples
+
 `kubejs/startup_scripts/component-output.js`
 
 ```javascript
 // Prepare the startup bindings for this example.
 StartupEvents.recipeSchemaRegistry(event => {
+	// Access the item component factories.
 	const parts = event.components
+	// Load the component class that builds the pair.
 	const Components = Java.loadClass(
 		'dev.latvian.mods.kubejs.recipe.component.RecipeComponent'
 	)
@@ -36,12 +46,14 @@ StartupEvents.recipeSchemaRegistry(event => {
 ServerEvents.recipes(event => {
 	// Replace a compound component output.
 	event.forEachRecipe({ id: 'minecraft:diamond_hoe' }, recipe => {
+		// Use the material and product fields declared at startup.
 		const b = global.pair
 		// Replace a compound component output.
 		const value = b.read(recipe, {
 			material: 'minecraft:diamond',
 			product: 'minecraft:diamond_hoe'
 		})
+		// Compare two inputs and two outputs before changing either field.
 		const before = [
 			// Replace a compound component output.
 			b.isInput(recipe, value, 'minecraft:diamond'),
@@ -79,4 +91,4 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-The product matched the diamond hoe and rejected the iron hoe before replacement. Calling `replaceOutput()` changed the product to an iron hoe. The component reported that the value had changed. An item, array, choice, mapped value and named field all matched and replaced a diamond hoe with an iron hoe. A pair built with `and()` and a boolean left the diamond hoe unchanged. An output entry matched the diamond hoe and rejected the iron hoe until the replacement ran.
+The original product matched the diamond hoe and rejected the iron hoe. The serialized product became an iron hoe and the component reported a change.

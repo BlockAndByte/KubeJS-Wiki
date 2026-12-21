@@ -14,11 +14,18 @@ section: Addons
 
 Use an advanced oak beehive with a diamond bee. The script checks the bee type before adding a bonus.
 
+## Syntax
+
+Call `event.addOutput(stack)` in `ProductiveBeesEvents.hiveProduce` after filtering by bee ID. This appends the diamond.
+
+## Example
+
 ```javascript
 // Add a bonus drop when a diamond bee produces hive output.
 ProductiveBeesEvents.hiveProduce(event => {
 	// Keep the original outputs and append one diamond.
 	if (String(event.beeId) === 'productivebees:gems/diamond') {
+		// Append one diamond to the existing hive products.
 		event.addOutput(Item.of('minecraft:diamond'))
 	}
 })

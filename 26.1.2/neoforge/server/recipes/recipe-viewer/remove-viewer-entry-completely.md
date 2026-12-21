@@ -14,6 +14,28 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`RecipeViewerEvents.removeEntriesCompletely(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'item'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `RecipeViewerEvents.removeEntriesCompletely` fires. |
+
+`event.remove('minecraft:gravel')`
+
+`RecipeViewerEvents.removeEntriesCompletely(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'fluid'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `RecipeViewerEvents.removeEntriesCompletely` fires. |
+
+`event.remove('minecraft:water')`
+
+## Examples
+
 ```javascript
 // Handle RecipeViewerEvents.removeEntriesCompletely with the callback below.
 // Type, viewer callback.

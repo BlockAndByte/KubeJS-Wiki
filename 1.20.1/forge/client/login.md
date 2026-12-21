@@ -12,9 +12,18 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/login.js`
 
+## Syntax
+
+`ClientEvents.loggedIn(callback)`
+
+Listen for the local player joining a world.
+
+## Example
+
 ```javascript
 // Detect a client login.
 let joined = false
+// Record the login and print a confirmation.
 ClientEvents.loggedIn(event => {
 	joined = true
 	console.info('client join')

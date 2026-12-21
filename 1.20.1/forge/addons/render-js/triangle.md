@@ -14,9 +14,11 @@ Requires [RenderJS (Forge) 1.0.5](https://modrinth.com/mod/render-js/version/v9j
 
 `kubejs/client_scripts/render-js_triangle.js`
 
-## What it does
+## Syntax
 
-The client registers blue_marker. RenderObjectManager.get found the object before removal and returned no object afterward. This checks registration only.
+`RenderObjectManager.register(objects)` associates `blue_marker` with a triangle. The color uses red, green, blue and alpha channels. Each group of three coordinates in `vertices` describes one point.
+
+## Example
 
 ```javascript
 // Register a triangle when the player enters a world.
@@ -31,3 +33,7 @@ ClientEvents.loggedIn(event => {
 	})
 })
 ```
+
+## What it does
+
+The client registers blue_marker. RenderObjectManager.get found the object before removal and returned no object afterward. This checks registration only.

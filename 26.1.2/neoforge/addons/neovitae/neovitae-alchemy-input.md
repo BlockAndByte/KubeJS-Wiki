@@ -14,6 +14,12 @@ section: Addons
 
 Read the original recipe data without changing the recipe.
 
+## Syntax
+
+Read `recipe.json` from the matching entry in `event.originalRecipes`. The `input` field is a JSON array.
+
+## Example
+
 ```javascript
 // Inspect the recipe before any script replacements.
 ServerEvents.recipes(event => {

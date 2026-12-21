@@ -14,9 +14,11 @@ Requires [AnimationJS 1.20.1-0.1.3](https://modrinth.com/mod/animationjs/version
 
 `kubejs/client_scripts/animationjs_hand.js`
 
-## What it does
+## Syntax
 
-The hand render callback set `global.handRendered` to true in the client. This records the callback without changing how the hand looks.
+`AnimationJS.handRenderer(callback)` sets the example flag when the first-person hand renderer runs.
+
+## Example
 
 ```javascript
 // Record whether the first-person hand render event has fired.
@@ -24,3 +26,7 @@ AnimationJS.handRenderer(event => {
 	global.handRendered = true
 })
 ```
+
+## What it does
+
+The hand render callback set `global.handRendered` to true in the client. This records the callback without changing how the hand looks.

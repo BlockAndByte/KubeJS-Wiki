@@ -14,6 +14,14 @@ section: Addons
 
 Look up the Collect seal using its registry identifier.
 
+## Syntax
+
+Pass `thaumaturge:pickup` to `Golems.getSealStack(id)` for the Collect seal. Read the item ID and stack count.
+
+This runs once per script load for the first player whose tick reaches the callback.
+
+## Example
+
 ```javascript
 // Run once on the first player tick after the script loads.
 let sealpickupChecked = false

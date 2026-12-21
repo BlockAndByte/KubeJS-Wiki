@@ -14,6 +14,12 @@ section: Addons
 
 Compare a wand with a charged copy when the player joins.
 
+## Syntax
+
+`WandVis.withVis(wand, aspectId, centivis)` creates a charged copy. Compare both stacks with `WandVis.getVis`.
+
+## Example
+
 ```javascript
 // Compare a wand with a charged copy when the player joins.
 PlayerEvents.loggedIn(event => {

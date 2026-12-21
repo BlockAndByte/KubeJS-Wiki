@@ -14,6 +14,16 @@ section: Addons
 
 Adapt the vanilla book recipe for a custom gem cutting recipe.
 
+## Syntax
+
+`ServerEvents.recipes(callback)`
+
+Runs while recipes are being built.
+
+`event.recipes.apotheosis.basic_gem_cutting('minecraft:book', 'minecraft:leather', ['minecraft:paper'], ['minecraft:paper'], ['minecraft:paper'])` Output, base, top ingredients, left ingredients, right ingredients.
+
+## Example
+
 ```javascript
 // Adapt a crafting recipe for the gem cutting table.
 ServerEvents.recipes(event => {

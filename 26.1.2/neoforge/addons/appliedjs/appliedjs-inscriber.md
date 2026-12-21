@@ -14,6 +14,12 @@ section: Addons
 
 AppliedJS can add an AE2 inscriber recipe. This example uses the ingredients and output of the built-in fluix dust recipe. Use it in a test pack to avoid a duplicate.
 
+## Syntax
+
+`event.recipes.ae2.inscriber(mode, result, inputs)` takes the inscribe mode, fluix dust output and the slot description returned by `InscriberRecipe.inputs`.
+
+## Example
+
 ```javascript
 // Add the existing fluix dust pattern under a separate recipe ID.
 ServerEvents.recipes(event => {

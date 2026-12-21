@@ -14,6 +14,12 @@ section: Addons
 
 Read the aspect on each copy of a tube filter.
 
+## Syntax
+
+`Essentia.withAspectFilter(stack, aspectId)` returns the updated stack. Compare the original and returned filters with `Essentia.aspectFilter`.
+
+## Example
+
 ```javascript
 // Read the aspect on each copy of a tube filter.
 PlayerEvents.loggedIn(event => {

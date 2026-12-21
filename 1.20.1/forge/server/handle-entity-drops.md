@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/server_scripts/handle-entity-drops.js`. Start the server.
 
+## Syntax
+
+`EntityEvents.drops(target, callback)`
+
+Select pigs and log their entity type when drops are collected. Compare the order with `EntityEvents.death`.
+
+## Example
+
 ```javascript
 // Log the pig's type when it dies.
 EntityEvents.death('minecraft:pig', event => {

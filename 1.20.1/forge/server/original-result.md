@@ -12,11 +12,20 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/original-result.js`
 
+## Syntax
+
+`r.originalRecipeResult.id`
+
+Read the original output ID after both replacement calls. This script also changes the diamond pickaxe recipe and removes the diamond hoe.
+
+## Example
+
 ```javascript
 // Read the original recipe result.
 ServerEvents.recipes(event => {
 	// Read the original recipe result.
 	event.forEachRecipe({ id: 'minecraft:diamond_pickaxe' }, r => {
+		// Read the change flag before editing.
 		const before = r.hasChanged()
 		console.info(
 			'match ' +

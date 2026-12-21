@@ -16,6 +16,14 @@ Save the following files before starting Minecraft. Restart after changing start
 
 After joining, send `Client.player.sendData('signal')` once from a client tick handler.
 
+## Syntax
+
+`pig.playSound(sound, volume, pitch)`
+
+Pass the sound ID alone for the defaults or supply volume and pitch. The server listens for the `signal` client packet.
+
+## Examples
+
 `kubejs/startup_scripts/entity-sound.js`
 
 ```javascript
@@ -38,8 +46,10 @@ ForgeEvents.onEvent('net.minecraftforge.event.PlayLevelSoundEvent$AtPosition', e
 ```javascript
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('signal', event => {
+	// Identify the packet sender.
 	const p = event.player
 
+	// Create a pig as the sound source.
 	const pig = p.level.createEntity('minecraft:pig')
 	// Move to the given X, Y and Z coordinates. Y sets the height.
 	pig.setPosition(p.x, p.y, p.z)

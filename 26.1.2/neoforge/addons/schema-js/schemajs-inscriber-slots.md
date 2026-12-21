@@ -14,6 +14,12 @@ section: Addons
 
 With AE2 installed, use the vanilla diamond hoe recipe as a read-only context. This checks the SchemaJS ingredient helper directly.
 
+## Syntax
+
+`slots.wrap(context, inputs)` places two entries in the top and middle slots. [AppliedJS](../appliedjs/appliedjs-slots.md) uses the middle and bottom for its two-argument helper.
+
+## Example
+
 ```javascript
 // Use a loaded recipe without editing it.
 ServerEvents.recipes(event => {

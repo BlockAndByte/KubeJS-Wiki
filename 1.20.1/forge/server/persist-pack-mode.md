@@ -12,10 +12,20 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/persist-pack-mode.js`
 
+Use a separate game directory. This writes the pack mode to disk and resets it to an empty string, even if a different mode was configured.
+
+## Syntax
+
+`c.setPackMode(mode)` saves the new mode. Read `C.get().packMode` again after `C.reload()`.
+
+## Example
+
 ```javascript
 // Save and clear a pack mode.
 ServerEvents.loaded(event => {
+	// Load common configuration access.
 	const C = Java.loadClass('dev.latvian.mods.kubejs.CommonProperties')
+	// Read the current settings.
 	const c = C.get()
 	console.info(
 		'flags ' +
@@ -38,6 +48,7 @@ ServerEvents.loaded(event => {
 	)
 	c.setPackMode('orchard')
 	C.reload()
+	// Read the mode after reloading.
 	const saved = C.get().packMode
 	C.get().setPackMode('')
 	C.reload()

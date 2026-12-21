@@ -12,21 +12,36 @@ examples:
 
 Save the following files before starting Minecraft. Restart after changing startup scripts.
 
+## Syntax
+
+`NS.getMappedRecipes().get('tiles')`
+
+Register `tiles` at startup. The server callback compares the mapped ID and the two recipe functions.
+
+## Examples
+
 `kubejs/startup_scripts/recipe-mapping-lookup.js`
 
 ```javascript
 // Prepare the startup bindings for this example.
 StartupEvents.recipeSchemaRegistry(event => {
+	// Load the factory registration class.
 	const Registry = Java.loadClass(
 		'dev.latvian.mods.kubejs.recipe.schema.RecipeComponentFactoryRegistryEvent'
 	)
+	// Load the option-based component wrapper.
 	const Dynamic = Java.loadClass(
 		'dev.latvian.mods.kubejs.recipe.schema.DynamicRecipeComponent'
 	)
+	// Describe the boolean text option.
 	const T = Java.loadClass('dev.latvian.mods.kubejs.typings.desc.TypeDescJS')
+	// Read the available component factories.
 	const c = event.components
+	// Use a string when text is true.
 	const a = c.anyString()
+	// Use a boolean otherwise.
 	const b = c.bool()
+	// Create the factory registry.
 	const registry = new Registry(c)
 	// Prepare the startup bindings for this example.
 	registry.register('word', a)
@@ -58,7 +73,9 @@ StartupEvents.recipeSchemaRegistry(event => {
 ```javascript
 // Look up a mapped recipe function.
 ServerEvents.recipes(event => {
+	// Load the namespace class for the alias lookup.
 	const NS = Java.loadClass('dev.latvian.mods.kubejs.recipe.schema.RecipeNamespace')
+	// Look up the serializer ID mapped to tiles.
 	const id = NS.getMappedRecipes().get('tiles')
 	console.info(
 		'alias ' +

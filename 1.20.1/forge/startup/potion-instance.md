@@ -10,6 +10,16 @@ examples:
 
 Save this in `kubejs/startup_scripts/potion-instance.js`. Restart the server.
 
+## Syntax
+
+`event.create(id)`
+
+`id` — The registry name for the new entry.
+
+Builder calls in order — `.addEffect(new Instance(Effects.MOVEMENT_SPEED,120,2))`.
+
+## Example
+
 ```javascript
 // Pass the potion registry and a callback.
 StartupEvents.registry('potion',event=>{

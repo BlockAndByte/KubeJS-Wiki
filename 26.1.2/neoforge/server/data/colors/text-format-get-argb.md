@@ -16,6 +16,16 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`ServerEvents.loaded(callback)`
+
+Runs when the server finishes loading.
+
+`Color.rgba(12, 34, 56, 128)` Red, green, blue, alpha.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
@@ -27,4 +37,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Includes the alpha channel of 128. The server prints the packed value as a signed integer, `-15982024`.
+The example passes alpha `128`, but the server returns `-15982024`. Written as `0xFF0C2238`, the leading byte is `FF` (255). The packed result matches the opaque sample.

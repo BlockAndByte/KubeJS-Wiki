@@ -12,6 +12,14 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/replace-ingredient.js`
 
+## Syntax
+
+`recipe.replaceIngredient(filter, item)`
+
+The first argument matches the ingredient and the second supplies its replacement. Inspect `kubejs:replace` specifically. This comparison script registers several recipes with identical inputs and leaves the vanilla recipes in place. The crafting grid alone cannot tell you which recipe was selected.
+
+## Example
+
 ```javascript
 // Replace a crafting remainder.
 ServerEvents.recipes(event => {

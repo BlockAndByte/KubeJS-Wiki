@@ -17,6 +17,23 @@ related:
 
 Right-click a cyan wool with your main hand. Read the result in the server log.
 
+Use a test player. Each matching click changes experience and the script leaves that change in place.
+
+## Syntax
+
+Assign `player.xpLevel` to set an absolute level. This clears stored points and partial progress.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:cyan_wool'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`event.hand.name()`
+
+## Example
+
 ```javascript
 // Match minecraft:cyan_wool, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:cyan_wool', event => {

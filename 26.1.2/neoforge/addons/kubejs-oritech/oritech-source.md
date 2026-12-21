@@ -14,6 +14,12 @@ section: Addons
 
 Choose one block to use as a source for Oritech.
 
+## Syntax
+
+Call `event.add(itemId, quality)` inside `OritechEvents.schrodingersSourceModification` to register a source with its numeric quality.
+
+## Example
+
 ```javascript
 // Edit the source data when server resources load.
 OritechEvents.schrodingersSourceModification(event => {

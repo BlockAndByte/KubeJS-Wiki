@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/server_scripts/recipe-function.js`. Start the server.
 
+## Syntax
+
+`event.getRecipeFunction(type)`
+
+Pass `minecraft:crafting_shaped` to obtain the function stored in `make`. Call it with the output, the three pattern rows and the letter-to-ingredient mapping, in that order.
+
+## Example
+
 ```javascript
 // Handle recipe loading.
 ServerEvents.recipes(event => {

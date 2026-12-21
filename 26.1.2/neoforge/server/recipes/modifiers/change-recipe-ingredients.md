@@ -16,6 +16,63 @@ related:
 
 These setters change the recipe being built. Each example starts with a recipe and changes it before registration. Only the final version is added. Run each example independently.
 
+## Syntax
+
+The tables show the **starting arguments**. The previews show the **final recipe** after the chained calls.
+
+| Recipe | Change the input | Change the output |
+| --- | --- | --- |
+| Shaped | `.pattern(rows)` and `.key(mapping)` | `.result(stack)` |
+| Shapeless | `.ingredients(['#minecraft:birch_logs'])` | `.result(stack)` |
+| Cooking | `.ingredient('minecraft:potato')` | `.result(stack)` |
+| Stonecutting | `.ingredient('minecraft:stone')` | `.result(stack)` |
+| Smithing transform | `.template(item)`, `.base(item)` and `.addition(item)` | `.result(stack)` |
+| Smithing trim | `.template(item)`, `.base(item)` and `.addition(item)` | The trimmed armor |
+
+### Starting arguments
+
+`event.shaped(output, pattern, key)`
+
+| Argument | Starting value | Purpose |
+| --- | --- | --- |
+| `output` | `'minecraft:diamond_pickaxe'` | Initial output before applying `.result(...)`. |
+| `pattern` | `[ 'DDD', ' S ', ' S ' ]` | Rows from top to bottom. Each space leaves a slot empty. |
+| `key` | `{ D: '#minecraft:diamond_tool_materials', S: 'minecraft:stick' }` | Maps each letter in the pattern to an ingredient. |
+
+`event.shapeless(output, ingredients)`
+
+| Argument | Starting value | Purpose |
+| --- | --- | --- |
+| `output` | `'4x minecraft:oak_planks'` | Initial output before applying `.result(...)`. |
+| `ingredients` | `[ '#minecraft:oak_logs' ]` | The ingredients to consume. Their order in the grid does not matter. |
+
+`event.smelting(output, input)`
+
+| Argument | Starting value | Purpose |
+| --- | --- | --- |
+| `output` | `'minecraft:glass'` | Initial output before applying `.result(...)`. |
+| `input` | `'minecraft:sand'` | The ingredient to process. |
+
+`event.stonecutting(output, input)`
+
+| Argument | Starting value | Purpose |
+| --- | --- | --- |
+| `output` | `'minecraft:cobblestone_stairs'` | Initial output before applying `.result(...)`. |
+| `input` | `'minecraft:cobblestone'` | The ingredient to process. |
+
+`event.smithing(output, template, base, addition)`
+
+| Argument | Starting value | Purpose |
+| --- | --- | --- |
+| `output` | `'minecraft:netherite_pickaxe'` | Initial output before applying `.result(...)`. |
+| `template` | `'minecraft:netherite_upgrade_smithing_template'` | The smithing template. |
+| `base` | `'minecraft:diamond_pickaxe'` | The item to upgrade. |
+| `addition` | `'#minecraft:netherite_tool_materials'` | The material used for the upgrade. |
+
+`event.custom(recipe)`
+
+`recipe` — The recipe definition, including its type.
+
 ## Shaped crafting
 {: #shaped}
 
@@ -181,5 +238,9 @@ ServerEvents.recipes(event => {
 	).template('minecraft:sentry_armor_trim_smithing_template').base('#minecraft:trimmable_armor').addition('#minecraft:trim_materials').id(id)
 })
 ```
+
+## What it does
+
+Only the final inputs and output are registered under each replacement ID. For example, the shaped recipe produces a diamond chestplate even though the initial builder call names a pickaxe. The trim keeps the armor and adds the sentry pattern.
 
 [Compare modifiers by recipe type](recipe-modifier-guide.md)

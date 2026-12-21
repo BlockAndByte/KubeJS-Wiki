@@ -12,21 +12,38 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/nbt-list.js`
 
+Reserve `kubejs/audit-compound.dat` for this script. It writes to that file on server load, even when you are only checking NBT types.
+
+## Syntax
+
+`NBT.listTag(values)` creates a list. The second element has index 1.
+
+## Example
+
 ```javascript
 // Build an NBT list.
 ServerEvents.loaded(event => {
+	// Prepare the named compound.
 	const data = NBT.compoundTag({ name: 'Oak' })
+	// Select the sample file.
 	const path = 'kubejs/audit-compound.dat'
+	// Check whether data already exists.
 	const missing = NBTIO.read(path) == null
 	// Store the integer under the specified key.
 	data.putInt('value', 42)
 	// Build an NBT list.
 	NBTIO.write(path, data)
+	// Read back the saved compound.
 	const copy = NBTIO.read(path)
+	// Create a list of two strings.
 	const list = NBT.listTag(['stick', 'coal'])
+	// Create an empty compound.
 	const blank = NBT.compoundTag()
+	// Build an integer array.
 	const a = NBT.intArrayTag([2, 4])
+	// Build a long array.
 	const b = NBT.longArrayTag([6, 8])
+	// Build a byte array.
 	const d = NBT.byteArrayTag([10, 12])
 	console.info(
 		'file ' +

@@ -14,6 +14,20 @@ section: Addons
 
 Use this helper to check for Speed II with at least ten seconds remaining.
 
+## Syntax
+
+`hasLongSpeedTwo(mob)`
+
+Pass a living entity as `mob`. The helper returns the result of `filter.matches(mob)`. The first argument to `Java.cast` selects `MobEffectsPredicate`. The second supplies a list of effect conditions.
+
+| Field | Value | Meaning |
+| --- | --- | --- |
+| `id` | `minecraft:speed` | Check the Speed effect. |
+| `duration.amplifier` | `[1, 1]` | Both bounds are 1, which selects Speed II. |
+| `duration.duration.min` | `200` | Require at least 200 ticks remaining. |
+
+## Example
+
 ```javascript
 // Check the mob’s effect level and remaining duration together.
 function hasLongSpeedTwo(mob) {

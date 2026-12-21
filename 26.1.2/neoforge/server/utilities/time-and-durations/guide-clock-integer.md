@@ -19,12 +19,22 @@ related:
 
 Use `intTicks()` when the receiving API needs an integer. Compare [ticks()](guide-clock-count.md).
 
+## Syntax
+
+`ServerEvents.loaded(callback)`
+
+Runs when the server finishes loading.
+
+`span.intTicks()`
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Load the TickDuration Java class.
 	const Ticks = Java.loadClass('dev.latvian.mods.kubejs.util.TickDuration')
-	// Store the of result in span.
+	// Create a duration of 40 ticks.
 	const span = Ticks.of(40)
 	console.info('Read an integer tick count = ' + span.intTicks())
 })

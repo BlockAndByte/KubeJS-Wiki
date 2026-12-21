@@ -16,10 +16,22 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+Set `item.fireworks` with `flight_duration` and a list of `explosions`. This rocket has no explosion entries.
+
+`event.modify(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:firework_rocket'` | Selects the entries to modify. |
+| `callback` | `item => { … }` | Receives the selected entry so its properties can be changed. |
+
+## Example
+
 ```javascript
-// Modify the registered content configured below.
+// Change item defaults during startup.
 ItemEvents.modification(event => {
-	// Modify the matching content using the callback below.
 	// Select minecraft:firework_rocket and apply the changes in the callback.
 	event.modify('minecraft:firework_rocket', item => {
 		item.fireworks = { flight_duration: 2, explosions: [] }

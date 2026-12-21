@@ -16,10 +16,16 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`Block.typeList` lists block types. `Block.allBlockStates` counts each state separately. `Block.getTaggedIds(tagId)` narrows the lookup to one tag.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the block result in id.
+	// Look up the ID of the stone block.
 	const id = Block.getId(Block.getBlock('minecraft:stone'))
 	console.info(
 		'block-lookup ' +

@@ -14,6 +14,12 @@ section: Addons
 
 Keep the existing bone recipe and change its duration. Supply the pulverizer with power and insert one bone.
 
+## Syntax
+
+Use `recipe.timeInSeconds(seconds)` inside `event.forEachRecipe` to edit the selected pulverizer recipe.
+
+## Example
+
 ```javascript
 // Change only the processing time for the existing bone recipe.
 ServerEvents.recipes(event => {

@@ -12,5 +12,5 @@ GuiJS 1.0 for Minecraft 1.20.1 Forge.
 
 ## Examples
 
-- [Register a screen](register.md)
 - [Build a screen layout](screen.md)
+- [Register a screen](register.md)

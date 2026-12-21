@@ -10,6 +10,21 @@ examples:
 
 Save this in `kubejs/server_scripts/slot-filter.js`. Start the server.
 
+## Syntax
+
+`recipe.ingredientAction(filter, action)`
+
+Match flint in slot zero and return it with the keep action.
+
+`event.shapeless(output, ingredients)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `output` | `'minecraft:flint_and_steel'` | The item or stack produced by the recipe. |
+| `ingredients` | `['minecraft:flint','minecraft:iron_ingot']` | The ingredients to consume. Their order in the grid does not matter. |
+
+## Example
+
 ```javascript
 // Handle crafting recipes.
 ServerEvents.recipes(event=>{

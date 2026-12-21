@@ -16,10 +16,16 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+Read `.string` on the components returned by `TextIcons.copy()`, `TextIcons.camera()`, `TextIcons.crafting()`, `TextIcons.vscode()`. The log shows the underlying characters.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Set the initial icons value.
+	// Collect the icon components in log order.
 	const icons = [TextIcons.copy(), TextIcons.camera(), TextIcons.crafting(), TextIcons.vscode()]
 	console.info('text-icons-actions ' + icons.map(icon => icon.string).join(' '))
 })

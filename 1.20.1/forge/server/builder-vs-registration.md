@@ -14,14 +14,24 @@ Save the following files before starting Minecraft. Restart after changing start
 
 `kubejs/startup_scripts/builder-vs-registration.js`
 
+## Syntax
+
+`type.factory().createBuilder(id)` creates a preview builder. Compare its ID with the entry registered through `event.create`. The inventory holder is a separate check.
+
+## Examples
+
 ```javascript
 // The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('item', event => {
+	// Register the token for comparison.
 	event.create('registered_token')
+	// Load the attachment types.
 	const T = Java.loadClass('dev.latvian.mods.kubejs.block.entity.BlockEntityAttachmentType')
+	// Load the attachment holder.
 	const H = Java.loadClass(
 		'dev.latvian.mods.kubejs.block.entity.BlockEntityAttachmentHolder'
 	)
+	// Make a two-column inventory factory.
 	const factory = T.ALL.get().get('inventory').factory().apply({ width: 2, height: 1 })
 	// Prepare the startup bindings for this example.
 	const holder = new H(3, factory)
@@ -37,13 +47,21 @@ StartupEvents.registry('item', event => {
 ```javascript
 // Check whether an item builder registered an item.
 ServerEvents.loaded(event => {
+	// Load the registry metadata.
 	const R = Java.loadClass('dev.latvian.mods.kubejs.registry.RegistryInfo')
+	// Select the item registry.
 	const info = R.ITEM
+	// Identify the registered token.
 	const token = Utils.id('kubejs:registered_token')
+	// Choose an unused ID.
 	const temp = Utils.id('kubejs:preview_token')
+	// Read the stored builder.
 	const entry = info.objects.get(token)
+	// Find the default builder type.
 	const type = info.getDefaultType()
+	// Construct a preview only.
 	const preview = type.factory().createBuilder(temp)
+	// Get the registrar for comparison.
 	const reg = info.getArchitecturyRegistrar()
 	console.info(
 		'factory ' +

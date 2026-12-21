@@ -12,6 +12,19 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/interact-entity.js`
 
+## Syntax
+
+`ItemEvents.entityInteracted(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:wheat'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `ItemEvents.entityInteracted` fires. |
+
+The example reads `event.target` from the callback parameter.
+
+## Example
+
 ```javascript
 // The first argument selects the item. The function handles matching events.
 ItemEvents.entityInteracted('minecraft:wheat', event =>

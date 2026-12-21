@@ -12,10 +12,20 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/common-config-defaults.js`
 
+Use a separate game directory. This writes the pack mode to disk and resets it to an empty string, even if a different mode was configured.
+
+## Syntax
+
+`C.get()` reads the current common configuration. The listed defaults assume a fresh file.
+
+## Example
+
 ```javascript
 // Check common settings in a fresh instance.
 ServerEvents.loaded(event => {
+	// Load common configuration access.
 	const C = Java.loadClass('dev.latvian.mods.kubejs.CommonProperties')
+	// Read the current settings.
 	const c = C.get()
 	console.info(
 		'flags ' +
@@ -38,6 +48,7 @@ ServerEvents.loaded(event => {
 	)
 	c.setPackMode('orchard')
 	C.reload()
+	// Read the mode after reloading.
 	const saved = C.get().packMode
 	C.get().setPackMode('')
 	C.reload()

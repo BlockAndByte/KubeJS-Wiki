@@ -18,13 +18,28 @@ related:
 
 Right-click a pink wool with your main hand. Read the result in the server log.
 
+## Syntax
+
+`player.sendInventoryUpdate()` requests an inventory update. The counter measures server-side changes only.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:pink_wool'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`player.sendInventoryUpdate()`
+
+## Example
+
 ```javascript
 // Match minecraft:pink_wool, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:pink_wool', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
 	const player = event.player
-	// Store the inventory result in inv.
+	// Read the clicked block inventory.
 	const inv = player.inventory
 	// Store the times changed result in before.
 	const before = inv.timesChanged

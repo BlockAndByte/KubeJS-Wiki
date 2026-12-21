@@ -14,6 +14,12 @@ Save the following files before starting Minecraft. Restart after changing start
 
 `kubejs/startup_scripts/tag-namespace-remove.js`
 
+## Syntax
+
+`event.remove(tagId, filter)` accepts `@minecraft` for entries from the vanilla namespace. The startup file adds a marker for comparison.
+
+## Examples
+
 ```javascript
 // The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('item', event => event.create('marker'))

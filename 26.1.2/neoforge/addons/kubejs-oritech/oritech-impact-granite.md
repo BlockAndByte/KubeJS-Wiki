@@ -16,6 +16,12 @@ section: Addons
 
 Absorb both the particle and its item at granite.
 
+## Syntax
+
+`OritechEvents.particleImpact(target, callback)` selects the block that triggers the handler. `event.absorb(true)` absorbs the particle and consumes the active item.
+
+## Example
+
 ```javascript
 // Absorb both the particle and its item at granite.
 // ID, impact handler.

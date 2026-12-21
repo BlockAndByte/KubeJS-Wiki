@@ -14,13 +14,18 @@ Requires [GuiJS 1.0](https://www.curseforge.com/minecraft/mc-mods/guijs/files/78
 
 `kubejs/client_scripts/guijs_screen.js`
 
-## What it does
+First [register the screen](register.md) and restart Minecraft.
 
-First [register the screen](register.md). Call `GuiJS.open('example:orchard')` in a client script after joining a world. The test built one label and one button and closed the screen with `GuiJS.close()`.
+## Syntax
+
+`GUIEvents.createUI(id, callback)` builds the registered screen. Use `event.label(text, x, y)` for the caption and `event.button(text, x, y, width, height)` for the button. The example only lays out the controls.
+
+## Example
 
 ```javascript
 // Pick the screen ID and define its content.
 GUIEvents.createUI('example:orchard', event => {
+	// Display Orchard as the screen title.
 	event.setTitle('Orchard')
 	// Place the label at x 12 and y 20.
 	event.label('Harvest', 12, 20)
@@ -29,6 +34,10 @@ GUIEvents.createUI('example:orchard', event => {
 	console.info('Built ' + event.title + '/' + event.labels.size() + '/' + event.buttons.size())
 })
 ```
+
+## What it does
+
+Call `GuiJS.open('example:orchard')` in a client script after joining a world. The test built one label and one button and closed the screen with `GuiJS.close()`.
 
 ## Recognize an inventory screen
 

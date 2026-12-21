@@ -14,6 +14,12 @@ section: Addons
 
 Replace the original recipe using the values from Ex Deorum.
 
+## Syntax
+
+`compressed_hammer(result, input, amount)` Supply the compressed block tag as the input and a constant result count of nine.
+
+## Example
+
 ```javascript
 // Recreate the existing recipe under a new ID.
 ServerEvents.recipes(event => {

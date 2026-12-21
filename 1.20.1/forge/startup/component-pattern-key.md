@@ -12,12 +12,24 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `kubejs/startup_scripts/component-pattern-key.js`
 
+## Syntax
+
+`t.asPatternKey()`
+
+Use a pattern key when each symbol in a recipe grid represents a value. Read the `keys` line.
+
+## Example
+
 ```javascript
 // Create a pattern key component.
 StartupEvents.recipeSchemaRegistry(event => {
+	// Access the recipe component factories.
 	const c = event.components
+	// Use strings as the example values.
 	const t = c.anyString()
+	// Keep even one value inside an array.
 	const a = t.asArray()
+	// Allow one value to be written without brackets.
 	const b = t.asArrayOrSelf()
 	function round(comp, value) {
 		// Create a pattern key component.
@@ -39,7 +51,9 @@ StartupEvents.recipeSchemaRegistry(event => {
 				a.orSelf().canWriteSelf()
 			].join('/')
 	)
+	// Build a map with string keys and values.
 	const map = t.asMap(t)
+	// Create a map for pattern symbols.
 	const pattern = t.asPatternKey()
 	// Create a pattern key component.
 	const obj = round(map, { ore: 'diamond', rod: 'stick' })
@@ -55,7 +69,9 @@ StartupEvents.recipeSchemaRegistry(event => {
 				map.patternKey()
 			].join('/')
 	)
+	// Read ore as material and restore the original name on write.
 	const renamed = map.simpleMap({ ore: 'material' })
+	// Parse a Gson object with one mapped key and one extra key.
 	const source = Java.loadClass('com.google.gson.JsonParser').parseString(
 		'{"ore":"diamond","extra":"stick"}'
 	)
@@ -80,4 +96,4 @@ StartupEvents.recipeSchemaRegistry(event => {
 
 ## What it does
 
-`text.asPatternKey()` kept D mapped to diamond and set `patternKey()` to true. For each tested component, `asPatternKey()` set the pattern flag. A map keyed by the string component left it unset.
+The symbol `D` maps to `diamond`. The pattern map reports `true` for `patternKey()` and the ordinary map reports `false`.

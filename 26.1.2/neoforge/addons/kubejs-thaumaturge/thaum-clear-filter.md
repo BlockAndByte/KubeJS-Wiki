@@ -14,6 +14,12 @@ section: Addons
 
 Remove the selected aspect from a copy of a tube filter.
 
+## Syntax
+
+`Essentia.withAspectFilter(stack, null)` returns a stack with the filter cleared.
+
+## Example
+
 ```javascript
 // Remove the selected aspect from a copy of a tube filter.
 PlayerEvents.loggedIn(event => {

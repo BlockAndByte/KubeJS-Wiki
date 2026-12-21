@@ -12,6 +12,12 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/texture-stencil.js`
 
+## Syntax
+
+`event.stencil(target, source, colors)` writes a texture from a named stencil. Each map key is an original color and its value is the replacement.
+
+## Example
+
 ```javascript
 // Recolor a texture with a stencil.
 ClientEvents.highPriorityAssets(event => {

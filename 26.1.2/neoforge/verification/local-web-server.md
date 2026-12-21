@@ -14,6 +14,12 @@ KubeJS exposes registry IDs, resolved tags, local files, and script diagnostics.
 
 [Jump to accepted requests](#routes)
 
+## Syntax
+
+`Invoke-RestMethod <url>`
+
+Use the port from the current game log. Add `-Headers $headers` to protected requests as shown below.
+
 ## Set up the connection
 
 1. Open the instance's `minecraft` directory and check `kubejs/config/web_server.json`. Leave `public_address` blank to bind to localhost. Keep the configured `auth` token private.

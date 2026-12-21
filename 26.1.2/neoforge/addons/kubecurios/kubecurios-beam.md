@@ -14,6 +14,12 @@ section: Addons
 
 Stand in an open area, look toward the horizon and run `/showbeam` after reloading the server scripts.
 
+## Syntax
+
+`CuriosUtils.spawnBeam(level, start, end, color, radius, durationTicks, options)` draws between two positions. The example uses a radius of 0.15 and requests 400 ticks for the specified viewer.
+
+## Example
+
 ```javascript
 // Draw a short vertical beam in front of the player who ran the command.
 // Name, command handler.

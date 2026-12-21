@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/client_scripts/generate-asset.js`. Restart Minecraft.
 
+## Syntax
+
+`event.add(id, data)` writes the supplied JSON to the client resource pack. The path here ends in `checks/probe.json`.
+
+## Example
+
 ```javascript
 // Generate a client resource.
 ClientEvents.highPriorityAssets(event => {

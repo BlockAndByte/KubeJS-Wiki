@@ -12,7 +12,7 @@ RevelationaryJS 2001forge-1.1.0 for Minecraft 1.20.1 Forge.
 
 ## Examples
 
-- [Reveal disguised item icons](disguise-icons.md)
 - [Detect revelation registration](registration.md)
 - [Register an item disguise](cloak-item.md)
 - [Register an item disguise from JSON](json-disguise.md)
+- [Reveal disguised item icons](disguise-icons.md)

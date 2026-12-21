@@ -16,6 +16,16 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`PlayerEvents.advancement(callback)`
+
+Runs when `PlayerEvents.advancement` fires.
+
+The example reads `event.player` from the callback parameter.
+
+## Example
+
 ```javascript
 // Handle PlayerEvents.advancement with the callback below.
 PlayerEvents.advancement(event => {

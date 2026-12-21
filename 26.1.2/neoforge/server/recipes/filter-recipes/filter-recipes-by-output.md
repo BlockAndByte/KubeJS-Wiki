@@ -18,6 +18,16 @@ related:
 
 Add `output` to match a recipe that produces the given item.
 
+## Syntax
+
+`output` selects the result.
+
+`event.countRecipes(filter)`
+
+`filter` — Selects the recipes this call applies to.
+
+## Example
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {

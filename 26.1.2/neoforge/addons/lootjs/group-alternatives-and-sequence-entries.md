@@ -12,6 +12,12 @@ section: Addons
 
 **Folder** [`kubejs/server_scripts/`](../../server/index.md)
 
+## Syntax
+
+Use `addAlternativesLoot` to try entries in order until one succeeds. `addSequenceLoot` adds the stick and feather in sequence in this example.
+
+## Example
+
 ```javascript
 LootJS.modifiers(event => {
 	// Configure a modifier for matching loot tables.
@@ -33,5 +39,7 @@ LootJS.modifiers(event => {
 		})
 })
 ```
+
+## What it does
 
 In the test, the apple is the first successful alternative and both sequence entries are added. A separate modifier with `randomChance(0)` contributes no loot. A modifier targeting the Nether also contributes nothing to the Overworld roll, even at full chance.

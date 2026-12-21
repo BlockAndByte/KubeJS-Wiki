@@ -16,12 +16,18 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+Read `d.yaw` to get the horizontal angle of the east direction.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Load the Direction Java class.
 	const D = Java.loadClass('net.minecraft.core.Direction')
-	// Read d for use below.
+	// Select the east direction.
 	const d = D.EAST
 	console.info('math-direction-yaw ' + d.yaw)
 })

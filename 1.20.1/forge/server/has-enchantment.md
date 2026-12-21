@@ -12,9 +12,16 @@ Look for `has-enchantment` in the log.
 
 Save this in `kubejs/server_scripts/has-enchantment.js`. Start the server.
 
+## Syntax
+
+`tool.hasEnchantment(id, level)` checks the minimum level. The example compares three thresholds for Unbreaking II.
+
+## Example
+
 ```javascript
 // Check an enchantment level.
 ServerEvents.loaded(event => {
+	// Start with an unenchanted hoe.
 	const basic = Item.of('minecraft:diamond_hoe')
 	// Pass the enchantment and level.
 	const tool = basic.enchant('minecraft:unbreaking', 2)

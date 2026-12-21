@@ -12,13 +12,22 @@ Look for `fluid-of` in the log.
 
 Save this in `kubejs/server_scripts/fluid-of.js`. Start the server.
 
+## Syntax
+
+`Fluid.of(id, amount, nbt)` takes the fluid ID, volume in millibuckets and tag data. The lava example also passes a tag as the second argument.
+
+## Example
+
 ```javascript
 // Create a fluid stack.
 ServerEvents.loaded(event => {
+	// Start with one bucket of water.
 	const water = Fluid.water()
+	// Prepare 250 mB of water.
 	const small = Fluid.water(250)
 	// Pass the fluid and amount in millibuckets.
 	const tagged = Fluid.of('minecraft:water', 500, { test: 7 })
+	// Copy the stack before changing its volume.
 	const clone = water.copy()
 	clone.amount = 125
 	// Pass the fluid and amount in millibuckets.

@@ -16,6 +16,21 @@ related:
 
 Each click creates a chicken. Right-click a granite with your main hand. Read the result in the server log.
 
+## Syntax
+
+`level.spawnEntity(type, callback)` spawns the selected entity. Set its position and tag in the callback. Each qualifying click adds another chicken.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:granite'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+The example reads `event.hand` from the callback parameter.
+
+## Example
+
 ```javascript
 // Match minecraft:granite, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:granite', event => {
@@ -24,15 +39,15 @@ BlockEvents.rightClicked('minecraft:granite', event => {
 	const player = event.player
 	// Get level from this event.
 	const level = event.level
-	// Store the above result in pos.
+	// Choose the space above the clicked block.
 	const pos = event.block.pos.above()
-	// Store the x result in x.
+	// Center the X coordinate within the block.
 	const x = pos.x + 0.5
-	// Store the y result in y.
+	// Use the height of the space above the block.
 	const y = pos.y
-	// Store the z result in z.
+	// Center the Z coordinate within the block.
 	const z = pos.z + 0.5
-	// Type, callback.
+	// Choose a chicken and configure it in the callback.
 	level.spawnEntity('minecraft:chicken', mob => {
 		// X, y, z.
 		mob.setPos(x, y, z)

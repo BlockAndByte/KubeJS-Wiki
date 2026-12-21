@@ -14,9 +14,16 @@ Requires [GeckoJS 2001forge-1.5.0](https://modrinth.com/mod/geckojs/version/xiAP
 
 `kubejs/startup_scripts/geckojs_hoe.js`
 
-## What it does
+## Syntax
 
-The integrated client recognizes `kubejs:animated_hoe`. This check covers the item ID only.
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'animated_hoe'` | The registry name for the new entry. |
+| `type` | `'anim_hoe'` | Selects the builder type. |
+
+## Example
 
 ```javascript
 // Register a new item at startup.
@@ -25,3 +32,7 @@ StartupEvents.registry('item', event => {
 	event.create('animated_hoe', 'anim_hoe')
 })
 ```
+
+## What it does
+
+The integrated client recognizes `kubejs:animated_hoe`. This check covers the item ID only.

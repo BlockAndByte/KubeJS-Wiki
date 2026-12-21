@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/startup_scripts/custom-stat.js`. Restart the server.
 
+## Syntax
+
+`event.create(id)`
+
+`id` — The registry name for the new entry.
+
+## Example
+
 ```javascript
 // Select the custom statistic registry and add an ID.
 StartupEvents.registry('custom_stat', event => event.create('opened_desk'))

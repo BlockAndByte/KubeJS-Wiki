@@ -14,6 +14,12 @@ section: Addons
 
 Inspect an Occultism result before using it in a recipe.
 
+## Syntax
+
+`RecipeResult.of(item, count)` builds the ritual output. Read the count from the returned stack on server load.
+
+## Example
+
 ```javascript
 // Inspect the result after the server loads.
 ServerEvents.loaded(event => {

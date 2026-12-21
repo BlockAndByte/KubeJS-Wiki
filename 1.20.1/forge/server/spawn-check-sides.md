@@ -18,6 +18,21 @@ The test used the player name `ForgeAudit`.
 
 `kubejs/server_scripts/spawn-check-sides.js`
 
+The prepare message disables natural mob spawning in the test world.
+
+## Syntax
+
+`EntityEvents.checkSpawn(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:pig'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `EntityEvents.checkSpawn` fires. |
+
+The example reads `event.player` from the callback parameter.
+
+## Example
+
 ```javascript
 // Distinguish spawn checks from spawned entities.
 let check = 0,
@@ -27,20 +42,26 @@ let check = 0,
 EntityEvents.checkSpawn('minecraft:pig', event => check++)
 // The first argument selects the entity type. The function handles matching events.
 EntityEvents.spawned('minecraft:pig', event => joined++)
+// Count trample events separately.
 BlockEvents.farmlandTrampled(event => soil++)
 function counts() {
 	return [check, joined, soil].join('/')
 }
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('prepare', event => {
+	// Read the sender.
 	const p = event.player
+	// Use the current level.
 	const l = p.level
 
 	event.server.runCommandSilent('gamerule doMobSpawning false')
+	// Prepare the pig.
 	const pig = l.createEntity('minecraft:pig')
 	// Move to the given X, Y and Z coordinates. Y sets the height.
 	pig.setPosition(3.5, -59, 0.5)
+	// Load spawn reasons.
 	const type = Java.loadClass('net.minecraft.world.entity.MobSpawnType')
+	// Access the Forge event factory.
 	const factory = Java.loadClass('net.minecraftforge.event.ForgeEventFactory')
 	// Distinguish spawn checks from spawned entities.
 	factory.onFinalizeSpawn(

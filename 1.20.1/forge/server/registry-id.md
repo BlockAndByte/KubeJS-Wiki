@@ -12,15 +12,25 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/registry-id.js`
 
+## Syntax
+
+`Utils.id(namespace, path)` builds a resource ID from two parts. The single-argument form takes a complete ID.
+
+## Example
+
 ```javascript
 // Build a registry ID.
 ServerEvents.loaded(event => {
+	// Create a list for sampling.
 	const list = Utils.newList()
 	list.add('one')
+	// Prepare a key-value lookup.
 	const map = Utils.newMap()
 	// Build a registry ID.
 	map.put('key', 'value')
+	// Seed the first generator.
 	const seed = Utils.newRandom(42)
+	// Repeat the seed for comparison.
 	const other = Utils.newRandom(42)
 	// Build a registry ID.
 	const id = Utils.id('minecraft', 'diamond_hoe')

@@ -16,10 +16,16 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`ingredient.custom` identifies a custom ingredient implementation. The flag alone cannot tell you which stacks will match.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the or result in ingredient.
+	// Accept either a stick or a diamond.
 	const ingredient = Ingredient.of('minecraft:stick').or('minecraft:diamond')
 	console.info('ingredient-format-union-custom ' + ingredient.custom)
 })

@@ -16,6 +16,21 @@ related:
 
 **Folder** [`kubejs/client_scripts/`](../../index.md)
 
+## Syntax
+
+`event.texture(id, image)` writes a texture. Copy the source before tinting it. `event.stencil(target, stencil, colors)` maps colors and `event.mask(target, mask, input)` combines two textures.
+
+`ClientEvents.generateAssets(stage, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stage` | `'after_mods'` | Selects the generation stage. |
+| `callback` | `event => { … }` | Runs when `ClientEvents.generateAssets` fires. |
+
+`event.defaultItemModel('example:gem')` Requests a default item model for the gem.
+
+## Example
+
 ```javascript
 // Handle ClientEvents.generateAssets with the callback below.
 // Phase, generation callback.
@@ -24,7 +39,7 @@ ClientEvents.generateAssets('after_mods', event => {
 	event.defaultItemModel('example:gem')
 	// Default handheld item model using the values below.
 	event.defaultHandheldItemModel('example:wand')
-	// Store the load texture result in source.
+	// Read the diamond texture once for both copies.
 	const source = event.loadTexture('minecraft:item/diamond')
 	console.info('ASSET_SOURCE ' + source)
 	// Texture using the values below.

@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/client_scripts/tooltip-keys.js`. Restart Minecraft.
 
+## Syntax
+
+`event.addAdvancedToAll(callback)` receives each stack, the advanced flag and the tooltip lines. Read modifier keys from the outer event.
+
+## Example
+
 ```javascript
 // Register item tooltip rules.
 ItemEvents.tooltip(event=>{

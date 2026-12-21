@@ -14,12 +14,18 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`Utils.lazy(supplier)` postpones evaluation until `get()`. The counter increments when the supplier runs.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Set the initial calls value.
 	let calls = 0
-	// Store the lazy result in value.
+	// Defer the counter increment until the value is requested.
 	const value = Utils.lazy(() => ++calls)
 	console.info('util-lazy ' + (value.get() + ' / ' + value.get() + ' / ' + calls))
 })

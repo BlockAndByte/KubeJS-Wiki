@@ -12,12 +12,22 @@ examples:
 
 Save the following files before starting Minecraft. Restart after changing startup scripts.
 
+## Syntax
+
+`b.write(recipe, value)`
+
+Supply the diamond hoe recipe as context and the decoded component as the value. Read the `json` line.
+
+## Examples
+
 `kubejs/startup_scripts/component-roundtrip.js`
 
 ```javascript
 // Prepare the startup bindings for this example.
 StartupEvents.recipeSchemaRegistry(event => {
+	// Access the input and output component factories.
 	const parts = event.components
+	// Load the builder for a two-field component.
 	const Builder = Java.loadClass(
 		'dev.latvian.mods.kubejs.recipe.component.RecipeComponentBuilder'
 	)
@@ -35,8 +45,11 @@ StartupEvents.recipeSchemaRegistry(event => {
 ServerEvents.recipes(event => {
 	// Round-trip a compound recipe value.
 	event.forEachRecipe({ id: 'minecraft:diamond_hoe' }, recipe => {
+		// Reuse the material and product builder from startup.
 		const b = global.pair
+		// Change the role on a copy only.
 		const c = b.createCopy().outputRole()
+		// Supply a diamond input and a diamond hoe output.
 		const source = { material: 'minecraft:diamond', product: 'minecraft:diamond_hoe' }
 		// Round-trip a compound recipe value.
 		const value = b.read(recipe, source)
@@ -65,6 +78,7 @@ ServerEvents.recipes(event => {
 					b.checkValueHasChanged(value, again)
 				].join('/')
 		)
+		// Omit the product to test a partial match.
 		const partial = { material: 'minecraft:diamond' }
 		// Round-trip a compound recipe value.
 		const prior = b.hasPriority(recipe, partial)
@@ -87,4 +101,4 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-Using the diamond hoe recipe as context, the component builder read a diamond material and a diamond hoe product. Writing the value, reading its JSON and writing again preserved both IDs. The nonempty samples passed `checkEmpty` with an empty message. The string, array, pair, choice and mapped string reported a change when given the second sample.
+Writing the component, reading it back and writing it again preserved the diamond material and diamond hoe product IDs.

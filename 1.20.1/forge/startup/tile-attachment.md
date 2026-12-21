@@ -12,9 +12,18 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `kubejs/startup_scripts/tile-attachment.js`
 
+Use one registration per block ID. Other examples reuse the same ID with different settings.
+
+## Syntax
+
+`info.attach(type, options)` creates the two-by-two inventory on `timer_1`. The three-by-two inventory belongs to `timer_0`.
+
+## Example
+
 ```javascript
 // The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('block', event => {
+	// Register a synchronized inventory with six slots.
 	event.create('timer_0').blockEntity(info => {
 		info.enableSync()
 		// Attach a block inventory.
@@ -27,6 +36,7 @@ StartupEvents.registry('block', event => {
 			}
 		})
 	})
+	// Attach four slots to a second timer.
 	event.create('timer_1').blockEntity(info => {
 		info.enableSync()
 		// Attach a block inventory.
@@ -40,7 +50,9 @@ StartupEvents.registry('block', event => {
 			}
 		})
 	})
+	// Register only a client ticker.
 	event.create('timer_2').blockEntity(info => info.clientTick(be => {}))
+	// Register separate server and client tickers.
 	event.create('timer_3').blockEntity(info => {
 		info.serverTick(be => {})
 		// Attach a block inventory.

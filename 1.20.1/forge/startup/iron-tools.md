@@ -12,6 +12,19 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `kubejs/startup_scripts/iron-tools.js`
 
+## Syntax
+
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'sample_sword'` | The registry name for the new entry. |
+| `type` | `'sword'` | Selects the builder type. |
+
+Builder calls in order — `.tier('iron')`.
+
+## Example
+
 ```javascript
 // The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('item', event => {

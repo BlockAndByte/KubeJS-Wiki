@@ -14,9 +14,18 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/rectangle-uv.js`
 
+## Syntax
+
+`u0, v0, u1, v1`
+
+Set the starting and ending texture coordinates. Inspect rectangle `r` and compare it with gradient `g`.
+
+## Example
+
 ```javascript
 // Set texture coordinates for a rectangle.
 let t = 0
+// Run the drawing check at the specified client tick.
 ClientEvents.tick(event => {
 	t++
 	if (t === 30) {

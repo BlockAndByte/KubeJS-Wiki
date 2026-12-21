@@ -10,9 +10,18 @@ examples:
 
 Save this in `kubejs/startup_scripts/random-tick.js`. Restart the server.
 
+Use one registration per block ID. Other examples reuse the same ID with different settings.
+
+## Syntax
+
+`.randomTick(callback)` responds to random ticks. It does not specify a fixed interval.
+
+## Example
+
 ```javascript
 // Select the block registry and supply its callback.
 StartupEvents.registry('block', event => {
+	// Register the block that becomes gold.
 	event.create('spring')
 		.randomTick(ctx => ctx.block.set('minecraft:gold_block'))
 })

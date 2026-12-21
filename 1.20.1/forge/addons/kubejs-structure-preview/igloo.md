@@ -14,9 +14,11 @@ Requires [KubeJS Structure Preview 1.0.0](https://modrinth.com/mod/kubejs_struct
 
 `kubejs/client_scripts/kubejs-structure-preview_igloo.js`
 
-## What it does
+## Syntax
 
-The client loads the igloo structure after a 40-tick delay. The renderer reported 114 blocks at the requested position with opacity 0.7. StructurePreview.moveTo moved the preview and StructurePreview.hide deactivated it.
+`StructurePreview.show(id, x, y, z, rotation, opacity)` places the igloo preview at `(0, 80, 0)`, rotated 90 degrees clockwise with 70% opacity.
+
+## Example
 
 ```javascript
 // Place a temporary igloo preview after the player joins.
@@ -28,3 +30,7 @@ ClientEvents.loggedIn(event => {
 	})
 })
 ```
+
+## What it does
+
+The client loads the igloo structure after a 40-tick delay. The renderer reported 114 blocks at the requested position with opacity 0.7. StructurePreview.moveTo moved the preview and StructurePreview.hide deactivated it.

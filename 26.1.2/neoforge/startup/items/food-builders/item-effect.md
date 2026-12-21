@@ -14,6 +14,12 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+Use `.food(callback)` on the item builder. `.effect(id, ticks, amplifier, probability)` adds Speed I for 200 ticks with a 100% chance.
+
+## Example
+
 ```javascript
 // Target the item registry and use the callback to register entries.
 StartupEvents.registry('item', event => {

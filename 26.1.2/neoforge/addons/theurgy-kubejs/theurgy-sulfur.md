@@ -14,6 +14,12 @@ section: Addons
 
 Use a vanilla item to identify the source of a sulfur derivative.
 
+## Syntax
+
+Use `.sourceItem(id)` to choose the source and `.jarIcon(id)` to set its icon separately. `.derivativeTier` and `.sulfurType` set the tier and category.
+
+## Example
+
 ```javascript
 // Register a sulfur derivative for a diamond.
 // Target the item registry and use the callback to register entries.

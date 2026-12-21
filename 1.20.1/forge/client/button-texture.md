@@ -12,9 +12,18 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/button-texture.js`
 
+## Syntax
+
+`child.kjs$getButtonTexture()`
+
+Inspect inventory buttons with an exposed texture getter. Use `getButtonTexture()` where available. The script toggles debug information and opens and closes the inventory.
+
+## Example
+
 ```javascript
 // Identify the recipe book button texture.
 let ticks = 0
+// Find the inventory button textures after opening the screen.
 ClientEvents.tick(event => {
 	ticks++
 	if (ticks === 30) Client.options.renderDebug = true

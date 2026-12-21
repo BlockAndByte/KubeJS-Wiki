@@ -12,14 +12,28 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/paint-screen.js`
 
+## Syntax
+
+`ClientEvents.paintScreen(callback)`
+
+Read the scaled width and height during a HUD frame between ticks 35 and 80.
+
+## Example
+
 ```javascript
 // Read screen dimensions.
 let ticks = 0
 let seen = false
+// Check the dimensions on the first eligible HUD frame.
 ClientEvents.paintScreen(event => {
 	if (ticks < 35 || ticks > 80 || seen || event.inventory) return
 	seen = true
 	console.info('active ' + (event.width > 0 && event.height > 0))
+})
+
+// Advance the counter that enables the HUD check.
+ClientEvents.tick(event => {
+	ticks++
 })
 ```
 

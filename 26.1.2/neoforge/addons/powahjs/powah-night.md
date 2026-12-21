@@ -14,6 +14,12 @@ section: Addons
 
 This example overrides the usual daylight check for basic panels. It changes the output to 40 FE per generating tick.
 
+## Syntax
+
+In `PowahEvents.solarGeneration`, select `basic` with `event.tierName`. Set `event.canGenerate` to true and `event.generation` to 40 FE per tick. The script applies whenever this tier is checked, including during daylight.
+
+## Example
+
 ```javascript
 // Give basic panels a fixed output, including at night.
 PowahEvents.solarGeneration(event => {

@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/tab-search-after.js`. Restart the server.
 
+## Syntax
+
+`event.addAfter(anchor, items, visibility)` inserts the new entries after the anchor in the search view.
+
+## Example
+
 ```javascript
 // Choose the tools tab and handle its content event.
 StartupEvents.modifyCreativeTab('minecraft:tools_and_utilities',event=>{

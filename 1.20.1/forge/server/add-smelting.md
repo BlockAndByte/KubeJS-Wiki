@@ -10,6 +10,19 @@ examples:
 
 Save this in `kubejs/server_scripts/add-smelting.js`. Start the server.
 
+## Syntax
+
+`event.smelting(output, input)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `output` | `'minecraft:iron_ingot'` | The item or stack produced by the recipe. |
+| `input` | `'minecraft:raw_iron'` | The ingredient to process. |
+
+`.xp(0.7)` sets the stored experience value. `.cookingTime(200)` sets the duration in ticks. `.id('kubejs:iron')` names the added recipe.
+
+## Example
+
 ```javascript
 // Register a furnace recipe.
 ServerEvents.recipes(event => {
@@ -20,4 +33,4 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-Raw iron matched and produced an iron ingot. The recipe stores 0.7 XP and 200 ticks. Dirt did not match.
+This script adds a recipe under a new ID and leaves the vanilla recipe in place. Raw iron matched and produced an iron ingot. The recipe stores 0.7 XP and 200 ticks. Dirt did not match.

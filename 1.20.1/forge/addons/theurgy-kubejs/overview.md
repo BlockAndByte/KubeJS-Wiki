@@ -12,5 +12,5 @@ Theurgy KubeJS 1.20.1-1.1.0 for Minecraft 1.20.1 Forge.
 
 ## Examples
 
-- [Register alchemical sulfur](sulfur.md)
 - [Register alchemical niter](niter.md)
+- [Register alchemical sulfur](sulfur.md)

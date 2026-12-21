@@ -12,6 +12,14 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `kubejs/startup_scripts/fluid-no-bucket.js`
 
+Run only one syrup registration example at a time. They reuse the same fluid ID.
+
+## Syntax
+
+`.noBucket()` skips bucket registration. The example separately calls `.noBlock()` to omit the block.
+
+## Example
+
 ```javascript
 // The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('fluid', event => {
@@ -23,7 +31,9 @@ StartupEvents.registry('fluid', event => {
 		.luminosity(7)
 		.rarity('rare')
 		.tag('kubejs:liquids')
+	// Give light a negative density and omit its bucket and block.
 	event.create('light').density(-100).noBucket().noBlock()
+	// Register gaseous mist without a block or bucket.
 	event.create('mist').gaseous().noBlock().noBucket()
 })
 ```

@@ -14,9 +14,18 @@ Requires [KubeJS Alchemistry and ChemLib 1.20.1-1.0-R](https://modrinth.com/mod/
 
 `kubejs/startup_scripts/kubejs-alchemistry-chemlib_element.js`
 
-## What it does
+## Syntax
 
-The item registry contains `kubejs:sample_element`. The example sets a hexadecimal color, abbreviation and atomic number and marks the fictional element as artificial.
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'sample_element'` | The registry name for the new entry. |
+| `type` | `'chemlib:element'` | Selects the builder type. |
+
+Builder calls in order — `.elementColor('33AAFF')`, `.abbreviation('Ex')`, `.atomicNumber(130)`, `.artificial()`.
+
+## Example
 
 ```javascript
 // Add an element to the item registry.
@@ -29,3 +38,7 @@ StartupEvents.registry('item', event => {
 		.artificial()
 })
 ```
+
+## What it does
+
+The item registry contains `kubejs:sample_element`. The example sets a hexadecimal color, abbreviation and atomic number and marks the fictional element as artificial.

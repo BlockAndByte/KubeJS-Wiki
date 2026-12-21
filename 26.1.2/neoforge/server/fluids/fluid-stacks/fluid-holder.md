@@ -16,10 +16,16 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`water.registry.getKey(water.fluid)` looks up the registry ID. `water.asHolder().value()` reads the held fluid.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the water result in water.
+	// Create a water stack with an amount of 250.
 	const water = Fluid.water(250)
 	console.info(
 		'fluid-holder ' +
@@ -34,4 +40,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Both lookups identify water. `Fluid.getEmpty()` returns an empty stack.
+Both lookups identify water. `Fluid.empty` returns an empty stack.

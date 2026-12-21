@@ -16,6 +16,16 @@ related:
 
 Read the result in the server log.
 
+## Syntax
+
+`ServerEvents.loaded(callback)`
+
+Runs when the server finishes loading.
+
+`NBTTools.quoteAndEscape(builder, 'minecraft:diamond_hoe')` Destination, text.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {

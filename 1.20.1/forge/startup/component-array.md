@@ -12,12 +12,24 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `kubejs/startup_scripts/component-array.js`
 
+## Syntax
+
+`t.asArray()`
+
+Use the first value in the `arrays` log line to see whether one string stays in an array.
+
+## Example
+
 ```javascript
 // Keep a single value in an array.
 StartupEvents.recipeSchemaRegistry(event => {
+	// Access the recipe component factories.
 	const c = event.components
+	// Use strings as the example values.
 	const t = c.anyString()
+	// Keep even one value inside an array.
 	const a = t.asArray()
+	// Allow one value to be written without brackets.
 	const b = t.asArrayOrSelf()
 	function round(comp, value) {
 		// Keep a single value in an array.
@@ -39,7 +51,9 @@ StartupEvents.recipeSchemaRegistry(event => {
 				a.orSelf().canWriteSelf()
 			].join('/')
 	)
+	// Build a map with string keys and values.
 	const map = t.asMap(t)
+	// Create a map for pattern symbols.
 	const pattern = t.asPatternKey()
 	// Keep a single value in an array.
 	const obj = round(map, { ore: 'diamond', rod: 'stick' })
@@ -55,7 +69,9 @@ StartupEvents.recipeSchemaRegistry(event => {
 				map.patternKey()
 			].join('/')
 	)
+	// Read ore as material and restore the original name on write.
 	const renamed = map.simpleMap({ ore: 'material' })
+	// Parse a Gson object with one mapped key and one extra key.
 	const source = Java.loadClass('com.google.gson.JsonParser').parseString(
 		'{"ore":"diamond","extra":"stick"}'
 	)
@@ -80,4 +96,4 @@ StartupEvents.recipeSchemaRegistry(event => {
 
 ## What it does
 
-Calling `asArray()` on a string component kept a single value inside a JSON array. Calling `orSelf()` on that array component still left `canWriteSelf()` false. For all six tested component types, the array wrapper kept its parent. Only the wrapper from `asArrayOrSelf()` allowed writing a single value directly. Adding one entry or several returned a new array and left the earlier arrays intact. Removing index 1 dropped the second entry and kept the order of the rest.
+Writing `oak` through `a` keeps the brackets. Calling `a.orSelf()` on the existing array did not enable single-value output. For that behavior, start with [asArrayOrSelf](component-scalar.md).

@@ -14,9 +14,18 @@ Requires [MachineryJS 1.0.0](https://www.curseforge.com/minecraft/mc-mods/machin
 
 `kubejs/startup_scripts/machineryjs_ports.js`
 
-## What it does
+The example was checked with HPSLib 1.8.0 installed.
 
-With HPSLib 1.8.0, these seven blocks each store block entity data. The input and output ports cover items, fluids and energy. Registering the blocks does not assemble a machine.
+## Syntax
+
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'example:controller'` | The registry name for the new entry. |
+| `type` | `'machineryjs:controller'` | Selects the builder type. |
+
+## Example
 
 ```javascript
 // Create a controller and dedicated ports for three resources.
@@ -37,3 +46,7 @@ StartupEvents.registry('block', event => {
 	event.create('example:energy_output_port', 'machineryjs:energy_output_port')
 })
 ```
+
+## What it does
+
+These seven blocks each store block entity data. The input and output ports cover items, fluids and energy. Registering the blocks does not assemble a machine.

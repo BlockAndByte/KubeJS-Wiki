@@ -12,11 +12,22 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/command-ranges.js`
 
+This script registers five commands. Use `/probevectors` for vectors, `/proberange` for ranges and positions, `/probedata` for NBT, `/probecomponent` for a text component and `/probemessage` for a message.
+
+## Syntax
+
+`A.INT_RANGE` parses the integer interval before the floating range, dimension and loaded position.
+
+## Example
+
 ```javascript
 // Check a command range.
 ServerEvents.commandRegistry(event => {
+	// Get the command builders.
 	const C = event.commands
+	// Get argument parsers.
 	const A = event.arguments
+	// Compare vector arguments.
 	event.register(
 		C.literal('probevectors').then(
 			// Check a command range.
@@ -57,6 +68,7 @@ ServerEvents.commandRegistry(event => {
 			)
 		)
 	)
+	// Parse ranges and positions.
 	event.register(
 		C.literal('proberange').then(
 			// Check a command range.
@@ -93,6 +105,7 @@ ServerEvents.commandRegistry(event => {
 			)
 		)
 	)
+	// Read compound, tag and path values.
 	event.register(
 		C.literal('probedata').then(
 			// Check a command range.
@@ -119,6 +132,7 @@ ServerEvents.commandRegistry(event => {
 			)
 		)
 	)
+	// Parse a text component.
 	event.register(
 		C.literal('probecomponent').then(
 			// Check a command range.
@@ -132,6 +146,7 @@ ServerEvents.commandRegistry(event => {
 			})
 		)
 	)
+	// Read a message.
 	event.register(
 		C.literal('probemessage').then(
 			// Check a command range.

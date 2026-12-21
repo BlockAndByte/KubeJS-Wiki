@@ -25,8 +25,6 @@ Use these calls on the builder from [the workshop form](kubeui-screens.md). For 
 | Divide a form into sections | `tab(name, children)`, `accordion(title, children)`, `accordion(title, initiallyExpanded, children)` |
 | Guide the user through steps | `breadcrumb(steps, onSelect)`, `wizard(stepNames, renderer)`, `wizard(stepNames, renderer, canAdvance)` |
 
-
-
 ## Compare visual displays
 
 A line chart connected three values with marked points. The bar chart drew one labeled bar per value. A map over flat sandstone showed the terrain, north marker and player position. A six-row scroll panel showed four rows and a scrollbar at the tested height.

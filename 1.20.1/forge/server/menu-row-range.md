@@ -16,11 +16,18 @@ After joining, send `Client.player.sendData('open')` once from a client tick han
 
 `kubejs/server_scripts/menu-row-range.js`
 
+## Syntax
+
+`p.openChestGUI(title, rows, callback)` takes the requested number of rows second. The slot count includes the player inventory.
+
+## Example
+
 ```javascript
 // Choose a chest menu row count.
 let seen = []
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('open', event => {
+	// Use the player requesting the menu.
 	const p = event.player
 
 	function show(label, n, item) {
@@ -34,9 +41,11 @@ NetworkEvents.dataReceived('open', event => {
 	}
 	// Choose a chest menu row count.
 	const a = show('Tools', 0, 'minecraft:stick')
+	// Count slots after the zero-row request.
 	const first = a.slots.size()
 	// Choose a chest menu row count.
 	const b = show('Tools', 1, 'minecraft:apple')
+	// Check which icon the next call installed.
 	const active = b.getSlot(0).getItem().id
 	// Choose a chest menu row count.
 	const c = show('Tools', 9, 'minecraft:diamond_hoe')

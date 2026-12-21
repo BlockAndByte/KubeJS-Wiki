@@ -12,9 +12,16 @@ Requires Just Enough Items 15.75.0.244 and MezzConfig 0.7.5. Disable REI for thi
 
 Save this in `kubejs/client_scripts/jei-add-fluids.js`. Restart Minecraft.
 
+## Syntax
+
+`event.add(fluid)` puts a fluid in JEI’s list. Pair this with the hiding example to see lava return.
+
+## Example
+
 ```javascript
 // Add lava to the JEI fluid list after hiding.
 JEIEvents.addFluids(event => {
+	// Put lava back in the fluid list.
 	event.add(Fluid.of('minecraft:lava'))
 })
 ```

@@ -12,16 +12,28 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/platform.js`
 
+## Syntax
+
+`Platform.getName()` identifies the loader. Check the environment flags separately.
+
+## Example
+
 ```javascript
 // Check the loader and environment.
 ServerEvents.loaded(event => {
+	// Read KubeJS metadata.
 	const info = Platform.getInfo('kubejs')
+	// Select a missing mod ID.
 	const id = 'audit_missing_mod'
+	// Check before lookup.
 	const absent = Platform.isLoaded(id)
+	// Request metadata for the missing ID.
 	const unknown = Platform.getInfo(id)
+	// Check again after lookup.
 	const changed = Platform.isLoaded(id)
 	// Check the loader and environment.
 	Platform.setModName(id, 'Sample')
+	// Read the custom display name.
 	const custom = unknown.customName
 	Platform.getMods().remove(id)
 	console.info(

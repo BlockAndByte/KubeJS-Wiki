@@ -12,17 +12,29 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/json-match-config.js`
 
+## Syntax
+
+`C.matchJsonRecipes`
+
+Set the flag before calling `hasInput` and `hasOutput` on the JSON copy. The `finally` block restores the original setting.
+
+## Example
+
 ```javascript
 // Control ingredient matching for a JSON recipe.
 ServerEvents.recipes(event => {
+	// Read the shared configuration.
 	const C = Java.loadClass('dev.latvian.mods.kubejs.CommonProperties').get()
+	// Load the JSON recipe wrapper.
 	const Json = Java.loadClass('dev.latvian.mods.kubejs.recipe.JsonRecipeJS')
 	// Control ingredient matching for a JSON recipe.
 	event.forEachRecipe({ id: 'minecraft:birch_planks' }, source => {
+		// Prepare a separate recipe for matching.
 		const r = new Json()
 		r.type = event.getRecipeFunction('minecraft:crafting_shapeless')
 		r.json = JsonIO.copy(source.json)
 		r.id('minecraft:birch_planks')
+		// Remember the setting before toggling it.
 		const before = C.matchJsonRecipes
 		function match(flag) {
 			C.matchJsonRecipes = flag

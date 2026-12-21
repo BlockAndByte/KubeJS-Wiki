@@ -14,9 +14,17 @@ Requires [Recipe Stages JS 1.0.0](https://modrinth.com/mod/recipe-stages-js/vers
 
 `kubejs/server_scripts/recipe-stages-js_item.js`
 
-## What it does
+Recipe Stages JS 1.0.0 needs a resource fix on this Forge build. The stock file fails during startup. In the test launcher, a directory ahead of the game on the Java classpath supplied a copy of the bundled `recipestagesjs.refmap.json` named `recipestages.refmap.json`.
 
-Recipe Stages JS 1.0.0 needs a resource fix on this Forge build. The stock file fails during startup. In the test launcher, a directory ahead of the game on the Java classpath supplied a copy of the bundled `recipestagesjs.refmap.json` named `recipestages.refmap.json`. The diamond chestplate returned `armor`. The stick had no stage.
+## Syntax
+
+`ServerEvents.recipes(callback)`
+
+Runs while recipes are being built.
+
+`RecipeStaging.stageItem('armor', 'minecraft:diamond_chestplate')` Assign the armor stage to a diamond chestplate.
+
+## Example
 
 ```javascript
 // Set a stage for the selected item.
@@ -25,3 +33,7 @@ ServerEvents.recipes(event => {
 	RecipeStaging.stageItem('armor', 'minecraft:diamond_chestplate')
 })
 ```
+
+## What it does
+
+The diamond chestplate returned `armor`. The stick had no stage.

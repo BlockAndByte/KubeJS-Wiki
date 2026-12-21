@@ -12,16 +12,28 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `kubejs/startup_scripts/component-map-validation.js`
 
+## Syntax
+
+`c.checkEmpty(key, value)`
+
+Pass the component key and the value read from the input. An empty error string means validation succeeded.
+
+## Example
+
 ```javascript
 // Validate a recipe map.
 StartupEvents.recipeSchemaRegistry(event => {
+	// Choose the string component.
 	const t = event.components.anyString()
+	// Build an ordinary string map.
 	const map = t.asMap(t)
+	// Build a map of pattern symbols.
 	const pattern = t.asPatternKey()
 	function valid(c, x) {
 		// Validate a recipe map.
 		return c.checkEmpty(c.key('materials'), c.read(null, x)) === ''
 	}
+	// Use a boolean to check whether false counts as empty.
 	const bool = event.components.bool()
 	global.auditMap = [
 		// Validate a recipe map.

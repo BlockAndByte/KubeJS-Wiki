@@ -12,14 +12,23 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/stat-add.js`
 
+## Syntax
+
+`player.stats.set(stat, value)` initializes the statistic before testing the increment.
+
+## Example
+
 ```javascript
 // Increase a player statistic.
 ServerEvents.loaded(event => {
+	// Get a Forge test player.
 	const p = Java.loadClass('net.minecraftforge.common.util.FakePlayerFactory').getMinecraft(
 		event.server.overworld()
 	)
 
+	// Load vanilla statistics.
 	const S = Java.loadClass('net.minecraft.stats.Stats')
+	// Access the player counters.
 	const s = p.stats
 	// Increase a player statistic.
 	s.set(Utils.getStat(S.PLAY_TIME), 1)

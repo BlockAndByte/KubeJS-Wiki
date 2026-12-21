@@ -14,6 +14,12 @@ section: Addons
 
 Add a diamond to the valid upgrade list for a vanilla beehive event.
 
+## Syntax
+
+Check `event.blockId` and use `event.add(itemId)` to add an entry to `event.validUpgradeIds`.
+
+## Example
+
 ```javascript
 // Add a diamond to the valid upgrade list for a vanilla beehive event.
 ProductiveBeesEvents.validUpgrades(event => {

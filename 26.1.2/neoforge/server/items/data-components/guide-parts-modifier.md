@@ -18,6 +18,12 @@ related:
 
 Read the result in the server log. Changes apply only to the temporary stack.
 
+## Syntax
+
+`stack.hasAttributeModifier(attributeId, modifierId)` checks whether the selected attribute includes the named modifier.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {

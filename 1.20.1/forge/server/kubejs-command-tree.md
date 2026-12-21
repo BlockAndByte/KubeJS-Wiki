@@ -12,13 +12,27 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/kubejs-command-tree.js`
 
+## Syntax
+
+`ServerEvents.loaded(callback)`
+
+Runs when the server finishes loading.
+
+`s.getCommands()`
+
+## Example
+
 ```javascript
 // Find the KubeJS commands.
 ServerEvents.loaded(event => {
+	// Get the server.
 	const s = event.server
+	// Read the command root.
 	const root = s.getCommands().dispatcher.root
+	// Locate the KubeJS command.
 	const main = root.getChild('kubejs')
 	function children(node) {
+		// Collect subcommand names.
 		const list = []
 		node.children.forEach(n => list.push(n.name))
 		return list.sort().join(',')

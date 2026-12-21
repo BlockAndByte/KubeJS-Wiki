@@ -14,6 +14,12 @@ section: Addons
 
 Use a shared list to store item IDs.
 
+## Syntax
+
+`supplies.splice(1, 1, 'minecraft:bread')` Index, delete count, inserted item.
+
+## Example
+
 ```javascript
 // Start with two Minecraft item IDs.
 // Key, initial value.

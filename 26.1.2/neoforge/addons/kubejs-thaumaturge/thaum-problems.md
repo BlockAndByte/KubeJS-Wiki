@@ -14,6 +14,14 @@ section: Addons
 
 Show the first player why a spell fails validation.
 
+## Syntax
+
+`Spells.analyze(player, focus, spell)` returns the report. Iterate over `report.problems()` and send each message to the player.
+
+This runs once per script load for the first player whose tick reaches the callback.
+
+## Example
+
 ```javascript
 // Run once on the first player tick after the script loads.
 let problemsChecked = false

@@ -17,6 +17,21 @@ related:
 
 Right-click an emerald block with your main hand. Start with an empty inventory. Read the result in the server log.
 
+## Syntax
+
+`player.isHoldingInAnyHand(ingredient)` checks both hands for a match.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:emerald_block'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`player.setItemInHand('main_hand', Item.of('minecraft:diamond_hoe'))` Hand, item.
+
+## Example
+
 ```javascript
 // Match minecraft:emerald_block, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:emerald_block', event => {

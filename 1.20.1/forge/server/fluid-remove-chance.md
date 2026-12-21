@@ -12,16 +12,28 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/fluid-remove-chance.js`
 
+## Syntax
+
+`water.removeChance()` clears the chance on the existing stack. The assignment to `nbt` clears a separate field.
+
+## Example
+
 ```javascript
 // Clear a fluid stack's chance.
 ServerEvents.loaded(event => {
+	// Create a quarter bucket of water.
 	const water = Fluid.water(250)
 	water.nbt = { rank: 3 }
 	water.chance = 0.75
+	// Serialize the tagged stack.
 	const raw = water.toJson()
+	// Read its JSON fields.
 	const data = JSON.parse(String(raw))
+	// Load the Forge KubeJS fluid stack helper.
 	const parser = Java.loadClass('dev.latvian.mods.kubejs.fluid.FluidStackJS')
+	// Rebuild the stack from JSON.
 	const restored = parser.fromJson(raw)
+	// Record the chance flag before clearing it.
 	const has = water.hasChance()
 	water.removeChance()
 	water.nbt = null

@@ -14,9 +14,16 @@ Requires [KubeJS Kaleidoscope 1.1.0-mc1.20.1-forge](https://modrinth.com/mod/kub
 
 `kubejs/startup_scripts/kubejs-kaleidoscope_chef-knife.js`
 
-## What it does
+## Syntax
 
-The client recognized `kubejs:chef_knife` after startup. This check covers item registration.
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'chef_knife'` | The registry name for the new entry. |
+| `type` | `'kaleidoscope_cookery:knife'` | Selects the builder type. |
+
+## Example
 
 ```javascript
 // Add the item during startup.
@@ -25,3 +32,7 @@ StartupEvents.registry('item', event => {
 	event.create('chef_knife', 'kaleidoscope_cookery:knife')
 })
 ```
+
+## What it does
+
+The client recognized `kubejs:chef_knife` after startup. This check covers item registration.

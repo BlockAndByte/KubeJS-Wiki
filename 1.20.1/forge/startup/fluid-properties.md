@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/startup_scripts/fluid-properties.js`. Restart the server.
 
+Run only one syrup registration example at a time. They reuse the same fluid ID.
+
+## Syntax
+
+`.density(value)` sets density. Temperature, viscosity, light level, rarity and the fluid tag are separate settings on the same builder.
+
+## Example
+
 ```javascript
 // Select the fluid registry and supply a builder callback.
 StartupEvents.registry('fluid', event => {

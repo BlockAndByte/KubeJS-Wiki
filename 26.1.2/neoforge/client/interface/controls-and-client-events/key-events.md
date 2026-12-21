@@ -14,12 +14,18 @@ related:
 
 **Folder** [`kubejs/client_scripts/`](../../index.md)
 
+## Syntax
+
+Use the same binding ID in `KeyBindEvents.pressed(id, callback)`, `KeyBindEvents.tick(id, callback)` and `KeyBindEvents.released(id, callback)`. The first example counts activity on `queue_audit_core` (F12 by default). The second logs `example_log` (F8 by default). Register the matching binding at startup first.
+
+## Examples
+
 ```javascript
-// Set the initial queue core key pressed value.
+// Count new key presses.
 let queueCoreKeyPressed = 0
-// Set the initial queue core key held value.
+// Count ticks with the key held down.
 let queueCoreKeyHeld = 0
-// Set the initial queue core key released value.
+// Count key releases.
 let queueCoreKeyReleased = 0
 
 // Handle KeyBindEvents.pressed with the callback below.

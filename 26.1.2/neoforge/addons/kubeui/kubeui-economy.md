@@ -16,6 +16,19 @@ With KubeUI 0.4.0 installed, run `/coins` as a player and check the server log.
 
 **Folder** [`kubejs/server_scripts/`](../../server/index.md)
 
+## Syntax
+
+`ServerEvents.basicCommand(command, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `command` | `'coins'` | The command name without a leading slash. |
+| `callback` | `event => { … }` | Runs when someone enters this command. The example requires a player. |
+
+`KubeUIActions.balance(event.player, 'example_coins')` Read this player's balance for the named currency.
+
+## Example
+
 ```javascript
 // Register /coins and run this handler for each command.
 ServerEvents.basicCommand('coins', event => {

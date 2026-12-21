@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/server_scripts/remove-one.js`. Start the server.
 
+## Syntax
+
+`r.remove()`
+
+Select the diamond hoe with `event.forEachRecipe`. Remove the recipe passed to the callback.
+
+## Example
+
 ```javascript
 // Handle recipe loading.
 ServerEvents.recipes(event => {

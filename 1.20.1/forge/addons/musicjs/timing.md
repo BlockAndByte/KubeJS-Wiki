@@ -14,9 +14,11 @@ Requires [MusicJS 1.0.0](https://www.curseforge.com/minecraft/mc-mods/musicjs/fi
 
 `kubejs/client_scripts/musicjs_timing.js`
 
-## What it does
+## Syntax
 
-The music object stores minimum and maximum delays of 40 and 80 ticks. Its replacement flag is true. Building the object does not start playback.
+`Music.of(sound, minimumDelay, maximumDelay, replaceCurrent)` creates a music configuration. The delays are measured in ticks.
+
+## Example
 
 ```javascript
 // Define music timing when the player joins a world.
@@ -26,3 +28,7 @@ ClientEvents.loggedIn(event => {
 	console.info(music.minDelay)
 })
 ```
+
+## What it does
+
+The music object stores minimum and maximum delays of 40 and 80 ticks. Its replacement flag is true. Building the object does not start playback.

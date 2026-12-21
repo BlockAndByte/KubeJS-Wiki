@@ -14,6 +14,12 @@ section: Addons
 
 Read a line containing semicolons.
 
+## Syntax
+
+`CsvIO.parse(text)` treats the semicolon in `item;count` as part of a single header. Use that entire string as the key.
+
+## Example
+
 ```javascript
 // Run once on the first player tick after the script loads.
 let separatorChecked = false

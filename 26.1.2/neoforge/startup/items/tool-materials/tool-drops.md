@@ -16,6 +16,21 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+Use `.modifyTier(callback)` on this item builder. The callback calls `tier.setIncorrectBlocksForDropsTag('minecraft:incorrect_for_wooden_tool')` before registration.
+
+`StartupEvents.registry(registry, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `registry` | `'item'` | Selects the registry to work with. |
+| `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
+
+`tier.setIncorrectBlocksForDropsTag('minecraft:incorrect_for_wooden_tool')`
+
+## Example
+
 ```javascript
 // Target the item registry and use the callback to register entries.
 StartupEvents.registry('item', event => {

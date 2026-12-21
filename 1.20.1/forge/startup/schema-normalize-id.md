@@ -12,12 +12,24 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `kubejs/startup_scripts/schema-normalize-id.js`
 
+## Syntax
+
+`Schema.normalizeId(id)`
+
+Pass a namespaced recipe ID and read the `ids` line to compare prefixes.
+
+## Example
+
 ```javascript
 // Normalize a recipe ID.
 StartupEvents.recipeSchemaRegistry(event => {
+	// Look up the vanilla namespace.
 	const ns = event.namespace('minecraft')
+	// Select shapeless crafting.
 	const t = ns.get('crafting_shapeless')
+	// Inspect the schema behind the recipe type.
 	const s = t.schema
+	// Load the recipe ID normalization helper.
 	const Schema = Java.loadClass('dev.latvian.mods.kubejs.recipe.schema.RecipeSchema')
 	console.info(
 		'schema ' +
@@ -38,6 +50,7 @@ StartupEvents.recipeSchemaRegistry(event => {
 				Schema.normalizeId('example:sky')
 			].join('/')
 	)
+	// Choose a namespace for the comparison schema.
 	const n = event.namespace('audit')
 	// Normalize a recipe ID.
 	n.registerBasic(
@@ -45,6 +58,7 @@ StartupEvents.recipeSchemaRegistry(event => {
 		event.components.outputItem().key('product'),
 		event.components.inputItem().key('material')
 	)
+	// Read the schema with one output and one input.
 	const pair = n.get('pair').schema
 	console.info(
 		'basic ' +

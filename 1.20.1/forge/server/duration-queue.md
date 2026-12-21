@@ -14,24 +14,34 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/duration-queue.js`
 
+## Syntax
+
+`queue.schedule(duration, repeat, callback)`
+
+On the scheduler itself, supply a Java duration and set `repeat` to `true`. The callback stops itself after three invocations.
+
+## Example
+
 ```javascript
 // Repeat a duration through the scheduler.
 let n = 0
 let runs = 0
 let stray = 0
 let activeId = 0
+// Count server ticks to coordinate the two cancellations.
 ServerEvents.tick(event => {
 	n++
+	// Access the server scheduler.
 	const queue = event.server.getScheduledEvents()
 	if (n === 4) {
-		// Repeat a duration through the scheduler.
+		// Schedule a one-shot task four ticks ahead and cancel it immediately.
 		var early = queue.schedule(4, true, false, t => stray++)
 		queue.clear(early.id)
-		// Repeat a duration through the scheduler.
+		// Keep the ID of a nine-tick task for cancellation on tick seven.
 		var late = queue.schedule(9, true, false, t => stray++)
 		activeId = late.id
 		var delay = Java.loadClass('java.time.Duration').ofMillis(5)
-		// Repeat a duration through the scheduler.
+		// Repeat at the five-millisecond delay until the callback clears itself.
 		queue.schedule(delay, true, t => {
 			runs++
 			if (runs === 3) t.clear()

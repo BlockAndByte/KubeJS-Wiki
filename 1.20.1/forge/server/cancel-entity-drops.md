@@ -14,6 +14,12 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/cancel-entity-drops.js`
 
+## Syntax
+
+`event.cancel()` suppresses the drops for the current death. The test spawns and kills two pigs on server startup and cancels only the first drop event.
+
+## Example
+
 ```javascript
 // Cancel all drops for an entity.
 let testStage = 0
@@ -25,9 +31,12 @@ EntityEvents.spawned('minecraft:item', event => {
 // The first argument selects the entity type. The function handles matching events.
 EntityEvents.drops('minecraft:pig', event => {
 	if (!testStage) return
+	// Check whether the drop list is still uncached.
 	const untouched = event.eventDrops == null
+	// Access the drops.
 	const list = event.drops
 	list.clear()
+	// Add a hoe before deciding whether to cancel.
 	event.addDrop('minecraft:diamond_hoe')
 	console.info(
 		'cache ' +
@@ -35,6 +44,7 @@ EntityEvents.drops('minecraft:pig', event => {
 	)
 	if (testStage === 1) event.cancel()
 })
+// Compare two pig deaths when the server starts.
 ServerEvents.loaded(event => {
 	for (var i = 1; i <= 2; i++) {
 		var pig = event.server.overworld().createEntity('minecraft:pig')

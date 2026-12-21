@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/client_scripts/advanced-tooltip.js`. Restart Minecraft.
 
+## Syntax
+
+`event.addAdvanced(item, callback)` supplies the stack, advanced flag and editable lines to the callback.
+
+## Example
+
 ```javascript
 // Register item tooltip rules.
 ItemEvents.tooltip(event=>{

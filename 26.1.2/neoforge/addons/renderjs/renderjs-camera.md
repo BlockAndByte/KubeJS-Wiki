@@ -14,6 +14,12 @@ section: Addons
 
 Get the camera position during level rendering.
 
+## Syntax
+
+Read `event.cameraPosition` during `RenderJSEvents.onLevelRender`. Compare the position with `event.camera.pos` on the same frame.
+
+## Example
+
 ```javascript
 // Limit logging to one frame after the player joins.
 let cameraChecked = false

@@ -12,6 +12,21 @@ section: Addons
 
 Put this example in `kubejs/server_scripts/` alongside the [startup item](register-a-ring-item.md). It sets the whitelist validator and assigns the ring slot to players.
 
+## Syntax
+
+The first `event.json` defines the ring slot and its validator. The second assigns that slot to players.
+
+`ServerEvents.generateData(stage, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stage` | `'after_mods'` | Selects the generation stage. |
+| `callback` | `event => { … }` | Runs when `ServerEvents.generateData` fires. |
+
+`event.json('curios:curios/slots/ring', { order: 160, icon: 'curios:slot/empty_ring_slot', validators: ['kubecurios:whitelist'] })` ID, data.
+
+## Example
+
 ```javascript
 // Generate the data files configured below.
 // Phase, generation callback.
@@ -31,5 +46,7 @@ ServerEvents.generateData('after_mods', event => {
 	})
 })
 ```
+
+## What it does
 
 The player slot lookup returns the ring slot. The validator accepts the scripted ring and rejects a stick. Adding `.attribute('minecraft:armor', 2, 'add_value')` to the startup builder supplies a +2 armor modifier when Curios queries the item.

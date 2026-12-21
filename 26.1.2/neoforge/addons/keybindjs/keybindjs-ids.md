@@ -14,6 +14,12 @@ section: Addons
 
 Get the action IDs without the display labels.
 
+## Syntax
+
+Read `KeyBindUtil.allKeyMappings` and extract `mapping.name` to compare exact IDs without display labels.
+
+## Example
+
 ```javascript
 // List the IDs once for this script load.
 let loggedIds = false

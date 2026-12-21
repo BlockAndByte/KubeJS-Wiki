@@ -12,11 +12,22 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/command-entities.js`
 
+Use `/probeblocks` for the block and item arguments. `/probetarget` takes a single entity, an entity selection, a particle and an existing scoreboard objective.
+
+## Syntax
+
+`A.ENTITY` requires one entity. Use `A.ENTITIES` to accept several.
+
+## Example
+
 ```javascript
 // Read entity selectors.
 ServerEvents.commandRegistry(event => {
+	// Get command builders.
 	const C = event.commands
+	// Get the argument helpers.
 	const A = event.arguments
+	// Parse blocks and items.
 	event.register(
 		C.literal('probeblocks').then(
 			// Read entity selectors.
@@ -53,6 +64,7 @@ ServerEvents.commandRegistry(event => {
 			)
 		)
 	)
+	// Parse selectors and a particle.
 	event.register(
 		C.literal('probetarget').then(
 			// Read entity selectors.

@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/server_scripts/custom-ingredient-action.js`. Start the server.
 
+## Syntax
+
+`Ingredient.registerCustomIngredientAction(name, callback)`
+
+Register the callback inside `ServerEvents.recipes`. It receives the old stack, slot number and grid. Pass the same name to `customIngredientAction` after the slot filter.
+
+## Example
+
 ```javascript
 // Build the replacement recipe during recipe loading.
 ServerEvents.recipes(event => {
@@ -36,4 +44,4 @@ The callback received a stick at zero-based slot 4. It returned a copy, leaving 
 
 ## Issues
 
-Registration at the top of the server script did not preserve the stick. The server script manager clears the action map after loading scripts. Register inside the recipe event as shown.
+> Registration at the top of the server script did not preserve the stick. The server script manager clears the action map after loading scripts. Register inside the recipe event as shown.

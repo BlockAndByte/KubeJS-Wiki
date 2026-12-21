@@ -12,16 +12,28 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/rectangle-pixels.js`
 
+## Syntax
+
+`event.rectangle(x, y, z, width, height, color)`
+
+Place two equal rectangles side by side. Sample pixels inside and outside the shared edge.
+
+## Example
+
 ```javascript
 // Position adjacent rectangles.
 let t = 0,
 	done = false
+// Sample a HUD frame after the tick delay.
 ClientEvents.paintScreen(event => {
 	if (done || event.inventory || t < 26) return
 	done = true
+	// Load the screenshot helper.
 	const Shot = Java.loadClass('net.minecraft.client.Screenshot')
 	event.graphics.flush()
+	// Enable blending for the background.
 	event.blend(true)
+	// Select the solid color shader.
 	event.setPositionColorShader()
 	event['beginQuads(boolean)'](false)
 	try {
@@ -32,9 +44,12 @@ ClientEvents.paintScreen(event => {
 		// Position adjacent rectangles.
 		event.rectangle(40, 20, 0, 20, 20, -16711936)
 	} finally {
+		// Finish the background quad buffer.
 		event.end()
 	}
+	// Disable blending after the background.
 	event.blend(false)
+	// Capture the rendered frame for pixel sampling.
 	const img = Shot.takeScreenshot(Client.mainRenderTarget)
 	try {
 		var rgb = (x, y) => {
@@ -53,6 +68,11 @@ ClientEvents.paintScreen(event => {
 	} finally {
 		img.close()
 	}
+})
+
+// Advance the counter that enables the HUD check.
+ClientEvents.tick(event => {
+	++t
 })
 ```
 

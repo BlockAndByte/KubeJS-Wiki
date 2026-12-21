@@ -14,6 +14,12 @@ section: Addons
 
 Look up Sharpness with Apothic Enchanting installed.
 
+## Syntax
+
+`ApothEnchant.getEnchantmentInfo(level, enchantmentId)` returns the configured settings. Read the `maxLevel` entry for Sharpness.
+
+## Example
+
 ```javascript
 // Query enchantment data after a player joins.
 PlayerEvents.loggedIn(event => {

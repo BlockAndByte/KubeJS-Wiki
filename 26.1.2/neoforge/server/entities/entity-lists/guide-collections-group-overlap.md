@@ -18,6 +18,12 @@ related:
 
 Read the result in the server log. The sample entities stay outside the world.
 
+## Syntax
+
+`filterList(predicates)` includes each match. The first predicate accepts both animals and the second accepts the chicken again.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
@@ -29,7 +35,7 @@ ServerEvents.loaded(event => {
 	const cow = point.createEntity('minecraft:cow')
 	// Load the EntityArrayList Java class.
 	const List = Java.loadClass('dev.latvian.mods.kubejs.player.EntityArrayList')
-	// Create the group object used below.
+	// Prepare a list for the test entities.
 	const group = new List(2)
 	group.add(chicken)
 	group.add(cow)

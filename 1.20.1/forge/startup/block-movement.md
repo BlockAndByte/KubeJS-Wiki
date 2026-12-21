@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/startup_scripts/block-movement.js`. Restart the server.
 
+Use one registration per block ID. Other examples reuse the same ID with different settings.
+
+## Syntax
+
+`.slipperiness(value)` controls friction. Movement speed and jump factors are independent.
+
+## Example
+
 ```javascript
 // Select the block registry and provide the callback.
 StartupEvents.registry('block', event => {

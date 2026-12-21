@@ -10,6 +10,19 @@ examples:
 
 Save this in `kubejs/startup_scripts/tab-title.js`. Restart the server.
 
+## Syntax
+
+`StartupEvents.modifyCreativeTab(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:tools_and_utilities'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `StartupEvents.modifyCreativeTab` fires. |
+
+`Text.of('Useful Tools')` Give the tab a new display name.
+
+## Example
+
 ```javascript
 // Select the tools and utilities tab and handle its content event.
 StartupEvents.modifyCreativeTab('minecraft:tools_and_utilities',event=>{
@@ -20,4 +33,4 @@ StartupEvents.modifyCreativeTab('minecraft:tools_and_utilities',event=>{
 
 ## What it does
 
-The tools tab reported the title Useful Tools. The event changed a test tab’s title to Farm and its icon to a diamond hoe.
+The tools tab reported the title Useful Tools. In a separate check, the event changed a test tab’s title to Farm and its icon to a diamond hoe.

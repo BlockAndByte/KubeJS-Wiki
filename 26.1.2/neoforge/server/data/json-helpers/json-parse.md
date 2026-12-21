@@ -15,12 +15,18 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+Use `JsonIO.parse(text)` for direct field access and `JsonIO.parseRaw(text)` for the JSON element passed to the formatting helpers.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Store the raw identifier for use below.
 	const raw = '{"item":"minecraft:diamond_hoe","count":1}'
-	// Store the parse raw result in value.
+	// Parse the input as a JSON element.
 	const value = JsonIO.parseRaw(raw)
 	console.info(
 		'json-parse ' +

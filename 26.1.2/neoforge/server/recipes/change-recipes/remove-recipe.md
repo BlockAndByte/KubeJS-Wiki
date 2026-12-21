@@ -16,6 +16,14 @@ related:
 
 Remove one recipe by ID with `event.remove({ id: ... })`. This example removes the wooden shovel recipe.
 
+## Syntax
+
+`event.remove(filter)`
+
+`filter` — Selects the recipes this call applies to.
+
+## Example
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {

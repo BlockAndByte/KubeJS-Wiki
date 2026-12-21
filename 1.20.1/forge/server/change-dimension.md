@@ -14,26 +14,41 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/change-dimension.js`
 
+The script force-loads the Nether destination. In a fresh test world, remove the script after testing and run `/execute in minecraft:the_nether run forceload remove 0 0`.
+
+## Syntax
+
+`pig.teleportTo(dimension, x, y, z, yaw, pitch)` transfers the pig. Find it by UUID in the destination before attempting the return trip.
+
+## Example
+
 ```javascript
 // Move a mob to another dimension.
 let ticks = 0
+// Wait for the destination chunk.
 ServerEvents.tick(event => {
 	ticks++
 	if (ticks === 2)
 		event.server.runCommandSilent('execute in minecraft:the_nether run forceload add 0 0')
 	if (ticks !== 60) return
+	// Read the server.
 	const s = event.server
+	// Get the starting level.
 	const l = s.overworld()
+	// Find the Nether.
 	const n = s.getLevel('minecraft:the_nether')
 	// Move a mob to another dimension.
 	n.getChunk(0, 0)
+	// Prepare a test pig.
 	const pig = l.createEntity('minecraft:pig')
 	// Move to the given X, Y and Z coordinates. Y sets the height.
 	pig.setPosition(0, 80, 0)
 	// Store the integer under the specified key.
 	pig.persistentData.putInt('marker', 13)
 	pig.spawn()
+	// Keep its UUID for both lookups.
 	const uuid = String(pig.uuid)
+	// Load the search box type.
 	const Box = Java.loadClass('net.minecraft.world.phys.AABB')
 	function find(world) {
 		// Move a mob to another dimension.
@@ -53,7 +68,9 @@ ServerEvents.tick(event => {
 				uuid
 			].join('/')
 	)
+	// Find the pig after transfer.
 	const dest = find(n)
+	// Record the destination checks.
 	const arrived = [
 		pig.isRemoved(),
 		find(l) == null,
@@ -61,9 +78,11 @@ ServerEvents.tick(event => {
 		String(dest.level.dimension),
 		dest.persistentData.getInt('marker')
 	]
+	// Read position and rotation.
 	const coords = [dest.x, dest.y, dest.z, dest.yaw, dest.pitch]
 	// Move a mob to another dimension.
 	dest.setPosition(l.getBlock(2, 80, 4))
+	// Look up the returning pig.
 	const returned = find(l)
 	console.info('transfer ' + [arrived.join('/')].join('/'))
 	console.info('coords ' + [coords.join('/')].join('/'))

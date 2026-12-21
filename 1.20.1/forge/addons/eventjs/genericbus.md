@@ -14,9 +14,13 @@ Requires [EventJS 1.4.0](https://modrinth.com/mod/eventjs/version/oKpBaHUI).
 
 `kubejs/server_scripts/eventjs_genericbus.js`
 
-## What it does
+## Syntax
 
-The low-priority listener on the Forge bus logged the pig during capability attachment. Summoning a pig and a cow produced exactly one pig message with the server-side check. This confirms delivery at the selected priority. Relative ordering was not measured.
+`NativeEvents.onGenericEventTyped(EntityType4, Priority4.LOW, false, Bus4.FORGE, EventClass4, event => { … })`
+
+`event.object.level.isClientSide()` Restrict the check to the server copy of each pig.
+
+## Example
 
 ```javascript
 // Limit the capability event to entities.
@@ -35,3 +39,7 @@ NativeEvents.onGenericEventTyped(EntityType4, Priority4.LOW, false, Bus4.FORGE, 
 	}
 })
 ```
+
+## What it does
+
+The low-priority listener on the Forge bus logged the pig during capability attachment. Summoning a pig and a cow produced exactly one pig message with the server-side check. This confirms delivery at the selected priority. Relative ordering was not measured.

@@ -14,6 +14,12 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/cancel-left-click.js`
 
+## Syntax
+
+`BlockEvents.leftClicked(id, callback)` intercepts the start of breaking stone. The Forge test player uses Creative mode.
+
+## Example
+
 ```javascript
 // Stop a left-click from breaking stone.
 let blocked = true
@@ -23,15 +29,21 @@ BlockEvents.leftClicked('minecraft:stone', event => {
 	clicks++
 	if (blocked) event.cancel()
 })
+// Compare two break attempts.
 ServerEvents.loaded(event => {
+	// Use the Overworld.
 	const l = event.server.overworld()
+	// Get the Forge test player.
 	const p = Java.loadClass('net.minecraftforge.common.util.FakePlayerFactory').getMinecraft(
 		l
 	)
+	// Target the top face.
 	const dir = Java.loadClass('net.minecraft.core.Direction').UP
+	// Select the start of the break action.
 	const start = Java.loadClass(
 		'net.minecraft.network.protocol.game.ServerboundPlayerActionPacket$Action'
 	).START_DESTROY_BLOCK
+	// Load available game modes.
 	const type = Java.loadClass('net.minecraft.world.level.GameType')
 
 	// Move to the given X, Y and Z coordinates. Y sets the height.

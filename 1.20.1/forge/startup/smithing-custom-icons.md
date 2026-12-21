@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/smithing-custom-icons.js`. Restart the server.
 
+## Syntax
+
+`.addAppliesToSlotIcon(id)` supplies the base icon. Use `.addIngredientsSlotIcon(id)` for the addition.
+
+## Example
+
 ```javascript
 // Select the item registry and supply the callback.
 StartupEvents.registry('item', event => {

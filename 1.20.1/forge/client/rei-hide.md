@@ -12,9 +12,16 @@ Requires Roughly Enough Items 12.1.785 and Cloth Config 11.1.165. Disable JEI an
 
 Save this in `kubejs/client_scripts/rei-hide.js`. Restart Minecraft.
 
+## Syntax
+
+`event.hide(id)` filters an entry from the visible REI list without deleting its registry entry.
+
+## Example
+
 ```javascript
 // Filter the item entry type and hide coal.
 REIEvents.hide('minecraft:item', event => {
+	// Hide coal in REI.
 	event.hide('minecraft:coal')
 })
 ```

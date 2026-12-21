@@ -9,6 +9,6 @@ folders:
 section: Addons
 ---
 
-`KubeUIActions.setFriendActivityNotifications(player, enabled)` updates the player’s preference. Both false and true were stored. Delivery of an actual notification was outside this check.
+`KubeUIActions.setFriendActivityNotifications(player, enabled)` updates the player’s preference. Both false and true were stored. The [client notification check](kubeui-settings.md#follow-another-player) covers the alert when a friend joins.
 
-Adding someone to a friend list did not add the first player to the other list. A duplicate entry was rejected. A custom presence of `away` returned to `online` when reset. Denying a teleport request removed it from the pending list.
+Adding someone to a friend list did not add the first player to the other list. A duplicate entry was rejected. A custom presence of `away` returned to `online` when reset.

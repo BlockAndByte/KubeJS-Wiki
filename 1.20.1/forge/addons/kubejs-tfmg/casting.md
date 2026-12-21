@@ -14,9 +14,11 @@ Requires [KubeJS TFMG 1.20.1-1.3.2](https://modrinth.com/mod/kubejs-tfmg/version
 
 `kubejs/server_scripts/kubejs-tfmg_casting.js`
 
-## What it does
+## Syntax
 
-The recipe manager contained `kubejs:cinderblock` and no longer contained `tfmg:casting/cinderblock`. Both runs logged the same TFMG model and tag errors. The check covered recipe registration only.
+`event.recipes.tfmg.casting(inputs, outputs, ticks)` uses 144 mB of liquid concrete for one cinderblock and sets a processing time of 50 ticks.
+
+## Example
 
 ```javascript
 // Recreate the casting recipe for a cinderblock.
@@ -29,3 +31,7 @@ ServerEvents.recipes(event => {
 	event.recipes.tfmg.casting([concrete], ['tfmg:cinderblock'], 50).id('kubejs:cinderblock')
 })
 ```
+
+## What it does
+
+The recipe manager contained `kubejs:cinderblock` and no longer contained `tfmg:casting/cinderblock`. Both runs logged the same TFMG model and tag errors. The check covered recipe registration only.

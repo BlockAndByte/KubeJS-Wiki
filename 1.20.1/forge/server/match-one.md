@@ -12,11 +12,20 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/match-one.js`
 
+## Syntax
+
+`r.hasInput(item)`
+
+Check an ingredient and use `r.hasOutput(item)` for the result. This script also changes the diamond pickaxe recipe and removes the diamond hoe.
+
+## Example
+
 ```javascript
 // Check one recipe's ingredients and result.
 ServerEvents.recipes(event => {
 	// Check one recipe's ingredients and result.
 	event.forEachRecipe({ id: 'minecraft:diamond_pickaxe' }, r => {
+		// Read the change flag before editing.
 		const before = r.hasChanged()
 		console.info(
 			'match ' +

@@ -13,38 +13,39 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+`StartupEvents.modifyCreativeTab(id, callback)` selects the tab. `addBefore(anchor, items)` and `addAfter(anchor, items)` place entries around an existing item. `add(items)` appends them. The optional final argument chooses whether they appear in the tab, search or both.
+
+## Example
+
 ```javascript
 // Handle StartupEvents.modifyCreativeTab with the callback below.
 // ID, contents callback.
 StartupEvents.modifyCreativeTab('minecraft:tools_and_utilities', event => {
-	// Set display name using the values below.
+	// Rename the tab to Workshop.
 	event.displayName = 'Workshop'
-	// Set icon using the values below.
+	// Show a diamond hoe on the tab.
 	event.icon = 'minecraft:diamond_hoe'
-	// Add before using the values below.
-	// Item, items.
+	// Use the hoe as the anchor and insert stone before it.
 	event.addBefore('minecraft:diamond_hoe', ['minecraft:stone'])
-	// Add after using the values below.
-	// Item, items.
+	// Use the hoe as the anchor and insert dirt after it.
 	event.addAfter('minecraft:diamond_hoe', ['minecraft:dirt'])
 	// Add the entries configured below.
 	event.add(['minecraft:gravel'])
-	// Remove from parent using the values below.
+	// Remove the shovel from the tab only.
 	event.removeFromParent('minecraft:diamond_shovel')
-	// Remove from search using the values below.
+	// Remove the axe from this tab’s search entries only.
 	event.removeFromSearch('minecraft:diamond_axe')
 	// Remove the entries matching this filter.
 	event.remove('minecraft:diamond_pickaxe')
 	// Load the CreativeModeTab$TabVisibility Java class.
 	const visibility = Java.loadClass('net.minecraft.world.item.CreativeModeTab$TabVisibility')
-	// Add before using the values below.
-	// Item, items, visibility.
+	// Insert cobblestone before the hoe in the parent tab only.
 	event.addBefore('minecraft:diamond_hoe', ['minecraft:cobblestone'], visibility.PARENT_TAB_ONLY)
-	// Add after using the values below.
-	// Item, items, visibility.
+	// Insert emerald after the hoe in search only.
 	event.addAfter('minecraft:diamond_hoe', ['minecraft:emerald'], visibility.SEARCH_TAB_ONLY)
-	// Add the entries configured below.
-	// Items, visibility.
+	// Append a diamond to both the tab and search.
 	event.add(['minecraft:diamond'], visibility.PARENT_AND_SEARCH_TABS)
 })
 ```

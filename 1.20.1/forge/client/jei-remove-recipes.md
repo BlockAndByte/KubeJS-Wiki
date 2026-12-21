@@ -12,6 +12,12 @@ Requires Just Enough Items 15.75.0.244 and MezzConfig 0.7.5. Disable REI for thi
 
 Save this in `kubejs/client_scripts/jei-remove-recipes.js`. Restart Minecraft.
 
+## Syntax
+
+`event.remove(category, ids)` hides the listed recipe IDs in that JEI category. The server recipe is unchanged.
+
+## Example
+
 ```javascript
 // Hide the hoe recipe in JEI.
 JEIEvents.removeRecipes(event => {

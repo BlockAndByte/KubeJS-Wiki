@@ -12,6 +12,12 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `kubejs/startup_scripts/crop-shape.js`
 
+## Syntax
+
+`.age(maximum, callback)` includes age zero. Supply the age first, then the two corners of its shape.
+
+## Example
+
 ```javascript
 // The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('block', event => {

@@ -16,6 +16,19 @@ After joining, send `Client.player.sendData('spawner')` once from a client tick 
 
 `kubejs/server_scripts/spawn-source.js`
 
+## Syntax
+
+`EntityEvents.checkSpawn(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:pig'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `EntityEvents.checkSpawn` fires. |
+
+`s.runCommandSilent('time set day')`
+
+## Example
+
 ```javascript
 // Identify a mob spawner.
 let active = false
@@ -39,14 +52,20 @@ EntityEvents.checkSpawn('minecraft:pig', event => {
 })
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('spawner', event => {
+	// Identify the sender.
 	const p = event.player
 
+	// Use the current server.
 	const s = p.server
+	// Choose the X offset.
 	const x = Math.floor(p.x) + 4
+	// Align with the player on Z.
 	const z = Math.floor(p.z)
+	// Select the player’s block height.
 	const y = Math.floor(p.y)
 	s.runCommandSilent('time set day')
 	s.runCommandSilent('setblock ' + x + ' ' + (y - 1) + ' ' + z + ' minecraft:grass_block')
+	// Build the spawner placement command.
 	const cmd =
 		'setblock ' +
 		(x + 3) +
@@ -61,6 +80,7 @@ NetworkEvents.dataReceived('spawner', event => {
 		'd,' +
 		(z + 0.5) +
 		'd]}}}'
+	// Check the command result.
 	const result = s.runCommandSilent(cmd)
 	// Identify a mob spawner.
 	source = p.level.getBlock(x + 3, y, z).entity.getSpawner()

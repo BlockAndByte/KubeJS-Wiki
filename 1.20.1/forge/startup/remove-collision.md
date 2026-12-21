@@ -10,6 +10,19 @@ examples:
 
 Save this in `kubejs/startup_scripts/remove-collision.js`. Restart the server.
 
+Use a disposable world. This changes collision for existing stone throughout the game.
+
+## Syntax
+
+`event.modify(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:stone'` | Selects the entries to modify. |
+| `callback` | `block => { … }` | Receives the selected entry so its properties can be changed. |
+
+## Example
+
 ```javascript
 // Modify a registered block.
 BlockEvents.modification(event => {

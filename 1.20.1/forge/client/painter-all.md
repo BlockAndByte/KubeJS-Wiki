@@ -14,9 +14,20 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/painter-all.js`
 
+The final update moves every Painter object to X = 11.
+
+## Syntax
+
+`Painter.paint({'*': {x: 11}})`
+
+The wildcard update changes X for every object.
+
+## Example
+
 ```javascript
 // Update every Painter object.
 let age=0
+// Run the drawing check at the specified client tick.
 ClientEvents.tick(event=>{
 	age++
 	if(age===25){

@@ -12,14 +12,26 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/type-buffer.js`
 
+## Syntax
+
+`type.build(buffer)` appends the type description to an existing text buffer.
+
+## Example
+
 ```javascript
 // Append a type description to a buffer.
 ServerEvents.loaded(event => {
+	// Load type descriptions.
 	const T = Java.loadClass('dev.latvian.mods.kubejs.typings.desc.TypeDescJS')
+	// Load a text buffer.
 	const B = Java.loadClass('java.lang.StringBuilder')
+	// Start the output with a prefix.
 	const out = new B('types:')
+	// Select the string type.
 	const s = T.STRING
+	// Select the numeric type.
 	const n = T.NUMBER
+	// Collect types for rendering.
 	const types = [
 		s,
 		s.asArray(),

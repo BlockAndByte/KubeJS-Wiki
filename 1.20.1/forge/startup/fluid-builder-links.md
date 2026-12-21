@@ -12,6 +12,14 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `kubejs/startup_scripts/fluid-builder-links.js`
 
+Run only one syrup registration example at a time. They reuse the same fluid ID.
+
+## Syntax
+
+`event.create(id)` returns a builder. The script saves the two builders on `global` for inspection. It does not print their fields.
+
+## Example
+
 ```javascript
 // The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('fluid', event => {

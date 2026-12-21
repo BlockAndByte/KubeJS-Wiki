@@ -14,9 +14,16 @@ Requires [KubeJS Create 2001.3.0-build.8+forge](https://modrinth.com/mod/kubejs-
 
 `kubejs/startup_scripts/kubejs-create_sandpaper.js`
 
-## What it does
+## Syntax
 
-The new sandpaper is registered as `kubejs:fine_paper` on the client.
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'fine_paper'` | The registry name for the new entry. |
+| `type` | `'create:sandpaper'` | Selects the builder type. |
+
+## Example
 
 ```javascript
 // Register a sandpaper item at startup.
@@ -25,3 +32,7 @@ StartupEvents.registry('item', event => {
 	event.create('fine_paper', 'create:sandpaper')
 })
 ```
+
+## What it does
+
+The new sandpaper is registered as `kubejs:fine_paper` on the client.

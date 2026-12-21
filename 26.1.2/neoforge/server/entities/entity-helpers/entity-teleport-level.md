@@ -16,10 +16,16 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`mob.teleportToLevel(level, x, y, z, yaw, pitch)` uses the current level here. This checks coordinates within one dimension.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the overworld result in level.
+	// Choose the overworld.
 	const level = event.server.overworld()
 	// Create the entity used by this example.
 	// X, y, z.

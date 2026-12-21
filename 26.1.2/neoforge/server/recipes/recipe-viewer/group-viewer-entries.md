@@ -16,6 +16,30 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`event.group(filter, id, label)` selects entries, assigns a group identifier and supplies a display label.
+
+`RecipeViewerEvents.groupEntries(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'item'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `RecipeViewerEvents.groupEntries` fires. |
+
+`event.group('minecraft:diamond', 'example:gems', 'Gems')` Entry filter, group ID, display name.
+
+`RecipeViewerEvents.groupEntries(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'fluid'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `RecipeViewerEvents.groupEntries` fires. |
+
+`event.group('minecraft:water', 'example:water', 'Water')` Entry filter, group ID, display name.
+
+## Examples
+
 ```javascript
 // Handle RecipeViewerEvents.groupEntries with the callback below.
 // Type, viewer callback.

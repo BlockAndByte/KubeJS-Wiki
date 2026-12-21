@@ -14,9 +14,20 @@ Requires [AuraTip 1.1.0-beta](https://modrinth.com/mod/auratip/version/zhA7Cizu)
 
 `kubejs/client_scripts/auratip_tip.js`
 
-## What it does
+Install OELib 0.2.4.1 for this example.
 
-Requires OELib 0.2.4.1. This builds a tip and logs its ID and page count. The example does not display the tip.
+## Syntax
+
+`tip.page(index, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `index` | `0` | Select the first page. |
+| `callback` | `page => page.title(Text.of('Harvest'))` | Give the page the title Harvest. |
+
+Use `tip.build()` to inspect the result. Building the tip alone does not display it.
+
+## Example
 
 ```javascript
 // priority: 20
@@ -31,3 +42,7 @@ TipEvents.register(event => {
 	console.info('Tip ' + data.id() + '/' + data.pages().size())
 })
 ```
+
+## What it does
+
+This builds a tip and logs its ID and page count. The example does not display the tip.

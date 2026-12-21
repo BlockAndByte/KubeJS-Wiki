@@ -12,6 +12,17 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/chest-menu-sides.js`
 
+## Syntax
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:chest'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+## Example
+
 ```javascript
 // Choose where to listen for chest menus.
 let opens = 0,

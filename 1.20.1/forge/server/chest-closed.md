@@ -12,6 +12,16 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/chest-closed.js`
 
+## Syntax
+
+`PlayerEvents.chestClosed(callback)`
+
+Runs when `PlayerEvents.chestClosed` fires.
+
+The example reads `event.inventory` from the callback parameter.
+
+## Example
+
 ```javascript
 // Handle a chest closing.
 PlayerEvents.chestClosed(event =>

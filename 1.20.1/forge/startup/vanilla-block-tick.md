@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/vanilla-block-tick.js`. Restart the server.
 
+## Syntax
+
+`block.setIsRandomlyTicking(true)` enables random ticks. The callback replaces affected granite with diorite.
+
+## Example
+
 ```javascript
 // Handle changes to existing blocks.
 BlockEvents.modification(event => {

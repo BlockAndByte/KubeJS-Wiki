@@ -18,6 +18,19 @@ related:
 
 Use `recipe.set(key, value)` to edit a field defined by the recipe schema. For furnace recipes, `cookingtime` is measured in game ticks.
 
+## Syntax
+
+`.set(name, value)` changes one field. Cooking time uses ticks here.
+
+`event.forEachRecipe(filter, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `filter` | `{ id: 'minecraft:baked_potato' }` | Selects the recipes this call applies to. |
+| `callback` | `recipe => { … }` | Runs once for each matching recipe. |
+
+## Example
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {

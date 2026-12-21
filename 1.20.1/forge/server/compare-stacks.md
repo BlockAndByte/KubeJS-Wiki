@@ -12,9 +12,16 @@ Look for `compare-stacks` in the log.
 
 Save this in `kubejs/server_scripts/compare-stacks.js`. Start the server.
 
+## Syntax
+
+`s.areItemsEqual(other)` compares item identity. Check `isNBTEqual` separately for tag data.
+
+## Example
+
 ```javascript
 // Compare item stacks.
 ServerEvents.loaded(event => {
+	// Start with a plain stick.
 	const s = Item.of('minecraft:stick')
 	// Build a stack from the item and the requested count.
 	const pair = Item.of(s, 2)
@@ -22,6 +29,7 @@ ServerEvents.loaded(event => {
 	const tagged = Item.of(s, { test: 1 })
 	// Pass the item, count and NBT.
 	const stack = Item.of(s, 3, { test: 1 })
+	// Compare against a different item.
 	const pick = Item.of('minecraft:diamond_pickaxe')
 	console.info(
 		'compare-stacks equal ' +

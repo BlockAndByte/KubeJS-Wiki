@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/startup_scripts/waterlogging.js`. Restart the server.
 
+Use one registration per block ID. Other examples reuse the same ID with different settings.
+
+## Syntax
+
+`.waterlogged()` adds the property. `ctx.waterlogged()` computes its value during placement.
+
+## Example
+
 ```javascript
 // Choose the block registry and provide a callback.
 StartupEvents.registry('block', event => {

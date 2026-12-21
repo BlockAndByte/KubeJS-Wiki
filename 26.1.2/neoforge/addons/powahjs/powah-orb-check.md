@@ -14,6 +14,12 @@ section: Addons
 
 Run this example on its own with the standard Powah recipes. Use the input guard because the orb checks its recipe again while clearing its slots.
 
+## Syntax
+
+In `PowahEvents.energizingCheck`, skip empty inputs and match the recipe ID. Set `event.energy` to the total cost in FE for that check.
+
+## Example
+
 ```javascript
 // Reduce the cost of charging a diamond without changing other recipes.
 PowahEvents.energizingCheck(event => {

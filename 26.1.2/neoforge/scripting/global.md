@@ -18,6 +18,20 @@ Store an item ID on `global` during startup, then use it to change a vanilla rec
 
 Save both files, then restart Minecraft so the shared value is initialized before the recipe event runs. Later changes to the server recipe script can be applied with `/reload`. Changing the startup file requires another restart.
 
+## Syntax
+
+`StartupEvents.postInit(callback)`
+
+Sets the shared ingredient ID at the end of startup, before the server recipe callback reads it.
+
+`event.replaceInput(filter, original, replacement)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `filter` | `{ id: 'minecraft:stick' }` | Selects the recipes this call applies to. |
+| `original` | `'#minecraft:planks'` | The value to match in the selected recipes. |
+| `replacement` | `ingredient` | The new value to use in its place. |
+
 ## Store the item
 
 Save this file as `kubejs/startup_scripts/global-ingredient.js`.

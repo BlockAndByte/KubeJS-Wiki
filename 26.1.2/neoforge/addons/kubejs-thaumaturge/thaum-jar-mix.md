@@ -14,6 +14,12 @@ section: Addons
 
 Try adding Ignis to a jar containing Aer.
 
+## Syntax
+
+Use the `resultingStack()` from the first fill in `Essentia.fillItem(stack, aspectId, amount)`. Request a second aspect without draining the first.
+
+## Example
+
 ```javascript
 // Try adding Ignis to a jar containing Aer.
 PlayerEvents.loggedIn(event => {

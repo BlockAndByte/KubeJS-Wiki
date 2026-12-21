@@ -12,20 +12,36 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/ignore-unique-ids.js`
 
+## Syntax
+
+`settings.ignoreCustomUniqueRecipeIds`
+
+Set the flag before the first `r.getOrCreateId()` call. The script restores the original setting and naming function in `finally`.
+
+## Example
+
 ```javascript
 // Skip a custom recipe ID rule.
 let generated = []
+// Compare two ID strategies while recipes load.
 ServerEvents.recipes(event => {
+	// Read the common KubeJS settings.
 	const settings = Java.loadClass('dev.latvian.mods.kubejs.CommonProperties').get()
+	// Save the flag before changing it.
 	const prior = settings.ignoreCustomUniqueRecipeIds
 	function add(name, ignore) {
+		// Build the vanilla planks ID from the wood name.
 		const id = 'minecraft:' + name + '_planks'
+		// Remove the original recipe to avoid duplicates.
 		event.remove({ id: id })
+		// Recreate four planks from a matching log.
 		const r = event
 			// Pass the result and ingredient list.
 			.shapeless('4x ' + id, ['#minecraft:' + name + '_logs'])
 			.group('planks')
+		// Read the schema that supplies the naming function.
 		const schema = r.getSchema()
+		// Keep the previous function for restoration.
 		const old = schema.uniqueIdFunction
 		try {
 			schema.uniqueId(recipe => 'boards:' + name)
@@ -53,7 +69,9 @@ ServerEvents.recipes(event => {
 			].join(',')
 	)
 })
+// Check the products after loading finishes.
 ServerEvents.loaded(event => {
+	// Use the server recipe manager for the final lookup.
 	const s = event.server
 	console.info(
 		'products ' +

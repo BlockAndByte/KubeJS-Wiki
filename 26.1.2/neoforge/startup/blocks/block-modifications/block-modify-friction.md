@@ -15,6 +15,19 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+Inside the modification callback, set `block.friction` to `0.875`.
+
+`event.modify(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:white_glazed_terracotta'` | Selects the entries to modify. |
+| `callback` | `block => { … }` | Receives the selected entry so its properties can be changed. |
+
+## Example
+
 ```javascript
 // Modify the registered content configured below.
 BlockEvents.modification(event => {

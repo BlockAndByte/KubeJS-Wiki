@@ -12,13 +12,23 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/lazy-cache.js`
 
+## Syntax
+
+`Lazy.of(supplier)` caches the first result until `forget()` invalidates it.
+
+## Example
+
 ```javascript
 // Refresh a cached value.
 ServerEvents.loaded(event => {
+	// Load the lazy helper.
 	const Lazy = Java.loadClass('dev.latvian.mods.kubejs.util.Lazy')
 	let counter = 0
+	// Cache a counter increment.
 	const cached = Lazy.of(() => ++counter)
+	// Read the first value.
 	const first = cached.get()
+	// Repeat before invalidating.
 	const second = cached.get()
 	cached.forget()
 	console.info(
@@ -35,7 +45,9 @@ ServerEvents.loaded(event => {
 				[timed.get(), timed.get(), timed.get()].map(Number).join('/')
 		)
 	})
+	// Load the compact map type.
 	const MapType = Java.loadClass('dev.latvian.mods.kubejs.util.TinyMap')
+	// Create the example map.
 	const values = MapType.ofMap({ wood: 'oak', metal: 'iron' })
 	let ambiguous = false
 	try {

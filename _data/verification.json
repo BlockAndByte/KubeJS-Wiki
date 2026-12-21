@@ -6696,6 +6696,363 @@
       }
     }
   },
+  "mc_1_21_1_neoforge": {
+    "basis": "2101.7.2-build.381",
+    "examples": {
+      "core.client.add-tooltip-line.example1": {
+        "topic_id": "core.client.add-tooltip-line",
+        "blocks": 1
+      },
+      "core.client.clear-tooltip-lines.example1": {
+        "topic_id": "core.client.clear-tooltip-lines",
+        "blocks": 1
+      },
+      "core.client.login.example1": {
+        "topic_id": "core.client.login",
+        "blocks": 1
+      },
+      "core.client.dynamic-tooltip-line.example1": {
+        "topic_id": "core.client.dynamic-tooltip-line",
+        "blocks": 1
+      },
+      "core.client.hide-viewer-entry.example1": {
+        "topic_id": "core.client.hide-viewer-entry",
+        "blocks": 1
+      },
+      "core.client.insert-tooltip-line.example1": {
+        "topic_id": "core.client.insert-tooltip-line",
+        "blocks": 1
+      },
+      "core.client.stick-model.example1": {
+        "topic_id": "core.client.stick-model",
+        "blocks": 1
+      },
+      "core.recipes.add-blasting.example1": {
+        "topic_id": "core.recipes.add-blasting",
+        "blocks": 1
+      },
+      "core.recipes.add-campfire.example1": {
+        "topic_id": "core.recipes.add-campfire",
+        "blocks": 1
+      },
+      "core.server.add-item-tag-entries.example1": {
+        "topic_id": "core.server.add-item-tag-entries",
+        "blocks": 1
+      },
+      "core.recipes.add-shaped.example1": {
+        "topic_id": "core.recipes.add-shaped",
+        "blocks": 1
+      },
+      "core.recipes.add-shapeless.example1": {
+        "topic_id": "core.recipes.add-shapeless",
+        "blocks": 1
+      },
+      "core.recipes.add-smelting.example1": {
+        "topic_id": "core.recipes.add-smelting",
+        "blocks": 1
+      },
+      "core.recipes.add-smithing.example1": {
+        "topic_id": "core.recipes.add-smithing",
+        "blocks": 1
+      },
+      "core.recipes.add-smoking.example1": {
+        "topic_id": "core.recipes.add-smoking",
+        "blocks": 1
+      },
+      "core.recipes.add-stonecutting.example1": {
+        "topic_id": "core.recipes.add-stonecutting",
+        "blocks": 1
+      },
+      "core.server.all-recipe-types.example1": {
+        "topic_id": "core.server.all-recipe-types",
+        "blocks": 1
+      },
+      "core.server.block-position.example1": {
+        "topic_id": "core.server.block-position",
+        "blocks": 1
+      },
+      "core.server.box-size.example1": {
+        "topic_id": "core.server.box-size",
+        "blocks": 1
+      },
+      "core.server.chain-map-callback.example1": {
+        "topic_id": "core.server.chain-map-callback",
+        "blocks": 1
+      },
+      "core.server.compost-sticks.example1": {
+        "topic_id": "core.server.compost-sticks",
+        "blocks": 1
+      },
+      "core.recipes.consume-ingredient.example1": {
+        "topic_id": "core.recipes.consume-ingredient",
+        "blocks": 1
+      },
+      "core.server.count-death-returns.example1": {
+        "topic_id": "core.server.count-death-returns",
+        "blocks": 1
+      },
+      "core.recipes.damage-ingredient.example1": {
+        "topic_id": "core.recipes.damage-ingredient",
+        "blocks": 1
+      },
+      "core.server.double-number.example1": {
+        "topic_id": "core.server.double-number",
+        "blocks": 1
+      },
+      "core.server.dungeon-weight.example1": {
+        "topic_id": "core.server.dungeon-weight",
+        "blocks": 1
+      },
+      "core.server.filter-planks.example1": {
+        "topic_id": "core.server.filter-planks",
+        "blocks": 1
+      },
+      "core.server.fluid-lava.example1": {
+        "topic_id": "core.server.fluid-lava",
+        "blocks": 1
+      },
+      "core.server.fluid-water.example1": {
+        "topic_id": "core.server.fluid-water",
+        "blocks": 1
+      },
+      "core.server.format-uuid.example1": {
+        "topic_id": "core.server.format-uuid",
+        "blocks": 1
+      },
+      "core.server.function-proxy.example1": {
+        "topic_id": "core.server.function-proxy",
+        "blocks": 1
+      },
+      "core.server.ignore-count.example1": {
+        "topic_id": "core.server.ignore-count",
+        "blocks": 1
+      },
+      "core.server.ingredient-and.example1": {
+        "topic_id": "core.server.ingredient-and",
+        "blocks": 1
+      },
+      "core.server.ingredient-count.example1": {
+        "topic_id": "core.server.ingredient-count",
+        "blocks": 1
+      },
+      "core.server.ingredient-except.example1": {
+        "topic_id": "core.server.ingredient-except",
+        "blocks": 1
+      },
+      "core.server.ingredient-or.example1": {
+        "topic_id": "core.server.ingredient-or",
+        "blocks": 1
+      },
+      "core.server.inventory-limits.example1": {
+        "topic_id": "core.server.inventory-limits",
+        "blocks": 1
+      },
+      "core.recipes.keep-ingredient.example1": {
+        "topic_id": "core.recipes.keep-ingredient",
+        "blocks": 1
+      },
+      "core.server.list-recipe-types.example1": {
+        "topic_id": "core.server.list-recipe-types",
+        "blocks": 1
+      },
+      "core.server.log-values.example1": {
+        "topic_id": "core.server.log-values",
+        "blocks": 1
+      },
+      "core.server.oxidation-stage.example1": {
+        "topic_id": "core.server.oxidation-stage",
+        "blocks": 1
+      },
+      "core.server.painting-json.example1": {
+        "topic_id": "core.server.painting-json",
+        "blocks": 1
+      },
+      "core.server.painting-size.example1": {
+        "topic_id": "core.server.painting-size",
+        "blocks": 1
+      },
+      "core.server.parrot-sound.example1": {
+        "topic_id": "core.server.parrot-sound",
+        "blocks": 1
+      },
+      "core.server.player-by-uuid.example1": {
+        "topic_id": "core.server.player-by-uuid",
+        "blocks": 1
+      },
+      "core.server.player-login.example1": {
+        "topic_id": "core.server.player-login",
+        "blocks": 1
+      },
+      "core.server.prevent-drop.example1": {
+        "topic_id": "core.server.prevent-drop",
+        "blocks": 1
+      },
+      "core.server.prevent-feeding.example1": {
+        "topic_id": "core.server.prevent-feeding",
+        "blocks": 1
+      },
+      "core.server.prevent-pickup.example1": {
+        "topic_id": "core.server.prevent-pickup",
+        "blocks": 1
+      },
+      "core.server.print-class.example1": {
+        "topic_id": "core.server.print-class",
+        "blocks": 1
+      },
+      "core.server.print-object.example1": {
+        "topic_id": "core.server.print-object",
+        "blocks": 1
+      },
+      "core.server.print-recipe-samples.example1": {
+        "topic_id": "core.server.print-recipe-samples",
+        "blocks": 1
+      },
+      "core.server.raid-gift.example1": {
+        "topic_id": "core.server.raid-gift",
+        "blocks": 1
+      },
+      "core.server.register-song.example1": {
+        "topic_id": "core.server.register-song",
+        "blocks": 1
+      },
+      "core.server.remove-after-loading.example1": {
+        "topic_id": "core.server.remove-after-loading",
+        "blocks": 1
+      },
+      "core.server.remove-apple-compost.example1": {
+        "topic_id": "core.server.remove-apple-compost",
+        "blocks": 1
+      },
+      "core.server.remove-barrel-sticks.example1": {
+        "topic_id": "core.server.remove-barrel-sticks",
+        "blocks": 1
+      },
+      "core.server.remove-coal-fuel.example1": {
+        "topic_id": "core.server.remove-coal-fuel",
+        "blocks": 1
+      },
+      "core.server.repeat-callback.example1": {
+        "topic_id": "core.server.repeat-callback",
+        "blocks": 1
+      },
+      "core.recipes.replace-ingredient.example1": {
+        "topic_id": "core.recipes.replace-ingredient",
+        "blocks": 1
+      },
+      "core.server.return-first-diamond.example1": {
+        "topic_id": "core.server.return-first-diamond",
+        "blocks": 1
+      },
+      "core.server.right-click-main-hand.example1": {
+        "topic_id": "core.server.right-click-main-hand",
+        "blocks": 1
+      },
+      "core.server.stack-count.example1": {
+        "topic_id": "core.server.stack-count",
+        "blocks": 1
+      },
+      "core.server.status-message.example1": {
+        "topic_id": "core.server.status-message",
+        "blocks": 1
+      },
+      "core.server.stick-fuel.example1": {
+        "topic_id": "core.server.stick-fuel",
+        "blocks": 1
+      },
+      "core.server.vibration-level.example1": {
+        "topic_id": "core.server.vibration-level",
+        "blocks": 1
+      },
+      "core.server.viewer-hide-fluid.example1": {
+        "topic_id": "core.server.viewer-hide-fluid",
+        "blocks": 1
+      },
+      "core.server.viewer-item-info.example1": {
+        "topic_id": "core.server.viewer-item-info",
+        "blocks": 1
+      },
+      "core.server.villager-style.example1": {
+        "topic_id": "core.server.villager-style",
+        "blocks": 1
+      },
+      "core.server.wax-block.example1": {
+        "topic_id": "core.server.wax-block",
+        "blocks": 1
+      },
+      "core.startup.add-to-tab.example1": {
+        "topic_id": "core.startup.add-to-tab",
+        "blocks": 1
+      },
+      "core.startup.block-entity-frequency.example1": {
+        "topic_id": "core.startup.block-entity-frequency",
+        "blocks": 1
+      },
+      "core.startup.building-material.example1": {
+        "topic_id": "core.startup.building-material",
+        "blocks": 1
+      },
+      "core.startup.coal-lifespan.example1": {
+        "topic_id": "core.startup.coal-lifespan",
+        "blocks": 1
+      },
+      "core.startup.crafting-remainder.example1": {
+        "topic_id": "core.startup.crafting-remainder",
+        "blocks": 1
+      },
+      "core.startup.farming-tab.example1": {
+        "topic_id": "core.startup.farming-tab",
+        "blocks": 1
+      },
+      "core.startup.farming-tier.example1": {
+        "topic_id": "core.startup.farming-tier",
+        "blocks": 1
+      },
+      "core.startup.field-crop.example1": {
+        "topic_id": "core.startup.field-crop",
+        "blocks": 1
+      },
+      "core.startup.fluid-textures.example1": {
+        "topic_id": "core.startup.fluid-textures",
+        "blocks": 1
+      },
+      "core.startup.fuel-time.example1": {
+        "topic_id": "core.startup.fuel-time",
+        "blocks": 1
+      },
+      "core.startup.inventory-block.example1": {
+        "topic_id": "core.startup.inventory-block",
+        "blocks": 1
+      },
+      "core.startup.placement-water.example1": {
+        "topic_id": "core.startup.placement-water",
+        "blocks": 1
+      },
+      "core.startup.quick-shears.example1": {
+        "topic_id": "core.startup.quick-shears",
+        "blocks": 1
+      },
+      "core.startup.register-item.example1": {
+        "topic_id": "core.startup.register-item",
+        "blocks": 1
+      },
+      "core.startup.rotate-block-state.example1": {
+        "topic_id": "core.startup.rotate-block-state",
+        "blocks": 1
+      },
+      "core.startup.sided-inventories.example1": {
+        "topic_id": "core.startup.sided-inventories",
+        "blocks": 1
+      },
+      "core.startup.stack-size-property.example1": {
+        "topic_id": "core.startup.stack-size-property",
+        "blocks": 1
+      },
+      "core.startup.worn-hoe.example1": {
+        "topic_id": "core.startup.worn-hoe",
+        "blocks": 1
+      }
+    }
+  },
   "mc_1_20_1_forge": {
     "basis": "2001.6.5-build.26",
     "examples": {

@@ -14,9 +14,20 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/toast-texture.js`
 
+Use a loaded client player. The width check clears the toast queue between measurements.
+
+## Syntax
+
+`n.setIcon(texture)`
+
+Supply the PNG resource path and call `show()` on the notification.
+
+## Example
+
 ```javascript
 // Use a texture for a toast icon.
 let ticks = 0
+// Run the drawing check at the specified client tick.
 ClientEvents.tick(event => {
 	ticks++
 	if (ticks === 35) {

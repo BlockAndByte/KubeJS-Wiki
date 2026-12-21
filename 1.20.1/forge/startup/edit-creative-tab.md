@@ -10,6 +10,19 @@ examples:
 
 Save this in `kubejs/startup_scripts/edit-creative-tab.js`. Restart the server.
 
+## Syntax
+
+`StartupEvents.modifyCreativeTab(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:tools_and_utilities'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `StartupEvents.modifyCreativeTab` fires. |
+
+`event.add(['minecraft:apple'])` Add an apple.
+
+## Example
+
 ```javascript
 // Select the Tools and Utilities tab and provide its callback.
 StartupEvents.modifyCreativeTab('minecraft:tools_and_utilities', event => {
@@ -30,4 +43,4 @@ The Tools and Utilities tab gained an apple and lost the diamond hoe. A carrot a
 
 ## Issues
 
-Using the old `.group()` method on an item builder stopped the server during startup. Use `StartupEvents.modifyCreativeTab` as shown above. This restriction concerns item registration. Recipe grouping is a separate operation.
+> Using the old `.group()` method on an item builder stopped the server during startup. Use `StartupEvents.modifyCreativeTab` as shown above. This restriction concerns item registration. Recipe grouping is a separate operation.

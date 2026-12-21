@@ -16,9 +16,16 @@ After joining, send `Client.player.sendData('particle')` once from a client tick
 
 `kubejs/server_scripts/send-particles.js`
 
+## Syntax
+
+`p.level.spawnParticles(id, force, x, y, z, dx, dy, dz, count, speed)` sends particles from the position one block above the sender with zero spread.
+
+## Example
+
 ```javascript
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('particle', event => {
+	// Center the effect above the sender.
 	const p = event.player
 
 	// Send particles from the server.

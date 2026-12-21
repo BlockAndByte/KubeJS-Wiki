@@ -12,6 +12,12 @@ section: Addons
 
 **Folder** [`kubejs/server_scripts/`](../../server/index.md)
 
+## Syntax
+
+Pass a `minecraft:time_check` object to `.matchCustomCondition`. Set the clock, period and value to compare. With period 1 the remainder is always zero.
+
+## Example
+
 ```javascript
 LootJS.modifiers(event => {
 	// Configure a modifier for matching loot tables.
@@ -27,12 +33,10 @@ LootJS.modifiers(event => {
 })
 ```
 
+## What it does
+
 The period-one clock check matches zero. Matching zero adds a gold nugget. Matching one adds nothing.
 
 ## Issues
 
 > LootJS 26.1.2-4.0.0 reports `matchTime()` as unsupported. The JSON condition above works with the explicit world clock.
->
-> `triggerExplosion()` produced no explosion during a loot roll. The same test detected both explosion events when it triggered an explosion directly through Minecraft.
->
-> In exact-piece mode, `matchStructure()` can miss a structure when the loot origin has a fractional negative coordinate. The test matched the structure at the integer origin of the block and missed at a fractional negative Y position inside that same block.

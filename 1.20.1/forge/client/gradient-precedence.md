@@ -14,9 +14,18 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/gradient-precedence.js`
 
+## Syntax
+
+`colorT, colorB, colorR`
+
+The gradient starts with top and bottom colors. The right edge sets both right corners. Compare the next update with a single overall color.
+
+## Example
+
 ```javascript
 // Combine gradient colors.
 let t = 0
+// Run the drawing check at the specified client tick.
 ClientEvents.tick(event => {
 	t++
 	if (t === 30) {

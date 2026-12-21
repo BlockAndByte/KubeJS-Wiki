@@ -10,6 +10,16 @@ examples:
 
 Save this in `kubejs/client_scripts/request-toast.js`. Restart Minecraft.
 
+Install the [server notification script](../server/notification-colors.md) alongside the client script.
+
+## Syntax
+
+`Client.player.sendData('toast')`
+
+Use the message ID handled by the linked server script.
+
+## Example
+
 ```javascript
 // Start the counter at zero.
 let t=0
@@ -27,4 +37,4 @@ ClientEvents.tick(event=>{
 
 ## What it does
 
-Install the [server notification script](../server/notification-colors.html) too. This script counts ticks while both the player and level are available. It sends the `toast` message once when the counter reaches 30. The server sends the colored notification to that player.
+This script counts ticks while both the player and level are available. It sends the `toast` message once when the counter reaches 30. The server sends the colored notification to that player.

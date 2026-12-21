@@ -19,6 +19,14 @@ related:
 
 Use a fresh disposable world with no existing forced chunks. This script temporarily loads a five-by-five area of Nether chunks near the origin. The script creates a chicken, moves it to the Nether and removes it.
 
+This runs on each login. The last command releases the forced chunks. If the script stops early, the chunks can stay loaded.
+
+## Syntax
+
+`bird.teleportTo(dimension, x, y, z, yaw, pitch)` moves the chicken after a 35-tick wait. Save its UUID first and use `server.getEntityByUUID(uuid)` afterward to find the destination entity.
+
+## Example
+
 ```javascript
 // Start the demonstration on login
 PlayerEvents.loggedIn(event => {

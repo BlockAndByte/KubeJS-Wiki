@@ -12,9 +12,20 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/menu-values.js`
 
+This script writes sample settings to the client configuration. Use a disposable profile.
+
+## Syntax
+
+`p.getMenuBackgroundBrightness()`
+
+Read the first three `defaults` fields for background brightness, inner brightness and scale.
+
+## Example
+
 ```javascript
 // Read menu background settings.
 let t = 0
+// Read the settings once and check the saved integer.
 ClientEvents.tick(event => {
 	if (++t === 24) {
 		var C = Java.loadClass('dev.latvian.mods.kubejs.client.ClientProperties')

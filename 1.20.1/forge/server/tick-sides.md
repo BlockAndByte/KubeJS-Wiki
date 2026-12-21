@@ -12,6 +12,14 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/tick-sides.js`
 
+## Syntax
+
+`LevelEvents.tick(callback)`
+
+Runs when `LevelEvents.tick` fires.
+
+## Example
+
 ```javascript
 // Choose between player and level ticks.
 let levels = 0,
@@ -21,6 +29,7 @@ let levels = 0,
 	drops = 0,
 	touches = 0,
 	picks = 0
+// Observe level ticks alongside player ticks.
 LevelEvents.tick(event => levels++)
 ```
 

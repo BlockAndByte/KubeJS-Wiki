@@ -16,9 +16,16 @@ From the client, send `Client.player.sendData('read')` once before and once afte
 
 `kubejs/server_scripts/command-reload-server-scripts.js`
 
+## Syntax
+
+`/kjs reload server_scripts` reruns server scripts. Use `/reload` to rebuild recipes.
+
+## Example
+
 ```javascript
 // Reload server scripts without reloading recipes.
 global.serverPass = (global.serverPass || 0) + 1
+// Count recipe callback executions separately.
 ServerEvents.recipes(event => {
 	global.recipePass = (global.recipePass || 0) + 1
 })

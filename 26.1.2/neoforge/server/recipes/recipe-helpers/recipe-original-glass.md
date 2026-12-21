@@ -16,6 +16,14 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`recipe.originalRecipeResult.empty` checks the original stack accessor. An empty stack here does not imply a missing smelting output.
+
+This handler takes the first match for `minecraft:glass` during `ServerEvents.recipes`. Keep that recipe loaded.
+
+## Example
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {

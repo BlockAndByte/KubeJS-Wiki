@@ -12,9 +12,18 @@ Look for `interpolate` in the log.
 
 Save this in `kubejs/server_scripts/interpolate.js`. Start the server.
 
+## Syntax
+
+`KMath.lerp(fraction, start, end)`
+
+The fraction comes first. `clampedLerp` limits it to the range from zero through one.
+
+## Example
+
 ```javascript
 // Interpolate between numbers.
 ServerEvents.loaded(event => {
+	// Use k as a short name for KMath.
 	const k = KMath
 	console.info(
 		'interpolate linear ' +

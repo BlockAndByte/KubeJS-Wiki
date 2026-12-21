@@ -17,18 +17,24 @@ related:
 
 Use `span.addTo(origin)` when the duration already contains the number of ticks to add. Here the entire 40-tick span advances the clock by two seconds. Compare [adding a separate tick count](guide-clock-add-unit.md).
 
+## Syntax
+
+`span.addTo(origin)` advances the timestamp by every tick in the span.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Load the TickDuration Java class.
 	const Ticks = Java.loadClass('dev.latvian.mods.kubejs.util.TickDuration')
-	// Store the of result in span.
+	// Create a duration of 40 ticks.
 	const span = Ticks.of(40)
-	// Store the get result in unit.
+	// Read the tick unit from the duration.
 	const unit = span.units.get(0)
 	// Load the Instant Java class.
 	const Instant = Java.loadClass('java.time.Instant')
-	// Store the of epoch milli result in origin.
+	// Start at 5,000 milliseconds after the Unix epoch.
 	const origin = Instant.ofEpochMilli(5000)
 	console.info('Add ticks to an instant = ' + span.addTo(origin).toEpochMilli())
 })

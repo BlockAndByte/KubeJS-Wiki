@@ -14,9 +14,11 @@ Requires [KubeJS CSV 1.0.0](https://www.curseforge.com/minecraft/mc-mods/kubejs-
 
 `kubejs/server_scripts/kubejs-csv_temporary-file.js`
 
-## What it does
+## Syntax
 
-The first player to join triggers a round trip through `kubejs/fruit-example.csv`. The log shows `apple/pear/5` and then `true` because reading a missing file returns `null`. Use a fresh filename. The script removes the file it creates.
+Reserve `kubejs/fruit-example.csv` for this check. On login, `CsvIO.read(path)` checks for existing rows. If the result is `null`, `CsvIO.write(path, rows)` saves the two records and `CsvIO.delete(path)` removes the file after the readback.
+
+## Example
 
 ```javascript
 // Try a temporary CSV file when a player joins.
@@ -34,3 +36,7 @@ PlayerEvents.loggedIn(event => {
 	console.info(CsvIO.read(path) == null)
 })
 ```
+
+## What it does
+
+Each login can run the check again because the script deletes its temporary file. The log shows `apple/pear/5` and then `true` when the final read returns `null`.

@@ -16,12 +16,18 @@ related:
 
 Read the result in the server log.
 
+## Syntax
+
+`access.context()` supplies the condition context.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Load the RegistryAccessContainer Java class.
 	const Access = Java.loadClass('dev.latvian.mods.kubejs.util.RegistryAccessContainer')
-	// Store the of result in access.
+	// Get registry access.
 	const access = Access.of()
 	console.info('Access the registry condition context = ' + (access.context() != null))
 })

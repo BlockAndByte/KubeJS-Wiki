@@ -14,9 +14,18 @@ Requires [KubeJS Goety 1.1.1+1.20.1](https://www.curseforge.com/minecraft/mc-mod
 
 `kubejs/startup_scripts/kubejs-goety_scroll.js`
 
-## What it does
+## Syntax
 
-The item registry contains `kubejs:research_notes`. The builder requires a research ID. This example registers the item only.
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'research_notes'` | The registry name for the new entry. |
+| `type` | `'goety_research_scroll'` | Selects the builder type. |
+
+Builder calls in order — `.research('field_notes')`.
+
+## Example
 
 ```javascript
 // Register a research scroll with a research ID.
@@ -25,3 +34,7 @@ StartupEvents.registry('item', event => {
 	event.create('research_notes', 'goety_research_scroll').research('field_notes')
 })
 ```
+
+## What it does
+
+The item registry contains `kubejs:research_notes`. The builder requires a research ID. This example registers the item only.

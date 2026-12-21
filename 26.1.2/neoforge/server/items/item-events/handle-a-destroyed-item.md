@@ -16,6 +16,19 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`ItemEvents.destroyed(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:wooden_pickaxe'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `ItemEvents.destroyed` fires. |
+
+`event.player.addTag('kubejs_wooden_pickaxe_destroyed')` Adds this scoreboard tag to the player.
+
+## Example
+
 ```javascript
 // Handle ItemEvents.destroyed with the callback below.
 // Filter, event handler.

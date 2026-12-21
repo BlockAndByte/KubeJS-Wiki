@@ -16,10 +16,16 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`items.unknownKey()` gives the wrapper’s fallback key. Read the registry identifier separately.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the of result in items.
+	// Open the item registry.
 	const items = Registry.of('minecraft:item')
 	console.info('reg-key ' + [items.registry().key().identifier(), items.unknownKey()].join(' / '))
 })

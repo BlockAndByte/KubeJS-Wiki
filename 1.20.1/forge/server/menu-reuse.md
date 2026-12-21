@@ -16,11 +16,18 @@ After joining, send `Client.player.sendData('open')` once from a client tick han
 
 `kubejs/server_scripts/menu-reuse.js`
 
+## Syntax
+
+`p.openChestGUI(title, rows, callback)` reopens a menu. Compare the returned menu identities after keeping or changing the effective row count.
+
+## Example
+
 ```javascript
 // Refresh an open chest menu.
 let seen = []
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('open', event => {
+	// Use the player requesting the menu.
 	const p = event.player
 
 	function show(label, n, item) {
@@ -34,9 +41,11 @@ NetworkEvents.dataReceived('open', event => {
 	}
 	// Refresh an open chest menu.
 	const a = show('Tools', 0, 'minecraft:stick')
+	// Count slots after the zero-row request.
 	const first = a.slots.size()
 	// Refresh an open chest menu.
 	const b = show('Tools', 1, 'minecraft:apple')
+	// Check which icon the next call installed.
 	const active = b.getSlot(0).getItem().id
 	// Refresh an open chest menu.
 	const c = show('Tools', 9, 'minecraft:diamond_hoe')
@@ -54,4 +63,4 @@ NetworkEvents.dataReceived('close', event => {
 
 ## What it does
 
-Opening the same title and row count again changed the first slot from a stick to an apple on the same menu. Changing the row count created a different menu and ran the previous close callback. Calling sync on the chest menu data changed the state ID of the player inventory menu.
+Opening the same title and row count again changed the first slot from a stick to an apple on the same menu. Changing the row count created a different menu and ran the previous close callback. In a separate check, calling sync on the chest menu data changed the state ID of the player inventory menu.

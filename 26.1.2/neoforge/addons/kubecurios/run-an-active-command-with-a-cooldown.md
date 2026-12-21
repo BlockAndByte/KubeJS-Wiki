@@ -15,6 +15,12 @@ section: Addons
 
 Add this to `kubejs/startup_scripts/` with the [ring slot configured](assign-and-validate-the-ring-slot.md).
 
+## Syntax
+
+`.onActiveCommand(command, cooldownTicks)` names the command registered in the server file and sets the activation cooldown. The public command increments the server counter.
+
+## Examples
+
 ```javascript
 // Target the item registry and use the callback to register entries.
 StartupEvents.registry('item', event => {
@@ -40,5 +46,7 @@ ServerEvents.basicPublicCommand('audit_curio_skill_effect', event => {
 	data.putInt('audit_curio_skill_count', data.getIntOr('audit_curio_skill_count', 0) + 1)
 })
 ```
+
+## What it does
 
 Server-side activation runs the command once and starts a 40-tick cooldown. An immediate second request has no effect. Once the cooldown ends, the next request runs the command again.

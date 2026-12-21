@@ -14,11 +14,22 @@ Save the following files before starting Minecraft. Restart after changing start
 
 `kubejs/startup_scripts/script-type.js`
 
+The shared example requires a loaded player on tick 30 and sends `listtest` before reading the script type.
+
+## Syntax
+
+`Client.player.getScriptType()`
+
+Check the last field in `side`. The first two fields check method availability on the level.
+
+## Examples
+
 ```javascript
 // The first argument selects the Forge event class. The function handles matching events.
 ForgeEvents.onEvent(
 	'net.minecraftforge.client.event.ClientChatReceivedEvent$System',
 	event => {
+		// Read the received message.
 		const msg = event.message.string
 		if (msg.startsWith('Group ') || msg.startsWith('Local '))
 			console.info('system ' + msg + '/' + event.isOverlay())
@@ -31,6 +42,7 @@ ForgeEvents.onEvent(
 ```javascript
 // Read the client player's script type.
 let ticks = 0
+// Send a packet and check the script type on the client.
 ClientEvents.tick(event => {
 	ticks++
 	if (ticks === 30) Client.player.sendData('listtest')

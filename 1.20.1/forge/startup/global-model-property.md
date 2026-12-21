@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/global-model-property.js`. Restart the server.
 
+## Syntax
+
+`event.registerAll(name, callback)` receives the stack, level, entity and seed. Compare the returned numbers with the clamped client values.
+
+## Example
+
 ```javascript
 // Register item model properties at startup.
 ItemEvents.modelProperties(event=>{

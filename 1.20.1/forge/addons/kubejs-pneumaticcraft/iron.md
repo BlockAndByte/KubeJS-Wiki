@@ -14,9 +14,11 @@ Requires [KubeJS PneumaticCraft 201.0.1](https://www.curseforge.com/minecraft/mc
 
 `kubejs/server_scripts/kubejs-pneumaticcraft_iron.js`
 
-## What it does
+## Syntax
 
-The original compressed iron recipe was removed and `kubejs:iron` loaded. The loss rate comes from the shipped recipe.
+`event.recipes.pneumaticcraft.explosion_crafting(outputs, input, lossRate)` takes a list of results, an iron ingot tag and a loss rate of 20 percent.
+
+## Example
 
 ```javascript
 // Recreate the compressed iron ingot recipe.
@@ -27,3 +29,7 @@ ServerEvents.recipes(event => {
 	event.recipes.pneumaticcraft.explosion_crafting(['pneumaticcraft:ingot_iron_compressed'], '#forge:ingots/iron', 20).id('kubejs:iron')
 })
 ```
+
+## What it does
+
+The original compressed iron recipe was removed and `kubejs:iron` loaded. The loss rate comes from the shipped recipe.

@@ -14,6 +14,12 @@ section: Addons
 
 Print the recipe ID when an altar ritual finishes.
 
+## Syntax
+
+`SummoningRituals.complete(callback)` runs after completion. Read `event.recipeInfo.recipeId` for the finished recipe.
+
+## Example
+
 ```javascript
 // Log the recipe ID at completion.
 SummoningRituals.complete(event => {

@@ -14,9 +14,13 @@ Requires [KubeJS Easy NPC 1.0.0](https://www.curseforge.com/minecraft/mc-mods/ku
 
 `kubejs/startup_scripts/kubejs-easynpc_objective.js`
 
-## What it does
+## Syntax
 
-The startup event set `global.objectivesReady` to true while collecting objectives.
+`EasyNPCStartupEvents.registerObjective(callback)`
+
+Runs when `EasyNPCStartupEvents.registerObjective` fires.
+
+## Example
 
 ```javascript
 // Record when Easy NPC registers objectives.
@@ -24,3 +28,7 @@ EasyNPCStartupEvents.registerObjective(event => {
 	global.objectivesReady = true
 })
 ```
+
+## What it does
+
+The startup event set `global.objectivesReady` to true while collecting objectives.

@@ -16,6 +16,12 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`PlayerEvents.cloned(callback)` exposes the previous player as `event.oldPlayer` and the replacement as `event.entity`. Read `event.keepData` for the transfer flag.
+
+## Example
+
 ```javascript
 // Handle PlayerEvents.cloned with the callback below.
 PlayerEvents.cloned(event => {

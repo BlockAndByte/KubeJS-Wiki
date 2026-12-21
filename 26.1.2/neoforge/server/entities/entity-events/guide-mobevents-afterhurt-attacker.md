@@ -17,6 +17,21 @@ related:
 
 Save this script before starting the world. Watch the server log after a pig takes damage.
 
+## Syntax
+
+Read `event.source.actual` for the responsible entity and `event.source.immediate` for the direct source. Each example logs whether its value is missing.
+
+`EntityEvents.afterHurt(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:pig'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `EntityEvents.afterHurt` fires. |
+
+The example reads `event.source` from the callback parameter.
+
+## Example
+
 ```javascript
 // Handle EntityEvents.afterHurt with the callback below.
 // Filter, event handler.

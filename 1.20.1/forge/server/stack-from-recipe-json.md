@@ -12,17 +12,32 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/stack-from-recipe-json.js`
 
+## Syntax
+
+`Stacks.resultFromRecipeJson(element)`
+
+Pass the parsed result object. Read the item ID, count and formatted stack from `output`.
+
+## Example
+
 ```javascript
 // Read a recipe result from JSON.
 ServerEvents.loaded(event => {
+	// Load the ingredient JSON reader.
 	const Ingredients = Java.loadClass('dev.latvian.mods.kubejs.item.ingredient.IngredientJS')
+	// Load the recipe result reader.
 	const Stacks = Java.loadClass('dev.latvian.mods.kubejs.item.ItemStackJS')
+	// Parse text into Gson elements.
 	const Json = Java.loadClass('com.google.gson.JsonParser')
+	// Read one item ID.
 	const one = Ingredients.ofJson(Json.parseString('"minecraft:stick"'))
+	// Allow either diamond or coal.
 	const either = Ingredients.ofJson(
 		Json.parseString('[{"item":"minecraft:diamond"},{"item":"minecraft:coal"}]')
 	)
+	// Check an empty array.
 	const empty = Ingredients.ofJson(Json.parseString('[]'))
+	// Read the output ID and stack count.
 	const output = Stacks.resultFromRecipeJson(
 		Json.parseString('{"item":"minecraft:birch_planks","count":4}')
 	)

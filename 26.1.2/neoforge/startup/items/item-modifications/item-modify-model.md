@@ -16,10 +16,21 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+`item.setCustomModelData(channel, values)` takes the channel name and a list. The example stores one float without supplying a new model.
+
+`ItemEvents.modification(callback)`
+
+Runs when `ItemEvents.modification` fires.
+
+`item.setCustomModelData('float', [1.5])` Type, values.
+
+## Example
+
 ```javascript
-// Modify the registered content configured below.
+// Change item defaults during startup.
 ItemEvents.modification(event => {
-	// Modify the matching content using the callback below.
 	// Select minecraft:quartz and apply the changes in the callback.
 	event.modify('minecraft:quartz', item => {
 		// Type, values.

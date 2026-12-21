@@ -14,6 +14,12 @@ section: Addons
 
 Adapt the cobblestone and stick sword recipe for the incubator. This adds a custom machine recipe.
 
+## Syntax
+
+`incubation(result, input, catalyst, ticks)` requests 50 ticks. `.catalystCount(2)` requires two cobblestone and `.energy(17)` sets the energy cost per tick.
+
+## Example
+
 ```javascript
 // Adapt the cobblestone and stick sword recipe for the incubator.
 ServerEvents.recipes(event => {

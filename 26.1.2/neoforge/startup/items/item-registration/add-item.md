@@ -17,6 +17,14 @@ related:
 
 `StartupEvents.registry('item', …)` supplies a registration event. Call `event.create` with a namespaced ID in a startup script.
 
+## Syntax
+
+`event.create(id)`
+
+`id` — The registry name for the new entry.
+
+## Example
+
 ```javascript
 // Target the item registry and use the callback to register entries.
 StartupEvents.registry('item', event => {

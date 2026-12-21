@@ -14,9 +14,20 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/painter-variable.js`
 
+The final update moves every Painter object to X = 11.
+
+## Syntax
+
+`Painter.setVariable(name, unit)`
+
+Store the unit under `$audit` and read it from `Painter.variables`.
+
+## Example
+
 ```javascript
 // Set a Painter variable.
 let age=0
+// Run the drawing check at the specified client tick.
 ClientEvents.tick(event=>{
 	age++
 	if(age===25){

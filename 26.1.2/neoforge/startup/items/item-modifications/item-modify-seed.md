@@ -16,13 +16,24 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+`item.setContainerLootTable(table, seed)` stores the loot table ID and a numeric seed. The example checks the seed without generating loot.
+
+`ItemEvents.modification(callback)`
+
+Runs when `ItemEvents.modification` fires.
+
+`item.setContainerLootTable('minecraft:chests/simple_dungeon', 42)` Table, seed.
+
+## Example
+
 ```javascript
-// Modify the registered content configured below.
+// Change item defaults during startup.
 ItemEvents.modification(event => {
-	// Modify the matching content using the callback below.
 	// Select minecraft:pink_shulker_box and apply the changes in the callback.
 	event.modify('minecraft:pink_shulker_box', item => {
-		// Table, seed.
+		// Use the simple dungeon loot table with seed 42.
 		item.setContainerLootTable('minecraft:chests/simple_dungeon', 42)
 	})
 })

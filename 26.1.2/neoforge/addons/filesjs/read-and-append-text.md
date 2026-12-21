@@ -12,6 +12,12 @@ section: Addons
 
 **Folder** [`kubejs/server_scripts/`](../../server/index.md)
 
+## Syntax
+
+`FilesJS.writeFile(path, text)` replaces the contents. `FilesJS.appendFile(path, text)` adds text at the end.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
@@ -24,5 +30,7 @@ ServerEvents.loaded(event => {
 	if (!FilesJS.isFileEmpty(path)) console.info(FilesJS.readFile(path))
 })
 ```
+
+## What it does
 
 The example rewrites its own text file and reads back `torch and coal`. Use `readLastLines(path, count)` to read the final lines of a file.

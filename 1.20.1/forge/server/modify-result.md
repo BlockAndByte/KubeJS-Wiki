@@ -10,6 +10,22 @@ examples:
 
 Save this in `kubejs/server_scripts/modify-result.js`. Start the server.
 
+## Syntax
+
+`recipe.modifyResult((grid, result) => { … })`
+
+The first argument to the callback is the crafting grid. Change the output stack in `result` and return it.
+
+`event.shaped(output, pattern, key)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `output` | `'minecraft:diamond_hoe'` | The item or stack produced by the recipe. |
+| `pattern` | `[ 'DD', ' S', ' S' ]` | Rows from top to bottom. Each space leaves a slot empty. |
+| `key` | `{D:'minecraft:diamond', S:'minecraft:stick'}` | Maps each letter in the pattern to an ingredient. |
+
+## Example
+
 ```javascript
 // Replace the hoe recipe.
 ServerEvents.recipes(event => {
@@ -31,4 +47,4 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-The result callback set the diamond hoe to three points of damage. The grid reported three rows, three columns, a menu and a player.
+The crafted diamond hoe starts with three points of damage. The input pattern stays the same.

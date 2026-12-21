@@ -14,9 +14,18 @@ Requires [Theurgy KubeJS 1.20.1-1.1.0](https://modrinth.com/mod/theurgy-kubejs/v
 
 `kubejs/startup_scripts/theurgy-kubejs_niter.js`
 
-## What it does
+## Syntax
 
-The item lookup returned `kubejs:sample_niter`. Theurgy logged two accumulation recipe errors with and without the addon. This check covers item registration.
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'sample_niter'` | The registry name for the new entry. |
+| `type` | `'theurgy:alchemical_niter'` | Selects the builder type. |
+
+Builder calls in order — `.sourceName('Stone')`.
+
+## Example
 
 ```javascript
 // Add the item during startup.
@@ -25,3 +34,7 @@ StartupEvents.registry('item', event => {
 	event.create('sample_niter', 'theurgy:alchemical_niter').sourceName('Stone')
 })
 ```
+
+## What it does
+
+The item lookup returned `kubejs:sample_niter`. Theurgy logged two accumulation recipe errors with and without the addon. This check covers item registration.

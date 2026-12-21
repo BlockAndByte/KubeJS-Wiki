@@ -14,6 +14,12 @@ section: Addons
 
 Convert a value before doing arithmetic or comparing it to a boolean.
 
+## Syntax
+
+`CsvIO.parse(text)` reads one row with a flag and a count. The example checks the flag as text and converts the count with `Number`.
+
+## Example
+
 ```javascript
 // Use two columns and one data row
 const rows = CsvIO.parse('flag,count\nFALSE,007\n')

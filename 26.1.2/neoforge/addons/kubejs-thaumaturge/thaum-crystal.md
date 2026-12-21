@@ -14,6 +14,12 @@ section: Addons
 
 Check the count and aspect of a crystal stack.
 
+## Syntax
+
+`Essentia.crystal(aspectId, count)` builds the stack. `Essentia.crystalAspect(stack)` reads its aspect.
+
+## Example
+
 ```javascript
 // Check the count and aspect of a crystal stack.
 PlayerEvents.loggedIn(event => {

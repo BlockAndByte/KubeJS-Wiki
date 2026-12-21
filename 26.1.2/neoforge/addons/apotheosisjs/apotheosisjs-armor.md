@@ -14,6 +14,12 @@ section: Addons
 
 Check base armor with Apothic Attributes installed.
 
+## Syntax
+
+`ApothAttributes.getBaseValue(player, attributeId)` reads the base value for the specified attribute. This example checks armor when a player joins.
+
+## Example
+
 ```javascript
 // Read the base value when a player joins.
 PlayerEvents.loggedIn(event => {

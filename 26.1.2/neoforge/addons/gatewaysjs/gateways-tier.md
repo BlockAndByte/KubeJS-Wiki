@@ -14,6 +14,12 @@ section: Addons
 
 Use the Apotheosis frontier tier for a single wave.
 
+## Syntax
+
+`.asApotheosisTieredGateway(tier)` selects the tier on a custom gateway builder. The example registers one wave and checks for a pearl.
+
+## Example
+
 ```javascript
 // Run once on the first player tick after the script loads.
 let tierChecked = false

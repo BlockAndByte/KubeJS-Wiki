@@ -12,10 +12,18 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/pretty-nbt.js`
 
+## Syntax
+
+`Text.prettyPrintNbt(nbt)` formats a tag as a text component. Read `.string` to inspect the plain text.
+
+## Example
+
 ```javascript
 // Format NBT as text.
 ServerEvents.loaded(event => {
+	// Start with the first component.
 	const a = Text.literal('One')
+	// Provide another component to join.
 	const b = Text.literal('Two')
 	var ambiguous = false
 	try {

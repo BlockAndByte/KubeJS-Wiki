@@ -12,13 +12,23 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/mute-console-errors.js`
 
+## Syntax
+
+`custom.setMuted(true)` suppresses output from the custom console. The script turns it back on before logging again.
+
+## Example
+
 ```javascript
 // Mute a separate script console.
 ServerEvents.loaded(event => {
+	// Prepare a separate console.
 	const custom = Java.createConsole('MutedAudit')
+	// Load the exception type.
 	const Problem = Java.loadClass('dev.latvian.mods.kubejs.recipe.RecipeExceptionJS')
+	// Create a sample error.
 	const cause = new Problem('reason')
 	custom.setMuted(true)
+	// Test muted logging.
 	const a = custom.error('plain')
 	// Mute a separate script console.
 	const b = custom.error('cause', cause)
@@ -27,6 +37,7 @@ ServerEvents.loaded(event => {
 	// Mute a separate script console.
 	const d = custom.errorf('format %s', 'oak')
 	custom.setMuted(false)
+	// Check visible output after unmuting.
 	const line = custom.info('visible')
 	console.info(
 		'muted ' +

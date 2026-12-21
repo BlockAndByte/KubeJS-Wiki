@@ -19,6 +19,16 @@ related:
 
 Use this form for a temporal amount. To get a millisecond count instead, see [wrapDuration()](guide-clock-wrap.md).
 
+## Syntax
+
+`ServerEvents.loaded(callback)`
+
+Runs when the server finishes loading.
+
+`Time.wrapTemporalAmount('2s')`
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {

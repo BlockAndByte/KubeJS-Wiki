@@ -12,13 +12,24 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/shaped-from-json.js`
 
+## Syntax
+
+`new Shaped().fromJson(id, json)`
+
+Pass a recipe ID and parsed recipe data. Read the `shaped` line. This decodes the recipe in memory.
+
+## Example
+
 ```javascript
 // Decode a shaped recipe from JSON.
 ServerEvents.loaded(event => {
+	// Use the server registry to read results.
 	const s = event.server
+	// Load the shaped serializer.
 	const Shaped = Java.loadClass(
 		'dev.latvian.mods.kubejs.recipe.special.ShapedKubeJSRecipe$SerializerKJS'
 	)
+	// Load the shapeless serializer.
 	const Free = Java.loadClass(
 		'dev.latvian.mods.kubejs.recipe.special.ShapelessKubeJSRecipe$SerializerKJS'
 	)
@@ -37,6 +48,7 @@ ServerEvents.loaded(event => {
 		)
 	)
 	function report(r) {
+		// Read the decoded output stack.
 		const out = r.getResultItem(s.registryAccess())
 		return [
 			out.id,
@@ -53,4 +65,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-The shaped KubeJS serializer kept nine ingredient slots for a padded diamond hoe pattern with kubejs:shrink set to false. The decoded recipe retained its garden stage and one ingredient action. Pass Forge’s empty condition context as a third argument to `fromJson` when needed. Both forms preserved the recipe ID and nine slots for one diamond pickaxe. Registration rejected an identifier containing spaces and uppercase letters.
+The hoe retained nine slots because `kubejs:shrink` was false. The decoded recipe kept its `garden` stage and one ingredient action.

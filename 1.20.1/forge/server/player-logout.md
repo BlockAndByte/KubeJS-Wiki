@@ -12,6 +12,16 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/player-logout.js`
 
+## Syntax
+
+`PlayerEvents.loggedOut(callback)`
+
+Runs when `PlayerEvents.loggedOut` fires.
+
+The example reads `event.player` from the callback parameter.
+
+## Example
+
 ```javascript
 // Read a departing player.
 PlayerEvents.loggedOut(event =>

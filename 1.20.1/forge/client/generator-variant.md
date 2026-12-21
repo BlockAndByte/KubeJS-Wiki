@@ -12,9 +12,16 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/generator-variant.js`
 
+## Syntax
+
+`g.blockState(id, callback)` defines blockstate variants. An empty variant key supplies the default.
+
+## Example
+
 ```javascript
 // Write a blockstate variant.
 ClientEvents.highPriorityAssets(event => {
+	// Get the resource generator for this event.
 	const g = event.generator
 	// Write a blockstate variant.
 	g.blockModel('kubejs:tile', m => m.parent('minecraft:block/stone'))

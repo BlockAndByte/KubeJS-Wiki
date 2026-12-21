@@ -14,9 +14,11 @@ Requires [LycheeJS 0.2.1-1.20.1](https://www.curseforge.com/minecraft/mc-mods/ly
 
 `kubejs/server_scripts/lycheejs_bounds.js`
 
-## What it does
+## Syntax
 
-The example reads back 2 as the minimum and 5 as the maximum.
+`IntBounds.of(minimum, maximum)` sets the lower and upper bounds. Read them back with `.min` and `.max`.
+
+## Example
 
 ```javascript
 // Check a range when the server starts.
@@ -27,3 +29,7 @@ ServerEvents.loaded(event => {
 	console.info(range.max)
 })
 ```
+
+## What it does
+
+The example reads back 2 as the minimum and 5 as the maximum.

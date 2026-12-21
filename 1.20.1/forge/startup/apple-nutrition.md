@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/apple-nutrition.js`. Restart the server.
 
+## Syntax
+
+`item.setFoodProperties(callback)` passes the food builder to the callback. `hunger(7)` sets the nutrition.
+
+## Example
+
 ```javascript
 // Change an existing item during startup.
 ItemEvents.modification(event => {
@@ -26,4 +32,4 @@ The apple reports seven nutrition points. A carrot still reports three.
 
 ## Issues
 
-Assigning the callback to `item.foodProperties` failed during startup on this build. Call `setFoodProperties` explicitly.
+> Assigning the callback to `item.foodProperties` failed during startup on this build. Call `setFoodProperties` explicitly.

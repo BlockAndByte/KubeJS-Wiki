@@ -18,6 +18,19 @@ related:
 
 With JEI installed, remove individual items from the ingredient list. These examples use core KubeJS without the KubeJEI addon.
 
+## Syntax
+
+`RecipeViewerEvents.removeEntries(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'item'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `RecipeViewerEvents.removeEntries` fires. |
+
+`event.remove('minecraft:gravel')` Select gravel
+
+## Example
+
 ```javascript
 // Hide gravel from the list
 // Type, viewer callback.

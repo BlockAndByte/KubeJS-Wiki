@@ -14,6 +14,12 @@ section: Addons
 
 This example replaces the normal drops from an affixed diamond chestplate. Try it separately from other salvaging scripts.
 
+## Syntax
+
+Filter `event.input.id` in `ApothEvents.salvageItem`. Call `event.clearOutputs()` before `event.addOutput(stack)` so the two diamonds replace the usual drops. Run only one chestplate salvage example at a time.
+
+## Example
+
 ```javascript
 // Replace the normal output for a diamond chestplate.
 ApothEvents.salvageItem(event => {

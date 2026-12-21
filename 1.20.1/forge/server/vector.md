@@ -12,9 +12,18 @@ Look for `vector` in the log.
 
 Save this in `kubejs/server_scripts/vector.js`. Start the server.
 
+## Syntax
+
+`KMath.v3(x, y, z)`
+
+Create a Minecraft vector from three coordinates. The example compares the component accessors of several vector types.
+
+## Example
+
 ```javascript
 // Create a vector.
 ServerEvents.loaded(event => {
+	// Use k as a short name for KMath.
 	const k = KMath
 	// Create a vector.
 	const point = k.block(-1.2, 1.8, 3)

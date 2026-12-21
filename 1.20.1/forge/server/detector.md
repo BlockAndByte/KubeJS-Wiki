@@ -14,6 +14,26 @@ Save the following files before starting Minecraft. Restart after changing start
 
 `kubejs/startup_scripts/detector.js`
 
+## Syntax
+
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'gate_detector'` | The registry name for the new entry. |
+| `type` | `'detector'` | Selects the builder type. |
+
+`BlockEvents.detectorChanged(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'gate'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `BlockEvents.detectorChanged` fires. |
+
+The example reads `event.detectorId` from the callback parameter.
+
+## Examples
+
 ```javascript
 // The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('block', event => {

@@ -16,6 +16,16 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+`event.create(id)`
+
+`id` — The registry name for the new entry.
+
+Builder calls in order — `.color(0x12ab34)`.
+
+## Example
+
 ```javascript
 // Target the mob_effect registry and use the callback to register entries.
 StartupEvents.registry('mob_effect', event => {

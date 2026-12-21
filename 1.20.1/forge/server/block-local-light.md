@@ -14,9 +14,16 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/block-local-light.js`
 
+## Syntax
+
+`b.getLight()` reads local light at the block position.
+
+## Example
+
 ```javascript
 // Read local brightness.
 ServerEvents.loaded(event => {
+	// Select the Overworld.
 	const l = event.server.overworld()
 	// Read local brightness.
 	const b = l.getBlock(0, 95, 0)
@@ -24,6 +31,7 @@ ServerEvents.loaded(event => {
 	// Read local brightness.
 	const other = l.getBlock(1, 95, 0)
 	other.set('minecraft:stone')
+	// Build the glowstone identifier.
 	const id = Utils.id('minecraft:glowstone')
 	console.info(
 		'eq ' +

@@ -10,6 +10,19 @@ examples:
 
 Save this in `kubejs/startup_scripts/register-crop.js`. Restart the server.
 
+## Syntax
+
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'trial_crop'` | The registry name for the new entry. |
+| `type` | `'crop'` | Selects the builder type. |
+
+Builder calls in order — `.age(3)`, `.crop('minecraft:carrot')`, `.dropSeed(false)`.
+
+## Example
+
 ```javascript
 // Select the block registry and supply its callback.
 StartupEvents.registry('block', event => {

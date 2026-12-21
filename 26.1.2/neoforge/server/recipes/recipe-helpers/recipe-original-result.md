@@ -16,6 +16,14 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`recipe.originalRecipeResult.id` reads the item identifier for the original shaped recipe.
+
+This handler takes the first match for `minecraft:diamond_hoe` during `ServerEvents.recipes`. Keep that recipe loaded.
+
+## Example
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {

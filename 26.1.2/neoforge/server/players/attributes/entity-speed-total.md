@@ -16,15 +16,21 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+Create a transient modifier with `new Modifier(id, amount, operation)`. The log reads `speed.value` after applying the modifier to the chicken’s movement speed.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the overworld result in level.
+	// Choose the overworld.
 	const level = event.server.overworld()
 	// Create the entity used by this example.
 	// X, y, z.
 	const mob = level.getBlock(0, 0, 0).createEntity('minecraft:chicken')
-	// Store the attribute result in speed.
+	// Look up the mob’s movement speed attribute.
 	const speed = mob.getAttribute('minecraft:movement_speed')
 	speed.baseValue = 0.25
 	// Load the AttributeModifier Java class.

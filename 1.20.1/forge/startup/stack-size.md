@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/stack-size.js`. Restart the server.
 
+## Syntax
+
+`item.maxStackSize` changes the limit for the existing stick item.
+
+## Example
+
 ```javascript
 // Change an existing item at startup.
 ItemEvents.modification(event => {

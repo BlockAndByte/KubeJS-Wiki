@@ -14,9 +14,11 @@ Requires [PMMO JS 0.5.2](https://www.curseforge.com/minecraft/mc-mods/pmmo-js/fi
 
 `kubejs/server_scripts/pmmo-js_mining.js`
 
-## What it does
+## Syntax
 
-The example reads the joining player’s mining XP. A fresh player returned zero.
+`SkillHelper.getXp(player, skill)` reads the joining player’s experience for `mining`.
+
+## Example
 
 ```javascript
 // Read the player's mining experience on login.
@@ -25,3 +27,7 @@ PlayerEvents.loggedIn(event => {
 	console.info(SkillHelper.getXp(event.player, 'mining'))
 })
 ```
+
+## What it does
+
+The example reads the joining player’s mining XP. A fresh player returned zero.

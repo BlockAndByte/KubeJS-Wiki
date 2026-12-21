@@ -14,11 +14,21 @@ Save the following files before starting Minecraft. Restart after changing start
 
 `kubejs/startup_scripts/stack-special-equals.js`
 
+Use a test instance. The paired startup file also registers a bead and changes the vanilla diamond hoe tier and repair ingredient. Run one copy only.
+
+## Syntax
+
+`a.specialEquals(b, false)` compares the stacks using the flag shown. Compare a different count with a different tag.
+
+## Examples
+
 ```javascript
 // The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('item', event => {
+	// Register the bead with a diamond texture.
 	event.create('bead').texture('minecraft:item/diamond')
 })
+// Change the diamond hoe tier at startup.
 ItemEvents.modification(event => {
 	// Prepare the startup bindings for this example.
 	event.modify('minecraft:diamond_hoe', item => {
@@ -45,9 +55,13 @@ ServerEvents.loaded(event => {
 	const b = Item.of('minecraft:stick', 2)
 	// The first argument identifies the item. The second supplies its NBT.
 	const c = Item.of('minecraft:stick', { rank: 1 })
+	// Inspect the custom item.
 	const own = Item.of('kubejs:bead').item
+	// Read the vanilla hoe item.
 	const hoe = Item.of('minecraft:diamond_hoe').item
+	// Inspect the modified tier.
 	const t = hoe.getTier()
+	// Parse the tagged stick data.
 	const json = JSON.parse(String(c.toJson()))
 	console.info(
 		'identity ' +

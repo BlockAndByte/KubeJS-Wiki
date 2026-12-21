@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/add-attribute.js`. Restart the server.
 
+## Syntax
+
+`item.addAttribute(id, uuid, name, amount, operation)` sets the luck modifier using a fixed UUID and additive operation.
+
+## Example
+
 ```javascript
 // Handle modifications to existing items.
 ItemEvents.modification(event => {

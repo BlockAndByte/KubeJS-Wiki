@@ -16,6 +16,12 @@ section: Addons
 
 Let a particle cross andesite without using momentum.
 
+## Syntax
+
+`OritechEvents.particleImpact(target, callback)` selects the block that triggers the handler. `event.passThrough()` lets the particle continue without a momentum cost.
+
+## Example
+
 ```javascript
 // Let a particle cross andesite without using momentum.
 // ID, impact handler.

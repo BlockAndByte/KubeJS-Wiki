@@ -18,6 +18,29 @@ related:
 
 Shaped and shapeless recipes accept `.buildingCategory()`, `.equipmentCategory()` and `.redstoneCategory()`. Pick one. The named setter `.category('equipment')` also selects Equipment.
 
+## Syntax
+
+`.equipmentCategory()` selects the crafting equipment category. Use `.category('food')` for the cooking example.
+
+`event.shaped(output, pattern, key)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `output` | `'minecraft:diamond_hoe'` | The item or stack produced by the recipe. |
+| `pattern` | `[ 'DD', ' S', ' S' ]` | Rows from top to bottom. Each space leaves a slot empty. |
+| `key` | `{ D: '#minecraft:diamond_tool_materials', S: 'minecraft:stick' }` | Maps each letter in the pattern to an ingredient. |
+
+`event.smelting(output, input)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `output` | `'minecraft:baked_potato'` | The item or stack produced by the recipe. |
+| `input` | `'minecraft:potato'` | The ingredient to process. |
+
+`.cookingTime(ticks)` sets the processing time in game ticks. At normal speed, 20 ticks take one second.
+
+## Examples
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {

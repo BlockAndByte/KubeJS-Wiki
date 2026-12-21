@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/add-biome-spawn.js`. Restart the server.
 
+## Syntax
+
+`event.addSpawn(callback)` supplies spawn settings. Weight affects relative selection and the two counts bound the group size.
+
+## Example
+
 ```javascript
 // Change biome spawn settings.
 WorldgenEvents.add(event => {

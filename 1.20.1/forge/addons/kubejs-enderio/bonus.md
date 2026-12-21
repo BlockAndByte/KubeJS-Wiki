@@ -14,9 +14,11 @@ Requires [KubeJS Ender IO 1.20.1-0.6.1+forge](https://modrinth.com/mod/kubejs-en
 
 `kubejs/server_scripts/kubejs-enderio_bonus.js`
 
-## What it does
+## Syntax
 
-The server logged `true` when it loaded. This checks whether `EnderIOBonusType` is available. It does not apply a bonus.
+`typeof EnderIOBonusType` checks whether the binding is defined when the server loads.
+
+## Example
 
 ```javascript
 // Check for the Ender IO bonus type binding when the server loads.
@@ -25,3 +27,7 @@ ServerEvents.loaded(event => {
 	console.info(global.hasBonusTypes)
 })
 ```
+
+## What it does
+
+The server logged `true` when it loaded. This checks whether `EnderIOBonusType` is available. It does not apply a bonus.

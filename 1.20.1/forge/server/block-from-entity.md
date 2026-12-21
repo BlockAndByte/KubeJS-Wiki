@@ -14,13 +14,21 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/block-from-entity.js`
 
+## Syntax
+
+`level.getBlock(tile.blockPos)` uses a position to avoid an ambiguous block entity overload.
+
+## Example
+
 ```javascript
 // Find a block from its block entity.
 ServerEvents.loaded(event => {
+	// Select the Overworld.
 	const l = event.server.overworld()
 	// Find a block from its block entity.
 	const b = l.getBlock(5, 80, 5)
 	b.set('minecraft:chest')
+	// Read the chest block entity.
 	const tile = b.entity
 	let ambiguous = false
 	try {
@@ -45,6 +53,7 @@ ServerEvents.loaded(event => {
 				explicit('kjs$getBlock(net.minecraft.world.level.block.entity.BlockEntity)')
 			].join('/')
 	)
+	// Resolve the entity position to a block.
 	const linked = l.getBlock(tile.blockPos)
 	// Find a block from its block entity.
 	linked.inventory.setStackInSlot(2, Item.of('minecraft:diamond_hoe'))
@@ -74,4 +83,4 @@ Use `level.getBlock(tile.blockPos)` to reach a chest from its block entity. The 
 
 ## Issues
 
-`level.getBlock(tile)` was ambiguous for a chest. Neither `getBlock` nor `kjs$getBlock` exposed an explicit `BlockEntity` signature in this test.
+> `level.getBlock(tile)` was ambiguous for a chest. Neither `getBlock` nor `kjs$getBlock` exposed an explicit `BlockEntity` signature in this test.

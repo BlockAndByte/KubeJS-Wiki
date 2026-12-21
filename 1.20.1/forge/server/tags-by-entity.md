@@ -12,13 +12,24 @@ Look for `tags-by-entity` in the log.
 
 Save this in `kubejs/server_scripts/tags-by-entity.js`. Start the server.
 
+## Syntax
+
+`Tags.byEntity(entity)` reads tags for the entity. Compare the type-based lookup on the same arrow.
+
+## Example
+
 ```javascript
 // Read tag keys from an entity.
 ServerEvents.loaded(event => {
+	// Load tag helpers.
 	const Tags = Java.loadClass('dev.latvian.mods.kubejs.util.Tags')
+	// Access built-in registries.
 	const Reg = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
+	// Resolve water.
 	const water = Reg.FLUID.get(Utils.id('minecraft:water'))
+	// Prepare an arrow entity.
 	const arrow = event.server.overworld().createEntity('minecraft:arrow')
+	// Create the arrows tag key.
 	const arrows = Tags.entityType(Utils.id('minecraft:arrows'))
 	console.info(
 		'tags-by-entity more ' +

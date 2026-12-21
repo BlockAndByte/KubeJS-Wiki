@@ -14,6 +14,12 @@ section: Addons
 
 Use this only when you want to remove all existing stages and their requirements from Alumentum. Save the script before loading the world.
 
+## Syntax
+
+Inside `event.edit(id, callback)`, `entry.clearStages()` removes existing stages. `entry.stage(callback)` adds the new text. To preserve the original pages, [append a note](kubethaum-addendum.md).
+
+## Example
+
 ```javascript
 // Select the KubeThaum research event.
 const research = Java.loadClass('org.bmp.kubethaum.ThaumaturgeEvents').RESEARCH

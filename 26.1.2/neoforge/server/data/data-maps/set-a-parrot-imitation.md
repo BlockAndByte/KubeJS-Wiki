@@ -16,6 +16,19 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`ServerEvents.generateData(stage, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stage` | `'after_mods'` | Selects the generation stage. |
+| `callback` | `event => { … }` | Runs when `ServerEvents.generateData` fires. |
+
+`event.setParrotImitation('minecraft:pig', 'minecraft:entity.zombie.ambient')` Type, sound.
+
+## Example
+
 ```javascript
 // Generate the data files configured below.
 // Phase, generation callback.

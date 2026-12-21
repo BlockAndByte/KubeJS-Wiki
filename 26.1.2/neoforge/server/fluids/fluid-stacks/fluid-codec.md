@@ -18,6 +18,12 @@ related:
 
 Right-click packed mud with your main hand and check the server log.
 
+## Syntax
+
+`value.toNBT()` encodes the stack. `value.codec.parse(registryOps, nbt)` takes the server’s serialization context first and the encoded stack second.
+
+## Example
+
 ```javascript
 // Run the example when a player right-clicks packed mud.
 // Match minecraft:packed_mud, then run the callback on right-click.
@@ -28,7 +34,7 @@ BlockEvents.rightClicked('minecraft:packed_mud', event => {
 	// Include the server registries when decoding.
 	const registryOps = event.server.registryAccess().createSerializationContext(ops)
 	// Encode a value and read it back through its codec.
-	// Operations, value.
+	// Decode the stack using the registry context and its NBT data.
 	const roundtrip = value => value.codec.parse(registryOps,value.toNBT()).orThrow
 	// Create named water.
 	// Fluid ID, amount in mB, components.

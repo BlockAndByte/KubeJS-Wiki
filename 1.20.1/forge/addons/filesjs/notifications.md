@@ -14,9 +14,13 @@ Requires [FilesJS 1.3](https://modrinth.com/mod/filesjs/version/E3cCzPpn).
 
 `kubejs/server_scripts/filesjs_notifications.js`
 
-## What it does
+## Syntax
 
-Run once with no `kubejs/fruit-events` folder. Watch the log for each type of notification. The first write creates the file, but sends `fileChanged` instead of `fileCreated`. The second write sends a second change. The copy, move, rename, merge, file deletion and directory changes each reach their own listener.
+Register the `Files` listeners before creating `kubejs/fruit-events/`. The script skips the operations if this directory already exists.
+
+## Example
+
+Run once with no `kubejs/fruit-events` folder.
 
 ```javascript
 // Track one notification per operation.
@@ -114,6 +118,10 @@ ServerEvents.loaded(event => {
 })
 ```
 
+## What it does
+
+Watch the log for each type of notification. The first write creates the file, but sends `fileChanged` instead of `fileCreated`. The second write sends a second change. The copy, move, rename, merge, file deletion and directory changes each reach their own listener.
+
 ## Check file creation, content and access
 
 Call `FilesJS.exists(path)` before and after writing. The check distinguished a new file from a rewrite. Concurrent writers can change the result.
@@ -124,4 +132,4 @@ Catch the exception around `FilesJS.readFile`. Reading a test directory as a fil
 
 ## Issues
 
-FilesJS 1.3 checks whether the file exists after writing it. Even the first write sends `fileChanged` instead of `fileCreated`.
+> FilesJS 1.3 checks whether the file exists after writing it. Even the first write sends `fileChanged` instead of `fileCreated`.

@@ -14,6 +14,12 @@ section: Addons
 
 Use a ring slot configured for KubeCurios. Equip the ring and hit a living target to log the attack.
 
+## Syntax
+
+`CurioScripts.define(id, callbacks)` registers the hit handler. Pass that same ID to `.script(id)` on the ring.
+
+## Example
+
 ```javascript
 // Read the wearer, target, damage source and amount on a hit.
 // Script ID, event handlers.

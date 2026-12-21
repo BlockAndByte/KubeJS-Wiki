@@ -12,9 +12,20 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/ingredient-json.js`
 
+The example reads the active level on client tick 40. Run it with a world loaded.
+
+## Syntax
+
+`i.toJson()`
+
+Use the ingredient’s serializer to parse the JSON back into an ingredient. Compare the two pairs of results before checking the available readers.
+
+## Example
+
 ```javascript
 // Check ingredient matches after JSON conversion.
 let ticks = 0
+// Compare the filters on tick 40.
 ClientEvents.tick(event => {
 	if (++ticks === 40) {
 		var Tabs = Java.loadClass('net.minecraft.world.item.CreativeModeTabs')
@@ -44,8 +55,11 @@ ClientEvents.tick(event => {
 				i.test(Item.of('minecraft:apple'))
 			].join(',')
 		inputs.forEach(i => {
+			// Serialize the current ingredient.
 			const json = i.toJson()
+			// Get its matching serializer.
 			const serializer = i.getSerializer()
+			// Select the JSON overload to rebuild the filter.
 			const read = serializer['parse(com.google.gson.JsonObject)'](json)
 			console.info(
 				'' +
@@ -68,4 +82,4 @@ The wildcard and Minecraft namespace ingredients kept accepting both the diamond
 
 ## Issues
 
-The plain `kubejs:custom` filter accepted the apple after conversion even though its original predicate rejected it. The UUID-backed `kubejs:custom_predicate` lost the hoe match and rejected both inputs. Keep essential matching logic out of a serialized JavaScript callback.
+> The plain `kubejs:custom` filter accepted the apple after conversion even though its original predicate rejected it. The UUID-backed `kubejs:custom_predicate` lost the hoe match and rejected both inputs. Keep essential matching logic out of a serialized JavaScript callback.

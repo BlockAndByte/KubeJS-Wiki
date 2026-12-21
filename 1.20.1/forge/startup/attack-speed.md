@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/attack-speed.js`. Restart the server.
 
+## Syntax
+
+`item.setAttackSpeed(amount)` sets the main-hand speed modifier. A negative modifier reduces speed.
+
+## Example
+
 ```javascript
 // Modify the registered tool.
 ItemEvents.modification(event => {

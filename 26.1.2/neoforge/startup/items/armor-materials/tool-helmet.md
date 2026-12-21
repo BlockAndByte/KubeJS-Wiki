@@ -16,6 +16,21 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+Use `.material('iron')` on the `helmet` builder. The damage limit here measures durability.
+
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:tool_helmet'` | The registry name for the new entry. |
+| `type` | `'helmet'` | Selects the builder type. |
+
+Builder calls in order — `.material('iron')`.
+
+## Example
+
 ```javascript
 // Target the item registry and use the callback to register entries.
 StartupEvents.registry('item', event => {

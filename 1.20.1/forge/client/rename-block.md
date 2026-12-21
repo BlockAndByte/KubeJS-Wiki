@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/client_scripts/rename-block.js`. Restart Minecraft.
 
+## Syntax
+
+`event.renameBlock(id, name)` changes the displayed block name for this language.
+
+## Example
+
 ```javascript
 // Use the English locale and its language event.
 ClientEvents.lang('en_us',event=>{

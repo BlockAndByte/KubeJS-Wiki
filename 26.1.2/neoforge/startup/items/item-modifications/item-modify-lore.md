@@ -16,10 +16,22 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+Set `item.lore` to `[Text.of('Ocean treasure')]` inside the modification callback to change the default for new stacks.
+
+`event.modify(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:nautilus_shell'` | Selects the entries to modify. |
+| `callback` | `item => { … }` | Receives the selected entry so its properties can be changed. |
+
+## Example
+
 ```javascript
-// Modify the registered content configured below.
+// Change item defaults during startup.
 ItemEvents.modification(event => {
-	// Modify the matching content using the callback below.
 	// Select minecraft:nautilus_shell and apply the changes in the callback.
 	event.modify('minecraft:nautilus_shell', item => {
 		item.lore = [Text.of('Ocean treasure')]

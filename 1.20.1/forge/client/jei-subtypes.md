@@ -12,6 +12,12 @@ Requires Just Enough Items 15.75.0.244 and MezzConfig 0.7.5. Disable REI for thi
 
 Save this in `kubejs/client_scripts/jei-subtypes.js`. Restart Minecraft.
 
+## Syntax
+
+`event.useNBTKey(item, key)` tells JEI which NBT field distinguishes stacks of this item.
+
+## Example
+
 ```javascript
 // Choose how JEI distinguishes variants.
 JEIEvents.subtypes(event => {

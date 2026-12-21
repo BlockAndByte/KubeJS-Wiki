@@ -10,9 +10,18 @@ examples:
 
 Save this in `kubejs/startup_scripts/landing-velocity.js`. Restart the server.
 
+Use one registration per block ID. Other examples reuse the same ID with different settings.
+
+## Syntax
+
+`ctx.setVelocity(x, y, z)` replaces the velocity components. Positive Y sends the entity upward.
+
+## Example
+
 ```javascript
 // Select the block registry and supply a callback.
 StartupEvents.registry('block', event => {
+	// Register the spring and its landing hooks.
 	event.create('spring')
 		// Store 1 under step when an entity steps on the block.
 		.steppedOn(ctx => ctx.entity.persistentData.putInt('step',1))

@@ -14,6 +14,12 @@ section: Addons
 
 Compare socket count and gem compatibility with Apotheosis installed.
 
+## Syntax
+
+`ApothGem.setSockets(stack, count)` gives the sword one socket. `ApothGem.canSocket(stack, gem)` checks compatibility without inserting the gem.
+
+## Example
+
 ```javascript
 // Run after the player enters the world.
 PlayerEvents.loggedIn(event => {

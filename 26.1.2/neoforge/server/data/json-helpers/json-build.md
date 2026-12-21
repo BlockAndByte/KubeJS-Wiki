@@ -14,14 +14,20 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`JsonUtils.primitiveOf(value)` wraps a single value. Use `arrayOf` for an ordered list and `objectOf` for named fields.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the primitive of result in n.
+	// Wrap the number 3 as a JSON primitive.
 	const n = JsonUtils.primitiveOf(3)
-	// Store the array of result in a.
+	// Build an array with two item names.
 	const a = JsonUtils.arrayOf(['stick', 'diamond'])
-	// Store the object of result in obj.
+	// Build an object with a count field.
 	const obj = JsonUtils.objectOf({ count: 1 })
 	console.info(
 		'json-build ' +

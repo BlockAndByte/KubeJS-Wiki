@@ -12,9 +12,16 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `kubejs/startup_scripts/vertical-anchors.js`
 
+## Syntax
+
+`event.anchors` supplies height references. The script stores them on `global` for later inspection.
+
+## Example
+
 ```javascript
 // Resolve a world generation height.
 WorldgenEvents.add(event => {
+	// Read the height anchor helpers.
 	const a = event.anchors
 	global.anchors = [a.bottom(), a.aboveBottom(5), a.absolute(17), a.belowTop(7), a.top()]
 })

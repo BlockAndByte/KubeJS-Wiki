@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/startup_scripts/recipe-alias.js`. Restart the server.
 
+## Syntax
+
+`event['mapRecipe(java.lang.String,java.lang.String)'](alias, type)`
+
+The first string names the alias. The second identifies the recipe type. This startup script registers the alias without adding a recipe.
+
+## Example
+
 ```javascript
 // Register an alias while schemas are being built.
 StartupEvents.recipeSchemaRegistry(event => {
@@ -24,4 +32,4 @@ Use the alias through `event.recipes.makeSteel` in a server recipe callback. It 
 
 ## Issues
 
-Calling `event.mapRecipe` directly was ambiguous with either a string or a ResourceLocation as the second argument. Specify the exact signature as shown. The alias is unavailable directly on `event`.
+> Calling `event.mapRecipe` directly was ambiguous with either a string or a ResourceLocation as the second argument. Specify the exact signature as shown. The alias is unavailable directly on `event`.

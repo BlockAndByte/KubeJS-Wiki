@@ -14,6 +14,12 @@ section: Addons
 
 Install Applied Energistics 2 with Ender IO and its KubeJS integration. Save the script before loading the world. Place the new conduit between a creative energy cell and an ME drive.
 
+## Syntax
+
+`event.registerMeConduit(id, name, color, dense)` Supply the conduit ID, display text and channel color. The final flag enables dense channels.
+
+## Example
+
 ```javascript
 // Register a red ME conduit when Ender IO builds its conduit registry.
 EnderIOEvents.conduits(event => {
@@ -25,4 +31,8 @@ EnderIOEvents.conduits(event => {
 
 ## What it does
 
-The Red Link conduit joined the two devices into a single AE2 network. The drive became powered and active. Removing the conduit separated the devices and cut power to the drive. This setup checks connectivity with one drive. Registration alone did not provide finished artwork. A bundle containing scripted item, fluid, energy and ME conduits appeared black and magenta. The same pattern appeared without the ME conduit, while Ender IO’s built-in item, fluid and energy conduits showed their normal textures.
+The Red Link conduit joined the two devices into a single AE2 network. The drive became powered and active. Removing the conduit separated the devices and cut power to the drive. This setup checks connectivity with one drive.
+
+## Issues
+
+> A bundle containing scripted item, fluid, energy and ME conduits appeared black and magenta. The same pattern appeared without the ME conduit, while Ender IO’s built-in item, fluid and energy conduits showed their normal textures.

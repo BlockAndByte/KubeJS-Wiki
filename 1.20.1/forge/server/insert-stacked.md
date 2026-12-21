@@ -12,19 +12,34 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/insert-stacked.js`
 
+Start with an empty Forge test player inventory. This excerpt leaves the inserted sticks in place. Use one example per fresh run.
+
+## Syntax
+
+`U.insertItemStacked(view, stack, simulate)` tries to merge with existing stacks. Pass `true` to preview and `false` to insert.
+
+## Example
+
 ```javascript
 // Fill matching stacks before empty slots.
 ServerEvents.loaded(event => {
+	// Load the inventory helpers.
 	const U = Java.loadClass('dev.latvian.mods.kubejs.item.ItemHandlerUtils')
+	// Load the main inventory wrapper.
 	const Main = Java.loadClass('dev.latvian.mods.kubejs.item.PlayerMainInvWrapper')
+	// Create a Forge test player.
 	const player = Java.loadClass(
 		'net.minecraftforge.common.util.FakePlayerFactory'
 	).getMinecraft(event.server.overworld())
+	// Read its inventory.
 	const inv = player.getInventory()
 
 	try {
+		// Wrap the main slots.
 		const view = new Main(inv)
+		// Prepare a stackable item.
 		const stick = Item.of('minecraft:stick')
+		// Compare with an unstackable tool.
 		const hoe = Item.of('minecraft:diamond_hoe')
 		// The first argument identifies the item. The second supplies its NBT.
 		const marked = Item.of('minecraft:stick', { test: 1 })

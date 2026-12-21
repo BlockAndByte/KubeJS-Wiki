@@ -12,6 +12,17 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/menu-closed.js`
 
+## Syntax
+
+`PlayerEvents.inventoryClosed(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:generic_9x3'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `PlayerEvents.inventoryClosed` fires. |
+
+## Example
+
 ```javascript
 // Pass the event filter and callback.
 PlayerEvents.inventoryClosed('minecraft:generic_9x3', event =>

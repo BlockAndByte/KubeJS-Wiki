@@ -33,3 +33,10 @@ defaults:
     values:
       layout: wiki
       environment: mc_1_20_1_forge
+
+  - scope:
+      path: 1.21.1/neoforge
+      type: pages
+    values:
+      layout: wiki
+      environment: mc_1_21_1_neoforge

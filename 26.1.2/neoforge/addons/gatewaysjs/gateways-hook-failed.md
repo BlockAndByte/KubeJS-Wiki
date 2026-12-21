@@ -14,6 +14,12 @@ section: Addons
 
 Log the gateway ID only when a wave runs out of time.
 
+## Syntax
+
+`GatewaysEvents.failed(callback)` Compare `event.failureReason` with `TIMER_ELAPSED` before logging the gateway ID.
+
+## Example
+
 ```javascript
 // Check the failure code before reporting a timeout.
 GatewaysEvents.failed(event => {

@@ -17,6 +17,12 @@ related:
 
 Run this example in a fresh session to see two short effects after joining a world.
 
+## Syntax
+
+Assign an effect ID to `event.client.activePostShader` or `event.player.activePostShader`. Setting it to `null` clears the effect, even if another shader was active before this example.
+
+## Example
+
 ```javascript
 // Count ticks while the player is in a world
 let ticks = 0

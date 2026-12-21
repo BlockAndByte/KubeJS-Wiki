@@ -12,13 +12,24 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/refresh-stack-lists.js`
 
+## Syntax
+
+`S.clearAllCaches()` clears cached item listings. The next lookup rebuilds them.
+
+## Example
+
 ```javascript
 // Refresh cached item lists.
 ServerEvents.loaded(event => {
+	// Load the item stack helpers.
 	const S = Java.loadClass('dev.latvian.mods.kubejs.item.ItemStackJS')
+	// Read cached item types.
 	const types = S.getTypeList()
+	// Read cached stacks.
 	const all = S.getList()
+	// Read the type mapping.
 	const map = S.getTypeToStacks()
+	// Prepare a hoe to compare.
 	const hoe = Item.of('minecraft:diamond_hoe')
 	// Refresh cached item lists.
 	const raw = S.getRawItem(null, 'minecraft:diamond_hoe')

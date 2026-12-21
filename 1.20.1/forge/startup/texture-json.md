@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/texture-json.js`. Restart the server.
 
+## Syntax
+
+`.textureJson(textures)` maps layer names to texture IDs. The color callback takes the stack and tint index.
+
+## Example
+
 ```javascript
 // Select the item registry and supply its callback.
 StartupEvents.registry('item', event => {

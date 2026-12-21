@@ -10,6 +10,17 @@ examples:
 
 Save this in `kubejs/server_scripts/level-tick.js`. Start the server.
 
+## Syntax
+
+`LevelEvents.tick(dimension, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `dimension` | `'minecraft:overworld'` | Only handle this dimension. |
+| `callback` | `event => { … }` | Runs when `LevelEvents.tick` fires. |
+
+## Example
+
 ```javascript
 // Count ticks since the script loaded.
 let ticks = 0

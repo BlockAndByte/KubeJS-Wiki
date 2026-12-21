@@ -14,6 +14,12 @@ section: Addons
 
 Restart Minecraft after saving the startup script. Look for Small Tank in the item list.
 
+## Syntax
+
+`RSDisks.fluid('small_tank', { capacity: K(1), name: 'Small Tank' })` ID, settings.
+
+## Example
+
 ```javascript
 // Register a disk that holds 1,000 fluid units.
 // ID, settings.

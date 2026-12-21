@@ -10,6 +10,19 @@ examples:
 
 Save this in `kubejs/server_scripts/add-drop.js`. Start the server.
 
+## Syntax
+
+`EntityEvents.drops(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:pig'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `EntityEvents.drops` fires. |
+
+`event.drops.clear()` Clear the original drops.
+
+## Example
+
 ```javascript
 // Pass the pig entity ID and a handler for its drops.
 EntityEvents.drops('minecraft:pig',event=>{

@@ -14,6 +14,12 @@ section: Addons
 
 With both Thaumaturge addons installed, target KubeThaum’s research event directly. Load the world after saving the script.
 
+## Syntax
+
+Use `event.edit(id, callback)` on the research event. `entry.addendum` appends a page with text and a recipe ID without clearing the existing stages.
+
+## Example
+
 ```javascript
 // Select the research event provided by KubeThaum.
 const research = Java.loadClass('org.bmp.kubethaum.ThaumaturgeEvents').RESEARCH

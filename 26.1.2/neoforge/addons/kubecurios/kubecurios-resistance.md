@@ -14,6 +14,12 @@ section: Addons
 
 This KubeCurios example uses an existing ring slot that accepts the new item.
 
+## Syntax
+
+`.resistanceOnHurt(durationTicks, cooldownTicks)` grants 60 ticks of Resistance and sets a 16-tick trigger cooldown.
+
+## Example
+
 ```javascript
 // Register a new item during startup
 // Target the item registry and use the callback to register entries.

@@ -18,6 +18,16 @@ related:
 
 Pass a JavaScript regular expression as the value of `id`.
 
+## Syntax
+
+`id` accepts a regular expression. Use anchors to match the whole identifier.
+
+`event.countRecipes(filter)`
+
+`filter` — Selects the recipes this call applies to.
+
+## Example
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {

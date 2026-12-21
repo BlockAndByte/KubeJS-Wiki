@@ -16,12 +16,18 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`stack.copy(amount)` returns a new stack with the requested amount in millibuckets.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the water result in water.
+	// Create a water stack with an amount of 250.
 	const water = Fluid.water(250)
-	// Store the copy result in copy.
+	// Copy the water stack with an amount of 500.
 	const copy = water.copy(500)
 	console.info('fluid-copy ' + (water.getAmount() + ' ' + copy.getAmount() + ' ' + copy.id))
 })

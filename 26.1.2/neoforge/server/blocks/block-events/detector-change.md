@@ -15,6 +15,32 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+First save the [startup script](#startup-script) below. Save the listener in the server scripts folder and restart Minecraft.
+
+## Syntax
+
+`BlockEvents.detectorChanged(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'audit_detector'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `BlockEvents.detectorChanged` fires. |
+
+The example reads `event.detectorId` from the callback parameter.
+
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'audit_detector'` | The registry name for the new entry. |
+| `type` | `'detector'` | Selects the builder type. |
+
+Builder calls in order — `.detectorId('audit_detector')`.
+
+## Examples
+
+### Server listener
+
 ```javascript
 // Handle BlockEvents.detectorChanged with the callback below.
 // ID, signal handler.

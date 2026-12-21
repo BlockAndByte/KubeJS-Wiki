@@ -18,12 +18,18 @@ related:
 
 Read the result in the server log.
 
+## Syntax
+
+`access.isTagLoaded(key)` checks loading state. Use `hasTag(id)` on a stack to test actual membership.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Load the RegistryAccessContainer Java class.
 	const Access = Java.loadClass('dev.latvian.mods.kubejs.util.RegistryAccessContainer')
-	// Store the of result in access.
+	// Get registry access.
 	const access = Access.of()
 	// Load the ItemTags Java class.
 	const Tags = Java.loadClass('net.minecraft.tags.ItemTags')
@@ -36,7 +42,7 @@ ServerEvents.loaded(event => {
 ServerEvents.loaded(event => {
 	// Load the RegistryAccessContainer Java class.
 	const Access = Java.loadClass('dev.latvian.mods.kubejs.util.RegistryAccessContainer')
-	// Store the of result in access.
+	// Get registry access.
 	const access = Access.of()
 	// Load the ItemTags Java class.
 	const Tags = Java.loadClass('net.minecraft.tags.ItemTags')
@@ -66,7 +72,7 @@ ServerEvents.loaded(event => {
 ServerEvents.loaded(event => {
 	// Load the RegistryAccessContainer Java class.
 	const Access = Java.loadClass('dev.latvian.mods.kubejs.util.RegistryAccessContainer')
-	// Store the of result in access.
+	// Get registry access.
 	const access = Access.of()
 	// Load the BlockTags Java class.
 	const Tags = Java.loadClass('net.minecraft.tags.BlockTags')

@@ -16,10 +16,22 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+Set `item.containerLootTable` to `'minecraft:chests/simple_dungeon'` inside the modification callback to change the default for new stacks.
+
+`event.modify(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:cyan_shulker_box'` | Selects the entries to modify. |
+| `callback` | `item => { … }` | Receives the selected entry so its properties can be changed. |
+
+## Example
+
 ```javascript
-// Modify the registered content configured below.
+// Change item defaults during startup.
 ItemEvents.modification(event => {
-	// Modify the matching content using the callback below.
 	// Select minecraft:cyan_shulker_box and apply the changes in the callback.
 	event.modify('minecraft:cyan_shulker_box', item => {
 		item.containerLootTable = 'minecraft:chests/simple_dungeon'

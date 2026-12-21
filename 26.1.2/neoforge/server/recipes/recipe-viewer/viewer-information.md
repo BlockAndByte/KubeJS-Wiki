@@ -16,6 +16,30 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`event.add(filter, lines)` attaches an array of text lines to matching entries.
+
+`RecipeViewerEvents.addInformation(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'item'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `RecipeViewerEvents.addInformation` fires. |
+
+`event.add('minecraft:emerald', ['Used in trading'])` Entry, information lines.
+
+`RecipeViewerEvents.addInformation(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'fluid'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `RecipeViewerEvents.addInformation` fires. |
+
+`event.add('minecraft:lava', ['Found in the Nether'])` Entry, information lines.
+
+## Examples
+
 ```javascript
 // Handle RecipeViewerEvents.addInformation with the callback below.
 // Type, viewer callback.

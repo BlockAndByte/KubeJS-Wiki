@@ -14,6 +14,12 @@ section: Addons
 
 Read the research condition from a copy of the Alumentum recipe.
 
+## Syntax
+
+`Thaumaturge.requireResearch(copy, entryId)` sets an entry requirement on the temporary recipe. Serialize the copy to inspect it.
+
+## Example
+
 ```javascript
 // Read the research condition from a copy of the Alumentum recipe.
 ServerEvents.recipes(event => {

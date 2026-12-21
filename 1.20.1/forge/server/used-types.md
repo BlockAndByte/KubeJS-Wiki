@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/server_scripts/used-types.js`. Start the server.
 
+## Syntax
+
+`event.printTypes()`
+
+List the recipe types in use during this reload.
+
+## Example
+
 ```javascript
 // Inspect the recipes during loading.
 ServerEvents.recipes(event=>{

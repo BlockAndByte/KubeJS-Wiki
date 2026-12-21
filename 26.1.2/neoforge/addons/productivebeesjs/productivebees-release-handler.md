@@ -15,6 +15,12 @@ section: Addons
 
 Log the bee ID when a hive reports a honey delivery.
 
+## Syntax
+
+In `ProductiveBeesEvents.beeRelease`, check `event.honeyDelivered` before logging `event.beeId`.
+
+## Example
+
 ```javascript
 // Log the bee ID when a hive reports a honey delivery.
 ProductiveBeesEvents.beeRelease(event => {

@@ -16,11 +16,23 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+`.range(defaultValue, minimum, maximum)` sets the starting value first and the permitted bounds second.
+
+`event.create(id)`
+
+`id` — The registry name for the new entry.
+
+Builder calls in order — `.range(1, 0, 4)`, `.attachToCategory('creature')`.
+
+## Example
+
 ```javascript
 // Target the attribute registry and use the callback to register entries.
 StartupEvents.registry('attribute', event => {
 	// Register kubejs:attribute_category with the settings below.
-	// Value, minimum, maximum.
+	// Set the default value, then the minimum and maximum.
 	event.create('kubejs:attribute_category').range(1, 0, 4).attachToCategory('creature')
 })
 ```

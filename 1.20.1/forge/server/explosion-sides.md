@@ -12,6 +12,14 @@ examples:
 
 Save the following files before starting Minecraft. Restart after changing startup scripts.
 
+## Syntax
+
+`LevelEvents.beforeExplosion(callback)`
+
+The server callback increments `before` without logging it. The startup file registers a separate detector block. The side comparison used additional listeners.
+
+## Examples
+
 `kubejs/startup_scripts/explosion-sides.js`
 
 ```javascript
@@ -28,6 +36,7 @@ let changed = 0,
 	off = 0,
 	before = 0,
 	after = 0
+// Count explosions before they occur on the server.
 LevelEvents.beforeExplosion(event => before++)
 ```
 

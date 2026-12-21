@@ -12,13 +12,27 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `kubejs/startup_scripts/stage-removed.js`
 
+This shared example installs all three stage hooks. Use one copy across the three guides. It changes how player stages are stored, so try it in a test world.
+
+## Syntax
+
+`Hooks.removed(callback)`
+
+The callback receives the stage name in `e.stage`. For `potter`, the server checks membership after removal and logs `removed potter/false`.
+
+## Example
+
 ```javascript
-// React when a stage is removed.
+// Load the Java stage hooks.
 const Hooks = Java.loadClass('dev.latvian.mods.kubejs.stages.Stages')
+// Load the store that keeps stages in player tags.
 const TagStages = Java.loadClass('dev.latvian.mods.kubejs.stages.TagWrapperStages')
+// Assign stage storage on the server.
 Hooks.overrideCreation(e => {
 	if (e.player.level.isClientSide()) return
+	// Check whether a previous handler assigned a store.
 	const blank = e.playerStages == null
+	// Create a tag-backed store for this player.
 	const stages = new TagStages(e.player)
 	e.playerStages = stages
 	console.info('create ' + [blank, stages === e.playerStages].join('/'))
@@ -29,9 +43,9 @@ function checkStage(e, label) {
 		'' + label + ' ' + [e.stage, e.playerStages.has(e.stage)].join('/')
 	)
 }
-// React when a stage is removed.
+// Log membership after adding the potter stage.
 Hooks.added(e => checkStage(e, 'added'))
-// React when a stage is removed.
+// Log membership after removing the potter stage.
 Hooks.removed(e => checkStage(e, 'removed'))
 ```
 

@@ -18,6 +18,16 @@ related:
 
 Add `input` to match a recipe that accepts the given ingredient.
 
+## Syntax
+
+`input` selects a required ingredient.
+
+`event.countRecipes(filter)`
+
+`filter` — Selects the recipes this call applies to.
+
+## Example
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {

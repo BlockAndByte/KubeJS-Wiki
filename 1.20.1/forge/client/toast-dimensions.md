@@ -12,9 +12,18 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/toast-dimensions.js`
 
+## Syntax
+
+`new Toast(Client, icon)`
+
+Measure the toast built from the configured notification before and after adding text.
+
+## Example
+
 ```javascript
 // Measure a notification.
 let ticks = 0
+// Run the drawing check at the specified client tick.
 ClientEvents.tick(event => {
 	if (++ticks === 35) {
 		var Toast = Java.loadClass('dev.latvian.mods.kubejs.client.NotificationToast')

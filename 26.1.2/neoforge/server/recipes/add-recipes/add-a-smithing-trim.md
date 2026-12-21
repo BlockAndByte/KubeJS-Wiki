@@ -18,6 +18,18 @@ related:
 
 Use `event.custom()` with the vanilla smithing trim serializer to register a pattern, template, base, and addition.
 
+## Syntax
+
+`event.custom(recipe)`
+
+`recipe` — The recipe definition, including its type.
+
+`.id(id)` — Sets the recipe ID.
+
+In the second example, apply `.merge(fields)` before `.set(name, value)` so the base change survives.
+
+## Examples
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {

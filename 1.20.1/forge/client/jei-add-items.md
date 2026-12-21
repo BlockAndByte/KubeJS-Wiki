@@ -12,6 +12,14 @@ Requires Just Enough Items 15.75.0.244 and MezzConfig 0.7.5. Disable REI for thi
 
 Save this in `kubejs/client_scripts/jei-add-items.js`. Restart Minecraft.
 
+Install [the subtype script](jei-subtypes.md) alongside this file.
+
+## Syntax
+
+`event.add(stack)` lists the tagged stack. The subtype script tells JEI to distinguish the two grades.
+
+## Example
+
 ```javascript
 // Add a stick variant to JEI.
 JEIEvents.addItems(event => {
@@ -22,4 +30,4 @@ JEIEvents.addItems(event => {
 
 ## What it does
 
-Install [the subtype script](jei-subtypes.md) alongside this file. JEI then lists two sticks, one without a grade and one with `grade: 2`.
+JEI lists two sticks, one without a grade and one with `grade: 2`.

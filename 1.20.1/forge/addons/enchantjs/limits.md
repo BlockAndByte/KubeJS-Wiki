@@ -14,9 +14,11 @@ Requires [EnchantJS 2001-1.0.0](https://www.curseforge.com/minecraft/mc-mods/enc
 
 `kubejs/startup_scripts/enchantjs_limits.js`
 
-## What it does
+## Syntax
 
-Efficiency reports a minimum of 2 and a maximum of 7 through EnchantJS. Unbreaking keeps its range of 1 to 3. These values do not predict the levels an enchanting table will offer.
+Use `event.modify(enchantmentId, callback)` to set `realMinLevel` and `realMaxLevel` for Efficiency. This check reads the bounds without testing enchanting table offers.
+
+## Example
 
 ```javascript
 // Adjust enchantment limits during startup.
@@ -28,3 +30,7 @@ EnchantJSEvent.modification(event => {
 	})
 })
 ```
+
+## What it does
+
+Efficiency reports a minimum of 2 and a maximum of 7 through EnchantJS. Unbreaking keeps its range of 1 to 3. These values do not predict the levels an enchanting table will offer.

@@ -14,9 +14,13 @@ Requires [Tetra Data KubeJS 1.3.3](https://www.curseforge.com/minecraft/mc-mods/
 
 `kubejs/startup_scripts/tetra-data-kubejs_register.js`
 
-## What it does
+## Syntax
 
-The startup handler sets `global.tetraRegistered` to true.
+`hp_TetraDataEvents.register(callback)`
+
+Runs when `hp_TetraDataEvents.register` fires.
+
+## Example
 
 ```javascript
 // Detect the Tetra registration phase.
@@ -24,3 +28,7 @@ hp_TetraDataEvents.register(event => {
 	global.tetraRegistered = true
 })
 ```
+
+## What it does
+
+The startup handler sets `global.tetraRegistered` to true.

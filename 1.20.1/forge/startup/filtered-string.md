@@ -12,9 +12,18 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `kubejs/startup_scripts/filtered-string.js`
 
+## Syntax
+
+`c.filteredString({ error, filter })`
+
+Set the message in `error` and supply a function in `filter`. The last two values on the `id` line show whether `yes` and `no` passed.
+
+## Example
+
 ```javascript
 // Apply a custom string rule.
 StartupEvents.recipeSchemaRegistry(event => {
+	// Access the recipe component factories.
 	const c = event.components
 	function accepts(comp, value) {
 		try {
@@ -24,6 +33,7 @@ StartupEvents.recipeSchemaRegistry(event => {
 			return false
 		}
 	}
+	// Accept only the exact string yes.
 	const custom = c.filteredString({
 		error: 'expected yes',
 		filter: s => String(s) === 'yes'

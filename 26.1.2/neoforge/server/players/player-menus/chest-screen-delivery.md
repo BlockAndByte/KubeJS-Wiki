@@ -19,6 +19,18 @@ related:
 
 Use a test world. This example opens a menu on every login and puts a real diamond hoe in it.
 
+## Syntax
+
+`player.openChestGUI(gui => …)` configures a menu in a callback. Supply the container with `gui.setInventory(chest)`.
+
+`PlayerEvents.loggedIn(callback)`
+
+Receives the login event for the player who joined.
+
+The example reads `event.player` from the callback parameter.
+
+## Example
+
 ```javascript
 // Wait until the player has joined
 PlayerEvents.loggedIn(event => {

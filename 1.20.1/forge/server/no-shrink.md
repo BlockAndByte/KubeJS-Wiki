@@ -12,9 +12,18 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/no-shrink.js`
 
+## Syntax
+
+`recipe.noShrink()`
+
+Keep the blank column in the iron hoe pattern. The diamond hoe uses `noMirror()` for comparison. The script checks each recipe by ID on a temporary three-by-three grid.
+
+## Example
+
 ```javascript
 // Keep empty columns in a pattern.
 ServerEvents.recipes(event => {
+	// Replace the diamond hoe recipe for comparison.
 	event.remove({ id: 'minecraft:diamond_hoe' })
 	event
 		// Pass the result, pattern rows and ingredient key.
@@ -33,14 +42,19 @@ ServerEvents.recipes(event => {
 		.noShrink()
 		.id('kubejs:iron_control')
 })
+// Compare the two patterns after recipe loading.
 ServerEvents.loaded(event => {
+	// Use the running server to look up recipes.
 	const s = event.server
+	// Create a temporary crafting context for the grid.
 	const p = Java.loadClass('net.minecraftforge.common.util.FakePlayerFactory').getMinecraft(
 		s.overworld()
 	)
 
+	// Load the crafting container used to test each arrangement.
 	const Grid = Java.loadClass('net.minecraft.world.inventory.TransientCraftingContainer')
 	function check(id, material) {
+		// Select the recipe by its exact ID.
 		const recipe = s.recipeManager.byKey(Utils.id(id)).get()
 		function matches(offset, shaft) {
 			// Keep empty columns in a pattern.

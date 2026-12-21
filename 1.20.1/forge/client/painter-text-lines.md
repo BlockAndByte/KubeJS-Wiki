@@ -14,9 +14,18 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/painter-text-lines.js`
 
+## Syntax
+
+`textLines, moveX, moveY`
+
+Supply an array of strings and the horizontal and vertical offsets. Compare the two updates to `label`.
+
+## Example
+
 ```javascript
 // Move a multiline label.
 let t = 0
+// Run the drawing check at the specified client tick.
 ClientEvents.tick(event => {
 	t++
 	if (t === 30) {
@@ -127,4 +136,4 @@ The label moved from (5, 7) to (7, 6) with `moveX: 2` and `moveY: -1`. Centering
 
 ## Issues
 
-A position-only update replaced the two text entries with a single entry. Include `textLines: ['Tools', 'Ready']` in the movement update to keep both lines.
+> A position-only update replaced the two text entries with a single entry. Include `textLines: ['Tools', 'Ready']` in the movement update to keep both lines.

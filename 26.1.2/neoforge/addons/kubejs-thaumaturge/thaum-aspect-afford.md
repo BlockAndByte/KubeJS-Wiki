@@ -14,6 +14,14 @@ section: Addons
 
 Tell the first player whether they can cover a two-aspect cost.
 
+## Syntax
+
+`AspectPools.canAfford(player, cost)` checks the player’s balance against the combined aspect list. It does not spend the aspects.
+
+This runs once per script load for the first player whose tick reaches the callback.
+
+## Example
+
 ```javascript
 // Run once on the first player tick after the script loads.
 let aspectaffordChecked = false

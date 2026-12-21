@@ -14,6 +14,12 @@ section: Addons
 
 Compare a direct item key and a key obtained from a stack supplier.
 
+## Syntax
+
+Use `AEKeyHelper.item(id)` for an item ID or `AEKeyHelper.ofItem(supplier)` for a function returning a stack. Compare the resulting keys.
+
+## Example
+
 ```javascript
 // Compare two ways to identify an item when a player joins.
 PlayerEvents.loggedIn(event => {

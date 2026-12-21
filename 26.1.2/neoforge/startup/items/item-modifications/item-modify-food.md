@@ -16,13 +16,25 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+`item.setFood(nutrition, saturationModifier)` uses a multiplier for the second value. Here `5 × 2 × 0.5` gives 5 saturation points.
+
+`event.modify(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:beetroot'` | Selects the entries to modify. |
+| `callback` | `item => { … }` | Receives the selected entry so its properties can be changed. |
+
+## Example
+
 ```javascript
-// Modify the registered content configured below.
+// Change item defaults during startup.
 ItemEvents.modification(event => {
-	// Modify the matching content using the callback below.
 	// Select minecraft:beetroot and apply the changes in the callback.
 	event.modify('minecraft:beetroot', item => {
-		// Nutrition, saturation.
+		// Give beetroot 5 nutrition and a saturation modifier of 0.5.
 		item.setFood(5, 0.5)
 	})
 })

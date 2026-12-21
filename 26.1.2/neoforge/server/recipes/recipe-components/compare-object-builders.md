@@ -18,6 +18,21 @@ related:
 
 Right-click tuff with your main hand and check the server log.
 
+## Syntax
+
+Compare `C.builder(a, b)` with `C['builder(java.util.List)'](list)`. Both receive the same two field definitions. Check the decoded values separately from the optional flags.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:tuff'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`list.add(a)`
+
+## Example
+
 ```javascript
 // Run the example when a player right-clicks tuff.
 // Match minecraft:tuff, then run the callback on right-click.

@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/startup_scripts/sound-event.js`. Restart the server.
 
+## Syntax
+
+`event.create(id)`
+
+`id` — The registry name for the new entry.
+
+## Example
+
 ```javascript
 // Select the sound event registry and supply a builder callback.
 StartupEvents.registry('sound_event', event => {

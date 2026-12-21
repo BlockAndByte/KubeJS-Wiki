@@ -14,13 +14,13 @@ Requires [JavaScriptJS 1.0.1](https://modrinth.com/mod/javascriptjs/version/fK7Q
 
 `kubejs/server_scripts/javascriptjs_write.js`
 
-## What it does
+## Syntax
 
-The server writes two lines to a file in the export directory and reads back the second line. Use a fresh path if that file already exists.
+`JSIO.write(file, lines)` writes the supplied lines. Reserve `kubejs/export/orchard/example.js` for this example. `JSIO.read(file).get(1)` selects the second line.
 
-## Issues
+## Example
 
-`JSIO.isAllowed(file)` returned false for this path even though the write, read and delete operations succeeded.
+Use a fresh path if the output file already exists.
 
 ```javascript
 // Store a script as text outside the active script folders.
@@ -32,3 +32,11 @@ ServerEvents.loaded(event => {
 	console.info(JSIO.read(file).get(1))
 })
 ```
+
+## What it does
+
+The server writes two lines to a file in the export directory and reads back the second line.
+
+## Issues
+
+> `JSIO.isAllowed(file)` returned false for this path even though the write, read and delete operations succeeded.

@@ -14,6 +14,12 @@ section: Addons
 
 Inspect a navigation object for a pig without spawning the animal.
 
+## Syntax
+
+`EntityJSUtils.createGroundPathNavigation(mob, level)` builds a navigator. Read `navigation.done` to check whether it has an active route.
+
+## Example
+
 ```javascript
 // Prepare a navigation object when a player joins.
 PlayerEvents.loggedIn(event => {

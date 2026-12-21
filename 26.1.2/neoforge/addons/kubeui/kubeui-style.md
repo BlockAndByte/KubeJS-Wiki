@@ -28,4 +28,4 @@ These calls set builder state. Enforce permissions again on the server before ch
 
 ## Choose a theme and position
 
-At 60%, the progress bar appeared green with the default theme, blue with the light theme and yellow in high contrast. With a 1100 × 800 window and GUI scale 2, a 400-pixel control grew to 500 pixels at 1.25×. Use `top-left` or `bottom-right` for corner anchors. Underscores left the control centered.
+At 60%, the progress bar appeared green with the default theme, blue with the light theme and yellow in high contrast. With the window set to 1100 × 800 and GUI scale 2, a 400-pixel control grew to 500 pixels at 1.25×. Use `top-left` or `bottom-right` for corner anchors. Underscores left the control centered.

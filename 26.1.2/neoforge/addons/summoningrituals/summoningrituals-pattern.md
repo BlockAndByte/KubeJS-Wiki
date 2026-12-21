@@ -14,6 +14,12 @@ section: Addons
 
 Require stone one block east of a north-facing altar. Use this flint and steel example on its own.
 
+## Syntax
+
+`.blockPattern(callback)` supplies a pattern builder. Name the pattern and pass the relative coordinates and block ID to `.block(offset, id)`.
+
+## Example
+
 ```javascript
 // Require stone one block east of a north-facing altar.
 ServerEvents.recipes(event => {

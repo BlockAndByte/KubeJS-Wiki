@@ -18,6 +18,18 @@ related:
 
 `event.findRecipes(filter)` returns a Java collection of recipe objects. In this build, `size()`, `isEmpty()`, and iteration through `iterator()` are available from JavaScript.
 
+## Syntax
+
+`event.findRecipes(filter)` returns recipe objects. Check for a match before reading its ID.
+
+`ServerEvents.recipes(callback)`
+
+Runs while recipes are being built.
+
+`event.findRecipes({ id: 'minecraft:glass' })` Find the minecraft:glass recipe.
+
+## Example
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {

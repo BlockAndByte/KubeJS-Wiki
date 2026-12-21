@@ -12,12 +12,20 @@ Look for `with-nbt` in the log.
 
 Save this in `kubejs/server_scripts/with-nbt.js`. Start the server.
 
+## Syntax
+
+`stack.withNBT(fields)` adds fields to the returned stack. Read both original and added fields on the result.
+
+## Example
+
 ```javascript
 // Merge stack NBT.
 ServerEvents.loaded(event => {
+	// Start with an untagged stick.
 	const s = Item.of('minecraft:stick')
 	// Pass the item, count and NBT.
 	const stack = Item.of(s, 3, { test: 1 })
+	// Add a second field to the tagged stack.
 	const merged = stack.withNBT({ more: 2 })
 	console.info(
 		'with-nbt nbt ' +

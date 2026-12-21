@@ -18,6 +18,21 @@ related:
 
 Right-click an emerald block with your main hand. Read the result in the server log.
 
+## Syntax
+
+Read `server.players.size()` and `server.mcPlayers.size()` for the connection counts. `server.getPlayer(uuid)` checks for one specific player.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:emerald_block'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`event.hand.name()`
+
+## Example
+
 ```javascript
 // Match minecraft:emerald_block, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:emerald_block', event => {
@@ -26,7 +41,7 @@ BlockEvents.rightClicked('minecraft:emerald_block', event => {
 	const block = event.block
 	// Get player from this event.
 	const player = event.player
-	// Store the server result in server.
+	// Get the server from the player.
 	const server = player.server
 	console.info(
 		'server-players ' +

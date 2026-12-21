@@ -12,12 +12,23 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/painter-factory.js`
 
+Run in isolation. The final wildcard removal clears all Painter objects.
+
+## Syntax
+
+`Painter.make(type)`
+
+Pass a registered type name. Compare the returned objects with the missing type.
+
+## Example
+
 ```javascript
 // Create a Painter object by type.
 let count = 0,
 	intervals = 0,
 	once = 0,
 	blocked = 0
+// Run the drawing check at the specified client tick.
 ClientEvents.tick(event => {
 	count++
 	if (count === 25) {

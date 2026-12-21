@@ -17,6 +17,21 @@ related:
 
 Right-click an emerald block with your main hand. Read the result in the server log.
 
+## Syntax
+
+Resolve the registered `Stats.JUMP` key with `Utils.getStat`. Compare `stats.get(jump)` with `stats.jumps` for the clicking player.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:emerald_block'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`event.hand.name()`
+
+## Example
+
 ```javascript
 // Match minecraft:emerald_block, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:emerald_block', event => {
@@ -25,7 +40,7 @@ BlockEvents.rightClicked('minecraft:emerald_block', event => {
 	const block = event.block
 	// Get player from this event.
 	const player = event.player
-	// Store the stats result in stats.
+	// Access the player’s statistics.
 	const stats = player.stats
 	// Load the Stats Java class.
 	const jump = Utils.getStat(Java.loadClass('net.minecraft.stats.Stats').JUMP)

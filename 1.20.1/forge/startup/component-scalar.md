@@ -12,12 +12,24 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `kubejs/startup_scripts/component-scalar.js`
 
+## Syntax
+
+`t.asArrayOrSelf()`
+
+Read the second, third and fourth values on the `arrays` line. They describe the single string, the two-element array and the empty array.
+
+## Example
+
 ```javascript
 // Write a single value without brackets.
 StartupEvents.recipeSchemaRegistry(event => {
+	// Access the recipe component factories.
 	const c = event.components
+	// Use strings as the example values.
 	const t = c.anyString()
+	// Keep even one value inside an array.
 	const a = t.asArray()
+	// Allow one value to be written without brackets.
 	const b = t.asArrayOrSelf()
 	function round(comp, value) {
 		// Write a single value without brackets.
@@ -39,7 +51,9 @@ StartupEvents.recipeSchemaRegistry(event => {
 				a.orSelf().canWriteSelf()
 			].join('/')
 	)
+	// Build a map with string keys and values.
 	const map = t.asMap(t)
+	// Create a map for pattern symbols.
 	const pattern = t.asPatternKey()
 	// Write a single value without brackets.
 	const obj = round(map, { ore: 'diamond', rod: 'stick' })
@@ -55,7 +69,9 @@ StartupEvents.recipeSchemaRegistry(event => {
 				map.patternKey()
 			].join('/')
 	)
+	// Read ore as material and restore the original name on write.
 	const renamed = map.simpleMap({ ore: 'material' })
+	// Parse a Gson object with one mapped key and one extra key.
 	const source = Java.loadClass('com.google.gson.JsonParser').parseString(
 		'{"ore":"diamond","extra":"stick"}'
 	)
@@ -80,4 +96,4 @@ StartupEvents.recipeSchemaRegistry(event => {
 
 ## What it does
 
-Calling `asArrayOrSelf()` on a string component wrote a single oak value as a string. Two values stayed in an array, and an empty array stayed empty. The ArrayRecipeComponent constructor accepted a string component, a true flag allowing scalar output, the array class and an empty array. A one-element array containing oak then wrote as the string oak. Calling `orSelf()` on an existing array returned the same object. It still wrote one value as an array. To write a single string directly, call `asArrayOrSelf()` on the string component instead.
+A single `oak` value was written directly as a string. Two values stayed in an array and an empty array stayed empty. Calling `orSelf()` on an existing array kept the original array behavior.

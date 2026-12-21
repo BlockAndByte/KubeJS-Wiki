@@ -18,6 +18,21 @@ related:
 
 Use `event.smithing` with the vanilla netherite hoe upgrade. The script removes the existing entry and registers it again under the same vanilla recipe ID.
 
+## Syntax
+
+`event.smithing(output, template, base, addition)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `output` | `'minecraft:netherite_hoe'` | The item or stack produced by the recipe. |
+| `template` | `'minecraft:netherite_upgrade_smithing_template'` | The smithing template. |
+| `base` | `'minecraft:diamond_hoe'` | The item to upgrade. |
+| `addition` | `'#minecraft:netherite_tool_materials'` | The material used for the upgrade. |
+
+`.id(id)` — Sets the recipe ID.
+
+## Example
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {

@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/armor-tier-edit.js`. Restart the server.
 
+## Syntax
+
+`.modifyTier(callback)` adjusts the helmet after selecting its starting tier.
+
+## Example
+
 ```javascript
 // Choose the item registry and provide its callback.
 StartupEvents.registry('item', event => {

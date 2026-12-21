@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/startup_scripts/finish-using.js`. Restart the server.
 
+Run one example per registry ID. Other articles reuse this ID with different callbacks.
+
+## Syntax
+
+`.finishUsing(callback)` receives the stack, level and user. The returned stack replaces the used item.
+
+## Example
+
 ```javascript
 // Select the item registry and supply a callback.
 StartupEvents.registry('item', event => {

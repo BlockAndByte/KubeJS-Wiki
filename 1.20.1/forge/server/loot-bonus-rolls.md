@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/server_scripts/loot-bonus-rolls.js`. Start the server.
 
+## Syntax
+
+`ServerEvents.genericLootTables(callback)`
+
+Runs when `ServerEvents.genericLootTables` fires.
+
+## Example
+
 ```javascript
 // Register a generic loot table during data loading.
 ServerEvents.genericLootTables(event=>{

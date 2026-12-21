@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/startup_scripts/release-using.js`. Restart the server.
 
+Run one example per registry ID. Other articles reuse this ID with different callbacks.
+
+## Syntax
+
+`.releaseUsing(callback)` receives the stack, level, user and ticks remaining. The final argument counts down.
+
+## Example
+
 ```javascript
 // Select the item registry and supply a callback.
 StartupEvents.registry('item', event => {

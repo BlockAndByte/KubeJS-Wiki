@@ -16,6 +16,19 @@ related:
 
 Use a spare, empty barrel and right-click it with your main hand. Read the result in the server log.
 
+## Syntax
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:barrel'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`Block.entity('minecraft:barrel')`
+
+## Example
+
 ```javascript
 // Match minecraft:barrel, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:barrel', event => {

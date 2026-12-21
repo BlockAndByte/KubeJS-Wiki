@@ -14,9 +14,13 @@ Requires [KubeJS ProjectE Fork 1.0](https://modrinth.com/mod/kubejs-projecte-for
 
 `kubejs/server_scripts/kubejs-projecte-fork_balance.js`
 
-## What it does
+Use a test world. This runs for every player who logs in and temporarily replaces their EMC balance.
 
-This example temporarily changes player EMC on login. It prints 128, then 192, and checks that the saved balance was restored. Use a test world. The amounts are strings.
+## Syntax
+
+`ProjectE.getPlayerEMC(player)` saves the balance for restoration in `finally`. Pass the player and an amount as a string to `setPlayerEMC` to replace the balance or `addPlayerEMC` to increase it.
+
+## Example
 
 ```javascript
 // Change the joining player's EMC temporarily, then restore the original balance.
@@ -39,3 +43,7 @@ PlayerEvents.loggedIn(event => {
 	}
 })
 ```
+
+## What it does
+
+This example temporarily changes player EMC on login. It prints 128, then 192, and checks that the saved balance was restored.

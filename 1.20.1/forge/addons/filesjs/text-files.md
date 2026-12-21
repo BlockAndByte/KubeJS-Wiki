@@ -14,18 +14,28 @@ Requires [FilesJS 1.3](https://modrinth.com/mod/filesjs/version/E3cCzPpn).
 
 `kubejs/server_scripts/filesjs_text-files.js`
 
-## What it does
+Use an empty `kubejs/export/fruit/` directory. This script writes to `items.txt` and `moved.txt` and deletes `copy.txt`.
 
-The example writes two lines, copies the file and moves the copy. It changes pear to grape only in the moved file and checks the last line. It then writes and deletes a second copy. Use an empty kubejs/export/fruit directory because the example overwrites items.txt, moved.txt and copy.txt.
+## Syntax
+
+`FilesJS.copy(source, destination)` keeps the original. `FilesJS.move(source, destination)` relocates the copy. `FilesJS.replaceInFile(path, oldText, newText)` edits the moved file.
+
+## Example
 
 ```javascript
+// Schedule the file checks after server startup.
 ServerEvents.loaded(event => {
 	// Wait 25 ticks before running the file operations.
 	event.server.scheduleInTicks(25, () => {
+		// Send each result to the log.
 		const log = value => console.info(value)
+		// Keep the files together in the export folder.
 		const dir = 'kubejs/export/fruit/'
+		// Name the original list.
 		const path = dir + 'items.txt'
+		// Name the temporary copy.
 		const copy = dir + 'copy.txt'
+		// Choose where to move the copy.
 		const moved = dir + 'moved.txt'
 		FilesJS.ensureDirectoryExists(dir)
 		// Write apple to the target file.
@@ -54,3 +64,7 @@ ServerEvents.loaded(event => {
 	})
 })
 ```
+
+## What it does
+
+The example writes two lines, copies the file and moves the copy. It changes pear to grape only in the moved file and checks the last line. It then writes and deletes a second copy.

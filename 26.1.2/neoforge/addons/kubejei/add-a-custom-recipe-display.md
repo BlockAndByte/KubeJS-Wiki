@@ -12,14 +12,25 @@ section: Addons
 
 **Folder** [`kubejs/client_scripts/`](../../client/index.md)
 
+## Syntax
+
+`KubeJEIEvents.registerCategories(callback)`
+
+The first callback defines the layout. `KubeJEIEvents.registerRecipes` supplies a result under the same category ID.
+
+`event.custom(showcaseId)`
+
+## Example
+
 ```javascript
 // Store the showcase id identifier for use below.
 const showcaseId = 'kubejs:hoe_showcase'
 
 // Handle KubeJEIEvents.registerCategories with the callback below.
 KubeJEIEvents.registerCategories(event => {
-	// Store the custom result in category.
+	// Keep the category for the display setup.
 	const category =
+		// Create the display category with the shared showcase ID.
 		event.custom(
 			showcaseId
 		)
@@ -55,4 +66,4 @@ KubeJEIEvents.registerRecipes(event => {
 
 ## What it does
 
-Adds a JEI category that displays the vanilla diamond hoe ingredients, output, and a hover tooltip. Put the script in `kubejs/client_scripts/`.
+This is a display-only example. It adds a JEI category that displays the vanilla diamond hoe ingredients, output, and a hover tooltip.

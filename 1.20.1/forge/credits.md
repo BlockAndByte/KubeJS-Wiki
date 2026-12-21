@@ -12,6 +12,7 @@ directory: true
 ## Minecraft
 
 Minecraft belongs to Mojang Studios and Microsoft. This independent reference is unofficial.
+
 ## Addons
 
 Versions identify the builds used for this edition. Each project belongs to its respective authors.

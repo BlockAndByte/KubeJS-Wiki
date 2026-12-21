@@ -12,13 +12,24 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/shapeless-from-json.js`
 
+## Syntax
+
+`new Free().fromJson(id, json)`
+
+The variable `Free` holds the shapeless serializer class. Pass a recipe ID and parsed data. Read the `shapeless` line.
+
+## Example
+
 ```javascript
 // Decode a shapeless recipe from JSON.
 ServerEvents.loaded(event => {
+	// Use the server registry to read results.
 	const s = event.server
+	// Load the shaped serializer.
 	const Shaped = Java.loadClass(
 		'dev.latvian.mods.kubejs.recipe.special.ShapedKubeJSRecipe$SerializerKJS'
 	)
+	// Load the shapeless serializer.
 	const Free = Java.loadClass(
 		'dev.latvian.mods.kubejs.recipe.special.ShapelessKubeJSRecipe$SerializerKJS'
 	)
@@ -37,6 +48,7 @@ ServerEvents.loaded(event => {
 		)
 	)
 	function report(r) {
+		// Read the decoded output stack.
 		const out = r.getResultItem(s.registryAccess())
 		return [
 			out.id,
@@ -53,4 +65,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-The shapeless KubeJS serializer decoded a birch log tag as one ingredient and kept the four-plank result and wood stage. Without an actions array the recipe had zero ingredient actions. Pass Forge’s empty condition context as a third argument to `fromJson` when needed. Both forms preserved the recipe ID and two ingredients for one granite block. Registration rejected an identifier containing spaces and uppercase letters.
+The birch log tag became one ingredient. The recipe kept its four-plank output and `wood` stage. Without an actions array, the recipe had zero ingredient actions.

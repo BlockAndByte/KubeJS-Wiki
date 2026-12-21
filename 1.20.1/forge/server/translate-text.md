@@ -12,11 +12,20 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/translate-text.js`
 
+## Syntax
+
+`Text.translate(key, ...values)` resolves a key and fills its placeholders in argument order.
+
+## Example
+
 ```javascript
 // Resolve a translation key.
 ServerEvents.loaded(event => {
+	// Start with literal A.
 	const a = Text.literal('A')
+	// Build the second component.
 	const b = Text.string('B')
+	// List the named color helpers.
 	const colors = [
 		'black',
 		'darkBlue',
@@ -35,6 +44,7 @@ ServerEvents.loaded(event => {
 		'yellow',
 		'white'
 	]
+	// Read each serialized color.
 	const actual = colors.map(k => Text[k]('Sample').style.color.serialize())
 	console.info(
 		'plain ' +

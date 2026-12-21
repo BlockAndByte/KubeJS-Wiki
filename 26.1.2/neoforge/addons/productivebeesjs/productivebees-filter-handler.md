@@ -15,6 +15,12 @@ section: Addons
 
 Group diamond bees under the vanilla bee filter key.
 
+## Syntax
+
+Check `event.entityId` in `ProductiveBeesEvents.entityFilter` and assign the desired filter key to `event.key`.
+
+## Example
+
 ```javascript
 // Group diamond bees under the vanilla bee filter key.
 ProductiveBeesEvents.entityFilter(event => {

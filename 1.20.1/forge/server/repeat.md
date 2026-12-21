@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/server_scripts/repeat.js`. Start the server.
 
+## Syntax
+
+`server.scheduleRepeatingInTicks(interval, callback)`
+
+Pass the number of ticks between calls and a function that receives the task handle.
+
+## Example
+
 ```javascript
 // Start a counter each time the server starts.
 ServerEvents.loaded(event => {
@@ -28,4 +36,4 @@ The handle passed into `scheduleRepeatingInTicks` can stop repetition. Calling `
 
 ## Issues
 
-The duration-based `scheduleRepeating` ran only once with a ten-millisecond duration. Its implementation passes false for the repeating flag. Use `scheduleRepeatingInTicks` for repeating work on this build.
+> The duration-based `scheduleRepeating` ran only once with a ten-millisecond duration. Its implementation passes false for the repeating flag. Use `scheduleRepeatingInTicks` for repeating work on this build.

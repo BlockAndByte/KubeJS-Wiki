@@ -16,6 +16,12 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+Read `Platform.getInfo('neoforge').version` when the server loads. Use the mod ID as the lookup key.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
@@ -25,4 +31,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-The installed NeoForge entry reports version `26.1.2.130`.
+The NeoForge entry in this test reported version `26.1.2.130`.

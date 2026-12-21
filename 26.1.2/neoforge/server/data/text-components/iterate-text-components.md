@@ -18,6 +18,21 @@ related:
 
 Right-click purple concrete with your main hand and read the server log.
 
+## Syntax
+
+`message.asIterable()` visits each component. Read `message.string` once if you only want the complete text.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:purple_concrete'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+The hand check skips offhand clicks.
+
+## Example
+
 ```javascript
 // Run the check when a player uses purple concrete.
 // Match minecraft:purple_concrete, then run the callback on right-click.
@@ -41,4 +56,4 @@ BlockEvents.rightClicked('minecraft:purple_concrete', event => {
 
 ## What it does
 
-`asIterable()` visits the root and then the nested text components. Each `getString()` includes that component’s children. This example logs `onetwothree/twothree/three`. Joining those strings would repeat the ending. For the complete message once, call `getString()` on the root. A single component produces one entry.
+`asIterable()` visits the root and then the nested text components. Each component’s `.string` includes that component’s children. This example logs `onetwothree/twothree/three`. Joining those strings would repeat the ending. For the complete message once, call `getString()` on the root. A single component produces one entry.

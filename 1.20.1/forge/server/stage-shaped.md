@@ -10,6 +10,22 @@ examples:
 
 Save this in `kubejs/server_scripts/stage-shaped.js`. Start the server.
 
+## Syntax
+
+`recipe.stage(name)`
+
+The stage name is `mining`. This call sets a requirement. [Grant the stage](add-stage.md) separately with `player.stages.add('mining')`.
+
+`event.shaped(output, pattern, key)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `output` | `'minecraft:diamond_pickaxe'` | The item or stack produced by the recipe. |
+| `pattern` | `[ 'DDD', ' S ', ' S ' ]` | Rows from top to bottom. Each space leaves a slot empty. |
+| `key` | `{D:'minecraft:diamond',S:'minecraft:stick'}` | Maps each letter in the pattern to an ingredient. |
+
+## Example
+
 ```javascript
 // Handle recipe loading.
 ServerEvents.recipes(event => {
@@ -27,4 +43,4 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-The grid still matched without the mining stage, but the result was empty. After the player gained mining, the result was a diamond pickaxe. Removing the stage blocked the output again. This script sets the requirement. Grant the stage separately with `player.stages.add('mining')`. In a separate integrated player check, a copy of the diamond pickaxe recipe matched the grid before the required stage was granted. Assembly returned an empty stack before the grant, a pickaxe while the player held the stage and an empty stack after removal.
+The grid matched before the grant, but the output was empty. Granting `mining` enabled the diamond pickaxe. Removing it blocked the output again.

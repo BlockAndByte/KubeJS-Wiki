@@ -18,6 +18,19 @@ related:
 
 Use the same `.group(name)` value on related recipes. The vanilla planks recipes use `planks`.
 
+## Syntax
+
+`event.shapeless(output, ingredients)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `output` | `'4x minecraft:birch_planks'` | The item or stack produced by the recipe. |
+| `ingredients` | `[ '#minecraft:birch_logs' ]` | Required ingredients, in any order. Ingredient actions determine what remains after crafting. |
+
+`.group('planks')` — Sets the recipe book group.
+
+## Example
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {

@@ -12,7 +12,13 @@ section: Addons
 
 **Folder** [`kubejs/server_scripts/`](../../server/index.md)
 
-Edit an existing file in the `watch_example` folder under kubejs during the first six seconds after a player joins a freshly loaded world.
+Edit an existing file in the `watch_example` folder under kubejs during the first 120 server ticks (about six seconds at 20 ticks per second) after a player joins a freshly loaded world.
+
+## Syntax
+
+`FilesJS.watchDirectory(path, callback)` starts the watcher. Pass the same path from `listDirectories` to `FilesJS.stopWatching(path)` after 120 server ticks.
+
+## Example
 
 ```javascript
 // Watch a folder once per script load.

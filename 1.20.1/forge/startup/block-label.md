@@ -10,6 +10,16 @@ examples:
 
 Save this in `kubejs/startup_scripts/block-label.js`. Restart the server.
 
+## Syntax
+
+`event.create(id)`
+
+`id` — The registry name for the new entry.
+
+Builder calls in order — `.displayName('Amber Tile')`, `.tag('kubejs:amber_tiles')`.
+
+## Example
+
 ```javascript
 // Select the block registry and supply the callback.
 StartupEvents.registry('block',event=>{

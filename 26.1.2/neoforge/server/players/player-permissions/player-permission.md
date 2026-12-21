@@ -16,6 +16,21 @@ related:
 
 Right-click a lime concrete with your main hand. Read the result in the server log.
 
+## Syntax
+
+`player.hasPermission(level)` tests a threshold. The example prints the checks for levels 0 and 2 in that order.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:lime_concrete'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`player.hasPermission(0)`
+
+## Example
+
 ```javascript
 // Match minecraft:lime_concrete, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:lime_concrete', event => {

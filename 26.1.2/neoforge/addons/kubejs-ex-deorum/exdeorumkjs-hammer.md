@@ -14,6 +14,12 @@ section: Addons
 
 Replace the original recipe using the values from Ex Deorum.
 
+## Syntax
+
+`hammer(result, inputs, amount)` Supply the two accepted basalt variants as alternatives and a constant result count of one.
+
+## Example
+
 ```javascript
 // Recreate the existing recipe under a new ID.
 ServerEvents.recipes(event => {

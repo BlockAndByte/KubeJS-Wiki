@@ -14,6 +14,12 @@ section: Addons
 
 Remove one entry while keeping the rest of the source data.
 
+## Syntax
+
+Call `event.remove(itemId)` inside `OritechEvents.schrodingersSourceModification` to remove a source by item ID.
+
+## Example
+
 ```javascript
 // Edit the source data when server resources load.
 OritechEvents.schrodingersSourceModification(event => {

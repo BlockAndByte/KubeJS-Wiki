@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/disable-collision.js`. Restart the server.
 
+## Syntax
+
+`.noCollision()` removes collision. The example compares it with a block using only `.notSolid()`.
+
+## Example
+
 ```javascript
 // Use the block registry to create two comparison blocks.
 StartupEvents.registry('block',event=>{

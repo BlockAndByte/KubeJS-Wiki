@@ -17,6 +17,17 @@ related:
 
 Use `ServerEvents.tags('item', ...)` and pass the tag ID and a list of item IDs to `event.add`.
 
+## Syntax
+
+`event.add(tag, entry)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `tag` | `'example:plant_fibers'` | The tag to change. |
+| `entry` | `['minecraft:sugar_cane', 'minecraft:bamboo']` | The entry to include in the tag. |
+
+## Example
+
 ```javascript
 // Apply these tag changes when tags load or reload.
 // Registry, tag callback.

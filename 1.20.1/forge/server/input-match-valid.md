@@ -12,16 +12,28 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/input-match-valid.js`
 
+## Syntax
+
+`input.validForMatching()`
+
+Compare a counted input with `Input.EMPTY` on the `valid` line.
+
+## Example
+
 ```javascript
 // Check whether an ingredient can match.
 ServerEvents.loaded(event => {
+	// Load the output factory.
 	const Output = Java.loadClass('dev.latvian.mods.kubejs.item.OutputItem')
+	// Load the input factory.
 	const Input = Java.loadClass('dev.latvian.mods.kubejs.item.InputItem')
 	// Check whether an ingredient can match.
 	const initial = Output.of(Item.of('minecraft:diamond_hoe'), 0.5)
 	// Check whether an ingredient can match.
 	const range = initial.withRolls(2, 5)
+	// Set both roll bounds to three.
 	const fixed = initial.withRolls(3)
+	// Prepare a counted input.
 	const input = Input.of('2x minecraft:stick')
 	console.info(
 		'roll ' +

@@ -12,25 +12,36 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/vector-length.js`
 
+## Syntax
+
+`new Vec3d(x, y, z).length()`
+
+Measure the distance from the origin using the three vector components.
+
+## Example
+
 ```javascript
 // Measure a vector length.
 ServerEvents.loaded(event => {
-	// Measure a vector length.
+	// Set the components of the vector to measure.
 	const v = new Vec3d(3, 4, 0)
-	// Measure a vector length.
+	// Move one block east from (1, 2, 3).
 	const pos = new BlockPos(1, 2, 3).relative(Direction.east)
-	// Measure a vector length.
+	// Keep three integer coordinates.
 	const ints = new Vec3i(7, 8, 9)
-	// Measure a vector length.
+	// Start the rotation on the positive X axis.
 	const a = new Vec3f(1, 0, 0)
-	// Measure a vector length.
+	// Use a fourth component of one for a point.
 	const b = new Vec4f(1, 2, 3, 1)
+	// Define a quarter turn around positive Z.
 	const turn = RotationAxis.ZP.deg(90)
+	// Create an identity quaternion for comparison.
 	const q = new Quaternionf()
+	// Rotate the X direction using the matrix.
 	const rotated = new Matrix3f().rotate(turn).transform(a)
-	// Measure a vector length.
+	// Translate the point by 2, 3 and 4 along X, Y and Z.
 	const shifted = new Matrix4f().translation(2, 3, 4).transform(b)
-	// Measure a vector length.
+	// Repeat the rotation using radians.
 	const other = RotationAxis.ZP.rad(JavaMath.PI / 2).transform(new Vec3f(1, 0, 0))
 	console.info(
 		'position ' + [v.length(), pos.x, pos.y, pos.z, ints.z].join('/')

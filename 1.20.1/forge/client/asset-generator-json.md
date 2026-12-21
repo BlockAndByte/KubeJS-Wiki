@@ -12,6 +12,14 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/asset-generator-json.js`
 
+## Syntax
+
+`event.generator.json(id, object)`
+
+Supply a resource ID without the extension and the JSON value to write in the high-priority asset callback.
+
+## Example
+
 ```javascript
 // Write a JSON resource through the generator.
 ClientEvents.highPriorityAssets(event => {

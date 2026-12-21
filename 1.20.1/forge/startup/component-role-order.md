@@ -12,15 +12,30 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `kubejs/startup_scripts/component-role-order.js`
 
+## Syntax
+
+`a.and(b)`
+
+The pair retains the order of the components. Compare it with `b.or(a)`, which assigns the boolean higher priority.
+
+## Example
+
 ```javascript
 // Read the order of combined components.
 StartupEvents.recipeSchemaRegistry(event => {
+	// Access the recipe component factories.
 	const c = event.components
+	// Load the class that creates an empty builder.
 	const C = Java.loadClass('dev.latvian.mods.kubejs.recipe.component.RecipeComponent')
+	// Select a string as the first component.
 	const a = c.anyString()
+	// Select a boolean as the second component.
 	const b = c.bool()
+	// Wrap the string in an array.
 	const arr = a.asArray()
+	// Pair the string and boolean in that order.
 	const ab = a.and(b)
+	// Try the boolean before the string.
 	const either = b.or(a)
 	console.info(
 		'order ' +
@@ -34,7 +49,9 @@ StartupEvents.recipeSchemaRegistry(event => {
 				C.builder().keys.size()
 			].join('/')
 	)
+	// Inspect the block state object form.
 	const state = c.inputBlockState()
+	// Inspect the string form of a block state.
 	const text = c.inputBlockStateString()
 	console.info(
 		'forms ' +
@@ -46,6 +63,7 @@ StartupEvents.recipeSchemaRegistry(event => {
 				a.predicate() != null
 			].join('/')
 	)
+	// Compare the registries used by five tag types.
 	const tags = [c.blockTag(), c.itemTag(), c.fluidTag(), c.entityTypeTag(), c.biomeTag()]
 	global.registrySummary =
 		tags.map(t => t.registry().location()).join(',') +
@@ -56,4 +74,4 @@ StartupEvents.recipeSchemaRegistry(event => {
 
 ## What it does
 
-A string component combined with a boolean through and() kept the string in a() and the boolean in b(). Combining them in reverse with or() placed the boolean in high() and the string in low(). Calling `builder()` produced an empty builder. Passing an input key followed by an output key kept both in that order. This also worked on AndRecipeComponent, ArrayRecipeComponent, MappingRecipeComponent, OrRecipeComponent, RecipeComponentBuilder, RecipeComponentWithParent and SimpleMappingRecipeComponent. The AndRecipeComponent constructor retained both components in argument order. OrRecipeComponent treated its first argument as high priority and the second as low priority. Pairing a string, array, pair, choice, mapped value or custom object with a boolean kept the supplied order. Each named key referred to its original component. Two pairs built from the same string and boolean components compared equal and had matching hashes. Reversing the order made them unequal. Choice components followed the same rule. Each role matched exactly one of `isInput()`, `isOutput()` and `isOther()`.
+On the `order` line, the first two checks confirm the string and boolean positions. The next two confirm the boolean has higher priority in the choice. Reversing the order changes how the components compare.

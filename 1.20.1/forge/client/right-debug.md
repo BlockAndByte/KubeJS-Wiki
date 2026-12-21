@@ -12,6 +12,14 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/right-debug.js`
 
+## Syntax
+
+`event.lines.add(text)`
+
+The tick callback enables the debug display. The listener adds one line on the first eligible frame. Press F3 to hide the display afterward.
+
+## Example
+
 ```javascript
 // Append to the right debug list.
 let left = false,
@@ -19,11 +27,22 @@ let left = false,
 	painted = false,
 	updated = false,
 	watch = false
+// Append a line to the right list once.
 ClientEvents.rightDebugInfo(event => {
 	if (right || !watch) return
 	right = true
 	event.lines.add('Right check')
 	console.info('right ' + event.lines.contains('Right check'))
+})
+
+let ticks = 0
+// Start listening after 30 client ticks.
+ClientEvents.tick(event => {
+	ticks++
+	if (ticks === 30) {
+		watch = true
+		Client.options.renderDebug = true
+	}
 })
 ```
 

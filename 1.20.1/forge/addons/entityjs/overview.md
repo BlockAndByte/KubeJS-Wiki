@@ -12,5 +12,5 @@ EntityJS 0.7.6 for Minecraft 1.20.1 Forge.
 
 ## Examples
 
-- [Set animal properties](animal-properties.md)
 - [Register an animal](animal.md)
+- [Set animal properties](animal-properties.md)

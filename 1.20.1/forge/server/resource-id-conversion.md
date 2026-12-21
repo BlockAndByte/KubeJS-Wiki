@@ -12,13 +12,24 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/resource-id-conversion.js`
 
+## Syntax
+
+`U.getMCID(null, value)` converts the supplied resource key to an identifier.
+
+## Example
+
 ```javascript
 // Convert a dimension to a resource ID.
 ServerEvents.loaded(event => {
+	// Load utility functions.
 	const U = Java.loadClass('dev.latvian.mods.kubejs.util.UtilsJS')
+	// Load a text buffer.
 	const B = Java.loadClass('java.lang.StringBuilder')
+	// Load the calendar class.
 	const Calendar = Java.loadClass('java.util.Calendar')
+	// Start the buffer with a prefix.
 	const out = new B('tick ')
+	// Read a calendar instance.
 	const c = Calendar.getInstance()
 	// Convert a dimension to a resource ID.
 	c.set(2022, 0, 1, 1, 5, 9)
@@ -28,6 +39,7 @@ ServerEvents.loaded(event => {
 	c.set(2022, 0, 1, 23, 42, 12)
 	// Convert a dimension to a resource ID.
 	U.appendTimestamp(out, c)
+	// Resolve the example file.
 	const file = U.getFileFromPath('kubejs/server_scripts/probe.js')
 	console.info(
 		'format ' +

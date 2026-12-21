@@ -12,6 +12,20 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/replace-input.js`
 
+This shared script edits both hoe recipes and adds flint and steel and diamond pickaxe recipes.
+
+## Syntax
+
+`event.replaceInput(filter, original, replacement)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `filter` | `{ id: 'minecraft:diamond_hoe' }` | Selects the recipes this call applies to. |
+| `original` | `'minecraft:diamond'` | The value to match in the selected recipes. |
+| `replacement` | `'minecraft:emerald'` | The new value to use in its place. |
+
+## Example
+
 ```javascript
 // Replace a recipe input.
 ServerEvents.recipes(event => {

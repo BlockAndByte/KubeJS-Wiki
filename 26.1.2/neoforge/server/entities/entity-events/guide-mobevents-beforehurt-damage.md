@@ -18,6 +18,21 @@ related:
 
 Save this script before starting the world. Watch the server log when a pig takes damage.
 
+## Syntax
+
+Read `event.damage` for the amount at the time the listener runs. This example only logs it. A separate [damage modifier](change-incoming-entity-damage.md) supplied the value in the check.
+
+`EntityEvents.beforeHurt(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:pig'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `EntityEvents.beforeHurt` fires. |
+
+The example reads `event.damage` from the callback parameter.
+
+## Example
+
 ```javascript
 // Handle EntityEvents.beforeHurt with the callback below.
 // Filter, event handler.

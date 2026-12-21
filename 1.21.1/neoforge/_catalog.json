@@ -1,0 +1,63 @@
+{
+  "version": "2101.7.2-build.381",
+  "goals": {
+    "Craft and change recipes": [
+      "Cooking",
+      "Crafting",
+      "Ingredients",
+      "Inspect recipes",
+      "Recipe components",
+      "Recipe lookup",
+      "Recipe modifiers",
+      "Recipe viewers",
+      "Workstations"
+    ],
+    "Manage loot and data": [
+      "Block drops",
+      "Collections",
+      "Composting",
+      "Data conversion",
+      "Dynamic registries",
+      "Item tags",
+      "NBT",
+      "NeoForge data maps",
+      "Registries",
+      "Text"
+    ],
+    "Change items and blocks": [
+      "Attributes",
+      "Block behavior",
+      "Blocks",
+      "Creative tabs",
+      "Crops",
+      "Fluids",
+      "Item stacks",
+      "Items",
+      "Tool tiers"
+    ],
+    "Manage world events": [
+      "Advancements",
+      "Block behavior",
+      "Blocks",
+      "Commands",
+      "Coordinates",
+      "Entities",
+      "Game rules",
+      "Players",
+      "Scheduling",
+      "Verification tools",
+      "World effects"
+    ],
+    "Customize the client": [
+      "Client lifecycle",
+      "Client resources",
+      "Item models",
+      "Item tooltips",
+      "Key bindings",
+      "Particles",
+      "Recipe viewers",
+      "Rendering",
+      "Verification tools"
+    ]
+  }
+}

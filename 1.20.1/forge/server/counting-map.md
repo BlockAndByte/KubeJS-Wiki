@@ -10,6 +10,16 @@ examples:
 
 Save this in `kubejs/server_scripts/counting-map.js`. Start the server.
 
+## Syntax
+
+`ServerEvents.loaded(callback)`
+
+Runs when the server finishes loading.
+
+`map.add('stick', 4)` Add four to the stick key.
+
+## Example
+
 ```javascript
 // Build a count table when the server starts.
 ServerEvents.loaded(event => {

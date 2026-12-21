@@ -15,7 +15,29 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
-Right-click a brown wool with your main hand. Read the result in the server log.
+Right-click brown wool with your main hand. Read the result in the server log.
+
+## Syntax
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:brown_wool'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`player.runCommand('garden_check')`
+
+`ServerEvents.basicPublicCommand(command, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `command` | `'garden_check'` | The command name without a leading slash. |
+| `callback` | `event => { … }` | Handles an invocation of the public command. |
+
+`sender.addTag('garden_check')`
+
+## Examples
 
 ```javascript
 // Match minecraft:brown_wool, then run the callback on right-click.

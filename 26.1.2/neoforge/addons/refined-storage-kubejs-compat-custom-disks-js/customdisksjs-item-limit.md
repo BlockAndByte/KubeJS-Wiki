@@ -14,6 +14,12 @@ section: Addons
 
 Restart Minecraft after saving the startup script. Look for Small Disk in the item list.
 
+## Syntax
+
+`RSDisks.item('small_disk', { capacity: 16, name: 'Small Disk' })` ID, settings.
+
+## Example
+
 ```javascript
 // Register a disk that holds up to 16 items.
 // ID, settings.

@@ -14,6 +14,12 @@ section: Addons
 
 Use the single-key builder when the cell should supply only one item. Restart Minecraft after saving.
 
+## Syntax
+
+Use the `meinfinitycell:infinity_cell` builder and `.itemType(id)` for a single item.
+
+## Example
+
 ```javascript
 // Register a cell for a single item.
 // Target the item registry and use the callback to register entries.

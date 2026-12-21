@@ -14,7 +14,22 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
-Right-click a white concrete with your main hand. Read the result in the server log.
+Right-click white concrete with your main hand. Read the result in the server log.
+
+## Syntax
+
+Read `player.op` for operator status. For a specific threshold, see [Check permission levels](player-permission.md).
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:white_concrete'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`event.hand.name()`
+
+## Example
 
 ```javascript
 // Match minecraft:white_concrete, then run the callback on right-click.

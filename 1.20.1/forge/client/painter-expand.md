@@ -14,9 +14,18 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/painter-expand.js`
 
+## Syntax
+
+`expandW, expandH`
+
+Add width and height to the existing `border` rectangle.
+
+## Example
+
 ```javascript
 // Expand a Painter rectangle.
 let t = 0
+// Run the drawing check at the specified client tick.
 ClientEvents.tick(event => {
 	t++
 	if (t === 30) {

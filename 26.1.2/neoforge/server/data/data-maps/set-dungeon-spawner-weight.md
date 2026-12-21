@@ -16,6 +16,21 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`event.setMonsterRoomMobs(entityType, weight)` sets a relative selection weight. A weight of 7 does not mean a 7% chance.
+
+`ServerEvents.generateData(stage, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stage` | `'after_mods'` | Selects the generation stage. |
+| `callback` | `event => { … }` | Runs when `ServerEvents.generateData` fires. |
+
+`event.setMonsterRoomMobs('minecraft:zombie', 7)` Entity type, weight.
+
+## Example
+
 ```javascript
 // Generate the data files configured below.
 // Phase, generation callback.

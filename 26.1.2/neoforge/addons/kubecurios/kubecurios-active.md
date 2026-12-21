@@ -14,6 +14,12 @@ section: Addons
 
 Use a ring slot configured for KubeCurios. Activate this ring to give the wearer a scoreboard tag.
 
+## Syntax
+
+`.onActiveCommand(command, cooldownTicks)` runs the tag command with a 40-tick cooldown.
+
+## Example
+
 ```javascript
 // Register a ring with an active command.
 // Target the item registry and use the callback to register entries.
@@ -29,4 +35,4 @@ StartupEvents.registry('item', event => {
 
 ## What it does
 
-The command added `signal_ring_active` to the wearer. After the tag was removed, an immediate second activation did not add it back. The cooldown was 40 ticks. In a separate inventory check, a scripted ring with an emerald texture appeared once in the Curios panel beside the player. After a server reload the panel opened without accessory slots. A fresh launch showed the slots again. If your slots disappear, check them after restarting before changing your script.
+The command added `signal_ring_active` to the wearer. After the tag was removed, an immediate second activation did not add it back. The cooldown was 40 ticks.

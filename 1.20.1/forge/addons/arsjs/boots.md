@@ -14,9 +14,16 @@ Requires [ArsJS 1.0.0](https://www.curseforge.com/minecraft/mc-mods/arsjs/files/
 
 `kubejs/startup_scripts/arsjs_boots.js`
 
-## What it does
+## Syntax
 
-The boots builder registered `kubejs:scribe_boots`. The check covers the item ID only.
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'scribe_boots'` | The registry name for the new entry. |
+| `type` | `'ars_nouveau:boots'` | Selects the builder type. |
+
+## Example
 
 ```javascript
 // Add the item during startup.
@@ -25,3 +32,7 @@ StartupEvents.registry('item', event => {
 	event.create('scribe_boots', 'ars_nouveau:boots')
 })
 ```
+
+## What it does
+
+The boots builder registered `kubejs:scribe_boots`. The check covers the item ID only.

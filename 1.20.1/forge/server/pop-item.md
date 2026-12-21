@@ -12,6 +12,16 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/pop-item.js`
 
+Use an isolated world. This runs on server load near (0, 80, 0) in the Overworld. Keep that chunk loaded.
+
+## Syntax
+
+`b.popItemFromFace(stack, face)`
+
+Drop the apple from the block and the stick from its east face.
+
+## Example
+
 ```javascript
 // Drop a stack from a block.
 let checking = false
@@ -32,6 +42,19 @@ EntityEvents.spawned('minecraft:firework_rocket', event => {
 // The first argument selects the entity type. The function handles matching events.
 EntityEvents.spawned('minecraft:item', event => {
 	if (checking) console.info('pop ' + event.entity.item.id)
+})
+
+// Run the spawn check when the server loads.
+ServerEvents.loaded(event => {
+	// Select the Overworld.
+	const l = event.server.overworld()
+	// Choose X, Y and Z for the block.
+	const b = l.getBlock(0, 80, 0)
+	checking = true
+	b.popItem(Item.of('minecraft:apple'))
+	// Drop a stick from the east face.
+	b.popItemFromFace(Item.of('minecraft:stick'), 'east')
+	checking = false
 })
 ```
 

@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/item-tooltip.js`. Restart the server.
 
+## Syntax
+
+`.tooltip(text)` appends a line. Call it twice to add the notes in order.
+
+## Example
+
 ```javascript
 // Select the item registry and supply the callback.
 StartupEvents.registry('item',event=>{

@@ -14,6 +14,12 @@ section: Addons
 
 This KubeCurios example uses an existing ring slot that accepts the new item.
 
+## Syntax
+
+`.incomingDamageTypePercent(type, percent)` applies the extra fall damage reduction after the general reduction.
+
+## Example
+
 ```javascript
 // Register a new item during startup
 // Target the item registry and use the callback to register entries.

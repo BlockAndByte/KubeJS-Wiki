@@ -12,13 +12,23 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/supply-async.js`
 
+## Syntax
+
+`Utils.supplyAsync(callback)`
+
+Return a value from the callback. Wait for `isDone()` on a later tick before calling `join()`.
+
+## Example
+
 ```javascript
 // Read a background result.
 let jobA = null
 let jobB = null
 let count = null
 let immediate = 0
+// Start the counter checks when the server loads.
 ServerEvents.loaded(event => {
+	// Use a counter that can be updated from another thread.
 	const Counter = Java.loadClass('java.util.concurrent.atomic.AtomicInteger')
 	count = new Counter(0)
 	Utils.queueIO(() => count.incrementAndGet())
@@ -26,6 +36,7 @@ ServerEvents.loaded(event => {
 	jobA = Utils.runAsync(() => count.addAndGet(4))
 	jobB = Utils.supplyAsync(() => 21 * 2)
 })
+// Read both jobs only after they finish.
 ServerEvents.tick(event => {
 	if (!jobA || !jobA.isDone() || !jobB.isDone()) return
 	console.info(

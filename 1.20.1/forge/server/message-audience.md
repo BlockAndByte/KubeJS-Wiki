@@ -20,11 +20,20 @@ The test used the player name `ForgeAudit` and a second player named `ForgeGuest
 
 `kubejs/startup_scripts/message-audience.js`
 
+Both named test players must be online. The server excerpt depends on client messages and does not include automated replies.
+
+## Syntax
+
+`player.tell(text)` targets one player. `server.tell(text)` sends to all connected players.
+
+## Examples
+
 ```javascript
 // The first argument selects the Forge event class. The function handles matching events.
 ForgeEvents.onEvent(
 	'net.minecraftforge.client.event.ClientChatReceivedEvent$System',
 	event => {
+		// Read the delivered message.
 		const msg = event.message.string
 		if (msg.startsWith('Individual ') || msg.startsWith('General '))
 			console.info(
@@ -33,6 +42,7 @@ ForgeEvents.onEvent(
 					' ' +
 					msg +
 					'/' +
+					// Record whether it used the overlay.
 					event.isOverlay()
 			)
 	}
@@ -47,11 +57,15 @@ let ready = 0,
 	received = 0
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('ready', event => {
+	// Identify the sender.
 	const p = event.player
 
 	if (++ready !== 2) return
+	// Access the shared server.
 	const s = p.server
+	// Select the first account.
 	const a = s.getPlayer('ForgeAudit')
+	// Select the second account.
 	const b = s.getPlayer('ForgeGuest')
 	a.stages.add('gardener')
 	a.stages.sync()
@@ -76,6 +90,7 @@ NetworkEvents.dataReceived('ready', event => {
 })
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('checked', event => {
+	// Clean up the reporting player.
 	const p = event.player
 
 	p.stages.remove('gardener')

@@ -15,6 +15,18 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`event.removeFromCategory(category, ids)` targets one category. `event.remove(ids)` requests removal across categories.
+
+`RecipeViewerEvents.removeRecipes(callback)`
+
+Runs when `RecipeViewerEvents.removeRecipes` fires.
+
+`event.removeFromCategory('minecraft:crafting', ['minecraft:diamond_pickaxe'])` Category, entries to remove.
+
+## Example
+
 ```javascript
 // Handle RecipeViewerEvents.removeRecipes with the callback below.
 RecipeViewerEvents.removeRecipes(event => {

@@ -16,6 +16,12 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`.withLore(firstArray, secondArray)` was checked by serializing the resulting stack. For two visible lines in the saved data, pass both strings in one array.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {

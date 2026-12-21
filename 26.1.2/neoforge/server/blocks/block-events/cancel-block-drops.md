@@ -15,6 +15,19 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`BlockEvents.drops(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:stone'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `BlockEvents.drops` fires. |
+
+`event.cancel()` Cancel this event.
+
+## Example
+
 ```javascript
 // Handle BlockEvents.drops with the callback below.
 // Filter, event handler.

@@ -12,11 +12,20 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `kubejs/startup_scripts/particle-deserializer.js`
 
+## Syntax
+
+`builder.deserializer(parser)` assigns the dust parser to the first particle. The second uses the default for comparison.
+
+## Example
+
 ```javascript
 // The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('particle_type', event => {
+	// Read the vanilla dust type.
 	const dust = Java.loadClass('net.minecraft.core.particles.ParticleTypes').DUST
+	// Reuse its parser.
 	event.create('colored_dust').deserializer(dust.getDeserializer())
+	// Register a second particle without a custom parser.
 	event.create('plain_dust')
 })
 ```

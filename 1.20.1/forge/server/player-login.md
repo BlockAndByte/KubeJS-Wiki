@@ -12,6 +12,16 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/player-login.js`
 
+## Syntax
+
+`PlayerEvents.loggedIn(callback)`
+
+Receives the login event for the player who joined.
+
+The example reads `event.player` from the callback parameter.
+
+## Example
+
 ```javascript
 // Read a joining player.
 PlayerEvents.loggedIn(event => {

@@ -12,14 +12,25 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/console-write.js`
 
+## Syntax
+
+`custom.writeToFile(type, message)` writes a line. The additional argument in the three-argument call is a timestamp.
+
+## Example
+
 ```javascript
 // Write a console line to a log file.
 ServerEvents.loaded(event => {
+	// Load the console class.
 	const Logger = Java.loadClass('dev.latvian.mods.kubejs.util.ConsoleJS')
+	// Access log levels.
 	const Kind = Java.loadClass('dev.latvian.mods.kubejs.util.LogType')
+	// Load the sample exception type.
 	const Problem = Java.loadClass('dev.latvian.mods.kubejs.recipe.RecipeExceptionJS')
+	// Prepare an isolated logger.
 	const custom = Java.createConsole('NotesProbe')
 	custom.setCapturingErrors(true)
+	// Create the warning cause.
 	const cause = new Problem('test value')
 	// Write a console line to a log file.
 	const w = custom.warn('Missing', cause)

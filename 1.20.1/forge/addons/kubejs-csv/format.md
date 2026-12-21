@@ -14,9 +14,11 @@ Requires [KubeJS CSV 1.0.0](https://www.curseforge.com/minecraft/mc-mods/kubejs-
 
 `kubejs/server_scripts/kubejs-csv_format.js`
 
-## What it does
+## Syntax
 
-The first line is the column name. The two values follow on separate lines. The example replaces line breaks with slashes for the log, which prints `item/apple/pear`.
+`CsvIO.toString(rows)` turns an array of records into CSV text. Here both records have just one field, `item`.
+
+## Example
 
 ```javascript
 // Print CSV text when the server loads.
@@ -26,3 +28,7 @@ ServerEvents.loaded(event => {
 	console.info(text.trim().split('\n').join('/'))
 })
 ```
+
+## What it does
+
+The first line is the column name. The two values follow on separate lines. The example replaces line breaks with slashes for the log, which prints `item/apple/pear`.

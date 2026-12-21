@@ -14,6 +14,12 @@ section: Addons
 
 Select the integer version of `remove` explicitly when editing a group of loot entries.
 
+## Syntax
+
+`group.getEntries()['remove(int)'](index)` selects the integer overload. Index 1 removes the second entry.
+
+## Example
+
 ```javascript
 // Add a group of items to the starting bonus chest.
 LootJS.modifiers(event => {

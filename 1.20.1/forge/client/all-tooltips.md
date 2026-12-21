@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/client_scripts/all-tooltips.js`. Restart Minecraft.
 
+## Syntax
+
+`event.addToAll(text)` adds shared text without an item filter.
+
+## Example
+
 ```javascript
 // Register item tooltip rules.
 ItemEvents.tooltip(event=>{

@@ -16,10 +16,16 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`items.contains(id)` tests an identifier. `items.containsValue(item)` checks the registered object.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the of result in items.
+	// Open the item registry.
 	const items = Registry.of('minecraft:item')
 	// Look up minecraft:diamond_hoe in items.
 	const hoe = items.get('minecraft:diamond_hoe')

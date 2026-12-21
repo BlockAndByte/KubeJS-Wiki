@@ -9,7 +9,7 @@ folders:
 section: Addons
 ---
 
-Use these calls on the builder from [the workshop form](kubeui-screens.md). The calls below created controls. For a working form, give each field its own ID so you can [read its value](kubeui-values.md).
+Use these calls on the builder from [the workshop form](kubeui-screens.md). Give each field its own ID so you can [read its value](kubeui-values.md).
 
 | What you want to do | Calls in argument order |
 | --- | --- |

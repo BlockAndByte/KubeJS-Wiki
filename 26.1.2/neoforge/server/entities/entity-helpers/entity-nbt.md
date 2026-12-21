@@ -18,6 +18,21 @@ related:
 
 Right-click an oak log with your main hand. The example uses an unspawned entity. Read the result in the server log.
 
+## Syntax
+
+Save `mob.nbt` before calling `mob.mergeNbt(changes)`. Assign the saved data back to restore the previous state.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:oak_log'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`block.createEntity('minecraft:chicken')` Create the entity used by this example.
+
+## Example
+
 ```javascript
 // Match minecraft:oak_log, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:oak_log', event => {
@@ -26,7 +41,7 @@ BlockEvents.rightClicked('minecraft:oak_log', event => {
 	const block = event.block
 	// Create the entity used by this example.
 	const mob = block.createEntity('minecraft:chicken')
-	// Store the nbt result in data.
+	// Read the mob’s NBT.
 	const data = mob.nbt
 	mob.mergeNbt({ Silent: true })
 	// Store the is silent result in quiet.

@@ -12,9 +12,16 @@ Look for `item-exists` in the log.
 
 Save this in `kubejs/server_scripts/item-exists.js`. Start the server.
 
+## Syntax
+
+`Item.exists(id)` checks the registry for the supplied identifier.
+
+## Example
+
 ```javascript
 // Check whether an item exists.
 ServerEvents.loaded(event => {
+	// Start with one plain stick.
 	const s = Item.of('minecraft:stick')
 	console.info(
 		'item-exists exists ' +
@@ -36,4 +43,4 @@ The registry check `Item.exists('minecraft:stick')` returned true and a missing 
 
 ## Issues
 
-On this build `Item.isItem` returned false for both a valid stick stack and its underlying item. Use `Item.exists` when testing a registry ID.
+> On this build `Item.isItem` returned false for both a valid stick stack and its underlying item. Use `Item.exists` when testing a registry ID.

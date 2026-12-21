@@ -18,10 +18,16 @@ related:
 
 Read the result in the server log.
 
+## Syntax
+
+`obj.tagKeys.size()` counts the tag keys on the block. The example checks only whether the count is positive.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the block result in obj.
+	// Look up the oak log block.
 	const obj = Block.getBlock('minecraft:oak_log')
 	console.info('Read tag keys for an oak log = ' + (obj.tagKeys.size() > 0))
 })

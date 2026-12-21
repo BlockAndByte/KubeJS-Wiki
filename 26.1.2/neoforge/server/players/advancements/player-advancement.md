@@ -17,6 +17,21 @@ related:
 
 Right-click a black concrete with your main hand. Read the result in the server log.
 
+## Syntax
+
+`player.isAdvancementDone(id)` checks completion for this player without changing their progress.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:black_concrete'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`player.isAdvancementDone('minecraft:story/mine_stone')`
+
+## Example
+
 ```javascript
 // Match minecraft:black_concrete, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:black_concrete', event => {

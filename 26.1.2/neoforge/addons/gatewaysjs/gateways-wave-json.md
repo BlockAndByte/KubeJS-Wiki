@@ -14,6 +14,12 @@ section: Addons
 
 Use this form when you already have a JSON array of item stacks. The method name includes the Java signature so the script selects the string overload.
 
+## Syntax
+
+`wave['addStackListReward(java.lang.String)'](stacks)` selects the JSON string overload. Use [the array form](gateways-stack-list.md) for a list of stacks.
+
+## Example
+
 ```javascript
 // Prepare a reward for a single wave.
 function previewWaveReward() {

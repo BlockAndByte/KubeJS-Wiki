@@ -16,6 +16,12 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`Fluid.sizedIngredientOf(ingredient, amount)` pairs a fluid filter with a volume in millibuckets. Call `sized.toNestedJson()` to serialize it.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {

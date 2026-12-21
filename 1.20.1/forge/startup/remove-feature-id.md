@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/remove-feature-id.js`. Restart the server.
 
+## Syntax
+
+`event.removeFeatureById(biome, step, ids)` limits the removal to the specified biome and generation step.
+
+## Example
+
 ```javascript
 // Select the world generation removal event.
 WorldgenEvents.remove(event => {

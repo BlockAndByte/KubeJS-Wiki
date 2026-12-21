@@ -14,6 +14,12 @@ section: Addons
 
 Save this script before opening the world. Look in the exported folder under kubejs for the generated material JSON.
 
+## Syntax
+
+`action.script(id, base, scalar)` names the scripted action and sets its numeric parameters. Add each extra field with `.extra(key, value)`. This example selects the wearer.
+
+## Example
+
 ```javascript
 // Define a material and export its data for inspection.
 IronsJewelryEvents.serverData(event => {

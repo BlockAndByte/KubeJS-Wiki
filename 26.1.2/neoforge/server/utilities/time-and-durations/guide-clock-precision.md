@@ -19,14 +19,20 @@ related:
 
 Read the time and date flags on the unit itself. They describe the unit, not the length of the span.
 
+## Syntax
+
+Read `unit.durationEstimated`, `unit.dateBased` and `unit.timeBased` to see how the tick unit describes itself.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Load the TickDuration Java class.
 	const Ticks = Java.loadClass('dev.latvian.mods.kubejs.util.TickDuration')
-	// Store the of result in span.
+	// Create a duration of 40 ticks.
 	const span = Ticks.of(40)
-	// Store the get result in unit.
+	// Read the tick unit from the duration.
 	const unit = span.units.get(0)
 	console.info('Inspect the tick unit (precision) = ' + unit.durationEstimated)
 })
@@ -35,9 +41,9 @@ ServerEvents.loaded(event => {
 ServerEvents.loaded(event => {
 	// Load the TickDuration Java class.
 	const Ticks = Java.loadClass('dev.latvian.mods.kubejs.util.TickDuration')
-	// Store the of result in span.
+	// Create a duration of 40 ticks.
 	const span = Ticks.of(40)
-	// Store the get result in unit.
+	// Read the tick unit from the duration.
 	const unit = span.units.get(0)
 	console.info('Inspect the tick unit (date) = ' + unit.dateBased)
 })
@@ -46,9 +52,9 @@ ServerEvents.loaded(event => {
 ServerEvents.loaded(event => {
 	// Load the TickDuration Java class.
 	const Ticks = Java.loadClass('dev.latvian.mods.kubejs.util.TickDuration')
-	// Store the of result in span.
+	// Create a duration of 40 ticks.
 	const span = Ticks.of(40)
-	// Store the get result in unit.
+	// Read the tick unit from the duration.
 	const unit = span.units.get(0)
 	console.info('Inspect the tick unit (clock) = ' + unit.timeBased)
 })

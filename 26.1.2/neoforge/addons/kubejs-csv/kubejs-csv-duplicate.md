@@ -14,6 +14,12 @@ section: Addons
 
 Check which value survives when two columns share a name.
 
+## Syntax
+
+`CsvIO.parse(text)` produces a row with one property per distinct heading. Read `materials[0].material` after login.
+
+## Example
+
 ```javascript
 // Run after the player enters the world.
 PlayerEvents.loggedIn(event => {

@@ -16,10 +16,18 @@ After joining, send `Client.player.sendData('open')` once from a client tick han
 
 `kubejs/server_scripts/chest-player-click.js`
 
+## Syntax
+
+`gui.inventoryClicked` receives inventory clicks when `gui.playerSlots` is enabled. The callback uses a player inventory index. The final `clear` message only logs the restored contents.
+
+## Example
+
 ```javascript
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('open', event => {
+	// Use the player who opened the menu.
 	const p = event.player
+	// Read the inventory before opening.
 	const inv = p.getInventory()
 
 	// Choose a slot, then build its stack from the item ID and count.
@@ -45,6 +53,7 @@ NetworkEvents.dataReceived('open', event => {
 NetworkEvents.dataReceived('close', event => event.player.closeMenu())
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('clear', event => {
+	// Inspect the inventory after closing.
 	const inv = event.player.getInventory()
 	console.info(
 		'restored ' +

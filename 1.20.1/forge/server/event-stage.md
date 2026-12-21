@@ -10,6 +10,16 @@ examples:
 
 Save this in `kubejs/server_scripts/event-stage.js`. Start the server.
 
+## Syntax
+
+`PlayerEvents.loggedIn(callback)`
+
+Receives the login event for the player who joined.
+
+`event.hasGameStage('harvest')` Read the original stage membership.
+
+## Example
+
 ```javascript
 // Handle player login.
 PlayerEvents.loggedIn(event=>{

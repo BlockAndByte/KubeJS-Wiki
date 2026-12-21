@@ -14,9 +14,16 @@ Requires [KubeJS Sanity 1.2.0](https://www.curseforge.com/minecraft/mc-mods/kube
 
 `kubejs/startup_scripts/kubejs-sanity_quiet-leggings.js`
 
-## What it does
+## Syntax
 
-The client recognized `kubejs:quiet_leggings` after startup. This check covers item registration.
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'quiet_leggings'` | The registry name for the new entry. |
+| `type` | `'sanity_leggings'` | Selects the builder type. |
+
+## Example
 
 ```javascript
 // Add the item during startup.
@@ -25,3 +32,7 @@ StartupEvents.registry('item', event => {
 	event.create('quiet_leggings', 'sanity_leggings')
 })
 ```
+
+## What it does
+
+The client recognized `kubejs:quiet_leggings` after startup. This check covers item registration.

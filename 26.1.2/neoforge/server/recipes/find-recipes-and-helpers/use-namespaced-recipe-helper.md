@@ -16,6 +16,18 @@ related:
 
 Use `event.recipes.minecraft.smelting` with the vanilla smooth stone recipe. The script removes the existing entry and registers it again under the same vanilla recipe ID.
 
+## Syntax
+
+`event.recipes.minecraft.smelting(output, input)` selects smelting from the Minecraft namespace.
+
+`ServerEvents.recipes(callback)`
+
+Runs while recipes are being built.
+
+`event.recipes.minecraft.smelting('minecraft:smooth_stone', 'minecraft:stone')` Output, input.
+
+## Example
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {

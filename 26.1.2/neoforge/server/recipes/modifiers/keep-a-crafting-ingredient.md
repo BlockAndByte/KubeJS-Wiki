@@ -18,6 +18,21 @@ related:
 
 Call `.keepIngredient(slotFilter)` on a crafting recipe to return the matching ingredient itself after crafting.
 
+## Syntax
+
+`event.shapeless(output, ingredients)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `output` | `'minecraft:mushroom_stew'` | The item or stack produced by the recipe. |
+| `ingredients` | `[ 'minecraft:brown_mushroom', 'minecraft:red_mushroom', 'minecraft:bowl' ]` | Required ingredients, in any order. Ingredient actions determine what remains after crafting. |
+
+`.keepIngredient('minecraft:bowl')` — Keeps the selected ingredient after crafting.
+
+`.ingredientAction(ingredient, action)` is the Java alternative. Use one version at a time.
+
+## Examples
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {

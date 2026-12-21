@@ -14,6 +14,12 @@ section: Addons
 
 Build an entropy cooling recipe from a fluid input and a block output.
 
+## Syntax
+
+`event.recipes.ae2.entropy(mode, output, input)` takes the cooling mode, ice block output and water fluid input in that order.
+
+## Example
+
 ```javascript
 // Replace the existing AE2 recipe without duplicating it.
 ServerEvents.recipes(event => {

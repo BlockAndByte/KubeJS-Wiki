@@ -16,10 +16,16 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`access.wrapRegistry(id)` provides the registry wrapper for ID checks.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the access result in access.
+	// Get registry access.
 	const access = Registry.access()
 	console.info(
 		'reg-access ' +

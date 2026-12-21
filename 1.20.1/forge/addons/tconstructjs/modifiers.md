@@ -14,9 +14,13 @@ Requires [TConstructJS 1.0.6](https://www.curseforge.com/minecraft/mc-mods/tcons
 
 `kubejs/startup_scripts/tconstructjs_modifiers.js`
 
-## What it does
+## Syntax
 
-The startup event sets `global.modifiersReady` to true.
+`TConJSEvents.modifierRegistry(callback)`
+
+Runs when `TConJSEvents.modifierRegistry` fires.
+
+## Example
 
 ```javascript
 // Record when Tinkers’ Construct collects modifiers.
@@ -24,3 +28,7 @@ TConJSEvents.modifierRegistry(event => {
 	global.modifiersReady = true
 })
 ```
+
+## What it does
+
+The startup event sets `global.modifiersReady` to true.

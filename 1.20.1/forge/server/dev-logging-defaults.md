@@ -12,10 +12,18 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/dev-logging-defaults.js`
 
+## Syntax
+
+`D.get()` reads the current developer configuration. Customized instances may differ from the defaults below.
+
+## Example
+
 ```javascript
 // Check development logging defaults.
 ServerEvents.loaded(event => {
+	// Access developer settings.
 	const D = Java.loadClass('dev.latvian.mods.kubejs.DevProperties')
+	// Read the current configuration.
 	const d = D.get()
 	console.info(
 		'disabled ' +
@@ -38,6 +46,7 @@ ServerEvents.loaded(event => {
 				'/'
 			)
 	)
+	// Load client settings for comparison.
 	const C = Java.loadClass('dev.latvian.mods.kubejs.client.ClientProperties')
 	console.info('blur ' + C.get().blurScaledPackIcon)
 })

@@ -14,6 +14,12 @@ section: Addons
 
 Check how the gate handles an explicit false flag.
 
+## Syntax
+
+`Thaumaturge.gate(entryId, stage, negate)` keeps stage zero. A false third argument leaves the condition positive.
+
+## Example
+
 ```javascript
 // Check how the gate handles an explicit false flag.
 PlayerEvents.loggedIn(event => {

@@ -14,6 +14,12 @@ section: Addons
 
 Inspect the processing time on a copy of the bone recipe.
 
+## Syntax
+
+`copy.timeInSeconds(seconds)` sets the duration on a copy. Serialize the copy and read `time` in ticks.
+
+## Example
+
 ```javascript
 // Read the installed pulverizer recipe when recipes load.
 ServerEvents.recipes(event => {

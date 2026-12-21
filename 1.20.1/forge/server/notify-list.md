@@ -18,11 +18,18 @@ After joining, send `Client.player.sendData('listtest')` once from a client tick
 
 `kubejs/startup_scripts/notify-list.js`
 
+## Syntax
+
+`event.server.players.tell(text)` addresses the player list. The example checks delivery with one connected player.
+
+## Examples
+
 ```javascript
 // The first argument selects the Forge event class. The function handles matching events.
 ForgeEvents.onEvent(
 	'net.minecraftforge.client.event.ClientChatReceivedEvent$System',
 	event => {
+		// Read the received message.
 		const msg = event.message.string
 		if (msg.startsWith('Group ') || msg.startsWith('Local '))
 			console.info('system ' + msg + '/' + event.isOverlay())
@@ -35,6 +42,7 @@ ForgeEvents.onEvent(
 ```javascript
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('listtest', event => {
+	// Select the connected player list.
 	const list = event.server.players
 	list.tell('Group check')
 	list.setStatusMessage('Group status')

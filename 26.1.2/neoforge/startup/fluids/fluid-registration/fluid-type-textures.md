@@ -16,6 +16,19 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+Inside `.type(callback)`, set `stillTexture(id)` and `flowingTexture(id)` separately. The tint callback supplies the color.
+
+`StartupEvents.registry(registry, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `registry` | `'fluid'` | Selects the registry to work with. |
+| `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
+
+## Example
+
 ```javascript
 // Target the fluid registry and use the callback to register entries.
 StartupEvents.registry('fluid', event => {

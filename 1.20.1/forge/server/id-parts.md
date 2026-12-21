@@ -12,10 +12,18 @@ Look for `id-parts` in the log.
 
 Save this in `kubejs/server_scripts/id-parts.js`. Start the server.
 
+## Syntax
+
+`Helpers.getNamespace(id)` extracts the namespace. `getPath` reads the part after the colon.
+
+## Example
+
 ```javascript
 // Split a resource location.
 ServerEvents.loaded(event => {
+	// Load the ID helpers.
 	const Helpers = Java.loadClass('dev.latvian.mods.kubejs.util.UtilsJS')
+	// Use a path with a slash and hyphen.
 	const key = 'minecraft:tools/diamond-hoe'
 	console.info(
 		'id-parts parts ' +

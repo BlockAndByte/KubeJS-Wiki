@@ -12,6 +12,14 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/list-event-names.js`
 
+## Syntax
+
+`Object.keys(ClientEvents)`
+
+Read and sort the exposed keys of an event group.
+
+## Example
+
 ```javascript
 // List the names in an event group.
 console.info('ClientEvents ' + Object.keys(ClientEvents).sort().join(','))
@@ -19,4 +27,4 @@ console.info('ClientEvents ' + Object.keys(ClientEvents).sort().join(','))
 
 ## What it does
 
-Object.keys(ClientEvents).sort() listed eleven names, including atlasSpriteRegistry. Listing a name does not establish when the callback fires. Across the ten core groups, the keys matched all 85 declarations.
+The client log lists eleven names under `ClientEvents`, including `atlasSpriteRegistry`. A name in the list tells you that the event exists. It does not tell you what triggers it.

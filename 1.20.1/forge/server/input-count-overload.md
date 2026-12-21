@@ -12,6 +12,14 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/input-count-overload.js`
 
+## Syntax
+
+`InputItem.of(ingredient, count)`
+
+Pass a stick ingredient and the required count. Read the first field in `pair`.
+
+## Example
+
 ```javascript
 // Give an input ingredient a count.
 ServerEvents.loaded(event => {
@@ -19,6 +27,7 @@ ServerEvents.loaded(event => {
 	const i = InputItem.of(Ingredient.of('minecraft:stick'), 2)
 	// Give an input ingredient a count.
 	const o = OutputItem.of(Item.of('minecraft:diamond_hoe'), 0.5)
+	// Prepare JSON for the final two fields.
 	const j = JsonIO.of({ a: 4, tag: 'birch' })
 	console.info(
 		'pair ' +

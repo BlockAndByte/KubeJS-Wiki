@@ -12,13 +12,24 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/json-container.js`
 
+## Syntax
+
+`Lists.json(text)` reads an array. Use `Maps.json(text)` for a JSON object.
+
+## Example
+
 ```javascript
 // Read a JSON list or map.
 ServerEvents.loaded(event => {
+	// Load list helpers.
 	const Lists = Java.loadClass('dev.latvian.mods.kubejs.util.ListJS')
+	// Load map helpers.
 	const Maps = Java.loadClass('dev.latvian.mods.kubejs.util.MapJS')
+	// Parse the array.
 	const values = Lists.json('[2,4]')
+	// Parse the object.
 	const data = Maps.json('{"name":"diamond"}')
+	// Remove duplicate entries.
 	const unique = Lists.ofSet([2, 2, 3])
 	console.info(
 		'fallback ' +

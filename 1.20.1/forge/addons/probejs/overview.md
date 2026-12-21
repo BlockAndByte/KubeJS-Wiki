@@ -12,8 +12,8 @@ ProbeJS 7.0.0 for Minecraft 1.20.1 Forge.
 
 ## Examples
 
+- [Event registration and delivery](listeners.md)
 - [Find generated KubeJS declarations](types.md)
 - [Global names by script folder](globals.md)
-- [Registry builder types](builders.md)
-- [Event registration and delivery](listeners.md)
 - [Recipe constructor arguments](constructors.md)
+- [Registry builder types](builders.md)

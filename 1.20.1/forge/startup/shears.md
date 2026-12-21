@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/shears.js`. Restart the server.
 
+## Syntax
+
+`.maxDamage(uses)` gives the newly registered shears explicit durability.
+
+## Example
+
 ```javascript
 // Select the item registry and supply its callback.
 StartupEvents.registry('item', event => {

@@ -16,6 +16,17 @@ related:
 
 **Folder** [`kubejs/client_scripts/`](../../index.md)
 
+## Syntax
+
+`ClientEvents.generateAssets(stage, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stage` | `'after_mods'` | Selects the generation stage. |
+| `callback` | `event => { … }` | Runs when `ClientEvents.generateAssets` fires. |
+
+## Example
+
 ```javascript
 // Handle ClientEvents.generateAssets with the callback below.
 // Phase, generation callback.

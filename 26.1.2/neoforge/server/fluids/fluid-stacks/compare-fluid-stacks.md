@@ -17,6 +17,19 @@ related:
 
 Right-click light blue concrete with your main hand. Check the three comparison lines in the server log.
 
+## Syntax
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:light_blue_concrete'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`event.hand.name()`
+
+## Example
+
 ```javascript
 // Run the check when a player uses light blue concrete.
 // Match minecraft:light_blue_concrete, then run the callback on right-click.
@@ -24,6 +37,7 @@ BlockEvents.rightClicked('minecraft:light_blue_concrete', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Compare water stacks with different amounts.
 	const cup = Fluid.water(250)
+	// Use a full bucket to test whether the amount affects equality.
 	const bucket = Fluid.water(1000)
 	// Give a third stack a custom name.
 	// Fluid ID, amount in mB, components.

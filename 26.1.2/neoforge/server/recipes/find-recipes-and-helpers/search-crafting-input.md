@@ -18,6 +18,21 @@ related:
 
 Right-click cyan concrete with your main hand and read the server log. This example builds the diamond pickaxe pattern in memory without registering a recipe.
 
+## Syntax
+
+`grid.find(filter, occurrence)` selects the requested match. A filter’s `index` refers to the physical slot in the grid.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:cyan_concrete'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`grid.findAll()`
+
+## Example
+
 ```javascript
 // Inspect a diamond pickaxe pattern when a player uses cyan concrete.
 // Match minecraft:cyan_concrete, then run the callback on right-click.

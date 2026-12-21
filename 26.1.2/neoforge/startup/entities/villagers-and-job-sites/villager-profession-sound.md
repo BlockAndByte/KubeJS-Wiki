@@ -14,6 +14,19 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+`workSound(soundId)` selects a registered work sound. The check reads the profession setting.
+
+`StartupEvents.registry(registry, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `registry` | `'villager_profession'` | Selects the registry to work with. |
+| `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
+
+## Example
+
 ```javascript
 // Target the villager_profession registry and use the callback to register entries.
 StartupEvents.registry('villager_profession', event => {

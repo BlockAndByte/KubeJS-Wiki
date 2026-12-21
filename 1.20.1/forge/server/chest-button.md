@@ -16,9 +16,16 @@ After joining, send `Client.player.sendData('menu')` once from a client tick han
 
 `kubejs/server_scripts/chest-button.js`
 
+## Syntax
+
+`gui.button(x, y, stack, label, callback)` configures the icon, caption and left-click action at a zero-based column and row.
+
+## Example
+
 ```javascript
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('menu', event => {
+	// Open the menu for the sender.
 	const p = event.player
 
 	// Handle a chest button.

@@ -16,10 +16,16 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+Read `.string` on the components returned by `TextIcons.smallSpace()`. The log shows the underlying characters.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Set the initial icons value.
+	// Collect the icon components in log order.
 	const icons = [TextIcons.smallSpace()]
 	console.info('text-icons-space ' + icons.map(icon => icon.string).join(' '))
 })

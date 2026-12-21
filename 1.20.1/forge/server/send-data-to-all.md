@@ -18,6 +18,14 @@ The test used the player name `ForgeAudit` and a second player named `ForgeGuest
 
 `kubejs/server_scripts/send-data-to-all.js`
 
+Both named test players must be online. The server excerpt depends on client messages and does not include automated replies.
+
+## Syntax
+
+`server.sendData(channel, payload)` broadcasts to both clients. The report callback expects a separate reply from each.
+
+## Example
+
 ```javascript
 // Send data to every connected player.
 let ready = 0
@@ -25,8 +33,11 @@ let replies = 0
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('ready', event => {
 	if (++ready !== 2) return
+	// Access the shared server.
 	const s = event.server
+	// Select the intended recipient.
 	const first = s.getPlayer('ForgeAudit')
+	// Select the comparison account.
 	const other = s.getPlayer('ForgeGuest')
 	console.info(
 		'pair ' +

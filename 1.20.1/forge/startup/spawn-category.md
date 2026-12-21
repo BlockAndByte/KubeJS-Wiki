@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/startup_scripts/spawn-category.js`. Restart the server.
 
+## Syntax
+
+`WorldgenEvents.add(callback)`
+
+Runs when `WorldgenEvents.add` fires.
+
+## Example
+
 ```javascript
 // Change biome spawn settings at startup.
 WorldgenEvents.add(event=>{

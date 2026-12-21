@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/startup_scripts/basic-recipe-keys.js`. Restart the server.
 
+## Syntax
+
+`n.registerBasic(name, outputKey, inputKey)`
+
+The namespace is `audit`. Register `pair` with the output named `product` and the input named `material`.
+
+## Example
+
 ```javascript
 // Register a recipe schema during startup.
 StartupEvents.recipeSchemaRegistry(event=>{
@@ -22,4 +30,4 @@ StartupEvents.recipeSchemaRegistry(event=>{
 
 ## What it does
 
-The product and material keys created one constructor with a required output and input. This registers a schema only. A standalone `RecipeNamespace` held five entries after registering shaped, shapeless, special, copied and basic schemas. Copying one entry into a second namespace kept the original resource ID. This checks the namespace map only.
+The schema has one constructor with two required keys. Registering it alone creates no recipe.

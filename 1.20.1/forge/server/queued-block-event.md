@@ -16,11 +16,20 @@ Save the following files before starting Minecraft. Restart after changing start
 
 `kubejs/startup_scripts/queued-block-event.js`
 
+This example force-loads the Overworld chunk at (3, 1) and places test blocks. Use a fresh disposable world. After the check, remove the script and run `/forceload remove 3 1` in the Overworld.
+
+## Syntax
+
+`tile.entity.sendEvent(id, value)` queues an event. Compare forwarding through the state with calling `b.entity.triggerEvent(id, value)` directly.
+
+## Examples
+
 ```javascript
 // The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('block', event => {
 	// The first argument names the entry. The second selects its builder.
 	event.create('bell_detector', 'detector').detectorId('alarm')
+	// Register a receiver with an event handler.
 	event.create('receiver').blockEntity(info => {
 		// Store the integer under the specified key.
 		info.serverTick(1, 0, be => be.data.putInt('count', be.data.getInt('count') + 1))
@@ -35,8 +44,10 @@ StartupEvents.registry('block', event => {
 ```javascript
 // Check a queued block entity event.
 let n = 0
+// Compare event delivery over successive server ticks.
 ServerEvents.tick(event => {
 	n++
+	// Select the Overworld.
 	const level = event.server.overworld()
 	if (n === 1) event.server.runCommandSilent('forceload add 3 1')
 	if (n === 12) {
@@ -83,4 +94,4 @@ Calling `tile.triggerEvent(7, 52)` directly returned true and the registered han
 
 ## Issues
 
-On the tested basic block, `tile.sendEvent(7, 34)` left the stored value at zero after 80 server ticks. The block entity was ticking in a loaded chunk. A direct event on the block state returned false. Use the block entity's direct trigger for this server-side handler.
+> On the tested basic block, `tile.sendEvent(7, 34)` left the stored value at zero after 80 server ticks. The block entity was ticking in a loaded chunk. A direct event on the block state returned false. Use the block entity's direct trigger for this server-side handler.

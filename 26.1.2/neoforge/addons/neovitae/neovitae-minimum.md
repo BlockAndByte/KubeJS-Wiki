@@ -14,6 +14,12 @@ section: Addons
 
 Compare two minimum tier requirements using the same Magician orb.
 
+## Syntax
+
+`minimum(tier)` is a local helper. It creates a `neovitae:orb_tier` ingredient for the requested minimum. Compare the same stack with `.test(stack)` at two thresholds.
+
+## Example
+
 ```javascript
 // Check minimum tiers when a player joins.
 PlayerEvents.loggedIn(event => {

@@ -14,9 +14,16 @@ Requires [Forbidden Arcanus JS 2001.1.1](https://www.curseforge.com/minecraft/mc
 
 `kubejs/server_scripts/forbidden-arcanus-js_clibano.js`
 
-## What it does
+## Syntax
 
-The recipe callback received `ClibanoRecipeJS` for the existing arcane crystal dust recipe. This logs its class name without changing the recipe.
+`event.forEachRecipe(filter, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `filter` | `{ id: 'forbidden_arcanus:clibano_combustion/arcane_crystal_dust_from_clibano_combusting' }` | Selects the recipes this call applies to. |
+| `callback` | `recipe => { … }` | Runs once for each matching recipe. |
+
+## Example
 
 ```javascript
 // Inspect the existing arcane crystal dust recipe.
@@ -27,3 +34,7 @@ ServerEvents.recipes(event => {
 	})
 })
 ```
+
+## What it does
+
+The recipe callback received `ClibanoRecipeJS` for the existing arcane crystal dust recipe. This logs its class name without changing the recipe.

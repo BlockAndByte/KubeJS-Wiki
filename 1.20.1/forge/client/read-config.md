@@ -12,9 +12,20 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/read-config.js`
 
+This script writes sample settings to the client configuration. Use a disposable profile.
+
+## Syntax
+
+`p['get(java.lang.String,int)'](key, fallback)`
+
+Choose the overload for the fallback type. Compare `config` before saving with `saved` after reload.
+
+## Example
+
 ```javascript
 // Read a client setting.
 let t = 0
+// Read the settings once and check the saved integer.
 ClientEvents.tick(event => {
 	if (++t === 24) {
 		var C = Java.loadClass('dev.latvian.mods.kubejs.client.ClientProperties')

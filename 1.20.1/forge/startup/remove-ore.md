@@ -10,9 +10,16 @@ examples:
 
 Save this in `kubejs/startup_scripts/remove-ore.js`. Restart the server.
 
+## Syntax
+
+`event.removeOres(callback)` selects ores by block and biome. Check the generation step when comparing entries.
+
+## Example
+
 ```javascript
 // Select the world generation removal event.
 WorldgenEvents.remove(event => {
+	// Select the biome and ore block to remove.
 	event.removeOres(settings => {
 		settings.biomes='minecraft:birch_forest'
 		settings.blocks='minecraft:diamond_ore'

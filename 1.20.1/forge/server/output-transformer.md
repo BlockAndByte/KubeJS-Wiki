@@ -12,20 +12,35 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/output-transformer.js`
 
+## Syntax
+
+`r.replaceOutput('minecraft:diamond_pickaxe', b)`
+
+Match the original result and pass the wrapped replacement. The callback receives the recipe, match, old output and proposed output in that order.
+
+## Example
+
 ```javascript
 // Transform a replacement output.
 ServerEvents.recipes(event => {
 	// Transform a replacement output.
 	event.forEachRecipe({ id: 'minecraft:diamond_pickaxe' }, r => {
+		// Load the ingredient replacement factory.
 		const I = Java.loadClass('dev.latvian.mods.kubejs.recipe.InputReplacement')
+		// Load the result replacement factory.
 		const O = Java.loadClass('dev.latvian.mods.kubejs.recipe.OutputReplacement')
+		// Use iron ingots for the head.
 		const iron = I.of('minecraft:iron_ingot')
+		// Select the iron pickaxe result.
 		const tool = O.of('minecraft:iron_pickaxe')
+		// Record which callbacks run.
 		const seen = []
+		// Wrap the ingot replacement to trace input calls.
 		const a = iron.transform((recipe, match, old, value) => {
 			seen.push('input')
 			return value
 		})
+		// Wrap the tool replacement to trace output calls.
 		const b = tool.transform((recipe, match, old, value) => {
 			seen.push('output')
 			return value
@@ -40,7 +55,9 @@ ServerEvents.recipes(event => {
 					seen.length
 				].join('/')
 		)
+		// Copy the keys for an isolated input check.
 		const input = r.getAllValueMap().get('key').copy()
+		// Copy the result for an isolated output check.
 		const output = r.getAllValueMap().get('result').copy()
 		// Supply the recipe, then the input to match and its replacement.
 		const x = input.replaceInput(r, 'minecraft:diamond', a)
@@ -75,8 +92,11 @@ ServerEvents.recipes(event => {
 		console.info('live ' + [direct, result, seen.join(',')].join('/'))
 	})
 })
+// Inspect the recipe after loading.
 ServerEvents.loaded(event => {
+	// Access the active server.
 	const s = event.server
+	// Retrieve the edited pickaxe by its original ID.
 	const r = s.recipeManager.byKey(Utils.id('minecraft:diamond_pickaxe')).get()
 	console.info(
 		'saved ' +
@@ -90,4 +110,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-OutputReplacement.transform called the supplied function for the matching pickaxe. Returning the proposed replacement produced an iron pickaxe. Pair it with a direct ingredient replacement to change both sides of the recipe. In a direct check of the fluid output wrapper, `replaceOutput` called the transformer once with 1,000 mB of water as the original and 250 mB of lava as the replacement. It returned the replacement. No recipe was edited. Calling `replaceOutput` on an output item retained the original count, chance and roll bounds while changing the item. Without an original, the result had no chance or roll bounds. Calling the transformer directly also let the callback copy the count. Calling `replaceOutput()` directly on the output record invoked the callback once and returned the replacement supplied by the callback.
+The output callback returns the proposed iron pickaxe. The example also replaces diamonds with iron ingots directly. Look for both changes on the `saved` line.

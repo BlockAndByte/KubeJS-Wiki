@@ -17,6 +17,21 @@ related:
 
 Right-click oak stairs with your main hand and check the server log.
 
+## Syntax
+
+Call `rotate(rotation)` and `mirror(mirror)` on the default stair state. The starting direction comes from that default, even when the placed stair faces another way.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:oak_stairs'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`event.block.block.defaultBlockState()` Work with the default state so the starting direction is predictable.
+
+## Example
+
 ```javascript
 // Run the check when a player uses oak stairs.
 // Match minecraft:oak_stairs, then run the callback on right-click.

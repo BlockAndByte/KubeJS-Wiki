@@ -12,9 +12,16 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/list-event-names.js`
 
+## Syntax
+
+`Object.keys(group).sort()` lists the names in alphabetical order.
+
+## Example
+
 ```javascript
 // List event names in a group.
 ServerEvents.loaded(event => {
+	// Sort the available event names.
 	const names = x => Object.keys(x).sort().join(',')
 	console.info('BlockEvents ' + [names(BlockEvents)].join('/'))
 	console.info('EntityEvents ' + [names(EntityEvents)].join('/'))

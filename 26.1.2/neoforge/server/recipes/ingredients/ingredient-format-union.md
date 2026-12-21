@@ -16,10 +16,16 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`ingredient.canBeUsedForMatching()` checks matching support. To try a particular item, use `ingredient.test(stack)`.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the or result in ingredient.
+	// Accept either a stick or a diamond.
 	const ingredient = Ingredient.of('minecraft:stick').or('minecraft:diamond')
 	console.info('ingredient-format-union ' + ingredient.canBeUsedForMatching())
 })

@@ -14,6 +14,16 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`PlayerEvents.chat(callback)`
+
+Runs when `PlayerEvents.chat` fires.
+
+`Text.of('[chat] ' + event.message)` Prefixes the message with [chat] and creates a text component.
+
+## Example
+
 ```javascript
 // Handle PlayerEvents.chat with the callback below.
 PlayerEvents.chat(event => {

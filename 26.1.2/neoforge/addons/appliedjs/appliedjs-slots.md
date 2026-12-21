@@ -14,6 +14,12 @@ section: Addons
 
 Use Applied Energistics 2 to inspect how the two input form assigns slots.
 
+## Syntax
+
+`InscriberRecipe.inputs(middle, bottom)` leaves the top slot empty. The [SchemaJS component](../schema-js/schemajs-inscriber-slots.md) places two inputs differently.
+
+## Example
+
 ```javascript
 // Run after the player enters the world.
 PlayerEvents.loggedIn(event => {

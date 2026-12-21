@@ -16,6 +16,16 @@ related:
 
 Use `or` with a list of alternative filters.
 
+## Syntax
+
+`or` accepts an array of alternative filters. A recipe needs to satisfy only one.
+
+`event.countRecipes(filter)`
+
+`filter` — Selects the recipes this call applies to.
+
+## Example
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {

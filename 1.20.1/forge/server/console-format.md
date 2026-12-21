@@ -12,10 +12,18 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/console-format.js`
 
+## Syntax
+
+`console.infof(format, ...values)` substitutes the supplied values into the format string. Use `warnf` for a warning.
+
+## Example
+
 ```javascript
 // Format a console message.
 ServerEvents.loaded(event => {
+	// Save the current debug flag.
 	const before = console.debugEnabled
+	// Record the script line.
 	const line = console.getScriptLine()
 	// Format a console message.
 	console.log('first', 'second')
@@ -24,10 +32,13 @@ ServerEvents.loaded(event => {
 	// Format a console message.
 	console.warnf('%s %s', 'warn', 'birch')
 	console.group()
+	// Read an indented entry.
 	const grouped = console.info('nested')
 	console.groupEnd()
+	// Compare normal indentation.
 	const normal = console.info('normal')
 	console.debugEnabled = false
+	// Check the disabled debug result.
 	const off = console.debug('not logged')
 	console.debugEnabled = true
 	// Format a console message.
@@ -58,4 +69,4 @@ Both `console.infof` and `console.warnf` accepted a format string followed by va
 
 ## Issues
 
-With the same JavaScript number, `%d` raised IllegalFormatConversionException because the value arrived as a Java Double.
+> With the same JavaScript number, `%d` raised IllegalFormatConversionException because the value arrived as a Java Double.

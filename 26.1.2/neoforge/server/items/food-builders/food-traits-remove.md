@@ -16,6 +16,12 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`.effect(id, ticks, amplifier, probability)` configures a status effect. `removeEffect(id)` removes Speed. Count the remaining groups with `effects.size()`.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {

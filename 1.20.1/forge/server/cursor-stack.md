@@ -16,17 +16,28 @@ After joining, send `Client.player.sendData('start')` once from a client tick ha
 
 `kubejs/server_scripts/cursor-stack.js`
 
+Use a test player. The script changes game mode and spawn location and replaces the cursor stack. The finish message clears that stack without restoring the old settings.
+
+## Syntax
+
+`p.mouseItem` reads and writes the stack carried by the cursor. The finish message clears it.
+
+## Example
+
 ```javascript
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('start', event => {
+	// Identify the sender.
 	const p = event.player
 
 	p.creativeMode = true
+	// Check Creative mode before switching back.
 	const c = p.isCreative()
 	p.creativeMode = false
 	console.info('mode ' + c + '/' + p.isCreative())
 	// Set the item on the cursor.
 	p.spawnLocation = p.level.getBlock(2, 80, 3)
+	// Read the new spawn block.
 	const b = p.spawnLocation
 	console.info(
 		'respawn ' + [b.x, b.y, b.z, p.isRespawnForced()].join('/')
@@ -45,6 +56,7 @@ NetworkEvents.dataReceived('start', event => {
 })
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('finish', event => {
+	// Clear the cursor for the sender.
 	const p = event.player
 	p.mouseItem = Item.empty
 

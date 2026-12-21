@@ -16,6 +16,12 @@ section: Addons
 
 Read the ordinary impact cost for cobblestone.
 
+## Syntax
+
+`OritechEvents.particleImpact(target, callback)` selects the block that triggers the handler. `event.runDefaultImpact()` applies the normal impact and returns its result.
+
+## Example
+
 ```javascript
 // Read the ordinary impact cost for cobblestone.
 // ID, impact handler.

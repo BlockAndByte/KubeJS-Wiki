@@ -14,6 +14,12 @@ section: Addons
 
 Pass a submerged mob and destination coordinates to this helper to check whether a water route reaches the destination.
 
+## Syntax
+
+`EntityJSUtils.createWaterBoundPathNavigation(mob, mob.level)` Mob, level.
+
+## Example
+
 ```javascript
 // Check a route without changing the mob’s own navigation.
 function canSwimTo(mob, x, y, z) {

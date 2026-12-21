@@ -18,6 +18,16 @@ related:
 
 Pass the vanilla green dye recipe JSON to `event.custom`. The script removes the existing entry and registers it again under the same vanilla recipe ID.
 
+## Syntax
+
+`event.custom(recipe)`
+
+`recipe` — The recipe definition, including its type.
+
+`.id(id)` — Sets the recipe ID.
+
+## Example
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {

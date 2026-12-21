@@ -14,6 +14,12 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/loot-custom-target.js`
 
+## Syntax
+
+`table.customId` changes the target ID within the table type’s directory. Use a disposable world. The check replaces the block at `0 80 0` with a chest and leaves air there.
+
+## Example
+
 ```javascript
 // Keep a block's original loot table.
 function rename(id) {
@@ -22,19 +28,24 @@ function rename(id) {
 		table.addPool(pool => pool.addItem('minecraft:diamond_hoe'))
 	}
 }
+// Give the pig table a new ID.
 ServerEvents.entityLootTables(event =>
 	// Keep a block's original loot table.
 	event.addEntity('minecraft:pig', rename('kubejs:pork'))
 )
 // Keep a block's original loot table.
 ServerEvents.blockLootTables(event => event.addBlock('minecraft:dirt', rename('kubejs:soil')))
+// Check the new tables on startup.
 ServerEvents.loaded(event => {
+	// Get the server.
 	const s = event.server
 	// Keep a block's original loot table.
 	const b = s.overworld().getBlock(0, 80, 0)
 	b.set('minecraft:chest')
+	// Read the temporary chest inventory.
 	const inv = b.inventory
 	function check(id) {
+		// Run the loot command and record its result.
 		const n = s.runCommandSilent('loot replace block 0 80 0 container.0 loot ' + id)
 		console.info(
 			'' + id + ' ' + [n, inv.getStackInSlot(0).id].join('/')

@@ -14,11 +14,24 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/scoreboard-team.js`
 
+Use a fresh test world. This script creates a team named `sample` and spawns a pig and a zombie.
+
+## Syntax
+
+`pig.isOnScoreboardTeam(name)`
+
+Compare membership in `sample` with an unrelated team. Read `member` for the result.
+
+## Example
+
 ```javascript
 // Check a mob's scoreboard team.
 ServerEvents.loaded(event => {
+	// Access the Overworld.
 	const l = event.server.overworld()
+	// Create the mount.
 	const pig = l.createEntity('minecraft:pig')
+	// Create the rider.
 	const z = l.createEntity('minecraft:zombie')
 	pig.x = 1.5
 	pig.y = 80
@@ -27,14 +40,19 @@ ServerEvents.loaded(event => {
 	// Move to the given X, Y and Z coordinates. Y sets the height.
 	z.setPosition(2, 80, 2)
 	z.spawn()
+	// Read the level scoreboard.
 	const board = l.scoreboard
+	// Register the sample team.
 	const team = board.addPlayerTeam('sample')
+	// Read the original team ID.
 	const prior = pig.teamId
 	// Check a mob's scoreboard team.
 	board.addPlayerToTeam(String(pig.uuid), team)
+	// Record the pig coordinates.
 	const location = [pig.x, pig.y, pig.z]
 	// Check a mob's scoreboard team.
 	const mounted = z.startRiding(pig, true)
+	// Count the passengers before dismounting.
 	const size = pig.passengers.size()
 	z.stopRiding()
 	console.info('pos ' + [location.join('/')].join('/'))

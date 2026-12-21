@@ -14,6 +14,12 @@ section: Addons
 
 Change the soul data that Ender IO loads for this entity.
 
+## Syntax
+
+`event.spawner(entity, power)` Set the power value for the cow entry.
+
+## Example
+
 ```javascript
 // Change one Ender IO soul entry when server data loads.
 EnderIOEvents.soulData(event => {

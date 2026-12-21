@@ -14,6 +14,12 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`Block.toBlockStateString(id, properties)` builds the text that `Block.parseBlockState(text)` reads. `Block.withProperties(state, changes)` returns a new state.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {

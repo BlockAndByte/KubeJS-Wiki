@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/server_scripts/nbtio-write.js`. Start the server.
 
+Reserve `kubejs/audit-compound.dat` for this script. It writes to that file on server load, even when you are only checking NBT types.
+
+## Syntax
+
+`NBTIO.write(path, data)` saves the compound at the specified game-relative path.
+
+## Example
+
 ```javascript
 // Write the file when the server loads.
 ServerEvents.loaded(event => {

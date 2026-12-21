@@ -12,17 +12,32 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/ingredient-match-stack.js`
 
+## Syntax
+
+`m['contains(net.minecraft.world.item.ItemStack)'](oak)`
+
+Select the stack overload explicitly. The first two `stacks` values compare oak planks and stone.
+
+## Example
+
 ```javascript
 // Check a stack against an ingredient match.
 ServerEvents.loaded(event => {
+	// Load the Java ingredient matcher.
 	const Match = Java.loadClass('dev.latvian.mods.kubejs.recipe.IngredientMatch')
+	// Allow oak and birch planks.
 	const source = Ingredient.of(['minecraft:oak_planks', 'minecraft:birch_planks'])
 	// Check a stack against an ingredient match.
 	const m = new Match(source, false)
+	// Prepare a matching stack.
 	const oak = Item.of('minecraft:oak_planks')
+	// Prepare a stack outside the selection.
 	const stone = Item.of('minecraft:stone')
+	// Access air for the block test.
 	const Blocks = Java.loadClass('net.minecraft.world.level.block.Blocks')
+	// Load a Java list for the iterable overload.
 	const List = Java.loadClass('java.util.ArrayList')
+	// Collect stone and oak items.
 	const list = new List()
 	list.add(stone.item)
 	list.add(oak.item)
@@ -76,4 +91,4 @@ For a Java `IngredientMatch` containing oak and birch planks, `match['contains(n
 
 ## Issues
 
-`match.contains(stack)` raised an ambiguous method error. Specify the parameter type when using this Java helper.
+> `match.contains(stack)` raised an ambiguous method error. Specify the parameter type when using this Java helper.

@@ -18,6 +18,16 @@ related:
 
 Use `not` to exclude recipes that satisfy a nested filter.
 
+## Syntax
+
+`not` excludes matches for the nested filter.
+
+`event.countRecipes(filter)`
+
+`filter` — Selects the recipes this call applies to.
+
+## Example
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {

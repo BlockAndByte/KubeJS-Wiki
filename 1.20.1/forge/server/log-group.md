@@ -10,6 +10,16 @@ examples:
 
 Save this in `kubejs/server_scripts/log-group.js`. Start the server.
 
+## Syntax
+
+`ServerEvents.loaded(callback)`
+
+Runs when the server finishes loading.
+
+`log.group()` Start an indented group.
+
+## Example
+
 ```javascript
 // Write sample messages during server startup.
 ServerEvents.loaded(event => {

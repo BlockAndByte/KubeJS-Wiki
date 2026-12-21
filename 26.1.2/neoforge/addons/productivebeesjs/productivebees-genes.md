@@ -14,6 +14,12 @@ section: Addons
 
 Create a gene item and inspect its stored purity without spawning a bee.
 
+## Syntax
+
+`ProductiveBees.typeGene('diamond', 75)` Bee ID, purity.
+
+## Example
+
 ```javascript
 // Make a diamond bee type gene with 75 percent purity.
 // Bee ID, purity.

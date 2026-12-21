@@ -12,6 +12,14 @@ examples:
 
 Save the following files before starting Minecraft. Restart after changing startup scripts.
 
+## Syntax
+
+`event.components.outputItemIdWithCount()`
+
+Use a result key with a separate count. The server example compares JSON input, map input and an omitted count.
+
+## Examples
+
 `kubejs/startup_scripts/output-count-field.js`
 
 ```javascript
@@ -28,27 +36,34 @@ StartupEvents.recipeSchemaRegistry(event => {
 ServerEvents.recipes(event => {
 	// Store the output count beside the item ID.
 	event.forEachRecipe({ id: 'minecraft:birch_planks' }, r => {
+		// Load the component value holder.
 		const Holder = Java.loadClass(
 			'dev.latvian.mods.kubejs.recipe.component.RecipeComponentValue'
 		)
+		// Load the Gson parser for reading and writing JSON.
 		const Parser = Java.loadClass('com.google.gson.JsonParser')
+		// Use the output component selected at startup.
 		const c = global.partCount
 		// Store the output count beside the item ID.
 		const h = new Holder(c.key('result'), 0)
+		// Parse a four-plank result.
 		const json = Parser.parseString(
 			'{"result":"minecraft:birch_planks","count":4}'
 		).asJsonObject
 		// Store the output count beside the item ID.
 		c.readFromJson(r, h, json)
 		function output() {
+			// Start each write with an empty JSON object.
 			const out = Parser.parseString('{}').asJsonObject
 			// Store the output count beside the item ID.
 			c.writeToJson(r, h, out)
 			return out.get('result').asString + ':' + out.get('count').asInt
 		}
+		// Record the value read from JSON.
 		const a = output()
 		// Store the output count beside the item ID.
 		c.readFromMap(r, h, { result: 'minecraft:stick', count: 4 })
+		// Record the value read from the stick map.
 		const b = output()
 		// Store the output count beside the item ID.
 		c.readFromMap(r, h, { result: 'minecraft:diamond_hoe' })

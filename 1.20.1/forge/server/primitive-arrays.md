@@ -12,15 +12,25 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/primitive-arrays.js`
 
+## Syntax
+
+`L.ofArray(array)` converts a Java array. The sample also selects `of` overloads by primitive type.
+
+## Example
+
 ```javascript
 // Convert a Java array to a list.
 ServerEvents.loaded(event => {
+	// Load list helpers.
 	const L = Java.loadClass('dev.latvian.mods.kubejs.util.ListJS')
 	function convert(t, v) {
+		// Select the primitive array overload.
 		const a = L['of(' + t + '[])'](v)
 		return a.size() + ':' + a.get(0) + ',' + a.get(1)
 	}
+	// Prepare a tagged integer array.
 	const tag = NBT.toTagCompound({ values: NBT.ia([6, 9]) })
+	// Convert its values to a list.
 	const list = L.ofArray(tag.getIntArray('values'))
 	console.info(
 		'integral ' +

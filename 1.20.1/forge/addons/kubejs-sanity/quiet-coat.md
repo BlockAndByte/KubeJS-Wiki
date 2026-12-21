@@ -14,9 +14,16 @@ Requires [KubeJS Sanity 1.2.0](https://www.curseforge.com/minecraft/mc-mods/kube
 
 `kubejs/startup_scripts/kubejs-sanity_quiet-coat.js`
 
-## What it does
+## Syntax
 
-The client recognized `kubejs:quiet_coat` after startup. This check covers item registration.
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'quiet_coat'` | The registry name for the new entry. |
+| `type` | `'sanity_chestplate'` | Selects the builder type. |
+
+## Example
 
 ```javascript
 // Add the item during startup.
@@ -25,3 +32,7 @@ StartupEvents.registry('item', event => {
 	event.create('quiet_coat', 'sanity_chestplate')
 })
 ```
+
+## What it does
+
+The client recognized `kubejs:quiet_coat` after startup. This check covers item registration.

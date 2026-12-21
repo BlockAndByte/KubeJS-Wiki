@@ -14,9 +14,15 @@ Requires [KubeJS Additions 4.3.4](https://modrinth.com/mod/kubejs-additions/vers
 
 `kubejs/server_scripts/kubejs-additions_travel.js`
 
-## What it does
+## Syntax
 
-The server logs both dimension IDs. A trip through the Nether and back produces two lines with the IDs in opposite order.
+`CommonAddedEvents.playerChangeDimension(callback)`
+
+Runs when `CommonAddedEvents.playerChangeDimension` fires.
+
+The example reads `event.oldLevel` from the callback parameter.
+
+## Example
 
 ```javascript
 // Report the old and new dimensions when a player travels.
@@ -24,3 +30,7 @@ CommonAddedEvents.playerChangeDimension(event => {
 	console.info('Travel ' + event.oldLevel.dimension + ' to ' + event.newLevel.dimension)
 })
 ```
+
+## What it does
+
+The server logs both dimension IDs. A trip through the Nether and back produces two lines with the IDs in opposite order.

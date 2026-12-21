@@ -14,6 +14,12 @@ section: Addons
 
 Use a dedicated test file. Running this example again replaces that file.
 
+## Syntax
+
+`FilesJS.readLastLines(file, count)` returns the requested lines as a list. With a count of one, `.get(0)` reads the final line.
+
+## Example
+
 ```javascript
 // Write two lines after the server loads.
 ServerEvents.loaded(event => {

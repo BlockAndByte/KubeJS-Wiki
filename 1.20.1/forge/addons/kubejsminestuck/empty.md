@@ -14,9 +14,15 @@ Requires [KubeJS Minestuck 3.2.0](https://www.curseforge.com/minecraft/mc-mods/k
 
 `kubejs/server_scripts/kubejsminestuck_empty.js`
 
-## What it does
+## Syntax
 
-`GristSet.EMPTY.isEmpty()` returned true on the integrated server.
+`ServerEvents.loaded(callback)`
+
+Runs when the server finishes loading.
+
+`GristSet.EMPTY.isEmpty()`
+
+## Example
 
 ```javascript
 // Check whether the empty grist set contains any grist.
@@ -24,3 +30,7 @@ ServerEvents.loaded(event => {
 	console.info(GristSet.EMPTY.isEmpty())
 })
 ```
+
+## What it does
+
+`GristSet.EMPTY.isEmpty()` returned true on the integrated server.

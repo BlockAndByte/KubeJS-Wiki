@@ -14,9 +14,11 @@ Requires [CapeJS 1.0.0](https://modrinth.com/mod/capejs/version/MVU7hNMg).
 
 `kubejs/client_scripts/capejs_cape.js`
 
-## What it does
+## Syntax
 
-The test client mapped this UUID to `capejs:textures/capes/orchard.png`. To use your own cape, supply its texture and your player UUID. This tests the mapping only.
+`event.register(playerUuid, capeName)` maps the player to the named cape texture. The example uses a specific test UUID.
+
+## Example
 
 ```javascript
 // Assign a cape when the client registers capes.
@@ -25,3 +27,7 @@ CapeJS.addCapes(event => {
 	event.register('91c526a4-9dfc-4d88-8ade-50ff32368b2e', 'orchard')
 })
 ```
+
+## What it does
+
+The test client mapped this UUID to `capejs:textures/capes/orchard.png`. To use your own cape, supply its texture and your player UUID. This tests the mapping only.

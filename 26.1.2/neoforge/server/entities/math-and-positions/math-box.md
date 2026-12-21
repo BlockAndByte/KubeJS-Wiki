@@ -16,12 +16,22 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`ServerEvents.loaded(callback)`
+
+Runs when the server finishes loading.
+
+`AABB.ofSize(2, 3, 4)` Width, height, depth.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// X, minimum Y, minimum Z, maximum X, maximum Y, maximum Z.
+	// Minimum X, minimum Y, minimum Z, maximum X, maximum Y, maximum Z.
 	const a = AABB.of(0, 0, 0, 2, 3, 4)
-	// Store the of size result in b.
+	// Center this box on the origin.
 	// Width, height, depth.
 	const b = AABB.ofSize(2, 3, 4)
 	// AABB.ofSize: center, width, height, depth. KMath.v3: x, y, z.

@@ -18,6 +18,21 @@ Use `.cookingTime(200)` to set the vanilla raw gold furnace recipe’s duration.
 
 `.time(200)` is the shorter form of `.cookingTime(200)`.
 
+## Syntax
+
+`event.smelting(output, input)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `output` | `'minecraft:gold_ingot'` | The item or stack produced by the recipe. |
+| `input` | `'minecraft:raw_gold'` | The ingredient to process. |
+
+`.xp(1.0)` — Sets the recipe experience value.
+
+`.cookingTime(ticks)` sets the processing time in game ticks. At normal speed, 20 ticks take one second.
+
+## Example
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {

@@ -14,9 +14,16 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/block-id-match.js`
 
+## Syntax
+
+`b.specialEquals(value, flag)` compares the block with another value. The example also tries direct equality with an ID string.
+
+## Example
+
 ```javascript
 // Compare a block with an identifier.
 ServerEvents.loaded(event => {
+	// Select the Overworld.
 	const l = event.server.overworld()
 	// Compare a block with an identifier.
 	const b = l.getBlock(0, 95, 0)
@@ -24,6 +31,7 @@ ServerEvents.loaded(event => {
 	// Compare a block with an identifier.
 	const other = l.getBlock(1, 95, 0)
 	other.set('minecraft:stone')
+	// Build the glowstone identifier.
 	const id = Utils.id('minecraft:glowstone')
 	console.info(
 		'eq ' +

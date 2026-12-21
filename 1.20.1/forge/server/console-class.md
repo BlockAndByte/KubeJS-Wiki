@@ -10,6 +10,16 @@ examples:
 
 Save this in `kubejs/server_scripts/console-class.js`. Start the server.
 
+## Syntax
+
+`ServerEvents.loaded(callback)`
+
+Runs when the server finishes loading.
+
+`log.printClass('net.minecraft.world.InteractionHand')` Inspect the interaction hand class alone.
+
+## Example
+
 ```javascript
 // Inspect classes when the server loads.
 ServerEvents.loaded(event=>{

@@ -14,6 +14,12 @@ section: Addons
 
 Check which entries become CSV rows.
 
+## Syntax
+
+`CsvIO.toString(rows)` receives an array containing a number, an object and a Boolean. Check which entries appear in the output.
+
+## Example
+
 ```javascript
 // Run once on the first player tick after the script loads.
 let skipChecked = false

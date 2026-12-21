@@ -14,9 +14,22 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/command-generate-typings.js`
 
+The timed example needs a connected player when the command runs. You can also run the command directly from in-game chat.
+
+## Syntax
+
+`ClientEvents.tick(callback)`
+
+Runs on each client tick.
+
+`Client.player.connection.sendCommand('kjs ' + s)`
+
+## Example
+
 ```javascript
 // Check the typings command.
 let ticks = 0
+// Send the scheduled command from the connected client.
 ClientEvents.tick(event => {
 	ticks++
 	var cmd = s => Client.player.connection.sendCommand('kjs ' + s)
@@ -30,4 +43,4 @@ The integrated server accepted `/kjs generate_typings`.
 
 ## Issues
 
-The command replied `WIP!`. The client implementation of this command only sends that message.
+> The command replied `WIP!`. The client implementation of this command only sends that message.

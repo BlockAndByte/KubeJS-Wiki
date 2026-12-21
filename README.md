@@ -9,6 +9,7 @@ Find verified KubeJS examples for your Minecraft version and mod loader. Each gu
 | Minecraft | Loader | KubeJS | Example | Addons |
 | --- | --- | --- | --- | --- |
 | [26.1.2](https://blockandbyte.github.io/KubeJS-Wiki/26.1.2/neoforge/) | NeoForge 26.1.2.130 | 8.0.8 and 8.0.9 | [Add a shaped recipe](https://blockandbyte.github.io/KubeJS-Wiki/26.1.2/neoforge/server/recipes/add-recipes/add-shaped-recipe.html) | [NeoForge addons](https://blockandbyte.github.io/KubeJS-Wiki/26.1.2/neoforge/addons/) |
+| [1.21.1](https://blockandbyte.github.io/KubeJS-Wiki/1.21.1/neoforge/) | NeoForge 21.1.268 | 2101.7.2-build.381 | [Add a shaped recipe](https://blockandbyte.github.io/KubeJS-Wiki/1.21.1/neoforge/server/add-shaped.html) | [Built-in recipe viewer integrations](https://blockandbyte.github.io/KubeJS-Wiki/1.21.1/neoforge/client/recipe-viewer-events.html) |
 | [1.20.1](https://blockandbyte.github.io/KubeJS-Wiki/1.20.1/forge/) | Forge 47.4.28 | 2001.6.5-build.26 | [Add a shaped recipe](https://blockandbyte.github.io/KubeJS-Wiki/1.20.1/forge/server/add-shaped.html) | [Forge addons](https://blockandbyte.github.io/KubeJS-Wiki/1.20.1/forge/addons/) |
 
 Use the version picker to switch editions. If the same topic is available, the picker takes you there. Otherwise, it offers the other edition’s home page.
@@ -31,7 +32,7 @@ GitHub Pages builds the site from Markdown with Jekyll and Kramdown’s GitHub F
 
 ### Add an article
 
-1. Start in [`26.1.2/neoforge/`](26.1.2/neoforge/) or [`1.20.1/forge/`](1.20.1/forge/). Use a nearby guide as a template. Reuse the same `topic_id` for the same task across editions. Choose a new ID for a new task.
+1. Start in [`26.1.2/neoforge/`](26.1.2/neoforge/), [`1.21.1/neoforge/`](1.21.1/neoforge/), or [`1.20.1/forge/`](1.20.1/forge/). Use a nearby guide as a template. Reuse the same `topic_id` for the same task across editions. Choose a new ID for a new task.
 2. Describe the verified behavior, show a complete fenced example with the language specified and explain what it does. Include prerequisites and the action that triggers the script. Add **Issues** only for a limitation you reproduced.
 3. Link the guide in the edition’s `_navigation.md` or the addon’s menu under `addons/_menus/`. Submit the Markdown with a short summary of how you verified it. Maintainers regenerate the menus, topic map, records and search data before publication.
 
@@ -95,7 +96,7 @@ The formatting conventions draw on the [KubeJS contribution guide](https://kubej
 
 ## Credits and licensing
 
-See the [NeoForge credits](26.1.2/neoforge/credits.md) and [Forge credits](1.20.1/forge/credits.md) for Minecraft imagery, addon projects and documentation sources. The syntax highlighter is distributed under its [MIT license](assets/prism/LICENSE.txt).
+See the [26.1.2 NeoForge credits](26.1.2/neoforge/credits.md), [1.21.1 NeoForge credits](1.21.1/neoforge/credits.md), and [Forge credits](1.20.1/forge/credits.md) for Minecraft imagery, addon projects and documentation sources. The syntax highlighter is distributed under its [MIT license](assets/prism/LICENSE.txt).
 
 ## Publishing and version checks
 

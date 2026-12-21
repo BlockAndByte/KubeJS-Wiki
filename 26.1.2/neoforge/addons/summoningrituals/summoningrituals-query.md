@@ -14,6 +14,12 @@ section: Addons
 
 Name a log position so a script can look it up. Use this flint and steel example on its own.
 
+## Syntax
+
+`queryableTag(offset, tagId, name)` records a relative position, an allowed block tag and the name used to look up that position.
+
+## Example
+
 ```javascript
 // Name a log position so a script can look it up.
 ServerEvents.recipes(event => {

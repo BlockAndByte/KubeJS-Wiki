@@ -12,9 +12,18 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/painter-draw-mode.js`
 
+## Syntax
+
+`Mode.ALWAYS, Mode.INGAME, Mode.GUI`
+
+Compare the two visibility flags for each screen draw mode.
+
+## Example
+
 ```javascript
 // Choose where Painter draws.
 let t = 0
+// Run the drawing check at the specified client tick.
 ClientEvents.tick(event => {
 	if (++t === 22) {
 		var Props = Java.loadClass(

@@ -18,6 +18,21 @@ related:
 
 Right-click a gray terracotta with your main hand. Use the indicated action on the diamond hoe in the first slot. Read the result in the server log.
 
+## Syntax
+
+Assign a handler to `slot.shiftLeftClicked` for Shift plus left click. Call `click.setHandled()` to stop later handlers for that input.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:gray_terracotta'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+The example reads `event.hand` from the callback parameter.
+
+## Example
+
 ```javascript
 // Match minecraft:gray_terracotta, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:gray_terracotta', event => {

@@ -18,6 +18,16 @@ related:
 
 Core KubeJS can change JEI without KubeJEI. Use this example with JEI installed and REI disabled.
 
+## Syntax
+
+`RecipeViewerEvents.removeCategories(callback)`
+
+Runs when `RecipeViewerEvents.removeCategories` fires.
+
+`event.remove(['minecraft:smelting'])` Hide the furnace category
+
+## Example
+
 ```javascript
 // Change the categories shown by JEI
 RecipeViewerEvents.removeCategories(event => {
@@ -28,4 +38,4 @@ RecipeViewerEvents.removeCategories(event => {
 
 ## What it does
 
-Core KubeJS hides the smelting category while crafting and blasting stay available. It also supports item entries and information pages. In separate checks, Jade, Mod Name Tooltip and REI used a custom mod name. The REI name check does not establish support for recipe filtering.
+With JEI installed, the KubeJS integration hides the smelting category while crafting and blasting stay available. It also supports item entries and information pages. In separate checks, Jade, Mod Name Tooltip and REI used a custom mod name. The REI name check does not establish support for recipe filtering.

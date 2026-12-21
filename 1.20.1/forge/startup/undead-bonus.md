@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/startup_scripts/undead-bonus.js`. Restart the server.
 
+Run one example per registry ID. Other articles reuse this ID with different callbacks.
+
+## Syntax
+
+`.damageBonus(callback)` passes level and target type. The callback doubles the level for undead targets only.
+
+## Example
+
 ```javascript
 // Select the enchantment registry and supply a callback.
 StartupEvents.registry('enchantment', event => {

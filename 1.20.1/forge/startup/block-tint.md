@@ -10,6 +10,18 @@ examples:
 
 Save this in `kubejs/startup_scripts/block-tint.js`. Restart the server.
 
+Use one registration per block ID. Other examples reuse the same ID with different settings.
+
+## Syntax
+
+`event.create(id)`
+
+`id` — The registry name for the new entry.
+
+Builder calls in order — `.model('minecraft:block/oak_leaves')`.
+
+## Example
+
 ```javascript
 // Register two blocks in the block registry.
 StartupEvents.registry('block',event=>{

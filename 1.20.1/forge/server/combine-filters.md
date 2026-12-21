@@ -12,17 +12,28 @@ Look for `combine-filters` in the log.
 
 Save this in `kubejs/server_scripts/combine-filters.js`. Start the server.
 
+## Syntax
+
+`event.countRecipes(filter)`
+
+Combine conditions in one object to require all of them. Pass an array to accept any of its filters. Use `not` to exclude a match.
+
+## Example
+
 ```javascript
 // Combine recipe filters.
 ServerEvents.recipes(event => {
+	// Select only the vanilla diamond hoe.
 	const exact = { id: 'minecraft:diamond_hoe' }
 	console.info(
 		'combine-filters filter ' +
+			// Require both the hoe and diamond input.
 			event.countRecipes({
 				output: 'minecraft:diamond_hoe',
 				input: 'minecraft:diamond'
 			}) +
 			'/' +
+			// Try the same output with gold instead.
 			event.countRecipes({
 				output: 'minecraft:diamond_hoe',
 				input: 'minecraft:gold_ingot'
@@ -30,14 +41,17 @@ ServerEvents.recipes(event => {
 	)
 	console.info(
 		'combine-filters or ' +
+			// Accept either hoe ID.
 			event.countRecipes([{ id: 'minecraft:iron_hoe' }, exact])
 	)
 	console.info(
 		'combine-filters negate ' +
+			// Exclude the diamond hoe from the two IDs.
 			event.countRecipes({ id: /^minecraft:(iron|diamond)_hoe$/, not: exact })
 	)
 	console.info(
 		'combine-filters type ' +
+			// Require the ID, type and namespace together.
 			event.countRecipes({
 				id: 'minecraft:diamond_hoe',
 				type: 'minecraft:crafting_shaped',
@@ -49,4 +63,4 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-An array of two ID filters matched either the iron hoe or the diamond hoe. A single object containing both `output` and `input` required both to match. The diamond hoe matched diamond as input and rejected gold ingots. Adding `not` excluded one of the two hoe IDs. Against the diamond hoe recipe, a diamond hoe ID predicate matched and a diamond axe predicate failed. Their `and()` combination failed, `or()` matched, and negating the axe predicate matched. A RecipeFilterParseEvent object with a parse method received the active server script context while counting a group with no matches. The recipe filter supplied a context that could wrap a shapeless recipe for JavaScript. With this configuration, the shorthand used kubejs:shapeless. Removing the temporary recipe restored the original queue size.
+The diamond input matched the diamond hoe and the gold input failed. The array matched both hoes. Excluding the diamond hoe left only the iron hoe. The last count checks all three conditions on the diamond hoe.

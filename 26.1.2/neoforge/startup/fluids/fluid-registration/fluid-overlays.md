@@ -16,6 +16,21 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+`screenOverlayTexture(path)` takes a path without the texture directory or extension. `blockOverlayTexture(id)` takes a block texture identifier.
+
+`StartupEvents.registry(registry, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `registry` | `'fluid'` | Selects the registry to work with. |
+| `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
+
+`type.screenOverlayTexture('misc/underwater')`
+
+## Example
+
 ```javascript
 // Target the fluid registry and use the callback to register entries.
 StartupEvents.registry('fluid', event => {
@@ -27,7 +42,7 @@ StartupEvents.registry('fluid', event => {
 		// Red, green, blue, alpha.
 		.bucketColor(Color.rgba(12, 34, 56, 255))
 		.translucent()
-		// Red, green, blue, alpha.
+		// Use the state, level, position and tint index to supply an RGBA color.
 		.tintFunction((state, level, pos, index) => Color.rgba(32, 64, 96, 255))
 		.type(type => {
 			type.screenOverlayTexture('misc/underwater')

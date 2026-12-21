@@ -16,26 +16,41 @@ related:
 
 Use a spare, empty barrel and right-click it with your main hand. Read the result in the server log.
 
+## Syntax
+
+`inv.extractItem(index, amount, simulate)` previews removal with `true` and removes items with `false`.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:barrel'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`inv.insertItem(0, Item.of('minecraft:stick', 3), false)` inv.insertItem: index, stack, simulate only. Item.of: item, count.
+
+## Example
+
 ```javascript
 // Match minecraft:barrel, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:barrel', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.
 	const block = event.block
-	// Store the inventory result in inv.
+	// Read the clicked block inventory.
 	const inv = block.inventory
 	if (!inv.empty) return
 	// inv.insertItem: index, stack, simulate only. Item.of: item, count.
 	inv.insertItem(0, Item.of('minecraft:stick', 3), false)
-	// Store the extract item result in before.
+	// Preview removing one stick.
 	// Index, amount, simulate only.
 	const before = inv.extractItem(0, 1, true)
-	// Store the count result in count.
+	// Count items across the inventory.
 	const count = inv.count()
-	// Store the extract item result in removed.
+	// Remove one stick for real.
 	// Index, amount, simulate only.
 	const removed = inv.extractItem(0, 1, false)
-	// Store the count result in after.
+	// Count items across the inventory.
 	const after = inv.count()
 	// Index, amount, simulate only.
 	inv.extractItem(0, 2, false)

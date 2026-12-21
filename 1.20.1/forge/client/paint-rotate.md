@@ -12,10 +12,19 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/paint-rotate.js`
 
+## Syntax
+
+`event.rotateDeg(angle)`
+
+Pass degrees here and radians to `rotateRad`. Opposite quarter turns cancel.
+
+## Example
+
 ```javascript
 // Rotate a drawing.
 let n = 0
 let drawn = false
+// Inspect one HUD frame.
 ClientEvents.paintScreen(event => {
 	if (n < 30 || drawn || event.inventory) return
 	drawn = true
@@ -31,18 +40,23 @@ ClientEvents.paintScreen(event => {
 				event.variables != null
 			].join('/')
 	)
+	// Save the transform.
 	event.push()
 	try {
 		// Rotate a drawing.
 		event.translate(5, 8)
+		// Double the scale.
 		event.scale(2)
 		// Rotate a drawing.
 		event.scale(1, 1.5)
 		console.info('before ' + event.matrix + ' pi ' + Math.PI)
+		// Turn a quarter circle in degrees.
 		event.rotateDeg(90)
 		console.info('after degrees ' + event.matrix)
+		// Undo the turn in radians.
 		event.rotateRad(-1.57079632679)
 		console.info('after radians ' + event.matrix)
+		// Read the resulting matrix.
 		const m = event.matrix
 		console.info(
 			'transform ' +
@@ -54,26 +68,34 @@ ClientEvents.paintScreen(event => {
 				].join('/')
 		)
 	} finally {
+		// Restore the original transform.
 		event.pop()
 	}
+	// Enable blending.
 	event.blend(true)
+	// Choose the solid shader.
 	event.setPositionColorShader()
 	event['beginQuads(boolean)'](false)
 	try {
 		// Rotate a drawing.
 		event.rectangle(5, 5, 0, 12, 12, -65536)
 	} finally {
+		// Close the solid buffer.
 		event.end()
 	}
+	// Choose the textured shader.
 	event.setPositionColorTextureShader()
+	// Bind the diamond hoe texture.
 	event.setShaderTexture('minecraft:textures/item/diamond_hoe.png')
 	event['beginQuads(boolean)'](true)
 	try {
 		// Rotate a drawing.
 		event.rectangle(20, 5, 0, 16, 16, -1, 0, 0, 1, 1)
 	} finally {
+		// Close the textured buffer.
 		event.end()
 	}
+	// Disable blending.
 	event.blend(false)
 	// Rotate a drawing.
 	event.text(Text.of('One'), 5, 25, -1, false)
@@ -83,6 +105,11 @@ ClientEvents.paintScreen(event => {
 		'draw ' +
 			[event.buffer.building(), event.mouseX, event.mouseY].join('/')
 	)
+})
+
+// Advance the counter that enables the HUD check.
+ClientEvents.tick(event => {
+	n++
 })
 ```
 

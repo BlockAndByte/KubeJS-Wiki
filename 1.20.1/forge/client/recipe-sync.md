@@ -12,9 +12,22 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/recipe-sync.js`
 
+This script inspects existing recipes. It assumes the server still has the vanilla diamond pickaxe and birch planks IDs. To reproduce the stage values, use the server examples for [the pickaxe](../server/stage-shaped.md) and [birch planks](../server/stage-shapeless.md).
+
+## Syntax
+
+`ClientEvents.tick(callback)`
+
+Runs on each client tick.
+
+`Client.level.recipeManager.byKey(Utils.id('minecraft:' + name))`
+
+## Example
+
 ```javascript
 // Check which crafting changes reach the client.
 let ticks = 0
+// Wait for 40 ticks with a player and level before inspecting the recipes.
 ClientEvents.tick(event => {
 	if (!Client.player || !Client.level) return
 	ticks++
@@ -40,4 +53,6 @@ ClientEvents.tick(event => {
 
 ## What it does
 
-The client received the mining stage on a shaped pickaxe and the wood stage on shapeless planks. Each recipe retained its ingredient action. The result callbacks were present on the dedicated server and absent from both client copies. Keep result-changing logic on the server. A direct serializer check on a diamond pickaxe and birch planks preserved the stage and one ingredient action on each recipe. The original result callback was absent from both decoded copies.
+On the 40th client tick with a player and level available, the script logs each recipe’s stage, ingredient action count and whether its result callback is missing.
+
+The server used for comparison also supplied one ingredient action and a result callback per recipe. The client retained the stages and actions, but both result callbacks were absent. Keep result-changing logic on the server.

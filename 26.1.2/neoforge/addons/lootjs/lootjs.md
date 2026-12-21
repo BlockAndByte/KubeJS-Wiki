@@ -22,7 +22,7 @@ Use KubeJS on Minecraft 26.1.2 NeoForge. The examples use LootJS 26.1.2-4.0.0.
 - <span id="add-loot-conditionally"></span>[Add loot when a roll contains a diamond hoe](add-loot-when-a-roll-contains-a-diamond-hoe.md)
 - [Check a mob’s Speed effect](lootjs-speed-filter.md)
 - [Check the minimum loot weight and quality](lootjs-weight-floor.md)
-- <span id="check-time-with-a-json-loot-condition"></span><span id="issues"></span>[Check time with a JSON loot condition](check-time-with-a-json-loot-condition.md)
+- <span id="check-time-with-a-json-loot-condition"></span>[Check time with a JSON loot condition](check-time-with-a-json-loot-condition.md)
 - [Choose a loot count format](lootjs-count-inputs.md)
 - <span id="combine-a-weather-check-and-a-loot-condition"></span>[Combine a weather check and a loot condition](combine-a-weather-check-and-a-loot-condition.md)
 - [Convert a loot filter to an item predicate](lootjs-food-predicate.md)
@@ -43,3 +43,9 @@ Use KubeJS on Minecraft 26.1.2 NeoForge. The examples use LootJS 26.1.2-4.0.0.
 - [Set remaining tool durability](lootjs-durability.md)
 - [Smelt iron ore in a loot pool](lootjs-smelt.md)
 - <span id="target-blocks-and-entities"></span>[Target blocks and entities](target-blocks-and-entities.md)
+
+## Issues
+
+> `triggerExplosion()` produced no explosion during a loot roll. The same test detected both explosion events when it triggered an explosion directly through Minecraft.
+>
+> In exact-piece mode, `matchStructure()` can miss a structure when the loot origin has a fractional negative coordinate. The test matched the structure at the integer origin of the block and missed at a fractional negative Y position inside that same block.

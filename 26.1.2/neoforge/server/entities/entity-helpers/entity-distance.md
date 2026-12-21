@@ -18,6 +18,21 @@ related:
 
 Right-click an oak log with your main hand. The example uses an unspawned entity. Read the result in the server log.
 
+## Syntax
+
+`distanceToBlock(pos)` measures to the center of the block. `distanceTo(x, y, z)` measures to the supplied coordinates. The squared forms skip the square root.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:oak_log'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`block.createEntity('minecraft:chicken')` Create the entity used by this example.
+
+## Example
+
 ```javascript
 // Match minecraft:oak_log, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:oak_log', event => {
@@ -28,7 +43,7 @@ BlockEvents.rightClicked('minecraft:oak_log', event => {
 	const mob = block.createEntity('minecraft:chicken')
 	// X, y, z.
 	mob.setPosition(block.x + 3, block.y, block.z + 4)
-	// Store the pos result in pos.
+	// Read the block position.
 	const pos = block.pos
 	console.info(
 		'entity-distance ' +

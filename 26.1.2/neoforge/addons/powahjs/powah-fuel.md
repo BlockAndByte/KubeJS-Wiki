@@ -14,6 +14,12 @@ section: Addons
 
 Look up the configured energy value for lava.
 
+## Syntax
+
+`Powah.getMagmatorFuel(fluidId)` reads the configured fuel energy for a fluid. Use [the heat source lookup](powah-lava.md) for heat instead.
+
+## Example
+
 ```javascript
 // Query fuel data when a player enters the world.
 PlayerEvents.loggedIn(event => {

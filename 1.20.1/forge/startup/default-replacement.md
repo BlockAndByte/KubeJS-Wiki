@@ -12,11 +12,21 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `kubejs/startup_scripts/default-replacement.js`
 
+Use one registration per block ID. Other examples reuse the same ID with different settings.
+
+## Syntax
+
+`ctx.canBeReplaced()` reads the default decision inside the callback. Return that value to preserve it.
+
+## Example
+
 ```javascript
 // The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('block', event => {
 	let first = true
+	// Register the supporting pad.
 	event.create('pad').canBeReplaced(ctx => {
+		// Read its normal replacement decision.
 		const replace = ctx.canBeReplaced()
 		if (first) {
 			first = false
@@ -28,7 +38,9 @@ StartupEvents.registry('block', event => {
 		.create('grate')
 		.waterlogged()
 		.placementState(ctx => {
+			// Identify the placement destination.
 			const pos = ctx.clickedPos
+			// Read the support below it.
 			const base = ctx.clickedBlock.down
 			ctx.waterlogged(true)
 			// Check whether a block is replaceable.

@@ -16,6 +16,16 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`PlayerEvents.loggedOut(callback)`
+
+Runs when `PlayerEvents.loggedOut` fires.
+
+The example reads `event.entity` from the callback parameter.
+
+## Example
+
 ```javascript
 // Run this handler when a player logs out.
 PlayerEvents.loggedOut(event => {

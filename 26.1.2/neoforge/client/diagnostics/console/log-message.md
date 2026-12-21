@@ -18,6 +18,12 @@ related:
 
 Use `console.info()` to write a message from a client script.
 
+## Syntax
+
+`console.info('Hello, World! (Loaded client example script)')`
+
+## Example
+
 ```javascript
 console.info('Hello, World! (Loaded client example script)')
 ```

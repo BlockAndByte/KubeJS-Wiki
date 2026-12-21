@@ -10,7 +10,7 @@ Describe a recipe’s fields and the order of its ingredients so scripts can use
 
 ## Dependencies
 
-For these examples, use KubeJS with The mod that owns the recipe type on Minecraft 26.1.2 NeoForge.
+Install SchemaJS and KubeJS with the mod that provides the recipe type. The inscriber and Matter Cannon examples use Applied Energistics 2. The output chance example uses Ender IO.
 
 ## Guides
 

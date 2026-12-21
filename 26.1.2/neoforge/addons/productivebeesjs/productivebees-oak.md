@@ -14,6 +14,12 @@ section: Addons
 
 This example uses the log axis, game mode and tool to decide when to spawn a bee.
 
+## Syntax
+
+`event.add(id, block, bee)` identifies the rule, source block and bee. `.blockProperty('axis', 'y')` limits it to upright logs.
+
+## Example
+
 ```javascript
 // Spawn one calm diamond bee from an upright oak log.
 ProductiveBeesEvents.registerBlockBreakSpawns(event => {

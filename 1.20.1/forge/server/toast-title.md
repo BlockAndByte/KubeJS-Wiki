@@ -16,9 +16,20 @@ After joining, send `Client.player.sendData('title')` once from a client tick ha
 
 `kubejs/server_scripts/toast-title.js`
 
+The server listener requires a client packet named `title`. Loading this script alone does not send a notification.
+
+## Syntax
+
+`p.notify(title, message)`
+
+Supply the title first and the body second.
+
+## Example
+
 ```javascript
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('title', event => {
+	// Read the player who sent the title request.
 	const p = event.player
 
 	// Send a two-line notification.

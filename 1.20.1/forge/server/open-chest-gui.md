@@ -16,14 +16,25 @@ After joining, send `Client.player.sendData('open')` once from a client tick han
 
 `kubejs/server_scripts/open-chest-gui.js`
 
+Use a fresh test player with an empty inventory. This overwrites slot 4, captures the entire inventory, restores only that slot and later grants and revokes the story root.
+
+## Syntax
+
+`p.openChestGUI(title, rows, callback)` configures the title and row count before passing the menu to the callback.
+
+## Example
+
 ```javascript
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('open', event => {
+	// Identify the sender.
 	const p = event.player
+	// Use the player inventory.
 	const inv = p.getInventory()
 
 	// Choose a slot, then build its stack from the item ID and count.
 	inv.setItem(4, Item.of('minecraft:diamond', 3))
+	// Capture the inventory without automatic restoration.
 	const captured = p.captureInventory(false)
 	console.info(
 		'capture ' + captured.getItem(4).count + '/' + inv.isEmpty()
@@ -45,6 +56,7 @@ NetworkEvents.dataReceived('open', event => {
 NetworkEvents.dataReceived('close', event => event.player.closeMenu())
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('done', event => {
+	// Recheck the player after closing.
 	const p = event.player
 	console.info(
 		'restored ' +
@@ -53,8 +65,10 @@ NetworkEvents.dataReceived('done', event => {
 			p.getInventory().getItem(4).count
 	)
 
+	// Select the story root.
 	const id = 'minecraft:story/root'
 	p.unlockAdvancement(id)
+	// Check completion before revoking.
 	const granted = p.isAdvancementDone(id)
 	p.revokeAdvancement(id)
 	console.info('progress ' + granted + '/' + p.isAdvancementDone(id))

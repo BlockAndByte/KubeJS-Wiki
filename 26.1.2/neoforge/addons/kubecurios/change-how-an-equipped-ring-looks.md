@@ -14,6 +14,12 @@ section: Addons
 
 Use the [ring slot setup](assign-and-validate-the-ring-slot.md) and put this script in `kubejs/startup_scripts/`.
 
+## Syntax
+
+`.armorAppearance(part, asset)` sets the armor layer. `.itemAppearance(anchor, x, y, z, scale)` positions and scales the item relative to the selected body part.
+
+## Example
+
 ```javascript
 // Target the item registry and use the callback to register entries.
 StartupEvents.registry('item', event => {
@@ -29,5 +35,7 @@ StartupEvents.registry('item', event => {
 		.itemAppearance('right_arm', 0, 0.6, 0.3, 0.8)
 })
 ```
+
+## What it does
 
 While the ring is equipped, the player model shows an iron helmet and an emerald at the right arm. The slot’s visibility toggle hides both appearances while keeping the ring equipped.

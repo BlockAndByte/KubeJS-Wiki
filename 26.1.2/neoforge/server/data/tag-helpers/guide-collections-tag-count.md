@@ -16,6 +16,21 @@ related:
 
 Read the result in the server log.
 
+## Syntax
+
+`event.elementIds` lists registry entries, independently of the members of any one tag.
+
+`ServerEvents.tags(registry, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `registry` | `'item'` | Selects the registry to work with. |
+| `callback` | `event => { … }` | Runs when tags for this registry are loaded. |
+
+`event.elementIds.size()`
+
+## Example
+
 ```javascript
 // Apply these tag changes when tags load or reload.
 // Registry, tag callback.

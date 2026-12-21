@@ -12,12 +12,22 @@ examples:
 
 Save the following files before starting Minecraft. Restart after changing startup scripts.
 
+## Syntax
+
+`factory.setValues(r, st, keys, map)`
+
+Pass the recipe, schema type, ordered keys and replacement values. Read the `construct` line.
+
+## Examples
+
 `kubejs/startup_scripts/schema-factory-values.js`
 
 ```javascript
 // Prepare the startup bindings for this example.
 StartupEvents.recipeSchemaRegistry(event => {
+	// Select the namespace for the example.
 	const n = event.namespace('audit')
+	// Create one required name field.
 	const key = event.components.anyString().key('name')
 	// Prepare the startup bindings for this example.
 	n.registerBasic('parts', key)
@@ -30,22 +40,32 @@ StartupEvents.recipeSchemaRegistry(event => {
 ```javascript
 // Read a recipe constructor and change its values.
 ServerEvents.recipes(event => {
+	// Find the registered recipe function.
 	const type = event.getRecipeFunction('audit:parts')
+	// Use the schema type saved at startup.
 	const st = global.auditType
+	// Read its schema.
 	const schema = st.schema
+	// Copy the constructor map so it can be iterated.
 	const copy = new (Java.loadClass('java.util.LinkedHashMap'))(schema.constructors())
 	console.info('map ' + (copy.size() === 1))
+	// Choose the only available constructor.
 	const ctor = copy.values().iterator().next()
+	// Get its ordered keys.
 	const keys = ctor.keys()
+	// Get the factory that builds the recipe.
 	const factory = ctor.factory()
+	// Load the key-to-value map class.
 	const MapType = Java.loadClass(
 		'dev.latvian.mods.kubejs.recipe.component.ComponentValueMap'
 	)
+	// Allocate one entry for the name.
 	const map = new MapType(1)
 	// Read a recipe constructor and change its values.
 	map.put(keys[0], 'oak')
 	// Read a recipe constructor and change its values.
 	const r = factory.create(type, st, keys, map)
+	// Save the name before replacing it.
 	const a = r.get('name')
 	// Read a recipe constructor and change its values.
 	map.put(keys[0], 'birch')
@@ -57,7 +77,9 @@ ServerEvents.recipes(event => {
 				'/'
 			)
 	)
+	// Load the optional value helper.
 	const opt = Java.loadClass('dev.latvian.mods.kubejs.recipe.schema.RecipeOptional')
+	// Create a fixed default named garden.
 	const label = new (Java.loadClass(
 		'dev.latvian.mods.kubejs.recipe.schema.RecipeOptional$Constant'
 	))('garden')
@@ -75,8 +97,8 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-Copy schema.constructors() into a java.util.LinkedHashMap and iterate its values. The one-key constructor returned its schema and key. Its factory created a recipe with the name oak. Calling setValues with a changed map replaced that value with birch. A copy of the vanilla shapeless constructor with the same keys, schema and factory compared equal to the original. Supplying a different factory made the comparison fail.
+The factory used the one-key constructor to create a recipe named `oak`. Reapplying the map after changing its value replaced the name with `birch`.
 
 ## Issues
 
-Calling `schema.constructors().get(1)` directly raised a Java type error. Copy the map before inspecting the entries.
+> Calling `schema.constructors().get(1)` directly raised a Java type error. Copy the map before inspecting the entries.

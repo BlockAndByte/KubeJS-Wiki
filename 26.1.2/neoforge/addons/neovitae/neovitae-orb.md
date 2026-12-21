@@ -14,6 +14,12 @@ section: Addons
 
 Use a minimum tier to test which blood orbs qualify.
 
+## Syntax
+
+Pass the `neovitae:orb_tier` ingredient type and `tier: 2` to `Ingredient.of`. Call `orb.test(stack)` with each orb.
+
+## Example
+
 ```javascript
 // Check two orbs after a player joins.
 PlayerEvents.loggedIn(event => {

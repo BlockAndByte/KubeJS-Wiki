@@ -17,10 +17,16 @@ related:
 
 Read the result in the server log.
 
+## Syntax
+
+`obj.hasTag(id)` checks the block against a tag ID without the `#` prefix. Compare the known tag with a missing one.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the block result in obj.
+	// Look up the oak log block.
 	const obj = Block.getBlock('minecraft:oak_log')
 	console.info(
 		'Check tag membership for an oak log (holder block positive) = ' +
@@ -30,7 +36,7 @@ ServerEvents.loaded(event => {
 
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the block result in obj.
+	// Look up the oak log block.
 	const obj = Block.getBlock('minecraft:oak_log')
 	console.info(
 		'Check tag membership for an oak log (holder block negative) = ' +

@@ -14,6 +14,12 @@ section: Addons
 
 Create a research condition for Alumentum.
 
+## Syntax
+
+`Thaumaturge.gate(entryId)` creates a condition without a stage number.
+
+## Example
+
 ```javascript
 // Create a research condition for Alumentum.
 PlayerEvents.loggedIn(event => {

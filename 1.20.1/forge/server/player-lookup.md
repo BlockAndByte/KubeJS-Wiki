@@ -18,11 +18,18 @@ After joining, send `Client.player.sendData('messages')` once from a client tick
 
 `kubejs/startup_scripts/player-lookup.js`
 
+## Syntax
+
+`server.getPlayer(name)` returns an online player or null. Check the UUID when comparing identities.
+
+## Examples
+
 ```javascript
 // The first argument selects the Forge event class. The function handles matching events.
 ForgeEvents.onEvent(
 	'net.minecraftforge.client.event.ClientChatReceivedEvent$System',
 	event => {
+		// Read the delivered message.
 		const msg = event.message.string
 		if (msg.startsWith('Personal ') || msg.startsWith('Broadcast '))
 			console.info('system ' + msg + '/' + event.isOverlay())
@@ -35,7 +42,9 @@ ForgeEvents.onEvent(
 ```javascript
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('messages', event => {
+	// Select the sender.
 	const p = event.player
+	// Read the active server.
 	const s = p.server
 
 	console.info(

@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/item-modifier.js`. Restart the server.
 
+## Syntax
+
+`.modifyAttribute(attribute, modifierId, amount, operation)` identifies the modifier with a resource ID. The amount here adds three luck.
+
+## Example
+
 ```javascript
 // Choose the item registry and provide its callback.
 StartupEvents.registry('item', event => {

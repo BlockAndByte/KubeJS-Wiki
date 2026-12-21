@@ -14,6 +14,12 @@ section: Addons
 
 Choose whether a loot edit reaches entries inside nested groups.
 
+## Syntax
+
+`group.replaceItem(filter, replacement, recursive)` changes only direct entries when the last argument is false.
+
+## Example
+
 ```javascript
 // Add two loot entries to the bonus chest.
 LootJS.modifiers(event => {

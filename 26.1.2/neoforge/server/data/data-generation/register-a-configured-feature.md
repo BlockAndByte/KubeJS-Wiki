@@ -14,6 +14,19 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`ServerEvents.registry(registry, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `registry` | `'minecraft:worldgen/configured_feature'` | Selects the registry to work with. |
+| `callback` | `event => { … }` | Runs when `ServerEvents.registry` fires. |
+
+`event.createFromJson('kubejs:audit_stone_feature', { type: 'minecraft:simple_block', config: { to_place: { type: 'minecraft:simple_state_provider', state: { Name: 'minecraft:stone' } } } })` ID, recipe data.
+
+## Example
+
 ```javascript
 // Target the minecraft:worldgen/configured_feature registry and use the callback to register entries.
 ServerEvents.registry('minecraft:worldgen/configured_feature', event => {

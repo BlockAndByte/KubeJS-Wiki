@@ -14,6 +14,12 @@ section: Addons
 
 Load the world after saving this script so the aspect can enter the registry.
 
+## Syntax
+
+`ThaumaturgeData.aspect(event, id, definition)` takes the data event, a new aspect ID and a definition containing its tag, color and components.
+
+## Example
+
 ```javascript
 // Generate the aspect definition after the mods supply their data.
 // Phase, generation callback.

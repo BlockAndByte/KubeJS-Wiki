@@ -16,6 +16,18 @@ related:
 
 Reuse the water textures for a new fluid. Restart Minecraft to register it.
 
+## Syntax
+
+`.bucketColor(color)` sets the bucket color. `.tintFunction(callback)` returns the tint for the fluid itself.
+
+`event.create(id)`
+
+`id` — The registry name for the new entry.
+
+Builder calls in order — `.stillTexture('minecraft:block/water_still')`, `.flowingTexture('minecraft:block/water_flow')`.
+
+## Example
+
 ```javascript
 // Register the fluid
 // Target the fluid registry and use the callback to register entries.
@@ -27,7 +39,7 @@ StartupEvents.registry('fluid', event => {
 		// Red, green, blue, alpha.
 		.bucketColor(Color.rgba(255, 128, 0, 255))
 		.translucent()
-		// Red, green, blue, alpha.
+		// Use the state, level, position and tint index to supply an RGBA color.
 		.tintFunction((state, level, pos, index) => Color.rgba(255, 128, 0, 255))
 })
 ```

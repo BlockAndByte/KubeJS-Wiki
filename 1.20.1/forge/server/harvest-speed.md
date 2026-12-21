@@ -14,13 +14,23 @@ Look for `harvest-speed` in the log.
 
 Save this in `kubejs/server_scripts/harvest-speed.js`. Start the server.
 
+The script replaces the Overworld block at (0, 80, 0) with stone. Reserve this position in a disposable world.
+
+## Syntax
+
+`pick.getHarvestSpeed(block)` checks the tool against a block at a specific position.
+
+## Example
+
 ```javascript
 // Read mining speed.
 ServerEvents.loaded(event => {
+	// Select a stick for comparison.
 	const s = Item.of('minecraft:stick')
 	// Read mining speed.
 	const stone = event.server.overworld().getBlock(0, 80, 0)
 	stone.set('minecraft:stone')
+	// Prepare the diamond pickaxe.
 	const pick = Item.of('minecraft:diamond_pickaxe')
 	console.info(
 		'harvest-speed speed ' +

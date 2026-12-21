@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/remove-every-feature.js`. Restart the server.
 
+## Syntax
+
+`event.removeAllFeatures()` removes placed features across all biomes. Use a disposable world.
+
+## Example
+
 ```javascript
 // Handle world generation removals.
 WorldgenEvents.remove(event=>{

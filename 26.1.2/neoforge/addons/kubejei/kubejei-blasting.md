@@ -14,6 +14,16 @@ section: Addons
 
 Use KubeJEI to hide the recipes shown for a blast furnace.
 
+## Syntax
+
+`KubeJEIEvents.denyRecipe(callback)`
+
+Runs when `KubeJEIEvents.denyRecipe` fires.
+
+`event.denyAllInCategory(types.BLASTING.getUid())` Skip every recipe in the blasting category
+
+## Example
+
 ```javascript
 // Get the recipe types that JEI uses
 const types = Java.loadClass('mezz.jei.api.constants.RecipeTypes')

@@ -12,6 +12,19 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/use-item.js`
 
+## Syntax
+
+`ItemEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:apple'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `ItemEvents.rightClicked` fires. |
+
+The example reads `event.item` from the callback parameter.
+
+## Example
+
 ```javascript
 // The first argument selects the item. The function handles matching events.
 ItemEvents.rightClicked('minecraft:apple', event =>

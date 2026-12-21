@@ -18,6 +18,19 @@ related:
 
 Save this script before starting the world. Read the server log when a cow dies.
 
+## Syntax
+
+`EntityEvents.death(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:cow'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `EntityEvents.death` fires. |
+
+`event.entity.type.toString()`
+
+## Example
+
 ```javascript
 // Handle EntityEvents.death with the callback below.
 // Filter, event handler.

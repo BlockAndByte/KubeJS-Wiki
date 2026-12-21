@@ -16,10 +16,20 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`ServerEvents.loaded(callback)`
+
+Runs when the server finishes loading.
+
+`undead.contains('minecraft:chicken')`
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the values result in undead.
+	// List the entity types in the undead tag.
 	const undead = Registry.of('minecraft:entity_type').getValues('#minecraft:undead')
 	console.info(
 		'entity-undead ' +

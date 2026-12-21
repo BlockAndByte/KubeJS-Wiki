@@ -14,6 +14,12 @@ section: Addons
 
 Build an Alumentum condition for stage one.
 
+## Syntax
+
+`Thaumaturge.gate(entryId, stage)` specifies the research entry and stage to require.
+
+## Example
+
 ```javascript
 // Build an Alumentum condition for stage one.
 PlayerEvents.loggedIn(event => {

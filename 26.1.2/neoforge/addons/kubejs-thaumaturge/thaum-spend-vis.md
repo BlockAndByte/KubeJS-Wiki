@@ -14,6 +14,12 @@ section: Addons
 
 Read the balance after two withdrawals.
 
+## Syntax
+
+`WandVis.setVis(stack, aspectId, amount)` sets the initial charge. Use a negative delta in `WandVis.addVis(stack, aspectId, delta)` to spend it.
+
+## Example
+
 ```javascript
 // Read the balance after two withdrawals.
 PlayerEvents.loggedIn(event => {

@@ -13,6 +13,21 @@ related:
 
 **Folder** [`kubejs/client_scripts/`](../../index.md)
 
+## Syntax
+
+Inside `ClientEvents.lang`, use `add(key, text)` for a single entry or `addAll(entries)` for a group. Both forms also accept a namespace before the other arguments.
+
+`ClientEvents.lang(locale, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `locale` | `'en_us'` | The language code to update. |
+| `callback` | `event => { … }` | Runs when `ClientEvents.lang` fires. |
+
+`event.add('example.single', 'Single')` Translation key, displayed text.
+
+## Example
+
 ```javascript
 // Handle ClientEvents.lang with the callback below.
 // Lang code, text.

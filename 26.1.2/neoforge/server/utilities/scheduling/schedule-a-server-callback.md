@@ -16,6 +16,12 @@ related:
 
 Use `setTimeout(callback, delay)` to run a callback once. The delay `2t` is two game ticks. The returned handle can be passed to `clearTimeout()`.
 
+## Syntax
+
+`setTimeout(callback, delay)` runs the callback once. The string `2t` means two game ticks.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
@@ -28,4 +34,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-Writes a server persistent-data marker after two ticks. A cancelled timer leaves its marker unset.
+Writes a server persistent-data marker after two ticks.

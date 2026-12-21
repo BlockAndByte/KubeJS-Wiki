@@ -14,6 +14,12 @@ section: Addons
 
 Read a decimal fraction and an exponent.
 
+## Syntax
+
+`CsvIO.parse(text).get(0)` reads the first data row. Compare the decimal `.25` with the scientific notation `2E-3`.
+
+## Example
+
 ```javascript
 // Run once on the first player tick after the script loads.
 let notationChecked = false

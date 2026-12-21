@@ -14,6 +14,12 @@ section: Addons
 
 Request a scan when a player right-clicks with a diamond.
 
+## Syntax
+
+In the diamond right-click callback, pass the player and held stack to `Scanning.scan(player, item)`.
+
+## Example
+
 ```javascript
 // Handle right-clicks with a diamond on the server.
 // Match the held item (minecraft:diamond), then run the callback on right-click.

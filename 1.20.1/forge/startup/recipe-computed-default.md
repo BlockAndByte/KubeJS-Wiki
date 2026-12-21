@@ -12,11 +12,22 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `kubejs/startup_scripts/recipe-computed-default.js`
 
+## Syntax
+
+`key['optional(dev.latvian.mods.kubejs.recipe.schema.RecipeOptional)'](callback)`
+
+The callback builds the default from the recipe type. The script registers the schema. The values below come from initializing that schema.
+
+## Example
+
 ```javascript
 // Compute an optional recipe value.
 StartupEvents.recipeSchemaRegistry(event => {
+	// Access the recipe component factories.
 	const c = event.components
+	// Require the name field.
 	const a = c.anyString().key('name')
+	// Compute the group name from the recipe type path.
 	const b = c
 		.anyString()
 		.key('computed')
@@ -24,12 +35,15 @@ StartupEvents.recipeSchemaRegistry(event => {
 			t => 'group_' + t.id.path
 		)
 		.alwaysWrite()
+	// Use tools as the fixed default.
 	const fixed = c
 		.anyString()
 		.key('constant')
 		['optional(java.lang.Object)']('tools')
 		.alwaysWrite()
+	// Leave the final optional field without a value.
 	const d = c.anyString().key('other').defaultOptional()
+	// Register the defaults example in its own namespace.
 	const n = event.namespace('audit')
 	// Compute an optional recipe value.
 	n.registerBasic('defaults', a, b, fixed, d)

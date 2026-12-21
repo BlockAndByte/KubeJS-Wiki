@@ -12,9 +12,16 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/menu-dispatch.js`
 
+## Syntax
+
+`slot.clicked(type, button, callback, autoHandle)` registers one handler. The script dispatches test clicks directly.
+
+## Example
+
 ```javascript
 // Control chest menu click order.
 ServerEvents.loaded(event => {
+	// Load the chest menu class.
 	const Menu = Java.loadClass('dev.latvian.mods.kubejs.gui.chest.ChestMenuData')
 	// Control chest menu click order.
 	const menu = new Menu(null, Text.of('Dispatch'), 1)
@@ -65,6 +72,7 @@ ServerEvents.loaded(event => {
 	menu.handleClick(-1, 'pickup', 0)
 	// Control chest menu click order.
 	menu.handleClick(menu.slots.length, 'pickup', 0)
+	// Count callbacks outside the menu.
 	const outside = calls.length
 	// Control chest menu click order.
 	menu.handleClick(0, 'pickup', 0)
@@ -74,6 +82,7 @@ ServerEvents.loaded(event => {
 	menu.handleClick(0, 'quick_move', 0)
 	// Control chest menu click order.
 	menu.handleClick(1, 'pickup', 0)
+	// Inspect registration order.
 	const handlers = slot.clickHandlers
 	console.info(
 		'order ' +

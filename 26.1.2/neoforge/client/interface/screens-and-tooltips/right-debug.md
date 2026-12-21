@@ -15,6 +15,16 @@ related:
 
 **Folder** [`kubejs/client_scripts/`](../../index.md)
 
+## Syntax
+
+`ClientEvents.rightDebugInfo(callback)`
+
+Runs when `ClientEvents.rightDebugInfo` fires.
+
+`event.lines.add('Example right')`
+
+## Example
+
 ```javascript
 // Handle ClientEvents.rightDebugInfo with the callback below.
 ClientEvents.rightDebugInfo(event => {

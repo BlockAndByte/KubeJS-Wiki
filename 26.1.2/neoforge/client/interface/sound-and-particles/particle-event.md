@@ -14,6 +14,16 @@ related:
 
 **Folder** [`kubejs/client_scripts/`](../../index.md)
 
+## Syntax
+
+`ClientEvents.particleProviderRegistry(callback)`
+
+Runs when `ClientEvents.particleProviderRegistry` fires.
+
+The example reads `event.register` from the callback parameter.
+
+## Example
+
 ```javascript
 // Handle ClientEvents.particleProviderRegistry with the callback below.
 ClientEvents.particleProviderRegistry(event =>

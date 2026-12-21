@@ -12,6 +12,19 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/crafted.js`
 
+## Syntax
+
+`ItemEvents.crafted(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:flint_and_steel'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `ItemEvents.crafted` fires. |
+
+The example reads `event.item` from the callback parameter.
+
+## Example
+
 ```javascript
 // The first argument selects the item. The function handles matching events.
 ItemEvents.crafted('minecraft:flint_and_steel', event =>
@@ -21,4 +34,4 @@ ItemEvents.crafted('minecraft:flint_and_steel', event =>
 
 ## What it does
 
-Filter `ItemEvents.crafted` by `minecraft:flint_and_steel`. Moving the output from a crafting menu to the inventory delivered one item and exposed its ID through `event.item.id`. The event kept the result separate from the inventory. A constructed event reported a diamond hoe as its result and read an apple from slot 2 of the supplied container.
+Taking the flint and steel from the crafting menu moved one item to the inventory and logged `crafted minecraft:flint_and_steel`.

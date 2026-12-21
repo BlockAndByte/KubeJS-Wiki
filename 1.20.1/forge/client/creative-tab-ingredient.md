@@ -12,9 +12,20 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/creative-tab-ingredient.js`
 
+Join a world promptly. The example needs a loaded level on client tick 40.
+
+## Syntax
+
+`IngredientHelper.creativeTab(tab)`
+
+Pass the populated creative tab. Compare `test(stack)` with the IDs in `itemIds`.
+
+## Example
+
 ```javascript
 // Match items from a creative tab.
 let ticks = 0
+// Build the tab on tick 40 and check its items.
 ClientEvents.tick(event => {
 	ticks++
 	if (ticks === 40) {

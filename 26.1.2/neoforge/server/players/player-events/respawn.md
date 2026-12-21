@@ -16,6 +16,12 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+Read `event.endConquered` inside `PlayerEvents.respawned`. The example logs the flag alongside the respawning player’s name.
+
+## Example
+
 ```javascript
 // Handle PlayerEvents.respawned with the callback below.
 PlayerEvents.respawned(event => {

@@ -14,6 +14,16 @@ Save the following files before starting Minecraft. Restart after changing start
 
 `kubejs/startup_scripts/identify-self.js`
 
+This shared example includes a separate startup sound listener. The client sends `signal` before the keyboard check. It requires a loaded player.
+
+## Syntax
+
+`Client.player.isSelf()`
+
+Read the first value in `local` to check the local player.
+
+## Examples
+
 ```javascript
 // The first argument selects the Forge event class. The function handles matching events.
 ForgeEvents.onEvent('net.minecraftforge.event.PlayLevelSoundEvent$AtPosition', event => {
@@ -34,6 +44,7 @@ ForgeEvents.onEvent('net.minecraftforge.event.PlayLevelSoundEvent$AtPosition', e
 ```javascript
 // Identify the local player.
 let ticks = 0
+// Send a packet on tick 30 and read the local player on tick 50.
 ClientEvents.tick(event => {
 	ticks++
 	if (ticks === 30) Client.player.sendData('signal')

@@ -14,9 +14,11 @@ Requires [MoreEventsJS 1.1.0](https://www.curseforge.com/minecraft/mc-mods/moree
 
 `kubejs/server_scripts/moreeventsjs_item.js`
 
-## What it does
+## Syntax
 
-The server gives an apple entity the name Orchard after ten ticks. A stick dropped at the same time kept its name.
+`ItemEntityEvents.tick(callback)` checks each dropped item. Set `customName` only when the stack is an apple and the entity age is exactly 10 ticks.
+
+## Example
 
 ```javascript
 // Give dropped apples a name once they have been on the ground for ten ticks.
@@ -28,3 +30,7 @@ ItemEntityEvents.tick(event => {
 	}
 })
 ```
+
+## What it does
+
+The server gives an apple entity the name Orchard after ten ticks. A stick dropped at the same time kept its name.

@@ -12,6 +12,12 @@ Requires Roughly Enough Items 12.1.785 and Cloth Config 11.1.165. Disable JEI an
 
 Save this in `kubejs/client_scripts/rei-information.js`. Restart Minecraft.
 
+## Syntax
+
+`event.addItem(item, title, lines)` gives the item an information display with a title and a list of text lines.
+
+## Example
+
 ```javascript
 // Register a description for REI.
 REIEvents.information(event => {

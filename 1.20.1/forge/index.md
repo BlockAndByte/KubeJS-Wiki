@@ -5,7 +5,7 @@ kind: directory
 directory: true
 ---
 
-This edition covers core KubeJS and its built-in integrations with Game Stages, JEI and REI on Forge 47.4.28. Each guide describes a result checked on Minecraft 1.20.1.
+Choose a task for Minecraft 1.20.1 on Forge 47.4.28. The integration guides cover support built into KubeJS for Game Stages, JEI and REI. JEI and REI were checked separately. Enable one recipe viewer at a time to reproduce the examples. For extensions installed separately, browse the [addon directory](addons/index.md).
 
 - [**Craft and change recipes** *Crafting · Recipe serializers · Taking results · Finding recipes · Cooking · Workstations · Crafting remainders · Ingredients*](tasks/craft-and-change-recipes.md)
 - [**Change items and blocks** *Items · Blocks · Item movement · Using items · Item stacks · Fluid stacks · Equipment · Container inventories · Registries*](tasks/change-items-and-blocks.md)

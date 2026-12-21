@@ -14,9 +14,24 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/command-packmode.js`
 
+This changes the saved pack mode to `orchard`. Record the previous value before testing.
+
+The timed example needs a connected player when the command runs. You can also run the command directly from in-game chat.
+
+## Syntax
+
+`ClientEvents.tick(callback)`
+
+Runs on each client tick.
+
+`Client.player.connection.sendCommand('kjs ' + s)`
+
+## Example
+
 ```javascript
 // Read or change the pack mode.
 let ticks = 0
+// Send the scheduled command from the connected client.
 ClientEvents.tick(event => {
 	ticks++
 	var cmd = s => Client.player.connection.sendCommand('kjs ' + s)

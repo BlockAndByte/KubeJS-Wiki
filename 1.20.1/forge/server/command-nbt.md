@@ -12,11 +12,22 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/command-nbt.js`
 
+This script registers five commands. Use `/probevectors` for vectors, `/proberange` for ranges and positions, `/probedata` for NBT, `/probecomponent` for a text component and `/probemessage` for a message.
+
+## Syntax
+
+`A.NBT_PATH` selects a path inside a compound. Supply the compound, a tag and the path in that order.
+
+## Example
+
 ```javascript
 // Read an NBT path in a command.
 ServerEvents.commandRegistry(event => {
+	// Get the command builders.
 	const C = event.commands
+	// Get argument parsers.
 	const A = event.arguments
+	// Compare vector arguments.
 	event.register(
 		C.literal('probevectors').then(
 			// Read an NBT path in a command.
@@ -57,6 +68,7 @@ ServerEvents.commandRegistry(event => {
 			)
 		)
 	)
+	// Parse ranges and positions.
 	event.register(
 		C.literal('proberange').then(
 			// Read an NBT path in a command.
@@ -93,6 +105,7 @@ ServerEvents.commandRegistry(event => {
 			)
 		)
 	)
+	// Read compound, tag and path values.
 	event.register(
 		C.literal('probedata').then(
 			// Read an NBT path in a command.
@@ -119,6 +132,7 @@ ServerEvents.commandRegistry(event => {
 			)
 		)
 	)
+	// Parse a text component.
 	event.register(
 		C.literal('probecomponent').then(
 			// Read an NBT path in a command.
@@ -132,6 +146,7 @@ ServerEvents.commandRegistry(event => {
 			})
 		)
 	)
+	// Read a message.
 	event.register(
 		C.literal('probemessage').then(
 			// Read an NBT path in a command.

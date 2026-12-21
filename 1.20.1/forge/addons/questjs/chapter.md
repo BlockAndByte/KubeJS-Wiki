@@ -14,9 +14,13 @@ Requires [FTB Quests KubeJS Events 2.1.2](https://www.curseforge.com/minecraft/m
 
 `kubejs/client_scripts/questjs_chapter.js`
 
-## What it does
+## Syntax
 
-Opening a chapter through the FTB Quests screen writes a message to the client log.
+`FTBQuestsKubeJSEvents.openChapter(callback)`
+
+Runs when `FTBQuestsKubeJSEvents.openChapter` fires.
+
+## Example
 
 ```javascript
 // Report when a player opens a quest chapter.
@@ -24,3 +28,7 @@ FTBQuestsKubeJSEvents.openChapter(event => {
 	console.info('Quest chapter opened')
 })
 ```
+
+## What it does
+
+Opening a chapter through the FTB Quests screen writes a message to the client log.

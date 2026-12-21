@@ -15,13 +15,19 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`effects.isActive(id)` checks whether the entity currently has the named effect.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the entity used by this example.
 	// X, y, z.
 	const mob = event.server.overworld().getBlock(0, 0, 0).createEntity('minecraft:chicken')
-	// Load the EntityPotionEffectsJS Java class.
+	// Create the effect helper for this chicken.
 	const effects = new (Java.loadClass('dev.latvian.mods.kubejs.entity.EntityPotionEffectsJS'))(
 		mob
 	)

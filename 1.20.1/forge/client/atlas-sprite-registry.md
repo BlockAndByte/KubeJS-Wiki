@@ -14,6 +14,19 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/atlas-sprite-registry.js`
 
+**Compatibility check only.** The Forge build tested here did not dispatch this event.
+
+## Syntax
+
+`ClientEvents.atlasSpriteRegistry(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:textures/atlas/blocks.png'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `ClientEvents.atlasSpriteRegistry` fires. |
+
+## Example
+
 ```javascript
 // Check block atlas support.
 let atlas = 0
@@ -27,4 +40,4 @@ The Forge client created the block atlas during resource loading. When called on
 
 ## Issues
 
-The listener for `minecraft:textures/atlas/blocks.png` received zero callbacks. The [Forge handler in this release](https://github.com/kube-mods/kubejs/blob/ba142541dcc1d230383f4a55e38dd92ff10d1029/forge/src/main/java/dev/latvian/mods/kubejs/forge/KubeJSForgeClient.java#L79-L82) has the dispatch code commented out. Do not depend on this event for sprite registration on this build.
+> The listener for `minecraft:textures/atlas/blocks.png` received zero callbacks. The [Forge handler in this release](https://github.com/kube-mods/kubejs/blob/ba142541dcc1d230383f4a55e38dd92ff10d1029/forge/src/main/java/dev/latvian/mods/kubejs/forge/KubeJSForgeClient.java#L79-L82) has the dispatch code commented out. Do not depend on this event for sprite registration on this build.

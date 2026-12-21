@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/startup_scripts/biome-spawn-filter.js`. Restart the server.
 
+## Syntax
+
+`WorldgenEvents.add(callback)`
+
+Runs when `WorldgenEvents.add` fires.
+
+## Example
+
 ```javascript
 // Add a biome spawn rule at startup.
 WorldgenEvents.add(event=>{

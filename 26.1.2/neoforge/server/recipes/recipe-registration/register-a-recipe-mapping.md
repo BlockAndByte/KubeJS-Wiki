@@ -13,6 +13,18 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`event.register(alias, type)` associates the new name with an existing recipe type. The example adds a new ID alongside vanilla glass smelting.
+
+`ServerEvents.recipeMappingRegistry(callback)`
+
+Runs when `ServerEvents.recipeMappingRegistry` fires.
+
+`event.register('kubejs:audit_smelting', 'minecraft:smelting')` Alias, recipe type ID.
+
+## Example
+
 ```javascript
 // Handle ServerEvents.recipeMappingRegistry with the callback below.
 ServerEvents.recipeMappingRegistry(event => {

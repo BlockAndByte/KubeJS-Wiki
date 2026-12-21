@@ -14,9 +14,13 @@ Requires [EventJS 1.4.0](https://modrinth.com/mod/eventjs/version/oKpBaHUI).
 
 `kubejs/server_scripts/eventjs_genericpriority.js`
 
-## What it does
+## Syntax
 
-The high-priority listener logged the pig during capability attachment. Summoning a pig and a cow produced exactly one pig message with the server-side check. This confirms delivery at the selected priority. Relative ordering was not measured.
+`NativeEvents.onGenericEvent(EntityType3, Priority3.HIGH, false, EventClass3, event => { … })`
+
+`event.object.level.isClientSide()` Restrict the check to the server copy of each pig.
+
+## Example
 
 ```javascript
 // Limit the capability event to entities.
@@ -33,3 +37,7 @@ NativeEvents.onGenericEvent(EntityType3, Priority3.HIGH, false, EventClass3, eve
 	}
 })
 ```
+
+## What it does
+
+The high-priority listener logged the pig during capability attachment. Summoning a pig and a cow produced exactly one pig message with the server-side check. This confirms delivery at the selected priority. Relative ordering was not measured.

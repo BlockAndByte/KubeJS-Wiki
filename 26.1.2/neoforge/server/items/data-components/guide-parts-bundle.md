@@ -18,6 +18,19 @@ related:
 
 Read the result in the server log. Changes apply only to the temporary stack. Changes apply only to the temporary stack.
 
+## Syntax
+
+Compare the count in the first stack with the size of the bundle’s stack list. Two sticks in a single stack occupy one entry.
+
+`Item.of(item, properties)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `'minecraft:bundle'` | The item ID or stack to use. |
+| `properties` | `{ 'minecraft:bundle_contents': [{ id: 'minecraft:stick', count: 2 }] }` | The values to apply to this stack. |
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {

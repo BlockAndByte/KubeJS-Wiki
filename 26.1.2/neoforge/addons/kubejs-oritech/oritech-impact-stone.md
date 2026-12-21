@@ -16,6 +16,12 @@ section: Addons
 
 Absorb the particle while keeping its item.
 
+## Syntax
+
+`OritechEvents.particleImpact(target, callback)` selects the block that triggers the handler. `event.absorb()` absorbs the particle and keeps the active item.
+
+## Example
+
 ```javascript
 // Absorb the particle while keeping its item.
 // ID, impact handler.

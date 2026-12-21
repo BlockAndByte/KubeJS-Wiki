@@ -14,6 +14,12 @@ section: Addons
 
 Read the original recipe data without changing the recipe.
 
+## Syntax
+
+Read `recipe.json` from `event.originalRecipes`. Check `data.has('circumstance')` before using the transform schema.
+
+## Example
+
 ```javascript
 // Inspect the recipe before any script replacements.
 ServerEvents.recipes(event => {

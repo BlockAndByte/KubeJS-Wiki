@@ -14,9 +14,13 @@ Requires [PonderJS 1.20.1-2.1.0+forge](https://modrinth.com/mod/ponder-kjs/versi
 
 `kubejs/client_scripts/ponder-kjs_scenes.js`
 
-## What it does
+## Syntax
 
-When the client collects Ponder scenes, the callback sets `global.ponderReady` to true.
+`Ponder.registry(callback)`
+
+Runs when `Ponder.registry` fires.
+
+## Example
 
 ```javascript
 // Record when Ponder collects scenes.
@@ -24,3 +28,7 @@ Ponder.registry(event => {
 	global.ponderReady = true
 })
 ```
+
+## What it does
+
+When the client collects Ponder scenes, the callback sets `global.ponderReady` to true.

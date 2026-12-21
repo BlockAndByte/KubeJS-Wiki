@@ -18,6 +18,12 @@ related:
 
 Read the server log during command registration.
 
+## Syntax
+
+In `ServerEvents.commandRegistry(callback)`, `event.commands` supplies the builder methods used to construct a command tree.
+
+## Example
+
 ```javascript
 // Handle ServerEvents.commandRegistry with the callback below.
 ServerEvents.commandRegistry(event => {

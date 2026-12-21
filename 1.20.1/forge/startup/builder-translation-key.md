@@ -12,11 +12,20 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `kubejs/startup_scripts/builder-translation-key.js`
 
+## Syntax
+
+`gem.translationKey(key)` overrides the generated key. Read `builderTranslationKey` to compare it with the lamp’s default.
+
+## Example
+
 ```javascript
 // The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('item', event => {
+	// Register a lamp with a styled name.
 	const lamp = event.create('lamp').formattedDisplayName(Text.gold('Brass Lamp'))
+	// Set a separate name on the lantern.
 	event.create('lantern').formattedDisplayName().displayName('Old Lantern')
+	// Override the translation key of the gem.
 	const gem = event.create('gem').translationKey('custom.audit.gem')
 	console.info(
 		'keys ' +

@@ -13,6 +13,19 @@ section: Server scripts
 
 Use `Java.loadClass()` for the NeoForge event type and `NativeEvents.onEvent()` to subscribe.
 
+## Syntax
+
+`NativeEvents.onEvent(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `$Smelted` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `NativeEvents.onEvent` fires. |
+
+`event.entity.addTag('smelted_an_item')` Adds this scoreboard tag to the entity.
+
+## Example
+
 ```javascript
 // Load the PlayerEvent$ItemSmeltedEvent Java class.
 const $Smelted = Java.loadClass(

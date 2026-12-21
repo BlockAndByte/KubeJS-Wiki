@@ -12,6 +12,12 @@ section: Addons
 
 **Folder** [`kubejs/server_scripts/`](../../server/index.md)
 
+## Syntax
+
+`addBlockModifier(id)` and `addEntityModifier(id)` select a block and an entity by ID. `addTableModifier(LootType.BLOCK)` starts with all block tables before `matchBlock` selects stone.
+
+## Example
+
 ```javascript
 LootJS.modifiers(event => {
 	// Configure a modifier for matching block loot.
@@ -22,5 +28,7 @@ LootJS.modifiers(event => {
 	event.addEntityModifier('minecraft:pig').addLoot('minecraft:feather')
 })
 ```
+
+## What it does
 
 Stone loot gains a torch and a stick. Pig loot gains a feather. Dirt and cow loot serve as controls and receive none of the additions for the other targets.

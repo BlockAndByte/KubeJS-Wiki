@@ -16,6 +16,18 @@ related:
 
 `event.containsRecipe(filter)` returns a boolean for the supplied filter.
 
+## Syntax
+
+`event.containsRecipe(filter)` returns a Boolean. Use it when you only need to know whether a match exists.
+
+`ServerEvents.recipes(callback)`
+
+Runs while recipes are being built.
+
+`event.containsRecipe({ id: 'minecraft:glass' })`
+
+## Example
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {

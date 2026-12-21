@@ -12,6 +12,14 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/smithing-trim-function.js`
 
+## Syntax
+
+`event.smithingTrim`
+
+Compare the helper with `event.recipes.minecraft.smithing_trim`. The script checks the function without adding a recipe.
+
+## Example
+
 ```javascript
 // Find the smithing trim function.
 ServerEvents.recipes(event => {

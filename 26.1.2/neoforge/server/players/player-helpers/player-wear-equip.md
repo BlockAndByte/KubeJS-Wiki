@@ -18,6 +18,21 @@ related:
 
 Right-click a yellow concrete with your main hand. Read the result in the server log.
 
+## Syntax
+
+In Survival, leave the helmet slot empty. `player.damageEquipment(slot, amount)` applies wear to the named equipment slot.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:yellow_concrete'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`event.hand.name()`
+
+## Example
+
 ```javascript
 // Match minecraft:yellow_concrete, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:yellow_concrete', event => {

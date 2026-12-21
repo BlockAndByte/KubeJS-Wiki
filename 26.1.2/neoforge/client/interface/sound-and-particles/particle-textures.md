@@ -15,6 +15,19 @@ related:
 
 **Folder** [`kubejs/client_scripts/`](../../index.md)
 
+## Syntax
+
+`particle.texture(id)` first selects the flame. `particle.textures(ids)` then replaces that selection with the heart texture.
+
+`ClientEvents.generateAssets(stage, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stage` | `'after_mods'` | Selects the generation stage. |
+| `callback` | `event => { … }` | Runs when `ClientEvents.generateAssets` fires. |
+
+## Example
+
 ```javascript
 // Handle ClientEvents.generateAssets with the callback below.
 // Phase, generation callback.

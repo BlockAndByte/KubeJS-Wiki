@@ -19,6 +19,25 @@ related:
 
 Save the registration in the startup folder. Restart Minecraft after saving both scripts if you use the optional check below.
 
+## Syntax
+
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_traits_wood'` | The registry name for the new entry. |
+| `type` | `'door'` | Selects the builder type. |
+
+Builder calls in order — `.wooden()`.
+
+`ServerEvents.loaded(callback)`
+
+Runs when the server finishes loading.
+
+`block.type()`
+
+## Examples
+
 ```javascript
 // Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {
@@ -36,13 +55,13 @@ ServerEvents.loaded(event => {
 	try {
 		// Store the identifier for reuse below.
 		const id = 'kubejs:block_traits_wood'
-		// Store the overworld result in level.
+		// Use the Overworld for the state checks.
 		const level = event.server.overworld()
-		// Read pos for use below.
+		// Use the world origin as the sample position.
 		const pos = BlockPos.ZERO
-		// Store the block result in block.
+		// Look up the block registered at startup.
 		const block = Block.getBlock(id)
-		// Store the default block state result in state.
+		// Read the default state without placing the block.
 		const state = block.defaultBlockState()
 		console.info('block-traits-wood ' + block.type().name())
 	} catch (e) {

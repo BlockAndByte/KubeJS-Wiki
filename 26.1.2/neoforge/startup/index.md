@@ -10,7 +10,7 @@ directory: true
 
 Put these scripts in `kubejs/startup_scripts/` inside your Minecraft instance.
 
-Registers or modifies content during startup. The verified examples create an item and a ticking block entity.
+Use startup scripts to register or modify content such as items and blocks. Restart the game after editing these scripts.
 
 ## Articles
 

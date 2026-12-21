@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/startup_scripts/potion.js`. Restart the server.
 
+## Syntax
+
+`event.create(id)`
+
+`id` — The registry name for the new entry.
+
+## Example
+
 ```javascript
 // Select the potion registry and supply a builder callback.
 StartupEvents.registry('potion', event => {

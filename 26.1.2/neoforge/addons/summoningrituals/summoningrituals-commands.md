@@ -14,6 +14,12 @@ section: Addons
 
 Give the summoner a diamond hoe in addition to the crafted item. Use this flint and steel example on its own.
 
+## Syntax
+
+`.commands(commands, descriptions, requiresPlayer)` supplies a list of commands, their descriptions and a flag requiring a player. The command targets the summoner with `@s`.
+
+## Example
+
 ```javascript
 // Give the summoner a diamond hoe in addition to the crafted item.
 ServerEvents.recipes(event => {

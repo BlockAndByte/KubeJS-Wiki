@@ -12,9 +12,16 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/generator-block-model.js`
 
+## Syntax
+
+`g.blockModel(id, callback)` writes the block model. Here it inherits from the stone model.
+
+## Example
+
 ```javascript
 // Generate a block model.
 ClientEvents.highPriorityAssets(event => {
+	// Get the resource generator for this event.
 	const g = event.generator
 	// Generate a block model.
 	g.blockModel('kubejs:tile', m => m.parent('minecraft:block/stone'))

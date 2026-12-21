@@ -14,10 +14,20 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/ray-trace.js`
 
+Use a disposable world. The example spawns a zombie and replaces blocks in its path near (0, 81, 4).
+
+## Syntax
+
+`z.rayTrace(distance)` includes water. Pass `false` second to look for the solid surface behind it.
+
+## Example
+
 ```javascript
 // Trace what an entity is looking at.
 ServerEvents.loaded(event => {
+	// Select the Overworld.
 	const l = event.server.overworld()
+	// Prepare the observer.
 	const z = l.createEntity('minecraft:zombie')
 	// Trace what an entity is looking at.
 	z.setPositionAndRotation(0.5, 80, 0.5, 0, 0)
@@ -29,7 +39,9 @@ ServerEvents.loaded(event => {
 	l.getBlock(0, 81, 4).set('minecraft:stone')
 	// Trace what an entity is looking at.
 	l.getBlock(0, 81, 2).set('minecraft:water')
+	// Test the short range.
 	const short = z.rayTrace(1)
+	// Check the nearer fluid.
 	const wet = z.rayTrace(6)
 	// Trace what an entity is looking at.
 	const solid = z.rayTrace(6, false)
@@ -39,11 +51,14 @@ ServerEvents.loaded(event => {
 	} catch (e) {
 		rejected = true
 	}
+	// Prepare a Forge test player.
 	const player = Java.loadClass(
 		'net.minecraftforge.common.util.FakePlayerFactory'
 	).getMinecraft(l)
 
+	// Use the default player range.
 	const def = player.rayTrace()
+	// Add an entity target.
 	const other = l.createEntity('minecraft:zombie')
 	// Trace what an entity is looking at.
 	other.setPositionAndRotation(0.5, 80, 1.5, 0, 0)
@@ -83,4 +98,4 @@ With water in front of stone, `zombie.rayTrace(6)` hit the water. Calling `zombi
 
 ## Issues
 
-The no-argument call worked on a player but threw an exception on the zombie when the reach attribute was absent. Reading `reachDistance` on the zombie or a pig raised a NullPointerException. Both lacked the entity reach attribute. Supply an explicit range when tracing from a mob without that attribute.
+> The no-argument call worked on a player but threw an exception on the zombie when the reach attribute was absent. Reading `reachDistance` on the zombie or a pig raised a NullPointerException. Both lacked the entity reach attribute. Supply an explicit range when tracing from a mob without that attribute.

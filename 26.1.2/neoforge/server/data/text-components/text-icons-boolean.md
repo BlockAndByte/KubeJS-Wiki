@@ -16,10 +16,16 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+Read `.string` on the components returned by `TextIcons.yes(true)`, `TextIcons.yes(false)`. The log shows the underlying characters.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Set the initial icons value.
+	// Collect the icon components in log order.
 	const icons = [TextIcons.yes(true), TextIcons.yes(false)]
 	console.info('text-icons-boolean ' + icons.map(icon => icon.string).join(' '))
 })

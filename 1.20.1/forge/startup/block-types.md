@@ -12,6 +12,17 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `kubejs/startup_scripts/block-types.js`
 
+## Syntax
+
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'trial_slab'` | The registry name for the new entry. |
+| `type` | `'slab'` | Selects the builder type. |
+
+## Example
+
 ```javascript
 // The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('block', event => {

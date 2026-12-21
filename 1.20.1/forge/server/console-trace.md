@@ -12,9 +12,16 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/console-trace.js`
 
+## Syntax
+
+`log.trace()` produces a stack trace on the selected console.
+
+## Example
+
 ```javascript
 // Print the current stack trace.
 ServerEvents.loaded(event => {
+	// Create a separate debug console.
 	const log = Java.createConsole('DebugProbe')
 	log.setWriteToFile(false)
 	log.trace()

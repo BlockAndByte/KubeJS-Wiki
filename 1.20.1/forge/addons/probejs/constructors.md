@@ -78,6 +78,6 @@ In a server recipes event, each call returned the expected recipe type and queue
 
 ## Issues
 
-The 58 GregTech machine constructors accepted a single recipe ID. Supplying all 12 fields listed by ProbeJS produced a missing-constructor error for each machine. The shaped recipe uses a separate three-argument form.
-
-The MachineryJS process constructor accepted a machine ID alone or a machine ID followed by a duration. Passing all 12 fields listed by ProbeJS produced a missing-constructor error.
+> The 58 GregTech machine constructors accepted a single recipe ID. Supplying all 12 fields listed by ProbeJS produced a missing-constructor error for each machine. The shaped recipe uses a separate three-argument form.
+>
+> The MachineryJS process constructor accepted a machine ID alone or a machine ID followed by a duration. Passing all 12 fields listed by ProbeJS produced a missing-constructor error.

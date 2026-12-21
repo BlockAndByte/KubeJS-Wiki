@@ -14,6 +14,12 @@ section: Addons
 
 Define the main block pattern before adding the extension. Use this flint and steel example on its own.
 
+## Syntax
+
+`.blockPatternExtension(callback)` defines an additional pattern. The first pattern places stone at X +1 and the extension places gold at X −1 relative to the altar.
+
+## Example
+
 ```javascript
 // Define the main block pattern before adding the extension.
 ServerEvents.recipes(event => {

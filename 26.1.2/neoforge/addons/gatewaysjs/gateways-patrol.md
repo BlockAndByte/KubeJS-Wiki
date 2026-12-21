@@ -14,6 +14,12 @@ section: Addons
 
 Use GatewaysJS with Apotheosis to define a timed wave of two Bogged invaders.
 
+## Syntax
+
+`wave.addApotheosisInvader(id, count, description)` adds the two invaders. The gem is a wave reward. The affix reward added after `buildWave()` belongs to the entire gateway.
+
+## Example
+
 ```javascript
 // Register once on the first server-side player tick.
 let gatewayReady = false

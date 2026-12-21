@@ -14,9 +14,20 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/toast-atlas.js`
 
+Use a loaded client player. The width check clears the toast queue between measurements.
+
+## Syntax
+
+`n.setAtlasIcon(sprite)`
+
+Pass a sprite ID. Compare the width of the queued toast against the text-only toast.
+
+## Example
+
 ```javascript
 // Use an atlas sprite for a toast.
 let ticks = 0
+// Run the drawing check at the specified client tick.
 ClientEvents.tick(event => {
 	ticks++
 	if (ticks === 35) {

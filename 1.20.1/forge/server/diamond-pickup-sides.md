@@ -12,6 +12,17 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/diamond-pickup-sides.js`
 
+## Syntax
+
+`PlayerEvents.inventoryChanged(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:diamond'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `PlayerEvents.inventoryChanged` fires. |
+
+## Example
+
 ```javascript
 // Choose where to listen for a dropped item.
 let levels = 0,

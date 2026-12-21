@@ -15,6 +15,12 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`drop.setInfinitePickUpDelay()` sets the delay on the item entity. `hasPickUpDelay()` checks whether a delay is active.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {

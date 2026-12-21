@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/startup_scripts/biome-spawn-tag.js`. Restart the server.
 
+## Syntax
+
+`WorldgenEvents.add(callback)`
+
+Runs when `WorldgenEvents.add` fires.
+
+## Example
+
 ```javascript
 // Register a biome spawn rule.
 WorldgenEvents.add(event=>{

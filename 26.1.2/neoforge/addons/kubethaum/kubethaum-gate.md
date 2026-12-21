@@ -14,6 +14,12 @@ section: Addons
 
 Describe a condition for the second stage of Alumentum research.
 
+## Syntax
+
+`Thaumaturge.gate('thaumaturge:alumentum', 2)` Entry, stage.
+
+## Example
+
 ```javascript
 // Build a stage requirement for Alumentum.
 // Entry, stage.

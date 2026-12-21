@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/startup_scripts/separate-tags.js`. Restart the server.
 
+Use one registration per block ID. Other examples reuse the same ID with different settings.
+
+## Syntax
+
+`.tagBlock(id)` targets blocks. Use `.tagItem(id)` to tag the corresponding inventory item.
+
+## Example
+
 ```javascript
 // Select the block registry and provide the callback.
 StartupEvents.registry('block', event => {

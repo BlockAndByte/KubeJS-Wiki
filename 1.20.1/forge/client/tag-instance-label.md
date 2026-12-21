@@ -12,9 +12,16 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/tag-instance-label.js`
 
+## Syntax
+
+`tag.toText()` builds a display label using the registries added to this tag instance.
+
+## Example
+
 ```javascript
 // Read a combined tag label.
 let ticks = 0
+// Wait for the client tick counter before inspecting the result.
 ClientEvents.tick(event => {
 	if (++ticks === 25) {
 		var R = Java.loadClass('net.minecraft.core.registries.Registries')

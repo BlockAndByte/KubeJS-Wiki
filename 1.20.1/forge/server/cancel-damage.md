@@ -10,6 +10,14 @@ examples:
 
 Save this in `kubejs/server_scripts/cancel-damage.js`. Start the server.
 
+## Syntax
+
+`event.cancel()`
+
+In the pig hurt listener, cancel hits of three health points or less.
+
+## Example
+
 ```javascript
 // Protect pigs from light hits, but let stronger attacks through.
 EntityEvents.hurt('minecraft:pig', event => {

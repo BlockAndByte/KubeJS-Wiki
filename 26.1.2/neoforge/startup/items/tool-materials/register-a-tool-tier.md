@@ -16,6 +16,12 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+In `ItemEvents.toolTierRegistry`, use `event.addBasedOnExisting(id, base, callback)` to copy iron and change its durability. In the item registry, wrap the named material in a mutable tier before calling `.tier(...)`.
+
+## Example
+
 ```javascript
 // Load the ItemToolMaterials Java class.
 const $ToolMaterials = Java.loadClass('dev.latvian.mods.kubejs.item.ItemToolMaterials')
@@ -24,7 +30,7 @@ const $MutableToolTier = Java.loadClass('dev.latvian.mods.kubejs.item.MutableToo
 
 // Handle ItemEvents.toolTierRegistry with the callback below.
 ItemEvents.toolTierRegistry(event => {
-	// Add based on existing using the values below.
+	// Copy iron and change the new material’s durability to 177.
 	// ID, base material, changes callback.
 	event.addBasedOnExisting('durable_iron', 'iron', material => material.setDurability(177))
 })

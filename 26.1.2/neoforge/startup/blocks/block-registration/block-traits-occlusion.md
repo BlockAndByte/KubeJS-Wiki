@@ -19,6 +19,22 @@ related:
 
 Save the registration in the startup folder. Restart Minecraft after saving both scripts if you use the optional check below.
 
+## Syntax
+
+`event.create(id)`
+
+`id` — The registry name for the new entry.
+
+Builder calls in order — `.defaultCutout()`.
+
+`ServerEvents.loaded(callback)`
+
+Runs when the server finishes loading.
+
+`event.server.overworld()` Returns the server’s Overworld.
+
+## Examples
+
 ```javascript
 // Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {
@@ -35,13 +51,13 @@ ServerEvents.loaded(event => {
 	try {
 		// Store the identifier for reuse below.
 		const id = 'kubejs:block_traits_occlusion'
-		// Store the overworld result in level.
+		// Use the Overworld for the state checks.
 		const level = event.server.overworld()
-		// Read pos for use below.
+		// Use the world origin as the sample position.
 		const pos = BlockPos.ZERO
-		// Store the block result in block.
+		// Look up the block registered at startup.
 		const block = Block.getBlock(id)
-		// Store the default block state result in state.
+		// Read the default state without placing the block.
 		const state = block.defaultBlockState()
 		console.info('block-traits-occlusion ' + state.canOcclude())
 	} catch (e) {

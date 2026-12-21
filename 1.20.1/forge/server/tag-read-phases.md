@@ -14,9 +14,16 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/tag-read-phases.js`
 
+## Syntax
+
+`event.vanillaRegistry` can be null during preparation. The example reads the tag first and defers edits until the registry is present.
+
+## Example
+
 ```javascript
 // Pass the registry and tag callback.
 ServerEvents.tags('item', event => {
+	// Request the food entries before checking the phase.
 	const before = event.get('forge:sample_food').getObjectIds()
 	if (event.vanillaRegistry == null) {
 		console.info(
@@ -25,8 +32,11 @@ ServerEvents.tags('item', event => {
 		)
 		return
 	}
+	// Record the initial addition count.
 	const start = event.totalAdded
+	// Record the initial removal count.
 	const removed = event.totalRemoved
+	// Select the food tag to edit.
 	const tag = event.get('forge:sample_food')
 	tag.add(['minecraft:apple', 'minecraft:carrot', 'minecraft:stick'])
 	tag.remove('minecraft:stick')
@@ -50,6 +60,7 @@ ServerEvents.tags('item', event => {
 			].join('/')
 	)
 })
+// Check final apple membership.
 ServerEvents.loaded(event => {
 	console.info(
 		'final ' + Item.of('minecraft:apple').hasTag('forge:sample_food')

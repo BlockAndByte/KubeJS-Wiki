@@ -14,6 +14,12 @@ section: Addons
 
 Install [Reply to a client request](commonjs-reply.md) on the server first. Save this client script and join the world.
 
+## Syntax
+
+`fruitChannel.sendToServer(data)` sends the question once a player is present. Read `data.answer` in `fruitChannel.onClient`. Use the same channel ID on both sides.
+
+## Example
+
 ```javascript
 // Use the same channel and rate limit as the server.
 // ID, settings.

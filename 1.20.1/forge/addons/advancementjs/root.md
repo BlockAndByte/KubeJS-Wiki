@@ -14,9 +14,11 @@ Requires [AdvancementJS 2.9.4](https://modrinth.com/mod/advancementjs/version/VQ
 
 `kubejs/server_scripts/advancementjs_root.js`
 
-## What it does
+## Syntax
 
-The registered ID is `example:first_dig/root`. The server loaded the title and the dig criterion. The example requests ten experience points. Player completion and payout have not been checked. The test excluded the generated demo script that expects a separate custom trigger.
+Use `AdvJSEvents.advancement` to define the dirt trigger and register it as `dig`. The root entry uses the generated `/root` suffix.
+
+## Example
 
 ```javascript
 // Add an advancement for breaking dirt.
@@ -35,3 +37,7 @@ AdvJSEvents.advancement(event => {
 		.rewards(rewards => rewards.setExperience(10))
 })
 ```
+
+## What it does
+
+The registered ID is `example:first_dig/root`. The server loaded the title and the dig criterion. The example requests ten experience points. Player completion and payout have not been checked. The test excluded the generated demo script that expects a separate custom trigger.

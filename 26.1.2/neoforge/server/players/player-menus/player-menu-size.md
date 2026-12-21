@@ -16,6 +16,21 @@ related:
 
 Right-click a blue terracotta with your main hand. Read the result in the server log.
 
+## Syntax
+
+`player.openInventoryGUI(inventory, title, width, height)` takes columns before rows. The dimensions here exclude the player inventory.
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:blue_terracotta'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`player.openInventoryGUI(inventory, Text.of('Garden'), 9, 2)` Inventory, title, columns, rows.
+
+## Example
+
 ```javascript
 // Match minecraft:blue_terracotta, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:blue_terracotta', event => {

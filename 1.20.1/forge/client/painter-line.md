@@ -14,9 +14,18 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/painter-line.js`
 
+## Syntax
+
+`type: 'line'`
+
+Read the second endpoint, size and rotation on the line object.
+
+## Example
+
 ```javascript
 // Configure a Painter line.
 let t = 0
+// Run the drawing check at the specified client tick.
 ClientEvents.tick(event => {
 	t++
 	if (t === 30) {

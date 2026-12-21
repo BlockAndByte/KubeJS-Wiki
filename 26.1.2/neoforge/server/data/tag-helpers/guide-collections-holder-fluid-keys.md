@@ -18,10 +18,16 @@ related:
 
 Read the result in the server log.
 
+## Syntax
+
+`obj.tagKeys.size()` counts the tag keys on the fluid. The example checks only whether the count is positive.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the fluid result in obj.
+	// Get the fluid type from a water stack.
 	const obj = Fluid.water(500).fluid
 	console.info('Read tag keys for water = ' + (obj.tagKeys.size() > 0))
 })

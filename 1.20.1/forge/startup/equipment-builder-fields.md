@@ -12,6 +12,12 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `kubejs/startup_scripts/equipment-builder-fields.js`
 
+## Syntax
+
+`.tier(name)` selects the starting material for each builder. This script stores the builders for inspection.
+
+## Example
+
 ```javascript
 // The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('item', event => {

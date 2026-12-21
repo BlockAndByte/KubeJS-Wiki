@@ -15,6 +15,16 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+`ClientEvents.blockEntityRendererRegistry(callback)`
+
+Runs when `ClientEvents.blockEntityRendererRegistry` fires.
+
+The example reads `event.register` from the callback parameter.
+
+## Example
+
 ```javascript
 // Handle ClientEvents.blockEntityRendererRegistry with the callback below.
 ClientEvents.blockEntityRendererRegistry(event =>

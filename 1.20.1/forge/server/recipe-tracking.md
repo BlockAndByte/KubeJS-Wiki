@@ -12,11 +12,22 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/recipe-tracking.js`
 
+## Syntax
+
+`event.addedRecipes.size()`
+
+Compare the additions before and after replacing birch planks. Check `event.originalRecipes` separately for the original ID.
+
+## Example
+
 ```javascript
 // Compare original and newly added recipes.
 ServerEvents.recipes(event => {
+	// Resolve the original hoe ID.
 	const key = Utils.id('minecraft:diamond_hoe')
+	// Look up the original recipe.
 	const orig = event.originalRecipes.get(key)
+	// Record the queue size.
 	const start = event.addedRecipes.size()
 	console.info(
 		'original ' +
@@ -33,7 +44,9 @@ ServerEvents.recipes(event => {
 		'edit ' +
 			[orig.newRecipe, orig.changed, orig.hasChanged()].join('/')
 	)
+	// Remove the vanilla planks recipe.
 	event.remove({ id: 'minecraft:birch_planks' })
+	// Add a replacement with the same ID.
 	const added = event
 		// Pass the result and ingredient list.
 		.shapeless('4x minecraft:birch_planks', ['#minecraft:birch_logs'])
@@ -48,7 +61,9 @@ ServerEvents.recipes(event => {
 			].join('/')
 	)
 })
+// Check both recipes after loading.
 ServerEvents.loaded(event => {
+	// Access the final recipe manager.
 	const recipes = event.server.recipeManager
 	console.info(
 		'read ' +

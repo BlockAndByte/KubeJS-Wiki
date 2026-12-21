@@ -16,6 +16,12 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`SizedIngredient.ofTag(tag, count)` takes the tag ID without `#` and a required quantity. `SizedIngredient.of(existing)` copies a sized requirement.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
@@ -24,7 +30,7 @@ ServerEvents.loaded(event => {
 	const two = SizedIngredient.ofTag('minecraft:planks', 2)
 	// Ingredient, required count.
 	const other = SizedIngredient.of(Ingredient.of('minecraft:stick'), 2)
-	// Store the of result in copy.
+	// Build a sized ingredient from the existing one.
 	const copy = SizedIngredient.of(other)
 	console.info(
 		'ingredient-sized-tag ' +

@@ -14,6 +14,14 @@ section: Addons
 
 This example replaces the contents of the vanilla bonus chest. Use it on its own.
 
+This example replaces all original bonus chest loot. Run it separately from other examples that clear the same table.
+
+## Syntax
+
+`.damage(fraction)` uses the fraction of durability to keep. A value of 0.25 leaves about one quarter.
+
+## Example
+
 ```javascript
 // Edit the bonus chest with LootJS
 LootJS.lootTables(event => {

@@ -10,6 +10,17 @@ examples:
 
 Save this in `kubejs/startup_scripts/block-friction.js`. Restart the server.
 
+## Syntax
+
+`event.modify(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:stone'` | Selects the entries to modify. |
+| `callback` | `block => { … }` | Receives the selected entry so its properties can be changed. |
+
+## Example
+
 ```javascript
 // Modify a registered block.
 BlockEvents.modification(event => {

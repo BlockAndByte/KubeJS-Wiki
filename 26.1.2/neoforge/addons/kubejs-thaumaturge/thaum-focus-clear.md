@@ -14,6 +14,14 @@ section: Addons
 
 Remove a stored spell from a focus.
 
+## Syntax
+
+Call `Spells.setSpell(focus, null)` to clear the focus. Read `Spells.spellOf(focus)` afterward.
+
+This runs once per script load for the first player whose tick reaches the callback.
+
+## Example
+
 ```javascript
 // Run once on the first player tick after the script loads.
 let focusclearChecked = false

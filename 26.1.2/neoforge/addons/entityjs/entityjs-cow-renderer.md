@@ -14,6 +14,12 @@ section: Addons
 
 Restart Minecraft with this startup script, then run `/summon kubejs:meadow_cow` with commands enabled.
 
+## Syntax
+
+`event.createCustom(id, entityClass, callback)` registers a type using the cow class. `.setRendererFromType(EntityType.COW)` reuses the vanilla renderer.
+
+## Example
+
 ```javascript
 // Register a separate cow type with the vanilla cow renderer.
 // Target the entity_type registry and use the callback to register entries.

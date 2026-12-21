@@ -16,6 +16,21 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`song(soundId, seconds)` takes a sound event ID and a duration in seconds. Compare the registered length in seconds and ticks.
+
+`ServerEvents.registry(registry, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `registry` | `'minecraft:jukebox_song'` | Selects the registry to work with. |
+| `callback` | `event => { … }` | Runs when `ServerEvents.registry` fires. |
+
+`value.lengthInSeconds()`
+
+## Example
+
 ```javascript
 // Target the minecraft:jukebox_song registry and use the callback to register entries.
 ServerEvents.registry('minecraft:jukebox_song', event => {
@@ -30,7 +45,7 @@ ServerEvents.registry('minecraft:jukebox_song', event => {
 
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the get result in value.
+	// Look up the registered jukebox song.
 	const value = Registry.of('minecraft:jukebox_song').get('kubejs:song_duration')
 	console.info('reg-song-duration ' + (value.lengthInSeconds() + ' / ' + value.lengthInTicks()))
 })

@@ -14,6 +14,12 @@ section: Addons
 
 With Apothic Attributes installed, change the multiplier for player attacks against pigs. This handler also runs when the original hit was ordinary.
 
+## Syntax
+
+In `ApothEvents.criticalStrike`, check the attacker and target first. Set `event.critMultiplier` to 2 and `event.sendParticles` to false for the selected hits.
+
+## Example
+
 ```javascript
 // Apply double damage at the critical-strike stage.
 ApothEvents.criticalStrike(event => {

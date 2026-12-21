@@ -12,6 +12,12 @@ section: Addons
 
 **Folder** [`kubejs/server_scripts/`](../../server/index.md)
 
+## Syntax
+
+`.removeLoot(filter)` removes matching stacks. `.replaceLoot(filter, replacement)` changes coal to charcoal in the dungeon chest roll.
+
+## Example
+
 ```javascript
 LootJS.modifiers(event => {
 	// Configure a modifier for matching loot tables.
@@ -22,5 +28,7 @@ LootJS.modifiers(event => {
 		.replaceLoot('minecraft:coal', 'minecraft:charcoal')
 })
 ```
+
+## What it does
 
 Targets the dungeon chest table. If a roll contains sticks, the modifier removes them. If it contains coal, the modifier replaces it with charcoal. A roll that started with both items ended with only charcoal.

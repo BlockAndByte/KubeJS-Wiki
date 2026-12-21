@@ -14,6 +14,12 @@ section: Addons
 
 Replace the original recipe using the values from Ex Deorum.
 
+## Syntax
+
+`sieve(result, input, mesh, amount, handOnly)` Supply a binomial amount with one trial and a probability of 0.06. The last flag allows more than hand sieving.
+
+## Example
+
 ```javascript
 // Recreate the existing recipe under a new ID.
 ServerEvents.recipes(event => {

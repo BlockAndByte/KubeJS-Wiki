@@ -12,10 +12,20 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/constant-filter.js`
 
+## Syntax
+
+`F.TRUE.test(hoe)`
+
+Use the Java constant filter with a loaded recipe. Compare it with `F.FALSE.test(hoe)`.
+
+## Example
+
 ```javascript
 // Check an always-true or always-false recipe filter.
 ServerEvents.loaded(event => {
+	// Load the two constant filters.
 	const F = Java.loadClass('dev.latvian.mods.kubejs.recipe.filter.ConstantFilter')
+	// Find the loaded diamond hoe.
 	const hoe = event.server.recipeManager.byKey(Utils.id('minecraft:diamond_hoe')).get()
 	console.info(
 		'constant ' +

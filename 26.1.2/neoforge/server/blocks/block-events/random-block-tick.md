@@ -17,6 +17,29 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+First save the [startup script](#startup-script) below. Save the listener in the server scripts folder and restart Minecraft.
+
+## Syntax
+
+`BlockEvents.randomTick(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'kubejs:audit_random_tick'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `BlockEvents.randomTick` fires. |
+
+The example reads `event.block` from the callback parameter.
+
+`event.create(id)`
+
+`id` — The registry name for the new entry.
+
+Builder calls in order — `.randomTick(() => {})`.
+
+## Examples
+
+### Server listener
+
 ```javascript
 // Handle BlockEvents.randomTick with the callback below.
 // Filter, event handler.

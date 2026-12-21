@@ -12,10 +12,18 @@ Look for `fluid-chance` in the log.
 
 Save this in `kubejs/server_scripts/fluid-chance.js`. Start the server.
 
+## Syntax
+
+`stack.withChance(chance)` attaches a fractional chance to the returned stack. This example reads metadata without rolling a random outcome.
+
+## Example
+
 ```javascript
 // Set a fluid chance.
 ServerEvents.loaded(event => {
+	// Start with a quarter bucket.
 	const small = Fluid.water(250)
+	// Set a one-in-four chance on the returned stack.
 	const c = small.withChance(0.25)
 	console.info(
 		'fluid-chance chance ' +

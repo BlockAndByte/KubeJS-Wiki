@@ -16,6 +16,21 @@ related:
 
 Read the result in the server log.
 
+## Syntax
+
+`tag.replace()` leaves the stick added earlier in this callback in place. Check the final tag after loading.
+
+`ServerEvents.tags(registry, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `registry` | `'item'` | Selects the registry to work with. |
+| `callback` | `event => { … }` | Runs when tags for this registry are loaded. |
+
+`tag.replace()`
+
+## Example
+
 ```javascript
 // Apply these tag changes when tags load or reload.
 // Registry, tag callback.

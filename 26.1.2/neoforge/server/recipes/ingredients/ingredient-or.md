@@ -14,12 +14,18 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`ingredient.or(other)` accepts either filter. Use `test(stack)` to check a candidate.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the of result in stick.
+	// Match a stick.
 	const stick = Ingredient.of('minecraft:stick')
-	// Store the or result in either.
+	// Allow either sticks or diamonds.
 	const either = stick.or('minecraft:diamond')
 	console.info(
 		'ingredient-or ' +

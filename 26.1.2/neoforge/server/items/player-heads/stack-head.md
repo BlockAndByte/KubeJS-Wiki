@@ -15,10 +15,16 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`Item.playerHead(name)` creates a stack for the supplied profile name. Inspect `toItemString()` for the stored data.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the player head result in head.
+	// Create a player head for Steve.
 	const head = Item.playerHead('Steve')
 	console.info('stack-head ' + (head.id + ' / ' + head.toItemString()))
 })

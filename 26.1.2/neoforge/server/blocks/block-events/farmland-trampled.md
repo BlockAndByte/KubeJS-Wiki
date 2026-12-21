@@ -16,6 +16,21 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+Filter on the resulting `minecraft:dirt` block. The event exposes the falling entity and fall distance.
+
+`BlockEvents.farmlandTrampled(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:dirt'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Runs when `BlockEvents.farmlandTrampled` fires. |
+
+The example reads `event.entity` from the callback parameter.
+
+## Example
+
 ```javascript
 // Handle BlockEvents.farmlandTrampled with the callback below.
 // Filter, event handler.

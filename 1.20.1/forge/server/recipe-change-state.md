@@ -12,11 +12,22 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/recipe-change-state.js`
 
+## Syntax
+
+`orig.hasChanged()`
+
+Check the original hoe before and after changing its group. The script also replaces the birch planks recipe.
+
+## Example
+
 ```javascript
 // Tell whether a recipe was edited.
 ServerEvents.recipes(event => {
+	// Resolve the original hoe ID.
 	const key = Utils.id('minecraft:diamond_hoe')
+	// Look up the original recipe.
 	const orig = event.originalRecipes.get(key)
+	// Record the queue size.
 	const start = event.addedRecipes.size()
 	console.info(
 		'original ' +
@@ -33,7 +44,9 @@ ServerEvents.recipes(event => {
 		'edit ' +
 			[orig.newRecipe, orig.changed, orig.hasChanged()].join('/')
 	)
+	// Remove the vanilla planks recipe.
 	event.remove({ id: 'minecraft:birch_planks' })
+	// Add a replacement with the same ID.
 	const added = event
 		// Pass the result and ingredient list.
 		.shapeless('4x minecraft:birch_planks', ['#minecraft:birch_logs'])
@@ -48,7 +61,9 @@ ServerEvents.recipes(event => {
 			].join('/')
 	)
 })
+// Check both recipes after loading.
 ServerEvents.loaded(event => {
+	// Access the final recipe manager.
 	const recipes = event.server.recipeManager
 	console.info(
 		'read ' +
@@ -65,4 +80,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-The original diamond hoe began with `newRecipe` and `changed` both false. Setting the group to `tools` changed the second flag and `hasChanged()` returned true. The loaded recipe had the new group. `originalJson` was null with the tested settings. Calling `save()` changed the flag from false to true. Assigning the existing result through `set` returned the same recipe. After loading, the diamond hoe still had its two-column, three-row pattern.
+The original hoe started with `newRecipe` and `changed` both false. Setting its group to `tools` made `changed` and `hasChanged()` true. The loaded recipe retained that group.

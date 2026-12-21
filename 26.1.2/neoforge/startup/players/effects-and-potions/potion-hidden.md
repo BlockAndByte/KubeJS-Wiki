@@ -15,6 +15,12 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+`.effect(id, ticks, amplifier, ambient, particles, icon, hiddenEffect)` accepts a second effect instance in the last position. Here the visible effect is Speed II and the hidden one is Speed I.
+
+## Example
+
 ```javascript
 // Target the potion registry and use the callback to register entries.
 StartupEvents.registry('potion', event => {

@@ -25,6 +25,8 @@ The output destination and network ID were stored. The simple dungeon table retu
 
 The role change rejected `owner` and accepted `officer` in the tested guild. The claimed position belonged to the guild in the Overworld only. The dashboard reported one online player.
 
+Entering the guild territory as a visitor produced an alert.
+
 ## Check crate access
 
 The owner could open the locked crate. The other player saw “This storage is locked.” After the server granted access through the Java storage API, both players saw the same two diamonds.

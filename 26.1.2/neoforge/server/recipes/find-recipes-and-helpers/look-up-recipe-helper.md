@@ -18,6 +18,18 @@ related:
 
 Use `event.getRecipeFunction` to look up the helper used for the vanilla stone recipe. The script removes the existing entry and registers it again under the same vanilla recipe ID.
 
+## Syntax
+
+`event.getRecipeFunction(type)` returns a helper. Pass the output first and the input second to this smelting helper.
+
+`ServerEvents.recipes(callback)`
+
+Runs while recipes are being built.
+
+`event.getRecipeFunction('minecraft:smelting')` Store the recipe function result in smelt.
+
+## Example
+
 ```javascript
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {

@@ -18,6 +18,19 @@ related:
 
 Right-click an oak log with your main hand. The example uses an unspawned entity. Read the result in the server log.
 
+## Syntax
+
+`BlockEvents.rightClicked(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:oak_log'` | Limits the callback to this target. |
+| `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`block.createEntity('minecraft:chicken')` Create the entity used by this example.
+
+## Example
+
 ```javascript
 // Match minecraft:oak_log, then run the callback on right-click.
 BlockEvents.rightClicked('minecraft:oak_log', event => {
@@ -38,4 +51,4 @@ BlockEvents.rightClicked('minecraft:oak_log', event => {
 
 ## What it does
 
-Sets X, Y and Z separately on a new chicken object. Its coordinates ended one, two and three blocks above the corresponding log coordinates.
+Sets X, Y and Z separately on a new chicken object. Relative to the log, the chicken is one block east, two blocks up and three blocks south.

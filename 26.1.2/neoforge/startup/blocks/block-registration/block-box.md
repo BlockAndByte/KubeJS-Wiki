@@ -16,11 +16,17 @@ related:
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
+## Syntax
+
+`.box(minX, minY, minZ, maxX, maxY, maxZ)` takes opposite corners in sixteenths of a block. The top face is at 8 out of 16.
+
+## Example
+
 ```javascript
 // Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {
 	// Register kubejs:block_box with the settings below.
-	// X, minimum Y, minimum Z, maximum X, maximum Y, maximum Z.
+	// Minimum X, minimum Y, minimum Z, maximum X, maximum Y, maximum Z.
 	event.create('kubejs:block_box').box(0, 0, 0, 16, 8, 16)
 })
 ```

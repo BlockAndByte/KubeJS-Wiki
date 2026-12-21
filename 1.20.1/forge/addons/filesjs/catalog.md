@@ -14,9 +14,13 @@ Requires [FilesJS 1.3](https://modrinth.com/mod/filesjs/version/E3cCzPpn).
 
 `kubejs/server_scripts/filesjs_catalog.js`
 
-## What it does
+## Syntax
 
-Start with no `kubejs/fruit-catalog` directory. The source folder contains two files. Only the JSON file reaches the export folder, while the ZIP contains both files. FilesJS adds a header and timestamp to the generated script. The example checks its last line.
+`FilesJS.copyFiles(source, destination, pattern)` filters the exported files by name. `FilesJS.createZip(source, archive)` packs the whole source directory.
+
+## Example
+
+Start with no `kubejs/fruit-catalog` directory.
 
 ```javascript
 // Create a small folder of examples when the server loads.
@@ -44,3 +48,7 @@ ServerEvents.loaded(event => {
 	console.info(FilesJS.getFileInfo(dir + 'fruit.zip').size > 0)
 })
 ```
+
+## What it does
+
+The source folder contains two files. Only the JSON file reaches the export folder, while the ZIP contains both files. FilesJS adds a header and timestamp to the generated script. The example checks its last line.

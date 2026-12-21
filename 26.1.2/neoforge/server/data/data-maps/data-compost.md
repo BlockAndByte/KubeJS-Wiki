@@ -16,10 +16,16 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`compost.get(item)` can return `null`. The example assumes an apple has an entry before calling `chance()`.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the of result in items.
+	// Open the item registry.
 	const items = Registry.of('minecraft:item')
 	// Store the data map result in compost.
 	const compost = items.getDataMap('neoforge:compostables')

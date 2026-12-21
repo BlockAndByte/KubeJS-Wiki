@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/client_scripts/rename-biome.js`. Restart Minecraft.
 
+## Syntax
+
+`event.renameBiome(id, name)` replaces the displayed biome name for the selected language. The biome ID stays the same.
+
+## Example
+
 ```javascript
 // Use the English locale and its language event.
 ClientEvents.lang('en_us',event=>{

@@ -20,6 +20,8 @@ Call `entity.curios()` on the server. A cow with one custom slot had one visible
 | Match a condition | Use `isEquippedWhere` for a yes-or-no answer or `findFirstWhere` for the first match. |
 | Inspect size modifiers | The permanent and transient additions produced two entries in `allSlotModifiers`. Removing the transient addition left one. |
 
+For same-tick checks, see [Look up a newly equipped item](look-up-a-newly-equipped-item.md).
+
 ## Older scripts
 
 The older `entity.findCurios` call can be ambiguous. An explicit method key such as `findCurios(net.minecraft.world.item.Item)` selected the item overload. For new scripts, the separate item and predicate methods above avoid that ambiguity.

@@ -12,9 +12,16 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/generator-item-model.js`
 
+## Syntax
+
+`g.itemModel(id, callback)` defines the inventory model using the generated block model as its parent.
+
+## Example
+
 ```javascript
 // Generate an item model.
 ClientEvents.highPriorityAssets(event => {
+	// Get the resource generator for this event.
 	const g = event.generator
 	// Generate an item model.
 	g.blockModel('kubejs:tile', m => m.parent('minecraft:block/stone'))

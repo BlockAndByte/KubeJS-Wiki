@@ -18,6 +18,19 @@ related:
 
 In a test world, place a fresh block in an empty space with `/setblock ~ ~ ~1 kubejs:block_hook_storage_filter`. Right-click it while holding stone and check the server log.
 
+## Syntax
+
+`StartupEvents.registry(registry, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `registry` | `'block'` | Selects the registry to work with. |
+| `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
+
+`info.inventory('garden', ['up'], 3, 2, 'minecraft:stick')` ID, accessible sides, columns, rows, item filter.
+
+## Example
+
 ```javascript
 // Target the block registry and use the callback to register entries.
 StartupEvents.registry('block', event => {
@@ -31,7 +44,7 @@ StartupEvents.registry('block', event => {
 			const be = ctx.block.entity
 			// Look up garden in be.inventoryWrappers.
 			const inv = be.inventoryWrappers.get('garden')
-			// Store the of result in result.
+			// Format the measured values for display.
 			const result = String(
 				// Index, stack.
 				inv.isItemValid(0, Item.of('minecraft:stick')) +

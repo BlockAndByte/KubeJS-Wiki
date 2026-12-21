@@ -12,9 +12,16 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/console-object.js`
 
+## Syntax
+
+`log.printObject(value)` inspects an object on the custom console.
+
+## Example
+
 ```javascript
 // Inspect a Java object.
 ServerEvents.loaded(event => {
+	// Create a separate debug console.
 	const log = Java.createConsole('DebugProbe')
 	log.setWriteToFile(false)
 	log.trace()

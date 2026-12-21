@@ -10,6 +10,12 @@ examples:
 
 Save this in `kubejs/startup_scripts/ore-layer.js`. Restart the server.
 
+## Syntax
+
+`event.removeOres(callback)` selects ores by block and biome. Check the generation step when comparing entries.
+
+## Example
+
 ```javascript
 // Apply changes while KubeJS removes world generation features.
 WorldgenEvents.remove(event=>{

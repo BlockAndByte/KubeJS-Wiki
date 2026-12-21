@@ -16,10 +16,16 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
+## Syntax
+
+`ingredient.except(other)` removes matches from this filter without editing the original tag.
+
+## Example
+
 ```javascript
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
-	// Store the except result in other.
+	// Keep planks other than oak.
 	const other = Ingredient.of('#minecraft:planks').except('minecraft:oak_planks')
 	console.info(
 		'ingredient-except ' +
