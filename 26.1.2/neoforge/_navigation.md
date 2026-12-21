@@ -19,6 +19,10 @@
 - [Script folders](get-started/script-folders.md)
 - [Your first script](get-started/first-script.md)
 
+### About this wiki
+
+- [How we test](get-started/how-we-test.md)
+
 ## Craft and change recipes
 
 ### Add recipes

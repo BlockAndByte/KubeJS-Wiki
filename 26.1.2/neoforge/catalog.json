@@ -3,7 +3,8 @@
   "goals": {
     "Get started": [
       "Scripting basics",
-      "Setup and first steps"
+      "Setup and first steps",
+      "About this wiki"
     ],
     "Craft and change recipes": [
       "Add recipes",
@@ -466,6 +467,17 @@
       "mod": "General",
       "issues": false,
       "examples": 1
+    },
+    "get-started/how-we-test.html": {
+      "goal": "Get started",
+      "topic": "About this wiki",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "Core",
+      "issues": false,
+      "examples": 0
     },
     "get-started/index.html": {
       "goal": "Get started",

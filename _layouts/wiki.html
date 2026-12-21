@@ -11,7 +11,7 @@
   <main id="content">
     <div class="crumbs">
       <a href="{{ release.path | relative_url }}">{{ release.label }}</a> /
-      {% if record.task %}<a href="{{ release.path | append: record.task | relative_url }}">{{ guide.goal | replace: 'Get started', 'Setup and scripting basics' | escape }}</a> /{% endif %}
+      {% if record.task %}<a href="{{ release.path | append: record.task | relative_url }}">{{ guide.goal | replace: 'Get started', 'Get started with KubeJS' | escape }}</a> /{% endif %}
       {% if record.overview %}<a href="{{ release.path | append: record.overview | relative_url }}">{{ guide.mod | escape }}</a> /{% endif %}
       <span>{{ page.title | escape }}</span>
     </div>

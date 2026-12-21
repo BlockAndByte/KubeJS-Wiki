@@ -19221,5 +19221,16 @@
     "mod": "General",
     "issues": false,
     "examples": 0
+  },
+  "core.get-started.how-we-test": {
+    "goal": "Get started",
+    "topic": "About this wiki",
+    "also": [],
+    "sides": [],
+    "events": [],
+    "status": "Reference",
+    "mod": "Core",
+    "issues": false,
+    "examples": 0
   }
 }

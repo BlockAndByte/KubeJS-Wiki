@@ -1,6 +1,9 @@
 {
   "version": "2001.6.5-build.26",
   "goals": {
+    "Get started": [
+      "About this wiki"
+    ],
     "Craft and change recipes": [
       "Crafting",
       "Recipe serializers",

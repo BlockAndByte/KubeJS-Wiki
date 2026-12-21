@@ -1,6 +1,9 @@
 {
   "version": "2101.7.2-build.381",
   "goals": {
+    "Get started": [
+      "About this wiki"
+    ],
     "Craft and change recipes": [
       "Cooking",
       "Crafting",
@@ -548,6 +551,17 @@
       "events": [],
       "status": "Reference",
       "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "get-started/how-we-test.html": {
+      "goal": "Get started",
+      "topic": "About this wiki",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "Core",
       "issues": false,
       "examples": 0
     },
@@ -3950,6 +3964,16 @@
       "status": "Reference",
       "mod": "WorldJS",
       "issues": false,
+      "examples": 0
+    },
+    "tasks/get-started.html": {
+      "goal": "Directory",
+      "topic": "Directory",
+      "sides": [],
+      "also": [],
+      "events": [],
+      "mod": "Core",
+      "status": "Reference",
       "examples": 0
     },
     "tasks/change-items-and-blocks.html": {

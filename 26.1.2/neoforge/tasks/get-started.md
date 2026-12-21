@@ -1,5 +1,5 @@
 ---
-title: Setup and scripting basics
+title: Get started with KubeJS
 topic_id: tasks.get-started
 kind: directory
 directory: true
@@ -21,3 +21,7 @@ directory: true
 - [Reload or restart](../get-started/reload.md)
 - [Script folders](../get-started/script-folders.md)
 - [Your first script](../get-started/first-script.md)
+
+## About this wiki
+
+- [How we test](../get-started/how-we-test.md)

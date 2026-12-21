@@ -1,9 +1,9 @@
 {% if record.task %}
 <div class="guide-meta" aria-label="Guide details">
   {% if project %}
-    <a href="{{ release.path | append: 'addons/' | relative_url }}">{{ guide.goal | replace: 'Get started', 'Setup and scripting basics' | escape }}</a>
+    <a href="{{ release.path | append: 'addons/' | relative_url }}">{{ guide.goal | replace: 'Get started', 'Get started with KubeJS' | escape }}</a>
   {% else %}
-    <a href="{{ release.path | append: record.task | relative_url }}">{{ guide.goal | replace: 'Get started', 'Setup and scripting basics' | escape }}</a>
+    <a href="{{ release.path | append: record.task | relative_url }}">{{ guide.goal | replace: 'Get started', 'Get started with KubeJS' | escape }}</a>
     {% for alternate in guide.also %}
       <a href="{{ release.path | append: record.also[alternate] | relative_url }}">{{ alternate | escape }}</a>
     {% endfor %}

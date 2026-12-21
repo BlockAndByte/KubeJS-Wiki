@@ -22,6 +22,11 @@
   "core.get-started.first-script": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/get-started/first-script.html"
   },
+  "core.get-started.how-we-test": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/get-started/how-we-test.html",
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/get-started/how-we-test.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/get-started/how-we-test.html"
+  },
   "core.get-started.index": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/get-started/index.html"
   },
@@ -5443,7 +5448,9 @@
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/startup/utilities/script-lifecycle/run-a-startup-lifecycle-script.html"
   },
   "tasks.get-started": {
-    "mc_26_1_2_neoforge": "/26.1.2/neoforge/tasks/get-started.html"
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/tasks/get-started.html",
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/tasks/get-started.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/tasks/get-started.html"
   },
   "tasks.craft-and-change-recipes": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/tasks/craft-and-change-recipes.html",

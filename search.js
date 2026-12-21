@@ -44,7 +44,7 @@ function setupFilters() {
     const select=node("select");
     select.setAttribute("aria-label",label);
     select.add(new Option(label,""));
-    for(const value of values)select.add(new Option(names[value]||(value==="Get started"?"Setup and scripting basics":value),value));
+    for(const value of values)select.add(new Option(names[value]||(value==="Get started"?"Get started with KubeJS":value),value));
     select.onchange=renderResults;
     facets[key]=select;
     filters.append(select);

@@ -1,6 +1,9 @@
 {
   "version": "2001.6.5-build.26",
   "goals": {
+    "Get started": [
+      "About this wiki"
+    ],
     "Craft and change recipes": [
       "Crafting",
       "Recipe serializers",
@@ -2850,6 +2853,17 @@
       "mod": "General",
       "issues": false,
       "examples": 1
+    },
+    "get-started/how-we-test.html": {
+      "goal": "Get started",
+      "topic": "About this wiki",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "Core",
+      "issues": false,
+      "examples": 0
     },
     "server/action-priority.html": {
       "goal": "Craft and change recipes",
@@ -20150,6 +20164,16 @@
       "status": "Reference",
       "mod": "WorldJS",
       "issues": false,
+      "examples": 0
+    },
+    "tasks/get-started.html": {
+      "goal": "Directory",
+      "topic": "Directory",
+      "sides": [],
+      "also": [],
+      "events": [],
+      "mod": "Core",
+      "status": "Reference",
       "examples": 0
     },
     "tasks/craft-and-change-recipes.html": {

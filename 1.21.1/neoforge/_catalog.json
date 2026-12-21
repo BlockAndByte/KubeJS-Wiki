@@ -1,6 +1,9 @@
 {
   "version": "2101.7.2-build.381",
   "goals": {
+    "Get started": [
+      "About this wiki"
+    ],
     "Craft and change recipes": [
       "Cooking",
       "Crafting",

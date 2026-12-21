@@ -1,5 +1,11 @@
 # Browse by task
 
+## Get started
+
+### About this wiki
+
+- [How we test](get-started/how-we-test.md)
+
 ## Change items and blocks
 
 ### Attributes
