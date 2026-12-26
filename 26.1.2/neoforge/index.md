@@ -11,7 +11,7 @@ directory: true
 
 New to KubeJS? [Run your first script](get-started/first-script.md) or [find the right script folder](get-started/script-folders.md).
 
-Choose a task or search for a method such as `event.shaped`. The version beside each example identifies the KubeJS build used for that check. A later check of one behavior only covers that behavior.
+Choose a task or search for a method such as `event.shaped`.
 
 - [**Get started with KubeJS** *Folders · Reloading · Script errors*](tasks/get-started.md)
 - [**Craft and change recipes** *Add recipes · Change recipes · Filter recipes*](tasks/craft-and-change-recipes.md)

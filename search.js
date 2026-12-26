@@ -387,7 +387,7 @@ for (const code of article.querySelectorAll("pre > code")) {
   wrapper.append(pre);
   const copy = document.createElement("button");
   copy.className = "copy";
-  copy.textContent = "Copy";
+  copy.textContent = "Copy code";
   copy.setAttribute("aria-label", "Copy code");
   copy.addEventListener("click", async () => {
     try {
@@ -400,7 +400,7 @@ for (const code of article.querySelectorAll("pre > code")) {
       getSelection().addRange(range);
       copy.textContent = "Selected";
     }
-    setTimeout(() => { copy.textContent = "Copy"; }, 1700);
+    setTimeout(() => { copy.textContent = "Copy code"; }, 1700);
   });
   wrapper.append(copy);
 }

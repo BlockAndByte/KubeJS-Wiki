@@ -6,7 +6,7 @@
       {% assign loader_key = pair[1].loader %}
       <a href="{{ pair[1].path | relative_url }}">{{ pair[1].label | escape }}{% if site.data.latest[loader_key] == environment_key %} · Latest for {{ pair[1].loader_name | escape }}{% endif %}</a>
     {% endfor %}
-    {% if release %}<small>KubeJS {% if page.checked_kubejs %}{{ page.checked_kubejs }}{% elsif guide.examples > 0 %}{{ release.kubejs }}{% else %}{{ release.patches | default: release.kubejs }}{% endif %}<br>{{ release.loader_name }} {{ release.loader_version }}<br>Rhino {{ release.rhino }}</small>{% endif %}
+    {% if release %}<small>KubeJS {{ release.patches | default: release.kubejs }}<br>{{ release.loader_name }} {{ release.loader_version }}<br>Rhino {{ release.rhino }}</small>{% endif %}
     <a href="{{ '/' | relative_url }}">All versions</a>
   </div>
 </details>

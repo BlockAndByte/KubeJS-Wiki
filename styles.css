@@ -83,7 +83,7 @@ article h3 { font-size:19px;margin:27px 0 10px }
 article p { margin:12px 0 18px }
 article ul,article ol { padding-left:1.4rem }
 li { margin:.48rem 0 }
-.directory article>p:first-of-type:not(.build-note,.limit-note) { font-size:19px;line-height:1.55;color:var(--muted);max-width:66ch }
+.directory article>p:first-of-type:not(.limit-note) { font-size:19px;line-height:1.55;color:var(--muted);max-width:66ch }
 .home h1 { margin-bottom:12px }
 .actions { display:flex;gap:10px;flex-wrap:wrap }
 .actions a { text-decoration:none;font-size:14px;font-weight:600;background:var(--surface);color:var(--text);padding:8px 15px }
@@ -343,7 +343,7 @@ details[open]>summary>.nav-toggle::before { transform:rotate(45deg) }
 .article-context { border:1px solid var(--line);border-left:3px solid var(--link);border-radius:8px;padding:16px 20px;margin:24px 0;background:var(--raised) }
 .article-context strong { font-size:14px }
 .article-context p { margin:6px 0 0;font-size:14px;line-height:1.6 }
-article>p:first-of-type:not(.build-note,.limit-note) { font-size:17px;line-height:1.75;max-width:72ch }
+article>p:first-of-type:not(.limit-note) { font-size:17px;line-height:1.75;max-width:72ch }
 .snippet-toolbar {
   display:flex;align-items:center;flex-wrap:wrap;gap:8px;
   background:var(--raised);border:1px solid var(--line);border-bottom:0;
@@ -479,13 +479,11 @@ article>table {display:block;overflow:auto}
 .addon-group summary span {display:block;margin:.2rem 0 0 1.25rem;color:var(--muted);font-size:.93rem;font-weight:400}
 .addon-group ul {margin-top:0}
 .addon-group li:last-child {list-style:none;margin:.6rem 0 0 -1rem;font-size:.93rem}
-.build-note,.limit-note {padding:.5rem .85rem;border-left:4px solid;border-radius:4px}
-.build-note {background:#e7f7ec;color:#155632;border-color:#258744;font-size:.92rem}
+.limit-note {padding:.5rem .85rem;border-left:4px solid;border-radius:4px}
 .limit-note {background:#eaf4ff;color:#113f73;border-color:#2372b6}
 .limit-note code {color:inherit;background:#d5e8ff}
 
 .addon-scope {display:block;margin:.2rem 0;font-size:.93rem}
-.build-note a {color:inherit;text-decoration:underline}
 .impact-setup {margin:1rem 0;border-left:3px solid var(--line);padding:.25rem .8rem}
 .impact-setup summary {cursor:pointer;font-weight:600}
 .impact-setup p {margin-bottom:.25rem}
@@ -505,7 +503,6 @@ article td .argument-value {margin:0;padding:0;border:0;background:transparent}
 article td .argument-value summary {cursor:pointer;color:var(--link);white-space:nowrap}
 article td .argument-value code {display:block;margin-top:.5rem;white-space:pre-wrap;overflow-wrap:anywhere;max-width:min(50vw,34rem);line-height:1.5}
 
-:root:not([data-theme=light]) .build-note {background:#112d25;color:#aaebc8;border-color:#42bc86}
 :root:not([data-theme=light]) .limit-note {background:#122b41;color:#b9deff;border-color:#58a6ff}
 :root:not([data-theme=light]) .limit-note code {background:#1c3d59}
 :root:not([data-theme=light]) :is(#issues,.issue-title)+blockquote {background:#351c23;color:#ffd2d0;border-color:#ff7777}

@@ -8,11 +8,8 @@
       <a href="{{ release.path | append: record.also[alternate] | relative_url }}">{{ alternate | escape }}</a>
     {% endfor %}
   {% endif %}
-  <span>{{ guide.topic | escape }}{% unless guide.topic == guide.mod %} · {{ guide.mod | escape }}{% endunless %}{% for side in guide.sides %} · {{ site.data.sections[side] | escape }}{% endfor %}{% if guide.examples == 0 %} · {{ guide.status | escape }}{% endif %}</span>
+  <span>{{ guide.topic | escape }}{% unless guide.topic == guide.mod %} · {{ guide.mod | escape }}{% endunless %}{% for side in guide.sides %} · {{ site.data.sections[side] | escape }}{% endfor %}{% if guide.examples == 0 %} · {{ guide.status | escape }}{% endif %}{% if guide.examples > 0 and guide.issues %} · <a href="#issues">See issues</a>{% endif %}</span>
 </div>
-{% endif %}
-{% if guide.examples > 0 %}
-<p class="build-note"><strong>{{ page.check_scope | default: "Example" | escape }}</strong> · Checked on KubeJS {{ page.checked_kubejs | default: release.kubejs | escape }}{% if guide.issues %} · <a href="#issues">See issues</a>{% endif %}</p>
 {% endif %}
 {% if page.limitation %}<p class="limit-note"><strong>Limit</strong> · {{ page.limitation | escape }}</p>{% endif %}
 {% if project %}
