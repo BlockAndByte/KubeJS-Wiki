@@ -15,7 +15,7 @@ Find a working script for your Minecraft version and mod loader. Each edition li
 - [**{{ entry[1].label }}** *KubeJS {{ entry[1].latest_tested | default: entry[1].kubejs }}*]({{ entry[1].path | relative_url }})
 {% endfor %}
 
-For a bookmark that follows updates, use [Latest NeoForge]({{ '/latest/neoforge/' | relative_url }}). Bookmark an individual article to keep its Minecraft version.
+Bookmark this page to find the latest releases, or bookmark an article to keep its Minecraft version.
 
 [All current pages]({{ '/all-pages.txt' | relative_url }})
 

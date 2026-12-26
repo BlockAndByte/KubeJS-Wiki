@@ -28,13 +28,13 @@ def check_list(label, urls, expected):
     need(len(urls)==len(set(urls)), label+' has duplicate URLs')
     need(set(urls)==expected, label+' differs: '+str(sorted(set(urls)^expected)[:5]))
 
-topics,aliases,records = load('topic_map'),load('aliases'),load('records')
+topics,records = load('topic_map'),load('records')
 pages={'index.html':None}
 by_env=defaultdict(set)
 for topic,versions in topics.items():
     for env,route in versions.items():
         p=route.lstrip('/')
-        need(p not in pages and p not in aliases, 'Duplicate page '+p)
+        need(p not in pages, 'Duplicate page '+p)
         need(not {'planned','roadmap'} & set(p.split('/')), 'Roadmap page '+p)
         pages[p]=(env,topic)
         by_env[env].add(topic)
@@ -71,8 +71,12 @@ expected={canonical(p) for p in pages}
 check_list('all-pages.txt',read(site/'all-pages.txt').splitlines(),expected)
 check_list('sitemap.xml',[e.text for e in ET.parse(site/'sitemap.xml').iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')],expected)
 actual={p.relative_to(site).as_posix() for p in site.rglob('*.html')}
-need(actual==set(pages)|set(aliases),'Unexpected or missing HTML '+str(sorted(actual^(set(pages)|set(aliases)))[:8]))
-need(set(aliases)=={'latest/'+loader+'/index.html' for loader in load('latest')},'Only loader shortcuts may redirect')
+need(actual==set(pages),'Unexpected or missing HTML '+str(sorted(actual^set(pages))[:8]))
+def check_script(script,p):
+    need(not re.search(r'\blocation\s*(?:\.\s*(?:replace|assign)\s*\(|(?:\.\s*href\s*)?=(?!=))',script),'Script redirect '+p)
+
+for asset in site.rglob('*.js'):
+    check_script(read(asset),str(asset))
 current_versions=set(load('latest').values())
 graph=defaultdict(set)
 titles=defaultdict(dict)
@@ -80,20 +84,17 @@ anchors={}
 refs=[]
 for p in sorted(actual):
     body=read(site/p)
+    # Only direct destinations are allowed, including on canonical pages.
+    need(not re.search(r"""<meta\b[^>]*\bhttp-equiv\s*=\s*["']?refresh\b""",body,re.I),'Meta refresh '+p)
+    for script in re.findall(r'<script\b[^>]*>(.*?)</script>',body,re.I|re.S):
+        check_script(script,p)
     need('related-guides' not in body and 'Related guides' not in body,'Removed guide section on '+p)
     if syntax_counts.get(p):
         try:
             syntax_format.rendered(body,sum(syntax_counts[p]))
         except AssertionError as error:
             raise AssertionError(f'{p} — {error}') from error
-    dest=local(aliases[p]) if p in aliases else p
-    need(dest in pages,'Missing target or redirect chain '+p)
-    need(re.findall(r'<link rel="canonical" href="([^"]+)"',body)==[canonical(dest)],'Canonical '+p)
-    if p in aliases:
-        url=aliases[p]
-        need('location.replace('+json.dumps(url)+'+location.search+location.hash)' in body and
-             'content="0;url='+url+'"' in body and 'href="'+url+'"' in body,'Redirect '+p)
-        continue
+    need(re.findall(r'<link rel="canonical" href="([^"]+)"',body)==[canonical(p)],'Canonical '+p)
     need('noindex' not in body and 'Liquid error' not in body,'Non-indexable '+p)
     if pages[p]:
         env,key=pages[p]
@@ -122,7 +123,6 @@ for p in sorted(actual):
         if u.netloc!='blockandbyte.github.io':continue
         q=local(u.path)
         if q not in pages:
-            need(q not in aliases or q.startswith('latest/'),'Internal redirect '+p+' → '+q)
             need((site/q).is_file(),'Missing asset or page '+p+' → '+q)
             continue
         graph[p].add(q)
@@ -137,8 +137,6 @@ while stack:
         seen.add(p)
         stack.extend(graph[p]-seen)
 need(seen==set(pages),'Orphans '+str(sorted(set(pages)-seen)[:12]))
-for loader,env in load('latest').items():
-    need(aliases['latest/'+loader+'/index.html']==base+topics['wiki.home'][env].lstrip('/'),'Wrong latest '+loader)
 for env,entries in titles.items():
     # Compare both project folders and legacy filename families. Similarity is advisory.
     pairs=set()
@@ -149,4 +147,4 @@ for env,entries in titles.items():
                 if (a,b)==('kubecurios','kubejscurios'):continue  # Official project names
                 if SequenceMatcher(None,a,b).ratio()>=.78:pairs.add((p,q))
     for p,q in sorted(pairs):print('::warning::Check similar addon titles',p,q)
-print(len(pages),'canonical pages,',len(aliases),'redirects,',len(refs),'fragment links. All reachable.')
+print(len(pages),'canonical pages,',len(refs),'fragment links. All reachable.')
