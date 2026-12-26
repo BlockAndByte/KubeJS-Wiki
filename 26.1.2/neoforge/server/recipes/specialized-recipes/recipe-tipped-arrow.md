@@ -25,7 +25,7 @@ Recreate the vanilla `minecraft:crafting_imbue` recipe under its original ID.
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `json` | `{ type: 'minecraft:crafting_imbue' }` | JSON definition to register. |
-| `fields` | Object shown in the example | Fields to add or replace while retaining other fields. |
+| `fields` | <details class="argument-value"><summary>View object</summary><code>{&#10;  category: 'misc',&#10;  material: 'minecraft:arrow',&#10;  result: {&#10;    count: 8,&#10;    id: 'minecraft:tipped_arrow'&#10;  },&#10;  source: 'minecraft:lingering_potion'&#10;}</code></details> | Fields to add or replace while retaining other fields. |
 | `id` | `id` | Sets the recipe identifier. |
 
 `event.custom({ type: … })` selects the vanilla serializer. Supply its fields with `.merge(fields)` and set the recipe ID with `.id(id)`.

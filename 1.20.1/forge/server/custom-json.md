@@ -18,7 +18,7 @@ Load this server script before opening the test world.
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `json` | Object shown in the example | JSON definition to register. |
+| `json` | <details class="argument-value"><summary>View object</summary><code>{&#10;  type: 'minecraft:crafting_shapeless',&#10;  ingredients: [{ item: 'minecraft:iron_ingot' }, { item: 'minecraft:flint' }],&#10;  result: { item: 'minecraft:flint_and_steel' }&#10;}</code></details> | JSON definition to register. |
 | `id` | `'kubejs:steel_json'` | Sets the recipe identifier. |
 | `group` | `'tools'` | Recipe book group for related recipes. |
 

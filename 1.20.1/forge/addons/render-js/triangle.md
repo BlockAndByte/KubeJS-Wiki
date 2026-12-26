@@ -20,7 +20,7 @@ Requires [RenderJS (Forge) 1.0.5](https://modrinth.com/mod/render-js/version/v9j
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `objects` | Object shown in the example | Objects to register together. |
+| `objects` | <details class="argument-value"><summary>View object</summary><code>{&#10;  blue_marker: {&#10;    type: 'triangles',&#10;    r: 32, g: 96, b: 224, a: 255,&#10;    vertices: [0.0, 0.0, 0.0, 0.25, 0.0, 0.0, 0.0, 0.25, 0.0]&#10;  }&#10;}</code></details> | Objects to register together. |
 
 `RenderObjectManager.register(objects)` associates `blue_marker` with a triangle. The color uses red, green, blue and alpha channels. Each group of three coordinates in `vertices` describes one point.
 

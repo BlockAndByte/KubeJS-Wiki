@@ -25,7 +25,7 @@ Append `.noNotification()` or `.showNotification(false)` to a shaped recipe.
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `output` | `'minecraft:diamond_hoe'` | The item or stack produced by the recipe. |
-| `pattern` | Array shown in the example | Rows from top to bottom. Each space leaves a slot empty. |
+| `pattern` | `['DD', ' S', ' S']` | Rows from top to bottom. Each space leaves a slot empty. |
 | `key` | `{ D: '#minecraft:diamond_tool_materials', S: 'minecraft:stick' }` | Maps each letter in the pattern to an ingredient. |
 | `id` | `id` | Sets the recipe identifier. |
 

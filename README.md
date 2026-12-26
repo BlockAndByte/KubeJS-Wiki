@@ -12,7 +12,7 @@ Find verified KubeJS examples for your Minecraft version and mod loader. Each gu
 | [1.21.1](https://blockandbyte.github.io/KubeJS-Wiki/1.21.1/neoforge/) | NeoForge 21.1.268 | 2101.7.2-build.381 | [Add a shaped recipe](https://blockandbyte.github.io/KubeJS-Wiki/1.21.1/neoforge/server/add-shaped.html) | [Built-in recipe viewer integrations](https://blockandbyte.github.io/KubeJS-Wiki/1.21.1/neoforge/client/recipe-viewer-events.html) |
 | [1.20.1](https://blockandbyte.github.io/KubeJS-Wiki/1.20.1/forge/) | Forge 47.4.28 | 2001.6.5-build.26 | [Add a shaped recipe](https://blockandbyte.github.io/KubeJS-Wiki/1.20.1/forge/server/add-shaped.html) | [Forge addons](https://blockandbyte.github.io/KubeJS-Wiki/1.20.1/forge/addons/) |
 
-Use the version picker to switch editions. If the same topic is available, the picker takes you there. Otherwise, it offers the other edition’s home page.
+Use the version picker to switch editions. Each version opens its own home page.
 
 ## Use an example
 
@@ -38,7 +38,7 @@ GitHub Pages builds the site from Markdown with Jekyll and Kramdown’s GitHub F
 
 ### Edit an existing guide
 
-For example, to clarify when a player receives a hoe, edit `26.1.2/neoforge/server/players/inventories/player-give-hand.md`. State the empty-hand requirement before the example and keep the separate failure case under **Issues**. Keep the filename, `topic_id: core.server.player-give-hand` and example ID unchanged so bookmarks, version links and evidence still refer to the same guide.
+For example, to clarify when a player receives a hoe, edit `26.1.2/neoforge/server/players/inventories/player-give-hand.md`. State the empty-hand requirement before the example and keep the separate failure case under **Issues**. Keep the filename, `topic_id: core.server.player-give-hand` and example ID unchanged so bookmarks, topic records and evidence still refer to the same guide.
 
 If the label changes, edit the matching link in `26.1.2/neoforge/_navigation.md`. Addon menus live in `addons/_menus/` inside the version directory. Put argument explanations immediately above calls in argument order. Include units and explain flags when they affect the result.
 
@@ -102,6 +102,6 @@ See the [26.1.2 NeoForge credits](26.1.2/neoforge/credits.md), [1.21.1 NeoForge 
 
 - Keep unverified ideas and roadmap drafts outside the published tree. A reference table links to the individual verified guides. Keep their topic IDs and examples intact.
 - Follow the edition’s existing folder structure for core articles. Put addon guides under `addons/<addon-id>/`. When moving an article, update its incoming links and keep its topic ID. Do not generate redirects for old paths.
-- Add a release to `_data/releases.yml` and its folder defaults in `_config.yml` only after its inventory and evidence are ready. Select the current release for each loader in `_data/latest.json`. The version picker uses the topic ID and offers the release home if that topic is unavailable.
+- Add a release to `_data/releases.yml` and its folder defaults in `_config.yml` only after its inventory and evidence are ready. Select the current release for each loader in `_data/latest.json`. Each version link points to the corresponding edition home page.
 - Jekyll generates `all-pages.txt` and `sitemap.xml` from the topic map. Both list canonical content only. Only the latest-version shortcuts use HTML redirects. They preserve query strings and fragments when JavaScript runs.
 - The validation workflow builds without deploying. For a local Jekyll build, run `python _checks/site.py _site` and `node _checks/search.cjs` from the repository root. Rebuild the generated metadata with the project tools after editing content. Review version gaps and similar titles before publishing.

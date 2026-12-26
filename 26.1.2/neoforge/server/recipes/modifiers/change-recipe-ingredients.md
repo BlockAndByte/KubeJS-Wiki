@@ -23,7 +23,7 @@ These setters change the recipe being built. Each example starts with a recipe a
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `output` | `'minecraft:diamond_pickaxe'` | Initial output before applying `.result(...)`. |
-| `pattern` | Array shown in the example | Rows from top to bottom. Each space leaves a slot empty. |
+| `pattern` | `['DDD', ' S ', ' S ']` | Rows from top to bottom. Each space leaves a slot empty. |
 | `key` | `{ D: '#minecraft:diamond_tool_materials', S: 'minecraft:stick' }` | Maps each letter in the pattern to an ingredient. |
 | `rows` | `['D D', 'DDD', 'DDD']` | New rows of the crafting grid, from top to bottom. |
 | `mapping` | `{ D: 'minecraft:diamond' }` | Maps each symbol in the crafting pattern to an ingredient. |
@@ -82,7 +82,7 @@ These setters change the recipe being built. Each example starts with a recipe a
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `recipe` | Object shown in the example | Recipe definition to register, including its serializer type. |
+| `recipe` | <details class="argument-value"><summary>View object</summary><code>{&#10;  type: 'minecraft:smithing_trim',&#10;  pattern: 'minecraft:sentry',&#10;  template: 'minecraft:sentry_armor_trim_smithing_template',&#10;  base: 'minecraft:diamond_chestplate',&#10;  addition: 'minecraft:gold_ingot'&#10;}</code></details> | Recipe definition to register, including its serializer type. |
 | `template.item` | `'minecraft:sentry_armor_trim_smithing_template'` | Item or stack to use. |
 | `base.item` | `'#minecraft:trimmable_armor'` | Item or stack to use. |
 | `addition.item` | `'#minecraft:trim_materials'` | Item or stack to use. |

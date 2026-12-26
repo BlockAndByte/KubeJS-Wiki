@@ -65,15 +65,39 @@ function readRail() {
 }
 let railTop = readRail();
 function queryTerms(value) {
-  const words=value.toLowerCase().replace(/\(\)/g,"").trim().split(/\s+/).filter(Boolean);
+  const words=value.toLowerCase().replace(/([\w$.]+)\([^()]*\)/g,"$1").replace(/^`|`$/g,"").trim().split(/\s+/).filter(Boolean);
   const meaningful=words.filter(w=>!/^(a|an|the|how|do|i|to|in|with|for|my|can|is|of)$/.test(w));
   const aliases={workbench:"crafting",chestpiece:"chestplate",buckets:"bucket",recipes:"recipe"};
   return (meaningful.length?meaningful:words).map(w=>Object.hasOwn(aliases,w)?aliases[w]:w);
 }
+function searchDescription(p) {
+  const section=p.text.match(/^#{2,3} What it does\s*\n+([^\n]+)/mi);
+  const intro=p.text.split(/^## /m)[0].split(/\n+/).find(line=>
+    line.length>32 && !/^(Save |Load |Requires |Restart |\*\*Folder|[>{|#])/.test(line));
+  const text=(p.summary || section?.[1] || intro || "").replace(/\[([^\]]+)\]\([^)]+\)/g,"$1")
+    .replace(/<[^>]+>|\*\*|`/g,"").trim();
+  if(!text || /^[|#{>]/.test(text))return "";
+  return text.length>155 ? text.slice(0,152).replace(/\s+\S*$/,"")+"…" : text;
+}
+function signatureFor(p,terms){
+  return p.signatures.find(s=>terms.some(t=>s.methods.includes(t)))?.text || p.signatures[0]?.text;
+}
 function prepareSearch(p){
+  p.description=searchDescription(p);
+  p.signatures=[];
+  for (const section of p.text.matchAll(/^#{2,3} Syntax *\n([\s\S]*?)(?=^#{2,3} |(?![\s\S]))/gm)){
+    for(const match of section[1].matchAll(/^`([^`\n]+\))` *$/gm)){
+      const text=match[1], methods=[];
+      for(const call of text.toLowerCase().matchAll(/([\w$.]+)\(/g)){
+        const name=call[1].replace(/^\./,"");
+        methods.push(name,name.split(".").pop());
+      }
+      p.signatures.push({text,methods});
+    }
+  }
   // Exclude JavaScript return statements when matching prose.
   const prose=p.text.replace(/^\s*return\b/gm,"");
-  p.words=[p.title,prose,p.topic,p.mod,...p.events,...goalsFor(p)].join(" ").toLowerCase();
+  p.words=[p.title,p.description,prose,p.topic,p.mod,...p.events,...goalsFor(p)].join(" ").toLowerCase();
   p.methods=new Set(Array.from(p.text.matchAll(/([\w$.]+)\s*\(/g),m=>m[1].toLowerCase()));
   p.heading=queryTerms(p.title).join(" ");
   return p;
@@ -93,6 +117,15 @@ function rankPages(pages,terms,{goal,sides,mod,status},catalog){
     for(const t of terms){
       if(p.heading.split(" ").includes(t))points+=12;
       if(p.methods.has(t))points+=20;
+      const main=p.signatures.findIndex(s=>s.methods.includes(t));
+      if(main>=0 && (t.includes(".") || (terms.length===1 && !/^(item|crafting|recipe|block|player|server|client|add|remove|create|set|get|custom|id|name|type|value)$/.test(t)))){
+        points+=55;
+        if(main===0)points+=10;
+        if(p.signatures[main].text.toLowerCase().startsWith(t+"("))points+=12;
+        const method=t.split(".").pop().replace(/_+/g," ");
+        if(p.heading.split(" ").includes(method))points+=20;
+        if(p.heading.startsWith("add "+method+" "))points+=8;
+      }
       if(p.events.some(e=>e.toLowerCase()===t))points+=8;
     }
     if(p.title===p.mod)points++;
@@ -118,7 +151,11 @@ function renderResults() {
   function more(){
     for(const p of matches.slice(offset,offset+40)){
       const a=pageLink(p.path,p.title);
-      a.append(node("small",[p.status,p.topic,...p.sides.map(s=>names[s])].join(" · ")));
+      const signature=signatureFor(p,terms);
+      if(signature)a.append(node("code",signature,"hit-signature"));
+      if(p.description)a.append(node("span",p.description,"hit-description"));
+      const source=isAddon(p)?p.mod:(["Core","General","KubeJS"].includes(p.mod)?"Core KubeJS":p.mod);
+      a.append(node("small",[...p.sides.map(s=>names[s]),source,p.status,p.issues?"Issues":""].filter(Boolean).join(" · ")));
       hits.append(a);
     }
     offset+=40;
@@ -254,14 +291,27 @@ nav.addEventListener('click',event=>{
 window.addEventListener('pagehide',saveRail);
 function setMenu(open) {
   if (!open && !nav.hidden ) railTop = nav.scrollTop;
-  const wasHidden = nav.hidden;
+
   nav.hidden = !open;
-  if (open && wasHidden ) nav.scrollTop = railTop;
+
   menu.setAttribute("aria-expanded", String(open));
   document.body.classList.toggle("nav-closed", !open);
+  if (open) {
+    nav.scrollTop = railTop;
+    revealCurrent();
+  }
 }
 setMenu(!mobile.matches);
-if (!nav.hidden) nav.scrollTop=railTop;
+function revealCurrent() {
+  const active = nav.querySelector('[aria-current="page"]');
+  if (nav.hidden || !active) return;
+  const frame = nav.getBoundingClientRect();
+  const item = active.getBoundingClientRect();
+  if (item.top < frame.top || item.bottom > frame.bottom) {
+    nav.scrollTop += item.top - frame.top - (nav.clientHeight - item.height) / 2;
+  }
+}
+new ResizeObserver(revealCurrent).observe(nav);
 mobile.addEventListener("change", () => setMenu(!mobile.matches));
 menu.addEventListener("click", () => setMenu(nav.hidden));
 document.querySelector("#theme").addEventListener("click", () => {
@@ -292,29 +342,40 @@ document.querySelector("#search-form").addEventListener("focusout",()=>setTimeou
 },0));
 
 const article = document.querySelector("article");
-if (currentPage === "get-started/script-folders.html") {
-  article.classList.add("script-folder-guide");
-  for (const table of article.querySelectorAll("table")) {
-    const scroll = document.createElement("div");
-    scroll.className = "table-scroll";
-    scroll.tabIndex = 0;
-    scroll.setAttribute("role", "region");
-    scroll.setAttribute("aria-label", "Script folders table");
-    table.before(scroll);
-    scroll.append(table);
+// Keep the cue in sync with resizing, expanded values and horizontal scrolling.
+function watchOverflow(panel, hint, wrap) {
+  function update() {
+    const end = panel.scrollWidth - panel.clientWidth;
+    const left = panel.scrollLeft > 1;
+    const right = end - panel.scrollLeft > 1;
+    hint.hidden = !left && !right;
+    hint.textContent = left && right ? "← Scroll →" : left ? "← Scroll" : "Scroll →";
+    panel.tabIndex = end > 1 ? 0 : -1;
+    if (wrap) wrap.hidden = end <= 1 && !panel.classList.contains("wrapped");
   }
+  panel.addEventListener("scroll", update, {passive:true});
+  const observer = new ResizeObserver(update);
+  observer.observe(panel);
+  if (!wrap) observer.observe(panel.querySelector("table"));
+  update();
+  return update;
 }
-if (currentPage === "startup/players/attributes/attribute-reference.html") {
-  const table = article.querySelector("table");
-  if (table) {
-    const scroll = document.createElement("div");
-    scroll.className = "table-scroll";
-    scroll.tabIndex = 0;
-    scroll.setAttribute("role", "region");
-    scroll.setAttribute("aria-label", "Vanilla Minecraft attributes");
-    table.before(scroll);
-    scroll.append(table);
+
+for (const table of article.querySelectorAll("table")) {
+  const labels = Array.from(table.tHead?.rows[0]?.cells || [], cell => cell.textContent.trim());
+  if (labels[0] === "Argument") {
+    table.classList.add("syntax-table");
+    for (const row of table.tBodies[0]?.rows || []) {
+      for (const cell of row.cells) cell.dataset.label = labels[cell.cellIndex];
+    }
   }
+  const scroll = node("div", "", "table-scroll");
+  const hint = node("div", "", "scroll-hint");
+  scroll.setAttribute("role", "region");
+  scroll.setAttribute("aria-label", labels.join(", ") || "Reference table");
+  table.before(hint, scroll);
+  scroll.append(table);
+  watchOverflow(scroll, hint);
 }
 for (const code of article.querySelectorAll("pre > code")) {
   const language = code.closest('[class*="language-"]');
@@ -381,7 +442,7 @@ else if (document.body.classList.contains("directory")) {
 }
 
 // Give each example a file location and keep the existing code-copy button.
-if (!document.body.classList.contains("directory")) {
+{
   const snippets = [...article.querySelectorAll(".snippet")];
   const folderPattern = /kubejs\/(startup|server|client)_scripts\//;
   const slug = currentPage.split("/").at(-1).replace(/\.html$/, "");
@@ -431,7 +492,18 @@ if (!document.body.classList.contains("directory")) {
       caption.textContent = language.includes("powershell") ? "PowerShell" : language.includes("http") ? "HTTP request" : language.includes("java") ? "Java example" : "Example";
       toolbar.append(caption);
     }
+    const pre = snippet.querySelector("pre");
+    const wrap = node("button", "Wrap lines");
+    wrap.type = "button";
+    wrap.setAttribute("aria-pressed", "false");
+    const hint = node("span", "", "scroll-hint");
+    wrap.addEventListener("click", () => {
+      wrap.setAttribute("aria-pressed", String(pre.classList.toggle("wrapped")));
+      updateOverflow();
+    });
+    toolbar.append(wrap, snippet.querySelector(".copy"), hint);
     snippet.prepend(toolbar);
+    const updateOverflow = watchOverflow(pre, hint, wrap);
   }
 }
 

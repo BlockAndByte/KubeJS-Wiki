@@ -17,7 +17,7 @@ Save this in `kubejs/server_scripts/conditional-hoe-result.js`. Start the server
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `output` | `'minecraft:diamond_hoe'` | The item or stack produced by the recipe. |
-| `pattern` | Array shown in the example | Rows from top to bottom. Each space leaves a slot empty. |
+| `pattern` | `['DD', ' S', ' S']` | Rows from top to bottom. Each space leaves a slot empty. |
 | `key` | `{D:'minecraft:diamond',S:'minecraft:stick'}` | Maps each letter in the pattern to an ingredient. |
 | `callback` | `(grid,result) => { … }` | Calculates the final stack when the recipe is crafted. |
 | `id` | `'minecraft:diamond_hoe'` | Sets the recipe identifier. |

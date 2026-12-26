@@ -22,10 +22,11 @@
       {% if page.topic_id == 'wiki.home' %}
         {{ content | replace_first: '<ul>', '<ul class="task-grid">' }}
       {% else %}
-        {{ content }}
+        {% comment %}Kramdown escapes summary inside table cells. Restore only the two fixed labels.{% endcomment %}
+        {{ content | replace: '&lt;summary&gt;View object&lt;/summary&gt;', '<summary>View object</summary>' | replace: '&lt;summary&gt;View array&lt;/summary&gt;', '<summary>View array</summary>' }}
       {% endif %}
     </article>
-    <footer>Block &amp; Byte · <a href="{{ release.path | append: 'credits.html' | relative_url }}">Credits</a> · <a href="https://github.com/{{ site.repository }}">GitHub</a></footer>
+    <footer>Block &amp; Byte · <a href="{{ release.path | append: 'credits.html' | relative_url }}">Credits</a> · <a href="https://github.com/{{ site.repository }}">GitHub</a>{% if record.source %}<a class="compact-source" href="https://github.com/{{ site.repository }}/blob/main/{{ record.source }}">View on GitHub</a>{% endif %}</footer>
   </main>
   <aside id="page-details">
     {% if record.outline != '' %}<h2>On this page</h2>{{ record.outline }}{% endif %}

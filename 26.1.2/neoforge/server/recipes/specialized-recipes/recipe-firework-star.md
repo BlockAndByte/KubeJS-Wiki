@@ -25,7 +25,7 @@ Recreate the vanilla `minecraft:crafting_special_firework_star` recipe under its
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `json` | `{ type: 'minecraft:crafting_special_firework_star' }` | JSON definition to register. |
-| `fields` | Object shown in the example | Fields to add or replace while retaining other fields. |
+| `fields` | <details class="argument-value"><summary>View object</summary><code>{&#10;  dye: '#minecraft:dyes',&#10;  fuel: 'minecraft:gunpowder',&#10;  result: {&#10;    id: 'minecraft:firework_star'&#10;  },&#10;  shapes: {&#10;    burst: 'minecraft:feather',&#10;    creeper: '#minecraft:skulls',&#10;    large_ball: 'minecraft:fire_charge',&#10;    star: 'minecraft:gold_nugget'&#10;  },&#10;  trail: 'minecraft:diamond',&#10;  twinkle: 'minecraft:glowstone_dust'&#10;}</code></details> | Fields to add or replace while retaining other fields. |
 | `id` | `id` | Sets the recipe identifier. |
 
 `event.custom({ type: … })` selects the vanilla serializer. Supply its fields with `.merge(fields)` and set the recipe ID with `.id(id)`.

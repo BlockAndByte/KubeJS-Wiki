@@ -17,7 +17,7 @@ Save this in `kubejs/server_scripts/stage-shaped.js`. Start the server.
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `output` | `'minecraft:diamond_pickaxe'` | The item or stack produced by the recipe. |
-| `pattern` | Array shown in the example | Rows from top to bottom. Each space leaves a slot empty. |
+| `pattern` | `['DDD', ' S ', ' S ']` | Rows from top to bottom. Each space leaves a slot empty. |
 | `key` | `{D:'minecraft:diamond',S:'minecraft:stick'}` | Maps each letter in the pattern to an ingredient. |
 | `name` | `'mining'` | Stage whose presence is being checked. |
 | `id` | `'minecraft:diamond_pickaxe'` | Sets the recipe identifier. |

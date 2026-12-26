@@ -13,6 +13,15 @@ for(const mod of new Set(pages.filter(p=>p.path.startsWith('addons/')&&p.mod!=='
  const hits=find('',{mod,goal:'Use addons'})
  assert(hits.length&&hits.every(p=>p.mod===mod),env+' '+mod)
 }
+const shaped=find('event.shaped(output, pattern, key)')[0]
+assert(shaped?.title==='Add a shaped recipe',env+' '+shaped?.title)
+assert(shaped.signatures.some(s=>s.text.includes('event.shaped(')) && shaped.description, env+' missing result preview')
+const fixture = [
+ {title:'A reference',text:'The example mentions event.testCall().'},
+ {title:'Z reference',text:'## Syntax\n\n`event.testCall(value)`\n\n## What it does\n\nReads the value.'}
+].map(e=>prepareSearch({...pages[0],...e,summary:''}))
+assert.equal(rankPages(fixture,queryTerms('event.testCall()'),{},catalog)[0].title,'Z reference')
+assert.equal(fixture[1].description,'Reads the value.')
 if(env!=='mc_26_1_2_neoforge')continue
 for(const q of ['event.shaped','return an item','return bucket','getEquippedStack','KubeUI.builder','how do I add a shaped recipe','workbench','chestpiece','durability','remove recipe']){
  const hits=find(q); console.log(q,hits.length,hits.slice(0,2).map(p=>p.title).join(' / '))

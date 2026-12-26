@@ -17,7 +17,7 @@ Save this in `kubejs/server_scripts/tag-regex-list.js`. Start the server.
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `tag` | `'kubejs:toolset'` | The tag to change. |
-| `entry` | Expression shown in the example | Entry or list of entries to include in the tag. |
+| `entry` | <code>[/^minecraft:diamond_(hoe&#124;pickaxe)$/,['minecraft:stick','minecraft:flint']]</code> | Entry or list of entries to include in the tag. |
 
 ## Example
 

@@ -24,7 +24,7 @@ Pass the vanilla green dye recipe JSON to `event.custom`. The script removes the
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `recipe` | Object shown in the example | Recipe definition to register, including its serializer type. |
+| `recipe` | <details class="argument-value"><summary>View object</summary><code>{&#10;  type: 'minecraft:smelting',&#10;  category: 'misc',&#10;  cookingtime: 200,&#10;  experience: 1.0,&#10;  ingredient: 'minecraft:cactus',&#10;  result: {&#10;    id: 'minecraft:green_dye'&#10;  }&#10;}</code></details> | Recipe definition to register, including its serializer type. |
 | `id` | `id` | Sets the recipe identifier. |
 
 `recipe` — The recipe definition, including its type.

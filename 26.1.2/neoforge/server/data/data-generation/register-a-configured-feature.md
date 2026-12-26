@@ -28,7 +28,7 @@ related:
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `id` | `'kubejs:audit_stone_feature'` | Identifies the entry. |
-| `data` | Object shown in the example | Serialized definition to read when constructing the entry. |
+| `data` | <details class="argument-value"><summary>View object</summary><code>{&#10;  type: 'minecraft:simple_block',&#10;  config: {&#10;    to_place: {&#10;      type: 'minecraft:simple_state_provider',&#10;      state: { Name: 'minecraft:stone' }&#10;    }&#10;  }&#10;}</code></details> | Serialized definition to read when constructing the entry. |
 
 `event.createFromJson('kubejs:audit_stone_feature', { type: 'minecraft:simple_block', config: { to_place: { type: 'minecraft:simple_state_provider', state: { Name: 'minecraft:stone' } } } })` ID, recipe data.
 

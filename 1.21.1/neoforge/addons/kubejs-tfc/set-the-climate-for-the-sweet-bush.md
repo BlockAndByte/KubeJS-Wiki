@@ -20,7 +20,7 @@ Save this in `kubejs/server_scripts/kubejs-tfc_set-the-climate-for-the-sweet-bus
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `limits` | Object shown in the example | Hydration and temperature bounds and their tolerances. |
+| `limits` | <details class="argument-value"><summary>View object</summary><code>{&#10;  minHydration: 20,&#10;  maxHydration: 80,&#10;  hydrationWiggleRange: 0,&#10;  minTemperature: 5,&#10;  maxTemperature: 30,&#10;  temperatureWiggleRange: 0&#10;}</code></details> | Hydration and temperature bounds and their tolerances. |
 | `id` | `'kubejs:sweet_bush'` | Must match the registered crop or bush. |
 
 Pair this range with the [sweet berry bush](choose-a-berry-bush-product.md). Use the bush ID for the range.

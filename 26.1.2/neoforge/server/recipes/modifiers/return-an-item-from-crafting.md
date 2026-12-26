@@ -25,7 +25,7 @@ Call `.replaceIngredient(slotFilter, replacement)` on a crafting recipe to leave
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `output` | `'minecraft:cake'` | The item or stack produced by the recipe. |
-| `pattern` | Array shown in the example | Rows from top to bottom. Each space leaves a slot empty. |
+| `pattern` | `['MMM', 'SES', 'WWW']` | Rows from top to bottom. Each space leaves a slot empty. |
 | `key` | `{ M: 'minecraft:milk_bucket', S: 'minecraft:sugar', E: '#minecraft:eggs', W: 'minecraft:wheat' }` | Maps each letter in the pattern to an ingredient. |
 | `ingredient` | `'minecraft:milk_bucket'` | Ingredient to match. |
 | `remainder` | `'minecraft:bucket'` | Item left in the crafting slot in place of the ingredient. |

@@ -25,7 +25,7 @@ Call `.damageIngredient(slotFilter, amount)` on a crafting recipe to spend durab
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `output` | `'minecraft:dispenser'` | The item or stack produced by the recipe. |
-| `pattern` | Array shown in the example | Rows from top to bottom. Each space leaves a slot empty. |
+| `pattern` | `['CCC', 'CBC', 'CRC']` | Rows from top to bottom. Each space leaves a slot empty. |
 | `key` | `{ C: 'minecraft:cobblestone', B: 'minecraft:bow', R: 'minecraft:redstone' }` | Maps each letter in the pattern to an ingredient. |
 | `ingredient` | `'minecraft:bow'` | Ingredient that loses durability during crafting. |
 | `id` | `id` | Sets the recipe identifier. |

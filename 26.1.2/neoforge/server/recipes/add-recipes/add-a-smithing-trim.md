@@ -24,15 +24,15 @@ Use `event.custom()` with the vanilla smithing trim serializer to register a pat
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `recipe` | Object shown in the example | Recipe definition to register, including its serializer type. |
+| `recipe` | <details class="argument-value"><summary>View object</summary><code>{&#10;  type: 'minecraft:smithing_trim',&#10;  addition: '#minecraft:trim_materials',&#10;  base: '#minecraft:trimmable_armor',&#10;  pattern: 'minecraft:sentry',&#10;  template: 'minecraft:sentry_armor_trim_smithing_template'&#10;}</code></details> | Recipe definition to register, including its serializer type. |
 | `id` | `id` | Sets the recipe identifier. |
 
 `event.custom(recipe).merge(fields).set(name, value).id(id)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `recipe` | Object shown in the example | Recipe definition to register, including its serializer type. |
-| `fields` | Object shown in the example | Fields to add or replace while retaining other fields. |
+| `recipe` | <details class="argument-value"><summary>View object</summary><code>{&#10;  type: 'minecraft:smithing_trim',&#10;  pattern: 'minecraft:sentry',&#10;  template: 'minecraft:sentry_armor_trim_smithing_template',&#10;  base: 'minecraft:iron_chestplate',&#10;  addition: 'minecraft:iron_ingot'&#10;}</code></details> | Recipe definition to register, including its serializer type. |
+| `fields` | `{ addition: '#minecraft:trim_materials' }` | Fields to add or replace while retaining other fields. |
 | `name` | `'base'` | Name used to identify the entry. |
 | `value` | `'#minecraft:trimmable_armor'` | Replacement value to store. |
 | `id` | `id` | Sets the recipe identifier. |

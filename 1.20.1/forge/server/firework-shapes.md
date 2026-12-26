@@ -18,7 +18,7 @@ Load this server script before opening the test world.
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `options` | Object shown in the example | Settings for the firework display. |
+| `options` | <details class="argument-value"><summary>View object</summary><code>{&#10;  flight: 3,&#10;  lifetime: 40,&#10;  explosions: [&#10;    {&#10;      shape: 'star',&#10;      trail: true,&#10;      flicker: true,&#10;      colors: [0xff0000, 0xff0000],&#10;      fadeColors: [0x0000ff]&#10;    },&#10;    { shape: 'large_ball' },&#10;    { shape: 'creeper' },&#10;    { shape: 'burst' },&#10;    { shape: 'unknown' }&#10;  ]&#10;}</code></details> | Settings for the firework display. |
 
 Supply a list of explosions. Each entry selects a shape and can specify trail, flicker and colors.
 

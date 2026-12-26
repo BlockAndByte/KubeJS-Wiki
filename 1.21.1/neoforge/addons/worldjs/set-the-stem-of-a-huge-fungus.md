@@ -21,7 +21,7 @@ Save this in `kubejs/server_scripts/worldjs_set-the-stem-of-a-huge-fungus.js`. R
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `path` | `'kubejs:worldgen/configured_feature/sample_huge_fungus'` | Location of the resource or file. |
-| `definition` | Object shown in the example | Data written to this resource. |
+| `definition` | <details class="argument-value"><summary>View object</summary><code>{&#10;  type: 'minecraft:huge_fungus',&#10;  config: {&#10;    valid_base_block: { Name: 'minecraft:crimson_nylium' },&#10;    stem_state: { Name: 'minecraft:crimson_stem' },&#10;    hat_state: { Name: 'minecraft:nether_wart_block' },&#10;    decor_state: { Name: 'minecraft:shroomlight' },&#10;    replaceable_blocks: { type: 'minecraft:matching_blocks', blocks: 'minecraft:air' },&#10;    planted: true&#10;  }&#10;}</code></details> | Data written to this resource. |
 
 `event.json(path, definition)` writes a data resource. The `stem_state` block state sets the stem.
 

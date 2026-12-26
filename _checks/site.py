@@ -105,8 +105,8 @@ for p in sorted(actual):
         title=html.unescape(re.sub('<[^>]+>','',title[0])).strip()
         need(title.casefold() not in titles[env], 'Duplicate title '+p)
         titles[env][title.casefold()]=p
-        for other in topics[key].values():
-            need('href="'+base+other.lstrip('/')+'"' in body,'Missing version link '+p)
+        homes={base+url.lstrip('/').removesuffix('index.html') for url in topics['wiki.home'].values()}
+        need(sorted(re.findall(r'href="([^"]+)"',picker))==sorted(homes|{base}),'Incorrect edition links '+p)
         if '/addons/' in p and not p.endswith('/addons/index.html'):
             addon=p.split('/addons/')[1].split('/')[0]
             need(key.startswith('addon.'+addon+'.'),'Wrong addon folder '+p)

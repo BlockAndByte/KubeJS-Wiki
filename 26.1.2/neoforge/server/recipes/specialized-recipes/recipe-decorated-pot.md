@@ -25,7 +25,7 @@ Recreate the vanilla `minecraft:crafting_decorated_pot` recipe under its origina
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `json` | `{ type: 'minecraft:crafting_decorated_pot' }` | JSON definition to register. |
-| `fields` | Object shown in the example | Fields to add or replace while retaining other fields. |
+| `fields` | <details class="argument-value"><summary>View object</summary><code>{&#10;  back: '#minecraft:decorated_pot_ingredients',&#10;  front: '#minecraft:decorated_pot_ingredients',&#10;  left: '#minecraft:decorated_pot_ingredients',&#10;  result: {&#10;    id: 'minecraft:decorated_pot'&#10;  },&#10;  right: '#minecraft:decorated_pot_ingredients'&#10;}</code></details> | Fields to add or replace while retaining other fields. |
 | `id` | `id` | Sets the recipe identifier. |
 
 `event.custom({ type: … })` selects the vanilla serializer. Supply its fields with `.merge(fields)` and set the recipe ID with `.id(id)`.

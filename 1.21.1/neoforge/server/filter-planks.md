@@ -17,7 +17,7 @@ Save this in `kubejs/server_scripts/filter-planks.js`. Restart Minecraft and ope
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `tag` | `'minecraft:planks'` | The item tag to edit. |
-| `pattern` | Expression shown in the example | Pattern used to select matching entries. |
+| `pattern` | <code>/^minecraft:(oak&#124;bamboo)_planks$/</code> | Pattern used to select matching entries. |
 
 ## Example
 

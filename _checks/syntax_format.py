@@ -19,6 +19,7 @@ def validate(s):
    for line in lines[2:]:
     parts=line.split('|')
     assert len(parts)==5 and not parts[0] and not parts[-1] and all(x.strip() for x in parts[1:4]),'Malformed row'
+    assert 'shown in the example' not in parts[2].lower(),'Supply the example value'
     label=parts[1].strip()
     assert re.fullmatch(r'`[\w.$]+(?: \(\d+\))?`',label),label
     keys.append(label.strip('`').split('.')[-1].split(' ')[0])
@@ -51,5 +52,6 @@ def rendered(text,expected):
   assert re.findall(r'<th\b[^>]*>(.*?)</th>',table,re.S)==['Argument','Value in this example','Purpose'],'Rendered headers differ'
   rows=re.findall(r'<tr\b[^>]*>(.*?)</tr>',table,re.S)[1:]
   assert rows and all(len(re.findall(r'<td\b',row))==3 for row in rows),'Malformed rendered row'
+  assert table.count('class="argument-value"')==len(re.findall(r'<details class="argument-value"><summary>View (?:array|object)</summary><code>.+?</code></details>',table,re.S)),'Invalid expandable value'
   found+=1
  assert found==expected and HEADER not in text,('Unrendered syntax tables',expected,found)

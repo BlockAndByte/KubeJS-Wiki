@@ -29,7 +29,7 @@ Save this in `kubejs/server_scripts/worldjs_register-a-biome-injection-series.js
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `space` | Object shown in the example | Target ranges along the six climate axes. |
+| `space` | <details class="argument-value"><summary>View object</summary><code>{&#10;  temperature: { position: 0.5, degree: 1 },&#10;  humidity: { position: 0.25, degree: 1 },&#10;  continentalness: { min: -0.5, max: 0.5 },&#10;  erosion: { min: -0.5, max: 0.5 },&#10;  depth: { min: -0.5, max: 0.5 },&#10;  weirdness: { min: -0.5, max: 0.75 }&#10;}</code></details> | Target ranges along the six climate axes. |
 | `radius` | `0.125` | Extent of the injection around the climate target. |
 
 `levels(ids)` limits the series to selected dimensions. `withSquisher(id, callback)` adds a rule. `injection(space, radius)` supplies the six axes and the radius.

@@ -21,7 +21,7 @@ Use a ring slot configured for KubeCurios. Equip the ring and hit a living targe
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `id` | `'kubejs:hit_log'` | Identifies the entry. |
-| `callbacks` | Object shown in the example | Functions to run for the accessory’s supported events. |
+| `callbacks` | <details class="argument-value"><summary>View object</summary><code>{&#10;  onHit(context) {&#10;    const wearerAttacked = context.attacker() === context.entity()&#10;    const target = context.target().type&#10;    console.info([wearerAttacked, target, context.damageSource(), context.damage()].join(' &#124; '))&#10;  }&#10;}</code></details> | Functions to run for the accessory’s supported events. |
 
 `event.create(id, type).slot(slot).script(id)`
 

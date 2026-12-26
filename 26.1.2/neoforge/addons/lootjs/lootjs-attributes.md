@@ -23,7 +23,7 @@ This example replaces all original bonus chest loot. Run it separately from othe
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `value` | `'minecraft:stick'` | Item supplied by this loot entry. |
-| `jsonFunction` | Object shown in the example | Serialized loot function applied to the generated stack. |
+| `jsonFunction` | <details class="argument-value"><summary>View object</summary><code>{&#10;  function: 'minecraft:set_attributes',&#10;  modifiers: [{&#10;    id: 'kubejs:control',&#10;    attribute: 'minecraft:luck',&#10;    amount: 6,&#10;    operation: 'add_value',&#10;    slot: 'head'&#10;  }],&#10;  replace: true&#10;}</code></details> | Serialized loot function applied to the generated stack. |
 
 Apply `.jsonFunction` to the stick entry with `minecraft:set_attributes`. The modifier adds six Luck in the head slot.
 

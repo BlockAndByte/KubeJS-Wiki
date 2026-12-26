@@ -22,7 +22,7 @@ Save this in `kubejs/server_scripts/worldjs_weight-two-placed-tree-features.js`.
 | --- | --- | --- |
 | `id` | `'kubejs:wood_choice'` | Registry name for the new entry. |
 | `type` | `'worldjs:weighted_random_selector'` | Selects the builder type. |
-| `entries` | Array shown in the example | Features to include at the selected generation step. |
+| `entries` | `[{ weight: 3, value: 'minecraft:oak_checked' }, { weight: 1, value: 'minecraft:birch_checked' }]` | Features to include at the selected generation step. |
 
 `features(entries)` takes a list of choices. Each `weight` is a relative share and each `value` is a placed feature ID.
 
