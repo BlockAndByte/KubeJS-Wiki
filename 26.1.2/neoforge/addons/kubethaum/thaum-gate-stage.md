@@ -16,6 +16,14 @@ Set stage one on a copy of the Alumentum recipe.
 
 ## Syntax
 
+`Thaumaturge.requireResearch(copy, entryId, stage)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `copy` | `copy` | Temporary recipe copy to which the research requirement is added. |
+| `entryId` | `'thaumaturge:alumentum'` | Research entry required to proceed. |
+| `stage` | `1` | Required progress within the named research entry. |
+
 `Thaumaturge.requireResearch(copy, entryId, stage)` also records the required stage. Inspect the serialized copy.
 
 ## Example

@@ -17,6 +17,19 @@ related:
 
 ## Syntax
 
+`AABB.ofBlock(position)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `position` | `origin` | Block position in the level. |
+
+`AABB.ofBlocks(start, end)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `start` | `origin` | Block at the first corner of the area. |
+| `end` | `end` | Block at the opposite corner of the area. |
+
 `AABB.ofBlock(position)` covers one block. `AABB.ofBlocks(start, end)` includes both corner blocks.
 
 ## Example

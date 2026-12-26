@@ -18,16 +18,16 @@ Right-click a pink terracotta with your main hand. Read the result in the server
 
 ## Syntax
 
-`slot.leftClicked` handles a left click on the named item. Set its custom name when creating the stack.
-
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:pink_terracotta'` | Limits the callback to this target. |
+| `target` | `'minecraft:pink_terracotta'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
 `event.hand.name()`
+
+`slot.leftClicked` handles a left click on the named item. Set its custom name when creating the stack.
 
 ## Example
 

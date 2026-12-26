@@ -20,8 +20,10 @@ related:
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:stone'` | Limits the callback to this target. |
+| `target` | `'minecraft:stone'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Runs when `BlockEvents.leftClicked` fires. |
+
+`event.cancel()`
 
 `event.cancel()` Cancel this event.
 

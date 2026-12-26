@@ -20,6 +20,10 @@ related:
 
 `ServerEvents.loaded(callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
+
 Runs when the server finishes loading.
 
 ## Example

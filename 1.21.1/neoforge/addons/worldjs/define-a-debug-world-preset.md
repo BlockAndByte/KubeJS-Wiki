@@ -16,6 +16,16 @@ Save this in `kubejs/server_scripts/worldjs_define-a-debug-world-preset.js`. Res
 
 ## Syntax
 
+`event.create(id).addToHiddenPresetList().withDimension(id, type, generator, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `create.id` | `'kubejs:sample_preset'` | Registry name for the new entry. |
+| `withDimension.id` | `'minecraft:overworld'` | Identifies the entry. |
+| `type` | `'minecraft:overworld'` | Dimension type that supplies the world’s settings. |
+| `generator` | `'minecraft:debug'` | World generator used for this dimension. |
+| `callback` | `debug => { … }` | Configures the generator for the new dimension. |
+
 `withDimension(id, type, generator, callback)` selects a debug generator for the Overworld.
 
 ## Example

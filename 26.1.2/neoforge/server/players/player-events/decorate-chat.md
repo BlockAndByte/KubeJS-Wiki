@@ -19,7 +19,15 @@ related:
 
 `PlayerEvents.decorateChat(callback)`
 
-Runs when `PlayerEvents.decorateChat` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `PlayerEvents.decorateChat` fires. |
+
+`Text.of(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'[decorateChat] ' + event.message` | Content of the new text component. |
 
 `Text.of('[decorateChat] ' + event.message)` Prefixes the message with [decorateChat] and creates a text component.
 

@@ -14,11 +14,26 @@ Use one registration per block ID. Other examples reuse the same ID with differe
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).model(model).color(callback).notSolid().opaque(enabled).fullBlock(enabled).renderType(renderType).item(callback)`
 
-`id` — The registry name for the new entry.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'fern_tile'` | Registry name for the new entry. |
+| `model` | `'minecraft:block/oak_leaves'` | Model resource to use. |
+| `color.callback` | `(state,level,pos,index) => { … }` | Returns the tint to apply to the rendered layer. |
+| `opaque.enabled` | `false` | Controls whether the block is treated as opaque. |
+| `fullBlock.enabled` | `false` | Controls whether the block is treated as a full block. |
+| `renderType` | `'cutout'` | Selects the render layer used to draw the block. |
+| `item.callback` | `item => { … }` | Configures the item form of the registered block. |
 
-Builder calls in order — `.model('minecraft:block/oak_leaves')`.
+`event.create(id).model(model).color(index, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'ice_tile'` | Registry name for the new entry. |
+| `model` | `'minecraft:block/ice'` | Model resource to use. |
+| `index` | `1` | Tint layer to which this colour applies. |
+| `callback` | `(state,level,pos,index) => { … }` | Returns the tint to apply to the rendered layer. |
 
 ## Example
 

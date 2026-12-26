@@ -16,6 +16,17 @@ Load this server script before opening the test world.
 
 ## Syntax
 
+`pig.teleportTo(dimension, x, y, z, yaw, pitch)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `dimension` | `'minecraft:overworld'` | Dimension to teleport to. |
+| `x` | `1` | X coordinate. |
+| `y` | `81` | Y coordinate. |
+| `z` | `2` | Z coordinate. |
+| `yaw` | `45` | Horizontal rotation in degrees. |
+| `pitch` | `20` | Vertical rotation in degrees. |
+
 `pig.teleportTo(dimension, x, y, z, yaw, pitch)` uses a destination and rotation. This example stays in the Overworld.
 
 ## Example

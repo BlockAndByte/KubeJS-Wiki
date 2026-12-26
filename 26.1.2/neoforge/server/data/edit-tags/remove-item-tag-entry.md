@@ -20,7 +20,12 @@ Pass an item tag ID and the item to `event.remove`. This example changes the van
 
 ## Syntax
 
-`event.remove(tag, item)` removes one item from the named tag. Recipes that rely on the tag can lose that ingredient option.
+`event.remove(tag, item)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `tag` | `'minecraft:planks'` | Identifies the tag. |
+| `item` | `'minecraft:birch_planks'` | Item or stack to use. |
 
 `ServerEvents.tags(registry, callback)`
 
@@ -28,6 +33,8 @@ Pass an item tag ID and the item to `event.remove`. This example changes the van
 | --- | --- | --- |
 | `registry` | `'item'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Runs when tags for this registry are loaded. |
+
+`event.remove(tag, item)` removes one item from the named tag. Recipes that rely on the tag can lose that ingredient option.
 
 `event.remove('minecraft:planks', 'minecraft:birch_planks')` ID, entry to remove.
 

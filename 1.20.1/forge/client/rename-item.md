@@ -12,6 +12,13 @@ Save this in `kubejs/client_scripts/rename-item.js`. Restart Minecraft.
 
 ## Syntax
 
+`event.renameItem(id, name)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:diamond_hoe'` | Registered entry whose display name will be replaced. |
+| `name` | `'Garden Hoe'` | Replacement display name. |
+
 `event.renameItem(id, name)` changes the translated item name without setting custom NBT on each stack.
 
 ## Example

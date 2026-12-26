@@ -25,6 +25,13 @@ related:
 | `stage` | `'after_mods'` | Selects the generation stage. |
 | `callback` | `event => { … }` | Runs when `ServerEvents.generateData` fires. |
 
+`event.setParrotImitation(type, sound)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `type` | `'minecraft:pig'` | Mob imitated by the parrot. |
+| `sound` | `'minecraft:entity.zombie.ambient'` | Sound to play. |
+
 `event.setParrotImitation('minecraft:pig', 'minecraft:entity.zombie.ambient')` Type, sound.
 
 ## Example

@@ -16,6 +16,12 @@ Save this in `kubejs/startup_scripts/kubejs-tfc_choose-the-placed-state-of-a-chi
 
 ## Syntax
 
+`mode.chiselBehavior(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `(original, output, player, hit) => { … }` | Defines how the chisel changes this block. |
+
 `chiselBehavior(callback)` returns the block state to place. The second callback argument is the chiseled state.
 
 ## Example

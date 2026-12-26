@@ -10,7 +10,6 @@ section: Server scripts
 related:
   - core.server.util-id-mc
   - core.server.util-id-url
-  - core.server.util-id-reader
   - core.server.util-id-namespace
 ---
 
@@ -20,9 +19,17 @@ related:
 
 `ServerEvents.loaded(callback)`
 
-Runs when the server finishes loading.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
 
-`ID.string('diamond_hoe')`
+`ID.string(string)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `string` | `'diamond_hoe'` | Resource path to convert to a string identifier. |
+
+Runs when the server finishes loading.
 
 ## Example
 

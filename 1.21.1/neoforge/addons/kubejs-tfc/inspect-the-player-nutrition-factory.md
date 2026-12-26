@@ -16,7 +16,13 @@ Save this in `kubejs/startup_scripts/kubejs-tfc_inspect-the-player-nutrition-fac
 
 ## Syntax
 
-`event.factory` reads the current factory. `event.setFactory(factory)` assigns the factory used to create nutrition data.
+`event.setFactory(factory)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `factory` | `factory` | Factory used to create the player’s nutrition data. |
+
+`event.factory` reads the current nutrition factory. `event.setFactory(factory)` assigns it to the player.
 
 ## Example
 
@@ -32,12 +38,11 @@ TFCEvents.customNutrition(event => {
 	const player = event.player
 	global.nutrition[String(player.uuid)] = {
 		factory: factory != null,
-		same: event.factory == factory,
-		adapter: event.classForJavaAdapter() != null
+		same: event.factory == factory
 	}
 })
 ```
 
 ## What it does
 
-The joining player had a factory and an adapter class. Assigning the original factory preserved its identity. This example leaves nutrition behavior unchanged.
+The saved entry for the joining player showed that the factory existed and was unchanged after reassignment.

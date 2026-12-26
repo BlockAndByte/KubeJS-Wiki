@@ -18,14 +18,14 @@ related:
 
 ## Syntax
 
-Set `item.nameKey` to a translation key. The registry name stays the same.
-
 `event.modify(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `target` | `'minecraft:amethyst_shard'` | Selects the entries to modify. |
 | `callback` | `item => { … }` | Receives the selected entry so its properties can be changed. |
+
+Set `item.nameKey` to a translation key. The registry name stays the same.
 
 ## Example
 

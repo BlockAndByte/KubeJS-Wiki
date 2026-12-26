@@ -16,6 +16,30 @@ Load this client script before joining the test world.
 
 `event.rectangle(x, y, z, width, height, color)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `x` | `5` | X coordinate. |
+| `y` | `5` | Y coordinate. |
+| `z` | `0` | Z coordinate. |
+| `width` | `12` | Horizontal size of the area. |
+| `height` | `12` | Vertical size of the area. |
+| `color` | `-65536` | Colour used for rendering. |
+
+`event.rectangle(x, y, z, width, height, color, u0, v0, u1, v1)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `x` | `20` | X coordinate. |
+| `y` | `5` | Y coordinate. |
+| `z` | `0` | Z coordinate. |
+| `width` | `16` | Horizontal size of the area. |
+| `height` | `16` | Vertical size of the area. |
+| `color` | `-1` | Colour used for rendering. |
+| `u0` | `0` | Starting texture coordinate on this axis. |
+| `v0` | `0` | Starting texture coordinate on this axis. |
+| `u1` | `1` | Ending texture coordinate on this axis. |
+| `v1` | `1` | Ending texture coordinate on this axis. |
+
 Append the starting and ending U and V coordinates for the textured version.
 
 ## Example

@@ -10,13 +10,17 @@ section: Server scripts
 related:
   - core.server.recipe-schema-visibility
   - core.server.recipe-shape-key-write
-  - core.server.recipe-shape-unique-id
-  - core.server.recipe-shape-unique-ids
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`ServerEvents.recipes(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.recipes` fires. |
 
 `key.excluded` indicates whether a field is omitted from the included keys.
 

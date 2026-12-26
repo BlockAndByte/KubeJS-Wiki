@@ -12,7 +12,19 @@ Save this in `kubejs/server_scripts/delay.js`. Start the server.
 
 ## Syntax
 
-`server.scheduleInTicks(delay, callback)`
+`event.server.scheduleInTicks(delay, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `delay` | `2` | Time to wait before running the callback. |
+| `callback` | `task => { … }` | Runs the task after the specified number of game ticks. |
+
+`event.server.scheduleInTicks(delay, callback).clear()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `delay` | `4` | Time to wait before running the callback. |
+| `callback` | `task => { … }` | Runs the task after the specified number of game ticks. |
 
 Pass a tick count followed by the work to run once. Call `.clear()` on a pending handle to cancel it.
 

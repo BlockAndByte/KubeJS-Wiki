@@ -16,6 +16,16 @@ Save this in `kubejs/startup_scripts/kubejs-tfc_configure-a-wild-grain.js`. Rest
 
 ## Syntax
 
+`event.create(id, type).seeds(item).food(item).juvenileParentModel(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `create.id` | `'kubejs:wild_grain'` | Registry name for the new entry. |
+| `type` | `'tfc:wild_crop'` | Selects the builder type. |
+| `seeds.item` | `'minecraft:wheat_seeds'` | Item or stack to use. |
+| `food.item` | `'minecraft:wheat'` | Item or stack to use. |
+| `juvenileParentModel.id` | `'minecraft:block/wheat_stage0'` | Identifies the entry. |
+
 `seeds(item)` and `food(item)` specify existing items. `juvenileParentModel(id)` sets the model parent for the young crop.
 
 ## Example

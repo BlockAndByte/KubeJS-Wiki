@@ -14,6 +14,12 @@ Save this in `kubejs/server_scripts/strong-nbt.js`. Start the server.
 
 ## Syntax
 
+`marked.strongNBT().test(input)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `input` | `marked` | Candidate value to check against the predicate. |
+
 `stack.strongNBT()` requires matching NBT. Compare the original with a stack that has an extra field.
 
 ## Example

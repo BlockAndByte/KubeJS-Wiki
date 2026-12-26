@@ -16,7 +16,9 @@ Save this in `kubejs/server_scripts/kubejs-tfc_change-an-animal-product-in-an-ev
 
 ## Syntax
 
-`event.isItemProduct()` distinguishes item products from fluids. Set `event.itemProduct` to change the item.
+`event.isItemProduct()`
+
+Distinguishes item products from fluids. Set `event.itemProduct` to change the item.
 
 ## Example
 

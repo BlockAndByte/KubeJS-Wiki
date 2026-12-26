@@ -17,7 +17,7 @@ Save this in `kubejs/server_scripts/right-click-main-hand.js`. Restart Minecraft
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `item` | `'minecraft:stick'` | The item that must be in the hand being checked. |
-| `callback` | `event => { ... }` | Skip the offhand before changing the counter. |
+| `callback` | `event => { … }` | Skip the offhand before changing the counter. |
 
 ## Example
 

@@ -16,6 +16,17 @@ This example replaces the energized steel recipe from Powah 7.0.4-alpha. Use it 
 
 ## Syntax
 
+`Powah.bulkEnergizing(event, ingredients, output, energy, idPrefix, maxSlots)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `event` | `event` | Provides the current event. |
+| `ingredients` | `['#c:ingots/iron', '#c:ingots/gold']` | Ingredients consumed by the recipe. |
+| `output` | `Item.of('powah:steel_energized', 2)` | Item or stack produced by the recipe. |
+| `energy` | `10000` | Energy required for the operation. |
+| `idPrefix` | `'kubejs:steel_batch'` | Prefix shared by the generated energizing recipe IDs. |
+| `maxSlots` | `6` | Maximum number of input slots allowed per generated recipe. |
+
 `Powah.bulkEnergizing(event, ingredients, output, energy, idPrefix, maxSlots)` uses the recipe event, ingredients for one batch, result per batch, FE per batch, recipe ID prefix and slot limit. Iron and gold occupy two slots per batch.
 
 ## Example

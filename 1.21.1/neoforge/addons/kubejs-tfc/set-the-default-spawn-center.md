@@ -16,6 +16,13 @@ Save this in `kubejs/startup_scripts/kubejs-tfc_set-the-default-spawn-center.js`
 
 ## Syntax
 
+`event.setSpawnCenter(x, z)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `x` | `48` | X coordinate. |
+| `z` | `-80` | Z coordinate. |
+
 `setSpawnCenter(x, z)` sets both coordinates together. `spawnDistance` controls the spawn distance.
 
 ## Example

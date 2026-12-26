@@ -19,14 +19,20 @@ Right-click an oak log with your main hand. Read the result in the server log.
 
 ## Syntax
 
-`block.createEntity(type)` creates an entity relative to the clicked block. Compare its X and Z coordinates with the block position.
+`block.createEntity(type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `type` | `'minecraft:chicken'` | Entity type to create. |
 
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:oak_log'` | Limits the callback to this target. |
+| `target` | `'minecraft:oak_log'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`block.createEntity(type)` creates an entity relative to the clicked block. Compare its X and Z coordinates with the block position.
 
 `block.createEntity('minecraft:chicken')` Create the entity used by this example.
 

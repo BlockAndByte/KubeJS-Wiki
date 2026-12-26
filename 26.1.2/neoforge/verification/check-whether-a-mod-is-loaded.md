@@ -21,9 +21,17 @@ Use `Platform.isLoaded(modId)` to guard script code that depends on an optional 
 
 `ServerEvents.recipes(callback)`
 
-Runs while recipes are being built.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.recipes` fires. |
 
-`Platform.isLoaded('betteradvancedtooltips')`
+`Platform.isLoaded(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'betteradvancedtooltips'` | Mod ID to check against the loaded mod list. |
+
+Runs while recipes are being built.
 
 ## Example
 

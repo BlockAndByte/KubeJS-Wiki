@@ -9,7 +9,6 @@ examples:
 section: Startup scripts
 related:
   - core.startup.block-box
-  - core.startup.block-box-units
   - core.startup.block-solid
   - core.startup.block-suffocation
 ---
@@ -18,11 +17,11 @@ related:
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).noDrops()`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.noDrops()`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_drop'` | Registry name for the new entry. |
 
 ## Example
 

@@ -14,6 +14,14 @@ section: Addons
 
 ## Syntax
 
+`event.addTableModifier(table).containsLoot(itemId).addLoot(loot)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `table` | `'minecraft:chests/spawn_bonus_chest'` | Loot table that receives the modifier. |
+| `itemId` | `'minecraft:diamond_hoe'` | Item to look for in the generated loot. |
+| `loot` | `'minecraft:torch'` | Loot entry to add. |
+
 Use `.containsLoot(itemId)` before `.addLoot`. Only rolls already containing the hoe receive the torch.
 
 ## Example

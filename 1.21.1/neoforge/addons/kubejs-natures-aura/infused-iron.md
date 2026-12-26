@@ -16,6 +16,16 @@ Save this in `kubejs/server_scripts/kubejs-natures-aura_infused-iron.js`. Restar
 
 ## Syntax
 
+`event.recipes.naturesaura.altar(output, input, aura, time).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `output` | `'naturesaura:infused_iron'` | Item or stack produced by the recipe. |
+| `input` | `'minecraft:iron_ingot'` | Ingredient to process. |
+| `aura` | `15000` | Aura consumed by the altar recipe. |
+| `time` | `80` | Time required for the altar to finish processing. |
+| `id` | `'kubejs:altar/infused_iron'` | Recipe ID used to look up or replace this recipe. |
+
 `altar(output, input, aura, time)` sets the cost in aura and the duration in game ticks.
 
 ## Example

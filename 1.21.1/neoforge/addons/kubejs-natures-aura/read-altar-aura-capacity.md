@@ -16,6 +16,12 @@ Save this in `kubejs/server_scripts/kubejs-natures-aura_read-altar-aura-capacity
 
 ## Syntax
 
+`AuraBlock.getMaxAura(blockEntity)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `blockEntity` | `altar` | Block entity whose maximum aura storage is queried. |
+
 `AuraBlock.getMaxAura(blockEntity)` reads the capacity of a block with an aura container.
 
 ## Example

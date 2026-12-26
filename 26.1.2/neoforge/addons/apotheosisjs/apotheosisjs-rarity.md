@@ -16,6 +16,12 @@ Use the material item to look up a rarity with Apotheosis installed.
 
 ## Syntax
 
+`ApothAffix.getRarityMaterial(rarityId)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `rarityId` | `'apotheosis:rare'` | Rarity whose associated material should be returned. |
+
 `ApothAffix.getRarityMaterial(rarityId)` returns the material. Pass its default stack to `ApothAffix.getMaterialRarity` for the reverse lookup.
 
 ## Example

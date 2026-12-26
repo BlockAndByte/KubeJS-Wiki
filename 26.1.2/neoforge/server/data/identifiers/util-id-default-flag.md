@@ -20,6 +20,17 @@ related:
 
 `ServerEvents.loaded(callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
+
+`ID.of(path, defaultToKubeJS)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `path` | `'garden'` | Resource name without a namespace. |
+| `defaultToKubeJS` | `true` | True uses `kubejs` as the default namespace. False uses `minecraft`. |
+
 Runs when the server finishes loading.
 
 `ID.of('garden', true)` Resource name, default to kubejs (true) or minecraft (false).

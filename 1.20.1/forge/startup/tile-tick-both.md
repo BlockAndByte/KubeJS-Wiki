@@ -16,6 +16,20 @@ Use one registration per block ID. Other examples reuse the same ID with differe
 
 ## Syntax
 
+`info.tick(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `be => { … }` | Handles each applicable tick. A configured interval limits how often it runs. |
+
+`info.tick(interval, offset, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `interval` | `4` | Time between calls. |
+| `offset` | `1` | Initial offset within the tick interval. |
+| `callback` | `be => { … }` | Handles each applicable tick. A configured interval limits how often it runs. |
+
 `info.tick(callback)` runs on both sides. The `clientSide` guard restricts the write and sync to the server.
 
 ## Example

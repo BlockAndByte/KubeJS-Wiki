@@ -18,11 +18,12 @@ related:
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).requiresTool().requiresTool(enabled)`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.requiresTool()`, `.requiresTool(false)`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_tool_option'` | Registry name for the new entry. |
+| `enabled` | `false` | Controls whether collecting drops requires the correct tool. |
 
 ## Example
 

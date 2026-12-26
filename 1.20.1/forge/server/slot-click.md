@@ -18,6 +18,17 @@ After joining, send `Client.player.sendData('menu')` once from a client tick han
 
 ## Syntax
 
+`gui.getSlot(x, y).clicked(action, button, callback, flag)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `x` | `2` | X coordinate. |
+| `y` | `0` | Y coordinate. |
+| `action` | `'pickup'` | Inventory action that the click handler listens for. |
+| `button` | `0` | Button that triggers the action. |
+| `callback` | `e => { … }` | Handles clicks matching the action and button. |
+| `flag` | `false` | The example passes false. The check isolated actions and buttons, without comparing this option. |
+
 `gui.getSlot(x, y)` selects the slot. Compare the action type and button reported by its click handlers.
 
 ## Example

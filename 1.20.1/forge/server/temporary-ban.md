@@ -22,6 +22,14 @@ Use an unbanned disposable account on an isolated server only. This writes to th
 
 ## Syntax
 
+`p.ban(issuer, reason, milliseconds)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `issuer` | `'Local audit'` | Name recorded as the issuer of the temporary ban. |
+| `reason` | `'Temporary test'` | Explanation stored in the ban entry. |
+| `milliseconds` | `10000` | Time until the temporary ban expires, in milliseconds. |
+
 `p.ban(issuer, reason, milliseconds)` adds a temporary ban for the matched test profile. The example reads the entry and removes it immediately.
 
 ## Example

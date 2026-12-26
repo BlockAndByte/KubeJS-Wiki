@@ -16,6 +16,14 @@ Save this in `kubejs/server_scripts/kubejs-enderio_build-a-sag-mill-output-from-
 
 ## Syntax
 
+`SagMillOutput.ofTag(tag, count, chance)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `tag` | `'minecraft:logs'` | Identifies the tag. |
+| `count` | `2` | Number of items selected from the tag. |
+| `chance` | `0.5` | Chance of producing this result, expressed as a fraction. |
+
 `ofTag(tag, count)` uses a chance of 1. Pass a third argument to set the chance.
 
 ## Example

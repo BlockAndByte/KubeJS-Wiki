@@ -8,8 +8,7 @@ examples:
   - core.server.fluid-amounts.example
 section: Server scripts
 related:
-  - core.server.fluid-filter
-  - core.server.fluid-component-match
+  - core.server.fluid-test
   - core.server.fluid-data
   - core.server.fluid-format-sized
 ---
@@ -17,6 +16,35 @@ related:
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`Fluid.water()`
+
+`Fluid.water(amount)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `amount` | `250` | Amount of fluid to include. |
+
+`Fluid.lava()`
+
+`Fluid.lava(amount)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `amount` | `500` | Amount of fluid to include. |
+
+`Fluid.of(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:water'` | Fluid used to create the stack. |
+
+`Fluid.of(id, amount)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:lava'` | Identifier of the fluid. |
+| `amount` | `100` | Volume of fluid in millibuckets. |
 
 `Fluid.water(amount)`, `Fluid.lava(amount)` and `Fluid.of(id, amount)` use millibuckets. The example also checks the defaults.
 

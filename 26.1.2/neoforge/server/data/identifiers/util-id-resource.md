@@ -19,9 +19,17 @@ related:
 
 `ServerEvents.loaded(callback)`
 
-Runs when the server finishes loading.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
 
-`ID.resourcePath('minecraft:block/stone')`
+`ID.resourcePath(resourcePath)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `resourcePath` | `'minecraft:block/stone'` | Identifier whose path should be returned. |
+
+Runs when the server finishes loading.
 
 ## Example
 

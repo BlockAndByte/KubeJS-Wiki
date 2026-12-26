@@ -16,6 +16,12 @@ Override the Apotheosis loot category for a single item in server scripts.
 
 ## Syntax
 
+`event.disableItem(itemId)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `itemId` | `'minecraft:diamond_hoe'` | Item to disable. |
+
 Call `event.disableItem(itemId)` inside `ApothEvents.lootCategoryOverride` to disable the loot category for that item.
 
 ## Example

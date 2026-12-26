@@ -12,12 +12,15 @@ Save this in `kubejs/server_scripts/register-song.js`. Restart Minecraft and ope
 
 ## Syntax
 
-`builder.song(sound, seconds)`
+`event.create(id).song(sound, seconds).description(text).comparatorOutput(strength)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `sound` | `minecraft:music_disc.cat` | Sound event to play. |
+| `id` | `'disc_trial'` | Registry name for the new entry. |
+| `sound` | `'minecraft:music_disc.cat'` | Sound event to play. |
 | `seconds` | `185` | Playback length in seconds. |
+| `text` | `Text.of('Cat')` | Text to display. |
+| `strength` | `2` | Signal strength reported by a comparator. |
 
 ## Example
 

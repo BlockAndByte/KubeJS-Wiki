@@ -16,14 +16,16 @@ Use the value setters when you already know the required multipliers.
 
 ## Syntax
 
-`event.create(id, type)`
+`event.create(id, type).speed(value).efficiency(efficiency).processing(processing).range(range)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `id` | `'kubejs:direct_addon'` | The registry name for the new entry. |
 | `type` | `'industrialforegoing:addon'` | Selects the builder type. |
-
-Builder calls in order — `.speed(3)`, `.efficiency(0.8)`, `.processing(4)`, `.range(5)`.
+| `value` | `3` | Rate at which the operation runs. |
+| `efficiency` | `0.8` | Efficiency setting for the machine. |
+| `processing` | `4` | Processing capacity assigned to the machine. |
+| `range` | `5` | Distance over which the machine operates. |
 
 ## Example
 

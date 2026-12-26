@@ -19,12 +19,15 @@ Use `event.campfireCooking` with the vanilla potato recipe. The script removes t
 
 ## Syntax
 
-`event.campfireCooking(output, input)`
+`event.campfireCooking(output, input).xp(xp).cookingTime(ticks).id(id)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `output` | `'minecraft:baked_potato'` | The item or stack produced by the recipe. |
 | `input` | `'minecraft:potato'` | The ingredient to process. |
+| `xp` | `0.35` | Experience awarded by the recipe. |
+| `ticks` | `600` | Number of ticks needed to finish cooking. |
+| `id` | `id` | Sets the recipe identifier. |
 
 `.xp(0.35)` — Sets the recipe experience value.
 

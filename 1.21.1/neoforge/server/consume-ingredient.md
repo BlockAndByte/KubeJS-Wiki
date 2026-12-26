@@ -12,7 +12,15 @@ Save this in `kubejs/server_scripts/consume-ingredient.js`. Restart Minecraft an
 
 ## Syntax
 
-`recipe.consumeIngredient(filter)`
+`event.shaped(output, pattern, key).consumeIngredient(filter).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `output` | `'minecraft:cake'` | Item or stack produced by the recipe. |
+| `pattern` | `[ 'MMM', 'SES', 'WWW' ]` | Rows of the crafting grid, starting at the top. |
+| `key` | `{ M: 'minecraft:milk_bucket', S: 'minecraft:sugar', E: 'minecraft:egg', W: 'minecraft:wheat' }` | Maps each pattern letter to an ingredient. |
+| `filter` | `'minecraft:milk_bucket'` | Limits which entries the call affects. |
+| `id` | `'kubejs:cake'` | Sets the recipe identifier. |
 
 `filter` selects all three milk buckets by item ID.
 

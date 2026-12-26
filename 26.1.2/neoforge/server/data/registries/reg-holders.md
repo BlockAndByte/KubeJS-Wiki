@@ -9,7 +9,6 @@ examples:
 section: Server scripts
 related:
   - core.server.reg-access
-  - core.server.guide-access-damage
   - core.server.reg-entry
   - core.server.reg-sample
 ---
@@ -17,6 +16,8 @@ related:
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`planks.holders().size()`
 
 `planks.holders()` lists the underlying holders for a tag.
 

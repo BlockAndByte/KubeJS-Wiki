@@ -18,6 +18,19 @@ Set a cost of one momentum at diorite.
 
 ## Syntax
 
+`OritechEvents.particleImpact(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:diorite'` | Selects the target of the call. |
+| `callback` | `event => { … }` | Runs when `OritechEvents.particleImpact` fires. |
+
+`event.handle(cost)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `cost` | `1` | Cost charged for handling the action. |
+
 `OritechEvents.particleImpact(target, callback)` selects the block that triggers the handler. `event.handle(cost)` sets the momentum cost and keeps both the item and the particle.
 
 ## Example

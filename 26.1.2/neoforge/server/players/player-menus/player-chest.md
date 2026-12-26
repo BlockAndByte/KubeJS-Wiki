@@ -9,9 +9,6 @@ examples:
 section: Server scripts
 related:
   - core.server.player-menu-thrown
-  - core.planned.chest-screen-delivery
-  - core.server.player-menu-rows
-  - core.server.player-menu-inventory
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
@@ -20,14 +17,22 @@ Right-click a magenta concrete with your main hand. Read the result in the serve
 
 ## Syntax
 
-`player.openChestGUI(title, rows, callback)` sets the caption and number of chest rows. Configure the slots in the callback.
+`player.openChestGUI(title, rows, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `title` | `Text.of('Garden')` | Title displayed to the player. |
+| `rows` | `1` | Number of slot rows in the inventory. |
+| `callback` | `menu => { … }` | Configures the slots in the chest menu. |
 
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:magenta_concrete'` | Limits the callback to this target. |
+| `target` | `'minecraft:magenta_concrete'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`player.openChestGUI(title, rows, callback)` sets the caption and number of chest rows. Configure the slots in the callback.
 
 The example reads `event.hand` from the callback parameter.
 

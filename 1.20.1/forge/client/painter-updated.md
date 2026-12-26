@@ -16,6 +16,10 @@ Load this client script before joining the test world.
 
 `ClientEvents.painterUpdated(callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ClientEvents.painterUpdated` fires. |
+
 After 30 ticks the listener logs the first Painter update. Send a Painter update from the server after the listener is ready.
 
 ## Example

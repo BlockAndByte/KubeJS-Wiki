@@ -14,6 +14,19 @@ Load this server script before opening the test world.
 
 ## Syntax
 
+`ItemEvents.foodEaten(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:apple'` | Food that triggers the handler. |
+| `callback` | `event => { … }` | Runs when `ItemEvents.foodEaten` fires. |
+
+`pig.foodEaten(stack)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `apples` | Item stack to use. |
+
 `pig.foodEaten(stack)` dispatches an eating event directly. This checks the listener without an ordinary feeding interaction.
 
 ## Example

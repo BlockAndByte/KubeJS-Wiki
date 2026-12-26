@@ -16,6 +16,8 @@ Save this in `kubejs/server_scripts/kubejs-gui_inspect-a-chest-selection-flag.js
 
 ## Syntax
 
+`event.block.entity.streetskubegui$isTagged()`
+
 `streetskubegui$isTagged()` reads an internal field on a chest block entity. This is specific to the tested build.
 
 ## Example

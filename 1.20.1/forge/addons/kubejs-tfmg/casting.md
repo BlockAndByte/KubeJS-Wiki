@@ -16,6 +16,15 @@ Requires [KubeJS TFMG 1.20.1-1.3.2](https://modrinth.com/mod/kubejs-tfmg/version
 
 ## Syntax
 
+`event.recipes.tfmg.casting(inputs, outputs, ticks).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `inputs` | `[concrete]` | Ingredients consumed by the recipe. |
+| `outputs` | `['tfmg:cinderblock']` | Results produced by the recipe. |
+| `ticks` | `50` | Length of time in ticks. |
+| `id` | `'kubejs:cinderblock'` | Recipe ID used to look up or replace this recipe. |
+
 `event.recipes.tfmg.casting(inputs, outputs, ticks)` uses 144 mB of liquid concrete for one cinderblock and sets a processing time of 50 ticks.
 
 ## Example

@@ -16,6 +16,32 @@ Save this in `kubejs/client_scripts/ponder-kjs_group-items-with-ponder-tags.js`.
 
 ## Syntax
 
+`event.createTag(name, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `name` | `'field_tools'` | Identifier used to refer to the scene tag. |
+| `callback` | `tag => { … }` | Configures the items included under this scene tag. |
+
+`event.createTag(id, icon, name, description)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'cutting'` | Name used to refer to the tag in later registrations. |
+| `icon` | `'minecraft:shears'` | Icon to display. |
+| `name` | `'Cutting'` | Name shown for this scene tag. |
+| `description` | `'Cutting tools'` | Description shown to the player. |
+
+`event.createTag(id, icon, name, description, item)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'digging'` | Name used to refer to the tag in later registrations. |
+| `icon` | `'minecraft:diamond_shovel'` | Icon to display. |
+| `name` | `'Digging'` | Name shown for this scene tag. |
+| `description` | `'Digging tools'` | Description shown to the player. |
+| `item` | `'minecraft:iron_shovel'` | Optional item to include under this tag. |
+
 `createTag(name, callback)` exposes the builder. The positional forms take a name, icon, title and description, with an optional item to include.
 
 ## Example

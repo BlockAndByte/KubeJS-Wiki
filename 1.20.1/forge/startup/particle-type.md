@@ -12,11 +12,12 @@ Save this in `kubejs/startup_scripts/particle-type.js`. Restart the server.
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).overrideLimiter(enabled)`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.overrideLimiter(true)`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'puff'` | Registry name for the new entry. |
+| `enabled` | `true` | Requests that the particle limiter be overridden. |
 
 ## Example
 

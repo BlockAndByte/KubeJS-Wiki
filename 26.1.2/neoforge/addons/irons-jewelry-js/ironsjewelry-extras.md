@@ -16,6 +16,18 @@ Save this script before opening the world. Look in the exported folder under kub
 
 ## Syntax
 
+`action.script(id, base, scalar).extra(key, value).extra(key, value).targetSelf()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:example'` | Identifies the entry. |
+| `base` | `2` | Starting amount before the action is scaled. |
+| `scalar` | `0.25` | Factor used to scale the action’s amount. |
+| `extra.key` | `'count'` | Key to look up or store. |
+| `extra.value` | `2` | Additional entry to include. |
+| `extra.key (2)` | `'enabled'` | Key to look up or store. |
+| `extra.value (2)` | `true` | Additional entry to include. |
+
 `action.script(id, base, scalar)` names the scripted action and sets its numeric parameters. Add each extra field with `.extra(key, value)`. This example selects the wearer.
 
 ## Example

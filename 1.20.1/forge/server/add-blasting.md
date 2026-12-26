@@ -12,7 +12,7 @@ Save this in `kubejs/server_scripts/add-blasting.js`. Start the server.
 
 ## Syntax
 
-`event.blasting(output, input, experience, ticks)`
+`event.blasting(output, input, experience, ticks).id(id)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
@@ -20,6 +20,7 @@ Save this in `kubejs/server_scripts/add-blasting.js`. Start the server.
 | `input` | `'minecraft:raw_gold'` | The ingredient to process. |
 | `experience` | `1` | Experience value stored on the recipe. |
 | `ticks` | `100` | Processing time in game ticks. |
+| `id` | `'kubejs:gold'` | Sets the recipe identifier. |
 
 `.id('kubejs:gold')` — Sets the recipe ID.
 

@@ -12,11 +12,13 @@ Save this in `kubejs/startup_scripts/effect-tick.js`. Restart the server.
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).category(category).effectTick(callback)`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.category('beneficial')`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'heart'` | Registry name for the new entry. |
+| `category` | `'beneficial'` | Category assigned to the entry. |
+| `callback` | `(mob,amplifier) => { … }` | Runs when the active status effect ticks. |
 
 ## Example
 

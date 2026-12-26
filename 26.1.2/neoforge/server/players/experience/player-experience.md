@@ -25,10 +25,14 @@ Use a test player. Each matching click changes experience and the script leaves 
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:lapis_block'` | Limits the callback to this target. |
+| `target` | `'minecraft:lapis_block'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
-`player.addXP(5)`
+`player.addXP(addXP)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `addXP` | `5` | Number of experience points to grant. |
 
 ## Example
 

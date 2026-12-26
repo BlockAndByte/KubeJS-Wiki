@@ -8,8 +8,6 @@ examples:
   - core.startup.tool-repair.example
 section: Startup scripts
 related:
-  - core.server.util-tier-speed
-  - core.startup.register-a-tool-tier
   - core.startup.tool-drops
   - core.startup.tool-enchantability
 ---
@@ -18,8 +16,6 @@ related:
 
 ## Syntax
 
-Use `.modifyTier(callback)` on this item builder. The callback calls `tier.setRepairItemsTag('minecraft:planks')` before registration.
-
 `StartupEvents.registry(registry, callback)`
 
 | Argument | Value in this example | Purpose |
@@ -27,7 +23,21 @@ Use `.modifyTier(callback)` on this item builder. The callback calls `tier.setRe
 | `registry` | `'item'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
 
-`tier.setRepairItemsTag('minecraft:planks')`
+`event.create(id, type).modifyTier(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:tool_repair'` | Registry name for the new entry. |
+| `type` | `'hoe'` | Selects the builder type. |
+| `callback` | `tier => { … }` | Changes the properties of the selected tier. |
+
+`tier.setRepairItemsTag(repairItemsTag)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `repairItemsTag` | `'minecraft:planks'` | Item tag accepted for repairs. |
+
+Use `.modifyTier(callback)` on this item builder. The callback calls `tier.setRepairItemsTag('minecraft:planks')` before registration.
 
 ## Example
 

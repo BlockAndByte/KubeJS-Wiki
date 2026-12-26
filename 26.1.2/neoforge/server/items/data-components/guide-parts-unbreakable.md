@@ -11,7 +11,6 @@ related:
   - core.server.guide-parts-speed
   - core.server.guide-parts-bundle
   - core.server.guide-parts-modifiers
-  - core.server.data-component-visual
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)

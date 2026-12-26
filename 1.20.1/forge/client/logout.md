@@ -16,6 +16,10 @@ Load this client script before joining the test world.
 
 `ClientEvents.loggedOut(callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ClientEvents.loggedOut` fires. |
+
 Log each disconnect. This example initializes `joined` to false and never changes it. Use the log entry to detect the event.
 
 ## Example

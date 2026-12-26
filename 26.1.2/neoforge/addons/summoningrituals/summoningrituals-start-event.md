@@ -16,6 +16,12 @@ Print the recipe ID when an altar ritual starts.
 
 ## Syntax
 
+`SummoningRituals.start(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when the ritual begins. |
+
 `SummoningRituals.start(callback)` runs when the ritual starts. Read `event.recipeInfo.recipeId` for the active recipe.
 
 ## Example

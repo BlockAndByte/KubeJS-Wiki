@@ -81,7 +81,7 @@ directory: true
 
 ## Scheduling
 
-- [Convert a duration to ticks](../server/tick-duration.md)
+- [Convert milliseconds to game ticks](../server/tick-duration.md)
 - [Stop a repeating timer](../server/repeat-callback.md)
 
 ## Verification tools
@@ -90,10 +90,8 @@ directory: true
 - [Inspect an item stack in the log](../server/print-object.md)
 - [List KubeJS events and script folders](../server/dump-events.md)
 - [List the IDs in a registry](../server/dump-registry.md)
-- [List the methods on a Java class](../server/print-class.md)
 - [Log several values on separate lines](../server/log-values.md)
 - [Stop an event listener](../server/control-event-listeners.md)
-- [Test a Java callback with a function proxy](../server/function-proxy.md)
 
 ## World effects
 

@@ -16,7 +16,9 @@ Save this in `kubejs/server_scripts/kubejs-tfc_check-the-reach-of-a-support-beam
 
 ## Syntax
 
-`getCheckRange()` reads the maximum support distances. `isSupported(level, position)` checks a particular location.
+`TFC.data.support.getCheckRange()`
+
+Reads the maximum support distances.
 
 ## Example
 

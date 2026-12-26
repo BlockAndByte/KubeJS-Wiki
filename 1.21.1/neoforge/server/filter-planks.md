@@ -16,8 +16,8 @@ Save this in `kubejs/server_scripts/filter-planks.js`. Restart Minecraft and ope
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `tag` | `minecraft:planks` | The item tag to edit. |
-| `pattern` | `/^minecraft:(oak|bamboo)_planks$/` | Match only these two complete IDs. |
+| `tag` | `'minecraft:planks'` | The item tag to edit. |
+| `pattern` | Expression shown in the example | Pattern used to select matching entries. |
 
 ## Example
 

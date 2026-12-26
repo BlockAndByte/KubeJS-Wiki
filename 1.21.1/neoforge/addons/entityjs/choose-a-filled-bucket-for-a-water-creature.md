@@ -16,6 +16,15 @@ Save this in `kubejs/startup_scripts/entityjs_choose-a-filled-bucket-for-a-water
 
 ## Syntax
 
+`event.create(id, type).setCanBeBucketed(enabled).bucketItemStack(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:bucket_fish'` | Registry name for the new entry. |
+| `type` | `'entityjs:watercreature'` | Selects the builder type. |
+| `enabled` | `true` | Controls whether a bucket can collect the entity. |
+| `callback` | `entity => { … }` | Returns the bucket stack representing the captured entity. |
+
 `setCanBeBucketed(true)` enables the bucket option. `bucketItemStack(callback)` supplies a filled item stack.
 
 ## Example

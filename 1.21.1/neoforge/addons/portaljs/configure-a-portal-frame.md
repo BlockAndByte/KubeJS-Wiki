@@ -16,6 +16,31 @@ Save this in `kubejs/startup_scripts/portaljs_configure-a-portal-frame.js`. Rest
 
 ## Syntax
 
+`event.create().frameBlock(id).forcedSize(width, height).lightWithWater().setDestination(id).returnDim(returnDim).tint(rgb)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `frameBlock.id` | `'minecraft:gold_block'` | Block that forms the portal frame. |
+| `width` | `3` | Horizontal size of the area. |
+| `height` | `4` | Vertical size of the area. |
+| `setDestination.id` | `'minecraft:the_nether'` | Identifies the entry. |
+| `returnDim` | `'minecraft:overworld'` | Dimension to return to through the portal. |
+| `rgb` | `0x336699` | Combined red, green and blue tint. |
+
+`event.create().frameBlock(id).lightWithItem(item, callback).setDestination(id).returnDim(id, restrictIgnition).tint(red, green, blue)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `frameBlock.id` | `'minecraft:iron_block'` | Block that forms the portal frame. |
+| `item` | `'minecraft:flint'` | Item or stack to use. |
+| `callback` | `item => { … }` | Configures the item used to light the portal. |
+| `setDestination.id` | `'minecraft:the_nether'` | Identifies the entry. |
+| `returnDim.id` | `'minecraft:overworld'` | Destination for the return trip. |
+| `restrictIgnition` | `true` | Controls whether ignition is restricted. |
+| `red` | `51` | Intensity of the red channel. |
+| `green` | `102` | Intensity of the green channel. |
+| `blue` | `153` | Intensity of the blue channel. |
+
 `forcedSize(width, height)` fixes the dimensions. `returnDim(id, restrictIgnition)` optionally restricts the source. `tint` accepts a packed color or three channels.
 
 ## Example

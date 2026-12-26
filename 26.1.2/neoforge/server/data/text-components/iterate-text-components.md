@@ -20,14 +20,22 @@ Right-click purple concrete with your main hand and read the server log.
 
 ## Syntax
 
-`message.asIterable()` visits each component. Read `message.string` once if you only want the complete text.
+`message.asIterable()`
+
+`Text.of(value).asIterable()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'solo'` | Content of the new text component. |
 
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:purple_concrete'` | Limits the callback to this target. |
+| `target` | `'minecraft:purple_concrete'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`message.asIterable()` visits each component. Read `message.string` once if you only want the complete text.
 
 The hand check skips offhand clicks.
 

@@ -18,23 +18,23 @@ related:
 
 ## Syntax
 
+`event.add(filter, lines)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `filter` | `'minecraft:emerald'` | Limits which entries the call affects. |
+| `lines` | `['Used in trading']` | Text lines to display. |
+
+`RecipeViewerEvents.addInformation(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'item'` | Viewer entry type to work with, such as items or fluids. |
+| `callback` | `event => { … }` | Runs when `RecipeViewerEvents.addInformation` fires. |
+
 `event.add(filter, lines)` attaches an array of text lines to matching entries.
 
-`RecipeViewerEvents.addInformation(target, callback)`
-
-| Argument | Value in this example | Purpose |
-| --- | --- | --- |
-| `target` | `'item'` | Limits the callback to this target. |
-| `callback` | `event => { … }` | Runs when `RecipeViewerEvents.addInformation` fires. |
-
 `event.add('minecraft:emerald', ['Used in trading'])` Entry, information lines.
-
-`RecipeViewerEvents.addInformation(target, callback)`
-
-| Argument | Value in this example | Purpose |
-| --- | --- | --- |
-| `target` | `'fluid'` | Limits the callback to this target. |
-| `callback` | `event => { … }` | Runs when `RecipeViewerEvents.addInformation` fires. |
 
 `event.add('minecraft:lava', ['Found in the Nether'])` Entry, information lines.
 

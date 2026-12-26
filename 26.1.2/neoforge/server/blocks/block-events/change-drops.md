@@ -18,16 +18,20 @@ related:
 
 ## Syntax
 
-Check for coal before calling `removeItem`. After `addItem`, compare the number of item entities with the original count before increasing XP.
-
 `BlockEvents.drops(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:coal_ore'` | Limits the callback to this target. |
+| `target` | `'minecraft:coal_ore'` | Block whose drops reach this listener. |
 | `callback` | `event => { … }` | Runs when `BlockEvents.drops` fires. |
 
-`event.containsItem('minecraft:coal')`
+`event.containsItem(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:coal'` | Value to check with `containsItem`. |
+
+Check for coal before calling `removeItem`. After `addItem`, compare the number of item entities with the original count before increasing XP.
 
 ## Example
 

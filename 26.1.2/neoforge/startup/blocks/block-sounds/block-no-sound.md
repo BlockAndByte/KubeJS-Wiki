@@ -18,11 +18,11 @@ related:
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).noSoundType()`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.noSoundType()`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_no_sound'` | Registry name for the new entry. |
 
 ## Example
 

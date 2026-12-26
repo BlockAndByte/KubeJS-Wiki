@@ -16,6 +16,15 @@ AppliedJS can add an AE2 inscriber recipe. This example uses the ingredients and
 
 ## Syntax
 
+`event.recipes.ae2.inscriber(mode, result, inputs).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `mode` | `InscriberRecipe.INSCRIBE` | Selects the inscriber processing mode. |
+| `result` | `'ae2:fluix_dust'` | Item or stack produced by the recipe. |
+| `inputs` | `InscriberRecipe.inputs('#c:gems/fluix')` | Ingredients consumed by the recipe. |
+| `id` | `'kubejs:pa_ae_inscriber'` | Recipe ID used to look up or replace this recipe. |
+
 `event.recipes.ae2.inscriber(mode, result, inputs)` takes the inscribe mode, fluix dust output and the slot description returned by `InscriberRecipe.inputs`.
 
 ## Example

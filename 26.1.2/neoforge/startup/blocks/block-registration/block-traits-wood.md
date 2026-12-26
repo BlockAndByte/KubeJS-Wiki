@@ -12,7 +12,6 @@ related:
   - core.startup.block-traits-water
   - core.startup.block-traits-opaque
   - core.startup.block-traits-translucent
-  - core.startup.block-gate
 ---
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
@@ -21,20 +20,22 @@ Save the registration in the startup folder. Restart Minecraft after saving both
 
 ## Syntax
 
-`event.create(id, type)`
+`event.create(id, type).wooden()`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `id` | `'kubejs:block_traits_wood'` | The registry name for the new entry. |
 | `type` | `'door'` | Selects the builder type. |
 
-Builder calls in order — `.wooden()`.
-
 `ServerEvents.loaded(callback)`
 
-Runs when the server finishes loading.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
 
-`block.type()`
+`block.type().name()`
+
+Runs when the server finishes loading.
 
 ## Examples
 

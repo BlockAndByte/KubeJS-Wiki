@@ -24,6 +24,12 @@ related:
 | `stage` | `'after_mods'` | Selects the generation stage. |
 | `callback` | `event => { … }` | Runs when `ServerEvents.generateData` fires. |
 
+`event.removeFurnaceFuel(items)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `items` | `'minecraft:stick'` | Items to remove from the furnace fuel list. |
+
 `event.removeFurnaceFuel('minecraft:stick')` Removes sticks from the furnace fuel list.
 
 ## Example

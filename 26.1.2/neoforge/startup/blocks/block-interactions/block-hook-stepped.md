@@ -8,21 +8,26 @@ examples:
   - core.startup.block-hook-stepped.example
 section: Startup scripts
 related:
-  - core.startup.block-hook-rotate
   - core.startup.block-hook-inside
   - core.startup.block-hook-use
-  - core.startup.block-hook-face
 ---
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).steppedOn(callback)`
 
-`id` — The registry name for the new entry.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_hook_stepped'` | Registry name for the new entry. |
+| `callback` | `ctx => { … }` | Runs when an entity steps on the block. |
 
-Builder calls in order — `.steppedOn(ctx => ctx.entity.addTag('stepped'))`.
+`ctx.entity.addTag(tag)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `tag` | `'stepped'` | Scoreboard tag added to the entity. |
 
 ## Example
 

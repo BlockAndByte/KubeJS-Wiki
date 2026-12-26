@@ -14,6 +14,23 @@ Load this server script before opening the test world.
 
 ## Syntax
 
+`z.damageHeldItem()`
+
+`z.damageHeldItem(hand, amount)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `hand` | `'main_hand'` | Hand holding the item that loses durability. |
+| `amount` | `3` | Durability points to remove. |
+
+`z.damageHeldItem(hand, amount, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `hand` | `'main_hand'` | Hand holding the item that loses durability. |
+| `amount` | `2000` | Durability points to remove. |
+| `callback` | `stack => { … }` | Handles the equipment or held item breaking. |
+
 `z.damageHeldItem(hand, amount, callback)` targets a hand. The no-argument example damages the main-hand stack by one.
 
 ## Example

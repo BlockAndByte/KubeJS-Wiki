@@ -24,6 +24,10 @@ related:
 
 `event.countRecipes(filter)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `filter` | `{ id: 'minecraft:glass' }` | Limits which entries the call affects. |
+
 `filter` — Selects the recipes this call applies to.
 
 ## Example

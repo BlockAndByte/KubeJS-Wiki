@@ -25,6 +25,12 @@ related:
 | `target` | `'minecraft:stick'` | Limits the callback to this target. |
 | `callback` | `event => { … }` | Runs when `ItemEvents.entityInteracted` fires. |
 
+`event.player.addTag(tag)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `tag` | `'kubejs_stick_interaction'` | Scoreboard tag added to the entity. |
+
 `event.player.addTag('kubejs_stick_interaction')` Adds this scoreboard tag to the player.
 
 ## Example

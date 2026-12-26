@@ -20,14 +20,29 @@ Attach `.modifyResult()` to the recipe and register a `ServerEvents.modifyRecipe
 
 ## Syntax
 
-`.modifyResult(callbackId)` links the recipe to its result handler. Match the callback ID in both places.
+`event.shapeless(output, ingredients).modifyResult(callbackId).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `output` | `'minecraft:mushroom_stew'` | Item or stack produced by the recipe. |
+| `ingredients` | `[ 'minecraft:brown_mushroom', 'minecraft:red_mushroom', 'minecraft:bowl' ]` | Ingredients consumed by the recipe. |
+| `callbackId` | `'minecraft:double_stew'` | Identifier of the callback that changes the crafting result. |
+| `id` | `id` | Sets the recipe identifier. |
 
 `ServerEvents.modifyRecipeResult(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:double_stew'` | Limits the callback to this target. |
+| `target` | `'minecraft:double_stew'` | Identifier shared with the recipe’s result callback. |
 | `callback` | `event => { … }` | Runs when `ServerEvents.modifyRecipeResult` fires. |
+
+`Item.of(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'2x minecraft:mushroom_stew'` | Item ID or stack used to create the stack. |
+
+`.modifyResult(callbackId)` links the recipe to its result handler. Match the callback ID in both places.
 
 `event.exit(Item.of('2x minecraft:mushroom_stew'))` Returns two bowls of mushroom stew as the crafting result.
 

@@ -16,6 +16,13 @@ Save this in `kubejs/startup_scripts/kubejs-curios_add-lines-to-curios-tooltips.
 
 ## Syntax
 
+`CurioCapability.create().modifySlotsTooltip(callback).modifyAttributesTooltip(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `modifySlotsTooltip.callback` | `lines => { … }` | Changes the slot information shown in the tooltip. |
+| `modifyAttributesTooltip.callback` | `lines => { … }` | Changes the attribute information shown in the tooltip. |
+
 `modifySlotsTooltip(callback)` and `modifyAttributesTooltip(callback)` each receive a list. Return that list after adding text.
 
 ## Example

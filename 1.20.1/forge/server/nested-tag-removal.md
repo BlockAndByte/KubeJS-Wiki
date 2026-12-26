@@ -12,6 +12,13 @@ Save this in `kubejs/server_scripts/nested-tag-removal.js`. Start the server.
 
 ## Syntax
 
+`event.remove(tagId, entry)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `tagId` | `'forge:basket'` | Tag to remove matching entries from. |
+| `entry` | `'minecraft:apple'` | Entry to exclude from the tag. |
+
 `event.remove(tagId, entry)` takes a direct item ID or a nested tag reference beginning with `#`. Removing one route can leave the other intact.
 
 ## Example

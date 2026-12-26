@@ -16,6 +16,12 @@ Use KubeJS CSV to combine the fields from two records.
 
 ## Syntax
 
+`CsvIO.toString(rows)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `rows` | `[ { item: 'minecraft:stick', count: 2 }, { item: 'minecraft:coal', enabled: true } ]` | Records to serialize as CSV text. |
+
 `CsvIO.toString(rows)` builds a header from the keys across both objects. A missing key leaves an empty cell.
 
 ## Example

@@ -10,7 +10,7 @@ section: Server scripts
 related:
   - core.server.ingredient-format-intersect-custom
   - core.server.ingredient-format-except-custom
-  - core.server.ingredient-strict
+  - core.server.ingredient-data
   - core.server.ingredient-except
 ---
 

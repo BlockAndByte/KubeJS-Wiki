@@ -18,6 +18,12 @@ related:
 
 ## Syntax
 
+`Item.findItem(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:diamond_hoe'` | Item identifier to resolve. |
+
 `Item.findItem(id).orThrow` unwraps a successful lookup. Call `.value()` on the returned holder for the item.
 
 ## Example

@@ -18,14 +18,14 @@ related:
 
 ## Syntax
 
-Use `item.craftingRemainder` to change the item left by crafting. This example does not check what remains after drinking honey.
-
 `event.modify(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `target` | `'minecraft:honey_bottle'` | Selects the entries to modify. |
 | `callback` | `item => { … }` | Receives the selected entry so its properties can be changed. |
+
+Use `item.craftingRemainder` to change the item left by crafting. This example does not check what remains after drinking honey.
 
 ## Example
 

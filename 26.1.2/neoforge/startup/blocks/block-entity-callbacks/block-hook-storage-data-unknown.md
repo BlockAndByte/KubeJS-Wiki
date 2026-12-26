@@ -20,14 +20,29 @@ In a test world, place a fresh block in an empty space with `/setblock ~ ~ ~1 ku
 
 ## Syntax
 
-The example registers handler 11 but calls `be.triggerEvent(12, 7)`. The `0` in the log is the fallback for a missing value.
-
 `StartupEvents.registry(registry, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `registry` | `'block'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
+
+`event.create(id).blockEntity(callback).rightClick(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_hook_storage_data_unknown'` | Registry name for the new entry. |
+| `blockEntity.callback` | `info => { … }` | Configures the block entity attached to this block. |
+| `rightClick.callback` | `ctx => { … }` | Handles a right-click on the registered object. |
+
+`be.triggerEvent(id, value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `12` | Numeric code that selects the event handler. |
+| `value` | `7` | Data passed to the event handler. |
+
+The example registers handler 11 but calls `be.triggerEvent(12, 7)`. The `0` in the log is the fallback for a missing value.
 
 ## Example
 

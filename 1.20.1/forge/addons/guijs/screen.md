@@ -18,6 +18,31 @@ First [register the screen](register.md) and restart Minecraft.
 
 ## Syntax
 
+`GUIEvents.createUI(id, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'example:orchard'` | Identifier shared with the code that opens this interface. |
+| `callback` | `event => { … }` | Runs when `GUIEvents.createUI` fires. |
+
+`event.label(text, x, y)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `text` | `'Harvest'` | Text to display. |
+| `x` | `12` | X coordinate. |
+| `y` | `20` | Y coordinate. |
+
+`event.button(text, x, y, width, height)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `text` | `'Apples'` | Text to display. |
+| `x` | `12` | X coordinate. |
+| `y` | `44` | Y coordinate. |
+| `width` | `80` | Horizontal size of the area. |
+| `height` | `20` | Vertical size of the area. |
+
 `GUIEvents.createUI(id, callback)` builds the registered screen. Use `event.label(text, x, y)` for the caption and `event.button(text, x, y, width, height)` for the button. The example only lays out the controls.
 
 ## Example

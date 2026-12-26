@@ -18,6 +18,13 @@ Recreate the vanilla `minecraft:crafting_special_repairitem` recipe under its or
 
 ## Syntax
 
+`event.custom(json).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `json` | `{ type: 'minecraft:crafting_special_repairitem' }` | JSON definition to register. |
+| `id` | `id` | Sets the recipe identifier. |
+
 `event.custom({ type: … }).id(id)` registers the built-in repair serializer. The definition needs no explicit ingredient list or fixed result.
 
 ## Example

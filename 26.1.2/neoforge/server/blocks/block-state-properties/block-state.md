@@ -16,6 +16,26 @@ related:
 
 ## Syntax
 
+`Block.toBlockStateString(id, properties)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:oak_log'` | Identifies the entry. |
+| `properties` | `{ axis: 'x' }` | State properties to include in the block string. |
+
+`Block.parseBlockState(text)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `text` | `text` | Block identifier and properties to parse. |
+
+`Block.withProperties(state, changes)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `state` | `state` | Original block state used as the starting point. |
+| `changes` | `{ axis: 'z' }` | Property values to replace on the original state. |
+
 `Block.toBlockStateString(id, properties)` builds the text that `Block.parseBlockState(text)` reads. `Block.withProperties(state, changes)` returns a new state.
 
 ## Example

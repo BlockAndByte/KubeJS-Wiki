@@ -8,7 +8,6 @@ examples:
   - core.server.recipe-original-glass.example
 section: Server scripts
 related:
-  - core.server.inspect-special-flags
   - core.server.recipe-changed
   - core.server.recipe-original-ingredients
   - core.server.recipe-original
@@ -17,6 +16,12 @@ related:
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`ServerEvents.recipes(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.recipes` fires. |
 
 `recipe.originalRecipeResult.empty` checks the original stack accessor. An empty stack here does not imply a missing smelting output.
 

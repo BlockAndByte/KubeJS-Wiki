@@ -7,11 +7,6 @@ folders:
 examples:
   - core.server.inventory-count.example
 section: Server scripts
-related:
-  - core.server.inventory-local-count-items
-  - core.server.inventory-local-count-all
-  - core.server.inventory-local-occupied
-  - core.server.inventory-local-occupied-match
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
@@ -20,16 +15,30 @@ Use a spare, empty barrel and right-click it with your main hand. Read the resul
 
 ## Syntax
 
-`inv.count()` totals individual items. Compare `inv.countNonEmpty()` for occupied slots.
+`inv.count()`
+
+`inv.count(ingredient)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `ingredient` | `'minecraft:stick'` | Restricts the count to matching stacks. |
+
+`inv.countNonEmpty()`
+
+`inv.countNonEmpty(ingredient)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `ingredient` | `'minecraft:stick'` | Restricts the count to matching stacks. |
 
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:barrel'` | Limits the callback to this target. |
+| `target` | `'minecraft:barrel'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
-`inv.count()`
+`inv.count()` totals individual items. Compare `inv.countNonEmpty()` for occupied slots.
 
 ## Example
 

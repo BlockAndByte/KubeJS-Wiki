@@ -18,6 +18,12 @@ Requires [ApotheosisJS 1.0.0](https://www.curseforge.com/minecraft/mc-mods/apoth
 
 ## Syntax
 
+`ApothEvents.registerSpawnerStats(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ApothEvents.registerSpawnerStats` fires. |
+
 Use `ApothEvents.registerSpawnerStats` to detect spawner stat registration. The callback stores a flag without editing a spawner.
 
 ## Example

@@ -12,7 +12,9 @@ Save this in `kubejs/server_scripts/clear-tag.js`. Start the server.
 
 ## Syntax
 
-`mark.removeTag()` clears the stack’s NBT. This concerns stack data, separate from registry tag membership.
+`mark.removeTag()`
+
+Clears the stack’s NBT. This concerns stack data, separate from registry tag membership.
 
 ## Example
 

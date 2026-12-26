@@ -17,6 +17,12 @@ Group diamond bees under the vanilla bee filter key.
 
 ## Syntax
 
+`ProductiveBeesEvents.entityFilter(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ProductiveBeesEvents.entityFilter` fires. |
+
 Check `event.entityId` in `ProductiveBeesEvents.entityFilter` and assign the desired filter key to `event.key`.
 
 ## Example

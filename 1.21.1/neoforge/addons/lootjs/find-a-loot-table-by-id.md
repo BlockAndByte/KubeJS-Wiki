@@ -16,6 +16,18 @@ Save this in `kubejs/server_scripts/lootjs_find-a-loot-table-by-id.js`. Restart 
 
 ## Syntax
 
+`event.hasLootTable(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `id` | Identifies the loot table. |
+
+`event.getLootTable(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `id` | Identifies the loot table. |
+
 `hasLootTable(id)` checks existence. `getLootTable(id)` returns the table for that ID.
 
 ## Example

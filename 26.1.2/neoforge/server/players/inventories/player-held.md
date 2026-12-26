@@ -9,8 +9,6 @@ examples:
 section: Server scripts
 related:
   - core.server.player-snapshot
-  - core.server.inventory-local-find-missing
-  - core.server.inventory-local-mutable
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
@@ -19,14 +17,26 @@ Right-click an emerald block with your main hand. Start with an empty inventory.
 
 ## Syntax
 
-`player.isHoldingInAnyHand(ingredient)` checks both hands for a match.
+`player.isHoldingInAnyHand(ingredient)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `ingredient` | `'minecraft:diamond_hoe'` | Ingredient to match. |
 
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:emerald_block'` | Limits the callback to this target. |
+| `target` | `'minecraft:emerald_block'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`Item.of(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:diamond_hoe'` | Item ID or stack used to create the stack. |
+
+`player.isHoldingInAnyHand(ingredient)` checks both hands for a match.
 
 `player.setItemInHand('main_hand', Item.of('minecraft:diamond_hoe'))` Hand, item.
 

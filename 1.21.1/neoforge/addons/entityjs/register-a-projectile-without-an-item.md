@@ -16,6 +16,16 @@ Save this in `kubejs/startup_scripts/entityjs_register-a-projectile-without-an-i
 
 ## Syntax
 
+`event.create(id, type).sized(width, height).fireImmune(enabled).noItem()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:practice_shot'` | Registry name for the new entry. |
+| `type` | `'entityjs:projectile'` | Selects the builder type. |
+| `width` | `0.25` | Width of the hitbox in blocks. |
+| `height` | `0.5` | Height of the hitbox in blocks. |
+| `enabled` | `true` | Controls immunity to fire damage. |
+
 `noItem()` skips the companion item. `sized(width, height)` sets the hitbox.
 
 ## Example

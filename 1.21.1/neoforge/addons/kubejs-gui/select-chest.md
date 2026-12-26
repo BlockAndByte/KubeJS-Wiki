@@ -16,6 +16,12 @@ Save this in `kubejs/server_scripts/kubejs-gui_select-chest.js`. Restart Minecra
 
 ## Syntax
 
+`event.player.give(stack)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `'minecraft:bedrock'` | Item given to the player on login. |
+
 In an isolated creative test world, hold the bedrock in your main hand and use a normal chest. The login handler supplies one block each time a player joins.
 
 ## Example

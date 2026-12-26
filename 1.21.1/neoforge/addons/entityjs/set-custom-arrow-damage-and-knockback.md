@@ -16,6 +16,15 @@ Save this in `kubejs/startup_scripts/entityjs_set-custom-arrow-damage-and-knockb
 
 ## Syntax
 
+`event.create(id, type).setBaseDamage(amount).setKnockback(level)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:barbed'` | Registry name for the new entry. |
+| `type` | `'entityjs:arrow'` | Selects the builder type. |
+| `amount` | `4` | Attack damage to assign. |
+| `level` | `2` | Strength of the knockback applied by the arrow. |
+
 `setBaseDamage(amount)` configures the damage contribution. `setKnockback(level)` sets the initial knockback.
 
 ## Example

@@ -20,12 +20,15 @@ Use `event.smoking` with the vanilla potato recipe. The script removes the exist
 
 ## Syntax
 
-`event.smoking(output, input)`
+`event.smoking(output, input).xp(xp).cookingTime(ticks).id(id)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `output` | `'minecraft:baked_potato'` | The item or stack produced by the recipe. |
 | `input` | `'minecraft:potato'` | The ingredient to process. |
+| `xp` | `0.35` | Experience awarded by the recipe. |
+| `ticks` | `100` | Number of ticks needed to finish cooking. |
+| `id` | `id` | Sets the recipe identifier. |
 
 `.xp(0.35)` — Sets the recipe experience value.
 

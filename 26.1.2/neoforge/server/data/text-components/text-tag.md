@@ -20,9 +20,17 @@ related:
 
 `ServerEvents.loaded(callback)`
 
-Runs when the server finishes loading.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
 
-`Text.ofTag(NBT.stringTag('Diamond'))`
+`NBT.stringTag(stringTag)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stringTag` | `'Diamond'` | Text to store in the string tag. |
+
+Runs when the server finishes loading.
 
 ## Example
 

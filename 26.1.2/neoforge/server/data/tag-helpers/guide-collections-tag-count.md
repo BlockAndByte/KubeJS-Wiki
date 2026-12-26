@@ -18,8 +18,6 @@ Read the result in the server log.
 
 ## Syntax
 
-`event.elementIds` lists registry entries, independently of the members of any one tag.
-
 `ServerEvents.tags(registry, callback)`
 
 | Argument | Value in this example | Purpose |
@@ -28,6 +26,8 @@ Read the result in the server log.
 | `callback` | `event => { … }` | Runs when tags for this registry are loaded. |
 
 `event.elementIds.size()`
+
+`event.elementIds` lists registry entries, independently of the members of any one tag.
 
 ## Example
 

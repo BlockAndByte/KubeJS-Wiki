@@ -16,6 +16,13 @@ Read a line containing semicolons.
 
 ## Syntax
 
+`CsvIO.parse(text).get(key)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `text` | `'item;count\nminecraft:stick;4'` | Input string to parse. |
+| `key` | `0` | Selects the entry to read. |
+
 `CsvIO.parse(text)` treats the semicolon in `item;count` as part of a single header. Use that entire string as the key.
 
 ## Example

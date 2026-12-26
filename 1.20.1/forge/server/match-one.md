@@ -16,6 +16,16 @@ Load this server script before opening the test world.
 
 `r.hasInput(item)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `'minecraft:stick'` | Item or stack to use. |
+
+`r.hasOutput(item)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `'minecraft:diamond_pickaxe'` | Item or stack to use. |
+
 Check an ingredient and use `r.hasOutput(item)` for the result. This script also changes the diamond pickaxe recipe and removes the diamond hoe.
 
 ## Example

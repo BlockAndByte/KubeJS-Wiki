@@ -18,6 +18,8 @@ related:
 
 ## Syntax
 
+`recipe.schema.constructors().size()`
+
 `schema.constructors().size()` counts constructor entries, independent of how many arguments each accepts.
 
 The example takes the first match for `minecraft:glass` during `ServerEvents.recipes`. It requires that recipe to be present.

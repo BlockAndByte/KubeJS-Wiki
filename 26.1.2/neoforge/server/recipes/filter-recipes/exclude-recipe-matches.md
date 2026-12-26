@@ -8,8 +8,6 @@ examples:
   - core.server.exclude-recipe-matches.example
 section: Server scripts
 related:
-  - core.server.guide-matches-result
-  - core.server.guide-matches-input
   - core.server.guide-matches-input-sand
   - core.server.filter-recipe-ids-by-pattern
 ---
@@ -20,9 +18,13 @@ Use `not` to exclude recipes that satisfy a nested filter.
 
 ## Syntax
 
-`not` excludes matches for the nested filter.
-
 `event.countRecipes(filter)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `filter` | `{ id: 'minecraft:glass', not: { type: 'minecraft:blasting' } }` | Limits which entries the call affects. |
+
+`not` excludes matches for the nested filter.
 
 `filter` — Selects the recipes this call applies to.
 

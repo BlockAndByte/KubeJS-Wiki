@@ -20,6 +20,18 @@ related:
 
 `ServerEvents.loaded(callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
+
+`Color.createMapped(defaultValue, first, second)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `defaultValue` | `'red'` | Starting value before any changes. |
+| `first` | `'red'` | First value passed to `createMapped`. |
+| `second` | `'blue'` | Second value passed to `createMapped`. |
+
 Runs when the server finishes loading.
 
 `Color.createMapped('red', 'red', 'blue')` Default, first value, second value.

@@ -22,7 +22,9 @@ Save both files, then restart Minecraft so the shared value is initialized befor
 
 `StartupEvents.postInit(callback)`
 
-Sets the shared ingredient ID at the end of startup, before the server recipe callback reads it.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `StartupEvents.postInit` fires. |
 
 `event.replaceInput(filter, original, replacement)`
 
@@ -31,6 +33,8 @@ Sets the shared ingredient ID at the end of startup, before the server recipe ca
 | `filter` | `{ id: 'minecraft:stick' }` | Selects the recipes this call applies to. |
 | `original` | `'#minecraft:planks'` | The value to match in the selected recipes. |
 | `replacement` | `ingredient` | The new value to use in its place. |
+
+Sets the shared ingredient ID at the end of startup, before the server recipe callback reads it.
 
 ## Store the item
 

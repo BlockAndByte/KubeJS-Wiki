@@ -14,6 +14,14 @@ Run one example per registry ID. Other articles reuse this ID with different cal
 
 ## Syntax
 
+`event.create(id).weapon().maxLevel(maxLevel).damageBonus(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'guard'` | Registry name for the new entry. |
+| `maxLevel` | `3` | Highest permitted level. |
+| `callback` | `(level,type) => { … }` | Calculates the additional damage from this enchantment. |
+
 `.damageBonus(callback)` passes level and target type. The callback doubles the level for undead targets only.
 
 ## Example

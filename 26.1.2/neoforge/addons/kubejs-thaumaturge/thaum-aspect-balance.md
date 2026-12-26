@@ -16,6 +16,13 @@ Tell the first player how much Aer they have.
 
 ## Syntax
 
+`AspectPools.amount(player, aspectId)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `player` | `event.player` | Player affected by the operation. |
+| `aspectId` | `'thaumaturge:aer'` | Identifies the aspect the operation acts on. |
+
 `AspectPools.amount(player, aspectId)` reads the current amount of one aspect.
 
 This runs once per script load for the first player whose tick reaches the callback.

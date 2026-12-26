@@ -18,13 +18,14 @@ related:
 
 ## Syntax
 
+`event.create(id).poiTypeTag(tagId)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:villager_profession_tag'` | Registry name for the new entry. |
+| `tagId` | `'minecraft:acquirable_job_site'` | Point-of-interest tag linked to this profession. |
+
 `poiTypeTag(tagId)` selects job sites by tag. Pass the ID without a leading `#`.
-
-`event.create(id)`
-
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.poiTypeTag('minecraft:acquirable_job_site')`.
 
 ## Example
 

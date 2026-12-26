@@ -16,6 +16,10 @@ Load this server script before opening the test world.
 
 `PlayerEvents.loggedIn(callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `PlayerEvents.loggedIn` fires. |
+
 Receives the login event for the player who joined.
 
 The example reads `event.player` from the callback parameter.

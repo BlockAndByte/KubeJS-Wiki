@@ -14,7 +14,15 @@ Load this server script before opening the test world.
 
 ## Syntax
 
-`recipe.merge(fields)`
+`event.shaped(output, pattern, key).id(id).merge(fields)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `output` | `'minecraft:diamond_pickaxe'` | Item or stack produced by the recipe. |
+| `pattern` | `['DDD', ' S ', ' S ']` | Rows of the crafting grid, starting at the top. |
+| `key` | `{ D: 'minecraft:diamond', S: 'minecraft:stick' }` | Maps each pattern letter to an ingredient. |
+| `id` | `'kubejs:pick'` | Sets the recipe identifier. |
+| `fields` | `{ group: 'pickaxes' }` | Fields to add or replace while retaining other fields. |
 
 Pass the fields to merge into the recipe. Look for the group on `kubejs:pick`. This shared script edits both hoe recipes and adds flint and steel and diamond pickaxe recipes.
 

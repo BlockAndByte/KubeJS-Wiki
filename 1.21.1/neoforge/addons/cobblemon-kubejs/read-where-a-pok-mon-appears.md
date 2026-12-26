@@ -16,6 +16,12 @@ Save this in `kubejs/server_scripts/cobblemon-kubejs_read-where-a-pok-mon-appear
 
 ## Syntax
 
+`CobblemonEvents.pokemonSent(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `CobblemonEvents.pokemonSent` fires. |
+
 `pokemonSent` reports the dimension and coordinates. `entityUuid` identifies the spawned entity.
 
 ## Example

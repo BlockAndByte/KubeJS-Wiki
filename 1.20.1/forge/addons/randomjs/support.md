@@ -16,14 +16,14 @@ Requires [RandomJS 1.0.0-A](https://modrinth.com/mod/randomjs/version/Ra4rZuly).
 
 ## Syntax
 
-`event.create(id, type)`
+`event.create(id, type).surviveType(surviveType).customSurviveRule(customSurviveRule)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `id` | `'example:stone_marker'` | The registry name for the new entry. |
 | `type` | `'super_block'` | Selects the builder type. |
-
-Builder calls in order — `.surviveType('custom')`, `.customSurviveRule({ setBelowBlock: ['minecraft:stone'] })`.
+| `surviveType` | `'custom'` | Selects the survival rule for the block. |
+| `customSurviveRule` | `{ setBelowBlock: ['minecraft:stone'] }` | Conditions the block must satisfy to stay in place. |
 
 ## Example
 

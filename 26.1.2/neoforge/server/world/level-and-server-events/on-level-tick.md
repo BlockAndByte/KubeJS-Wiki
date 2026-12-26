@@ -25,6 +25,13 @@ related:
 | `dimension` | `'minecraft:overworld'` | Only handle this dimension. |
 | `callback` | `event => { … }` | Runs when `LevelEvents.tick` fires. |
 
+`event.level.server.persistentData.putBoolean(key, value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `'audit_overworld_tick'` | Name under which the value is stored. |
+| `value` | `true` | Value stored under the specified key. |
+
 `event.level.server.persistentData.putBoolean('audit_overworld_tick', true)` Key, value.
 
 ## Example

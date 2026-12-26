@@ -16,6 +16,13 @@ Check base armor with Apothic Attributes installed.
 
 ## Syntax
 
+`ApothAttributes.getBaseValue(player, attributeId)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `player` | `event.player` | Player affected by the operation. |
+| `attributeId` | `'minecraft:armor'` | Attribute whose unmodified value is requested. |
+
 `ApothAttributes.getBaseValue(player, attributeId)` reads the base value for the specified attribute. This example checks armor when a player joins.
 
 ## Example

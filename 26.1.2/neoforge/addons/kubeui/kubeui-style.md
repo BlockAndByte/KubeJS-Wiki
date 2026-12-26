@@ -9,7 +9,7 @@ folders:
 section: Addons
 ---
 
-Use these calls on the builder from [the workshop form](kubeui-screens.md). For a text background mode, select the string overload explicitly with `builder['background(java.lang.String)']('dark')`. The shorter call can interpret the string as a texture.
+Use these calls on the builder from [the workshop form](kubeui-screens.md).
 
 | What you want to do | Calls in argument order |
 | --- | --- |

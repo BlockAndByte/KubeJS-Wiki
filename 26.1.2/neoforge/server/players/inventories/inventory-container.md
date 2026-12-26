@@ -9,8 +9,6 @@ examples:
 section: Server scripts
 related:
   - core.server.player-hands
-  - core.server.inventory-local-find-match
-  - core.server.inventory-local-find-first
   - core.server.player-give
 ---
 
@@ -20,16 +18,16 @@ Use a spare, empty barrel and right-click it with your main hand. Read the resul
 
 ## Syntax
 
-`inv.asContainer()` can return `null`. This example reads the size from the block entity.
+`inv.asContainer()`
 
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:barrel'` | Limits the callback to this target. |
+| `target` | `'minecraft:barrel'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
-`inv.asContainer()`
+`inv.asContainer()` can return `null`. This example reads the size from the block entity.
 
 ## Example
 

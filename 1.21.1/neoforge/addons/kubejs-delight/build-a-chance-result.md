@@ -16,6 +16,13 @@ Save this in `kubejs/server_scripts/kubejs-delight_build-a-chance-result.js`. Re
 
 ## Syntax
 
+`ChanceResult.of(stack, chance)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `Item.of('minecraft:melon_slice')` | Item stack to use. |
+| `chance` | `0.5` | Chance of producing this result, expressed as a fraction. |
+
 `ChanceResult.of(stack, chance)` accepts a fractional chance. `ChanceResult.of(stack)` uses the default chance for a single stack.
 
 ## Example

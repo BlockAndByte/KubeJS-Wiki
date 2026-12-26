@@ -17,7 +17,13 @@ Save this in `kubejs/server_scripts/viewer-item-info.js`. Restart Minecraft and 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `filter` | `'minecraft:diamond_hoe'` | The item to describe. |
-| `lines` | `[Text.of(...)]` | A list of text components for the entry. |
+| `lines` | `[Text.of('Use on dirt to make farmland.')]` | A list of text components for the entry. |
+
+`Text.of(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'Use on dirt to make farmland.'` | Content of the new text component. |
 
 ## Example
 

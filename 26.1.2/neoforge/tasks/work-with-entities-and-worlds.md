@@ -9,24 +9,11 @@ directory: true
 
 - [Clear the pickup delay](../server/entities/dropped-items/entity-drop-instant.md)
 - [Disable item pickup](../server/entities/dropped-items/entity-drop-never.md)
-- [Drop a diamond hoe relative to a player](../server/entities/dropped-items/level-drop-at.md)
 - [Prevent item despawning](../server/entities/dropped-items/entity-drop-keep.md)
 - [Read the time until despawn](../server/entities/dropped-items/entity-drop-countdown.md)
 - [Set an item entity lifespan](../server/entities/dropped-items/entity-drop-life.md)
 - [Set the default pickup delay](../server/entities/dropped-items/entity-drop-delay.md)
 - [Set the time until despawn](../server/entities/dropped-items/entity-drop-remaining.md)
-
-## Entity effects
-
-- [Add a default effect](../server/entities/entity-effects/entity-effect-simple.md)
-- [Check for an active effect](../server/entities/entity-effects/entity-effect-active.md)
-- [Check if an effect can apply](../server/entities/entity-effects/entity-effect-applicable.md)
-- [Clear active effects](../server/entities/entity-effects/entity-effect-clear.md)
-- [Control ambient effects and particles](../server/entities/entity-effects/entity-effect-visible.md)
-- [Count active effects](../server/entities/entity-effects/entity-effect-list.md)
-- [Read the effect map](../server/entities/entity-effects/entity-effect-map.md)
-- [Set an active effect amplifier](../server/entities/entity-effects/entity-effect-amplifier.md)
-- [Set an active effect duration](../server/entities/entity-effects/entity-effect-timed.md)
 
 ## Entity events
 
@@ -98,21 +85,6 @@ directory: true
 - [Swing the off hand](../server/entities/entity-helpers/entity-offhand-swing.md)
 - [Toggle entity glow](../server/entities/entity-helpers/entity-alias-glow.md)
 
-## Entity lists
-
-- [Append entities from another list](../server/entities/entity-lists/guide-collections-group-append.md)
-- [Check an empty entity list](../server/entities/entity-lists/check-empty-entity-list.md)
-- [Combine entity list predicates](../server/entities/entity-lists/guide-collections-group-overlap.md)
-- [Copy an entity list](../server/entities/entity-lists/guide-collections-group-copy.md)
-- [Filter a list by entity type](../server/entities/entity-lists/guide-collections-group-type.md)
-- [Filter entities by distance](../server/entities/entity-lists/guide-collections-group-distant.md)
-- [Filter entities with a predicate](../server/entities/entity-lists/guide-collections-group-include.md)
-- [Find entities inside a box](../server/entities/entity-lists/level-nearby.md)
-- [Read the first entity in a list](../server/entities/entity-lists/guide-collections-group-first.md)
-- [Refresh an entity search after removal](../server/entities/entity-lists/entity-search-refresh.md)
-- [Select item entities from a list](../server/entities/entity-lists/guide-collections-group-drop.md)
-- [Select players from an entity list](../server/entities/entity-lists/guide-collections-group-players.md)
-
 ## Entity spawning
 
 - [Create a chicken at a block](../server/entities/entity-spawning/world-create.md)
@@ -155,10 +127,6 @@ directory: true
 - [Limit and round numbers](../server/entities/math-and-positions/math-limit.md)
 - [Locate the center of a block](../server/entities/math-and-positions/world-center.md)
 - [Offset a block position](../server/entities/math-and-positions/world-offset.md)
-- [Read direction yaw](../server/entities/math-and-positions/math-direction-yaw.md)
-- [Read the pitch of a direction](../server/entities/math-and-positions/math-direction-pitch.md)
-- [Read the step vector of a direction](../server/entities/math-and-positions/math-direction-steps.md)
-- [Read two direction indices](../server/entities/math-and-positions/math-direction-index.md)
 - [Round a position to a block](../server/entities/math-and-positions/math-block.md)
 
 ## Villagers and job sites
@@ -173,9 +141,5 @@ directory: true
 
 ## World effects
 
-- [Choose an explosion particle and sound](../server/world/world-effects/explosion-particles.md)
 - [Create a visual lightning bolt](../server/world/world-effects/level-flash.md)
 - [Launch a firework above a block](../server/world/world-effects/level-rocket.md)
-- [Send happy villager particles](../server/world/world-effects/level-particles.md)
-- [Send particles with the limiter override](../server/world/world-effects/level-force-particles.md)
-- [Set the player associated with a visual bolt](../server/world/world-effects/level-flash-player.md)

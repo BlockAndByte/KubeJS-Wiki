@@ -8,9 +8,7 @@ examples:
   - core.server.guide-parts-default.example
 section: Server scripts
 related:
-  - core.server.read-item-name-component
   - core.server.guide-parts-read
-  - core.server.data-component-info
   - core.server.stack-reset-components
 ---
 
@@ -21,6 +19,16 @@ Read the result in the server log. Changes apply only to the temporary stack.
 ## Syntax
 
 `ServerEvents.loaded(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
+
+`Item.of(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:diamond_hoe'` | Item ID or stack used to create the stack. |
 
 Runs when the server finishes loading.
 

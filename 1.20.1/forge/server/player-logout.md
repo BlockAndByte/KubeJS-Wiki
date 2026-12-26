@@ -16,7 +16,9 @@ Load this server script before opening the test world.
 
 `PlayerEvents.loggedOut(callback)`
 
-Runs when `PlayerEvents.loggedOut` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `PlayerEvents.loggedOut` fires. |
 
 The example reads `event.player` from the callback parameter.
 

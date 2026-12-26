@@ -16,6 +16,14 @@ Save this in `kubejs/server_scripts/morejs_choose-a-potion-for-a-villager-trade.
 
 ## Syntax
 
+`VillagerUtils.createPotionTrade(inputs).item(id).potions(id).onlyBrewablePotion()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `inputs` | `[payment]` | Stacks the buyer must supply. |
+| `item.id` | `'minecraft:splash_potion'` | Item identifier used by the builder. |
+| `potions.id` | `'minecraft:healing'` | Identifies the entry. |
+
 `createPotionTrade(inputs)` creates a listing. `item(id)` selects the bottle and `potions(id)` restricts the contents.
 
 ## Example

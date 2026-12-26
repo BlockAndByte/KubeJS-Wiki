@@ -18,6 +18,21 @@ After joining, send `Client.player.sendData('particle')` once from a client tick
 
 ## Syntax
 
+`p.level.spawnParticles(id, force, x, y, z, dx, dy, dz, count, speed)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:flame'` | Identifies the entry. |
+| `force` | `true` | Controls whether the request bypasses the usual particle limit. |
+| `x` | `p.x` | X coordinate. |
+| `y` | `p.y + 1` | Y coordinate. |
+| `z` | `p.z` | Z coordinate. |
+| `dx` | `0` | Particle spread along this axis for a group. |
+| `dy` | `0` | Particle spread along this axis for a group. |
+| `dz` | `0` | Particle spread along this axis for a group. |
+| `count` | `17` | Number requested. Zero has a separate single-particle behavior. |
+| `speed` | `0` | Speed parameter for the particle request. |
+
 `p.level.spawnParticles(id, force, x, y, z, dx, dy, dz, count, speed)` sends particles from the position one block above the sender with zero spread.
 
 ## Example

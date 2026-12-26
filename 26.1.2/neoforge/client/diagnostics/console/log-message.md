@@ -9,7 +9,6 @@ examples:
 section: Client scripts
 related:
   - core.server.util-console-muted
-  - core.server.filter-diagnostic-lines
   - core.server.util-console-line
   - core.server.util-console-debug
 ---
@@ -20,7 +19,11 @@ Use `console.info()` to write a message from a client script.
 
 ## Syntax
 
-`console.info('Hello, World! (Loaded client example script)')`
+`console.info(message)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `message` | `'Hello, World! (Loaded client example script)'` | Message written to the log. |
 
 ## Example
 

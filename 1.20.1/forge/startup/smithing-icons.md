@@ -12,6 +12,19 @@ Save this in `kubejs/startup_scripts/smithing-icons.js`. Restart the server.
 
 ## Syntax
 
+`event.create(id, type).texture(texture).displayName(text).appliesTo(text).ingredients(text).appliesToSlotDescription(text).ingredientsSlotDescription(text).hoeIcon().pickaxeIcon().diamondIcon().emeraldIcon()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'pattern'` | Registry name for the new entry. |
+| `type` | `'smithing_template'` | Selects the builder type. |
+| `texture` | `'minecraft:item/netherite_upgrade_smithing_template'` | Resource location of the texture. |
+| `displayName.text` | `'Garden'` | Name shown in game for the registered entry. |
+| `appliesTo.text` | `'Tools'` | Description of the equipment that accepts the smithing template. |
+| `ingredients.text` | `'Gems'` | Text describing the required smithing ingredients. |
+| `appliesToSlotDescription.text` | `'Place a tool'` | Prompt for the base item slot in the smithing interface. |
+| `ingredientsSlotDescription.text` | `'Place a gem'` | Prompt for the material slot in the smithing interface. |
+
 `.hoeIcon()` and `.pickaxeIcon()` add base choices. The diamond and emerald icons belong to the addition slot.
 
 ## Example

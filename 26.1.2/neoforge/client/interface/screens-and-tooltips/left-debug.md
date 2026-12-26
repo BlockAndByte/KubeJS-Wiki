@@ -18,9 +18,15 @@ related:
 
 `ClientEvents.leftDebugInfo(callback)`
 
-Runs when `ClientEvents.leftDebugInfo` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ClientEvents.leftDebugInfo` fires. |
 
-`event.lines.add('Example left')`
+`event.lines.add(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'Example left'` | Entry to add to the current collection. |
 
 ## Example
 

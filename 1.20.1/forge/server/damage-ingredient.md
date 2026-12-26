@@ -12,17 +12,18 @@ Save this in `kubejs/server_scripts/damage-ingredient.js`. Start the server.
 
 ## Syntax
 
-`recipe.damageIngredient(filter, damage)`
-
-Select the bow first and supply the durability cost second.
-
-`event.shaped(output, pattern, key)`
+`event.shaped(output, pattern, key).damageIngredient(filter, damage).id(id)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `output` | `'minecraft:dispenser'` | The item or stack produced by the recipe. |
 | `pattern` | `[ 'CCC', 'CBC', 'CRC' ]` | Rows from top to bottom. Each space leaves a slot empty. |
 | `key` | `{ C: 'minecraft:cobblestone', B: 'minecraft:bow', R: 'minecraft:redstone' }` | Maps each letter in the pattern to an ingredient. |
+| `filter` | `'minecraft:bow'` | Limits which entries the call affects. |
+| `damage` | `3` | Durability lost by the ingredient each time it is used. |
+| `id` | `'kubejs:dispenser'` | Sets the recipe identifier. |
+
+Select the bow first and supply the durability cost second.
 
 ## Example
 

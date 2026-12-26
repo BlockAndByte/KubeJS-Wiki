@@ -16,6 +16,14 @@ Save this in `kubejs/server_scripts/lootjs_remove-a-matching-entry-from-a-loot-g
 
 ## Syntax
 
+`group.removeItem(filter)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `filter` | `diamonds` | Limits which entries the call affects. |
+
+`group.getEntries().size()`
+
 `removeItem(filter)` deletes matching entries. `getEntries()` returns the underlying list.
 
 ## Example

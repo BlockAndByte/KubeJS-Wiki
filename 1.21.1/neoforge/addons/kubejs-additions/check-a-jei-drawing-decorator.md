@@ -16,6 +16,12 @@ Save this in `kubejs/client_scripts/kubejs-additions_check-a-jei-drawing-decorat
 
 ## Syntax
 
+`event.categoryDecorator(draw)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `draw` | `(recipe, category, slots, graphics, x, y) => { … }` | Handles the draw callback. |
+
 `categoryDecorator(draw)` builds a decorator. The callback receives the recipe, category, slots, graphics and two mouse coordinates.
 
 ## Example

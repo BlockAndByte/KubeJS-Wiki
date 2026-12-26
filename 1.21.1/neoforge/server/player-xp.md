@@ -10,11 +10,28 @@ Experience levels and experience points have separate methods. In a player event
 
 ## Syntax
 
-| Call | Observed effect |
-| --- | --- |
-| `player.setXpLevel(3)` | Set the level to 3. |
-| `player.addXPLevels(2)` | Raise the level from 3 to 5. |
-| `player.setXp(3)` | Set the point count to 3. |
-| `player.addXP(1)` | Raise the point count from 3 to 4. |
+`player.setXpLevel(level)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `level` | `3` | Sets the experience level to three. |
+
+`player.addXPLevels(levels)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `levels` | `2` | Raises the level from three to five. |
+
+`player.setXp(points)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `points` | `3` | Sets the point count to three. |
+
+`player.addXP(points)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `points` | `1` | Raises the point count from three to four. |
 
 Read `player.xpLevel` for levels and `player.xp` for points. The capitalization differs between `setXp` and `addXP`.

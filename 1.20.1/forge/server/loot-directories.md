@@ -14,7 +14,9 @@ Load this server script before opening the test world.
 
 ## Syntax
 
-`event.getDirectory()` reports the directory for this table type. The script prints only the generic result. The other directories below were checked separately.
+`event.getDirectory()`
+
+Reports the directory for this table type. The script prints only the generic result. The other directories below were checked separately.
 
 ## Example
 

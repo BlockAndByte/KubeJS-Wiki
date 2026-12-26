@@ -20,9 +20,19 @@ related:
 
 ## Syntax
 
-`event.findRecipes(filter)` returns recipe objects. Check for a match before reading its ID.
+`event.findRecipes(filter)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `filter` | `{ id: 'minecraft:glass' }` | Limits which entries the call affects. |
 
 `ServerEvents.recipes(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.recipes` fires. |
+
+`event.findRecipes(filter)` returns recipe objects. Check for a match before reading its ID.
 
 Runs while recipes are being built.
 

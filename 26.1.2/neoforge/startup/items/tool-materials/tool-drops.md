@@ -8,7 +8,6 @@ examples:
   - core.startup.tool-drops.example
 section: Startup scripts
 related:
-  - core.startup.register-a-tool-tier
   - core.startup.tool-repair
   - core.startup.tool-enchantability
   - core.startup.tool-mining
@@ -18,8 +17,6 @@ related:
 
 ## Syntax
 
-Use `.modifyTier(callback)` on this item builder. The callback calls `tier.setIncorrectBlocksForDropsTag('minecraft:incorrect_for_wooden_tool')` before registration.
-
 `StartupEvents.registry(registry, callback)`
 
 | Argument | Value in this example | Purpose |
@@ -27,7 +24,21 @@ Use `.modifyTier(callback)` on this item builder. The callback calls `tier.setIn
 | `registry` | `'item'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
 
-`tier.setIncorrectBlocksForDropsTag('minecraft:incorrect_for_wooden_tool')`
+`event.create(id, type).modifyTier(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:tool_drops'` | Registry name for the new entry. |
+| `type` | `'pickaxe'` | Selects the builder type. |
+| `callback` | `tier => { … }` | Changes the properties of the selected tier. |
+
+`tier.setIncorrectBlocksForDropsTag(incorrectBlocksForDropsTag)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `incorrectBlocksForDropsTag` | `'minecraft:incorrect_for_wooden_tool'` | Tag of blocks for which this tool tier cannot obtain drops. |
+
+Use `.modifyTier(callback)` on this item builder. The callback calls `tier.setIncorrectBlocksForDropsTag('minecraft:incorrect_for_wooden_tool')` before registration.
 
 ## Example
 

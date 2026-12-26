@@ -16,6 +16,19 @@ Save this in `kubejs/server_scripts/kubejs-enderio_change-range-extender-blocks.
 
 ## Syntax
 
+`event.add(block, amount)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `block` | `'minecraft:iron_block'` | Block to use. |
+| `amount` | `4` | Range assigned to the selected extender block. |
+
+`event.remove(block)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `block` | `'minecraft:gold_block'` | Block to use. |
+
 `add(block, amount)` associates the block with a range increase. `remove(block)` clears its entry.
 
 ## Example

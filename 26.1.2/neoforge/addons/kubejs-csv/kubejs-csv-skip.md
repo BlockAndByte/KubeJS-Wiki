@@ -16,6 +16,12 @@ Check which entries become CSV rows.
 
 ## Syntax
 
+`CsvIO.toString(rows)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `rows` | `[3, { item: 'minecraft:stick' }, true]` | Records to serialize as CSV text. |
+
 `CsvIO.toString(rows)` receives an array containing a number, an object and a Boolean. Check which entries appear in the output.
 
 ## Example

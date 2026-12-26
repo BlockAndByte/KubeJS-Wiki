@@ -12,6 +12,13 @@ Save this in `kubejs/startup_scripts/tool-tier.js`. Restart the server.
 
 ## Syntax
 
+`event.add(name, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `name` | `'trial'` | Name used to identify the entry. |
+| `callback` | `tier => { … }` | Configures the entry being added. |
+
 `event.add(name, callback)` defines a named tool tier before the pickaxe registration uses it.
 
 ## Example

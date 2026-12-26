@@ -18,11 +18,11 @@ related:
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).harmful()`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.harmful()`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:mob_effect_harmful'` | Registry name for the new entry. |
 
 ## Example
 

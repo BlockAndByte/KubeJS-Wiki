@@ -16,6 +16,13 @@ Read the aspect on each copy of a tube filter.
 
 ## Syntax
 
+`Essentia.withAspectFilter(stack, aspectId)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `Item.of('thaumaturge:tube_filter')` | Item stack to use. |
+| `aspectId` | `'thaumaturge:aer'` | Identifies the aspect the operation acts on. |
+
 `Essentia.withAspectFilter(stack, aspectId)` returns the updated stack. Compare the original and returned filters with `Essentia.aspectFilter`.
 
 ## Example

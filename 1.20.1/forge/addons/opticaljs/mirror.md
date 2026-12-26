@@ -16,6 +16,13 @@ Requires [OpticalJS 1.1.1](https://www.curseforge.com/minecraft/mc-mods/opticalj
 
 ## Syntax
 
+`event.forEachRecipe(filter, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `filter` | `{ id: 'create_optical:focusing/focusing_mirror' }` | Limits which entries the call affects. |
+| `callback` | `recipe => { … }` | Receives each recipe matching the filter. |
+
 `event.forEachRecipe(filter, callback)` finds the original recipe by ID. Run this lookup before replacing the mirror recipe because the replacement has a different ID.
 
 ## Example

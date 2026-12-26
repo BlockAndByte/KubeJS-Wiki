@@ -16,14 +16,20 @@ Restart Minecraft after adding this script. It registers a monocle in the eyes g
 
 ## Syntax
 
-`event.create(id, type)`
+`event.create(id, type).displayName(text).group(group).health(health).armor(armor).rangeFactor(rangeFactor).speedFactor(speedFactor).regenFactor(regenFactor).killCredit(enabled).noRender()`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `id` | `'kubejs:brass_monocle'` | The registry name for the new entry. |
 | `type` | `'thaumaturge:golem_accessory'` | Selects the builder type. |
-
-Builder calls in order — `.displayName('Brass Monocle')`, `.group('thaumaturge:eyes')`, `.health(9)`, `.armor(4)`, `.rangeFactor(1.5)`, `.speedFactor(1.25)`, `.regenFactor(2)`, `.killCredit(true)`, `.noRender()`.
+| `text` | `'Brass Monocle'` | Name shown in game for the registered entry. |
+| `group` | `'thaumaturge:eyes'` | Identifies the accessory group that accepts the monocle. |
+| `health` | `9` | Health bonus supplied by the accessory. |
+| `armor` | `4` | Armor points provided by the item. |
+| `rangeFactor` | `1.5` | Multiplier applied to the wearer’s range. |
+| `speedFactor` | `1.25` | Movement speed multiplier while on the block. |
+| `regenFactor` | `2` | Multiplier applied to the wearer’s regeneration. |
+| `enabled` | `true` | Controls whether the wearer receives credit for kills. |
 
 ## Example
 

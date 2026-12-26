@@ -14,12 +14,12 @@ Save this in `kubejs/server_scripts/raid-gift.js`. Restart Minecraft and open a 
 
 `event.setRaidHeroGifts(profession, lootTable)`
 
-The surrounding `ServerEvents.generateData` callback runs at `'after_mods'`, after mods supply their data maps.
-
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `profession` | `'minecraft:farmer'` | Villager profession that gives the gift. |
-| `lootTable` | `'minecraft:gameplay/fishing/treasure'` | Loot table used for the gift. |
+| `lootTable` | `'minecraft:gameplay/fishing/treasure'` | Identifies the loot table. |
+
+The surrounding `ServerEvents.generateData` callback runs at `'after_mods'`, after mods supply their data maps.
 
 ## Example
 

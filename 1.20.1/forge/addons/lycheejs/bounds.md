@@ -16,6 +16,13 @@ Requires [LycheeJS 0.2.1-1.20.1](https://www.curseforge.com/minecraft/mc-mods/ly
 
 ## Syntax
 
+`IntBounds.of(minimum, maximum)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `minimum` | `2` | Lower bound of the range. |
+| `maximum` | `5` | Upper bound of the range. |
+
 `IntBounds.of(minimum, maximum)` sets the lower and upper bounds. Read them back with `.min` and `.max`.
 
 ## Example

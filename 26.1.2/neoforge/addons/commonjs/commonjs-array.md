@@ -16,6 +16,14 @@ Use a shared list to store item IDs.
 
 ## Syntax
 
+`supplies.splice(start, deleteCount, item)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `start` | `1` | Index at which to begin changing the list. |
+| `deleteCount` | `1` | Number of existing entries to remove at the starting index. |
+| `item` | `'minecraft:bread'` | Item or stack to use. |
+
 `supplies.splice(1, 1, 'minecraft:bread')` Index, delete count, inserted item.
 
 ## Example

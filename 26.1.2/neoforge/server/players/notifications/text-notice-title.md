@@ -19,6 +19,16 @@ related:
 
 `ServerEvents.loaded(callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
+
+`Text.of(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'Garden'` | Content of the new text component. |
+
 Runs when the server finishes loading.
 
 `Notification.ofTitle(Text.of('Garden'), Text.of('Ready'))` Title, text.

@@ -16,6 +16,25 @@ Save this in `kubejs/startup_scripts/kubejs-delight_register-food-blocks-with-se
 
 ## Syntax
 
+`event.create(id, type).bites(count).sliceItem(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `create.id` | `'kubejs:apple_pie'` | Registry name for the new entry. |
+| `type` | `'farmersdelight:pie'` | Selects the builder type. |
+| `count` | `3` | Number of bites available before the food block is consumed. |
+| `sliceItem.id` | `'minecraft:apple'` | Item identifier used by the builder. |
+
+`event.create(id, type).servingsAmount(count).servingItems(ids).hasLeftovers(enabled)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:shared_meal'` | Registry name for the new entry. |
+| `type` | `'farmersdelight:feast'` | Selects the builder type. |
+| `count` | `3` | Number of servings available from the block. |
+| `ids` | `['minecraft:bread']` | Item IDs representing individual servings. |
+| `enabled` | `false` | Controls whether the last serving leaves a remainder. |
+
 `bites(count)` sets the pie limit and `sliceItem(id)` selects the slice. Use `servingsAmount(count)` and `servingItems(ids)` for a feast.
 
 ## Example

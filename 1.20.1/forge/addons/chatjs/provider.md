@@ -18,7 +18,9 @@ Use server scripts in single-player for this check. The dedicated server failed 
 
 ## Syntax
 
-`openai.currentProvider()` returns the configured provider name without querying it.
+`openai.currentProvider()`
+
+Returns the configured provider name without querying it.
 
 ## Example
 
@@ -35,4 +37,4 @@ This server script logged OpenAI in single-player without sending a request.
 
 ## Issues
 
-> The dedicated server could not initialize ChatJS because the class org.apache.http.client.HttpResponseException was missing. Client scripts did not expose openai.
+> ChatJS could not initialize on the dedicated server because an HTTP dependency was missing. Client scripts did not expose `openai`.

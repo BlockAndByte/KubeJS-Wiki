@@ -16,6 +16,12 @@ Load this client script before joining the test world.
 
 `event.alignX(offset, width, alignment)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `offset` | `3` | Horizontal displacement from the alignment point. |
+| `width` | `10` | Horizontal size of the area. |
+| `alignment` | `'center'` | Determines how the drawing is aligned horizontally. |
+
 Supply the offset, element width and alignment. The Y form uses the height.
 
 ## Example

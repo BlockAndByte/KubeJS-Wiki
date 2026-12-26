@@ -11,12 +11,17 @@ related:
   - core.server.recipe-schema-processors
   - core.server.recipe-schema-required
   - core.server.recipe-shape-unique
-  - core.server.recipe-shape-override
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`recipe.schema.getKey(name)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `name` | `'ingredient'` | Name used to identify the entry. |
 
 `schema.getKey(name)` looks up a known field by name.
 

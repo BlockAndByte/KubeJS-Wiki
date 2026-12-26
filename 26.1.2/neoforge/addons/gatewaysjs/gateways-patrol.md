@@ -16,6 +16,20 @@ Use GatewaysJS with Apotheosis to define a timed wave of two Bogged invaders.
 
 ## Syntax
 
+`wave.addApotheosisInvader(id, count, description)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'apotheosis:overworld/bogged'` | Identifies the entry. |
+| `count` | `2` | Number of entries or units. |
+| `description` | `'Bogged patrol'` | Description shown to the player. |
+
+`wave.buildWave().addApotheosisAffixReward(addApotheosisAffixReward).register()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `addApotheosisAffixReward` | `'apotheosis:rare'` | Affix reward to include in the reward list. |
+
 `wave.addApotheosisInvader(id, count, description)` adds the two invaders. The gem is a wave reward. The affix reward added after `buildWave()` belongs to the entire gateway.
 
 ## Example

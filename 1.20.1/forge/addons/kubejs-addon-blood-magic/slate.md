@@ -16,6 +16,18 @@ Requires [KubeJS Blood Magic 1.20.1-1.0.3](https://www.curseforge.com/minecraft/
 
 ## Syntax
 
+`event.recipes.bloodmagic.altar(output, input, minimumTier, lpCost, consumptionRate, drainRate).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `output` | `'bloodmagic:blankslate'` | Item or stack produced by the recipe. |
+| `input` | `'#forge:stone'` | Ingredient to process. |
+| `minimumTier` | `0` | Lowest altar tier that can process this recipe. |
+| `lpCost` | `1000` | Life points required for one operation. |
+| `consumptionRate` | `5` | Rate at which the altar consumes life points. |
+| `drainRate` | `5` | Rate used when the altar cannot sustain the recipe. |
+| `id` | `'kubejs:slate'` | Recipe ID used to look up or replace this recipe. |
+
 `event.recipes.bloodmagic.altar(output, input, minimumTier, lpCost, consumptionRate, drainRate)` defines the altar recipe. Both rates are `5` in this example. The final `.id(...)` gives the replacement a new recipe ID.
 
 ## Example

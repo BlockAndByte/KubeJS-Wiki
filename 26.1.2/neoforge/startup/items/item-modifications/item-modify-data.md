@@ -18,14 +18,14 @@ related:
 
 ## Syntax
 
-Set `item.customData` to `{ garden: true }` inside the modification callback to change the default for new stacks.
-
 `event.modify(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `target` | `'minecraft:clay_ball'` | Selects the entries to modify. |
 | `callback` | `item => { … }` | Receives the selected entry so its properties can be changed. |
+
+Set `item.customData` to `{ garden: true }` inside the modification callback to change the default for new stacks.
 
 ## Example
 

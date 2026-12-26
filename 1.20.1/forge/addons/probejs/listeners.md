@@ -16,7 +16,7 @@ Find an event by its group, then check the script folder and handler arguments. 
 
 Each entry used the named script folder and registered a listener without errors. **Delivered** means a non-null event reached the listener in that run. **Registered** means only the registration was verified. The supplied filter IDs are test inputs. They do not establish what triggers each event.
 
-For `SanityEvents.trigger`, use the enum value shown below. The string `"PLAYER_HURT"` was rejected.
+The `SanityEvents.trigger` check rejected the plain string `"PLAYER_HURT"`.
 
 ### AE2Events
 
@@ -660,7 +660,7 @@ For `SanityEvents.trigger`, use the enum value shown below. The string `"PLAYER_
 
 **server · Registered**
 
-`equippedSource("minecraft:stick", handler)`, `itemSource("minecraft:stick", handler)`, `trigger(Java.loadClass('work.crash.skyraah.sanityjs.event.SanityEventType').PLAYER_HURT, handler)`
+Use `equippedSource("minecraft:stick", handler)` or `itemSource("minecraft:stick", handler)` to select a stick for the callback.
 
 **server · Delivered**
 
@@ -808,376 +808,376 @@ A listener can register even when the event never reaches it. See the addon note
 
 ### Observed callbacks
 
-| Folder | Listener | Arguments | Event type in the declaration |
-| --- | --- | ---: | --- |
-| server | `AE2Events.craftingJobCompleted` | 1 | `$AppliedKJSEvents$CraftingCpuEventJS` |
-| server | `AE2Events.craftingJobStarted` | 1 | `$AppliedKJSEvents$CraftingCpuEventJS` |
-| server | `AE2Events.craftingJobStopped` | 1 | `$AppliedKJSEvents$CraftingCpuEventJS` |
-| server | `AE2Events.craftingJobStuck` | 1 | `$AppliedKJSEvents$CraftingCpuEventJS` |
-| server | `AE2Events.craftingRequested` | 1 | `$AppliedKJSEvents$CraftingRequestedEventJS` |
-| server | `AE2Events.networkChanged` | 1 | `$AppliedKJSEvents$GridChangedEventJS` |
-| server | `AE2Events.networkCreated` | 1 | `$AppliedKJSEvents$GridLifecycleEventJS` |
-| server | `AE2Events.networkPowerState` | 1 | `$AppliedKJSEvents$GridPowerStateEventJS` |
-| server | `AE2Events.networkRemoved` | 1 | `$AppliedKJSEvents$GridLifecycleEventJS` |
-| server | `AE2Events.storageDelta` | 1 | `$AppliedKJSEvents$StorageDeltaEventJS` |
-| server | `AE2Events.storageThreshold` | 1 | `$AppliedKJSEvents$StorageThresholdEventJS` |
-| startup | `AE2MeteorEvent.terrain` | 1 | `$AE2MeteorTerrainEventJS` |
-| server | `AlloySmelterEvent.workingTick` | 1 | `$WorkingTickEventJS` |
-| client | `AnimationJS.playerRenderer` | 1 | `$PlayerRenderEvent` |
-| server | `ApothEvents.attributeChanged` | 2 | `$EnchantSpawnerAttrEventJS$AttributeChanged` |
-| server | `ApothEvents.augmentItem` | 1 | `$WorkbenchEventJS$Augment` |
-| server | `ApothEvents.bossSpawn` | 1 | `$BossSpawnEventJS$Boss` |
-| server | `ApothEvents.canReforge` | 1 | `$WorkbenchEventJS$CanReforge` |
-| server | `ApothEvents.canSocketGem` | 1 | `$SocketingEventJS$CanSocket` |
-| server | `ApothEvents.criticalStrike` | 1 | `$CombatEventJS$CriticalStrike` |
-| server | `ApothEvents.dodge` | 1 | `$CombatEventJS$Dodge` |
-| server | `ApothEvents.enchantingTableStats` | 1 | `$EnchantSpawnerAttrEventJS$TableStats` |
-| server | `ApothEvents.getItemSockets` | 2 | `$SocketingEventJS$GetSockets` |
-| startup | `ApothEvents.getItemSockets` | 2 | `$SocketingEventJS$GetSockets` |
-| server | `ApothEvents.libraryDeposit` | 1 | `$EnchantSpawnerAttrEventJS$LibraryDeposit` |
-| server | `ApothEvents.libraryExtract` | 1 | `$EnchantSpawnerAttrEventJS$LibraryExtract` |
-| server | `ApothEvents.minibossSpawn` | 1 | `$BossSpawnEventJS$Miniboss` |
-| server | `ApothEvents.reforgeComplete` | 1 | `$WorkbenchEventJS$ReforgeComplete` |
-| server | `ApothEvents.reforgeCost` | 1 | `$WorkbenchEventJS$ReforgeCost` |
-| server | `ApothEvents.reforgePreview` | 1 | `$WorkbenchEventJS$ReforgePreview` |
-| server | `ApothEvents.salvageItem` | 1 | `$WorkbenchEventJS$Salvage` |
-| server | `ApothEvents.socketGem` | 1 | `$SocketingEventJS$ModifyResult` |
-| server | `ApothEvents.spawnerModify` | 1 | `$EnchantSpawnerAttrEventJS$SpawnerModify` |
-| server | `ApothEvents.spawnerSpawn` | 1 | `$EnchantSpawnerAttrEventJS$SpawnerSpawn` |
-| client | `ArchEvents.handleClient` | 2 | `$ProxyEventJS` |
-| server | `ArchEvents.handleServer` | 2 | `$ProxyEventJS` |
-| startup | `ArchEvents.handleStartup` | 2 | `$ProxyEventJS` |
-| server | `ArsEvents.dispelPost` | 1 | `$SpellLifecycleEventJS$DispelPost` |
-| server | `ArsEvents.dispelPre` | 1 | `$SpellLifecycleEventJS$DispelPre` |
-| server | `ArsEvents.effectResolvePost` | 1 | `$SpellLifecycleEventJS$EffectResolvePost` |
-| server | `ArsEvents.effectResolvePre` | 1 | `$SpellLifecycleEventJS$EffectResolvePre` |
-| server | `ArsEvents.familiarSummon` | 1 | `$ManaSummonEventJS$FamiliarSummon` |
-| server | `ArsEvents.ritualComplete` | 1 | `$RitualSourceEventJS$RitualComplete` |
-| server | `ArsEvents.ritualStart` | 1 | `$RitualSourceEventJS$RitualStart` |
-| server | `ArsEvents.sourceChange` | 1 | `$RitualSourceEventJS$SourceChange` |
-| server | `ArsEvents.spellCast` | 1 | `$SpellLifecycleEventJS$SpellCast` |
-| server | `ArsEvents.spellCostCalc` | 1 | `$SpellLifecycleEventJS$SpellCostCalc` |
-| server | `ArsEvents.spellDamagePost` | 1 | `$SpellLifecycleEventJS$SpellDamagePost` |
-| server | `ArsEvents.spellDamagePre` | 1 | `$SpellLifecycleEventJS$SpellDamagePre` |
-| server | `ArsEvents.spellModifier` | 1 | `$SpellLifecycleEventJS$SpellModifier` |
-| server | `ArsEvents.spellProjectileHit` | 1 | `$SpellLifecycleEventJS$SpellProjectileHit` |
-| server | `ArsEvents.spellResolvePost` | 1 | `$SpellLifecycleEventJS$SpellResolvePost` |
-| server | `ArsEvents.spellResolvePre` | 1 | `$SpellLifecycleEventJS$SpellResolvePre` |
-| server | `ArsEvents.summon` | 1 | `$ManaSummonEventJS$Summon` |
-| server | `ArsEvents.summonDeath` | 1 | `$ManaSummonEventJS$SummonDeath` |
-| server | `BlockEntityEvents.added` | 2 | `$BlockEntityEventJS` |
-| server | `BlockEntityEvents.added` | 1 | `$BlockEntityEventJS` |
-| server | `BlockEntityEvents.death` | 1 | `$BlockEntityDeathEventJS` |
-| server | `BlockEntityEvents.loaded` | 1 | `$BlockEntityEventJS` |
-| server | `BlockEntityEvents.loaded` | 2 | `$BlockEntityEventJS` |
-| server | `BlockEntityEvents.removed` | 1 | `$BlockEntityEventJS` |
-| server | `BlockEntityEvents.removed` | 2 | `$BlockEntityEventJS` |
-| client | `BlockEntityEvents.tick` | 2 | `$BlockEntityEventJS` |
-| client | `BlockEntityEvents.tick` | 1 | `$BlockEntityEventJS` |
-| server | `BlockEntityEvents.tick` | 1 | `$BlockEntityTickEventJS` |
-| server | `BlockEntityEvents.tick` | 2 | `$BlockEntityEventJS` |
-| server | `BlockEntityEvents.tick` | 1 | `$BlockEntityEventJS` |
-| server | `BlockEntityEvents.unloaded` | 1 | `$BlockEntityEventJS` |
-| server | `BlockEntityEvents.unloaded` | 2 | `$BlockEntityEventJS` |
-| server | `BotanyPotsEvents.onCropGrow` | 1 | `$KubeJSBotanyPotsPlugin$CropGrowEvent` |
-| server | `CDGEvents.oilAmount` | 1 | `$GetChunkOilAmountEventJS$0` |
-| server | `CDGKJSEvents.oilAmount` | 1 | `$GetChunkOilAmountEventJS` |
-| server | `CommonAddedEvents.entityEnterChunk` | 1 | `$EntityEnterChunkEventJS` |
-| server | `CommonAddedEvents.entityTame` | 1 | `$EntityTameEventJS` |
-| server | `CommonAddedEvents.playerChangeDimension` | 1 | `$PlayerChangeDimensionEventJS` |
-| server | `CommonAddedEvents.playerClone` | 1 | `$PlayerCloneEventJS` |
-| server | `CommonAddedEvents.playerRespawn` | 1 | `$PlayerRespawnEventJS` |
-| server | `ContraptionEvents.afterBlockDestroy` | 1 | `$ContraptionAfterBlockDestroyEventJS` |
-| server | `ContraptionEvents.beforeBlockDestroy` | 1 | `$ContraptionBeforeBlockDestroyEventJS` |
-| server | `ContraptionEvents.beforeDisassemble` | 1 | `$ContraptionBeforeDisassembleEventJS` |
-| server | `CreateEvents.basinRecipeComplete` | 1 | `$BasinRecipeEventJS` |
-| server | `CreateEvents.contraptionAssemble` | 1 | `$ContraptionLifecycleEventJS$Assemble` |
-| server | `CreateEvents.contraptionDisassemble` | 1 | `$ContraptionLifecycleEventJS$Disassemble` |
-| server | `CreateEvents.deployerActivate` | 1 | `$DeployerActivateEventJS` |
-| server | `CreateEvents.frogportTransfer` | 1 | `$FrogportTransferEventJS` |
-| server | `CreateEvents.packagerSend` | 1 | `$PackagerEventJS$Send` |
-| server | `CreateEvents.packagerUnpack` | 1 | `$PackagerEventJS$Unpack` |
-| server | `CreateEvents.pipeFluidFlow` | 1 | `$PipeCollisionEventJS$Flow` |
-| server | `CreateEvents.pipeFluidSpill` | 1 | `$PipeCollisionEventJS$Spill` |
-| server | `CreateEvents.potatoAmmo` | 1 | `$PotatoAmmoEventJS` |
-| server | `CreateEvents.spoutFill` | 1 | `$SpoutFillEventJS` |
-| server | `CreateEvents.trackGraphMerge` | 1 | `$TrackGraphMergeEventJS` |
-| server | `CreateEvents.trainArrive` | 1 | `$TrainEventJS$Arrive` |
-| server | `CreateEvents.trainDepart` | 1 | `$TrainEventJS$Depart` |
-| server | `CreateEvents.trainDerail` | 1 | `$TrainEventJS$Derail` |
-| client | `CuriosJSEvents.attributeModifier` | 1 | `$KubeJSCuriosEventJS$CurioAttributeModifier` |
-| server | `CuriosJSEvents.attributeModifier` | 1 | `$KubeJSCuriosEventJS$CurioAttributeModifier` |
-| server | `CuriosJSEvents.change` | 1 | `$KubeJSCuriosEventJS$CurioChange` |
-| server | `CuriosJSEvents.dropRules` | 1 | `$KubeJSCuriosEventJS$DropRules` |
-| server | `CuriosJSEvents.drops` | 1 | `$KubeJSCuriosEventJS$CurioDrops` |
-| client | `CuriosJSEvents.equip` | 1 | `$KubeJSCuriosEventJS$CurioEquip` |
-| server | `CuriosJSEvents.equip` | 1 | `$KubeJSCuriosEventJS$CurioEquip` |
-| client | `CuriosJSEvents.slotModifiersUpdated` | 1 | `$KubeJSCuriosEventJS$SlotModifiersUpdated` |
-| server | `CuriosJSEvents.slotModifiersUpdated` | 1 | `$KubeJSCuriosEventJS$SlotModifiersUpdated` |
-| client | `CuriosJSEvents.unequip` | 1 | `$KubeJSCuriosEventJS$CurioUnequip` |
-| server | `CuriosJSEvents.unequip` | 1 | `$KubeJSCuriosEventJS$CurioUnequip` |
-| server | `EasyNPCEvents.actionExecuted` | 1 | `$NPCEventJS<(any)>` |
-| server | `EasyNPCEvents.dialogOpened` | 1 | `$NPCEventJS<(any)>` |
-| server | `EasyNPCEvents.removed` | 1 | `$NPCEventJS<(any)>` |
-| server | `EasyNPCEvents.scriptAction` | 1 | `$NPCEventJS<(any)>` |
-| server | `EasyNPCEvents.spawned` | 1 | `$NPCEventJS<(any)>` |
-| server | `EasyNPCEvents.stateChanged` | 1 | `$NPCStateEventJS` |
-| server | `EntityEvents.spellOnCast` | 1 | `$EntitySpellCastEventJS` |
-| server | `EntityEvents.spellPreCast` | 1 | `$EntitySpellPreCastEventJS` |
-| server | `EntityJSEvents.addGoalSelectors` | 2 | `$AddGoalSelectorsEventJS<(any)>` |
-| server | `EntityJSEvents.addGoals` | 2 | `$AddGoalTargetsEventJS<(any)>` |
-| server | `EntityJSEvents.buildBrain` | 2 | `$BuildBrainEventJS<(any)>` |
-| server | `EntityJSEvents.buildBrainProvider` | 2 | `$BuildBrainProviderEventJS<(any)>` |
-| startup | `ExDeorumEvents.registry` | 2 | `$MaterialRegistryKubeEvent` |
-| client | `FTBQuestsKubeJSEvents.closeChapter` | 1 | `$FTBQuestsOpenEvent` |
-| client | `FTBQuestsKubeJSEvents.closeChapterGroup` | 1 | `$FTBQuestsOpenEvent` |
-| client | `FTBQuestsKubeJSEvents.closeQuest` | 1 | `$FTBQuestsOpenEvent` |
-| client | `FTBQuestsKubeJSEvents.openChapter` | 1 | `$FTBQuestsOpenEvent` |
-| client | `FTBQuestsKubeJSEvents.openChapterGroup` | 1 | `$FTBQuestsOpenEvent` |
-| client | `FTBQuestsKubeJSEvents.openQuest` | 1 | `$FTBQuestsOpenEvent` |
-| server | `Files.directoryCreated` | 1 | `$FileEventJS` |
-| server | `Files.directoryDeleted` | 1 | `$FileEventJS` |
-| server | `Files.fileBackupCreated` | 1 | `$FileEventJS` |
-| server | `Files.fileChanged` | 1 | `$FileEventJS` |
-| server | `Files.fileContentChangedSignificantly` | 1 | `$FileEventJS` |
-| server | `Files.fileCopied` | 1 | `$FileEventJS` |
-| server | `Files.fileDeleted` | 1 | `$FileEventJS` |
-| server | `Files.fileMoved` | 1 | `$FileEventJS` |
-| server | `Files.fileRenamed` | 1 | `$FileEventJS` |
-| server | `Files.filesMerged` | 1 | `$FileEventJS` |
-| client | `GUIEvents.createUI` | 2 | `$CreateUIEventJS` |
-| client | `GUIEvents.createUI` | 1 | `$CreateUIEventJS` |
-| startup | `GUIEvents.registerUI` | 1 | `$RegisterGUIEventJS` |
-| client | `GameStageEvents.stageAdded` | 2 | `$GameStageEventJS` |
-| client | `GameStageEvents.stageAdded` | 1 | `$GameStageEventJS` |
-| server | `GameStageEvents.stageAdded` | 2 | `$GameStageEventJS` |
-| server | `GameStageEvents.stageAdded` | 1 | `$GameStageEventJS` |
-| client | `GameStageEvents.stageRemoved` | 2 | `$GameStageEventJS` |
-| client | `GameStageEvents.stageRemoved` | 1 | `$GameStageEventJS` |
-| server | `GameStageEvents.stageRemoved` | 2 | `$GameStageEventJS` |
-| server | `GameStageEvents.stageRemoved` | 1 | `$GameStageEventJS` |
-| startup | `IEEvents.multiblockForm` | 2 | `$MultiblockFormEventJS` |
-| startup | `IEEvents.multiblockForm` | 1 | `$MultiblockFormEventJS` |
-| server | `ISSEvents.entitySpellOnCast` | 1 | `$EntitySpellCastEventJS` |
-| server | `ISSEvents.entitySpellPreCast` | 1 | `$EntitySpellPreCastEventJS` |
-| server | `ISSEvents.spellOnCast` | 1 | `$SpellOnCastEventJS` |
-| server | `ISSEvents.spellPreCast` | 1 | `$SpellPreCastEventJS` |
-| server | `ItemEntityEvents.death` | 1 | `$ItemEntityHurtEventJS` |
-| server | `ItemEntityEvents.hurt` | 1 | `$ItemEntityDeathEventJS` |
-| server | `ItemEntityEvents.hurt` | 2 | `$ItemEntityHurtEventJS` |
-| server | `ItemEntityEvents.hurt` | 1 | `$ItemEntityHurtEventJS` |
-| server | `ItemEntityEvents.removed` | 2 | `$ItemEntityEventJS` |
-| server | `ItemEntityEvents.removed` | 1 | `$ItemEntityEventJS` |
-| server | `ItemEntityEvents.spawned` | 1 | `$ItemEntityEventJS` |
-| server | `ItemEntityEvents.spawned` | 2 | `$ItemEntityEventJS` |
-| client | `ItemEntityEvents.tick` | 1 | `$ItemEntityEventJS` |
-| client | `ItemEntityEvents.tick` | 2 | `$ItemEntityEventJS` |
-| server | `ItemEntityEvents.tick` | 1 | `$ItemEntityEventJS` |
-| server | `ItemEntityEvents.tick` | 2 | `$ItemEntityEventJS` |
-| server | `ItemEntityEvents.tick` | 1 | `$ItemEntityTickEventJS` |
-| client | `KJSCAutoEvents.armCollect` | 1 | `$MechanicalArmInteractionEventJS` |
-| server | `KJSCAutoEvents.armCollect` | 1 | `$MechanicalArmInteractionEventJS` |
-| client | `KJSCAutoEvents.armDeposit` | 1 | `$MechanicalArmDepositEventJS` |
-| server | `KJSCAutoEvents.armDeposit` | 1 | `$MechanicalArmDepositEventJS` |
-| server | `KJSCAutoEvents.basinOperation` | 1 | `$BasinOperationEventJS` |
-| client | `KJSCAutoEvents.blockDestroy` | 1 | `$BlockDestroyEventJS` |
-| server | `KJSCAutoEvents.blockDestroy` | 1 | `$BlockDestroyEventJS` |
-| client | `KJSCAutoEvents.deployerUse` | 1 | `$DeployerUseEventJS` |
-| server | `KJSCAutoEvents.deployerUse` | 1 | `$DeployerUseEventJS` |
-| client | `KeyBindEvents.firstKeyPress` | 1 | `$KeyPressedEvent` |
-| client | `KeyBindEvents.firstKeyPress` | 2 | `$KeyPressedEvent` |
-| client | `KeyBindEvents.firstKeyPressInGui` | 2 | `$KeyPressedEvent` |
-| client | `KeyBindEvents.firstKeyPressInGui` | 1 | `$KeyPressedEvent` |
-| client | `KeyBindEvents.keyPress` | 2 | `$KeyPressedEvent` |
-| client | `KeyBindEvents.keyPress` | 1 | `$KeyPressedEvent` |
-| client | `KeyBindEvents.keyPressInGui` | 1 | `$KeyPressedEvent` |
-| client | `KeyBindEvents.keyPressInGui` | 2 | `$KeyPressedEvent` |
-| client | `KeyBindEvents.keyRelease` | 2 | `$KeyPressedEvent` |
-| client | `KeyBindEvents.keyRelease` | 1 | `$KeyPressedEvent` |
-| client | `KeyBindEvents.keyReleaseInGui` | 1 | `$KeyPressedEvent` |
-| client | `KeyBindEvents.keyReleaseInGui` | 2 | `$KeyPressedEvent` |
-| server | `KubeLoaderEvents.itemHurt` | 1 | `$ItemHurtEventJS` |
-| server | `KubeLoaderEvents.itemHurt` | 2 | `$ItemHurtEventJS` |
-| client | `KubeLoaderEvents.rightClicked` | 1 | `$KLRightclickedEventJS` |
-| client | `KubeLoaderEvents.rightClicked` | 2 | `$KLRightclickedEventJS` |
-| server | `KubeLoaderEvents.rightClicked` | 1 | `$KLRightclickedEventJS` |
-| server | `KubeLoaderEvents.rightClicked` | 2 | `$KLRightclickedEventJS` |
-| client | `KubeLoaderEvents.tridentReleased` | 1 | `$TridentReleased` |
-| server | `KubeLoaderEvents.tridentReleased` | 1 | `$TridentReleased` |
-| client | `LDLibUI.block` | 2 | `$UIEvents$BlockUIEventJS` |
-| client | `LDLibUI.block` | 1 | `$UIEvents$BlockUIEventJS` |
-| server | `LDLibUI.block` | 2 | `$UIEvents$BlockUIEventJS` |
-| server | `LDLibUI.block` | 1 | `$UIEvents$BlockUIEventJS` |
-| client | `LDLibUI.item` | 1 | `$UIEvents$ItemUIEventJS` |
-| client | `LDLibUI.item` | 2 | `$UIEvents$ItemUIEventJS` |
-| server | `LDLibUI.item` | 1 | `$UIEvents$ItemUIEventJS` |
-| server | `LDLibUI.item` | 2 | `$UIEvents$ItemUIEventJS` |
-| client | `LycheeEvents.clickedInfoBadge` | 1 | `$ClickedInfoBadgeEventJS` |
-| client | `LycheeEvents.clickedInfoBadge` | 2 | `$ClickedInfoBadgeEventJS` |
-| startup | `LycheeEvents.customAction` | 2 | `$CustomActionEventJS` |
-| startup | `LycheeEvents.customAction` | 1 | `$CustomActionEventJS` |
-| startup | `LycheeEvents.customCondition` | 2 | `$CustomConditionEventJS` |
-| startup | `LycheeEvents.customCondition` | 1 | `$CustomConditionEventJS` |
-| server | `MEJSEvents.blockCollision` | 1 | `$BlockCollisionEventJS` |
-| server | `MEJSEvents.deathMessage` | 1 | `$DeathMessageEventJS` |
-| server | `MEJSEvents.durabilityDamage` | 1 | `$ItemDurabilityDamageEventJS` |
-| server | `MEJSEvents.entityCollision` | 1 | `$EntityCollisionEventJS` |
-| server | `MEJSEvents.entityRandomTeleport` | 1 | `$EntityRandomTeleportEventJS` |
-| server | `MEJSEvents.entityStartRiding` | 1 | `$PlayerRideEntityEventJS` |
-| server | `MEJSEvents.entityStopRiding` | 1 | `$PlayerStopRidingEventJS` |
-| server | `MEJSEvents.newDay` | 1 | `$NewDayEventJS` |
-| server | `MEJSEvents.standOnFluid` | 1 | `$StandOnFluidEventJS` |
-| server | `MerchantEvents.afterTrade` | 1 | `$AfterTradeEventJS` |
-| client | `MerchantEvents.switchTrade` | 1 | `$SwitchTradeEvent` |
-| server | `MinestuckEvents.alchemy` | 1 | `$AlchemyEventJS` |
-| server | `MinestuckEvents.connectionClosed` | 1 | `$ConnectionClosedJS` |
-| server | `MinestuckEvents.connectionCreated` | 1 | `$ConnectionCreatedJS` |
-| server | `MinestuckEvents.gristDrops` | 1 | `$GristDropsEventJS` |
-| server | `MinestuckEvents.onEntry` | 1 | `$OnEntryEventJS` |
-| server | `MoreJSEvents.enchantmentTableChanged` | 1 | `$EnchantmentTableServerEventJS` |
-| server | `MoreJSEvents.enchantmentTableEnchant` | 1 | `$PlayerEnchantEventJS` |
-| server | `MoreJSEvents.enchantmentTableIsEnchantable` | 1 | `$EnchantmentTableServerEventJS` |
-| client | `MoreJSEvents.enchantmentTableTooltip` | 1 | `$EnchantmentTableTooltipEventJS` |
-| server | `MoreJSEvents.filterAvailableEnchantments` | 1 | `$FilterAvailableEnchantmentsEventJS` |
-| server | `MoreJSEvents.filterEnchantedBookTrade` | 1 | `$FilterEnchantedTradeEventJS` |
-| server | `MoreJSEvents.piglinPlayerBehavior` | 1 | `$PiglinPlayerBehaviorEventJS` |
-| server | `MoreJSEvents.playerStartTrading` | 1 | `$StartTradingEventJS` |
-| server | `MoreJSEvents.structureAfterPlace` | 1 | `$StructureAfterPlaceEventJS` |
-| server | `MoreJSEvents.structureLoad` | 1 | `$StructureLoadEventJS` |
-| server | `MoreJSEvents.teleport` | 1 | `$EntityTeleportsEventJS` |
-| server | `MoreJSEvents.updateAbstractVillagerOffers` | 1 | `$UpdateAbstractVillagerOffersEventJS` |
-| server | `MoreJSEvents.updateVillagerOffers` | 1 | `$UpdateVillagerOffersEventJS` |
-| server | `MoreJSEvents.updateWandererOffers` | 1 | `$UpdateAbstractVillagerOffersEventJS` |
-| startup | `MysticalAgricultureStartupEvents.mob_soul` | 1 | `$MobSoulTypeRegistryEventJS` |
-| client | `OriginEvents.OriginBiEntAction` | 2 | `$PlayerEventKjsBiEntityAction` |
-| client | `OriginEvents.OriginBiEntAction` | 1 | `$PlayerEventKjsBiEntityAction` |
-| server | `OriginEvents.OriginBiEntAction` | 2 | `$PlayerEventKjsBiEntityAction` |
-| server | `OriginEvents.OriginBiEntAction` | 1 | `$PlayerEventKjsBiEntityAction` |
-| client | `OriginEvents.OriginBiEntCondition` | 1 | `$PlayerEventKjsBiEntityCondition` |
-| client | `OriginEvents.OriginBiEntCondition` | 2 | `$PlayerEventKjsBiEntityCondition` |
-| server | `OriginEvents.OriginBiEntCondition` | 1 | `$PlayerEventKjsBiEntityCondition` |
-| server | `OriginEvents.OriginBiEntCondition` | 2 | `$PlayerEventKjsBiEntityCondition` |
-| client | `OriginEvents.OriginBlockAction` | 2 | `$BlockEventKjsBlockAction` |
-| client | `OriginEvents.OriginBlockAction` | 1 | `$BlockEventKjsBlockAction` |
-| server | `OriginEvents.OriginBlockAction` | 2 | `$BlockEventKjsBlockAction` |
-| server | `OriginEvents.OriginBlockAction` | 1 | `$BlockEventKjsBlockAction` |
-| server | `OriginEvents.OriginBlockCondition` | 2 | `$BlockEventKjsBlockCondition` |
-| server | `OriginEvents.OriginBlockCondition` | 1 | `$BlockEventKjsBlockCondition` |
-| server | `OriginEvents.OriginDamageCondition` | 2 | `$DamageEventKjsDamageCondition` |
-| server | `OriginEvents.OriginDamageCondition` | 1 | `$DamageEventKjsDamageCondition` |
-| client | `OriginEvents.OriginEntAction` | 1 | `$PlayerEventKjsEntityAction` |
-| client | `OriginEvents.OriginEntAction` | 2 | `$PlayerEventKjsEntityAction` |
-| server | `OriginEvents.OriginEntAction` | 1 | `$PlayerEventKjsEntityAction` |
-| server | `OriginEvents.OriginEntAction` | 2 | `$PlayerEventKjsEntityAction` |
-| client | `OriginEvents.OriginEntCondition` | 2 | `$PlayerEventKjsEntityCondition` |
-| client | `OriginEvents.OriginEntCondition` | 1 | `$PlayerEventKjsEntityCondition` |
-| server | `OriginEvents.OriginEntCondition` | 2 | `$PlayerEventKjsEntityCondition` |
-| server | `OriginEvents.OriginEntCondition` | 1 | `$PlayerEventKjsEntityCondition` |
-| client | `OriginEvents.OriginItemAction` | 2 | `$ItemEventKjsItemAction` |
-| client | `OriginEvents.OriginItemAction` | 1 | `$ItemEventKjsItemAction` |
-| server | `OriginEvents.OriginItemAction` | 2 | `$ItemEventKjsItemAction` |
-| server | `OriginEvents.OriginItemAction` | 1 | `$ItemEventKjsItemAction` |
-| client | `OriginEvents.OriginItemCondition` | 2 | `$ItemEventKjsItemCondition` |
-| client | `OriginEvents.OriginItemCondition` | 1 | `$ItemEventKjsItemCondition` |
-| server | `OriginEvents.OriginItemCondition` | 2 | `$ItemEventKjsItemCondition` |
-| server | `OriginEvents.OriginItemCondition` | 1 | `$ItemEventKjsItemCondition` |
-| server | `PlayerEvents.spellOnCast` | 1 | `$SpellOnCastEventJS` |
-| server | `PlayerEvents.spellPreCast` | 1 | `$SpellPreCastEventJS` |
-| server | `PmmoJS.enchant` | 1 | `$EnchantEventJS` |
-| server | `PmmoJS.entityDamagePenalty` | 1 | `$EntityDamagePenaltyEventJS` |
-| server | `PmmoJS.furnace` | 1 | `$FurnaceEventJS` |
-| server | `PmmoJS.internal` | 2 | `$PMMOInternalEventJS` |
-| server | `PmmoJS.itemstackDamagePenalty` | 1 | `$ItemStackDamagePenaltyEventJS` |
-| server | `PmmoJS.salvage` | 1 | `$SalvageEventJS` |
-| server | `PmmoJS.trigger` | 2 | `$PMMOTriggerEventJS` |
-| server | `PmmoJS.xp` | 1 | `$XPEventJS` |
-| server | `PmmoJS.xpBySkill` | 2 | `$XPEventJS` |
-| client | `PresenceJSEvents.build` | 1 | `$PresenceBuildEventJS` |
-| client | `PresenceJSEvents.disconnected` | 1 | `$PresenceConnectionEventJS` |
-| client | `PresenceJSEvents.join` | 1 | `$PresenceConnectionEventJS` |
-| client | `PresenceJSEvents.joinRequest` | 1 | `$PresenceJoinRequestEventJS` |
-| client | `PresenceJSEvents.ready` | 1 | `$PresenceConnectionEventJS` |
-| client | `PresenceJSEvents.spectate` | 1 | `$PresenceConnectionEventJS` |
-| client | `PresenceJSEvents.webhookError` | 1 | `$PresenceWebhookErrorEventJS` |
-| client | `PresenceJSEvents.webhookResponse` | 1 | `$PresenceWebhookResponseEventJS` |
-| server | `ProjectileEvents.shoot` | 1 | `$ProjectileShootEventJS` |
-| server | `PufferfishSkillsEvents.categoryLock` | 1 | `$CategoryLockEventJS` |
-| server | `PufferfishSkillsEvents.categoryUnlock` | 1 | `$CategoryUnlockEventJS` |
-| server | `PufferfishSkillsEvents.skillLock` | 1 | `$SkillLockEventJS` |
-| server | `PufferfishSkillsEvents.skillRepeatUnlock` | 1 | `$SkillRepeatUnlockEventJS` |
-| server | `PufferfishSkillsEvents.skillScreenClose` | 1 | `$SkillScreenCloseEventJS` |
-| server | `PufferfishSkillsEvents.skillUnlock` | 1 | `$SkillUnlockEventJS` |
-| client | `REIEvents.add` | 2 | `$AddREIEventJS<(any), (any)>` |
-| client | `REIEvents.hide` | 2 | `$HideREIEventJS<(any), (any)>` |
-| client | `RenderEntityEvents.afterRender` | 1 | `$RenderEntityEventJS$After` |
-| client | `RenderEntityEvents.beforeRender` | 1 | `$RenderEntityEventJS$Before` |
-| server | `SanityEvents.equippedSource` | 2 | `$SanityEquippedSourceEventJS` |
-| server | `SanityEvents.itemSource` | 2 | `$SanityItemSourceEventJS` |
-| server | `SanityEvents.trigger` | 2 | `$SanityTriggerEventJS` |
-| server | `TFCEvents.animalProduct` | 1 | `$AnimalProductEventJS` |
-| server | `TFCEvents.collapse` | 1 | `$CollapseEventJS` |
-| server | `TFCEvents.createChunkDataProvider` | 2 | `$CreateChunkDataProviderEventJS` |
-| server | `TFCEvents.douseFire` | 1 | `$DouseFireEventJS` |
-| server | `TFCEvents.limitContainer` | 2 | `$ContainerLimiterEventJS` |
-| server | `TFCEvents.log` | 1 | `$LoggingEventJS` |
-| server | `TFCEvents.prospect` | 1 | `$ProspectedEventJS` |
-| server | `TFCEvents.startFire` | 1 | `$StartFireEventJS` |
-| client | `TaCZClientEvents.playerAim` | 1 | `$LocalPlayerAimEvent` |
-| client | `TaCZClientEvents.playerMelee` | 1 | `$LocalPlayerMeleeEvent` |
-| client | `TaCZClientEvents.playerReload` | 1 | `$LocalPlayerReloadEvent` |
-| client | `TaCZClientEvents.playerShoot` | 1 | `$LocalPlayerShootEvent` |
-| server | `TaCZServerEvents.entityAim` | 1 | `$LivingEntityAimEvent` |
-| server | `TaCZServerEvents.entityMelee` | 1 | `$LivingEntityMeleeEvent` |
-| server | `TaCZServerEvents.entityReload` | 1 | `$LivingEntityReloadEvent` |
-| server | `TaCZServerEvents.entityShoot` | 1 | `$LivingEntityShootEvent` |
-| server | `TimelessGunEvents.ammoHitBlock` | 2 | `$GunKubeJSEvents$AmmoHitBlockEventJS` |
-| server | `TimelessGunEvents.ammoHitBlock` | 1 | `$GunKubeJSEvents$AmmoHitBlockEventJS` |
-| server | `TimelessGunEvents.attachmentProperty` | 2 | `$GunKubeJSEvents$AttachmentPropertyEventJS` |
-| server | `TimelessGunEvents.attachmentProperty` | 1 | `$GunKubeJSEvents$AttachmentPropertyEventJS` |
-| client | `TimelessGunEvents.entityHurtByGunPost` | 2 | `$GunKubeJSEvents$EntityHurtByGunPostEventJS` |
-| client | `TimelessGunEvents.entityHurtByGunPost` | 1 | `$GunKubeJSEvents$EntityHurtByGunPostEventJS` |
-| server | `TimelessGunEvents.entityHurtByGunPost` | 2 | `$GunKubeJSEvents$EntityHurtByGunPostEventJS` |
-| server | `TimelessGunEvents.entityHurtByGunPost` | 1 | `$GunKubeJSEvents$EntityHurtByGunPostEventJS` |
-| client | `TimelessGunEvents.entityHurtByGunPre` | 1 | `$GunKubeJSEvents$EntityHurtByGunPreEventJS` |
-| client | `TimelessGunEvents.entityHurtByGunPre` | 2 | `$GunKubeJSEvents$EntityHurtByGunPreEventJS` |
-| server | `TimelessGunEvents.entityHurtByGunPre` | 1 | `$GunKubeJSEvents$EntityHurtByGunPreEventJS` |
-| server | `TimelessGunEvents.entityHurtByGunPre` | 2 | `$GunKubeJSEvents$EntityHurtByGunPreEventJS` |
-| client | `TimelessGunEvents.entityKillByGun` | 2 | `$GunKubeJSEvents$EntityKillByGunEventJS` |
-| client | `TimelessGunEvents.entityKillByGun` | 1 | `$GunKubeJSEvents$EntityKillByGunEventJS` |
-| server | `TimelessGunEvents.entityKillByGun` | 2 | `$GunKubeJSEvents$EntityKillByGunEventJS` |
-| server | `TimelessGunEvents.entityKillByGun` | 1 | `$GunKubeJSEvents$EntityKillByGunEventJS` |
-| client | `TimelessGunEvents.gunDraw` | 2 | `$GunKubeJSEvents$GunDrawEventJS` |
-| server | `TimelessGunEvents.gunDraw` | 2 | `$GunKubeJSEvents$GunDrawEventJS` |
-| client | `TimelessGunEvents.gunFinishReload` | 2 | `$GunKubeJSEvents$GunFinishReloadEventJS` |
-| client | `TimelessGunEvents.gunFinishReload` | 1 | `$GunKubeJSEvents$GunFinishReloadEventJS` |
-| server | `TimelessGunEvents.gunFinishReload` | 2 | `$GunKubeJSEvents$GunFinishReloadEventJS` |
-| server | `TimelessGunEvents.gunFinishReload` | 1 | `$GunKubeJSEvents$GunFinishReloadEventJS` |
-| client | `TimelessGunEvents.gunFire` | 2 | `$GunKubeJSEvents$GunFireEventJS` |
-| client | `TimelessGunEvents.gunFire` | 1 | `$GunKubeJSEvents$GunFireEventJS` |
-| server | `TimelessGunEvents.gunFire` | 2 | `$GunKubeJSEvents$GunFireEventJS` |
-| server | `TimelessGunEvents.gunFire` | 1 | `$GunKubeJSEvents$GunFireEventJS` |
-| client | `TimelessGunEvents.gunFirePost` | 2 | `$GunKubeJSEvents$GunFirePostEventJS` |
-| client | `TimelessGunEvents.gunFirePost` | 1 | `$GunKubeJSEvents$GunFirePostEventJS` |
-| server | `TimelessGunEvents.gunFirePost` | 2 | `$GunKubeJSEvents$GunFirePostEventJS` |
-| server | `TimelessGunEvents.gunFirePost` | 1 | `$GunKubeJSEvents$GunFirePostEventJS` |
-| client | `TimelessGunEvents.gunFireSelect` | 1 | `$GunKubeJSEvents$GunFireSelectEventJS` |
-| client | `TimelessGunEvents.gunFireSelect` | 2 | `$GunKubeJSEvents$GunFireSelectEventJS` |
-| server | `TimelessGunEvents.gunFireSelect` | 1 | `$GunKubeJSEvents$GunFireSelectEventJS` |
-| server | `TimelessGunEvents.gunFireSelect` | 2 | `$GunKubeJSEvents$GunFireSelectEventJS` |
-| client | `TimelessGunEvents.gunMelee` | 1 | `$GunKubeJSEvents$GunMeleeEventJS` |
-| client | `TimelessGunEvents.gunMelee` | 2 | `$GunKubeJSEvents$GunMeleeEventJS` |
-| server | `TimelessGunEvents.gunMelee` | 1 | `$GunKubeJSEvents$GunMeleeEventJS` |
-| server | `TimelessGunEvents.gunMelee` | 2 | `$GunKubeJSEvents$GunMeleeEventJS` |
-| client | `TimelessGunEvents.gunReload` | 1 | `$GunKubeJSEvents$GunReloadEventJS` |
-| client | `TimelessGunEvents.gunReload` | 2 | `$GunKubeJSEvents$GunReloadEventJS` |
-| server | `TimelessGunEvents.gunReload` | 1 | `$GunKubeJSEvents$GunReloadEventJS` |
-| server | `TimelessGunEvents.gunReload` | 2 | `$GunKubeJSEvents$GunReloadEventJS` |
-| client | `TimelessGunEvents.gunShoot` | 1 | `$GunKubeJSEvents$GunShootEventJS` |
-| client | `TimelessGunEvents.gunShoot` | 2 | `$GunKubeJSEvents$GunShootEventJS` |
-| server | `TimelessGunEvents.gunShoot` | 1 | `$GunKubeJSEvents$GunShootEventJS` |
-| server | `TimelessGunEvents.gunShoot` | 2 | `$GunKubeJSEvents$GunShootEventJS` |
-| client | `TimelessGunEvents.swapItemWithOffHand` | 1 | `$GunKubeJSEvents$SwapItemWithOffHandEventJS` |
-| client | `TooltipJSEvents.gatherComponents` | 2 | `$GatherComponentsEventJS` |
-| client | `TooltipJSEvents.gatherComponents` | 1 | `$GatherComponentsEventJS` |
-| client | `TooltipJSEvents.renderToolTip` | 2 | `$RenderTooltipEventJS` |
-| client | `TooltipJSEvents.renderToolTip` | 1 | `$RenderTooltipEventJS` |
+| Folder | Listener | Arguments |
+| --- | --- | ---: |
+| server | `AE2Events.craftingJobCompleted` | 1 |
+| server | `AE2Events.craftingJobStarted` | 1 |
+| server | `AE2Events.craftingJobStopped` | 1 |
+| server | `AE2Events.craftingJobStuck` | 1 |
+| server | `AE2Events.craftingRequested` | 1 |
+| server | `AE2Events.networkChanged` | 1 |
+| server | `AE2Events.networkCreated` | 1 |
+| server | `AE2Events.networkPowerState` | 1 |
+| server | `AE2Events.networkRemoved` | 1 |
+| server | `AE2Events.storageDelta` | 1 |
+| server | `AE2Events.storageThreshold` | 1 |
+| startup | `AE2MeteorEvent.terrain` | 1 |
+| server | `AlloySmelterEvent.workingTick` | 1 |
+| client | `AnimationJS.playerRenderer` | 1 |
+| server | `ApothEvents.attributeChanged` | 2 |
+| server | `ApothEvents.augmentItem` | 1 |
+| server | `ApothEvents.bossSpawn` | 1 |
+| server | `ApothEvents.canReforge` | 1 |
+| server | `ApothEvents.canSocketGem` | 1 |
+| server | `ApothEvents.criticalStrike` | 1 |
+| server | `ApothEvents.dodge` | 1 |
+| server | `ApothEvents.enchantingTableStats` | 1 |
+| server | `ApothEvents.getItemSockets` | 2 |
+| startup | `ApothEvents.getItemSockets` | 2 |
+| server | `ApothEvents.libraryDeposit` | 1 |
+| server | `ApothEvents.libraryExtract` | 1 |
+| server | `ApothEvents.minibossSpawn` | 1 |
+| server | `ApothEvents.reforgeComplete` | 1 |
+| server | `ApothEvents.reforgeCost` | 1 |
+| server | `ApothEvents.reforgePreview` | 1 |
+| server | `ApothEvents.salvageItem` | 1 |
+| server | `ApothEvents.socketGem` | 1 |
+| server | `ApothEvents.spawnerModify` | 1 |
+| server | `ApothEvents.spawnerSpawn` | 1 |
+| client | `ArchEvents.handleClient` | 2 |
+| server | `ArchEvents.handleServer` | 2 |
+| startup | `ArchEvents.handleStartup` | 2 |
+| server | `ArsEvents.dispelPost` | 1 |
+| server | `ArsEvents.dispelPre` | 1 |
+| server | `ArsEvents.effectResolvePost` | 1 |
+| server | `ArsEvents.effectResolvePre` | 1 |
+| server | `ArsEvents.familiarSummon` | 1 |
+| server | `ArsEvents.ritualComplete` | 1 |
+| server | `ArsEvents.ritualStart` | 1 |
+| server | `ArsEvents.sourceChange` | 1 |
+| server | `ArsEvents.spellCast` | 1 |
+| server | `ArsEvents.spellCostCalc` | 1 |
+| server | `ArsEvents.spellDamagePost` | 1 |
+| server | `ArsEvents.spellDamagePre` | 1 |
+| server | `ArsEvents.spellModifier` | 1 |
+| server | `ArsEvents.spellProjectileHit` | 1 |
+| server | `ArsEvents.spellResolvePost` | 1 |
+| server | `ArsEvents.spellResolvePre` | 1 |
+| server | `ArsEvents.summon` | 1 |
+| server | `ArsEvents.summonDeath` | 1 |
+| server | `BlockEntityEvents.added` | 2 |
+| server | `BlockEntityEvents.added` | 1 |
+| server | `BlockEntityEvents.death` | 1 |
+| server | `BlockEntityEvents.loaded` | 1 |
+| server | `BlockEntityEvents.loaded` | 2 |
+| server | `BlockEntityEvents.removed` | 1 |
+| server | `BlockEntityEvents.removed` | 2 |
+| client | `BlockEntityEvents.tick` | 2 |
+| client | `BlockEntityEvents.tick` | 1 |
+| server | `BlockEntityEvents.tick` | 1 |
+| server | `BlockEntityEvents.tick` | 2 |
+| server | `BlockEntityEvents.tick` | 1 |
+| server | `BlockEntityEvents.unloaded` | 1 |
+| server | `BlockEntityEvents.unloaded` | 2 |
+| server | `BotanyPotsEvents.onCropGrow` | 1 |
+| server | `CDGEvents.oilAmount` | 1 |
+| server | `CDGKJSEvents.oilAmount` | 1 |
+| server | `CommonAddedEvents.entityEnterChunk` | 1 |
+| server | `CommonAddedEvents.entityTame` | 1 |
+| server | `CommonAddedEvents.playerChangeDimension` | 1 |
+| server | `CommonAddedEvents.playerClone` | 1 |
+| server | `CommonAddedEvents.playerRespawn` | 1 |
+| server | `ContraptionEvents.afterBlockDestroy` | 1 |
+| server | `ContraptionEvents.beforeBlockDestroy` | 1 |
+| server | `ContraptionEvents.beforeDisassemble` | 1 |
+| server | `CreateEvents.basinRecipeComplete` | 1 |
+| server | `CreateEvents.contraptionAssemble` | 1 |
+| server | `CreateEvents.contraptionDisassemble` | 1 |
+| server | `CreateEvents.deployerActivate` | 1 |
+| server | `CreateEvents.frogportTransfer` | 1 |
+| server | `CreateEvents.packagerSend` | 1 |
+| server | `CreateEvents.packagerUnpack` | 1 |
+| server | `CreateEvents.pipeFluidFlow` | 1 |
+| server | `CreateEvents.pipeFluidSpill` | 1 |
+| server | `CreateEvents.potatoAmmo` | 1 |
+| server | `CreateEvents.spoutFill` | 1 |
+| server | `CreateEvents.trackGraphMerge` | 1 |
+| server | `CreateEvents.trainArrive` | 1 |
+| server | `CreateEvents.trainDepart` | 1 |
+| server | `CreateEvents.trainDerail` | 1 |
+| client | `CuriosJSEvents.attributeModifier` | 1 |
+| server | `CuriosJSEvents.attributeModifier` | 1 |
+| server | `CuriosJSEvents.change` | 1 |
+| server | `CuriosJSEvents.dropRules` | 1 |
+| server | `CuriosJSEvents.drops` | 1 |
+| client | `CuriosJSEvents.equip` | 1 |
+| server | `CuriosJSEvents.equip` | 1 |
+| client | `CuriosJSEvents.slotModifiersUpdated` | 1 |
+| server | `CuriosJSEvents.slotModifiersUpdated` | 1 |
+| client | `CuriosJSEvents.unequip` | 1 |
+| server | `CuriosJSEvents.unequip` | 1 |
+| server | `EasyNPCEvents.actionExecuted` | 1 |
+| server | `EasyNPCEvents.dialogOpened` | 1 |
+| server | `EasyNPCEvents.removed` | 1 |
+| server | `EasyNPCEvents.scriptAction` | 1 |
+| server | `EasyNPCEvents.spawned` | 1 |
+| server | `EasyNPCEvents.stateChanged` | 1 |
+| server | `EntityEvents.spellOnCast` | 1 |
+| server | `EntityEvents.spellPreCast` | 1 |
+| server | `EntityJSEvents.addGoalSelectors` | 2 |
+| server | `EntityJSEvents.addGoals` | 2 |
+| server | `EntityJSEvents.buildBrain` | 2 |
+| server | `EntityJSEvents.buildBrainProvider` | 2 |
+| startup | `ExDeorumEvents.registry` | 2 |
+| client | `FTBQuestsKubeJSEvents.closeChapter` | 1 |
+| client | `FTBQuestsKubeJSEvents.closeChapterGroup` | 1 |
+| client | `FTBQuestsKubeJSEvents.closeQuest` | 1 |
+| client | `FTBQuestsKubeJSEvents.openChapter` | 1 |
+| client | `FTBQuestsKubeJSEvents.openChapterGroup` | 1 |
+| client | `FTBQuestsKubeJSEvents.openQuest` | 1 |
+| server | `Files.directoryCreated` | 1 |
+| server | `Files.directoryDeleted` | 1 |
+| server | `Files.fileBackupCreated` | 1 |
+| server | `Files.fileChanged` | 1 |
+| server | `Files.fileContentChangedSignificantly` | 1 |
+| server | `Files.fileCopied` | 1 |
+| server | `Files.fileDeleted` | 1 |
+| server | `Files.fileMoved` | 1 |
+| server | `Files.fileRenamed` | 1 |
+| server | `Files.filesMerged` | 1 |
+| client | `GUIEvents.createUI` | 2 |
+| client | `GUIEvents.createUI` | 1 |
+| startup | `GUIEvents.registerUI` | 1 |
+| client | `GameStageEvents.stageAdded` | 2 |
+| client | `GameStageEvents.stageAdded` | 1 |
+| server | `GameStageEvents.stageAdded` | 2 |
+| server | `GameStageEvents.stageAdded` | 1 |
+| client | `GameStageEvents.stageRemoved` | 2 |
+| client | `GameStageEvents.stageRemoved` | 1 |
+| server | `GameStageEvents.stageRemoved` | 2 |
+| server | `GameStageEvents.stageRemoved` | 1 |
+| startup | `IEEvents.multiblockForm` | 2 |
+| startup | `IEEvents.multiblockForm` | 1 |
+| server | `ISSEvents.entitySpellOnCast` | 1 |
+| server | `ISSEvents.entitySpellPreCast` | 1 |
+| server | `ISSEvents.spellOnCast` | 1 |
+| server | `ISSEvents.spellPreCast` | 1 |
+| server | `ItemEntityEvents.death` | 1 |
+| server | `ItemEntityEvents.hurt` | 1 |
+| server | `ItemEntityEvents.hurt` | 2 |
+| server | `ItemEntityEvents.hurt` | 1 |
+| server | `ItemEntityEvents.removed` | 2 |
+| server | `ItemEntityEvents.removed` | 1 |
+| server | `ItemEntityEvents.spawned` | 1 |
+| server | `ItemEntityEvents.spawned` | 2 |
+| client | `ItemEntityEvents.tick` | 1 |
+| client | `ItemEntityEvents.tick` | 2 |
+| server | `ItemEntityEvents.tick` | 1 |
+| server | `ItemEntityEvents.tick` | 2 |
+| server | `ItemEntityEvents.tick` | 1 |
+| client | `KJSCAutoEvents.armCollect` | 1 |
+| server | `KJSCAutoEvents.armCollect` | 1 |
+| client | `KJSCAutoEvents.armDeposit` | 1 |
+| server | `KJSCAutoEvents.armDeposit` | 1 |
+| server | `KJSCAutoEvents.basinOperation` | 1 |
+| client | `KJSCAutoEvents.blockDestroy` | 1 |
+| server | `KJSCAutoEvents.blockDestroy` | 1 |
+| client | `KJSCAutoEvents.deployerUse` | 1 |
+| server | `KJSCAutoEvents.deployerUse` | 1 |
+| client | `KeyBindEvents.firstKeyPress` | 1 |
+| client | `KeyBindEvents.firstKeyPress` | 2 |
+| client | `KeyBindEvents.firstKeyPressInGui` | 2 |
+| client | `KeyBindEvents.firstKeyPressInGui` | 1 |
+| client | `KeyBindEvents.keyPress` | 2 |
+| client | `KeyBindEvents.keyPress` | 1 |
+| client | `KeyBindEvents.keyPressInGui` | 1 |
+| client | `KeyBindEvents.keyPressInGui` | 2 |
+| client | `KeyBindEvents.keyRelease` | 2 |
+| client | `KeyBindEvents.keyRelease` | 1 |
+| client | `KeyBindEvents.keyReleaseInGui` | 1 |
+| client | `KeyBindEvents.keyReleaseInGui` | 2 |
+| server | `KubeLoaderEvents.itemHurt` | 1 |
+| server | `KubeLoaderEvents.itemHurt` | 2 |
+| client | `KubeLoaderEvents.rightClicked` | 1 |
+| client | `KubeLoaderEvents.rightClicked` | 2 |
+| server | `KubeLoaderEvents.rightClicked` | 1 |
+| server | `KubeLoaderEvents.rightClicked` | 2 |
+| client | `KubeLoaderEvents.tridentReleased` | 1 |
+| server | `KubeLoaderEvents.tridentReleased` | 1 |
+| client | `LDLibUI.block` | 2 |
+| client | `LDLibUI.block` | 1 |
+| server | `LDLibUI.block` | 2 |
+| server | `LDLibUI.block` | 1 |
+| client | `LDLibUI.item` | 1 |
+| client | `LDLibUI.item` | 2 |
+| server | `LDLibUI.item` | 1 |
+| server | `LDLibUI.item` | 2 |
+| client | `LycheeEvents.clickedInfoBadge` | 1 |
+| client | `LycheeEvents.clickedInfoBadge` | 2 |
+| startup | `LycheeEvents.customAction` | 2 |
+| startup | `LycheeEvents.customAction` | 1 |
+| startup | `LycheeEvents.customCondition` | 2 |
+| startup | `LycheeEvents.customCondition` | 1 |
+| server | `MEJSEvents.blockCollision` | 1 |
+| server | `MEJSEvents.deathMessage` | 1 |
+| server | `MEJSEvents.durabilityDamage` | 1 |
+| server | `MEJSEvents.entityCollision` | 1 |
+| server | `MEJSEvents.entityRandomTeleport` | 1 |
+| server | `MEJSEvents.entityStartRiding` | 1 |
+| server | `MEJSEvents.entityStopRiding` | 1 |
+| server | `MEJSEvents.newDay` | 1 |
+| server | `MEJSEvents.standOnFluid` | 1 |
+| server | `MerchantEvents.afterTrade` | 1 |
+| client | `MerchantEvents.switchTrade` | 1 |
+| server | `MinestuckEvents.alchemy` | 1 |
+| server | `MinestuckEvents.connectionClosed` | 1 |
+| server | `MinestuckEvents.connectionCreated` | 1 |
+| server | `MinestuckEvents.gristDrops` | 1 |
+| server | `MinestuckEvents.onEntry` | 1 |
+| server | `MoreJSEvents.enchantmentTableChanged` | 1 |
+| server | `MoreJSEvents.enchantmentTableEnchant` | 1 |
+| server | `MoreJSEvents.enchantmentTableIsEnchantable` | 1 |
+| client | `MoreJSEvents.enchantmentTableTooltip` | 1 |
+| server | `MoreJSEvents.filterAvailableEnchantments` | 1 |
+| server | `MoreJSEvents.filterEnchantedBookTrade` | 1 |
+| server | `MoreJSEvents.piglinPlayerBehavior` | 1 |
+| server | `MoreJSEvents.playerStartTrading` | 1 |
+| server | `MoreJSEvents.structureAfterPlace` | 1 |
+| server | `MoreJSEvents.structureLoad` | 1 |
+| server | `MoreJSEvents.teleport` | 1 |
+| server | `MoreJSEvents.updateAbstractVillagerOffers` | 1 |
+| server | `MoreJSEvents.updateVillagerOffers` | 1 |
+| server | `MoreJSEvents.updateWandererOffers` | 1 |
+| startup | `MysticalAgricultureStartupEvents.mob_soul` | 1 |
+| client | `OriginEvents.OriginBiEntAction` | 2 |
+| client | `OriginEvents.OriginBiEntAction` | 1 |
+| server | `OriginEvents.OriginBiEntAction` | 2 |
+| server | `OriginEvents.OriginBiEntAction` | 1 |
+| client | `OriginEvents.OriginBiEntCondition` | 1 |
+| client | `OriginEvents.OriginBiEntCondition` | 2 |
+| server | `OriginEvents.OriginBiEntCondition` | 1 |
+| server | `OriginEvents.OriginBiEntCondition` | 2 |
+| client | `OriginEvents.OriginBlockAction` | 2 |
+| client | `OriginEvents.OriginBlockAction` | 1 |
+| server | `OriginEvents.OriginBlockAction` | 2 |
+| server | `OriginEvents.OriginBlockAction` | 1 |
+| server | `OriginEvents.OriginBlockCondition` | 2 |
+| server | `OriginEvents.OriginBlockCondition` | 1 |
+| server | `OriginEvents.OriginDamageCondition` | 2 |
+| server | `OriginEvents.OriginDamageCondition` | 1 |
+| client | `OriginEvents.OriginEntAction` | 1 |
+| client | `OriginEvents.OriginEntAction` | 2 |
+| server | `OriginEvents.OriginEntAction` | 1 |
+| server | `OriginEvents.OriginEntAction` | 2 |
+| client | `OriginEvents.OriginEntCondition` | 2 |
+| client | `OriginEvents.OriginEntCondition` | 1 |
+| server | `OriginEvents.OriginEntCondition` | 2 |
+| server | `OriginEvents.OriginEntCondition` | 1 |
+| client | `OriginEvents.OriginItemAction` | 2 |
+| client | `OriginEvents.OriginItemAction` | 1 |
+| server | `OriginEvents.OriginItemAction` | 2 |
+| server | `OriginEvents.OriginItemAction` | 1 |
+| client | `OriginEvents.OriginItemCondition` | 2 |
+| client | `OriginEvents.OriginItemCondition` | 1 |
+| server | `OriginEvents.OriginItemCondition` | 2 |
+| server | `OriginEvents.OriginItemCondition` | 1 |
+| server | `PlayerEvents.spellOnCast` | 1 |
+| server | `PlayerEvents.spellPreCast` | 1 |
+| server | `PmmoJS.enchant` | 1 |
+| server | `PmmoJS.entityDamagePenalty` | 1 |
+| server | `PmmoJS.furnace` | 1 |
+| server | `PmmoJS.internal` | 2 |
+| server | `PmmoJS.itemstackDamagePenalty` | 1 |
+| server | `PmmoJS.salvage` | 1 |
+| server | `PmmoJS.trigger` | 2 |
+| server | `PmmoJS.xp` | 1 |
+| server | `PmmoJS.xpBySkill` | 2 |
+| client | `PresenceJSEvents.build` | 1 |
+| client | `PresenceJSEvents.disconnected` | 1 |
+| client | `PresenceJSEvents.join` | 1 |
+| client | `PresenceJSEvents.joinRequest` | 1 |
+| client | `PresenceJSEvents.ready` | 1 |
+| client | `PresenceJSEvents.spectate` | 1 |
+| client | `PresenceJSEvents.webhookError` | 1 |
+| client | `PresenceJSEvents.webhookResponse` | 1 |
+| server | `ProjectileEvents.shoot` | 1 |
+| server | `PufferfishSkillsEvents.categoryLock` | 1 |
+| server | `PufferfishSkillsEvents.categoryUnlock` | 1 |
+| server | `PufferfishSkillsEvents.skillLock` | 1 |
+| server | `PufferfishSkillsEvents.skillRepeatUnlock` | 1 |
+| server | `PufferfishSkillsEvents.skillScreenClose` | 1 |
+| server | `PufferfishSkillsEvents.skillUnlock` | 1 |
+| client | `REIEvents.add` | 2 |
+| client | `REIEvents.hide` | 2 |
+| client | `RenderEntityEvents.afterRender` | 1 |
+| client | `RenderEntityEvents.beforeRender` | 1 |
+| server | `SanityEvents.equippedSource` | 2 |
+| server | `SanityEvents.itemSource` | 2 |
+| server | `SanityEvents.trigger` | 2 |
+| server | `TFCEvents.animalProduct` | 1 |
+| server | `TFCEvents.collapse` | 1 |
+| server | `TFCEvents.createChunkDataProvider` | 2 |
+| server | `TFCEvents.douseFire` | 1 |
+| server | `TFCEvents.limitContainer` | 2 |
+| server | `TFCEvents.log` | 1 |
+| server | `TFCEvents.prospect` | 1 |
+| server | `TFCEvents.startFire` | 1 |
+| client | `TaCZClientEvents.playerAim` | 1 |
+| client | `TaCZClientEvents.playerMelee` | 1 |
+| client | `TaCZClientEvents.playerReload` | 1 |
+| client | `TaCZClientEvents.playerShoot` | 1 |
+| server | `TaCZServerEvents.entityAim` | 1 |
+| server | `TaCZServerEvents.entityMelee` | 1 |
+| server | `TaCZServerEvents.entityReload` | 1 |
+| server | `TaCZServerEvents.entityShoot` | 1 |
+| server | `TimelessGunEvents.ammoHitBlock` | 2 |
+| server | `TimelessGunEvents.ammoHitBlock` | 1 |
+| server | `TimelessGunEvents.attachmentProperty` | 2 |
+| server | `TimelessGunEvents.attachmentProperty` | 1 |
+| client | `TimelessGunEvents.entityHurtByGunPost` | 2 |
+| client | `TimelessGunEvents.entityHurtByGunPost` | 1 |
+| server | `TimelessGunEvents.entityHurtByGunPost` | 2 |
+| server | `TimelessGunEvents.entityHurtByGunPost` | 1 |
+| client | `TimelessGunEvents.entityHurtByGunPre` | 1 |
+| client | `TimelessGunEvents.entityHurtByGunPre` | 2 |
+| server | `TimelessGunEvents.entityHurtByGunPre` | 1 |
+| server | `TimelessGunEvents.entityHurtByGunPre` | 2 |
+| client | `TimelessGunEvents.entityKillByGun` | 2 |
+| client | `TimelessGunEvents.entityKillByGun` | 1 |
+| server | `TimelessGunEvents.entityKillByGun` | 2 |
+| server | `TimelessGunEvents.entityKillByGun` | 1 |
+| client | `TimelessGunEvents.gunDraw` | 2 |
+| server | `TimelessGunEvents.gunDraw` | 2 |
+| client | `TimelessGunEvents.gunFinishReload` | 2 |
+| client | `TimelessGunEvents.gunFinishReload` | 1 |
+| server | `TimelessGunEvents.gunFinishReload` | 2 |
+| server | `TimelessGunEvents.gunFinishReload` | 1 |
+| client | `TimelessGunEvents.gunFire` | 2 |
+| client | `TimelessGunEvents.gunFire` | 1 |
+| server | `TimelessGunEvents.gunFire` | 2 |
+| server | `TimelessGunEvents.gunFire` | 1 |
+| client | `TimelessGunEvents.gunFirePost` | 2 |
+| client | `TimelessGunEvents.gunFirePost` | 1 |
+| server | `TimelessGunEvents.gunFirePost` | 2 |
+| server | `TimelessGunEvents.gunFirePost` | 1 |
+| client | `TimelessGunEvents.gunFireSelect` | 1 |
+| client | `TimelessGunEvents.gunFireSelect` | 2 |
+| server | `TimelessGunEvents.gunFireSelect` | 1 |
+| server | `TimelessGunEvents.gunFireSelect` | 2 |
+| client | `TimelessGunEvents.gunMelee` | 1 |
+| client | `TimelessGunEvents.gunMelee` | 2 |
+| server | `TimelessGunEvents.gunMelee` | 1 |
+| server | `TimelessGunEvents.gunMelee` | 2 |
+| client | `TimelessGunEvents.gunReload` | 1 |
+| client | `TimelessGunEvents.gunReload` | 2 |
+| server | `TimelessGunEvents.gunReload` | 1 |
+| server | `TimelessGunEvents.gunReload` | 2 |
+| client | `TimelessGunEvents.gunShoot` | 1 |
+| client | `TimelessGunEvents.gunShoot` | 2 |
+| server | `TimelessGunEvents.gunShoot` | 1 |
+| server | `TimelessGunEvents.gunShoot` | 2 |
+| client | `TimelessGunEvents.swapItemWithOffHand` | 1 |
+| client | `TooltipJSEvents.gatherComponents` | 2 |
+| client | `TooltipJSEvents.gatherComponents` | 1 |
+| client | `TooltipJSEvents.renderToolTip` | 2 |
+| client | `TooltipJSEvents.renderToolTip` | 1 |

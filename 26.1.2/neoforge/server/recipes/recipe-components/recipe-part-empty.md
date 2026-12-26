@@ -18,6 +18,12 @@ related:
 
 ## Syntax
 
+`ingredient.asList().isEmpty(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `[]` | Value to check with `isEmpty`. |
+
 `ingredient.asList().isEmpty(value)` checks whether the value is empty. Use `allowEmpty()` to check whether that is permitted.
 
 This handler takes the first match for `minecraft:glass` during `ServerEvents.recipes`. Keep that recipe loaded.

@@ -16,6 +16,12 @@ Use a player as the context for generating an Apotheosis gem.
 
 ## Syntax
 
+`ApothGem.createRandomGem(player)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `player` | `event.player` | Player affected by the operation. |
+
 Pass the joining player to `ApothGem.createRandomGem(player)` and check the returned stack with `ApothGem.isValidGem`.
 
 ## Example

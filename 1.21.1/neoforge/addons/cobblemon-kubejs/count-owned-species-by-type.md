@@ -16,6 +16,13 @@ Save this in `kubejs/server_scripts/cobblemon-kubejs_count-owned-species-by-type
 
 ## Syntax
 
+`CobblemonJS.pokedex.countOwnedByType(player, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `player` | `event.player` | Player affected by the operation. |
+| `type` | `'electric'` | Pokémon type used to filter the player’s collection. |
+
 `countOwnedByType(player, type)` filters the Pokédex by type. `countOwned(player)` counts across all types.
 
 ## Example

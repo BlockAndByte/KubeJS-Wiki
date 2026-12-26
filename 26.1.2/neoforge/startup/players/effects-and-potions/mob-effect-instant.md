@@ -11,7 +11,7 @@ related:
   - core.startup.register-a-mob-effect
   - core.startup.register-a-potion
   - core.startup.mob-effect-tick
-  - core.startup.potion-level
+  - core.startup.potion-basic
 ---
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
@@ -25,7 +25,18 @@ related:
 | `registry` | `'mob_effect'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
 
-`entity.addTag('effect_tick')`
+`event.create(id).effectTick(callback).instant()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:mob_effect_instant'` | Registry name for the new entry. |
+| `callback` | `(entity, amplifier) => { … }` | Runs when the active status effect ticks. |
+
+`entity.addTag(tag)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `tag` | `'effect_tick'` | Scoreboard tag added to the entity. |
 
 ## Example
 

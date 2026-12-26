@@ -20,8 +20,14 @@ related:
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:chicken'` | Limits the callback to this target. |
+| `target` | `'minecraft:chicken'` | Entity type that the listener accepts. |
 | `callback` | `event => { … }` | Runs when `EntityEvents.checkSpawn` fires. |
+
+`event.entity.addTag(tag)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `tag` | `'audit_spawn_checked'` | Scoreboard tag added to the entity. |
 
 `event.entity.addTag('audit_spawn_checked')` Adds this scoreboard tag to the entity.
 

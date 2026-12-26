@@ -18,6 +18,8 @@ related:
 
 ## Syntax
 
+`drop.setNoDespawn()`
+
 Call `drop.setNoDespawn()` and inspect `drop.age` for the special value that prevents despawning.
 
 ## Example

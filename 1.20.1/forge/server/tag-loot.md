@@ -19,6 +19,13 @@ Save this in `kubejs/server_scripts/tag-loot.js`. Start the server.
 | `registry` | `'item'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Runs when tags for this registry are loaded. |
 
+`pool.addTag(tag, expand)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `tag` | `'kubejs:pair'` | Item tag to draw from, without the leading hash. |
+| `expand` | `true` | True makes the members separate choices so one is drawn. False gives all members together. |
+
 `pool.addTag('kubejs:pair', true)` Pass the tag ID and true to select one member.
 
 ## Example

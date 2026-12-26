@@ -12,7 +12,11 @@ Save this in `kubejs/server_scripts/status-message.js`. Restart Minecraft and op
 
 ## Syntax
 
-`player.setStatusMessage(message)`
+`event.player.setStatusMessage(message)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `message` | `Text.of('Welcome to the world!')` | Text to display. |
 
 Use `Text.of` to turn the greeting into a text component.
 

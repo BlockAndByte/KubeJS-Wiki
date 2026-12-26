@@ -16,6 +16,18 @@ Give the summoner a diamond hoe in addition to the crafted item. Use this flint 
 
 ## Syntax
 
+`event.recipes.summoningrituals.altar(activator).input(input).output(output).commands(commands, descriptions, requiresPlayer).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `activator` | `'minecraft:flint'` | Item used to activate the altar. |
+| `input` | `'minecraft:iron_ingot'` | Ingredient to process. |
+| `output` | `SummoningItem.of('minecraft:flint_and_steel')` | Item or stack produced by the recipe. |
+| `commands` | `['/give @s minecraft:diamond_hoe']` | Commands to run for the summoner in the supplied order. |
+| `descriptions` | `['Bonus diamond hoe']` | Descriptions paired with the commands. |
+| `requiresPlayer` | `true` | Controls whether the ritual needs a player. |
+| `id` | `'kubejs:altar_commands'` | Recipe ID used to look up or replace this recipe. |
+
 `.commands(commands, descriptions, requiresPlayer)` supplies a list of commands, their descriptions and a flag requiring a player. The command targets the summoner with `@s`.
 
 ## Example

@@ -16,6 +16,13 @@ Requires [CapeJS 1.0.0](https://modrinth.com/mod/capejs/version/MVU7hNMg).
 
 ## Syntax
 
+`event.register(playerUuid, capeName)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `playerUuid` | `'91c526a4-9dfc-4d88-8ade-50ff32368b2e'` | Identifies the player who receives the cape. |
+| `capeName` | `'orchard'` | Name used to look up the cape. |
+
 `event.register(playerUuid, capeName)` maps the player to the named cape texture. The example uses a specific test UUID.
 
 ## Example

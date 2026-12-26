@@ -16,14 +16,22 @@ related:
 
 ## Syntax
 
-`requestedItems(items)` sets the profession’s list of requested items. It does not define a trade.
-
 `StartupEvents.registry(registry, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `registry` | `'villager_profession'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
+
+`event.create(id).poiType(id).requestedItems(items)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `create.id` | `'kubejs:villager_profession_request'` | Registry name for the new entry. |
+| `poiType.id` | `'minecraft:farmer'` | Identifies the entry. |
+| `items` | `['minecraft:carrot']` | Items requested by villagers in this profession. |
+
+`requestedItems(items)` sets the profession’s list of requested items. It does not define a trade.
 
 ## Example
 

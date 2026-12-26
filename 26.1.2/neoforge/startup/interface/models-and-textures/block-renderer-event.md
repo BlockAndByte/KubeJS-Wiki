@@ -19,7 +19,9 @@ related:
 
 `ClientEvents.blockEntityRendererRegistry(callback)`
 
-Runs when `ClientEvents.blockEntityRendererRegistry` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ClientEvents.blockEntityRendererRegistry` fires. |
 
 The example reads `event.register` from the callback parameter.
 

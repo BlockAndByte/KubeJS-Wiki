@@ -24,8 +24,15 @@ Right-click an oak log with your main hand. The example uses an unspawned entity
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:oak_log'` | Limits the callback to this target. |
+| `target` | `'minecraft:oak_log'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`mob.setRotation(yaw, pitch)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `yaw` | `90` | Horizontal rotation in degrees. |
+| `pitch` | `15` | Vertical rotation in degrees. |
 
 `mob.setRotation(90, 15)` Yaw, pitch.
 

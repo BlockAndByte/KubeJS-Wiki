@@ -12,7 +12,7 @@ Save this in `kubejs/server_scripts/add-smoking.js`. Restart Minecraft and open 
 
 ## Syntax
 
-`event.smoking(output, input, experience, ticks)`
+`event.smoking(output, input, experience, ticks).id(id)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
@@ -20,6 +20,7 @@ Save this in `kubejs/server_scripts/add-smoking.js`. Restart Minecraft and open 
 | `input` | `'minecraft:beef'` | The ingredient to process. |
 | `experience` | `0.35` | Experience value stored on the recipe. |
 | `ticks` | `100` | The cooking time in ticks. |
+| `id` | `'kubejs:sample_smoking'` | Sets the recipe identifier. |
 
 ## Example
 

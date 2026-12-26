@@ -16,6 +16,20 @@ Save this in `kubejs/server_scripts/kubejs-tfc_define-the-blocks-in-a-rock-type.
 
 ## Syntax
 
+`rock.raw(block)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `block` | `'minecraft:stone'` | Block to use. |
+
+`rock.hardened(block)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `block` | `'minecraft:andesite'` | Block to use. |
+
+`rock.karst().mafic()`
+
 `raw(block)` and `hardened(block)` select the two solid forms. Use a spike with the TFC part property and loose rocks with the TFC count property. Vanilla pointed dripstone failed the spike check. `karst()` and `mafic()` set flags on the definition.
 
 ## Example

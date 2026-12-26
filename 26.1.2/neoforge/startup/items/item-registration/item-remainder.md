@@ -18,6 +18,13 @@ related:
 
 ## Syntax
 
+`event.create(id).containerItem(itemId)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:item_remainder'` | Registry name for the new entry. |
+| `itemId` | `'minecraft:bucket'` | Item returned when the original is consumed. |
+
 `.containerItem(itemId)` sets a fixed crafting remainder. The example uses the empty bucket item.
 
 ## Example

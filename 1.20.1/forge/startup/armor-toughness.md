@@ -12,6 +12,12 @@ Save this in `kubejs/startup_scripts/armor-toughness.js`. Restart the server.
 
 ## Syntax
 
+`item.setArmorToughness(points)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `points` | `4` | Armor toughness points to assign. |
+
 `item.setArmorToughness(points)` sets toughness independently of armor points.
 
 ## Example

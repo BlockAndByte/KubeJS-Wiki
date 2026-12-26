@@ -22,6 +22,12 @@ The timed example needs a connected player when the command runs. You can also r
 
 ## Syntax
 
+`Client.player.connection.sendCommand(command)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `command` | `'kjs reload client_scripts'` | Command to run. |
+
 `/kjs reload client_scripts`
 
 Use this command in chat to reload client scripts. The script sends it without the leading slash using `Client.player.connection.sendCommand('kjs reload client_scripts')`. It also sends two other reload commands to compare execution counts.

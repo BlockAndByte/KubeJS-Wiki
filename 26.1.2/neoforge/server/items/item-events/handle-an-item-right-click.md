@@ -21,8 +21,14 @@ related:
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:stick'` | Limits the callback to this target. |
+| `target` | `'minecraft:stick'` | Item that must be used for this handler to run. |
 | `callback` | `event => { … }` | Runs when `ItemEvents.rightClicked` fires. |
+
+`event.player.addTag(tag)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `tag` | `'kubejs_stick_used'` | Scoreboard tag added to the entity. |
 
 `event.player.addTag('kubejs_stick_used')` Adds this scoreboard tag to the player.
 

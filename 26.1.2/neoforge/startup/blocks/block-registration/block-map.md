@@ -18,11 +18,12 @@ related:
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).mapColor(mapColor)`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.mapColor('grass')`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_map'` | Registry name for the new entry. |
+| `mapColor` | `'grass'` | Colour representing the block on a map. |
 
 ## Example
 

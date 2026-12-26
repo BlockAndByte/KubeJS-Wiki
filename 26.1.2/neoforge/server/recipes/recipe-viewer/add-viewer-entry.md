@@ -20,19 +20,21 @@ related:
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'item'` | Limits the callback to this target. |
+| `target` | `'item'` | Viewer entry type to work with, such as items or fluids. |
 | `callback` | `event => { … }` | Runs when `RecipeViewerEvents.addEntries` fires. |
 
-`event.add(['minecraft:diamond_hoe'])`
-
-`RecipeViewerEvents.addEntries(target, callback)`
+`event.add(value)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'fluid'` | Limits the callback to this target. |
-| `callback` | `event => { … }` | Runs when `RecipeViewerEvents.addEntries` fires. |
+| `value` | `['minecraft:diamond_hoe']` | Entry to add to the current collection. |
 
-`event.add([Fluid.of('minecraft:water', 1000)])`
+`Fluid.of(id, amount)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:water'` | Fluid to put in the stack. |
+| `amount` | `1000` | Volume in millibuckets. |
 
 ## Examples
 

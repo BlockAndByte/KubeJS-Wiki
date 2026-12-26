@@ -16,6 +16,14 @@ Save this in `kubejs/server_scripts/kubejs-actually-additions_build-a-coffee-eff
 
 ## Syntax
 
+`EffectInstance.ofId(id, duration, amplifier)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:speed'` | Effect whose duration and strength are being configured. |
+| `duration` | `80` | Duration of the status effect in ticks. |
+| `amplifier` | `1` | Effect strength, starting at zero for level I. |
+
 `EffectInstance.ofId(id, duration, amplifier)` accepts an effect ID. `ofEffect` accepts a holder instead. You can omit the amplifier or both numeric arguments.
 
 ## Example

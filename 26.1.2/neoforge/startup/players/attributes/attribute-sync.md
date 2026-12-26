@@ -11,20 +11,21 @@ related:
   - core.startup.attribute-monster
   - core.startup.attribute-boolean
   - core.startup.register-a-player-attribute
-  - core.server.entity-speed-scale
 ---
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
 ## Syntax
 
-`.range(defaultValue, minimum, maximum)` sets the starting value first and the permitted bounds second.
+`event.create(id).range(defaultValue, minimum, maximum).syncable(enabled)`
 
-`event.create(id)`
-
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.range(2, 0, 10)`, `.syncable(true)`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:attribute_sync'` | Registry name for the new entry. |
+| `defaultValue` | `2` | Starting value of the attribute. |
+| `minimum` | `0` | Lower bound of the range. |
+| `maximum` | `10` | Upper bound of the range. |
+| `enabled` | `true` | When true, synchronizes the attribute with the client. |
 
 ## Example
 

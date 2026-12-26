@@ -8,7 +8,6 @@ examples:
   - core.server.player-cmd.example
 section: Server scripts
 related:
-  - core.server.register-a-command-with-an-argument
   - core.server.guide-commands-reset
   - core.server.player-cmd-silent
 ---
@@ -23,10 +22,14 @@ Right-click brown wool with your main hand. Read the result in the server log.
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:brown_wool'` | Limits the callback to this target. |
+| `target` | `'minecraft:brown_wool'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
-`player.runCommand('garden_check')`
+`player.runCommand(command)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `command` | `'garden_check'` | Command to run. |
 
 `ServerEvents.basicPublicCommand(command, callback)`
 
@@ -35,7 +38,11 @@ Right-click brown wool with your main hand. Read the result in the server log.
 | `command` | `'garden_check'` | The command name without a leading slash. |
 | `callback` | `event => { … }` | Handles an invocation of the public command. |
 
-`sender.addTag('garden_check')`
+`sender.addTag(tag)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `tag` | `'garden_check'` | Scoreboard tag added to the entity. |
 
 ## Examples
 

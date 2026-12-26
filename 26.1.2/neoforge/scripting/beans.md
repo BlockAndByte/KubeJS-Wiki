@@ -12,18 +12,20 @@ related:
   - core.scripting.persistent-data
 ---
 
-Beans let a script read certain Java getters as properties. The two examples below add the same vanilla birch planks recipe. The difference is how they read the output item's ID.
+Beans let a script read certain getters as properties. The two examples below add the same vanilla birch planks recipe. The difference is how they read the output item's ID.
 
 Choose one example. Both use the same recipe ID, so there is no need to install both.
 
 ## Syntax
 
-`event.shapeless(output, ingredients)`
+`event.shapeless(output, ingredients).group(group).id(id)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `output` | `output` | The item or stack produced by the recipe. |
 | `ingredients` | `['#minecraft:birch_logs']` | The ingredients to consume. Their order in the grid does not matter. |
+| `group` | `'planks'` | Recipe book group for related recipes. |
+| `id` | `recipeId` | Sets the recipe identifier. |
 
 `.group('planks')` — Sets the recipe book group.
 
@@ -87,7 +89,7 @@ The shorthand is specific to the binding on the object. A successful getter exam
 
 ## Bean reference
 
-Bean properties belong to particular Java objects. The table lists the pairs verified so far in KubeJS 26.1.2-8.0.8. The underlying class and loaded mods determine what else is available.
+Bean properties belong to specific objects. The table lists the pairs verified so far in KubeJS 26.1.2-8.0.8. The object and loaded mods determine what else is available.
 
 | Category | Object | Bean property | Explicit method | What it reads |
 | --- | --- | --- | --- | --- |

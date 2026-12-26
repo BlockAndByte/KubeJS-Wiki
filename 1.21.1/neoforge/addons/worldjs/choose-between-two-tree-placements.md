@@ -16,6 +16,15 @@ Save this in `kubejs/server_scripts/worldjs_choose-between-two-tree-placements.j
 
 ## Syntax
 
+`event.create(id, type).featureTrue(id).featureFalse(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `create.id` | `'kubejs:sample_random_boolean_selector'` | Registry name for the new entry. |
+| `type` | `'random_boolean_selector'` | Selects the builder type. |
+| `featureTrue.id` | `'minecraft:oak_checked'` | Identifies the entry. |
+| `featureFalse.id` | `'minecraft:birch_checked'` | Identifies the entry. |
+
 `featureTrue(id)` and `featureFalse(id)` reference the placed features for the two possible outcomes.
 
 ## Example

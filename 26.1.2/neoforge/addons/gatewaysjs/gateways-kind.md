@@ -16,6 +16,12 @@ Inspect the first registered normal gateway without opening it.
 
 ## Syntax
 
+`Gateway.getGatewayType(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `normalIds.get(0)` | Identifies the entry. |
+
 Pass a registered gateway ID to `Gateway.getGatewayType(id)`. The example selects the first normal gateway after checking the list.
 
 ## Example

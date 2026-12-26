@@ -16,6 +16,12 @@ Use an isolated game. This temporarily edits the shared item definitions, affect
 
 ## Syntax
 
+`item.kjs$setAttributeMap(original)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `original` | `original` | Previously saved attribute map to restore. |
+
 `item.kjs$setAttributeMap(original)` restores the saved map in a `finally` block. The final check compares entry counts.
 
 ## Example

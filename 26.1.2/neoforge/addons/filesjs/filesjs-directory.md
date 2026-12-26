@@ -16,6 +16,12 @@ Test whether a relative folder exists without changing its contents.
 
 ## Syntax
 
+`FilesJS.exists(path)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `path` | `'kubejs/server_scripts'` | Location of the resource or file. |
+
 `FilesJS.exists(path)` checks a path relative to the game directory. Join the world to trigger the check.
 
 ## Example

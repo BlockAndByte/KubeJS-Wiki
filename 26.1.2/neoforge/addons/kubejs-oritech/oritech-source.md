@@ -16,6 +16,13 @@ Choose one block to use as a source for Oritech.
 
 ## Syntax
 
+`event.add(itemId, quality)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `itemId` | `'minecraft:dirt'` | Item identifier to register. |
+| `quality` | `0.75` | Quality assigned to the registered source. |
+
 Call `event.add(itemId, quality)` inside `OritechEvents.schrodingersSourceModification` to register a source with its numeric quality.
 
 ## Example

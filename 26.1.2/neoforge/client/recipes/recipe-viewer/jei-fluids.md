@@ -24,8 +24,15 @@ With JEI installed, select fluid entries separately from item stacks. These exam
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'fluid'` | Limits the callback to this target. |
+| `target` | `'fluid'` | Viewer entry type to work with, such as items or fluids. |
 | `callback` | `event => { … }` | Runs when `RecipeViewerEvents.addEntries` fires. |
+
+`Fluid.of(id, amount)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:water'` | Fluid to put in the stack. |
+| `amount` | `250` | Volume in millibuckets. |
 
 `event.add([Fluid.of('minecraft:water', 250)])` Fluid ID, amount in mB.
 

@@ -9,14 +9,19 @@ examples:
 section: Server scripts
 related:
   - core.server.ingredient-sized-tag
-  - core.server.ingredient-json-string
-  - core.server.ingredient-format-lava-flat
-  - core.server.ingredient-format-lava-nested
+  - core.server.ingredient-format-water-flat
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`Ingredient.of(item, count)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `'minecraft:sugar'` | Item or stack to use. |
+| `count` | `3` | Minimum number of matching items required. |
 
 `Ingredient.of(item, count)` creates a sized ingredient. Test it with a stack that includes the quantity.
 

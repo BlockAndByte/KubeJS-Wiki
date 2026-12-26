@@ -16,6 +16,13 @@ Load this server script before opening the test world.
 
 `fire.createFireworkRocket(level, x, y, z)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `level` | `event.server.overworld()` | World where the operation takes place. |
+| `x` | `4` | X coordinate. |
+| `y` | `80` | Y coordinate. |
+| `z` | `4` | Z coordinate. |
+
 Pass the Overworld and the position where the rocket is created. Read its NBT to check the settings.
 
 ## Example

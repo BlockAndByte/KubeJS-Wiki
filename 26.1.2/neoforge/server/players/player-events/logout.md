@@ -20,7 +20,9 @@ related:
 
 `PlayerEvents.loggedOut(callback)`
 
-Runs when `PlayerEvents.loggedOut` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `PlayerEvents.loggedOut` fires. |
 
 The example reads `event.entity` from the callback parameter.
 

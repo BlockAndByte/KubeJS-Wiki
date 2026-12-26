@@ -20,9 +20,13 @@ Use a fresh world. The example writes and removes `garden` and `harvest` data an
 
 `ServerEvents.loaded(callback)`
 
-Runs when the server finishes loading.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
 
 `s.overworld()`
+
+Runs when the server finishes loading.
 
 ## Example
 

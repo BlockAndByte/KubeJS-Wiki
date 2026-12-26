@@ -8,8 +8,6 @@ examples:
   - core.startup.block-hook-energy-spend.example
 section: Startup scripts
 related:
-  - core.startup.block-hook-energy-tx-extract
-  - core.startup.block-hook-energy-tx-insert
   - core.startup.block-hook-tank-size
   - core.startup.block-hook-storage-extract
 ---
@@ -20,14 +18,29 @@ In a test world, place a fresh block in an empty space with `/setblock ~ ~ ~1 ku
 
 ## Syntax
 
-`useEnergy(amount, false)` spends the requested amount if enough energy is available.
-
 `StartupEvents.registry(registry, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `registry` | `'block'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
+
+`event.create(id).blockEntity(callback).rightClick(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_hook_energy_spend'` | Registry name for the new entry. |
+| `blockEntity.callback` | `info => { … }` | Configures the block entity attached to this block. |
+| `rightClick.callback` | `ctx => { … }` | Handles a right-click on the registered object. |
+
+`battery.useEnergy(amount, simulate)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `amount` | `50` | Energy requested from storage. |
+| `simulate` | `false` | When true, calculate the result without applying the change. |
+
+`useEnergy(amount, false)` spends the requested amount if enough energy is available.
 
 ## Example
 

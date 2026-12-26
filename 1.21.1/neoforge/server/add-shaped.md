@@ -12,13 +12,14 @@ Save this in `kubejs/server_scripts/add-shaped.js`. Restart Minecraft and open a
 
 ## Syntax
 
-`event.shaped(output, pattern, key)`
+`event.shaped(output, pattern, key).id(id)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `output` | `'minecraft:diamond_pickaxe'` | The item the player crafts. |
-| `pattern` | `['DDD', ' S ', ' S ']` | Each string is one row, from top to bottom. Spaces leave slots empty. |
+| `pattern` | `[ 'DDD', ' S ', ' S ' ]` | Each string is one row, from top to bottom. Spaces leave slots empty. |
 | `key` | `{ D: 'minecraft:diamond', S: 'minecraft:stick' }` | Each letter stands for one ingredient in the pattern. |
+| `id` | `'kubejs:diamond_pickaxe'` | Sets the recipe identifier. |
 
 ## Example
 

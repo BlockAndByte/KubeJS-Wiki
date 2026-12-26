@@ -16,6 +16,18 @@ Save this in `kubejs/startup_scripts/kubejs-tfc_list-terrafirmacraft-lamp-model-
 
 ## Syntax
 
+`block.models(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `(part, model) => { … }` | Defines the models to generate. |
+
+`part.model(block)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `block` | `block` | Block to use. |
+
 `models(callback)` receives the model part and generator. `part.model(block)` returns its resource ID. The example uses the vanilla stone model as a placeholder.
 
 ## Example

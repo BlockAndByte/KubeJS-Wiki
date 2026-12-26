@@ -20,15 +20,16 @@ Append `.noNotification()` or `.showNotification(false)` to a shaped recipe.
 
 ## Syntax
 
-`.noNotification()` disables the unlock notification for this recipe.
-
-`event.shaped(output, pattern, key)`
+`event.shaped(output, pattern, key).equipmentCategory().noNotification().id(id)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `output` | `'minecraft:diamond_hoe'` | The item or stack produced by the recipe. |
-| `pattern` | `[ 'DD', ' S', ' S' ]` | Rows from top to bottom. Each space leaves a slot empty. |
+| `pattern` | Array shown in the example | Rows from top to bottom. Each space leaves a slot empty. |
 | `key` | `{ D: '#minecraft:diamond_tool_materials', S: 'minecraft:stick' }` | Maps each letter in the pattern to an ingredient. |
+| `id` | `id` | Sets the recipe identifier. |
+
+`.noNotification()` disables the unlock notification for this recipe.
 
 ## Example
 

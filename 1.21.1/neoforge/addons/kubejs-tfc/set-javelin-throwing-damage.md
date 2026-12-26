@@ -16,6 +16,14 @@ Save this in `kubejs/startup_scripts/kubejs-tfc_set-javelin-throwing-damage.js`.
 
 ## Syntax
 
+`event.create(id, type).thrownDamage(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:field_javelin'` | Registry name for the new entry. |
+| `type` | `'tfc:javelin'` | Selects the builder type. |
+| `value` | `7` | Damage dealt when thrown. |
+
 `thrownDamage(value)` sets the javelin’s thrown damage property.
 
 ## Example

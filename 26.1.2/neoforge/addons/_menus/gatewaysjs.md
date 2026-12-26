@@ -9,7 +9,6 @@
 - [Log gateway completion](../gatewaysjs/gateways-hook-completed.md)
 - [Look up a gateway pearl](../gatewaysjs/gateways-pearl.md)
 - [Prepare a list of gateway rewards](../gatewaysjs/gateways-stack-list.md)
-- [Prepare a wave reward from JSON](../gatewaysjs/gateways-wave-json.md)
 - [Register a gateway with Apotheosis invaders](../gatewaysjs/gateways-patrol.md)
 - [Register a tiered gateway](../gatewaysjs/gateways-tier.md)
 - [Reward the first gateway wave](../gatewaysjs/gateways-hook-waveended.md)

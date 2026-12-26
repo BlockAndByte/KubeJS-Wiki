@@ -13,11 +13,13 @@ section: Startup scripts
 
 ## Syntax
 
-`StartupEvents.init` sets the shared value. `StartupEvents.postInit` appends to it. Read the result after both callbacks have run.
-
 `StartupEvents.init(callback)`
 
-Runs when `StartupEvents.init` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `StartupEvents.init` fires. |
+
+`StartupEvents.init` sets the shared value. `StartupEvents.postInit` appends to it. Read the result after both callbacks have run.
 
 ## Example
 

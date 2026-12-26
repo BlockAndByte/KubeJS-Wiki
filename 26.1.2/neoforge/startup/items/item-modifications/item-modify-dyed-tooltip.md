@@ -18,14 +18,14 @@ related:
 
 ## Syntax
 
-Assign an RGB number to `item.dyedColorWithTooltip`. The example checks the stored color only.
-
 `event.modify(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `target` | `'minecraft:leather_boots'` | Selects the entries to modify. |
 | `callback` | `item => { … }` | Receives the selected entry so its properties can be changed. |
+
+Assign an RGB number to `item.dyedColorWithTooltip`. The example checks the stored color only.
 
 ## Example
 

@@ -10,8 +10,6 @@ section: Server scripts
 related:
   - core.server.guide-collections-holder-block-positive
   - core.server.guide-collections-holder-item-positive
-  - core.server.tag-key-biome
-  - core.server.tag-key-block
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
@@ -19,6 +17,12 @@ related:
 Read the result in the server log.
 
 ## Syntax
+
+`obj.hasTag(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:water'` | Identifier of the tag to check. |
 
 `obj.hasTag(id)` checks the fluid against a tag ID without the `#` prefix. Compare the known tag with a missing one.
 

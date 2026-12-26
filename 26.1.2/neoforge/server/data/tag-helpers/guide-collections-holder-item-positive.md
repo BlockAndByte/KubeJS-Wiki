@@ -11,7 +11,6 @@ related:
   - core.server.guide-collections-tag-count
   - core.server.guide-collections-holder-block-positive
   - core.server.guide-collections-holder-fluid-positive
-  - core.server.tag-key-biome
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
@@ -19,6 +18,12 @@ related:
 Read the result in the server log.
 
 ## Syntax
+
+`obj.hasTag(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:planks'` | Identifier of the tag to check. |
 
 `obj.hasTag(id)` checks the item against a tag ID without the `#` prefix. Compare the known tag with a missing one.
 

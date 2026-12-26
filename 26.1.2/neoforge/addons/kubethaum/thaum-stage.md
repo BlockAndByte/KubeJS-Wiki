@@ -16,6 +16,13 @@ Build an Alumentum condition for stage one.
 
 ## Syntax
 
+`Thaumaturge.gate(entryId, stage)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `entryId` | `'thaumaturge:alumentum'` | Research entry that controls access. |
+| `stage` | `1` | Required progress within the named research entry. |
+
 `Thaumaturge.gate(entryId, stage)` specifies the research entry and stage to require.
 
 ## Example

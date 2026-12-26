@@ -16,6 +16,13 @@ Remove the selected aspect from a copy of a tube filter.
 
 ## Syntax
 
+`Essentia.withAspectFilter(stack, aspectId)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `Item.of('thaumaturge:tube_filter')` | Item stack to use. |
+| `aspectId` | `'thaumaturge:aer'` | Identifies the aspect the operation acts on. |
+
 `Essentia.withAspectFilter(stack, null)` returns a stack with the filter cleared.
 
 ## Example

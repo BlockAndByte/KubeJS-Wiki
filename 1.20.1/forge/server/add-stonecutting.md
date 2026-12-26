@@ -12,12 +12,13 @@ Save this in `kubejs/server_scripts/add-stonecutting.js`. Start the server.
 
 ## Syntax
 
-`event.stonecutting(output, input)`
+`event.stonecutting(output, input).id(id)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `output` | `'2x minecraft:stone_slab'` | The item or stack produced by the recipe. |
 | `input` | `'minecraft:stone'` | The ingredient to process. |
+| `id` | `'kubejs:slab'` | Sets the recipe identifier. |
 
 `.id('kubejs:slab')` — Sets the recipe ID.
 

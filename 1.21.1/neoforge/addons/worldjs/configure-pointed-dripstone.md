@@ -16,6 +16,17 @@ Save this in `kubejs/server_scripts/worldjs_configure-pointed-dripstone.js`. Res
 
 ## Syntax
 
+`event.create(id, type).chanceOfTallerDripstone(chance).chanceOfDirectionalSpread(chanceOfDirectionalSpread).chanceOfSpreadRadius2(chanceOfSpreadRadius2).chanceOfSpreadRadius3(chanceOfSpreadRadius3)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:sample_pointed_dripstone'` | Registry name for the new entry. |
+| `type` | `'pointed_dripstone'` | Selects the builder type. |
+| `chance` | `0.25` | Probability of the outcome. |
+| `chanceOfDirectionalSpread` | `0.5` | Chance of spreading in the chosen direction. |
+| `chanceOfSpreadRadius2` | `0.25` | Chance of spreading within this radius. |
+| `chanceOfSpreadRadius3` | `0.125` | Chance of spreading within this radius. |
+
 `chanceOfTallerDripstone(chance)` sets the probability of a taller spike. The three spread settings control the successive spread chances.
 
 ## Example

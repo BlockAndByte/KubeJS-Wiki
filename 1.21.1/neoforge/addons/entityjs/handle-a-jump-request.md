@@ -16,6 +16,21 @@ Save this in `kubejs/server_scripts/entityjs_handle-a-jump-request.js`. Restart 
 
 ## Syntax
 
+`EntityJSUtils.createJumpControl(mob, configure)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `mob` | `pig` | Mob whose movement the controller manages. |
+| `configure` | `builder => { … }` | Configures how the mob handles jump requests. |
+
+`builder.jump(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `mob => { … }` | Handles a jump request. |
+
+`control.jump()`
+
 `createJumpControl(mob, configure)` builds a controller. `builder.jump(callback)` receives the mob when the controller gets a jump request.
 
 ## Example

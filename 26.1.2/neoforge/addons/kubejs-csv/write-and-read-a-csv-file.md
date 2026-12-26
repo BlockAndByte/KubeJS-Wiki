@@ -14,6 +14,21 @@ section: Addons
 
 ## Syntax
 
+`CsvIO.write(path, rows)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `path` | `path` | Location of the resource or file. |
+| `rows` | `[{ item: 'minecraft:torch', count: 4 }]` | Records to write as CSV rows. |
+
+`CsvIO.read(path).get(key).get(key)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `path` | `path` | Location of the resource or file. |
+| `get.key` | `0` | Selects the entry to read. |
+| `get.key (2)` | `'item'` | Selects the entry to read. |
+
 `CsvIO.write(path, rows)` stores an array of rows in a CSV file. Pass the same path to `CsvIO.read(path)` and use `.get(0)` to access the first row.
 
 ## Example

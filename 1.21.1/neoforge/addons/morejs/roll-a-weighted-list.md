@@ -16,6 +16,15 @@ Save this in `kubejs/server_scripts/morejs_roll-a-weighted-list.js`. Restart Min
 
 ## Syntax
 
+`builder.add(weight, value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `weight` | `2` | Relative weight when choosing among entries. |
+| `value` | `'minecraft:diamond_hoe'` | Entry to add to the current collection. |
+
+`builder.build().roll()`
+
 `add(weight, value)` adds an option. `build()` finalizes the list. `roll()` and `roll(randomSource)` each select one value.
 
 ## Example

@@ -16,6 +16,13 @@ Use one registration per block ID. Other examples reuse the same ID with differe
 
 ## Syntax
 
+`info.attach(type, options)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `type` | `'inventory'` | Selects the type to use. |
+| `options` | `{ width: 2, height: 2 }` | Settings for the attached capability. |
+
 `info.attach(type, options)` creates the two-by-two inventory on `timer_1`. The three-by-two inventory belongs to `timer_0`.
 
 ## Example

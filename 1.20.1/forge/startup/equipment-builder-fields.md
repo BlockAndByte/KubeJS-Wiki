@@ -14,6 +14,14 @@ Save the following script before starting Minecraft. Restart after changing star
 
 ## Syntax
 
+`event.create(id, type).tier(name)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'garden_cap'` | Registry name for the new entry. |
+| `type` | `'helmet'` | Selects the builder type. |
+| `name` | `'diamond'` | Name used to identify the entry. |
+
 `.tier(name)` selects the starting material for each builder. This script stores the builders for inspection.
 
 ## Example

@@ -16,6 +16,15 @@ Save this in `kubejs/server_scripts/morejs_look-up-a-nearby-biome-with-morejs.js
 
 ## Syntax
 
+`MoreUtils.findBiome(origin, level, biomes, radius)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `origin` | `origin` | Position from which to start the biome search. |
+| `level` | `event.level` | World where the operation takes place. |
+| `biomes` | `[biome]` | Biomes accepted as search results. |
+| `radius` | `32` | Maximum distance to search from the origin. |
+
 `MoreUtils.findBiome(origin, level, biomes, radius)` searches for a matching block position. Check for a missing result before using it.
 
 ## Example

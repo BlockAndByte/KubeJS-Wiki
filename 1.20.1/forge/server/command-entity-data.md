@@ -27,7 +27,11 @@ The wildcard commands remove all persistent keys from entities tagged `harvest_t
 | `channel` | `'start'` | The message name that the sender and receiver must share. |
 | `callback` | `event => { … }` | Handles a message on the named channel. |
 
-`p.level.createEntity('minecraft:armor_stand')`
+`p.level.createEntity(entityType)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `entityType` | `'minecraft:armor_stand'` | Entity type to create. |
 
 ## Example
 

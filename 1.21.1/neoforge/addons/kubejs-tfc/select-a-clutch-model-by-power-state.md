@@ -16,6 +16,14 @@ Save this in `kubejs/startup_scripts/kubejs-tfc_select-a-clutch-model-by-power-s
 
 ## Syntax
 
+`clutch.models(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `(part, model) => { … }` | Defines the models to generate. |
+
+`part.powered()`
+
 `clutch.models(callback)` supplies a part and model generator. `part.powered()` distinguishes powered variants.
 
 ## Example

@@ -14,6 +14,18 @@ Save this in `kubejs/server_scripts/with-count.js`. Start the server.
 
 ## Syntax
 
+`stack.withCount(count).isEmpty()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `count` | `0` | Number of items in the resulting stack. |
+
+`stack.withCount(count)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `count` | `4` | Number of items in the resulting stack. |
+
 `stack.withCount(count)` returns a stack with the specified quantity.
 
 ## Example

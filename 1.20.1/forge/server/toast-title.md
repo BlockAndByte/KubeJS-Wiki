@@ -22,6 +22,17 @@ The server listener requires a client packet named `title`. Loading this script 
 
 `p.notify(title, message)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `title` | `'Welcome'` | Title displayed to the player. |
+| `message` | `'Look here'` | Text to display. |
+
+`event.player.notify(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `n => { … }` | Configures the notification sent to the player. |
+
 Supply the title first and the body second.
 
 ## Example

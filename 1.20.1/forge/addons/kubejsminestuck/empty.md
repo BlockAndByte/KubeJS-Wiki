@@ -18,9 +18,13 @@ Requires [KubeJS Minestuck 3.2.0](https://www.curseforge.com/minecraft/mc-mods/k
 
 `ServerEvents.loaded(callback)`
 
-Runs when the server finishes loading.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
 
 `GristSet.EMPTY.isEmpty()`
+
+Runs when the server finishes loading.
 
 ## Example
 

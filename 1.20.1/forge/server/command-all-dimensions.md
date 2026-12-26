@@ -27,7 +27,11 @@ The wildcard commands remove all persistent keys from entities tagged `harvest_t
 | `channel` | `'start'` | The message name that the sender and receiver must share. |
 | `callback` | `event => { … }` | Handles a message on the named channel. |
 
-`s.runCommandSilent('kjs persistent_data ' + x)`
+`s.runCommandSilent(command)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `command` | `'kjs persistent_data ' + x` | Command to run. |
 
 ## Example
 

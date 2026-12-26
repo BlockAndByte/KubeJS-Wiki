@@ -16,6 +16,12 @@ Requires [KubeJS CSV 1.0.0](https://www.curseforge.com/minecraft/mc-mods/kubejs-
 
 ## Syntax
 
+`CsvIO.toString(rows)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `rows` | `[{ item: 'apple' }, { item: 'pear' }]` | Records to serialize as CSV text. |
+
 `CsvIO.toString(rows)` turns an array of records into CSV text. Here both records have just one field, `item`.
 
 ## Example

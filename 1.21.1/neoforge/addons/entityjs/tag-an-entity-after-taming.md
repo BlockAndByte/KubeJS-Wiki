@@ -16,6 +16,14 @@ Save this in `kubejs/startup_scripts/entityjs_tag-an-entity-after-taming.js`. Re
 
 ## Syntax
 
+`event.create(id, type).onTamed(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:petb'` | Registry name for the new entry. |
+| `type` | `'entityjs:tamable'` | Selects the builder type. |
+| `callback` | `context => { … }` | Runs when the entity is tamed. |
+
 `onTamed(callback)` receives the player and entity after taming. The callback adds an entity tag.
 
 ## Example

@@ -11,12 +11,13 @@ related:
   - core.server.recipe-schema-optional
   - core.server.recipe-constructor-fields
   - core.server.recipe-shape-key-excluded
-  - core.server.recipe-shape-unique-id
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`k.optional()`
 
 `key.optional()` identifies fields you can leave out.
 

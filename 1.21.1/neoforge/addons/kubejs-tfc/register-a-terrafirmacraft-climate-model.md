@@ -16,6 +16,23 @@ Save this in `kubejs/startup_scripts/kubejs-tfc_register-a-terrafirmacraft-clima
 
 ## Syntax
 
+`event.create(id).averageTemperature(callback).instantaneousTemperature(callback).averageRainfall(callback).instantaneousRainfall(callback).baseGroundwater(callback).rainVariance(callback).rainIntensity(callback).thunder(callback).fog(callback).calendarFog(callback).wind(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:temperate'` | Registry name for the new entry. |
+| `averageTemperature.callback` | `() => { … }` | Supplies the average temperature at the queried location. |
+| `instantaneousTemperature.callback` | `() => { … }` | Supplies the temperature at the requested time. |
+| `averageRainfall.callback` | `() => { … }` | Supplies the average rainfall at the queried location. |
+| `instantaneousRainfall.callback` | `() => { … }` | Supplies the rainfall at the requested time. |
+| `baseGroundwater.callback` | `() => { … }` | Determines the baseline groundwater supply. |
+| `rainVariance.callback` | `() => { … }` | Determines how rainfall varies from its baseline. |
+| `rainIntensity.callback` | `() => { … }` | Supplies the strength of the rain. |
+| `thunder.callback` | `() => { … }` | Supplies the thunder setting for the current conditions. |
+| `fog.callback` | `() => { … }` | Determines the fog for the current conditions. |
+| `calendarFog.callback` | `() => { … }` | Computes fog using the calendar. |
+| `wind.callback` | `(model, level, pos, tick, days, wind) => { … }` | Supplies wind conditions. |
+
 `averageTemperature` and `averageRainfall` set baseline values. The instantaneous callbacks supply the current values. The model must also be selected for a dimension.
 
 ## Example

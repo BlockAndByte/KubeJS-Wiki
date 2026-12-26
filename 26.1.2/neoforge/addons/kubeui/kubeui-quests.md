@@ -25,6 +25,13 @@ With KubeUI 0.4.0 installed, run `/huntstate` as a player and check the server l
 | `command` | `'huntstate'` | The command name without a leading slash. |
 | `callback` | `event => { … }` | Runs when someone enters this command. The example requires a player. |
 
+`KubeUIActions.questState(player, quest)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `player` | `event.player` | Player affected by the operation. |
+| `quest` | `'example_hunt'` | Quest whose current state should be returned. |
+
 `KubeUIActions.questState(event.player, 'example_hunt')` Read this player's state for the hunt.
 
 ## Example

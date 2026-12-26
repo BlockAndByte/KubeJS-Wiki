@@ -14,6 +14,14 @@ Save this in `kubejs/client_scripts/rei-group-entries.js`. Restart Minecraft.
 
 ## Syntax
 
+`event.groupItems(id, label, ingredient)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:garden_tools'` | Identifies the entry. |
+| `label` | `Text.of('Garden tools')` | Label shown for the group in the recipe viewer. |
+| `ingredient` | `Ingredient.of(['minecraft:diamond_hoe', 'minecraft:iron_hoe'])` | Ingredient to match. |
+
 `event.groupItems(id, label, ingredient)` groups entries under a collapsible label. The ingredient selects the two hoes.
 
 ## Example

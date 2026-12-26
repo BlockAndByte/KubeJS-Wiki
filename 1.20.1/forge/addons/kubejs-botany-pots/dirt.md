@@ -16,6 +16,16 @@ Requires [KubeJS Botany Pots 1.2.2](https://www.curseforge.com/minecraft/mc-mods
 
 ## Syntax
 
+`event.recipes.botanypots.soil(ingredient, display, categories).growthModifier(growthModifier).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `ingredient` | `'minecraft:dirt'` | Ingredient to match. |
+| `display` | `{ block: 'minecraft:dirt' }` | Block representation shown for this soil. |
+| `categories` | `['dirt']` | Soil groups that accept the block. |
+| `growthModifier` | `1` | Multiplier applied to the growth rate. |
+| `id` | `'kubejs:soil'` | Recipe ID used to look up or replace this recipe. |
+
 `event.recipes.botanypots.soil(ingredient, display, categories)` sets the soil input, the block to display and the soil categories. `.growthModifier(1)` sets the growth modifier.
 
 ## Example

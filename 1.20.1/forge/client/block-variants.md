@@ -12,6 +12,13 @@ Save this in `kubejs/client_scripts/block-variants.js`. Restart Minecraft.
 
 ## Syntax
 
+`state.variant(selector, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `selector` | `'facing=east'` | Block state properties that select this variant. |
+| `callback` | `variant => { … }` | Configures the model for the selected state variant. |
+
 `state.variant(selector, callback)` configures one state. The east variant rotates the log model around X and Y and locks the texture coordinates.
 
 ## Example

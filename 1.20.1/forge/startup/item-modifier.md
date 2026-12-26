@@ -12,6 +12,16 @@ Save this in `kubejs/startup_scripts/item-modifier.js`. Restart the server.
 
 ## Syntax
 
+`event.create(id).modifyAttribute(attribute, modifierId, amount, operation)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'charm'` | Registry name for the new entry. |
+| `attribute` | `'minecraft:generic.luck'` | Attribute to modify. |
+| `modifierId` | `'kubejs:charm_luck'` | Identifier used to distinguish and remove the modifier. |
+| `amount` | `3` | Modifier magnitude interpreted according to the operation. |
+| `operation` | `'addition'` | How the modifier changes the attribute. |
+
 `.modifyAttribute(attribute, modifierId, amount, operation)` identifies the modifier with a resource ID. The amount here adds three luck.
 
 ## Example

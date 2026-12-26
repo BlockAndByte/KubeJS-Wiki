@@ -20,12 +20,14 @@ Use the same `.group(name)` value on related recipes. The vanilla planks recipes
 
 ## Syntax
 
-`event.shapeless(output, ingredients)`
+`event.shapeless(output, ingredients).group(group).id(id)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `output` | `'4x minecraft:birch_planks'` | The item or stack produced by the recipe. |
 | `ingredients` | `[ '#minecraft:birch_logs' ]` | Required ingredients, in any order. Ingredient actions determine what remains after crafting. |
+| `group` | `'planks'` | Recipe book group for related recipes. |
+| `id` | `id` | Sets the recipe identifier. |
 
 `.group('planks')` — Sets the recipe book group.
 

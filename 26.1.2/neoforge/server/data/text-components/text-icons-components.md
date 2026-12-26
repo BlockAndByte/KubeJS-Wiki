@@ -18,6 +18,10 @@ related:
 
 ## Syntax
 
+`TextIcons.prototypeComponent()`
+
+`TextIcons.patchedComponent()`
+
 Read `.string` on the components returned by `TextIcons.prototypeComponent()`, `TextIcons.patchedComponent()`. The log shows the underlying characters.
 
 ## Example

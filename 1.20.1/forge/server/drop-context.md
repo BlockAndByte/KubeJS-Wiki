@@ -12,7 +12,9 @@ Save this in `kubejs/server_scripts/drop-context.js`. Start the server.
 
 ## Syntax
 
-`event.isRecentlyHit()` reports recent player involvement. This listener logs pig deaths. It does not attack the pig.
+`event.isRecentlyHit()`
+
+Reports recent player involvement. This listener logs pig deaths. It does not attack the pig.
 
 ## Example
 

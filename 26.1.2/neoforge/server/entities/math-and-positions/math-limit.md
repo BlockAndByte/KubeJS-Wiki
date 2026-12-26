@@ -20,9 +20,17 @@ related:
 
 `ServerEvents.loaded(callback)`
 
-Runs when the server finishes loading.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
 
-`KMath.floor(-1.5)`
+`KMath.floor(floor)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `floor` | `-1.5` | Number to round down to an integer. |
+
+Runs when the server finishes loading.
 
 ## Example
 

@@ -14,14 +14,13 @@ Use KubeJS with Curios API on Minecraft 26.1.2 NeoForge.
 
 ## Guides
 
-<span id="related-guides"></span>[Browse all addons](../index.md)
+[Browse all addons](../index.md)
 
 - [Add armor and toughness to a ring](kubecurios-armor.md)
 - [Adjust damage while wearing a ring](kubecurios-damage.md)
 - <span id="assign-and-validate-the-ring-slot"></span>[Assign and validate the ring slot](assign-and-validate-the-ring-slot.md)
 - <span id="change-how-an-equipped-ring-looks"></span>[Change how an equipped ring looks](change-how-an-equipped-ring-looks.md)
 - <span id="check-whether-a-ring-is-equipped"></span>[Check whether a ring is equipped](check-whether-a-ring-is-equipped.md)
-- <span id="combat-filters"></span>[Distinguish damage tags from damage types](kubecurios-filter.md)
 - [Grant resistance when hurt](kubecurios-resistance.md)
 - <span id="handle-equip-and-unequip-callbacks"></span>[Handle equip and unequip callbacks](handle-equip-and-unequip-callbacks.md)
 - [Increase outgoing damage](kubecurios-bonus.md)

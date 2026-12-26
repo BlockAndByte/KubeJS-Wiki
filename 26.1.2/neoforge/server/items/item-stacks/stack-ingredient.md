@@ -20,9 +20,17 @@ related:
 
 `ServerEvents.loaded(callback)`
 
-Runs when the server finishes loading.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
 
-`hoe.asIngredient()`
+`hoe.asIngredient().test(input)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `input` | `hoe` | Candidate value to check against the predicate. |
+
+Runs when the server finishes loading.
 
 ## Example
 

@@ -9,7 +9,6 @@ examples:
 section: Server scripts
 related:
   - core.server.player-message
-  - core.server.player-toast-data
   - core.server.player-toast
   - core.server.text-notice-duration
 ---
@@ -20,14 +19,20 @@ Right-click a green wool with your main hand. Read the result in the server log.
 
 ## Syntax
 
-`player.tell(component)` sends the component to the clicking player.
+`player.tell(component)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `component` | `Text.of('Garden ready')` | Message component to deliver to the player. |
 
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:green_wool'` | Limits the callback to this target. |
+| `target` | `'minecraft:green_wool'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`player.tell(component)` sends the component to the clicking player.
 
 The hand check skips offhand clicks.
 

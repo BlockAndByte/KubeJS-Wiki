@@ -17,11 +17,12 @@ related:
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).tagBoth(tagBoth)`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.tagBoth('kubejs:example_tagboth')`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_tagboth'` | Registry name for the new entry. |
+| `tagBoth` | `'kubejs:example_tagboth'` | Tag shared by the block and its item form. |
 
 ## Example
 

@@ -16,6 +16,19 @@ Compare the same numeric cell using two access styles.
 
 ## Syntax
 
+`CsvIO.parse(text).get(key)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `text` | `'quantity\n34'` | Input string to parse. |
+| `key` | `0` | Selects the entry to read. |
+
+`row.get(key)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `'quantity'` | Selects the entry to read. |
+
 `row.quantity` reads the numeric property. Use `Number(row.get('quantity'))` to convert the map value before strict comparison.
 
 ## Example

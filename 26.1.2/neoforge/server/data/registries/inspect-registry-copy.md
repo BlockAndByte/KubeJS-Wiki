@@ -8,9 +8,7 @@ examples:
   - core.server.inspect-registry-copy.example
 section: Server scripts
 related:
-  - core.server.guide-access-context
   - core.server.reg-tag
-  - core.server.guide-access-registry
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
@@ -19,16 +17,16 @@ Right-click tuff with your main hand and check the server log.
 
 ## Syntax
 
-`r.valueMap` gives a copy in these examples. Remove a key from the copy and check the original registry independently.
-
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:tuff'` | Limits the callback to this target. |
+| `target` | `'minecraft:tuff'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
 `event.hand.name()`
+
+`r.valueMap` gives a copy in these examples. Remove a key from the copy and check the original registry independently.
 
 ## Example
 

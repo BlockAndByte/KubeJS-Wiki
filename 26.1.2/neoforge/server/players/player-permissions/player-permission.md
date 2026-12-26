@@ -18,16 +18,20 @@ Right-click a lime concrete with your main hand. Read the result in the server l
 
 ## Syntax
 
-`player.hasPermission(level)` tests a threshold. The example prints the checks for levels 0 and 2 in that order.
+`player.hasPermission(level)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `level` | `0` | Minimum permission level required for this check to pass. |
 
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:lime_concrete'` | Limits the callback to this target. |
+| `target` | `'minecraft:lime_concrete'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
-`player.hasPermission(0)`
+`player.hasPermission(level)` tests a threshold. The example prints the checks for levels 0 and 2 in that order.
 
 ## Example
 

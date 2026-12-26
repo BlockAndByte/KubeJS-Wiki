@@ -14,6 +14,10 @@ Save this in `kubejs/server_scripts/count-death-returns.js`. Restart Minecraft a
 
 `PlayerEvents.cloned(callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `PlayerEvents.cloned` fires. |
+
 The callback runs on the replacement player. `event.keepData` is true for the non-death clone in this check.
 
 ## Example

@@ -14,6 +14,19 @@ Load this server script before opening the test world.
 
 ## Syntax
 
+`Utils.rollChestLoot(rollChestLoot)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `rollChestLoot` | `'kubejs:chests/produce'` | Chest loot table to roll. |
+
+`Utils.rollChestLoot(id, entity)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:chests/nested'` | Identifies the loot table. |
+| `entity` | `pig` | Entity to use for this operation. |
+
 `Utils.rollChestLoot(id, entity)` returns stacks for a chest table. Omit the entity to roll without one. Run this example alone so other scripts do not redefine `kubejs:produce` or `kubejs:nested`.
 
 ## Example

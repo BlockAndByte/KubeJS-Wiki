@@ -16,6 +16,14 @@ This example replaces the normal drops from an affixed diamond chestplate. Try i
 
 ## Syntax
 
+`event.clearOutputs()`
+
+`event.addOutput(stack)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `Item.of('minecraft:diamond', 2)` | Item stack to use. |
+
 Filter `event.input.id` in `ApothEvents.salvageItem`. Call `event.clearOutputs()` before `event.addOutput(stack)` so the two diamonds replace the usual drops. Run only one chestplate salvage example at a time.
 
 ## Example

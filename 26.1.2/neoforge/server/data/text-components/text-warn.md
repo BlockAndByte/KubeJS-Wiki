@@ -18,6 +18,18 @@ related:
 
 ## Syntax
 
+`Text.info(message)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `message` | `'Ready'` | Text to display. |
+
+`Text.warn(message)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `message` | `'Check'` | Text to display. |
+
 Compare `Text.info(message)` and `Text.warn(message)` by reading the resulting component strings.
 
 ## Example

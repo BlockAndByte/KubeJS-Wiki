@@ -7,20 +7,18 @@ folders:
 examples:
   - core.startup.block-hook-fall.example
 section: Startup scripts
-related:
-  - core.startup.block-hook-fluid
-  - core.startup.block-hook-secondary
-  - core.startup.block-hook-default
-  - core.startup.block-hook-properties
 ---
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).fallenOn(callback)`
 
-`id` — The registry name for the new entry.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_hook_fall'` | Registry name for the new entry. |
+| `callback` | `ctx => { … }` | Handles an entity landing on the block. |
 
 ## Example
 

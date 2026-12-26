@@ -22,14 +22,14 @@ Run this example from player chat. A console command source has no player to rea
 
 ## Syntax
 
-`event.player.undead` checks whether the player counts as undead.
-
 `ServerEvents.basicPublicCommand(command, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `command` | `'garden_status'` | The command name without a leading slash. |
 | `callback` | `event => { … }` | Handles an invocation of the public command. |
+
+`event.player.undead` checks whether the player counts as undead.
 
 The example reads `event.player` from the callback parameter.
 

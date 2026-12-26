@@ -16,6 +16,13 @@ related:
 
 ## Syntax
 
+`Text.of(value).clickOpenUrl(url)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'Details'` | Content of the new text component. |
+| `url` | `'https://kubejs.com/'` | Address opened when the player clicks the text. |
+
 Call `.clickOpenUrl(url)` on a text label. Read `style.clickEvent` to inspect the stored action without activating it.
 
 ## Example

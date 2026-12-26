@@ -16,6 +16,12 @@ Print the recipe ID when an altar ritual finishes.
 
 ## Syntax
 
+`SummoningRituals.complete(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when the ritual completes. |
+
 `SummoningRituals.complete(callback)` runs after completion. Read `event.recipeInfo.recipeId` for the finished recipe.
 
 ## Example

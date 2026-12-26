@@ -17,6 +17,12 @@ Log the bee ID when a hive reports a honey delivery.
 
 ## Syntax
 
+`ProductiveBeesEvents.beeRelease(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ProductiveBeesEvents.beeRelease` fires. |
+
 In `ProductiveBeesEvents.beeRelease`, check `event.honeyDelivered` before logging `event.beeId`.
 
 ## Example

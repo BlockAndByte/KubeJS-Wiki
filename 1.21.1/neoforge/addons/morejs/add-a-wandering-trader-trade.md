@@ -16,6 +16,27 @@ Save this in `kubejs/server_scripts/morejs_add-a-wandering-trader-trade.js`. Res
 
 ## Syntax
 
+`event.addTrade(level, payments, result)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `level` | `1` | Trading level or wandering trader offer pool that receives the new offer. |
+| `payments` | `[TradeItem.of('minecraft:emerald')]` | Items required from the buyer. |
+| `result` | `TradeItem.of('minecraft:bread', 6)` | Item stack received by the buyer. |
+
+`TradeItem.of(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:emerald'` | Stack offered or requested in the trade. |
+
+`TradeItem.of(item, count)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `'minecraft:bread'` | Item or stack to use. |
+| `count` | `6` | Fixed number of items in this trade stack. |
+
 `addTrade(level, payments, result)` adds an offer to the selected list. `TradeItem.of(item, count)` specifies the quantity.
 
 ## Example

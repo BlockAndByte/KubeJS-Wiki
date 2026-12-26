@@ -9,7 +9,6 @@ examples:
 section: Server scripts
 related:
   - core.server.run-code-on-a-tick-interval
-  - core.server.server-task-time
   - core.server.schedule-a-repeating-server-callback
   - core.server.schedule-a-server-callback
 ---
@@ -17,6 +16,13 @@ related:
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`event.server.scheduleInTicks(delay, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `delay` | `2` | Time to wait before running the callback. |
+| `callback` | `task => { … }` | Runs the task after the specified number of game ticks. |
 
 `server.scheduleInTicks(delay, callback)` runs the callback once after two ticks. The callback receives its task handle.
 

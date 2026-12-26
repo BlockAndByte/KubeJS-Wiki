@@ -17,7 +17,12 @@ related:
 
 ## Syntax
 
-`particle.texture(id)` first selects the flame. `particle.textures(ids)` then replaces that selection with the heart texture.
+`particle.texture(id).textures(ids)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:flame'` | Resource identifier of the texture to use. |
+| `ids` | `['minecraft:heart']` | Identifiers of textures used by the model. |
 
 `ClientEvents.generateAssets(stage, callback)`
 
@@ -25,6 +30,8 @@ related:
 | --- | --- | --- |
 | `stage` | `'after_mods'` | Selects the generation stage. |
 | `callback` | `event => { … }` | Runs when `ClientEvents.generateAssets` fires. |
+
+`particle.texture(id)` first selects the flame. `particle.textures(ids)` then replaces that selection with the heart texture.
 
 ## Example
 

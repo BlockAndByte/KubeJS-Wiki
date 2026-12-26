@@ -18,9 +18,17 @@ related:
 
 `ServerEvents.loaded(callback)`
 
-Runs when the server finishes loading.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
 
-`ID.kjsString('garden')`
+`ID.kjsString(kjsString)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `kjsString` | `'garden'` | Path that receives the kubejs namespace when none is supplied. |
+
+Runs when the server finishes loading.
 
 ## Example
 

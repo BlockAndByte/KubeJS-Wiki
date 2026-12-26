@@ -74,7 +74,6 @@
 - [Read an item’s attack modifiers](startup/attack-modifiers.md)
 - [Set an item’s crafting remainder](startup/crafting-remainder.md)
 - [Set an item’s fuel time](startup/fuel-time.md)
-- [Set dropped item lifetime by stack size](startup/coal-lifespan.md)
 - [Set lore on an existing item](startup/item-lore.md)
 - [Set smithing template prompts](startup/smithing-template-text.md)
 - [Set the color of an item bar](startup/bar-color.md)
@@ -127,7 +126,6 @@
 - [Count the original crafting slots](server/recipe-original-grid.md)
 - [Distinguish numbers from numeric strings](server/number-priority.md)
 - [Inspect shaped recipe keys](server/recipe-schema-keys.md)
-- [Limit a numeric recipe component](server/numeric-range.md)
 - [Match items from a populated creative tab](server/creative-ingredient-matching.md)
 - [Name a recipe key’s functions](server/recipe-key-names.md)
 - [Read a recipe character](server/character-recipe-value.md)
@@ -254,7 +252,6 @@
 - [Make an item compostable](server/compost-sticks.md)
 - [Remove a compostable item](server/remove-apple-compost.md)
 - [Remove a furnace fuel](server/remove-coal-fuel.md)
-- [Run a callback after adding a data map entry](server/chain-map-callback.md)
 - [Set a monster room mob weight](server/dungeon-weight.md)
 - [Set a parrot imitation sound](server/parrot-sound.md)
 - [Set a raid hero gift table](server/raid-gift.md)
@@ -350,7 +347,7 @@
 
 ### Scheduling
 
-- [Convert a duration to ticks](server/tick-duration.md)
+- [Convert milliseconds to game ticks](server/tick-duration.md)
 - [Stop a repeating timer](server/repeat-callback.md)
 
 ### Verification tools
@@ -359,10 +356,8 @@
 - [Inspect an item stack in the log](server/print-object.md)
 - [List KubeJS events and script folders](server/dump-events.md)
 - [List the IDs in a registry](server/dump-registry.md)
-- [List the methods on a Java class](server/print-class.md)
 - [Log several values on separate lines](server/log-values.md)
 - [Stop an event listener](server/control-event-listeners.md)
-- [Test a Java callback with a function proxy](server/function-proxy.md)
 
 ### World effects
 

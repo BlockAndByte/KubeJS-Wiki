@@ -18,6 +18,13 @@ related:
 
 ## Syntax
 
+`Text.of(value).insertion(text)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'Item'` | Content of the new text component. |
+| `text` | `'minecraft:diamond'` | Text to display. |
+
 `.insertion(text)` sets the insertion string independently of the visible label.
 
 ## Example

@@ -18,6 +18,13 @@ related:
 
 ## Syntax
 
+`event.create(id).canBeHurtBy(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:item_damage'` | Registry name for the new entry. |
+| `callback` | `(stack, source) => { … }` | Determines whether the supplied damage source can hurt the item. |
+
 `.canBeHurtBy(callback)` passes the stack and damage source. Returning `false` rejects the source.
 
 ## Example

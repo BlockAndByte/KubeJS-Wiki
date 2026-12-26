@@ -16,6 +16,13 @@ Save this in `kubejs/server_scripts/lootjs_dungeon-loot.js`. Restart Minecraft.
 
 ## Syntax
 
+`event.addTableModifier(id).addLoot(item)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:chests/simple_dungeon'` | Identifies the loot table. |
+| `item` | `'minecraft:diamond_hoe'` | Item or stack to use. |
+
 `event.addTableModifier(id)` selects a loot table. Chain `addLoot(item)` to add one stack to the generated loot.
 
 ## Example

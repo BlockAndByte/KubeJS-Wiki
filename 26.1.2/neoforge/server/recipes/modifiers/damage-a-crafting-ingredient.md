@@ -20,15 +20,17 @@ Call `.damageIngredient(slotFilter, amount)` on a crafting recipe to spend durab
 
 ## Syntax
 
-`.damageIngredient(ingredient)` returns the selected tool with durability used.
-
-`event.shaped(output, pattern, key)`
+`event.shaped(output, pattern, key).redstoneCategory().damageIngredient(ingredient).id(id)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `output` | `'minecraft:dispenser'` | The item or stack produced by the recipe. |
-| `pattern` | `[ 'CCC', 'CBC', 'CRC' ]` | Rows from top to bottom. Each space leaves a slot empty. |
+| `pattern` | Array shown in the example | Rows from top to bottom. Each space leaves a slot empty. |
 | `key` | `{ C: 'minecraft:cobblestone', B: 'minecraft:bow', R: 'minecraft:redstone' }` | Maps each letter in the pattern to an ingredient. |
+| `ingredient` | `'minecraft:bow'` | Ingredient that loses durability during crafting. |
+| `id` | `id` | Sets the recipe identifier. |
+
+`.damageIngredient(ingredient)` returns the selected tool with durability used.
 
 ## Example
 

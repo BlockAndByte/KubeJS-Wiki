@@ -8,6 +8,5 @@
 - [Record a player milestone](../applied-kubejs/record-a-player-milestone.md)
 - [Register a charger recipe](../applied-kubejs/register-a-charger-recipe.md)
 - [Remove a charger recipe by output](../applied-kubejs/remove-a-charger-recipe-by-output.md)
-- [Validate a charger definition](../applied-kubejs/validate-a-charger-definition.md)
 - [Validate a charger recipe](../applied-kubejs/validate-a-charger-recipe.md)
 - [Write an Applied KubeJS log message](../applied-kubejs/write-an-applied-kubejs-log-message.md)

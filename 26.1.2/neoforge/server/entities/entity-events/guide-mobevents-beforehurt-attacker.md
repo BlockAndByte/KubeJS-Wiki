@@ -20,14 +20,14 @@ Save this script before starting the world. Watch the server log when a pig take
 
 ## Syntax
 
-Read `event.source.actual` for the responsible entity and `event.source.immediate` for the direct source. Each example logs whether its value is missing.
-
 `EntityEvents.beforeHurt(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:pig'` | Limits the callback to this target. |
+| `target` | `'minecraft:pig'` | Entity type that the listener accepts. |
 | `callback` | `event => { … }` | Runs when `EntityEvents.beforeHurt` fires. |
+
+Read `event.source.actual` for the responsible entity and `event.source.immediate` for the direct source. Each example logs whether its value is missing.
 
 The example reads `event.source` from the callback parameter.
 

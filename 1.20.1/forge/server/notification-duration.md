@@ -14,6 +14,10 @@ Save this in `kubejs/server_scripts/notification-duration.js`. Start the server.
 
 `ServerEvents.loaded(callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
+
 Runs when the server finishes loading.
 
 ## Example

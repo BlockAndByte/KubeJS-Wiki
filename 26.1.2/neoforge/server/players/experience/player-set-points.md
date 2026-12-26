@@ -20,16 +20,16 @@ Use a test player. Each matching click changes experience and the script leaves 
 
 ## Syntax
 
-Assign `player.xp` to replace the player’s current experience with a point total.
-
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:blue_wool'` | Limits the callback to this target. |
+| `target` | `'minecraft:blue_wool'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
 `event.hand.name()`
+
+Assign `player.xp` to replace the player’s current experience with a point total.
 
 ## Example
 

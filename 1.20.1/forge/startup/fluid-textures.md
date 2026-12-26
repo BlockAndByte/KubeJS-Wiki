@@ -12,6 +12,15 @@ Save this in `kubejs/startup_scripts/fluid-textures.js`. Restart the server.
 
 ## Syntax
 
+`event.create(id).stillTexture(id).flowingTexture(id).color(color).translucent()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `create.id` | `'clear'` | Registry name for the new entry. |
+| `stillTexture.id` | `'minecraft:block/water_still'` | Resource identifier of the texture to use. |
+| `flowingTexture.id` | `'minecraft:block/water_flow'` | Resource identifier of the texture to use. |
+| `color` | `0x0000ff` | Colour used for rendering. |
+
 `.stillTexture(id)` sets the stationary texture. Supply the moving texture with `.flowingTexture(id)`.
 
 ## Example

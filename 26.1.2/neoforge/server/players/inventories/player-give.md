@@ -9,9 +9,7 @@ examples:
 section: Server scripts
 related:
   - core.server.inventory-container
-  - core.server.inventory-local-find-first
   - core.server.player-give-hand
-  - core.server.inventory-local-insert-any
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
@@ -20,16 +18,26 @@ Right-click a diamond block with your main hand. Read the result in the server l
 
 ## Syntax
 
-`player.give(stack)` gives the player items without specifying a slot.
+`player.give(stack)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `Item.of('minecraft:diamond_hoe')` | Item stack to use. |
 
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:diamond_block'` | Limits the callback to this target. |
+| `target` | `'minecraft:diamond_block'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
-`player.give(Item.of('minecraft:diamond_hoe'))`
+`Item.of(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:diamond_hoe'` | Item ID or stack used to create the stack. |
+
+`player.give(stack)` gives the player items without specifying a slot.
 
 ## Example
 

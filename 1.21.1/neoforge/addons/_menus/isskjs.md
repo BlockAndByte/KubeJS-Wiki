@@ -1,7 +1,6 @@
 # Iron’s Spells JS
 
 - [Iron’s Spells JS](../isskjs/overview.md)
-- [Add a spell selection option](../isskjs/add-a-spell-selection-option.md)
 - [Check the spell level before casting](../isskjs/check-the-spell-level-before-casting.md)
 - [Check whether a spell is enabled](../isskjs/check-whether-a-spell-is-enabled.md)
 - [Choose focus items for a magic school](../isskjs/choose-focus-items-for-a-magic-school.md)
@@ -10,8 +9,6 @@
 - [Create a spellbook with Fireball](../isskjs/create-a-spellbook-with-fireball.md)
 - [Detect the first increase in mana](../isskjs/mana-gain.md)
 - [Limit mana regeneration](../isskjs/limit-mana-regeneration.md)
-- [List ExtendedWeaponTierEnum options](../isskjs/list-extendedweapontierenum-options.md)
 - [Read spell details on the client](../isskjs/read-spell-details-on-the-client.md)
-- [Read the difference between two mana values](../isskjs/read-the-difference-between-two-mana-values.md)
 - [Reuse a magic sword tier](../isskjs/reuse-a-magic-sword-tier.md)
 - [Tag the caster of a spell](../isskjs/tag-the-caster-of-a-spell.md)

@@ -16,14 +16,13 @@ Requires [RangedJS 1.2.5](https://modrinth.com/mod/rangedjs/version/F9FuRulY).
 
 ## Syntax
 
-`event.create(id, type)`
+`event.create(id, type).maxDamage(durability)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `id` | `'example:oak_bow'` | The registry name for the new entry. |
 | `type` | `'bow'` | Selects the builder type. |
-
-Builder calls in order — `.maxDamage(240)`.
+| `durability` | `240` | Maximum damage the item can take before it breaks. |
 
 ## Example
 

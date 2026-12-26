@@ -20,9 +20,19 @@ related:
 
 `ServerEvents.loaded(callback)`
 
-Runs when the server finishes loading.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
 
-`KMath.v3(1, 2, 3)`
+`KMath.v3(x, y, z)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `x` | `1` | Component of the vector along this axis. |
+| `y` | `2` | Component of the vector along this axis. |
+| `z` | `3` | Component of the vector along this axis. |
+
+Runs when the server finishes loading.
 
 ## Example
 

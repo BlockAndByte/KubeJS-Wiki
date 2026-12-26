@@ -16,6 +16,14 @@ Save this in `kubejs/server_scripts/progressivestages_login-count.js`. Restart M
 
 ## Syntax
 
+`ProgressiveStages.addCounter(player, name, delta)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `player` | `event.player` | Player affected by the operation. |
+| `name` | `'logins'` | Name of the counter to change. |
+| `delta` | `1` | Signed change to the existing counter. |
+
 `ProgressiveStages.addCounter(player, name, delta)` increments a named counter. Read it with `counter(player, name)` or clear it with `resetCounter(player, name)`.
 
 ## Example

@@ -20,6 +20,24 @@ Use a fresh test player with an empty inventory. This overwrites slot 4, capture
 
 ## Syntax
 
+`gui.slot(x, y, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `x` | `0` | X coordinate. |
+| `y` | `0` | Y coordinate. |
+| `callback` | `slot => { … }` | Configures the selected slot and its interaction handlers. |
+
+`gui.slot(x1, y1, x2, y2, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `x1` | `1` | Coordinates of the first corner of the slot. |
+| `y1` | `0` | Coordinates of the first corner of the slot. |
+| `x2` | `2` | Coordinates of the opposite corner of the slot. |
+| `y2` | `0` | Coordinates of the opposite corner of the slot. |
+| `callback` | `slot => { … }` | Configures the selected slot and its interaction handlers. |
+
 `gui.slot(x, y, callback)` addresses a single slot. The five-argument form supplies two corners before the callback.
 
 ## Example

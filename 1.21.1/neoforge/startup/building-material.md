@@ -18,7 +18,7 @@ Save this in `kubejs/startup_scripts/building-material.js`. Restart Minecraft an
 | --- | --- | --- |
 | `event` | `event` | The block registry event. |
 | `id` | `'kubejs:garden'` | The shared prefix for the new block IDs. |
-| `options` | `{ baseBlock: false, blocks: { ... } }` | Omit the base block and disable specific variants. The options argument is optional. |
+| `options` | `{ baseBlock: false, blocks: { door: false, trapdoor: false, button: false } }` | Omit the base block and disable specific variants. The options argument is optional. |
 
 ## Example
 

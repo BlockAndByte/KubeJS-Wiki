@@ -16,6 +16,12 @@ Save this in `kubejs/server_scripts/lootjs_change-the-item-in-a-loot-entry.js`. 
 
 ## Syntax
 
+`entry.setItem(item)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `Items.STICK` | Item or stack to use. |
+
 `setItem(item)` changes the item held by an existing loot entry.
 
 ## Example

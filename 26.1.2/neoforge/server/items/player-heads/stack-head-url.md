@@ -17,6 +17,12 @@ related:
 
 ## Syntax
 
+`Item.playerHeadFromUrl(url)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `url` | `'https://textures.minecraft.net/texture/' + '0'.repeat(64)` | Address of the skin texture. |
+
 `Item.playerHeadFromUrl(url)` receives a Minecraft texture URL. The placeholder identifies no verified skin.
 
 ## Example

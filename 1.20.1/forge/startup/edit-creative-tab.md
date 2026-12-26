@@ -16,8 +16,14 @@ Save this in `kubejs/startup_scripts/edit-creative-tab.js`. Restart the server.
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:tools_and_utilities'` | Limits the callback to this target. |
+| `target` | `'minecraft:tools_and_utilities'` | Creative tab whose entries should change. |
 | `callback` | `event => { … }` | Runs when `StartupEvents.modifyCreativeTab` fires. |
+
+`event.add(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `['minecraft:apple']` | Entry to add to the current collection. |
 
 `event.add(['minecraft:apple'])` Add an apple.
 

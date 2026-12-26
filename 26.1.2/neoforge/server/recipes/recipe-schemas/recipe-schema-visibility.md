@@ -18,6 +18,12 @@ related:
 
 ## Syntax
 
+`ServerEvents.recipes(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.recipes` fires. |
+
 `schema.hidden` reads the schema visibility flag. Recipe viewer visibility is a separate setting.
 
 The example takes the first match for `minecraft:glass` during `ServerEvents.recipes`. It requires that recipe to be present.

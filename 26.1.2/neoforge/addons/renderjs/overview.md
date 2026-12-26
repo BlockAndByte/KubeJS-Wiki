@@ -19,4 +19,3 @@ Use KubeJS on Minecraft 26.1.2 NeoForge.
 - [Pack a GUI color](renderjs-color.md)
 - [Read the camera position](renderjs-camera.md)
 - [Read the scaled window size](renderjs-window.md)
-- [Register a diamond hoe decoration](renderjs-item-decoration.md)

@@ -12,6 +12,14 @@ Save this in `kubejs/startup_scripts/shear-baseline.js`. Restart the server.
 
 ## Syntax
 
+`event.create(id, type).speedBaseline(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'scissors'` | Registry name for the new entry. |
+| `type` | `'shears'` | Selects the builder type. |
+| `value` | `10` | Starting speed before modifiers. |
+
 `.speedBaseline(value)` sets the reference speed. Compare the per-block results below.
 
 ## Example

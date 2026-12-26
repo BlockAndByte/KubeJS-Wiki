@@ -16,6 +16,12 @@ Save this in `kubejs/server_scripts/cobblemon-kubejs_read-a-species-types.js`. R
 
 ## Syntax
 
+`CobblemonJS.species.getTypes(speciesId)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `speciesId` | `'charizard'` | Identifies the species to look up. |
+
 `getTypes(speciesId)` lists the types of one species. `idsByType(typeName)` searches in the other direction.
 
 ## Example

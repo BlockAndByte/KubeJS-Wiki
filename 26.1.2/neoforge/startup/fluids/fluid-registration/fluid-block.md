@@ -17,11 +17,11 @@ related:
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).noBlock()`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.noBlock()`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:fluid_block'` | Registry name for the new entry. |
 
 ## Example
 

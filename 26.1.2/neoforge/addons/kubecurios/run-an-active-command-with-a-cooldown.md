@@ -17,6 +17,16 @@ Add this to `kubejs/startup_scripts/` with the [ring slot configured](assign-and
 
 ## Syntax
 
+`event.create(id, type).slot(slot).onActiveCommand(command, cooldownTicks)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:skill_ring'` | Registry name for the new entry. |
+| `type` | `'kubecurios:curio'` | Selects the builder type. |
+| `slot` | `'ring'` | Slot to which this rule applies. |
+| `command` | `'audit_curio_skill_effect'` | Command to run. |
+| `cooldownTicks` | `40` | Minimum interval between command activations in ticks. |
+
 `.onActiveCommand(command, cooldownTicks)` names the command registered in the server file and sets the activation cooldown. The public command increments the server counter.
 
 ## Examples

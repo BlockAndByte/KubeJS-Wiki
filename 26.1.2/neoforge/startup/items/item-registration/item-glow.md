@@ -18,11 +18,12 @@ related:
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).glow(enabled)`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.glow(true)`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:item_glow'` | Registry name for the new entry. |
+| `enabled` | `true` | Controls whether the item displays a glint. |
 
 ## Example
 

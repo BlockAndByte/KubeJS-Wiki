@@ -16,6 +16,19 @@ Save this in `kubejs/startup_scripts/kubejs-tfc_choose-a-berry-bush-product.js`.
 
 ## Syntax
 
+`bush.withProduct(item)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `'minecraft:sweet_berries'` | Item or stack to use. |
+
+`bush.lifecycle(month, state)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `month` | `'may'` | Month to which this lifecycle state applies. |
+| `state` | `'flowering'` | Growth state used during the selected month. |
+
 Also install the [matching climate script](set-the-climate-for-the-sweet-bush.md) before starting the game. `withProduct(item)` uses an existing item. `lifecycle(month, state)` assigns a seasonal state for one month.
 
 ## Example

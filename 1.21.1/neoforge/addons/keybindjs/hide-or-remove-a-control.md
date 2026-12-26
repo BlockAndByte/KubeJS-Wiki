@@ -16,6 +16,18 @@ Save this in `kubejs/client_scripts/keybindjs_hide-or-remove-a-control.js`. Rest
 
 ## Syntax
 
+`event.addHideKey(name)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `name` | `'key.smoothCamera'` | Name used to identify the entry. |
+
+`event.remove(name)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `name` | `'key.spectatorOutlines'` | Name used to identify the entry. |
+
 `addHideKey(name)` hides a control from the list. `remove(name)` also clears its key assignment. Use the action’s translation key.
 
 ## Example

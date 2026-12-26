@@ -18,6 +18,10 @@ related:
 
 ## Syntax
 
+`line.hasStyle()`
+
+`line.hasSiblings()`
+
 `.hasStyle()` checks formatting. `.hasSiblings()` checks for appended components. Read `.empty` for the empty flag.
 
 ## Example

@@ -16,6 +16,12 @@ Requires [Pufferfish Skills JS 1.3.0](https://www.curseforge.com/minecraft/mc-mo
 
 ## Syntax
 
+`SkillExperience.getExperience(id).isPresent()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'example:missing'` | Identifies the entry. |
+
 `SkillExperience.getExperience(id).isPresent()` checks whether the experience ID resolves without reading a missing value.
 
 ## Example

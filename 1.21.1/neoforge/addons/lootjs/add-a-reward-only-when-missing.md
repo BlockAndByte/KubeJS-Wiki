@@ -16,6 +16,25 @@ Save this in `kubejs/server_scripts/lootjs_add-a-reward-only-when-missing.js`. R
 
 ## Syntax
 
+`event.addTableModifier(table).customAction(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `table` | `'minecraft:chests/simple_dungeon'` | Loot table that receives the modifier. |
+| `callback` | `(context, bucket) => { … }` | Performs the custom action when its conditions are met. |
+
+`bucket.hasItem(filter)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `filter` | `hoe` | Limits which entries the call affects. |
+
+`bucket.addItem(stack)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `Item.of('minecraft:diamond_hoe')` | Item stack to use. |
+
 `customAction(callback)` receives the loot context and a bucket of generated stacks. `hasItem(filter)` checks the current drops before `addItem(stack)` appends a reward.
 
 ## Example

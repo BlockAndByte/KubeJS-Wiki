@@ -18,7 +18,18 @@ Register a mouse button with KeyBindJS and keep the click available to another h
 
 `KeyBindJSEvents.register(callback)`
 
-Runs when `KeyBindJSEvents.register` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `KeyBindJSEvents.register` fires. |
+
+`event.createMouse(name, button, category, consumeClick)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `name` | `'key.audit.actions'` | Name used to identify the mouse binding. |
+| `button` | `5` | Button that triggers the action. |
+| `category` | `'minecraft:movement'` | Category under which the mouse binding appears. |
+| `consumeClick` | `false` | Controls whether the binding consumes the click. |
 
 `event.createMouse('key.audit.actions', 5, 'minecraft:movement', false)` Name, mouse button, category, consume click.
 

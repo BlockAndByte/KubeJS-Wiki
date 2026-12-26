@@ -14,7 +14,15 @@ Save this in `kubejs/server_scripts/loot-drop-self.js`. Start the server.
 
 `ServerEvents.blockLootTables(callback)`
 
-Runs when `ServerEvents.blockLootTables` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.blockLootTables` fires. |
+
+`event.addSimpleBlock(addSimpleBlock)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `addSimpleBlock` | `'minecraft:glass'` | Block that should drop itself. |
 
 `event.addSimpleBlock('minecraft:glass')` Make glass drop its own item.
 

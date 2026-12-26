@@ -16,6 +16,13 @@ Count the primal aspects discovered by the first player.
 
 ## Syntax
 
+`AspectPools.isDiscovered(player, aspectId)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `player` | `event.player` | Player affected by the operation. |
+| `aspectId` | `'thaumaturge:' + name` | Identifies the aspect the operation acts on. |
+
 `AspectPools.isDiscovered(player, aspectId)` checks one ID. The example filters the six primal IDs and counts the matches.
 
 This runs once per script load for the first player whose tick reaches the callback.

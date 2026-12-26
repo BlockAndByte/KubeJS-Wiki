@@ -16,6 +16,20 @@ Save this in `kubejs/client_scripts/ponder-kjs_change-the-items-in-a-ponder-tag.
 
 ## Syntax
 
+`event.add(tag, ingredient)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `tag` | `kit` | Identifies the tag. |
+| `ingredient` | `'minecraft:stone_hoe'` | Ingredient to match. |
+
+`event.remove(tag, ingredient)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `tag` | `kit` | Identifies the tag. |
+| `ingredient` | `'minecraft:iron_hoe'` | Ingredient to match. |
+
 `add(tag, ingredient)` and `remove(tag, ingredient)` take a tag ID and an ingredient. Passing the object from the Ponder index produced an invalid resource location error.
 
 ## Example

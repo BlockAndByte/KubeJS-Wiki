@@ -16,6 +16,25 @@ Save this in `kubejs/startup_scripts/isskjs_configure-a-practice-spell.js`. Rest
 
 ## Syntax
 
+`event.create(id).setSchool(school).setMaxLevel(maxLevel).setMinRarity(minRarity).setCastType(castType).setCastTime(ticks).setCooldownSeconds(seconds).setBaseManaCost(baseManaCost).setManaCostPerLevel(manaCostPerLevel).setBaseSpellPower(baseSpellPower).setSpellPowerPerLevel(spellPowerPerLevel).setAllowLooting(enabled).needsLearning(enabled).canBeCraftedBy(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:practice'` | Registry name for the new entry. |
+| `school` | `'irons_spellbooks:fire'` | Spell school used by the spell. |
+| `maxLevel` | `3` | Highest permitted level. |
+| `minRarity` | `'common'` | Lowest rarity allowed. |
+| `castType` | `'long'` | Casting behavior used when the player casts the spell. |
+| `ticks` | `20` | Time in ticks to finish casting. |
+| `seconds` | `4` | Length of time in seconds. |
+| `baseManaCost` | `10` | Mana required before level adjustments. |
+| `manaCostPerLevel` | `2` | Additional mana required for each level. |
+| `baseSpellPower` | `5` | Spell power before level adjustments. |
+| `spellPowerPerLevel` | `3` | Power added per spell level. |
+| `setAllowLooting.enabled` | `false` | Controls whether the spell is available as loot. |
+| `needsLearning.enabled` | `true` | Controls whether the spell must be learned before use. |
+| `callback` | `player => { … }` | Decides whether the player can craft this spell. |
+
 `setCastTime(ticks)` uses game ticks. `setCooldownSeconds(seconds)` uses seconds. The mana and power settings each have a base and an increase per level.
 
 ## Example

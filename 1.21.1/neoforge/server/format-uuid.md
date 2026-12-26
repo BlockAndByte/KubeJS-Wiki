@@ -14,6 +14,10 @@ Save this in `kubejs/server_scripts/format-uuid.js`. Restart Minecraft and open 
 
 `UUID.toString(id)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `id` | Identifies the entry. |
+
 A UUID object. The example parses a fixed identifier with a hyphen between each group.
 
 ## Example

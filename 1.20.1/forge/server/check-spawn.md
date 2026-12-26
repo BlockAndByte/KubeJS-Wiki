@@ -16,6 +16,11 @@ Load this server script before opening the test world.
 
 `EntityEvents.checkSpawn(target, callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:pig'` | Entity type that the listener accepts. |
+| `callback` | `event => { … }` | Runs when `EntityEvents.checkSpawn` fires. |
+
 The target selects pigs. The script starts in `pass` mode. The `cancel` and `success` branches describe separate checks. Only one mode runs at a time.
 
 ## Example

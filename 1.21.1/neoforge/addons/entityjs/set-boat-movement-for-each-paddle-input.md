@@ -16,6 +16,17 @@ Save this in `kubejs/startup_scripts/entityjs_set-boat-movement-for-each-paddle-
 
 ## Syntax
 
+`event.create(id, type).forwardBoatSpeed(callback).backwardsBoatSpeed(callback).turningBoatSpeed(callback).getDropItem(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:canal_boat'` | Registry name for the new entry. |
+| `type` | `'minecraft:boat'` | Selects the builder type. |
+| `forwardBoatSpeed.callback` | `boat => { … }` | Determines forward movement speed for the boat. |
+| `backwardsBoatSpeed.callback` | `boat => { … }` | Determines reverse movement speed for the boat. |
+| `turningBoatSpeed.callback` | `boat => { … }` | Determines how quickly the boat turns. |
+| `getDropItem.callback` | `boat => { … }` | Selects the item the entity drops. |
+
 `forwardBoatSpeed`, `backwardsBoatSpeed` and `turningBoatSpeed` each accept a function of the boat. Provide a positive magnitude for reverse movement.
 
 ## Example

@@ -18,9 +18,17 @@ Load this client script before joining the test world.
 
 `ClientEvents.tick(callback)`
 
-Runs on each client tick.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ClientEvents.tick` fires. |
 
-`Client.player.connection.sendCommand('kjs export')`
+`Client.player.connection.sendCommand(command)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `command` | `'kjs export'` | Command to run. |
+
+Runs on each client tick.
 
 ## Example
 

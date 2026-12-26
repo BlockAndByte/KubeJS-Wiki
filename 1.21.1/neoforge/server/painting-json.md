@@ -16,8 +16,8 @@ Save this in `kubejs/server_scripts/painting-json.js`. Restart Minecraft and ope
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `id` | `garden` | Name of the new painting variant. |
-| `data` | `{ width, height, asset_id }` | Dimensions in blocks and the artwork ID. |
+| `id` | `'garden'` | Name of the new painting variant. |
+| `data` | `{ width: 2, height: 1, asset_id: 'minecraft:pool' }` | Dimensions in blocks and the artwork ID. |
 
 ## Example
 

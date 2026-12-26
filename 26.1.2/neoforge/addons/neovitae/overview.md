@@ -17,6 +17,5 @@ Use KubeJS with Neo Vitae on Minecraft 26.1.2 NeoForge.
 ## Guides
 
 - [Check one Magician orb against two minimum tiers](neovitae-minimum.md)
-- [Compare listed orbs with stacks that pass the tier check](neovitae-orb-tier.md)
 - [Compare two blood orbs at tier two](neovitae-orb.md)
 - [Inspect an alchemy table recipe](neovitae-alchemy-input.md)

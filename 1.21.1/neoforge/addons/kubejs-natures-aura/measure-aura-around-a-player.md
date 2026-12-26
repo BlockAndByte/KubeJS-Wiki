@@ -16,6 +16,14 @@ Save this in `kubejs/server_scripts/kubejs-natures-aura_measure-aura-around-a-pl
 
 ## Syntax
 
+`AuraChunk.getAuraInArea(level, position, radius)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `level` | `event.level` | World where the operation takes place. |
+| `position` | `event.player.blockPosition()` | Block position in the level. |
+| `radius` | `16` | Radius around the supplied position to sample for aura. |
+
 `getAuraInArea(level, position, radius)` reads the area around a block position. `getSpotAmountInArea` counts the spots in that area.
 
 ## Example

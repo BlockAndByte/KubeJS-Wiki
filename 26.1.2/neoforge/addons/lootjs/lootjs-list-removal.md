@@ -16,6 +16,10 @@ Keep two entries from a group of three and add them to the bonus chest.
 
 ## Syntax
 
+`cursor.next()`
+
+`cursor.remove()`
+
 Call `cursor.next()` to reach the target, then `cursor.remove()` to remove that entry. Two calls to `next` select the gold ingot.
 
 ## Example

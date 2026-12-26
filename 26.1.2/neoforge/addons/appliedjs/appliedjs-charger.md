@@ -16,6 +16,14 @@ Charge a book to make the AE2 guide.
 
 ## Syntax
 
+`event.recipes.ae2.charger(result, input).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `result` | `'ae2:guide'` | Item or stack produced by the recipe. |
+| `input` | `'minecraft:book'` | Ingredient to process. |
+| `id` | `'kubejs:example_charger'` | Recipe ID used to look up or replace this recipe. |
+
 `event.recipes.ae2.charger(result, input)` takes the guide first and the book second.
 
 ## Example

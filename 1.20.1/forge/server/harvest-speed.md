@@ -18,6 +18,20 @@ The script replaces the Overworld block at (0, 80, 0) with stone. Reserve this p
 
 ## Syntax
 
+`pick.getHarvestSpeed()`
+
+`pick.getHarvestSpeed(block)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `block` | `stone` | Block to use. |
+
+`s.getHarvestSpeed(block)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `block` | `stone` | Block to use. |
+
 `pick.getHarvestSpeed(block)` checks the tool against a block at a specific position.
 
 ## Example

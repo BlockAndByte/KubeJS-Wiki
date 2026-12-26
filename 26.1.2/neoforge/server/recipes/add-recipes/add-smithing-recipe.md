@@ -20,7 +20,7 @@ Use `event.smithing` with the vanilla netherite hoe upgrade. The script removes 
 
 ## Syntax
 
-`event.smithing(output, template, base, addition)`
+`event.smithing(output, template, base, addition).id(id)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
@@ -28,6 +28,7 @@ Use `event.smithing` with the vanilla netherite hoe upgrade. The script removes 
 | `template` | `'minecraft:netherite_upgrade_smithing_template'` | The smithing template. |
 | `base` | `'minecraft:diamond_hoe'` | The item to upgrade. |
 | `addition` | `'#minecraft:netherite_tool_materials'` | The material used for the upgrade. |
+| `id` | `id` | Sets the recipe identifier. |
 
 `.id(id)` — Sets the recipe ID.
 

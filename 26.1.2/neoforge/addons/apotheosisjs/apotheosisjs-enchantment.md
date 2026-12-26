@@ -16,6 +16,13 @@ Look up Sharpness with Apothic Enchanting installed.
 
 ## Syntax
 
+`ApothEnchant.getEnchantmentInfo(level, enchantmentId)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `level` | `event.player.level` | World where the operation takes place. |
+| `enchantmentId` | `'minecraft:sharpness'` | Enchantment whose properties should be returned. |
+
 `ApothEnchant.getEnchantmentInfo(level, enchantmentId)` returns the configured settings. Read the `maxLevel` entry for Sharpness.
 
 ## Example

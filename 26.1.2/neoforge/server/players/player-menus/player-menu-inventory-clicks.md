@@ -10,7 +10,6 @@ section: Server scripts
 related:
   - core.server.player-menu-dismiss
   - core.server.player-menu-slot
-  - core.server.player-menu-slots
   - core.server.player-menu-double-clicked
 ---
 
@@ -20,14 +19,14 @@ Run this example on its own. Right-click lime concrete with your main hand. Clic
 
 ## Syntax
 
-`menu.inventoryClicked` receives player inventory clicks when `menu.playerSlots` is enabled. Use the inventory index for lookups.
-
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:lime_concrete'` | Limits the callback to this target. |
+| `target` | `'minecraft:lime_concrete'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`menu.inventoryClicked` receives player inventory clicks when `menu.playerSlots` is enabled. Use the inventory index for lookups.
 
 The example reads `event.hand` from the callback parameter.
 

@@ -18,6 +18,12 @@ related:
 
 ## Syntax
 
+`ID.isKey(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `ID.mc('diamond_hoe')` | Value to check with `isKey`. |
+
 `ID.isKey(value)` checks the input type. To check a string’s syntax, use [ID.isValidKey](util-id-valid.md).
 
 ## Example

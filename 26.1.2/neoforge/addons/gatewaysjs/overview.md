@@ -22,7 +22,6 @@ For these examples, use KubeJS with Gateways to Eternity on Minecraft 26.1.2 Neo
 - [Log gateway completion](gateways-hook-completed.md)
 - [Look up a gateway pearl](gateways-pearl.md)
 - [Prepare a list of gateway rewards](gateways-stack-list.md)
-- [Prepare a wave reward from JSON](gateways-wave-json.md)
 - [Register a gateway with Apotheosis invaders](gateways-patrol.md)
 - [Register a tiered gateway](gateways-tier.md)
 - [Reward the first gateway wave](gateways-hook-waveended.md)

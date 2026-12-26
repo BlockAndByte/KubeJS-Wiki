@@ -54,7 +54,7 @@ Choose an addon for its verified examples.
 - [Check AE2 and KubeJS availability](applied-kubejs/checks.md)
 - [Find a network after chunk loading](applied-kubejs/discover-grid.md)
 - [Read the amount in ME storage](applied-kubejs/storage-snapshot.md)
-- [Select an inscriber overload](applied-kubejs/inscriber-arguments.md)
+- [Create an inscriber recipe without a bottom ingredient](applied-kubejs/inscriber-arguments.md)
 
 </details>
 
@@ -84,14 +84,6 @@ Choose an addon for its verified examples.
 
 </details>
 
-<details class="addon-group" id="buddycardsjs" markdown="1">
-<summary>BuddycardsJS<span>Content folders</span></summary>
-
-- [BuddycardsJS](buddycardsjs/overview.md)
-- [Look up Buddycards folders](buddycardsjs/folders.md)
-
-</details>
-
 <details class="addon-group" id="capejs" markdown="1">
 <summary>CapeJS<span>Cape resources</span></summary>
 
@@ -105,17 +97,6 @@ Choose an addon for its verified examples.
 
 - [ChatJS](chatjs/overview.md)
 - [Read the AI provider name](chatjs/provider.md)
-
-</details>
-
-<details class="addon-group" id="classjs" markdown="1">
-<summary>ClassJS<span>Class creation</span></summary>
-
-- [ClassJS](classjs/overview.md)
-- [Create a type variable builder](classjs/type-variable.md)
-- [Decode a Java field descriptor](classjs/field-descriptor.md)
-- [Define a class at startup](classjs/class.md)
-- [Read the Java class of an item stack](classjs/stack-name.md)
 
 </details>
 
@@ -201,19 +182,6 @@ Choose an addon for its verified examples.
 
 </details>
 
-<details class="addon-group" id="eventjs" markdown="1">
-<summary>EventJS<span>Forge events</span></summary>
-
-- [EventJS](eventjs/overview.md)
-- [Listen for entity capability attachment](eventjs/capability.md)
-- [Name pigs when they enter a level](eventjs/join.md)
-- [Select the bus for capability attachment](eventjs/genericbus.md)
-- [Select the Forge bus for a join listener](eventjs/bus.md)
-- [Set a priority for an entity join listener](eventjs/priority.md)
-- [Set a priority for capability attachment](eventjs/genericpriority.md)
-
-</details>
-
 <details class="addon-group" id="filesjs" markdown="1">
 <summary>FilesJS<span>Text files</span></summary>
 
@@ -232,7 +200,7 @@ Choose an addon for its verified examples.
 <summary>Forbidden Arcanus JS<span>Clibano recipes</span></summary>
 
 - [Forbidden Arcanus JS](forbidden-arcanus-js/overview.md)
-- [Inspect a Clibano recipe](forbidden-arcanus-js/clibano.md)
+- [Find a Clibano recipe by ID](forbidden-arcanus-js/clibano.md)
 
 </details>
 
@@ -300,14 +268,6 @@ Choose an addon for its verified examples.
 
 - [KeyboardJS](keyboardjs/overview.md)
 - [Read the state of F8](keyboardjs/state.md)
-
-</details>
-
-<details class="addon-group" id="kjsgen" markdown="1">
-<summary>KubeJS Generator<span>Recipe editor</span></summary>
-
-- [KubeJS Generator](kjsgen/overview.md)
-- [Open the vanilla recipe editor](kjsgen/editor.md)
 
 </details>
 
@@ -485,14 +445,6 @@ Choose an addon for its verified examples.
 
 </details>
 
-<details class="addon-group" id="kubejs-figura" markdown="1">
-<summary>KubeJS Figura<span>Avatar status</span></summary>
-
-- [KubeJS Figura](kubejs-figura/overview.md)
-- [Check the local avatar](kubejs-figura/avatar.md)
-
-</details>
-
 <details class="addon-group" id="kubejs-goety" markdown="1">
 <summary>KubeJS Goety<span>Research scrolls</span></summary>
 
@@ -506,14 +458,6 @@ Choose an addon for its verified examples.
 
 - [KubeJS GT Dynamic Render](kubejs-gt-dynamic-render/overview.md)
 - [Detect model registration](kubejs-gt-dynamic-render/models.md)
-
-</details>
-
-<details class="addon-group" id="kubejs-gui" markdown="1">
-<summary>KubeJS GUI Overhauled<span>Local editor service</span></summary>
-
-- [KubeJS GUI Overhauled](kubejs-gui/overview.md)
-- [Start the local editor service](kubejs-gui/service.md)
 
 </details>
 
@@ -540,14 +484,6 @@ Choose an addon for its verified examples.
 - [Register a harvest sickle](kubejs-kaleidoscope/harvest-sickle.md)
 - [Register a kitchen knife](kubejs-kaleidoscope/chef-knife.md)
 - [Register a kitchen shovel](kubejs-kaleidoscope/kitchen-spatula.md)
-
-</details>
-
-<details class="addon-group" id="kubejs-lab" markdown="1">
-<summary>KubeJS Lab<span>Editor availability</span></summary>
-
-- [KubeJS Lab](kubejs-lab/overview.md)
-- [Check a player’s editor connection](kubejs-lab/connection.md)
 
 </details>
 
@@ -580,7 +516,6 @@ Choose an addon for its verified examples.
 
 - [KubeJS + CC Tweaked](kubejs-pluscc-tweaked/overview.md)
 - [Detect peripheral registration](kubejs-pluscc-tweaked/peripheral.md)
-- [Pack multiple return values](kubejs-pluscc-tweaked/pair.md)
 
 </details>
 
@@ -816,7 +751,6 @@ Choose an addon for its verified examples.
 
 - [OriginJS](originjs/overview.md)
 - [Choose a side for power callbacks](originjs/power-callbacks.md)
-- [Inspect OriginJS action registries](originjs/actions.md)
 
 </details>
 
@@ -835,14 +769,6 @@ Choose an addon for its verified examples.
 
 - [PonderJS](ponder-kjs/overview.md)
 - [Detect Ponder scene registration](ponder-kjs/scenes.md)
-
-</details>
-
-<details class="addon-group" id="pops" markdown="1">
-<summary>Pop<span>Screen messages</span></summary>
-
-- [Pop](pops/overview.md)
-- [Build a positioned message](pops/message.md)
 
 </details>
 
@@ -943,14 +869,6 @@ Choose an addon for its verified examples.
 
 - [SlashBlade JS](slashblade-js/overview.md)
 - [Detect combo state registration](slashblade-js/combo.md)
-
-</details>
-
-<details class="addon-group" id="startres" markdown="1">
-<summary>Startres<span>Camera controls</span></summary>
-
-- [Startres](startres/overview.md)
-- [Switch the player camera](startres/camera.md)
 
 </details>
 

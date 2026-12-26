@@ -14,7 +14,9 @@ Save this in `kubejs/server_scripts/loot-bonus-rolls.js`. Start the server.
 
 `ServerEvents.genericLootTables(callback)`
 
-Runs when `ServerEvents.genericLootTables` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.genericLootTables` fires. |
 
 ## Example
 

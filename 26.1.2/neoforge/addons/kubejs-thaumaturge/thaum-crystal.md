@@ -16,6 +16,19 @@ Check the count and aspect of a crystal stack.
 
 ## Syntax
 
+`Essentia.crystal(aspectId, count)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `aspectId` | `'thaumaturge:ignis'` | Identifies the aspect the operation acts on. |
+| `count` | `7` | Number of entries or units. |
+
+`Essentia.crystalAspect(stack)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `crystals` | Item stack to use. |
+
 `Essentia.crystal(aspectId, count)` builds the stack. `Essentia.crystalAspect(stack)` reads its aspect.
 
 ## Example

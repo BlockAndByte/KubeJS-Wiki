@@ -16,6 +16,14 @@ Save this in `kubejs/startup_scripts/entityjs_select-an-animal-s-food.js`. Resta
 
 ## Syntax
 
+`event.create(id, type).isFood(ingredient).noEggItem()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:orchard_animal'` | Registry name for the new entry. |
+| `type` | `'entityjs:animal'` | Selects the builder type. |
+| `ingredient` | `Ingredient.of('minecraft:apple')` | Ingredient to match. |
+
 `isFood(ingredient)` sets the food rule. `noEggItem()` skips creating the spawn egg.
 
 ## Example

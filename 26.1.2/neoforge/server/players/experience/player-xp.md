@@ -20,16 +20,16 @@ Right-click an emerald block with your main hand. Read the result in the server 
 
 ## Syntax
 
-Read `player.xp` for points and `player.xpLevel` for levels.
-
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:emerald_block'` | Limits the callback to this target. |
+| `target` | `'minecraft:emerald_block'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
 `event.hand.name()`
+
+Read `player.xp` for points and `player.xpLevel` for levels.
 
 ## Example
 

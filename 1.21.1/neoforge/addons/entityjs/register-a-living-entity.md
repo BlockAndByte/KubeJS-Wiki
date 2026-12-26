@@ -16,6 +16,31 @@ Save this in `kubejs/startup_scripts/entityjs_register-a-living-entity.js`. Rest
 
 ## Syntax
 
+`event.create(id, type).sized(width, height).mobCategory(mobCategory).fireImmune(enabled).clientTrackingRange(clientTrackingRange).updateInterval(updateInterval).saves(enabled).setSummonable(enabled).isPushable(enabled).setMaxFallDistance(callback).canSpawnFarFromPlayer(enabled).isAttackable(callback).canBreatheUnderwater(enabled).isSensitiveToWater(callback).isAffectedByPotions(callback).canFreeze(callback).isSleeping(callback).onAddedToWorld(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:test_living'` | Registry name for the new entry. |
+| `type` | `'entityjs:living'` | Selects the builder type. |
+| `width` | `1.25` | Width of the hitbox in blocks. |
+| `height` | `1.75` | Height of the hitbox in blocks. |
+| `mobCategory` | `'creature'` | Selects the entity’s spawning category. |
+| `fireImmune.enabled` | `true` | Controls immunity to fire damage. |
+| `clientTrackingRange` | `7` | Sets how far away clients track the entity. |
+| `updateInterval` | `5` | Sets the interval between tracking updates. |
+| `saves.enabled` | `false` | Controls whether the entity is saved with the world. |
+| `setSummonable.enabled` | `true` | Allows the entity to be summoned by command. |
+| `isPushable.enabled` | `false` | Controls whether other entities can push it. |
+| `setMaxFallDistance.callback` | `entity => { … }` | Returns the maximum fall distance for this entity. |
+| `canSpawnFarFromPlayer.enabled` | `true` | Allows spawning far from a player. |
+| `isAttackable.callback` | `entity => { … }` | Determines whether the entity can be attacked. |
+| `canBreatheUnderwater.enabled` | `true` | Controls whether this entity can breathe underwater. |
+| `isSensitiveToWater.callback` | `entity => { … }` | Determines whether water harms the entity. |
+| `isAffectedByPotions.callback` | `entity => { … }` | Determines whether potions can affect the entity. |
+| `canFreeze.callback` | `entity => { … }` | Determines whether the entity can freeze. |
+| `isSleeping.callback` | `entity => { … }` | Reports whether the entity is sleeping. |
+| `onAddedToWorld.callback` | `entity => { … }` | Runs when the entity enters a level. |
+
 `sized(width, height)` sets the hitbox in blocks. `onAddedToWorld(callback)` runs when the entity joins a level.
 
 ## Example

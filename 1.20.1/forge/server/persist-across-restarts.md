@@ -18,9 +18,13 @@ This is the readback half of the check. It assumes the Nether is available and r
 
 `ServerEvents.tick(callback)`
 
-Runs on each server tick.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.tick` fires. |
 
 `s.overworld()`
+
+Runs on each server tick.
 
 ## Example
 

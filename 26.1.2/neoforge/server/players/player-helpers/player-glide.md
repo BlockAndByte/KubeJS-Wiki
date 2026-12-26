@@ -20,16 +20,16 @@ Right-click a lime wool with your main hand. Read the result in the server log.
 
 ## Syntax
 
-Call `player.boostElytraFlight()` while standing on the ground. The first log value reports gliding and the second checks whether velocity stayed the same.
+`player.boostElytraFlight()`
 
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:lime_wool'` | Limits the callback to this target. |
+| `target` | `'minecraft:lime_wool'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
-`player.boostElytraFlight()`
+Call `player.boostElytraFlight()` while standing on the ground. The first log value reports gliding and the second checks whether velocity stayed the same.
 
 ## Example
 

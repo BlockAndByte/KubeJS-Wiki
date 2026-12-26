@@ -14,6 +14,14 @@ section: Addons
 
 ## Syntax
 
+`event.addTableModifier(table).modifyLoot(filter, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `table` | `'minecraft:chests/simple_dungeon'` | Loot table that receives the modifier. |
+| `filter` | `'minecraft:charcoal'` | Limits which entries the call affects. |
+| `callback` | `stack => { … }` | Changes the generated loot before it is returned. |
+
 `.modifyLoot(filter, callback)` passes each matching stack to the callback. It can only change charcoal already present in the roll. See [Replace rolled loot](remove-or-replace-rolled-loot.md) for the coal replacement.
 
 ## Example

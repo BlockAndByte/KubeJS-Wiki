@@ -12,6 +12,13 @@ Save this in `kubejs/client_scripts/add-tooltip.js`. Restart Minecraft.
 
 ## Syntax
 
+`event.add(item, text)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `'minecraft:stick'` | Item or stack to use. |
+| `text` | `'Tooltip check'` | Text to display. |
+
 `event.add(item, text)` supplies a fixed tooltip line for one item.
 
 ## Example

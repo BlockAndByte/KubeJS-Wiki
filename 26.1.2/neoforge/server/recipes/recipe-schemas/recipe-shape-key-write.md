@@ -11,12 +11,17 @@ related:
   - core.server.recipe-shape-functions
   - core.server.recipe-schema-visibility
   - core.server.recipe-shape-key-excluded
-  - core.server.recipe-shape-unique-id
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`ServerEvents.recipes(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.recipes` fires. |
 
 `key.alwaysWrite` reads the flag for always writing this field. A false flag alone does not establish which fields a particular recipe will serialize.
 

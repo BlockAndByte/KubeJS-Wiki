@@ -16,6 +16,15 @@ Save this in `kubejs/startup_scripts/toolsjs_dusting-brush.js`. Restart Minecraf
 
 ## Syntax
 
+`event.create(id, type).displayName(text).maxDamage(points)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:dusting_brush'` | Registry name for the new entry. |
+| `type` | `'brush'` | Selects the builder type. |
+| `text` | `'Dusting Brush'` | Name shown in game for the registered entry. |
+| `points` | `120` | Maximum durability before the item breaks. |
+
 `create(id, type)` selects the brush builder. Set its durability with `maxDamage(points)`. Supply an item texture in your resource pack.
 
 ## Example

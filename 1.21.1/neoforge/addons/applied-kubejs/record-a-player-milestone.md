@@ -16,6 +16,14 @@ Save this in `kubejs/server_scripts/applied-kubejs_record-a-player-milestone.js`
 
 ## Syntax
 
+`AE2Progression.grantMilestone(player, id, detail)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `player` | `event.player` | Player affected by the operation. |
+| `id` | `'example:first_login'` | Identifies the advancement or milestone. |
+| `detail` | `'Joined the world'` | Extra information associated with the milestone. |
+
 `grantMilestone(player, id, detail)` records a milestone. `hasMilestone(player, id)` checks for it.
 
 ## Example

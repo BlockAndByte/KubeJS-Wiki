@@ -18,14 +18,37 @@ related:
 
 ## Syntax
 
-`.age(maxAge, callback)` starts counting at zero. `shape(age, minX, minY, minZ, maxX, maxY, maxZ)` assigns an outline to a specific stage. Bone meal and random ticks use separate callbacks.
-
 `StartupEvents.registry(registry, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `registry` | `'block'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
+
+`event.create(id, type).age(maxAge, callback).bonemeal(callback).growTick(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:probe_growth'` | Registry name for the new entry. |
+| `type` | `'crop'` | Selects the builder type. |
+| `maxAge` | `5` | Highest growth stage to register for the crop. |
+| `age.callback` | `builder => { … }` | Defines the shape of the crop at each growth stage. |
+| `bonemeal.callback` | `ctx => { … }` | Handles the application of bone meal to the crop. |
+| `growTick.callback` | `ctx => { … }` | Handles a growth tick for the crop. |
+
+`builder.shape(age, minX, minY, minZ, maxX, maxY, maxZ)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `age` | `0` | Growth stage of the crop. |
+| `minX` | `0` | Lower bound on the X axis. |
+| `minY` | `0` | Lower bound on the Y axis. |
+| `minZ` | `0` | Lower bound on the Z axis. |
+| `maxX` | `16` | Upper bound on the X axis. |
+| `maxY` | `4` | Upper bound on the Y axis. |
+| `maxZ` | `16` | Upper bound on the Z axis. |
+
+`.age(maxAge, callback)` starts counting at zero. `shape(age, minX, minY, minZ, maxX, maxY, maxZ)` assigns an outline to a specific stage. Bone meal and random ticks use separate callbacks.
 
 ## Example
 

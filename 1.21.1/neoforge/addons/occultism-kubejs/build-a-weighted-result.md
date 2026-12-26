@@ -16,6 +16,14 @@ Save this in `kubejs/server_scripts/occultism-kubejs_build-a-weighted-result.js`
 
 ## Syntax
 
+`WeightedRecipeResult.of(item, count, weight)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `diamond` | Item or stack to use. |
+| `count` | `2` | Number of units in the resulting stack or ingredient. |
+| `weight` | `7` | Relative weight when choosing among entries. |
+
 `of(item, count, weight)` sets the number of items and the relative weight. The two-argument form changes only the count.
 
 ## Example

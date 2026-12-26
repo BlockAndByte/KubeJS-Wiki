@@ -16,6 +16,14 @@ Check how the gate handles an explicit false flag.
 
 ## Syntax
 
+`Thaumaturge.gate(entryId, stage, negate)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `entryId` | `'thaumaturge:alumentum'` | Research entry that controls access. |
+| `stage` | `0` | Required progress within the named research entry. |
+| `negate` | `false` | Reverses the result of the research check. |
+
 `Thaumaturge.gate(entryId, stage, negate)` keeps stage zero. A false third argument leaves the condition positive.
 
 ## Example

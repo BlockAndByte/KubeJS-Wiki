@@ -16,6 +16,12 @@ Save this in `kubejs/startup_scripts/entityjs_let-pigs-breathe-underwater.js`. R
 
 ## Syntax
 
+`pig.canBreatheUnderwater(enabled)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `enabled` | `true` | Controls whether this entity can breathe underwater. |
+
 `canBreatheUnderwater(enabled)` sets the breathing flag for a living entity type.
 
 ## Example

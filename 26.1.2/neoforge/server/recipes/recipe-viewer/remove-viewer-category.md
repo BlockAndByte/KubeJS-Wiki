@@ -20,7 +20,15 @@ related:
 
 `RecipeViewerEvents.removeCategories(callback)`
 
-Runs when `RecipeViewerEvents.removeCategories` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `RecipeViewerEvents.removeCategories` fires. |
+
+`event.remove(filter)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `filter` | `['minecraft:smelting']` | Limits which entries the call affects. |
 
 `event.remove(['minecraft:smelting'])` Handle RecipeViewerEvents.removeCategories with the callback below.
 

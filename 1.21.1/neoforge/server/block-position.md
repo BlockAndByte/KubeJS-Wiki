@@ -12,7 +12,11 @@ Save this in `kubejs/server_scripts/block-position.js`. Restart Minecraft and op
 
 ## Syntax
 
-`level.getBlock(position)`
+`event.player.level.getBlock(position)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `position` | `pos` | Position at which to read the block. |
 
 The example uses the block position one block below the player.
 
@@ -49,4 +53,4 @@ Use `level.getBlock(x, y, z)` to look up a block with three coordinates, or `lev
 
 ## Issues
 
-> In build 381, passing the barrel block entity itself to `level.getBlock` produced an ambiguous Java method error. Passing its `blockPos` property succeeded. You can also select the overload explicitly with `level['getBlock(net.minecraft.world.level.block.entity.BlockEntity)'](blockEntity)`.
+> On build 381, passing the barrel block entity to `level.getBlock` produced an ambiguous method error. Passing its `blockPos` property succeeded.

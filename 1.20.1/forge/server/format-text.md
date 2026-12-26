@@ -14,6 +14,22 @@ Load this server script before opening the test world.
 
 ## Syntax
 
+`Text.literal(name).bold().italic().underlined().strikethrough().obfuscated()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `name` | `'Hello'` | Name used to identify the entry. |
+
+`msg.bold(enabled).italic(enabled).underlined(enabled).strikethrough(enabled).obfuscated(enabled)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `bold.enabled` | `false` | Enables or disables bold lettering. |
+| `italic.enabled` | `false` | Enables or disables italic lettering. |
+| `underlined.enabled` | `false` | Controls the line beneath the text. |
+| `strikethrough.enabled` | `false` | Controls the line through the text. |
+| `obfuscated.enabled` | `false` | Controls whether the characters appear scrambled. |
+
 `component.bold(false)` turns bold off. Omit the argument to enable it.
 
 ## Example

@@ -16,6 +16,10 @@ Load this client script before joining the test world.
 
 `ClientEvents.paintScreen(callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ClientEvents.paintScreen` fires. |
+
 Read the scaled width and height during a HUD frame between ticks 35 and 80.
 
 ## Example

@@ -12,6 +12,21 @@ Save this in `kubejs/startup_scripts/spawn-string.js`. Restart the server.
 
 ## Syntax
 
+`event.addSpawn(biome, category, entry)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `biome` | `'minecraft:forest'` | Biome whose spawn list receives the new entry. |
+| `category` | `'creature'` | Spawn group in which to register the entity. |
+| `entry` | `'minecraft:mooshroom*(2-4):37'` | Spawn rule to append to that biome. |
+
+`event.addSpawn(category, entity)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `category` | `'creature'` | Spawn group in which to register the entity. |
+| `entity` | `'minecraft:pig*(1-2):11'` | Entity type affected by the spawn rule. |
+
 `event.addSpawn(biome, category, entry)` accepts the mob ID, minimum and maximum group sizes and weight in the last string. The two-argument call omits the biome.
 
 ## Example

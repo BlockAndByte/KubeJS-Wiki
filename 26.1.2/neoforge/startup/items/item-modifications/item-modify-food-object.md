@@ -18,14 +18,14 @@ related:
 
 ## Syntax
 
-Assign `item.food` an object with nutrition, saturation points and the full-hunger flag. Here `saturation: 3` means three points.
-
 `event.modify(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `target` | `'minecraft:sweet_berries'` | Selects the entries to modify. |
 | `callback` | `item => { … }` | Receives the selected entry so its properties can be changed. |
+
+Assign `item.food` an object with nutrition, saturation points and the full-hunger flag. Here `saturation: 3` means three points.
 
 ## Example
 

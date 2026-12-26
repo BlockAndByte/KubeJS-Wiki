@@ -10,13 +10,38 @@ section: Server scripts
 related:
   - core.server.ingredient-json
   - core.server.ingredient-stacks
-  - core.server.ingredient-json-string
   - core.server.ingredient-sugar
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`SizedIngredient.ofTag(tag, count)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `tag` | `'minecraft:planks'` | Identifies the tag. |
+| `count` | `2` | Number of items selected from the tag. |
+
+`SizedIngredient.of(item, count)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `Ingredient.of('minecraft:stick')` | Item or stack to use. |
+| `count` | `2` | Number of units in the resulting stack or ingredient. |
+
+`Ingredient.of(existing)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `existing` | `'minecraft:stick'` | Existing value used as the conversion source. |
+
+`SizedIngredient.of(existing)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `existing` | `other` | Existing value used as the conversion source. |
 
 `SizedIngredient.ofTag(tag, count)` takes the tag ID without `#` and a required quantity. `SizedIngredient.of(existing)` copies a sized requirement.
 

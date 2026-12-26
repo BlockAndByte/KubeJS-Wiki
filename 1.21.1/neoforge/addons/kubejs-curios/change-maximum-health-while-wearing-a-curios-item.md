@@ -16,6 +16,16 @@ Save this in `kubejs/startup_scripts/kubejs-curios_change-maximum-health-while-w
 
 ## Syntax
 
+`CurioCapability.create().addAttribute(attribute, id, amount, operation).modifyAttribute(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `attribute` | `'minecraft:generic.max_health'` | Attribute to modify. |
+| `id` | `'kubejs:heart'` | Identifier of this accessory modifier. |
+| `amount` | `2` | Modifier magnitude interpreted according to the operation. |
+| `operation` | `'add_value'` | How the modifier changes the attribute. |
+| `callback` | `context => { … }` | Changes the modifier supplied by the equipped accessory. |
+
 `addAttribute(attribute, id, amount, operation)` registers the modifier. `modifyAttribute(callback)` allows changes to the active modifier list. The player needs a ring slot that accepts amethyst shards.
 
 ## Example

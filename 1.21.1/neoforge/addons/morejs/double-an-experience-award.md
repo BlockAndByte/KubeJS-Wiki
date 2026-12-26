@@ -16,6 +16,8 @@ Save this in `kubejs/server_scripts/morejs_double-an-experience-award.js`. Resta
 
 ## Syntax
 
+`event.willLevelUp()`
+
 `amount` is the pending change in points. `willLevelUp()` checks whether that change is enough to advance a level.
 
 ## Example

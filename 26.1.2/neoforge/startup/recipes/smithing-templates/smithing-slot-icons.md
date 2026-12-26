@@ -20,16 +20,20 @@ Give the player visual cues for both empty input slots.
 
 ## Syntax
 
-Use `.pickaxeIcon()` for the base slot and `.emeraldIcon()` for the addition slot. The two slot descriptions supply the hints.
-
-`event.create(id, type)`
+`event.create(id, type).displayName(text).texture(texture).appliesTo(text).ingredients(text).appliesToSlotDescription(text).ingredientsSlotDescription(text).pickaxeIcon().emeraldIcon()`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `id` | `'kubejs:diamond_test'` | The registry name for the new entry. |
 | `type` | `'smithing_template'` | Selects the builder type. |
+| `displayName.text` | `'Diamond upgrade'` | Name shown in game for the registered entry. |
+| `texture` | `'minecraft:item/diamond'` | Resource location of the texture. |
+| `appliesTo.text` | `'Diamond tools'` | Description of the equipment that accepts the smithing template. |
+| `ingredients.text` | `'Emerald'` | Text describing the required smithing ingredients. |
+| `appliesToSlotDescription.text` | `'Add a diamond tool'` | Prompt for the base item slot in the smithing interface. |
+| `ingredientsSlotDescription.text` | `'Add an emerald'` | Prompt for the material slot in the smithing interface. |
 
-Builder calls in order — `.displayName('Diamond upgrade')`, `.texture('minecraft:item/diamond')`, `.appliesTo('Diamond tools')`, `.ingredients('Emerald')`, `.appliesToSlotDescription('Add a diamond tool')`, `.ingredientsSlotDescription('Add an emerald')`, `.pickaxeIcon()`, `.emeraldIcon()`.
+Use `.pickaxeIcon()` for the base slot and `.emeraldIcon()` for the addition slot. The two slot descriptions supply the hints.
 
 ## Example
 

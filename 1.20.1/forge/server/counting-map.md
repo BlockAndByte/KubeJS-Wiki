@@ -14,6 +14,17 @@ Save this in `kubejs/server_scripts/counting-map.js`. Start the server.
 
 `ServerEvents.loaded(callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
+
+`map.add(key, amount)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `'stick'` | Entry whose count increases by the supplied amount. |
+| `amount` | `4` | Amount added to the current count for this key. |
+
 Runs when the server finishes loading.
 
 `map.add('stick', 4)` Add four to the stick key.

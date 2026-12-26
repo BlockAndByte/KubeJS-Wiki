@@ -16,6 +16,10 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `ClientEvents.init(callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ClientEvents.init` fires. |
+
 Register the callback in startup scripts and look for `init` during client initialization.
 
 ## Example

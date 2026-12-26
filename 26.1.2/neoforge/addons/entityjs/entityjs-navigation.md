@@ -16,6 +16,13 @@ Inspect a navigation object for a pig without spawning the animal.
 
 ## Syntax
 
+`EntityJSUtils.createGroundPathNavigation(mob, level)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `mob` | `pig` | Mob whose movement the controller manages. |
+| `level` | `event.player.level` | World where the operation takes place. |
+
 `EntityJSUtils.createGroundPathNavigation(mob, level)` builds a navigator. Read `navigation.done` to check whether it has an active route.
 
 ## Example

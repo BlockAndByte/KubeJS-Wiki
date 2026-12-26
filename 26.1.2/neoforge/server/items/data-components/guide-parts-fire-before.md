@@ -22,14 +22,14 @@ On this build the old boolean setter leaves the damage resistance component in p
 
 ## Syntax
 
-The first check asks whether resistance exists. The second asks whether it is absent after setting `stack.fireResistant = false`.
-
 `Item.of(item, properties)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `item` | `'minecraft:stick'` | The item ID or stack to use. |
 | `properties` | `{ 'minecraft:damage_resistant': { types: '#minecraft:is_fire' } }` | The values to apply to this stack. |
+
+The first check asks whether resistance exists. The second asks whether it is absent after setting `stack.fireResistant = false`.
 
 ## Example
 

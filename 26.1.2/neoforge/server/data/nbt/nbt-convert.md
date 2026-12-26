@@ -18,6 +18,18 @@ related:
 
 ## Syntax
 
+`NBT.intTag(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `42` | Number to store in the numeric tag. |
+
+`NBT.fromTag(tag)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `tag` | `tag` | Identifies the tag. |
+
 `NBT.intTag(value)` creates an integer tag. `NBT.fromTag(tag)` reads the value back.
 
 ## Example

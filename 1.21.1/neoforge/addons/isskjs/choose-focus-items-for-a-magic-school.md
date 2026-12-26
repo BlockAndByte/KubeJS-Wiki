@@ -16,6 +16,20 @@ Save this in `kubejs/startup_scripts/isskjs_choose-focus-items-for-a-magic-schoo
 
 ## Syntax
 
+`event.create(id).setName(name).setDefaultFocusTag(id).addFocusItems(item).addFocusItemTags(tag).setPowerAttribute(powerAttribute).setResistanceAttribute(resistanceAttribute).setDefaultCastSound(defaultCastSound).setDamageType(damageType).requiresLearning().disableLooting()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `create.id` | `'kubejs:embers'` | Registry name for the new entry. |
+| `name` | `Text.of('Embers')` | Name used to identify the entry. |
+| `setDefaultFocusTag.id` | `'kubejs:ember_focus'` | Identifies the entry. |
+| `item` | `'minecraft:blaze_rod'` | Item or stack to use. |
+| `tag` | `'minecraft:logs'` | Identifies the tag. |
+| `powerAttribute` | `'irons_spellbooks:fire_spell_power'` | Attribute that scales the school’s spell power. |
+| `resistanceAttribute` | `'irons_spellbooks:fire_magic_resist'` | Attribute used to resist spells from this school. |
+| `defaultCastSound` | `'minecraft:block.fire.ambient'` | Sound used when a spell supplies no cast sound of its own. |
+| `damageType` | `'minecraft:in_fire'` | Damage type associated with this school. |
+
 `setDefaultFocusTag(id)` selects the focus tag. `addFocusItems(item)` adds a specific item. `addFocusItemTags(tag)` includes a tag of items.
 
 ## Example

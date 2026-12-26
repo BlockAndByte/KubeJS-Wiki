@@ -20,7 +20,12 @@ Restart the server, join as a player and run `/garden_status`. Check the server 
 
 ## Syntax
 
-`event.respondLazily(supplier, false)` takes a function returning the message. The second argument disables broadcast to operators.
+`event.respondLazily(supplier, broadcast)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `supplier` | `() => { … }` | Function that supplies the response when needed. |
+| `broadcast` | `false` | Controls whether operators also receive the response. |
 
 `ServerEvents.basicPublicCommand(command, callback)`
 
@@ -28,6 +33,8 @@ Restart the server, join as a player and run `/garden_status`. Check the server 
 | --- | --- | --- |
 | `command` | `'garden_status'` | The command name without a leading slash. |
 | `callback` | `event => { … }` | Handles an invocation of the public command. |
+
+`event.respondLazily(supplier, false)` takes a function returning the message. The second argument disables broadcast to operators.
 
 ## Example
 

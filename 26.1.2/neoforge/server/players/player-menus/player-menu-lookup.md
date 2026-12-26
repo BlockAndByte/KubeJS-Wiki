@@ -20,14 +20,27 @@ Right-click a green terracotta with your main hand. Read the result in the serve
 
 ## Syntax
 
-`menu.getSlot(column, row)` takes two zero-based coordinates. In a nine-column grid, the index is `9 * row + column`.
+`menu.getSlot(column, row)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `column` | `2` | Horizontal slot index, starting at zero. |
+| `row` | `1` | Vertical slot index, starting at zero. |
+
+`player.containerMenu.getSlot(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `11` | Index of the slot to inspect. |
 
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:green_terracotta'` | Limits the callback to this target. |
+| `target` | `'minecraft:green_terracotta'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`menu.getSlot(column, row)` takes two zero-based coordinates. In a nine-column grid, the index is `9 * row + column`.
 
 The example reads `event.hand` from the callback parameter.
 

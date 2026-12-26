@@ -18,6 +18,12 @@ related:
 
 ## Syntax
 
+`TextIcons.yes(enabled)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `enabled` | `true` | Selects the text component used for the boolean value. |
+
 Read `.string` on the components returned by `TextIcons.yes(true)`, `TextIcons.yes(false)`. The log shows the underlying characters.
 
 ## Example

@@ -18,6 +18,12 @@ related:
 
 ## Syntax
 
+`ServerEvents.recipes(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.recipes` fires. |
+
 `key.names` lists field names. For builder methods, inspect `validFunctionNames` instead.
 
 The example takes the first match for `minecraft:glass` during `ServerEvents.recipes`. It requires that recipe to be present.

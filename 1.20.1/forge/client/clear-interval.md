@@ -18,6 +18,10 @@ Use an isolated client. This timer example also clears every Painter object.
 
 `clearInterval(loop)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `loop` | `loop` | Handle of the repeating task to stop. |
+
 Pass the handle returned by `setInterval`. Read the third field in `final` for the number of invocations.
 
 ## Example

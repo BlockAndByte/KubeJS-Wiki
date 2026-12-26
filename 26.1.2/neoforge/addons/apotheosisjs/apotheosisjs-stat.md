@@ -16,6 +16,14 @@ Configure a cow spawner with Apothic Spawners installed.
 
 ## Syntax
 
+`ApothSpawner.createSpawnerItem(entityId, settings, level)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `entityId` | `'minecraft:cow'` | Entity type the spawner item should generate. |
+| `settings` | `{ spawn_count: 3 }` | Spawn settings stored on the spawner item. |
+| `level` | `event.player.level` | World where the operation takes place. |
+
 `ApothSpawner.createSpawnerItem(entityId, settings, level)` creates a cow spawner stack. Pass the stack and level to `getItemStats` to read `spawn_count`.
 
 ## Example

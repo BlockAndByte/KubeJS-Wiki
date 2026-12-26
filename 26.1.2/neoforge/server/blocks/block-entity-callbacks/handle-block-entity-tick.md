@@ -22,14 +22,21 @@ Listen for the same block ID in a server script. The verified callback reads the
 
 ## Syntax
 
-Write `callback_seen` on the block entity supplied by the event. The startup registration determines how often this runs.
-
 `BlockEvents.blockEntityTick(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `target` | `'example:ticking_block'` | Limits the callback to this target. |
 | `callback` | `event => { … }` | Runs when `BlockEvents.blockEntityTick` fires. |
+
+`event.block.entity.data.putBoolean(key, value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `'callback_seen'` | Name under which the value is stored. |
+| `value` | `true` | Value stored under the specified key. |
+
+Write `callback_seen` on the block entity supplied by the event. The startup registration determines how often this runs.
 
 `event.block.entity.data.putBoolean('callback_seen', true)` Key, value.
 

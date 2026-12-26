@@ -20,14 +20,28 @@ Right-click an oak log with your main hand. The example uses an unspawned entity
 
 ## Syntax
 
-`mob.teleportTo(x, y, z)` expects destination coordinates. Add each offset to the corresponding coordinate of the clicked log.
+`mob.teleportTo(x, y, z)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `x` | `block.x + 1` | X coordinate. |
+| `y` | `block.y + 2` | Y coordinate. |
+| `z` | `block.z + 3` | Z coordinate. |
 
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:oak_log'` | Limits the callback to this target. |
+| `target` | `'minecraft:oak_log'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`block.createEntity(entityType)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `entityType` | `'minecraft:chicken'` | Entity type to create. |
+
+`mob.teleportTo(x, y, z)` expects destination coordinates. Add each offset to the corresponding coordinate of the clicked log.
 
 `block.createEntity('minecraft:chicken')` Create the entity used by this example.
 

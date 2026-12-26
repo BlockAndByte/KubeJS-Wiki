@@ -16,6 +16,18 @@ Compare water keys obtained from an ID and a fluid stack.
 
 ## Syntax
 
+`AEKeyHelper.fluid(id).get()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:water'` | Identifies the entry. |
+
+`AEKeyHelper.ofFluid(supplier).get()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `supplier` | `() => { … }` | Function that supplies the response when needed. |
+
 Compare `AEKeyHelper.fluid(id)` with `AEKeyHelper.ofFluid(supplier)` for a function returning a water stack.
 
 ## Example

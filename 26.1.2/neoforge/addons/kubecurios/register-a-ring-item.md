@@ -14,14 +14,13 @@ section: Addons
 
 ## Syntax
 
-`event.create(id, type)`
+`event.create(id, type).slot(slot)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `id` | `'kubejs:audit_ring'` | The registry name for the new entry. |
 | `type` | `'kubecurios:curio'` | Selects the builder type. |
-
-Builder calls in order — `.slot('ring')`.
+| `slot` | `'ring'` | Slot to which this rule applies. |
 
 ## Example
 

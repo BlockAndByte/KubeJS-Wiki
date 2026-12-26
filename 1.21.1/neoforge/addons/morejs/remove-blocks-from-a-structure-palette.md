@@ -16,6 +16,18 @@ Save this in `kubejs/server_scripts/morejs_remove-blocks-from-a-structure-palett
 
 ## Syntax
 
+`event.forEachPalettes(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `palette => { … }` | Visits each block palette in the structure template. |
+
+`palette.removeIf(predicate)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `predicate` | `block => { … }` | Returns true for each entry to remove. |
+
 `forEachPalettes(callback)` visits each palette. `removeIf(predicate)` removes entries where the predicate returns true.
 
 ## Example

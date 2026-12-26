@@ -19,14 +19,35 @@ Use a spare, empty barrel and right-click it with your main hand. Read the resul
 
 ## Syntax
 
-`inv.insertItem(index, stack, simulate)` returns the remainder. Pass `false` to apply the insertion.
+`inv.insertItem(index, stack, simulate)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `index` | `0` | Slot to inspect or change, starting at zero. |
+| `stack` | `Item.of('minecraft:stick', 3)` | Item stack to use. |
+| `simulate` | `true` | When true, calculate the result without applying the change. |
+
+`inv.insertItem(stack, simulate)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `Item.of('minecraft:stick', 3)` | Item stack to use. |
+| `simulate` | `false` | When true, calculate the result without applying the change. |
 
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:barrel'` | Limits the callback to this target. |
+| `target` | `'minecraft:barrel'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`inv.getStackInSlot(value).getCount()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `0` | Index of the slot to inspect. |
+
+`inv.insertItem(index, stack, simulate)` returns the remainder. Pass `false` to apply the insertion.
 
 `inv.getStackInSlot(0)` Store the count result in count.
 

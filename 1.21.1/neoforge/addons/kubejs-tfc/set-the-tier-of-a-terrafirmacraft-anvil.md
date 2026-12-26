@@ -16,6 +16,14 @@ Save this in `kubejs/startup_scripts/kubejs-tfc_set-the-tier-of-a-terrafirmacraf
 
 ## Syntax
 
+`event.create(id, type).tier(number)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:bench_anvil'` | Registry name for the new entry. |
+| `type` | `'tfc:anvil'` | Selects the builder type. |
+| `number` | `2` | Working tier assigned to the anvil. |
+
 `tier(number)` supplies the anvil tier.
 
 ## Example

@@ -16,6 +16,13 @@ Save this in `kubejs/server_scripts/kubejs-tfc_define-structural-support-distanc
 
 ## Syntax
 
+`event.support(definition, id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `definition` | `{ ingredient: 'minecraft:oak_log', up: 2, down: 3, horizontal: 4 }` | Distances and other settings used to calculate support. |
+| `id` | `'kubejs:sample_support'` | Identifies the entry. |
+
 `support(definition, id)` sets an upward, downward and horizontal range for the specified block.
 
 ## Example

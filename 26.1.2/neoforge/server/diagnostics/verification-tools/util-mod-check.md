@@ -19,9 +19,17 @@ related:
 
 `ServerEvents.loaded(callback)`
 
-Runs when the server finishes loading.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
 
-`Platform.isLoaded('kubejs')`
+`Platform.isLoaded(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs'` | Mod ID to check against the loaded mod list. |
+
+Runs when the server finishes loading.
 
 ## Example
 

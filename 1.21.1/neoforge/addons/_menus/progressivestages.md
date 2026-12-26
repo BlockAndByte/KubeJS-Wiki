@@ -4,7 +4,6 @@
 - [Check a player’s stage](../progressivestages/check-a-player-s-stage.md)
 - [Check whether an item rule matches](../progressivestages/check-whether-an-item-rule-matches.md)
 - [Count player logins](../progressivestages/login-count.md)
-- [List StageCause options](../progressivestages/list-stagecause-options.md)
 - [List the dependencies of a stage](../progressivestages/list-the-dependencies-of-a-stage.md)
 - [Log a stage grant](../progressivestages/log-a-stage-grant.md)
 - [Open the stage tree for a player](../progressivestages/open-the-stage-tree-for-a-player.md)

@@ -16,6 +16,23 @@ Save this in `kubejs/startup_scripts/kubejs-tfc_set-a-food-trait-s-decay-modifie
 
 ## Syntax
 
+`event.create(id).decayModifier(factor).tooltipKey(value).tooltipText(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:air_dried'` | Registry name for the new entry. |
+| `factor` | `0.5` | Multiplier applied to the original value. |
+| `tooltipKey.value` | `'food_trait.kubejs.dry'` | Translation key for the tooltip. |
+| `tooltipText.value` | `'Air dried'` | Text displayed in the tooltip. |
+
+`event.create(id).decayModifierSupplier(callback).tooltipText(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:lightly_salted'` | Registry name for the new entry. |
+| `callback` | `() => { … }` | Supplies the multiplier used when calculating decay. |
+| `value` | `'Lightly salted'` | Text displayed in the tooltip. |
+
 `decayModifier(factor)` takes a number. `decayModifierSupplier(callback)` reads the factor from a function.
 
 ## Example

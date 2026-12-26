@@ -16,7 +16,15 @@ Save this in `kubejs/server_scripts/morejs_inspect-a-structure-template-as-it-lo
 
 ## Syntax
 
-`event.id` selects a template. `event.palettesSize` counts its block palettes. `event.getPalette(0)` selects the first palette.
+`event.id`
+
+Identifies the template. `event.palettesSize` counts its block palettes.
+
+`event.getPalette(index)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `index` | `0` | Selects the first palette. |
 
 ## Example
 

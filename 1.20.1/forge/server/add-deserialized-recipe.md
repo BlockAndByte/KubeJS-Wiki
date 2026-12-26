@@ -14,7 +14,15 @@ Save the following files before starting Minecraft. Restart after changing start
 
 ## Syntax
 
-`event.addRecipe(recipe, true)`
+`event.addRecipe(recipe, flag).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `recipe` | `recipe` | Deserialized recipe to add after initialization. |
+| `flag` | `true` | The example passes true when registering the deserialized recipe. The false case was not tested. |
+| `id` | `'minecraft:diamond_hoe'` | Sets the recipe identifier. |
+
+`recipe.afterLoaded()`
 
 Pass the deserialized recipe after calling `recipe.afterLoaded()`. The example passes `true` and assigns the vanilla ID to the returned recipe.
 

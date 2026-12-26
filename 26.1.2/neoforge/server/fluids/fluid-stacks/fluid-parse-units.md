@@ -11,7 +11,6 @@ related:
   - core.server.fluid-format-sized
   - core.server.fluid-format-string
   - core.server.fluid-holder
-  - core.server.fluid-format-read
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
@@ -24,7 +23,7 @@ Right-click tuff with your main hand and check the server log.
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:tuff'` | Limits the callback to this target. |
+| `target` | `'minecraft:tuff'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
 `event.hand.name()`

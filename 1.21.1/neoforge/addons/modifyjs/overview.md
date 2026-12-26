@@ -15,7 +15,6 @@ ModifyJS 1.1.0.3-neoforge for Minecraft 1.21.1 NeoForge.
 - [Check an item’s energy capacity](check-an-item-s-energy-capacity.md)
 - [Choose a ModifyJS task or fallback](choose-a-modifyjs-task-or-fallback.md)
 - [Choose a value with SwitchMap](choose-a-value-with-switchmap.md)
-- [List Slots options](list-slots-options.md)
 - [Look up a horse model](look-up-a-horse-model.md)
 - [Look up an inventory model with ModifyJS](look-up-an-inventory-model-with-modifyjs.md)
 - [Look up an item by registry ID](item-lookup.md)

@@ -11,7 +11,6 @@ related:
   - core.server.guide-collections-tag-id
   - core.server.guide-collections-holder-block-keys
   - core.server.guide-collections-holder-fluid-keys
-  - core.server.tag-stream-byblock
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
@@ -20,7 +19,9 @@ Read the result in the server log.
 
 ## Syntax
 
-`obj.tagKeys.size()` counts the tag keys on the item. The example checks only whether the count is positive.
+`obj.tagKeys.size()`
+
+Counts the tag keys on the item. The example checks only whether the count is positive.
 
 ## Example
 

@@ -18,11 +18,12 @@ related:
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).slopeFindDistance(slopeFindDistance)`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.slopeFindDistance(6)`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:fluid_slope'` | Registry name for the new entry. |
+| `slopeFindDistance` | `6` | Distance searched for a downward path as the fluid spreads. |
 
 ## Example
 

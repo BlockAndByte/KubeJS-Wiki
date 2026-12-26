@@ -16,6 +16,13 @@ Save this in `kubejs/server_scripts/morejs_set-a-trade-item-count.js`. Restart M
 
 ## Syntax
 
+`TradeItem.of(stack, count)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `'minecraft:emerald'` | Item stack to use. |
+| `count` | `4` | Fixed number of items in this trade stack. |
+
 `TradeItem.of(stack)` uses the supplied stack. `TradeItem.of(stack, count)` sets a fixed quantity. `TradeItem.of(stack, minimum, maximum)` supplies a range.
 
 ## Example

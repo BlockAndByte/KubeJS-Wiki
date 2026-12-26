@@ -16,6 +16,14 @@ Save this in `kubejs/startup_scripts/entityjs_disable-default-horse-behavior-goa
 
 ## Syntax
 
+`event.create(id, type).defaultBehaviourGoals(enabled)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:horse_quiet'` | Registry name for the new entry. |
+| `type` | `'minecraft:horse'` | Selects the builder type. |
+| `enabled` | `false` | Controls whether the entity receives its default AI goals. |
+
 `defaultBehaviourGoals(false)` opts out of the default goals added by the builder.
 
 ## Example

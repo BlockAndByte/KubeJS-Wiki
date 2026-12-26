@@ -16,6 +16,14 @@ Save this in `kubejs/server_scripts/modifyjs_choose-a-modifyjs-task-or-fallback.
 
 ## Syntax
 
+`TryCatchPipe.tryCatchBBV(condition, task, fallback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `condition` | `true` | Condition required for the action. |
+| `task` | `() => { … }` | Handles the task callback. |
+| `fallback` | `() => { … }` | Value used when the requested entry is missing. |
+
 `tryCatchBBV(condition, task, fallback)` selects the task when the condition is true.
 
 ## Example

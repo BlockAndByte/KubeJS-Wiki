@@ -21,13 +21,25 @@ Save the registration in the startup folder. Restart Minecraft after saving both
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).box(minX, minY, minZ, maxX, maxY, maxZ)`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.box(0, 0, 0, 16, 8, 16)`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_traits_box'` | Registry name for the new entry. |
+| `minX` | `0` | Lower bound on the X axis. |
+| `minY` | `0` | Lower bound on the Y axis. |
+| `minZ` | `0` | Lower bound on the Z axis. |
+| `maxX` | `16` | Upper bound on the X axis. |
+| `maxY` | `8` | Upper bound on the Y axis. |
+| `maxZ` | `16` | Upper bound on the Z axis. |
 
 `ServerEvents.loaded(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
+
+`event.server.overworld()`
 
 Runs when the server finishes loading.
 

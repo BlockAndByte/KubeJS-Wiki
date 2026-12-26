@@ -16,6 +16,15 @@ Save this in `kubejs/server_scripts/progressivestages_check-whether-an-item-rule
 
 ## Syntax
 
+`ProgressiveStages.explain(player, category, action, target)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `player` | `event.player` | Player affected by the operation. |
+| `category` | `'item'` | Category whose behavior is being explained. |
+| `action` | `'use'` | Action whose result should be explained. |
+| `target` | `'minecraft:bow'` | Selects the target of the call. |
+
 `explain(player, category, action, target)` returns a decision map. The example assumes the bundled Ranger showcase rule and a player without the Ranger stage.
 
 ## Example

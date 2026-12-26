@@ -22,16 +22,16 @@ Use a test player. Each matching click changes experience and the script leaves 
 
 ## Syntax
 
-The example sets `player.xp` first, then assigns `player.xpLevel`. The second assignment clears the point counter.
-
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:light_blue_wool'` | Limits the callback to this target. |
+| `target` | `'minecraft:light_blue_wool'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
 `event.hand.name()`
+
+The example sets `player.xp` first, then assigns `player.xpLevel`. The second assignment clears the point counter.
 
 ## Example
 

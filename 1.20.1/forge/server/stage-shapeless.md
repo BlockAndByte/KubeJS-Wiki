@@ -12,16 +12,16 @@ Save this in `kubejs/server_scripts/stage-shapeless.js`. Start the server.
 
 ## Syntax
 
-`recipe.stage(name)`
-
-The stage name is `wood`. This call sets a requirement. [Grant the stage](add-stage.md) separately with `player.stages.add('wood')`.
-
-`event.shapeless(output, ingredients)`
+`event.shapeless(output, ingredients).stage(name).id(id)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `output` | `'4x minecraft:birch_planks'` | The item or stack produced by the recipe. |
 | `ingredients` | `['#minecraft:birch_logs']` | The ingredients to consume. Their order in the grid does not matter. |
+| `name` | `'wood'` | Stage whose presence is being checked. |
+| `id` | `'minecraft:birch_planks'` | Sets the recipe identifier. |
+
+The stage name is `wood`. This call sets a requirement. [Grant the stage](add-stage.md) separately with `player.stages.add('wood')`.
 
 ## Example
 

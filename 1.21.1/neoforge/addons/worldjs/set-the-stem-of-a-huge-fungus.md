@@ -16,6 +16,13 @@ Save this in `kubejs/server_scripts/worldjs_set-the-stem-of-a-huge-fungus.js`. R
 
 ## Syntax
 
+`event.json(path, definition)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `path` | `'kubejs:worldgen/configured_feature/sample_huge_fungus'` | Location of the resource or file. |
+| `definition` | Object shown in the example | Data written to this resource. |
+
 `event.json(path, definition)` writes a data resource. The `stem_state` block state sets the stem.
 
 ## Example

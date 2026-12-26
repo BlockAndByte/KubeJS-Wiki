@@ -16,6 +16,12 @@ Use FilesJS to read the new text when a script writes to a specific file.
 
 ## Syntax
 
+`Files.fileChanged(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Handles changes to the watched file. |
+
 `Files.fileChanged(callback)` supplies the path and updated content. The example accepts only changes to `kubejs/fjs_payload_temp.txt`.
 
 ## Example

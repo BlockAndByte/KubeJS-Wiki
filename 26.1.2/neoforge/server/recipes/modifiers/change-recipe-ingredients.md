@@ -18,58 +18,77 @@ These setters change the recipe being built. Each example starts with a recipe a
 
 ## Syntax
 
-The tables show the **starting arguments**. The previews show the **final recipe** after the chained calls.
+`event.shaped(output, pattern, key).pattern(rows).key(mapping).result(stack).equipmentCategory().id(id)`
 
-| Recipe | Change the input | Change the output |
-| --- | --- | --- |
-| Shaped | `.pattern(rows)` and `.key(mapping)` | `.result(stack)` |
-| Shapeless | `.ingredients(['#minecraft:birch_logs'])` | `.result(stack)` |
-| Cooking | `.ingredient('minecraft:potato')` | `.result(stack)` |
-| Stonecutting | `.ingredient('minecraft:stone')` | `.result(stack)` |
-| Smithing transform | `.template(item)`, `.base(item)` and `.addition(item)` | `.result(stack)` |
-| Smithing trim | `.template(item)`, `.base(item)` and `.addition(item)` | The trimmed armor |
-
-### Starting arguments
-
-`event.shaped(output, pattern, key)`
-
-| Argument | Starting value | Purpose |
+| Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `output` | `'minecraft:diamond_pickaxe'` | Initial output before applying `.result(...)`. |
-| `pattern` | `[ 'DDD', ' S ', ' S ' ]` | Rows from top to bottom. Each space leaves a slot empty. |
+| `pattern` | Array shown in the example | Rows from top to bottom. Each space leaves a slot empty. |
 | `key` | `{ D: '#minecraft:diamond_tool_materials', S: 'minecraft:stick' }` | Maps each letter in the pattern to an ingredient. |
+| `rows` | `['D D', 'DDD', 'DDD']` | New rows of the crafting grid, from top to bottom. |
+| `mapping` | `{ D: 'minecraft:diamond' }` | Maps each symbol in the crafting pattern to an ingredient. |
+| `stack` | `'minecraft:diamond_chestplate'` | Item stack to use. |
+| `id` | `id` | Sets the recipe identifier. |
 
-`event.shapeless(output, ingredients)`
+`event.shapeless(output, ingredients).ingredients(text).result(stack).buildingCategory().group(group).id(id)`
 
-| Argument | Starting value | Purpose |
+| Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `output` | `'4x minecraft:oak_planks'` | Initial output before applying `.result(...)`. |
 | `ingredients` | `[ '#minecraft:oak_logs' ]` | The ingredients to consume. Their order in the grid does not matter. |
+| `text` | `[ '#minecraft:birch_logs' ]` | Replaces the original shapeless inputs with this ingredient list. |
+| `stack` | `'4x minecraft:birch_planks'` | Item stack to use. |
+| `group` | `'planks'` | Recipe book group for related recipes. |
+| `id` | `id` | Sets the recipe identifier. |
 
-`event.smelting(output, input)`
+`event.smelting(output, input).ingredient(ingredient).result(stack).category(category).experience(points).time(time).id(id)`
 
-| Argument | Starting value | Purpose |
+| Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `output` | `'minecraft:glass'` | Initial output before applying `.result(...)`. |
 | `input` | `'minecraft:sand'` | The ingredient to process. |
+| `ingredient` | `'minecraft:potato'` | Ingredient to match. |
+| `stack` | `'minecraft:baked_potato'` | Item stack to use. |
+| `category` | `'food'` | Category assigned to the entry. |
+| `points` | `0.35` | Experience points awarded. |
+| `time` | `200` | Name and scaling settings for the time component. |
+| `id` | `id` | Sets the recipe identifier. |
 
-`event.stonecutting(output, input)`
+`event.stonecutting(output, input).ingredient(ingredient).result(stack).id(id)`
 
-| Argument | Starting value | Purpose |
+| Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `output` | `'minecraft:cobblestone_stairs'` | Initial output before applying `.result(...)`. |
 | `input` | `'minecraft:cobblestone'` | The ingredient to process. |
+| `ingredient` | `'minecraft:stone'` | Ingredient to match. |
+| `stack` | `'minecraft:stone_bricks'` | Item stack to use. |
+| `id` | `id` | Sets the recipe identifier. |
 
-`event.smithing(output, template, base, addition)`
+`event.smithing(output, template, base, addition).template(item).base(item).addition(item).result(stack).id(id)`
 
-| Argument | Starting value | Purpose |
+| Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `output` | `'minecraft:netherite_pickaxe'` | Initial output before applying `.result(...)`. |
 | `template` | `'minecraft:netherite_upgrade_smithing_template'` | The smithing template. |
 | `base` | `'minecraft:diamond_pickaxe'` | The item to upgrade. |
 | `addition` | `'#minecraft:netherite_tool_materials'` | The material used for the upgrade. |
+| `template.item` | `'minecraft:netherite_upgrade_smithing_template'` | Item or stack to use. |
+| `base.item` | `'minecraft:diamond_hoe'` | Item or stack to use. |
+| `addition.item` | `'#minecraft:netherite_tool_materials'` | Item or stack to use. |
+| `stack` | `'minecraft:netherite_hoe'` | Item stack to use. |
+| `id` | `id` | Sets the recipe identifier. |
 
-`event.custom(recipe)`
+`event.custom(recipe).template(item).base(item).addition(item).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `recipe` | Object shown in the example | Recipe definition to register, including its serializer type. |
+| `template.item` | `'minecraft:sentry_armor_trim_smithing_template'` | Item or stack to use. |
+| `base.item` | `'#minecraft:trimmable_armor'` | Item or stack to use. |
+| `addition.item` | `'#minecraft:trim_materials'` | Item or stack to use. |
+| `id` | `id` | Sets the recipe identifier. |
+
+The tables show the starting arguments and the changes made by each chained call. The previews show the final recipes.
 
 `recipe` — The recipe definition, including its type.
 

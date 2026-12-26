@@ -16,6 +16,12 @@ Install [the subtype script](jei-subtypes.md) alongside this file.
 
 ## Syntax
 
+`event.add(stack)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `Item.of('minecraft:stick', {grade: 2})` | Item stack to use. |
+
 `event.add(stack)` lists the tagged stack. The subtype script tells JEI to distinguish the two grades.
 
 ## Example

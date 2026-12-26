@@ -8,7 +8,6 @@ examples:
   - core.server.recipe-path.example
 section: Server scripts
 related:
-  - core.server.guide-matches-record
   - core.server.recipe-inputs
   - core.server.recipe-outputs
   - core.server.recipe-summary
@@ -17,6 +16,12 @@ related:
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`ServerEvents.recipes(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.recipes` fires. |
 
 `recipe.path` omits the namespace and separator from the recipe ID.
 

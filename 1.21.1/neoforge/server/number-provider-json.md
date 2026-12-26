@@ -6,7 +6,7 @@ folders:
   - server_scripts
 ---
 
-Load `KubeJSCodecs` with `Java.loadClass("dev.latvian.mods.kubejs.codec.KubeJSCodecs")`. `KubeJSCodecs.numberProviderJson` serialized each tested input as a uniform distribution.
+A number supplies the same lower and upper bound. Two values supply the minimum and maximum in that order.
 
 | Input | Minimum | Maximum |
 | --- | --- | --- |

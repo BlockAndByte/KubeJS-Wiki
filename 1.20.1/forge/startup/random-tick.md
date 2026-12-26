@@ -14,6 +14,13 @@ Use one registration per block ID. Other examples reuse the same ID with differe
 
 ## Syntax
 
+`event.create(id).randomTick(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'spring'` | Registry name for the new entry. |
+| `callback` | `ctx => { … }` | Runs when the game randomly ticks this block. |
+
 `.randomTick(callback)` responds to random ticks. It does not specify a fixed interval.
 
 ## Example

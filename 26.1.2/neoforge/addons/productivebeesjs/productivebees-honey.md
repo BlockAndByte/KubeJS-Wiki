@@ -16,6 +16,19 @@ Process a vanilla honeycomb in a standard centrifuge with this server script ins
 
 ## Syntax
 
+`ProductiveBeesEvents.centrifugeComplete(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ProductiveBeesEvents.centrifugeComplete` fires. |
+
+`Fluid.of(id, amount)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'productivebees:honey'` | Fluid to put in the stack. |
+| `amount` | `200` | Volume in millibuckets. |
+
 Set `event.fluidOutput` in `ProductiveBeesEvents.centrifugeComplete`. Pass the honey fluid ID and amount to `Fluid.of`.
 
 ## Example

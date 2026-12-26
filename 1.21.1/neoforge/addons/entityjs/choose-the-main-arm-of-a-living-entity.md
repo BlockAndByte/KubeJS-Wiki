@@ -16,6 +16,14 @@ Save this in `kubejs/startup_scripts/entityjs_choose-the-main-arm-of-a-living-en
 
 ## Syntax
 
+`event.create(id, type).mainArm(arm)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:left_handed'` | Registry name for the new entry. |
+| `type` | `'entityjs:living'` | Selects the builder type. |
+| `arm` | `'left'` | Arm the entity uses as its main hand. |
+
 `mainArm(arm)` selects the main arm of the new entity.
 
 ## Example

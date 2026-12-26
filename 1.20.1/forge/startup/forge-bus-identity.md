@@ -14,6 +14,10 @@ Save the following script before starting Minecraft. Restart after changing star
 
 ## Syntax
 
+`ForgeEvents.eventBus()`
+
+`ForgeModEvents.eventBus()`
+
 `ForgeEvents.eventBus()` returns the regular event bus. Compare it with the mod lifecycle bus.
 
 ## Example

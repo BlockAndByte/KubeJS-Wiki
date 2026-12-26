@@ -18,14 +18,20 @@ Right-click tuff with your main hand and check the server log.
 
 ## Syntax
 
-Call `hasPermission(level)` for each level from 0 through 4. Each digit is 1 for a pass and 0 for a failure.
+`p.hasPermission(level)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `level` | `i` | Minimum permission level required for this check to pass. |
 
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:tuff'` | Limits the callback to this target. |
+| `target` | `'minecraft:tuff'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
+
+Call `hasPermission(level)` for each level from 0 through 4. Each digit is 1 for a pass and 0 for a failure.
 
 `p.hasPermission(i)` Use one for an allowed level and zero for a denied level.
 

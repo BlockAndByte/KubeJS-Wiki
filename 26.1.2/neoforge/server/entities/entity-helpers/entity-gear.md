@@ -20,6 +20,16 @@ related:
 
 `ServerEvents.loaded(callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
+
+`Item.of(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:iron_helmet'` | Item ID or stack used to create the stack. |
+
 Runs when the server finishes loading.
 
 `mob.setItemSlot('head', Item.of('minecraft:iron_helmet'))` Slot, stack.

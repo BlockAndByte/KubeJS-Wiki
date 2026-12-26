@@ -23,6 +23,13 @@ related:
 | `stage` | `'after_mods'` | Selects the generation stage. |
 | `callback` | `event => { … }` | Runs when `ServerEvents.generateData` fires. |
 
+`event.setVibrationFrequency(gameEvent, frequency)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `gameEvent` | `'minecraft:step'` | Game event whose vibration is being configured. |
+| `frequency` | `7` | Frequency reported for this vibration. |
+
 `event.setVibrationFrequency('minecraft:step', 7)` Game event, frequency.
 
 ## Example

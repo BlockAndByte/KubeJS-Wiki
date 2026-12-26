@@ -16,6 +16,11 @@ Save the following files before starting Minecraft. Restart after changing start
 
 `part.checkEmpty(key, value)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `key` | Key to look up or store. |
+| `value` | `part.read(r, empty)` | Value to check with `checkEmpty`. |
+
 Pass the sample key and a value read through the corresponding component. An empty message means the value passed.
 
 ## Examples

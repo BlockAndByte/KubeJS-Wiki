@@ -18,6 +18,8 @@ related:
 
 ## Syntax
 
+`recipe.schema.constructorsGenerated()`
+
 `schema.constructorsGenerated()` checks whether the schema generated its constructors.
 
 The example takes the first match for `minecraft:glass` during `ServerEvents.recipes`. It requires that recipe to be present.

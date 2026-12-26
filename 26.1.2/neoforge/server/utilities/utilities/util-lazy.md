@@ -8,13 +8,20 @@ examples:
   - core.server.util-lazy.example
 section: Server scripts
 related:
-  - core.server.util-expire
   - core.server.util-random
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`Utils.lazy(supplier)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `supplier` | `() => { … }` | Function that supplies the response when needed. |
+
+`value.get()`
 
 `Utils.lazy(supplier)` postpones evaluation until `get()`. The counter increments when the supplier runs.
 

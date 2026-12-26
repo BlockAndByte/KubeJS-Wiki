@@ -18,6 +18,8 @@ related:
 
 ## Syntax
 
+`recipe.schema.postProcessors().size()`
+
 `schema.postProcessors().size()` counts post-processors attached to this schema.
 
 The example takes the first match for `minecraft:glass` during `ServerEvents.recipes`. It requires that recipe to be present.

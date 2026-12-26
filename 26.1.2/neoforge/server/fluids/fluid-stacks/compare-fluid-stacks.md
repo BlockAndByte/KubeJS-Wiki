@@ -23,7 +23,7 @@ Right-click light blue concrete with your main hand. Check the three comparison 
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:light_blue_concrete'` | Limits the callback to this target. |
+| `target` | `'minecraft:light_blue_concrete'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
 `event.hand.name()`

@@ -16,6 +16,20 @@ Use a name tag to name a pig Beacon. The goal adds a command tag while that name
 
 ## Syntax
 
+`event.customGoal(name, priority, canUse, canContinue, interruptible, start, stop, everyTick, tick)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `name` | `'beacon'` | Name used to identify the entry. |
+| `priority` | `1` | Priority relative to other entries. |
+| `canUse` | `isBeacon` | Returns whether the goal can start. |
+| `canContinue` | `null` | When null, the goal reuses its start condition to decide whether to continue. |
+| `interruptible` | `true` | Controls whether another goal may interrupt this one. |
+| `start` | `pig => { … }` | Handles the start callback. |
+| `stop` | `pig => { … }` | Handles the stop callback. |
+| `everyTick` | `false` | Controls whether the goal requests an update every tick. |
+| `tick` | `pig => { … }` | Runs while the goal is active. |
+
 `event.customGoal(name, priority, canUse, canContinue, interruptible, start, stop, everyTick, tick)` checks the name before starting. A null continuation check reuses the name test. The start and stop callbacks add and remove the tag.
 
 ## Example

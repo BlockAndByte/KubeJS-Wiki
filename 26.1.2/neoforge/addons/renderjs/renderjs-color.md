@@ -16,6 +16,15 @@ Pack red, green, blue and alpha channels into a single number.
 
 ## Syntax
 
+`event.argb(red, green, blue, alpha)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `red` | `1` | Intensity of the red channel. |
+| `green` | `2` | Intensity of the green channel. |
+| `blue` | `3` | Intensity of the blue channel. |
+| `alpha` | `4` | Opacity of the colour. |
+
 `event.argb(red, green, blue, alpha)` takes alpha last and stores it in the high byte. The example passes 1, 2, 3 and 4 to produce `0x04010203`.
 
 ## Example

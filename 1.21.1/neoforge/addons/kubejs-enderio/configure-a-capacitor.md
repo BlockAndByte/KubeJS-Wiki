@@ -16,6 +16,16 @@ Save this in `kubejs/startup_scripts/kubejs-enderio_configure-a-capacitor.js`. R
 
 ## Syntax
 
+`event.create(id, type).baseValue(value).modifierValue(modifier, value).hideFromCreativeTab()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:sample_capacitor'` | Registry name for the new entry. |
+| `type` | `'enderio:capacitor'` | Selects the builder type. |
+| `baseValue.value` | `2` | Starting value before modifiers are applied. |
+| `modifier` | `CapacitorModifier.ENERGY_CAPACITY` | Identifies the modifier whose value is set. |
+| `modifierValue.value` | `3` | Amount applied by the modifier. |
+
 `baseValue(value)` sets the base level. `modifierValue(modifier, value)` assigns an override. `hideFromCreativeTab()` opts out of the default creative listing.
 
 ## Example

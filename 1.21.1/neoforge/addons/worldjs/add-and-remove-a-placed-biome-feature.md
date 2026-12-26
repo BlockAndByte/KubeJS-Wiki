@@ -16,6 +16,26 @@ Save this in `kubejs/server_scripts/worldjs_add-and-remove-a-placed-biome-featur
 
 ## Syntax
 
+`event.create(id, type).biomes(ids).features(ids).step(name)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:extra_birch'` | Registry name for the new entry. |
+| `type` | `'kubejs:add_features'` | Selects the builder type. |
+| `biomes.ids` | `['minecraft:desert', 'minecraft:plains']` | Biome IDs affected by the change. |
+| `features.ids` | `['minecraft:trees_birch']` | Features to place during this generation step. |
+| `name` | `'vegetal_decoration'` | Name used to identify the entry. |
+
+`event.create(id, type).biomes(ids).features(ids).steps(names)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:no_plains_birch'` | Registry name for the new entry. |
+| `type` | `'kubejs:remove_features'` | Selects the builder type. |
+| `biomes.ids` | `['minecraft:plains']` | Biome IDs affected by the change. |
+| `features.ids` | `['minecraft:trees_birch']` | Features to place during this generation step. |
+| `names` | `['vegetal_decoration']` | Generation steps included in the selection. |
+
 `features(ids)` selects placed features. `step(name)` sets one generation step for additions and `steps(names)` selects steps for removal.
 
 ## Example

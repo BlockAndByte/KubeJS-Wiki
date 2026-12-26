@@ -16,6 +16,12 @@ Reserve `kubejs/audit-compound.dat` for this script. It writes to that file on s
 
 ## Syntax
 
+`NBT.intArrayTag(values)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `values` | `[2, 4]` | Numbers to store in the requested NBT array type. |
+
 `NBT.intArrayTag(values)` creates an integer array. Compare its type ID with the long and byte arrays below.
 
 ## Example

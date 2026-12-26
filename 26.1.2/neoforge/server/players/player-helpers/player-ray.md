@@ -18,14 +18,29 @@ Right-click an emerald block with your main hand. Read the result in the server 
 
 ## Syntax
 
-`player.rayTrace(distance, includeFluids)` traces the view up to the distance in blocks. Pass `false` to trace through source water.
+`player.rayTrace()`
+
+`player.rayTrace(rayTrace)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `rayTrace` | `5` | Maximum distance in blocks to check along the line of sight. |
+
+`player.rayTrace(distance, includeFluids)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `distance` | `5` | Maximum distance to trace in blocks. |
+| `includeFluids` | `false` | Controls whether the trace can stop on a fluid. |
 
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:emerald_block'` | Limits the callback to this target. |
+| `target` | `'minecraft:emerald_block'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`player.rayTrace(distance, includeFluids)` traces the view up to the distance in blocks. Pass `false` to trace through source water.
 
 `player.rayTrace()` Reach, include fluids.
 

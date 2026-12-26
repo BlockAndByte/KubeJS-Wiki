@@ -14,7 +14,16 @@ Load this server script before opening the test world.
 
 ## Syntax
 
-`recipe.keepIngredient(filter).consumeIngredient(filter)`
+`event.shaped(output, pattern, key).keepIngredient(filter).consumeIngredient(filter).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `output` | `'minecraft:diamond_pickaxe'` | Item or stack produced by the recipe. |
+| `pattern` | `['DDD', ' S ', ' S ']` | Rows of the crafting grid, starting at the top. |
+| `key` | `{ D: 'minecraft:diamond', S: 'minecraft:stick' }` | Maps each pattern letter to an ingredient. |
+| `keepIngredient.filter` | `'minecraft:stick'` | Limits which entries the call affects. |
+| `consumeIngredient.filter` | `'minecraft:diamond'` | Limits which entries the call affects. |
+| `id` | `'minecraft:diamond_pickaxe'` | Sets the recipe identifier. |
 
 Keep the sticks and consume the diamonds. Install this script on the server. The client result below was measured separately.
 

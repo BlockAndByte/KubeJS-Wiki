@@ -9,9 +9,6 @@ examples:
 section: Server scripts
 related:
   - core.server.string-event
-  - core.server.guide-patterns-parse-simple
-  - core.server.guide-patterns-unfinished-pattern
-  - core.server.guide-patterns-mask-im
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
@@ -19,6 +16,17 @@ related:
 ## Syntax
 
 `ServerEvents.loaded(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
+
+`StringUtils.parseInt(value, fallback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'42'` | Text to convert into an integer. |
+| `fallback` | `-1` | Value used when the requested entry is missing. |
 
 Runs when the server finishes loading.
 

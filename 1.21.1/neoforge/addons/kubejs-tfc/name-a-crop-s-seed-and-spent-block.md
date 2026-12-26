@@ -16,6 +16,26 @@ Save this in `kubejs/startup_scripts/kubejs-tfc_name-a-crop-s-seed-and-spent-blo
 
 ## Syntax
 
+`crop.seedItem(id, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:garden_seeds'` | Item identifier used by the builder. |
+| `callback` | `seeds => { … }` | Configures the seed item registered for this crop. |
+
+`crop.deadBlock(id, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:spent_crop'` | Identifies the entry. |
+| `callback` | `dead => { … }` | Configures the block left after the crop dies. |
+
+`crop.existingProductItem(item)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `'minecraft:wheat'` | Item or stack to use. |
+
 Also install the [matching climate script](set-the-climate-for-the-garden-crop.md) before starting the game. `seedItem(id, callback)` registers the seed item. `deadBlock(id, callback)` names the spent crop. `existingProductItem(item)` selects an existing product.
 
 ## Example

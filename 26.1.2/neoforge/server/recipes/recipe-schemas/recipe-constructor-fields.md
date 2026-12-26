@@ -10,13 +10,17 @@ section: Server scripts
 related:
   - core.server.recipe-keys
   - core.server.recipe-optional-fields
-  - core.server.recipe-shape-constructor
-  - core.server.recipe-shape-override
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`ServerEvents.recipes(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.recipes` fires. |
 
 `schema.constructors().get(2).keys` lists the keys for a call with two arguments. The number selects the argument count.
 

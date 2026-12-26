@@ -14,6 +14,13 @@ Load this client script before joining the test world.
 
 ## Syntax
 
+`g.blockModel(id, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:tile'` | Resource identifier of the generated model or state. |
+| `callback` | `m => { … }` | Specifies the parent and textures of the block model. |
+
 `g.blockModel(id, callback)` writes the block model. Here it inherits from the stone model.
 
 ## Example

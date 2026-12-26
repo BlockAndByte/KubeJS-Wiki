@@ -16,6 +16,27 @@ Save this in `kubejs/server_scripts/kubejs-tfc_sample-a-seeded-noise-field.js`. 
 
 ## Syntax
 
+`TFC.noise.openSimplex2D(seed)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `seed` | `12345` | Initial seed for the random sequence. |
+
+`TFC.noise.openSimplex2D(seed).noise(x, z)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `seed` | `12345` | Initial seed for the random sequence. |
+| `x` | `1.25` | X coordinate. |
+| `z` | `4.25` | Z coordinate. |
+
+`field.noise(x, z)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `x` | `1.25` | X coordinate. |
+| `z` | `4.25` | Z coordinate. |
+
 `openSimplex2D(seed)` creates a field. `noise(x, z)` samples it at the specified coordinates.
 
 ## Example

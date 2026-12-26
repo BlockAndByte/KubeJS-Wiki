@@ -22,10 +22,15 @@ Use a spare, empty barrel and right-click it with your main hand. Read the resul
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:barrel'` | Limits the callback to this target. |
+| `target` | `'minecraft:barrel'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
-`Block.entity('minecraft:barrel')`
+`Block.entity(id).check(block)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:barrel'` | Entity type selected by the modifier. |
+| `block` | `block` | Block to use. |
 
 ## Example
 

@@ -18,7 +18,9 @@ Requires [Tactical JS 1.0.0](https://modrinth.com/mod/tactical-js/version/Ssb53n
 
 `TacticalJSEvents.meleeIndexLoad(callback)`
 
-Runs when `TacticalJSEvents.meleeIndexLoad` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `TacticalJSEvents.meleeIndexLoad` fires. |
 
 ## Example
 

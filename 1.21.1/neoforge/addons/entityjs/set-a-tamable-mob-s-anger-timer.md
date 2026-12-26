@@ -16,6 +16,12 @@ Save this in `kubejs/server_scripts/entityjs_set-a-tamable-mob-s-anger-timer.js`
 
 ## Syntax
 
+`pet.setRemainingPersistentAngerTime(ticks)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `ticks` | `100` | Number of ticks the entity remains angry. |
+
 `setRemainingPersistentAngerTime(ticks)` sets the timer. `stopBeingAngry()` clears the anger state. Register `kubejs:watch_pet` as `entityjs:tamable` in a startup script before using the example. First [register the tamable mob](register-a-tamable-mob.md).
 
 ## Example

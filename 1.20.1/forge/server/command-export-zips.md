@@ -20,7 +20,16 @@ After joining, send `Client.player.sendData('export')` once from a client tick h
 
 `ServerEvents.highPriorityData(callback)`
 
-Runs when `ServerEvents.highPriorityData` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.highPriorityData` fires. |
+
+`event.addJson(id, data)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:tags/items/harvest'` | Resource identifier that determines where the JSON is written. |
+| `data` | `{ replace: false, values: ['minecraft:apple'] }` | JSON contents of the resource. |
 
 `event.addJson('kubejs:tags/items/harvest', { replace: false, values: ['minecraft:apple'] })` Export packs as ZIP files.
 

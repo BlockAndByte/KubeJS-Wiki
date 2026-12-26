@@ -18,7 +18,7 @@ Load this server script before opening the test world.
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:stone'` | Limits the callback to this target. |
+| `target` | `'minecraft:stone'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Runs when `BlockEvents.leftClicked` fires. |
 
 The example reads `event.block` from the callback parameter.

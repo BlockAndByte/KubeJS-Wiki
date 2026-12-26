@@ -9,7 +9,6 @@ examples:
 section: Server scripts
 related:
   - core.server.util-finish
-  - core.server.scheduler-order
   - core.server.server-task-repeat-ticks
   - core.server.server-task-cancel-id
 ---
@@ -17,6 +16,18 @@ related:
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`Utils.supplyAsync(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `() => { … }` | Produces a result asynchronously. |
+
+`task.thenAccept(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `result => { … }` | Receives the result when the previous task finishes. |
 
 `Utils.supplyAsync(callback)` returns a future. Use `thenAccept(callback)` to log the value when it becomes available.
 

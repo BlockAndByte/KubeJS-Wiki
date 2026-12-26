@@ -9,7 +9,6 @@ examples:
 section: Server scripts
 related:
   - core.server.recipe-serializer
-  - core.server.guide-matches-ops
   - core.server.guide-matches-time
   - core.server.guide-matches-type
 ---
@@ -19,6 +18,18 @@ related:
 Read the result in the server log. The example assumes the vanilla recipe is present.
 
 ## Syntax
+
+`recipe.getValue(key)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `recipe.schema.getKey('cookingtime')` | Key to look up or store. |
+
+`recipe.get(name)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `name` | `'cookingtime'` | Name used to identify the entry. |
 
 `recipe.getValue(key)` needs a schema key. Use `recipe.get(name)` for a string lookup.
 

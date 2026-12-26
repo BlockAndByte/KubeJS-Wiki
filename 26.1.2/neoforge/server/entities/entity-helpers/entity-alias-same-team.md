@@ -18,6 +18,12 @@ related:
 
 ## Syntax
 
+`mob.isOnSameTeam(other)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `other` | `other` | Second value to compare. |
+
 `mob.isOnSameTeam(other)` compares two entities. The example gives neither entity a team.
 
 ## Example

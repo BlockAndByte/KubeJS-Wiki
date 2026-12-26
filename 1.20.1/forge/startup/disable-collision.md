@@ -12,6 +12,18 @@ Save this in `kubejs/startup_scripts/disable-collision.js`. Restart the server.
 
 ## Syntax
 
+`event.create(id).noCollision()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'ghost'` | Registry name for the new entry. |
+
+`event.create(id).notSolid()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'nonsolid'` | Registry name for the new entry. |
+
 `.noCollision()` removes collision. The example compares it with a block using only `.notSolid()`.
 
 ## Example

@@ -16,6 +16,22 @@ Switch a normal jar from Aer to Ignis after emptying it.
 
 ## Syntax
 
+`Essentia.fillItem(stack, aspectId, amount).resultingStack()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `jar` | Item stack to use. |
+| `aspectId` | `'thaumaturge:aer'` | Aspect to transfer into the item. |
+| `amount` | `12` | Quantity offered to the item. |
+
+`Essentia.drainItem(stack, aspectId, requestedAmount).resultingStack()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `filled` | Item stack to use. |
+| `aspectId` | `'thaumaturge:aer'` | Identifies the aspect the operation acts on. |
+| `requestedAmount` | `12` | Amount requested from the item. |
+
 Chain `Essentia.fillItem`, `Essentia.drainItem` and another fill. Use `resultingStack()` between transfers to carry the changed contents forward.
 
 ## Example

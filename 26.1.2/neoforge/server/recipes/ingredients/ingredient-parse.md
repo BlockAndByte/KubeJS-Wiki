@@ -9,7 +9,6 @@ examples:
 section: Server scripts
 related:
   - core.server.ingredient-data
-  - core.server.ingredient-read
   - core.server.ingredient-json
   - core.server.ingredient-stacks
 ---
@@ -17,6 +16,12 @@ related:
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`Ingredient.parseString(text)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `text` | `'minecraft:diamond'` | Input string to parse. |
 
 `Ingredient.parseString(text).orThrow` unwraps the result or throws if parsing failed.
 

@@ -18,6 +18,12 @@ Tested with Revelationary 1.3.9, Sinytra Connector 1.0.0-beta.49 and Forgified F
 
 ## Syntax
 
+`event.registerFromJson(data)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `data` | `{ advancement: 'minecraft:story/smelt_iron', items: { 'minecraft:iron_pickaxe': 'minecraft:stone_pickaxe' } }` | Data supplied to the call. |
+
 `event.registerFromJson(data)` reads the unlocking advancement from `advancement`. Each entry in `items` maps the real item to its disguise.
 
 ## Example

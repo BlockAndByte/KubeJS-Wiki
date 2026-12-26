@@ -9,7 +9,6 @@ directory: true
 
 - [Check whether debug lines will print](../server/diagnostics/console/util-console-debug-output.md)
 - [Check whether the console is muted](../server/diagnostics/console/util-console-muted.md)
-- [Filter diagnostic lines before logging](../server/diagnostics/console/filter-diagnostic-lines.md)
 - [Log a client message](../client/diagnostics/console/log-message.md)
 - [Read the current script line](../server/diagnostics/console/util-console-line.md)
 - [Read the debug flag](../server/diagnostics/console/util-console-debug.md)

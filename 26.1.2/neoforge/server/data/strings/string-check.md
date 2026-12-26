@@ -7,9 +7,6 @@ folders:
 examples:
   - core.server.string-check.example
 section: Server scripts
-related:
-  - core.server.guide-patterns-flag-i
-  - core.server.guide-patterns-roundtrip
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)

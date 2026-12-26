@@ -20,14 +20,14 @@ Use `ItemEvents.modification` in a startup script. Select the item with `event.m
 
 ## Syntax
 
-Set `item.maxStackSize` to `16` inside the modification callback to change the default for new stacks.
-
 `event.modify(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `target` | `'minecraft:feather'` | Selects the entries to modify. |
 | `callback` | `item => { … }` | Receives the selected entry so its properties can be changed. |
+
+Set `item.maxStackSize` to `16` inside the modification callback to change the default for new stacks.
 
 ## Example
 

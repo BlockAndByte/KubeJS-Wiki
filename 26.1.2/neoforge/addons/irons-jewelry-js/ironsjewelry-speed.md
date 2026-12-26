@@ -16,6 +16,17 @@ Save this script before opening the world. Look in the exported folder under kub
 
 ## Syntax
 
+`action.applyEffect(effect, durationBase, durationScalar, amplifierBase, amplifierScalar, maximumAmplifier).targetSelf()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `effect` | `'minecraft:speed'` | Effect to apply. |
+| `durationBase` | `60` | Starting duration before scaling. |
+| `durationScalar` | `2` | Scale factor applied to the effect duration. |
+| `amplifierBase` | `1` | Starting strength before scaling. |
+| `amplifierScalar` | `0.5` | Scale factor applied to the effect strength. |
+| `maximumAmplifier` | `3` | Upper limit on the effect strength. |
+
 `action.applyEffect(effect, durationBase, durationScalar, amplifierBase, amplifierScalar, maximumAmplifier)` sets the duration and amplifier independently. Finish with `.targetSelf()` to select the wearer.
 
 ## Example

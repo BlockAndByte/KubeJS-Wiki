@@ -14,6 +14,16 @@ Save this in `kubejs/server_scripts/event-stage.js`. Start the server.
 
 `PlayerEvents.loggedIn(callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `PlayerEvents.loggedIn` fires. |
+
+`event.hasGameStage(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'harvest'` | Stage whose presence is checked for the player. |
+
 Receives the login event for the player who joined.
 
 `event.hasGameStage('harvest')` Read the original stage membership.

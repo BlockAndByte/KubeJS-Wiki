@@ -18,6 +18,14 @@ After joining, send `Client.player.sendData('open')` once from a client tick han
 
 ## Syntax
 
+`p.openChestGUI(title, rows, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `title` | `label` | Title displayed to the player. |
+| `rows` | `n` | Number of slot rows in the inventory. |
+| `callback` | `gui => { … }` | Configures the slots in the chest menu. |
+
 `p.openChestGUI(title, rows, callback)` reopens a menu. Compare the returned menu identities after keeping or changing the effective row count.
 
 ## Example

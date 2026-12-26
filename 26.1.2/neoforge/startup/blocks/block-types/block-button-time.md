@@ -9,7 +9,6 @@ examples:
 section: Startup scripts
 related:
   - core.startup.block-plate-time
-  - core.startup.block-wood-button
   - core.startup.block-type-button
   - core.startup.block-type-stairs
 ---
@@ -18,14 +17,13 @@ related:
 
 ## Syntax
 
-`event.create(id, type)`
+`event.create(id, type).ticksToStayPressed(ticksToStayPressed)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `id` | `'kubejs:block_button_time'` | The registry name for the new entry. |
 | `type` | `'button'` | Selects the builder type. |
-
-Builder calls in order — `.ticksToStayPressed(40)`.
+| `ticksToStayPressed` | `40` | Number of ticks before the pressed button releases. |
 
 ## Example
 

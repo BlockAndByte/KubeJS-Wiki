@@ -18,6 +18,19 @@ Use a disposable world. The shared example removes carrots from all item tags an
 
 ## Syntax
 
+`event.removeAll(tagId)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `tagId` | `'kubejs:first'` | Tag whose entries should be cleared. |
+
+`event.get(key).add(value).removeAll()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `'kubejs:second'` | Selects the entry to read. |
+| `value` | `'minecraft:apple'` | Entry to add to the current collection. |
+
 `event.removeAll(tagId)` clears one tag. The example also calls `removeAll()` directly on a tag wrapper.
 
 ## Example

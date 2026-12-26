@@ -16,6 +16,21 @@ Save this in `kubejs/startup_scripts/entityjs_add-a-part-to-a-custom-cow.js`. Re
 
 ## Syntax
 
+`event.create(id, type).addPartEntity(name, width, height, callback).onEffectAdded(callback).addAnimationController(name, transition, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:nose_cow'` | Registry name for the new entry. |
+| `type` | `'minecraft:cow'` | Uses the cow as the base entity type. |
+| `addPartEntity.name` | `'nose'` | Name used to identify the entry. |
+| `width` | `0.25` | Horizontal size of the area. |
+| `height` | `0.25` | Vertical size of the area. |
+| `addPartEntity.callback` | `part => { … }` | Configures the additional part of the entity. |
+| `onEffectAdded.callback` | `ctx => { … }` | Handles a newly applied status effect. |
+| `addAnimationController.name` | `'rest'` | Name that identifies this animation controller. |
+| `transition` | `0` | Transition length in ticks. |
+| `addAnimationController.callback` | `state => { … }` | Evaluates the animation state for the controller. |
+
 `addPartEntity(name, width, height, callback)` defines a named part. `tickPart(name, x, y, z)` updates its offset.
 
 ## Example

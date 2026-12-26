@@ -12,6 +12,12 @@ Save this in `kubejs/startup_scripts/change-food.js`. Restart the server.
 
 ## Syntax
 
+`item.setFoodProperties(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `food => { … }` | Configures the item’s food properties. |
+
 `item.setFoodProperties(callback)` supplies a food builder for the existing item.
 
 ## Example

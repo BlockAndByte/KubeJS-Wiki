@@ -14,7 +14,41 @@ Load this client script before joining the test world.
 
 ## Syntax
 
+`p.deltaUnit.getFloat(event)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `event` | `event` | Provides the current event. |
+
 `p.screenWidthUnit.getFloat(event)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `event` | `event` | Provides the current event. |
+
+`p.screenHeightUnit.getFloat(event)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `event` | `event` | Provides the current event. |
+
+`p.mouseXUnit.getFloat(event)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `event` | `event` | Provides the current event. |
+
+`p.mouseYUnit.getFloat(event)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `event` | `event` | Provides the current event. |
+
+`p.defaultLineSizeUnit.getFloat(event)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `event` | `event` | Provides the current event. |
 
 Evaluate the screen unit against this frame and compare it with the scaled width.
 

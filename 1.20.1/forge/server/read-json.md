@@ -18,6 +18,10 @@ Reserve `kubejs/fruit.json` for this example. It replaces any existing file at t
 
 `JsonIO.readJson(path)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `path` | `path` | Location of the resource or file. |
+
 This example first writes the sample object. It compares the JSON element, map and text returned by the three readers.
 
 ## Example

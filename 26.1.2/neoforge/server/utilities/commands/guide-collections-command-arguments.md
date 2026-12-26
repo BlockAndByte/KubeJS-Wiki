@@ -11,7 +11,6 @@ related:
   - core.server.guide-commands-effects
   - core.server.guide-commands-lazy
   - core.server.guide-collections-command-suggest
-  - core.server.guide-collections-command-commands
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
@@ -19,6 +18,12 @@ related:
 Read the server log during command registration.
 
 ## Syntax
+
+`ServerEvents.commandRegistry(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.commandRegistry` fires. |
 
 In `ServerEvents.commandRegistry(callback)`, `event.arguments` exposes argument types during registration. This check only tests availability.
 

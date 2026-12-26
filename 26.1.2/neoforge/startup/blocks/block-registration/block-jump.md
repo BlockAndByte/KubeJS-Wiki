@@ -18,11 +18,12 @@ related:
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).jumpFactor(jumpFactor)`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.jumpFactor(1.4)`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_jump'` | Registry name for the new entry. |
+| `jumpFactor` | `1.4` | Multiplier applied to jump height. |
 
 ## Example
 

@@ -14,6 +14,12 @@ Load this server script before opening the test world.
 
 ## Syntax
 
+`Text.translatable(key)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `'item.minecraft.diamond'` | Translation key used to find the localized text. |
+
 `Text.translatable(key).string` reads the resolved text in the server environment.
 
 ## Example

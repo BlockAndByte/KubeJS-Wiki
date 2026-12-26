@@ -18,6 +18,12 @@ related:
 
 ## Syntax
 
+`single.withCount(count)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `count` | `2` | Number of items in the resulting stack. |
+
 `single.withCount(count)` returns a stack with a new count. Compare the two counts directly before checking the item and components.
 
 ## Example

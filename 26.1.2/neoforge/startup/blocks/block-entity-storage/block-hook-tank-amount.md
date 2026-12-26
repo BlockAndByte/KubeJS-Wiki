@@ -27,6 +27,23 @@ In a test world, place a fresh block in an empty space with `/setblock ~ ~ ~1 ku
 | `registry` | `'block'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
 
+`event.create(id).blockEntity(callback).rightClick(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_hook_tank_amount'` | Registry name for the new entry. |
+| `blockEntity.callback` | `info => { … }` | Configures the block entity attached to this block. |
+| `rightClick.callback` | `ctx => { … }` | Handles a right-click on the registered object. |
+
+`info.fluidTank(name, sides, capacity, fluid)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `name` | `'tank'` | Name used to access this tank on the block entity. |
+| `sides` | `['north']` | Faces where the capability is available. |
+| `capacity` | `1000` | Maximum amount the container holds. |
+| `fluid` | `'minecraft:water'` | Fluid to use. |
+
 `info.fluidTank('tank', ['north'], 1000, 'minecraft:water')` ID, accessible sides, capacity, fluid filter.
 
 ## Example

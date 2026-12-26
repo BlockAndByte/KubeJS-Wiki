@@ -18,6 +18,20 @@ Reserve the chest position at (1, 80, 1) and its east and west neighbors. The ex
 
 ## Syntax
 
+`log.getDrops().get(key)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `0` | Selects the entry to read. |
+
+`rock.getDrops(entity, tool).get(key)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `entity` | `null` | Entity responsible for breaking the block, or null when none is supplied. |
+| `tool` | `Item.of('minecraft:diamond_pickaxe')` | Tool used to calculate the drops. |
+| `key` | `0` | Selects the entry to read. |
+
 `block.getDrops()` calculates the drops for the current block. Compare the stone with and without a suitable tool.
 
 ## Example

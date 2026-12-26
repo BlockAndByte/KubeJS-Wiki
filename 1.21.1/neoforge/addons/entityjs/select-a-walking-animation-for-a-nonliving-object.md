@@ -16,6 +16,20 @@ Save this in `kubejs/startup_scripts/entityjs_select-a-walking-animation-for-a-n
 
 ## Syntax
 
+`mob.addAnimationController(name, transitionTicks, predicate)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `name` | `'pace'` | Name that identifies this animation controller. |
+| `transitionTicks` | `0` | Transition time between animations, in ticks. |
+| `predicate` | `state => { … }` | Chooses the animation state while the controller runs. |
+
+`state.thenLoop(animation)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `animation` | `'animation.walk'` | Animation to repeat. |
+
 `addAnimationController(name, transitionTicks, predicate)` evaluates an animation state. `thenLoop(animation)` requests a loop. Supply the named animation in the model’s animation file.
 
 ## Example

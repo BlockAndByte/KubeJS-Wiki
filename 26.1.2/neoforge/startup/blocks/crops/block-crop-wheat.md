@@ -16,14 +16,25 @@ related:
 
 ## Syntax
 
-`.age(maxAge, callback)` sets the highest growth stage. Use `shapes.wheat()` to select the outline preset.
-
 `StartupEvents.registry(registry, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `registry` | `'block'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
+
+`event.create(id, type).age(maxAge, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_crop_wheat'` | Registry name for the new entry. |
+| `type` | `'crop'` | Selects the builder type. |
+| `maxAge` | `7` | Highest growth stage to register for the crop. |
+| `callback` | `shapes => { … }` | Defines the shape of the crop at each growth stage. |
+
+`shapes.wheat()`
+
+`.age(maxAge, callback)` sets the highest growth stage. Use `shapes.wheat()` to select the outline preset.
 
 `shapes.wheat()` age: stage, shape callback. event.create: ID, builder type.
 

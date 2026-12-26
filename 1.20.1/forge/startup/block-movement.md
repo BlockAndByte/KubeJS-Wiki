@@ -14,6 +14,16 @@ Use one registration per block ID. Other examples reuse the same ID with differe
 
 ## Syntax
 
+`event.create(id).unbreakable().requiresTool(enabled).slipperiness(value).speedFactor(speedFactor).jumpFactor(jumpFactor)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'ledge'` | Registry name for the new entry. |
+| `enabled` | `false` | Controls whether collecting drops requires the correct tool. |
+| `value` | `0.75` | Controls how easily entities slide across the block. |
+| `speedFactor` | `0.5` | Movement speed multiplier while on the block. |
+| `jumpFactor` | `1.25` | Multiplier applied to jump height. |
+
 `.slipperiness(value)` controls friction. Movement speed and jump factors are independent.
 
 ## Example

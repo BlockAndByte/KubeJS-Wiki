@@ -9,7 +9,6 @@ examples:
 section: Server scripts
 related:
   - core.server.stack-identity
-  - core.server.round-trip-stack-codec
   - core.server.stack-loot-seed
   - core.server.stack-loot-table
 ---
@@ -20,9 +19,17 @@ related:
 
 `ServerEvents.loaded(callback)`
 
-Runs when the server finishes loading.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
 
-`Item.wrapItemAbility('hoe_till')`
+`Item.wrapItemAbility(wrapItemAbility).name()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `wrapItemAbility` | `'hoe_till'` | Item ability to convert to the scripting representation. |
+
+Runs when the server finishes loading.
 
 ## Example
 

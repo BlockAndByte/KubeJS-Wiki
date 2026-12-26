@@ -17,6 +17,12 @@ related:
 
 ## Syntax
 
+`Item.playerHeadFromSkinHash(hash)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `hash` | `'0'.repeat(64)` | Skin texture hash used to build the profile. |
+
 `Item.playerHeadFromSkinHash(hash)` receives a placeholder made of 64 zeros. The example checks the stored property only.
 
 ## Example

@@ -18,6 +18,12 @@ related:
 
 ## Syntax
 
+`Ingredient.isIngredientLike(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `v` | Value to check with `isIngredientLike`. |
+
 `Ingredient.isIngredientLike(value)` checks the object as supplied. A string ID can be converted by `Ingredient.of` even though this check returns false.
 
 ## Example

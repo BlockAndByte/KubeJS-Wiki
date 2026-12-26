@@ -16,6 +16,15 @@ Requires [MusicJS 1.0.0](https://www.curseforge.com/minecraft/mc-mods/musicjs/fi
 
 ## Syntax
 
+`Music.of(sound, minimumDelay, maximumDelay, replaceCurrent)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `sound` | `'minecraft:music.menu'` | Sound to play. |
+| `minimumDelay` | `40` | Shortest delay before the music starts. |
+| `maximumDelay` | `80` | Longest delay before the music starts. |
+| `replaceCurrent` | `true` | Controls whether the new music replaces a track already playing. |
+
 `Music.of(sound, minimumDelay, maximumDelay, replaceCurrent)` creates a music configuration. The delays are measured in ticks.
 
 ## Example

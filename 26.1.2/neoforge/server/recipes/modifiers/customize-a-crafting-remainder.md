@@ -20,14 +20,30 @@ Attach `.customIngredientAction()` to the recipe and register a `ServerEvents.mo
 
 ## Syntax
 
-`.customIngredientAction(ingredient, callbackId)` selects the slot ingredient and names the callback that supplies its remainder.
+`event.shapeless(output, ingredients).customIngredientAction(ingredient, callbackId).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `output` | `'minecraft:mushroom_stew'` | Item or stack produced by the recipe. |
+| `ingredients` | `[ 'minecraft:brown_mushroom', 'minecraft:red_mushroom', 'minecraft:bowl' ]` | Ingredients consumed by the recipe. |
+| `ingredient` | `'minecraft:bowl'` | Selects the ingredient handled by the custom action. |
+| `callbackId` | `'minecraft:return_bowl'` | Identifier shared with the registered ingredient handler. |
+| `id` | `id` | Sets the recipe identifier. |
 
 `ServerEvents.modifyRecipeIngredient(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:return_bowl'` | Limits the callback to this target. |
+| `target` | `'minecraft:return_bowl'` | Name shared with the recipe’s ingredient action. |
 | `callback` | `event => { … }` | Runs when `ServerEvents.modifyRecipeIngredient` fires. |
+
+`Item.of(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:bowl'` | Item ID or stack used to create the stack. |
+
+`.customIngredientAction(ingredient, callbackId)` selects the slot ingredient and names the callback that supplies its remainder.
 
 `event.exit(Item.of('minecraft:bowl'))` Returns a bowl as the crafting remainder.
 

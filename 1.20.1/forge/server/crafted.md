@@ -18,7 +18,7 @@ Load this server script before opening the test world.
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:flint_and_steel'` | Limits the callback to this target. |
+| `target` | `'minecraft:flint_and_steel'` | Item produced by the recipe that triggers this listener. |
 | `callback` | `event => { … }` | Runs when `ItemEvents.crafted` fires. |
 
 The example reads `event.item` from the callback parameter.

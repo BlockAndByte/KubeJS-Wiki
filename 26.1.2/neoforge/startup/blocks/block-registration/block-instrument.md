@@ -8,7 +8,6 @@ examples:
   - core.startup.block-instrument.example
 section: Startup scripts
 related:
-  - core.startup.block-gate
   - core.startup.block-dynamic-map
   - core.startup.block-traits-join
   - core.startup.block-item
@@ -18,11 +17,12 @@ related:
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).instrument(instrument)`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.instrument('bell')`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_instrument'` | Registry name for the new entry. |
+| `instrument` | `'bell'` | Instrument used by a note block above this block. |
 
 ## Example
 

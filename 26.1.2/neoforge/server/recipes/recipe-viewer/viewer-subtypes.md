@@ -18,23 +18,29 @@ related:
 
 ## Syntax
 
+`event.useComponents(target, components)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:potion'` | Entry whose subtypes are distinguished by components. |
+| `components` | `['minecraft:potion_contents']` | Components the viewer compares when distinguishing subtypes. |
+
+`event.useComponents(useComponents)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `useComponents` | `'minecraft:enchanted_book'` | Entry whose subtypes should be distinguished. |
+
+`RecipeViewerEvents.registerSubtypes(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'item'` | Viewer entry type to work with, such as items or fluids. |
+| `callback` | `event => { … }` | Runs when `RecipeViewerEvents.registerSubtypes` fires. |
+
 `event.useComponents(target, components)` records component choices on the server. The one-argument form omits the list.
 
-`RecipeViewerEvents.registerSubtypes(target, callback)`
-
-| Argument | Value in this example | Purpose |
-| --- | --- | --- |
-| `target` | `'item'` | Limits the callback to this target. |
-| `callback` | `event => { … }` | Runs when `RecipeViewerEvents.registerSubtypes` fires. |
-
 `event.useComponents('minecraft:potion', ['minecraft:potion_contents'])` Item, components to compare.
-
-`RecipeViewerEvents.registerSubtypes(target, callback)`
-
-| Argument | Value in this example | Purpose |
-| --- | --- | --- |
-| `target` | `'fluid'` | Limits the callback to this target. |
-| `callback` | `event => { … }` | Runs when `RecipeViewerEvents.registerSubtypes` fires. |
 
 `event.useComponents('minecraft:water', ['minecraft:custom_name'])` Item, components to compare.
 

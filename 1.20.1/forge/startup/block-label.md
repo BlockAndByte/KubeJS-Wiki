@@ -12,11 +12,13 @@ Save this in `kubejs/startup_scripts/block-label.js`. Restart the server.
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).displayName(text).tag(tag)`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.displayName('Amber Tile')`, `.tag('kubejs:amber_tiles')`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'sample_tile'` | Registry name for the new entry. |
+| `text` | `'Amber Tile'` | Name shown in game for the registered entry. |
+| `tag` | `'kubejs:amber_tiles'` | Identifies the tag. |
 
 ## Example
 

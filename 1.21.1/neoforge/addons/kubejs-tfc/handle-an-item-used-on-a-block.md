@@ -16,6 +16,14 @@ Save this in `kubejs/startup_scripts/kubejs-tfc_handle-an-item-used-on-a-block.j
 
 ## Syntax
 
+`event.register(ingredient, target, action)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `ingredient` | `'minecraft:apple'` | Ingredient to match. |
+| `target` | `'blocks'` | Selects the target of the call. |
+| `action` | `(stack, context) => { … }` | Handles the action callback. |
+
 `register(ingredient, target, action)` limits the callback to the chosen item and interaction target.
 
 ## Example

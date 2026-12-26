@@ -9,7 +9,6 @@ examples:
 section: Server scripts
 related:
   - core.server.inspect-registry-copy
-  - core.server.guide-access-blocks
   - core.server.reg-size
   - core.server.reg-key
 ---
@@ -17,6 +16,12 @@ related:
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`items.getValues(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'#minecraft:planks'` | Identifies the entries to retrieve. |
 
 `items.getValues('#minecraft:planks')` selects a tag. Check IDs with `contains` and items with `containsValue`.
 

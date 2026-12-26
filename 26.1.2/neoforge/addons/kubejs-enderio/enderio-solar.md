@@ -16,6 +16,15 @@ Change the soul data that Ender IO loads for this entity.
 
 ## Syntax
 
+`event.solar(entity, day, night, dimension)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `entity` | `'minecraft:cow'` | Entity to use for this operation. |
+| `day` | `false` | Controls whether this solar soul works during the day. |
+| `night` | `true` | Controls whether this solar soul works during the night. |
+| `dimension` | `'minecraft:overworld'` | Dimension in which the solar settings apply. |
+
 `event.solar(entity, day, night, dimension)` Disable daytime and allow nighttime in the specified dimension.
 
 ## Example

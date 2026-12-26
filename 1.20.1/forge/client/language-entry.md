@@ -12,6 +12,14 @@ Save this in `kubejs/client_scripts/language-entry.js`. Restart Minecraft.
 
 ## Syntax
 
+`event.add(namespace, key, text)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `namespace` | `'kubejs'` | Namespace that owns the entry. |
+| `key` | `'test.forge.hello'` | Translation key used to find the localized text. |
+| `text` | `'Verified'` | Text to display. |
+
 `event.add(namespace, key, text)` adds one translation in the language selected by `ClientEvents.lang`.
 
 ## Example

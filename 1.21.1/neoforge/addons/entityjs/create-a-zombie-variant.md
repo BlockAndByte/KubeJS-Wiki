@@ -16,6 +16,13 @@ Save this in `kubejs/startup_scripts/entityjs_create-a-zombie-variant.js`. Resta
 
 ## Syntax
 
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:sample_zombie'` | Registry name for the new entry. |
+| `type` | `'minecraft:zombie'` | Selects the builder type. |
+
 `event.create(id, builder)` uses a new entity ID and a builder ID. The second argument selects the zombie base.
 
 ## Example

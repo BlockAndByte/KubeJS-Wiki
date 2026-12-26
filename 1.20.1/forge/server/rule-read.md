@@ -14,6 +14,12 @@ Load this server script before opening the test world.
 
 ## Syntax
 
+`rules.kjs$getInt(name)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `name` | `'randomTickSpeed'` | Name used to identify the entry. |
+
 `rules.kjs$getInt(name)` reads a numeric rule. Use `kjs$getBoolean` for flags. The example temporarily changes and restores two rules.
 
 ## Example

@@ -16,6 +16,19 @@ Save this in `kubejs/startup_scripts/toolsjs_register-a-brush.js`. Restart Minec
 
 ## Syntax
 
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:field_brush'` | Registry name for the new entry. |
+| `type` | `'brush'` | Selects the builder type. |
+
+`brush.maxDamage(amount)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `amount` | `96` | Durability limit of the item. |
+
 `create(id, "brush")` selects a brush. `maxDamage(amount)` sets the durability.
 
 ## Example

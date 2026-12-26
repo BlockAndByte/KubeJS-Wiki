@@ -11,7 +11,6 @@ section: Startup scripts
 related:
   - core.startup.block-traits-opaque
   - core.startup.block-traits-wood
-  - core.startup.block-gate
   - core.startup.block-dynamic-map
 ---
 
@@ -21,13 +20,23 @@ Save the registration in the startup folder. Restart Minecraft after saving both
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).defaultTranslucent()`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.defaultTranslucent()`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_traits_translucent'` | Registry name for the new entry. |
 
 `ServerEvents.loaded(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
+
+`Block.getBlock(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `id` | Block identifier to resolve before reading its properties. |
 
 Runs when the server finishes loading.
 

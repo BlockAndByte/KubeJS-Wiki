@@ -14,7 +14,9 @@ Save this in `kubejs/server_scripts/enchant-loot.js`. Start the server.
 
 `ServerEvents.chestLootTables(callback)`
 
-Runs when `ServerEvents.chestLootTables` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.chestLootTables` fires. |
 
 ## Example
 

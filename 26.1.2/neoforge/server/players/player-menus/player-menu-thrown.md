@@ -10,7 +10,6 @@ section: Server scripts
 related:
   - core.server.player-menu-shift-left-clicked
   - core.server.player-menu-shift-right-clicked
-  - core.planned.chest-screen-delivery
   - core.server.player-chest
 ---
 
@@ -20,14 +19,16 @@ Right-click a light gray terracotta with your main hand. Use the indicated actio
 
 ## Syntax
 
-Assign a handler to `slot.thrown` for a drop action. Call `click.setHandled()` to stop later handlers for that input.
+`click.setHandled()`
 
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:light_gray_terracotta'` | Limits the callback to this target. |
+| `target` | `'minecraft:light_gray_terracotta'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
+
+Assign a handler to `slot.thrown` for a drop action. Call `click.setHandled()` to stop later handlers for that input.
 
 The example reads `event.hand` from the callback parameter.
 

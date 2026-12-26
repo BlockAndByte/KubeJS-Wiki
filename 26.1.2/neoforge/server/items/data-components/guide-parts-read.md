@@ -8,10 +8,7 @@ examples:
   - core.server.guide-parts-read.example
 section: Server scripts
 related:
-  - core.server.data-component-predicate
-  - core.server.read-item-name-component
   - core.server.guide-parts-default
-  - core.server.data-component-info
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
@@ -19,6 +16,13 @@ related:
 Read the result in the server log. Changes apply only to the temporary stack.
 
 ## Syntax
+
+`stack.getAttributeModifier(attributeId, modifierId)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `attributeId` | `'minecraft:attack_speed'` | Attribute whose modifiers should be searched. |
+| `modifierId` | `'minecraft:base_attack_speed'` | Identifier of the specific modifier to find. |
 
 `stack.getAttributeModifier(attributeId, modifierId)` looks for one specific entry. Check for a missing result before using the modifier.
 

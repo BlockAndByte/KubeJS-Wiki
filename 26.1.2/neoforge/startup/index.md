@@ -29,7 +29,6 @@ Use startup scripts to register or modify content such as items and blocks. Rest
 - [Create a boolean attribute](players/attributes/attribute-boolean.md)
 - [Enable attribute synchronization](players/attributes/attribute-sync.md)
 - [Register a player attribute](players/attributes/register-a-player-attribute.md)
-- [Select entity types for an attribute](players/attributes/attribute-filter.md)
 - [Set an attribute range](players/attributes/attribute-range.md)
 - [Set negative attribute sentiment](players/attributes/attribute-negative.md)
 - [Set neutral attribute sentiment](players/attributes/attribute-neutral.md)
@@ -62,10 +61,6 @@ Use startup scripts to register or modify content such as items and blocks. Rest
 - [Check for block entity attachments](blocks/block-entity-storage/block-hook-storage-tx-attached.md)
 - [Check for insufficient energy](blocks/block-entity-storage/block-hook-energy-insufficient.md)
 - [Check whether storage is mutable](blocks/block-entity-storage/block-hook-storage-mutable.md)
-- [Commit a water extraction](blocks/block-entity-storage/block-hook-tank-tx-extract.md)
-- [Commit a water insertion](blocks/block-entity-storage/block-hook-tank-tx-insert.md)
-- [Commit an energy extraction](blocks/block-entity-storage/block-hook-energy-tx-extract.md)
-- [Commit an energy insertion](blocks/block-entity-storage/block-hook-energy-tx-insert.md)
 - [Consume stored energy](blocks/block-entity-storage/block-hook-energy-spend.md)
 - [Count fluid compartments](blocks/block-entity-storage/block-hook-tank-size.md)
 - [Extract from attached storage](blocks/block-entity-storage/block-hook-storage-extract.md)
@@ -83,10 +78,6 @@ Use startup scripts to register or modify content such as items and blocks. Rest
 - [Read the inventory stack list](blocks/block-entity-storage/block-hook-storage-tx-stacks.md)
 - [Read the stored fluid resource](blocks/block-entity-storage/block-hook-tank-resource.md)
 - [Remove energy](blocks/block-entity-storage/block-hook-energy-remove.md)
-- [Roll back a water extraction](blocks/block-entity-storage/block-hook-tank-tx-extract-rollback.md)
-- [Roll back a water insertion](blocks/block-entity-storage/block-hook-tank-tx-insert-rollback.md)
-- [Roll back an energy extraction](blocks/block-entity-storage/block-hook-energy-tx-extract-rollback.md)
-- [Roll back an energy insertion](blocks/block-entity-storage/block-hook-energy-tx-insert-rollback.md)
 - [Simulate an attached extraction](blocks/block-entity-storage/block-hook-storage-preview.md)
 - [Simulate an energy deposit](blocks/block-entity-storage/block-hook-energy-simulate.md)
 - [Simulate energy removal](blocks/block-entity-storage/block-hook-energy-preview.md)
@@ -103,24 +94,11 @@ Use startup scripts to register or modify content such as items and blocks. Rest
 
 - [Allow replacement from above](blocks/block-interactions/block-hook-replace.md)
 - [Bounce after landing](blocks/block-interactions/block-hook-bounce.md)
-- [Change a property when mirrored](blocks/block-interactions/block-hook-mirror.md)
-- [Check a block property before setting it](blocks/block-interactions/block-hook-property.md)
-- [Check for a placing player](blocks/block-interactions/block-hook-player.md)
-- [Check for water during placement](blocks/block-interactions/block-hook-fluid.md)
-- [Check secondary use during placement](blocks/block-interactions/block-hook-secondary.md)
 - [Check the fall height](blocks/block-interactions/block-hook-fall.md)
-- [Choose a default block state](blocks/block-interactions/block-hook-default.md)
-- [Count block state properties](blocks/block-interactions/block-hook-properties.md)
-- [Cycle a property on rotation](blocks/block-interactions/block-hook-rotate.md)
 - [Detect an entity inside a block](blocks/block-interactions/block-hook-inside.md)
 - [Detect stepping on a block](blocks/block-interactions/block-hook-stepped.md)
 - [Handle a custom block right-click](blocks/block-interactions/block-hook-use.md)
-- [Read the clicked face](blocks/block-interactions/block-hook-face.md)
-- [Read the placement direction](blocks/block-interactions/block-hook-direction.md)
-- [Read the placement hand and item](blocks/block-interactions/block-hook-context.md)
-- [Read the placement position](blocks/block-interactions/block-hook-position.md)
 - [Run a random tick callback](blocks/block-interactions/block-hook-random.md)
-- [Set a property on placement](blocks/block-interactions/block-hook-placement.md)
 - [Set block bounciness](blocks/block-interactions/block-hook-bouncy.md)
 - [Set vertical velocity after landing](blocks/block-interactions/block-hook-velocity.md)
 
@@ -151,14 +129,12 @@ Use startup scripts to register or modify content such as items and blocks. Rest
 - [Check occlusion with opaque disabled](blocks/block-registration/block-traits-opaque.md)
 - [Check the wooden door type](blocks/block-registration/block-traits-wood.md)
 - [Check translucent block behavior](blocks/block-registration/block-traits-translucent.md)
-- [Choose a fence gate wood type](blocks/block-registration/block-gate.md)
 - [Choose a map color from block state](blocks/block-registration/block-dynamic-map.md)
 - [Choose a note block instrument](blocks/block-registration/block-instrument.md)
 - [Combine two separate outline boxes](blocks/block-registration/block-traits-join.md)
 - [Configure a block item](blocks/block-registration/block-item.md)
 - [Copy ice friction](blocks/block-registration/block-copy.md)
-- [Define a half-height shape](blocks/block-registration/block-box.md)
-- [Define a normalized shape](blocks/block-registration/block-box-units.md)
+- [Define a block shape](blocks/block-registration/block-box.md)
 - [Disable block drops](blocks/block-registration/block-drop.md)
 - [Disable block occlusion](blocks/block-registration/block-solid.md)
 - [Disable block suffocation](blocks/block-registration/block-suffocation.md)
@@ -215,16 +191,10 @@ Use startup scripts to register or modify content such as items and blocks. Rest
 - [Register stairs](blocks/block-types/block-type-stairs.md)
 - [Set a button press duration](blocks/block-types/block-button-time.md)
 - [Set a pressure plate interval](blocks/block-types/block-plate-time.md)
-- [Use oak behavior for a button](blocks/block-types/block-wood-button.md)
-- [Use oak behavior for a pressure plate](blocks/block-types/block-wood-pressure-plate.md)
 
 ### Controls and client events
 
 - [Register a key binding](interface/controls-and-client-events/register-key.md)
-
-### Creative tabs
-
-- [Change a creative tab](items/creative-tabs/creative-tab-contents.md)
 
 ### Crops
 
@@ -246,8 +216,7 @@ Use startup scripts to register or modify content such as items and blocks. Rest
 ### Effects and potions
 
 - [Add an effect attribute modifier](players/effects-and-potions/mob-effect-modifier.md)
-- [Add an explicit effect instance](players/effects-and-potions/potion-explicit.md)
-- [Add Speed to a potion](players/effects-and-potions/potion-basic.md)
+- [Set potion effects](players/effects-and-potions/potion-basic.md)
 - [Choose a neutral effect category](players/effects-and-potions/mob-effect-category.md)
 - [Combine two potion effects](players/effects-and-potions/potion-multiple.md)
 - [Register a beneficial effect](players/effects-and-potions/mob-effect-beneficial.md)
@@ -256,12 +225,7 @@ Use startup scripts to register or modify content such as items and blocks. Rest
 - [Register a potion](players/effects-and-potions/register-a-potion.md)
 - [Register an instant effect](players/effects-and-potions/mob-effect-instant.md)
 - [Run an effect tick callback](players/effects-and-potions/mob-effect-tick.md)
-- [Set a potion amplifier](players/effects-and-potions/potion-level.md)
-- [Set a potion duration](players/effects-and-potions/potion-time.md)
 - [Set an effect color](players/effects-and-potions/mob-effect-color.md)
-- [Set potion visibility](players/effects-and-potions/potion-particles.md)
-- [Set the potion icon flag](players/effects-and-potions/potion-icon.md)
-- [Supply a hidden potion effect](players/effects-and-potions/potion-hidden.md)
 - [Turn off instant application](players/effects-and-potions/mob-effect-toggle.md)
 
 ### Fluid registration
@@ -362,7 +326,6 @@ Use startup scripts to register or modify content such as items and blocks. Rest
 - [Add an item](items/item-registration/add-item.md)
 - [Add cactus damage immunity](items/item-registration/item-immune.md)
 - [Allow walking on powder snow](items/item-registration/item-snow.md)
-- [Calculate dropped item lifespan](items/item-registration/item-dynamic-life.md)
 - [Check an item ability](items/item-registration/item-action.md)
 - [Check gaze protection](items/item-registration/item-gaze-check.md)
 - [Check the stack for piglin neutrality](items/item-registration/item-piglin-check.md)
@@ -448,7 +411,6 @@ Use startup scripts to register or modify content such as items and blocks. Rest
 
 ### Tool materials
 
-- [Register a tool tier](items/tool-materials/register-a-tool-tier.md)
 - [Set a tool repair tag](items/tool-materials/tool-repair.md)
 - [Set the incorrect drops tag](items/tool-materials/tool-drops.md)
 - [Set tool enchantability](items/tool-materials/tool-enchantability.md)

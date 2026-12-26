@@ -16,6 +16,11 @@ Save this in `kubejs/server_scripts/custom-nbt.js`. Start the server.
 
 `Ingredient.customNBT(parent, predicate)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `parent` | `'minecraft:stick'` | Base ingredient that must match before the additional condition is checked. |
+| `predicate` | `nbt => { … }` | Decides which values match. |
+
 Pass the required item and a function that tests its NBT. The function receives the tag.
 
 ## Example

@@ -18,14 +18,14 @@ related:
 
 ## Syntax
 
-Set `item.repairCost` to the initial repair cost value. This check reads the component without using an anvil.
-
 `event.modify(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `target` | `'minecraft:golden_pickaxe'` | Selects the entries to modify. |
 | `callback` | `item => { … }` | Receives the selected entry so its properties can be changed. |
+
+Set `item.repairCost` to the initial repair cost value. This check reads the component without using an anvil.
 
 ## Example
 

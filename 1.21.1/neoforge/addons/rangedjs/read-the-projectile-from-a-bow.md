@@ -16,6 +16,12 @@ Save this in `kubejs/server_scripts/rangedjs_read-the-projectile-from-a-bow.js`.
 
 ## Syntax
 
+`behavior.release(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `context => { … }` | Handles the player releasing the weapon. |
+
 `release(callback)` receives the weapon context. `context.arrow` provides the projectile for this shot.
 
 ## Example

@@ -12,6 +12,12 @@ Save this in `kubejs/startup_scripts/attack-damage.js`. Restart the server.
 
 ## Syntax
 
+`item.setAttackDamage(amount)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `amount` | `6` | Attack damage to assign. |
+
 `item.setAttackDamage(amount)` changes the main-hand modifier. The reported amount is the modifier value.
 
 ## Example

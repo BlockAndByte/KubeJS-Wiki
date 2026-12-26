@@ -17,6 +17,13 @@ Keep the ingredients and pentacle of the existing allay resurrection ritual. Cha
 
 ## Syntax
 
+`event.custom(data).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `data` | `data` | Data supplied to the call. |
+| `id` | `id` | Sets the recipe identifier. |
+
 Set `data.entity_nbt.Glowing` to true on the copied ritual data and use `event.custom(data).id(id)` after removing the original entry.
 
 ## Example

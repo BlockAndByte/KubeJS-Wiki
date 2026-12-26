@@ -18,14 +18,13 @@ related:
 
 ## Syntax
 
-`event.create(id, type)`
+`event.create(id, type).crop(item)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `id` | `'kubejs:block_crop_drop'` | The registry name for the new entry. |
 | `type` | `'crop'` | Selects the builder type. |
-
-Builder calls in order — `.crop('minecraft:carrot')`.
+| `item` | `'minecraft:carrot'` | Item harvested from the crop. |
 
 ## Example
 

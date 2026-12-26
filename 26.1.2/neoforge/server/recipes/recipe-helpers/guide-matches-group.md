@@ -9,7 +9,6 @@ examples:
 section: Server scripts
 related:
   - core.server.recipe-namespace
-  - core.server.inspect-special-flags
   - core.server.guide-matches-inputs
 ---
 
@@ -19,7 +18,9 @@ Read the result in the server log. The example assumes the vanilla recipe is pre
 
 ## Syntax
 
-`recipe.getGroup()` returns a string. Compare it with `''` to test for an empty group.
+`recipe.getGroup()`
+
+Returns a string. Compare it with `''` to test for an empty group.
 
 ## Example
 

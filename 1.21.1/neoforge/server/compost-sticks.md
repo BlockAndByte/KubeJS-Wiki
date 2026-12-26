@@ -14,13 +14,13 @@ Save this in `kubejs/server_scripts/compost-sticks.js`. Restart Minecraft and op
 
 `event.setCompostable(items, chance, canVillagerCompost)`
 
-The surrounding `ServerEvents.generateData` callback runs at `'after_mods'`, after mods supply their data maps.
-
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `items` | `'minecraft:stick'` | The item whose entry changes. |
-| `chance` | `0.5` | Probability of adding one layer, from 0 to 1. |
-| `canVillagerCompost` | `true` | Whether villagers may compost the item. |
+| `items` | `'minecraft:stick'` | Items that can be composted. |
+| `chance` | `0.5` | Chance of raising the compost level when the item is added. |
+| `canVillagerCompost` | `true` | Controls whether villagers can compost these items. |
+
+The surrounding `ServerEvents.generateData` callback runs at `'after_mods'`, after mods supply their data maps.
 
 ## Example
 

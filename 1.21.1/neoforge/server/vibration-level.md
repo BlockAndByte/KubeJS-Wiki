@@ -14,12 +14,12 @@ Save this in `kubejs/server_scripts/vibration-level.js`. Restart Minecraft and o
 
 `event.setVibrationFrequency(gameEvent, frequency)`
 
-The surrounding `ServerEvents.generateData` callback runs at `'after_mods'`, after mods supply their data maps.
-
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `gameEvent` | `'minecraft:step'` | Event that produces a vibration. |
-| `frequency` | `5` | Frequency assigned in the map. |
+| `gameEvent` | `'minecraft:step'` | Game event whose vibration is being configured. |
+| `frequency` | `5` | Frequency reported for this vibration. |
+
+The surrounding `ServerEvents.generateData` callback runs at `'after_mods'`, after mods supply their data maps.
 
 ## Example
 

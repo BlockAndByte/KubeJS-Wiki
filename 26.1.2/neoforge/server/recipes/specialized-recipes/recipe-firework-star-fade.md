@@ -18,6 +18,14 @@ Recreate the vanilla `minecraft:crafting_special_firework_star_fade` recipe unde
 
 ## Syntax
 
+`event.custom(json).merge(fields).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `json` | `{ type: 'minecraft:crafting_special_firework_star_fade' }` | JSON definition to register. |
+| `fields` | `{ dye: '#minecraft:dyes', result: { id: 'minecraft:firework_star' }, target: 'minecraft:firework_star' }` | Fields to add or replace while retaining other fields. |
+| `id` | `id` | Sets the recipe identifier. |
+
 `event.custom({ type: … })` selects the vanilla serializer. Supply its fields with `.merge(fields)` and set the recipe ID with `.id(id)`.
 
 `target` selects an existing star and `dye` selects its fade color.

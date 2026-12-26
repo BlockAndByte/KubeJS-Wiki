@@ -16,6 +16,17 @@ Restart Minecraft after saving this item registration.
 
 ## Syntax
 
+`event.create(id, type).displayName(text).baseValue(value).modifierValue(modifier, value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:sample_capacitor'` | Registry name for the new entry. |
+| `type` | `'enderio:capacitor'` | Selects the builder type. |
+| `text` | `'Example Capacitor'` | Name shown in game for the registered entry. |
+| `baseValue.value` | `2` | Starting value before modifiers are applied. |
+| `modifier` | `CapacitorModifier.ENERGY_CAPACITY` | Identifies the modifier whose value is set. |
+| `modifierValue.value` | `3` | Amount applied by the modifier. |
+
 `modifierValue(modifier, value)` Set the energy capacity modifier separately from the capacitor’s base value.
 
 ## Example

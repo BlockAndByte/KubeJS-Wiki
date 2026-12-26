@@ -16,7 +16,11 @@ Run in isolation. The final wildcard removal clears all Painter objects.
 
 ## Syntax
 
-`Painter.paint({a: {remove: true}})`
+`Painter.paint(paint)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `paint` | `{ bulk: [ { a: { type: 'text', text: 'Oak', x: 3 } }, { b: { type: 'rectangle', w: 4, h: 6 } } ] }` | Painter entries and properties to update. |
 
 Use the object ID to remove just that entry.
 

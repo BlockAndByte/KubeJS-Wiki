@@ -12,7 +12,16 @@ Save this in `kubejs/server_scripts/replace-ingredient.js`. Restart Minecraft an
 
 ## Syntax
 
-`recipe.replaceIngredient(filter, item)`
+`event.shaped(output, pattern, key).replaceIngredient(filter, item).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `output` | `'minecraft:diamond_chestplate'` | Item or stack produced by the recipe. |
+| `pattern` | `[ 'D D', 'DDD', 'DDD' ]` | Rows of the crafting grid, starting at the top. |
+| `key` | `{ D: 'minecraft:diamond' }` | Maps each pattern letter to an ingredient. |
+| `filter` | `0` | Limits which entries the call affects. |
+| `item` | `'minecraft:emerald'` | Item or stack to use. |
+| `id` | `'kubejs:diamond_chestplate'` | Sets the recipe identifier. |
 
 `filter` is the grid index, starting at zero in the top left. `item` is the returned stack.
 

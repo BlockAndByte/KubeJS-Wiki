@@ -18,7 +18,9 @@ Requires [Tetra Data KubeJS 1.3.3](https://www.curseforge.com/minecraft/mc-mods/
 
 `hp_TetraDataEvents.register(callback)`
 
-Runs when `hp_TetraDataEvents.register` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `hp_TetraDataEvents.register` fires. |
 
 ## Example
 

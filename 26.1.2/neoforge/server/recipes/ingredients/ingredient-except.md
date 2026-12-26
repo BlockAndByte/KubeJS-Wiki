@@ -9,7 +9,7 @@ examples:
 section: Server scripts
 related:
   - core.server.ingredient-format-tag-custom
-  - core.server.ingredient-strict
+  - core.server.ingredient-data
   - core.server.ingredient-instance-tag
   - core.server.ingredient-instance-first
 ---
@@ -17,6 +17,13 @@ related:
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`Ingredient.of(value).except(other)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'#minecraft:planks'` | Item, tag or list of alternatives accepted by the ingredient. |
+| `other` | `'minecraft:oak_planks'` | Ingredient excluded from the original match. |
 
 `ingredient.except(other)` removes matches from this filter without editing the original tag.
 

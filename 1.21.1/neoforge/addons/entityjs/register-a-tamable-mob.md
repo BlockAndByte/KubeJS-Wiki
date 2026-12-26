@@ -16,6 +16,13 @@ Save this in `kubejs/startup_scripts/entityjs_register-a-tamable-mob.js`. Restar
 
 ## Syntax
 
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:watch_pet'` | Registry name for the new entry. |
+| `type` | `'entityjs:tamable'` | Selects the builder type. |
+
 `event.create(id, type)` registers a new entity type. Use the spelling `entityjs:tamable` for this builder.
 
 ## Example

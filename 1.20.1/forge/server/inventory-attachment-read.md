@@ -20,6 +20,12 @@ Reserve (0, 80, 0) in the Overworld. This script replaces the block there on ser
 
 ## Syntax
 
+`inv.readAttachment(data)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `data` | `data` | Data supplied to the call. |
+
 `inv.readAttachment(data)` reloads saved slots after the script adds an invalid slot to the sample data.
 
 ## Examples

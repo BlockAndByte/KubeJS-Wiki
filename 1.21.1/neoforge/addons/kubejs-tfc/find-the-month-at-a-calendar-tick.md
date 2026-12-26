@@ -16,6 +16,13 @@ Save this in `kubejs/server_scripts/kubejs-tfc_find-the-month-at-a-calendar-tick
 
 ## Syntax
 
+`TFC.calendar.getMonthOfYear(ticks, daysPerMonth)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `ticks` | `192000` | Calendar time from which to determine the month. |
+| `daysPerMonth` | `8` | Length of each in-game month in days. |
+
 `getMonthOfYear(ticks, daysPerMonth)` returns a month. `getTimeAndDate` formats a date and `getTimeDelta` formats a duration using the same arguments.
 
 ## Example

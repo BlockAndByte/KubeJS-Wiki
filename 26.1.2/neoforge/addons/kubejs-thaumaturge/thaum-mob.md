@@ -16,6 +16,24 @@ Inspect a zombie before spawning it.
 
 ## Syntax
 
+`MobTraits.isChampion(mob)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `mob` | `mob` | Mob to check for champion status. |
+
+`MobTraits.isTainted(mob)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `mob` | `mob` | Mob to check for taint. |
+
+`MobTraits.traits(mob)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `mob` | `mob` | Mob whose traits are requested. |
+
 Pass the unspawned zombie to `MobTraits.isChampion`, `MobTraits.isTainted` and `MobTraits.traits`. The last check reads whether the trait list is empty.
 
 ## Example

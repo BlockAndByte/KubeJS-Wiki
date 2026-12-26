@@ -20,7 +20,7 @@ related:
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:pig'` | Limits the callback to this target. |
+| `target` | `'minecraft:pig'` | Entity type that the listener accepts. |
 | `callback` | `event => { … }` | Runs when `EntityEvents.beforeHurt` fires. |
 
 The example reads `event.damage` from the callback parameter.

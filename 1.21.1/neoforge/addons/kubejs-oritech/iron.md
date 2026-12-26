@@ -16,6 +16,15 @@ Save this in `kubejs/server_scripts/kubejs-oritech_iron.js`. Restart Minecraft.
 
 ## Syntax
 
+`event.recipes.oritech.grinder(results, ingredients, time).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `results` | `['oritech:iron_dust']` | Items produced by grinding. |
+| `ingredients` | `['#c:ingots/iron']` | Ingredients consumed by the recipe. |
+| `time` | `40` | Time required to finish grinding. |
+| `id` | `'kubejs:grinder/dust/iron'` | Recipe ID used to look up or replace this recipe. |
+
 `grinder(results, ingredients, time)` accepts two arrays followed by the duration in ticks.
 
 ## Example

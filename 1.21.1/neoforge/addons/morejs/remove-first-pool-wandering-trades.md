@@ -16,6 +16,12 @@ Save this in `kubejs/server_scripts/morejs_remove-first-pool-wandering-trades.js
 
 ## Syntax
 
+`event.removeVanillaTypedTrades(level)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `level` | `1` | Wandering trader offer pool to clear. |
+
 `removeVanillaTypedTrades(level)` removes vanilla entries from the selected pool.
 
 ## Example

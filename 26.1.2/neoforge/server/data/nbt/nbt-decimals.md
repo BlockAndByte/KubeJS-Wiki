@@ -10,13 +10,36 @@ section: Server scripts
 related:
   - core.server.nbt-convert
   - core.server.nbt-integers
-  - core.server.guide-quotes-id
   - core.server.nbt-list
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`NBT.floatTag(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `1.5` | Number to store in the numeric tag. |
+
+`NBT.f(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `1.5` | Number to store in the numeric tag. |
+
+`NBT.doubleTag(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `1.5` | Number to store in the numeric tag. |
+
+`NBT.d(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `1.5` | Number to store in the numeric tag. |
 
 Compare `NBT.floatTag(value)` with `NBT.f(value)` and `NBT.doubleTag(value)` with `NBT.d(value)` in one compound.
 

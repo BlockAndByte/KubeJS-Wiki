@@ -10,8 +10,6 @@ section: Startup scripts
 related:
   - core.startup.block-hook-storage-tx-stacks
   - core.startup.block-hook-tank-resource
-  - core.startup.block-hook-tank-tx-extract-rollback
-  - core.startup.block-hook-tank-tx-insert-rollback
 ---
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
@@ -20,14 +18,29 @@ In a test world, place a fresh block in an empty space with `/setblock ~ ~ ~1 ku
 
 ## Syntax
 
-The direct `removeEnergy(amount, simulate)` call removed 150 here. Compare [transactional extraction](block-hook-energy-tx-extract.md), which was capped at 80.
-
 `StartupEvents.registry(registry, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `registry` | `'block'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
+
+`event.create(id).blockEntity(callback).rightClick(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_hook_energy_remove'` | Registry name for the new entry. |
+| `blockEntity.callback` | `info => { … }` | Configures the block entity attached to this block. |
+| `rightClick.callback` | `ctx => { … }` | Handles a right-click on the registered object. |
+
+`battery.removeEnergy(amount, simulate)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `amount` | `150` | Energy requested from storage. |
+| `simulate` | `false` | When true, calculate the result without applying the change. |
+
+The direct `removeEnergy(amount, simulate)` call removed 150 here.
 
 `battery.removeEnergy(150, false)` Amount, simulate only.
 

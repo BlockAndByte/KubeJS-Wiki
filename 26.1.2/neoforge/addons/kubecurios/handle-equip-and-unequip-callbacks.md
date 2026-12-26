@@ -14,6 +14,16 @@ Put this ring registration in `kubejs/startup_scripts/`. Keep the slot configura
 
 ## Syntax
 
+`event.create(id, type).slot(slot).onEquip(callback).onUnequip(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:tagged_ring'` | Registry name for the new entry. |
+| `type` | `'kubecurios:curio'` | Selects the builder type. |
+| `slot` | `'ring'` | Slot to which this rule applies. |
+| `onEquip.callback` | `ctx => { … }` | Handles the item being equipped. |
+| `onUnequip.callback` | `ctx => { … }` | Handles the item being removed from its slot. |
+
 `.onEquip(callback)` and `.onUnequip(callback)` pass a context. Both callbacks add a tag to the wearer. Neither removes the other tag.
 
 ## Example

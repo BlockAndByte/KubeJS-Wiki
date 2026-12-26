@@ -14,7 +14,11 @@ Save this in `kubejs/server_scripts/chat-cancel-delivery.js`. Start the server.
 
 `PlayerEvents.chat(callback)`
 
-Runs when `PlayerEvents.chat` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `PlayerEvents.chat` fires. |
+
+`event.cancel()`
 
 `event.cancel()` Cancel only this exact message.
 

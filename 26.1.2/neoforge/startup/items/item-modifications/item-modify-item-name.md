@@ -18,7 +18,11 @@ related:
 
 ## Syntax
 
-Set `item.itemName` to `Text.of('Flint chip')` inside the modification callback to change the default for new stacks.
+`Text.of(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'Flint chip'` | Content of the new text component. |
 
 `event.modify(target, callback)`
 
@@ -26,6 +30,8 @@ Set `item.itemName` to `Text.of('Flint chip')` inside the modification callback 
 | --- | --- | --- |
 | `target` | `'minecraft:flint'` | Selects the entries to modify. |
 | `callback` | `item => { … }` | Receives the selected entry so its properties can be changed. |
+
+Set `item.itemName` to `Text.of('Flint chip')` inside the modification callback to change the default for new stacks.
 
 ## Example
 

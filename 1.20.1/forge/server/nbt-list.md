@@ -16,6 +16,14 @@ Reserve `kubejs/audit-compound.dat` for this script. It writes to that file on s
 
 ## Syntax
 
+`NBT.listTag(values)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `values` | `['stick', 'coal']` | Values to store in the list tag. |
+
+`NBT.listTag().size()`
+
 `NBT.listTag(values)` creates a list. The second element has index 1.
 
 ## Example

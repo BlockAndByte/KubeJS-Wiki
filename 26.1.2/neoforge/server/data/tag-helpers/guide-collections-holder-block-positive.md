@@ -19,6 +19,12 @@ Read the result in the server log.
 
 ## Syntax
 
+`obj.hasTag(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:logs'` | Identifier of the tag to check. |
+
 `obj.hasTag(id)` checks the block against a tag ID without the `#` prefix. Compare the known tag with a missing one.
 
 ## Example

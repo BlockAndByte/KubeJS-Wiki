@@ -20,14 +20,22 @@ In a test world, place a fresh block in an empty space with `/setblock ~ ~ ~1 ku
 
 ## Syntax
 
-`battery.amountAsLong` reads the current charge.
-
 `StartupEvents.registry(registry, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `registry` | `'block'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
+
+`event.create(id).blockEntity(callback).rightClick(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_hook_energy_amount'` | Registry name for the new entry. |
+| `blockEntity.callback` | `info => { … }` | Configures the block entity attached to this block. |
+| `rightClick.callback` | `ctx => { … }` | Handles a right-click on the registered object. |
+
+`battery.amountAsLong` reads the current charge.
 
 ## Example
 

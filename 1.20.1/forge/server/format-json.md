@@ -18,6 +18,16 @@ Reserve `kubejs/fruit.json` for this example. It replaces any existing file at t
 
 `JsonIO.toPrettyString(saved)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `saved` | `saved` | Stored value to serialize as text. |
+
+`JsonIO.toString(saved)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `saved` | `saved` | Stored value to serialize as text. |
+
 Format a JSON element with line breaks. Use `JsonIO.toString(saved)` for compact output.
 
 ## Example

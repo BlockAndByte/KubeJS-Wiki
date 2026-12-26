@@ -20,6 +20,14 @@ Recreate the vanilla `minecraft:crafting_imbue` recipe under its original ID.
 
 ## Syntax
 
+`event.custom(json).merge(fields).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `json` | `{ type: 'minecraft:crafting_imbue' }` | JSON definition to register. |
+| `fields` | Object shown in the example | Fields to add or replace while retaining other fields. |
+| `id` | `id` | Sets the recipe identifier. |
+
 `event.custom({ type: … })` selects the vanilla serializer. Supply its fields with `.merge(fields)` and set the recipe ID with `.id(id)`.
 
 `source` selects the lingering potion and `material` selects arrows. `result.count` sets the output quantity.

@@ -18,12 +18,15 @@ Use `event.blasting` with the vanilla raw iron recipe. The script removes the ex
 
 ## Syntax
 
-`event.blasting(output, input)`
+`event.blasting(output, input).xp(xp).cookingTime(ticks).id(id)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `output` | `'minecraft:iron_ingot'` | The item or stack produced by the recipe. |
 | `input` | `'minecraft:raw_iron'` | The ingredient to process. |
+| `xp` | `0.7` | Experience awarded by the recipe. |
+| `ticks` | `100` | Number of ticks needed to finish cooking. |
+| `id` | `id` | Sets the recipe identifier. |
 
 `.xp(0.7)` — Sets the recipe experience value.
 

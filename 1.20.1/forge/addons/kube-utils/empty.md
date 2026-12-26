@@ -16,6 +16,18 @@ Requires [Kube Utils 20.1.1](https://modrinth.com/mod/kube-utils/version/uQXgPO5
 
 ## Syntax
 
+`Ku.Utils.nullOrEmpty(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:air'` | Input to check for a missing or empty value. |
+
+`Ku.Utils.notNullOrEmpty(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:diamond_hoe'` | Input to check for a missing or empty value. |
+
 `Ku.Utils.nullOrEmpty(value)` checks whether the value counts as empty. `Ku.Utils.notNullOrEmpty(value)` performs the inverse check.
 
 ## Example

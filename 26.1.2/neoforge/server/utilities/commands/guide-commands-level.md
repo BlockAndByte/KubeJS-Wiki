@@ -9,7 +9,6 @@ examples:
 section: Server scripts
 related:
   - core.server.guide-collections-command-suggest
-  - core.server.guide-collections-command-commands
   - core.server.guide-commands-player
   - core.server.observe-a-server-command
 ---
@@ -22,14 +21,14 @@ Run this example from player chat. A console command source has no player to rea
 
 ## Syntax
 
-`event.level` gives the command location's level.
-
 `ServerEvents.basicPublicCommand(command, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `command` | `'garden_status'` | The command name without a leading slash. |
 | `callback` | `event => { … }` | Handles an invocation of the public command. |
+
+`event.level` gives the command location's level.
 
 The example reads `event.level` from the callback parameter.
 

@@ -18,7 +18,9 @@ related:
 
 ## Syntax
 
-`recipe.hasChanged()` reads the modification flag at this point during recipe loading.
+`recipe.hasChanged()`
+
+Reads the modification flag at this point during recipe loading.
 
 This handler takes the first match for `minecraft:glass` during `ServerEvents.recipes`. Keep that recipe loaded.
 

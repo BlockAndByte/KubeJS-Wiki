@@ -16,6 +16,14 @@ Save this in `kubejs/startup_scripts/entityjs_choose-a-skeleton-s-arrow-type.js`
 
 ## Syntax
 
+`event.create(id, type).setArrow(stack)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:spectral_archer'` | Registry name for the new entry. |
+| `type` | `'minecraft:skeleton'` | Selects the builder type. |
+| `stack` | `'minecraft:spectral_arrow'` | Item stack to use. |
+
 `setArrow(stack)` selects the ammunition returned for this skeleton variant.
 
 ## Example

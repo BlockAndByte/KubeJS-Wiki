@@ -20,6 +20,18 @@ related:
 
 `ServerEvents.loaded(callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
+
+`new BlockPos(x, y, z)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `x` | `3` | X coordinate. |
+| `y` | `66` | Y coordinate. |
+| `z` | `5` | Z coordinate. |
+
 Runs when the server finishes loading.
 
 `mob.snapToBlockPos(new BlockPos(3, 66, 5), 90, 30)` mob.snapToBlockPos: position, yaw, pitch. BlockPos: x, y, z.

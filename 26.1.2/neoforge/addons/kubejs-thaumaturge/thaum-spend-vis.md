@@ -16,6 +16,22 @@ Read the balance after two withdrawals.
 
 ## Syntax
 
+`WandVis.setVis(stack, aspectId, amount)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `wand` | Item stack to use. |
+| `aspectId` | `'thaumaturge:aer'` | Identifies the aspect the operation acts on. |
+| `amount` | `75` | Amount of vis to store for this aspect. |
+
+`WandVis.addVis(stack, aspectId, delta)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `wand` | Item stack to use. |
+| `aspectId` | `'thaumaturge:aer'` | Identifies the aspect the operation acts on. |
+| `delta` | `-25` | Signed change to the current vis amount. |
+
 `WandVis.setVis(stack, aspectId, amount)` sets the initial charge. Use a negative delta in `WandVis.addVis(stack, aspectId, delta)` to spend it.
 
 ## Example

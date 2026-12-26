@@ -16,6 +16,18 @@ Save this in `kubejs/client_scripts/rangedjs_generate-bow-and-crossbow-model-fil
 
 ## Syntax
 
+`event.easyBowModel(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:longbow'` | Identifies the entry. |
+
+`event.easyCrossbowModel(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:repeater'` | Identifies the entry. |
+
 `easyBowModel(id)` and `easyCrossbowModel(id)` generate client resources for the given item IDs.
 
 ## Example

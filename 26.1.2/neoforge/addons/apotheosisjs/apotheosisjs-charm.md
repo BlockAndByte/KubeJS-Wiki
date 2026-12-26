@@ -16,6 +16,13 @@ Prepare a Swiftness charm with Apotheosis installed.
 
 ## Syntax
 
+`ApothAffix.setCharmEnabled(stack, enabled)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `swiftCharm` | Item stack to use. |
+| `enabled` | `true` | Enables or disables the charm. |
+
 Pass the potion ID to `ApothAffix.createPotionCharm`, then call `ApothAffix.setCharmEnabled(stack, enabled)`. Read the flag with `isCharmEnabled`.
 
 ## Example

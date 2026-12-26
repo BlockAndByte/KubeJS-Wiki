@@ -18,6 +18,13 @@ Use a disposable world. The example spawns a zombie and replaces blocks in its p
 
 ## Syntax
 
+`viewer.rayTrace(distance, includeFluids)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `distance` | `1` | Maximum distance to trace in blocks. |
+| `includeFluids` | `false` | Controls whether the trace can stop on a fluid. |
+
 `viewer.rayTrace(distance, false)` traces without fluids. Check for a hit before reading the contact coordinates.
 
 ## Example

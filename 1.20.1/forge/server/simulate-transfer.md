@@ -18,6 +18,29 @@ Reserve (0, 80, 0) in the Overworld. This script replaces the block there on ser
 
 ## Syntax
 
+`inv.insertItem(index, stack, simulate)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `index` | `1` | Slot to inspect or change, starting at zero. |
+| `stack` | `Item.of('minecraft:stick', 12)` | Item stack to use. |
+| `simulate` | `true` | When true, calculate the result without applying the change. |
+
+`inv.insertItem(stack, simulate)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `Item.of('minecraft:flint', 3)` | Item stack to use. |
+| `simulate` | `false` | When true, calculate the result without applying the change. |
+
+`inv.extractItem(index, amount, simulate)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `index` | `1` | Slot to inspect or change, starting at zero. |
+| `amount` | `4` | Maximum number of items requested from the slot. |
+| `simulate` | `true` | When true, calculate the result without applying the change. |
+
 `inv.insertItem(index, stack, simulate)` and `inv.extractItem(index, amount, simulate)` preview transfers when the last argument is true.
 
 ## Example

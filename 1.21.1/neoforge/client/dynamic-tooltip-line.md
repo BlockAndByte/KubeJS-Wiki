@@ -16,8 +16,8 @@ Save this in `kubejs/client_scripts/dynamic-tooltip-line.js`. Restart Minecraft 
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `id` | `clock_hint` | Action name shared with tooltip.dynamic. |
-| `callback` | `event => { ... }` | Adds text when the tooltip is built. |
+| `id` | `'clock_hint'` | Action name shared with tooltip.dynamic. |
+| `callback` | `event => { … }` | Adds text when the tooltip is built. |
 
 ## Example
 

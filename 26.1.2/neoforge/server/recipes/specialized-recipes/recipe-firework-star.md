@@ -20,6 +20,14 @@ Recreate the vanilla `minecraft:crafting_special_firework_star` recipe under its
 
 ## Syntax
 
+`event.custom(json).merge(fields).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `json` | `{ type: 'minecraft:crafting_special_firework_star' }` | JSON definition to register. |
+| `fields` | Object shown in the example | Fields to add or replace while retaining other fields. |
+| `id` | `id` | Sets the recipe identifier. |
+
 `event.custom({ type: … })` selects the vanilla serializer. Supply its fields with `.merge(fields)` and set the recipe ID with `.id(id)`.
 
 `shapes` maps effects to ingredients. `trail` and `twinkle` select separate effect ingredients.

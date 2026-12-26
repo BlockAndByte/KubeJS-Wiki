@@ -16,6 +16,12 @@ Requires [AnimationJS 1.20.1-0.1.3](https://modrinth.com/mod/animationjs/version
 
 ## Syntax
 
+`AnimationJS.handRenderer(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Handles drawing the item in the player’s hand. |
+
 `AnimationJS.handRenderer(callback)` sets the example flag when the first-person hand renderer runs.
 
 ## Example

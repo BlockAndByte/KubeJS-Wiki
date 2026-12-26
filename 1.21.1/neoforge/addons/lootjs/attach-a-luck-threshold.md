@@ -16,21 +16,26 @@ Save this in `kubejs/server_scripts/lootjs_attach-a-luck-threshold.js`. Restart 
 
 ## Syntax
 
-`luck(bounds)` attaches a condition. `atLeast(1)` gives the range a lower bound of one.
+`LootEntry.of(value).luck(luck)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:diamond_hoe'` | Item supplied by this loot entry. |
+| `luck` | `{ min: 1 }` | Luck used for the loot calculation. |
+
+`entry.luck({ min: 1 })` requests a minimum luck of one.
 
 ## Example
 
 ```javascript
-// Attach a luck threshold to a loot entry.
+// Set a minimum luck requirement for a diamond hoe.
 ServerEvents.loaded(event => {
-	// Use the vanilla class that represents decimal ranges.
-	const Bounds = Java.loadClass('net.minecraft.advancements.critereon.MinMaxBounds$Doubles')
-	// Require luck of at least one for a diamond hoe.
-	const reward = LootEntry.of('minecraft:diamond_hoe').luck(Bounds.atLeast(1))
-	console.info('Attached: ' + reward.conditions.size())
+	// Add a luck condition with a minimum of one.
+	const reward = LootEntry.of('minecraft:diamond_hoe').luck({ min: 1 })
+	console.info('Conditions: ' + reward.conditions.size())
 })
 ```
 
 ## What it does
 
-The entry contained one condition. The example does not insert it into a loot table.
+The loot entry contained one condition. It was not added to a loot table, so this example does not change drops.

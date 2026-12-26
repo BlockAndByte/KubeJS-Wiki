@@ -16,6 +16,20 @@ Requires [FilesJS 1.3](https://modrinth.com/mod/filesjs/version/E3cCzPpn).
 
 ## Syntax
 
+`FilesJS.mergeFiles(inputs, output)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `inputs` | `['kubejs/fruit-lists/first.txt', 'kubejs/fruit-lists/second.txt']` | Ordered list of files whose contents are combined. |
+| `output` | `dir + 'both.txt'` | Destination file for the merged contents. |
+
+`FilesJS.renameFile(oldPath, newPath)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `oldPath` | `dir + 'both.txt'` | Current path of the file. |
+| `newPath` | `dir + 'fruit.txt'` | Path the file should have after renaming. |
+
 `FilesJS.mergeFiles(inputs, output)` combines the listed paths in order. `FilesJS.renameFile(oldPath, newPath)` then renames the merged file.
 
 ## Example

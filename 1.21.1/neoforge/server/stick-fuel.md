@@ -14,12 +14,12 @@ Save this in `kubejs/server_scripts/stick-fuel.js`. Restart Minecraft and open a
 
 `event.setFurnaceFuel(items, ticks)`
 
-The surrounding `ServerEvents.generateData` callback runs at `'after_mods'`, after mods supply their data maps.
-
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `items` | `'minecraft:stick'` | The item whose entry changes. |
-| `ticks` | `300` | How long one item burns, in game ticks. |
+| `items` | `'minecraft:stick'` | Items to register as furnace fuel. |
+| `ticks` | `300` | Number of ticks the item burns as fuel. |
+
+The surrounding `ServerEvents.generateData` callback runs at `'after_mods'`, after mods supply their data maps.
 
 ## Example
 

@@ -27,6 +27,24 @@ In a test world, place a fresh block in an empty space with `/setblock ~ ~ ~1 ku
 | `registry` | `'block'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
 
+`event.create(id).blockEntity(callback).rightClick(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_hook_storage_shape'` | Registry name for the new entry. |
+| `blockEntity.callback` | `info => { … }` | Configures the block entity attached to this block. |
+| `rightClick.callback` | `ctx => { … }` | Handles a right-click on the registered object. |
+
+`info.inventory(name, faces, columns, rows, filter)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `name` | `'garden'` | Name used to identify the entry. |
+| `faces` | `['up']` | Block faces that provide access. |
+| `columns` | `3` | Number of columns in the grid. |
+| `rows` | `2` | Number of slot rows in the inventory. |
+| `filter` | `'minecraft:stick'` | Limits which entries the call affects. |
+
 `info.inventory('garden', ['up'], 3, 2, 'minecraft:stick')` ID, accessible sides, columns, rows, item filter.
 
 ## Example

@@ -14,6 +14,12 @@ Load this server script before opening the test world.
 
 ## Syntax
 
+`Platform.getInfo(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs'` | Identifies the entry. |
+
 `Platform.getInfo(id).version` reads one mod’s version. Check the ID before requesting metadata.
 
 ## Example

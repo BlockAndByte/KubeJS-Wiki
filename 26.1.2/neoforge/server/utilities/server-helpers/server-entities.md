@@ -17,7 +17,9 @@ related:
 
 ## Syntax
 
-`event.server.mcEntities.iterator()` returns an iterator. This checks its availability without counting entities.
+`event.server.mcEntities.iterator()`
+
+Returns an iterator. This checks its availability without counting entities.
 
 ## Example
 

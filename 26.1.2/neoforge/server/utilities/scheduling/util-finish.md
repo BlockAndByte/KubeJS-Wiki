@@ -16,6 +16,12 @@ related:
 
 ## Syntax
 
+`Utils.runAsync(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `() => { … }` | Performs the work asynchronously without supplying a result. |
+
 `Utils.runAsync(callback)` runs the supplied work on a worker thread. This callback calculates and logs the result itself.
 
 ## Example

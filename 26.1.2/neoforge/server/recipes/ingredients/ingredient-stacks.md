@@ -11,12 +11,17 @@ related:
   - core.server.ingredient-parse
   - core.server.ingredient-json
   - core.server.ingredient-sized-tag
-  - core.server.ingredient-json-string
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`stick.asIngredient().test(stack)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `Item.of('minecraft:stick')` | Item stack to use. |
 
 `ingredient.displayStacks` lists display choices. Use `test(stack)` for matching.
 

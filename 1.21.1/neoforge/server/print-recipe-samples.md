@@ -14,6 +14,10 @@ Save this in `kubejs/server_scripts/print-recipe-samples.js`. Restart Minecraft 
 
 `event.printExamples(type)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `type` | `'minecraft:crafting_shaped'` | Recipe type to look up. |
+
 Pass the recipe type ID. Here `minecraft:crafting_shaped` selects shaped crafting recipes.
 
 ## Example

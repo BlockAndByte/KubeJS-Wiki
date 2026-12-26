@@ -26,7 +26,6 @@ Use KubeJS with Powah on Minecraft 26.1.2 NeoForge.
 - [Read Magmator fuel energy](powah-fuel.md)
 - [Register an energizing recipe](powah-niotic.md)
 - [Restrict reactor catalysts to blocks](powah-reactor-slots.md)
-- [Scale the cost of a single energizing recipe](powah-one-cost.md)
-- [Scale the cost of every energizing recipe](powah-all-costs.md)
+- [Scale energizing recipe costs](powah-all-costs.md)
 - [Set a block heat source](powah-heat.md)
 - [Set a fluid coolant temperature](powah-coolant.md)

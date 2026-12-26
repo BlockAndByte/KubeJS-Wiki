@@ -25,6 +25,13 @@ related:
 | `stage` | `'after_mods'` | Selects the generation stage. |
 | `callback` | `event => { … }` | Runs when `ServerEvents.generateData` fires. |
 
+`event.setOxidizable(from, to)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `from` | `'minecraft:copper_block'` | Original block before oxidation. |
+| `to` | `'minecraft:weathered_copper'` | Block that replaces it after oxidation. |
+
 `event.setOxidizable('minecraft:copper_block', 'minecraft:weathered_copper')` From, to.
 
 ## Example

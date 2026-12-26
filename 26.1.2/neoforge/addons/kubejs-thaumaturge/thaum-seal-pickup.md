@@ -16,6 +16,12 @@ Look up the Collect seal using its registry identifier.
 
 ## Syntax
 
+`Golems.getSealStack(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'thaumaturge:pickup'` | Identifies the entry. |
+
 Pass `thaumaturge:pickup` to `Golems.getSealStack(id)` for the Collect seal. Read the item ID and stack count.
 
 This runs once per script load for the first player whose tick reaches the callback.

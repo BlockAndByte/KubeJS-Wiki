@@ -12,6 +12,12 @@ Save this in `kubejs/client_scripts/generated-item-model.js`. Restart Minecraft.
 
 ## Syntax
 
+`event.defaultItemModel(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:token'` | Identifies the entry. |
+
 `event.defaultItemModel(id)` generates the item model JSON for a flat item. Supply the matching texture separately.
 
 ## Example

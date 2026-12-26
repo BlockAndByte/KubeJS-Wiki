@@ -18,6 +18,11 @@ Load this client script before joining the test world.
 
 `Client.scheduleInTicks(delay, callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `delay` | `2` | Time to wait before running the callback. |
+| `callback` | `e => { … }` | Runs the task after the specified number of game ticks. |
+
 Pass the delay in ticks. Access the active world through `Client.level` inside the callback.
 
 ## Example

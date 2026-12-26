@@ -12,11 +12,18 @@ Save this in `kubejs/startup_scripts/fire-resistant.js`. Restart the server.
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).fireResistant()`
 
-`id` — The registry name for the new entry.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'ember_token'` | Registry name for the new entry. |
 
-Builder calls in order — `.fireResistant()`.
+`event.create(id).fireResistant(enabled)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'iron_token'` | Registry name for the new entry. |
+| `enabled` | `true` | Controls whether the item resists fire damage. |
 
 ## Example
 

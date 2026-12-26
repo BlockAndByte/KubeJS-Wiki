@@ -16,6 +16,10 @@ Load this client script before joining the test world.
 
 `ClientEvents.paintScreen(callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ClientEvents.paintScreen` fires. |
+
 Read the client, font, graphics and drawing buffer from the same event.
 
 ## Example

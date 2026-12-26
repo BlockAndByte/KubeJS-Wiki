@@ -12,6 +12,13 @@ Save this in `kubejs/startup_scripts/hurt-enemy-attacker.js`. Restart the server
 
 ## Syntax
 
+`event.create(id).hurtEnemy(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'training_rod'` | Registry name for the new entry. |
+| `callback` | `ctx => { … }` | Handles an attack that hits a living target. |
+
 `.hurtEnemy(callback)` exposes the attacker and target on the same context. The example records the attacker type on the target.
 
 ## Example

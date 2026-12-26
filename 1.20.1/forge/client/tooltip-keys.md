@@ -12,6 +12,12 @@ Save this in `kubejs/client_scripts/tooltip-keys.js`. Restart Minecraft.
 
 ## Syntax
 
+`event.addAdvancedToAll(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `(stack,advanced,lines) => { … }` | Edits tooltip lines for every item. |
+
 `event.addAdvancedToAll(callback)` receives each stack, the advanced flag and the tooltip lines. Read modifier keys from the outer event.
 
 ## Example

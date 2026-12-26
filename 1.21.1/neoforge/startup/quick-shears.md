@@ -12,7 +12,15 @@ Save this in `kubejs/startup_scripts/quick-shears.js`. Restart Minecraft and ope
 
 ## Syntax
 
-`builder.speedBaseline(speed)`
+`event.create(id, type).displayName(text).texture(texture).speedBaseline(speed)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'quick_shears'` | Registry name for the new entry. |
+| `type` | `'shears'` | Selects the builder type. |
+| `text` | `'Quick Shears'` | Name shown in game for the registered entry. |
+| `texture` | `'minecraft:item/shears'` | Resource location of the texture. |
+| `speed` | `10` | Starting speed before modifiers. |
 
 The baseline controls the breaking speed on wool. Other blocks can use a multiplier or a fixed value.
 

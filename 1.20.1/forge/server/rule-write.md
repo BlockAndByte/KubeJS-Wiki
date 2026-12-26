@@ -14,6 +14,17 @@ Save this in `kubejs/server_scripts/rule-write.js`. Start the server.
 
 `ServerEvents.loaded(callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
+
+`rules.set(key, value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `'keepInventory'` | Key to look up or store. |
+| `value` | `'true'` | Replacement value to store. |
+
 Runs when the server finishes loading.
 
 `rules.set('keepInventory', 'true')` Pass the rule name and true as a string.

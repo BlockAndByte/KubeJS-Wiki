@@ -16,6 +16,12 @@ Save this in `kubejs/client_scripts/kubejs-additions_set-a-tooltip-for-a-jei-cat
 
 ## Syntax
 
+`builder.withTooltip(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `(recipe, slots, x, y) => { … }` | Supplies tooltip content for the displayed entry. |
+
 `withTooltip(callback)` receives the recipe, slots and mouse coordinates. Return a list of text components.
 
 ## Example

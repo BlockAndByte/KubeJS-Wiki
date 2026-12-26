@@ -18,9 +18,17 @@ related:
 
 `ServerEvents.loaded(callback)`
 
-Runs when the server finishes loading.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
 
-`ID.isValidKey('minecraft:diamond_hoe')`
+`ID.isValidKey(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:diamond_hoe'` | Value to check with `isValidKey`. |
+
+Runs when the server finishes loading.
 
 ## Example
 

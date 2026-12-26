@@ -16,6 +16,13 @@ Save this in `kubejs/startup_scripts/portaljs_glowstone-frame.js`. Restart Minec
 
 ## Syntax
 
+`event.create().frameBlock(id).lightWithWater().setDestination(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `frameBlock.id` | `'minecraft:glowstone'` | Block that forms the portal frame. |
+| `setDestination.id` | `'minecraft:the_nether'` | Identifies the entry. |
+
 `frameBlock(id)` selects the frame material. `lightWithWater()` chooses the ignition source and `setDestination(id)` specifies the dimension.
 
 ## Example

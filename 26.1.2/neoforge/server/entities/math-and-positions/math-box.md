@@ -20,6 +20,27 @@ related:
 
 `ServerEvents.loaded(callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
+
+`AABB.ofSize(width, height, depth)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `width` | `2` | Horizontal size of the area. |
+| `height` | `3` | Vertical size of the area. |
+| `depth` | `4` | Depth of the area. |
+
+`AABB.ofSize(center, width, height, depth)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `center` | `KMath.v3(10, 10, 10)` | Midpoint around which the box is built. |
+| `width` | `2` | Horizontal size of the area. |
+| `height` | `3` | Vertical size of the area. |
+| `depth` | `4` | Depth of the area. |
+
 Runs when the server finishes loading.
 
 `AABB.ofSize(2, 3, 4)` Width, height, depth.

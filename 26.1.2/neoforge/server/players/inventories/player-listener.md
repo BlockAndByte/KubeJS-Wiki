@@ -8,10 +8,8 @@ examples:
   - core.server.player-listener.example
 section: Server scripts
 related:
-  - core.server.inventory-local-insert-any
   - core.server.inventory-check
   - core.server.player-update
-  - core.server.inventory-local-simulate-insert
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
@@ -20,16 +18,16 @@ Right-click a gray wool with your main hand. Read the result in the server log.
 
 ## Syntax
 
-`player.inventoryChangeListener` exposes the existing listener. The null check here does not register a callback.
-
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:gray_wool'` | Limits the callback to this target. |
+| `target` | `'minecraft:gray_wool'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
 `event.hand.name()`
+
+`player.inventoryChangeListener` exposes the existing listener. The null check here does not register a callback.
 
 ## Example
 

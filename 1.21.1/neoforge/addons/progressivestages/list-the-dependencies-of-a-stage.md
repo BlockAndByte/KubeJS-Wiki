@@ -16,6 +16,12 @@ Save this in `kubejs/server_scripts/progressivestages_list-the-dependencies-of-a
 
 ## Syntax
 
+`ProgressiveStages.dependencies(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'showcase:grandmaster'` | Identifies the entry. |
+
 `dependencies(id)` returns the immediate prerequisite list. `allDependencies(id)` follows nested prerequisites too.
 
 ## Example

@@ -9,7 +9,6 @@ examples:
 section: Server scripts
 related:
   - core.server.data-map
-  - core.server.data-types
   - core.server.set-a-biome-villager-type
   - core.server.set-a-copper-oxidation-target
 ---
@@ -17,6 +16,18 @@ related:
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`compost.get(item).chance()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `items.get('minecraft:apple')` | Item or stack to use. |
+
+`compost.get(item)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `items.get('minecraft:diamond_hoe')` | Item or stack to use. |
 
 `compost.get(item)` can return `null`. The example assumes an apple has an entry before calling `chance()`.
 

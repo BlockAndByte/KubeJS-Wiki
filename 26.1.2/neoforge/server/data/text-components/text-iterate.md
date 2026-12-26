@@ -16,6 +16,12 @@ related:
 
 ## Syntax
 
+`line.forEach(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `part => { … }` | Runs once per element in the collection. |
+
 `line.forEach(callback)` visits the root and its sibling. Reading `part.string` at the root includes the sibling text.
 
 ## Example

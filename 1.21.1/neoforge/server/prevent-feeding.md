@@ -16,8 +16,8 @@ Save this in `kubejs/server_scripts/prevent-feeding.js`. Restart Minecraft and o
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `item` | `minecraft:carrot` | Item that triggers the listener. |
-| `callback` | `event => { ... }` | Runs when a player interacts with an entity using a carrot. |
+| `item` | `'minecraft:carrot'` | Item that triggers the listener. |
+| `callback` | `event => { … }` | Runs when a player interacts with an entity using a carrot. |
 
 ## Example
 

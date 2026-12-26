@@ -12,7 +12,15 @@ Save this in `kubejs/startup_scripts/rotate-block-state.js`. Restart Minecraft a
 
 ## Syntax
 
-`block.rotateState(callback)`
+`event.create(id).property(facing).defaultState(callback).rotateState(callback).mirrorState(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'compass_block'` | Registry name for the new entry. |
+| `facing` | `facing` | State property to add to the block. |
+| `defaultState.callback` | `state => { … }` | Function invoked by `defaultState`. |
+| `rotateState.callback` | `state => { … }` | Function invoked by `rotateState`. |
+| `mirrorState.callback` | `state => { … }` | Function invoked by `mirrorState`. |
 
 Use `block.mirrorState(callback)` for mirroring. `facing` is the horizontal direction property. Each callback reads the current direction and writes the transformed direction back to the state.
 

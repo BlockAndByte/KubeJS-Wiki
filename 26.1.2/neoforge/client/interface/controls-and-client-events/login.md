@@ -19,7 +19,9 @@ related:
 
 `ClientEvents.loggedIn(callback)`
 
-Runs when `ClientEvents.loggedIn` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ClientEvents.loggedIn` fires. |
 
 The example reads `event.player` from the callback parameter.
 

@@ -14,7 +14,9 @@ Save this in `kubejs/server_scripts/looting-chance.js`. Start the server.
 
 `ServerEvents.entityLootTables(callback)`
 
-Runs when `ServerEvents.entityLootTables` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.entityLootTables` fires. |
 
 ## Example
 

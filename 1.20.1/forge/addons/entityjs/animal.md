@@ -18,12 +18,14 @@ Install GeckoLib 4.8.6 alongside EntityJS.
 
 ## Syntax
 
-`event.create(id, type)`
+`event.create(id, type).sized(width, height)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `id` | `'example:field_mouse'` | The registry name for the new entry. |
 | `type` | `'entityjs:animal'` | Selects the builder type. |
+| `width` | `0.6` | Width of the hitbox in blocks. |
+| `height` | `0.5` | Height of the hitbox in blocks. |
 
 `.sized(width, height)` sets the hitbox dimensions in blocks.
 

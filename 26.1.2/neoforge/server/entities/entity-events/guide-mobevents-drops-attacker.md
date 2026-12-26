@@ -20,14 +20,14 @@ Save this script before starting the world. Read the server log when a cow drops
 
 ## Syntax
 
-Read `event.source.actual` for the responsible entity and `event.source.immediate` for the direct source. Each example logs whether its value is missing.
-
 `EntityEvents.drops(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:cow'` | Limits the callback to this target. |
+| `target` | `'minecraft:cow'` | Entity type that the listener accepts. |
 | `callback` | `event => { … }` | Runs when `EntityEvents.drops` fires. |
+
+Read `event.source.actual` for the responsible entity and `event.source.immediate` for the direct source. Each example logs whether its value is missing.
 
 The example reads `event.source` from the callback parameter.
 

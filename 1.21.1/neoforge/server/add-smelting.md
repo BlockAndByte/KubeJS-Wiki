@@ -12,7 +12,7 @@ Save this in `kubejs/server_scripts/add-smelting.js`. Restart Minecraft and open
 
 ## Syntax
 
-`event.smelting(output, input, experience, ticks)`
+`event.smelting(output, input, experience, ticks).id(id)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
@@ -20,6 +20,7 @@ Save this in `kubejs/server_scripts/add-smelting.js`. Restart Minecraft and open
 | `input` | `'minecraft:raw_iron'` | The ingredient to process. |
 | `experience` | `0.7` | Experience value stored on the recipe. |
 | `ticks` | `200` | The cooking time in ticks. |
+| `id` | `'kubejs:sample_smelting'` | Sets the recipe identifier. |
 
 ## Example
 

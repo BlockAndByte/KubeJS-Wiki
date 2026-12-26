@@ -16,6 +16,13 @@ Set a numeric task to read `sample_quest_points` with `GREATER_THAN_OR_EQUAL` an
 
 ## Syntax
 
+`player.persistentData.putInt(key, value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `'sample_quest_points'` | Name under which the value is stored. |
+| `value` | `5` | Value stored under the specified key. |
+
 `player.persistentData.putInt(key, value)` stores the score the task reads. This command allows players to set their own score. Use it only in a test world.
 
 ## Example

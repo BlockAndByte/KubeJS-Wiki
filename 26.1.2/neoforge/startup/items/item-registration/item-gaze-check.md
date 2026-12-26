@@ -8,7 +8,6 @@ examples:
   - core.startup.item-gaze-check.example
 section: Startup scripts
 related:
-  - core.startup.item-dynamic-life
   - core.startup.item-action
   - core.startup.item-piglin-check
   - core.startup.item-snow-check
@@ -17,6 +16,13 @@ related:
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
 ## Syntax
+
+`event.create(id).protectFromGaze(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:item_gaze_check'` | Registry name for the new entry. |
+| `callback` | `(stack, wearer, entity) => { … }` | Determines whether the worn item protects against an Enderman’s gaze. |
 
 `.protectFromGaze(callback)` passes the stack, wearer and other entity. This callback accepts a stack of exactly one.
 

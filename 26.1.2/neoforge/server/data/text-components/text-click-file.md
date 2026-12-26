@@ -18,6 +18,13 @@ related:
 
 ## Syntax
 
+`Text.of(value).clickOpenFile(path)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'Details'` | Content of the new text component. |
+| `path` | `'latest.log'` | Location of the resource or file. |
+
 Call `.clickOpenFile(path)` on a text label. Read `style.clickEvent` to inspect the stored action without activating it.
 
 ## Example

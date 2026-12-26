@@ -18,6 +18,12 @@ Requires [ApotheosisJS 1.0.0](https://www.curseforge.com/minecraft/mc-mods/apoth
 
 ## Syntax
 
+`ApothEvents.registerLootCategories(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ApothEvents.registerLootCategories` fires. |
+
 Use `ApothEvents.registerLootCategories` to detect when the addon collects its categories. The callback sets a flag for later checks.
 
 ## Example

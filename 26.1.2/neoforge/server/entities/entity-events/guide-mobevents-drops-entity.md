@@ -24,7 +24,7 @@ Save this script before starting the world. Read the server log when a cow drops
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:cow'` | Limits the callback to this target. |
+| `target` | `'minecraft:cow'` | Entity type that the listener accepts. |
 | `callback` | `event => { … }` | Runs when `EntityEvents.drops` fires. |
 
 `event.entity.type.toString()`

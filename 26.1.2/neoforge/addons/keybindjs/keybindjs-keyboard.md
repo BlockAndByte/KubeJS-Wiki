@@ -16,6 +16,15 @@ Register a Shift shortcut in the movement category with KeyBindJS.
 
 ## Syntax
 
+`event.create(name, keyCode, category).addModifier(modifier)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `name` | `'key.audit.b'` | Name used to identify the entry. |
+| `keyCode` | `300` | Key code assigned to this binding. |
+| `category` | `'minecraft:movement'` | Category used to group this binding. |
+| `modifier` | `KeyModifier.SHIFT` | Modifier to attach. |
+
 `event.create(name, keyCode, category)` defines the mapping. Chain `.addModifier(KeyModifier.SHIFT)` to require Shift.
 
 ## Example

@@ -18,6 +18,11 @@ Use an isolated world. This runs on server load near (0, 80, 0) in the Overworld
 
 `b.popItemFromFace(stack, face)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `Item.of('minecraft:stick')` | Item stack to use. |
+| `face` | `'east'` | Side of the block where the item should appear. |
+
 Drop the apple from the block and the stick from its east face.
 
 ## Example

@@ -16,6 +16,24 @@ related:
 
 ## Syntax
 
+`event.create(id).food(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:item_effect'` | Registry name for the new entry. |
+| `callback` | `food => { … }` | Configures what happens when the item is eaten. |
+
+`food.nutrition(nutrition).saturation(saturation).effect(id, ticks, amplifier, probability)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `nutrition` | `3` | Hunger points restored by the food. |
+| `saturation` | `0.5` | Saturation supplied by the food. |
+| `id` | `'minecraft:speed'` | Identifier of the status effect. |
+| `ticks` | `200` | Duration of the effect in game ticks. |
+| `amplifier` | `0` | Effect strength, starting at zero for level I. |
+| `probability` | `1.0` | Chance of applying the effect when the food is consumed. |
+
 Use `.food(callback)` on the item builder. `.effect(id, ticks, amplifier, probability)` adds Speed I for 200 ticks with a 100% chance.
 
 ## Example

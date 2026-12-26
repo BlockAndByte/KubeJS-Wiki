@@ -18,6 +18,12 @@ related:
 
 ## Syntax
 
+`PlayerEvents.tick(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `PlayerEvents.tick` fires. |
+
 `PlayerEvents.tick(callback)` runs for each player. The remainder check skips tick counts that are not multiples of 100.
 
 ## Example

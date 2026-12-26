@@ -18,6 +18,14 @@ related:
 
 ## Syntax
 
+`Item.fireworks(data)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `data` | `{ flight_duration: 2, explosions: [] }` | Firework properties used to build the rocket. |
+
+`rocket.flightDuration()`
+
 `Item.fireworks(data)` takes a flight duration and an explosion list. Read `flightDuration()` on the resulting component.
 
 ## Example

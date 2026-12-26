@@ -16,6 +16,14 @@ related:
 
 ## Syntax
 
+`NBT.compoundTag(fields)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `fields` | `{ item: 'minecraft:diamond_hoe', damage: 4 }` | Fields to merge into the existing data. |
+
+`NBT.compoundTag()`
+
 `NBT.compoundTag(fields)` creates a tag with named fields. Omit the argument for an empty compound.
 
 ## Example

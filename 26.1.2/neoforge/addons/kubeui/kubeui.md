@@ -19,7 +19,7 @@ Start with [the workshop form](kubeui-screens.md) to connect a server command to
 
 ## Guides
 
-<span id="related-guides"></span>[Browse all addons](../index.md)
+[Browse all addons](../index.md)
 
 - [Accept or deny a teleport request](accept-or-deny-a-teleport-request.md)
 - [Adjust the client theme and scale](kubeui-preferences.md)

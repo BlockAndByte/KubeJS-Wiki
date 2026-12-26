@@ -8,9 +8,7 @@ examples:
   - core.server.run-code-on-a-tick-interval.example
 section: Server scripts
 related:
-  - core.server.server-task-delay
-  - core.server.scheduler-reset
-  - core.server.server-task-time
+  - core.server.server-task-again
   - core.server.server-task-ticks
 ---
 
@@ -21,6 +19,17 @@ Count calls to `ServerEvents.tick` and use the remainder operator to select ever
 ## Syntax
 
 `ServerEvents.tick(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.tick` fires. |
+
+`event.server.persistentData.putInt(key, value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `'example_elapsed_ticks'` | Name under which the value is stored. |
+| `value` | `elapsedTicks` | Value stored under the specified key. |
 
 Runs on each server tick.
 

@@ -12,6 +12,22 @@ Save this in `kubejs/startup_scripts/block-box.js`. Restart the server.
 
 ## Syntax
 
+`event.create(id).hardness(hardness).resistance(resistance).lightLevel(lightLevel).requiresTool().tagBoth(tagBoth).box(x1, y1, z1, x2, y2, z2)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'tile'` | Registry name for the new entry. |
+| `hardness` | `2` | Controls how long the block takes to mine. |
+| `resistance` | `7` | Resistance to explosion damage. |
+| `lightLevel` | `0.6` | Amount of light emitted by the block. |
+| `tagBoth` | `'kubejs:tiles'` | Tag shared by the block and its item form. |
+| `x1` | `0` | Coordinate of the first corner of the box. |
+| `y1` | `0` | Coordinate of the first corner of the box. |
+| `z1` | `0` | Coordinate of the first corner of the box. |
+| `x2` | `16` | Coordinate of the opposite corner of the box. |
+| `y2` | `8` | Coordinate of the opposite corner of the box. |
+| `z2` | `16` | Coordinate of the opposite corner of the box. |
+
 `.box(x1, y1, z1, x2, y2, z2)` takes opposite corners in sixteenths of a block. Height 8 reaches halfway up.
 
 ## Example

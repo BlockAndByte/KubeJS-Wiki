@@ -18,16 +18,14 @@ related:
 
 ## Syntax
 
-`.noItem()` affects seed item registration. See [noSeeds](block-crop-no-seeds.md) to keep the seed item but suppress its drops.
-
-`event.create(id, type)`
+`event.create(id, type).noItem()`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `id` | `'kubejs:block_crop_item'` | The registry name for the new entry. |
 | `type` | `'crop'` | Selects the builder type. |
 
-Builder calls in order — `.noItem()`.
+`.noItem()` affects seed item registration. See [noSeeds](block-crop-no-seeds.md) to keep the seed item but suppress its drops.
 
 ## Example
 

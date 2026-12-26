@@ -16,6 +16,12 @@ The counters stay in memory. The excerpt does not print or reproduce the separat
 
 ## Syntax
 
+`BlockEvents.farmlandTrampled(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `BlockEvents.farmlandTrampled` fires. |
+
 `BlockEvents.farmlandTrampled(callback)` increments a server counter. The client observation came from a separate check.
 
 ## Example

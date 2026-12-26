@@ -16,6 +16,10 @@ Load this server script before opening the test world.
 
 `Item.fireworks(options)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `options` | Object shown in the example | Settings for the firework display. |
+
 Supply a list of explosions. Each entry selects a shape and can specify trail, flicker and colors.
 
 ## Example

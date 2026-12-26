@@ -19,12 +19,13 @@ Use `event.stonecutting` with the vanilla stone bricks recipe. The script remove
 
 ## Syntax
 
-`event.stonecutting(output, input)`
+`event.stonecutting(output, input).id(id)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `output` | `'minecraft:stone_bricks'` | The item or stack produced by the recipe. |
 | `input` | `'minecraft:stone'` | The ingredient to process. |
+| `id` | `id` | Sets the recipe identifier. |
 
 `.id(id)` — Sets the recipe ID.
 

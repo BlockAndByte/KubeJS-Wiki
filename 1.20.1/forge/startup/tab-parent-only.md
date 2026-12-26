@@ -12,6 +12,13 @@ Save this in `kubejs/startup_scripts/tab-parent-only.js`. Restart the server.
 
 ## Syntax
 
+`event.add(items, visibility)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `items` | `['minecraft:wooden_hoe']` | Items to add to the creative tab. |
+| `visibility` | `'parent_tab_only'` | Controls where the creative entries are visible. |
+
 `event.add(items, visibility)` adds the items to the selected view after the existing entry is removed.
 
 ## Example

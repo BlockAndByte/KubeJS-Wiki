@@ -510,19 +510,6 @@
     "issues": false,
     "examples": 1
   },
-  "addon.refined-storage-kubejs-compat-custom-disks-js.customdisksjs-fluid-limit": {
-    "goal": "Use addons",
-    "topic": "Custom Disks JS",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [],
-    "status": "Example",
-    "mod": "Custom Disks JS",
-    "issues": false,
-    "examples": 1
-  },
   "addon.refined-storage-kubejs-compat-custom-disks-js.customdisksjs-fluid": {
     "goal": "Use addons",
     "topic": "Custom Disks JS",
@@ -534,7 +521,7 @@
     "status": "Example",
     "mod": "Custom Disks JS",
     "issues": true,
-    "examples": 1
+    "examples": 2
   },
   "addon.refined-storage-kubejs-compat-custom-disks-js.customdisksjs-item-limit": {
     "goal": "Use addons",
@@ -699,36 +686,6 @@
     "issues": false,
     "examples": 1
   },
-  "addon.kubejs-enderio.enderio-vat": {
-    "goal": "Use addons",
-    "topic": "KubeJS Ender IO",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "EnderIOEvents.vatReagents"
-    ],
-    "status": "Example",
-    "mod": "KubeJS Ender IO",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.entityjs.entityjs-attributes": {
-    "goal": "Use addons",
-    "topic": "EntityJS",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "EntityJSEvents.attributes"
-    ],
-    "status": "Example",
-    "mod": "EntityJS",
-    "issues": false,
-    "examples": 1
-  },
   "addon.entityjs.entityjs-beacon": {
     "goal": "Use addons",
     "topic": "EntityJS",
@@ -738,21 +695,6 @@
     ],
     "events": [
       "EntityJSEvents.addGoalSelectors"
-    ],
-    "status": "Example",
-    "mod": "EntityJS",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.entityjs.entityjs-cow-renderer": {
-    "goal": "Use addons",
-    "topic": "EntityJS",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
     ],
     "status": "Example",
     "mod": "EntityJS",
@@ -819,36 +761,6 @@
     "issues": false,
     "examples": 1
   },
-  "addon.entityjs.entityjs-part-health": {
-    "goal": "Use addons",
-    "topic": "EntityJS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "PlayerEvents.tick"
-    ],
-    "status": "Example",
-    "mod": "EntityJS",
-    "issues": true,
-    "examples": 1
-  },
-  "addon.entityjs.entityjs-part-steps": {
-    "goal": "Use addons",
-    "topic": "EntityJS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "PlayerEvents.tick"
-    ],
-    "status": "Example",
-    "mod": "EntityJS",
-    "issues": false,
-    "examples": 1
-  },
   "addon.entityjs.entityjs-peaceful": {
     "goal": "Use addons",
     "topic": "EntityJS",
@@ -888,36 +800,6 @@
     ],
     "events": [
       "EntityJSEvents.modifyEntity"
-    ],
-    "status": "Example",
-    "mod": "EntityJS",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.entityjs.entityjs-target-box": {
-    "goal": "Use addons",
-    "topic": "EntityJS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "EntityJSEvents.addGoals"
-    ],
-    "status": "Example",
-    "mod": "EntityJS",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.entityjs.entityjs-target": {
-    "goal": "Use addons",
-    "topic": "EntityJS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "EntityJSEvents.addGoals"
     ],
     "status": "Example",
     "mod": "EntityJS",
@@ -1034,21 +916,6 @@
     "status": "Example",
     "mod": "ExDeorumKJS",
     "issues": true,
-    "examples": 1
-  },
-  "addon.kubejs-ex-deorum.exdeorumkjs-match": {
-    "goal": "Use addons",
-    "topic": "ExDeorumKJS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "PlayerEvents.loggedIn"
-    ],
-    "status": "Example",
-    "mod": "ExDeorumKJS",
-    "issues": false,
     "examples": 1
   },
   "addon.kubejs-ex-deorum.exdeorumkjs-mesh": {
@@ -1328,19 +1195,6 @@
     "issues": false,
     "examples": 1
   },
-  "addon.gatewaysjs.gateways-wave-json": {
-    "goal": "Use addons",
-    "topic": "GatewaysJS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [],
-    "status": "Example",
-    "mod": "GatewaysJS",
-    "issues": false,
-    "examples": 1
-  },
   "core.addons.index": {
     "goal": "Directory",
     "topic": "Directory",
@@ -1380,36 +1234,6 @@
     "status": "Example",
     "mod": "Industrial Foregoing KubeJS",
     "issues": false,
-    "examples": 1
-  },
-  "addon.irons-jewelry-js.ironsjewelry-craft": {
-    "goal": "Use addons",
-    "topic": "Iron's Jewelry JS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "IronsJewelryEvents.craftResult"
-    ],
-    "status": "Example",
-    "mod": "Iron's Jewelry JS",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.irons-jewelry-js.ironsjewelry-equipped": {
-    "goal": "Use addons",
-    "topic": "Iron's Jewelry JS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "PlayerEvents.tick"
-    ],
-    "status": "Example",
-    "mod": "Iron's Jewelry JS",
-    "issues": true,
     "examples": 1
   },
   "addon.irons-jewelry-js.ironsjewelry-extras": {
@@ -1679,21 +1503,6 @@
     "issues": false,
     "examples": 1
   },
-  "addon.kubecurios.kubecurios-filter": {
-    "goal": "Use addons",
-    "topic": "KubeCurios",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "PlayerEvents.loggedIn"
-    ],
-    "status": "Example",
-    "mod": "KubeCurios",
-    "issues": false,
-    "examples": 1
-  },
   "addon.kubecurios.kubecurios-hit": {
     "goal": "Use addons",
     "topic": "KubeCurios",
@@ -1734,36 +1543,6 @@
     "mod": "KubeCurios",
     "issues": false,
     "examples": 0
-  },
-  "addon.kubejei.kubejei-blasting": {
-    "goal": "Use addons",
-    "topic": "KubeJEI",
-    "also": [],
-    "sides": [
-      "client"
-    ],
-    "events": [
-      "KubeJEIEvents.denyRecipe"
-    ],
-    "status": "Example",
-    "mod": "KubeJEI",
-    "issues": true,
-    "examples": 1
-  },
-  "addon.kubejei.kubejei-category-check": {
-    "goal": "Use addons",
-    "topic": "KubeJEI",
-    "also": [],
-    "sides": [
-      "client"
-    ],
-    "events": [
-      "ClientEvents.tick"
-    ],
-    "status": "Example",
-    "mod": "KubeJEI",
-    "issues": false,
-    "examples": 1
   },
   "addon.kubejei.kubejei-configuration": {
     "goal": "Use addons",
@@ -1916,32 +1695,6 @@
     "issues": false,
     "examples": 0
   },
-  "addon.kubethaum.kubethaum-addendum": {
-    "goal": "Use addons",
-    "topic": "KubeThaum",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [],
-    "status": "Example",
-    "mod": "KubeThaum",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.kubethaum.kubethaum-categories": {
-    "goal": "Use addons",
-    "topic": "KubeThaum",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [],
-    "status": "Example",
-    "mod": "KubeThaum",
-    "issues": false,
-    "examples": 1
-  },
   "addon.kubethaum.kubethaum-gate": {
     "goal": "Use addons",
     "topic": "KubeThaum",
@@ -1965,19 +1718,6 @@
     "events": [
       "ServerEvents.generateData"
     ],
-    "status": "Example",
-    "mod": "KubeThaum",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.kubethaum.kubethaum-replace-stages": {
-    "goal": "Use addons",
-    "topic": "KubeThaum",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [],
     "status": "Example",
     "mod": "KubeThaum",
     "issues": false,
@@ -2046,19 +1786,6 @@
     "status": "Example",
     "mod": "LootJS",
     "issues": false,
-    "examples": 1
-  },
-  "addon.lootjs.lootjs-food-predicate": {
-    "goal": "Use addons",
-    "topic": "LootJS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [],
-    "status": "Example",
-    "mod": "LootJS",
-    "issues": true,
     "examples": 1
   },
   "addon.lootjs.lootjs-group-food": {
@@ -2139,33 +1866,7 @@
     "issues": false,
     "examples": 1
   },
-  "addon.lootjs.lootjs-preserve": {
-    "goal": "Use addons",
-    "topic": "LootJS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [],
-    "status": "Example",
-    "mod": "LootJS",
-    "issues": false,
-    "examples": 1
-  },
   "addon.lootjs.lootjs-smelt": {
-    "goal": "Use addons",
-    "topic": "LootJS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [],
-    "status": "Example",
-    "mod": "LootJS",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.lootjs.lootjs-speed-filter": {
     "goal": "Use addons",
     "topic": "LootJS",
     "also": [],
@@ -2333,21 +2034,6 @@
     "issues": false,
     "examples": 1
   },
-  "addon.neovitae.neovitae-orb-tier": {
-    "goal": "Use addons",
-    "topic": "Neo Vitae",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "PlayerEvents.tick"
-    ],
-    "status": "Example",
-    "mod": "Neo Vitae",
-    "issues": false,
-    "examples": 1
-  },
   "addon.neovitae.neovitae-orb": {
     "goal": "Use addons",
     "topic": "Neo Vitae",
@@ -2387,21 +2073,6 @@
     ],
     "events": [
       "ServerEvents.recipes"
-    ],
-    "status": "Example",
-    "mod": "Occultism KubeJS",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.occultism-kubejs.occultism-parse-result": {
-    "goal": "Use addons",
-    "topic": "Occultism KubeJS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "PlayerEvents.tick"
     ],
     "status": "Example",
     "mod": "Occultism KubeJS",
@@ -2676,7 +2347,7 @@
     "status": "Example",
     "mod": "Powah JS",
     "issues": false,
-    "examples": 1
+    "examples": 2
   },
   "addon.powahjs.powah-charge-handler": {
     "goal": "Use addons",
@@ -2799,21 +2470,6 @@
     "examples": 1
   },
   "addon.powahjs.powah-niotic": {
-    "goal": "Use addons",
-    "topic": "Powah JS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.recipes"
-    ],
-    "status": "Example",
-    "mod": "Powah JS",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.powahjs.powah-one-cost": {
     "goal": "Use addons",
     "topic": "Powah JS",
     "also": [],
@@ -3245,21 +2901,6 @@
     "issues": false,
     "examples": 1
   },
-  "addon.renderjs.renderjs-item-decoration": {
-    "goal": "Use addons",
-    "topic": "RenderJS",
-    "also": [],
-    "sides": [
-      "client"
-    ],
-    "events": [
-      "RenderJSEvents.RegisterItemDecorations"
-    ],
-    "status": "Example",
-    "mod": "RenderJS",
-    "issues": false,
-    "examples": 1
-  },
   "addon.renderjs.renderjs-window": {
     "goal": "Use addons",
     "topic": "RenderJS",
@@ -3276,66 +2917,6 @@
     "examples": 1
   },
   "addon.schema-js.schemajs-ammo": {
-    "goal": "Use addons",
-    "topic": "SchemaJS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.recipes"
-    ],
-    "status": "Example",
-    "mod": "SchemaJS",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.schema-js.schemajs-inscriber-slots": {
-    "goal": "Use addons",
-    "topic": "SchemaJS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.recipes"
-    ],
-    "status": "Example",
-    "mod": "SchemaJS",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.schema-js.schemajs-output-chance": {
-    "goal": "Use addons",
-    "topic": "SchemaJS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.recipes"
-    ],
-    "status": "Example",
-    "mod": "SchemaJS",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.schema-js.schemajs-owner": {
-    "goal": "Use addons",
-    "topic": "SchemaJS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.recipes"
-    ],
-    "status": "Example",
-    "mod": "SchemaJS",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.schema-js.schemajs-weighted-entities": {
     "goal": "Use addons",
     "topic": "SchemaJS",
     "also": [],
@@ -3627,21 +3208,6 @@
     "issues": false,
     "examples": 1
   },
-  "addon.kubejs-thaumaturge.thaum-aspect-afford": {
-    "goal": "Use addons",
-    "topic": "KubeJS Thaumaturge",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "PlayerEvents.tick"
-    ],
-    "status": "Example",
-    "mod": "KubeJS Thaumaturge",
-    "issues": false,
-    "examples": 1
-  },
   "addon.kubejs-thaumaturge.thaum-aspect-balance": {
     "goal": "Use addons",
     "topic": "KubeJS Thaumaturge",
@@ -3655,21 +3221,6 @@
     "status": "Example",
     "mod": "KubeJS Thaumaturge",
     "issues": false,
-    "examples": 1
-  },
-  "addon.kubejs-thaumaturge.thaum-aspect-cost": {
-    "goal": "Use addons",
-    "topic": "KubeJS Thaumaturge",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "PlayerEvents.tick"
-    ],
-    "status": "Example",
-    "mod": "KubeJS Thaumaturge",
-    "issues": true,
     "examples": 1
   },
   "addon.kubejs-thaumaturge.thaum-aspect-discovered": {
@@ -4122,19 +3673,6 @@
     "issues": false,
     "examples": 1
   },
-  "addon.kubejs-thaumaturge.thaumaturge-heal-veto": {
-    "goal": "Use addons",
-    "topic": "KubeJS Thaumaturge",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [],
-    "status": "Example",
-    "mod": "KubeJS Thaumaturge",
-    "issues": false,
-    "examples": 1
-  },
   "addon.kubejs-thaumaturge.thaumaturge-hoe-warp": {
     "goal": "Use addons",
     "topic": "KubeJS Thaumaturge",
@@ -4145,19 +3683,6 @@
     "events": [
       "ServerEvents.generateData"
     ],
-    "status": "Example",
-    "mod": "KubeJS Thaumaturge",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.kubejs-thaumaturge.thaumaturge-hold-alumentum": {
-    "goal": "Use addons",
-    "topic": "KubeJS Thaumaturge",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [],
     "status": "Example",
     "mod": "KubeJS Thaumaturge",
     "issues": false,
@@ -4206,21 +3731,6 @@
     "issues": false,
     "examples": 1
   },
-  "addon.theurgy-kubejs.theurgy-count": {
-    "goal": "Use addons",
-    "topic": "Theurgy KubeJS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "PlayerEvents.loggedIn"
-    ],
-    "status": "Example",
-    "mod": "Theurgy KubeJS",
-    "issues": false,
-    "examples": 1
-  },
   "addon.theurgy-kubejs.theurgy-log-sulfur": {
     "goal": "Use addons",
     "topic": "Theurgy KubeJS",
@@ -4234,21 +3744,6 @@
     "status": "Example",
     "mod": "Theurgy KubeJS",
     "issues": false,
-    "examples": 1
-  },
-  "addon.theurgy-kubejs.theurgy-stack-wrapper": {
-    "goal": "Use addons",
-    "topic": "Theurgy KubeJS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "PlayerEvents.tick"
-    ],
-    "status": "Example",
-    "mod": "Theurgy KubeJS",
-    "issues": true,
     "examples": 1
   },
   "addon.theurgy-kubejs.theurgy-sulfur": {
@@ -4563,21 +4058,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.client.model-tints": {
-    "goal": "Customize the client",
-    "topic": "Models and textures",
-    "also": [],
-    "sides": [
-      "client"
-    ],
-    "events": [
-      "ClientEvents.generateAssets"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
   "core.client.particle-event": {
     "goal": "Customize the client",
     "topic": "Sound and particles",
@@ -4800,21 +4280,6 @@
     ],
     "events": [
       "RecipeViewerEvents.removeCategories"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.planned.chest-screen-delivery": {
-    "goal": "Manage players and inventories",
-    "topic": "Player menus",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "PlayerEvents.loggedIn"
     ],
     "status": "Example",
     "mod": "Core",
@@ -5348,36 +4813,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.server.check-empty-entity-list": {
-    "goal": "Work with entities and worlds",
-    "topic": "Entity lists",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "BlockEvents.rightClicked"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.check-slot-permissions": {
-    "goal": "Manage players and inventories",
-    "topic": "Inventories",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "BlockEvents.rightClicked"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
   "core.server.chest-close": {
     "goal": "Manage players and inventories",
     "topic": "Player events",
@@ -5423,69 +4858,9 @@
     "issues": false,
     "examples": 1
   },
-  "core.server.combine-block-matches": {
-    "goal": "Build blocks and fluids",
-    "topic": "Block state properties",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "BlockEvents.rightClicked"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.combine-tool-tags": {
-    "goal": "Craft and change recipes",
-    "topic": "Ingredients",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "BlockEvents.rightClicked"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.compare-damage-bonuses": {
-    "goal": "Create and modify items",
-    "topic": "Tool materials",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "BlockEvents.rightClicked"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
   "core.server.compare-fluid-stacks": {
     "goal": "Build blocks and fluids",
     "topic": "Fluid stacks",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "BlockEvents.rightClicked"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.compare-object-builders": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe components",
     "also": [],
     "sides": [
       "server"
@@ -5522,36 +4897,6 @@
     ],
     "events": [
       "ServerEvents.recipes"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.convert-json-java-nbt": {
-    "goal": "Organize data and tags",
-    "topic": "Data helpers",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "BlockEvents.rightClicked"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.count-matching-blocks": {
-    "goal": "Build blocks and fluids",
-    "topic": "Block state properties",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "BlockEvents.rightClicked"
     ],
     "status": "Example",
     "mod": "Core",
@@ -5604,246 +4949,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.server.data-component-check-map": {
-    "goal": "Create and modify items",
-    "topic": "Data components",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.data-component-check-patch": {
-    "goal": "Create and modify items",
-    "topic": "Data components",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.data-component-empty-map": {
-    "goal": "Create and modify items",
-    "topic": "Data components",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.data-component-empty-patch": {
-    "goal": "Create and modify items",
-    "topic": "Data components",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.data-component-info": {
-    "goal": "Create and modify items",
-    "topic": "Data components",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.data-component-map-text": {
-    "goal": "Create and modify items",
-    "topic": "Data components",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.data-component-map": {
-    "goal": "Create and modify items",
-    "topic": "Data components",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.data-component-patch-text": {
-    "goal": "Create and modify items",
-    "topic": "Data components",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.data-component-patch": {
-    "goal": "Create and modify items",
-    "topic": "Data components",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.data-component-predicate": {
-    "goal": "Create and modify items",
-    "topic": "Data components",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.data-component-read-map": {
-    "goal": "Create and modify items",
-    "topic": "Data components",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.data-component-read-patch": {
-    "goal": "Create and modify items",
-    "topic": "Data components",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.data-component-read-type": {
-    "goal": "Create and modify items",
-    "topic": "Data components",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.data-component-type": {
-    "goal": "Create and modify items",
-    "topic": "Data components",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.data-component-visual": {
-    "goal": "Create and modify items",
-    "topic": "Data components",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.data-component-wrap": {
-    "goal": "Create and modify items",
-    "topic": "Data components",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
   "core.server.data-compost": {
     "goal": "Organize data and tags",
     "topic": "Data maps",
@@ -5887,21 +4992,6 @@
     "status": "Example",
     "mod": "Core",
     "issues": false,
-    "examples": 1
-  },
-  "core.server.data-types": {
-    "goal": "Organize data and tags",
-    "topic": "Data maps",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": true,
     "examples": 1
   },
   "core.server.decorate-chat": {
@@ -6330,21 +5420,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.server.entity-consume-clean": {
-    "goal": "Create and modify items",
-    "topic": "Food and drink",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
   "core.server.entity-consume-default": {
     "goal": "Create and modify items",
     "topic": "Food and drink",
@@ -6376,21 +5451,6 @@
     "examples": 1
   },
   "core.server.entity-consume-duration": {
-    "goal": "Create and modify items",
-    "topic": "Food and drink",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.entity-consume-empty": {
     "goal": "Create and modify items",
     "topic": "Food and drink",
     "also": [],
@@ -6481,21 +5541,6 @@
     "examples": 1
   },
   "core.server.entity-consume-honey": {
-    "goal": "Create and modify items",
-    "topic": "Food and drink",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.entity-consume-keep": {
     "goal": "Create and modify items",
     "topic": "Food and drink",
     "also": [],
@@ -6616,21 +5661,6 @@
     "examples": 1
   },
   "core.server.entity-consume-saturation": {
-    "goal": "Create and modify items",
-    "topic": "Food and drink",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.entity-consume-sick": {
     "goal": "Create and modify items",
     "topic": "Food and drink",
     "also": [],
@@ -6810,143 +5840,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.server.entity-effect-active": {
-    "goal": "Work with entities and worlds",
-    "topic": "Entity effects",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.entity-effect-amplifier": {
-    "goal": "Work with entities and worlds",
-    "topic": "Entity effects",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.entity-effect-applicable": {
-    "goal": "Work with entities and worlds",
-    "topic": "Entity effects",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.entity-effect-clear": {
-    "goal": "Work with entities and worlds",
-    "topic": "Entity effects",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.entity-effect-list": {
-    "goal": "Work with entities and worlds",
-    "topic": "Entity effects",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.entity-effect-map": {
-    "goal": "Work with entities and worlds",
-    "topic": "Entity effects",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.entity-effect-simple": {
-    "goal": "Work with entities and worlds",
-    "topic": "Entity effects",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.entity-effect-timed": {
-    "goal": "Work with entities and worlds",
-    "topic": "Entity effects",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.entity-effect-visible": {
-    "goal": "Work with entities and worlds",
-    "topic": "Entity effects",
-    "also": [
-      "Customize the client"
-    ],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
   "core.server.entity-gear": {
     "goal": "Work with entities and worlds",
     "topic": "Entity helpers",
@@ -7103,67 +5996,7 @@
     "issues": false,
     "examples": 1
   },
-  "core.server.entity-search-refresh": {
-    "goal": "Work with entities and worlds",
-    "topic": "Entity lists",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "BlockEvents.rightClicked"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.entity-speed-add": {
-    "goal": "Manage players and inventories",
-    "topic": "Attributes",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
   "core.server.entity-speed-base": {
-    "goal": "Manage players and inventories",
-    "topic": "Attributes",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.entity-speed-scale": {
-    "goal": "Manage players and inventories",
-    "topic": "Attributes",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.entity-speed-total": {
     "goal": "Manage players and inventories",
     "topic": "Attributes",
     "also": [],
@@ -7283,23 +6116,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.server.explosion-particles": {
-    "goal": "Work with entities and worlds",
-    "topic": "World effects",
-    "also": [
-      "Customize the client"
-    ],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "BlockEvents.rightClicked"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
   "core.server.farmland-trampled": {
     "goal": "Build blocks and fluids",
     "topic": "Block events",
@@ -7309,21 +6125,6 @@
     ],
     "events": [
       "BlockEvents.farmlandTrampled"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.filter-diagnostic-lines": {
-    "goal": "Test and troubleshoot",
-    "topic": "Console",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "BlockEvents.rightClicked"
     ],
     "status": "Example",
     "mod": "Core",
@@ -7384,21 +6185,6 @@
     ],
     "events": [
       "ServerEvents.recipes"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.find-crafting-input-tag": {
-    "goal": "Craft and change recipes",
-    "topic": "Find recipes and helpers",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "BlockEvents.rightClicked"
     ],
     "status": "Example",
     "mod": "Core",
@@ -7480,38 +6266,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.server.fluid-codec": {
-    "goal": "Build blocks and fluids",
-    "topic": "Fluid stacks",
-    "also": [
-      "Organize data and tags"
-    ],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "BlockEvents.rightClicked"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.fluid-component-match": {
-    "goal": "Build blocks and fluids",
-    "topic": "Fluid stacks",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "BlockEvents.rightClicked"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
   "core.server.fluid-copy-amount": {
     "goal": "Build blocks and fluids",
     "topic": "Fluid stacks",
@@ -7557,21 +6311,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.server.fluid-filter": {
-    "goal": "Build blocks and fluids",
-    "topic": "Fluid stacks",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
   "core.server.fluid-format-decode": {
     "goal": "Build blocks and fluids",
     "topic": "Fluid stacks",
@@ -7588,21 +6327,6 @@
     "examples": 1
   },
   "core.server.fluid-format-missing": {
-    "goal": "Build blocks and fluids",
-    "topic": "Fluid stacks",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.fluid-format-read": {
     "goal": "Build blocks and fluids",
     "topic": "Fluid stacks",
     "also": [],
@@ -7722,36 +6446,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.server.fluid-pattern": {
-    "goal": "Build blocks and fluids",
-    "topic": "Fluid stacks",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "BlockEvents.rightClicked"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.fluid-read-token": {
-    "goal": "Build blocks and fluids",
-    "topic": "Fluid stacks",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "BlockEvents.rightClicked"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
   "core.server.fluid-registry": {
     "goal": "Build blocks and fluids",
     "topic": "Fluid stacks",
@@ -7795,7 +6489,7 @@
     "status": "Example",
     "mod": "Core",
     "issues": false,
-    "examples": 1
+    "examples": 3
   },
   "core.server.fluid-threshold": {
     "goal": "Build blocks and fluids",
@@ -7815,306 +6509,6 @@
   "core.server.fluid-types": {
     "goal": "Build blocks and fluids",
     "topic": "Fluid stacks",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.food-read-apple": {
-    "goal": "Create and modify items",
-    "topic": "Food builders",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.food-read-bowl": {
-    "goal": "Create and modify items",
-    "topic": "Food builders",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.food-read-fast": {
-    "goal": "Create and modify items",
-    "topic": "Food builders",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.food-read-seconds": {
-    "goal": "Create and modify items",
-    "topic": "Food builders",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.food-traits-amplifier": {
-    "goal": "Create and modify items",
-    "topic": "Food builders",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.food-traits-chorus": {
-    "goal": "Create and modify items",
-    "topic": "Food builders",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.food-traits-count": {
-    "goal": "Create and modify items",
-    "topic": "Food builders",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.food-traits-duration": {
-    "goal": "Create and modify items",
-    "topic": "Food builders",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.food-traits-empty": {
-    "goal": "Create and modify items",
-    "topic": "Food builders",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.food-traits-gold": {
-    "goal": "Create and modify items",
-    "topic": "Food builders",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.food-traits-honey": {
-    "goal": "Create and modify items",
-    "topic": "Food builders",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.food-traits-kelp": {
-    "goal": "Create and modify items",
-    "topic": "Food builders",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.food-traits-milk": {
-    "goal": "Create and modify items",
-    "topic": "Food builders",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.food-traits-potato": {
-    "goal": "Create and modify items",
-    "topic": "Food builders",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.food-traits-probability": {
-    "goal": "Create and modify items",
-    "topic": "Food builders",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.food-traits-remaining": {
-    "goal": "Create and modify items",
-    "topic": "Food builders",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.food-traits-remove": {
-    "goal": "Create and modify items",
-    "topic": "Food builders",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.food-traits-reset": {
-    "goal": "Create and modify items",
-    "topic": "Food builders",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.food-traits-speed": {
-    "goal": "Create and modify items",
-    "topic": "Food builders",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.food-traits-stew": {
-    "goal": "Create and modify items",
-    "topic": "Food builders",
     "also": [],
     "sides": [
       "server"
@@ -8219,98 +6613,6 @@
     "issues": false,
     "examples": 2
   },
-  "core.server.guide-access-access": {
-    "goal": "Organize data and tags",
-    "topic": "Registries",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.guide-access-blocks": {
-    "goal": "Organize data and tags",
-    "topic": "Registries",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.guide-access-cache": {
-    "goal": "Organize data and tags",
-    "topic": "Registries",
-    "also": [
-      "Create and modify items"
-    ],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.guide-access-context": {
-    "goal": "Organize data and tags",
-    "topic": "Registries",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.guide-access-damage": {
-    "goal": "Organize data and tags",
-    "topic": "Registries",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.guide-access-items": {
-    "goal": "Organize data and tags",
-    "topic": "Registries",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
   "core.server.guide-access-level-count": {
     "goal": "Work with entities and worlds",
     "topic": "Level and server events",
@@ -8380,306 +6682,6 @@
     ],
     "events": [
       "LevelEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.guide-access-list": {
-    "goal": "Organize data and tags",
-    "topic": "Registries",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.guide-access-lookup": {
-    "goal": "Organize data and tags",
-    "topic": "Registries",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.guide-access-planks": {
-    "goal": "Organize data and tags",
-    "topic": "Registries",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.guide-access-registry": {
-    "goal": "Organize data and tags",
-    "topic": "Registries",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.guide-access-wrapper": {
-    "goal": "Organize data and tags",
-    "topic": "Registries",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.guide-clock-add-unit": {
-    "goal": "Run commands and automate tasks",
-    "topic": "Time and durations",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.guide-clock-add": {
-    "goal": "Run commands and automate tasks",
-    "topic": "Time and durations",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.guide-clock-between": {
-    "goal": "Run commands and automate tasks",
-    "topic": "Time and durations",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.guide-clock-count": {
-    "goal": "Run commands and automate tasks",
-    "topic": "Time and durations",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.guide-clock-format-short": {
-    "goal": "Run commands and automate tasks",
-    "topic": "Time and durations",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.guide-clock-integer": {
-    "goal": "Run commands and automate tasks",
-    "topic": "Time and durations",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.guide-clock-millis": {
-    "goal": "Run commands and automate tasks",
-    "topic": "Time and durations",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.guide-clock-parse-1m-5s": {
-    "goal": "Run commands and automate tasks",
-    "topic": "Time and durations",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.guide-clock-precision": {
-    "goal": "Run commands and automate tasks",
-    "topic": "Time and durations",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.guide-clock-single": {
-    "goal": "Run commands and automate tasks",
-    "topic": "Time and durations",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.guide-clock-subtract": {
-    "goal": "Run commands and automate tasks",
-    "topic": "Time and durations",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.guide-clock-temporal": {
-    "goal": "Run commands and automate tasks",
-    "topic": "Time and durations",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.guide-clock-units": {
-    "goal": "Run commands and automate tasks",
-    "topic": "Time and durations",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.guide-clock-wrap": {
-    "goal": "Run commands and automate tasks",
-    "topic": "Time and durations",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.guide-clock-zero": {
-    "goal": "Run commands and automate tasks",
-    "topic": "Time and durations",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
     ],
     "status": "Example",
     "mod": "Core",
@@ -8765,21 +6767,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.server.guide-collections-command-commands": {
-    "goal": "Run commands and automate tasks",
-    "topic": "Commands",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.commandRegistry"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
   "core.server.guide-collections-command-literal": {
     "goal": "Run commands and automate tasks",
     "topic": "Commands",
@@ -8819,143 +6806,6 @@
     ],
     "events": [
       "ServerEvents.commandRegistry"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.guide-collections-group-append": {
-    "goal": "Work with entities and worlds",
-    "topic": "Entity lists",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.guide-collections-group-copy": {
-    "goal": "Work with entities and worlds",
-    "topic": "Entity lists",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.guide-collections-group-distant": {
-    "goal": "Work with entities and worlds",
-    "topic": "Entity lists",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.guide-collections-group-drop": {
-    "goal": "Work with entities and worlds",
-    "topic": "Entity lists",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.guide-collections-group-first": {
-    "goal": "Work with entities and worlds",
-    "topic": "Entity lists",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.guide-collections-group-include": {
-    "goal": "Work with entities and worlds",
-    "topic": "Entity lists",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.guide-collections-group-overlap": {
-    "goal": "Work with entities and worlds",
-    "topic": "Entity lists",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.guide-collections-group-players": {
-    "goal": "Work with entities and worlds",
-    "topic": "Entity lists",
-    "also": [
-      "Manage players and inventories"
-    ],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.guide-collections-group-type": {
-    "goal": "Work with entities and worlds",
-    "topic": "Entity lists",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
     ],
     "status": "Example",
     "mod": "Core",
@@ -9083,21 +6933,6 @@
     "examples": 1
   },
   "core.server.guide-collections-tag-id": {
-    "goal": "Organize data and tags",
-    "topic": "Tag helpers",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.tags"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.guide-collections-tag-stick": {
     "goal": "Organize data and tags",
     "topic": "Tag helpers",
     "also": [],
@@ -9478,21 +7313,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.server.guide-matches-input": {
-    "goal": "Craft and change recipes",
-    "topic": "Filter recipes",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.recipes"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
   "core.server.guide-matches-inputs": {
     "goal": "Craft and change recipes",
     "topic": "Recipe helpers",
@@ -9523,54 +7343,9 @@
     "issues": false,
     "examples": 1
   },
-  "core.server.guide-matches-ops": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe helpers",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.recipes"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
   "core.server.guide-matches-outputs": {
     "goal": "Craft and change recipes",
     "topic": "Recipe helpers",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.recipes"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.guide-matches-record": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe helpers",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.recipes"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.guide-matches-result": {
-    "goal": "Craft and change recipes",
-    "topic": "Filter recipes",
     "also": [],
     "sides": [
       "server"
@@ -10217,111 +7992,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.server.guide-patterns-flag-i": {
-    "goal": "Organize data and tags",
-    "topic": "Strings",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.guide-patterns-mask-im": {
-    "goal": "Organize data and tags",
-    "topic": "Strings",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.guide-patterns-match": {
-    "goal": "Organize data and tags",
-    "topic": "Strings",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.guide-patterns-parse-simple": {
-    "goal": "Organize data and tags",
-    "topic": "Strings",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.guide-patterns-roundtrip": {
-    "goal": "Organize data and tags",
-    "topic": "Strings",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.guide-patterns-unfinished-pattern": {
-    "goal": "Organize data and tags",
-    "topic": "Strings",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.guide-quotes-id": {
-    "goal": "Organize data and tags",
-    "topic": "NBT",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
   "core.server.handle-a-crafted-item": {
     "goal": "Create and modify items",
     "topic": "Item events",
@@ -10575,7 +8245,7 @@
     "status": "Example",
     "mod": "Core",
     "issues": false,
-    "examples": 1
+    "examples": 2
   },
   "core.server.ingredient-except": {
     "goal": "Craft and change recipes",
@@ -10638,36 +8308,6 @@
     "examples": 1
   },
   "core.server.ingredient-format-intersect": {
-    "goal": "Craft and change recipes",
-    "topic": "Ingredients",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.ingredient-format-lava-flat": {
-    "goal": "Craft and change recipes",
-    "topic": "Ingredients",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.ingredient-format-lava-nested": {
     "goal": "Craft and change recipes",
     "topic": "Ingredients",
     "also": [],
@@ -10785,22 +8425,7 @@
     "status": "Example",
     "mod": "Core",
     "issues": false,
-    "examples": 1
-  },
-  "core.server.ingredient-format-water-nested": {
-    "goal": "Craft and change recipes",
-    "topic": "Ingredients",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
+    "examples": 4
   },
   "core.server.ingredient-instance-first": {
     "goal": "Craft and change recipes",
@@ -10821,23 +8446,6 @@
     "goal": "Craft and change recipes",
     "topic": "Ingredients",
     "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.ingredient-json-string": {
-    "goal": "Craft and change recipes",
-    "topic": "Ingredients",
-    "also": [
-      "Organize data and tags"
-    ],
     "sides": [
       "server"
     ],
@@ -10924,21 +8532,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.server.ingredient-read": {
-    "goal": "Craft and change recipes",
-    "topic": "Ingredients",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
   "core.server.ingredient-sized-tag": {
     "goal": "Craft and change recipes",
     "topic": "Ingredients",
@@ -10955,21 +8548,6 @@
     "examples": 1
   },
   "core.server.ingredient-stacks": {
-    "goal": "Craft and change recipes",
-    "topic": "Ingredients",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.ingredient-strict": {
     "goal": "Craft and change recipes",
     "topic": "Ingredients",
     "also": [],
@@ -11002,36 +8580,6 @@
   "core.server.inspect-registry-copy": {
     "goal": "Organize data and tags",
     "topic": "Registries",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "BlockEvents.rightClicked"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.inspect-special-flags": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe helpers",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "BlockEvents.rightClicked"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.inspect-tint-layers": {
-    "goal": "Create and modify items",
-    "topic": "Item stacks",
     "also": [],
     "sides": [
       "server"
@@ -11132,263 +8680,6 @@
     "status": "Example",
     "mod": "Core",
     "issues": true,
-    "examples": 1
-  },
-  "core.server.inventory-local-clear-all": {
-    "goal": "Manage players and inventories",
-    "topic": "Inventories",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.inventory-local-clear-match": {
-    "goal": "Manage players and inventories",
-    "topic": "Inventories",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.inventory-local-contents": {
-    "goal": "Manage players and inventories",
-    "topic": "Inventories",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.inventory-local-count-all": {
-    "goal": "Manage players and inventories",
-    "topic": "Inventories",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.inventory-local-count-items": {
-    "goal": "Manage players and inventories",
-    "topic": "Inventories",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.inventory-local-dimensions": {
-    "goal": "Manage players and inventories",
-    "topic": "Inventories",
-    "also": [
-      "Work with entities and worlds"
-    ],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.inventory-local-find-first": {
-    "goal": "Manage players and inventories",
-    "topic": "Inventories",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.inventory-local-find-match": {
-    "goal": "Manage players and inventories",
-    "topic": "Inventories",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.inventory-local-find-missing": {
-    "goal": "Manage players and inventories",
-    "topic": "Inventories",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.inventory-local-insert-any": {
-    "goal": "Manage players and inventories",
-    "topic": "Inventories",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.inventory-local-limit": {
-    "goal": "Manage players and inventories",
-    "topic": "Inventories",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.inventory-local-mutable": {
-    "goal": "Manage players and inventories",
-    "topic": "Inventories",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.inventory-local-occupied-match": {
-    "goal": "Manage players and inventories",
-    "topic": "Inventories",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.inventory-local-occupied": {
-    "goal": "Manage players and inventories",
-    "topic": "Inventories",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.inventory-local-simulate-extract": {
-    "goal": "Manage players and inventories",
-    "topic": "Inventories",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.inventory-local-simulate-insert": {
-    "goal": "Manage players and inventories",
-    "topic": "Inventories",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.inventory-local-validate": {
-    "goal": "Manage players and inventories",
-    "topic": "Inventories",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
     "examples": 1
   },
   "core.server.inventory-open": {
@@ -11524,63 +8815,12 @@
     "status": "Example",
     "mod": "Core",
     "issues": false,
-    "examples": 2
-  },
-  "core.server.level-barrel": {
-    "goal": "Build blocks and fluids",
-    "topic": "Block entities",
-    "also": [
-      "Work with entities and worlds"
-    ],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "BlockEvents.rightClicked"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": true,
     "examples": 1
   },
   "core.server.level-create-reason": {
     "goal": "Work with entities and worlds",
     "topic": "Entity spawning",
     "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "BlockEvents.rightClicked"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.level-drop-at": {
-    "goal": "Work with entities and worlds",
-    "topic": "Dropped items",
-    "also": [
-      "Manage players and inventories"
-    ],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "BlockEvents.rightClicked"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.level-flash-player": {
-    "goal": "Work with entities and worlds",
-    "topic": "World effects",
-    "also": [
-      "Manage players and inventories"
-    ],
     "sides": [
       "server"
     ],
@@ -11605,24 +8845,7 @@
     "status": "Example",
     "mod": "Core",
     "issues": false,
-    "examples": 1
-  },
-  "core.server.level-force-particles": {
-    "goal": "Work with entities and worlds",
-    "topic": "World effects",
-    "also": [
-      "Customize the client"
-    ],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "BlockEvents.rightClicked"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
+    "examples": 2
   },
   "core.server.level-game-counter": {
     "goal": "Work with entities and worlds",
@@ -11633,38 +8856,6 @@
     ],
     "events": [
       "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.level-nearby": {
-    "goal": "Work with entities and worlds",
-    "topic": "Entity lists",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "BlockEvents.rightClicked"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.level-particles": {
-    "goal": "Work with entities and worlds",
-    "topic": "World effects",
-    "also": [
-      "Customize the client"
-    ],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "BlockEvents.rightClicked"
     ],
     "status": "Example",
     "mod": "Core",
@@ -11742,36 +8933,6 @@
     ],
     "events": [
       "BlockEvents.rightClicked"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.list-block-states": {
-    "goal": "Build blocks and fluids",
-    "topic": "Block state properties",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "BlockEvents.rightClicked"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.listen-to-a-neoforge-event": {
-    "goal": "Run commands and automate tasks",
-    "topic": "NeoForge events",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "NativeEvents.onEvent"
     ],
     "status": "Example",
     "mod": "Core",
@@ -11931,66 +9092,6 @@
     "examples": 1
   },
   "core.server.math-box": {
-    "goal": "Work with entities and worlds",
-    "topic": "Math and positions",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.math-direction-index": {
-    "goal": "Work with entities and worlds",
-    "topic": "Math and positions",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.math-direction-pitch": {
-    "goal": "Work with entities and worlds",
-    "topic": "Math and positions",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.math-direction-steps": {
-    "goal": "Work with entities and worlds",
-    "topic": "Math and positions",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.math-direction-yaw": {
     "goal": "Work with entities and worlds",
     "topic": "Math and positions",
     "also": [],
@@ -12813,21 +9914,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.server.player-menu-inventory": {
-    "goal": "Manage players and inventories",
-    "topic": "Player menus",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "BlockEvents.rightClicked"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": true,
-    "examples": 1
-  },
   "core.server.player-menu-left-clicked": {
     "goal": "Manage players and inventories",
     "topic": "Player menus",
@@ -12918,21 +10004,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.server.player-menu-rows": {
-    "goal": "Manage players and inventories",
-    "topic": "Player menus",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "BlockEvents.rightClicked"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": true,
-    "examples": 1
-  },
   "core.server.player-menu-shift-left-clicked": {
     "goal": "Manage players and inventories",
     "topic": "Player menus",
@@ -12963,23 +10034,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.server.player-menu-size": {
-    "goal": "Manage players and inventories",
-    "topic": "Player menus",
-    "also": [
-      "Work with entities and worlds"
-    ],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "BlockEvents.rightClicked"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": true,
-    "examples": 1
-  },
   "core.server.player-menu-slot": {
     "goal": "Manage players and inventories",
     "topic": "Player menus",
@@ -12993,22 +10047,7 @@
     "status": "Example",
     "mod": "Core",
     "issues": false,
-    "examples": 1
-  },
-  "core.server.player-menu-slots": {
-    "goal": "Manage players and inventories",
-    "topic": "Player menus",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "BlockEvents.rightClicked"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
+    "examples": 2
   },
   "core.server.player-menu-swapped": {
     "goal": "Manage players and inventories",
@@ -13295,21 +10334,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.server.player-stat-add": {
-    "goal": "Manage players and inventories",
-    "topic": "Player statistics",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "BlockEvents.rightClicked"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": true,
-    "examples": 1
-  },
   "core.server.player-stats": {
     "goal": "Manage players and inventories",
     "topic": "Player statistics",
@@ -13355,21 +10379,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.server.player-toast-data": {
-    "goal": "Manage players and inventories",
-    "topic": "Notifications",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "BlockEvents.rightClicked"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
   "core.server.player-toast": {
     "goal": "Manage players and inventories",
     "topic": "Notifications",
@@ -13383,7 +10392,7 @@
     "status": "Example",
     "mod": "Core",
     "issues": false,
-    "examples": 1
+    "examples": 2
   },
   "core.server.player-type": {
     "goal": "Manage players and inventories",
@@ -13505,21 +10514,6 @@
     "status": "Example",
     "mod": "Core",
     "issues": false,
-    "examples": 1
-  },
-  "core.server.read-item-name-component": {
-    "goal": "Create and modify items",
-    "topic": "Data components",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "BlockEvents.rightClicked"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": true,
     "examples": 1
   },
   "core.server.read-level-game-rules": {
@@ -14049,21 +11043,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.server.recipe-part-double": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe components",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.recipes"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
   "core.server.recipe-part-either-list": {
     "goal": "Craft and change recipes",
     "topic": "Recipe components",
@@ -14094,37 +11073,7 @@
     "issues": false,
     "examples": 1
   },
-  "core.server.recipe-part-float": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe components",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.recipes"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
   "core.server.recipe-part-ignored": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe components",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.recipes"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.recipe-part-int": {
     "goal": "Craft and change recipes",
     "topic": "Recipe components",
     "also": [],
@@ -14155,21 +11104,6 @@
     "examples": 1
   },
   "core.server.recipe-part-list": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe components",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.recipes"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.recipe-part-long": {
     "goal": "Craft and change recipes",
     "topic": "Recipe components",
     "also": [],
@@ -14499,21 +11433,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.server.recipe-shape-constructor": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe schemas",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.recipes"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
   "core.server.recipe-shape-functions": {
     "goal": "Craft and change recipes",
     "topic": "Recipe schemas",
@@ -14575,96 +11494,6 @@
     "examples": 1
   },
   "core.server.recipe-shape-key-write": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe schemas",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.recipes"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.recipe-shape-op": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe schemas",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.recipes"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.recipe-shape-override": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe schemas",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.recipes"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.recipe-shape-two": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe schemas",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.recipes"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.recipe-shape-type": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe schemas",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.recipes"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.recipe-shape-unique-id": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe schemas",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.recipes"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.recipe-shape-unique-ids": {
     "goal": "Craft and change recipes",
     "topic": "Recipe schemas",
     "also": [],
@@ -15034,21 +11863,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.server.register-a-command-with-an-argument": {
-    "goal": "Run commands and automate tasks",
-    "topic": "Commands",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.commandRegistry"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
   "core.server.register-a-configured-feature": {
     "goal": "Organize data and tags",
     "topic": "Data generation",
@@ -15290,36 +12104,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.server.rotate-mirror-stairs": {
-    "goal": "Build blocks and fluids",
-    "topic": "Block state properties",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "BlockEvents.rightClicked"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.round-trip-stack-codec": {
-    "goal": "Create and modify items",
-    "topic": "Item stacks",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "BlockEvents.rightClicked"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
   "core.server.run-code-on-a-tick-interval": {
     "goal": "Run commands and automate tasks",
     "topic": "Scheduling",
@@ -15405,157 +12189,6 @@
     "events": [
       "BlockEvents.rightClicked",
       "futureEvents.contains"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.scheduler-order": {
-    "goal": "Run commands and automate tasks",
-    "topic": "Scheduling",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "BlockEvents.rightClicked"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.scheduler-reset": {
-    "goal": "Run commands and automate tasks",
-    "topic": "Scheduling",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "BlockEvents.rightClicked",
-      "futureEvents.size"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.search-crafting-input": {
-    "goal": "Craft and change recipes",
-    "topic": "Find recipes and helpers",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "BlockEvents.rightClicked"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.server-advancement-children": {
-    "goal": "Manage players and inventories",
-    "topic": "Advancements",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.server-advancement-description": {
-    "goal": "Manage players and inventories",
-    "topic": "Advancements",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.server-advancement-display": {
-    "goal": "Manage players and inventories",
-    "topic": "Advancements",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.server-advancement-icon": {
-    "goal": "Manage players and inventories",
-    "topic": "Advancements",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.server-advancement-parent": {
-    "goal": "Manage players and inventories",
-    "topic": "Advancements",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.server-advancement-text": {
-    "goal": "Manage players and inventories",
-    "topic": "Advancements",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.server-advancement-title": {
-    "goal": "Manage players and inventories",
-    "topic": "Advancements",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
     ],
     "status": "Example",
     "mod": "Core",
@@ -15671,7 +12304,7 @@
     "status": "Example",
     "mod": "Core",
     "issues": false,
-    "examples": 1
+    "examples": 2
   },
   "core.server.server-task-cancel-id": {
     "goal": "Run commands and automate tasks",
@@ -15704,21 +12337,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.server.server-task-delay": {
-    "goal": "Run commands and automate tasks",
-    "topic": "Scheduling",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
   "core.server.server-task-repeat-ticks": {
     "goal": "Run commands and automate tasks",
     "topic": "Scheduling",
@@ -15734,37 +12352,7 @@
     "issues": false,
     "examples": 1
   },
-  "core.server.server-task-repeat-time": {
-    "goal": "Run commands and automate tasks",
-    "topic": "Scheduling",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
   "core.server.server-task-ticks": {
-    "goal": "Run commands and automate tasks",
-    "topic": "Scheduling",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.server-task-time": {
     "goal": "Run commands and automate tasks",
     "topic": "Scheduling",
     "also": [],
@@ -16263,21 +12851,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.server.stack-find-string": {
-    "goal": "Create and modify items",
-    "topic": "Item stacks",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
   "core.server.stack-find": {
     "goal": "Create and modify items",
     "topic": "Item stacks",
@@ -16438,51 +13011,6 @@
     "examples": 1
   },
   "core.server.stack-ingredient": {
-    "goal": "Create and modify items",
-    "topic": "Item stacks",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.stack-item-json": {
-    "goal": "Create and modify items",
-    "topic": "Item stacks",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.stack-item-parser": {
-    "goal": "Create and modify items",
-    "topic": "Item stacks",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.stack-item-reader": {
     "goal": "Create and modify items",
     "topic": "Item stacks",
     "also": [],
@@ -16906,21 +13434,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.server.stat-jump": {
-    "goal": "Manage players and inventories",
-    "topic": "Player statistics",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "BlockEvents.rightClicked"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
   "core.server.stat-mobs": {
     "goal": "Manage players and inventories",
     "topic": "Player statistics",
@@ -17005,213 +13518,6 @@
     ],
     "events": [
       "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.tag-key-biome": {
-    "goal": "Organize data and tags",
-    "topic": "Tag helpers",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.tag-key-block": {
-    "goal": "Organize data and tags",
-    "topic": "Tag helpers",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.tag-key-entitytype": {
-    "goal": "Organize data and tags",
-    "topic": "Tag helpers",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.tag-key-fluid": {
-    "goal": "Organize data and tags",
-    "topic": "Tag helpers",
-    "also": [
-      "Build blocks and fluids"
-    ],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.tag-key-item": {
-    "goal": "Organize data and tags",
-    "topic": "Tag helpers",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.tag-stream-byblock": {
-    "goal": "Organize data and tags",
-    "topic": "Tag helpers",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.tag-stream-byblockstate": {
-    "goal": "Organize data and tags",
-    "topic": "Tag helpers",
-    "also": [
-      "Build blocks and fluids"
-    ],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.tag-stream-byentity": {
-    "goal": "Organize data and tags",
-    "topic": "Tag helpers",
-    "also": [
-      "Work with entities and worlds"
-    ],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.tag-stream-byentitytype": {
-    "goal": "Organize data and tags",
-    "topic": "Tag helpers",
-    "also": [
-      "Work with entities and worlds"
-    ],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.tag-stream-byfluid": {
-    "goal": "Organize data and tags",
-    "topic": "Tag helpers",
-    "also": [
-      "Build blocks and fluids"
-    ],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.tag-stream-byitem": {
-    "goal": "Organize data and tags",
-    "topic": "Tag helpers",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.tag-stream-byitemstack": {
-    "goal": "Organize data and tags",
-    "topic": "Tag helpers",
-    "also": [
-      "Create and modify items"
-    ],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.temporary-json-file": {
-    "goal": "Organize data and tags",
-    "topic": "JSON helpers",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "BlockEvents.rightClicked"
     ],
     "status": "Example",
     "mod": "Core",
@@ -18096,21 +14402,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.server.util-expire": {
-    "goal": "Run commands and automate tasks",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
   "core.server.util-finish": {
     "goal": "Run commands and automate tasks",
     "topic": "Scheduling",
@@ -18261,21 +14552,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.server.util-id-reader": {
-    "goal": "Organize data and tags",
-    "topic": "Identifiers",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
   "core.server.util-id-reduce": {
     "goal": "Organize data and tags",
     "topic": "Identifiers",
@@ -18401,156 +14677,6 @@
   "core.server.util-loader": {
     "goal": "Run commands and automate tasks",
     "topic": "Platform",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.util-material-drops": {
-    "goal": "Create and modify items",
-    "topic": "Tool materials",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.util-material-durability": {
-    "goal": "Create and modify items",
-    "topic": "Tool materials",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.util-material-enchantability": {
-    "goal": "Create and modify items",
-    "topic": "Tool materials",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.util-material-repair": {
-    "goal": "Create and modify items",
-    "topic": "Tool materials",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.util-material-set-drops": {
-    "goal": "Create and modify items",
-    "topic": "Tool materials",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.util-material-set-durability": {
-    "goal": "Create and modify items",
-    "topic": "Tool materials",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.util-material-set-enchantability": {
-    "goal": "Create and modify items",
-    "topic": "Tool materials",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.util-material-set-repair": {
-    "goal": "Create and modify items",
-    "topic": "Tool materials",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.util-material-set-speed": {
-    "goal": "Create and modify items",
-    "topic": "Tool materials",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.util-material-speed": {
-    "goal": "Create and modify items",
-    "topic": "Tool materials",
     "also": [],
     "sides": [
       "server"
@@ -18745,21 +14871,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.server.util-stat": {
-    "goal": "Manage players and inventories",
-    "topic": "Player statistics",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": true,
-    "examples": 1
-  },
   "core.server.util-tab": {
     "goal": "Create and modify items",
     "topic": "Creative tabs",
@@ -18778,156 +14889,6 @@
   "core.server.util-thread": {
     "goal": "Run commands and automate tasks",
     "topic": "Platform",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.util-tier-drops": {
-    "goal": "Create and modify items",
-    "topic": "Tool materials",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.util-tier-durability": {
-    "goal": "Create and modify items",
-    "topic": "Tool materials",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.util-tier-enchantability": {
-    "goal": "Create and modify items",
-    "topic": "Tool materials",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.util-tier-repair": {
-    "goal": "Create and modify items",
-    "topic": "Tool materials",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.util-tier-set-drops": {
-    "goal": "Create and modify items",
-    "topic": "Tool materials",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.util-tier-set-durability": {
-    "goal": "Create and modify items",
-    "topic": "Tool materials",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.util-tier-set-enchantability": {
-    "goal": "Create and modify items",
-    "topic": "Tool materials",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.util-tier-set-repair": {
-    "goal": "Create and modify items",
-    "topic": "Tool materials",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.util-tier-set-speed": {
-    "goal": "Create and modify items",
-    "topic": "Tool materials",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.util-tier-speed": {
-    "goal": "Create and modify items",
-    "topic": "Tool materials",
     "also": [],
     "sides": [
       "server"
@@ -18994,36 +14955,6 @@
     ],
     "events": [
       "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.validate-painting-size": {
-    "goal": "Organize data and tags",
-    "topic": "Painting variants",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "BlockEvents.rightClicked"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.validate-song-data": {
-    "goal": "Organize data and tags",
-    "topic": "Jukebox songs",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "BlockEvents.rightClicked"
     ],
     "status": "Example",
     "mod": "Core",
@@ -19381,23 +15312,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.startup.attribute-filter": {
-    "goal": "Manage players and inventories",
-    "topic": "Attributes",
-    "also": [
-      "Work with entities and worlds"
-    ],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
   "core.startup.attribute-monster": {
     "goal": "Manage players and inventories",
     "topic": "Attributes",
@@ -19501,21 +15415,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.startup.block-box-units": {
-    "goal": "Build blocks and fluids",
-    "topic": "Block registration",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
   "core.startup.block-box": {
     "goal": "Build blocks and fluids",
     "topic": "Block registration",
@@ -19529,7 +15428,7 @@
     "status": "Example",
     "mod": "Core",
     "issues": false,
-    "examples": 1
+    "examples": 2
   },
   "core.startup.block-button-time": {
     "goal": "Build blocks and fluids",
@@ -19876,21 +15775,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.startup.block-gate": {
-    "goal": "Build blocks and fluids",
-    "topic": "Block registration",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": true,
-    "examples": 1
-  },
   "core.startup.block-glass-sound": {
     "goal": "Build blocks and fluids",
     "topic": "Block sounds",
@@ -19967,51 +15851,6 @@
     "examples": 1
   },
   "core.startup.block-hook-bouncy": {
-    "goal": "Build blocks and fluids",
-    "topic": "Block interactions",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.block-hook-context": {
-    "goal": "Build blocks and fluids",
-    "topic": "Block interactions",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.block-hook-default": {
-    "goal": "Build blocks and fluids",
-    "topic": "Block interactions",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.block-hook-direction": {
     "goal": "Build blocks and fluids",
     "topic": "Block interactions",
     "also": [],
@@ -20191,97 +16030,7 @@
     "issues": false,
     "examples": 1
   },
-  "core.startup.block-hook-energy-tx-extract-rollback": {
-    "goal": "Build blocks and fluids",
-    "topic": "Block entity storage",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.block-hook-energy-tx-extract": {
-    "goal": "Build blocks and fluids",
-    "topic": "Block entity storage",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.block-hook-energy-tx-insert-rollback": {
-    "goal": "Build blocks and fluids",
-    "topic": "Block entity storage",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.block-hook-energy-tx-insert": {
-    "goal": "Build blocks and fluids",
-    "topic": "Block entity storage",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.block-hook-face": {
-    "goal": "Build blocks and fluids",
-    "topic": "Block interactions",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
   "core.startup.block-hook-fall": {
-    "goal": "Build blocks and fluids",
-    "topic": "Block interactions",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.block-hook-fluid": {
     "goal": "Build blocks and fluids",
     "topic": "Block interactions",
     "also": [],
@@ -20313,98 +16062,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.startup.block-hook-mirror": {
-    "goal": "Build blocks and fluids",
-    "topic": "Block interactions",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.block-hook-placement": {
-    "goal": "Build blocks and fluids",
-    "topic": "Block interactions",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.block-hook-player": {
-    "goal": "Build blocks and fluids",
-    "topic": "Block interactions",
-    "also": [
-      "Manage players and inventories"
-    ],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.block-hook-position": {
-    "goal": "Build blocks and fluids",
-    "topic": "Block interactions",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.block-hook-properties": {
-    "goal": "Build blocks and fluids",
-    "topic": "Block interactions",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.block-hook-property": {
-    "goal": "Build blocks and fluids",
-    "topic": "Block interactions",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
   "core.startup.block-hook-random": {
     "goal": "Build blocks and fluids",
     "topic": "Block interactions",
@@ -20421,36 +16078,6 @@
     "examples": 1
   },
   "core.startup.block-hook-replace": {
-    "goal": "Build blocks and fluids",
-    "topic": "Block interactions",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.block-hook-rotate": {
-    "goal": "Build blocks and fluids",
-    "topic": "Block interactions",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.block-hook-secondary": {
     "goal": "Build blocks and fluids",
     "topic": "Block interactions",
     "also": [],
@@ -20817,66 +16444,6 @@
     "examples": 1
   },
   "core.startup.block-hook-tank-size": {
-    "goal": "Build blocks and fluids",
-    "topic": "Block entity storage",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.block-hook-tank-tx-extract-rollback": {
-    "goal": "Build blocks and fluids",
-    "topic": "Block entity storage",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.block-hook-tank-tx-extract": {
-    "goal": "Build blocks and fluids",
-    "topic": "Block entity storage",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.block-hook-tank-tx-insert-rollback": {
-    "goal": "Build blocks and fluids",
-    "topic": "Block entity storage",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.block-hook-tank-tx-insert": {
     "goal": "Build blocks and fluids",
     "topic": "Block entity storage",
     "also": [],
@@ -21898,36 +17465,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.startup.block-wood-button": {
-    "goal": "Build blocks and fluids",
-    "topic": "Block types",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.block-wood-pressure-plate": {
-    "goal": "Build blocks and fluids",
-    "topic": "Block types",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
   "core.startup.block-wood-sound": {
     "goal": "Build blocks and fluids",
     "topic": "Block sounds",
@@ -21967,21 +17504,6 @@
     ],
     "events": [
       "ItemEvents.modification"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.creative-tab-contents": {
-    "goal": "Create and modify items",
-    "topic": "Creative tabs",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.modifyCreativeTab"
     ],
     "status": "Example",
     "mod": "Core",
@@ -22562,21 +18084,6 @@
     "status": "Example",
     "mod": "Core",
     "issues": false,
-    "examples": 1
-  },
-  "core.startup.item-dynamic-life": {
-    "goal": "Create and modify items",
-    "topic": "Item registration",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": true,
     "examples": 1
   },
   "core.startup.item-eat-time": {
@@ -23866,99 +19373,9 @@
     "status": "Example",
     "mod": "Core",
     "issues": false,
-    "examples": 1
-  },
-  "core.startup.potion-explicit": {
-    "goal": "Manage players and inventories",
-    "topic": "Effects and potions",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.potion-hidden": {
-    "goal": "Manage players and inventories",
-    "topic": "Effects and potions",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.potion-icon": {
-    "goal": "Manage players and inventories",
-    "topic": "Effects and potions",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.potion-level": {
-    "goal": "Manage players and inventories",
-    "topic": "Effects and potions",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
+    "examples": 5
   },
   "core.startup.potion-multiple": {
-    "goal": "Manage players and inventories",
-    "topic": "Effects and potions",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.potion-particles": {
-    "goal": "Manage players and inventories",
-    "topic": "Effects and potions",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.potion-time": {
     "goal": "Manage players and inventories",
     "topic": "Effects and potions",
     "also": [],
@@ -24046,22 +19463,6 @@
     "status": "Example",
     "mod": "Core",
     "issues": false,
-    "examples": 1
-  },
-  "core.startup.register-a-tool-tier": {
-    "goal": "Create and modify items",
-    "topic": "Tool materials",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "ItemEvents.toolTierRegistry",
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "Core",
-    "issues": true,
     "examples": 1
   },
   "core.startup.register-block-entity": {
@@ -25122,19 +20523,6 @@
     "mod": "Summoning Rituals",
     "status": "Reference"
   },
-  "core.compare-tools": {
-    "goal": "Create and modify items",
-    "topic": "Tool materials",
-    "also": [],
-    "events": [],
-    "sides": [
-      "server"
-    ],
-    "examples": 0,
-    "issues": false,
-    "mod": "Core",
-    "status": "Reference"
-  },
   "core.compare-damage": {
     "goal": "Work with entities and worlds",
     "topic": "Entity events",
@@ -25951,22 +21339,6 @@
     "issues": false,
     "examples": 1
   },
-  "addon.entityjs.build-a-mob-brain": {
-    "goal": "Use addons",
-    "topic": "EntityJS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "EntityJSEvents.buildBrain",
-      "EntityJSEvents.buildBrainProvider"
-    ],
-    "status": "Example",
-    "mod": "EntityJS",
-    "issues": false,
-    "examples": 1
-  },
   "addon.entityjs.handle-removal-of-an-existing-entity": {
     "goal": "Use addons",
     "topic": "EntityJS",
@@ -26305,21 +21677,6 @@
     "mod": "KubeCurios",
     "issues": false,
     "examples": 0
-  },
-  "addon.kubejei.add-a-crafting-catalyst": {
-    "goal": "Use addons",
-    "topic": "KubeJEI",
-    "also": [],
-    "sides": [
-      "client"
-    ],
-    "events": [
-      "KubeJEIEvents.registerRecipeCatalysts"
-    ],
-    "status": "Example",
-    "mod": "KubeJEI",
-    "issues": false,
-    "examples": 1
   },
   "addon.kubejei.add-a-custom-recipe-display": {
     "goal": "Use addons",

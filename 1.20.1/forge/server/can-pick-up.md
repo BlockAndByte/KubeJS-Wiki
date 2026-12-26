@@ -18,7 +18,7 @@ Load this server script before opening the test world.
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:diamond'` | Limits the callback to this target. |
+| `target` | `'minecraft:diamond'` | Item whose inventory interaction triggers the listener. |
 | `callback` | `event => { … }` | Runs when `ItemEvents.canPickUp` fires. |
 
 The example reads `event.item` from the callback parameter.

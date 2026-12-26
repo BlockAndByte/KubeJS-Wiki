@@ -20,6 +20,16 @@ Save this script as `kubejs/server_scripts/first-script.js`. Start the server or
 
 `PlayerEvents.loggedIn(callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `PlayerEvents.loggedIn` fires. |
+
+`event.player.tell(message)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `message` | `'Hello! Welcome to the world.'` | Text to display. |
+
 Receives the login event for the player who joined.
 
 `event.player.tell('Hello! Welcome to the world.')` Send the greeting to the player who joined.

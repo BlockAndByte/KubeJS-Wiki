@@ -8,9 +8,6 @@ examples:
   - core.server.player-hands.example
 section: Server scripts
 related:
-  - core.server.inventory-local-occupied
-  - core.server.inventory-local-occupied-match
-  - core.server.inventory-local-find-match
   - core.server.inventory-container
 ---
 
@@ -20,14 +17,21 @@ Right-click an emerald block with your main hand. Start with an empty inventory.
 
 ## Syntax
 
-`player.setItemInHand(hand, stack)` replaces the stack in the named hand. Use `Item.empty` to clear it.
+`player.setItemInHand(hand, stack)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `hand` | `'main_hand'` | Hand in which to place the stack. |
+| `stack` | `Item.empty` | Stack to put in the chosen hand. |
 
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:emerald_block'` | Limits the callback to this target. |
+| `target` | `'minecraft:emerald_block'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`player.setItemInHand(hand, stack)` replaces the stack in the named hand. Use `Item.empty` to clear it.
 
 `player.setItemInHand('main_hand', Item.empty)` Hand, item.
 

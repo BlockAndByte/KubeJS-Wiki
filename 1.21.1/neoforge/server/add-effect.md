@@ -10,11 +10,24 @@ Use `entity.potionEffects.add(...)` on a living entity. For example, `entity.pot
 
 ## Syntax
 
-| Arguments in order | What they control |
-| --- | --- |
-| `id` | Effect ID. The duration defaults to 200 ticks. |
-| `id, duration` | Duration in ticks. The amplifier defaults to 0. |
-| `id, duration, amplifier` | Strength starting at 0 for level I. Particles are visible by default. |
-| `id, duration, amplifier, ambient, showParticles` | The last two booleans set the ambient flag and particle visibility independently. |
+`entity.potionEffects.add(id)`
 
-`entity.potionEffects.getDuration(id)` returns 0 when the effect is absent.
+`entity.potionEffects.add(id, duration)`
+
+`entity.potionEffects.add(id, duration, amplifier)`
+
+`entity.potionEffects.add(id, duration, amplifier, ambient, showParticles)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:speed'` | Effect to apply. |
+| `duration` | `80` | Optional duration in ticks. Defaults to 200. |
+| `amplifier` | `2` | Optional strength starting at zero for level I. Defaults to zero. |
+| `ambient` | Omitted | Ambient effect flag. Supply this together with particle visibility in the five-argument form. |
+| `showParticles` | Omitted | Controls particle visibility. Particles are visible by default. |
+
+`entity.potionEffects.getDuration(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:speed'` | Effect to look up. Returns zero if the effect is absent. |

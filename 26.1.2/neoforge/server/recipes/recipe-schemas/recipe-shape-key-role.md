@@ -8,8 +8,6 @@ examples:
   - core.server.recipe-shape-key-role.example
 section: Server scripts
 related:
-  - core.server.recipe-shape-override
-  - core.server.recipe-shape-type
   - core.server.register-a-recipe-schema
 ---
 
@@ -17,7 +15,9 @@ related:
 
 ## Syntax
 
-`key.role.name()` looks up the role of one field by its key.
+`key.role.name()`
+
+Looks up the role of one field by its key.
 
 The example takes the first match for `minecraft:glass` during `ServerEvents.recipes`. It requires that recipe to be present.
 

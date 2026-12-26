@@ -22,7 +22,7 @@ Run this example from player chat. A console command source has no player to rea
 
 ## Syntax
 
-`event.player.potionEffects.active.size()` counts active effects on the sender.
+`event.player.potionEffects.active.size()`
 
 `ServerEvents.basicPublicCommand(command, callback)`
 
@@ -31,7 +31,7 @@ Run this example from player chat. A console command source has no player to rea
 | `command` | `'garden_status'` | The command name without a leading slash. |
 | `callback` | `event => { … }` | Handles an invocation of the public command. |
 
-`event.player.potionEffects.active.size()`
+`event.player.potionEffects.active.size()` counts active effects on the sender.
 
 ## Example
 

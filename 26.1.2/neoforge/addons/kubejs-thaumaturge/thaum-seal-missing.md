@@ -16,6 +16,18 @@ Check what happens when the requested seal does not exist.
 
 ## Syntax
 
+`Golems.sealType(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:stone'` | Identifies the entry. |
+
+`Golems.getSealStack(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:stone'` | Identifies the entry. |
+
 Check `Golems.sealType(id).present` and `Golems.getSealStack(id).empty` before using an unfamiliar ID.
 
 ## Example

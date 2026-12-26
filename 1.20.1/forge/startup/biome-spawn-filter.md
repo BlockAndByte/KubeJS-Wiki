@@ -14,7 +14,16 @@ Save this in `kubejs/startup_scripts/biome-spawn-filter.js`. Restart the server.
 
 `WorldgenEvents.add(callback)`
 
-Runs when `WorldgenEvents.add` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `WorldgenEvents.add` fires. |
+
+`add(biomes, entity)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `biomes` | `{or:['minecraft:forest','minecraft:plains'],not:'minecraft:forest'}` | Biomes in which this spawn rule applies. |
+| `entity` | `'rabbit'` | Entity to use for this operation. |
 
 ## Example
 

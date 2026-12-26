@@ -16,6 +16,13 @@ Save this in `kubejs/server_scripts/kubejs-tfc_set-food-values-for-a-cookie.js`.
 
 ## Syntax
 
+`event.food(definition, id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `definition` | `{ ingredient: 'minecraft:cookie', food: { hunger: 4, saturation: 0.5, decayModifier: 2 }, edible: true }` | Nutritional properties assigned to the food. |
+| `id` | `'kubejs:sample_food'` | Identifies the entry. |
+
 `food(definition, id)` associates an ingredient with food data.
 
 ## Example

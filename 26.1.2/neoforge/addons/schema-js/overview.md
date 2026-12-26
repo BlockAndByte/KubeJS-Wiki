@@ -14,8 +14,4 @@ Install SchemaJS and KubeJS with the mod that provides the recipe type. The insc
 
 ## Guides
 
-- [Check default entity weights](schemajs-weighted-entities.md)
-- [Check the active Matter Cannon schema](schemajs-owner.md)
-- [Check the order of inscriber ingredients](schemajs-inscriber-slots.md)
-- [Read the chance of an Ender IO output](schemajs-output-chance.md)
 - [Register Matter Cannon ammunition](schemajs-ammo.md)

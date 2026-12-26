@@ -22,9 +22,17 @@ The timed example needs a connected player when the command runs. You can also r
 
 `ClientEvents.tick(callback)`
 
-Runs on each client tick.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ClientEvents.tick` fires. |
 
-`Client.player.connection.sendCommand('kjs ' + s)`
+`Client.player.connection.sendCommand(command)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `command` | `'kjs ' + s` | Command to run. |
+
+Runs on each client tick.
 
 ## Example
 

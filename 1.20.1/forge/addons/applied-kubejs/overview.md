@@ -15,12 +15,8 @@ Applied KubeJS v1.0.0 for Minecraft 1.20.1 Forge.
 - [Check AE2 and KubeJS availability](checks.md)
 - [Find a network after chunk loading](discover-grid.md)
 - [Read the amount in ME storage](storage-snapshot.md)
-- [Select an inscriber overload](inscriber-arguments.md)
-
-## Detect a crafting terminal
-
-In startup scripts, use `ForgeEvents.onEvent` for `net.minecraftforge.event.entity.player.PlayerContainerEvent$Open`. Check `event.container` against `appeng.menu.me.items.CraftingTermMenu` with `instanceof`. A powered crafting terminal matched. A vanilla chest did not.
+- [Create an inscriber recipe without a bottom ingredient](inscriber-arguments.md)
 
 ## Issues
 
-> The `AE2Events.terminalOpened` adapter checks for the word `terminal` in the menu class name. In AE2 15.4.12, `CraftingTermMenu` and `MEStorageMenu` both fail that check.
+> In AE2 15.4.12, opening a powered crafting terminal did not trigger `AE2Events.terminalOpened`.

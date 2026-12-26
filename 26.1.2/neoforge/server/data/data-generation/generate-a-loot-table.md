@@ -23,6 +23,13 @@ related:
 | `stage` | `'after_mods'` | Selects the generation stage. |
 | `callback` | `event => { … }` | Runs when `ServerEvents.generateData` fires. |
 
+`event.json(id, data)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:loot_table/audit_torch'` | Resource identifier that determines where the JSON is written. |
+| `data` | `{ type: 'minecraft:generic', pools: [{ rolls: 1, entries: [{ type: 'minecraft:item', name: 'minecraft:torch' }] }] }` | JSON contents of the resource. |
+
 `event.json('kubejs:loot_table/audit_torch', { type: 'minecraft:generic', pools: [{ rolls: 1, entries: [{ type: 'minecraft:item', name: 'minecraft:torch' }] }] })` ID, data.
 
 ## Example

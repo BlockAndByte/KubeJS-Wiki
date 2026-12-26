@@ -12,6 +12,15 @@ Save this in `kubejs/startup_scripts/create-tab.js`. Restart the server.
 
 ## Syntax
 
+`event.create(id).displayName(text).icon(drawable).content(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'farmer'` | Registry name for the new entry. |
+| `text` | `'Farmer'` | Name shown in game for the registered entry. |
+| `drawable` | `() => { … }` | Handles the drawable callback. |
+| `callback` | `restricted => { … }` | Supplies items for the creative tab. |
+
 `.content(callback)` supplies the tab entries. The callback can use the restricted-items flag.
 
 ## Example

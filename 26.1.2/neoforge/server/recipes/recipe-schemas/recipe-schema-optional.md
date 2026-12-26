@@ -8,7 +8,6 @@ examples:
   - core.server.recipe-schema-optional.example
 section: Server scripts
 related:
-  - core.server.recipe-shape-two
   - core.server.recipe-shape-build-id
   - core.server.recipe-schema-generated
   - core.server.recipe-shape-functions
@@ -17,6 +16,12 @@ related:
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`recipe.schema.getOptionalKey(name)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `name` | `'missing_field'` | Name used to identify the entry. |
 
 `schema.getOptionalKey(name)` lets you check for an unknown field without assuming it exists. Check for `null` before reading its properties.
 

@@ -19,6 +19,17 @@ related:
 
 `ServerEvents.loaded(callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
+
+`hoe.hasEnchantment(id, level)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:unbreaking'` | Enchantment whose level should be applied or tested. |
+| `level` | `2` | Minimum enchantment level the stack must have to match. |
+
 Runs when the server finishes loading.
 
 `hoe.hasEnchantment('minecraft:unbreaking', 2)` Enchantment, level.

@@ -14,7 +14,11 @@ Save this in `kubejs/startup_scripts/log-spawns.js`. Restart the server.
 
 `WorldgenEvents.remove(callback)`
 
-Runs when `WorldgenEvents.remove` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `WorldgenEvents.remove` fires. |
+
+`event.printSpawns()`
 
 `event.printSpawns()` Log all spawn categories by biome.
 

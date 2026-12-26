@@ -14,6 +14,10 @@ Save this in `kubejs/server_scripts/merge-entity-nbt.js`. Start the server.
 
 `event.entity.mergeNbt(data)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `data` | `{ CustomName: '"Truffles"', CustomNameVisible: 1 }` | NBT fields to merge with the existing contents. |
+
 Supply the name as JSON text and enable its visibility. The listener skips pigs that already have a name.
 
 ## Example

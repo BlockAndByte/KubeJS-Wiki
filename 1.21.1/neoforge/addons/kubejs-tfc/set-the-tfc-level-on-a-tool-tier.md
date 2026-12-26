@@ -16,6 +16,14 @@ Save this in `kubejs/startup_scripts/kubejs-tfc_set-the-tfc-level-on-a-tool-tier
 
 ## Syntax
 
+`tier.setTfcLevel(level)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `level` | `3` | TerraFirmaCraft tool level assigned to the tier. |
+
+`tier.getTfcLevel()`
+
 `tier.setTfcLevel(level)` sets the tier value. `tier.getTfcLevel()` reads it back.
 
 ## Example

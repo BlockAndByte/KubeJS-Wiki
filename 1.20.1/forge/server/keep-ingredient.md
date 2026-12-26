@@ -12,16 +12,16 @@ Save this in `kubejs/server_scripts/keep-ingredient.js`. Start the server.
 
 ## Syntax
 
-`recipe.keepIngredient(filter)`
-
-Match flint by item ID to return it to the grid.
-
-`event.shapeless(output, ingredients)`
+`event.shapeless(output, ingredients).keepIngredient(filter).id(id)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `output` | `'minecraft:flint_and_steel'` | The item or stack produced by the recipe. |
 | `ingredients` | `['minecraft:iron_ingot', 'minecraft:flint']` | The ingredients to consume. Their order in the grid does not matter. |
+| `filter` | `'minecraft:flint'` | Limits which entries the call affects. |
+| `id` | `'kubejs:flint_and_steel'` | Sets the recipe identifier. |
+
+Match flint by item ID to return it to the grid.
 
 `.keepIngredient('minecraft:flint')` — Keeps the selected ingredient after crafting.
 

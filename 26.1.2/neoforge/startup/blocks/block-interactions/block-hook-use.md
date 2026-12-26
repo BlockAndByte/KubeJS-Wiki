@@ -10,19 +10,24 @@ section: Startup scripts
 related:
   - core.startup.block-hook-inside
   - core.startup.block-hook-stepped
-  - core.startup.block-hook-face
-  - core.startup.block-hook-direction
 ---
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).rightClick(callback)`
 
-`id` — The registry name for the new entry.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_hook_use'` | Registry name for the new entry. |
+| `callback` | `ctx => { … }` | Handles a right-click on the registered object. |
 
-Builder calls in order — `.rightClick(ctx => ctx.entity.addTag('use'))`.
+`ctx.entity.addTag(tag)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `tag` | `'use'` | Scoreboard tag added to the entity. |
 
 ## Example
 

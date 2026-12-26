@@ -14,6 +14,15 @@ Load this server script before opening the test world.
 
 ## Syntax
 
+`Text.of(value).font(id).insertion(text).hover(text)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'Hi'` | Content of the new text component. |
+| `id` | `'minecraft:uniform'` | Identifies the entry. |
+| `insertion.text` | `'insert'` | Text to display. |
+| `hover.text` | `'note'` | Text to display. |
+
 `component.hover(text)` attaches a hover message to a text component.
 
 ## Example

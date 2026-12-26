@@ -16,6 +16,14 @@ Add one diamond hoe to the bonus chest when loot is generated for a player with 
 
 ## Syntax
 
+`event.addTableModifier(table).matchAnyHotbarSlot(itemId).addLoot(loot)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `table` | `'minecraft:chests/spawn_bonus_chest'` | Loot table that receives the modifier. |
+| `itemId` | `'minecraft:diamond'` | Item to look for in the hotbar. |
+| `loot` | `'minecraft:diamond_hoe'` | Loot entry to add. |
+
 `.matchAnyHotbarSlot(itemId)` checks all hotbar slots. The diamond is a condition and stays in the inventory.
 
 ## Example

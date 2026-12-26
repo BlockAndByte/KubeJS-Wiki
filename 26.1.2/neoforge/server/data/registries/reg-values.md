@@ -9,16 +9,16 @@ examples:
 section: Server scripts
 related:
   - core.server.block-lookup
-  - core.server.guide-access-lookup
   - core.server.reg-access
-  - core.server.guide-access-damage
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
 
-`planks.iterator().hasNext()` checks for a first entry without consuming it.
+`planks.iterator().hasNext()`
+
+Checks for a first entry without consuming it.
 
 ## Example
 

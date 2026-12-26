@@ -18,7 +18,9 @@ related:
 
 ## Syntax
 
-`ingredient.canBeUsedForMatching()` checks matching support. To try a particular item, use `ingredient.test(stack)`.
+`ingredient.canBeUsedForMatching()`
+
+Checks whether this ingredient supports matching.
 
 ## Example
 

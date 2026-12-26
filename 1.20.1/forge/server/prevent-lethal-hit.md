@@ -16,6 +16,13 @@ Load this server script before opening the test world.
 
 ## Syntax
 
+`EntityEvents.death(id, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:pig'` | Identifies the entry. |
+| `callback` | `event => { … }` | Runs when `EntityEvents.death` fires. |
+
 `EntityEvents.death(id, callback)` handles the lethal hit. Here the handler restores positive health before cancellation.
 
 ## Example

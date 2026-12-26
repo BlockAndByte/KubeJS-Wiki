@@ -8,7 +8,6 @@ examples:
   - core.server.ingredient-json.example
 section: Server scripts
 related:
-  - core.server.ingredient-read
   - core.server.ingredient-parse
   - core.server.ingredient-stacks
   - core.server.ingredient-sized-tag
@@ -17,6 +16,12 @@ related:
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`Ingredient.parseJson(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:stick'` | JSON input to parse. |
 
 `Ingredient.parseJson(value).orThrow` unwraps the parsed ingredient or throws on failure. Here the JSON value is a string.
 

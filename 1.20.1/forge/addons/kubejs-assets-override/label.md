@@ -16,6 +16,12 @@ Requires [KubeJS Assets Override 1.0](https://www.curseforge.com/minecraft/mc-mo
 
 ## Syntax
 
+`Text.translate(key)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `'item.minecraft.diamond_hoe'` | Key to look up or store. |
+
 `Text.translate(key).string` reads the localized name when the player joins. The language file below supplies the replacement.
 
 ## Example

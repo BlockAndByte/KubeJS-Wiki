@@ -16,14 +16,22 @@ related:
 
 ## Syntax
 
-`workSound(soundId)` selects a registered work sound. The check reads the profession setting.
-
 `StartupEvents.registry(registry, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `registry` | `'villager_profession'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
+
+`event.create(id).poiType(id).workSound(soundId)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `create.id` | `'kubejs:villager_profession_sound'` | Registry name for the new entry. |
+| `poiType.id` | `'minecraft:farmer'` | Identifies the entry. |
+| `soundId` | `'minecraft:block.anvil.use'` | Sound event used when the villager works. |
+
+`workSound(soundId)` selects a registered work sound. The check reads the profession setting.
 
 ## Example
 

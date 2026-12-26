@@ -16,6 +16,13 @@ Save this in `kubejs/startup_scripts/entityjs_make-bats-sensitive-to-water.js`. 
 
 ## Syntax
 
+`event.modify(entityType, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `entityType` | `'minecraft:bat'` | Entity type whose behavior or attributes should change. |
+| `callback` | `bat => { … }` | Receives the selected entry so its properties can be changed. |
+
 `modify(entityType, callback)` supplies a builder for that type. `isSensitiveToWater(() => true)` enables the water sensitivity flag.
 
 ## Example

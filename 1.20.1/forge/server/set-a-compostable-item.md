@@ -14,7 +14,16 @@ Save this in `kubejs/server_scripts/set-a-compostable-item.js`. Start the server
 
 `ServerEvents.compostableRecipes(callback)`
 
-Runs when `ServerEvents.compostableRecipes` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.compostableRecipes` fires. |
+
+`event.add(item, chance)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `'minecraft:diamond'` | Item or stack to use. |
+| `chance` | `1.25` | Composting probability. A value of 1.25 was capped at 1 in this example. |
 
 `event.add('minecraft:diamond', 1.25)` Set the diamond entry to a chance above the maximum.
 

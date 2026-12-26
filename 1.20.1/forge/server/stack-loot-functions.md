@@ -16,7 +16,9 @@ Load this server script before opening the test world.
 
 `ServerEvents.chestLootTables(callback)`
 
-Runs when `ServerEvents.chestLootTables` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.chestLootTables` fires. |
 
 `table.clearFunctions()`
 

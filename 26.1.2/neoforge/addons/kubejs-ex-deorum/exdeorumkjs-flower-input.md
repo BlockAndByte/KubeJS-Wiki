@@ -16,6 +16,12 @@ Read the original recipe data without changing the recipe.
 
 ## Syntax
 
+`data.get(key)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `'ingredient'` | Selects the entry to read. |
+
 `recipe.json.get('ingredient').asString` Read the original compost ingredient before editing it. This does not repair the missing tag.
 
 ## Example

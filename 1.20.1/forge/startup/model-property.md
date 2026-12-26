@@ -12,6 +12,14 @@ Save this in `kubejs/startup_scripts/model-property.js`. Restart the server.
 
 ## Syntax
 
+`event.register(item, name, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `'minecraft:stick'` | Item or stack to use. |
+| `name` | `'trial'` | Name used to identify the entry. |
+| `callback` | `(stack,level,entity,seed) => { … }` | Handles the selected entry when the registered hook runs. |
+
 `event.register(item, name, callback)` registers a model property for one item. The callback supplies the number a model override can read.
 
 ## Example

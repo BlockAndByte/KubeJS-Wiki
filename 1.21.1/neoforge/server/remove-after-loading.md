@@ -14,6 +14,10 @@ Save this in `kubejs/server_scripts/remove-after-loading.js`. Restart Minecraft 
 
 `event.remove(filter)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `filter` | `{ id: 'minecraft:diamond_hoe' }` | Limits which entries the call affects. |
+
 The `id` field selects the recipe by its exact recipe ID. The return value is the number of recipes removed.
 
 ## Example

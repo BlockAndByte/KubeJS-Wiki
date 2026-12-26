@@ -8,10 +8,8 @@ examples:
   - core.server.player-menu-click-position.example
 section: Server scripts
 related:
-  - core.server.player-menu-inventory
   - core.server.player-menu
   - core.server.player-menu-refresh
-  - core.server.player-menu-size
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
@@ -20,14 +18,14 @@ Right-click blue concrete with your main hand. Right-click the diamond hoe in th
 
 ## Syntax
 
-`click.slot` identifies the clicked slot inside the right-click callback. Read the updated item from its parent menu.
-
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:blue_concrete'` | Limits the callback to this target. |
+| `target` | `'minecraft:blue_concrete'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`click.slot` identifies the clicked slot inside the right-click callback. Read the updated item from its parent menu.
 
 The example reads `event.hand` from the callback parameter.
 

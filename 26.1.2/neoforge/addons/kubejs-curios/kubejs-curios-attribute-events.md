@@ -21,4 +21,4 @@ Use `CuriosJSEvents.attributeModifier` to edit a stack. Read `event.defaultModif
 
 ## Issues
 
-> Passing the attribute and modifier directly to `removeModifier` produced an ambiguous method error. Select a method by its full key in square brackets on the event. Use `removeModifier(net.minecraft.core.Holder,net.minecraft.resources.Identifier)` for an ID or `removeModifier(net.minecraft.core.Holder,net.minecraft.world.entity.ai.attributes.AttributeModifier)` for a modifier object.
+> Passing an attribute and a modifier directly to `removeModifier` produced an ambiguous method error.

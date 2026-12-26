@@ -16,6 +16,12 @@ Use EntityJS to keep existing zombies when the difficulty changes to Peaceful.
 
 ## Syntax
 
+`builder.shouldDespawnInPeaceful(enabled)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `enabled` | `false` | Determines whether the entity disappears on peaceful difficulty. |
+
 Call `builder.shouldDespawnInPeaceful(false)` on the zombie builder to change the Peaceful difficulty check.
 
 ## Example

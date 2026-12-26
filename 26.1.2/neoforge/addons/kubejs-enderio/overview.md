@@ -17,7 +17,6 @@ For these examples, use KubeJS with Ender IO on Minecraft 26.1.2 NeoForge.
 - [Limit a solar soul to nighttime](enderio-solar.md)
 - [Read SAG Mill output options](enderio-sag-flags.md)
 - [Register a red ME conduit](enderio-red-me.md)
-- [Set a vat reagent value](enderio-vat.md)
 - [Set an Ender IO range extender](enderio-range.md)
 - [Set capacitor values](enderio-capacitor.md)
 - [Set engine soul values](enderio-engine.md)

@@ -11,7 +11,6 @@ related:
   - core.server.math-lerp
   - core.server.math-limit
   - core.server.world-offset
-  - core.server.math-direction-yaw
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
@@ -20,16 +19,16 @@ Right-click an oak log with your main hand. Read the result in the server log.
 
 ## Syntax
 
-Subtract `x`, `y` and `z` from the corresponding `centerX`, `centerY` and `centerZ` values.
-
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:oak_log'` | Limits the callback to this target. |
+| `target` | `'minecraft:oak_log'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
 `event.hand.name()`
+
+Subtract `x`, `y` and `z` from the corresponding `centerX`, `centerY` and `centerZ` values.
 
 ## Example
 

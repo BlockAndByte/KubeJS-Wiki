@@ -18,13 +18,14 @@ related:
 
 ## Syntax
 
+`event.create(id).poiType(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `create.id` | `'kubejs:villager_profession_id'` | Registry name for the new entry. |
+| `poiType.id` | `'minecraft:farmer'` | Identifies the entry. |
+
 `poiType(id)` selects one job site type by registry ID.
-
-`event.create(id)`
-
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.poiType('minecraft:farmer')`.
 
 ## Example
 

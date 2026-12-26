@@ -18,11 +18,12 @@ related:
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).noValidSpawns(enabled)`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.noValidSpawns(true)`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_spawns'` | Registry name for the new entry. |
+| `enabled` | `true` | When enabled, prevents this surface from being a valid spawn location. |
 
 ## Example
 

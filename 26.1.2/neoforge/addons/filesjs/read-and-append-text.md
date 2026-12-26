@@ -14,6 +14,20 @@ section: Addons
 
 ## Syntax
 
+`FilesJS.writeFile(path, text)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `path` | `path` | Location of the resource or file. |
+| `text` | `'torch'` | Contents to write to the file. |
+
+`FilesJS.appendFile(path, text)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `path` | `path` | Location of the resource or file. |
+| `text` | `' and coal'` | Text to append to the file. |
+
 `FilesJS.writeFile(path, text)` replaces the contents. `FilesJS.appendFile(path, text)` adds text at the end.
 
 ## Example

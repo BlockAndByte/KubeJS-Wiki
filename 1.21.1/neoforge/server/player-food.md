@@ -12,7 +12,7 @@ Use `player.setFoodLevel(12)` to set the food level to 12. Read the result with 
 
 `player.addFood(hunger, saturation)`
 
-| Argument | Value in the check | Purpose |
+| Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `hunger` | `3` | Add three food points. |
 | `saturation` | `0` | Add no saturation with this food. |

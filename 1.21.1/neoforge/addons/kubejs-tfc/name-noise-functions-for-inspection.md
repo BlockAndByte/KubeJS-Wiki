@@ -16,6 +16,20 @@ Save this in `kubejs/server_scripts/kubejs-tfc_name-noise-functions-for-inspecti
 
 ## Syntax
 
+`TFC.noise.inspect2D(name, noise)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `name` | `'ridge'` | Name used to retrieve the recorded noise function. |
+| `noise` | `(x, z) => { … }` | Handles the noise callback. |
+
+`TFC.noise.inspect3D(name, noise)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `name` | `'caves'` | Name used to retrieve the recorded noise function. |
+| `noise` | `(x, y, z) => { … }` | Handles the noise callback. |
+
 `inspect2D(name, noise)` and `inspect3D(name, noise)` store functions in separate lists.
 
 ## Example

@@ -14,6 +14,10 @@ Save this in `kubejs/server_scripts/viewer-hide-fluid.js`. Restart Minecraft and
 
 `event.remove(filter)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `filter` | `'minecraft:lava'` | Limits which entries the call affects. |
+
 Pass the ID of the fluid to hide.
 
 ## Example

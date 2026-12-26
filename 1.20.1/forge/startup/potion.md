@@ -12,9 +12,35 @@ Save this in `kubejs/startup_scripts/potion.js`. Restart the server.
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).effect(effect).effect(effect, duration).effect(effect, duration, amplifier).effect(id, ticks, amplifier, ambient, particles).effect(id, ticks, amplifier, ambient, particles, icon).effect(effect, duration, amplifier, ambient, showParticles, showIcon, extra)`
 
-`id` — The registry name for the new entry.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `create.id` | `'test_drink'` | Registry name for the new entry. |
+| `effect.effect` | `'minecraft:speed'` | Effect to apply. |
+| `effect.effect (2)` | `'minecraft:strength'` | Effect to apply. |
+| `effect.duration` | `80` | Duration of the status effect in ticks. |
+| `effect.effect (3)` | `'minecraft:haste'` | Effect to apply. |
+| `effect.duration (2)` | `90` | Duration of the status effect in ticks. |
+| `effect.amplifier` | `1` | Effect strength, starting at zero for level I. |
+| `effect.id` | `'minecraft:jump_boost'` | Identifier of the status effect. |
+| `effect.ticks` | `100` | Duration of the effect in game ticks. |
+| `effect.amplifier (2)` | `2` | Effect strength, starting at zero for level I. |
+| `effect.ambient` | `true` | Controls the ambient effect flag. |
+| `effect.particles` | `false` | Controls whether effect particles are visible. |
+| `effect.id (2)` | `'minecraft:regeneration'` | Identifier of the status effect. |
+| `effect.ticks (2)` | `110` | Duration of the effect in game ticks. |
+| `effect.amplifier (3)` | `3` | Effect strength, starting at zero for level I. |
+| `effect.ambient (2)` | `false` | Controls the ambient effect flag. |
+| `effect.particles (2)` | `false` | Controls whether effect particles are visible. |
+| `icon` | `true` | Icon to display. |
+| `effect.effect (4)` | `'minecraft:invisibility'` | Effect to apply. |
+| `effect.duration (3)` | `120` | Duration of the status effect in ticks. |
+| `effect.amplifier (4)` | `1` | Effect strength, starting at zero for level I. |
+| `effect.ambient (3)` | `false` | Controls the ambient effect flag. |
+| `showParticles` | `true` | Controls particle visibility. |
+| `showIcon` | `true` | Controls the effect icon. |
+| `extra` | `null` | Hidden effect to apply after the active one. This example supplies none. |
 
 ## Example
 

@@ -16,6 +16,12 @@ Read the configuration manager once JEI has a runtime.
 
 ## Syntax
 
+`KubeJEIEvents.onRuntimeAvailable(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `KubeJEIEvents.onRuntimeAvailable` fires. |
+
 Read `event.runtime.configManager` in `KubeJEIEvents.onRuntimeAvailable`. The log checks that the manager is present.
 
 ## Example

@@ -18,6 +18,13 @@ related:
 
 ## Syntax
 
+`event.create(id).canWalkOnPowderedSnow(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:item_snow_check'` | Registry name for the new entry. |
+| `callback` | `(stack, entity) => { … }` | Returns whether the wearer can walk on powdered snow. |
+
 `.canWalkOnPowderedSnow(callback)` passes the stack and entity. The example requires exactly one item.
 
 ## Example

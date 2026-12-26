@@ -16,6 +16,12 @@ KubeJS CSV treats empty cells differently depending on their position.
 
 ## Syntax
 
+`CsvIO.parse(text)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `text` | `'a,b,c\n1,,'` | Input string to parse. |
+
 `CsvIO.parse(text)` uses the first line as headers. Compare the number of keys in the first data row when empty cells are at the end or in the middle.
 
 ## Example

@@ -12,6 +12,12 @@ Save this in `kubejs/startup_scripts/armor-protection.js`. Restart the server.
 
 ## Syntax
 
+`item.setArmorProtection(points)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `points` | `11` | Armor protection points to assign. |
+
 `item.setArmorProtection(points)` sets the armor points for the chest slot.
 
 ## Example

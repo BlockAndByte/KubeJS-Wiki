@@ -16,6 +16,13 @@ Requires [PMMO JS 0.5.2](https://www.curseforge.com/minecraft/mc-mods/pmmo-js/fi
 
 ## Syntax
 
+`SkillHelper.getXp(player, skill)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `player` | `event.player` | Player affected by the operation. |
+| `skill` | `'mining'` | Skill whose accumulated experience is requested. |
+
 `SkillHelper.getXp(player, skill)` reads the joining player’s experience for `mining`.
 
 ## Example

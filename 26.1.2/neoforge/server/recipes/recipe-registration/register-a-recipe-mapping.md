@@ -15,11 +15,20 @@ related:
 
 ## Syntax
 
-`event.register(alias, type)` associates the new name with an existing recipe type. The example adds a new ID alongside vanilla glass smelting.
+`event.register(alias, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `alias` | `'kubejs:audit_smelting'` | Alternative name registered for the recipe type. |
+| `type` | `'minecraft:smelting'` | Type of entry for which the handler is registered. |
 
 `ServerEvents.recipeMappingRegistry(callback)`
 
-Runs when `ServerEvents.recipeMappingRegistry` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.recipeMappingRegistry` fires. |
+
+`event.register(alias, type)` associates the new name with an existing recipe type. The example adds a new ID alongside vanilla glass smelting.
 
 `event.register('kubejs:audit_smelting', 'minecraft:smelting')` Alias, recipe type ID.
 

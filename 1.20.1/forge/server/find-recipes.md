@@ -14,7 +14,11 @@ Save this in `kubejs/server_scripts/find-recipes.js`. Start the server.
 
 ## Syntax
 
-`event.findRecipes(filter)`
+`event.findRecipes(filter).size()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `filter` | `picks` | Limits which entries the call affects. |
 
 Count the returned recipe objects with `.size()`.
 

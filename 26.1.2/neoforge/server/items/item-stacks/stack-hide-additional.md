@@ -8,7 +8,6 @@ examples:
   - core.server.stack-hide-additional.example
 section: Server scripts
 related:
-  - core.server.inspect-tint-layers
   - core.server.stack-hide-tooltip
   - core.server.stack-dye-tooltip
   - core.server.stack-speed

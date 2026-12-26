@@ -16,6 +16,20 @@ Compare socket count and gem compatibility with Apotheosis installed.
 
 ## Syntax
 
+`ApothGem.setSockets(stack, count)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `blade` | Item stack to use. |
+| `count` | `1` | Number of sockets to provide. |
+
+`ApothGem.canSocket(stack, gem)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `blade` | Item stack to use. |
+| `gem` | `stone` | Gem to test for compatibility with the socket. |
+
 `ApothGem.setSockets(stack, count)` gives the sword one socket. `ApothGem.canSocket(stack, gem)` checks compatibility without inserting the gem.
 
 ## Example

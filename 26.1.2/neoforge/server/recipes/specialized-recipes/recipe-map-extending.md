@@ -19,6 +19,14 @@ Recreate the vanilla `minecraft:crafting_special_mapextending` recipe under its 
 
 ## Syntax
 
+`event.custom(json).merge(fields).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `json` | `{ type: 'minecraft:crafting_special_mapextending' }` | JSON definition to register. |
+| `fields` | `{ map: 'minecraft:filled_map', material: 'minecraft:paper', result: { id: 'minecraft:filled_map' } }` | Fields to add or replace while retaining other fields. |
+| `id` | `id` | Sets the recipe identifier. |
+
 `event.custom({ type: … })` selects the vanilla serializer. Supply its fields with `.merge(fields)` and set the recipe ID with `.id(id)`.
 
 `map` selects the filled map and `material` selects the paper used to extend it.

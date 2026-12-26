@@ -18,11 +18,12 @@ related:
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).redstoneConductor(enabled)`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.redstoneConductor(false)`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_conduction'` | Registry name for the new entry. |
+| `enabled` | `false` | Controls whether the block conducts redstone signals. |
 
 ## Example
 

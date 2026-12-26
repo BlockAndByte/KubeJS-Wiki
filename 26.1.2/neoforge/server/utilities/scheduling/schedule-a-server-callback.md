@@ -18,6 +18,13 @@ Use `setTimeout(callback, delay)` to run a callback once. The delay `2t` is two 
 
 ## Syntax
 
+`setTimeout(callback, delay)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `() => { … }` | Runs once after the specified delay. |
+| `delay` | `'2t'` | Time to wait before running the callback. |
+
 `setTimeout(callback, delay)` runs the callback once. The string `2t` means two game ticks.
 
 ## Example

@@ -12,7 +12,11 @@ Save this in `kubejs/server_scripts/random-samples.js`. Start the server.
 
 ## Syntax
 
-`event.printExamples('minecraft:crafting_shaped')`
+`event.printExamples(type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `type` | `'minecraft:crafting_shaped'` | Recipe type to look up. |
 
 Pass a recipe type to sample its recipes.
 

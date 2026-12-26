@@ -45,7 +45,6 @@ directory: true
 - [Make an item compostable](../server/compost-sticks.md)
 - [Remove a compostable item](../server/remove-apple-compost.md)
 - [Remove a furnace fuel](../server/remove-coal-fuel.md)
-- [Run a callback after adding a data map entry](../server/chain-map-callback.md)
 - [Set a monster room mob weight](../server/dungeon-weight.md)
 - [Set a parrot imitation sound](../server/parrot-sound.md)
 - [Set a raid hero gift table](../server/raid-gift.md)

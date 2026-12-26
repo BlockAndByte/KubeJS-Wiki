@@ -16,6 +16,14 @@ Save this in `kubejs/server_scripts/worldjs_set-placement-rules-for-flowers.js`.
 
 ## Syntax
 
+`event.create(id).configuredFeature(id).modifiers(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `create.id` | `'kubejs:meadow_flowers'` | Registry name for the new entry. |
+| `configuredFeature.id` | `'minecraft:flower_plain'` | Identifies the entry. |
+| `callback` | `placement => { … }` | Adds placement rules for the selected feature. |
+
 `configuredFeature(id)` references a configured feature. `modifiers(callback)` supplies the placement rules in order. Use `placement.minecraft` for vanilla modifiers.
 
 ## Example

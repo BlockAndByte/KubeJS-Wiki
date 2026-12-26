@@ -27,7 +27,17 @@ Use one test player. The script clears all stages on the nearest player and adds
 | `channel` | `'start'` | The message name that the sender and receiver must share. |
 | `callback` | `event => { … }` | Handles a message on the named channel. |
 
-`event.server.runCommandSilent('kjs stages ' + cmd)`
+`event.server.runCommandSilent(command)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `command` | `'kjs stages ' + cmd` | Command to run. |
+
+`s.runCommandSilent(command)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `command` | `'kjs stages remove @p gardener'` | Command to run. |
 
 ## Example
 

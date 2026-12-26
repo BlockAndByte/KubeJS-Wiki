@@ -18,6 +18,13 @@ Reserve the chest position at (1, 80, 1) and its east and west neighbors. The ex
 
 ## Syntax
 
+`b.getInventory(side).getStackInSlot(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `side` | `'south'` | Face used to access the block. |
+| `value` | `0` | Index of the slot to inspect. |
+
 `block.getInventory(side)` reads the inventory from a specified face. Slots start at zero.
 
 ## Example

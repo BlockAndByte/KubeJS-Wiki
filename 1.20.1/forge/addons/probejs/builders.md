@@ -14,7 +14,7 @@ Look up a registry ID to see which builder the game returned. A successful looku
 
 ## Builder types checked at startup
 
-These calls returned the declared builder class and tracked the requested ID. The checks stopped before registering finished game objects. Dependencies are included in each mod list.
+These calls returned the requested builder and tracked the requested ID. The checks stopped before registering finished game objects. Dependencies are included in each mod list.
 
 | Loaded mods | Registry | Type arguments |
 | --- | --- | --- |

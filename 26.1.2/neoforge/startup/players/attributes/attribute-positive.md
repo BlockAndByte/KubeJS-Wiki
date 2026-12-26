@@ -17,13 +17,17 @@ related:
 
 ## Syntax
 
+`event.create(id).range(defaultValue, minimum, maximum).sentiment(sentiment)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:attribute_positive'` | Registry name for the new entry. |
+| `defaultValue` | `1` | Starting value of the attribute. |
+| `minimum` | `0` | Lower bound of the range. |
+| `maximum` | `4` | Upper bound of the range. |
+| `sentiment` | `'positive'` | Determines how an increase or decrease in the attribute is presented. |
+
 `.range(defaultValue, minimum, maximum)` sets the starting value first and the permitted bounds second.
-
-`event.create(id)`
-
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.range(1, 0, 4)`, `.sentiment('positive')`.
 
 ## Example
 

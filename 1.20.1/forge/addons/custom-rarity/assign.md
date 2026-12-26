@@ -18,6 +18,20 @@ Install ApocalypseLib 1.2.0 for this example.
 
 ## Syntax
 
+`event.addRarity(name, color)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `name` | `'HARVEST'` | Name used to identify the entry. |
+| `color` | `'gold'` | Colour used for rendering. |
+
+`event.setRarity(itemId, name)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `itemId` | `'minecraft:diamond_hoe'` | Item whose rarity will change. |
+| `name` | `'HARVEST'` | Name used to identify the entry. |
+
 `event.addRarity(name, color)` defines the rarity. `event.setRarity(itemId, name)` assigns it to the selected item.
 
 ## Example

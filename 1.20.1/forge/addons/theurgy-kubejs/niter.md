@@ -16,14 +16,13 @@ Requires [Theurgy KubeJS 1.20.1-1.1.0](https://modrinth.com/mod/theurgy-kubejs/v
 
 ## Syntax
 
-`event.create(id, type)`
+`event.create(id, type).sourceName(sourceName)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `id` | `'sample_niter'` | The registry name for the new entry. |
 | `type` | `'theurgy:alchemical_niter'` | Selects the builder type. |
-
-Builder calls in order — `.sourceName('Stone')`.
+| `sourceName` | `'Stone'` | Display name of the source material. |
 
 ## Example
 

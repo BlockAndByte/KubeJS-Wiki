@@ -18,6 +18,13 @@ related:
 
 ## Syntax
 
+`Item.of(id, components)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:diamond_hoe'` | Identifier of the item. |
+| `components` | `{ 'minecraft:rarity': 'epic' }` | Components to add to the new stack. |
+
 Set `minecraft:rarity` in the second argument of `Item.of(id, components)`.
 
 ## Example

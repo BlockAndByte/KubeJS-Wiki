@@ -20,12 +20,15 @@ Use `event.smelting` with the vanilla glass recipe. The script removes the exist
 
 ## Syntax
 
-`event.smelting(output, input)`
+`event.smelting(output, input).xp(xp).cookingTime(ticks).id(id)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `output` | `'minecraft:glass'` | The item or stack produced by the recipe. |
 | `input` | `'#minecraft:smelts_to_glass'` | The ingredient to process. |
+| `xp` | `0.1` | Experience awarded by the recipe. |
+| `ticks` | `200` | Number of ticks needed to finish cooking. |
+| `id` | `id` | Sets the recipe identifier. |
 
 `.xp(0.1)` — Sets the recipe experience value.
 

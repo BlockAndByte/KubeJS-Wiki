@@ -16,9 +16,17 @@ Load this server script before opening the test world.
 
 `ServerEvents.loaded(callback)`
 
-Runs when the server finishes loading.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
 
 `Item.getVariants(item)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `item` | Item or stack to use. |
+
+Runs when the server finishes loading.
 
 ## Example
 

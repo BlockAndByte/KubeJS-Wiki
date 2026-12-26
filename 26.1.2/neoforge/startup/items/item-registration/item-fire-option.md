@@ -18,11 +18,13 @@ related:
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).fireResistant(enabled).fireResistant(enabled)`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.fireResistant(true)`, `.fireResistant(false)`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:item_fire_option'` | Registry name for the new entry. |
+| `fireResistant.enabled` | `true` | Controls whether the item resists fire damage. |
+| `fireResistant.enabled (2)` | `false` | Controls whether the item resists fire damage. |
 
 ## Example
 

@@ -12,6 +12,16 @@ Save this in `kubejs/startup_scripts/add-attribute.js`. Restart the server.
 
 ## Syntax
 
+`item.addAttribute(id, uuid, name, amount, operation)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:generic.luck'` | Attribute whose value changes. |
+| `uuid` | `'6e232b15-f623-4bc3-8355-5ef54fd09633'` | Unique identifier used to distinguish the attribute modifier. |
+| `name` | `'Garden'` | Name recorded on the modifier. |
+| `amount` | `3` | Modifier magnitude interpreted according to the operation. |
+| `operation` | `'addition'` | How the modifier changes the attribute. |
+
 `item.addAttribute(id, uuid, name, amount, operation)` sets the luck modifier using a fixed UUID and additive operation.
 
 ## Example

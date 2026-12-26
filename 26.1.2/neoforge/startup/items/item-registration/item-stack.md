@@ -18,11 +18,12 @@ related:
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).maxStackSize(count)`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.maxStackSize(24)`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:item_stack'` | Registry name for the new entry. |
+| `count` | `24` | Largest number of items permitted in one stack. |
 
 ## Example
 

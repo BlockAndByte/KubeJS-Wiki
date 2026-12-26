@@ -25,6 +25,13 @@ Use `event.setFurnaceFuel()` during server data generation to add a fuel entry.
 | `stage` | `'after_mods'` | Selects the generation stage. |
 | `callback` | `event => { … }` | Runs when `ServerEvents.generateData` fires. |
 
+`event.setFurnaceFuel(items, ticks)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `items` | `'minecraft:feather'` | Items to register as furnace fuel. |
+| `ticks` | `'5s'` | Number of ticks the item burns as fuel. |
+
 `event.setFurnaceFuel('minecraft:feather', '5s')` Use feathers as fuel and set the burn time to five seconds.
 
 ## Example

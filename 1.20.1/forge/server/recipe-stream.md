@@ -14,7 +14,11 @@ Save this in `kubejs/server_scripts/recipe-stream.js`. Start the server.
 
 ## Syntax
 
-`event.recipeStream(filter)`
+`event.recipeStream(filter).count()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `filter` | `picks` | Limits which entries the call affects. |
 
 Count the matching stream entries with `.count()`.
 

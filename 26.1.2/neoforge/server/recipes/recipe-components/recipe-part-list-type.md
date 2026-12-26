@@ -18,6 +18,8 @@ related:
 
 ## Syntax
 
+`ingredient.asList().typeInfo().toString()`
+
 `ingredient.asList().typeInfo()` describes the list and its element type.
 
 This handler takes the first match for `minecraft:glass` during `ServerEvents.recipes`. Keep that recipe loaded.

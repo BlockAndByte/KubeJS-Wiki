@@ -16,6 +16,12 @@ Requires [MoreEventsJS 1.1.0](https://www.curseforge.com/minecraft/mc-mods/moree
 
 ## Syntax
 
+`ItemEntityEvents.tick(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ItemEntityEvents.tick` fires. |
+
 `ItemEntityEvents.tick(callback)` checks each dropped item. Set `customName` only when the stack is an apple and the entity age is exactly 10 ticks.
 
 ## Example

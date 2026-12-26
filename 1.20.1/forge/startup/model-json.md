@@ -12,6 +12,13 @@ Save this in `kubejs/startup_scripts/model-json.js`. Restart the server.
 
 ## Syntax
 
+`event.create(id).modelJson(model)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'carbon'` | Registry name for the new entry. |
+| `model` | `{parent:'minecraft:item/generated',textures:{layer0:'minecraft:item/coal'}}` | Model resource to use. |
+
 `.modelJson(model)` supplies the parent and texture mapping together.
 
 ## Example

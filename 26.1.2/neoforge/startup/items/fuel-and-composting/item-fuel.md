@@ -18,11 +18,12 @@ related:
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).burnTime(ticks)`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.burnTime(200)`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:item_fuel'` | Registry name for the new entry. |
+| `ticks` | `200` | Number of ticks the item burns as fuel. |
 
 ## Example
 

@@ -18,16 +18,15 @@ related:
 
 ## Syntax
 
-Use `.noSeeds()` to suppress seed drops. See [noItem](block-crop-item.md) for the separate seed registration check.
-
-`event.create(id, type)`
+`event.create(id, type).crop(item).noSeeds()`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `id` | `'kubejs:block_crop_no_seeds'` | The registry name for the new entry. |
 | `type` | `'crop'` | Selects the builder type. |
+| `item` | `'minecraft:carrot'` | Item harvested from the crop. |
 
-Builder calls in order — `.crop('minecraft:carrot')`, `.noSeeds()`.
+Use `.noSeeds()` to suppress seed drops. See [noItem](block-crop-item.md) for the separate seed registration check.
 
 ## Example
 

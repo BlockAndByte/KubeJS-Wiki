@@ -12,17 +12,16 @@ Save this in `kubejs/server_scripts/pin-pattern.js`. Start the server.
 
 ## Syntax
 
-`recipe.noMirror().noShrink()`
-
-The first call prevents reflection. The second keeps the blank right column so the pattern fills all three columns.
-
-`event.shaped(output, pattern, key)`
+`event.shaped(output, pattern, key).noMirror().noShrink().id(id)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `output` | `'minecraft:diamond_hoe'` | The item or stack produced by the recipe. |
-| `pattern` | `[ 'DD ', ' S ', ' S ' ]` | Rows from top to bottom. Each space leaves a slot empty. |
+| `pattern` | Array shown in the example | Rows from top to bottom. Each space leaves a slot empty. |
 | `key` | `{D:'minecraft:diamond',S:'minecraft:stick'}` | Maps each letter in the pattern to an ingredient. |
+| `id` | `'minecraft:diamond_hoe'` | Sets the recipe identifier. |
+
+The first call prevents reflection. The second keeps the blank right column so the pattern fills all three columns.
 
 ## Example
 

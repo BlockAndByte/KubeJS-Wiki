@@ -16,6 +16,15 @@ Save this in `kubejs/startup_scripts/entityjs_register-an-animal-type.js`. Resta
 
 ## Syntax
 
+`event.create(id, type).sized(width, height)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:field_animal'` | Registry name for the new entry. |
+| `type` | `'entityjs:animal'` | Selects the builder type. |
+| `width` | `0.75` | Width of the hitbox in blocks. |
+| `height` | `1` | Height of the hitbox in blocks. |
+
 `create(id, "entityjs:animal")` uses the animal builder. `sized(width, height)` defines the hitbox in blocks.
 
 ## Example

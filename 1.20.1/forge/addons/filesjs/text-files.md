@@ -18,6 +18,28 @@ Use an empty `kubejs/export/fruit/` directory. This script writes to `items.txt`
 
 ## Syntax
 
+`FilesJS.copy(source, destination)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `source` | `path` | Source path to read before writing to the destination. |
+| `destination` | `copy` | Where to put the result. |
+
+`FilesJS.move(source, destination)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `source` | `copy` | Source path to read before writing to the destination. |
+| `destination` | `moved` | Where to put the result. |
+
+`FilesJS.replaceInFile(path, oldText, newText)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `path` | `moved` | Location of the resource or file. |
+| `oldText` | `'pear'` | Text to find in the file. |
+| `newText` | `'grape'` | Text to write in place of each match. |
+
 `FilesJS.copy(source, destination)` keeps the original. `FilesJS.move(source, destination)` relocates the copy. `FilesJS.replaceInFile(path, oldText, newText)` edits the moved file.
 
 ## Example

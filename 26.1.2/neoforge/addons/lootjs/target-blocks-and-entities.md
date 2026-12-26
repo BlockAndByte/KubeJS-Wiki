@@ -14,6 +14,28 @@ section: Addons
 
 ## Syntax
 
+`event.addBlockModifier(id).addLoot(loot)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:stone'` | Identifies the entry. |
+| `loot` | `'minecraft:torch'` | Loot entry to add. |
+
+`event.addEntityModifier(id).addLoot(loot)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:pig'` | Entity type selected by the modifier. |
+| `loot` | `'minecraft:feather'` | Loot entry to add. |
+
+`event.addTableModifier(table).matchBlock(value).addLoot(loot)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `table` | `LootType.BLOCK` | Loot table that receives the modifier. |
+| `value` | `'minecraft:stone'` | Value to check with `matchBlock`. |
+| `loot` | `'minecraft:stick'` | Loot entry to add. |
+
 `addBlockModifier(id)` and `addEntityModifier(id)` select a block and an entity by ID. `addTableModifier(LootType.BLOCK)` starts with all block tables before `matchBlock` selects stone.
 
 ## Example

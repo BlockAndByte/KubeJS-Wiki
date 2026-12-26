@@ -16,6 +16,13 @@ Save this in `kubejs/server_scripts/kubejs-tfc_read-the-local-temperature.js`. R
 
 ## Syntax
 
+`TFC.climate.getCurrentTemperature(level, position)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `level` | `player.level` | World where the operation takes place. |
+| `position` | `player.blockPosition()` | Block position in the level. |
+
 `getCurrentTemperature(level, position)` samples the current temperature at a block. `getAverageTemperature(level, position)` returns the average there.
 
 ## Example

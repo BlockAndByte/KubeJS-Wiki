@@ -27,7 +27,11 @@ Use one test player. The script clears all stages on the nearest player and adds
 | `channel` | `'start'` | The message name that the sender and receiver must share. |
 | `callback` | `event => { … }` | Handles a message on the named channel. |
 
-`p.stages.add('potter')`
+`p.stages.add(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'potter'` | Entry to add to the current collection. |
 
 ## Example
 

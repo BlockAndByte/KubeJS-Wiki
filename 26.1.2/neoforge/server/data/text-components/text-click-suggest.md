@@ -18,6 +18,13 @@ related:
 
 ## Syntax
 
+`Text.of(value).clickSuggestCommand(command)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'Details'` | Content of the new text component. |
+| `command` | `'/help'` | Command placed in chat for the player to edit or submit. |
+
 Call `.clickSuggestCommand(command)` on a text label. Read `style.clickEvent` to inspect the stored action without activating it.
 
 ## Example

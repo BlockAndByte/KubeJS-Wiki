@@ -14,6 +14,11 @@ Save this in `kubejs/server_scripts/stage-marker.js`. Start the server.
 
 `event.stage(filter, stage)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `filter` | `filter` | Limits which entries the call affects. |
+| `stage` | `'gardener'` | Stage name checked by the script. |
+
 Select the recipe by ID and assign the stage name. Inspect the resulting JSON for the marker.
 
 ## Example

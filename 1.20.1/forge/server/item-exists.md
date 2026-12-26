@@ -14,6 +14,12 @@ Save this in `kubejs/server_scripts/item-exists.js`. Start the server.
 
 ## Syntax
 
+`Item.exists(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `s.id` | Identifies the entry. |
+
 `Item.exists(id)` checks the registry for the supplied identifier.
 
 ## Example

@@ -14,11 +14,11 @@ Save this in `kubejs/server_scripts/remove-coal-fuel.js`. Restart Minecraft and 
 
 `event.removeFurnaceFuel(items)`
 
-The surrounding `ServerEvents.generateData` callback runs at `'after_mods'`, after mods supply their data maps.
-
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `items` | `'minecraft:coal'` | The item whose entry changes. |
+| `items` | `'minecraft:coal'` | Items to remove from the furnace fuel list. |
+
+The surrounding `ServerEvents.generateData` callback runs at `'after_mods'`, after mods supply their data maps.
 
 ## Example
 

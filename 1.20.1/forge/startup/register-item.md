@@ -12,6 +12,13 @@ Save this in `kubejs/startup_scripts/register-item.js`. Restart the server.
 
 ## Syntax
 
+`event.create(id).maxStackSize(count)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:probe_token'` | Registry name for the new entry. |
+| `count` | `13` | Largest number of items permitted in one stack. |
+
 `.maxStackSize(count)` limits the quantity in each stack of the new item.
 
 ## Example

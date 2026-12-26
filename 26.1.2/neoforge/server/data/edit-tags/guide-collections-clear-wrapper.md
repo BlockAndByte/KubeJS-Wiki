@@ -20,7 +20,7 @@ Read the result in the server log.
 
 ## Syntax
 
-`tag.removeAll()` leaves the stick added earlier in this callback in place. Check the final tag after loading.
+`tag.removeAll()`
 
 `ServerEvents.tags(registry, callback)`
 
@@ -29,7 +29,7 @@ Read the result in the server log.
 | `registry` | `'item'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Runs when tags for this registry are loaded. |
 
-`tag.removeAll()`
+`tag.removeAll()` leaves the stick added earlier in this callback in place. Check the final tag after loading.
 
 ## Example
 

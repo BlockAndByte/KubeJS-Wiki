@@ -16,6 +16,13 @@ Save this script and load the world. In the commonjs folder under config, open `
 
 ## Syntax
 
+`CommonConfig.define(id, defaults)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'orchard_sample_368'` | Identifies the entry. |
+| `defaults` | `{ apples: 3, basket: { slots: 9 } }` | Initial values used when no overrides are supplied. |
+
 `CommonConfig.define(id, defaults)` supplies the settings object. Register `$onChange` on that object to read the updated values.
 
 ## Example

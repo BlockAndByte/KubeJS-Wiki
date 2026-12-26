@@ -14,7 +14,15 @@ Load this server script before opening the test world.
 
 ## Syntax
 
-`recipe.replaceIngredient(filter, item)`
+`event.shapeless(output, ingredients).replaceIngredient(filter, item).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `output` | `'minecraft:flint_and_steel'` | Item or stack produced by the recipe. |
+| `ingredients` | `['minecraft:flint', 'minecraft:iron_ingot']` | Ingredients consumed by the recipe. |
+| `filter` | `'minecraft:flint'` | Limits which entries the call affects. |
+| `item` | `'minecraft:gravel'` | Item or stack to use. |
+| `id` | `'kubejs:replace'` | Sets the recipe identifier. |
 
 The first argument matches the ingredient and the second supplies its replacement. Inspect `kubejs:replace` specifically. This comparison script registers several recipes with identical inputs and leaves the vanilla recipes in place. The crafting grid alone cannot tell you which recipe was selected.
 

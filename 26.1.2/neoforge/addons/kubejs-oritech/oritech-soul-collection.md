@@ -16,6 +16,8 @@ Give three souls for a pig and none for a cow. Leave other entities unchanged.
 
 ## Syntax
 
+`event.cancel()`
+
 In `OritechEvents.soulCollection`, inspect `event.entity` before assigning a new total to `event.soulValue` or calling `event.cancel()`.
 
 ## Example

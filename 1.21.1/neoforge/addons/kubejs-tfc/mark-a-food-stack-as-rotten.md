@@ -16,6 +16,18 @@ Save this in `kubejs/server_scripts/kubejs-tfc_mark-a-food-stack-as-rotten.js`. 
 
 ## Syntax
 
+`TFC.data.food.setRotten(stack)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `apple` | Item stack to use. |
+
+`TFC.data.food.isRotten(stack)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `spoiled` | Item stack to use. |
+
 `setRotten(stack)` returns the spoiled stack. `isRotten(stack)` checks its state.
 
 ## Example

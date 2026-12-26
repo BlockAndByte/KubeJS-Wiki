@@ -20,7 +20,16 @@ related:
 
 `ItemEvents.modification(callback)`
 
-Runs when `ItemEvents.modification` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ItemEvents.modification` fires. |
+
+`item.set(key, value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `'minecraft:enchantment_glint_override'` | Key to look up or store. |
+| `value` | `true` | Replacement value to store. |
 
 `item.set('minecraft:enchantment_glint_override', true)` Component, value.
 

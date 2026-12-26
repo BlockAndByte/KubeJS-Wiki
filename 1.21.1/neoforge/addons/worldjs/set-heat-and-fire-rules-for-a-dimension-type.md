@@ -16,6 +16,14 @@ Save this in `kubejs/server_scripts/worldjs_set-heat-and-fire-rules-for-a-dimens
 
 ## Syntax
 
+`event.create(id).ultraWam().infiniburn(tag).monsterSpawnLightTest(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:hot_caves'` | Registry name for the new entry. |
+| `tag` | `'minecraft:infiniburn_nether'` | Identifies the tag. |
+| `value` | `3` | Light threshold for monster spawning. |
+
 `ultraWam()` enables ultra-warm behavior. `infiniburn(tag)` selects the block tag for perpetual fire. `monsterSpawnLightTest(value)` sets the light threshold provider.
 
 ## Example

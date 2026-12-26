@@ -14,6 +14,14 @@ section: Addons
 
 ## Syntax
 
+`table.clear()`
+
+`table.createPool(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `pool => { … }` | Defines the entries and rules of the loot pool. |
+
 Use `table.clear()` to remove the original pools. `table.createPool(callback)` builds one replacement pool that rolls once.
 
 ## Example

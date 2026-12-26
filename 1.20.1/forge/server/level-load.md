@@ -18,10 +18,14 @@ Load this server script before opening the test world.
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:overworld'` | Limits the callback to this target. |
+| `target` | `'minecraft:overworld'` | Dimension whose events should reach this listener. |
 | `callback` | `event => { … }` | Runs when `LevelEvents.loaded` fires. |
 
-`firstLevel.equals(event.level)`
+`firstLevel.equals(other)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `other` | `event.level` | Second value to compare. |
 
 ## Example
 

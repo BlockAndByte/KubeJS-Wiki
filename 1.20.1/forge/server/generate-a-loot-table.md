@@ -14,7 +14,15 @@ Save this in `kubejs/server_scripts/generate-a-loot-table.js`. Start the server.
 
 `ServerEvents.genericLootTables(callback)`
 
-Runs when `ServerEvents.genericLootTables` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.genericLootTables` fires. |
+
+`one(one)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `one` | `'minecraft:diamond_hoe'` | Item to place in the single-entry loot pool. |
 
 `event.addGeneric('kubejs:general', one('minecraft:diamond_hoe'))` Pass the table ID and a pool callback that adds one diamond hoe.
 

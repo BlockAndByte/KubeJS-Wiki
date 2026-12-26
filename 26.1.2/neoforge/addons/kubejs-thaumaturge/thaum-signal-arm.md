@@ -16,6 +16,21 @@ Restart Minecraft to register a golem arm with melee and ranged callbacks.
 
 ## Syntax
 
+`event.create(id).partName(partName).partText(partText).materialBase().component(component).traits(traits).onMeleeHit(callback).onRangedAttack(callback).rangedTiming(minTicks, maxTicks, range)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:signal_arm'` | Registry name for the new entry. |
+| `partName` | `'Signal Arm'` | Name assigned to this spell part. |
+| `partText` | `'Reports golem attacks'` | Display text for this spell part. |
+| `component` | `'minecraft:iron_ingot'` | Component associated with this spell part. |
+| `traits` | `['thaumaturge:fighter', 'thaumaturge:ranged']` | Traits assigned to the part. |
+| `onMeleeHit.callback` | `(golem, target) => { … }` | Handles a successful melee hit. |
+| `onRangedAttack.callback` | `(golem, target, power) => { … }` | Handles a ranged hit. |
+| `minTicks` | `12` | Shortest delay in ticks for a ranged action. |
+| `maxTicks` | `35` | Longest delay in ticks for a ranged action. |
+| `range` | `9` | Range at which the action can occur. |
+
 `.rangedTiming(minTicks, maxTicks, range)` sets the timing bounds and range. Both attack callbacks receive the golem and target. The ranged callback also receives power.
 
 ## Example

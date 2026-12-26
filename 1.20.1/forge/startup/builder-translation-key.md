@@ -14,6 +14,13 @@ Save the following script before starting Minecraft. Restart after changing star
 
 ## Syntax
 
+`event.create(id).translationKey(key)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'gem'` | Registry name for the new entry. |
+| `key` | `'custom.audit.gem'` | Translation key used to find the localized text. |
+
 `gem.translationKey(key)` overrides the generated key. Read `builderTranslationKey` to compare it with the lamp’s default.
 
 ## Example

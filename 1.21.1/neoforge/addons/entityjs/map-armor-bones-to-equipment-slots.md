@@ -16,6 +16,20 @@ Save this in `kubejs/startup_scripts/entityjs_map-armor-bones-to-equipment-slots
 
 ## Syntax
 
+`event.create(id, type).addArmorItemLayer(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:guard'` | Registry name for the new entry. |
+| `type` | `'entityjs:living'` | Selects the builder type. |
+| `callback` | `global.guardArmor` | Configures how equipped armor is drawn on the model. |
+
+`armor.withArmorBoneMapping(map)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `map` | `{visor: 'head'}` | Maps equipment slots to the corresponding armor bones. |
+
 `addArmorItemLayer(callback)` supplies an armor builder. Replace the bone names with names from your model. `withArmorBoneMapping(map)` sets the initial mapping. The empty render callbacks do no drawing.
 
 ## Example

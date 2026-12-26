@@ -18,16 +18,16 @@ Right-click an oak log with your main hand. Read the result in the server log.
 
 ## Syntax
 
-Read the six directional properties on `block` and subtract the original coordinates to get each neighbor’s offset.
-
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:oak_log'` | Limits the callback to this target. |
+| `target` | `'minecraft:oak_log'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
 `event.hand.name()`
+
+Read the six directional properties on `block` and subtract the original coordinates to get each neighbor’s offset.
 
 ## Example
 

@@ -16,6 +16,12 @@ Load this server script before opening the test world.
 
 ## Syntax
 
+`tab.kjs$setIcon(stack)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `Item.of('minecraft:diamond_hoe')` | Item stack to use. |
+
 `tab.kjs$setIcon(stack)` temporarily replaces the Combat icon on the server. Save the previous icon first.
 
 ## Example

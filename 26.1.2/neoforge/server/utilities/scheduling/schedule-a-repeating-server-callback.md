@@ -8,7 +8,6 @@ examples:
   - core.server.schedule-a-repeating-server-callback.example
 section: Server scripts
 related:
-  - core.server.server-task-time
   - core.server.server-task-ticks
   - core.server.schedule-a-server-callback
 ---
@@ -18,6 +17,19 @@ related:
 Use `setInterval(callback, delay)` for repeated callbacks and `clearInterval(handle)` to stop them.
 
 ## Syntax
+
+`setInterval(callback, interval)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `() => { … }` | Runs repeatedly at the supplied interval. |
+| `interval` | `'2t'` | Time between calls. |
+
+`clearInterval(handle)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `handle` | `handle` | Handle of the repeating task to stop. |
 
 `setInterval(callback, interval)` repeats the callback every `2t` here. Save its handle for `clearInterval(handle)`.
 

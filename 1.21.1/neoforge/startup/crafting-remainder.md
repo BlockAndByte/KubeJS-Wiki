@@ -14,6 +14,10 @@ Save this in `kubejs/startup_scripts/crafting-remainder.js`. Restart Minecraft a
 
 `item.setCraftingRemainder(itemId)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `itemId` | `'minecraft:stick'` | Item left behind when this ingredient is consumed. |
+
 Pass the ID of the item to leave behind. Select the ingredient being changed in `event.modify`.
 
 ## Example

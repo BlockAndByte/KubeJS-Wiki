@@ -16,6 +16,12 @@ Save this in `kubejs/server_scripts/kubejs-create_set-a-processing-output-chance
 
 ## Syntax
 
+`CreateProcessingOutput.of(stack)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `Item.of('create:iron_sheet')` | Item stack to use. |
+
 `CreateProcessingOutput.of(stack)` uses a chance of 1. Pass a second argument to specify the chance as a fraction.
 
 ## Example

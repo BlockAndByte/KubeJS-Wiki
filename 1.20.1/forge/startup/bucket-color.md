@@ -12,6 +12,14 @@ Save this in `kubejs/startup_scripts/bucket-color.js`. Restart the server.
 
 ## Syntax
 
+`event.create(id).thickTexture(thickTexture).bucketColor(rgb)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'sap'` | Registry name for the new entry. |
+| `thickTexture` | `0xff0000` | Tint applied to the thick fluid texture. |
+| `rgb` | `0x00ff00` | Tint applied to the bucket independently of the fluid texture. |
+
 `.bucketColor(rgb)` controls the bucket tint independently of the thick fluid texture.
 
 ## Example

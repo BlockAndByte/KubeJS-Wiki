@@ -18,6 +18,19 @@ related:
 
 ## Syntax
 
+`Text.of(value).bold()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'Diamond'` | Content of the new text component. |
+
+`Text.of(value).bold(enabled)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'Diamond'` | Content of the new text component. |
+| `enabled` | `false` | Enables or disables bold lettering. |
+
 Call `.bold()` to enable the style on a text component. Pass `false` to disable it. The example compares `style.bold` on two labels.
 
 ## Example

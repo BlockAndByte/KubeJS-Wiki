@@ -20,9 +20,17 @@ related:
 
 `ServerEvents.loaded(callback)`
 
-Runs when the server finishes loading.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
 
-`ID.reduceKjs('kubejs:garden')`
+`ID.reduceKjs(reduceKjs)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `reduceKjs` | `'kubejs:garden'` | Identifier to shorten by removing the kubejs namespace. |
+
+Runs when the server finishes loading.
 
 ## Example
 

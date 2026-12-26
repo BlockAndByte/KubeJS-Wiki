@@ -16,6 +16,12 @@ Save this in `kubejs/server_scripts/cobblemon-kubejs_read-a-player-s-party.js`. 
 
 ## Syntax
 
+`CobblemonJS.pokemon.getParty(player)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `player` | `event.player` | Player affected by the operation. |
+
 `getParty(player)` returns six slots, including empty ones. Count only non-null entries to get the party size.
 
 ## Example

@@ -16,6 +16,27 @@ Save this in `kubejs/startup_scripts/entityjs_trigger-an-animation-on-an-entityj
 
 ## Syntax
 
+`event.create(id, type).noItem().addTriggerableAnimationController(name, ticks, animation, trigger, mode).addAnimationController(name, transition, callback).addKeyAnimationController(name, transition, callback, sound, particle, instruction)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:signal_bolt'` | Registry name for the new entry. |
+| `type` | `'entityjs:geckolib_projectile'` | Selects the builder type. |
+| `addTriggerableAnimationController.name` | `'action'` | Name that identifies this animation controller. |
+| `ticks` | `0` | Duration of the transition between animations in ticks. |
+| `animation` | `'animation.wave'` | Animation to play when triggered. |
+| `trigger` | `'wave'` | Trigger name used to start this animation. |
+| `mode` | `'play_once'` | Playback behavior of the animation. |
+| `addAnimationController.name` | `'idle'` | Name that identifies this animation controller. |
+| `addAnimationController.transition` | `0` | Transition length in ticks. |
+| `addAnimationController.callback` | `state => { … }` | Evaluates the animation state for the controller. |
+| `addKeyAnimationController.name` | `'events'` | Name that identifies this animation controller. |
+| `addKeyAnimationController.transition` | `0` | Transition length in ticks. |
+| `addKeyAnimationController.callback` | `state => { … }` | Evaluates the animation state for the controller. |
+| `sound` | `sound => { … }` | Handles the sound keyframe. |
+| `particle` | `particle => { … }` | Handles the particle keyframe. |
+| `instruction` | `instruction => { … }` | Handles the instruction keyframe. |
+
 `addTriggerableAnimationController(name, ticks, animation, trigger, mode)` maps a trigger to an animation. Supply matching animation assets before rendering.
 
 ## Example

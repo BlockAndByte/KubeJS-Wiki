@@ -16,6 +16,14 @@ Save this in `kubejs/client_scripts/renderjs_hud-frame.js`. Restart Minecraft.
 
 ## Syntax
 
+`event.post(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `frame => { … }` | Runs after the selected rendering stage. |
+
+`frame.guiGraphics.guiWidth()`
+
 `renderGuiEvent` exposes `post(callback)` for work after the HUD draws. `guiWidth()` reads the scaled width.
 
 ## Example

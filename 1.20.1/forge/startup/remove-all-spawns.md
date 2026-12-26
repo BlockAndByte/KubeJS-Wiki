@@ -14,7 +14,9 @@ Save the following script before starting Minecraft. Restart after changing star
 
 ## Syntax
 
-`event.removeAllSpawns()` clears spawn entries across all biomes. This script adds no replacements.
+`event.removeAllSpawns()`
+
+Clears spawn entries across all biomes. This script adds no replacements.
 
 ## Example
 

@@ -10,7 +10,6 @@ section: Server scripts
 related:
   - core.server.stack-sized
   - core.server.stack-amount
-  - core.server.inspect-tint-layers
   - core.server.stack-hide-tooltip
 ---
 

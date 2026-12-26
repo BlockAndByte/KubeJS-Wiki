@@ -8,7 +8,6 @@ examples:
   - core.server.player-attribute.example
 section: Server scripts
 related:
-  - core.server.entity-speed-add
   - core.startup.attribute-category
   - core.startup.attribute-monster
 ---
@@ -19,14 +18,29 @@ Right-click an emerald block with your main hand. Read the result in the server 
 
 ## Syntax
 
-`player.modifyAttribute(key, id, amount, operation)` adds a modifier to the selected attribute. Use the same ID to remove it before restoring the original base value.
+`player.modifyAttribute(key, id, amount, operation)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `key` | Key to look up or store. |
+| `id` | `'example:extra'` | Identifier that distinguishes this modifier from others on the same attribute. |
+| `amount` | `0.125` | Modifier magnitude interpreted according to the operation. |
+| `operation` | `'add_value'` | How the modifier changes the attribute. |
 
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:emerald_block'` | Limits the callback to this target. |
+| `target` | `'minecraft:emerald_block'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`player.getAttributeBaseValue(key)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `key` | Identifier of the attribute whose base value is requested. |
+
+`player.modifyAttribute(key, id, amount, operation)` adds a modifier to the selected attribute. Use the same ID to remove it before restoring the original base value.
 
 `player.getAttributeBaseValue(key)` Store the attribute base value result in original.
 

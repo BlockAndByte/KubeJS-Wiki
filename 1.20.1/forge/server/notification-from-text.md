@@ -14,6 +14,13 @@ Load this server script before opening the test world.
 
 ## Syntax
 
+`Notification.of(context, text)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `context` | `null` | The example passes null to create the builder without a context. |
+| `text` | `'Tools'` | Text to store in the notification. Creating the builder does not send it. |
+
 `Notification.of(null, text)` constructs a notification without sending it.
 
 ## Example

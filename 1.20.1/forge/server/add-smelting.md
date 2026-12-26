@@ -12,12 +12,15 @@ Save this in `kubejs/server_scripts/add-smelting.js`. Start the server.
 
 ## Syntax
 
-`event.smelting(output, input)`
+`event.smelting(output, input).xp(xp).cookingTime(ticks).id(id)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `output` | `'minecraft:iron_ingot'` | The item or stack produced by the recipe. |
 | `input` | `'minecraft:raw_iron'` | The ingredient to process. |
+| `xp` | `0.7` | Experience awarded by the recipe. |
+| `ticks` | `200` | Number of ticks needed to finish cooking. |
+| `id` | `'kubejs:iron'` | Sets the recipe identifier. |
 
 `.xp(0.7)` sets the stored experience value. `.cookingTime(200)` sets the duration in ticks. `.id('kubejs:iron')` names the added recipe.
 

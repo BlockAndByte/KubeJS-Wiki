@@ -16,6 +16,18 @@ Save this in `kubejs/server_scripts/worldjs_configure-a-water-spring.js`. Restar
 
 ## Syntax
 
+`event.create(id, type).fluidState(state).holeCount(count).rockCount(count).requiresBlockBelow(enabled).validBlocks(validBlocks)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:sample_spring'` | Registry name for the new entry. |
+| `type` | `'spring'` | Selects the builder type. |
+| `state` | `'minecraft:water'` | Fluid state used in the generated terrain. |
+| `holeCount.count` | `1` | Number of entries or units. |
+| `rockCount.count` | `4` | Number of entries or units. |
+| `enabled` | `true` | Requires a supporting block under the spring when enabled. |
+| `validBlocks` | `['minecraft:stone']` | Blocks accepted by this rule. |
+
 `fluidState(state)` reads the fluid from a block state. `rockCount(count)` and `holeCount(count)` set the surrounding block requirements.
 
 ## Example

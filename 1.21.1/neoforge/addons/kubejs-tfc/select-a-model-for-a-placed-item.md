@@ -16,6 +16,20 @@ Save this in `kubejs/client_scripts/kubejs-tfc_select-a-model-for-a-placed-item.
 
 ## Syntax
 
+`event.cutout(item, model)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `'minecraft:apple'` | Item or stack to use. |
+| `model` | `'minecraft:item/apple'` | Model resource to use. |
+
+`event.translucent(item, model)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `'minecraft:glass'` | Item or stack to use. |
+| `model` | `'minecraft:block/glass'` | Model resource to use. |
+
 `cutout(item, model)` and `translucent(item, model)` select the model ID and render type for a placed item.
 
 ## Example

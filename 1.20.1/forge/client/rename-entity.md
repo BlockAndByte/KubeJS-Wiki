@@ -12,6 +12,13 @@ Save this in `kubejs/client_scripts/rename-entity.js`. Restart Minecraft.
 
 ## Syntax
 
+`event.renameEntity(id, name)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:pig'` | Registered entry whose display name will be replaced. |
+| `name` | `'Hog'` | Replacement display name. |
+
 `event.renameEntity(id, name)` changes the translation for the entity type. It does not name an individual mob.
 
 ## Example

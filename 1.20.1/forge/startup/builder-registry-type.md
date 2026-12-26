@@ -16,7 +16,16 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `event.create(id)`
 
-`id` — The registry name for the new entry.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'woven_thread'` | Registry name for the new entry. |
+
+`event.create(id).item(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'woven_bricks'` | Registry name for the new entry. |
+| `callback` | `i => { … }` | Configures the item form of the registered block. |
 
 ## Example
 

@@ -20,9 +20,17 @@ related:
 
 `ServerEvents.loaded(callback)`
 
-Runs when the server finishes loading.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
 
-`Text.string('Hoe')`
+`Text.string(string)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `string` | `'Hoe'` | Resource path to convert to a string identifier. |
+
+Runs when the server finishes loading.
 
 ## Example
 

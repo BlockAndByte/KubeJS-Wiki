@@ -17,6 +17,10 @@ related:
 
 ## Syntax
 
+`drop.setDefaultPickUpDelay()`
+
+`drop.hasPickUpDelay()`
+
 Call `drop.setDefaultPickUpDelay()` and check `drop.hasPickUpDelay()` for an active delay.
 
 ## Example

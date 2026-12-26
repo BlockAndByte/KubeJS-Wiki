@@ -14,14 +14,19 @@ Save this in `kubejs/server_scripts/set-group.js`. Start the server.
 
 `recipe.setGroup(group)`
 
-Pass the group name while recipes are being built. This example uses `tools`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `group` | `'tools'` | Group whose entries are inspected. |
 
-`event.shapeless(output, ingredients)`
+`event.shapeless(output, ingredients).id(id)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `output` | `'minecraft:flint_and_steel'` | The item or stack produced by the recipe. |
 | `ingredients` | `['minecraft:iron_ingot','minecraft:flint']` | The ingredients to consume. Their order in the grid does not matter. |
+| `id` | `'minecraft:flint_and_steel'` | Sets the recipe identifier. |
+
+Pass the group name while recipes are being built. This example uses `tools`.
 
 `.id('minecraft:flint_and_steel')` — Sets the recipe ID.
 

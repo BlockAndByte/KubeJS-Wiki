@@ -16,6 +16,14 @@ Inspect the values LootJS stores on a diamond entry without changing a loot tabl
 
 ## Syntax
 
+`LootEntry.of(value).withWeight(value).withQuality(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `of.value` | `'minecraft:diamond'` | Item supplied by this loot entry. |
+| `withWeight.value` | `0` | Base weight before luck adjustments. |
+| `withQuality.value` | `-2` | Quality used when calculating the effect of luck. |
+
 `.withWeight(value)` and `.withQuality(value)` set independent values. Read back `entry.weight` and `entry.quality` to see the enforced minimums.
 
 ## Example

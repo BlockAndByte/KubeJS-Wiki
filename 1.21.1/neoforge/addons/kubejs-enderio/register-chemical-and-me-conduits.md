@@ -16,6 +16,23 @@ Save this in `kubejs/server_scripts/kubejs-enderio_register-chemical-and-me-cond
 
 ## Syntax
 
+`event.registerChemicalConduit(id, name, rate)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'chemical_sample'` | Identifier for the new conduit type. |
+| `name` | `'Sample Chemical Conduit'` | Name used to identify the entry. |
+| `rate` | `320` | Amount of chemical moved per transfer interval. |
+
+`event.registerMeConduit(id, name, color, dense)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'blue_dense'` | Identifier for the new conduit type. |
+| `name` | `'Blue Dense Conduit'` | Name used to identify the entry. |
+| `color` | `'blue'` | Colour used for rendering. |
+| `dense` | `true` | Controls whether the conduit uses the dense variant. |
+
 `registerChemicalConduit(id, name, rate)` requires Mekanism. `registerMeConduit(id, name, color, dense)` requires Applied Energistics 2.
 
 ## Example

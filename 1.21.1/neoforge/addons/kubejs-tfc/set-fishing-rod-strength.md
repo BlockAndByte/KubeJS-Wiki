@@ -16,6 +16,14 @@ Save this in `kubejs/startup_scripts/kubejs-tfc_set-fishing-rod-strength.js`. Re
 
 ## Syntax
 
+`event.create(id, type).fishingStrength(value).smallBait()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:creek_rod'` | Registry name for the new entry. |
+| `type` | `'tfc:fishing_rod'` | Selects the builder type. |
+| `value` | `4` | Strength applied during fishing. |
+
 `fishingStrength(value)` sets the rod strength. `smallBait()` selects the small bait option.
 
 ## Example

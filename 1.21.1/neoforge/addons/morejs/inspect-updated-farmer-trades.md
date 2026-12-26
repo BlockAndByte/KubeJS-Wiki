@@ -16,6 +16,18 @@ Save this in `kubejs/server_scripts/morejs_inspect-updated-farmer-trades.js`. Re
 
 ## Syntax
 
+`MoreJS.postUpdateOffers(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs after the available offers are updated. |
+
+`event.isProfession(profession)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `profession` | `farmer` | Profession the villager must have to match. |
+
 `postUpdateOffers(callback)` exposes the updated trades. `isProfession(profession)` selects a profession and `allOffers` contains the offers.
 
 ## Example

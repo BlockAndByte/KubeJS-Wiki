@@ -16,6 +16,13 @@ Save this in `kubejs/startup_scripts/kubejs-tfc_add-a-granite-layer-to-land.js`.
 
 ## Syntax
 
+`event.defineLayer(id, rockMap)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'garden_rock'` | Identifies the entry. |
+| `rockMap` | `{ granite: 'bottom' }` | Maps the rock types used in this layer. |
+
 `defineLayer(id, rockMap)` pairs a layer name with its rock choices. Each value names the layer below that rock.
 
 ## Example

@@ -18,6 +18,13 @@ related:
 
 ## Syntax
 
+`event.create(id).craftingRemainingItem(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:item_crafting'` | Registry name for the new entry. |
+| `callback` | `stack => { … }` | Returns the stack left in the grid after crafting. |
+
 `.craftingRemainingItem(callback)` receives the input stack and returns the stack left after crafting.
 
 ## Example

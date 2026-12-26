@@ -16,6 +16,14 @@ Save this in `kubejs/startup_scripts/kubejs-tfc_register-a-torch-with-a-decay-se
 
 ## Syntax
 
+`event.create(id, type).decayLength(length)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:camp_torch'` | Registry name for the new entry. |
+| `type` | `'tfc:torch'` | Selects the builder type. |
+| `length` | `24000` | Time before this item decays. |
+
 `create(id, "tfc:torch")` selects the torch builder. `decayLength(length)` supplies a decay setting.
 
 ## Example

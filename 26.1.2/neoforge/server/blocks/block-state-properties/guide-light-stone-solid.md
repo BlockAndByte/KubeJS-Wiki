@@ -10,8 +10,6 @@ section: Server scripts
 related:
   - core.server.block-state
   - core.server.guide-light-glass-skylight
-  - core.server.combine-block-matches
-  - core.server.count-matching-blocks
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
@@ -21,6 +19,16 @@ Read the result in the server log. This reads the default block state without pl
 ## Syntax
 
 `ServerEvents.loaded(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
+
+`Block.getBlock(value).defaultBlockState()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:stone'` | Block identifier to resolve before reading its properties. |
 
 Runs when the server finishes loading.
 

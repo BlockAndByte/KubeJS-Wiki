@@ -16,6 +16,14 @@ Requires [NetJS 1.2.0](https://www.curseforge.com/minecraft/mc-mods/netjs-kubejs
 
 ## Syntax
 
+`NetJS.getGists(id, async, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'9f5f8cb4121fda4141dbd2cfd5b3d5c9'` | Identifies the entry. |
+| `async` | `true` | Controls whether the request runs asynchronously. |
+| `callback` | `result => { … }` | Processes the returned gists. |
+
 `NetJS.getGists(id, async, callback)` contacts GitHub on server startup. The `true` flag requests asynchronous handling. Read `response_code` inside the callback.
 
 ## Example

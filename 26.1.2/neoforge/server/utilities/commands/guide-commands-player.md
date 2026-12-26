@@ -8,7 +8,6 @@ examples:
   - core.server.guide-commands-player.example
 section: Server scripts
 related:
-  - core.server.guide-collections-command-commands
   - core.server.guide-commands-level
   - core.server.observe-a-server-command
   - core.server.guide-collections-command-literal
@@ -22,14 +21,14 @@ Run this example from player chat. A console command source has no player to rea
 
 ## Syntax
 
-`event.player.name.string` reads the player's name as text.
-
 `ServerEvents.basicPublicCommand(command, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `command` | `'garden_status'` | The command name without a leading slash. |
 | `callback` | `event => { … }` | Handles an invocation of the public command. |
+
+`event.player.name.string` reads the player's name as text.
 
 The example reads `event.player` from the callback parameter.
 

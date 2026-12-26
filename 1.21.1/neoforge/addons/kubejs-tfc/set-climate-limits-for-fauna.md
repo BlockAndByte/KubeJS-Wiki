@@ -16,6 +16,20 @@ Save this in `kubejs/server_scripts/kubejs-tfc_set-climate-limits-for-fauna.js`.
 
 ## Syntax
 
+`event.fauna(callback, id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `builder => { … }` | Configures the animal’s spawning conditions. |
+| `id` | `'kubejs:sample_fauna'` | Identifies the entry. |
+
+`builder.temperature(min, max)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `min` | `4` | Lower bound of the range. |
+| `max` | `26` | Upper bound of the range. |
+
 `fauna(callback, id)` writes a named spawning definition. `temperature(min, max)` limits the temperature range.
 
 ## Example

@@ -16,6 +16,18 @@ Run only one syrup registration example at a time. They reuse the same fluid ID.
 
 ## Syntax
 
+`event.create(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'syrup'` | Registry name for the new entry. |
+
+`event.create(id).gaseous().noBlock().noBucket()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'vapor'` | Registry name for the new entry. |
+
 `event.create(id)` returns a builder. The script saves the two builders on `global` for inspection. It does not print their fields.
 
 ## Example

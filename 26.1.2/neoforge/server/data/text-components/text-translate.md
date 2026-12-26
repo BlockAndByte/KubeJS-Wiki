@@ -20,6 +20,25 @@ related:
 
 `ServerEvents.loaded(callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
+
+`Text.translateWithFallback(key, fallback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `'example.missing'` | Translation key used to find the localized text. |
+| `fallback` | `'Garden Hoe'` | Value used when the requested entry is missing. |
+
+`Text.translateWithFallback(key, fallback, value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `'example.missing'` | Translation key used to find the localized text. |
+| `fallback` | `'Tool %s'` | Value used when the requested entry is missing. |
+| `value` | `'Hoe'` | Value substituted into the translated message. |
+
 Runs when the server finishes loading.
 
 `Text.translateWithFallback('example.missing', 'Garden Hoe')` Key, fallback.

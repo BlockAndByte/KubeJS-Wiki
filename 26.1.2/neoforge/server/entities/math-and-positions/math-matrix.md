@@ -18,6 +18,10 @@ related:
 
 ## Syntax
 
+`KMath.m3f()`
+
+`KMath.m4f()`
+
 `KMath.m3f()` and `KMath.m4f()` create identity matrices. The example compares diagonal and off-diagonal entries.
 
 ## Example

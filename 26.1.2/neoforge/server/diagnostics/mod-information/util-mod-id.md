@@ -18,6 +18,12 @@ related:
 
 ## Syntax
 
+`Platform.getInfo(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'neoforge'` | Identifies the entry. |
+
 Read `Platform.getInfo('neoforge').id` when the server loads. Use the mod ID as the lookup key.
 
 ## Example

@@ -18,14 +18,14 @@ related:
 
 ## Syntax
 
-Set `item.glintOverride` to `true` inside the modification callback to change the default for new stacks.
-
 `event.modify(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `target` | `'minecraft:echo_shard'` | Selects the entries to modify. |
 | `callback` | `item => { … }` | Receives the selected entry so its properties can be changed. |
+
+Set `item.glintOverride` to `true` inside the modification callback to change the default for new stacks.
 
 ## Example
 

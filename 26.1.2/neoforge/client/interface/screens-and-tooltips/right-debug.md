@@ -19,9 +19,15 @@ related:
 
 `ClientEvents.rightDebugInfo(callback)`
 
-Runs when `ClientEvents.rightDebugInfo` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ClientEvents.rightDebugInfo` fires. |
 
-`event.lines.add('Example right')`
+`event.lines.add(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'Example right'` | Entry to add to the current collection. |
 
 ## Example
 

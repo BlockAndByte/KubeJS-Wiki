@@ -18,6 +18,8 @@ related:
 
 ## Syntax
 
+`recipe.schema.minRequiredArguments()`
+
 `schema.minRequiredArguments()` reports how many arguments the shortest call needs.
 
 The example takes the first match for `minecraft:glass` during `ServerEvents.recipes`. It requires that recipe to be present.

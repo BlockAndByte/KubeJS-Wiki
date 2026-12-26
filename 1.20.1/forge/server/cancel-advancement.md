@@ -18,7 +18,7 @@ Load this server script before opening the test world.
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:story/root'` | Limits the callback to this target. |
+| `target` | `'minecraft:story/root'` | Advancement that must be earned to trigger the callback. |
 | `callback` | `e => { … }` | Runs when `PlayerEvents.advancement` fires. |
 
 `e.cancel()`

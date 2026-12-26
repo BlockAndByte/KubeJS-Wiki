@@ -14,6 +14,10 @@ Save this in `kubejs/server_scripts/print-object.js`. Restart Minecraft and open
 
 `console.printObject(object)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `object` | `stack` | Object whose properties should be printed to the log. |
+
 Pass the object you want to inspect. The example creates one diamond hoe in memory.
 
 ## Example
@@ -29,4 +33,4 @@ PlayerEvents.loggedIn(event => {
 
 ## What it does
 
-When a player joins, the server log includes `1 minecraft:diamond_hoe`, the stack's hash code and details about its Java class. The script leaves the player's inventory alone.
+When a player joins, the server log includes `1 minecraft:diamond_hoe` and the stack’s hash code. The script leaves the player's inventory alone.

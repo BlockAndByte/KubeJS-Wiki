@@ -20,9 +20,17 @@ related:
 
 `ServerEvents.loaded(callback)`
 
-Runs when the server finishes loading.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
 
 `mob.distanceToEntitySqr(cow)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `cow` | `cow` | Other entity whose position is used to measure the distance. |
+
+Runs when the server finishes loading.
 
 ## Example
 

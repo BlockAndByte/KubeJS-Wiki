@@ -16,6 +16,13 @@ Save this in `kubejs/server_scripts/lootjs_set-loot-weight-and-quality.js`. Rest
 
 ## Syntax
 
+`reward.withWeight(weight).withQuality(quality)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `weight` | `9` | Relative weight when choosing among entries. |
+| `quality` | `4` | Quality used with luck to adjust loot weight. |
+
 `withWeight(weight)` sets the base weight. `withQuality(quality)` supplies the quality value used in luck calculations.
 
 ## Example

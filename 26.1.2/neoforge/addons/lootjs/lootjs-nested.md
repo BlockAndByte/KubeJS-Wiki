@@ -16,6 +16,14 @@ Choose whether a loot edit reaches entries inside nested groups.
 
 ## Syntax
 
+`group.replaceItem(filter, replacement, recursive)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `filter` | `'minecraft:emerald'` | Limits which entries the call affects. |
+| `replacement` | `'minecraft:diamond_hoe'` | Item substituted for a matching entry. |
+| `recursive` | `false` | Also visit nested entries when enabled. |
+
 `group.replaceItem(filter, replacement, recursive)` changes only direct entries when the last argument is false.
 
 ## Example

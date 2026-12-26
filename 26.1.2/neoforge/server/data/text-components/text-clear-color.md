@@ -18,6 +18,12 @@ related:
 
 ## Syntax
 
+`Text.of(value).gold().noColor()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'Item'` | Content of the new text component. |
+
 `.noColor()` removes the component’s explicit color. Here it follows `.gold()`.
 
 ## Example

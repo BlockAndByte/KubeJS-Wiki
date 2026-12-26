@@ -16,6 +16,10 @@ Load this client script before joining the test world.
 
 `ClientEvents.loggedIn(callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ClientEvents.loggedIn` fires. |
+
 Listen for the local player joining a world.
 
 ## Example

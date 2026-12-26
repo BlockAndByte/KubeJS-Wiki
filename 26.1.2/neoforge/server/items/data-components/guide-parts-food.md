@@ -11,7 +11,6 @@ related:
   - core.server.guide-parts-stack
   - core.server.guide-parts-name
   - core.server.guide-parts-bucket
-  - core.server.data-component-empty-map
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)

@@ -14,6 +14,18 @@ Save this in `kubejs/server_scripts/nearby-players.js`. Start the server.
 
 `PlayerEvents.loggedIn(callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `PlayerEvents.loggedIn` fires. |
+
+`target.getPlayersInRadius()`
+
+`target.getPlayersInRadius(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `4` | Search radius in blocks. |
+
 Receives the login event for the player who joined.
 
 `target.getPlayersInRadius()` Count players in the default search box.

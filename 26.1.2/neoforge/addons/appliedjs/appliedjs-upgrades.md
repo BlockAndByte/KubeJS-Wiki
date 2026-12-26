@@ -16,6 +16,21 @@ Use a stick as a test target for the AE2 upgrade API. Restart Minecraft after sa
 
 ## Syntax
 
+`event.addSlotSize(target, delta)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:stick'` | Item whose upgrade slot count changes. |
+| `delta` | `2` | Change in the number of upgrade slots. |
+
+`event.setMaxInstalledCount(card, target, count)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `card` | `'ae2:speed_card'` | Upgrade card whose installed count is capped. |
+| `target` | `'minecraft:stick'` | Item that accepts the specified upgrade card. |
+| `count` | `2` | Maximum number of copies that can be installed. |
+
 In `AE2Events.upgrades`, `addSlotSize(target, delta)` adds slots. `setMaxInstalledCount(card, target, count)` sets the speed card limit for the test target.
 
 ## Example

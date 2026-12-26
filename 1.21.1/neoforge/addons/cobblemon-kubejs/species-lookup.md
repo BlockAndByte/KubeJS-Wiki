@@ -16,6 +16,12 @@ Save this in `kubejs/server_scripts/cobblemon-kubejs_species-lookup.js`. Restart
 
 ## Syntax
 
+`CobblemonJS.species.exists(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'cobblemon:charizard'` | Identifies the entry. |
+
 `CobblemonJS.species.exists(id)` accepts a short species name or a namespaced ID.
 
 ## Example

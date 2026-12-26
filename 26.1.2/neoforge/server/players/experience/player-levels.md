@@ -24,10 +24,14 @@ Use a test player. Each matching click changes experience and the script leaves 
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:bookshelf'` | Limits the callback to this target. |
+| `target` | `'minecraft:bookshelf'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
-`player.addXPLevels(2)`
+`player.addXPLevels(levels)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `levels` | `2` | Number of experience levels to add. |
 
 ## Example
 

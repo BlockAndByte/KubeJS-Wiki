@@ -16,6 +16,12 @@ Save this in `kubejs/client_scripts/modifyjs_look-up-a-horse-model.js`. Restart 
 
 ## Syntax
 
+`MJSRenderUtils.getHorseModel(horse).isPresent()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `horse` | `horse` | Horse whose model is requested. |
+
 `getHorseModel(horse)` returns an optional model. Call `isPresent()` before reading the value.
 
 ## Example

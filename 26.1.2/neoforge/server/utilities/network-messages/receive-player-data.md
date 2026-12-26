@@ -17,7 +17,12 @@ related:
 
 ## Syntax
 
-Install both files before joining. Match the channel in `sendData(channel, payload)` and `NetworkEvents.dataReceived(channel, callback)`. Treat the payload as player-supplied input.
+`event.player.sendData(channel, payload)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `channel` | `'example:hello'` | Channel name used by the receiving listener. |
+| `payload` | `{ number: 42 }` | Data delivered to the receiver. |
 
 `NetworkEvents.dataReceived(channel, callback)`
 
@@ -26,11 +31,22 @@ Install both files before joining. Match the channel in `sendData(channel, paylo
 | `channel` | `'example:hello'` | The message name that the sender and receiver must share. |
 | `callback` | `event => { … }` | Handles a message on the named channel. |
 
-`event.data.getIntOr('number', 0)` Key, fallback.
+`event.data.getIntOr(key, fallback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `'number'` | Key to look up before using the fallback. |
+| `fallback` | `0` | Value used when the requested entry is missing. |
 
 `ClientEvents.loggedIn(callback)`
 
-Runs when `ClientEvents.loggedIn` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ClientEvents.loggedIn` fires. |
+
+Install both files before joining. Match the channel in `sendData(channel, payload)` and `NetworkEvents.dataReceived(channel, callback)`. Treat the payload as player-supplied input.
+
+`event.data.getIntOr('number', 0)` Key, fallback.
 
 `event.player.sendData('example:hello', { number: 42 })` ID, payload.
 

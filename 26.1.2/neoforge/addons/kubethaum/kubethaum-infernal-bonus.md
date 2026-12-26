@@ -16,6 +16,16 @@ Add a bonus to clay ball smelting without changing the brick recipe.
 
 ## Syntax
 
+`Thaumaturge.infernalBonus(event, input, output, count, chance)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `event` | `event` | Provides the current event. |
+| `input` | `'minecraft:clay_ball'` | Ingredient to process. |
+| `output` | `'minecraft:brick'` | Item or stack produced by the recipe. |
+| `count` | `1` | Number of entries or units. |
+| `chance` | `0.5` | Probability of the outcome. |
+
 `Thaumaturge.infernalBonus(event, input, output, count, chance)` adds a possible brick result to clay ball processing during data generation.
 
 ## Example

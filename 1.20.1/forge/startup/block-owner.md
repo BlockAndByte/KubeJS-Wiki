@@ -21,6 +21,15 @@ Save the following script before starting Minecraft. Restart after changing star
 | `registry` | `'block'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
 
+`event.create(id).noDrops().pickBlock(callback).item(callback).placementState(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'slate'` | Registry name for the new entry. |
+| `pickBlock.callback` | `ctx => { … }` | Selects the stack returned by the pick-block action. |
+| `item.callback` | `i => { … }` | Configures the item form of the registered block. |
+| `placementState.callback` | `ctx => { … }` | Returns the state used when this block is placed. |
+
 ## Example
 
 ```javascript

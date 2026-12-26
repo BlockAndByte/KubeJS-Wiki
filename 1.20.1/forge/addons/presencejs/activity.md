@@ -16,6 +16,10 @@ Requires [PresenceJS 0.1.0](https://www.curseforge.com/minecraft/mc-mods/presenc
 
 ## Syntax
 
+`PresenceJS.activity()`
+
+`activity.toDiscordJson().toString()`
+
 `PresenceJS.activity()` creates a local activity. Set `details` and `state` before calling `toDiscordJson()` to inspect the result.
 
 ## Example

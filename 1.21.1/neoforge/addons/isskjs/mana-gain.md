@@ -16,6 +16,12 @@ Save this in `kubejs/server_scripts/isskjs_mana-gain.js`. Restart Minecraft.
 
 ## Syntax
 
+`ISSEvents.changeMana(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ISSEvents.changeMana` fires. |
+
 `ISSEvents.changeMana(callback)` exposes `oldMana` and `newMana`. The flag limits logging to the first increase across all players since script load.
 
 ## Example

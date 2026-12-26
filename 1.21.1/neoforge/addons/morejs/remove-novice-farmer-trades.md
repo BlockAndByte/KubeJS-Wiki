@@ -16,6 +16,13 @@ Save this in `kubejs/server_scripts/morejs_remove-novice-farmer-trades.js`. Rest
 
 ## Syntax
 
+`event.removeVanillaTypedTrades(professions, levels)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `professions` | `['minecraft:farmer']` | Professions whose standard trades should be removed. |
+| `levels` | `[1, 1]` | Trading levels affected by the removal. |
+
 `removeVanillaTypedTrades(professions, levels)` accepts a profession list and inclusive level range.
 
 ## Example

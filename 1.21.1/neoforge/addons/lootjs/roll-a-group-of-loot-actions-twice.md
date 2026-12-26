@@ -16,6 +16,20 @@ Save this in `kubejs/server_scripts/lootjs_roll-a-group-of-loot-actions-twice.js
 
 ## Syntax
 
+`event.addTableModifier(table).group(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `table` | `'minecraft:chests/simple_dungeon'` | Loot table that receives the modifier. |
+| `callback` | `group => { … }` | Adds entries to this loot group. |
+
+`group.rolls(count).addLoot(loot)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `count` | `2` | Number of times to roll the pool. |
+| `loot` | `'minecraft:diamond_hoe'` | Loot entry to add. |
+
 `group(callback)` collects actions for the loot table. `rolls(count)` controls how many times that group runs.
 
 ## Example

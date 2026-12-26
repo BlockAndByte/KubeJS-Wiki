@@ -16,6 +16,13 @@ Save the following files before starting Minecraft. Restart after changing start
 
 ## Syntax
 
+`event.remove(tagId, filter)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `tagId` | `'kubejs:toolset'` | Tag to remove matching entries from. |
+| `filter` | `[/pickaxe$/, 'minecraft:flint']` | Limits which entries the call affects. |
+
 `event.remove(tagId, filter)` accepts `@minecraft` for entries from the vanilla namespace. The startup file adds a marker for comparison.
 
 ## Examples

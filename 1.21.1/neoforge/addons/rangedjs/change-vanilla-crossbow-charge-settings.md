@@ -16,6 +16,18 @@ Save this in `kubejs/server_scripts/rangedjs_change-vanilla-crossbow-charge-sett
 
 ## Syntax
 
+`crossbow.crossbow(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `properties => { … }` | Configures the crossbow’s behavior. |
+
+`settings.fullChargeTick(ticks)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `ticks` | `40` | Base time in ticks to charge the weapon without enchantments. |
+
 `crossbow(callback)` exposes the existing item’s properties. `fullChargeTick(ticks)` sets the base charge time.
 
 ## Example
@@ -36,6 +48,8 @@ ServerEvents.loaded(event => {
 ```
 
 ## What it does
+
+Both `fullChargeTick(ticks)` and `fullChargeTick(ticks, factor)` return the settings object for chaining. The second argument specifies the Quick Charge factor.
 
 The unenchanted crossbow reported 40 ticks. With Quick Charge I it reported 35 ticks.
 

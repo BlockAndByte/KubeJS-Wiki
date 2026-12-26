@@ -19,16 +19,31 @@ Right-click a blue concrete with your main hand. Read the result in the server l
 
 ## Syntax
 
-In Survival, leave the main hand empty. `player.damageHeldItem(hand, amount)` applies wear to the specified hand.
+`player.damageHeldItem()`
+
+`player.damageHeldItem(hand, amount)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `hand` | `'main_hand'` | Hand holding the item that loses durability. |
+| `amount` | `2` | Durability points to remove. |
+
+`player.damageHeldItem(hand, amount, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `hand` | `'main_hand'` | Hand holding the item that loses durability. |
+| `amount` | `1` | Durability points to remove. |
+| `callback` | `stack => { … }` | Handles the equipment or held item breaking. |
 
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:blue_concrete'` | Limits the callback to this target. |
+| `target` | `'minecraft:blue_concrete'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
-`player.damageHeldItem()`
+In Survival, leave the main hand empty. `player.damageHeldItem(hand, amount)` applies wear to the specified hand.
 
 ## Example
 

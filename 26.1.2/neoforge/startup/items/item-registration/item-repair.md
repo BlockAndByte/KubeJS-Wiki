@@ -18,11 +18,12 @@ related:
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).maxDamage(durability).disableRepair()`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.maxDamage(80)`, `.disableRepair()`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:item_repair'` | Registry name for the new entry. |
+| `durability` | `80` | Maximum damage the item can take before it breaks. |
 
 ## Example
 

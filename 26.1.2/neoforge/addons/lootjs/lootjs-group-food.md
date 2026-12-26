@@ -16,6 +16,13 @@ Add two diamonds to a starting bonus chest using a group of loot actions.
 
 ## Syntax
 
+`group.containsLoot(filter, requireAll)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `filter` | `ItemFilter.EDIBLE` | Limits which entries the call affects. |
+| `requireAll` | `false` | Controls whether all supplied loot conditions must match. |
+
 `group.containsLoot(filter, requireAll)` checks the current roll. With false, one edible stack is enough to enable the two group rolls.
 
 ## Example

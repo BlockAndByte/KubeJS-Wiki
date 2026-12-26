@@ -14,6 +14,16 @@ section: Addons
 
 ## Syntax
 
+`event.addTableModifier(table).matchWeather(raining, thundering).matchCustomCondition(value).pool(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `table` | `'minecraft:chests/spawn_bonus_chest'` | Loot table that receives the modifier. |
+| `raining` | `false` | Required rain state. |
+| `thundering` | `false` | Required thunder state. |
+| `value` | `{ condition: 'minecraft:random_chance', chance: 1 }` | Value to check with `matchCustomCondition`. |
+| `callback` | `pool => { … }` | Defines the entries and rules of the loot pool. |
+
 `.matchWeather(raining, thundering)` requires both flags to be false here. The JSON condition uses chance 1 and the pool rolls once.
 
 ## Example

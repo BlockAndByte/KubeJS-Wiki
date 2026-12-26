@@ -16,6 +16,21 @@ Requires [FilesJS 1.3](https://modrinth.com/mod/filesjs/version/E3cCzPpn).
 
 ## Syntax
 
+`FilesJS.copyFiles(source, destination, pattern)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `source` | `source` | Source path to read before writing to the destination. |
+| `destination` | `dir + 'export/'` | Where to put the result. |
+| `pattern` | `'*.json'` | Pattern used to select matching entries. |
+
+`FilesJS.createZip(source, archive)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `source` | `source` | Source path to read before writing to the destination. |
+| `archive` | `dir + 'fruit.zip'` | Destination path of the ZIP file. |
+
 `FilesJS.copyFiles(source, destination, pattern)` filters the exported files by name. `FilesJS.createZip(source, archive)` packs the whole source directory.
 
 ## Example

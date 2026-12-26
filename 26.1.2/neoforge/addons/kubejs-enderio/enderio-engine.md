@@ -16,6 +16,15 @@ Change the soul data that Ender IO loads for this entity.
 
 ## Syntax
 
+`event.engine(entity, fluid, power, ticksPerMillibucket)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `entity` | `'minecraft:pig'` | Entity to use for this operation. |
+| `fluid` | `'minecraft:water'` | Fluid to use. |
+| `power` | `7` | Power supplied by the engine. |
+| `ticksPerMillibucket` | `22` | Number of ticks each millibucket of fuel lasts. |
+
 `event.engine(entity, fluid, power, ticksPerMillibucket)` The pig entry uses water, 7 power and 22 ticks per millibucket.
 
 ## Example

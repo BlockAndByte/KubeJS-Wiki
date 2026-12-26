@@ -12,13 +12,15 @@ Save this in `kubejs/server_scripts/add-smoking.js`. Start the server.
 
 ## Syntax
 
-`event.smoking(output, input, experience)`
+`event.smoking(output, input, experience).cookingTime(ticks).id(id)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `output` | `'minecraft:cooked_beef'` | The item or stack produced by the recipe. |
 | `input` | `'minecraft:beef'` | The ingredient to process. |
 | `experience` | `0.35` | Experience value stored on the recipe. |
+| `ticks` | `100` | Number of ticks needed to finish cooking. |
+| `id` | `'kubejs:beef'` | Sets the recipe identifier. |
 
 `.cookingTime(100)` — Sets the cooking time in ticks.
 

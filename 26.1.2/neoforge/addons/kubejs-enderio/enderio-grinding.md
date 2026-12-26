@@ -16,6 +16,16 @@ Use the grinding ball event to attach SAG mill settings to an item.
 
 ## Syntax
 
+`event.add(item, output, bonus, power, durability)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `'minecraft:stick'` | Item or stack to use. |
+| `output` | `1.5` | Multiplier applied to the main milling output. |
+| `bonus` | `2` | Multiplier for bonus outputs from milling. |
+| `power` | `0.5` | Multiplier for energy used during milling. |
+| `durability` | `4321` | Durability assigned to the grinding ball. |
+
 `event.add(item, output, bonus, power, durability)` Set the output, bonus and power multipliers, followed by durability.
 
 ## Example

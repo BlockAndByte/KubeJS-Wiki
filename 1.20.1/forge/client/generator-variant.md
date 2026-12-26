@@ -14,6 +14,13 @@ Load this client script before joining the test world.
 
 ## Syntax
 
+`g.blockState(id, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:tile'` | Resource identifier of the generated model or state. |
+| `callback` | `s => { … }` | Maps block states to their models. |
+
 `g.blockState(id, callback)` defines blockstate variants. An empty variant key supplies the default.
 
 ## Example

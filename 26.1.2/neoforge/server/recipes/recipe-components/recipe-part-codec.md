@@ -16,6 +16,12 @@ related:
 
 ## Syntax
 
+`ingredient.withCodec(codec).typeInfo().toString()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `codec` | `ingredient.codec()` | Codec used to read and write the value. |
+
 `ingredient.withCodec(codec)` supplies a codec. Comparing type information only checks the reported type.
 
 This handler takes the first match for `minecraft:glass` during `ServerEvents.recipes`. Keep that recipe loaded.

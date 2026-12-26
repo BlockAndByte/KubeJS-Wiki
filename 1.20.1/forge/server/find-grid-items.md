@@ -16,7 +16,45 @@ This example also changes the hoe’s damage and registers a return action for t
 
 ## Syntax
 
+`grid.find(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:stick'` | Value to locate among the available entries. |
+
 `grid.find(ingredient, skip)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `ingredient` | `'minecraft:diamond'` | Match this ingredient when searching the grid. |
+| `skip` | `1` | Number of matching slots to skip before returning a match. |
+
+`grid.find(ingredient, skip).isEmpty()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `ingredient` | `'minecraft:diamond'` | Match this ingredient when searching the grid. |
+| `skip` | `2` | Number of matching slots to skip before returning a match. |
+
+`grid.get(index)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `index` | `0` | Position in the collection. |
+
+`grid.findAll().size()`
+
+`grid.findAll().filter(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `x => { … }` | Decides which values match. |
+
+`grid.findAll(value).size()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:stick'` | Value to locate among the available entries. |
 
 Inside `modifyResult`, pass the ingredient to find. The optional second argument skips that many matches. `grid.get(index)` reads a specific slot instead. `grid.findAll()` includes empty slots unless you supply an ingredient.
 

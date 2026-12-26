@@ -16,6 +16,14 @@ Compare a wand with a charged copy when the player joins.
 
 ## Syntax
 
+`WandVis.withVis(wand, aspectId, centivis)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `wand` | `wand` | Wand whose stored vis should change. |
+| `aspectId` | `'thaumaturge:aer'` | Identifies the aspect the operation acts on. |
+| `centivis` | `42` | Vis amount in hundredths of a unit. |
+
 `WandVis.withVis(wand, aspectId, centivis)` creates a charged copy. Compare both stacks with `WandVis.getVis`.
 
 ## Example

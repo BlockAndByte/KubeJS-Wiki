@@ -16,6 +16,31 @@ Save this in `kubejs/client_scripts/kubejs-additions_register-a-jei-category-wit
 
 ## Syntax
 
+`event.custom(id, configure)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:crops'` | Identifies the entry defined by this call. |
+| `configure` | `builder => { … }` | Configures the custom recipe category. |
+
+`builder.title(component)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `component` | `Text.of('Crops')` | Text component displayed as the category title. |
+
+`builder.background(drawable)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `drawable` | `gui.createBlankDrawable(92, 38)` | Image drawn behind the recipe. |
+
+`builder.icon(drawable)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `drawable` | `gui.createDrawableItemStack(Item.of('minecraft:wheat'))` | Drawable shown as the category icon. |
+
 `custom(id, configure)` creates a category. `title(component)` sets its label. `background(drawable)` and `icon(drawable)` accept JEI drawables.
 
 ## Example

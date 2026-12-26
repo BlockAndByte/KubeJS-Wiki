@@ -8,15 +8,20 @@ examples:
   - core.server.reg-access.example
 section: Server scripts
 related:
-  - core.server.guide-access-lookup
   - core.server.reg-values
-  - core.server.guide-access-damage
   - core.server.reg-holders
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`access.wrapRegistry(id).contains(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:item'` | Identifier of the registry to wrap. |
+| `value` | `'minecraft:stick'` | Value to check with `contains`. |
 
 `access.wrapRegistry(id)` provides the registry wrapper for ID checks.
 

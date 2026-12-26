@@ -16,6 +16,13 @@ Save this in `kubejs/server_scripts/kubejs-tfc_set-the-reach-of-a-support-block.
 
 ## Syntax
 
+`event.support(definition, id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `definition` | `{ ingredient: 'minecraft:oak_log', up: 2, down: 1, horizontal: 4 }` | Distances and other settings used to calculate support. |
+| `id` | `'kubejs:sample_support'` | Identifies the entry. |
+
 `support(definition, id)` takes a block ingredient and three distances in a single object. The ID is optional.
 
 ## Example

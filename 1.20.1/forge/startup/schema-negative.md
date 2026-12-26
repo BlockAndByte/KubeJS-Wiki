@@ -14,7 +14,34 @@ Save the following script before starting Minecraft. Restart after changing star
 
 ## Syntax
 
-`read('anyIntNumber', -3)`
+`c.name().read(context, value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `context` | `null` | Context passed to the component when interpreting the supplied data. |
+| `value` | `value` | Source to read. |
+
+`comp.read(context, value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `context` | `null` | Context passed to the component when interpreting the supplied data. |
+| `value` | `x` | Source to read. |
+
+`read(context, value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `context` | `'ticks'` | Context passed to the component when interpreting the supplied data. |
+| `value` | `2` | Source to read. |
+
+`c.time(time).read(context, value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `time` | `{ name: 'pair', scale: 2 }` | Name and scaling settings for the time component. |
+| `context` | `null` | Context passed to the component when interpreting the supplied data. |
+| `value` | `5` | Source to read. |
 
 The local helper selects the component by name and reads the second argument with it. See the `negative` line.
 

@@ -20,9 +20,17 @@ related:
 
 `ServerEvents.loaded(callback)`
 
-Runs when the server finishes loading.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
 
-`KMath.wrapDegrees(370)`
+`KMath.wrapDegrees(wrapDegrees)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `wrapDegrees` | `370` | Angle in degrees to normalize. |
+
+Runs when the server finishes loading.
 
 ## Example
 

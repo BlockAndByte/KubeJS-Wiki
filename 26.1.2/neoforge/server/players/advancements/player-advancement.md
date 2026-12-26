@@ -7,10 +7,6 @@ folders:
 examples:
   - core.server.player-advancement.example
 section: Server scripts
-related:
-  - core.server.server-advancement-display
-  - core.server.server-advancement-children
-  - core.server.server-advancement-icon
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
@@ -19,16 +15,20 @@ Right-click a black concrete with your main hand. Read the result in the server 
 
 ## Syntax
 
-`player.isAdvancementDone(id)` checks completion for this player without changing their progress.
+`player.isAdvancementDone(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:story/mine_stone'` | Identifies the advancement or milestone. |
 
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:black_concrete'` | Limits the callback to this target. |
+| `target` | `'minecraft:black_concrete'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
-`player.isAdvancementDone('minecraft:story/mine_stone')`
+`player.isAdvancementDone(id)` checks completion for this player without changing their progress.
 
 ## Example
 

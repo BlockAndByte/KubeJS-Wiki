@@ -14,6 +14,12 @@ Save this in `kubejs/client_scripts/jei-remove-categories.js`. Restart Minecraft
 
 ## Syntax
 
+`event.remove(category)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `category` | `'minecraft:furnace'` | Category from which to remove the entries. |
+
 `event.remove(category)` hides an entire JEI category. Use the JEI category ID, here `minecraft:furnace`.
 
 ## Example

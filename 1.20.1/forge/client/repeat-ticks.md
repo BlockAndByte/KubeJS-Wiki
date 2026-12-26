@@ -18,6 +18,20 @@ Load this client script before joining the test world.
 
 `Client.scheduleRepeatingInTicks(interval, callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `interval` | `2` | Time between calls. |
+| `callback` | `e => { … }` | Runs at each scheduled interval until the task stops. |
+
+`e.clear()`
+
+`Client.schedule(delay, callback).clear()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `delay` | `Duration.ofMillis(200)` | Time to wait before running the callback. |
+| `callback` | `e => { … }` | Runs after the delay. |
+
 Pass a delay in ticks and stop the repeating task with `e.clear()`.
 
 ## Example

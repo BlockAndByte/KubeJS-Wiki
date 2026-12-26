@@ -14,6 +14,14 @@ Run one example per registry ID. Other articles reuse this ID with different cal
 
 ## Syntax
 
+`event.create(id).weapon().maxLevel(maxLevel).canEnchant(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'guard'` | Registry name for the new entry. |
+| `maxLevel` | `3` | Highest permitted level. |
+| `callback` | `stack => { … }` | Decides whether the item can receive this enchantment. |
+
 `.canEnchant(callback)` checks an additional stack against the callback alongside the weapon category.
 
 ## Example

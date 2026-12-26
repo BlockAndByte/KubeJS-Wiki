@@ -20,7 +20,14 @@ Give an emerald a four-point armor bonus with KubeJSCurios 2.0.0. To wear it, al
 
 ## Syntax
 
-`addAttribute(attribute, modifierId, amount, operation)` adds four armor points. `setCurioCapability` attaches that capability to the emerald.
+`CurioCapability.create().addAttribute(attribute, modifierId, amount, operation)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `attribute` | `'minecraft:armor'` | Attribute to modify. |
+| `modifierId` | `'example:gem_armor'` | Identifier that distinguishes this modifier from others on the same attribute. |
+| `amount` | `4` | Modifier magnitude interpreted according to the operation. |
+| `operation` | `'add_value'` | How the modifier changes the attribute. |
 
 `event.modify(target, callback)`
 
@@ -28,6 +35,8 @@ Give an emerald a four-point armor bonus with KubeJSCurios 2.0.0. To wear it, al
 | --- | --- | --- |
 | `target` | `'minecraft:emerald'` | Selects the entries to modify. |
 | `callback` | `item => { … }` | Receives the selected entry so its properties can be changed. |
+
+`addAttribute(attribute, modifierId, amount, operation)` adds four armor points. `setCurioCapability` attaches that capability to the emerald.
 
 ## Example
 

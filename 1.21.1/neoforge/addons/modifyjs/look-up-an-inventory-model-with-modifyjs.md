@@ -16,6 +16,13 @@ Save this in `kubejs/client_scripts/modifyjs_look-up-an-inventory-model-with-mod
 
 ## Syntax
 
+`MJSRenderUtils.getModel(id, variant)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:diamond'` | Identifies the entry. |
+| `variant` | `'inventory'` | Model variant to return. |
+
 `getModel(id, variant)` looks up a baked model. Omitting the variant uses `standalone`. Compare against the missing model before using the result.
 
 ## Example

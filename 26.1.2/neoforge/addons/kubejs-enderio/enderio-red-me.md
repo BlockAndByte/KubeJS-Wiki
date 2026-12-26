@@ -16,6 +16,15 @@ Install Applied Energistics 2 with Ender IO and its KubeJS integration. Save the
 
 ## Syntax
 
+`event.registerMeConduit(id, name, color, dense)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'red_link'` | Identifier for the new conduit type. |
+| `name` | `Text.of('Red Link')` | Name used to identify the entry. |
+| `color` | `'red'` | Colour used for rendering. |
+| `dense` | `true` | Controls whether the conduit uses the dense variant. |
+
 `event.registerMeConduit(id, name, color, dense)` Supply the conduit ID, display text and channel color. The final flag enables dense channels.
 
 ## Example

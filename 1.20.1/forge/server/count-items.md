@@ -18,6 +18,22 @@ Reserve (0, 80, 0) in the Overworld. This script replaces the block there on ser
 
 ## Syntax
 
+`inv.count()`
+
+`inv.count(ingredient)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `ingredient` | `'minecraft:stick'` | Restricts the count to matching stacks. |
+
+`inv.countNonEmpty()`
+
+`inv.countNonEmpty(ingredient)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `ingredient` | `'minecraft:stick'` | Restricts the count to matching stacks. |
+
 `inv.count(ingredient)` totals matching items. `countNonEmpty(ingredient)` counts the slots containing them.
 
 ## Example

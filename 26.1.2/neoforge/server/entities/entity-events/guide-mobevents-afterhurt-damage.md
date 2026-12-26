@@ -20,14 +20,14 @@ Save this script before starting the world. Watch the server log after a pig tak
 
 ## Syntax
 
-Read `event.damage` for the amount at the time the listener runs. This example only logs it. A separate [damage modifier](change-incoming-entity-damage.md) supplied the value in the check.
-
 `EntityEvents.afterHurt(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:pig'` | Limits the callback to this target. |
+| `target` | `'minecraft:pig'` | Entity type that the listener accepts. |
 | `callback` | `event => { … }` | Runs when `EntityEvents.afterHurt` fires. |
+
+Read `event.damage` for the amount at the time the listener runs. This example only logs it. A separate [damage modifier](change-incoming-entity-damage.md) supplied the value in the check.
 
 The example reads `event.damage` from the callback parameter.
 

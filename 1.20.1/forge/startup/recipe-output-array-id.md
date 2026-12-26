@@ -16,6 +16,10 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `schema.uniqueOutputArrayId(key)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `key` | Output field whose entries supply the generated ID. |
+
 Select the array key that supplies the output names. The script configures the naming rule. The ingot IDs below came from a separate check.
 
 ## Example

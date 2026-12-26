@@ -18,7 +18,9 @@ Requires [KubeJS ProjectE Fork 1.0](https://modrinth.com/mod/kubejs-projecte-for
 
 `ProjectEEvents.setEMC(callback)`
 
-Runs when `ProjectEEvents.setEMC` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ProjectEEvents.setEMC` fires. |
 
 ## Example
 

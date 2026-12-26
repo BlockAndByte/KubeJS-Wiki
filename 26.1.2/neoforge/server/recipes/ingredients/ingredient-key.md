@@ -11,12 +11,17 @@ related:
   - core.server.ingredient-instance-tag
   - core.server.ingredient-instance-first
   - core.server.ingredient-and
-  - core.server.combine-tool-tags
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`Ingredient.tagKeyOf(ingredient).location()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `ingredient` | `Ingredient.of('#minecraft:logs')` | Ingredient to match. |
 
 `Ingredient.tagKeyOf(ingredient)` takes a tag ingredient. Call `location()` on the returned key.
 

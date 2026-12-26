@@ -18,6 +18,14 @@ related:
 
 ## Syntax
 
+`event.create(id).component(componentId, value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:item_component'` | Registry name for the new entry. |
+| `componentId` | `'minecraft:enchantment_glint_override'` | Identifier of the component being assigned. |
+| `value` | `true` | Content assigned to this component. |
+
 `.component(componentId, value)` sets the item’s default component. Here the boolean enables the enchantment glint.
 
 ## Example

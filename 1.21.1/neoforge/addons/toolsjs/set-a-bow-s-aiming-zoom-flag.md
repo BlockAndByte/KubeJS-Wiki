@@ -16,6 +16,12 @@ Save this in `kubejs/startup_scripts/toolsjs_set-a-bow-s-aiming-zoom-flag.js`. R
 
 ## Syntax
 
+`bow.changeFovWhileAiming(enabled)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `enabled` | `false` | Controls whether aiming changes the player’s field of view. |
+
 `changeFovWhileAiming(false)` sets the builder flag. Provide a matching bow model and textures for use in a pack.
 
 ## Example

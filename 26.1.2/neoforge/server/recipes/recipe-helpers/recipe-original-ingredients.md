@@ -18,7 +18,9 @@ related:
 
 ## Syntax
 
-`recipe.originalRecipeIngredients.size()` counts ingredient entries before changes.
+`recipe.originalRecipeIngredients.size()`
+
+Counts ingredient entries before changes.
 
 This handler takes the first match for `minecraft:glass` during `ServerEvents.recipes`. Keep that recipe loaded.
 

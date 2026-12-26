@@ -19,15 +19,17 @@ Call `.consumeIngredient(slotFilter)` on a crafting recipe to use up the matchin
 
 ## Syntax
 
-`.consumeIngredient(ingredient)` consumes the matching ingredient without leaving its usual container.
-
-`event.shaped(output, pattern, key)`
+`event.shaped(output, pattern, key).consumeIngredient(ingredient).id(id)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `output` | `'minecraft:cake'` | The item or stack produced by the recipe. |
-| `pattern` | `[ 'MMM', 'SES', 'WWW' ]` | Rows from top to bottom. Each space leaves a slot empty. |
+| `pattern` | Array shown in the example | Rows from top to bottom. Each space leaves a slot empty. |
 | `key` | `{ M: 'minecraft:milk_bucket', S: 'minecraft:sugar', E: '#minecraft:eggs', W: 'minecraft:wheat' }` | Maps each letter in the pattern to an ingredient. |
+| `ingredient` | `'minecraft:milk_bucket'` | Ingredient removed when the recipe is crafted. |
+| `id` | `id` | Sets the recipe identifier. |
+
+`.consumeIngredient(ingredient)` consumes the matching ingredient without leaving its usual container.
 
 ## Example
 

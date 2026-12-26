@@ -11,12 +11,17 @@ related:
   - core.server.recipe-functions
   - core.server.recipe-constructor-fields
   - core.server.recipe-shape-unique
-  - core.server.recipe-shape-override
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`ServerEvents.recipes(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.recipes` fires. |
 
 `recipe.schema.keys` lists the fields in schema order. Read each key’s `name` for the field name.
 

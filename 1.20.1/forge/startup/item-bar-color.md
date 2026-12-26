@@ -12,6 +12,16 @@ Save this in `kubejs/startup_scripts/item-bar-color.js`. Restart the server.
 
 ## Syntax
 
+`event.create(id).maxDamage(durability).glow(enabled).fireResistant(enabled).barColor(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'charge'` | Registry name for the new entry. |
+| `durability` | `12` | Maximum damage the item can take before it breaks. |
+| `glow.enabled` | `true` | Controls whether the item displays a glint. |
+| `fireResistant.enabled` | `false` | Controls whether the item resists fire damage. |
+| `callback` | `stack => { … }` | Returns the colour of the durability bar. |
+
 `.barColor(callback)` receives the stack and returns a color for its durability bar.
 
 ## Example

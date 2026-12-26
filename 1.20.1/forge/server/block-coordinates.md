@@ -14,7 +14,13 @@ Save this in `kubejs/server_scripts/block-coordinates.js`. Start the server.
 
 ## Syntax
 
-`KMath.block(x, y, z)`
+`k.block(x, y, z)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `x` | `-1.2` | X coordinate. |
+| `y` | `1.8` | Y coordinate. |
+| `z` | `3` | Z coordinate. |
 
 Round each coordinate down to the block containing the point. This matters for negative values.
 

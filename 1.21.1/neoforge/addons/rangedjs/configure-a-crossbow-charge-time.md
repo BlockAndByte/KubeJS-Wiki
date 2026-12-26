@@ -16,6 +16,22 @@ Save this in `kubejs/startup_scripts/rangedjs_configure-a-crossbow-charge-time.j
 
 ## Syntax
 
+`event.create(id, type).config(callback).crossbow(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:practice_crossbow'` | Registry name for the new entry. |
+| `type` | `'crossbow'` | Selects the builder type. |
+| `config.callback` | `properties => { … }` | Configures the weapon’s properties. |
+| `crossbow.callback` | `properties => { … }` | Configures the crossbow’s behavior. |
+
+`settings.fullChargeTick(ticks, factor)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `ticks` | `40` | Base time in ticks to charge the weapon without enchantments. |
+| `factor` | `3` | Quick Charge factor supplied to the builder. The enchanted charge time was not measured. |
+
 Requires **KubeJS 2101.7.2-build.368**. `config(callback)` and `crossbow(callback)` expose the same properties. `fullChargeTick(ticks, factor)` sets the base charge time and Quick Charge factor.
 
 ## Example

@@ -18,11 +18,12 @@ related:
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).rarity(rarity)`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.rarity('epic')`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:item_rarity'` | Registry name for the new entry. |
+| `rarity` | `'epic'` | Rarity assigned to the entry. |
 
 ## Example
 

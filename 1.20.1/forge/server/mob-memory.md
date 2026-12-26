@@ -14,6 +14,18 @@ Save this in `kubejs/server_scripts/mob-memory.js`. Start the server.
 
 ## Syntax
 
+`viewer.canEntityBeSeen(target)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `target` | Entity whose visibility is being checked. |
+
+`target.canEntityBeSeen(target)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `viewer` | Entity whose visibility is being checked. |
+
 `viewer.canEntityBeSeen(target)` checks from the viewer’s perspective. The reverse check can differ.
 
 ## Example

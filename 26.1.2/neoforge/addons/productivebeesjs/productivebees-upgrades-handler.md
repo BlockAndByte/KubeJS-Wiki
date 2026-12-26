@@ -16,6 +16,12 @@ Add a diamond to the valid upgrade list for a vanilla beehive event.
 
 ## Syntax
 
+`event.add(itemId)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `itemId` | `'minecraft:diamond'` | Item identifier to register. |
+
 Check `event.blockId` and use `event.add(itemId)` to add an entry to `event.validUpgradeIds`.
 
 ## Example

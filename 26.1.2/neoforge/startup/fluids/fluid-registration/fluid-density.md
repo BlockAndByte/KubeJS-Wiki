@@ -25,6 +25,19 @@ related:
 | `registry` | `'fluid'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
 
+`event.create(id).type(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:fluid_density'` | Registry name for the new entry. |
+| `callback` | `type => { … }` | Configures the properties of the fluid type. |
+
+`type.density(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `1400` | Sets the fluid density. |
+
 `type.density(1400)` Register kubejs:fluid_density with the settings below.
 
 ## Example

@@ -16,6 +16,21 @@ Use a rare chestplate for the Adamantine affix with Apotheosis installed.
 
 ## Syntax
 
+`ApothAffix.applyAffix(stack, affixId, level)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `plate` | Item stack to use. |
+| `affixId` | `affixId` | Affix to apply to the item. |
+| `level` | `0.5` | Numeric level stored on the affix. |
+
+`ApothAffix.getAffixLevel(stack, affixId)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `plate` | Item stack to use. |
+| `affixId` | `affixId` | Affix whose level is being queried. |
+
 `ApothAffix.applyAffix(stack, affixId, level)` applies the affix after setting the rarity. Use `getAffixLevel(stack, affixId)` to check the stored value.
 
 ## Example

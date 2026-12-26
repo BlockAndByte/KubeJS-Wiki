@@ -16,6 +16,13 @@ Keep the original rain ritual and add a custom data field to its summon settings
 
 ## Syntax
 
+`event.custom(data).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `data` | `data` | Data supplied to the call. |
+| `id` | `id` | Sets the recipe identifier. |
+
 Change `data.entity_nbt.RitualSource` on a copy of the recipe JSON. Remove the old entry and use `event.custom(data).id(id)` to register the copy under its original ID.
 
 ## Example

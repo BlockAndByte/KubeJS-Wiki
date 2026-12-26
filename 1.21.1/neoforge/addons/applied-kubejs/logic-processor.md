@@ -16,6 +16,18 @@ Save this in `kubejs/server_scripts/applied-kubejs_logic-processor.js`. Restart 
 
 ## Syntax
 
+`AE2Recipes.inscriber(event, mode, middle, top, bottom, result, id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `event` | `event` | Provides the current event. |
+| `mode` | `'press'` | Selects the inscriber processing mode. |
+| `middle` | `'minecraft:redstone'` | Ingredient placed in the middle slot. |
+| `top` | `'ae2:printed_logic_processor'` | Ingredient placed in the upper slot. |
+| `bottom` | `'ae2:printed_silicon'` | Ingredient placed in the lower slot. |
+| `result` | `'ae2:logic_processor'` | Item or stack produced by the recipe. |
+| `id` | `'kubejs:inscriber/logic_processor'` | Identifier under which to register the recipe. |
+
 `AE2Recipes.inscriber(event, mode, middle, top, bottom, result, id)` lists the center slot before the two outside slots.
 
 ## Example

@@ -25,7 +25,7 @@ The input check used automated keyboard and mouse input while a game menu was op
 
 ## Guides
 
-<span id="related-guides"></span>[Browse all addons](../index.md)
+[Browse all addons](../index.md)
 
 - [Change a registered key](keybindjs-modify.md)
 - [Leave a mouse click available](keybindjs-mouse.md)

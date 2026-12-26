@@ -16,6 +16,15 @@ Save this in `kubejs/server_scripts/kubejs-actually-additions_crystalize-diamati
 
 ## Syntax
 
+`event.recipes.actuallyadditions.laser(output, input, energy).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `output` | `'actuallyadditions:diamatine_crystal'` | Item or stack produced by the recipe. |
+| `input` | `'#c:gems/diamond'` | Ingredient to process. |
+| `energy` | `60` | Energy required for the operation. |
+| `id` | `'kubejs:laser/crystalize_diamatine_crystal'` | Recipe ID used to look up or replace this recipe. |
+
 `laser(output, input, energy)` accepts an item tag as the second argument.
 
 ## Example

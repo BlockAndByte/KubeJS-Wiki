@@ -16,6 +16,12 @@ Save this in `kubejs/server_scripts/cobblemon-kubejs_log-a-newly-acquired-pok-mo
 
 ## Syntax
 
+`CobblemonEvents.pokemonGained(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `CobblemonEvents.pokemonGained` fires. |
+
 `pokemonGained(callback)` supplies the player, the species ID and a view of the Pokémon.
 
 ## Example

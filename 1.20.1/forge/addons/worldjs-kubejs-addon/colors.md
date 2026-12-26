@@ -16,6 +16,18 @@ Requires [WorldJS 1.0.0](https://www.curseforge.com/minecraft/mc-mods/worldjs-ku
 
 ## Syntax
 
+`WorldJS.setSkyColor(rgb)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `rgb` | `0x3366CC` | Colour of the visible sky. |
+
+`WorldJS.setFogColor(rgb)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `rgb` | `0xAABBCC` | Colour applied to the fog. |
+
 `WorldJS.setSkyColor(rgb)` and `WorldJS.setFogColor(rgb)` take separate `0xRRGGBB` values on the client.
 
 ## Example

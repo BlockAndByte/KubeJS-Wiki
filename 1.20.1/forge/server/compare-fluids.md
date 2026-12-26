@@ -14,6 +14,12 @@ Save this in `kubejs/server_scripts/compare-fluids.js`. Start the server.
 
 ## Syntax
 
+`water.strongEquals(other)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `other` | `small` | Second value to compare. |
+
 `water.strongEquals(other)` compares stacks including quantity. Compare the results of `equals` and `matches` for the smaller sample.
 
 ## Example

@@ -20,14 +20,16 @@ Right-click a gray terracotta with your main hand. Use the indicated action on t
 
 ## Syntax
 
-Assign a handler to `slot.shiftLeftClicked` for Shift plus left click. Call `click.setHandled()` to stop later handlers for that input.
+`click.setHandled()`
 
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:gray_terracotta'` | Limits the callback to this target. |
+| `target` | `'minecraft:gray_terracotta'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
+
+Assign a handler to `slot.shiftLeftClicked` for Shift plus left click. Call `click.setHandled()` to stop later handlers for that input.
 
 The example reads `event.hand` from the callback parameter.
 

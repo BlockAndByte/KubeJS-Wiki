@@ -14,6 +14,10 @@ Save this in `kubejs/client_scripts/client-logged-in.js`. Restart Minecraft and 
 
 `ClientEvents.loggedIn(callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ClientEvents.loggedIn` fires. |
+
 The callback runs on the client when it connects to a world.
 
 ## Example

@@ -16,6 +16,14 @@ Rebuild the AE2 matter ball recipe using its original ID and weight.
 
 ## Syntax
 
+`event.recipes.ae2.matter_cannon(item, weight).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `'ae2:matter_ball'` | Item or stack to use. |
+| `weight` | `32` | Projectile weight supplied to the matter cannon. |
+| `id` | `id` | Recipe ID used to look up or replace this recipe. |
+
 `event.recipes.ae2.matter_cannon(item, weight)` takes the ammunition ID and weight. Set the original recipe ID on the replacement.
 
 ## Example

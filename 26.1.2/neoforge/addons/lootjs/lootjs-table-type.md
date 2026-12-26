@@ -16,6 +16,12 @@ Count registered chest loot tables without changing their contents.
 
 ## Syntax
 
+`event.modifyLootTables(modifyLootTables)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `modifyLootTables` | `LootType.CHEST` | Loot tables whose contents should change. |
+
 Read `event.modifyLootTables(LootType.CHEST).tables` to inspect the selected tables without modifying any entries.
 
 ## Example

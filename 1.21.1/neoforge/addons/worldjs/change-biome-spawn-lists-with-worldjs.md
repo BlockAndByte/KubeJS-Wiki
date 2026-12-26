@@ -16,6 +16,24 @@ Save this in `kubejs/server_scripts/worldjs_change-biome-spawn-lists-with-worldj
 
 ## Syntax
 
+`event.create(id, type).biomes(ids).spawns(entries)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:desert_herds'` | Registry name for the new entry. |
+| `type` | `'kubejs:add_spawns'` | Selects the builder type. |
+| `ids` | `['minecraft:desert']` | Biome IDs affected by the change. |
+| `entries` | `[{ entityType: 'minecraft:cow', weight: 11, minCount: 2, maxCount: 4 }]` | Spawn entries assigned to the biome. |
+
+`event.create(id, type).biomes(ids).entityTypes(ids)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:plains_herds'` | Registry name for the new entry. |
+| `type` | `'kubejs:remove_spawns'` | Selects the builder type. |
+| `biomes.ids` | `['minecraft:plains']` | Biome IDs affected by the change. |
+| `entityTypes.ids` | `['minecraft:cow']` | Entity types affected by the change. |
+
 `biomes(ids)` selects biomes. `spawns(entries)` adds weighted groups. `entityTypes(ids)` selects which mobs to remove.
 
 ## Example

@@ -18,14 +18,14 @@ related:
 
 ## Syntax
 
-Assign `item.tool` a list of mining rules and fallback settings. The empty rule list leaves the default mining speed in effect.
-
 `event.modify(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `target` | `'minecraft:wooden_shovel'` | Selects the entries to modify. |
 | `callback` | `item => { … }` | Receives the selected entry so its properties can be changed. |
+
+Assign `item.tool` a list of mining rules and fallback settings. The empty rule list leaves the default mining speed in effect.
 
 ## Example
 

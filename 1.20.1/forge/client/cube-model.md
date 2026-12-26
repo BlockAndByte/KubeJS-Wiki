@@ -12,6 +12,13 @@ Save this in `kubejs/client_scripts/cube-model.js`. Restart Minecraft.
 
 ## Syntax
 
+`model.texture(key, texture)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `'all'` | Key to look up or store. |
+| `texture` | `'minecraft:block/stone'` | Resource location of the texture. |
+
 `model.texture(key, texture)` fills the `all` slot of `cube_all` with the stone texture. This writes a model without registering a block.
 
 ## Example

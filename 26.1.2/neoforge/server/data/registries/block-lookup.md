@@ -9,14 +9,18 @@ examples:
 section: Server scripts
 related:
   - core.server.reg-key
-  - core.server.guide-access-cache
-  - core.server.guide-access-lookup
   - core.server.reg-values
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`Block.getTaggedIds(tagId).size()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `tagId` | `'minecraft:planks'` | Tag whose entries should be returned. |
 
 `Block.typeList` lists block types. `Block.allBlockStates` counts each state separately. `Block.getTaggedIds(tagId)` narrows the lookup to one tag.
 

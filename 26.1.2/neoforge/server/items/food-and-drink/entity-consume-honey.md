@@ -8,7 +8,6 @@ examples:
   - core.server.entity-consume-honey.example
 section: Server scripts
 related:
-  - core.server.entity-consume-empty
   - core.server.entity-consume-bottle
   - core.server.entity-consume-duration
   - core.server.entity-consume-fast
@@ -17,6 +16,12 @@ related:
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`stack.getUseDuration(mob)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `mob` | `mob` | Entity using the item. |
 
 `stack.getUseDuration(mob)` reads the use time in ticks for the supplied consumer.
 

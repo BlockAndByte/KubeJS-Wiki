@@ -16,6 +16,20 @@ Save this in `kubejs/server_scripts/entityjs_configure-a-custom-mob-s-brain.js`.
 
 ## Syntax
 
+`EntityJSEvents.buildBrainProvider(entity, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `entity` | `'kubejs:thinker'` | Entity type whose AI is configured. |
+| `callback` | `event => { … }` | Runs when `EntityJSEvents.buildBrainProvider` fires. |
+
+`EntityJSEvents.buildBrain(entity, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `entity` | `'kubejs:thinker'` | Entity type whose AI is configured. |
+| `callback` | `event => { … }` | Runs when `EntityJSEvents.buildBrain` fires. |
+
 First [register the mob](register-a-mob-for-brain-events.md) named `kubejs:thinker` with the `entityjs:mob` builder in startup scripts. `buildBrainProvider` adds memory and sensor types. `buildBrain` configures activities.
 
 ## Example

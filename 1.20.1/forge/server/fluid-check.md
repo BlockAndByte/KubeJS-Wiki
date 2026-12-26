@@ -14,6 +14,12 @@ Save this in `kubejs/server_scripts/fluid-check.js`. Start the server.
 
 ## Syntax
 
+`Fluid.exists(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:water'` | Identifies the entry. |
+
 `Fluid.exists(id)` checks registration by fluid ID.
 
 ## Example

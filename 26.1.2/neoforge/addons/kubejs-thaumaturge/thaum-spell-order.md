@@ -16,6 +16,19 @@ List the parts in an instant spell.
 
 ## Syntax
 
+`Spells.chain(mode, partIds)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `mode` | `'instant'` | Selects how the spell chain begins. |
+| `partIds` | `['thaumaturge:bolt', 'thaumaturge:fire']` | Spell parts appended after the origin in the supplied order. |
+
+`spell.nodes().toArray().map(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `node => { … }` | Converts each element to the value returned by this function. |
+
 `Spells.chain(mode, partIds)` builds an ordered spell. Read `spell.nodes()` to inspect the origin and subsequent parts.
 
 This runs once per script load for the first player whose tick reaches the callback.

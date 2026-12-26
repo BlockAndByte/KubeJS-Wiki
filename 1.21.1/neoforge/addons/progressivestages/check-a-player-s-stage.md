@@ -16,6 +16,13 @@ Save this in `kubejs/server_scripts/progressivestages_check-a-player-s-stage.js`
 
 ## Syntax
 
+`ProgressiveStages.has(player, id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `player` | `event.player` | Player affected by the operation. |
+| `id` | `'showcase:ranger'` | Identifies the entry. |
+
 `has(player, id)` checks a single stage. `hasAny(player, ids)` and `hasAll(player, ids)` check a list.
 
 ## Example

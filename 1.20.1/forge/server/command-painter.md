@@ -25,7 +25,11 @@ After joining, send `Client.player.sendData('paint')` once from a client tick ha
 | `channel` | `'paint'` | The message name that the sender and receiver must share. |
 | `callback` | `event => { … }` | Handles a message on the named channel. |
 
-`event.server.runCommandSilent('kjs painter @p {orchard:{type:"text",text:"Harvest",x:11,y:17}}')`
+`event.server.runCommandSilent(command)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `command` | `'kjs painter @p {orchard:{type:"text",text:"Harvest",x:11,y:17}}'` | Command to run. |
 
 ## Example
 

@@ -16,14 +16,13 @@ Requires [KubeJS Goety 1.1.1+1.20.1](https://www.curseforge.com/minecraft/mc-mod
 
 ## Syntax
 
-`event.create(id, type)`
+`event.create(id, type).research(research)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `id` | `'research_notes'` | The registry name for the new entry. |
 | `type` | `'goety_research_scroll'` | Selects the builder type. |
-
-Builder calls in order — `.research('field_notes')`.
+| `research` | `'field_notes'` | Research entry required by this operation. |
 
 ## Example
 

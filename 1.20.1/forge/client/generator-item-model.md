@@ -14,6 +14,13 @@ Load this client script before joining the test world.
 
 ## Syntax
 
+`g.itemModel(id, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:tile'` | Resource identifier of the generated model or state. |
+| `callback` | `m => { … }` | Specifies the parent and textures of the item model. |
+
 `g.itemModel(id, callback)` defines the inventory model using the generated block model as its parent.
 
 ## Example

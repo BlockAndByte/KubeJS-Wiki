@@ -16,6 +16,21 @@ Save this in `kubejs/server_scripts/progressivestages_register-a-stage-condition
 
 ## Syntax
 
+`ProgressiveStages.condition(id, predicate)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:has_gem'` | Identifies the entry. |
+| `predicate` | `player => { … }` | Decides which values match. |
+
+`ProgressiveStages.progressCondition(id, callback, metadata)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:health'` | Identifies the entry. |
+| `callback` | `player => { … }` | Checks whether the required progress has been reached. |
+| `metadata` | `{ displayName: 'Current health' }` | Data checked when evaluating progress. |
+
 `condition(id, predicate)` registers a yes-or-no check. `progressCondition(id, callback, metadata)` registers a number. Registering these hooks alone does not grant a stage.
 
 ## Example

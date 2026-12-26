@@ -14,13 +14,10 @@ Use KubeJS with Thaumaturge on Minecraft 26.1.2 NeoForge.
 
 ## Guides
 
-- [Add a recipe note to research](kubethaum-addendum.md)
 - [Add an Infernal Furnace bonus](kubethaum-infernal-bonus.md)
 - [Check research on a crucible recipe](thaum-gate-copy.md)
 - [Keep a positive research gate](thaum-positive.md)
 - [Negate a research gate](thaum-negative.md)
-- [Read a research category](kubethaum-categories.md)
-- [Replace the stages of a research entry](kubethaum-replace-stages.md)
 - [Require a research entry](thaum-entry.md)
 - [Require a specific research stage](kubethaum-gate.md)
 - [Select a research stage](thaum-stage.md)

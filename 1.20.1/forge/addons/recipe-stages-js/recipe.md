@@ -20,6 +20,17 @@ Recipe Stages JS 1.0.0 needs a resource fix on this Forge build. The stock file 
 
 `ServerEvents.recipes(callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.recipes` fires. |
+
+`RecipeStaging.stageRecipe(stage, target)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stage` | `'farming'` | Stage a player needs to access the selected entries. |
+| `target` | `'minecraft:diamond_hoe'` | Recipes restricted by the stage. |
+
 Runs while recipes are being built.
 
 `RecipeStaging.stageRecipe('farming', 'minecraft:diamond_hoe')` Assign the farming stage to the diamond hoe recipe.

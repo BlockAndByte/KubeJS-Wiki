@@ -18,7 +18,9 @@ Requires [KubeJS GT Dynamic Render 0.2.2](https://www.curseforge.com/minecraft/m
 
 `GTRenderJSEvents.registerModelsForRender(callback)`
 
-Runs when `GTRenderJSEvents.registerModelsForRender` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `GTRenderJSEvents.registerModelsForRender` fires. |
 
 ## Example
 

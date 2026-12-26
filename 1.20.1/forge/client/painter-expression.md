@@ -20,6 +20,11 @@ The final update moves every Painter object to X = 11.
 
 `Painter.unitOf(console, expression)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `console` | `console` | Logger used when evaluating the expression. |
+| `expression` | `6` | Expression to evaluate against the Painter variables. |
+
 Pass the logger and an expression that doubles `$audit`. Evaluate it against Painter.
 
 ## Example

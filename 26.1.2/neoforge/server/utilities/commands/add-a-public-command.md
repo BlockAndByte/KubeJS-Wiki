@@ -26,7 +26,11 @@ Choose `basicPublicCommand` when ordinary players should be able to run the comm
 | `command` | `'audit_public_hoe'` | The command name without a leading slash. |
 | `callback` | `event => { … }` | Handles an invocation of the public command. |
 
-`player.inventory.add(Item.of('minecraft:diamond_hoe'))`
+`Item.of(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:diamond_hoe'` | Item ID or stack used to create the stack. |
 
 ## Example
 

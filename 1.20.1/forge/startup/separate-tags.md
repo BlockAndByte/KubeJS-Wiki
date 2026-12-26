@@ -14,6 +14,15 @@ Use one registration per block ID. Other examples reuse the same ID with differe
 
 ## Syntax
 
+`event.create(id).unbreakable().requiresTool(enabled).tagBlock(id).tagItem(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `create.id` | `'ledge'` | Registry name for the new entry. |
+| `enabled` | `false` | Controls whether collecting drops requires the correct tool. |
+| `tagBlock.id` | `'kubejs:onlyblock'` | Identifies the entry. |
+| `tagItem.id` | `'kubejs:onlyitem'` | Identifies the entry. |
+
 `.tagBlock(id)` targets blocks. Use `.tagItem(id)` to tag the corresponding inventory item.
 
 ## Example

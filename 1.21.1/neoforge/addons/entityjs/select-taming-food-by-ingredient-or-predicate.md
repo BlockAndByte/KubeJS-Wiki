@@ -16,6 +16,15 @@ Save this in `kubejs/startup_scripts/entityjs_select-taming-food-by-ingredient-o
 
 ## Syntax
 
+`event.create(id, type).tamableFood(ingredient).tamableFoodPredicate(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:friendly_pet'` | Registry name for the new entry. |
+| `type` | `'entityjs:tamable'` | Selects the builder type. |
+| `ingredient` | `'minecraft:apple'` | Ingredient to match. |
+| `callback` | `context => { … }` | Tests whether the offered item can tame this entity. |
+
 `tamableFood(ingredient)` checks the supplied ingredient. `tamableFoodPredicate(callback)` checks an item context. Either match is sufficient.
 
 ## Example

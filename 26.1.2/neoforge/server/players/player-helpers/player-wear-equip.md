@@ -20,16 +20,37 @@ Right-click a yellow concrete with your main hand. Read the result in the server
 
 ## Syntax
 
-In Survival, leave the helmet slot empty. `player.damageEquipment(slot, amount)` applies wear to the named equipment slot.
+`player.damageEquipment(damageEquipment)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `damageEquipment` | `'head'` | Equipment slot containing the item to damage. |
+
+`player.damageEquipment(slot, amount)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `slot` | `'head'` | Inventory or equipment slot. |
+| `amount` | `2` | Durability points to remove. |
+
+`player.damageEquipment(slot, amount, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `slot` | `'head'` | Inventory or equipment slot. |
+| `amount` | `1` | Durability points to remove. |
+| `callback` | `stack => { … }` | Handles the equipment or held item breaking. |
 
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:yellow_concrete'` | Limits the callback to this target. |
+| `target` | `'minecraft:yellow_concrete'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
 `event.hand.name()`
+
+In Survival, leave the helmet slot empty. `player.damageEquipment(slot, amount)` applies wear to the named equipment slot.
 
 ## Example
 

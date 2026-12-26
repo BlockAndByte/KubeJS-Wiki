@@ -18,6 +18,13 @@ related:
 
 ## Syntax
 
+`recipe.outputValues().map(callback).join(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `v => { … }` | Converts each element to the value returned by this function. |
+| `value` | `', '` | Separator between adjacent entries. |
+
 `recipe.outputValues()` lists output entries. Inspect `v.key.name` for each field name.
 
 This handler takes the first match for `minecraft:glass` during `ServerEvents.recipes`. Keep that recipe loaded.

@@ -16,6 +16,17 @@ Use one registration per block ID. Other examples reuse the same ID with differe
 
 ## Syntax
 
+`event.create(id).material(name).setWaterlogged(enabled).setWaterlogged(enabled).transparent(enabled).steppedOn(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'old_tile'` | Registry name for the new entry. |
+| `name` | `'metal'` | Name used to identify the entry. |
+| `setWaterlogged.enabled` | `true` | Controls the block’s waterlogged setting. |
+| `setWaterlogged.enabled (2)` | `false` | Controls the block’s waterlogged setting. |
+| `transparent.enabled` | `true` | Controls whether the block is marked transparent. |
+| `callback` | `ctx => { … }` | Runs when an entity steps on the block. |
+
 `.material(name)` is shown to reproduce the warning on this build.
 
 ## Example

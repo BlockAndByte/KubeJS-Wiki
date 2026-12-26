@@ -9,7 +9,6 @@ examples:
 section: Server scripts
 related:
   - core.server.stack-dye
-  - core.server.inspect-tint-layers
   - core.server.stack-hide-additional
   - core.server.stack-dye-tooltip
 ---

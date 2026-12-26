@@ -14,6 +14,13 @@ Save this in `kubejs/client_scripts/jei-information.js`. Restart Minecraft.
 
 ## Syntax
 
+`event.addItem(item, lines)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `'minecraft:diamond_hoe'` | Item or stack to use. |
+| `lines` | `[Text.of('Tills soil for crops')]` | Text lines to display. |
+
 `event.addItem(item, lines)` attaches a list of text lines to an item in JEI.
 
 ## Example

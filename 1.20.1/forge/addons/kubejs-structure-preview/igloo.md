@@ -16,6 +16,17 @@ Requires [KubeJS Structure Preview 1.0.0](https://modrinth.com/mod/kubejs_struct
 
 ## Syntax
 
+`StructurePreview.show(id, x, y, z, rotation, opacity)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:igloo/top'` | Identifies the entry. |
+| `x` | `0` | X coordinate. |
+| `y` | `80` | Y coordinate. |
+| `z` | `0` | Z coordinate. |
+| `rotation` | `'clockwise_90'` | Angle at which the image is displayed. |
+| `opacity` | `0.7` | Controls how much of the background shows through the image. |
+
 `StructurePreview.show(id, x, y, z, rotation, opacity)` places the igloo preview at `(0, 80, 0)`, rotated 90 degrees clockwise with 70% opacity.
 
 ## Example

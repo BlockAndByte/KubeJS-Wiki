@@ -18,7 +18,9 @@ Requires [KubeJS Additions 4.3.4](https://modrinth.com/mod/kubejs-additions/vers
 
 `CommonAddedEvents.playerChangeDimension(callback)`
 
-Runs when `CommonAddedEvents.playerChangeDimension` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `CommonAddedEvents.playerChangeDimension` fires. |
 
 The example reads `event.oldLevel` from the callback parameter.
 

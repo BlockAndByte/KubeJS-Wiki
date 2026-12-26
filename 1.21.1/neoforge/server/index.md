@@ -132,7 +132,6 @@ Folder: `kubejs/server_scripts/`
 - [Make an item compostable](compost-sticks.md)
 - [Remove a compostable item](remove-apple-compost.md)
 - [Remove a furnace fuel](remove-coal-fuel.md)
-- [Run a callback after adding a data map entry](chain-map-callback.md)
 - [Set a monster room mob weight](dungeon-weight.md)
 - [Set a parrot imitation sound](parrot-sound.md)
 - [Set a raid hero gift table](raid-gift.md)
@@ -179,7 +178,6 @@ Folder: `kubejs/server_scripts/`
 - [Count the original crafting slots](recipe-original-grid.md)
 - [Distinguish numbers from numeric strings](number-priority.md)
 - [Inspect shaped recipe keys](recipe-schema-keys.md)
-- [Limit a numeric recipe component](numeric-range.md)
 - [Match items from a populated creative tab](creative-ingredient-matching.md)
 - [Name a recipe key’s functions](recipe-key-names.md)
 - [Read a recipe character](character-recipe-value.md)
@@ -217,7 +215,7 @@ Folder: `kubejs/server_scripts/`
 
 ### Scheduling
 
-- [Convert a duration to ticks](tick-duration.md)
+- [Convert milliseconds to game ticks](tick-duration.md)
 - [Stop a repeating timer](repeat-callback.md)
 
 ### Text
@@ -230,10 +228,8 @@ Folder: `kubejs/server_scripts/`
 - [Inspect an item stack in the log](print-object.md)
 - [List KubeJS events and script folders](dump-events.md)
 - [List the IDs in a registry](dump-registry.md)
-- [List the methods on a Java class](print-class.md)
 - [Log several values on separate lines](log-values.md)
 - [Stop an event listener](control-event-listeners.md)
-- [Test a Java callback with a function proxy](function-proxy.md)
 
 ### Workstations
 

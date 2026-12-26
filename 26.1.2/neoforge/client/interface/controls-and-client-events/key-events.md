@@ -16,6 +16,27 @@ related:
 
 ## Syntax
 
+`KeyBindEvents.pressed(id, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'queue_audit_core'` | Identifies the entry. |
+| `callback` | `() => { … }` | Runs when `KeyBindEvents.pressed` fires. |
+
+`KeyBindEvents.tick(id, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'queue_audit_core'` | Identifies the entry. |
+| `callback` | `() => { … }` | Runs when `KeyBindEvents.tick` fires. |
+
+`KeyBindEvents.released(id, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'queue_audit_core'` | Identifies the entry. |
+| `callback` | `() => { … }` | Runs when `KeyBindEvents.released` fires. |
+
 Use the same binding ID in `KeyBindEvents.pressed(id, callback)`, `KeyBindEvents.tick(id, callback)` and `KeyBindEvents.released(id, callback)`. The first example counts activity on `queue_audit_core` (F12 by default). The second logs `example_log` (F8 by default). Register the matching binding at startup first.
 
 ## Examples

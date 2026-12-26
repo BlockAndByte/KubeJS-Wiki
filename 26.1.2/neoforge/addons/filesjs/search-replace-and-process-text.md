@@ -14,6 +14,21 @@ section: Addons
 
 ## Syntax
 
+`FilesJS.replaceInFile(path, search, replacement)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `path` | `path` | Location of the resource or file. |
+| `search` | `'oak'` | Text to find in the file. |
+| `replacement` | `'spruce'` | Text to write in place of each match. |
+
+`FilesJS.processLargeFile(path, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `path` | `path` | Location of the resource or file. |
+| `callback` | `line => { … }` | Processes data from the file as it is read. |
+
 `FilesJS.replaceInFile(path, search, replacement)` substitutes spruce for oak. `FilesJS.processLargeFile(path, callback)` then passes each resulting line to the callback.
 
 ## Example

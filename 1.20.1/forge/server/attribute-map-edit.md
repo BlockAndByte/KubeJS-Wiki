@@ -16,7 +16,9 @@ Use an isolated game. This temporarily edits the shared item definitions, affect
 
 ## Syntax
 
-`item.kjs$getMutableAttributeMap()` exposes a writable map. Save the original before requesting this view.
+`item.kjs$getMutableAttributeMap()`
+
+Exposes a writable map. Save the original before requesting this view.
 
 ## Example
 

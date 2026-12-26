@@ -8,7 +8,7 @@ examples:
   - core.server.ingredient-instance-tag.example
 section: Server scripts
 related:
-  - core.server.ingredient-strict
+  - core.server.ingredient-data
   - core.server.ingredient-except
   - core.server.ingredient-instance-first
   - core.server.ingredient-key
@@ -18,7 +18,9 @@ related:
 
 ## Syntax
 
-`ingredient.tagKey.location()` reads the identifier from a tag ingredient.
+`ingredient.tagKey.location()`
+
+Reads the identifier from a tag ingredient.
 
 ## Example
 

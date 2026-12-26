@@ -11,7 +11,6 @@ related:
   - core.server.util-id-kjs
   - core.server.util-id-mc
   - core.server.util-id-default
-  - core.server.util-id-reader
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
@@ -20,9 +19,17 @@ related:
 
 `ServerEvents.loaded(callback)`
 
-Runs when the server finishes loading.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
 
-`ID.url('minecraft:block/stone')`
+`ID.url(url)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `url` | `'minecraft:block/stone'` | Address to convert into a URL. |
+
+Runs when the server finishes loading.
 
 ## Example
 

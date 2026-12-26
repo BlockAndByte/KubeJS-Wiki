@@ -24,7 +24,6 @@ directory: true
 - [Generate blockstates](../client/interface/models-and-textures/blockstates.md)
 - [Generate item textures](../client/interface/models-and-textures/item-textures.md)
 - [Register conditional model properties](../startup/interface/models-and-textures/model-properties.md)
-- [Supply an item tint array](../client/interface/models-and-textures/model-tints.md)
 - [Tint an item texture](../startup/interface/models-and-textures/tint-an-item-texture.md)
 
 ## Screens and tooltips

@@ -16,6 +16,22 @@ Show the first player why a spell fails validation.
 
 ## Syntax
 
+`Spells.analyze(player, focus, spell)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `player` | `event.player` | Player affected by the operation. |
+| `focus` | `focus` | Focus stack containing the spell. |
+| `spell` | `spell` | Spell configuration for the focus. |
+
+`report.problems().forEach(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `problem => { … }` | Runs once per element in the collection. |
+
+`report.problems().size()`
+
 `Spells.analyze(player, focus, spell)` returns the report. Iterate over `report.problems()` and send each message to the player.
 
 This runs once per script load for the first player whose tick reaches the callback.

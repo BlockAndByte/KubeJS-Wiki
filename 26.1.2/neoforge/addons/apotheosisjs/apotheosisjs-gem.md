@@ -16,6 +16,19 @@ Build a perfect Ballast gem with Apotheosis installed.
 
 ## Syntax
 
+`ApothGem.createGem(id, purity)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'apotheosis:core/ballast'` | Type of gem to create. |
+| `purity` | `'perfect'` | Purity assigned to the generated gem. |
+
+`ApothGem.getGemPurity(stack)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `ballast` | Item stack to use. |
+
 `ApothGem.createGem(id, purity)` builds a gem stack. Read back the purity with `ApothGem.getGemPurity(stack)`.
 
 ## Example

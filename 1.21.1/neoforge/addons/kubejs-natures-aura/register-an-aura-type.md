@@ -16,6 +16,23 @@ Save this in `kubejs/startup_scripts/kubejs-natures-aura_register-an-aura-type.j
 
 ## Syntax
 
+`event.custom(id, dimension, color)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:forest_air'` | Identifies the entry defined by this call. |
+| `dimension` | `'minecraft:overworld'` | Dimension associated with this aura type. |
+| `color` | `0x00ff88` | Colour used for rendering. |
+
+`event.custom(id, dimension, color, priority)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:desert_air'` | Identifies the entry defined by this call. |
+| `dimension` | `'minecraft:the_nether'` | Dimension associated with this aura type. |
+| `color` | `0xffdd00` | Colour used for rendering. |
+| `priority` | `7` | Priority relative to other entries. |
+
 `custom(id, dimension, color)` creates an aura with default priority. A fourth argument sets the priority explicitly.
 
 ## Example

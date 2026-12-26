@@ -18,6 +18,13 @@ Use a test instance. The paired startup file also registers a bead and changes t
 
 ## Syntax
 
+`a.specialEquals(value, flag)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'stick'` | Other value to compare with the current object. |
+| `flag` | `true` | Comparison option supplied to the equality check. See the tested matches below. |
+
 `a.specialEquals(b, false)` compares the stacks using the flag shown. Compare a different count with a different tag.
 
 ## Examples

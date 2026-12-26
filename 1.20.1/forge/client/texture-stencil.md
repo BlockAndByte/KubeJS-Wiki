@@ -14,6 +14,14 @@ Load this client script before joining the test world.
 
 ## Syntax
 
+`event.stencil(target, source, colors)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'kubejs:item/sample'` | Resource path of the generated texture. |
+| `source` | `'sample'` | Source image used to create the stencil. |
+| `colors` | `{ '#ff0000': '#00ff00' }` | Colours used by the stencil. |
+
 `event.stencil(target, source, colors)` writes a texture from a named stencil. Each map key is an original color and its value is the replacement.
 
 ## Example

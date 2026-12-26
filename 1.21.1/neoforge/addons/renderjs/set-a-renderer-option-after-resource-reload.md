@@ -16,6 +16,12 @@ Save this in `kubejs/client_scripts/renderjs_set-a-renderer-option-after-resourc
 
 ## Syntax
 
+`event.getRenderJSBlockEntityRender(type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `type` | `'minecraft:furnace'` | Selects the type to use. |
+
 First [register the furnace renderer](register-a-furnace-renderer.md) in startup scripts and restart the client. `register(type, renderer)` supplies a renderer provider. Use `getRenderJSBlockEntityRender(type)` only with a type registered to a RenderJS renderer.
 
 ## Example

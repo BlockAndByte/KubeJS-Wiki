@@ -16,6 +16,12 @@ Save this in `kubejs/server_scripts/occultism-kubejs_construct-an-occultism-resu
 
 ## Syntax
 
+`RecipeResult.ofString(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:diamond'` | Identifies the entry. |
+
 `RecipeResult.ofString(id)` accepts an item ID. `RecipeResult.of(stack, count)` also sets a count.
 
 ## Example

@@ -16,6 +16,16 @@ Save this in `kubejs/startup_scripts/isskjs_configure-a-magic-sword-tier.js`. Re
 
 ## Syntax
 
+`event.create(id, type).addSpell(id, level).setTier(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `create.id` | `'kubejs:ember_sword'` | Registry name for the new entry. |
+| `type` | `'magic_sword'` | Selects the builder type. |
+| `addSpell.id` | `'irons_spellbooks:firebolt'` | Spell added to the item. |
+| `level` | `1` | Level assigned to the spell on this item. |
+| `callback` | `tier => { … }` | Changes the properties of the tool tier. |
+
 `addSpell(id, level)` selects the spell. `setTier(callback)` exposes the tool properties.
 
 ## Example

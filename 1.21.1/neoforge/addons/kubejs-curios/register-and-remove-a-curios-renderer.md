@@ -16,6 +16,19 @@ Save this in `kubejs/client_scripts/kubejs-curios_register-and-remove-a-curios-r
 
 ## Syntax
 
+`event.register(item, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `'minecraft:diamond'` | Item or stack to use. |
+| `callback` | `context => { … }` | Handles the selected entry when the registered hook runs. |
+
+`event.remove(item)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `'minecraft:emerald'` | Item or stack to use. |
+
 `register(item, callback)` installs a client renderer. `remove(item)` clears the entry.
 
 ## Example

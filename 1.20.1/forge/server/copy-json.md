@@ -18,6 +18,10 @@ Reserve `kubejs/fruit.json` for this example. It replaces any existing file at t
 
 `JsonIO.copy(raw)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `raw` | `raw` | Source JSON value to duplicate. |
+
 Copy the parsed JSON element before changing a field on the copy. The script writes the original object to disk.
 
 ## Example

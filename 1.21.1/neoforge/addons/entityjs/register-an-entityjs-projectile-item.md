@@ -16,6 +16,14 @@ Save this in `kubejs/startup_scripts/entityjs_register-an-entityjs-projectile-it
 
 ## Syntax
 
+`event.create(id, type).item(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:practice_ball'` | Registry name for the new entry. |
+| `type` | `'entityjs:projectile'` | Selects the builder type. |
+| `callback` | `item => { … }` | Configures the item form of the registered block. |
+
 `item(callback)` configures the matching item. `canThrow` accepts a boolean. The three projectile settings accept numbers.
 
 ## Example

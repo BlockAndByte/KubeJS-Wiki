@@ -22,8 +22,10 @@ The player loses the stick. Cancelling the toss prevents the ground item from ap
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:stick'` | Limits the callback to this target. |
+| `target` | `'minecraft:stick'` | Item whose inventory interaction triggers the listener. |
 | `callback` | `event => { … }` | Runs when `ItemEvents.dropped` fires. |
+
+`event.cancel()`
 
 `event.cancel()` Cancel this event.
 

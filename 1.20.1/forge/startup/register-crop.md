@@ -12,14 +12,15 @@ Save this in `kubejs/startup_scripts/register-crop.js`. Restart the server.
 
 ## Syntax
 
-`event.create(id, type)`
+`event.create(id, type).age(age).crop(item).dropSeed(enabled)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `id` | `'trial_crop'` | The registry name for the new entry. |
 | `type` | `'crop'` | Selects the builder type. |
-
-Builder calls in order — `.age(3)`, `.crop('minecraft:carrot')`, `.dropSeed(false)`.
+| `age` | `3` | Highest growth stage to register for the crop. |
+| `item` | `'minecraft:carrot'` | Item harvested from the crop. |
+| `enabled` | `false` | Controls whether the crop drops seeds. |
 
 ## Example
 

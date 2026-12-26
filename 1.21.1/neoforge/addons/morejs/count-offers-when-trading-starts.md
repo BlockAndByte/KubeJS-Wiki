@@ -16,6 +16,12 @@ Save this in `kubejs/server_scripts/morejs_count-offers-when-trading-starts.js`.
 
 ## Syntax
 
+`event.forEachOffers(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `(offer, index) => { … }` | Visits each trade offer in the list. |
+
 `playerStartTrading` receives the player and merchant. `forEachOffers(callback)` passes an offer and its index to the callback.
 
 ## Example

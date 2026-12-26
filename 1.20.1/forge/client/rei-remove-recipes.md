@@ -14,6 +14,13 @@ Save this in `kubejs/client_scripts/rei-remove-recipes.js`. Restart Minecraft.
 
 ## Syntax
 
+`event.remove(category, recipe)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `category` | `'minecraft:plugins/crafting'` | Category from which to remove the entries. |
+| `recipe` | `'minecraft:diamond_hoe'` | Recipe selected for removal. |
+
 `event.remove(category, recipe)` hides a recipe display within the specified REI category.
 
 ## Example

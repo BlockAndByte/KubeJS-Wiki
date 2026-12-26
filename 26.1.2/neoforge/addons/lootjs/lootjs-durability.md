@@ -18,6 +18,13 @@ This example replaces all original bonus chest loot. Run it separately from othe
 
 ## Syntax
 
+`LootEntry.of(value).damage(fraction)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:diamond_pickaxe'` | Item supplied by this loot entry. |
+| `fraction` | `0.25` | Fraction of durability used to calculate damage. |
+
 `.damage(fraction)` uses the fraction of durability to keep. A value of 0.25 leaves about one quarter.
 
 ## Example

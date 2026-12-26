@@ -16,6 +16,17 @@ Load this server script before opening the test world.
 
 `r.getValue(key)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `key` | Key to look up or store. |
+
+`r.setValue(key, saved)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `key` | Key to look up or store. |
+| `saved` | `saved` | Previously saved value to restore. |
+
 Use the key from the result entry, then pass that key and the saved stack to `r.setValue(key, saved)`.
 
 ## Example

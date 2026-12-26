@@ -16,7 +16,11 @@ Check which physical side is running the game.
 
 ## Syntax
 
-`console.info('Client installation ' + RenderJSUtil.client)`
+`console.info(message)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `message` | `'Client installation ' + RenderJSUtil.client` | Message written to the log. |
 
 ## Example
 

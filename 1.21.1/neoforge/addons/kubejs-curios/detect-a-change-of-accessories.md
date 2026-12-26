@@ -16,6 +16,12 @@ Save this in `kubejs/server_scripts/kubejs-curios_detect-a-change-of-accessories
 
 ## Syntax
 
+`CuriosJSEvents.change(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `CuriosJSEvents.change` fires. |
+
 `change(callback)` runs when an equipped stack changes. `player` identifies a player wearing the accessory.
 
 ## Example

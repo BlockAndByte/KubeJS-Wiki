@@ -14,6 +14,13 @@ Load this server script before opening the test world.
 
 ## Syntax
 
+`console.log(first, second)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `first` | `'first'` | One of the values written to the log. |
+| `second` | `'second'` | One of the values written to the log. |
+
 `console.log(first, second)` writes each argument separately in this build.
 
 ## Example

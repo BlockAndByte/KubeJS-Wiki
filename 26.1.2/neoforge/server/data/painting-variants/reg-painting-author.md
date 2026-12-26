@@ -11,14 +11,11 @@ related:
   - core.server.reg-painting-title
   - core.server.reg-painting-size
   - core.server.reg-painting-asset
-  - core.server.validate-painting-size
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
-
-`author(text)` attaches an author. The example can unwrap the optional author because it sets one first.
 
 `ServerEvents.registry(registry, callback)`
 
@@ -27,7 +24,19 @@ related:
 | `registry` | `'minecraft:painting_variant'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Runs when `ServerEvents.registry` fires. |
 
-`value.author()`
+`event.create(id).size(width, height).assetId(id).author(text)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `create.id` | `'kubejs:painting_author'` | Registry name for the new entry. |
+| `width` | `2` | Horizontal size of the area. |
+| `height` | `2` | Vertical size of the area. |
+| `assetId.id` | `'minecraft:fire'` | Identifies the asset used by this entry. |
+| `text` | `Text.of('Example Artist')` | Text to display. |
+
+`value.author().get()`
+
+`author(text)` attaches an author. The example can unwrap the optional author because it sets one first.
 
 ## Example
 

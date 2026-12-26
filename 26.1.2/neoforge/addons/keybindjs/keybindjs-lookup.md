@@ -16,6 +16,12 @@ Read the jump mapping once after joining a world.
 
 ## Syntax
 
+`KeyBindUtil.getKeyMapping(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'key.jump'` | Key binding to look up. |
+
 `KeyBindUtil.getKeyMapping(id)` expects the exact action ID. Check for a mapping before reading its category.
 
 ## Example

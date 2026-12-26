@@ -8,7 +8,6 @@ examples:
   - core.server.stat-items.example
 section: Server scripts
 related:
-  - core.server.stat-jump
   - core.server.stat-blocks
   - core.server.stat-mobs
   - core.server.stat-damage
@@ -20,16 +19,16 @@ Right-click an emerald block with your main hand. Read the result in the server 
 
 ## Syntax
 
-Pass the same item ID to each counter on `player.stats` to compare the five actions.
-
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:emerald_block'` | Limits the callback to this target. |
+| `target` | `'minecraft:emerald_block'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
 `event.hand.name()`
+
+Pass the same item ID to each counter on `player.stats` to compare the five actions.
 
 ## Example
 

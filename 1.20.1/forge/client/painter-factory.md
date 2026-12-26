@@ -18,6 +18,10 @@ Run in isolation. The final wildcard removal clears all Painter objects.
 
 `Painter.make(type)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `type` | `t` | Selects the type to use. |
+
 Pass a registered type name. Compare the returned objects with the missing type.
 
 ## Example

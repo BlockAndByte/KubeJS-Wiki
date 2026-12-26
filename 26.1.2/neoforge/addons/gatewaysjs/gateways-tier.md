@@ -16,6 +16,13 @@ Use the Apotheosis frontier tier for a single wave.
 
 ## Syntax
 
+`Gateway.customBuilder(id).asApotheosisTieredGateway(tier)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `id` | Identifies the entry. |
+| `tier` | `'frontier'` | Material tier to use. |
+
 `.asApotheosisTieredGateway(tier)` selects the tier on a custom gateway builder. The example registers one wave and checks for a pearl.
 
 ## Example

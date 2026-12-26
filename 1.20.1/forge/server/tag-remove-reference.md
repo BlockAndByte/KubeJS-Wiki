@@ -12,6 +12,13 @@ Save this in `kubejs/server_scripts/tag-remove-reference.js`. Start the server.
 
 ## Syntax
 
+`event.remove(tagId, entry)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `tagId` | `'kubejs:pantry'` | Tag to remove matching entries from. |
+| `entry` | `'#kubejs:fruit'` | Entry to exclude from the tag. |
+
 `event.remove(tagId, entry)` takes a direct item ID or a nested tag reference beginning with `#`. Removing one route can leave the other intact.
 
 ## Example

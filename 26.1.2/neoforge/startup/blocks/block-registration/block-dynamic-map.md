@@ -9,7 +9,6 @@ examples:
 section: Startup scripts
 related:
   - core.startup.block-traits-translucent
-  - core.startup.block-gate
   - core.startup.block-instrument
   - core.startup.block-traits-join
 ---
@@ -18,11 +17,12 @@ related:
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).dynamicMapColor(callback)`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.dynamicMapColor(state => 'grass')`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_dynamic_map'` | Registry name for the new entry. |
+| `callback` | `state => { … }` | Chooses the block’s map colour at the current position. |
 
 ## Example
 

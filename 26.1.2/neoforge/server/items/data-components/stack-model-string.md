@@ -18,9 +18,13 @@ related:
 
 `ServerEvents.loaded(callback)`
 
-Runs when the server finishes loading.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
 
 `stack.toItemString()`
+
+Runs when the server finishes loading.
 
 ## Example
 

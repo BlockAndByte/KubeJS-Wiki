@@ -14,6 +14,19 @@ Save this in `kubejs/server_scripts/enchant.js`. Start the server.
 
 ## Syntax
 
+`basic.enchant(id, level)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:unbreaking'` | Enchantment whose level should be applied or tested. |
+| `level` | `2` | Enchantment level to apply to the stack. |
+
+`basic.enchant(enchant)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `enchant` | `{ 'minecraft:efficiency': 3 }` | Enchantments and levels to apply. |
+
 `stack.enchant(id, level)` returns an enchanted stack. The second example passes an object keyed by enchantment ID.
 
 ## Example

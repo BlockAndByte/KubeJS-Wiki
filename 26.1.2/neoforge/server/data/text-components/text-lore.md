@@ -20,9 +20,17 @@ related:
 
 `ServerEvents.loaded(callback)`
 
-Runs when the server finishes loading.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
 
-`Text.lore(['Line one', 'Line two'])`
+`Text.lore(lore).lines().size()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `lore` | `['Line one', 'Line two']` | Lines to display below the item name. |
+
+Runs when the server finishes loading.
 
 ## Example
 

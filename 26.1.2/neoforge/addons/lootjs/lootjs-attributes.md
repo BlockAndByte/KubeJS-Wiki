@@ -18,6 +18,13 @@ This example replaces all original bonus chest loot. Run it separately from othe
 
 ## Syntax
 
+`LootEntry.of(value).jsonFunction(jsonFunction)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:stick'` | Item supplied by this loot entry. |
+| `jsonFunction` | Object shown in the example | Serialized loot function applied to the generated stack. |
+
 Apply `.jsonFunction` to the stick entry with `minecraft:set_attributes`. The modifier adds six Luck in the head slot.
 
 ## Example

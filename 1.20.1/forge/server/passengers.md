@@ -18,7 +18,9 @@ The script spawns two mobs and creates the scoreboard team `sample`. Use a world
 
 ## Syntax
 
-`pig.passengers.size()` counts riders. The example mounts a zombie and dismounts it again.
+`pig.passengers.size()`
+
+Counts riders. The example mounts a zombie and dismounts it again.
 
 ## Example
 

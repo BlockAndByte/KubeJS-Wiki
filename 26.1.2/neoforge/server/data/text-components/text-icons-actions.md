@@ -18,6 +18,14 @@ related:
 
 ## Syntax
 
+`TextIcons.copy()`
+
+`TextIcons.camera()`
+
+`TextIcons.crafting()`
+
+`TextIcons.vscode()`
+
 Read `.string` on the components returned by `TextIcons.copy()`, `TextIcons.camera()`, `TextIcons.crafting()`, `TextIcons.vscode()`. The log shows the underlying characters.
 
 ## Example

@@ -16,7 +16,9 @@ Use one registration per block ID. Other examples reuse the same ID with differe
 
 ## Syntax
 
-`ctx.isSuppressingBounce()` reads the entity’s bounce suppression state while stepping on the block.
+`ctx.isSuppressingBounce()`
+
+Reads the entity’s bounce suppression state while stepping on the block.
 
 ## Example
 

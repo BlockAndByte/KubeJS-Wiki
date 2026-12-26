@@ -12,6 +12,12 @@ Save this in `kubejs/startup_scripts/block-entity-counter.js`. Restart the serve
 
 ## Syntax
 
+`info.initialData(data)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `data` | `{n:3}` | Fields present when the entry is first created. |
+
 `info.initialData(data)` initializes the counter on the block entity. Keep its chunk loaded to observe ticks.
 
 ## Example

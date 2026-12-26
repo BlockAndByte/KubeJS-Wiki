@@ -11,12 +11,17 @@ related:
   - core.server.json-hash
   - core.server.json-copy
   - core.server.json-parse
-  - core.server.temporary-json-file
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`JsonIO.parseRaw(text)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `text` | `'42'` | Input string to parse. |
 
 `JsonIO.parseRaw(text)` reads the number as a JSON element. Compare `toPrimitive` and `toArray` on the same element.
 

@@ -17,6 +17,14 @@ related:
 
 ## Syntax
 
+`Item.playerHead(name)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `name` | `'Steve'` | Name used to identify the entry. |
+
+`head.toItemString()`
+
 `Item.playerHead(name)` creates a stack for the supplied profile name. Inspect `toItemString()` for the stored data.
 
 ## Example

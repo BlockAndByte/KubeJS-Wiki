@@ -17,11 +17,12 @@ related:
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).useAnimation(useAnimation)`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.useAnimation('drink')`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:item_animation'` | Registry name for the new entry. |
+| `useAnimation` | `'drink'` | Animation shown while the item is in use. |
 
 ## Example
 

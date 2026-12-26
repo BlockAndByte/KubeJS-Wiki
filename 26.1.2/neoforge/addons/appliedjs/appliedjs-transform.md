@@ -16,6 +16,15 @@ Use the dust variant of the entangled singularity recipe.
 
 ## Syntax
 
+`event.recipes.ae2.transform(circumstance, result, ingredients).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `circumstance` | `TransformRecipe.EXPLOSION` | Condition under which the transformation takes place. |
+| `result` | `'2x ae2:quantum_entangled_singularity'` | Item or stack produced by the recipe. |
+| `ingredients` | `['ae2:singularity', '#c:dusts/ender_pearl']` | Ingredients consumed by the recipe. |
+| `id` | `'kubejs:example_transform'` | Sets the recipe identifier. |
+
 `event.recipes.ae2.transform(circumstance, result, ingredients)` uses an explosion to transform the singularity and ender pearl dust into two entangled singularities.
 
 ## Example

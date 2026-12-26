@@ -16,6 +16,14 @@ Save this in `kubejs/server_scripts/kubejs-mekanism_clay-ball.js`. Restart Minec
 
 ## Syntax
 
+`event.recipes.mekanism.enriching(output, input).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `output` | `'4x minecraft:clay_ball'` | Item or stack produced by the recipe. |
+| `input` | `'minecraft:clay'` | Ingredient to process. |
+| `id` | `'kubejs:enriching/clay_ball'` | Recipe ID used to look up or replace this recipe. |
+
 `enriching(output, input)` takes an item stack and the ingredient to process. The `4x` prefix sets the output count.
 
 ## Example

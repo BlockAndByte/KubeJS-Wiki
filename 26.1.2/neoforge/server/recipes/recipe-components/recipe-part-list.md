@@ -8,7 +8,6 @@ examples:
   - core.server.recipe-part-list.example
 section: Server scripts
 related:
-  - core.server.recipe-part-long
   - core.server.recipe-part-conditional
   - core.server.recipe-part-map
   - core.server.recipe-part-pattern
@@ -18,7 +17,9 @@ related:
 
 ## Syntax
 
-`ingredient.asList().canWriteSelf()` checks whether a single value can be written without the list wrapper.
+`ingredient.asList().canWriteSelf()`
+
+Checks whether a single value can be written without the list wrapper.
 
 This handler takes the first match for `minecraft:glass` during `ServerEvents.recipes`. Keep that recipe loaded.
 

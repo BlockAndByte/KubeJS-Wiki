@@ -20,6 +20,14 @@ Recreate the vanilla `minecraft:crafting_special_bannerduplicate` recipe under i
 
 ## Syntax
 
+`event.custom(json).merge(fields).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `json` | `{ type: 'minecraft:crafting_special_bannerduplicate' }` | JSON definition to register. |
+| `fields` | `{ banner: 'minecraft:black_banner', result: { id: 'minecraft:black_banner' } }` | Fields to add or replace while retaining other fields. |
+| `id` | `id` | Sets the recipe identifier. |
+
 `event.custom({ type: … })` selects the vanilla serializer. Supply its fields with `.merge(fields)` and set the recipe ID with `.id(id)`.
 
 `banner` selects the banner item for duplication. `result` names the matching output.

@@ -16,6 +16,12 @@ Load this server script before opening the test world.
 
 ## Syntax
 
+`Block.custom(predicate)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `predicate` | `block => { … }` | Decides which values match. |
+
 `Block.custom(callback)` checks the wrapper against an ID and axis in a single predicate.
 
 ## Example

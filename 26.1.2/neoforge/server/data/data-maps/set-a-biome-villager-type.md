@@ -8,7 +8,6 @@ examples:
   - core.server.set-a-biome-villager-type.example
 section: Server scripts
 related:
-  - core.server.data-types
   - core.server.data-compost
   - core.server.set-a-copper-oxidation-target
   - core.server.set-a-copper-waxing-target
@@ -18,7 +17,12 @@ related:
 
 ## Syntax
 
-`event.json(path, data)` writes the NeoForge data map. Each key under `values` is a biome ID and each value is a villager type.
+`event.json(path, data)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `path` | `'neoforge:data_maps/worldgen/biome/villager_types'` | Location of the resource or file. |
+| `data` | `{ values: { 'minecraft:plains': 'minecraft:desert' } }` | JSON contents of the resource. |
 
 `ServerEvents.generateData(stage, callback)`
 
@@ -26,6 +30,8 @@ related:
 | --- | --- | --- |
 | `stage` | `'after_mods'` | Selects the generation stage. |
 | `callback` | `event => { … }` | Runs when `ServerEvents.generateData` fires. |
+
+`event.json(path, data)` writes the NeoForge data map. Each key under `values` is a biome ID and each value is a villager type.
 
 `event.json('neoforge:data_maps/worldgen/biome/villager_types', { values: { 'minecraft:plains': 'minecraft:desert' } })` ID, data.
 

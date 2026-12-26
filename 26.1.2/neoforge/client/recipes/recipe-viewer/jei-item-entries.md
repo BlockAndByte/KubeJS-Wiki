@@ -24,8 +24,14 @@ With JEI installed, remove individual items from the ingredient list. These exam
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'item'` | Limits the callback to this target. |
+| `target` | `'item'` | Viewer entry type to work with, such as items or fluids. |
 | `callback` | `event => { … }` | Runs when `RecipeViewerEvents.removeEntries` fires. |
+
+`event.remove(filter)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `filter` | `'minecraft:gravel'` | Limits which entries the call affects. |
 
 `event.remove('minecraft:gravel')` Select gravel
 

@@ -18,7 +18,12 @@ First [create the gem slot](kubejs-curios-slots.md) with KubeJSCurios 2.0.0. Equ
 
 ## Syntax
 
-`getEquippedStack(slotId, index)` reads the first position in the gem slot at index zero.
+`event.player.curios().getEquippedStack(slotId, index)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `slotId` | `'gem'` | Accessory slot whose equipped item should be returned. |
+| `index` | `0` | Position within this accessory slot type. |
 
 `ServerEvents.basicCommand(command, callback)`
 
@@ -26,6 +31,8 @@ First [create the gem slot](kubejs-curios-slots.md) with KubeJSCurios 2.0.0. Equ
 | --- | --- | --- |
 | `command` | `'checkgem'` | The command name without a leading slash. |
 | `callback` | `event => { … }` | Runs when `ServerEvents.basicCommand` fires. |
+
+`getEquippedStack(slotId, index)` reads the first position in the gem slot at index zero.
 
 ## Example
 

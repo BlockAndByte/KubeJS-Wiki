@@ -3,8 +3,6 @@
 - [KubeJS Additions](../kubejs-additions/overview.md)
 - [Check a JEI drawing decorator](../kubejs-additions/check-a-jei-drawing-decorator.md)
 - [Identify a respawn after death](../kubejs-additions/identify-a-respawn-after-death.md)
-- [Inspect the animal in a taming event](../kubejs-additions/inspect-the-animal-in-a-taming-event.md)
-- [Listen for an Architectury player join](../kubejs-additions/listen-for-an-architectury-player-join.md)
 - [Log a change of chunk section](../kubejs-additions/log-a-change-of-chunk-section.md)
 - [Log travel between dimensions](../kubejs-additions/dimension-change.md)
 - [Populate a JEI category](../kubejs-additions/populate-a-jei-category.md)

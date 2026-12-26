@@ -14,6 +14,23 @@ Put this example in `kubejs/server_scripts/`.
 
 ## Syntax
 
+`event.addSpawn(type, biomes, weight, minGroup, maxGroup)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `type` | `'minecraft:pig'` | Type of mob affected by the biome spawn change. |
+| `biomes` | `['minecraft:desert']` | Biomes whose spawn lists should change. |
+| `weight` | `7` | Relative frequency within the spawn category. |
+| `minGroup` | `2` | Smallest group that can spawn. |
+| `maxGroup` | `3` | Largest group that can spawn. |
+
+`event.removeSpawn(type, biomes)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `type` | `'minecraft:pig'` | Type of mob affected by the biome spawn change. |
+| `biomes` | `['minecraft:plains']` | Biomes whose spawn lists should change. |
+
 `event.addSpawn(type, biomes, weight, minGroup, maxGroup)` adds a weighted entry with group sizes from two to three. `event.removeSpawn(type, biomes)` drops the entry from the selected biomes.
 
 ## Example

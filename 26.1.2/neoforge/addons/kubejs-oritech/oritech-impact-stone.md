@@ -18,6 +18,15 @@ Absorb the particle while keeping its item.
 
 ## Syntax
 
+`OritechEvents.particleImpact(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:stone'` | Selects the target of the call. |
+| `callback` | `event => { … }` | Runs when `OritechEvents.particleImpact` fires. |
+
+`event.absorb()`
+
 `OritechEvents.particleImpact(target, callback)` selects the block that triggers the handler. `event.absorb()` absorbs the particle and keeps the active item.
 
 ## Example

@@ -8,7 +8,6 @@ examples:
   - core.server.guide-matches-time.example
 section: Server scripts
 related:
-  - core.server.guide-matches-ops
   - core.server.guide-matches-key
   - core.server.guide-matches-type
   - core.server.recipe-ensure-id
@@ -19,6 +18,24 @@ related:
 Read the result in the server log. The example assumes the vanilla recipe is present.
 
 ## Syntax
+
+`recipe.get(key).intTicks()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `'cookingtime'` | Selects the entry to read. |
+
+`recipe.get(key).ticks()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `'cookingtime'` | Selects the entry to read. |
+
+`recipe.get(key)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `'cookingtime'` | Selects the entry to read. |
 
 `recipe.get('cookingtime')` returns a duration. Read its tick count to compare cooking times.
 

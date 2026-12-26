@@ -8,15 +8,28 @@ examples:
   - core.server.util-regex.example
 section: Server scripts
 related:
-  - core.server.guide-patterns-roundtrip
   - core.server.string-case
-  - core.server.guide-patterns-match
   - core.server.string-event
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`Utils.regex(regex).matcher(value).matches()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `regex` | `'hoe'` | Pattern to compile as a regular expression. |
+| `value` | `'HOE'` | Value to check with `matcher`. |
+
+`Utils.regex(pattern, flags).matcher(value).matches()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `pattern` | `'hoe'` | Pattern used to select matching entries. |
+| `flags` | `2` | Matching options for the regular expression. |
+| `value` | `'HOE'` | Value to check with `matcher`. |
 
 `Utils.regex(pattern, flags)` accepts a numeric flag mask. Omit the second argument for the plain pattern or pass `2` for case-insensitive matching.
 

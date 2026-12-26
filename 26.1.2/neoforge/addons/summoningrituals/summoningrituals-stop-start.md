@@ -16,6 +16,8 @@ Stop altar rituals in the overworld.
 
 ## Syntax
 
+`event.cancel()`
+
 Use `event.cancel()` in `SummoningRituals.start` after checking the dimension. The filter applies to every altar in the Overworld.
 
 ## Example

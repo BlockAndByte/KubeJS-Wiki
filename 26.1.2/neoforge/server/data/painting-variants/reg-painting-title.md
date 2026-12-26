@@ -11,14 +11,11 @@ related:
   - core.server.reg-painting-author
   - core.server.reg-painting-size
   - core.server.reg-painting-asset
-  - core.server.validate-painting-size
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
-
-`title(text)` supplies the title. Check for a present title before calling `get()` on other variants.
 
 `ServerEvents.registry(registry, callback)`
 
@@ -27,7 +24,26 @@ related:
 | `registry` | `'minecraft:painting_variant'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Runs when `ServerEvents.registry` fires. |
 
-`value.title()`
+`event.create(id).size(width, height).assetId(id).title(text)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `create.id` | `'kubejs:painting_title'` | Registry name for the new entry. |
+| `width` | `2` | Horizontal size of the area. |
+| `height` | `2` | Vertical size of the area. |
+| `assetId.id` | `'minecraft:fire'` | Identifies the asset used by this entry. |
+| `text` | `Text.of('Fire')` | Text to display. |
+
+`Registry.of(value).get(key)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:painting_variant'` | Registry to look up. |
+| `key` | `'kubejs:painting_title'` | Selects the entry to read. |
+
+`value.title().get()`
+
+`title(text)` supplies the title. Check for a present title before calling `get()` on other variants.
 
 ## Example
 

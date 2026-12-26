@@ -18,11 +18,11 @@ related:
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).beneficial()`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.beneficial()`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:audit_effect'` | Registry name for the new entry. |
 
 ## Example
 

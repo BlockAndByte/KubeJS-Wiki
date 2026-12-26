@@ -23,7 +23,15 @@ Install OELib 0.2.4.1 for this example.
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `index` | `0` | Select the first page. |
-| `callback` | `page => page.title(Text.of('Harvest'))` | Give the page the title Harvest. |
+| `callback` | `page => { … }` | Give the page the title Harvest. |
+
+`Text.of(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'Harvest'` | Content of the new text component. |
+
+`tip.build()`
 
 Use `tip.build()` to inspect the result. Building the tip alone does not display it.
 

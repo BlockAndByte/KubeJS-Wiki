@@ -16,6 +16,15 @@ Save this in `kubejs/server_scripts/lootjs_limit-the-size-of-a-dungeon-reward.js
 
 ## Syntax
 
+`LootEntry.of(value).setCount(count).limitCount(min, max)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:amethyst_shard'` | Item supplied by this loot entry. |
+| `count` | `5` | Number of items in the resulting stack. |
+| `min` | `2` | Lower bound of the range. |
+| `max` | `3` | Upper bound of the range. |
+
 `setCount(count)` sets the requested count. `limitCount(min, max)` then clamps the result.
 
 ## Example

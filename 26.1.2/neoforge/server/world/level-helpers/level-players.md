@@ -20,16 +20,20 @@ Right-click a stone bricks with your main hand. Read the result in the server lo
 
 ## Syntax
 
-Compare `level.mcPlayers.size()` and `level.players.size()` in the clicked block’s dimension.
+`level.mcPlayers.size()`
+
+`level.players.size()`
 
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:stone_bricks'` | Limits the callback to this target. |
+| `target` | `'minecraft:stone_bricks'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
 `event.hand.name()`
+
+Compare `level.mcPlayers.size()` and `level.players.size()` in the clicked block’s dimension.
 
 ## Example
 

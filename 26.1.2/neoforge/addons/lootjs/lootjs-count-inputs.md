@@ -16,6 +16,13 @@ Compare three ways to set the size of a loot stack.
 
 ## Syntax
 
+`LootEntry.of(value).setCount(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `of.value` | `'minecraft:emerald'` | Item supplied by this loot entry. |
+| `setCount.value` | `2` | New number of items in the stack. |
+
 `.setCount(value)` accepts a fixed number, a two-element range or an object with `min` and `max`. Equal limits give a fixed count.
 
 ## Example

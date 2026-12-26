@@ -16,6 +16,13 @@ Save this in `kubejs/server_scripts/kubejs-tfc_set-the-bowl-on-a-food-stack.js`.
 
 ## Syntax
 
+`TFC.data.food.setBowl(stack, bowl)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `soup` | Item stack to use. |
+| `bowl` | `Item.of('minecraft:bowl')` | Container returned after the food is eaten. |
+
 `TFC.data.food.setBowl(stack, bowl)` writes the bowl component to the supplied food stack.
 
 ## Example

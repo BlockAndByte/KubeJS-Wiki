@@ -16,6 +16,12 @@ Salvage an affixed diamond chestplate at an Apotheosis salvaging table.
 
 ## Syntax
 
+`event.addOutput(stack)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `Item.of('minecraft:stick', 2)` | Item stack to use. |
+
 Filter `event.input.id` in `ApothEvents.salvageItem`. Use `event.addOutput(stack)` to keep the usual drops and add two sticks. Run only one chestplate salvage example at a time.
 
 ## Example

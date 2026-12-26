@@ -16,6 +16,16 @@ Requires [KubeJS Immersive Engineering (Unofficial) 2001.5.29-build.23](https://
 
 ## Syntax
 
+`event.recipes.immersiveengineering.crusher(output, input, secondaryOutputs, energy).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `output` | `'6x minecraft:bone_meal'` | Item or stack produced by the recipe. |
+| `input` | `'minecraft:bone'` | Ingredient to process. |
+| `secondaryOutputs` | `[]` | Additional possible results of crushing the input. |
+| `energy` | `1600` | Energy required for the operation. |
+| `id` | `'kubejs:crush_bone'` | Recipe ID used to look up or replace this recipe. |
+
 `event.recipes.immersiveengineering.crusher(output, input, secondaryOutputs, energy)` takes the primary result first. Use `[]` for no extra drops and `1600` for the energy cost.
 
 ## Example

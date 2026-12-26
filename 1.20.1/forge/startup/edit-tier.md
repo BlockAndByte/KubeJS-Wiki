@@ -12,6 +12,12 @@ Save this in `kubejs/startup_scripts/edit-tier.js`. Restart the server.
 
 ## Syntax
 
+`item.setTier(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `tier => { … }` | Changes the properties of the tool tier. |
+
 `item.setTier(callback)` exposes the tool tier settings. Set the repair ingredient separately from durability and mining speed.
 
 ## Example

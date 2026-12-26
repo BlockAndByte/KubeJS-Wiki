@@ -16,6 +16,19 @@ Load this server script before opening the test world.
 
 ## Syntax
 
+`Block.id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:oak_log'` | Block identifier that must match before checking properties. |
+
+`Block.id(id, properties)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:oak_log'` | Block identifier that must match before checking properties. |
+| `properties` | `{ axis: 'x' }` | Required block state properties in addition to the block ID. |
+
 `Block.id(id, properties)` constrains the block ID by the requested state properties.
 
 ## Example

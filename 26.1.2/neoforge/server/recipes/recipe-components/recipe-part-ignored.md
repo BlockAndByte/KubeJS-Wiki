@@ -11,12 +11,17 @@ related:
   - core.server.recipe-part-pattern
   - core.server.recipe-part-empty
   - core.server.recipe-part-union
-  - core.server.compare-object-builders
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`ServerEvents.recipes(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.recipes` fires. |
 
 `ingredient.ignored` reads the ignore flag on the component.
 

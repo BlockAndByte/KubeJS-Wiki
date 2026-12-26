@@ -8,7 +8,6 @@ examples:
   - core.server.recipe-inputs.example
 section: Server scripts
 related:
-  - core.server.guide-matches-record
   - core.server.recipe-path
   - core.server.recipe-outputs
   - core.server.recipe-output-names
@@ -17,6 +16,13 @@ related:
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`recipe.inputValues().map(callback).join(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `v => { … }` | Converts each element to the value returned by this function. |
+| `value` | `', '` | Separator between adjacent entries. |
 
 `recipe.inputValues()` lists input fields. Read `v.key.name` on each entry for its schema name.
 

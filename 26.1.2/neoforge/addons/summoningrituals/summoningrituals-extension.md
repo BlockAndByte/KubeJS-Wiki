@@ -16,6 +16,17 @@ Define the main block pattern before adding the extension. Use this flint and st
 
 ## Syntax
 
+`event.recipes.summoningrituals.altar(activator).input(input).output(output).blockPattern(callback).blockPatternExtension(callback).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `activator` | `'minecraft:flint'` | Item used to activate the altar. |
+| `input` | `'minecraft:iron_ingot'` | Ingredient to process. |
+| `output` | `SummoningItem.of('minecraft:flint_and_steel')` | Item or stack produced by the recipe. |
+| `blockPattern.callback` | `b => { … }` | Defines the arrangement of blocks around the altar. |
+| `blockPatternExtension.callback` | `b => { … }` | Extends the ritual’s required block pattern. |
+| `id` | `'kubejs:altar_extension'` | Recipe ID used to look up or replace this recipe. |
+
 `.blockPatternExtension(callback)` defines an additional pattern. The first pattern places stone at X +1 and the extension places gold at X −1 relative to the altar.
 
 ## Example

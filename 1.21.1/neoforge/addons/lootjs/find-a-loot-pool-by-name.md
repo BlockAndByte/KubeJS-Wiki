@@ -16,21 +16,29 @@ Save this in `kubejs/server_scripts/lootjs_find-a-loot-pool-by-name.js`. Restart
 
 ## Syntax
 
-`name(label)` gives the pool a label. `getPoolByName(label)` finds it again on the same table.
+`table.createPool().name(label)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `label` | `'tools'` | Name assigned to the loot pool. |
+
+`table.getPoolByName(label)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `label` | `'tools'` | Name of the pool to retrieve. |
+
+`table.createPool().name(label)` adds a named pool. `table.getPoolByName(label)` retrieves it from the same table.
 
 ## Example
 
 ```javascript
-// Inspect a named loot pool in a temporary table.
-ServerEvents.loaded(event => {
-	// Load the LootJS table class.
-	const Table = Java.loadClass('com.almostreliable.lootjs.loot.table.MutableLootTable')
-	// Get the vanilla parameter sets for loot contexts.
-	const Types = Java.loadClass('net.minecraft.world.level.storage.loot.parameters.LootContextParamSets')
-	// Supply a chest context and an ID for the temporary table.
-	const table = new Table(Types.CHEST, 'kubejs:example')
+// Look up a named pool in a dungeon chest table.
+LootJS.lootTables(event => {
+	// Choose the vanilla simple dungeon table.
+	const table = event.getLootTable('minecraft:chests/simple_dungeon')
 	table.createPool().name('tools')
-	// Find the pool by its name.
+	// Read the pool using the name assigned above.
 	const pool = table.getPoolByName('tools')
 	console.info('Loot pool: ' + pool.getName())
 })
@@ -38,4 +46,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-The lookup returned the tools pool. The temporary table is independent of registered loot tables.
+The log showed `Loot pool: tools`. This example creates an empty pool and adds no drops.

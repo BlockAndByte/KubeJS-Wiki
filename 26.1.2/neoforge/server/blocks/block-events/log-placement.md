@@ -21,7 +21,7 @@ related:
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:cobblestone'` | Limits the callback to this target. |
+| `target` | `'minecraft:cobblestone'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Runs when `BlockEvents.placed` fires. |
 
 The example reads `event.block` from the callback parameter.

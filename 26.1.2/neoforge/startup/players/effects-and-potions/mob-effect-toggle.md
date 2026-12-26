@@ -8,8 +8,7 @@ examples:
   - core.startup.mob-effect-toggle.example
 section: Startup scripts
 related:
-  - core.startup.potion-icon
-  - core.startup.potion-hidden
+  - core.startup.potion-basic
 ---
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
@@ -23,7 +22,19 @@ related:
 | `registry` | `'mob_effect'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
 
-`entity.addTag('effect_tick')`
+`event.create(id).effectTick(callback).instant().instant(enabled)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:mob_effect_toggle'` | Registry name for the new entry. |
+| `callback` | `(entity, amplifier) => { … }` | Runs when the active status effect ticks. |
+| `enabled` | `false` | Controls whether the effect is applied instantly. |
+
+`entity.addTag(tag)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `tag` | `'effect_tick'` | Scoreboard tag added to the entity. |
 
 ## Example
 

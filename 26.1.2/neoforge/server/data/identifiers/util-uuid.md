@@ -18,6 +18,18 @@ related:
 
 ## Syntax
 
+`UUID.fromString(text)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `text` | `'12345678-1234-1234-1234-123456789abc'` | Input string to parse. |
+
+`UUID.toString(uuid)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `uuid` | `UUID.fromString('12345678-1234-1234-1234-123456789abc')` | Unique identifier to format as text. |
+
 `UUID.fromString(text)` reads the hyphenated input. `UUID.toString(uuid)` formats the parsed value in compact form.
 
 ## Example

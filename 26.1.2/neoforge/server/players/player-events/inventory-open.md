@@ -18,7 +18,9 @@ related:
 
 `PlayerEvents.inventoryOpened(callback)`
 
-Runs when `PlayerEvents.inventoryOpened` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `PlayerEvents.inventoryOpened` fires. |
 
 The example reads `event.player` from the callback parameter.
 

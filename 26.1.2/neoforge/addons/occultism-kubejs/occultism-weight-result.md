@@ -16,6 +16,14 @@ Set quantity and weight separately.
 
 ## Syntax
 
+`WeightedRecipeResult.of(item, count, weight)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `'minecraft:stick'` | Item or stack to use. |
+| `count` | `2` | Number of units in the resulting stack or ingredient. |
+| `weight` | `5` | Relative weight when choosing among entries. |
+
 `WeightedRecipeResult.of(item, count, weight)` keeps stack size and selection weight separate. The example supplies two sticks with weight five.
 
 ## Example

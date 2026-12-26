@@ -20,7 +20,9 @@ related:
 
 `ItemEvents.modification(callback)`
 
-Runs when `ItemEvents.modification` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ItemEvents.modification` fires. |
 
 `item.clearDamageResistance()`
 

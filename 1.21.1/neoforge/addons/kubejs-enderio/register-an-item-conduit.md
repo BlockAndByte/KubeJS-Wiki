@@ -16,6 +16,15 @@ Save this in `kubejs/server_scripts/kubejs-enderio_register-an-item-conduit.js`.
 
 ## Syntax
 
+`event.registerItemConduit(id, name, items, ticks)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'sample_item'` | Identifier for the new conduit type. |
+| `name` | `'Sample Item Conduit'` | Name used to identify the entry. |
+| `items` | `8` | Maximum number of items moved per transfer. |
+| `ticks` | `20` | Number of ticks between item transfers. |
+
 `registerItemConduit(id, name, items, ticks)` takes an ID without a namespace or spaces. The last two arguments set the transfer limit and the interval in ticks.
 
 ## Example

@@ -16,6 +16,10 @@ Load this server script before opening the test world.
 
 `rocket.setLifetimeKJS(ticks)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `ticks` | `70` | Length of time in ticks. |
+
 Set the lifetime on the constructed rocket and compare `LifeTime` before and after.
 
 ## Example

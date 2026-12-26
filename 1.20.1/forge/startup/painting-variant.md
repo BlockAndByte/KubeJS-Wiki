@@ -12,11 +12,13 @@ Save this in `kubejs/startup_scripts/painting-variant.js`. Restart the server.
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).width(width).height(height)`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.width(32)`, `.height(16)`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'landscape'` | Registry name for the new entry. |
+| `width` | `32` | Horizontal size of the area. |
+| `height` | `16` | Vertical size of the area. |
 
 ## Example
 

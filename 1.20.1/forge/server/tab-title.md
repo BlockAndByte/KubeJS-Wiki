@@ -20,9 +20,17 @@ Load this server script before opening the test world.
 
 `ServerEvents.loaded(callback)`
 
-Runs when the server finishes loading.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
 
-`Utils.findCreativeTab('minecraft:combat')`
+`Utils.findCreativeTab(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:combat'` | Identifies the entry. |
+
+Runs when the server finishes loading.
 
 ## Example
 

@@ -20,7 +20,9 @@ Tested with Revelationary 1.3.9, Sinytra Connector 1.0.0-beta.49 and Forgified F
 
 `ServerEvents.revelation(callback)`
 
-Runs when `ServerEvents.revelation` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.revelation` fires. |
 
 ## Example
 

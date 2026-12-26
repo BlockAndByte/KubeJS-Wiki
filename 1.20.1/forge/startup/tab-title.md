@@ -16,8 +16,14 @@ Save this in `kubejs/startup_scripts/tab-title.js`. Restart the server.
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:tools_and_utilities'` | Limits the callback to this target. |
+| `target` | `'minecraft:tools_and_utilities'` | Creative tab whose entries should change. |
 | `callback` | `event => { … }` | Runs when `StartupEvents.modifyCreativeTab` fires. |
+
+`Text.of(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'Useful Tools'` | Content of the new text component. |
 
 `Text.of('Useful Tools')` Give the tab a new display name.
 

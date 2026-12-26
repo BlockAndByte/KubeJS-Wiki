@@ -8,7 +8,6 @@ examples:
   - core.server.guide-parts-attribute.example
 section: Server scripts
 related:
-  - core.server.data-component-check-patch
   - core.server.guide-parts-modifier
   - core.server.guide-parts-fire-before
   - core.server.guide-parts-speed
@@ -19,6 +18,8 @@ related:
 Read the result in the server log. Changes apply only to the temporary stack.
 
 ## Syntax
+
+`stack.attributeModifiers.modifiers().size()`
 
 Read `stack.attributeModifiers.modifiers().size()` to count the entries before comparing the result with zero.
 

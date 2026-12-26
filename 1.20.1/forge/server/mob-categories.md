@@ -18,7 +18,11 @@ Use a fresh test world. This script creates a team named `sample` and spawns a p
 
 ## Syntax
 
-`entity.isWaterCreature()`
+`l.createEntity(entityType).isWaterCreature()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `entityType` | `'minecraft:squid'` | Entity type to create. |
 
 Read the last two entries in `types` for the squid and cod.
 

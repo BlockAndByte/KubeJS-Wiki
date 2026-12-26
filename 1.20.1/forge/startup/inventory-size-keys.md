@@ -12,6 +12,13 @@ Save this in `kubejs/startup_scripts/inventory-size-keys.js`. Restart the server
 
 ## Syntax
 
+`info.attach(type, options)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `type` | `'inventory'` | Selects the type to use. |
+| `options` | `{width:3,height:2,inputFilter:'minecraft:stick'}` | Settings for the attached capability. |
+
 `info.attach('inventory', options)` sets dimensions and an input filter in an options object.
 
 ## Example

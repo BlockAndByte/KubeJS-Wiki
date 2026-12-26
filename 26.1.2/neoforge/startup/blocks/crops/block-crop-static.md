@@ -25,6 +25,16 @@ related:
 | `registry` | `'block'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
 
+`event.create(id, type).age(age).bonemeal(callback).growTick(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:probe_static'` | Registry name for the new entry. |
+| `type` | `'crop'` | Selects the builder type. |
+| `age` | `5` | Highest growth stage to register for the crop. |
+| `bonemeal.callback` | `ctx => { … }` | Handles the application of bone meal to the crop. |
+| `growTick.callback` | `ctx => { … }` | Handles a growth tick for the crop. |
+
 ## Example
 
 ```javascript

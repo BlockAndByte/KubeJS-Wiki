@@ -16,6 +16,27 @@ Load this server script before opening the test world.
 
 ## Syntax
 
+`b.offset(direction, distance)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `direction` | `'east'` | Direction to move from the original position. |
+| `distance` | `2` | Distance to move in the selected direction. |
+
+`b.offset(dx, dy, dz)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `dx` | `1` | Displacement along the corresponding axis. |
+| `dy` | `2` | Displacement along the corresponding axis. |
+| `dz` | `3` | Displacement along the corresponding axis. |
+
+`b.offset(offset)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `offset` | `'up'` | Distance or displacement from the original position. |
+
 `block.offset(direction, distance)` moves along one direction. The three-number form takes X, Y and Z offsets.
 
 ## Example

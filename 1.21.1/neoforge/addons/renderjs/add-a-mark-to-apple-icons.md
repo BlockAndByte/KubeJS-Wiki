@@ -16,6 +16,13 @@ Save this in `kubejs/client_scripts/renderjs_add-a-mark-to-apple-icons.js`. Rest
 
 ## Syntax
 
+`event.register(item, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `'minecraft:apple'` | Item or stack to use. |
+| `callback` | `context => { … }` | Handles the selected entry when the registered hook runs. |
+
 `register(item, callback)` targets one item. `register(callback)` receives decorations for all items. Offsets locate the icon on the screen.
 
 ## Example

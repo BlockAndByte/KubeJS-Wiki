@@ -17,14 +17,22 @@ related:
 
 ## Syntax
 
-`secondaryPoi(blocks)` lists secondary site blocks. The primary site is set separately.
-
 `StartupEvents.registry(registry, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `registry` | `'villager_profession'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
+
+`event.create(id).poiType(id).secondaryPoi(blocks)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `create.id` | `'kubejs:villager_profession_secondary'` | Registry name for the new entry. |
+| `poiType.id` | `'minecraft:farmer'` | Identifies the entry. |
+| `blocks` | `['minecraft:hay_block']` | Blocks treated as secondary job sites. |
+
+`secondaryPoi(blocks)` lists secondary site blocks. The primary site is set separately.
 
 ## Example
 

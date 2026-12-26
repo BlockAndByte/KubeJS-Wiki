@@ -14,12 +14,12 @@ Save this in `kubejs/server_scripts/dungeon-weight.js`. Restart Minecraft and op
 
 `event.setMonsterRoomMobs(entityType, weight)`
 
-The surrounding `ServerEvents.generateData` callback runs at `'after_mods'`, after mods supply their data maps.
-
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `entityType` | `'minecraft:creeper'` | Mob to place in the pool. |
-| `weight` | `15` | Relative weight for mob selection. |
+| `entityType` | `'minecraft:creeper'` | Entity types available to monster room spawners. |
+| `weight` | `15` | Relative weight when choosing among entries. |
+
+The surrounding `ServerEvents.generateData` callback runs at `'after_mods'`, after mods supply their data maps.
 
 ## Example
 

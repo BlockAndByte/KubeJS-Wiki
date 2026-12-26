@@ -25,6 +25,13 @@ With KubeUI 0.4.0 installed, run `/coins` as a player and check the server log.
 | `command` | `'coins'` | The command name without a leading slash. |
 | `callback` | `event => { … }` | Runs when someone enters this command. The example requires a player. |
 
+`KubeUIActions.balance(player, currency)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `player` | `event.player` | Player affected by the operation. |
+| `currency` | `'example_coins'` | Currency whose balance is requested. |
+
 `KubeUIActions.balance(event.player, 'example_coins')` Read this player's balance for the named currency.
 
 ## Example

@@ -16,6 +16,19 @@ Save this in `kubejs/client_scripts/renderjs_submit-an-item-during-world-renderi
 
 ## Syntax
 
+`helper.renderItem(stack, mode, light, overlay, pose, buffers, level, seed)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `Item.of('minecraft:apple')` | Item stack to use. |
+| `mode` | `'fixed'` | Display context used to orient the item. |
+| `light` | `light` | Packed light value used for shading. |
+| `overlay` | `655360` | Overlay coordinates applied to the rendered item. |
+| `pose` | `pose` | Current transformations used to position the model. |
+| `buffers` | `buffers` | Buffers that receive the model geometry. |
+| `level` | `event.client.level` | World where the operation takes place. |
+| `seed` | `0` | Initial seed for the random sequence. |
+
 `renderItem(stack, mode, light, overlay, pose, buffers, level, seed)` sends an item to the renderer. `fixed` selects the fixed display transform.
 
 ## Example

@@ -12,6 +12,12 @@ Save this in `kubejs/client_scripts/all-tooltips.js`. Restart Minecraft.
 
 ## Syntax
 
+`event.addToAll(text)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `text` | `'Shared'` | Text to display. |
+
 `event.addToAll(text)` adds shared text without an item filter.
 
 ## Example

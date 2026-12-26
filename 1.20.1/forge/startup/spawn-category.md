@@ -14,7 +14,9 @@ Save this in `kubejs/startup_scripts/spawn-category.js`. Restart the server.
 
 `WorldgenEvents.add(callback)`
 
-Runs when `WorldgenEvents.add` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `WorldgenEvents.add` fires. |
 
 ## Example
 

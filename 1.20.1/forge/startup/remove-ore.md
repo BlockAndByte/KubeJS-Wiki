@@ -12,6 +12,12 @@ Save this in `kubejs/startup_scripts/remove-ore.js`. Restart the server.
 
 ## Syntax
 
+`event.removeOres(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `settings => { … }` | Selects ore features to remove during world generation. |
+
 `event.removeOres(callback)` selects ores by block and biome. Check the generation step when comparing entries.
 
 ## Example

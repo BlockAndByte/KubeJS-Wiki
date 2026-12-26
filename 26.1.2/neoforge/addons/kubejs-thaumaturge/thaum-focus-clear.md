@@ -16,6 +16,19 @@ Remove a stored spell from a focus.
 
 ## Syntax
 
+`Spells.setSpell(focus, spell)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `focus` | `focus` | Focus stack containing the spell. |
+| `spell` | `spell` | Spell configuration for the focus. |
+
+`Spells.spellOf(focus)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `focus` | `focus` | Focus stack containing the spell. |
+
 Call `Spells.setSpell(focus, null)` to clear the focus. Read `Spells.spellOf(focus)` afterward.
 
 This runs once per script load for the first player whose tick reaches the callback.

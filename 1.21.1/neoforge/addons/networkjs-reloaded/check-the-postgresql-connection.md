@@ -16,7 +16,9 @@ Save this in `kubejs/server_scripts/networkjs-reloaded_check-the-postgresql-conn
 
 ## Syntax
 
-`Postgres.isConnected()` reports whether the database binding is ready.
+`Postgres.isConnected()`
+
+Reports whether the database binding is ready.
 
 ## Example
 

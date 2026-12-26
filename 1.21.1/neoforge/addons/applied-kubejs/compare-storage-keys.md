@@ -16,6 +16,18 @@ Save this in `kubejs/server_scripts/applied-kubejs_compare-storage-keys.js`. Res
 
 ## Syntax
 
+`AE2Keys.fromString(text)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `text` | `'item:minecraft:diamond'` | Input string to parse. |
+
+`key.same(other)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `other` | `diamond` | Second value to compare. |
+
 `fromString(text)` expects `item:` or `fluid:` before the resource ID. `same(other)` compares two keys.
 
 ## Example
@@ -33,4 +45,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-The diamond key matched the wrapped diamond stack and differed from the water key. Without the type prefix the parser returned null. A direct call to `AE2Keys.wrap` with a raw item key was ambiguous. The explicit `AE2Keys['wrap(appeng.api.stacks.AEKey)']` overload returned an equivalent key.
+The diamond key matched the wrapped diamond stack and differed from the water key. Without the type prefix the parser returned null. A direct call to `AE2Keys.wrap` with a raw item key was ambiguous.

@@ -37,7 +37,7 @@ The methods below ran on the event objects supplied by the viewers marked **Yes*
 | `registerSubtypes` | `event.useComponents(filter)` accepts an optional second argument, a list of component IDs. For a custom subtype key, `event.register(filter, interpreter)` takes a function that returns the key. |
 | `groupEntries` | `event.group(filter, groupId, description)` takes the entries to group, an ID for the group and its display text. |
 
-For crafting, JEI accepted `minecraft:crafting`. REI required its own category identifier. The working REI call used `BuiltinPlugin.CRAFTING.getIdentifier()` from `me.shedaniel.rei.plugin.common.BuiltinPlugin`.
+For crafting, JEI accepted `minecraft:crafting`. REI required its own category identifier.
 
 These callbacks reject `cancel`, `exit` and `success`, both without arguments and with `true`. Use the event methods above.
 

@@ -16,6 +16,16 @@ Save this in `kubejs/startup_scripts/kubejs-natures-aura_configure-a-pillager-ou
 
 ## Syntax
 
+`event.create(id, type).setStructure(id).setColor(rgb).setRadius(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `create.id` | `'kubejs:outpost_finder'` | Registry name for the new entry. |
+| `type` | `'naturesaura:structure_finder'` | Selects the builder type. |
+| `setStructure.id` | `'minecraft:pillager_outpost'` | Identifies the entry. |
+| `rgb` | `0x33CC66` | Combined red, green and blue colour value. |
+| `value` | `24` | Radius of the affected area. |
+
 Requires **Nature’s Aura 41.3**. `setStructure(id)` selects a structure, `setColor(rgb)` sets its color and `setRadius(value)` supplies the search radius.
 
 ## Example

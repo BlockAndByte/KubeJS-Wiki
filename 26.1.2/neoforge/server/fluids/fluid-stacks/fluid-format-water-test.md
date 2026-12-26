@@ -17,6 +17,12 @@ related:
 
 ## Syntax
 
+`parsed.orThrow.test(stack)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `Fluid.water(500)` | Item stack to use. |
+
 Use `parsed.orThrow.test(stack)` to compare water and lava stacks of the same size.
 
 ## Example

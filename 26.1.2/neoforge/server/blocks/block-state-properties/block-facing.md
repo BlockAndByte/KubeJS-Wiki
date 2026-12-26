@@ -11,7 +11,6 @@ related:
   - core.server.guide-light-glowstone-emission
   - core.server.world-state
   - core.server.guide-light-stone-dampening
-  - core.server.rotate-mirror-stairs
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
@@ -20,9 +19,17 @@ related:
 
 `ServerEvents.loaded(callback)`
 
-Runs when the server finishes loading.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
 
-`Block.facing.get('north')`
+`Block.facing.get(key)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `'north'` | Selects the entry to read. |
+
+Runs when the server finishes loading.
 
 ## Example
 

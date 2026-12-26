@@ -14,7 +14,7 @@ Load this server script before opening the test world.
 
 ## Syntax
 
-`r.kjs$getModifyResult() != null`
+`r.kjs$getModifyResult()`
 
 The third field checks for a result callback on the server. A recipe with only a stage does not demonstrate this check. Use KubeJS crafting recipes registered under `minecraft:diamond_pickaxe` and `minecraft:birch_planks`. This script only reads them. It does not register the recipes or their callbacks.
 

@@ -10,7 +10,6 @@ section: Server scripts
 related:
   - core.server.world-state
   - core.server.block-facing
-  - core.server.rotate-mirror-stairs
   - core.server.world-states
 ---
 
@@ -21,6 +20,16 @@ Read the result in the server log. This reads the default block state without pl
 ## Syntax
 
 `ServerEvents.loaded(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
+
+`Block.getBlock(value).defaultBlockState()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:stone'` | Block identifier to resolve before reading its properties. |
 
 Runs when the server finishes loading.
 

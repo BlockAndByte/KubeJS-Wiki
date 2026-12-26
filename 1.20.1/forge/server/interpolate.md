@@ -14,7 +14,13 @@ Save this in `kubejs/server_scripts/interpolate.js`. Start the server.
 
 ## Syntax
 
-`KMath.lerp(fraction, start, end)`
+`k.lerp(fraction, start, end)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `fraction` | `1.5` | Progress from the start to the end. |
+| `start` | `0` | Value at a fraction of zero. |
+| `end` | `10` | Value at a fraction of one. |
 
 The fraction comes first. `clampedLerp` limits it to the range from zero through one.
 

@@ -20,9 +20,19 @@ related:
 
 ## Syntax
 
-`event.findRecipeIds(filter)` returns matching identifiers. Check for an empty collection before taking the first.
+`event.findRecipeIds(filter)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `filter` | `{ id: 'minecraft:glass' }` | Limits which entries the call affects. |
 
 `ServerEvents.recipes(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.recipes` fires. |
+
+`event.findRecipeIds(filter)` returns matching identifiers. Check for an empty collection before taking the first.
 
 Runs while recipes are being built.
 

@@ -20,7 +20,9 @@ related:
 
 `PlayerEvents.chestOpened(callback)`
 
-Runs when `PlayerEvents.chestOpened` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `PlayerEvents.chestOpened` fires. |
 
 The example reads `event.player` from the callback parameter.
 

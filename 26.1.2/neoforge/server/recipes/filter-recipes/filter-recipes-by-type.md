@@ -19,9 +19,13 @@ Add `type` to match a recipe serializer. Both the ID and type must match.
 
 ## Syntax
 
-`type` narrows the match by serializer ID.
-
 `event.countRecipes(filter)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `filter` | `{ id: 'minecraft:glass', type: 'minecraft:smelting' }` | Limits which entries the call affects. |
+
+`type` narrows the match by serializer ID.
 
 `filter` — Selects the recipes this call applies to.
 

@@ -16,6 +16,18 @@ Save this in `kubejs/server_scripts/modifyjs_item-lookup.js`. Restart Minecraft.
 
 ## Syntax
 
+`MJSUtils.getItemById(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:diamond_hoe'` | Item identifier to resolve. |
+
+`MJSUtils.getItemId(item)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `hoe` | Item or stack to use. |
+
 `MJSUtils.getItemById(id)` returns an item. `MJSUtils.getItemId(item)` reads its registry ID. Use `getItemIdByItemStack(stack)` for stacks.
 
 ## Example

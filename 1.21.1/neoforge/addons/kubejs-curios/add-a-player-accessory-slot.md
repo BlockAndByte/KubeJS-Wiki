@@ -16,6 +16,30 @@ Save this in `kubejs/server_scripts/kubejs-curios_add-a-player-accessory-slot.js
 
 ## Syntax
 
+`event.addCurioSlot(name).replace(enabled).operation(operation).size(value).order(order).icon(drawable).validators(validators).dropRule(rule).renderToggle(enabled).addCosmetic(enabled).useNativeGui(enabled)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `name` | `'trinket'` | Name used to associate the slot with an entity. |
+| `replace.enabled` | `true` | Controls whether the new definition replaces the existing one. |
+| `operation` | `'set'` | Specifies how the supplied slot count changes the existing count. |
+| `value` | `2` | Size of the configured entry. |
+| `order` | `31` | Position relative to other slot types. |
+| `drawable` | `'curios:slot/empty_ring_slot'` | Drawable shown as the category icon. |
+| `validators` | `'curios:tag'` | Rules that decide what the slot accepts. |
+| `rule` | `'always_keep'` | Determines what happens to this slot on death. |
+| `renderToggle.enabled` | `false` | Controls whether the player can toggle accessory rendering. |
+| `addCosmetic.enabled` | `true` | Controls whether to add a cosmetic slot. |
+| `useNativeGui.enabled` | `true` | Controls whether to use the native accessory interface. |
+
+`event.addCurioEntity(name).replace(enabled).player().slots(name)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `addCurioEntity.name` | `'player_trinkets'` | Name used to associate the slot with an entity. |
+| `enabled` | `false` | Controls whether the new definition replaces the existing one. |
+| `slots.name` | `'trinket'` | Name used to associate the slot with an entity. |
+
 `addCurioSlot(name)` defines a slot. `addCurioEntity(name)` creates a separate assignment. `player()` selects players and `slots(name)` lists the slot to assign.
 
 ## Example

@@ -20,6 +20,19 @@ related:
 
 `ServerEvents.loaded(callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
+
+`Color.rgba(red, green, blue, alpha)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `red` | `12` | Intensity of the red channel. |
+| `green` | `34` | Intensity of the green channel. |
+| `blue` | `56` | Intensity of the blue channel. |
+| `alpha` | `128` | Opacity of the colour. |
+
 Runs when the server finishes loading.
 
 `Color.rgba(12, 34, 56, 128)` Red, green, blue, alpha.

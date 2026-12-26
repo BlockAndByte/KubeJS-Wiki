@@ -16,6 +16,13 @@ Save this in `kubejs/startup_scripts/kubejs-natures-aura_add-a-dimension-to-an-a
 
 ## Syntax
 
+`event.modify(dimension, auraId)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `dimension` | `'minecraft:overworld'` | Dimension whose aura settings change. |
+| `auraId` | `'kubejs:warm_air'` | Aura type to apply to the dimension. |
+
 `modify(dimension, auraId)` adds a dimension to an existing aura type. Register the type before calling it.
 
 ## Example

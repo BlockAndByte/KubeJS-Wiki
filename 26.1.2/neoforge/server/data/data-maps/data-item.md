@@ -9,12 +9,17 @@ examples:
 section: Server scripts
 related:
   - core.server.data-map
-  - core.server.data-types
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`compost.iterator().next()`
+
+`entry.element()`
+
+`entry.data().chance()`
 
 `compost.iterator().next()` needs a nonempty map. Read the registered item with `element()` and the compost settings with `data()`.
 

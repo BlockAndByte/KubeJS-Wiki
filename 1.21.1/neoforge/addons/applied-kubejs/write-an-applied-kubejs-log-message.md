@@ -16,6 +16,12 @@ Save this in `kubejs/server_scripts/applied-kubejs_write-an-applied-kubejs-log-m
 
 ## Syntax
 
+`AE2Utils.info(message)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `message` | `'Applied KubeJS is ready'` | Text to display. |
+
 `AE2Utils.info(message)` writes an informational message. `warn` and `error` select the corresponding log levels.
 
 ## Example

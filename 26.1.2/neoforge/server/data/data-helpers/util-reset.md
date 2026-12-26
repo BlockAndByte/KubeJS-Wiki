@@ -10,12 +10,19 @@ section: Server scripts
 related:
   - core.server.util-list
   - core.server.util-count
-  - core.server.convert-json-java-nbt
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`counts.forEach(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `entry => { … }` | Runs once per element in the collection. |
+
+`counts.clear()`
 
 `counts.forEach(callback)` visits each entry. `counts.clear()` then removes every entry.
 

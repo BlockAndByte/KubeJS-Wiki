@@ -18,6 +18,14 @@ related:
 
 ## Syntax
 
+`TextIcons.logo()`
+
+`TextIcons.id()`
+
+`TextIcons.tag()`
+
+`TextIcons.fire()`
+
 Read `.string` on the components returned by `TextIcons.logo()`, `TextIcons.id()`, `TextIcons.tag()`, `TextIcons.fire()`. The log shows the underlying characters.
 
 ## Example

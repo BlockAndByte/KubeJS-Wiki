@@ -12,6 +12,13 @@ Save this in `kubejs/client_scripts/generate-asset.js`. Restart Minecraft.
 
 ## Syntax
 
+`event.add(id, data)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:checks/probe'` | Identifies the entry. |
+| `data` | `{value:17}` | Serialized contents to store under the supplied ID. |
+
 `event.add(id, data)` writes the supplied JSON to the client resource pack. The path here ends in `checks/probe.json`.
 
 ## Example

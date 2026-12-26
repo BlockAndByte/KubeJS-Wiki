@@ -16,6 +16,16 @@ Save this in `kubejs/server_scripts/worldjs_select-a-default-world-preset.js`. R
 
 ## Syntax
 
+`event.create(id).addToNormalPresetList().withDimension(id, type, generator, callback).asDefaultPreset()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `create.id` | `'kubejs:flat_hills'` | Registry name for the new entry. |
+| `withDimension.id` | `'minecraft:overworld'` | Identifies the entry. |
+| `type` | `'minecraft:overworld'` | Dimension type that supplies the world’s settings. |
+| `generator` | `'minecraft:flat'` | World generator used for this dimension. |
+| `callback` | `flat => { … }` | Configures the generator for the new dimension. |
+
 `asDefaultPreset()` records the current preset as the WorldJS default.
 
 ## Example

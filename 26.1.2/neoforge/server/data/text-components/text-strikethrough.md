@@ -18,6 +18,19 @@ related:
 
 ## Syntax
 
+`Text.of(value).strikethrough()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'Diamond'` | Content of the new text component. |
+
+`Text.of(value).strikethrough(enabled)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'Diamond'` | Content of the new text component. |
+| `enabled` | `false` | Controls the line through the text. |
+
 Call `.strikethrough()` to enable the style on a text component. Pass `false` to disable it. The example compares `style.strikethrough` on two labels.
 
 ## Example

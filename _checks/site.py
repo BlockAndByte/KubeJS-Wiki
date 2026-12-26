@@ -6,6 +6,8 @@ from difflib import SequenceMatcher
 import html, hashlib, json, re, sys
 import xml.etree.ElementTree as ET
 
+import syntax_format
+syntax_counts={}
 source = Path(__file__).resolve().parents[1]
 site = Path(sys.argv[1] if len(sys.argv)>1 else '_site').resolve()
 origin = 'https://blockandbyte.github.io'
@@ -50,6 +52,10 @@ for env,ids in by_env.items():
         _,key=pages[p]
         record=records[env][key]
         text=read(source/record['source'])
+        try:
+            syntax_counts[p]=syntax_format.audit(text)
+        except AssertionError as error:
+            raise AssertionError(f'{p} — {error}') from error
         need(hashlib.sha256(text.encode()).hexdigest()==record['source_hash'], 'Regenerate metadata for '+p)
         head,body=text.split('\n---\n',1)
         need('topic_id: '+key in head and e['text']==body, 'Stale article or index '+p)
@@ -60,6 +66,7 @@ for env,ids in by_env.items():
     if missing:
         print('Topic gaps',env,len(missing),sorted(missing)[:10])
 
+print(sum(map(len,syntax_counts.values())),'syntax sections,',sum(map(sum,syntax_counts.values())),'argument tables')
 expected={canonical(p) for p in pages}
 check_list('all-pages.txt',read(site/'all-pages.txt').splitlines(),expected)
 check_list('sitemap.xml',[e.text for e in ET.parse(site/'sitemap.xml').iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')],expected)
@@ -73,6 +80,12 @@ anchors={}
 refs=[]
 for p in sorted(actual):
     body=read(site/p)
+    need('related-guides' not in body and 'Related guides' not in body,'Removed guide section on '+p)
+    if syntax_counts.get(p):
+        try:
+            syntax_format.rendered(body,sum(syntax_counts[p]))
+        except AssertionError as error:
+            raise AssertionError(f'{p} — {error}') from error
     dest=local(aliases[p]) if p in aliases else p
     need(dest in pages,'Missing target or redirect chain '+p)
     need(re.findall(r'<link rel="canonical" href="([^"]+)"',body)==[canonical(dest)],'Canonical '+p)

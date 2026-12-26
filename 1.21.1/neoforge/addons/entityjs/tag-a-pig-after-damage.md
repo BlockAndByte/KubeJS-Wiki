@@ -16,6 +16,12 @@ Save this in `kubejs/startup_scripts/entityjs_tag-a-pig-after-damage.js`. Restar
 
 ## Syntax
 
+`builder.onHurt(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `context => { … }` | Handles incoming damage to the entity. |
+
 `onHurt(callback)` passes a context whose `entity` is the affected mob.
 
 ## Example

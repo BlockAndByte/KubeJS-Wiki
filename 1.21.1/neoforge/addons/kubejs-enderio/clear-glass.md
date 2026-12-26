@@ -16,6 +16,16 @@ Save this in `kubejs/server_scripts/kubejs-enderio_clear-glass.js`. Restart Mine
 
 ## Syntax
 
+`event.recipes.enderio.alloy_smelting(output, input).energy(cost).experience(points).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `output` | `'enderio:clear_glass'` | Item or stack produced by the recipe. |
+| `input` | `'#c:glass_blocks/colorless'` | Ingredient to process. |
+| `cost` | `3200` | Energy cost of the operation. |
+| `points` | `0.3` | Experience points awarded. |
+| `id` | `'kubejs:alloy_smelting/clear_glass'` | Recipe ID used to look up or replace this recipe. |
+
 `alloy_smelting(output, input)` accepts a glass tag. Chain `energy(cost)` and `experience(points)` to set the processing cost and reward.
 
 ## Example

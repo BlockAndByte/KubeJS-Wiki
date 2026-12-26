@@ -16,6 +16,12 @@ Check for a normal gateway before creating a pearl stack.
 
 ## Syntax
 
+`Gateway.createPearlItem(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `ids.get(0)` | Identifies the entry. |
+
 `Gateway.createPearlItem(id)` builds a pearl for a registered gateway. Check that `Gateway.normalGatewayIds` contains an ID first.
 
 ## Example

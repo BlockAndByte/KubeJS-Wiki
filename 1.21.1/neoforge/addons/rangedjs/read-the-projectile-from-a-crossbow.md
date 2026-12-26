@@ -16,6 +16,12 @@ Save this in `kubejs/server_scripts/rangedjs_read-the-projectile-from-a-crossbow
 
 ## Syntax
 
+`behavior.shoot(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `context => { … }` | Handles firing the projectile. |
+
 `shoot(callback)` receives the weapon context. `context.arrow` provides the projectile for this shot.
 
 ## Example

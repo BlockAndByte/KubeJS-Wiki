@@ -48,8 +48,6 @@
 
 ### Filter recipes
 
-- [Check whether a recipe produces an item](server/recipes/filter-recipes/guide-matches-result.md)
-- [Check whether a recipe uses an ingredient](server/recipes/filter-recipes/guide-matches-input.md)
 - [Exclude recipes with a filter](server/recipes/filter-recipes/exclude-recipe-matches.md)
 - [Filter a recipe by input and output](server/recipes/filter-recipes/guide-matches-input-sand.md)
 - [Filter recipe IDs by pattern](server/recipes/filter-recipes/filter-recipe-ids-by-pattern.md)
@@ -63,8 +61,6 @@
 - [Check whether a recipe exists](server/recipes/find-recipes-and-helpers/contains-recipe.md)
 - [Count a filtered recipe stream](server/recipes/find-recipes-and-helpers/recipe-stream.md)
 - [Count recipes that match a filter](server/recipes/find-recipes-and-helpers/count-recipes.md)
-- [Find crafting ingredients by tag](server/recipes/find-recipes-and-helpers/find-crafting-input-tag.md)
-- [Find items in a crafting input](server/recipes/find-recipes-and-helpers/search-crafting-input.md)
 - [Find matching recipe IDs](server/recipes/find-recipes-and-helpers/find-recipe-ids.md)
 - [Find matching recipe objects](server/recipes/find-recipes-and-helpers/find-recipes.md)
 - [Look up a recipe helper](server/recipes/find-recipes-and-helpers/look-up-recipe-helper.md)
@@ -86,25 +82,18 @@
 - [Check the ingredient type for oak in the planks tag](server/recipes/ingredients/ingredient-format-intersect-custom.md)
 - [Check the ingredient type for planks except oak](server/recipes/ingredients/ingredient-format-except-custom.md)
 - [Check the ingredient type for the planks tag](server/recipes/ingredients/ingredient-format-tag-custom.md)
-- [Compare component filters](server/recipes/ingredients/ingredient-strict.md)
 - [Exclude an item from a tag](server/recipes/ingredients/ingredient-except.md)
 - [Get an ingredient tag](server/recipes/ingredients/ingredient-instance-tag.md)
 - [Get the first matching stack](server/recipes/ingredients/ingredient-instance-first.md)
 - [Get the tag key of an ingredient](server/recipes/ingredients/ingredient-key.md)
 - [Intersect two ingredients](server/recipes/ingredients/ingredient-and.md)
-- [List matching items from two tool tags](server/recipes/ingredients/combine-tool-tags.md)
 - [Match item components](server/recipes/ingredients/ingredient-data.md)
-- [Parse an ingredient from a reader](server/recipes/ingredients/ingredient-read.md)
 - [Parse an ingredient string](server/recipes/ingredients/ingredient-parse.md)
 - [Read a single ingredient from JSON](server/recipes/ingredients/ingredient-json.md)
 - [Read ingredient display stacks](server/recipes/ingredients/ingredient-stacks.md)
 - [Require planks from a tag](server/recipes/ingredients/ingredient-sized-tag.md)
-- [Serialize an ingredient with NBT operations](server/recipes/ingredients/ingredient-json-string.md)
 - [Test stack sizes](server/recipes/ingredients/ingredient-sugar.md)
-- [Write lava as flat ingredient JSON](server/recipes/ingredients/ingredient-format-lava-flat.md)
-- [Write lava as nested ingredient JSON](server/recipes/ingredients/ingredient-format-lava-nested.md)
-- [Write water as flat ingredient JSON](server/recipes/ingredients/ingredient-format-water-flat.md)
-- [Write water as nested ingredient JSON](server/recipes/ingredients/ingredient-format-water-nested.md)
+- [Specify a sized fluid ingredient](server/recipes/ingredients/ingredient-format-water-flat.md)
 
 ### Modifiers
 
@@ -131,10 +120,6 @@
 - [Choose a recipe component](server/recipes/recipe-components/compare-components.md)
 - [Allow a list or one value](server/recipes/recipe-components/recipe-part-single.md)
 - [Allow conditional lists and single values](server/recipes/recipe-components/recipe-part-either-list.md)
-- [Build a bounded double component](server/recipes/recipe-components/recipe-part-double.md)
-- [Build a bounded float component](server/recipes/recipe-components/recipe-part-float.md)
-- [Build a bounded int component](server/recipes/recipe-components/recipe-part-int.md)
-- [Build a bounded long component](server/recipes/recipe-components/recipe-part-long.md)
 - [Build a conditional list](server/recipes/recipe-components/recipe-part-conditional.md)
 - [Build a list component](server/recipes/recipe-components/recipe-part-list.md)
 - [Build a map component](server/recipes/recipe-components/recipe-part-map.md)
@@ -142,7 +127,6 @@
 - [Check an empty ingredient list](server/recipes/recipe-components/recipe-part-empty.md)
 - [Check the ignored flag](server/recipes/recipe-components/recipe-part-ignored.md)
 - [Combine two component types](server/recipes/recipe-components/recipe-part-union.md)
-- [Compare object component constructors](server/recipes/recipe-components/compare-object-builders.md)
 - [Enable a list condition](server/recipes/recipe-components/recipe-part-conditional-flag.md)
 - [Enable a single value on a list](server/recipes/recipe-components/recipe-part-self.md)
 - [Inspect the empty-list rule](server/recipes/recipe-components/recipe-part-allow-empty.md)
@@ -154,20 +138,17 @@
 
 - [Check a recipe namespace](server/recipes/recipe-helpers/recipe-namespace.md)
 - [Check for an empty recipe group](server/recipes/recipe-helpers/guide-matches-group.md)
-- [Check special recipe flags by serializer](server/recipes/recipe-helpers/inspect-special-flags.md)
 - [Check the original smelting result](server/recipes/recipe-helpers/recipe-original-glass.md)
 - [Check whether a recipe changed](server/recipes/recipe-helpers/recipe-changed.md)
 - [Compare recipe type functions](server/recipes/recipe-helpers/recipe-function.md)
 - [Count recipe input fields](server/recipes/recipe-helpers/guide-matches-inputs.md)
 - [Count recipe output fields](server/recipes/recipe-helpers/guide-matches-outputs.md)
 - [Describe a recipe conversion](server/recipes/recipe-helpers/recipe-summary.md)
-- [Get the recipe from its match context](server/recipes/recipe-helpers/guide-matches-record.md)
 - [Get the recipe path](server/recipes/recipe-helpers/recipe-path.md)
 - [Inspect input component values](server/recipes/recipe-helpers/recipe-inputs.md)
 - [Inspect output component values](server/recipes/recipe-helpers/recipe-outputs.md)
 - [List recipe output fields](server/recipes/recipe-helpers/recipe-output-names.md)
 - [Look up the recipe serializer](server/recipes/recipe-helpers/recipe-serializer.md)
-- [Read a recipe match context’s registry operations](server/recipes/recipe-helpers/guide-matches-ops.md)
 - [Read a recipe value with a schema key](server/recipes/recipe-helpers/guide-matches-key.md)
 - [Read a recipe’s cooking time in ticks](server/recipes/recipe-helpers/guide-matches-time.md)
 - [Read a recipe’s type ID](server/recipes/recipe-helpers/guide-matches-type.md)
@@ -186,9 +167,6 @@
 
 ### Recipe schemas
 
-- [Add a local schema setter](server/recipes/recipe-schemas/recipe-shape-op.md)
-- [Add a recipe constructor](server/recipes/recipe-schemas/recipe-shape-constructor.md)
-- [Build a two-field schema](server/recipes/recipe-schemas/recipe-shape-two.md)
 - [Calculate the schema ID of a recipe](server/recipes/recipe-schemas/recipe-shape-build-id.md)
 - [Check for a missing schema field](server/recipes/recipe-schemas/recipe-schema-optional.md)
 - [Check generated constructors](server/recipes/recipe-schemas/recipe-schema-generated.md)
@@ -198,8 +176,6 @@
 - [Check whether a field is always written](server/recipes/recipe-schemas/recipe-shape-key-write.md)
 - [Check whether a field is excluded](server/recipes/recipe-schemas/recipe-shape-key-excluded.md)
 - [Check which fields are optional](server/recipes/recipe-schemas/recipe-optional-fields.md)
-- [Choose an ID field](server/recipes/recipe-schemas/recipe-shape-unique-id.md)
-- [Choose several ID fields](server/recipes/recipe-schemas/recipe-shape-unique-ids.md)
 - [Count included recipe keys](server/recipes/recipe-schemas/recipe-shape-included.md)
 - [Count input fields](server/recipes/recipe-schemas/recipe-schema-inputs.md)
 - [Count output fields](server/recipes/recipe-schemas/recipe-schema-outputs.md)
@@ -213,8 +189,6 @@
 - [List fields used for unique recipe IDs](server/recipes/recipe-schemas/recipe-shape-unique.md)
 - [List recipe schema fields](server/recipes/recipe-schemas/recipe-keys.md)
 - [List the two-argument constructor fields](server/recipes/recipe-schemas/recipe-constructor-fields.md)
-- [Override a constructor value](server/recipes/recipe-schemas/recipe-shape-override.md)
-- [Override a local schema type](server/recipes/recipe-schemas/recipe-shape-type.md)
 - [Read a recipe key role](server/recipes/recipe-schemas/recipe-shape-key-role.md)
 - [Read field roles](server/recipes/recipe-schemas/recipe-roles.md)
 - [Read input field positions](server/recipes/recipe-schemas/recipe-input-index.md)
@@ -297,16 +271,11 @@
 
 ### Creative tabs
 
-- [Change a creative tab](startup/items/creative-tabs/creative-tab-contents.md)
 - [Find a creative tab](server/items/creative-tabs/util-tab.md)
 
 ### Data components
 
 - [Add fire resistance to a stack](server/items/data-components/guide-parts-resistance.md)
-- [Build a component map](server/items/data-components/data-component-map.md)
-- [Build a component patch](server/items/data-components/data-component-patch.md)
-- [Check component map conversion](server/items/data-components/data-component-check-map.md)
-- [Check component patch conversion](server/items/data-components/data-component-check-patch.md)
 - [Check for a specific modifier](server/items/data-components/guide-parts-modifier.md)
 - [Check for item attribute modifiers](server/items/data-components/guide-parts-attribute.md)
 - [Check the old fire resistance switch](server/items/data-components/guide-parts-fire-before.md)
@@ -314,19 +283,9 @@
 - [Count items inside a bundle](server/items/data-components/guide-parts-bundle.md)
 - [Create a stack with the unbreakable component](server/items/data-components/guide-parts-unbreakable.md)
 - [Create a stack without attribute modifiers](server/items/data-components/guide-parts-modifiers.md)
-- [Inspect a visual component patch](server/items/data-components/data-component-visual.md)
-- [Parse a component ID](server/items/data-components/data-component-read-type.md)
-- [Read a bracketed component map](server/items/data-components/data-component-read-map.md)
-- [Read a bracketed component patch](server/items/data-components/data-component-read-patch.md)
-- [Read a component equality predicate](server/items/data-components/data-component-predicate.md)
-- [Read a custom name component](server/items/data-components/read-item-name-component.md)
 - [Read a modifier by its ID](server/items/data-components/guide-parts-read.md)
 - [Read a tool’s base speed modifier](server/items/data-components/guide-parts-default.md)
-- [Read the component value type](server/items/data-components/data-component-info.md)
 - [Reset the components of an item stack](server/items/data-components/stack-reset-components.md)
-- [Resolve a component type](server/items/data-components/data-component-type.md)
-- [Serialize a component map](server/items/data-components/data-component-map-text.md)
-- [Serialize a component patch](server/items/data-components/data-component-patch-text.md)
 - [Set a component by ID](server/items/data-components/stack-set-component.md)
 - [Set a filled map’s color component](server/items/data-components/guide-parts-map.md)
 - [Set a player head’s note block sound](server/items/data-components/guide-parts-sound.md)
@@ -340,9 +299,6 @@
 - [Store entity data in a bucket](server/items/data-components/guide-parts-bucket.md)
 - [Store float model data](server/items/data-components/stack-model-float.md)
 - [Store string model data](server/items/data-components/stack-model-string.md)
-- [Use an empty component map](server/items/data-components/data-component-empty-map.md)
-- [Use an empty component patch](server/items/data-components/data-component-empty-patch.md)
-- [Wrap a damage component](server/items/data-components/data-component-wrap.md)
 
 ### Food and drink
 
@@ -354,10 +310,7 @@
 - [Dried kelp leaves nothing behind](server/items/food-and-drink/entity-consume-dried-kelp.md)
 - [Golden apple leaves nothing behind](server/items/food-and-drink/entity-consume-golden-apple.md)
 - [Honey bottle leaves a glass bottle](server/items/food-and-drink/entity-consume-honey-bottle.md)
-- [Honey clears an active poison effect](server/items/food-and-drink/entity-consume-sick.md)
-- [Honey leaves an active speed effect](server/items/food-and-drink/entity-consume-keep.md)
 - [Milk bucket leaves an empty bucket](server/items/food-and-drink/entity-consume-milk-bucket.md)
-- [Milk clears an active speed effect](server/items/food-and-drink/entity-consume-clean.md)
 - [Mushroom stew leaves a bowl](server/items/food-and-drink/entity-consume-mushroom-stew.md)
 - [Rabbit stew leaves a bowl](server/items/food-and-drink/entity-consume-rabbit-stew.md)
 - [Read an apple’s nutrition](server/items/food-and-drink/entity-consume-nutrition.md)
@@ -365,7 +318,6 @@
 - [Read the always-edible flag on a golden apple](server/items/food-and-drink/entity-consume-goldfull.md)
 - [Read the always-edible flag on an apple](server/items/food-and-drink/entity-consume-plainfull.md)
 - [Read the apple use animation](server/items/food-and-drink/entity-consume-ordinary.md)
-- [Read the duration of an absent effect](server/items/food-and-drink/entity-consume-empty.md)
 - [Read the honey bottle use animation](server/items/food-and-drink/entity-consume-bottle.md)
 - [Read the use duration of a honey bottle](server/items/food-and-drink/entity-consume-honey.md)
 - [Read the use duration of an apple](server/items/food-and-drink/entity-consume-duration.md)
@@ -378,27 +330,7 @@
 
 - [Add a food effect](startup/items/food-builders/item-effect.md)
 - [Build food properties](startup/items/food-builders/item-meal.md)
-- [Check whether an apple has a container](server/items/food-builders/food-traits-empty.md)
-- [Count chorus fruit status effect groups](server/items/food-builders/food-traits-chorus.md)
-- [Count configured food effect groups](server/items/food-builders/food-traits-speed.md)
-- [Count effects after removing Speed](server/items/food-builders/food-traits-remove.md)
-- [Count effects inside a golden apple group](server/items/food-builders/food-traits-count.md)
-- [Count golden apple effect groups](server/items/food-builders/food-traits-gold.md)
-- [Identify the effect left after removal](server/items/food-builders/food-traits-remaining.md)
 - [Make a fast snack](startup/items/food-builders/item-quick.md)
-- [Override a fast eating time](server/items/food-builders/food-traits-reset.md)
-- [Read a configured eating time](server/items/food-builders/food-read-seconds.md)
-- [Read a food effect’s amplifier](server/items/food-builders/food-traits-amplifier.md)
-- [Read a food effect’s duration](server/items/food-builders/food-traits-duration.md)
-- [Read a food effect’s probability](server/items/food-builders/food-traits-probability.md)
-- [Read an apple’s eating time](server/items/food-builders/food-read-apple.md)
-- [Read the configured food container](server/items/food-builders/food-read-bowl.md)
-- [Read the container for honey](server/items/food-builders/food-traits-honey.md)
-- [Read the container for milk](server/items/food-builders/food-traits-milk.md)
-- [Read the container for mushroom stew](server/items/food-builders/food-traits-stew.md)
-- [Read the eating time for dried kelp](server/items/food-builders/food-traits-kelp.md)
-- [Read the fast eating time](server/items/food-builders/food-read-fast.md)
-- [Read the poisonous potato effect chance](server/items/food-builders/food-traits-potato.md)
 - [Remove a food effect](startup/items/food-builders/item-remove-effect.md)
 - [Require hunger to eat](startup/items/food-builders/item-edible.md)
 - [Set eating time](startup/items/food-builders/item-eat-time.md)
@@ -480,7 +412,6 @@
 - [Add an item tooltip](startup/items/item-registration/item-tooltip.md)
 - [Add cactus damage immunity](startup/items/item-registration/item-immune.md)
 - [Allow walking on powder snow](startup/items/item-registration/item-snow.md)
-- [Calculate dropped item lifespan](startup/items/item-registration/item-dynamic-life.md)
 - [Check an item ability](startup/items/item-registration/item-action.md)
 - [Check gaze protection](startup/items/item-registration/item-gaze-check.md)
 - [Check the stack for piglin neutrality](startup/items/item-registration/item-piglin-check.md)
@@ -517,7 +448,6 @@
 - [Check possible item stack values](server/items/item-stacks/stack-like.md)
 - [Check two lore arrays](server/items/item-stacks/stack-arrays.md)
 - [Check whether an item exists](server/items/item-stacks/stack-exists.md)
-- [Choose the string overload for an item lookup](server/items/item-stacks/stack-find-string.md)
 - [Color a line of lore](server/items/item-stacks/stack-styled-lore.md)
 - [Compare an item stack with an ID or another stack](server/items/item-stacks/stack-compare-values.md)
 - [Convert a stack to an ingredient](server/items/item-stacks/stack-ingredient.md)
@@ -527,7 +457,6 @@
 - [Create a sized ingredient](server/items/item-stacks/stack-sized.md)
 - [Create a stack of two items](server/items/item-stacks/stack-amount.md)
 - [Dye a leather chestplate](server/items/item-stacks/stack-dye.md)
-- [Find the highest populated item tint layer](server/items/item-stacks/inspect-tint-layers.md)
 - [Hide an item tooltip](server/items/item-stacks/stack-hide-tooltip.md)
 - [Hide attribute modifiers in tooltip data](server/items/item-stacks/stack-hide-additional.md)
 - [Hide the dye color in tooltip data](server/items/item-stacks/stack-dye-tooltip.md)
@@ -536,12 +465,8 @@
 - [Look up an item by name](server/items/item-stacks/stack-find.md)
 - [Name an item stack](server/items/item-stacks/stack-name.md)
 - [Override the enchantment glint](server/items/item-stacks/stack-glint.md)
-- [Parse a stack string](server/items/item-stacks/stack-item-parser.md)
-- [Parse an item stack from JSON](server/items/item-stacks/stack-item-json.md)
-- [Read a stack with a string reader](server/items/item-stacks/stack-item-reader.md)
 - [Read an ingredient and tag key](server/items/item-stacks/stack-first.md)
 - [Read an item ID](server/items/item-stacks/stack-identity.md)
-- [Rebuild a diamond hoe with a stack codec](server/items/item-stacks/round-trip-stack-codec.md)
 - [Resolve a NeoForge item ability](server/items/item-stacks/stack-ability.md)
 - [Set a chest loot seed](server/items/item-stacks/stack-loot-seed.md)
 - [Set a chest loot table](server/items/item-stacks/stack-loot-table.md)
@@ -566,31 +491,8 @@
 
 ### Tool materials
 
-- [Compare iron material and tier properties](server/items/tool-materials/compare-tools.md)
-- [Compare tool material damage bonuses](server/items/tool-materials/compare-damage-bonuses.md)
-- [Read durability on an iron material copy (durability)](server/items/tool-materials/util-material-durability.md)
-- [Read durability on an iron tier copy (uses)](server/items/tool-materials/util-tier-durability.md)
-- [Read enchantability on an iron material copy](server/items/tool-materials/util-material-enchantability.md)
-- [Read enchantability on an iron tier copy](server/items/tool-materials/util-tier-enchantability.md)
-- [Read mining speed on an iron material copy](server/items/tool-materials/util-material-speed.md)
-- [Read mining speed on an iron tier copy](server/items/tool-materials/util-tier-speed.md)
-- [Read the incorrect-blocks tag on an iron material copy](server/items/tool-materials/util-material-drops.md)
-- [Read the incorrect-blocks tag on an iron tier copy](server/items/tool-materials/util-tier-drops.md)
-- [Read the repair tag on an iron material copy](server/items/tool-materials/util-material-repair.md)
-- [Read the repair tag on an iron tier copy](server/items/tool-materials/util-tier-repair.md)
-- [Register a tool tier](startup/items/tool-materials/register-a-tool-tier.md)
 - [Set a tool repair tag](startup/items/tool-materials/tool-repair.md)
-- [Set durability on an iron material copy (durability)](server/items/tool-materials/util-material-set-durability.md)
-- [Set durability on an iron tier copy (uses)](server/items/tool-materials/util-tier-set-durability.md)
-- [Set enchantability on an iron material copy](server/items/tool-materials/util-material-set-enchantability.md)
-- [Set enchantability on an iron tier copy](server/items/tool-materials/util-tier-set-enchantability.md)
-- [Set mining speed on an iron material copy](server/items/tool-materials/util-material-set-speed.md)
-- [Set mining speed on an iron tier copy](server/items/tool-materials/util-tier-set-speed.md)
 - [Set the incorrect drops tag](startup/items/tool-materials/tool-drops.md)
-- [Set the incorrect-blocks tag on an iron material copy](server/items/tool-materials/util-material-set-drops.md)
-- [Set the incorrect-blocks tag on an iron tier copy](server/items/tool-materials/util-tier-set-drops.md)
-- [Set the repair tag on an iron material copy](server/items/tool-materials/util-material-set-repair.md)
-- [Set the repair tag on an iron tier copy](server/items/tool-materials/util-tier-set-repair.md)
 - [Set tool enchantability](startup/items/tool-materials/tool-enchantability.md)
 - [Set tool mining speed](startup/items/tool-materials/tool-mining.md)
 - [Set tool tier durability](startup/items/tool-materials/tool-durability.md)
@@ -599,7 +501,6 @@
 
 ### Block entities
 
-- [Find a block by its entity](server/blocks/block-entities/level-barrel.md)
 - [Inspect a barrel block entity](server/blocks/block-entities/world-barrel.md)
 - [Read back barrel data](server/blocks/block-entities/world-entity-data.md)
 - [Register a ticking block entity](startup/blocks/block-entities/register-block-entity.md)
@@ -627,10 +528,6 @@
 - [Check for block entity attachments](startup/blocks/block-entity-storage/block-hook-storage-tx-attached.md)
 - [Check for insufficient energy](startup/blocks/block-entity-storage/block-hook-energy-insufficient.md)
 - [Check whether storage is mutable](startup/blocks/block-entity-storage/block-hook-storage-mutable.md)
-- [Commit a water extraction](startup/blocks/block-entity-storage/block-hook-tank-tx-extract.md)
-- [Commit a water insertion](startup/blocks/block-entity-storage/block-hook-tank-tx-insert.md)
-- [Commit an energy extraction](startup/blocks/block-entity-storage/block-hook-energy-tx-extract.md)
-- [Commit an energy insertion](startup/blocks/block-entity-storage/block-hook-energy-tx-insert.md)
 - [Consume stored energy](startup/blocks/block-entity-storage/block-hook-energy-spend.md)
 - [Count fluid compartments](startup/blocks/block-entity-storage/block-hook-tank-size.md)
 - [Extract from attached storage](startup/blocks/block-entity-storage/block-hook-storage-extract.md)
@@ -649,10 +546,6 @@
 - [Read the inventory stack list](startup/blocks/block-entity-storage/block-hook-storage-tx-stacks.md)
 - [Read the stored fluid resource](startup/blocks/block-entity-storage/block-hook-tank-resource.md)
 - [Remove energy](startup/blocks/block-entity-storage/block-hook-energy-remove.md)
-- [Roll back a water extraction](startup/blocks/block-entity-storage/block-hook-tank-tx-extract-rollback.md)
-- [Roll back a water insertion](startup/blocks/block-entity-storage/block-hook-tank-tx-insert-rollback.md)
-- [Roll back an energy extraction](startup/blocks/block-entity-storage/block-hook-energy-tx-extract-rollback.md)
-- [Roll back an energy insertion](startup/blocks/block-entity-storage/block-hook-energy-tx-insert-rollback.md)
 - [Simulate an attached extraction](startup/blocks/block-entity-storage/block-hook-storage-preview.md)
 - [Simulate an energy deposit](startup/blocks/block-entity-storage/block-hook-energy-simulate.md)
 - [Simulate energy removal](startup/blocks/block-entity-storage/block-hook-energy-preview.md)
@@ -679,24 +572,11 @@
 
 - [Allow replacement from above](startup/blocks/block-interactions/block-hook-replace.md)
 - [Bounce after landing](startup/blocks/block-interactions/block-hook-bounce.md)
-- [Change a property when mirrored](startup/blocks/block-interactions/block-hook-mirror.md)
-- [Check a block property before setting it](startup/blocks/block-interactions/block-hook-property.md)
-- [Check for a placing player](startup/blocks/block-interactions/block-hook-player.md)
-- [Check for water during placement](startup/blocks/block-interactions/block-hook-fluid.md)
-- [Check secondary use during placement](startup/blocks/block-interactions/block-hook-secondary.md)
 - [Check the fall height](startup/blocks/block-interactions/block-hook-fall.md)
-- [Choose a default block state](startup/blocks/block-interactions/block-hook-default.md)
-- [Count block state properties](startup/blocks/block-interactions/block-hook-properties.md)
-- [Cycle a property on rotation](startup/blocks/block-interactions/block-hook-rotate.md)
 - [Detect an entity inside a block](startup/blocks/block-interactions/block-hook-inside.md)
 - [Detect stepping on a block](startup/blocks/block-interactions/block-hook-stepped.md)
 - [Handle a custom block right-click](startup/blocks/block-interactions/block-hook-use.md)
-- [Read the clicked face](startup/blocks/block-interactions/block-hook-face.md)
-- [Read the placement direction](startup/blocks/block-interactions/block-hook-direction.md)
-- [Read the placement hand and item](startup/blocks/block-interactions/block-hook-context.md)
-- [Read the placement position](startup/blocks/block-interactions/block-hook-position.md)
 - [Run a random tick callback](startup/blocks/block-interactions/block-hook-random.md)
-- [Set a property on placement](startup/blocks/block-interactions/block-hook-placement.md)
 - [Set block bounciness](startup/blocks/block-interactions/block-hook-bouncy.md)
 - [Set vertical velocity after landing](startup/blocks/block-interactions/block-hook-velocity.md)
 
@@ -727,14 +607,12 @@
 - [Check occlusion with opaque disabled](startup/blocks/block-registration/block-traits-opaque.md)
 - [Check the wooden door type](startup/blocks/block-registration/block-traits-wood.md)
 - [Check translucent block behavior](startup/blocks/block-registration/block-traits-translucent.md)
-- [Choose a fence gate wood type](startup/blocks/block-registration/block-gate.md)
 - [Choose a map color from block state](startup/blocks/block-registration/block-dynamic-map.md)
 - [Choose a note block instrument](startup/blocks/block-registration/block-instrument.md)
 - [Combine two separate outline boxes](startup/blocks/block-registration/block-traits-join.md)
 - [Configure a block item](startup/blocks/block-registration/block-item.md)
 - [Copy ice friction](startup/blocks/block-registration/block-copy.md)
-- [Define a half-height shape](startup/blocks/block-registration/block-box.md)
-- [Define a normalized shape](startup/blocks/block-registration/block-box-units.md)
+- [Define a block shape](startup/blocks/block-registration/block-box.md)
 - [Disable block drops](startup/blocks/block-registration/block-drop.md)
 - [Disable block occlusion](startup/blocks/block-registration/block-solid.md)
 - [Disable block suffocation](startup/blocks/block-registration/block-suffocation.md)
@@ -778,14 +656,10 @@
 - [Change a block state in memory](server/blocks/block-state-properties/block-state.md)
 - [Check skylight propagation](server/blocks/block-state-properties/guide-light-glass-skylight.md)
 - [Check the solid rendering flag](server/blocks/block-state-properties/guide-light-stone-solid.md)
-- [Combine block matches without counting duplicates](server/blocks/block-state-properties/combine-block-matches.md)
-- [Count distinct blocks across matching states](server/blocks/block-state-properties/count-matching-blocks.md)
-- [List the possible states of an oak log](server/blocks/block-state-properties/list-block-states.md)
 - [Read a block’s light emission](server/blocks/block-state-properties/guide-light-glowstone-emission.md)
 - [Read a log axis](server/blocks/block-state-properties/world-state.md)
 - [Read block directions](server/blocks/block-state-properties/block-facing.md)
 - [Read light dampening](server/blocks/block-state-properties/guide-light-stone-dampening.md)
-- [Rotate and mirror a stair state](server/blocks/block-state-properties/rotate-mirror-stairs.md)
 - [Set the axis of a log](server/blocks/block-state-properties/world-states.md)
 
 ### Block types
@@ -806,8 +680,6 @@
 - [Register stairs](startup/blocks/block-types/block-type-stairs.md)
 - [Set a button press duration](startup/blocks/block-types/block-button-time.md)
 - [Set a pressure plate interval](startup/blocks/block-types/block-plate-time.md)
-- [Use oak behavior for a button](startup/blocks/block-types/block-wood-button.md)
-- [Use oak behavior for a pressure plate](startup/blocks/block-types/block-wood-pressure-plate.md)
 
 ### Crops
 
@@ -863,24 +735,18 @@
 - [Copy a fluid stack](server/fluids/fluid-stacks/fluid-copy.md)
 - [Copy a fluid stack with a different amount](server/fluids/fluid-stacks/fluid-copy-amount.md)
 - [Detect an unknown fluid ID](server/fluids/fluid-stacks/fluid-format-missing.md)
-- [Filter fluids by namespace or name](server/fluids/fluid-stacks/fluid-pattern.md)
 - [Inspect fluid registry keys](server/fluids/fluid-stacks/fluid-registry.md)
 - [Look up a fluid type](server/fluids/fluid-stacks/fluid-types.md)
-- [Match fluid components](server/fluids/fluid-stacks/fluid-filter.md)
-- [Match fluid components exactly](server/fluids/fluid-stacks/fluid-component-match.md)
 - [Measure water and lava stacks](server/fluids/fluid-stacks/fluid-amounts.md)
 - [Name a fluid stack](server/fluids/fluid-stacks/fluid-data.md)
 - [Parse a fluid amount](server/fluids/fluid-stacks/fluid-format-sized.md)
 - [Parse a water ingredient](server/fluids/fluid-stacks/fluid-format-string.md)
 - [Read a fluid amount from text](server/fluids/fluid-stacks/fluid-parse-units.md)
 - [Read a fluid holder](server/fluids/fluid-stacks/fluid-holder.md)
-- [Read a fluid ingredient from a string reader](server/fluids/fluid-stacks/fluid-format-read.md)
 - [Read a parsed fluid amount](server/fluids/fluid-stacks/fluid-format-decode.md)
-- [Read one fluid from a longer string](server/fluids/fluid-stacks/fluid-read-token.md)
 - [Require a minimum amount of water](server/fluids/fluid-stacks/fluid-threshold.md)
-- [Save and restore fluid data with NBT](server/fluids/fluid-stacks/fluid-codec.md)
 - [Set a fluid ingredient amount](server/fluids/fluid-stacks/fluid-sized.md)
-- [Test a fluid ingredient](server/fluids/fluid-stacks/fluid-test.md)
+- [Match a fluid ingredient](server/fluids/fluid-stacks/fluid-test.md)
 - [Test parsed water against lava](server/fluids/fluid-stacks/fluid-format-water-test.md)
 - [Use fractions of a bucket](server/fluids/fluid-stacks/fluid-fractions.md)
 
@@ -898,28 +764,17 @@
 
 ### Advancements
 
-- [Check advancement display data](server/players/advancements/server-advancement-display.md)
 - [Check an advancement](server/players/advancements/player-advancement.md)
-- [Find a child advancement](server/players/advancements/server-advancement-children.md)
-- [Get an advancement icon](server/players/advancements/server-advancement-icon.md)
 - [Grant and revoke an advancement](server/players/advancements/player-advancement-cycle.md)
-- [Read advancement display text](server/players/advancements/server-advancement-text.md)
-- [Read an advancement description](server/players/advancements/server-advancement-description.md)
-- [Read an advancement parent](server/players/advancements/server-advancement-parent.md)
-- [Read an advancement title](server/players/advancements/server-advancement-title.md)
 
 ### Attributes
 
-- [Add to movement speed](server/players/attributes/entity-speed-add.md)
 - [Apply an attribute modifier](server/players/attributes/player-attribute.md)
 - [Attach an attribute by category](startup/players/attributes/attribute-category.md)
 - [Attach an attribute to monsters](startup/players/attributes/attribute-monster.md)
 - [Create a boolean attribute](startup/players/attributes/attribute-boolean.md)
 - [Enable attribute synchronization](startup/players/attributes/attribute-sync.md)
 - [Register a player attribute](startup/players/attributes/register-a-player-attribute.md)
-- [Scale base movement speed](server/players/attributes/entity-speed-scale.md)
-- [Scale total movement speed](server/players/attributes/entity-speed-total.md)
-- [Select entity types for an attribute](startup/players/attributes/attribute-filter.md)
 - [Set an attribute range](startup/players/attributes/attribute-range.md)
 - [Set base movement speed](server/players/attributes/entity-speed-base.md)
 - [Set negative attribute sentiment](startup/players/attributes/attribute-negative.md)
@@ -930,8 +785,7 @@
 ### Effects and potions
 
 - [Add an effect attribute modifier](startup/players/effects-and-potions/mob-effect-modifier.md)
-- [Add an explicit effect instance](startup/players/effects-and-potions/potion-explicit.md)
-- [Add Speed to a potion](startup/players/effects-and-potions/potion-basic.md)
+- [Set potion effects](startup/players/effects-and-potions/potion-basic.md)
 - [Choose a neutral effect category](startup/players/effects-and-potions/mob-effect-category.md)
 - [Combine two potion effects](startup/players/effects-and-potions/potion-multiple.md)
 - [Register a beneficial effect](startup/players/effects-and-potions/mob-effect-beneficial.md)
@@ -940,12 +794,7 @@
 - [Register a potion](startup/players/effects-and-potions/register-a-potion.md)
 - [Register an instant effect](startup/players/effects-and-potions/mob-effect-instant.md)
 - [Run an effect tick callback](startup/players/effects-and-potions/mob-effect-tick.md)
-- [Set a potion amplifier](startup/players/effects-and-potions/potion-level.md)
-- [Set a potion duration](startup/players/effects-and-potions/potion-time.md)
 - [Set an effect color](startup/players/effects-and-potions/mob-effect-color.md)
-- [Set potion visibility](startup/players/effects-and-potions/potion-particles.md)
-- [Set the potion icon flag](startup/players/effects-and-potions/potion-icon.md)
-- [Supply a hidden potion effect](startup/players/effects-and-potions/potion-hidden.md)
 - [Turn off instant application](startup/players/effects-and-potions/mob-effect-toggle.md)
 
 ### Experience
@@ -968,36 +817,18 @@
 
 - [Capture and restore inventory contents](server/players/inventories/player-snapshot.md)
 - [Check both hands for an item](server/players/inventories/player-held.md)
-- [Check for a missing item](server/players/inventories/inventory-local-find-missing.md)
-- [Check if an inventory is mutable](server/players/inventories/inventory-local-mutable.md)
 - [Check stored inventory snapshots](server/players/inventories/server-snapshots.md)
-- [Check whether a slot accepts a stack](server/players/inventories/inventory-local-validate.md)
-- [Check whether a slot accepts or releases items](server/players/inventories/check-slot-permissions.md)
-- [Clear all slots](server/players/inventories/inventory-local-clear-all.md)
-- [Clear matching stacks](server/players/inventories/inventory-local-clear-match.md)
-- [Count a single item type](server/players/inventories/inventory-local-count-items.md)
-- [Count all items in a container](server/players/inventories/inventory-local-count-all.md)
 - [Count items and occupied slots](server/players/inventories/inventory-count.md)
-- [Count occupied slots](server/players/inventories/inventory-local-occupied.md)
-- [Count slots containing an item](server/players/inventories/inventory-local-occupied-match.md)
 - [Equip an item in each hand](server/players/inventories/player-hands.md)
-- [Find a matching item slot](server/players/inventories/inventory-local-find-match.md)
 - [Find the container behind a barrel](server/players/inventories/inventory-container.md)
-- [Find the first occupied slot](server/players/inventories/inventory-local-find-first.md)
 - [Give a diamond hoe](server/players/inventories/player-give.md)
 - [Give an item in hand](server/players/inventories/player-give-hand.md)
-- [Insert without choosing a slot](server/players/inventories/inventory-local-insert-any.md)
 - [Inspect barrel slots](server/players/inventories/inventory-check.md)
 - [Inspect the inventory change listener](server/players/inventories/player-listener.md)
 - [Mark the inventory changed](server/players/inventories/player-update.md)
-- [Preview a slot insertion](server/players/inventories/inventory-local-simulate-insert.md)
-- [Preview an extraction](server/players/inventories/inventory-local-simulate-extract.md)
 - [Read and restore the cursor stack](server/players/inventories/player-cursor.md)
 - [Read player inventory sizes](server/players/inventories/player-inventory.md)
-- [Read the container contents](server/players/inventories/inventory-local-contents.md)
-- [Read the inventory dimensions](server/players/inventories/inventory-local-dimensions.md)
 - [Read the open inventory](server/players/inventories/player-grid.md)
-- [Read the slot limit](server/players/inventories/inventory-local-limit.md)
 - [Select a hotbar slot](server/players/inventories/player-slot.md)
 - [Set entity equipment](server/players/inventories/player-equipment.md)
 - [Simulate inserting a stack](server/players/inventories/inventory-insert.md)
@@ -1012,7 +843,6 @@
 - [Read optional notification colors](server/players/notifications/text-notice-colors.md)
 - [Read the default notification duration](server/players/notifications/text-notice-duration.md)
 - [Send a chat message](server/players/notifications/player-tell.md)
-- [Send a notification object](server/players/notifications/player-toast-data.md)
 - [Send a player notification](server/players/notifications/player-toast.md)
 - [Send a status message](server/players/notifications/player-message.md)
 
@@ -1061,9 +891,8 @@
 - [Change the row count of a chest menu](server/players/player-menus/player-menu-change-rows.md)
 - [Choose a chest menu slot by position](server/players/player-menus/player-menu-lookup.md)
 - [Close a server menu](server/players/player-menus/player-menu-dismiss.md)
-- [Configure a chest menu slot](server/players/player-menus/player-menu-slot.md)
+- [Configure chest menu slots](server/players/player-menus/player-menu-slot.md)
 - [Count inventory clicks in a chest menu](server/players/player-menus/player-menu-inventory-clicks.md)
-- [Fill three adjacent chest menu slots](server/players/player-menus/player-menu-slots.md)
 - [Handle a double click in a chest menu](server/players/player-menus/player-menu-double-clicked.md)
 - [Handle a hotbar swap in a chest menu](server/players/player-menus/player-menu-swapped.md)
 - [Handle a left click in a chest menu](server/players/player-menus/player-menu-left-clicked.md)
@@ -1073,13 +902,9 @@
 - [Handle a shift-right click in a chest menu](server/players/player-menus/player-menu-shift-right-clicked.md)
 - [Handle the drop key in a chest menu](server/players/player-menus/player-menu-thrown.md)
 - [Open a chest menu by right-clicking a block](server/players/player-menus/player-chest.md)
-- [Open a nine-slot chest menu on login](server/players/player-menus/chest-screen-delivery.md)
-- [Open a two-row inventory](server/players/player-menus/player-menu-rows.md)
-- [Open an inventory menu](server/players/player-menus/player-menu-inventory.md)
 - [Read the current menu](server/players/player-menus/player-menu.md)
 - [Read the position of a clicked menu slot](server/players/player-menus/player-menu-click-position.md)
 - [Refresh a chest menu or open a new page](server/players/player-menus/player-menu-refresh.md)
-- [Set inventory menu dimensions](server/players/player-menus/player-menu-size.md)
 
 ### Player permissions
 
@@ -1089,15 +914,12 @@
 
 ### Player statistics
 
-- [Add to a player statistic](server/players/player-statistics/player-stat-add.md)
-- [Check the jump statistic](server/players/player-statistics/stat-jump.md)
 - [Read block and entity statistics](server/players/player-statistics/stat-blocks.md)
 - [Read item use statistics](server/players/player-statistics/stat-items.md)
 - [Read player activity totals](server/players/player-statistics/stat-mobs.md)
 - [Read player damage statistics](server/players/player-statistics/stat-damage.md)
 - [Read player movement statistics](server/players/player-statistics/player-stats.md)
 - [Read player time counters](server/players/player-statistics/stat-timers.md)
-- [Read the jump statistic](server/players/player-statistics/util-stat.md)
 - [Read the server statistics counter](server/players/player-statistics/player-counter-read.md)
 
 ## Work with entities and worlds
@@ -1106,24 +928,11 @@
 
 - [Clear the pickup delay](server/entities/dropped-items/entity-drop-instant.md)
 - [Disable item pickup](server/entities/dropped-items/entity-drop-never.md)
-- [Drop a diamond hoe relative to a player](server/entities/dropped-items/level-drop-at.md)
 - [Prevent item despawning](server/entities/dropped-items/entity-drop-keep.md)
 - [Read the time until despawn](server/entities/dropped-items/entity-drop-countdown.md)
 - [Set an item entity lifespan](server/entities/dropped-items/entity-drop-life.md)
 - [Set the default pickup delay](server/entities/dropped-items/entity-drop-delay.md)
 - [Set the time until despawn](server/entities/dropped-items/entity-drop-remaining.md)
-
-### Entity effects
-
-- [Add a default effect](server/entities/entity-effects/entity-effect-simple.md)
-- [Check for an active effect](server/entities/entity-effects/entity-effect-active.md)
-- [Check if an effect can apply](server/entities/entity-effects/entity-effect-applicable.md)
-- [Clear active effects](server/entities/entity-effects/entity-effect-clear.md)
-- [Control ambient effects and particles](server/entities/entity-effects/entity-effect-visible.md)
-- [Count active effects](server/entities/entity-effects/entity-effect-list.md)
-- [Read the effect map](server/entities/entity-effects/entity-effect-map.md)
-- [Set an active effect amplifier](server/entities/entity-effects/entity-effect-amplifier.md)
-- [Set an active effect duration](server/entities/entity-effects/entity-effect-timed.md)
 
 ### Entity events
 
@@ -1195,21 +1004,6 @@
 - [Swing the off hand](server/entities/entity-helpers/entity-offhand-swing.md)
 - [Toggle entity glow](server/entities/entity-helpers/entity-alias-glow.md)
 
-### Entity lists
-
-- [Append entities from another list](server/entities/entity-lists/guide-collections-group-append.md)
-- [Check an empty entity list](server/entities/entity-lists/check-empty-entity-list.md)
-- [Combine entity list predicates](server/entities/entity-lists/guide-collections-group-overlap.md)
-- [Copy an entity list](server/entities/entity-lists/guide-collections-group-copy.md)
-- [Filter a list by entity type](server/entities/entity-lists/guide-collections-group-type.md)
-- [Filter entities by distance](server/entities/entity-lists/guide-collections-group-distant.md)
-- [Filter entities with a predicate](server/entities/entity-lists/guide-collections-group-include.md)
-- [Find entities inside a box](server/entities/entity-lists/level-nearby.md)
-- [Read the first entity in a list](server/entities/entity-lists/guide-collections-group-first.md)
-- [Refresh an entity search after removal](server/entities/entity-lists/entity-search-refresh.md)
-- [Select item entities from a list](server/entities/entity-lists/guide-collections-group-drop.md)
-- [Select players from an entity list](server/entities/entity-lists/guide-collections-group-players.md)
-
 ### Entity spawning
 
 - [Create a chicken at a block](server/entities/entity-spawning/world-create.md)
@@ -1252,10 +1046,6 @@
 - [Limit and round numbers](server/entities/math-and-positions/math-limit.md)
 - [Locate the center of a block](server/entities/math-and-positions/world-center.md)
 - [Offset a block position](server/entities/math-and-positions/world-offset.md)
-- [Read direction yaw](server/entities/math-and-positions/math-direction-yaw.md)
-- [Read the pitch of a direction](server/entities/math-and-positions/math-direction-pitch.md)
-- [Read the step vector of a direction](server/entities/math-and-positions/math-direction-steps.md)
-- [Read two direction indices](server/entities/math-and-positions/math-direction-index.md)
 - [Round a position to a block](server/entities/math-and-positions/math-block.md)
 
 ### Villagers and job sites
@@ -1270,12 +1060,8 @@
 
 ### World effects
 
-- [Choose an explosion particle and sound](server/world/world-effects/explosion-particles.md)
 - [Create a visual lightning bolt](server/world/world-effects/level-flash.md)
 - [Launch a firework above a block](server/world/world-effects/level-rocket.md)
-- [Send happy villager particles](server/world/world-effects/level-particles.md)
-- [Send particles with the limiter override](server/world/world-effects/level-force-particles.md)
-- [Set the player associated with a visual bolt](server/world/world-effects/level-flash-player.md)
 
 ## Organize data and tags
 
@@ -1301,14 +1087,12 @@
 
 - [Build a list and a map](server/data/data-helpers/util-list.md)
 - [Clear a counting map](server/data/data-helpers/util-reset.md)
-- [Convert JSON through Java objects and NBT](server/data/data-helpers/convert-json-java-nbt.md)
 - [Count items by name](server/data/data-helpers/util-count.md)
 
 ### Data maps
 
 - [Inspect a data map value](server/data/data-maps/data-item.md)
 - [Inspect data map entries](server/data/data-maps/data-map.md)
-- [Look up a data map by ID](server/data/data-maps/data-types.md)
 - [Read a composting chance](server/data/data-maps/data-compost.md)
 - [Set a biome villager type](server/data/data-maps/set-a-biome-villager-type.md)
 - [Set a copper oxidation target](server/data/data-maps/set-a-copper-oxidation-target.md)
@@ -1338,7 +1122,6 @@
 - [Create a Minecraft identifier](server/data/identifiers/util-id-mc.md)
 - [Encode an identifier for a URL](server/data/identifiers/util-id-url.md)
 - [Expand an unqualified identifier](server/data/identifiers/util-id-default.md)
-- [Read an identifier from a string reader](server/data/identifiers/util-id-reader.md)
 - [Read an identifier namespace](server/data/identifiers/util-id-namespace.md)
 - [Read an identifier path](server/data/identifiers/util-id-path.md)
 - [Read and format a UUID](server/data/identifiers/util-uuid.md)
@@ -1353,11 +1136,9 @@
 - [Copy a JSON object](server/data/json-helpers/json-copy.md)
 - [Read a JSON number](server/data/json-helpers/json-number.md)
 - [Read JSON text](server/data/json-helpers/json-parse.md)
-- [Write and read a temporary JSON file](server/data/json-helpers/temporary-json-file.md)
 
 ### Jukebox songs
 
-- [Check jukebox duration and comparator limits](server/data/jukebox-songs/validate-song-data.md)
 - [Choose a jukebox sound](server/data/jukebox-songs/reg-song-sound.md)
 - [Set a jukebox comparator signal](server/data/jukebox-songs/reg-song-signal.md)
 - [Set a jukebox song description](server/data/jukebox-songs/reg-song-description.md)
@@ -1370,11 +1151,9 @@
 - [Convert a tag to a value](server/data/nbt/nbt-convert.md)
 - [Create decimal tags](server/data/nbt/nbt-decimals.md)
 - [Create integer tags](server/data/nbt/nbt-integers.md)
-- [Quote strings for text NBT](server/data/nbt/guide-quotes-id.md)
 
 ### Painting variants
 
-- [Check painting size limits](server/data/painting-variants/validate-painting-size.md)
 - [Reuse a vanilla painting asset](server/data/painting-variants/reg-painting-asset.md)
 - [Set a painting author](server/data/painting-variants/reg-painting-author.md)
 - [Set a painting title](server/data/painting-variants/reg-painting-title.md)
@@ -1387,43 +1166,26 @@
 
 ### Registries
 
-- [Access the registry condition context](server/data/registries/guide-access-context.md)
 - [Check if a registry map is a copy](server/data/registries/inspect-registry-copy.md)
 - [Check membership in an item tag](server/data/registries/reg-tag.md)
-- [Check whether the block registry has entries](server/data/registries/guide-access-blocks.md)
-- [Check whether the item registry has entries](server/data/registries/guide-access-items.md)
-- [Compare tag loading with tag membership](server/data/registries/guide-access-planks.md)
-- [Compare two ways to find the block registry](server/data/registries/guide-access-registry.md)
-- [Count available registries](server/data/registries/guide-access-list.md)
 - [Count registered items](server/data/registries/reg-size.md)
 - [Find a sound by ID](server/data/registries/util-registry.md)
-- [Get the underlying registry access](server/data/registries/guide-access-access.md)
 - [Inspect the fallback registry key](server/data/registries/reg-key.md)
-- [Locate the item stack parsing cache](server/data/registries/guide-access-cache.md)
 - [Look up a registered block](server/data/registries/block-lookup.md)
-- [Look up the item registry by key](server/data/registries/guide-access-lookup.md)
 - [Read a tag’s values and keys](server/data/registries/reg-values.md)
 - [Read registry access](server/data/registries/reg-access.md)
-- [Read the generic damage source ID](server/data/registries/guide-access-damage.md)
 - [Read the registry behind a tag](server/data/registries/reg-holders.md)
 - [Resolve an item registry entry](server/data/registries/reg-entry.md)
 - [Sample entries from a tag](server/data/registries/reg-sample.md)
 - [Select an item with a seed](server/data/registries/reg-random.md)
-- [Wrap the item registry by ID](server/data/registries/guide-access-wrapper.md)
 
 ### Strings
 
 - [Check numeric parsing](server/data/strings/string-check.md)
-- [Check regular expression flags](server/data/strings/guide-patterns-flag-i.md)
-- [Convert a pattern back to a string](server/data/strings/guide-patterns-roundtrip.md)
 - [Format an item name](server/data/strings/string-case.md)
 - [Match a string pattern](server/data/strings/util-regex.md)
-- [Match a string without regard to case](server/data/strings/guide-patterns-match.md)
 - [Normalize event names](server/data/strings/string-event.md)
-- [Parse a regular expression](server/data/strings/guide-patterns-parse-simple.md)
 - [Parse numbers with a fallback](server/data/strings/string-number.md)
-- [Read a pattern with a missing delimiter](server/data/strings/guide-patterns-unfinished-pattern.md)
-- [Read regular expression flag masks](server/data/strings/guide-patterns-mask-im.md)
 
 ### Tag helpers
 
@@ -1431,24 +1193,11 @@
 - [Check tag membership for an oak log](server/data/tag-helpers/guide-collections-holder-block-positive.md)
 - [Check tag membership for oak planks](server/data/tag-helpers/guide-collections-holder-item-positive.md)
 - [Check tag membership for water](server/data/tag-helpers/guide-collections-holder-fluid-positive.md)
-- [Create a biome tag key](server/data/tag-helpers/tag-key-biome.md)
-- [Create a block tag key](server/data/tag-helpers/tag-key-block.md)
-- [Create a fluid tag key](server/data/tag-helpers/tag-key-fluid.md)
-- [Create a mob type tag key](server/data/tag-helpers/tag-key-entitytype.md)
-- [Create an item tag key](server/data/tag-helpers/tag-key-item.md)
 - [Get the event that owns a tag wrapper](server/data/tag-helpers/guide-collections-tag-event.md)
-- [Look up an element ID during tag loading](server/data/tag-helpers/guide-collections-tag-stick.md)
 - [Read a tag wrapper’s identifier](server/data/tag-helpers/guide-collections-tag-id.md)
 - [Read tag keys for an oak log](server/data/tag-helpers/guide-collections-holder-block-keys.md)
 - [Read tag keys for oak planks](server/data/tag-helpers/guide-collections-holder-item-keys.md)
 - [Read tag keys for water](server/data/tag-helpers/guide-collections-holder-fluid-keys.md)
-- [Read tags by block](server/data/tag-helpers/tag-stream-byblock.md)
-- [Read tags by block state](server/data/tag-helpers/tag-stream-byblockstate.md)
-- [Read tags by entity](server/data/tag-helpers/tag-stream-byentity.md)
-- [Read tags by entity type](server/data/tag-helpers/tag-stream-byentitytype.md)
-- [Read tags by fluid](server/data/tag-helpers/tag-stream-byfluid.md)
-- [Read tags by item](server/data/tag-helpers/tag-stream-byitem.md)
-- [Read tags by item stack](server/data/tag-helpers/tag-stream-byitemstack.md)
 
 ### Text components
 
@@ -1502,7 +1251,6 @@
 - [Create a command reply on demand](server/utilities/commands/guide-commands-lazy.md)
 - [Get the argument type helpers](server/utilities/commands/guide-collections-command-arguments.md)
 - [Get the built-in suggestion helpers](server/utilities/commands/guide-collections-command-suggest.md)
-- [Get the command builder class](server/utilities/commands/guide-collections-command-commands.md)
 - [Get the command’s level](server/utilities/commands/guide-commands-level.md)
 - [Get the player running a public command](server/utilities/commands/guide-commands-player.md)
 - [Observe a server command](server/utilities/commands/observe-a-server-command.md)
@@ -1512,16 +1260,11 @@
 - [Read the command parser’s input](server/utilities/commands/guide-commands-parse.md)
 - [Read the command parser’s position](server/utilities/commands/guide-commands-remaining.md)
 - [Read the command source’s player name](server/utilities/commands/guide-commands-source.md)
-- [Register a command with an argument](server/utilities/commands/register-a-command-with-an-argument.md)
 - [Register a public command with basicPublicCommand](server/utilities/commands/add-a-public-command.md)
 - [Register a restricted player command with basicCommand](server/utilities/commands/add-a-player-command.md)
 - [Restore a command’s parse results](server/utilities/commands/guide-commands-reset.md)
 - [Run a player command](server/utilities/commands/player-cmd.md)
 - [Run a player command silently](server/utilities/commands/player-cmd-silent.md)
-
-### NeoForge events
-
-- [Listen to a NeoForge event](server/utilities/neoforge-events/listen-to-a-neoforge-event.md)
 
 ### Network messages
 
@@ -1542,16 +1285,11 @@
 - [Cancel a pending server task by ID](server/utilities/scheduling/scheduler-cancel-id.md)
 - [Cancel a pending task](server/utilities/scheduling/server-task-cancel.md)
 - [Cancel a scheduled task by ID](server/utilities/scheduling/server-task-cancel-id.md)
-- [Cancel a task during the same tick](server/utilities/scheduling/scheduler-order.md)
 - [Read a background calculation](server/utilities/scheduling/util-async.md)
 - [Repeat a task every two ticks](server/utilities/scheduling/server-task-repeat-ticks.md)
-- [Repeat a task on a timer](server/utilities/scheduling/server-task-repeat-time.md)
 - [Reschedule a task](server/utilities/scheduling/server-task-again.md)
-- [Reschedule with a new delay](server/utilities/scheduling/server-task-delay.md)
-- [Reset a private task queue](server/utilities/scheduling/scheduler-reset.md)
 - [Run a background task](server/utilities/scheduling/util-finish.md)
 - [Run code on a tick interval](server/utilities/scheduling/run-code-on-a-tick-interval.md)
-- [Schedule a callback after a duration](server/utilities/scheduling/server-task-time.md)
 - [Schedule a callback in ticks](server/utilities/scheduling/server-task-ticks.md)
 - [Schedule a repeating server callback](server/utilities/scheduling/schedule-a-repeating-server-callback.md)
 - [Schedule a server callback](server/utilities/scheduling/schedule-a-server-callback.md)
@@ -1571,27 +1309,11 @@
 ### Time and durations
 
 - [Choose a time conversion](server/utilities/time-and-durations/compare-durations.md)
-- [Add a whole TickDuration to an instant](server/utilities/time-and-durations/guide-clock-add.md)
-- [Add an explicit tick count with TemporalUnit](server/utilities/time-and-durations/guide-clock-add-unit.md)
-- [Check duration strings with readDuration()](server/utilities/time-and-durations/guide-clock-parse-1m-5s.md)
-- [Check whether a tick unit measures time or dates](server/utilities/time-and-durations/guide-clock-precision.md)
-- [Convert one tick to milliseconds](server/utilities/time-and-durations/guide-clock-millis.md)
-- [Convert text to a temporal amount with wrapTemporalAmount()](server/utilities/time-and-durations/guide-clock-temporal.md)
-- [Convert text to milliseconds with wrapDuration()](server/utilities/time-and-durations/guide-clock-wrap.md)
-- [Count ticks between two instants with between](server/utilities/time-and-durations/guide-clock-between.md)
-- [Format a tick count with toString()](server/utilities/time-and-durations/guide-clock-single.md)
-- [Format milliseconds with msToString()](server/utilities/time-and-durations/guide-clock-format-short.md)
-- [Read a duration using its own tick unit](server/utilities/time-and-durations/guide-clock-units.md)
-- [Read an integer tick count with intTicks()](server/utilities/time-and-durations/guide-clock-integer.md)
 - [Read the system clock](server/utilities/time-and-durations/util-time.md)
-- [Read the tick count with ticks()](server/utilities/time-and-durations/guide-clock-count.md)
-- [Subtract a whole TickDuration from an instant](server/utilities/time-and-durations/guide-clock-subtract.md)
-- [Use a zero-length duration](server/utilities/time-and-durations/guide-clock-zero.md)
 
 ### Utilities
 
 - [Cache a calculated value](server/utilities/utilities/util-lazy.md)
-- [Read a time-limited value](server/utilities/utilities/util-expire.md)
 - [Repeat a random sequence](server/utilities/utilities/util-random.md)
 
 ## Customize the client
@@ -1615,7 +1337,6 @@
 - [Generate blockstates](client/interface/models-and-textures/blockstates.md)
 - [Generate item textures](client/interface/models-and-textures/item-textures.md)
 - [Register conditional model properties](startup/interface/models-and-textures/model-properties.md)
-- [Supply an item tint array](client/interface/models-and-textures/model-tints.md)
 - [Tint an item texture](startup/interface/models-and-textures/tint-an-item-texture.md)
 
 ### Screens and tooltips
@@ -1644,7 +1365,6 @@
 
 - [Check whether debug lines will print](server/diagnostics/console/util-console-debug-output.md)
 - [Check whether the console is muted](server/diagnostics/console/util-console-muted.md)
-- [Filter diagnostic lines before logging](server/diagnostics/console/filter-diagnostic-lines.md)
 - [Log a client message](client/diagnostics/console/log-message.md)
 - [Read the current script line](server/diagnostics/console/util-console-line.md)
 - [Read the debug flag](server/diagnostics/console/util-console-debug.md)

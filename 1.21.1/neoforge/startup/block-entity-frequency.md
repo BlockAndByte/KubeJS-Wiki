@@ -14,6 +14,16 @@ Save this in `kubejs/startup_scripts/block-entity-frequency.js`. Restart Minecra
 
 `entity.tickFrequency(interval)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `interval` | `5` | Time between calls. |
+
+`entity.tickOffset(tickOffset)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `tickOffset` | `2` | Initial offset within the block entity update interval. |
+
 `interval` is the number of ticks between callbacks. `tickOffset(2)` sets the first callback at tick two.
 
 ## Example

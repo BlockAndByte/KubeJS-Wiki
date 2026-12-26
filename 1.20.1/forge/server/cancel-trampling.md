@@ -16,7 +16,9 @@ Load this server script before opening the test world.
 
 `BlockEvents.farmlandTrampled(callback)`
 
-Runs when `BlockEvents.farmlandTrampled` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `e => { … }` | Runs when `BlockEvents.farmlandTrampled` fires. |
 
 `e.cancel()`
 

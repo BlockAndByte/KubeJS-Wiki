@@ -20,9 +20,7 @@ Restart the server, join as a player and run `/garden_status`. Check the server 
 
 ## Syntax
 
-The example registers a public command. Read the command details inside the separate `ServerEvents.command` listener.
-
-`event.parseResults.context.nodes.size()` counts the nodes matched by the parser.
+`event.parseResults.context.nodes.size()`
 
 `ServerEvents.basicPublicCommand(command, callback)`
 
@@ -31,7 +29,9 @@ The example registers a public command. Read the command details inside the sepa
 | `command` | `'garden_status'` | The command name without a leading slash. |
 | `callback` | `event => { … }` | Handles an invocation of the public command. |
 
-`event.parseResults.context.nodes.size()`
+The example registers a public command. Read the command details inside the separate `ServerEvents.command` listener.
+
+`event.parseResults.context.nodes.size()` counts the nodes matched by the parser.
 
 ## Example
 

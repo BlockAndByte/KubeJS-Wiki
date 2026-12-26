@@ -12,7 +12,13 @@ Save this in `kubejs/server_scripts/ingredient-or.js`. Restart Minecraft and ope
 
 ## Syntax
 
-`ingredient.or(other)`
+`Ingredient.of(value).or(other).test(input)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'#minecraft:planks'` | Item, tag or list of alternatives accepted by the ingredient. |
+| `other` | `'minecraft:oak_planks'` | Alternative ingredient to accept. |
+| `input` | `Item.of('minecraft:birch_planks')` | Candidate value to check against the predicate. |
 
 The item can satisfy either ingredient. The first ingredient here is the planks tag. The second matches only oak planks.
 

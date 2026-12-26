@@ -18,6 +18,12 @@ related:
 
 ## Syntax
 
+`water.copy(amount)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `amount` | `500` | Quantity to apply. |
+
 `stack.copy(amount)` returns a new stack with the requested amount in millibuckets.
 
 ## Example

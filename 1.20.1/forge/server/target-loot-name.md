@@ -14,6 +14,13 @@ Load this server script before opening the test world.
 
 ## Syntax
 
+`event.addChest(id, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:fruit_box'` | Chest loot table to define. |
+| `callback` | `table => { … }` | Configures the contents of the chest loot table. |
+
 `event.addChest(id, callback)` defines the chest table. Supply the `#kubejs:fruit` item tag for the tag pools and roll with a named entity to check the two naming functions.
 
 ## Example

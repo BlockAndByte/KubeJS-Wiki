@@ -16,6 +16,37 @@ Load this server script before opening the test world.
 
 ## Syntax
 
+`effects.add(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:speed'` | Effect to apply. |
+
+`effects.add(id, ticks)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:jump_boost'` | Effect to apply. |
+| `ticks` | `120` | Optional duration in ticks. |
+
+`effects.add(id, ticks, amplifier)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:strength'` | Effect to apply. |
+| `ticks` | `80` | Optional duration in ticks. |
+| `amplifier` | `2` | Effect strength, starting at zero for level I. |
+
+`effects.add(id, ticks, amplifier, ambient, visible)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:haste'` | Effect to apply. |
+| `ticks` | `60` | Optional duration in ticks. |
+| `amplifier` | `3` | Effect strength, starting at zero for level I. |
+| `ambient` | `true` | Controls the ambient effect flag. |
+| `visible` | `false` | Controls particle visibility in the five-argument form. |
+
 `effects.add(id, ticks, amplifier, ambient, visible)` applies an effect. The shorter calls omit trailing settings.
 
 ## Example

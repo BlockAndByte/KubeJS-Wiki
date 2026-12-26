@@ -16,6 +16,21 @@ Save this in `kubejs/startup_scripts/entityjs_register-an-arrow-without-an-item.
 
 ## Syntax
 
+`event.create(id, type).item(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:marker_arrow'` | Registry name for the new entry. |
+| `type` | `'entityjs:arrow'` | Selects the builder type. |
+| `callback` | `item => { … }` | Configures the item form of the registered block. |
+
+`event.create(id, type).noItem()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:flight_only'` | Registry name for the new entry. |
+| `type` | `'entityjs:arrow'` | Selects the builder type. |
+
 `item(callback)` configures the matching item. `noItem()` skips item registration.
 
 ## Example

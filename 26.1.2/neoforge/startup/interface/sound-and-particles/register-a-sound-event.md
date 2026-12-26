@@ -18,7 +18,9 @@ related:
 
 `event.create(id)`
 
-`id` — The registry name for the new entry.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:audit_sound'` | Registry name for the new entry. |
 
 ## Example
 

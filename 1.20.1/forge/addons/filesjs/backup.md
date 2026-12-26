@@ -16,6 +16,13 @@ Requires [FilesJS 1.3](https://modrinth.com/mod/filesjs/version/E3cCzPpn).
 
 ## Syntax
 
+`FilesJS.scheduleBackup(path, delay)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `path` | `path` | Location of the resource or file. |
+| `delay` | `0` | Time to wait before running the callback. |
+
 `FilesJS.scheduleBackup(path, delay)` takes the source file and a delay. Use `0` for an immediate backup. The example skips a source file that already exists.
 
 ## Example

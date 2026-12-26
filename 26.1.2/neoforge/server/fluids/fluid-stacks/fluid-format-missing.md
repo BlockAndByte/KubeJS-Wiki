@@ -10,7 +10,6 @@ section: Server scripts
 related:
   - core.server.fluid-copy
   - core.server.fluid-copy-amount
-  - core.server.fluid-pattern
   - core.server.fluid-registry
 ---
 
@@ -19,6 +18,16 @@ related:
 ## Syntax
 
 `ServerEvents.loaded(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
+
+`Fluid.ingredientOfString(ingredientOfString)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `ingredientOfString` | `'minecraft:missing_fluid'` | Ingredient expression to parse. |
 
 Runs when the server finishes loading.
 

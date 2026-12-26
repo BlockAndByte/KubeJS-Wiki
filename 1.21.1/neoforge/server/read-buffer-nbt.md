@@ -10,7 +10,13 @@ Choose the reader that matches the writer. If a menu callback receives a buffer 
 
 ## Syntax
 
-`NBT.read(buffer)` reads a compound whose root tag includes a name field. The name can be empty. The buffer must already be positioned at the start of the tag.
+`NBT.read(buffer)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `buffer` | `buffer` | Buffer positioned at the beginning of the compound tag. |
+
+The root tag must include a name field. Its name can be empty.
 
 ## What it does
 

@@ -16,6 +16,28 @@ Save this in `kubejs/startup_scripts/rangedjs_set-bow-ammunition-and-repair-rule
 
 ## Syntax
 
+`settings.ammo(predicate)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `predicate` | `stack => { … }` | Decides which values match. |
+
+`settings.ammoHeld(predicate)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `predicate` | `stack => { … }` | Decides which values match. |
+
+`event.create(id, type).bow(callback).shootSound(shootSound).repairWith(ingredient)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:practice_bow'` | Registry name for the new entry. |
+| `type` | `'bow'` | Selects the builder type. |
+| `callback` | `properties => { … }` | Configures the bow’s behavior. |
+| `shootSound` | `'minecraft:entity.arrow.shoot'` | Sound played when firing. |
+| `ingredient` | `'minecraft:stick'` | Ingredient to match. |
+
 Requires **KubeJS 2101.7.2-build.368**. `ammo(predicate)` configures inventory ammunition. `ammoHeld(predicate)` configures held ammunition. `repairWith(ingredient)` sets a repair ingredient.
 
 ## Example

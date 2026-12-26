@@ -16,6 +16,13 @@ Save this in `kubejs/startup_scripts/entityjs_create-a-boat-variant.js`. Restart
 
 ## Syntax
 
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:sample_boat'` | Registry name for the new entry. |
+| `type` | `'minecraft:boat'` | Selects the builder type. |
+
 `event.create(id, builder)` uses a new entity ID and a builder ID. The second argument selects the boat base.
 
 ## Example

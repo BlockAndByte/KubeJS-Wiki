@@ -16,7 +16,9 @@ Load this server script before opening the test world.
 
 `PlayerEvents.respawned(callback)`
 
-Runs when `PlayerEvents.respawned` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `PlayerEvents.respawned` fires. |
 
 The example reads `event.keepData` from the callback parameter.
 

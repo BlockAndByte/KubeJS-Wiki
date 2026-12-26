@@ -18,6 +18,12 @@ related:
 
 ## Syntax
 
+`planks.getRandom(random)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `random` | `Utils.newRandom(7)` | Source of randomness for the selection. |
+
 `planks.getRandom(random)` selects from the tag. Recreate the seeded source for each comparison.
 
 ## Example

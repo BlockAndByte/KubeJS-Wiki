@@ -16,6 +16,12 @@ Use a minimum tier to test which blood orbs qualify.
 
 ## Syntax
 
+`orb.test(stack)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `Item.of('neovitae:blood_orb_apprentice')` | Item stack to use. |
+
 Pass the `neovitae:orb_tier` ingredient type and `tier: 2` to `Ingredient.of`. Call `orb.test(stack)` with each orb.
 
 ## Example

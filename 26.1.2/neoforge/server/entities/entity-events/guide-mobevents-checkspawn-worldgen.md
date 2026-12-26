@@ -20,14 +20,14 @@ Save this script before starting the world. Check the server log when a chicken 
 
 ## Syntax
 
-The `event.spawner.worldgen` flag alone cannot distinguish world generation from a command spawn here.
-
 `EntityEvents.checkSpawn(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:chicken'` | Limits the callback to this target. |
+| `target` | `'minecraft:chicken'` | Entity type that the listener accepts. |
 | `callback` | `event => { … }` | Runs when `EntityEvents.checkSpawn` fires. |
+
+The `event.spawner.worldgen` flag alone cannot distinguish world generation from a command spawn here.
 
 The example reads `event.spawner` from the callback parameter.
 

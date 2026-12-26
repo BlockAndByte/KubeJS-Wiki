@@ -16,6 +16,13 @@ Requires [EnchantJS 2001-1.0.0](https://www.curseforge.com/minecraft/mc-mods/enc
 
 ## Syntax
 
+`event.modify(enchantmentId, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `enchantmentId` | `'minecraft:efficiency'` | Enchantment whose properties will change. |
+| `callback` | `enchantment => { … }` | Receives the selected entry so its properties can be changed. |
+
 Use `event.modify(enchantmentId, callback)` to set `realMinLevel` and `realMaxLevel` for Efficiency. This check reads the bounds without testing enchanting table offers.
 
 ## Example

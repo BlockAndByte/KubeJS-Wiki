@@ -16,6 +16,16 @@ Ask for more Aer than the jar contains.
 
 ## Syntax
 
+`Essentia.drainItem(stack, aspectId, requestedAmount)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `filled` | Item stack to use. |
+| `aspectId` | `'thaumaturge:aer'` | Identifies the aspect the operation acts on. |
+| `requestedAmount` | `15` | Amount requested from the item. |
+
+`drain.amountMoved()`
+
 `Essentia.drainItem(stack, aspectId, requestedAmount)` returns a transfer result. Check `amountMoved()` for the actual quantity.
 
 ## Example

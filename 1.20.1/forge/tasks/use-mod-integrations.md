@@ -15,7 +15,6 @@ directory: true
 - [Add a tagged item in JEI](../client/jei-add-items.md)
 - [Add an information page in JEI](../client/jei-information.md)
 - [Distinguish JEI items by NBT](../client/jei-subtypes.md)
-- [Filter JEI entries by unique ID](../client/jei-hide-custom.md)
 - [Hide a crafting recipe in JEI](../client/jei-remove-recipes.md)
 - [Hide a recipe category in JEI](../client/jei-remove-categories.md)
 - [Hide an item in JEI](../client/jei-hide-items.md)
@@ -25,7 +24,6 @@ directory: true
 ## Roughly Enough Items (REI)
 
 - [Add an information display in REI](../client/rei-information.md)
-- [Add an item to REI](../client/rei-add.md)
 - [Group related items in REI](../client/rei-group-entries.md)
 - [Hide a crafting recipe in REI](../client/rei-remove-recipes.md)
 - [Hide a recipe category in REI](../client/rei-remove-categories.md)

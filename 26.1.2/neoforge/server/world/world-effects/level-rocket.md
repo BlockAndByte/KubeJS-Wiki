@@ -9,9 +9,6 @@ examples:
 section: Server scripts
 related:
   - core.server.level-flash
-  - core.server.level-particles
-  - core.server.level-force-particles
-  - core.server.level-flash-player
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
@@ -20,14 +17,26 @@ Right-click a diorite with your main hand. Read the result in the server log.
 
 ## Syntax
 
-`level.spawnFireworks(x, y, z, data, lifetime)` uses the supplied firework data and a lifetime of 20 ticks.
+`level.spawnFireworks(x, y, z, data, lifetime)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `x` | `x` | X coordinate. |
+| `y` | `y` | Y coordinate. |
+| `z` | `z` | Z coordinate. |
+| `data` | `data` | Firework properties used to build the rocket. |
+| `lifetime` | `20` | Number of ticks the rocket lives before bursting. |
 
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:diorite'` | Limits the callback to this target. |
+| `target` | `'minecraft:diorite'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`event.block.pos.above()`
+
+`level.spawnFireworks(x, y, z, data, lifetime)` uses the supplied firework data and a lifetime of 20 ticks.
 
 `event.block.pos.above()` Choose the space above the clicked block.
 

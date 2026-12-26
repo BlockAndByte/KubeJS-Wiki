@@ -14,6 +14,13 @@ Save the following script before starting Minecraft. Restart after changing star
 
 ## Syntax
 
+`gem.newID(prefix, suffix)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `prefix` | `'cut_'` | Text placed before the generated resource name. |
+| `suffix` | `'_piece'` | Text appended to the generated resource name. |
+
 `gem.newID(prefix, suffix)` adds text before and after the item path.
 
 ## Example

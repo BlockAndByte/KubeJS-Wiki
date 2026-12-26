@@ -34,6 +34,14 @@ Install KubeUI 0.4.0 on both sides. Save both files, restart Minecraft and the s
 | `command` | `'workshop'` | The command name without a leading slash. |
 | `callback` | `event => { … }` | Runs when someone enters this command. The example requires a player. |
 
+`KubeUIActions.openRemote(player, screen, data)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `player` | `event.player` | Player affected by the operation. |
+| `screen` | `'example:workshop'` | Screen identifier shared by the server and client. |
+| `data` | `{}` | Initial data passed to the remote screen. |
+
 `KubeUIActions.openRemote(event.player, 'example:workshop', {})` Send the player a screen ID and an empty data object.
 
 ## Examples

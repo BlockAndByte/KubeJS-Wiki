@@ -18,6 +18,13 @@ After joining, send `Client.player.sendData('request',{message:'ping'})` once fr
 
 ## Syntax
 
+`p.sendData(channel, payload)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `channel` | `'reply'` | Channel name used by the receiving listener. |
+| `payload` | `{ message: 'pong' }` | Data delivered to the receiver. |
+
 `p.sendData(channel, payload)` replies to the sender. Read the incoming message in the separate `request` listener.
 
 ## Example

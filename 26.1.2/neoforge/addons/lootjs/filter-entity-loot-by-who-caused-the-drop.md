@@ -14,6 +14,13 @@ section: Addons
 
 ## Syntax
 
+`event.addEntityModifier(id).killedByPlayer().addLoot(loot)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:pig'` | Entity type selected by the modifier. |
+| `loot` | `'minecraft:emerald'` | Loot entry to add. |
+
 Use `.killedByPlayer()` on the pig modifier before adding the emerald. The condition checks credit for the kill.
 
 ## Example

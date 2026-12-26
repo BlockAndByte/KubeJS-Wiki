@@ -16,6 +16,16 @@ This KubeCurios example uses an existing ring slot that accepts the new item.
 
 ## Syntax
 
+`event.create(id, type).slot(slot).resistanceOnHurt(durationTicks, cooldownTicks)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:ring_five'` | Registry name for the new entry. |
+| `type` | `'kubecurios:curio'` | Selects the builder type. |
+| `slot` | `'ring'` | Slot to which this rule applies. |
+| `durationTicks` | `60` | Length of time in ticks. |
+| `cooldownTicks` | `16` | Minimum delay in ticks before the resistance effect can trigger again. |
+
 `.resistanceOnHurt(durationTicks, cooldownTicks)` grants 60 ticks of Resistance and sets a 16-tick trigger cooldown.
 
 ## Example

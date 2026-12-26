@@ -16,6 +16,15 @@ Replace the original recipe using the values from Ex Deorum.
 
 ## Syntax
 
+`event.recipes.exdeorum.hammer(result, inputs, amount).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `result` | `'minecraft:basalt'` | Item or stack produced by the recipe. |
+| `inputs` | `['minecraft:polished_basalt', 'minecraft:smooth_basalt']` | Ingredients consumed by the recipe. |
+| `amount` | `ExDeorumKJS.constant(1)` | Number provider that determines how many items drop. |
+| `id` | `'kubejs:example_hammer'` | Recipe ID used to look up or replace this recipe. |
+
 `hammer(result, inputs, amount)` Supply the two accepted basalt variants as alternatives and a constant result count of one.
 
 ## Example

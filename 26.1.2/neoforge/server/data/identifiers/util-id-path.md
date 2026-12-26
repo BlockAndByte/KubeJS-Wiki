@@ -8,7 +8,6 @@ examples:
   - core.server.util-id-path.example
 section: Server scripts
 related:
-  - core.server.util-id-reader
   - core.server.util-id-namespace
   - core.server.util-uuid
   - core.server.util-id-short
@@ -20,9 +19,17 @@ related:
 
 `ServerEvents.loaded(callback)`
 
-Runs when the server finishes loading.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
 
-`ID.path('minecraft:block/stone')`
+`ID.path(path)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `path` | `'minecraft:block/stone'` | Location of the resource or file. |
+
+Runs when the server finishes loading.
 
 ## Example
 

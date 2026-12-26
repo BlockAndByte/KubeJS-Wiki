@@ -12,6 +12,18 @@ Save this in `kubejs/startup_scripts/tool-speed.js`. Restart the server.
 
 ## Syntax
 
+`event.create(id, type).tier(tier).attackDamageBaseline(attackDamageBaseline).attackDamageBonus(attackDamageBonus).speedBaseline(speedBaseline).speed(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'trial_a'` | Registry name for the new entry. |
+| `type` | `'pickaxe'` | Selects the builder type. |
+| `tier` | `'iron'` | Material tier to use. |
+| `attackDamageBaseline` | `4` | Starting attack damage before bonuses. |
+| `attackDamageBonus` | `5` | Additional attack damage supplied by the material. |
+| `speedBaseline` | `-2` | Starting speed before modifiers. |
+| `value` | `7` | Rate at which the operation runs. |
+
 `.speed(value)` sets mining speed. The example keeps the attack speed baseline separate.
 
 ## Example

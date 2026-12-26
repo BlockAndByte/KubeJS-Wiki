@@ -16,6 +16,13 @@ Save this in `kubejs/startup_scripts/entityjs_register-a-mob-for-brain-events.js
 
 ## Syntax
 
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:thinker'` | Registry name for the new entry. |
+| `type` | `'entityjs:mob'` | Selects the builder type. |
+
 `event.create(id, type)` registers an ID for the mob builder.
 
 ## Example

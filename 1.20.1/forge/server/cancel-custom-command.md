@@ -20,7 +20,7 @@ The excerpt records listener calls in memory. It does not print the array or swi
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'audit'` | Limits the callback to this target. |
+| `target` | `'audit'` | Command name that selects this handler. |
 | `callback` | `e => { … }` | Runs when `ServerEvents.customCommand` fires. |
 
 `e.cancel()`

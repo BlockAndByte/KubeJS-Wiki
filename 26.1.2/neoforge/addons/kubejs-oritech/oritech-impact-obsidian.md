@@ -18,6 +18,21 @@ Use one momentum and consume only the item at obsidian.
 
 ## Syntax
 
+`OritechEvents.particleImpact(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:obsidian'` | Selects the target of the call. |
+| `callback` | `event => { … }` | Runs when `OritechEvents.particleImpact` fires. |
+
+`event.handle(cost, consumeItem, consumeParticle)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `cost` | `1` | Cost charged for handling the action. |
+| `consumeItem` | `true` | Controls whether the item is consumed on impact. |
+| `consumeParticle` | `false` | Controls whether the particle is consumed on impact. |
+
 `OritechEvents.particleImpact(target, callback)` selects the block that triggers the handler. `event.handle(cost, consumeItem, consumeParticle)` sets the momentum cost and two independent consumption flags.
 
 ## Example

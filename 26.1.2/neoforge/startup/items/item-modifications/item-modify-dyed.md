@@ -18,14 +18,14 @@ related:
 
 ## Syntax
 
-Assign a hexadecimal RGB number to `item.dyedColor` to set the default dye.
-
 `event.modify(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `target` | `'minecraft:leather_leggings'` | Selects the entries to modify. |
 | `callback` | `item => { … }` | Receives the selected entry so its properties can be changed. |
+
+Assign a hexadecimal RGB number to `item.dyedColor` to set the default dye.
 
 ## Example
 

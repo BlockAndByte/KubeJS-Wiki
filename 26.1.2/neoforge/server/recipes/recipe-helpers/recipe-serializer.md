@@ -8,7 +8,6 @@ examples:
   - core.server.recipe-serializer.example
 section: Server scripts
 related:
-  - core.server.guide-matches-ops
   - core.server.guide-matches-key
   - core.server.recipe-output-names
   - core.server.recipe-outputs
@@ -17,6 +16,12 @@ related:
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`ServerEvents.recipes(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.recipes` fires. |
 
 `recipe.serializer` identifies the serializer object. The example compares it with the registry entry.
 

@@ -18,6 +18,8 @@ Use a test instance. The paired startup file also registers a bead and changes t
 
 ## Syntax
 
+`c.toJson()`
+
 `stack.toJson()` serializes stack data. Inspect the tagged stick in the server script.
 
 ## Examples

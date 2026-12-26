@@ -16,6 +16,14 @@ Name a log position so a script can look it up. Use this flint and steel example
 
 ## Syntax
 
+`b.queryableTag(offset, tagId, name)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `offset` | `[1, 0, 0]` | Relative block position in the structure pattern. |
+| `tagId` | `'minecraft:logs'` | Tag used to match the block at this position. |
+| `name` | `'wood'` | Name used to retrieve this match later. |
+
 `queryableTag(offset, tagId, name)` records a relative position, an allowed block tag and the name used to look up that position.
 
 ## Example

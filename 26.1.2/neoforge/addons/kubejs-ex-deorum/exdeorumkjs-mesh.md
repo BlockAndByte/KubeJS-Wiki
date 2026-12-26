@@ -16,6 +16,22 @@ Use the ExDeorumKJS mesh builder to register an item and leave its recipe to a s
 
 ## Syntax
 
+`ExDeorumEvents.registry(registry, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `registry` | `'mesh'` | Selects the registry to work with. |
+| `callback` | `event => { … }` | Runs when `ExDeorumEvents.registry` fires. |
+
+`event.create(id).material(material).binder(binder).noRecipe().texture(texture)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:flint_mesh'` | Registry name for the new entry. |
+| `material` | `'minecraft:flint'` | Material used to build the entry. |
+| `binder` | `'minecraft:string'` | Binding material used by the recipe. |
+| `texture` | `'minecraft:item/flint'` | Resource location of the texture. |
+
 `ExDeorumEvents.registry('mesh', callback)` Set the material and binder on the builder. Use `.noRecipe()` to disable automatic recipe generation.
 
 ## Example

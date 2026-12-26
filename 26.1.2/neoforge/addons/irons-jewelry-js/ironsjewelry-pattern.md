@@ -16,6 +16,13 @@ Inspect a sample ring without giving it to the player.
 
 ## Syntax
 
+`IronsJewelry.createExample(server, patternId)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `server` | `event.server` | Running server used to look up the pattern. |
+| `patternId` | `'irons_jewelry:gemset_ring'` | Identifier of the pattern to load. |
+
 `IronsJewelry.createExample(server, patternId)` builds the ring stack. Pass that stack to `IronsJewelry.getPatternId` to read the pattern.
 
 ## Example

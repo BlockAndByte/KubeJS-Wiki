@@ -14,6 +14,16 @@ Run one example per registry ID. Other articles reuse this ID with different cal
 
 ## Syntax
 
+`event.create(id).unstackable().useAnimation(useAnimation).useDuration(callback).use(callback).releaseUsing(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'wand'` | Registry name for the new entry. |
+| `useAnimation` | `'bow'` | Animation shown while the item is in use. |
+| `useDuration.callback` | `stack => { … }` | Returns how long the item can be used. |
+| `use.callback` | `(level,player,hand) => { … }` | Handles the player using the registered object. |
+| `releaseUsing.callback` | `(stack,level,user,left) => { … }` | Handles releasing the item before use completes. |
+
 `.releaseUsing(callback)` receives the stack, level, user and ticks remaining. The final argument counts down.
 
 ## Example

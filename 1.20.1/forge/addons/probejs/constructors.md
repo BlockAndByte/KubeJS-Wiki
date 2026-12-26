@@ -69,7 +69,7 @@ In a server recipes event, each call returned the expected recipe type and queue
 - Kaleidoscope Cookery accepted `drying` as the bamboo tray subtype with a duration of 1,800 ticks.
 - Ex Deorum barrel fluid transformation accepted a list of byproducts with a block ID in `value` and a number in `weight`.
 - Check the loaded mods before copying a Create call. In the two profiles listed here, pressing accepted three arguments in one and four in the other, including a heat requirement. The installed recipe schemas determine the available forms.
-- Botania `brew` accepted the brew object from `Java.loadClass('vazkii.botania.common.brew.BotaniaBrews').absorption`. Passing the string `botania:absorption` failed the conversion.
+
 - Ender IO `slicing` accepted an array of six input items. A single input failed the size check.
 - Ender IO `fire_crafting` accepted `['minecraft:overworld']` for its dimensions.
 - Botany Pots `crop` and `soil` accepted `{ block: 'minecraft:dirt' }` for the display. A bare block ID failed conversion.

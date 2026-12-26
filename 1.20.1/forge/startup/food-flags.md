@@ -12,6 +12,15 @@ Save this in `kubejs/startup_scripts/food-flags.js`. Restart the server.
 
 ## Syntax
 
+`food.hunger(hunger).meat(enabled).alwaysEdible(enabled).fastToEat(enabled)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `hunger` | `1` | Hunger points restored. |
+| `meat.enabled` | `false` | Marks the food as meat when enabled. |
+| `alwaysEdible.enabled` | `false` | Determines whether a player with full hunger can eat this food. |
+| `fastToEat.enabled` | `false` | Controls whether consumption uses the shorter eating animation. |
+
 `.alwaysEdible(false)` disables eating at full hunger. Meat and fast eating have separate switches.
 
 ## Example

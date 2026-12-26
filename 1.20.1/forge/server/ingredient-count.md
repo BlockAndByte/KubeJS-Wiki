@@ -16,6 +16,23 @@ Save this in `kubejs/server_scripts/ingredient-count.js`. Start the server.
 
 `simple.withCount(count)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `count` | `3` | Number of items in the resulting stack. |
+
+`Ingredient.of(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:stick'` | Item, tag or list of alternatives accepted by the ingredient. |
+
+`Ingredient.of(item, count)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `'minecraft:coal'` | Item or stack to use. |
+| `count` | `2` | Minimum number of matching items required. |
+
 Set the requested count on a counted ingredient. Compare this with `Ingredient.of(item, count)`.
 
 ## Example

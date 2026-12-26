@@ -16,6 +16,15 @@ Requires [KubeJS Extended Crafting 2001.5](https://www.curseforge.com/minecraft/
 
 ## Syntax
 
+`event.recipes.extendedcrafting.shaped_table(output, rows, key).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `output` | `'minecraft:diamond_pickaxe'` | Item or stack produced by the recipe. |
+| `rows` | `[ 'DDD', ' S ', ' S ' ]` | Crafting grid pattern, one string per row. |
+| `key` | `{ D: 'minecraft:diamond', S: 'minecraft:stick' }` | Maps the grid symbols to ingredients. |
+| `id` | `'kubejs:table_pickaxe'` | Recipe ID used to look up or replace this recipe. |
+
 `event.recipes.extendedcrafting.shaped_table(output, rows, key)` reads the pattern from top to bottom. `D` represents a diamond, `S` a stick and each space an empty slot.
 
 ## Example

@@ -16,6 +16,15 @@ Save this in `kubejs/server_scripts/applied-kubejs_register-a-charger-recipe.js`
 
 ## Syntax
 
+`AE2Recipes.charger(event, input, result, id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `event` | `event` | Provides the current event. |
+| `input` | `'ae2:certus_quartz_crystal'` | Ingredient to process. |
+| `result` | `'ae2:charged_certus_quartz_crystal'` | Item or stack produced by the recipe. |
+| `id` | `id` | Identifier under which to register the recipe. |
+
 `charger(event, input, result, id)` registers a charger recipe. The shorter registration form omits the ID.
 
 ## Example

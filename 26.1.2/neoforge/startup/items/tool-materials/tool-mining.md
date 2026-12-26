@@ -17,14 +17,28 @@ related:
 
 ## Syntax
 
-Use `.modifyTier(callback)` on this item builder. The callback calls `tier.setSpeed(7.5)` before registration.
-
 `StartupEvents.registry(registry, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `registry` | `'item'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
+
+`event.create(id, type).modifyTier(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:tool_mining'` | Registry name for the new entry. |
+| `type` | `'pickaxe'` | Selects the builder type. |
+| `callback` | `tier => { … }` | Changes the properties of the selected tier. |
+
+`tier.setSpeed(speed)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `speed` | `7.5` | Mining speed of the tool tier. |
+
+Use `.modifyTier(callback)` on this item builder. The callback calls `tier.setSpeed(7.5)` before registration.
 
 `tier.setSpeed(7.5)` Give the entry its ID first, then select the builder type.
 

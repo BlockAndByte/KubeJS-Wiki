@@ -21,6 +21,17 @@ Join a world, save and quit, then reopen it and check the server log. Use a fres
 
 `PlayerEvents.loggedIn(callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `PlayerEvents.loggedIn` fires. |
+
+`data.getStringOr(key, fallback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `'session_probe_server'` | Key to look up before using the fallback. |
+| `fallback` | `'absent'` | Value used when the requested entry is missing. |
+
 Receives the login event for the player who joined.
 
 `data.getStringOr('session_probe_server', 'absent')` Key, fallback.

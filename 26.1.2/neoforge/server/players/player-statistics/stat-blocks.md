@@ -8,8 +8,6 @@ examples:
   - core.server.stat-blocks.example
 section: Server scripts
 related:
-  - core.server.player-stat-add
-  - core.server.stat-jump
   - core.server.stat-items
   - core.server.stat-mobs
 ---
@@ -20,16 +18,16 @@ Right-click an emerald block with your main hand. Read the result in the server 
 
 ## Syntax
 
-Use a block ID for `getBlocksMined` and entity IDs for `getKilled` and `getKilledBy`. The latter counts deaths caused by that entity type.
-
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:emerald_block'` | Limits the callback to this target. |
+| `target` | `'minecraft:emerald_block'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
 `event.hand.name()`
+
+Use a block ID for `getBlocksMined` and entity IDs for `getKilled` and `getKilledBy`. The latter counts deaths caused by that entity type.
 
 ## Example
 

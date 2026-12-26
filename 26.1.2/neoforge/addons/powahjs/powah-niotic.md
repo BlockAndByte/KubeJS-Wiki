@@ -20,6 +20,19 @@ Use this example separately from changes that target the original niotic crystal
 
 `ServerEvents.recipes(callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.recipes` fires. |
+
+`event.recipes.powah.energizing(inputs, output, energy).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `inputs` | `['#c:gems/diamond']` | Ingredients consumed by the recipe. |
+| `output` | `'powah:crystal_niotic'` | Item or stack produced by the recipe. |
+| `energy` | `300000` | Energy required for the operation. |
+| `id` | `'kubejs:niotic_crystal'` | Recipe ID used to look up or replace this recipe. |
+
 Runs while recipes are being built.
 
 `event.recipes.powah.energizing(['#c:gems/diamond'], 'powah:crystal_niotic', 300000)` Ingredients, output, energy in FE.

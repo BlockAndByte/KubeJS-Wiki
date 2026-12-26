@@ -8,8 +8,6 @@ examples:
   - core.server.guide-parts-modifier.example
 section: Server scripts
 related:
-  - core.server.data-component-check-map
-  - core.server.data-component-check-patch
   - core.server.guide-parts-attribute
   - core.server.guide-parts-fire-before
 ---
@@ -19,6 +17,13 @@ related:
 Read the result in the server log. Changes apply only to the temporary stack.
 
 ## Syntax
+
+`stack.hasAttributeModifier(attributeId, modifierId)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `attributeId` | `'minecraft:attack_speed'` | Attribute whose modifiers should be searched. |
+| `modifierId` | `'minecraft:base_attack_speed'` | Identifier of the specific modifier to find. |
 
 `stack.hasAttributeModifier(attributeId, modifierId)` checks whether the selected attribute includes the named modifier.
 

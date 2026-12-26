@@ -18,6 +18,8 @@ related:
 
 ## Syntax
 
+`mob.scriptType.name()`
+
 Read `mob.scriptType.name()` to identify the script side for this entity.
 
 ## Example

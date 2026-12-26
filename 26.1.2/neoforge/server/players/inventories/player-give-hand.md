@@ -8,9 +8,7 @@ examples:
   - core.server.player-give-hand.example
 section: Server scripts
 related:
-  - core.server.inventory-local-find-first
   - core.server.player-give
-  - core.server.inventory-local-insert-any
   - core.server.inventory-check
 ---
 
@@ -20,16 +18,26 @@ Right-click an iron block with an empty main hand to receive a diamond hoe. If y
 
 ## Syntax
 
-`player.giveInHand(stack)` puts the stack in the main hand. Check that the hand is empty first.
+`player.giveInHand(stack)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `Item.of('minecraft:diamond_hoe')` | Item stack to use. |
 
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:iron_block'` | Limits the callback to this target. |
+| `target` | `'minecraft:iron_block'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
-`player.giveInHand(Item.of('minecraft:diamond_hoe'))`
+`Item.of(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:diamond_hoe'` | Item ID or stack used to create the stack. |
+
+`player.giveInHand(stack)` puts the stack in the main hand. Check that the hand is empty first.
 
 ## Example
 

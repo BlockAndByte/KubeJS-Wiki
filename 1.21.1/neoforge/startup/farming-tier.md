@@ -16,9 +16,9 @@ Save this in `kubejs/startup_scripts/farming-tier.js`. Restart Minecraft and ope
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `id` | `farming` | The tier name used by the hoe builder. |
-| `base` | `diamond` | The tier whose settings are copied. |
-| `callback` | `tier => { ... }` | Set the durability of the new tier. |
+| `id` | `'farming'` | The tier name used by the hoe builder. |
+| `base` | `'diamond'` | The tier whose settings are copied. |
+| `callback` | `tier => { … }` | Set the durability of the new tier. |
 
 ## Example
 

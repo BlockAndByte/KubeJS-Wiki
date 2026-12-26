@@ -16,6 +16,13 @@ Change the soul data that Ender IO loads for this entity.
 
 ## Syntax
 
+`event.spawner(entity, power)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `entity` | `'minecraft:cow'` | Entity to use for this operation. |
+| `power` | `175` | Power setting assigned to the spawner. |
+
 `event.spawner(entity, power)` Set the power value for the cow entry.
 
 ## Example

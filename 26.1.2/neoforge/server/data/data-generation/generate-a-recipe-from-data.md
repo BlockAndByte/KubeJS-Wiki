@@ -26,6 +26,13 @@ Use `ServerEvents.generateData` and `event.json()` to generate a recipe resource
 | `stage` | `'after_mods'` | Selects the generation stage. |
 | `callback` | `event => { … }` | Runs when `ServerEvents.generateData` fires. |
 
+`event.json(id, data)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:recipe/generated_torch'` | Resource identifier that determines where the JSON is written. |
+| `data` | Object shown in the example | JSON contents of the resource. |
+
 `event.json('kubejs:recipe/generated_torch', { type: 'minecraft:crafting_shaped', pattern: ['C', 'S'], key: { C: 'minecraft:coal', S: 'minecraft:stick' }, result: { id: 'minecraft:torch', count: 4 } })` ID, data.
 
 ## Example

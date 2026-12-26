@@ -9,23 +9,20 @@ examples:
 section: Startup scripts
 related:
   - core.startup.block-button-time
-  - core.startup.block-wood-pressure-plate
   - core.startup.block-type-pressure-plate
-  - core.startup.block-wood-button
 ---
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
 ## Syntax
 
-`event.create(id, type)`
+`event.create(id, type).ticksToStayPressed(ticksToStayPressed)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `id` | `'kubejs:block_plate_time'` | The registry name for the new entry. |
 | `type` | `'pressure_plate'` | Selects the builder type. |
-
-Builder calls in order — `.ticksToStayPressed(30)`.
+| `ticksToStayPressed` | `30` | Number of ticks before the pressed button releases. |
 
 ## Example
 

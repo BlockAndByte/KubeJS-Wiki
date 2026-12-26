@@ -16,6 +16,13 @@ Choose an explicit stack size for an Occultism result.
 
 ## Syntax
 
+`RecipeResult.of(item, count)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `'minecraft:stick'` | Item or stack to use. |
+| `count` | `5` | Number of units in the resulting stack or ingredient. |
+
 `RecipeResult.of(item, count)` creates a stack of the requested size. Omitting the count produced one stick.
 
 ## Example
@@ -36,4 +43,4 @@ The result contains five sticks. Calling the same method with just the item ID p
 
 ## Ritual results
 
-With Theurgy present, the global `RecipeResult` helper created an Occultism result. For a Theurgy result, [select its wrapper explicitly](../theurgy-kubejs/theurgy-count.md).
+With Theurgy present, the global `RecipeResult` helper created an Occultism result.

@@ -22,7 +22,7 @@ related:
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:feather'` | Limits the callback to this target. |
+| `target` | `'minecraft:feather'` | Item whose inventory interaction triggers the listener. |
 | `callback` | `event => { … }` | Runs when `PlayerEvents.inventoryChanged` fires. |
 
 The example reads `event.entity` from the callback parameter.

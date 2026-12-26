@@ -24,8 +24,14 @@ Use `EntityEvents.spawned` with an entity type to handle spawns of that type.
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:pig'` | Limits the callback to this target. |
+| `target` | `'minecraft:pig'` | Entity type that the listener accepts. |
 | `callback` | `event => { … }` | Runs when `EntityEvents.spawned` fires. |
+
+`event.entity.addTag(tag)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `tag` | `'kubejs_spawn_verified'` | Scoreboard tag added to the entity. |
 
 `event.entity.addTag('kubejs_spawn_verified')` Adds this scoreboard tag to the entity.
 

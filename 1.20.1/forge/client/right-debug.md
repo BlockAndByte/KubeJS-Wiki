@@ -16,6 +16,10 @@ Load this client script before joining the test world.
 
 `event.lines.add(text)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `text` | `'Right check'` | Text to display. |
+
 The tick callback enables the debug display. The listener adds one line on the first eligible frame. Press F3 to hide the display afterward.
 
 ## Example

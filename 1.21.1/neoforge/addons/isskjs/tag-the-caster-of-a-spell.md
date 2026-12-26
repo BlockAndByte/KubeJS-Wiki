@@ -16,6 +16,17 @@ Save this in `kubejs/startup_scripts/isskjs_tag-the-caster-of-a-spell.js`. Resta
 
 ## Syntax
 
+`event.create(id).setSchool(school).setMaxLevel(maxLevel).setMinRarity(minRarity).setCastType(castType).onCast(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:marker'` | Registry name for the new entry. |
+| `school` | `'irons_spellbooks:fire'` | Spell school used by the spell. |
+| `maxLevel` | `2` | Highest permitted level. |
+| `minRarity` | `'common'` | Lowest rarity allowed. |
+| `castType` | `'instant'` | Casting behavior used when the player casts the spell. |
+| `callback` | `context => { … }` | Performs the spell’s action when cast. |
+
 `onCast(callback)` receives the caster, spell level, cast source and magic data.
 
 ## Example

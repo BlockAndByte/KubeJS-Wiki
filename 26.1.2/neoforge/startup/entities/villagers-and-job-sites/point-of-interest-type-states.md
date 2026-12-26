@@ -17,8 +17,6 @@ related:
 
 ## Syntax
 
-`blocks(states)` accepts a list of block states. The example supplies just the default state.
-
 `StartupEvents.registry(registry, callback)`
 
 | Argument | Value in this example | Purpose |
@@ -26,7 +24,20 @@ related:
 | `registry` | `'point_of_interest_type'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
 
-`Block.getBlock('minecraft:emerald_block')`
+`event.create(id).blocks(states)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:point_of_interest_type_states'` | Registry name for the new entry. |
+| `states` | `[Block.getBlock('minecraft:emerald_block').defaultBlockState()]` | Block states that qualify as this point of interest. |
+
+`Block.getBlock(value).defaultBlockState()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:emerald_block'` | Block identifier to resolve before reading its properties. |
+
+`blocks(states)` accepts a list of block states. The example supplies just the default state.
 
 ## Example
 

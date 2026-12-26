@@ -16,6 +16,14 @@ Save this in `kubejs/startup_scripts/kubejs-tfc_give-groundcover-a-collision-sha
 
 ## Syntax
 
+`chip.collision()`
+
+`chip.withPreexistingItem(item)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `'minecraft:raw_iron'` | Item or stack to use. |
+
 `collision()` enables collision. `withPreexistingItem(item)` supplies an existing item and skips creating a new block item.
 
 ## Example

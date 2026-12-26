@@ -16,14 +16,15 @@ Requires [EyeJS 1.0.0](https://www.curseforge.com/minecraft/mc-mods/kubejs-eyejs
 
 ## Syntax
 
-`event.create(id, type)`
+`event.create(id, type).structures(structures).trailColor(trailColor).maxStackSize(count)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `id` | `'example:stronghold_eye'` | The registry name for the new entry. |
 | `type` | `'eyejs:structure_eye'` | Selects the builder type. |
-
-Builder calls in order — `.structures('minecraft:stronghold')`, `.trailColor(0x3366CC)`, `.maxStackSize(8)`.
+| `structures` | `'minecraft:stronghold'` | Structures included in the selection. |
+| `trailColor` | `0x3366CC` | Colour of the trail left by the effect. |
+| `count` | `8` | Largest number of items permitted in one stack. |
 
 ## Example
 

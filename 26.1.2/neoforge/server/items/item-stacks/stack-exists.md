@@ -10,7 +10,6 @@ section: Server scripts
 related:
   - core.server.stack-like
   - core.server.stack-arrays
-  - core.server.stack-find-string
   - core.server.stack-styled-lore
 ---
 
@@ -20,9 +19,17 @@ related:
 
 `ServerEvents.loaded(callback)`
 
-Runs when the server finishes loading.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
 
 `Item.exists(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `id` | Identifies the entry. |
+
+Runs when the server finishes loading.
 
 ## Example
 

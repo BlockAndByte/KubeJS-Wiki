@@ -18,7 +18,7 @@ Load this server script before opening the test world.
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:generic_9x3'` | Limits the callback to this target. |
+| `target` | `'minecraft:generic_9x3'` | Menu type that triggers the listener. |
 | `callback` | `event => { … }` | Runs when `PlayerEvents.inventoryClosed` fires. |
 
 ## Example

@@ -16,6 +16,14 @@ Save this in `kubejs/startup_scripts/modifyjs_register-a-modifyjs-helmet-module.
 
 ## Syntax
 
+`event.create(id, type).setModuleData(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:lamp_unit'` | Registry name for the new entry. |
+| `type` | `'modifyjs:mek_unit'` | Selects the builder type. |
+| `callback` | `module => { … }` | Defines the data stored on this module. |
+
 Requires **Mekanism 10.7.8.70**. `setModuleData(callback)` configures a Mekanism module. `slot` selects the equipment type and `maxStackSize` caps the installed count.
 
 ## Example

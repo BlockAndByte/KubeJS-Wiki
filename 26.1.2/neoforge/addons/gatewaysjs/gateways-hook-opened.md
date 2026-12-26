@@ -16,6 +16,12 @@ Print the gateway display name when it opens.
 
 ## Syntax
 
+`GatewaysEvents.opened(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `GatewaysEvents.opened` fires. |
+
 `GatewaysEvents.opened(callback)` Read `event.gatewayName` when the gateway opens.
 
 ## Example

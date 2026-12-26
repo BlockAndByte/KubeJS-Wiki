@@ -11,14 +11,11 @@ related:
   - core.server.reg-song-description
   - core.server.reg-song-duration
   - core.server.reg-song-sound
-  - core.server.validate-song-data
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
-
-`comparatorOutput(strength)` sets the comparator signal. The example uses strength 2.
 
 `ServerEvents.registry(registry, callback)`
 
@@ -27,7 +24,19 @@ related:
 | `registry` | `'minecraft:jukebox_song'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Runs when `ServerEvents.registry` fires. |
 
+`event.create(id).song(sound, duration).description(text).comparatorOutput(strength)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:song_signal'` | Registry name for the new entry. |
+| `sound` | `'minecraft:music_disc.cat'` | Sound to play. |
+| `duration` | `185` | Length of the sound in seconds. |
+| `text` | `Text.of('C418 - cat')` | Text to display. |
+| `strength` | `2` | Signal strength reported by a comparator. |
+
 `value.comparatorOutput()`
+
+`comparatorOutput(strength)` sets the comparator signal. The example uses strength 2.
 
 ## Example
 

@@ -16,6 +16,13 @@ Save this in `kubejs/server_scripts/morejs_build-a-fixed-trade-cost.js`. Restart
 
 ## Syntax
 
+`new TradeItem(stack, range)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `Item.of('minecraft:emerald', 3)` | Item stack to use. |
+| `range` | `null` | Count range for the trade item. Pass null to keep the stack count fixed. |
+
 `new TradeItem(stack, range)` accepts an item stack and a count range. Use `null` for a fixed stack.
 
 ## Example

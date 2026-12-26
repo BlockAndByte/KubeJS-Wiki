@@ -16,6 +16,14 @@ Add a diamond hoe to cow loot when the damage source belongs to the fire tag.
 
 ## Syntax
 
+`event.addTableModifier(table).matchDamageSource(value).addLoot(loot)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `table` | `'minecraft:entities/cow'` | Loot table that receives the modifier. |
+| `value` | `{ tags: [{ id: 'minecraft:is_fire', expected: true }] }` | Value to check with `matchDamageSource`. |
+| `loot` | `'minecraft:diamond_hoe'` | Loot entry to add. |
+
 Pass a predicate object to `.matchDamageSource`. Its `tags` array contains the damage tag ID without a hash and the expected Boolean.
 
 ## Example

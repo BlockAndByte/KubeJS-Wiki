@@ -16,7 +16,20 @@ Use an isolated world. This runs on server load near (0, 80, 0) in the Overworld
 
 ## Syntax
 
-`b.spawnLightning(true)`
+`b.spawnLightning(enabled)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `enabled` | `true` | Requests a visual-only lightning strike when true. |
+
+`l.spawnLightning(x, y, z, visualOnly)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `x` | `0` | X coordinate. |
+| `y` | `81` | Y coordinate. |
+| `z` | `0` | Z coordinate. |
+| `visualOnly` | `true` | When true, requests a lightning flash without normal strike effects. |
 
 Passing true requests a visual strike. The example uses the block form and the level form with explicit coordinates.
 

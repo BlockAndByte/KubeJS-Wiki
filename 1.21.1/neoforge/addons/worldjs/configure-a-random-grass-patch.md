@@ -16,6 +16,17 @@ Save this in `kubejs/server_scripts/worldjs_configure-a-random-grass-patch.js`. 
 
 ## Syntax
 
+`event.create(id, type).tries(count).spread(horizontal, vertical).feature(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `create.id` | `'kubejs:sample_random_patch'` | Registry name for the new entry. |
+| `type` | `'random_patch'` | Selects the builder type. |
+| `count` | `20` | Maximum number of placement attempts. |
+| `horizontal` | `3` | Horizontal distance over which positions are scattered. |
+| `vertical` | `1` | Vertical distance over which positions are scattered. |
+| `feature.id` | `'minecraft:patch_grass_plain'` | Identifies the entry. |
+
 `tries(count)` controls the number of attempts. `spread(horizontal, vertical)` sets the two spreads. `feature(id)` references a placed feature.
 
 ## Example

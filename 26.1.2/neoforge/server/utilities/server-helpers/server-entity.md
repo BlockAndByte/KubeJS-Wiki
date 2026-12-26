@@ -19,16 +19,26 @@ Right-click an emerald block with your main hand. Read the result in the server 
 
 ## Syntax
 
-Use `server.getEntityByUUID(uuid)` for a UUID or `server.getEntityByNetworkID(id)` for a numeric network ID.
+`server.getEntityByUUID(uuid)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `uuid` | `missing` | Unique identifier of the entity to find. |
+
+`server.getEntityByNetworkID(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `-1` | Numeric entity ID assigned by the running game. |
 
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:emerald_block'` | Limits the callback to this target. |
+| `target` | `'minecraft:emerald_block'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
-`server.getEntityByUUID(missing)`
+Use `server.getEntityByUUID(uuid)` for a UUID or `server.getEntityByNetworkID(id)` for a numeric network ID.
 
 ## Example
 

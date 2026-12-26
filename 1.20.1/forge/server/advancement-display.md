@@ -14,6 +14,10 @@ Load this server script before opening the test world.
 
 ## Syntax
 
+`child.hasDisplay()`
+
+`hidden.hasDisplay()`
+
 `child.hasDisplay()` checks for display metadata before reading the title and description.
 
 ## Example

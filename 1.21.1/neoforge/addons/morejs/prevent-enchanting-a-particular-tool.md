@@ -16,6 +16,12 @@ Save this in `kubejs/server_scripts/morejs_prevent-enchanting-a-particular-tool.
 
 ## Syntax
 
+`MoreJS.isEnchantable(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Determines whether the stack accepts enchantments. |
+
 `MoreJS.isEnchantable(callback)` receives the table item and an editable `isEnchantable` flag.
 
 ## Example

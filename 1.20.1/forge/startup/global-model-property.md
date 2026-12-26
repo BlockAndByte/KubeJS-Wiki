@@ -12,6 +12,13 @@ Save this in `kubejs/startup_scripts/global-model-property.js`. Restart the serv
 
 ## Syntax
 
+`event.registerAll(name, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `name` | `'condition'` | Name used to identify the entry. |
+| `callback` | `(stack,level,entity,seed) => { … }` | Computes the model property for any item stack. |
+
 `event.registerAll(name, callback)` receives the stack, level, entity and seed. Compare the returned numbers with the clamped client values.
 
 ## Example

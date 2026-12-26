@@ -20,9 +20,19 @@ Use `event.getRecipeFunction` to look up the helper used for the vanilla stone r
 
 ## Syntax
 
-`event.getRecipeFunction(type)` returns a helper. Pass the output first and the input second to this smelting helper.
+`event.getRecipeFunction(type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `type` | `'minecraft:smelting'` | Recipe type to look up. |
 
 `ServerEvents.recipes(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.recipes` fires. |
+
+`event.getRecipeFunction(type)` returns a helper. Pass the output first and the input second to this smelting helper.
 
 Runs while recipes are being built.
 

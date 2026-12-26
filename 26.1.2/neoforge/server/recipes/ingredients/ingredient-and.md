@@ -10,13 +10,19 @@ section: Server scripts
 related:
   - core.server.ingredient-instance-first
   - core.server.ingredient-key
-  - core.server.combine-tool-tags
   - core.server.ingredient-data
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`Ingredient.of(value).and(other)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'#minecraft:planks'` | Item, tag or list of alternatives accepted by the ingredient. |
+| `other` | `'minecraft:oak_planks'` | Second ingredient condition that must also match. |
 
 `ingredient.and(other)` requires both filters to match the same stack.
 

@@ -12,6 +12,14 @@ Save this in `kubejs/startup_scripts/armor-tier.js`. Restart the server.
 
 ## Syntax
 
+`event.add(name, base, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `name` | `'trial'` | Name used to identify the entry. |
+| `base` | `'iron'` | Existing tier whose settings serve as a starting point. |
+| `callback` | `tier => { … }` | Configures the entry being added. |
+
 `event.add(name, base, callback)` derives a tier from iron. The helmet registration uses the new tier name.
 
 ## Example

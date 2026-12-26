@@ -17,6 +17,13 @@ related:
 
 ## Syntax
 
+`Text.of(value).hover(text)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'Item'` | Content of the new text component. |
+| `text` | `Text.of('Diamond')` | Text to display. |
+
 Pass the tooltip component to `.hover(text)` on the label. Read `style.hoverEvent` to inspect it.
 
 ## Example

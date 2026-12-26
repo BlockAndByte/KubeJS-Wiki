@@ -9,7 +9,6 @@ examples:
 section: Startup scripts
 related:
   - core.startup.block-hook-bounce
-  - core.startup.block-hook-mirror
 ---
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
@@ -22,6 +21,13 @@ related:
 | --- | --- | --- |
 | `registry` | `'block'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
+
+`event.create(id).canBeReplaced(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_hook_replace'` | Registry name for the new entry. |
+| `callback` | `ctx => { … }` | Decides whether a new placement may replace the block. |
 
 `ctx.clickedFace.name()`
 

@@ -8,7 +8,6 @@ examples:
   - core.server.guide-collections-holder-block-keys.example
 section: Server scripts
 related:
-  - core.server.guide-collections-tag-stick
   - core.server.guide-collections-tag-id
   - core.server.guide-collections-holder-item-keys
   - core.server.guide-collections-holder-fluid-keys
@@ -20,7 +19,9 @@ Read the result in the server log.
 
 ## Syntax
 
-`obj.tagKeys.size()` counts the tag keys on the block. The example checks only whether the count is positive.
+`obj.tagKeys.size()`
+
+Counts the tag keys on the block. The example checks only whether the count is positive.
 
 ## Example
 

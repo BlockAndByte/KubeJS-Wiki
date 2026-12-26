@@ -17,8 +17,6 @@ Use KubeJS with Iron’s Jewelry on Minecraft 26.1.2 NeoForge.
 ## Guides
 
 - [Cap a jewelry effect](ironsjewelry-speed.md)
-- [Change a jewelcrafting result](ironsjewelry-craft.md)
-- [Check equipped jewelry and bonuses](ironsjewelry-equipped.md)
 - [Create a pattern scroll](ironsjewelry-scroll.md)
 - [Pass values to a scripted action](ironsjewelry-extras.md)
 - [Read a jewelry action target](ironsjewelry-target.md)

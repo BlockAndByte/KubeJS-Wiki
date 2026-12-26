@@ -14,7 +14,11 @@ Save the following script before starting Minecraft. Restart after changing star
 
 ## Syntax
 
-`c.filteredString({ error, filter })`
+`c.filteredString(filteredString)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `filteredString` | `{ error: 'expected yes', filter: s => String(s) === 'yes' }` | Validation rules and error message for the string component. |
 
 Set the message in `error` and supply a function in `filter`. The last two values on the `id` line show whether `yes` and `no` passed.
 

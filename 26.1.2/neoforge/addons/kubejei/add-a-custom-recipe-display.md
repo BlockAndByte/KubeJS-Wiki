@@ -16,9 +16,24 @@ section: Addons
 
 `KubeJEIEvents.registerCategories(callback)`
 
-The first callback defines the layout. `KubeJEIEvents.registerRecipes` supplies a result under the same category ID.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `KubeJEIEvents.registerCategories` fires. |
 
 `event.custom(showcaseId)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `showcaseId` | `showcaseId` | Identifies the showcase to create. |
+
+`event.custom(showcaseId).add(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `showcaseId` | `showcaseId` | Identifies the showcase to create. |
+| `value` | `{ result: 'minecraft:diamond_hoe' }` | Entry to add to the current collection. |
+
+The first callback defines the layout. `KubeJEIEvents.registerRecipes` supplies a result under the same category ID.
 
 ## Example
 

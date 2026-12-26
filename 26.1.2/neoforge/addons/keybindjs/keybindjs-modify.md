@@ -16,6 +16,12 @@ Give a custom KeyBindJS action a new default key, modifier and category.
 
 ## Syntax
 
+`KeyBindUtil.ToKeyMapping(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'key.audit.a'` | Identifies the entry. |
+
 Register the mapping before looking it up with `KeyBindUtil.ToKeyMapping(id)`. In the modify callback, supply that mapping first and the new key, modifier or category second.
 
 ## Example

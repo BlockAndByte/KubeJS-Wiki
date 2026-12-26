@@ -16,6 +16,11 @@ Reserve `kubejs/fruit.json` for this example. It replaces any existing file at t
 
 `JsonIO.write(path, value)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `path` | `path` | Location of the resource or file. |
+| `value` | `raw` | Contents to write to the destination. |
+
 Supply a path relative to the game directory and the JSON element to save.
 
 ## Example

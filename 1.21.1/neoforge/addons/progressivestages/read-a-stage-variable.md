@@ -16,6 +16,13 @@ Save this in `kubejs/server_scripts/progressivestages_read-a-stage-variable.js`.
 
 ## Syntax
 
+`ProgressiveStages.variable(player, id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `player` | `event.player` | Player affected by the operation. |
+| `id` | `'showcase:grandmaster/mastery_points'` | Identifies the entry. |
+
 `variable(player, id)` reads an existing variable. This example requires the Grandmaster showcase definition shipped with ProgressiveStages 3.2.0. The variable uses team scope.
 
 ## Example

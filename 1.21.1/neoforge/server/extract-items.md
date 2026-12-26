@@ -12,7 +12,7 @@ Use `event.player.inventory` in a player event. The final argument controls whet
 
 `inventory.extractItem(slot, amount, simulate)`
 
-| Argument | Value in the check | Purpose |
+| Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `slot` | `3` | Choose the slot that contains five sticks. |
 | `amount` | `2` | Request two sticks. |

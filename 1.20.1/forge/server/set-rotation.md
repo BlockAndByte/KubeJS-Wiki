@@ -16,6 +16,13 @@ Load this server script before opening the test world.
 
 ## Syntax
 
+`pig.setRotation(yaw, pitch)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `yaw` | `180` | Horizontal rotation in degrees. |
+| `pitch` | `0` | Vertical rotation in degrees. |
+
 `pig.setRotation(yaw, pitch)` sets horizontal rotation first and vertical rotation second.
 
 ## Example

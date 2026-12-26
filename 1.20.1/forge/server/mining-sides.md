@@ -16,6 +16,13 @@ The counters stay in memory. The excerpt does not print or reproduce the separat
 
 ## Syntax
 
+`BlockEvents.leftClicked(id, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:stone'` | Identifies the entry. |
+| `callback` | `event => { … }` | Runs when `BlockEvents.leftClicked` fires. |
+
 `BlockEvents.leftClicked(id, callback)` counts stone clicks in this server script. The other events and client observations were tested separately.
 
 ## Example

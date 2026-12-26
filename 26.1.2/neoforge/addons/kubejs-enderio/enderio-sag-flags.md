@@ -16,6 +16,14 @@ Read the chance and optional flag separately.
 
 ## Syntax
 
+`SagMillOutput.of(stack, chance, optional)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `Item.of('minecraft:bone_meal', 6)` | Item stack to use. |
+| `chance` | `0.25` | Chance of producing this result, expressed as a fraction. |
+| `optional` | `true` | Marks this mill output as optional. |
+
 `SagMillOutput.of(stack, chance, optional)` Supply the result stack, chance as a fraction and optional flag.
 
 ## Example

@@ -11,12 +11,19 @@ related:
   - core.server.stack-lookup
   - core.server.stack-like
   - core.server.stack-exists
-  - core.server.stack-find-string
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`Item.of(value).withLore(firstArray, secondArray)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:diamond_hoe'` | Item ID or stack used to create the stack. |
+| `firstArray` | `['Plain']` | Base lines of lore. Only this list appeared in the serialized component. |
+| `secondArray` | `['Styled']` | Styled lines supplied separately. They did not append to the first list in this check. |
 
 `.withLore(firstArray, secondArray)` was checked by serializing the resulting stack. For two visible lines in the saved data, pass both strings in one array.
 

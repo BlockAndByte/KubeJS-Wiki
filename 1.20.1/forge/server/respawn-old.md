@@ -16,9 +16,15 @@ Load this server script before opening the test world.
 
 `PlayerEvents.respawned(callback)`
 
-Runs when `PlayerEvents.respawned` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `PlayerEvents.respawned` fires. |
 
-`event.oldPlayer.uuid.equals(event.player.uuid)`
+`event.oldPlayer.uuid.equals(other)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `other` | `event.player.uuid` | Second value to compare. |
 
 ## Example
 

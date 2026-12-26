@@ -12,6 +12,15 @@ Save this in `kubejs/startup_scripts/item-tooltip.js`. Restart the server.
 
 ## Syntax
 
+`event.create(id).texture(texture).tooltip(text).tooltip(text)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'sample_gem'` | Registry name for the new entry. |
+| `texture` | `'minecraft:item/diamond'` | Resource location of the texture. |
+| `tooltip.text` | `'First note'` | Text to display. |
+| `tooltip.text (2)` | `'Second note'` | Text to display. |
+
 `.tooltip(text)` appends a line. Call it twice to add the notes in order.
 
 ## Example

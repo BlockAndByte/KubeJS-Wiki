@@ -19,16 +19,16 @@ Save this script before starting the world. Check the server log when a chicken 
 
 ## Syntax
 
-Use `event.type.name()` for the spawn reason. `event.entity.type` identifies the mob instead.
+`event.type.name()`
 
 `EntityEvents.checkSpawn(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:chicken'` | Limits the callback to this target. |
+| `target` | `'minecraft:chicken'` | Entity type that the listener accepts. |
 | `callback` | `event => { … }` | Runs when `EntityEvents.checkSpawn` fires. |
 
-`event.type.name()`
+Use `event.type.name()` for the spawn reason. `event.entity.type` identifies the mob instead.
 
 ## Example
 

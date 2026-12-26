@@ -14,6 +14,13 @@ Save this in `kubejs/server_scripts/gamestages-stage-removed.js`. Start the serv
 
 ## Syntax
 
+`GameStageEvents.stageRemoved(stage, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stage` | `'gardener'` | Stage a player needs to access the selected entries. |
+| `callback` | `event => { … }` | Runs when `GameStageEvents.stageRemoved` fires. |
+
 `GameStageEvents.stageRemoved(stage, callback)` listens for removal. Give the player the stage before removing it.
 
 ## Example

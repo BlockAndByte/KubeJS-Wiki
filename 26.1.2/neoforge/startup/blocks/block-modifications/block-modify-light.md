@@ -17,14 +17,14 @@ related:
 
 ## Syntax
 
-Inside the modification callback, set `block.lightEmission` to `11`.
-
 `event.modify(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `target` | `'minecraft:gray_glazed_terracotta'` | Selects the entries to modify. |
 | `callback` | `block => { … }` | Receives the selected entry so its properties can be changed. |
+
+Inside the modification callback, set `block.lightEmission` to `11`.
 
 ## Example
 

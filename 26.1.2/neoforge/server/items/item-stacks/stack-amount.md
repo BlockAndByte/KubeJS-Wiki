@@ -10,13 +10,21 @@ section: Server scripts
 related:
   - core.server.stack-sized
   - core.server.stack-dye
-  - core.server.inspect-tint-layers
   - core.server.stack-types
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`Item.of(id, count)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:stick'` | Identifier of the item. |
+| `count` | `2` | Number of items in the new stack. |
+
+`sticks.getCount()`
 
 `Item.of(id, count)` creates the stack. `getCount()` reads the quantity.
 

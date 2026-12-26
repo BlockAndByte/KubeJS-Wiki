@@ -9,15 +9,11 @@ examples:
 section: Startup scripts
 related:
   - core.startup.block-hook-replace
-  - core.startup.block-hook-mirror
-  - core.startup.block-hook-property
 ---
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
 ## Syntax
-
-Use `ctx.bounce(factor)` inside `.afterFallenOn(callback)` to reverse the downward motion at half speed.
 
 `StartupEvents.registry(registry, callback)`
 
@@ -25,6 +21,21 @@ Use `ctx.bounce(factor)` inside `.afterFallenOn(callback)` to reverse the downwa
 | --- | --- | --- |
 | `registry` | `'block'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
+
+`event.create(id).afterFallenOn(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_hook_bounce'` | Registry name for the new entry. |
+| `callback` | `ctx => { … }` | Handles the entity after it lands on the block. |
+
+`ctx.bounce(factor)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `factor` | `0.5` | Multiplier applied to the original value. |
+
+Use `ctx.bounce(factor)` inside `.afterFallenOn(callback)` to reverse the downward motion at half speed.
 
 `ctx.bounce(0.5)` Register kubejs:block_hook_bounce with the settings below.
 

@@ -20,9 +20,13 @@ Pass a JavaScript regular expression as the value of `id`.
 
 ## Syntax
 
-`id` accepts a regular expression. Use anchors to match the whole identifier.
-
 `event.countRecipes(filter)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `filter` | `{ id: /^minecraft:glass$/ }` | Limits which entries the call affects. |
+
+`id` accepts a regular expression. Use anchors to match the whole identifier.
 
 `filter` — Selects the recipes this call applies to.
 

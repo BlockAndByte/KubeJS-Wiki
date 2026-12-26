@@ -20,16 +20,16 @@ Right-click a purple wool with your main hand. Read the result in the server log
 
 ## Syntax
 
-Compare `player.id` before and after `player.spawn()` on a player already in the world.
+`player.spawn()`
 
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:purple_wool'` | Limits the callback to this target. |
+| `target` | `'minecraft:purple_wool'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
-`player.spawn()`
+Compare `player.id` before and after `player.spawn()` on a player already in the world.
 
 ## Example
 

@@ -16,6 +16,15 @@ Replace the original recipe using the values from Ex Deorum.
 
 ## Syntax
 
+`event.recipes.exdeorum.crook(result, predicate, chance).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `result` | `'exdeorum:silkworm'` | Item or stack produced by the recipe. |
+| `predicate` | `ExDeorumKJS.blockTag('minecraft:leaves')` | Decides which values match. |
+| `chance` | `0.01` | Probability of the outcome. |
+| `id` | `'kubejs:example_crook'` | Recipe ID used to look up or replace this recipe. |
+
 `crook(result, predicate, chance)` Match blocks in the leaves tag and set the silkworm chance to 0.01.
 
 ## Example

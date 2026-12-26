@@ -10,12 +10,23 @@ section: Server scripts
 related:
   - core.server.json-copy
   - core.server.json-number
-  - core.server.temporary-json-file
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`JsonIO.parse(text)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `text` | `raw` | Input string to parse. |
+
+`JsonIO.parseRaw(text)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `text` | `raw` | Input string to parse. |
 
 Use `JsonIO.parse(text)` for direct field access and `JsonIO.parseRaw(text)` for the JSON element passed to the formatting helpers.
 

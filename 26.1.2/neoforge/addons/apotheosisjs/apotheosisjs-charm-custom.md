@@ -16,6 +16,15 @@ Build an enabled Speed charm with Apotheosis installed.
 
 ## Syntax
 
+`ApothAffix.createCustomPotionCharm(effectId, durationTicks, amplifier, enabled)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `effectId` | `'minecraft:speed'` | Effect granted by the potion charm. |
+| `durationTicks` | `300` | Length of time in ticks. |
+| `amplifier` | `1` | Effect strength, starting at zero for level I. |
+| `enabled` | `true` | Controls whether the new charm starts enabled. |
+
 `ApothAffix.createCustomPotionCharm(effectId, durationTicks, amplifier, enabled)` builds a Speed charm with 300 ticks, amplifier 1 and the enabled flag set.
 
 ## Example

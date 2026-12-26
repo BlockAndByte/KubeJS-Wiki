@@ -1,5 +1,5 @@
 ---
-title: "Require both ingredient filters"
+title: "Require both ingredient conditions"
 topic_id: core.server.ingredient-helper-and
 kind: guide
 folders:
@@ -8,30 +8,33 @@ examples:
   - core.server.ingredient-helper-and.example1
 ---
 
-Save this in `kubejs/server_scripts/ingredient-helper-and.js`. Start the server.
+Save this in `kubejs/server_scripts/ingredient-helper-and.js` and start the server or reopen the world.
 
 ## Syntax
 
-`IngredientHelper.and([pattern, wood])`
+`IngredientHelper.and(list)`
 
-Both filters must match. This example constructs the filter without logging a result.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `list` | `[IngredientHelper.regex(/^minecraft:oak_/), wood]` | Second ingredient condition that must also match. |
+
+`IngredientHelper.and(list)` requires a match for every entry.
 
 ## Example
 
 ```javascript
-// Prepare the filter after server startup.
+// Require both ingredient conditions.
 ServerEvents.loaded(event => {
-	// Use the platform ingredient helper.
-	const h=IngredientHelper
-	// Match items in the logs tag.
-	const wood=h.tag('minecraft:logs')
-	// Match IDs that begin with minecraft followed by the oak prefix.
-	const pattern=h.regex(/^minecraft:oak_/)
-	// Require both the oak pattern and the logs tag.
-	const match=h.and([pattern,wood])
+	// Start with all logs.
+	const wood = IngredientHelper.tag('minecraft:logs')
+	// Keep only logs with an oak_ item name.
+	const filter = IngredientHelper.and([IngredientHelper.regex(/^minecraft:oak_/), wood])
+	console.info('and oak_log: ' + filter.test(Item.of('minecraft:oak_log')))
+	console.info('and birch_log: ' + filter.test(Item.of('minecraft:birch_log')))
+	console.info('and apple: ' + filter.test(Item.of('minecraft:apple')))
 })
 ```
 
 ## What it does
 
-Combining the logs tag with an oak ID pattern accepted oak logs and rejected both birch logs and oak planks. The intersection of logs and oak accepted oak logs and rejected birch logs and iron ingots. A separate pattern for `minecraft:birch_log` accepted only birch in the same set.
+Only the oak log matched. The birch log failed the name check and the apple failed the tag check.

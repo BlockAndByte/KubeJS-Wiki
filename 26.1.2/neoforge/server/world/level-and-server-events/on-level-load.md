@@ -22,8 +22,15 @@ related:
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:overworld'` | Limits the callback to this target. |
+| `target` | `'minecraft:overworld'` | Dimension whose events should reach this listener. |
 | `callback` | `event => { … }` | Runs when `LevelEvents.loaded` fires. |
+
+`event.level.server.persistentData.putBoolean(key, value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `'audit_overworld_loaded'` | Name under which the value is stored. |
+| `value` | `true` | Value stored under the specified key. |
 
 `event.level.server.persistentData.putBoolean('audit_overworld_loaded', true)` Key, value.
 

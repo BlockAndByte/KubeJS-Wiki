@@ -22,8 +22,14 @@ related:
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:cow'` | Limits the callback to this target. |
+| `target` | `'minecraft:cow'` | Entity type that the listener accepts. |
 | `callback` | `event => { … }` | Runs when `EntityEvents.death` fires. |
+
+`event.entity.addTag(tag)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `tag` | `'kubejs_cow_died'` | Scoreboard tag added to the entity. |
 
 `event.entity.addTag('kubejs_cow_died')` Adds this scoreboard tag to the entity.
 

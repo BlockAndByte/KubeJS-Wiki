@@ -20,7 +20,9 @@ related:
 
 `PlayerEvents.advancement(callback)`
 
-Runs when `PlayerEvents.advancement` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `PlayerEvents.advancement` fires. |
 
 The example reads `event.player` from the callback parameter.
 

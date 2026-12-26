@@ -16,6 +16,13 @@ Save this in `kubejs/startup_scripts/kubejs-tfc_name-the-stripped-variant-of-a-l
 
 ## Syntax
 
+`log.stripped(id, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:bare_grove_log'` | Identifies the entry. |
+| `callback` | `stripped => { … }` | Configures the stripped form of this wood. |
+
 `stripped(id, callback)` configures a named block. `stripped(callback)` appends `_stripped` to the log ID.
 
 ## Example

@@ -11,7 +11,6 @@ related:
   - core.server.guide-matches-key
   - core.server.guide-matches-time
   - core.server.recipe-ensure-id
-  - core.server.guide-matches-ops
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
@@ -20,7 +19,9 @@ Read the result in the server log. The example assumes the vanilla recipe is pre
 
 ## Syntax
 
-`recipe.getType().toString()` gives the recipe type ID, shared by recipes of the same type.
+`recipe.getType().toString()`
+
+Gives the recipe type ID, shared by recipes of the same type.
 
 ## Example
 

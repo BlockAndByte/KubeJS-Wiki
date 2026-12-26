@@ -8,13 +8,43 @@ examples:
   - core.server.util-random.example
 section: Server scripts
 related:
-  - core.server.util-expire
   - core.server.util-lazy
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`Utils.newRandom(seed)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `seed` | `42` | Initial seed for the random sequence. |
+
+`a.nextInt(bound)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `bound` | `100` | Exclusive upper limit for the random integer. |
+
+`b.nextInt(bound)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `bound` | `100` | Exclusive upper limit for the random integer. |
+
+`Utils.random.nextInt(bound)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `bound` | `1` | Exclusive upper limit for the random integer. |
+
+`Utils.randomOf(generator, values)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `generator` | `a` | World generator used for this dimension. |
+| `values` | `['stick']` | Collection from which to choose a random element. |
 
 `Utils.newRandom(seed)` creates a seeded generator. `nextInt(bound)` excludes the upper bound. `Utils.randomOf(generator, values)` picks from a collection.
 

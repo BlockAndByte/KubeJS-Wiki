@@ -12,6 +12,20 @@ Save this in `kubejs/startup_scripts/formatted-item-name.js`. Restart the server
 
 ## Syntax
 
+`event.create(id).formattedDisplayName(text)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'lamp'` | Registry name for the new entry. |
+| `text` | `Text.gold('Brass Lamp')` | Text to display. |
+
+`event.create(id).formattedDisplayName().displayName(text)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'lantern'` | Registry name for the new entry. |
+| `text` | `'Old Lantern'` | Name shown in game for the registered entry. |
+
 `.formattedDisplayName(text)` supplies styled text directly. The lantern uses the no-argument form followed by `displayName`.
 
 ## Example

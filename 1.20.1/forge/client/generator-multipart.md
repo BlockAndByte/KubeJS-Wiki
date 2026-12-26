@@ -14,6 +14,13 @@ Load this client script before joining the test world.
 
 ## Syntax
 
+`g.multipartState(id, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:frame'` | Identifies the entry. |
+| `callback` | `s => { … }` | Defines parts drawn together for the selected block states. |
+
 `g.multipartState(id, callback)` adds parts to a blockstate. The empty condition applies the part unconditionally.
 
 ## Example

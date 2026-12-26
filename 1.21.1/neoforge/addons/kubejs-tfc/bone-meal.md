@@ -16,6 +16,14 @@ Save this in `kubejs/server_scripts/kubejs-tfc_bone-meal.js`. Restart Minecraft.
 
 ## Syntax
 
+`event.recipes.tfc.quern(result, ingredient).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `result` | `'3x minecraft:bone_meal'` | Item or stack produced by the recipe. |
+| `ingredient` | `'minecraft:bone'` | Ingredient to match. |
+| `id` | `'kubejs:quern/bone_meal'` | Recipe ID used to look up or replace this recipe. |
+
 `quern(result, ingredient)` takes the output stack before the item to grind.
 
 ## Example

@@ -16,6 +16,23 @@ This server script adds a water bucket as fuel and sets a custom energy rate for
 
 ## Syntax
 
+`event.addFluid(fluid, energyPerTick, fluidPerTick)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `fluid` | `'minecraft:water'` | Fluid to use. |
+| `energyPerTick` | `20` | Energy generated each tick. |
+| `fluidPerTick` | `2` | Fluid consumed each tick. |
+
+`event.addItem(item, fluid, amount, remainder)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `'minecraft:water_bucket'` | Item or stack to use. |
+| `fluid` | `'minecraft:water'` | Fluid to use. |
+| `amount` | `1000` | Quantity to apply. |
+| `remainder` | `'minecraft:bucket'` | Item returned after the fuel is used. |
+
 `event.addFluid(fluid, energyPerTick, fluidPerTick)` sets the rates in FE and mB. `event.addItem(item, fluid, amount, remainder)` specifies the filled bucket, fluid ID, volume and returned container.
 
 ## Example

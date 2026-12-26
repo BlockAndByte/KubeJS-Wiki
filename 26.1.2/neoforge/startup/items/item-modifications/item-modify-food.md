@@ -18,7 +18,12 @@ related:
 
 ## Syntax
 
-`item.setFood(nutrition, saturationModifier)` uses a multiplier for the second value. Here `5 × 2 × 0.5` gives 5 saturation points.
+`item.setFood(nutrition, saturationModifier)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `nutrition` | `5` | Hunger points restored by the food. |
+| `saturationModifier` | `0.5` | Multiplier used to calculate the saturation restored. |
 
 `event.modify(target, callback)`
 
@@ -26,6 +31,8 @@ related:
 | --- | --- | --- |
 | `target` | `'minecraft:beetroot'` | Selects the entries to modify. |
 | `callback` | `item => { … }` | Receives the selected entry so its properties can be changed. |
+
+`item.setFood(nutrition, saturationModifier)` uses a multiplier for the second value. Here `5 × 2 × 0.5` gives 5 saturation points.
 
 ## Example
 

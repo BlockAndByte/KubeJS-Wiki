@@ -18,6 +18,13 @@ This example replaces all original bonus chest loot. Run it separately from othe
 
 ## Syntax
 
+`LootEntry.of(value).enchantRandomly(ids)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:diamond_hoe'` | Item supplied by this loot entry. |
+| `ids` | `['minecraft:unbreaking']` | Enchantments eligible for random selection. |
+
 `.enchantRandomly(ids)` restricts the available enchantments to the supplied list. Here only Unbreaking is eligible.
 
 ## Example

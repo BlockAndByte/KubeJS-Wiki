@@ -8,7 +8,6 @@ examples:
   - core.server.recipe-schema-inputs.example
 section: Server scripts
 related:
-  - core.server.recipe-shape-unique-ids
   - core.server.recipe-shape-included
   - core.server.recipe-schema-outputs
   - core.server.recipe-schema-constructors
@@ -17,6 +16,8 @@ related:
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`recipe.schema.inputCount()`
 
 `schema.inputCount()` counts fields with the input role, including cooking time in this example.
 

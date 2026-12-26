@@ -16,6 +16,15 @@ Requires [KubeJS PneumaticCraft 201.0.1](https://www.curseforge.com/minecraft/mc
 
 ## Syntax
 
+`event.recipes.pneumaticcraft.explosion_crafting(outputs, input, lossRate).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `outputs` | `['pneumaticcraft:ingot_iron_compressed']` | Results produced by the recipe. |
+| `input` | `'#forge:ingots/iron'` | Ingredient to process. |
+| `lossRate` | `20` | Percentage chance of losing output during explosion crafting. |
+| `id` | `'kubejs:iron'` | Recipe ID used to look up or replace this recipe. |
+
 `event.recipes.pneumaticcraft.explosion_crafting(outputs, input, lossRate)` takes a list of results, an iron ingot tag and a loss rate of 20 percent.
 
 ## Example

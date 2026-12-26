@@ -24,7 +24,7 @@ Save this script before starting the world. Check the server log when a chicken 
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:chicken'` | Limits the callback to this target. |
+| `target` | `'minecraft:chicken'` | Entity type that the listener accepts. |
 | `callback` | `event => { … }` | Runs when `EntityEvents.checkSpawn` fires. |
 
 `event.entity.type.toString()`

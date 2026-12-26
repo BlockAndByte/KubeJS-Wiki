@@ -9,7 +9,6 @@ examples:
 section: Server scripts
 related:
   - core.server.util-console-debug-output
-  - core.server.filter-diagnostic-lines
   - core.client.log-message
 ---
 

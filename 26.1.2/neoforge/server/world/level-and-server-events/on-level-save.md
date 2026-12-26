@@ -22,7 +22,7 @@ related:
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:overworld'` | Limits the callback to this target. |
+| `target` | `'minecraft:overworld'` | Dimension whose events should reach this listener. |
 | `callback` | `event => { … }` | Runs when `LevelEvents.saved` fires. |
 
 ## Example

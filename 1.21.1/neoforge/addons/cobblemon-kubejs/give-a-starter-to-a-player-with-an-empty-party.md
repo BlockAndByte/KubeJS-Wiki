@@ -16,6 +16,13 @@ Save this in `kubejs/server_scripts/cobblemon-kubejs_give-a-starter-to-a-player-
 
 ## Syntax
 
+`CobblemonJS.admin.givePokemon(player, properties)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `player` | `event.player` | Player affected by the operation. |
+| `properties` | `'pikachu level=12 shiny=false'` | Species and other properties used to create the Pokémon. |
+
 `givePokemon(player, properties)` adds a Pokémon and returns its details. The properties string includes a species and optional settings.
 
 ## Example

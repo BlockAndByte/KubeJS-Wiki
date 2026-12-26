@@ -16,6 +16,18 @@ Save this in `kubejs/server_scripts/lootjs_match-loot-by-item-tag.js`. Restart M
 
 ## Syntax
 
+`ItemFilter.tag(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:hoes'` | Identifier of the tag to check. |
+
+`hoes.test(stack)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `Item.of('minecraft:diamond_hoe')` | Item stack to use. |
+
 `ItemFilter.tag(id)` takes the tag ID without a leading `#`. Call `test(stack)` to check one stack.
 
 ## Example

@@ -14,14 +14,21 @@ Put this example in `kubejs/server_scripts/` alongside the [startup item](regist
 
 ## Syntax
 
-The first `event.json` defines the ring slot and its validator. The second assigns that slot to players.
-
 `ServerEvents.generateData(stage, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `stage` | `'after_mods'` | Selects the generation stage. |
 | `callback` | `event => { … }` | Runs when `ServerEvents.generateData` fires. |
+
+`event.json(id, data)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'curios:curios/slots/ring'` | Resource identifier that determines where the JSON is written. |
+| `data` | `{ order: 160, icon: 'curios:slot/empty_ring_slot', validators: ['kubecurios:whitelist'] }` | JSON contents of the resource. |
+
+The first `event.json` defines the ring slot and its validator. The second assigns that slot to players.
 
 `event.json('curios:curios/slots/ring', { order: 160, icon: 'curios:slot/empty_ring_slot', validators: ['kubecurios:whitelist'] })` ID, data.
 

@@ -14,6 +14,14 @@ Save this in `kubejs/server_scripts/weak-nbt.js`. Start the server.
 
 ## Syntax
 
+`marked.weakNBT()`
+
+`marked.weakNBT().test(input)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `input` | `marked` | Candidate value to check against the predicate. |
+
 `stack.weakNBT()` builds a partial NBT filter. Test the matching and extra fields separately.
 
 ## Example

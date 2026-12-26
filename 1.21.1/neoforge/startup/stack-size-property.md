@@ -16,8 +16,8 @@ Save this in `kubejs/startup_scripts/stack-size-property.js`. Restart Minecraft 
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `id` | `kubejs:multiple` | The property name shared by all items. |
-| `callback` | `stack => stack.count > 1 ? 1 : 0` | Return 1 for a stack of two or more. |
+| `id` | `'kubejs:multiple'` | The property name shared by all items. |
+| `callback` | `stack => { … }` | Return 1 for a stack of two or more. |
 
 ## Example
 

@@ -1,5 +1,5 @@
 ---
-title: "Give an input ingredient a count"
+title: "Set an ingredient count"
 topic_id: core.server.input-count-overload
 kind: guide
 folders:
@@ -8,56 +8,40 @@ examples:
   - core.server.input-count-overload.example1
 ---
 
-Load this server script before opening the test world.
-
-`kubejs/server_scripts/input-count-overload.js`
+Save this in `kubejs/server_scripts/input-count-overload.js` and start the server or reopen the world.
 
 ## Syntax
 
+`InputItem.of(ingredient)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `ingredient` | `ingredient` | Ingredient to match. |
+
 `InputItem.of(ingredient, count)`
 
-Pass a stick ingredient and the required count. Read the first field in `pair`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `ingredient` | `ingredient` | Ingredient to match. |
+| `count` | `2` | Number of units in the resulting stack or ingredient. |
+
+`InputItem.of(ingredient)` uses one item. Pass `InputItem.of(ingredient, count)` to require a specific quantity.
 
 ## Example
 
 ```javascript
-// Give an input ingredient a count.
+// Set an ingredient count.
 ServerEvents.loaded(event => {
-	// Give an input ingredient a count.
-	const i = InputItem.of(Ingredient.of('minecraft:stick'), 2)
-	// Give an input ingredient a count.
-	const o = OutputItem.of(Item.of('minecraft:diamond_hoe'), 0.5)
-	// Prepare JSON for the final two fields.
-	const j = JsonIO.of({ a: 4, tag: 'birch' })
-	console.info(
-		'pair ' +
-			[
-				i.count,
-				o.item.id,
-				o.chance,
-				j.asJsonObject.get('a').asInt,
-				j.asJsonObject.get('tag').asString
-			].join('/')
-	)
-	console.info(
-		'axes ' +
-			[
-				RotationAxis.values().length,
-				RotationAxis.valueOf('ZP') === RotationAxis.ZP
-			].join('/')
-	)
-	// Give an input ingredient a count.
-	const a = Notification.of(null, 'Tools')
-	// Give an input ingredient a count.
-	const b = Notification.of(null, { text: 'Garden' })
-	console.info(
-		'toast ' +
-			// Give an input ingredient a count.
-			[a.text.string, Notification.of(null, a) === a, b == null].join('/')
-	)
+	// Match sticks.
+	const ingredient = Ingredient.of('minecraft:stick')
+	// Compare the default count with an explicit count of two.
+	const one = InputItem.of(ingredient)
+	// Pass the stick ingredient and the required item count.
+	const pair = InputItem.of(ingredient, 2)
+	console.info('Input counts: ' + one.count + ', ' + pair.count)
 })
 ```
 
 ## What it does
 
-InputItem.of with a stick ingredient and a count of two returned an input carrying that count. Passing a single stick stack to `InputItem.of` produced a count of one. Passing a stick ingredient and `3` produced a count of three. Calling `unwrap()` on a three-count input returned three entries, each with count one. Passing its current count to `withCount` returned the same input.
+The server logged `Input counts: 1, 2`. The default count was one and the second ingredient required two sticks.

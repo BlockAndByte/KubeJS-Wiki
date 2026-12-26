@@ -16,6 +16,14 @@ Use a dedicated test file. Running this example again replaces that file.
 
 ## Syntax
 
+`FilesJS.readLastLines(file, count).get(key)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `file` | `file` | File whose last lines should be read. |
+| `count` | `1` | Number of lines to read back from the end of the file. |
+| `key` | `0` | Selects the entry to read. |
+
 `FilesJS.readLastLines(file, count)` returns the requested lines as a list. With a count of one, `.get(0)` reads the final line.
 
 ## Example

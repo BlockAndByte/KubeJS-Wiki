@@ -16,6 +16,21 @@ Save this in `kubejs/server_scripts/kubejs-enderio_set-a-powered-spawner-soul-co
 
 ## Syntax
 
+`event.spawner(entity, power)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `entity` | `'minecraft:pig'` | Entity to use for this operation. |
+| `power` | `2500` | Power setting assigned to the spawner. |
+
+`event.spawner(entity, power, mode)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `entity` | `'minecraft:cow'` | Entity to use for this operation. |
+| `power` | `3200` | Power setting assigned to the spawner. |
+| `mode` | `'copy'` | Selects how the spawner operates. |
+
 `spawner(entity, power)` uses the default mode. `spawner(entity, power, mode)` sets it explicitly.
 
 ## Example

@@ -8,7 +8,6 @@ examples:
   - core.server.world-state.example
 section: Server scripts
 related:
-  - core.server.list-block-states
   - core.server.guide-light-glowstone-emission
   - core.server.block-facing
   - core.server.guide-light-stone-dampening
@@ -24,7 +23,7 @@ Right-click an oak log with your main hand. Read the result in the server log.
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:oak_log'` | Limits the callback to this target. |
+| `target` | `'minecraft:oak_log'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
 `event.hand.name()`

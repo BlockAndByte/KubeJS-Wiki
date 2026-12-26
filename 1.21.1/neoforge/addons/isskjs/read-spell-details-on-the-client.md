@@ -16,6 +16,19 @@ Save this in `kubejs/startup_scripts/isskjs_read-spell-details-on-the-client.js`
 
 ## Syntax
 
+`event.create(id).setSchool(school).setMaxLevel(maxLevel).setMinRarity(minRarity).setCastType(castType).setCastTime(ticks).onPreClientCast(callback).onClientCast(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:client_flare'` | Registry name for the new entry. |
+| `school` | `'irons_spellbooks:fire'` | Spell school used by the spell. |
+| `maxLevel` | `2` | Highest permitted level. |
+| `minRarity` | `'common'` | Lowest rarity allowed. |
+| `castType` | `'long'` | Casting behavior used when the player casts the spell. |
+| `ticks` | `20` | Time in ticks to finish casting. |
+| `onPreClientCast.callback` | `context => { … }` | Runs on the client before casting starts. |
+| `onClientCast.callback` | `context => { … }` | Runs on the client during casting. |
+
 `onPreClientCast(callback)` receives the casting hand and player magic data. `onClientCast(callback)` receives the cast data. Both provide the caster, world and spell level.
 
 ## Example

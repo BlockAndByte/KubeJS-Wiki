@@ -14,6 +14,13 @@ Save this in `kubejs/client_scripts/jei-remove-recipes.js`. Restart Minecraft.
 
 ## Syntax
 
+`event.remove(category, ids)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `category` | `'minecraft:crafting'` | Category from which to remove the entries. |
+| `ids` | `['minecraft:diamond_hoe']` | Identifiers of the entries to remove. |
+
 `event.remove(category, ids)` hides the listed recipe IDs in that JEI category. The server recipe is unchanged.
 
 ## Example

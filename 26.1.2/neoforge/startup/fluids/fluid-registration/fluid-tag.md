@@ -16,11 +16,12 @@ related:
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).tag(tag)`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.tag('kubejs:sample_fluids')`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:fluid_tag'` | Registry name for the new entry. |
+| `tag` | `'kubejs:sample_fluids'` | Identifies the tag. |
 
 ## Example
 

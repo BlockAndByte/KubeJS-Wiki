@@ -16,6 +16,12 @@ Keep the existing bone recipe and change its duration. Supply the pulverizer wit
 
 ## Syntax
 
+`recipe.timeInSeconds(seconds)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `seconds` | `6` | Length of time in seconds. |
+
 Use `recipe.timeInSeconds(seconds)` inside `event.forEachRecipe` to edit the selected pulverizer recipe.
 
 ## Example

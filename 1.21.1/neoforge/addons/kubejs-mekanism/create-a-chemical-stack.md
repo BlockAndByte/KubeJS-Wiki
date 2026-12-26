@@ -16,6 +16,19 @@ Save this in `kubejs/server_scripts/kubejs-mekanism_create-a-chemical-stack.js`.
 
 ## Syntax
 
+`MekanismChemical.of(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'mekanism:hydrogen'` | Identifier of the chemical. |
+
+`MekanismChemical.stack(holder, amount)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `holder` | `hydrogen` | Holder from which to create the stack. |
+| `amount` | `250` | Quantity to apply. |
+
 `of(id)` resolves a chemical holder. `stack(holder, amount)` builds a chemical stack. `ingredientStack(ingredient, amount)` sets an amount for matching.
 
 ## Example

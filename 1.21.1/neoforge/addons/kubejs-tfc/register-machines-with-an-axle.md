@@ -16,6 +16,23 @@ Save this in `kubejs/startup_scripts/kubejs-tfc_register-machines-with-an-axle.j
 
 ## Syntax
 
+`event.create(id, type).windmill(id, callback).waterWheel(id, callback).clutch(id, callback).gearBox(id, callback).bladedAxle(id, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `create.id` | `'kubejs:mill_axis'` | Registry name for the new entry. |
+| `type` | `'tfc:axle'` | Selects the builder type. |
+| `windmill.id` | `'kubejs:field_windmill'` | Identifies the entry. |
+| `windmill.callback` | `block => { … }` | Configures the corresponding mechanical block during registration. |
+| `waterWheel.id` | `'kubejs:field_waterwheel'` | Identifies the entry. |
+| `waterWheel.callback` | `block => { … }` | Configures the corresponding mechanical block during registration. |
+| `clutch.id` | `'kubejs:field_clutch'` | Identifies the entry. |
+| `clutch.callback` | `block => { … }` | Configures the corresponding mechanical block during registration. |
+| `gearBox.id` | `'kubejs:field_gearbox'` | Identifies the entry. |
+| `gearBox.callback` | `block => { … }` | Configures the corresponding mechanical block during registration. |
+| `bladedAxle.id` | `'kubejs:field_bladed'` | Identifies the entry. |
+| `bladedAxle.callback` | `block => { … }` | Configures the corresponding mechanical block during registration. |
+
 `event.create(id, "tfc:axle")` defines the main block. Each chained call accepts a related block ID and a callback. Omit the ID to use a suffix generated from the parent ID.
 
 ## Example

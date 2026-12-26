@@ -20,16 +20,16 @@ related:
 
 ## Syntax
 
-Assign the block above the clicked block to `player.spawnLocation`. This replaces the personal respawn location.
-
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:green_concrete'` | Limits the callback to this target. |
+| `target` | `'minecraft:green_concrete'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
 `event.hand.name()`
+
+Assign the block above the clicked block to `player.spawnLocation`. This replaces the personal respawn location.
 
 ## Example
 

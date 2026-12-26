@@ -16,6 +16,14 @@ Save this in `kubejs/server_scripts/worldjs_set-biome-climate-and-grass-modifier
 
 ## Syntax
 
+`event.create(id).temperatureModifier(name).grassColorModifier(name)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:cold_swamp'` | Registry name for the new entry. |
+| `temperatureModifier.name` | `'frozen'` | Name used to identify the entry. |
+| `grassColorModifier.name` | `'swamp'` | Name used to identify the entry. |
+
 `temperatureModifier(name)` selects the temperature rule. `grassColorModifier(name)` selects a grass color rule.
 
 ## Example

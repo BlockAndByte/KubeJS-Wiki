@@ -16,6 +16,13 @@ Save this in `kubejs/server_scripts/kubejs-tfc_swap-axes-in-a-noise-field.js`. R
 
 ## Syntax
 
+`field.transpose().noise(x, z)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `x` | `1` | X coordinate. |
+| `z` | `2` | Z coordinate. |
+
 `transpose()` swaps X and Z. `noise(x, z)` samples the resulting field. The three-dimensional variants are `transposeXY()`, `transposeXZ()` and `transposeYZ()`.
 
 ## Example

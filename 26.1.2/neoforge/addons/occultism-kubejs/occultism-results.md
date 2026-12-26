@@ -16,6 +16,13 @@ Inspect an Occultism result before using it in a recipe.
 
 ## Syntax
 
+`RecipeResult.of(item, count)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `'minecraft:stick'` | Item or stack to use. |
+| `count` | `5` | Number of units in the resulting stack or ingredient. |
+
 `RecipeResult.of(item, count)` builds the ritual output. Read the count from the returned stack on server load.
 
 ## Example

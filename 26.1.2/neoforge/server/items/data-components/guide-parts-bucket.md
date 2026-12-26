@@ -10,8 +10,6 @@ section: Server scripts
 related:
   - core.server.guide-parts-name
   - core.server.guide-parts-food
-  - core.server.data-component-empty-map
-  - core.server.data-component-empty-patch
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)

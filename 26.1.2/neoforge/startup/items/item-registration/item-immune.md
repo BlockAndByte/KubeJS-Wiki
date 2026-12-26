@@ -11,18 +11,18 @@ related:
   - core.startup.add-item
   - core.startup.item-tooltip
   - core.startup.item-snow
-  - core.startup.item-dynamic-life
 ---
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).immuneTo(immuneTo)`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.immuneTo(['minecraft:cactus'])`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:item_immune'` | Registry name for the new entry. |
+| `immuneTo` | `['minecraft:cactus']` | Damage type to which the item should be immune. |
 
 ## Example
 

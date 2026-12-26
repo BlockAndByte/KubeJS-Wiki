@@ -16,6 +16,19 @@ Save this in `kubejs/startup_scripts/entityjs_tag-a-pig-when-it-heals.js`. Resta
 
 ## Syntax
 
+`event.modify(entityId, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `entityId` | `'minecraft:pig'` | Entity type whose behavior or attributes should change. |
+| `callback` | `builder => { … }` | Receives the selected entry so its properties can be changed. |
+
+`builder.onLivingHeal(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `context => { … }` | Handles a living entity’s healing event. |
+
 `modify(entityId, callback)` exposes the builder. `onLivingHeal(callback)` gives the callback an entity and a healing amount.
 
 ## Example

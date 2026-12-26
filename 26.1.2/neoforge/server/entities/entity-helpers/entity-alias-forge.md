@@ -18,6 +18,13 @@ related:
 
 ## Syntax
 
+`mob.forgePersistentData.getIntOr(key, fallback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `'garden'` | Key to look up before using the fallback. |
+| `fallback` | `0` | Value used when the requested entry is missing. |
+
 Use `mob.forgePersistentData` to access the NeoForge compound. `getIntOr(key, fallback)` reads the stored number or the fallback.
 
 ## Example

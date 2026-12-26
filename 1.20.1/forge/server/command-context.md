@@ -16,6 +16,10 @@ One script registers three commands. Use `/testbasic` for numbers and text, `/te
 
 ## Syntax
 
+`event.isForSinglePlayer()`
+
+`event.isForMultiPlayer()`
+
 `event.isForSinglePlayer()` and `event.isForMultiPlayer()` describe the environment during registration.
 
 ## Example

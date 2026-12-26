@@ -18,14 +18,13 @@ related:
 
 ## Syntax
 
-`event.create(id, type)`
+`event.create(id, type).survive(callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `id` | `'kubejs:block_crop_soil'` | The registry name for the new entry. |
 | `type` | `'crop'` | Selects the builder type. |
-
-Builder calls in order — `.survive(() => true)`.
+| `callback` | `() => { … }` | Returns whether the crop can remain at this position. |
 
 ## Example
 

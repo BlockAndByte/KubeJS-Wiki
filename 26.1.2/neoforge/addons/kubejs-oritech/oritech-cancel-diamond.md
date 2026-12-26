@@ -16,6 +16,8 @@ Stop the accelerator from turning two coal dust inputs into a diamond.
 
 ## Syntax
 
+`event.cancel()`
+
 In `OritechEvents.particleCollided`, check `event.recipeId` before calling `event.cancel()`. Skip collisions without an ID.
 
 ## Example

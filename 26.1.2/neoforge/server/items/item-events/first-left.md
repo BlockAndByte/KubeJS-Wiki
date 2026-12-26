@@ -23,7 +23,7 @@ related:
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:feather'` | Limits the callback to this target. |
+| `target` | `'minecraft:feather'` | Item that must be used for this handler to run. |
 | `callback` | `event => { … }` | Runs when `ItemEvents.firstLeftClicked` fires. |
 
 The example reads `event.player` from the callback parameter.

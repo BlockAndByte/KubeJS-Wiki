@@ -9,7 +9,6 @@ examples:
 section: Server scripts
 related:
   - core.server.stack-exists
-  - core.server.stack-find-string
   - core.server.stack-compare-values
   - core.server.stack-ingredient
 ---

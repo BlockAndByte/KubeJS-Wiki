@@ -18,6 +18,16 @@ After joining, send `Client.player.sendData('menu')` once from a client tick han
 
 ## Syntax
 
+`gui.button(x, y, stack, label, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `x` | `0` | X coordinate. |
+| `y` | `0` | Y coordinate. |
+| `stack` | `'minecraft:diamond_hoe'` | Item stack to use. |
+| `label` | `'Garden'` | Text displayed on the button. |
+| `callback` | `e => { … }` | Handles activation of this button. |
+
 `gui.button(x, y, stack, label, callback)` configures the icon, caption and left-click action at a zero-based column and row.
 
 ## Example

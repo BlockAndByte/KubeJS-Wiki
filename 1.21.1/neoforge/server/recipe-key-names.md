@@ -12,4 +12,4 @@ Use `key.alt('count')` when you want an additional name for the key itself. Addi
 
 ## Issues
 
-> Passing a JavaScript array directly to `functionNames` was ambiguous. Use separate strings or select the list form explicitly with `key['functionNames(java.util.List)'](['amount', 'quantity'])`.
+> Passing an array to `functionNames` was ambiguous. Use separate strings.

@@ -9,8 +9,6 @@ examples:
 section: Server scripts
 related:
   - core.server.fluid-format-decode
-  - core.server.fluid-read-token
-  - core.server.fluid-codec
   - core.server.fluid-sized
 ---
 
@@ -20,16 +18,20 @@ Right-click tuff with your main hand and check the server log.
 
 ## Syntax
 
-`1B/4x` specifies one quarter of a bucket. The example tests water on either side of the minimum and lava at the minimum.
-
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:tuff'` | Limits the callback to this target. |
+| `target` | `'minecraft:tuff'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
-`Fluid.water(249)`
+`Fluid.water(amount)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `amount` | `249` | Amount of fluid to include. |
+
+`1B/4x` specifies one quarter of a bucket. The example tests water on either side of the minimum and lava at the minimum.
 
 ## Example
 

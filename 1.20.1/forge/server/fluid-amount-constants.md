@@ -8,76 +8,27 @@ examples:
   - core.server.fluid-amount-constants.example1
 ---
 
-Load this server script before opening the test world.
-
-`kubejs/server_scripts/fluid-amount-constants.js`
+Save this in `kubejs/server_scripts/fluid-amount-constants.js` and start the server or reopen the world.
 
 ## Syntax
 
-`FluidAmounts.BUCKET` gives the bucket volume. Look for the `fluid` log line among the other helper checks.
+Read `FluidAmounts.BUCKET`, `FluidAmounts.BOTTLE` and `FluidAmounts.INGOT` in millibuckets.
 
 ## Example
 
 ```javascript
 // Look up fluid amount constants.
 ServerEvents.loaded(event => {
-	// Look up fluid amount constants.
-	const key = new ResourceLocation('minecraft', 'stone')
-	// Parse the example UUID.
-	const id = UUID.fromString('12345678-1234-1234-1234-123456789abc')
-	// Configure a two-second notification.
-	const note = Notification.make(n => {
-		n.text = Component.of('Oak')
-		n.duration = Duration.ofSeconds(2)
-	})
-	// Prepare an output item for the type checks.
-	const result = OutputItem.of('minecraft:diamond_hoe')
-	console.info(
-		'base ' +
-			[
-				key,
-				UUID.toString(id),
-				id.toString(),
-				UUID.fromString(UUID.toString(id)).equals(id),
-				JavaMath.sqrt(81),
-				SECOND,
-				MINUTE,
-				HOUR,
-				note.text.string,
-				note.duration.toMillis()
-			].join('/')
-	)
-	console.info(
-		'fluid ' +
-			[
-				FluidAmounts.BUCKET,
-				FluidAmounts.MILLIBUCKET,
-				FluidAmounts.B,
-				FluidAmounts.MB,
-				FluidAmounts.INGOT,
-				FluidAmounts.NUGGET,
-				FluidAmounts.METAL_BLOCK,
-				FluidAmounts.BOTTLE
-			].join('/')
-	)
-	console.info(
-		'types ' +
-			[
-				Item.of(Items.STICK).id,
-				BlockStatePredicate.of('minecraft:stone').testBlock(Blocks.STONE),
-				Direction.up === Facing.UP,
-				Direction.ALL.size(),
-				Stats.JUMP,
-				BlockProperties.FACING.name,
-				SoundType.STONE != null,
-				DamageSource != null,
-				InputItem.of('minecraft:stick').count,
-				result.item.id
-			].join('/')
-	)
+	console.info('Bucket: ' + FluidAmounts.BUCKET)
+	console.info('Bottle: ' + FluidAmounts.BOTTLE)
+	console.info('Ingot: ' + FluidAmounts.INGOT)
 })
 ```
 
 ## What it does
 
-In this Forge build, `FluidAmounts.BUCKET` and `B` equal 1000 mB. `MILLIBUCKET` and `MB` equal 1 mB. `BOTTLE` is 250 mB, `INGOT` is 90 mB, `NUGGET` is 10 mB and `METAL_BLOCK` is 810 mB.
+The server log shows the following values.
+
+- `Bucket: 1000`
+- `Bottle: 250`
+- `Ingot: 90`

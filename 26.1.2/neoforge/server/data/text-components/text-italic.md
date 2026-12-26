@@ -18,6 +18,19 @@ related:
 
 ## Syntax
 
+`Text.of(value).italic()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'Diamond'` | Content of the new text component. |
+
+`Text.of(value).italic(enabled)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'Diamond'` | Content of the new text component. |
+| `enabled` | `false` | Enables or disables italic lettering. |
+
 Call `.italic()` to enable the style on a text component. Pass `false` to disable it. The example compares `style.italic` on two labels.
 
 ## Example

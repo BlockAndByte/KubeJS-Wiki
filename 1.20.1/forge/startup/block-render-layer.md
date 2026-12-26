@@ -12,11 +12,13 @@ Save this in `kubejs/startup_scripts/block-render-layer.js`. Restart the server.
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).model(model).renderType(renderType)`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.model('minecraft:block/oak_planks')`, `.renderType('cutout')`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'layer_oak'` | Registry name for the new entry. |
+| `model` | `'minecraft:block/oak_planks'` | Model resource to use. |
+| `renderType` | `'cutout'` | Selects the render layer used to draw the block. |
 
 ## Example
 

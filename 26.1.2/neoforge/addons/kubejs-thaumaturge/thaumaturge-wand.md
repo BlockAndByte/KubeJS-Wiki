@@ -16,6 +16,14 @@ Set the air charge on a copy and compare the two stacks.
 
 ## Syntax
 
+`WandVis.withVis(wand, aspectId, centivis)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `wand` | `wand` | Wand whose stored vis should change. |
+| `aspectId` | `'thaumaturge:aer'` | Identifies the aspect the operation acts on. |
+| `centivis` | `100` | Vis amount in hundredths of a unit. |
+
 `WandVis.withVis(wand, 'thaumaturge:aer', 100)` Wand, aspect, centivis.
 
 ## Example

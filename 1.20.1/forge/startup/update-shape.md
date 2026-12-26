@@ -16,6 +16,16 @@ Use one registration per block ID. Other examples reuse the same ID with differe
 
 ## Syntax
 
+`ctx.updateShape(direction, state, level, pos, neighborPos)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `direction` | `'down'` | Direction from the current block to the neighbor. |
+| `state` | `base.blockState` | Block state supplied for the shape update. |
+| `level` | `ctx.level` | World where the operation takes place. |
+| `pos` | `pos` | Block position in the level. |
+| `neighborPos` | `base.pos` | Position of the neighboring block. |
+
 `ctx.updateShape(direction, state, level, pos, neighborPos)` passes the neighboring state before the level, destination and neighbor positions.
 
 ## Example

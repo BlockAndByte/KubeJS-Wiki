@@ -10,7 +10,6 @@ section: Server scripts
 related:
   - core.server.player-tell
   - core.server.player-toast
-  - core.server.player-toast-data
   - core.server.text-notice-message
 ---
 
@@ -20,14 +19,14 @@ Right-click a yellow wool with your main hand. Read the result in the server log
 
 ## Syntax
 
-Assign a text component to `player.statusMessage` to send an overlay message.
-
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:yellow_wool'` | Limits the callback to this target. |
+| `target` | `'minecraft:yellow_wool'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
+
+Assign a text component to `player.statusMessage` to send an overlay message.
 
 The hand check skips offhand clicks.
 

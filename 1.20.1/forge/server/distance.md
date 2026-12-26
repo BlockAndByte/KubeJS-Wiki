@@ -16,6 +16,20 @@ Load this server script before opening the test world.
 
 ## Syntax
 
+`pig.getDistance(position)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `position` | `point.pos` | Block position in the level. |
+
+`pig.getDistance(x, y, z)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `x` | `4` | X coordinate. |
+| `y` | `81` | Y coordinate. |
+| `z` | `6` | Z coordinate. |
+
 `pig.getDistance(position)` measures distance to the block center. The squared form omits the square root.
 
 ## Example

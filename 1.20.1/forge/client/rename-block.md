@@ -12,6 +12,13 @@ Save this in `kubejs/client_scripts/rename-block.js`. Restart Minecraft.
 
 ## Syntax
 
+`event.renameBlock(id, name)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:stone'` | Registered entry whose display name will be replaced. |
+| `name` | `'Rock'` | Replacement display name. |
+
 `event.renameBlock(id, name)` changes the displayed block name for this language.
 
 ## Example

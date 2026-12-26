@@ -11,14 +11,34 @@ related:
   - core.client.item-model
   - core.client.blockstates
   - core.startup.model-properties
-  - core.client.model-tints
 ---
 
 **Folder** [`kubejs/client_scripts/`](../../index.md)
 
 ## Syntax
 
-`event.texture(id, image)` writes a texture. Copy the source before tinting it. `event.stencil(target, stencil, colors)` maps colors and `event.mask(target, mask, input)` combines two textures.
+`event.texture(id, image)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'example:item/gem'` | Resource identifier of the texture to use. |
+| `image` | `source.copy()` | Image supplying the texture pixels. |
+
+`event.stencil(target, stencil, colors)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'example:item/colored'` | Resource path of the generated texture. |
+| `stencil` | `'minecraft:item/diamond'` | Source texture whose colours are remapped by the stencil. |
+| `colors` | `{ '#ffffff': '#ff0000' }` | Colours used by the stencil. |
+
+`event.mask(target, mask, input)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'example:item/masked'` | Resource path of the generated texture. |
+| `mask` | `'minecraft:item/diamond'` | Image used to control which pixels remain visible. |
+| `input` | `'minecraft:item/stick'` | Image to which the mask is applied. |
 
 `ClientEvents.generateAssets(stage, callback)`
 
@@ -26,6 +46,14 @@ related:
 | --- | --- | --- |
 | `stage` | `'after_mods'` | Selects the generation stage. |
 | `callback` | `event => { … }` | Runs when `ClientEvents.generateAssets` fires. |
+
+`event.defaultItemModel(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'example:gem'` | Identifies the entry. |
+
+`event.texture(id, image)` writes a texture. Copy the source before tinting it. `event.stencil(target, stencil, colors)` maps colors and `event.mask(target, mask, input)` combines two textures.
 
 `event.defaultItemModel('example:gem')` Requests a default item model for the gem.
 

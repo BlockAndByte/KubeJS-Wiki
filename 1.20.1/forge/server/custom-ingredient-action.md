@@ -14,6 +14,11 @@ Save this in `kubejs/server_scripts/custom-ingredient-action.js`. Start the serv
 
 `Ingredient.registerCustomIngredientAction(name, callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `name` | `'return_stick'` | Name shared with the recipe that invokes the action. |
+| `callback` | `(old, index, grid) => { … }` | Runs the named action on the matching crafting ingredient. |
+
 Register the callback inside `ServerEvents.recipes`. It receives the old stack, slot number and grid. Pass the same name to `customIngredientAction` after the slot filter.
 
 ## Example

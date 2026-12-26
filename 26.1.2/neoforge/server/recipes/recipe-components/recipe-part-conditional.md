@@ -8,8 +8,6 @@ examples:
   - core.server.recipe-part-conditional.example
 section: Server scripts
 related:
-  - core.server.recipe-part-int
-  - core.server.recipe-part-long
   - core.server.recipe-part-list
   - core.server.recipe-part-map
 ---
@@ -17,6 +15,8 @@ related:
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`ingredient.asConditionalList().conditional()`
 
 `ingredient.asConditionalList()` creates a conditional list directly.
 

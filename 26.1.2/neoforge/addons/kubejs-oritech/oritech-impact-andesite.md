@@ -18,6 +18,15 @@ Let a particle cross andesite without using momentum.
 
 ## Syntax
 
+`OritechEvents.particleImpact(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:andesite'` | Selects the target of the call. |
+| `callback` | `event => { … }` | Runs when `OritechEvents.particleImpact` fires. |
+
+`event.passThrough()`
+
 `OritechEvents.particleImpact(target, callback)` selects the block that triggers the handler. `event.passThrough()` lets the particle continue without a momentum cost.
 
 ## Example

@@ -22,7 +22,7 @@ Load this client script before joining the test world.
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:textures/atlas/blocks.png'` | Limits the callback to this target. |
+| `target` | `'minecraft:textures/atlas/blocks.png'` | Atlas whose sprites are being registered. |
 | `callback` | `event => { … }` | Runs when `ClientEvents.atlasSpriteRegistry` fires. |
 
 ## Example

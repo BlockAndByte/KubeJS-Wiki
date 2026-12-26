@@ -14,6 +14,14 @@ Save this in `kubejs/client_scripts/rei-information.js`. Restart Minecraft.
 
 ## Syntax
 
+`event.addItem(item, title, lines)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `'minecraft:diamond_hoe'` | Item or stack to use. |
+| `title` | `Text.of('Garden tool')` | Title displayed to the player. |
+| `lines` | `[Text.of('Tills soil for crops')]` | Text lines to display. |
+
 `event.addItem(item, title, lines)` gives the item an information display with a title and a list of text lines.
 
 ## Example

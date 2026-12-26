@@ -16,6 +16,31 @@ Save this in `kubejs/client_scripts/kubejs-additions_populate-a-jei-category.js`
 
 ## Syntax
 
+`event.custom(id, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:produce'` | Identifies the entry defined by this call. |
+| `callback` | `builder => { … }` | Configures the custom recipe category. |
+
+`event.custom(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:produce'` | Identifies the entry defined by this call. |
+
+`entries.add(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:wheat'` | Entry to add to the current collection. |
+
+`entries.addAll(values)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `values` | `['minecraft:carrot', 'minecraft:potato']` | Entries to append to the selected category. |
+
 `event.custom(id)` selects the list for a registered category. `add(value)` appends one entry. `addAll(values)` appends a list. `getData()` reads the value inside an entry.
 
 ## Example

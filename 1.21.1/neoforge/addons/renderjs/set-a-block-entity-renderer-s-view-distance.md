@@ -16,6 +16,12 @@ Save this in `kubejs/client_scripts/renderjs_set-a-block-entity-renderer-s-view-
 
 ## Syntax
 
+`sampleRenderer.setViewDistance(blocks)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `blocks` | `48` | Maximum viewing distance in blocks. |
+
 `setViewDistance(blocks)` sets the renderer’s view distance. Read it with `viewDistance`.
 
 ## Example

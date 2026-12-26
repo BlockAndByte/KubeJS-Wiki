@@ -14,6 +14,27 @@ Save this in `kubejs/server_scripts/create-stack.js`. Start the server.
 
 ## Syntax
 
+`Item.of(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:stick'` | Item ID or stack used to create the stack. |
+
+`Item.of(item, count)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `s` | Item or stack to use. |
+| `count` | `2` | Number of items in the new stack. |
+
+`Item.of(item, count, nbt)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `s` | Item or stack to use. |
+| `count` | `3` | Number of items in the new stack. |
+| `nbt` | `{ test: 1 }` | NBT data to apply. |
+
 `Item.of(item, count, nbt)` takes an item, a quantity and a compound. The two-argument examples supply either quantity or data.
 
 ## Example

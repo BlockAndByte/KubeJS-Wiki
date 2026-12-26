@@ -16,6 +16,22 @@ Save this in `kubejs/startup_scripts/isskjs_check-the-spell-level-before-casting
 
 ## Syntax
 
+`event.create(id).setSchool(school).setMinRarity(minRarity).setMaxLevel(maxLevel).setCastType(castType).setCastTime(ticks).checkPreCastConditions(callback).onPreCast(callback).setUniqueInfo(callback).setStartSound(startSound).setFinishSound(finishSound)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:signal_fire'` | Registry name for the new entry. |
+| `school` | `'irons_spellbooks:fire'` | Spell school used by the spell. |
+| `minRarity` | `'common'` | Lowest rarity allowed. |
+| `maxLevel` | `2` | Highest permitted level. |
+| `castType` | `'long'` | Casting behavior used when the player casts the spell. |
+| `ticks` | `20` | Time in ticks to finish casting. |
+| `checkPreCastConditions.callback` | `context => { … }` | Checks whether casting can begin. |
+| `onPreCast.callback` | `context => { … }` | Runs before the spell is cast. |
+| `setUniqueInfo.callback` | `(level, caster) => { … }` | Supplies additional information about this spell. |
+| `startSound` | `'minecraft:block.note_block.bell'` | Sound played when casting begins. |
+| `finishSound` | `'minecraft:block.note_block.chime'` | Sound played when casting finishes. |
+
 `checkPreCastConditions(callback)` expects a boolean. `onPreCast(callback)` handles the start of a cast.
 
 ## Example

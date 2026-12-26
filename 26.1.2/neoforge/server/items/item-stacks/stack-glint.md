@@ -10,8 +10,6 @@ section: Server scripts
 related:
   - core.server.stack-find
   - core.server.stack-name
-  - core.server.stack-item-parser
-  - core.server.stack-item-json
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)

@@ -22,8 +22,15 @@ related:
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:overworld'` | Limits the callback to this target. |
+| `target` | `'minecraft:overworld'` | Dimension whose events should reach this listener. |
 | `callback` | `event => { … }` | Runs when `LevelEvents.afterExplosion` fires. |
+
+`event.level.server.persistentData.putBoolean(key, value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `'queue_loot_explosion_after'` | Name under which the value is stored. |
+| `value` | `true` | Value stored under the specified key. |
 
 `event.level.server.persistentData.putBoolean('queue_loot_explosion_after', true)` Key, value.
 

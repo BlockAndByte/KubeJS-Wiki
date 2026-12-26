@@ -14,6 +14,19 @@ Save this in `kubejs/server_scripts/with-nbt.js`. Start the server.
 
 ## Syntax
 
+`stack.withNBT(fields)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `fields` | `{ more: 2 }` | Fields to merge into the existing data. |
+
+`Item.withNBT(stack, nbt)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `s` | Item stack to use. |
+| `nbt` | `{ x: 5 }` | NBT data to apply. |
+
 `stack.withNBT(fields)` adds fields to the returned stack. Read both original and added fields on the result.
 
 ## Example

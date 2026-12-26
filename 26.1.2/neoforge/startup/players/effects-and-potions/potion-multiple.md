@@ -18,6 +18,18 @@ related:
 
 ## Syntax
 
+`event.create(id).effect(id, ticks, amplifier).effect(id, ticks, amplifier)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `create.id` | `'kubejs:potion_multiple'` | Registry name for the new entry. |
+| `effect.id` | `'minecraft:speed'` | Identifier of the status effect. |
+| `effect.ticks` | `300` | Duration of the effect in game ticks. |
+| `effect.amplifier` | `1` | Effect strength, starting at zero for level I. |
+| `effect.id (2)` | `'minecraft:haste'` | Identifier of the status effect. |
+| `effect.ticks (2)` | `200` | Duration of the effect in game ticks. |
+| `effect.amplifier (2)` | `0` | Effect strength, starting at zero for level I. |
+
 Chain `.effect(id, ticks, amplifier)` once for each effect. Each entry has its own duration and amplifier.
 
 ## Example

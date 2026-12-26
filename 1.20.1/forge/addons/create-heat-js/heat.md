@@ -18,6 +18,12 @@ Use the compatible Create 0.5.1.j setup listed below. The test with Create 6.0.8
 
 ## Syntax
 
+`CreateHeatJS.registerHeatEvent(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Receives the heat registration event. |
+
 `CreateHeatJS.registerHeatEvent(callback)` invokes the supplied function during registration. Increment `global.heatCalls` to count invocations.
 
 ## Example

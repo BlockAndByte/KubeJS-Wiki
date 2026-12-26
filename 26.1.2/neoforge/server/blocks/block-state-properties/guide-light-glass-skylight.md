@@ -10,7 +10,6 @@ section: Server scripts
 related:
   - core.server.block-state
   - core.server.guide-light-stone-solid
-  - core.server.combine-block-matches
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
@@ -21,9 +20,13 @@ Read the result in the server log. This reads the default block state without pl
 
 `ServerEvents.loaded(callback)`
 
-Runs when the server finishes loading.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
 
 `state.propagatesSkylightDown()`
+
+Runs when the server finishes loading.
 
 ## Example
 

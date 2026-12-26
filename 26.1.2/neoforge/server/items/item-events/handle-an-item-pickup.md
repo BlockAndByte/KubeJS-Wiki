@@ -25,8 +25,14 @@ On build 26.1.2-8.0.8, this listener responded to a directly posted event. Ordin
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:stick'` | Limits the callback to this target. |
+| `target` | `'minecraft:stick'` | Item whose inventory interaction triggers the listener. |
 | `callback` | `event => { … }` | Runs when `ItemEvents.pickedUp` fires. |
+
+`event.player.addTag(tag)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `tag` | `'kubejs_stick_picked_up'` | Scoreboard tag added to the entity. |
 
 `event.player.addTag('kubejs_stick_picked_up')` Adds this scoreboard tag to the player.
 

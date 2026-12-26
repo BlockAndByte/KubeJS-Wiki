@@ -18,6 +18,10 @@ The startup file also modifies the diamond hoe tier. Use a test instance.
 
 ## Syntax
 
+`a.item.getItemBuilder()`
+
+`own.getItemBuilder()`
+
 `item.getItemBuilder()` can return null. The example compares a custom registration with a vanilla item.
 
 ## Examples

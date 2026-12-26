@@ -16,6 +16,13 @@ Save this in `kubejs/server_scripts/lootjs_set-a-fixed-loot-count.js`. Restart M
 
 ## Syntax
 
+`LootEntry.of(value).setCount(number)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:amethyst_shard'` | Item supplied by this loot entry. |
+| `number` | `count` | Number of items in the resulting stack. |
+
 `setCount(number)` supplies a fixed count. Pass the number directly.
 
 ## Example

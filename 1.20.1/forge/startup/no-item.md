@@ -12,11 +12,11 @@ Save this in `kubejs/startup_scripts/no-item.js`. Restart the server.
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).noItem().noDrops().noCollision()`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.noItem()`, `.noDrops()`, `.noCollision()`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'marker'` | Registry name for the new entry. |
 
 ## Example
 

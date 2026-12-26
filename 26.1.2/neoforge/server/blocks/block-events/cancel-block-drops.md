@@ -21,8 +21,10 @@ related:
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:stone'` | Limits the callback to this target. |
+| `target` | `'minecraft:stone'` | Block whose drops reach this listener. |
 | `callback` | `event => { … }` | Runs when `BlockEvents.drops` fires. |
+
+`event.cancel()`
 
 `event.cancel()` Cancel this event.
 

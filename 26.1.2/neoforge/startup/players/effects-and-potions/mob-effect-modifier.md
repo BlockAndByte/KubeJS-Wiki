@@ -8,7 +8,6 @@ examples:
   - core.startup.mob-effect-modifier.example
 section: Startup scripts
 related:
-  - core.startup.potion-explicit
   - core.startup.potion-basic
 ---
 
@@ -16,14 +15,24 @@ related:
 
 ## Syntax
 
-`.modifyAttribute(attributeId, modifierId, amount, operation)` targets maximum health. The second ID identifies this particular modifier.
-
 `StartupEvents.registry(registry, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `registry` | `'mob_effect'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
+
+`event.create(id).modifyAttribute(attributeId, modifierId, amount, operation)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:mob_effect_modifier'` | Registry name for the new entry. |
+| `attributeId` | `'minecraft:max_health'` | Attribute whose value changes. |
+| `modifierId` | `'kubejs:extra_health'` | Identifier used to distinguish and remove the modifier. |
+| `amount` | `4` | Modifier magnitude interpreted according to the operation. |
+| `operation` | `'add_value'` | How the modifier changes the attribute. |
+
+`.modifyAttribute(attributeId, modifierId, amount, operation)` targets maximum health. The second ID identifies this particular modifier.
 
 ## Example
 

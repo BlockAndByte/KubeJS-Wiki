@@ -18,14 +18,29 @@ Use a spare, empty barrel and right-click it with your main hand. Read the resul
 
 ## Syntax
 
-`inv.extractItem(index, amount, simulate)` previews removal with `true` and removes items with `false`.
+`inv.extractItem(index, amount, simulate)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `index` | `0` | Slot to inspect or change, starting at zero. |
+| `amount` | `1` | Maximum number of items requested from the slot. |
+| `simulate` | `true` | When true, calculate the result without applying the change. |
 
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:barrel'` | Limits the callback to this target. |
+| `target` | `'minecraft:barrel'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`Item.of(item, count)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `'minecraft:stick'` | Item or stack to use. |
+| `count` | `3` | Number of items in the new stack. |
+
+`inv.extractItem(index, amount, simulate)` previews removal with `true` and removes items with `false`.
 
 `inv.insertItem(0, Item.of('minecraft:stick', 3), false)` inv.insertItem: index, stack, simulate only. Item.of: item, count.
 

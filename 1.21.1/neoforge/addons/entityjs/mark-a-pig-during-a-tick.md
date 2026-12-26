@@ -16,6 +16,12 @@ Save this in `kubejs/startup_scripts/entityjs_mark-a-pig-during-a-tick.js`. Rest
 
 ## Syntax
 
+`builder.tick(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `entity => { … }` | Receives the entity on each tick. |
+
 `tick(callback)` receives the entity. A tick handler can run many times, so keep the work small.
 
 ## Example

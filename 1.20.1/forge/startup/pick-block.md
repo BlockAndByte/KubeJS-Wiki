@@ -14,6 +14,12 @@ Use one registration per block ID. Other examples reuse the same ID with differe
 
 ## Syntax
 
+`ctx.setPickBlockItem(item)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `'minecraft:diamond_hoe'` | Item or stack to use. |
+
 `ctx.setPickBlockItem(item)` selects the clone stack independently of ordinary drops.
 
 ## Example

@@ -18,6 +18,39 @@ related:
 
 ## Syntax
 
+`event.add(filter, lines)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `filter` | `Ingredient.of('minecraft:diamond_hoe')` | Limits which entries the call affects. |
+| `lines` | `[Text.of('Use on dirt to till it.')]` | Text lines to display. |
+
+`event.add(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `[ Text.of( 'Remaining durability: ' + (event.item.maxDamage - event.item.damageValue) ) ]` | Entry to add to the current collection. |
+
+`event.modify(filter, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `filter` | `Ingredient.of('minecraft:diamond_hoe')` | Limits which entries the call affects. |
+| `callback` | `lines => { … }` | Receives the selected entry so its properties can be changed. |
+
+`lines.dynamic(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'hoe_durability'` | Identifies the entry. |
+
+`ItemEvents.dynamicTooltips(id, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'hoe_durability'` | Identifies the entry. |
+| `callback` | `event => { … }` | Runs when `ItemEvents.dynamicTooltips` fires. |
+
 Inside `ItemEvents.modifyTooltips`, use `event.add(filter, lines)` for fixed text. For a value that depends on the stack, use `event.modify(filter, callback)` to attach `lines.dynamic(id)`. Use that same ID in `ItemEvents.dynamicTooltips(id, callback)` and add the calculated lines there.
 
 ## Examples

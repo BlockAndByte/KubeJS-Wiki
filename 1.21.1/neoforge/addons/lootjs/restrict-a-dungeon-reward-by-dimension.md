@@ -16,6 +16,14 @@ Save this in `kubejs/server_scripts/lootjs_restrict-a-dungeon-reward-by-dimensio
 
 ## Syntax
 
+`event.addTableModifier(table).matchDimension(id).addLoot(item)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `table` | `'minecraft:chests/simple_dungeon'` | Loot table that receives the modifier. |
+| `id` | `'minecraft:overworld'` | Dimension that must match. |
+| `item` | `'minecraft:diamond_hoe'` | Item or stack to use. |
+
 `matchDimension(id)` restricts the modifier to that dimension. `addLoot(item)` adds the reward.
 
 ## Example

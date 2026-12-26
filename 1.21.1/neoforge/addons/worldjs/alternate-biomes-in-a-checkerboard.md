@@ -16,6 +16,18 @@ Save this in `kubejs/server_scripts/worldjs_alternate-biomes-in-a-checkerboard.j
 
 ## Syntax
 
+`source.biomes(ids)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `ids` | `['minecraft:plains', 'minecraft:desert']` | Biome IDs affected by the change. |
+
+`source.size(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `3` | Size of the configured entry. |
+
 `biomes(ids)` supplies an ordered list. `size(value)` sets the checkerboard scale.
 
 ## Example

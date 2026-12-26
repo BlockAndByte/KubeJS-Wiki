@@ -16,6 +16,18 @@ Save this in `kubejs/startup_scripts/kubejs-curios_restrict-a-curios-item-to-rin
 
 ## Syntax
 
+`CurioCapability.create().hasCurioCapability(callback).canEquip(predicate).canUnequip(callback).canEquipFromUse(callback).makesPiglinsNeutral(callback).canWalkOnPowderedSnow(callback).canSync(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `hasCurioCapability.callback` | `stack => { … }` | Determines whether the stack supports accessory behavior. |
+| `predicate` | `(slot, stack) => { … }` | Checks whether this stack may occupy the selected slot. |
+| `canUnequip.callback` | `() => { … }` | Determines whether the stack may leave its slot. |
+| `canEquipFromUse.callback` | `() => { … }` | Determines whether using the item can equip it. |
+| `makesPiglinsNeutral.callback` | `() => { … }` | Returns whether wearing the item keeps piglins neutral. |
+| `canWalkOnPowderedSnow.callback` | `() => { … }` | Returns whether the wearer can walk on powdered snow. |
+| `canSync.callback` | `() => { … }` | Decides whether this accessory’s data needs synchronization. |
+
 `CurioCapability.create()` starts a capability definition. This example requires a player ring slot and a diamond in the `curios:ring` item tag. `canEquip(predicate)` checks the slot context and stack.
 
 ## Example

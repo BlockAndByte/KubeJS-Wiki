@@ -16,6 +16,10 @@ Load this server script before opening the test world.
 
 `drop.setTicksUntilDespawn(ticks)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `ticks` | `150` | Number of ticks remaining before the entity disappears. |
+
 Read the remaining time before disabling despawn. The example inspects an item entity without spawning it.
 
 ## Example

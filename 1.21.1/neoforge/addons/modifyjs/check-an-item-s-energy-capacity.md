@@ -16,6 +16,12 @@ Save this in `kubejs/server_scripts/modifyjs_check-an-item-s-energy-capacity.js`
 
 ## Syntax
 
+`KJSModuleUtils.getMaxEnergy(stack)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `helmet` | Item stack to use. |
+
 `KJSModuleUtils.getMaxEnergy(stack)` reads the maximum energy held by the first energy container.
 
 ## Example

@@ -20,6 +20,16 @@ Save this script as `kubejs/server_scripts/first-visit-reward.js`. Start the ser
 
 `PlayerEvents.loggedIn(callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `PlayerEvents.loggedIn` fires. |
+
+`event.player.give(stack)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `'minecraft:diamond_hoe'` | Item stack to use. |
+
 Receives the login event for the player who joined.
 
 `event.player.give('minecraft:diamond_hoe')` Give the player one diamond hoe.

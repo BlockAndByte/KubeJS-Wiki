@@ -18,6 +18,12 @@ Use a test world. This runs for every player who logs in and temporarily replace
 
 ## Syntax
 
+`ProjectE.getPlayerEMC(player)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `player` | `player` | Player affected by the operation. |
+
 `ProjectE.getPlayerEMC(player)` saves the balance for restoration in `finally`. Pass the player and an amount as a string to `setPlayerEMC` to replace the balance or `addPlayerEMC` to increase it.
 
 ## Example

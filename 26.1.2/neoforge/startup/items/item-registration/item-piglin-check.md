@@ -18,6 +18,13 @@ related:
 
 ## Syntax
 
+`event.create(id).makesPiglinsNeutral(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:item_piglin_check'` | Registry name for the new entry. |
+| `callback` | `(stack, entity) => { … }` | Returns whether wearing the item keeps piglins neutral. |
+
 `.makesPiglinsNeutral(callback)` passes the stack and entity. The example checks the stack count before returning a boolean.
 
 ## Example

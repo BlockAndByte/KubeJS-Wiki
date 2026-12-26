@@ -14,6 +14,14 @@ Run one example per registry ID. Other articles reuse this ID with different cal
 
 ## Syntax
 
+`event.create(id).weapon().maxLevel(maxLevel).postHurt(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'guard'` | Registry name for the new entry. |
+| `maxLevel` | `3` | Highest permitted level. |
+| `callback` | `(user,target,level) => { … }` | Runs after the enchanted wearer takes damage. |
+
 `.postHurt(callback)` supplies the user, other entity and level. The callback writes the level on the user.
 
 ## Example

@@ -18,6 +18,15 @@ related:
 
 ## Syntax
 
+`Item.of(value).get(key)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:golden_apple'` | Item ID or stack used to create the stack. |
+| `key` | `'minecraft:food'` | Selects the entry to read. |
+
+`food.canAlwaysEat()`
+
 Read `stack.get('minecraft:food')` first. Call `canAlwaysEat()` to check whether eating is allowed at full hunger.
 
 ## Example

@@ -14,11 +14,11 @@ Save this in `kubejs/server_scripts/remove-apple-compost.js`. Restart Minecraft 
 
 `event.removeCompostable(items)`
 
-The surrounding `ServerEvents.generateData` callback runs at `'after_mods'`, after mods supply their data maps.
-
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `items` | `'minecraft:apple'` | The item whose entry changes. |
+| `items` | `'minecraft:apple'` | Items to remove from the composting list. |
+
+The surrounding `ServerEvents.generateData` callback runs at `'after_mods'`, after mods supply their data maps.
 
 ## Example
 

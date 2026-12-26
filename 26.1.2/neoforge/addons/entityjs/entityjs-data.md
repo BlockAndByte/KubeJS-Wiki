@@ -16,6 +16,14 @@ Give each cow its own set of starting values with EntityJS.
 
 ## Syntax
 
+`mob.addSyncedData(type, key, initialValue)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `type` | `'string'` | Data type stored under the new key. |
+| `key` | `'note'` | Name used to read or update the synchronized value. |
+| `initialValue` | `'fresh'` | Starting value of the synchronized field. |
+
 In `builder.defineSyncedData`, call `mob.addSyncedData(type, key, initialValue)` for each field. The example checks initial values on the server.
 
 ## Example

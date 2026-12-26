@@ -16,6 +16,13 @@ Save this in `kubejs/startup_scripts/modifyjs_register-an-additional-model.js`. 
 
 ## Syntax
 
+`event.register(namespace, path)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `namespace` | `'minecraft'` | Namespace that owns the entry. |
+| `path` | `'item/apple'` | Location of the resource or file. |
+
 `register(namespace, path)` loads a standalone model. With just a path the namespace defaults to `kubejs`.
 
 ## Example

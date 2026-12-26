@@ -16,6 +16,13 @@ Save this in `kubejs/server_scripts/kubejs-oritech_build-a-fluid-input.js`. Rest
 
 ## Syntax
 
+`FluidInput.of(id, amount)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:water'` | Identifier of the input fluid. |
+| `amount` | `250` | Quantity of fluid in the stack. |
+
 `FluidInput.of(id, amount)` builds an input stack. `FluidOutput.of(id, amount)` builds an output stack.
 
 ## Example

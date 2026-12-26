@@ -12,6 +12,19 @@ Save this in `kubejs/client_scripts/language-map.js`. Restart Minecraft.
 
 ## Syntax
 
+`event.addAll(addAll)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `addAll` | `{'audit.one':'First','audit.two':'Second'}` | Translation keys paired with their displayed text. |
+
+`event.addAll(namespace, map)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `namespace` | `'kubejs'` | Namespace that owns the entry. |
+| `map` | `{'audit.three':'Third'}` | Translation keys paired with their localized text. |
+
 `event.addAll(namespace, map)` imports translations for a namespace. The first call demonstrates the form with only a map.
 
 ## Example

@@ -9,8 +9,6 @@ examples:
 section: Server scripts
 related:
   - core.server.util-regex
-  - core.server.guide-patterns-match
-  - core.server.guide-patterns-parse-simple
   - core.server.string-number
 ---
 
@@ -20,9 +18,17 @@ related:
 
 `ServerEvents.loaded(callback)`
 
-Runs when the server finishes loading.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
 
-`StringUtils.stripIdForEvent('minecraft:diamond_hoe')`
+`StringUtils.stripIdForEvent(stripIdForEvent)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stripIdForEvent` | `'minecraft:diamond_hoe'` | Identifier to convert to an event name by replacing the namespace separator with a dot. |
+
+Runs when the server finishes loading.
 
 ## Example
 

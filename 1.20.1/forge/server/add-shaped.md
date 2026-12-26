@@ -12,13 +12,14 @@ Save this in `kubejs/server_scripts/add-shaped.js`. Start the server.
 
 ## Syntax
 
-`event.shaped(output, pattern, key)`
+`event.shaped(output, pattern, key).id(id)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `output` | `'minecraft:diamond_hoe'` | The item or stack produced by the recipe. |
 | `pattern` | `['DD', ' S', ' S']` | Rows from top to bottom. Each space leaves a slot empty. |
 | `key` | `{ D: 'minecraft:diamond', S: 'minecraft:stick' }` | Maps each letter in the pattern to an ingredient. |
+| `id` | `'kubejs:probe_hoe'` | Sets the recipe identifier. |
 
 `.id('kubejs:probe_hoe')` — Sets the recipe ID.
 

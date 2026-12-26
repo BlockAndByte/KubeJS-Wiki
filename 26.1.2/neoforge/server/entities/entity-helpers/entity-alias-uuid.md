@@ -18,6 +18,8 @@ related:
 
 ## Syntax
 
+`mob.uuid.toString()`
+
 Compare `mob.uuid.toString()` with the text in `mob.stringUuid`.
 
 ## Example

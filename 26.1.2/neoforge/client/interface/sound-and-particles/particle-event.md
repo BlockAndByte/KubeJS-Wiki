@@ -18,7 +18,9 @@ related:
 
 `ClientEvents.particleProviderRegistry(callback)`
 
-Runs when `ClientEvents.particleProviderRegistry` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ClientEvents.particleProviderRegistry` fires. |
 
 The example reads `event.register` from the callback parameter.
 

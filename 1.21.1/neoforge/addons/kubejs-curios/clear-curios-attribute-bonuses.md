@@ -16,6 +16,12 @@ Save this in `kubejs/server_scripts/kubejs-curios_clear-curios-attribute-bonuses
 
 ## Syntax
 
+`CuriosJSEvents.attributeModifier(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `CuriosJSEvents.attributeModifier` fires. |
+
 `CuriosJSEvents.attributeModifier(callback)` edits equipment modifiers. This example assumes a ring slot and an amethyst shard with one maximum health modifier.
 
 ## Example

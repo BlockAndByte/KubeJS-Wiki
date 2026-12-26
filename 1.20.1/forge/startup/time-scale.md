@@ -14,7 +14,12 @@ Save this in `kubejs/startup_scripts/time-scale.js`. Restart the server.
 
 ## Syntax
 
-`unit.write(null, ticks)`
+`unit.write(context, value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `context` | `null` | The example passes null for the serialization context. |
+| `value` | `5` | Number of ticks to convert using this time scale. |
 
 The scale is two ticks per unit. The second argument supplies the tick count to convert.
 

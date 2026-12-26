@@ -16,6 +16,12 @@ Save this in `kubejs/server_scripts/kubejs-curios_count-slots-of-one-accessory-t
 
 ## Syntax
 
+`event.player.getCuriosSlotCount(slot)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `slot` | `'ring'` | Slot type whose available positions should be counted. |
+
 `getCuriosSlotCount(slot)` accepts a slot name such as `ring`. Use `curiosSlotCount` for the total across slot types.
 
 ## Example
@@ -31,4 +37,4 @@ PlayerEvents.loggedIn(event => {
 
 ## What it does
 
-With two ring slots configured, the player logged a count of 2. The count stayed at 2 after we filled the first slot. Your pack determines which slots exist. The item and predicate overloads of the equipment search agreed when we selected their Java signatures explicitly and used an ingredient as the predicate.
+With two ring slots configured, the player logged a count of 2. The count stayed at 2 after we filled the first slot. Your pack determines which slots exist.

@@ -14,6 +14,12 @@ Load this server script before opening the test world.
 
 ## Syntax
 
+`RotationAxis.valueOf(name)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `name` | `'ZP'` | Name used to identify the entry. |
+
 `RotationAxis.valueOf(name)` looks up a named axis such as `ZP`.
 
 ## Example

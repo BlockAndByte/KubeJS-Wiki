@@ -18,11 +18,12 @@ related:
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).makesPiglinsNeutral(enabled)`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.makesPiglinsNeutral(true)`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:item_piglin'` | Registry name for the new entry. |
+| `enabled` | `true` | Controls whether the item keeps piglins neutral. |
 
 ## Example
 

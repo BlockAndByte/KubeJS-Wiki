@@ -16,6 +16,12 @@ Print the entity type as the gateway creates it.
 
 ## Syntax
 
+`GatewaysEvents.waveEntitySpawned(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `GatewaysEvents.waveEntitySpawned` fires. |
+
 `GatewaysEvents.waveEntitySpawned(callback)` Read `event.waveEntityId` from each spawn event.
 
 ## Example

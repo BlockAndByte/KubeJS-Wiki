@@ -22,6 +22,26 @@ Both named test players must be online. The server excerpt depends on client mes
 
 ## Syntax
 
+`first.sendData(channel, payload)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `channel` | `'personal'` | Channel name used by the receiving listener. |
+| `payload` | `{ value: 47 }` | Data delivered to the receiver. |
+
+`s.sendData(channel, payload)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `channel` | `'all_players'` | Channel name used by the receiving listener. |
+| `payload` | `{ value: 14 }` | Data delivered to the receiver. |
+
+`event.server.sendData(sendData)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `sendData` | `'finish'` | Message channel shared with the receiver. |
+
 `first.sendData(channel, payload)` targets only the selected player. Compare it with the following broadcast.
 
 ## Example

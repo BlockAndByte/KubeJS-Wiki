@@ -18,6 +18,13 @@ Reserve (0, 80, 0) in the Overworld. This script replaces the block there on ser
 
 ## Syntax
 
+`inv.setStackInSlot(slot, stack)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `slot` | `i` | Slot whose contents are replaced. |
+| `stack` | `Item.empty` | Item stack to use. |
+
 `inv.setStackInSlot(index, Item.empty)` clears one valid slot. The loop begins at `inv.slots - 1` to avoid the invalid upper index.
 
 ## Example

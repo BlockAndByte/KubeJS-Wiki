@@ -14,6 +14,13 @@ Save this in `kubejs/server_scripts/gamestages-stage-added.js`. Start the server
 
 ## Syntax
 
+`GameStageEvents.stageAdded(stage, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stage` | `'gardener'` | Stage a player needs to access the selected entries. |
+| `callback` | `event => { … }` | Runs when `GameStageEvents.stageAdded` fires. |
+
 `GameStageEvents.stageAdded(stage, callback)` listens for the named stage. Grant the stage separately to trigger it.
 
 ## Example

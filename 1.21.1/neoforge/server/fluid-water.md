@@ -14,6 +14,10 @@ Save this in `kubejs/server_scripts/fluid-water.js`. Restart Minecraft and open 
 
 `Fluid.water(amount)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `amount` | `250` | Amount of fluid to include. |
+
 The amount in millibuckets. Omit it to get 1,000 mB.
 
 ## Example

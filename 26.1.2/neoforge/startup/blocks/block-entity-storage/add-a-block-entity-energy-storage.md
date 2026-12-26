@@ -25,6 +25,13 @@ related:
 | `registry` | `'block'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
 
+`event.create(id).blockEntity(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:add_a_block_entity_energy_storage'` | Registry name for the new entry. |
+| `callback` | `info => { … }` | Configures the block entity attached to this block. |
+
 ## Example
 
 ```javascript

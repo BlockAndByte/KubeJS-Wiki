@@ -20,7 +20,9 @@ Read the result in the server log. The example assumes the vanilla recipe is pre
 
 ## Syntax
 
-`recipe.schema.keys.size()` counts the fields available on the recipe schema.
+`recipe.schema.keys.size()`
+
+Counts the fields available on the recipe schema.
 
 The example takes the first match for `minecraft:glass` during `ServerEvents.recipes`. It requires that recipe to be present.
 

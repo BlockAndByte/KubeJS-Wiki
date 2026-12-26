@@ -8,7 +8,6 @@ examples:
   - core.server.stack-compare-values.example
 section: Server scripts
 related:
-  - core.server.stack-find-string
   - core.server.stack-styled-lore
   - core.server.stack-ingredient
   - core.server.stack-count
@@ -24,7 +23,7 @@ Right-click white concrete with an empty main hand. Read the comparisons in the 
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:white_concrete'` | Limits the callback to this target. |
+| `target` | `'minecraft:white_concrete'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
 `event.hand.name()`

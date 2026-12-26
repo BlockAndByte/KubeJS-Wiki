@@ -18,11 +18,12 @@ related:
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).slipperiness(value)`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.slipperiness(0.93)`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_friction'` | Registry name for the new entry. |
+| `value` | `0.93` | Controls how easily entities slide across the block. |
 
 ## Example
 

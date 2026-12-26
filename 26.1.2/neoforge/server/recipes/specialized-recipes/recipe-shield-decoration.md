@@ -20,6 +20,14 @@ Recreate the vanilla `minecraft:crafting_special_shielddecoration` recipe under 
 
 ## Syntax
 
+`event.custom(json).merge(fields).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `json` | `{ type: 'minecraft:crafting_special_shielddecoration' }` | JSON definition to register. |
+| `fields` | `{ banner: '#minecraft:banners', result: { id: 'minecraft:shield' }, target: 'minecraft:shield' }` | Fields to add or replace while retaining other fields. |
+| `id` | `id` | Sets the recipe identifier. |
+
 `event.custom({ type: … })` selects the vanilla serializer. Supply its fields with `.merge(fields)` and set the recipe ID with `.id(id)`.
 
 `target` selects the shield and `banner` supplies its decoration.

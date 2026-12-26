@@ -21,13 +21,23 @@ Save the registration in the startup folder. Restart Minecraft after saving both
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).defaultCutout()`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.defaultCutout()`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_traits_cutout'` | Registry name for the new entry. |
 
 `ServerEvents.loaded(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
+
+`Block.getBlock(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `id` | Block identifier to resolve before reading its properties. |
 
 Runs when the server finishes loading.
 

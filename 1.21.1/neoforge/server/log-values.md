@@ -19,6 +19,12 @@ Save this in `kubejs/server_scripts/log-values.js`. Restart Minecraft and open a
 | `first` | `'Selected tool'` | The label printed on the first line. |
 | `second` | `Item.of('minecraft:diamond_hoe').id` | The item ID printed on the next line. |
 
+`Item.of(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:diamond_hoe'` | Item ID or stack used to create the stack. |
+
 ## Example
 
 ```javascript

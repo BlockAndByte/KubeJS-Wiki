@@ -12,6 +12,14 @@ Save this in `kubejs/startup_scripts/furnace-fuel.js`. Restart the server.
 
 ## Syntax
 
+`event.create(id).unstackable().fireResistant(enabled).burnTime(ticks)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'ember'` | Registry name for the new entry. |
+| `enabled` | `true` | Controls whether the item resists fire damage. |
+| `ticks` | `400` | Number of ticks the item burns as fuel. |
+
 `.burnTime(ticks)` sets the custom item’s fuel duration.
 
 ## Example

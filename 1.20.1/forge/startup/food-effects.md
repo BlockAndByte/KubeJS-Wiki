@@ -12,6 +12,15 @@ Save this in `kubejs/startup_scripts/food-effects.js`. Restart the server.
 
 ## Syntax
 
+`food.effect(id, ticks, amplifier, probability)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:speed'` | Identifier of the status effect. |
+| `ticks` | `120` | Duration of the effect in game ticks. |
+| `amplifier` | `1` | Effect strength, starting at zero for level I. |
+| `probability` | `1` | Chance of applying the effect when the food is consumed. |
+
 `food.effect(id, ticks, amplifier, probability)` adds an effect. Removing Strength leaves Speed configured.
 
 ## Example

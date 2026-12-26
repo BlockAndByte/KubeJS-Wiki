@@ -11,12 +11,18 @@ related:
   - core.server.recipe-roles
   - core.server.register-a-recipe-schema
   - core.server.recipe-shape-key-role
-  - core.server.recipe-shape-type
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`recipe.inputValues().map(callback).join(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `v => { … }` | Converts each element to the value returned by this function. |
+| `value` | `', '` | Separator between adjacent entries. |
 
 `recipe.inputValues()` gives input values. Each `index` refers to the full schema, including outputs.
 

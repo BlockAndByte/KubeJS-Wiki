@@ -20,14 +20,28 @@ In a test world, place a fresh block in an empty space with `/setblock ~ ~ ~1 ku
 
 ## Syntax
 
-`inv.getSlotLimit(index)` reports the slot limit. The item’s own stack limit can be lower.
-
 `StartupEvents.registry(registry, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `registry` | `'block'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
+
+`event.create(id).blockEntity(callback).rightClick(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_hook_storage_limit'` | Registry name for the new entry. |
+| `blockEntity.callback` | `info => { … }` | Configures the block entity attached to this block. |
+| `rightClick.callback` | `ctx => { … }` | Handles a right-click on the registered object. |
+
+`inv.getSlotLimit(index)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `index` | `0` | Slot to inspect or change, starting at zero. |
+
+`inv.getSlotLimit(index)` reports the slot limit. The item’s own stack limit can be lower.
 
 `inv.getSlotLimit(0)` Store the slot limit result in result.
 

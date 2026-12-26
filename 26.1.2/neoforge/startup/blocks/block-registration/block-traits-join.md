@@ -21,15 +21,40 @@ Save the registration in the startup folder. Restart Minecraft after saving both
 
 ## Syntax
 
-Chain two `.box(...)` calls to combine two outlines. Read `toAabbs().size()` on the resulting shape to count the boxes.
+`event.create(id).box(minX, minY, minZ, maxX, maxY, maxZ).box(minX, minY, minZ, maxX, maxY, maxZ)`
 
-`event.create(id)`
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_traits_join'` | Registry name for the new entry. |
+| `box.minX` | `0` | Lower bound on the X axis. |
+| `box.minY` | `0` | Lower bound on the Y axis. |
+| `box.minZ` | `0` | Lower bound on the Z axis. |
+| `box.maxX` | `4` | Upper bound on the X axis. |
+| `box.maxY` | `16` | Upper bound on the Y axis. |
+| `box.maxZ` | `4` | Upper bound on the Z axis. |
+| `box.minX (2)` | `12` | Lower bound on the X axis. |
+| `box.minY (2)` | `0` | Lower bound on the Y axis. |
+| `box.minZ (2)` | `12` | Lower bound on the Z axis. |
+| `box.maxX (2)` | `16` | Upper bound on the X axis. |
+| `box.maxY (2)` | `16` | Upper bound on the Y axis. |
+| `box.maxZ (2)` | `16` | Upper bound on the Z axis. |
 
-`id` — The registry name for the new entry.
+`state.getShape(level, position).toAabbs().size()`
 
-Builder calls in order — `.box(0, 0, 0, 4, 16, 4)`, `.box(12, 0, 12, 16, 16, 16)`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `level` | `level` | World where the operation takes place. |
+| `position` | `pos` | Block position in the level. |
 
 `ServerEvents.loaded(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
+
+`event.server.overworld()`
+
+Chain two `.box(...)` calls to combine two outlines. Read `toAabbs().size()` on the resulting shape to count the boxes.
 
 Runs when the server finishes loading.
 

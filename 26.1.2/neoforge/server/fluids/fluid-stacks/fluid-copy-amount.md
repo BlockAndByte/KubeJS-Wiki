@@ -11,7 +11,6 @@ related:
   - core.server.compare-fluid-stacks
   - core.server.fluid-copy
   - core.server.fluid-format-missing
-  - core.server.fluid-pattern
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
@@ -20,14 +19,26 @@ Right-click tuff with your main hand and check the server log.
 
 ## Syntax
 
-`stack.copy(amount)` makes a stack with its own quantity. The underlying `stack.fluid` represents the fluid type.
+`stack.copy(amount)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `amount` | `50` | Quantity to apply. |
+
+`raw.copy(amount)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `amount` | `50` | Quantity to apply. |
 
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:tuff'` | Limits the callback to this target. |
+| `target` | `'minecraft:tuff'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`stack.copy(amount)` makes a stack with its own quantity. The underlying `stack.fluid` represents the fluid type.
 
 `stack.copy(50)` Copy 50 units into a separate stack.
 

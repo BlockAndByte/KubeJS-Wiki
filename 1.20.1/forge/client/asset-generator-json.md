@@ -16,6 +16,11 @@ Load this client script before joining the test world.
 
 `event.generator.json(id, object)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `Utils.id('kubejs:checks/direct')` | Resource identifier that determines where the JSON is written. |
+| `object` | `{ audit: 37 }` | Contents to write to the JSON resource. |
+
 Supply a resource ID without the extension and the JSON value to write in the high-priority asset callback.
 
 ## Example

@@ -8,8 +8,6 @@ examples:
   - core.server.recipe-shape-build-id.example
 section: Server scripts
 related:
-  - core.server.recipe-shape-constructor
-  - core.server.recipe-shape-two
   - core.server.recipe-schema-optional
   - core.server.recipe-schema-generated
 ---
@@ -17,6 +15,12 @@ related:
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`source.buildUniqueId(recipe)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `recipe` | `recipe` | Recipe whose contents supply the generated identifier. |
 
 `source.buildUniqueId(recipe)` derives a path from the recipe using the schema’s ID fields.
 

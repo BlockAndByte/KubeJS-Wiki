@@ -14,7 +14,9 @@ Save this in `kubejs/startup_scripts/armor-equip-sound.js`. Restart the server.
 
 `ItemEvents.armorTierRegistry(callback)`
 
-Runs when `ItemEvents.armorTierRegistry` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ItemEvents.armorTierRegistry` fires. |
 
 ## Example
 

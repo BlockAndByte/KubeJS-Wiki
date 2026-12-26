@@ -14,7 +14,9 @@ Load this server script before opening the test world.
 
 ## Syntax
 
-`Platform.getName()` identifies the loader. Check the environment flags separately.
+`Platform.getName()`
+
+Identifies the loader. Check the environment flags separately.
 
 ## Example
 

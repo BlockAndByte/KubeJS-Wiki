@@ -12,10 +12,14 @@ Save this in `kubejs/server_scripts/return-first-diamond.js`. Restart Minecraft 
 
 ## Syntax
 
-`recipe.customIngredientAction(slot, action)`
+`event.shaped(output, pattern, key).id(id).customIngredientAction(slot, action)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
+| `output` | `'minecraft:diamond_pickaxe'` | Item or stack produced by the recipe. |
+| `pattern` | `[ 'DDD', ' S ', ' S ' ]` | Rows of the crafting grid, starting at the top. |
+| `key` | `{ D: 'minecraft:diamond', S: 'minecraft:stick' }` | Maps each pattern letter to an ingredient. |
+| `id` | `'kubejs:diamond_pickaxe'` | Sets the recipe identifier. |
 | `slot` | `0` | The top-left slot of this three-by-three recipe. Slots start at zero and run across each row. |
 | `action` | `'return_diamond'` | The name shared with the first argument of `ServerEvents.modifyRecipeIngredient`. Its second argument is the handler. |
 

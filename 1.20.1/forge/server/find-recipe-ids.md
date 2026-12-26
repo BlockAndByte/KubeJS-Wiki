@@ -14,7 +14,11 @@ Save this in `kubejs/server_scripts/find-recipe-ids.js`. Start the server.
 
 ## Syntax
 
-`event.findRecipeIds(filter)`
+`event.findRecipeIds(filter).toString()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `filter` | `exact` | Limits which entries the call affects. |
 
 Pass a filter to collect the matching identifiers.
 

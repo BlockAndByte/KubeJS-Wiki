@@ -16,6 +16,14 @@ Requires [KubeJS Create Crafts & Additions 1.20.1](https://www.curseforge.com/mi
 
 ## Syntax
 
+`event.recipes.createaddition.rolling(input, output).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `input` | `'#forge:ingots/iron'` | Ingredient to process. |
+| `output` | `'2x createaddition:iron_rod'` | Item or stack produced by the recipe. |
+| `id` | `'kubejs:rods'` | Recipe ID used to look up or replace this recipe. |
+
 `event.recipes.createaddition.rolling(input, output)` takes an iron ingot from the Forge tag and produces two iron rods.
 
 ## Example

@@ -14,6 +14,20 @@ Use one registration per block ID. Other examples reuse the same ID with differe
 
 ## Syntax
 
+`event.create(id).unbreakable().requiresTool(enabled).box(minX, minY, minZ, maxX, maxY, maxZ, scaleFrom16)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'ledge'` | Registry name for the new entry. |
+| `enabled` | `false` | Controls whether collecting drops requires the correct tool. |
+| `minX` | `0.25` | Lower bound on the X axis. |
+| `minY` | `0` | Lower bound on the Y axis. |
+| `minZ` | `0` | Lower bound on the Z axis. |
+| `maxX` | `0.75` | Upper bound on the X axis. |
+| `maxY` | `0.5` | Upper bound on the Y axis. |
+| `maxZ` | `1` | Upper bound on the Z axis. |
+| `scaleFrom16` | `false` | When enabled, interprets the coordinates on the 0–16 block grid. |
+
 `.box(x1, y1, z1, x2, y2, z2, false)` uses block units for both corners. Height 0.5 reaches halfway up.
 
 ## Example

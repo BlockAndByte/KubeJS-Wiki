@@ -12,4 +12,4 @@ For a single item use [Change furnace burn time](stick-fuel.html). For a whole i
 
 ## Issues
 
-> On build 381, directly passing a holder set to the two `add` overloads or to `remove` failed during registry conversion. Iterating over the holders and calling `file['add(net.minecraft.core.Holder,java.lang.Object)'](holder, fuel)` worked for both items. The first argument identifies the item. The second supplies its furnace fuel value.
+> On build 381, passing a holder set directly to `add` or `remove` failed during registry conversion.

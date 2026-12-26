@@ -16,6 +16,11 @@ Save this in `kubejs/server_scripts/for-each-recipe.js`. Start the server.
 
 `event.forEachRecipe(filter, callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `filter` | `picks` | Limits which entries the call affects. |
+| `callback` | `r => { … }` | Receives each recipe matching the filter. |
+
 Select recipes with the ID pattern and collect each matching ID in the callback.
 
 ## Example

@@ -12,7 +12,12 @@ Save this in `kubejs/server_scripts/stack-count.js`. Restart Minecraft and open 
 
 ## Syntax
 
-`stack.withCount(count)`
+`Item.of(value).withCount(count)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:stick'` | Item ID or stack used to create the stack. |
+| `count` | `5` | Number of items in the resulting stack. |
 
 The requested item count. Read the returned stack to get its count.
 

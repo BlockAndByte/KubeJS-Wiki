@@ -16,6 +16,13 @@ Save this in `kubejs/startup_scripts/renderjs_register-a-furnace-renderer.js`. R
 
 ## Syntax
 
+`event.register(type, renderer)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `type` | `'minecraft:furnace'` | Type of entry for which the handler is registered. |
+| `renderer` | `renderer` | Renderer associated with this entry. |
+
 This client event requires a startup script. Supply the block entity type and a renderer provider to `register(type, renderer)`.
 
 ## Example

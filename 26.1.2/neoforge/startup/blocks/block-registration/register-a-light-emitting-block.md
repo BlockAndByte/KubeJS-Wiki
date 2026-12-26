@@ -20,11 +20,12 @@ Use the block registry and set light emission with `.lightLevel()`. The builder 
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).lightLevel(lightLevel).noItem()`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.lightLevel(0.6)`, `.noItem()`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:audit_light'` | Registry name for the new entry. |
+| `lightLevel` | `0.6` | Amount of light emitted by the block. |
 
 ## Example
 

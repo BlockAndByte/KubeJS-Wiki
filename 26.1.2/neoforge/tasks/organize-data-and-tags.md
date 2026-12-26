@@ -27,14 +27,12 @@ directory: true
 
 - [Build a list and a map](../server/data/data-helpers/util-list.md)
 - [Clear a counting map](../server/data/data-helpers/util-reset.md)
-- [Convert JSON through Java objects and NBT](../server/data/data-helpers/convert-json-java-nbt.md)
 - [Count items by name](../server/data/data-helpers/util-count.md)
 
 ## Data maps
 
 - [Inspect a data map value](../server/data/data-maps/data-item.md)
 - [Inspect data map entries](../server/data/data-maps/data-map.md)
-- [Look up a data map by ID](../server/data/data-maps/data-types.md)
 - [Read a composting chance](../server/data/data-maps/data-compost.md)
 - [Set a biome villager type](../server/data/data-maps/set-a-biome-villager-type.md)
 - [Set a copper oxidation target](../server/data/data-maps/set-a-copper-oxidation-target.md)
@@ -64,7 +62,6 @@ directory: true
 - [Create a Minecraft identifier](../server/data/identifiers/util-id-mc.md)
 - [Encode an identifier for a URL](../server/data/identifiers/util-id-url.md)
 - [Expand an unqualified identifier](../server/data/identifiers/util-id-default.md)
-- [Read an identifier from a string reader](../server/data/identifiers/util-id-reader.md)
 - [Read an identifier namespace](../server/data/identifiers/util-id-namespace.md)
 - [Read an identifier path](../server/data/identifiers/util-id-path.md)
 - [Read and format a UUID](../server/data/identifiers/util-uuid.md)
@@ -79,11 +76,9 @@ directory: true
 - [Copy a JSON object](../server/data/json-helpers/json-copy.md)
 - [Read a JSON number](../server/data/json-helpers/json-number.md)
 - [Read JSON text](../server/data/json-helpers/json-parse.md)
-- [Write and read a temporary JSON file](../server/data/json-helpers/temporary-json-file.md)
 
 ## Jukebox songs
 
-- [Check jukebox duration and comparator limits](../server/data/jukebox-songs/validate-song-data.md)
 - [Choose a jukebox sound](../server/data/jukebox-songs/reg-song-sound.md)
 - [Set a jukebox comparator signal](../server/data/jukebox-songs/reg-song-signal.md)
 - [Set a jukebox song description](../server/data/jukebox-songs/reg-song-description.md)
@@ -96,11 +91,9 @@ directory: true
 - [Convert a tag to a value](../server/data/nbt/nbt-convert.md)
 - [Create decimal tags](../server/data/nbt/nbt-decimals.md)
 - [Create integer tags](../server/data/nbt/nbt-integers.md)
-- [Quote strings for text NBT](../server/data/nbt/guide-quotes-id.md)
 
 ## Painting variants
 
-- [Check painting size limits](../server/data/painting-variants/validate-painting-size.md)
 - [Reuse a vanilla painting asset](../server/data/painting-variants/reg-painting-asset.md)
 - [Set a painting author](../server/data/painting-variants/reg-painting-author.md)
 - [Set a painting title](../server/data/painting-variants/reg-painting-title.md)
@@ -113,43 +106,26 @@ directory: true
 
 ## Registries
 
-- [Access the registry condition context](../server/data/registries/guide-access-context.md)
 - [Check if a registry map is a copy](../server/data/registries/inspect-registry-copy.md)
 - [Check membership in an item tag](../server/data/registries/reg-tag.md)
-- [Check whether the block registry has entries](../server/data/registries/guide-access-blocks.md)
-- [Check whether the item registry has entries](../server/data/registries/guide-access-items.md)
-- [Compare tag loading with tag membership](../server/data/registries/guide-access-planks.md)
-- [Compare two ways to find the block registry](../server/data/registries/guide-access-registry.md)
-- [Count available registries](../server/data/registries/guide-access-list.md)
 - [Count registered items](../server/data/registries/reg-size.md)
 - [Find a sound by ID](../server/data/registries/util-registry.md)
-- [Get the underlying registry access](../server/data/registries/guide-access-access.md)
 - [Inspect the fallback registry key](../server/data/registries/reg-key.md)
-- [Locate the item stack parsing cache](../server/data/registries/guide-access-cache.md)
 - [Look up a registered block](../server/data/registries/block-lookup.md)
-- [Look up the item registry by key](../server/data/registries/guide-access-lookup.md)
 - [Read a tag’s values and keys](../server/data/registries/reg-values.md)
 - [Read registry access](../server/data/registries/reg-access.md)
-- [Read the generic damage source ID](../server/data/registries/guide-access-damage.md)
 - [Read the registry behind a tag](../server/data/registries/reg-holders.md)
 - [Resolve an item registry entry](../server/data/registries/reg-entry.md)
 - [Sample entries from a tag](../server/data/registries/reg-sample.md)
 - [Select an item with a seed](../server/data/registries/reg-random.md)
-- [Wrap the item registry by ID](../server/data/registries/guide-access-wrapper.md)
 
 ## Strings
 
 - [Check numeric parsing](../server/data/strings/string-check.md)
-- [Check regular expression flags](../server/data/strings/guide-patterns-flag-i.md)
-- [Convert a pattern back to a string](../server/data/strings/guide-patterns-roundtrip.md)
 - [Format an item name](../server/data/strings/string-case.md)
 - [Match a string pattern](../server/data/strings/util-regex.md)
-- [Match a string without regard to case](../server/data/strings/guide-patterns-match.md)
 - [Normalize event names](../server/data/strings/string-event.md)
-- [Parse a regular expression](../server/data/strings/guide-patterns-parse-simple.md)
 - [Parse numbers with a fallback](../server/data/strings/string-number.md)
-- [Read a pattern with a missing delimiter](../server/data/strings/guide-patterns-unfinished-pattern.md)
-- [Read regular expression flag masks](../server/data/strings/guide-patterns-mask-im.md)
 
 ## Tag helpers
 
@@ -157,24 +133,11 @@ directory: true
 - [Check tag membership for an oak log](../server/data/tag-helpers/guide-collections-holder-block-positive.md)
 - [Check tag membership for oak planks](../server/data/tag-helpers/guide-collections-holder-item-positive.md)
 - [Check tag membership for water](../server/data/tag-helpers/guide-collections-holder-fluid-positive.md)
-- [Create a biome tag key](../server/data/tag-helpers/tag-key-biome.md)
-- [Create a block tag key](../server/data/tag-helpers/tag-key-block.md)
-- [Create a fluid tag key](../server/data/tag-helpers/tag-key-fluid.md)
-- [Create a mob type tag key](../server/data/tag-helpers/tag-key-entitytype.md)
-- [Create an item tag key](../server/data/tag-helpers/tag-key-item.md)
 - [Get the event that owns a tag wrapper](../server/data/tag-helpers/guide-collections-tag-event.md)
-- [Look up an element ID during tag loading](../server/data/tag-helpers/guide-collections-tag-stick.md)
 - [Read a tag wrapper’s identifier](../server/data/tag-helpers/guide-collections-tag-id.md)
 - [Read tag keys for an oak log](../server/data/tag-helpers/guide-collections-holder-block-keys.md)
 - [Read tag keys for oak planks](../server/data/tag-helpers/guide-collections-holder-item-keys.md)
 - [Read tag keys for water](../server/data/tag-helpers/guide-collections-holder-fluid-keys.md)
-- [Read tags by block](../server/data/tag-helpers/tag-stream-byblock.md)
-- [Read tags by block state](../server/data/tag-helpers/tag-stream-byblockstate.md)
-- [Read tags by entity](../server/data/tag-helpers/tag-stream-byentity.md)
-- [Read tags by entity type](../server/data/tag-helpers/tag-stream-byentitytype.md)
-- [Read tags by fluid](../server/data/tag-helpers/tag-stream-byfluid.md)
-- [Read tags by item](../server/data/tag-helpers/tag-stream-byitem.md)
-- [Read tags by item stack](../server/data/tag-helpers/tag-stream-byitemstack.md)
 
 ## Text components
 

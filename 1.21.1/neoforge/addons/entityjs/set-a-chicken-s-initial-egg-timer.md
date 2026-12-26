@@ -16,6 +16,15 @@ Save this in `kubejs/startup_scripts/entityjs_set-a-chicken-s-initial-egg-timer.
 
 ## Syntax
 
+`event.create(id, type).eggTime(callback).eggItem(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:hen'` | Registry name for the new entry. |
+| `type` | `'minecraft:chicken'` | Selects the builder type. |
+| `eggTime.callback` | `chicken => { … }` | Determines the wait before the next egg. |
+| `eggItem.callback` | `egg => { … }` | Selects the item laid as an egg. |
+
 `eggTime(callback)` returns a delay in ticks. `eggItem(callback)` configures the spawn egg independently.
 
 ## Example

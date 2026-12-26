@@ -24,4 +24,4 @@ For same-tick checks, see [Look up a newly equipped item](look-up-a-newly-equipp
 
 ## Older scripts
 
-The older `entity.findCurios` call can be ambiguous. An explicit method key such as `findCurios(net.minecraft.world.item.Item)` selected the item overload. For new scripts, the separate item and predicate methods above avoid that ambiguity.
+Use the separate item and predicate methods above. The older `entity.findCurios` call can be ambiguous.

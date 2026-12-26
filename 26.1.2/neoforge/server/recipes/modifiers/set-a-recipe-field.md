@@ -20,7 +20,12 @@ Use `recipe.set(key, value)` to edit a field defined by the recipe schema. For f
 
 ## Syntax
 
-`.set(name, value)` changes one field. Cooking time uses ticks here.
+`recipe.set(name, value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `name` | `'cookingtime'` | Name used to identify the entry. |
+| `value` | `100` | New contents of the selected recipe field. |
 
 `event.forEachRecipe(filter, callback)`
 
@@ -28,6 +33,8 @@ Use `recipe.set(key, value)` to edit a field defined by the recipe schema. For f
 | --- | --- | --- |
 | `filter` | `{ id: 'minecraft:baked_potato' }` | Selects the recipes this call applies to. |
 | `callback` | `recipe => { … }` | Runs once for each matching recipe. |
+
+`.set(name, value)` changes one field. Cooking time uses ticks here.
 
 ## Example
 

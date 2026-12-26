@@ -17,7 +17,9 @@ related:
 
 ## Syntax
 
-`recipe.getGroup()` reads the recipe group. An empty string means no group name was supplied here.
+`recipe.getGroup()`
+
+Reads the recipe group. An empty string means no group name was supplied here.
 
 This handler takes the first match for `minecraft:glass` during `ServerEvents.recipes`. Keep that recipe loaded.
 

@@ -16,6 +16,13 @@ Pass a submerged mob and destination coordinates to this helper to check whether
 
 ## Syntax
 
+`EntityJSUtils.createWaterBoundPathNavigation(entity, level)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `entity` | `mob` | Entity to use for this operation. |
+| `level` | `mob.level` | World where the operation takes place. |
+
 `EntityJSUtils.createWaterBoundPathNavigation(mob, mob.level)` Mob, level.
 
 ## Example

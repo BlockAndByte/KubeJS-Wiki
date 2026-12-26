@@ -16,6 +16,13 @@ Save this in `kubejs/client_scripts/keybindjs_sprint-key.js`. Restart Minecraft.
 
 ## Syntax
 
+`event.modifyKey(translationKey, keyCode)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `translationKey` | `'key.sprint'` | Translation key used for the binding’s name. |
+| `keyCode` | `GLFW.GLFW_KEY_H` | Key code assigned to the binding. |
+
 `modifyKey(translationKey, keyCode)` changes the default key. Use Reset on the sprint control to apply it to an existing binding.
 
 ## Example

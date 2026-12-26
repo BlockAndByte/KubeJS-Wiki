@@ -22,8 +22,20 @@ Right-click bricks with your main hand and check the server log.
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:bricks'` | Limits the callback to this target. |
+| `target` | `'minecraft:bricks'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`queue.futureEvents.contains(task)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `task` | `task` | Scheduled task whose membership is being checked. |
+
+`queue.clear(clear)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `clear` | `task.id` | Identifier of the scheduled task to cancel. |
 
 Check `queue.futureEvents.contains(task)` before calling `queue.clear(task.id)`.
 

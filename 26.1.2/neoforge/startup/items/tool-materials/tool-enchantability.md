@@ -18,8 +18,6 @@ related:
 
 ## Syntax
 
-Use `.modifyTier(callback)` on this item builder. The callback calls `tier.setEnchantmentValue(19)` before registration.
-
 `StartupEvents.registry(registry, callback)`
 
 | Argument | Value in this example | Purpose |
@@ -27,7 +25,21 @@ Use `.modifyTier(callback)` on this item builder. The callback calls `tier.setEn
 | `registry` | `'item'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
 
-`tier.setEnchantmentValue(19)`
+`event.create(id, type).modifyTier(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:tool_enchantability'` | Registry name for the new entry. |
+| `type` | `'hoe'` | Selects the builder type. |
+| `callback` | `tier => { … }` | Changes the properties of the selected tier. |
+
+`tier.setEnchantmentValue(enchantmentValue)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `enchantmentValue` | `19` | Enchantability assigned to the tool material. |
+
+Use `.modifyTier(callback)` on this item builder. The callback calls `tier.setEnchantmentValue(19)` before registration.
 
 ## Example
 

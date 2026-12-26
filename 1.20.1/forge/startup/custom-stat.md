@@ -14,7 +14,9 @@ Save this in `kubejs/startup_scripts/custom-stat.js`. Restart the server.
 
 `event.create(id)`
 
-`id` — The registry name for the new entry.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'opened_desk'` | Registry name for the new entry. |
 
 ## Example
 

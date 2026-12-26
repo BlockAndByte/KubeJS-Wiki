@@ -23,6 +23,13 @@ Use one registration per block ID. Other examples reuse the same ID with differe
 | `registry` | `'block'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
 
+`event.create(id).waterlogged().placementState(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'grate'` | Registry name for the new entry. |
+| `callback` | `ctx => { … }` | Returns the state used when this block is placed. |
+
 `ctx.waterlogged()`
 
 ## Example

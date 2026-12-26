@@ -18,7 +18,9 @@ related:
 
 ## Syntax
 
-`recipe.originalRecipe.cookingTime()` reads the vanilla cooking duration in ticks.
+`recipe.originalRecipe.cookingTime()`
+
+Reads the vanilla cooking duration in ticks.
 
 This handler takes the first match for `minecraft:glass` during `ServerEvents.recipes`. Keep that recipe loaded.
 

@@ -8,7 +8,7 @@ examples:
   - core.server.player-menu-swapped.example
 section: Server scripts
 related:
-  - core.server.player-menu-slots
+  - core.server.player-menu-slot
   - core.server.player-menu-double-clicked
   - core.server.player-menu-left-clicked
   - core.server.player-menu-middle-clicked
@@ -20,14 +20,16 @@ Right-click a cyan terracotta with your main hand. Use the indicated action on t
 
 ## Syntax
 
-Assign a handler to `slot.swapped` for a hotbar swap. Call `click.setHandled()` to stop later handlers for that input.
+`click.setHandled()`
 
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:cyan_terracotta'` | Limits the callback to this target. |
+| `target` | `'minecraft:cyan_terracotta'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
+
+Assign a handler to `slot.swapped` for a hotbar swap. Call `click.setHandled()` to stop later handlers for that input.
 
 The example reads `event.hand` from the callback parameter.
 

@@ -20,6 +20,18 @@ Read the server log during command registration.
 
 ## Syntax
 
+`ServerEvents.commandRegistry(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.commandRegistry` fires. |
+
+`event.commands.literal(name)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `name` | `'example'` | Name used to identify the entry. |
+
 In `ServerEvents.commandRegistry(callback)`, `event.commands.literal(name)` creates a builder for one fixed word. Registration is a separate step.
 
 ## Example

@@ -16,6 +16,12 @@ This example changes every decorated message while loaded. Use an isolated test 
 
 ## Syntax
 
+`event.setComponent(text)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `text` | `Text.of('Second edit')` | Text to display. |
+
 `event.setComponent(text)` changes the component during decoration. Compare the intermediate message with the final component.
 
 ## Example

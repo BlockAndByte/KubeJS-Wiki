@@ -14,7 +14,11 @@ Save this in `kubejs/server_scripts/ingredient-union.js`. Start the server.
 
 ## Syntax
 
-`simple.or('minecraft:coal')`
+`simple.or(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:coal'` | Alternative ingredient to accept. |
 
 Allow coal or sticks. Read the first two results.
 

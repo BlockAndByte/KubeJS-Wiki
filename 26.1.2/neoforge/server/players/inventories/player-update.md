@@ -10,8 +10,6 @@ section: Server scripts
 related:
   - core.server.inventory-check
   - core.server.player-listener
-  - core.server.inventory-local-simulate-insert
-  - core.server.inventory-local-simulate-extract
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
@@ -20,16 +18,16 @@ Right-click a pink wool with your main hand. Read the result in the server log.
 
 ## Syntax
 
-`player.sendInventoryUpdate()` requests an inventory update. The counter measures server-side changes only.
+`player.sendInventoryUpdate()`
 
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:pink_wool'` | Limits the callback to this target. |
+| `target` | `'minecraft:pink_wool'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
-`player.sendInventoryUpdate()`
+`player.sendInventoryUpdate()` requests an inventory update. The counter measures server-side changes only.
 
 ## Example
 

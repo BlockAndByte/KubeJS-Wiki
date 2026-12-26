@@ -21,6 +21,25 @@ Save the following script before starting Minecraft. Restart after changing star
 | `id` | `'trial_slab'` | The registry name for the new entry. |
 | `type` | `'slab'` | Selects the builder type. |
 
+`event.create(id, type).ticksToStayPressed(ticksToStayPressed).arrowsCanPress(enabled)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'trial_button'` | The registry name for the new entry. |
+| `type` | `'button'` | Selects the builder type. |
+| `ticksToStayPressed` | `12` | Number of ticks before the pressed button releases. |
+| `enabled` | `true` | Controls whether an arrow can press this button. |
+
+`event.create(id, type).age(age).crop(item).dropSeed(enabled)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'trial_crop'` | The registry name for the new entry. |
+| `type` | `'crop'` | Selects the builder type. |
+| `age` | `3` | Highest growth stage to register for the crop. |
+| `item` | `'minecraft:carrot'` | Item harvested from the crop. |
+| `enabled` | `false` | Controls whether the crop drops seeds. |
+
 ## Example
 
 ```javascript

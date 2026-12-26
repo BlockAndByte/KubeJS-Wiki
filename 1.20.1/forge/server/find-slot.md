@@ -18,6 +18,14 @@ Reserve (0, 80, 0) in the Overworld. This script replaces the block there on ser
 
 ## Syntax
 
+`inv.find(ingredient)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `ingredient` | `'minecraft:stick'` | Match this ingredient when searching the grid. |
+
+`inv.find()`
+
 `inv.find(ingredient)` returns a matching slot index. Indices start at zero.
 
 ## Example

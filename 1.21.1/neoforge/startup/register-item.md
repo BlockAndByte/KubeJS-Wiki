@@ -19,6 +19,12 @@ Save this in `kubejs/startup_scripts/register-item.js`. Restart Minecraft and op
 | `registry` | `'item'` | Selects the item registry. |
 | `callback` | `event => { … }` | Runs while the registry accepts new entries. |
 
+`event.create(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'copper_token'` | Registry name for the new entry. |
+
 ## Example
 
 ```javascript

@@ -14,6 +14,12 @@ Save the following script before starting Minecraft. Restart after changing star
 
 ## Syntax
 
+`ctx.blockGetter.getBlockState(position)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `position` | `ctx.blockPos` | Block position in the level. |
+
 `ctx.blockGetter.getBlockState(position)` reads the state at the position supplied by the pick callback.
 
 ## Example

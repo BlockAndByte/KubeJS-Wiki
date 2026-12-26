@@ -16,6 +16,22 @@ Try adding Ignis to a jar containing Aer.
 
 ## Syntax
 
+`Essentia.fillItem(stack, aspectId, amount).resultingStack()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `jar` | Item stack to use. |
+| `aspectId` | `'thaumaturge:aer'` | Aspect to transfer into the item. |
+| `amount` | `12` | Quantity offered to the item. |
+
+`Essentia.fillItem(stack, aspectId, amount)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `filled` | Item stack to use. |
+| `aspectId` | `'thaumaturge:ignis'` | Aspect to transfer into the item. |
+| `amount` | `2` | Quantity offered to the item. |
+
 Use the `resultingStack()` from the first fill in `Essentia.fillItem(stack, aspectId, amount)`. Request a second aspect without draining the first.
 
 ## Example

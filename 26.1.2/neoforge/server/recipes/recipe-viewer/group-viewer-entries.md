@@ -18,23 +18,24 @@ related:
 
 ## Syntax
 
+`event.group(filter, id, label)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `filter` | `'minecraft:diamond'` | Limits which entries the call affects. |
+| `id` | `'example:gems'` | Identifies the entry. |
+| `label` | `'Gems'` | Display name of the viewer group. |
+
+`RecipeViewerEvents.groupEntries(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'item'` | Viewer entry type to work with, such as items or fluids. |
+| `callback` | `event => { … }` | Runs when `RecipeViewerEvents.groupEntries` fires. |
+
 `event.group(filter, id, label)` selects entries, assigns a group identifier and supplies a display label.
 
-`RecipeViewerEvents.groupEntries(target, callback)`
-
-| Argument | Value in this example | Purpose |
-| --- | --- | --- |
-| `target` | `'item'` | Limits the callback to this target. |
-| `callback` | `event => { … }` | Runs when `RecipeViewerEvents.groupEntries` fires. |
-
 `event.group('minecraft:diamond', 'example:gems', 'Gems')` Entry filter, group ID, display name.
-
-`RecipeViewerEvents.groupEntries(target, callback)`
-
-| Argument | Value in this example | Purpose |
-| --- | --- | --- |
-| `target` | `'fluid'` | Limits the callback to this target. |
-| `callback` | `event => { … }` | Runs when `RecipeViewerEvents.groupEntries` fires. |
 
 `event.group('minecraft:water', 'example:water', 'Water')` Entry filter, group ID, display name.
 

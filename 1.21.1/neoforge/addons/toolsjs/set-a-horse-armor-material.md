@@ -16,6 +16,15 @@ Save this in `kubejs/startup_scripts/toolsjs_set-a-horse-armor-material.js`. Res
 
 ## Syntax
 
+`event.create(id, type).material(id).armorTexture(path)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `create.id` | `'kubejs:horse_plate'` | Registry name for the new entry. |
+| `type` | `'horse_armor'` | Selects the builder type. |
+| `material.id` | `'minecraft:iron'` | Identifies the entry. |
+| `path` | `'minecraft:textures/entity/horse/armor/horse_armor_iron.png'` | Location of the resource or file. |
+
 `material(id)` selects an armor material. `armorTexture(path)` takes a resource location for the horse texture.
 
 ## Example

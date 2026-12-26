@@ -16,6 +16,12 @@ Requires [GuiJS 1.0](https://www.curseforge.com/minecraft/mc-mods/guijs/files/78
 
 ## Syntax
 
+`event.gui(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'example:orchard'` | Identifies the entry. |
+
 Inside `GUIEvents.registerUI`, use `event.gui(id)` to register the ID that the client layout will use.
 
 ## Example

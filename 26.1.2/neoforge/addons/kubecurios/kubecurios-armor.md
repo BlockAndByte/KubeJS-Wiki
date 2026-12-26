@@ -16,14 +16,15 @@ This KubeCurios example uses an existing ring slot that accepts the new item.
 
 ## Syntax
 
-`event.create(id, type)`
+`event.create(id, type).slot(slot).armor(armor).armorToughness(armorToughness)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `id` | `'kubejs:guard_ring'` | The registry name for the new entry. |
 | `type` | `'kubecurios:curio'` | Selects the builder type. |
-
-Builder calls in order — `.slot('ring')`, `.armor(4)`, `.armorToughness(1.5)`.
+| `slot` | `'ring'` | Slot to which this rule applies. |
+| `armor` | `4` | Armor points provided by the item. |
+| `armorToughness` | `1.5` | Toughness supplied while the accessory is equipped. |
 
 ## Example
 

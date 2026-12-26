@@ -20,14 +20,14 @@ Restart the server, join as a player and run `/garden_status`. Check the server 
 
 ## Syntax
 
-`event.id` gives the public command identifier.
-
 `ServerEvents.basicPublicCommand(command, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `command` | `'garden_status'` | The command name without a leading slash. |
 | `callback` | `event => { … }` | Handles an invocation of the public command. |
+
+`event.id` gives the public command identifier.
 
 The example reads `event.id` from the callback parameter.
 

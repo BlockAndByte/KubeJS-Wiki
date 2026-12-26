@@ -16,6 +16,12 @@ Save this in `kubejs/server_scripts/kubejs-tfc_match-food-that-has-not-spoiled.j
 
 ## Syntax
 
+`TFC.ingredient.notRotten().test(stack)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `apple` | Item stack to use. |
+
 `notRotten()` creates an ingredient test. `test(stack)` returns whether the stack matches.
 
 ## Example

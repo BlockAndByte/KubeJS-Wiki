@@ -11,12 +11,20 @@ related:
   - core.server.entity-consume-saturation
   - core.server.entity-consume-goldfull
   - core.server.entity-consume-ordinary
-  - core.server.entity-consume-empty
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`Item.of(value).get(key)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:apple'` | Item ID or stack used to create the stack. |
+| `key` | `'minecraft:food'` | Selects the entry to read. |
+
+`food.canAlwaysEat()`
 
 Read `stack.get('minecraft:food')` first. Call `canAlwaysEat()` to check whether eating is allowed at full hunger.
 

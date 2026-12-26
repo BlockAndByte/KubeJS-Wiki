@@ -16,6 +16,10 @@ Save the following files before starting Minecraft. Restart after changing start
 
 `LevelEvents.beforeExplosion(callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `LevelEvents.beforeExplosion` fires. |
+
 The server callback increments `before` without logging it. The startup file registers a separate detector block. The side comparison used additional listeners.
 
 ## Examples

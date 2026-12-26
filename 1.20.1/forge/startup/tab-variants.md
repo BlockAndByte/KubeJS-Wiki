@@ -12,6 +12,15 @@ Save this in `kubejs/startup_scripts/tab-variants.js`. Restart the server.
 
 ## Syntax
 
+`event.create(id).displayName(text).icon(drawable).content(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'examples'` | Registry name for the new entry. |
+| `text` | `'Examples'` | Name shown in game for the registered entry. |
+| `drawable` | `() => { … }` | Handles the drawable callback. |
+| `callback` | `() => { … }` | Supplies items for the creative tab. |
+
 `.content(callback)` returns two stacks with different rank data.
 
 ## Example

@@ -10,14 +10,15 @@ section: Server scripts
 related:
   - core.server.scheduler-cancel-id
   - core.server.server-task-cancel-id
-  - core.server.scheduler-order
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
 
-`pending.clear()` cancels the task through the handle returned by `scheduleInTicks`.
+`pending.clear()`
+
+Cancels the task through the handle returned by `scheduleInTicks`.
 
 ## Example
 

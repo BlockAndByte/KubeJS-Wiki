@@ -16,6 +16,13 @@ Prepare a scroll for the Gemset Ring pattern.
 
 ## Syntax
 
+`IronsJewelry.createPatternScroll(server, patternId)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `server` | `event.server` | Running server used to look up the pattern. |
+| `patternId` | `'irons_jewelry:gemset_ring'` | Identifier of the pattern to load. |
+
 `IronsJewelry.createPatternScroll(server, patternId)` creates a scroll for the supplied pattern. Check `scroll.empty` before using it.
 
 ## Example

@@ -16,7 +16,9 @@ Load this server script before opening the test world.
 
 `ServerEvents.commandRegistry(callback)`
 
-Runs when `ServerEvents.commandRegistry` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.commandRegistry` fires. |
 
 The example reads `event.builtinSuggestions` from the callback parameter.
 

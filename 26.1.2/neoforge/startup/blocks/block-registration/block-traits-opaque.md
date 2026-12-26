@@ -21,13 +21,20 @@ Save the registration in the startup folder. Restart Minecraft after saving both
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).opaque(enabled)`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.opaque(false)`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_traits_opaque'` | Registry name for the new entry. |
+| `enabled` | `false` | Controls whether the block is treated as opaque. |
 
 `ServerEvents.loaded(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
+
+`event.server.overworld()`
 
 Runs when the server finishes loading.
 

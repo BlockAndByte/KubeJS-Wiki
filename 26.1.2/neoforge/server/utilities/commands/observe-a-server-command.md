@@ -18,7 +18,12 @@ related:
 
 ## Syntax
 
-`ServerEvents.command(name, callback)` observes a command. Register the command separately before using it.
+`ServerEvents.command(name, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `name` | `'audit_public_hoe'` | Command name without the leading slash. |
+| `callback` | `event => { … }` | Runs when `ServerEvents.command` fires. |
 
 `ServerEvents.basicPublicCommand(command, callback)`
 
@@ -27,7 +32,13 @@ related:
 | `command` | `'audit_public_hoe'` | The command name without a leading slash. |
 | `callback` | `event => { … }` | Handles an invocation of the public command. |
 
-`player.inventory.add(Item.of('minecraft:diamond_hoe'))`
+`Item.of(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:diamond_hoe'` | Item ID or stack used to create the stack. |
+
+`ServerEvents.command(name, callback)` observes a command. Register the command separately before using it.
 
 ## Example
 

@@ -20,6 +20,10 @@ Use a fresh test world. This script creates a team named `sample` and spawns a p
 
 `pig.isOnScoreboardTeam(name)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `name` | `'sample'` | Team name to compare against the player’s team. |
+
 Compare membership in `sample` with an unrelated team. Read `member` for the result.
 
 ## Example

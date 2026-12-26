@@ -16,6 +16,18 @@ Save this in `kubejs/startup_scripts/kubejs-tfc_configure-a-thin-spike.js`. Rest
 
 ## Syntax
 
+`spike.dripParticle(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:dripping_water'` | Identifies the entry. |
+
+`spike.tipModel(model)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `model` | `'minecraft:block/pointed_dripstone_down_tip'` | Model resource to use. |
+
 `dripParticle(id)` selects a particle by ID. `tipModel(model)` selects the block model for the tip.
 
 ## Example

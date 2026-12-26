@@ -16,6 +16,16 @@ Save this in `kubejs/startup_scripts/kubejs-mekanism_set-heated-coolant-properti
 
 ## Syntax
 
+`event.create(id).heatedCoolant(cooled, enthalpy, conductivity, temperature)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:warm_sample'` | Registry name for the new entry. |
+| `cooled` | `'mekanism:sodium'` | Chemical produced when this coolant cools. |
+| `enthalpy` | `10` | Heat exchanged during the coolant transition. |
+| `conductivity` | `0.5` | Controls how readily the coolant transfers heat. |
+| `temperature` | `750` | Optional temperature of the heated coolant. Defaults to 100,000. |
+
 `heatedCoolant(cooled, enthalpy, conductivity, temperature)` defines the cooled variant and heat transfer properties. Omitting the temperature sets it to 100,000.
 
 ## Example

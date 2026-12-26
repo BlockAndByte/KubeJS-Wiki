@@ -19,7 +19,12 @@ Create a slot for an emerald with KubeJSCurios 2.0.0. Pair this with [the emeral
 
 ## Syntax
 
-`addCurioEntity` assigns the slot to players. `addCurioTag(slotId, itemId)` makes the emerald eligible for it.
+`event.addCurioTag(slotId, itemId)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `slotId` | `'gem'` | Slot type whose accepted item tag is extended. |
+| `itemId` | `'minecraft:emerald'` | Item added to the slot’s tag. |
 
 `ServerEvents.generateData(stage, callback)`
 
@@ -27,6 +32,15 @@ Create a slot for an emerald with KubeJSCurios 2.0.0. Pair this with [the emeral
 | --- | --- | --- |
 | `stage` | `'after_mods'` | Selects the generation stage. |
 | `callback` | `event => { … }` | Runs when `ServerEvents.generateData` fires. |
+
+`event.addCurioSlot(addCurioSlot).size(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `addCurioSlot` | `'gem'` | Accessory slot to register. |
+| `value` | `1` | Size of the configured entry. |
+
+`addCurioEntity` assigns the slot to players. `addCurioTag(slotId, itemId)` makes the emerald eligible for it.
 
 `event.addCurioSlot('gem')` Give the gem slot room for one item.
 

@@ -10,15 +10,12 @@ section: Startup scripts
 related:
   - core.startup.register-a-potion
   - core.startup.mob-effect-instant
-  - core.startup.potion-level
-  - core.startup.potion-time
+  - core.startup.potion-basic
 ---
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
 ## Syntax
-
-`.effectTick(callback)` supplies the affected entity and the zero-based amplifier.
 
 `StartupEvents.registry(registry, callback)`
 
@@ -27,7 +24,20 @@ related:
 | `registry` | `'mob_effect'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
 
-`entity.addTag('effect_level_' + amplifier)`
+`event.create(id).effectTick(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:mob_effect_tick'` | Registry name for the new entry. |
+| `callback` | `(entity, amplifier) => { … }` | Runs when the active status effect ticks. |
+
+`entity.addTag(tag)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `tag` | `'effect_level_' + amplifier` | Scoreboard tag added to the entity. |
+
+`.effectTick(callback)` supplies the affected entity and the zero-based amplifier.
 
 ## Example
 

@@ -12,11 +12,12 @@ Save this in `kubejs/startup_scripts/sound-type.js`. Restart the server.
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).soundType(soundType)`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.soundType('metal')`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'sound0'` | Registry name for the new entry. |
+| `soundType` | `'metal'` | Sound set used for block interactions. |
 
 ## Example
 

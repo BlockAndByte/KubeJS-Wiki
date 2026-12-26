@@ -16,6 +16,12 @@ Save this in `kubejs/server_scripts/isskjs_check-whether-a-spell-is-enabled.js`.
 
 ## Syntax
 
+`Spell.checkStatus(id).name()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `id` | Identifies the status to check. |
+
 `Spell.checkStatus(id)` returns the registration status. `Spell.exists(id)` checks registration and `Spell.isEnabled(id)` checks whether a registered spell is enabled.
 
 ## Example

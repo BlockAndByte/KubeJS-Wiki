@@ -19,7 +19,7 @@ Use these calls on the builder from [the workshop form](kubeui-screens.md). Use 
 
 ## Choosing the menu overload
 
-A JavaScript function can resolve to the list overload. Use the method key `contextMenu(java.util.function.Function,java.util.function.BiConsumer)` in square brackets on the builder to select the supplier. The builder retained the supplier.
+A function passed to `contextMenu` can be mistaken for a list. Use the list form for a fixed menu.
 
 ## Check what a gesture delivers
 

@@ -14,6 +14,19 @@ Put this example in `kubejs/startup_scripts/`.
 
 ## Syntax
 
+`EntityJSEvents.attributes(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `EntityJSEvents.attributes` fires. |
+
+`attributes.add(attribute, baseValue)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `attribute` | `'minecraft:max_health'` | Attribute to modify. |
+| `baseValue` | `18` | Sets the starting attribute value before modifiers. |
+
 In `EntityJSEvents.attributes`, select pigs and pass the attribute ID and base value to `attributes.add`.
 
 ## Example

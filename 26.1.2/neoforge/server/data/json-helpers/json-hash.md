@@ -19,9 +19,17 @@ related:
 
 `ServerEvents.loaded(callback)`
 
-Runs when the server finishes loading.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
 
 `JsonIO.getJsonHashBytes(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `value` | JSON data to hash. |
+
+Runs when the server finishes loading.
 
 ## Example
 

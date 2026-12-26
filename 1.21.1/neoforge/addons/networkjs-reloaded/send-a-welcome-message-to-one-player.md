@@ -16,6 +16,13 @@ Save this in `kubejs/server_scripts/networkjs-reloaded_send-a-welcome-message-to
 
 ## Syntax
 
+`Server.sendRawMessageToPlayer(name, message)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `name` | `event.player.username` | Name used to identify the entry. |
+| `message` | `'Welcome to the world!'` | Text to display. |
+
 `sendRawMessageToPlayer(name, message)` selects a player by their name. `getPlayerNames()` lists the connected players.
 
 ## Example

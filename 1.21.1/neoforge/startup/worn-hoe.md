@@ -16,9 +16,9 @@ Save this in `kubejs/startup_scripts/worn-hoe.js`. Restart Minecraft and open a 
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `ingredient` | `minecraft:diamond_hoe` | Only the diamond hoe gets this property. |
-| `id` | `kubejs:worn` | The property name a model can check. |
-| `callback` | `stack => stack.damageValue > 0 ? 1 : 0` | Return 1 when damaged and 0 otherwise. |
+| `ingredient` | `'minecraft:diamond_hoe'` | Only the diamond hoe gets this property. |
+| `id` | `'kubejs:worn'` | The property name a model can check. |
+| `callback` | `stack => { … }` | Return 1 when damaged and 0 otherwise. |
 
 ## Example
 

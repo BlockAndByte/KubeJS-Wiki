@@ -16,6 +16,21 @@ Save this in `kubejs/client_scripts/keybindjs_register-a-modified-keyboard-short
 
 ## Syntax
 
+`event.create(name, label, key, category)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `name` | `'sample'` | Name used to identify the entry. |
+| `label` | `'key.example.sample'` | Label displayed for the entry. |
+| `key` | `GLFW.GLFW_KEY_K` | Key to look up or store. |
+| `category` | `'key.categories.misc'` | Category used to group this binding. |
+
+`binding.addModifier(modifier)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `modifier` | `KeyModifier.SHIFT` | Modifier to attach. |
+
 `create(name, label, key, category)` creates a key mapping. `addModifier(modifier)` adds a key such as Shift.
 
 ## Example

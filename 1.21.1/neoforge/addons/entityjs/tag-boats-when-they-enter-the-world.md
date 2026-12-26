@@ -16,6 +16,12 @@ Save this in `kubejs/startup_scripts/entityjs_tag-boats-when-they-enter-the-worl
 
 ## Syntax
 
+`boat.onAddedToWorld(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `entity => { … }` | Runs when the entity enters a level. |
+
 `onAddedToWorld(callback)` receives the entity when it joins the level.
 
 ## Example

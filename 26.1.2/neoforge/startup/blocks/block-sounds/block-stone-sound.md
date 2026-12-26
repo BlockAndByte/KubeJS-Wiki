@@ -17,11 +17,11 @@ related:
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).stoneSoundType()`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.stoneSoundType()`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_stone_sound'` | Registry name for the new entry. |
 
 ## Example
 

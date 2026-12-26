@@ -19,6 +19,10 @@ related:
 
 `ClientEvents.tick(callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ClientEvents.tick` fires. |
+
 Runs on each client tick.
 
 The example reads `event.player` from the callback parameter.

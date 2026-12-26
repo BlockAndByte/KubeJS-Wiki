@@ -12,13 +12,17 @@ Use `player.level.spawnParticles` to send a particle effect from the server. For
 
 `level.spawnParticles(options, overrideLimiter, x, y, z, vx, vy, vz, count, speed)`
 
-| Arguments | Values used in the checks |
-| --- | --- |
-| `options` | The vanilla end rod particle, `Java.loadClass('net.minecraft.core.particles.ParticleTypes').END_ROD`. |
-| `overrideLimiter` | `true` requests an override of the particle limiter. |
-| `x, y, z` | `player.x, player.y + 1, player.z` puts the origin one block above the player’s feet. |
-| `vx, vy, vz` | Three zeros keep the starting position fixed for a group. |
-| `count` | The client particle count increased by 31 for a server request of 31 and by 17 for a local request of 17. |
-| `speed` | Zero in each check. |
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `options` | End rod particle | Particle to display. |
+| `overrideLimiter` | `true` | Requests an override of the particle limiter. |
+| `x` | `player.x` | Horizontal origin. |
+| `y` | `player.y + 1` | One block above the player’s feet. |
+| `z` | `player.z` | Origin on the Z axis. |
+| `vx` | `0` | No spread on the X axis for a group. |
+| `vy` | `0` | No spread on the Y axis for a group. |
+| `vz` | `0` | No spread on the Z axis for a group. |
+| `count` | `31` on the server, `17` locally | Requested particle count. The client count increased by the requested number in both checks. |
+| `speed` | `0` | Speed of the particles. |
 
 **A count of zero sends one particle.** To skip the effect, skip the call. Both the server and local checks increased the client’s particle count by one.

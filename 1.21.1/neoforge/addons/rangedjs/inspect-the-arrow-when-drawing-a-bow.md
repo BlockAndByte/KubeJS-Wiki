@@ -16,6 +16,18 @@ Save this in `kubejs/server_scripts/rangedjs_inspect-the-arrow-when-drawing-a-bo
 
 ## Syntax
 
+`properties.onUse(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `behavior => { … }` | Handles the player starting to use the item. |
+
+`behavior.pull(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `context => { … }` | Handles drawing the weapon back. |
+
 `onUse(callback)` configures the use behavior. `pull(callback)` receives the bow use context.
 
 ## Example

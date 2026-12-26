@@ -16,6 +16,12 @@ Save this in `kubejs/startup_scripts/entityjs_mark-a-pig-during-an-ai-step.js`. 
 
 ## Syntax
 
+`builder.aiStep(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `entity => { … }` | Runs during the entity’s AI update. |
+
 `aiStep(callback)` receives the living entity. The callback can run repeatedly.
 
 ## Example

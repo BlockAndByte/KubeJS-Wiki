@@ -18,6 +18,12 @@ related:
 
 ## Syntax
 
+`Text.darkBlue(text)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `text` | `'darkBlue'` | Text to display. |
+
 `Text.darkBlue(text)` builds a colored component. Check the serialized style to see the Minecraft name for each helper.
 
 ## Example

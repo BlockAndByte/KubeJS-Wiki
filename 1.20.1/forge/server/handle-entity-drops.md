@@ -14,6 +14,11 @@ Save this in `kubejs/server_scripts/handle-entity-drops.js`. Start the server.
 
 `EntityEvents.drops(target, callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:pig'` | Entity type that the listener accepts. |
+| `callback` | `event => { … }` | Runs when `EntityEvents.drops` fires. |
+
 Select pigs and log their entity type when drops are collected. Compare the order with `EntityEvents.death`.
 
 ## Example

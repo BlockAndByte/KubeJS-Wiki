@@ -18,6 +18,13 @@ related:
 
 ## Syntax
 
+`Registry.of(value).getId(type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:entity_type'` | Registry to look up. |
+| `type` | `mob.entityType` | Selects the type to use. |
+
 `Registry.of('minecraft:entity_type').getId(mob.entityType)` resolves the registered type ID.
 
 ## Example

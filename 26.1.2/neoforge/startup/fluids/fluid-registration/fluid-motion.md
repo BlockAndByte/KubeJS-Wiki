@@ -25,6 +25,19 @@ related:
 | `registry` | `'fluid'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
 
+`event.create(id).type(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:fluid_motion'` | Registry name for the new entry. |
+| `callback` | `type => { … }` | Configures the properties of the fluid type. |
+
+`type.motionScale(motionScale)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `motionScale` | `0.03` | Scales entity motion in the fluid. |
+
 `type.motionScale(0.03)` Register kubejs:fluid_motion with the settings below.
 
 ## Example

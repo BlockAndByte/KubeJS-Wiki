@@ -16,7 +16,16 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `WorldgenEvents.add(callback)`
 
-Runs when `WorldgenEvents.add` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `WorldgenEvents.add` fires. |
+
+`add(biomes, entity)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `biomes` | `'*'` | Biomes in which this spawn rule applies. |
+| `entity` | `'pig'` | Entity to use for this operation. |
 
 ## Example
 

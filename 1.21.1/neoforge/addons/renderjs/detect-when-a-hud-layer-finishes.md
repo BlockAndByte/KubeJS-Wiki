@@ -16,6 +16,12 @@ Save this in `kubejs/client_scripts/renderjs_detect-when-a-hud-layer-finishes.js
 
 ## Syntax
 
+`event.post(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `layer => { … }` | Runs after the selected rendering stage. |
+
 `pre(callback)` runs before the layer. `post(callback)` receives the completed layer.
 
 ## Example

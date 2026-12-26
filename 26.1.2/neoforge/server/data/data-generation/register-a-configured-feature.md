@@ -23,6 +23,13 @@ related:
 | `registry` | `'minecraft:worldgen/configured_feature'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Runs when `ServerEvents.registry` fires. |
 
+`event.createFromJson(id, data)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:audit_stone_feature'` | Identifies the entry. |
+| `data` | Object shown in the example | Serialized definition to read when constructing the entry. |
+
 `event.createFromJson('kubejs:audit_stone_feature', { type: 'minecraft:simple_block', config: { to_place: { type: 'minecraft:simple_state_provider', state: { Name: 'minecraft:stone' } } } })` ID, recipe data.
 
 ## Example

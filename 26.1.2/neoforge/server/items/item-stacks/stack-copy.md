@@ -18,6 +18,21 @@ related:
 
 ## Syntax
 
+`Item.of(value).enchant(id, level)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:diamond_hoe'` | Item ID or stack used to create the stack. |
+| `id` | `'minecraft:unbreaking'` | Enchantment whose level should be applied or tested. |
+| `level` | `2` | Enchantment level to apply to the stack. |
+
+`Item.of(value).enchant(enchant)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:iron_hoe'` | Item ID or stack used to create the stack. |
+| `enchant` | `hoe.enchantments` | Enchantments and levels to apply. |
+
 `.enchant(hoe.enchantments)` applies the source stack’s enchantments to the receiving stack.
 
 ## Example

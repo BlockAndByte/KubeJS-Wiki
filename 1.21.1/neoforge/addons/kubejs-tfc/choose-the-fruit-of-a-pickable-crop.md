@@ -16,6 +16,18 @@ Save this in `kubejs/startup_scripts/kubejs-tfc_choose-the-fruit-of-a-pickable-c
 
 ## Syntax
 
+`crop.fruit(item)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `'minecraft:apple'` | Item or stack to use. |
+
+`crop.matureFruit(item)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `'minecraft:golden_apple'` | Item or stack to use. |
+
 Also install the [matching climate script](set-the-climate-for-the-orchard-crop.md) before starting the game. `fruit(item)` sets the first product. `matureFruit(item)` sets the second.
 
 ## Example

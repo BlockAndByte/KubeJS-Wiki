@@ -13,4 +13,3 @@ OriginJS 1.20.1-2.2 for Minecraft 1.20.1 Forge.
 ## Examples
 
 - [Choose a side for power callbacks](power-callbacks.md)
-- [Inspect OriginJS action registries](actions.md)

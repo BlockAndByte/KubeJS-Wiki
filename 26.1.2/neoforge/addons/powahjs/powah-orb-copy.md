@@ -16,6 +16,12 @@ Name a diamond Orchard in an anvil and use it in the energizing orb. The method 
 
 ## Syntax
 
+`event.copyComponentsFromInput(copyComponentsFromInput)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `copyComponentsFromInput` | `0` | Index of the input whose components are copied, starting at zero. |
+
 During `PowahEvents.energizingComplete`, call `event.copyComponentsFromInput(0)` to use the first input as the component source.
 
 ## Example

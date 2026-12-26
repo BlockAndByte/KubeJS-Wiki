@@ -16,7 +16,9 @@ Load this server script before opening the test world.
 
 ## Syntax
 
-`event.cancel()` suppresses the drops for the current death. The test spawns and kills two pigs on server startup and cancels only the first drop event.
+`event.cancel()`
+
+Suppresses the drops for the current death. The test spawns and kills two pigs on server startup and cancels only the first drop event.
 
 ## Example
 

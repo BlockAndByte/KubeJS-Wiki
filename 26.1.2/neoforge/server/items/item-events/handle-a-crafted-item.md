@@ -24,8 +24,14 @@ Use `ItemEvents.crafted` with the crafted item ID to respond to that output.
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:torch'` | Limits the callback to this target. |
+| `target` | `'minecraft:torch'` | Item produced by the recipe that triggers this listener. |
 | `callback` | `event => { … }` | Runs when `ItemEvents.crafted` fires. |
+
+`event.player.addTag(tag)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `tag` | `'kubejs_crafted_verified'` | Scoreboard tag added to the entity. |
 
 `event.player.addTag('kubejs_crafted_verified')` Adds this scoreboard tag to the player.
 

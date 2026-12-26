@@ -12,6 +12,15 @@ Save this in `kubejs/startup_scripts/smithing-custom-icons.js`. Restart the serv
 
 ## Syntax
 
+`event.create(id, type).addAppliesToSlotIcon(id).addIngredientsSlotIcon(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `create.id` | `'custom_set'` | Registry name for the new entry. |
+| `type` | `'smithing_template'` | Selects the builder type. |
+| `addAppliesToSlotIcon.id` | `'minecraft:item/empty_slot_hoe'` | Texture resource to show in the empty slot. |
+| `addIngredientsSlotIcon.id` | `'minecraft:item/empty_slot_diamond'` | Texture resource to show in the empty slot. |
+
 `.addAppliesToSlotIcon(id)` supplies the base icon. Use `.addIngredientsSlotIcon(id)` for the addition.
 
 ## Example

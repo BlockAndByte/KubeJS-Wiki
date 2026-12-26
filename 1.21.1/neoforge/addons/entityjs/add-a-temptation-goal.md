@@ -16,6 +16,15 @@ Save this in `kubejs/server_scripts/entityjs_add-a-temptation-goal.js`. Restart 
 
 ## Syntax
 
+`event.tempt(priority, speed, ingredient, canScare)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `priority` | `3` | Priority relative to other entries. |
+| `speed` | `1` | Movement speed while following the tempting item. |
+| `ingredient` | `Ingredient.of('minecraft:apple')` | Ingredient to match. |
+| `canScare` | `false` | Controls whether sudden movement can frighten the mob. |
+
 `tempt(priority, speed, ingredient, canScare)` adds a goal for following an item.
 
 ## Example

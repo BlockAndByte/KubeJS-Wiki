@@ -16,6 +16,21 @@ Requires [LootJS 2.13.1](https://modrinth.com/mod/lootjs/version/wltVDhRB).
 
 ## Syntax
 
+`event.addBlockLootModifier(blockId).addLoot(itemId)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `blockId` | `'minecraft:dirt'` | Block whose loot table is modified. |
+| `itemId` | `'minecraft:diamond'` | Item to include in the loot pool. |
+
+`event.addBlockLootModifier(blockId).removeLoot(itemId).addLoot(itemId)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `blockId` | `'minecraft:sand'` | Block whose loot table is modified. |
+| `removeLoot.itemId` | `'minecraft:sand'` | Item to exclude from the generated loot. |
+| `addLoot.itemId` | `'minecraft:emerald'` | Item to include in the loot pool. |
+
 `event.addBlockLootModifier(blockId)` selects a block. Use `.addLoot(itemId)` for an extra drop or chain it after `.removeLoot(itemId)` to replace a drop.
 
 ## Example

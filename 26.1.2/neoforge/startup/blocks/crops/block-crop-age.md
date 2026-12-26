@@ -17,14 +17,13 @@ related:
 
 ## Syntax
 
-`event.create(id, type)`
+`event.create(id, type).age(age)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `id` | `'kubejs:block_crop_age'` | The registry name for the new entry. |
 | `type` | `'crop'` | Selects the builder type. |
-
-Builder calls in order — `.age(5)`.
+| `age` | `5` | Highest growth stage to register for the crop. |
 
 ## Example
 

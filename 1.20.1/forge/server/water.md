@@ -14,6 +14,14 @@ Save this in `kubejs/server_scripts/water.js`. Start the server.
 
 ## Syntax
 
+`Fluid.water()`
+
+`Fluid.water(amount)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `amount` | `250` | Amount of fluid to include. |
+
 `Fluid.water(amount)` takes millibuckets. Omit the amount for one bucket.
 
 ## Example

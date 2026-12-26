@@ -16,6 +16,14 @@ Save this in `kubejs/server_scripts/kubejs-natures-aura_estimate-aura-near-a-pla
 
 ## Syntax
 
+`AuraChunk.triangulateAuraInArea(level, position, radius)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `level` | `player.level` | World where the operation takes place. |
+| `position` | `player.blockPosition()` | Block position in the level. |
+| `radius` | `16` | Radius around the supplied position to sample for aura. |
+
 `triangulateAuraInArea(level, position, radius)` returns a numerical estimate.
 
 ## Example

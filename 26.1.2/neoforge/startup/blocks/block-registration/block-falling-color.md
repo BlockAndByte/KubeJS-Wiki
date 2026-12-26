@@ -18,14 +18,13 @@ related:
 
 ## Syntax
 
-`event.create(id, type)`
+`event.create(id, type).dustColor(dustColor)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `id` | `'kubejs:block_falling_color'` | The registry name for the new entry. |
 | `type` | `'falling'` | Selects the builder type. |
-
-Builder calls in order — `.dustColor(0x123456)`.
+| `dustColor` | `0x123456` | Colour of the particles released as the block falls. |
 
 ## Example
 

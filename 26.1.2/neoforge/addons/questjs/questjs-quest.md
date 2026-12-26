@@ -16,6 +16,18 @@ Log which quest event fired and check the object it carries.
 
 ## Syntax
 
+`FTBQuestsKubeJSEvents.openQuest(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `FTBQuestsKubeJSEvents.openQuest` fires. |
+
+`FTBQuestsKubeJSEvents.closeQuest(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `FTBQuestsKubeJSEvents.closeQuest` fires. |
+
 Register `FTBQuestsKubeJSEvents.openQuest` and `FTBQuestsKubeJSEvents.closeQuest` on the client. Compare `event.openedObject` or `event.closedObject` with `event.quest` in the corresponding callback.
 
 ## Example

@@ -16,6 +16,10 @@ Requires [Applied KubeJS v1.0.0](https://modrinth.com/mod/applied-kubejs/version
 
 ## Syntax
 
+`AE2Compat.isAe2Loaded()`
+
+`AE2Compat.isKubeJsLoaded()`
+
 Use `AE2Compat.isAe2Loaded()` and `AE2Compat.isKubeJsLoaded()` when the server loads to check both mods.
 
 ## Example

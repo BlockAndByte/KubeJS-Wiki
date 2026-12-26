@@ -16,8 +16,8 @@ Save this in `kubejs/server_scripts/prevent-drop.js`. Restart Minecraft and open
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `item` | `minecraft:diamond_hoe` | Item that triggers the listener. |
-| `callback` | `event => { ... }` | Runs when a player drops a diamond hoe. |
+| `item` | `'minecraft:diamond_hoe'` | Item that triggers the listener. |
+| `callback` | `event => { … }` | Runs when a player drops a diamond hoe. |
 
 ## Example
 

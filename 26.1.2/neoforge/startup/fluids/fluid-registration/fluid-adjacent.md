@@ -25,6 +25,19 @@ related:
 | `registry` | `'fluid'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
 
+`event.create(id).type(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:fluid_adjacent'` | Registry name for the new entry. |
+| `callback` | `type => { … }` | Configures the properties of the fluid type. |
+
+`type.adjacentPathType(adjacentPathType)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `adjacentPathType` | `'water'` | Pathfinding classification of positions next to the fluid. |
+
 `type.adjacentPathType('water')` Register kubejs:fluid_adjacent with the settings below.
 
 ## Example

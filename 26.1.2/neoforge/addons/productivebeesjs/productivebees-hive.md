@@ -16,6 +16,13 @@ Read the block at the feet of a player standing in open air.
 
 ## Syntax
 
+`ProductiveBees.getHiveBeeCount(level, position)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `level` | `event.player.level` | World where the operation takes place. |
+| `position` | `position` | Block position in the level. |
+
 `ProductiveBees.getHiveBeeCount(level, position)` checks the block at the given position. This example uses the player’s feet on login.
 
 ## Example

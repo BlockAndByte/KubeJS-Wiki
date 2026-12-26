@@ -14,6 +14,14 @@ Load this server script before opening the test world.
 
 ## Syntax
 
+`console.infof(format, first, second)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `format` | `'%s %s'` | Template for the formatted message. |
+| `first` | `'info'` | Values substituted into the format string in order. |
+| `second` | `'oak'` | Values substituted into the format string in order. |
+
 `console.infof(format, ...values)` substitutes the supplied values into the format string. Use `warnf` for a warning.
 
 ## Example

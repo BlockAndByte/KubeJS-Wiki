@@ -8,8 +8,6 @@ examples:
   - core.startup.block-hook-inside.example
 section: Startup scripts
 related:
-  - core.startup.block-hook-properties
-  - core.startup.block-hook-rotate
   - core.startup.block-hook-stepped
   - core.startup.block-hook-use
 ---
@@ -25,7 +23,18 @@ related:
 | `registry` | `'block'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
 
-`ctx.entity.addTag('inside')`
+`event.create(id).noCollision().entityInside(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_hook_inside'` | Registry name for the new entry. |
+| `callback` | `ctx => { … }` | Runs while an entity intersects the block. |
+
+`ctx.entity.addTag(tag)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `tag` | `'inside'` | Scoreboard tag added to the entity. |
 
 ## Example
 

@@ -20,14 +20,29 @@ In a test world, place a fresh block in an empty space with `/setblock ~ ~ ~1 ku
 
 ## Syntax
 
-`be.triggerEvent(id, value)` sends 7 to handler 11. Read the stored number from `visits`.
-
 `StartupEvents.registry(registry, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `registry` | `'block'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
+
+`event.create(id).blockEntity(callback).rightClick(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_hook_storage_data_handler'` | Registry name for the new entry. |
+| `blockEntity.callback` | `info => { … }` | Configures the block entity attached to this block. |
+| `rightClick.callback` | `ctx => { … }` | Handles a right-click on the registered object. |
+
+`be.triggerEvent(id, value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `11` | Numeric code that selects the event handler. |
+| `value` | `7` | Data passed to the event handler. |
+
+`be.triggerEvent(id, value)` sends 7 to handler 11. Read the stored number from `visits`.
 
 ## Example
 

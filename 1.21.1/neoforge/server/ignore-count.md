@@ -12,7 +12,12 @@ Save this in `kubejs/server_scripts/ignore-count.js`. Restart Minecraft and open
 
 ## Syntax
 
-`stack.equalsIgnoringCount(other)`
+`Item.of(value).equalsIgnoringCount(other)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:stick'` | Item ID or stack used to create the stack. |
+| `other` | `Item.of('minecraft:stick', 3)` | Second value to compare. |
 
 The second stack. Both item type and components matter, but quantity does not.
 

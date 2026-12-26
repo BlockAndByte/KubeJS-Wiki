@@ -16,6 +16,13 @@ Save this in `kubejs/server_scripts/kubejs-tfc_define-a-climate-range.js`. Resta
 
 ## Syntax
 
+`event.climateRange(settings, id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `settings` | `{ minHydration: 20, maxHydration: 80, hydrationWiggleRange: 0, minTemperature: 5, maxTemperature: 30, temperatureWiggleRange: 0 }` | Hydration and temperature limits for the crop. |
+| `id` | `'kubejs:sample_climate_range'` | Identifies the entry. |
+
 `climateRange(settings, id)` defines hydration and temperature limits under the supplied ID.
 
 ## Example

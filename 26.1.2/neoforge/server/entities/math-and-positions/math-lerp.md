@@ -20,6 +20,18 @@ related:
 
 `ServerEvents.loaded(callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
+
+`KMath.lerp(fraction, start, end)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `fraction` | `0.25` | Progress from the start to the end. |
+| `start` | `10` | Value at a fraction of zero. |
+| `end` | `30` | Value at a fraction of one. |
+
 Runs when the server finishes loading.
 
 `KMath.lerp(0.25, 10, 30)` Fraction, start, end.

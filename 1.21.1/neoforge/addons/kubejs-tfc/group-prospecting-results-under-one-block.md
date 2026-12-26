@@ -16,6 +16,14 @@ Save this in `kubejs/startup_scripts/kubejs-tfc_group-prospecting-results-under-
 
 ## Syntax
 
+`event.register(first, second, third)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `first` | `'minecraft:stone'` | Block that represents all members of this prospecting group. |
+| `second` | `'minecraft:andesite'` | Block that should resolve to the representative when prospecting. |
+| `third` | `'minecraft:diorite'` | Block that should resolve to the representative when prospecting. |
+
 `register(representative, ...blocks)` selects the block that represents each listed block in a prospecting lookup.
 
 ## Example

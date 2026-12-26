@@ -16,6 +16,16 @@ Adapt the four-snowball crafting recipe for the incubator. This adds a custom ma
 
 ## Syntax
 
+`event.recipes.productivebees.incubation(result, input).inputCount(inputCount).energy(cost).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `result` | `'minecraft:snow_block'` | Item or stack produced by the recipe. |
+| `input` | `'minecraft:snowball'` | Ingredient to process. |
+| `inputCount` | `4` | Number of input items required per operation. |
+| `cost` | `0` | Energy cost of the operation. |
+| `id` | `'kubejs:incubate_snow'` | Sets the recipe identifier. |
+
 `incubation(result, input)` sets the output and required item. `.inputCount(4)` requires four snowballs and `.energy(0)` removes the power cost.
 
 ## Example

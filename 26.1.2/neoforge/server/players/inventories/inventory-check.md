@@ -9,7 +9,6 @@ examples:
 section: Server scripts
 related:
   - core.server.player-give-hand
-  - core.server.inventory-local-insert-any
   - core.server.player-listener
   - core.server.player-update
 ---
@@ -20,16 +19,29 @@ Use a spare, empty barrel and right-click it with your main hand. Read the resul
 
 ## Syntax
 
-`inv.getSlotLimit(index)` gives the slot limit. Check `inv.isItemValid(index, stack)` separately.
+`inv.getSlotLimit(index)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `index` | `0` | Slot to inspect or change, starting at zero. |
+
+`inv.isItemValid(index, stack)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `index` | `0` | Slot to inspect or change, starting at zero. |
+| `stack` | `Item.of('minecraft:diamond_hoe')` | Item stack to use. |
 
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:barrel'` | Limits the callback to this target. |
+| `target` | `'minecraft:barrel'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
 `event.hand.name()`
+
+`inv.getSlotLimit(index)` gives the slot limit. Check `inv.isItemValid(index, stack)` separately.
 
 ## Example
 

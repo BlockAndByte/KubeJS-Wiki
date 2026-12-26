@@ -16,7 +16,19 @@ Use unused file names. This example writes and deletes both `kubejs/temp-nullwri
 
 ## Syntax
 
-`JsonIO.write(path, null)`
+`JsonIO.write(path, data)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `path` | `json` | Location of the resource or file. |
+| `data` | `JsonIO.parseRaw('{"n":37}')` | Data supplied to the call. |
+
+`NBTIO.write(path, data)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `path` | `nbt` | Location of the resource or file. |
+| `data` | `NBT.compoundTag({ n: 21 })` | Data supplied to the call. |
 
 Pass the file path and `null` to remove a file. The script also checks the corresponding NBT operation.
 

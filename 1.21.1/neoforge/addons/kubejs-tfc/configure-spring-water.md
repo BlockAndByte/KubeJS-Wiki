@@ -16,6 +16,24 @@ Save this in `kubejs/startup_scripts/kubejs-tfc_configure-spring-water.js`. Rest
 
 ## Syntax
 
+`pool.healingAmount(amount)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `amount` | `2` | Health points restored. |
+
+`pool.bubbleParticle(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:bubble'` | Identifies the entry. |
+
+`pool.steamParticle(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:cloud'` | Identifies the entry. |
+
 `healingAmount(amount)` sets the healing value. `bubbleParticle(id)` and `steamParticle(id)` accept particle IDs.
 
 ## Example

@@ -12,12 +12,13 @@ Save this in `kubejs/server_scripts/add-shapeless.js`. Restart Minecraft and ope
 
 ## Syntax
 
-`event.shapeless(output, ingredients)`
+`event.shapeless(output, ingredients).id(id)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `output` | `'minecraft:flint_and_steel'` | The item produced. |
 | `ingredients` | `['minecraft:flint', 'minecraft:iron_ingot']` | One flint and one iron ingot in any order. |
+| `id` | `'kubejs:sample_shapeless'` | Sets the recipe identifier. |
 
 ## Example
 

@@ -17,6 +17,13 @@ related:
 
 ## Syntax
 
+`Item.playerHeadFromBase64(uuid, encodedTextures)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `uuid` | `'00000000-0000-4000-8000-000000000001'` | Identifier of the profile attached to the head. |
+| `encodedTextures` | `'eyJ0ZXh0dXJlcyI6e319'` | Encoded texture property for the head’s skin. |
+
 `Item.playerHeadFromBase64(uuid, encodedTextures)` takes an explicit UUID and an encoded texture payload. The payload here contains an empty textures object.
 
 ## Example

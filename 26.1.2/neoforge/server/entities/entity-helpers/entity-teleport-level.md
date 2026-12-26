@@ -18,6 +18,17 @@ related:
 
 ## Syntax
 
+`mob.teleportToLevel(level, x, y, z, yaw, pitch)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `level` | `level` | Destination level for the entity. |
+| `x` | `1` | X coordinate. |
+| `y` | `60` | Y coordinate. |
+| `z` | `2` | Z coordinate. |
+| `yaw` | `0` | Horizontal rotation in degrees. |
+| `pitch` | `0` | Vertical rotation in degrees. |
+
 `mob.teleportToLevel(level, x, y, z, yaw, pitch)` uses the current level here. This checks coordinates within one dimension.
 
 ## Example

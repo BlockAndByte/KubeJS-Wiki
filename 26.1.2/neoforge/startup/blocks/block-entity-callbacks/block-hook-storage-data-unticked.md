@@ -26,7 +26,19 @@ In a test world, place a fresh block in an empty space with `/setblock ~ ~ ~1 ku
 | `registry` | `'block'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
 
-`info.initialData({})`
+`event.create(id).blockEntity(callback).rightClick(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_hook_storage_data_unticked'` | Registry name for the new entry. |
+| `blockEntity.callback` | `info => { … }` | Configures the block entity attached to this block. |
+| `rightClick.callback` | `ctx => { … }` | Handles a right-click on the registered object. |
+
+`info.initialData(data)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `data` | `{}` | Fields present when the entry is first created. |
 
 ## Example
 

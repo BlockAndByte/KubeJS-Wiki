@@ -9,12 +9,13 @@ examples:
 section: Server scripts
 related:
   - core.server.util-console-muted
-  - core.server.filter-diagnostic-lines
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`console.shouldPrintDebug()`
 
 Read `console.shouldPrintDebug()` when the server loads. The logged value describes this run.
 

@@ -13,7 +13,6 @@
 - [Read Magmator fuel energy](../powahjs/powah-fuel.md)
 - [Register an energizing recipe](../powahjs/powah-niotic.md)
 - [Restrict reactor catalysts to blocks](../powahjs/powah-reactor-slots.md)
-- [Scale the cost of a single energizing recipe](../powahjs/powah-one-cost.md)
-- [Scale the cost of every energizing recipe](../powahjs/powah-all-costs.md)
+- [Scale energizing recipe costs](../powahjs/powah-all-costs.md)
 - [Set a block heat source](../powahjs/powah-heat.md)
 - [Set a fluid coolant temperature](../powahjs/powah-coolant.md)

@@ -12,6 +12,14 @@ Save this in `kubejs/startup_scripts/tab-visible-before.js`. Restart the server.
 
 ## Syntax
 
+`event.addBefore(anchor, items, visibility)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `anchor` | `'minecraft:iron_hoe'` | Existing entry immediately after the new items. |
+| `items` | `['minecraft:carrot']` | Items to add to the creative tab. |
+| `visibility` | `'parent_tab_only'` | Controls where the creative entries are visible. |
+
 `event.addBefore(anchor, items, visibility)` inserts the new entries before the anchor in the parent tab.
 
 ## Example

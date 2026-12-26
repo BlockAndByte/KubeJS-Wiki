@@ -13,4 +13,3 @@ KubeJS + CC Tweaked 1.0.1-beta for Minecraft 1.20.1 Forge.
 ## Examples
 
 - [Detect peripheral registration](peripheral.md)
-- [Pack multiple return values](pair.md)

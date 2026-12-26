@@ -19,14 +19,27 @@ Right-click an oak log with your main hand. The example uses an unspawned entity
 
 ## Syntax
 
-`level.createEntity(type, reason)` creates the entity object. Omit the second argument for the default form.
+`level.createEntity(entityType)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `entityType` | `'minecraft:chicken'` | Entity type to create. |
+
+`level.createEntity(type, reason)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `type` | `'minecraft:cow'` | Entity type to create. |
+| `reason` | `'command'` | Entity type to create. |
 
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:oak_log'` | Limits the callback to this target. |
+| `target` | `'minecraft:oak_log'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`level.createEntity(type, reason)` creates the entity object. Omit the second argument for the default form.
 
 `level.createEntity('minecraft:chicken')` Create the entity used by this example.
 

@@ -9,8 +9,6 @@ examples:
 section: Server scripts
 related:
   - core.server.util-registry
-  - core.server.guide-access-access
-  - core.server.guide-access-cache
   - core.server.block-lookup
 ---
 
@@ -18,7 +16,9 @@ related:
 
 ## Syntax
 
-`items.unknownKey()` gives the wrapper’s fallback key. Read the registry identifier separately.
+`items.unknownKey()`
+
+Gives the wrapper’s fallback key. Read the registry identifier separately.
 
 ## Example
 

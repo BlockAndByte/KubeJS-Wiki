@@ -16,6 +16,12 @@ Requires [KubeLoader 0.0.9-GE-2](https://modrinth.com/mod/kubeloader/version/c44
 
 ## Syntax
 
+`ServerEvents.loaded(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
+
 Run KubeLoader with KubePackages disabled. `ServerEvents.loaded(callback)` prints a message when the server loads the Harvest pack.
 
 ## Example

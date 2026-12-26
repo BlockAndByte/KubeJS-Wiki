@@ -12,6 +12,12 @@ Save this in `kubejs/startup_scripts/remove-food.js`. Restart the server.
 
 ## Syntax
 
+`item.overrideFood(overrideFood)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `overrideFood` | `null` | Replacement food settings. Passing null removes the food properties. |
+
 `item.overrideFood(null)` removes the existing food properties.
 
 ## Example

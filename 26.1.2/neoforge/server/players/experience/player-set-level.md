@@ -21,16 +21,16 @@ Use a test player. Each matching click changes experience and the script leaves 
 
 ## Syntax
 
-Assign `player.xpLevel` to set an absolute level. This clears stored points and partial progress.
-
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:cyan_wool'` | Limits the callback to this target. |
+| `target` | `'minecraft:cyan_wool'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
 `event.hand.name()`
+
+Assign `player.xpLevel` to set an absolute level. This clears stored points and partial progress.
 
 ## Example
 

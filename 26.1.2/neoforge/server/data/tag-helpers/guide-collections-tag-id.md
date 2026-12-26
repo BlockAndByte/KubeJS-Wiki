@@ -9,7 +9,6 @@ examples:
 section: Server scripts
 related:
   - core.server.guide-collections-tag-event
-  - core.server.guide-collections-tag-stick
   - core.server.guide-collections-holder-block-keys
   - core.server.guide-collections-holder-item-keys
 ---
@@ -20,7 +19,7 @@ Read the result in the server log.
 
 ## Syntax
 
-`tag.id()` returns the identifier for this tag.
+`tag.id().toString()`
 
 `ServerEvents.tags(registry, callback)`
 
@@ -29,7 +28,7 @@ Read the result in the server log.
 | `registry` | `'item'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Runs when tags for this registry are loaded. |
 
-`tag.id()`
+`tag.id()` returns the identifier for this tag.
 
 ## Example
 

@@ -8,9 +8,6 @@ examples:
   - core.startup.block-hook-random.example
 section: Startup scripts
 related:
-  - core.startup.block-hook-context
-  - core.startup.block-hook-position
-  - core.startup.block-hook-placement
   - core.startup.block-hook-bouncy
 ---
 
@@ -18,13 +15,20 @@ related:
 
 ## Syntax
 
+`event.create(id).randomTick(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_hook_random'` | Registry name for the new entry. |
+| `callback` | `ctx => { … }` | Runs when the game randomly ticks this block. |
+
+`ctx.block.set(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:stone'` | Replacement value to store. |
+
 `.randomTick(callback)` changes the block to stone when invoked. The registered block is replaced at that position.
-
-`event.create(id)`
-
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.randomTick(ctx => ctx.block.set('minecraft:stone'))`.
 
 ## Example
 

@@ -18,7 +18,9 @@ After joining, send `Client.player.sendData('menu')` once from a client tick han
 
 ## Syntax
 
-`e.setHandled()` marks the click as processed. Compare this with the menu-wide fallback.
+`e.setHandled()`
+
+Marks the click as processed. Compare this with the menu-wide fallback.
 
 ## Example
 

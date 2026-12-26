@@ -8,15 +8,19 @@ examples:
   - core.server.entity-consume-milk-bucket.example
 section: Server scripts
 related:
-  - core.server.entity-consume-sick
-  - core.server.entity-consume-keep
-  - core.server.entity-consume-clean
   - core.server.entity-consume-mushroom-stew
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`stack.finishUsingItem(level, consumer)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `level` | `event.server.overworld()` | World where the operation takes place. |
+| `consumer` | `mob` | Living entity that finishes consuming the item. |
 
 `stack.finishUsingItem(level, consumer)` immediately completes one use. The example passes the Overworld and an unspawned chicken. Inspect the returned stack to see what remains.
 

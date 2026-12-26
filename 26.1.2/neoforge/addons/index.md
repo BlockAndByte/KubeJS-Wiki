@@ -76,9 +76,8 @@ Check the exact addon name before copying a script. KubeCurios and KubeJSCurios 
 
 - [Custom Disks JS](refined-storage-kubejs-compat-custom-disks-js/overview.md)
 - [Change a custom disk capacity](refined-storage-kubejs-compat-custom-disks-js/customdisksjs-capacity.md)
-- [Limit a fluid disk to one bucket](refined-storage-kubejs-compat-custom-disks-js/customdisksjs-fluid-limit.md)
 - [Limit a storage disk to 16 items](refined-storage-kubejs-compat-custom-disks-js/customdisksjs-item-limit.md)
-- [Set the capacity of a new fluid disk](refined-storage-kubejs-compat-custom-disks-js/customdisksjs-fluid.md)
+- [Set fluid disk capacity](refined-storage-kubejs-compat-custom-disks-js/customdisksjs-fluid.md)
 
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/refined-storage-kubejs-compat-custom-disks-js)
 
@@ -88,18 +87,13 @@ Check the exact addon name before copying a script. KubeCurios and KubeJSCurios 
 <summary>EntityJS<span>Entity types, behavior and interactions</span></summary>
 
 - [EntityJS](entityjs/entityjs.md)
-- [Add a block interaction range to cows](entityjs/entityjs-attributes.md)
-- [Build a mob brain](entityjs/build-a-mob-brain.md)
 - [Check a swimming route](entityjs/entityjs-water-route.md)
-- [Control damage to a multipart entity](entityjs/entityjs-part-health.md)
-- [Count step callbacks on a multipart entity](entityjs/entityjs-part-steps.md)
 - [Create ground navigation for a mob](entityjs/entityjs-navigation.md)
 - [Define data for individual cows](entityjs/entityjs-data.md)
 - [Edit biome spawn entries](entityjs/edit-biome-spawn-entries.md)
 - [Handle removal of an existing entity](entityjs/handle-removal-of-an-existing-entity.md)
 - [Hide an Eye of Ender trail](entityjs/entityjs-eye-trail.md)
 - [Keep zombies on Peaceful](entityjs/entityjs-peaceful.md)
-- [Limit target selection to a search box](entityjs/entityjs-target-box.md)
 - [Make husks burn in daylight](entityjs/entityjs-daylight.md)
 - [Modify an existing entity attribute](entityjs/modify-an-existing-entity-attribute.md)
 - [Prevent cows from sprinting](entityjs/entityjs-sprint.md)
@@ -108,8 +102,6 @@ Check the exact addon name before copying a script. KubeCurios and KubeJSCurios 
 - [Render and animate a custom living entity](entityjs/render-and-animate-a-custom-living-entity.md)
 - [Replace a mob's goals](entityjs/replace-a-mobs-goals.md)
 - [Replace a spawn-placement predicate](entityjs/replace-a-spawn-placement-predicate.md)
-- [Reuse the cow renderer](entityjs/entityjs-cow-renderer.md)
-- [Select a nearby cow as a target](entityjs/entityjs-target.md)
 - [Set the scale of cows](entityjs/entityjs-scale.md)
 - [Tag a pig while it has a specific name](entityjs/entityjs-beacon.md)
 - [Update a mob’s synced value](entityjs/entityjs-update-data.md)
@@ -125,7 +117,6 @@ Check the exact addon name before copying a script. KubeCurios and KubeJSCurios 
 - [Hammer basalt variants](kubejs-ex-deorum/exdeorumkjs-hammer.md)
 - [Hammer compressed blackstone](kubejs-ex-deorum/exdeorumkjs-compressed-hammer.md)
 - [Inspect the tall flower compost ingredient](kubejs-ex-deorum/exdeorumkjs-flower-input.md)
-- [Match a block state against a block ID](kubejs-ex-deorum/exdeorumkjs-match.md)
 - [Match a snow layer count](kubejs-ex-deorum/exdeorumkjs-snow.md)
 - [Register a mesh without an automatic recipe](kubejs-ex-deorum/exdeorumkjs-mesh.md)
 - [Set a barrel material and mining tool](kubejs-ex-deorum/exdeorumkjs-barrel.md)
@@ -184,7 +175,6 @@ Check the exact addon name before copying a script. KubeCurios and KubeJSCurios 
 - [Log gateway completion](gatewaysjs/gateways-hook-completed.md)
 - [Look up a gateway pearl](gatewaysjs/gateways-pearl.md)
 - [Prepare a list of gateway rewards](gatewaysjs/gateways-stack-list.md)
-- [Prepare a wave reward from JSON](gatewaysjs/gateways-wave-json.md)
 - [Register a gateway with Apotheosis invaders](gatewaysjs/gateways-patrol.md)
 - [Register a tiered gateway](gatewaysjs/gateways-tier.md)
 - [Reward the first gateway wave](gatewaysjs/gateways-hook-waveended.md)
@@ -209,8 +199,6 @@ Check the exact addon name before copying a script. KubeCurios and KubeJSCurios 
 
 - [Iron's Jewelry JS](irons-jewelry-js/overview.md)
 - [Cap a jewelry effect](irons-jewelry-js/ironsjewelry-speed.md)
-- [Change a jewelcrafting result](irons-jewelry-js/ironsjewelry-craft.md)
-- [Check equipped jewelry and bonuses](irons-jewelry-js/ironsjewelry-equipped.md)
 - [Create a pattern scroll](irons-jewelry-js/ironsjewelry-scroll.md)
 - [Pass values to a scripted action](irons-jewelry-js/ironsjewelry-extras.md)
 - [Read a jewelry action target](irons-jewelry-js/ironsjewelry-target.md)
@@ -245,7 +233,6 @@ Check the exact addon name before copying a script. KubeCurios and KubeJSCurios 
 - [Assign and validate the ring slot](kubecurios/assign-and-validate-the-ring-slot.md)
 - [Change how an equipped ring looks](kubecurios/change-how-an-equipped-ring-looks.md)
 - [Check whether a ring is equipped](kubecurios/check-whether-a-ring-is-equipped.md)
-- [Distinguish damage tags from damage types](kubecurios/kubecurios-filter.md)
 - [Grant resistance when hurt](kubecurios/kubecurios-resistance.md)
 - [Handle equip and unequip callbacks](kubecurios/handle-equip-and-unequip-callbacks.md)
 - [Increase outgoing damage](kubecurios/kubecurios-bonus.md)
@@ -266,10 +253,7 @@ Check the exact addon name before copying a script. KubeCurios and KubeJSCurios 
 
 - [KubeJEI](kubejei/kubejei.md)
 - [Access the JEI configuration manager](kubejei/kubejei-configuration.md)
-- [Add a crafting catalyst](kubejei/add-a-crafting-catalyst.md)
 - [Add a custom recipe display](kubejei/add-a-custom-recipe-display.md)
-- [Check whether a JEI category exists](kubejei/kubejei-category-check.md)
-- [Hide blasting recipes in JEI](kubejei/kubejei-blasting.md)
 
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubejei) &#183; [Source code](https://github.com/ZZZank/KubeJEI)
 
@@ -301,7 +285,6 @@ Check the exact addon name before copying a script. KubeCurios and KubeJSCurios 
 - [Limit a solar soul to nighttime](kubejs-enderio/enderio-solar.md)
 - [Read SAG Mill output options](kubejs-enderio/enderio-sag-flags.md)
 - [Register a red ME conduit](kubejs-enderio/enderio-red-me.md)
-- [Set a vat reagent value](kubejs-enderio/enderio-vat.md)
 - [Set an Ender IO range extender](kubejs-enderio/enderio-range.md)
 - [Set capacitor values](kubejs-enderio/enderio-capacitor.md)
 - [Set engine soul values](kubejs-enderio/enderio-engine.md)
@@ -341,17 +324,14 @@ Check the exact addon name before copying a script. KubeCurios and KubeJSCurios 
 <summary>KubeJS Thaumaturge<span>Wands, spells, essentia jars and tube filters</span></summary>
 
 - [KubeJS Thaumaturge](kubejs-thaumaturge/overview.md)
-- [Block healing spells on pigs](kubejs-thaumaturge/thaumaturge-heal-veto.md)
 - [Build an essentia crystal stack](kubejs-thaumaturge/thaum-crystal.md)
 - [Change a tube filter](kubejs-thaumaturge/thaum-filter.md)
 - [Charge a copy of a wand](kubejs-thaumaturge/thaumaturge-wand.md)
 - [Check a jar for a second aspect](kubejs-thaumaturge/thaum-jar-mix.md)
 - [Check a mob for special traits](kubejs-thaumaturge/thaum-mob.md)
-- [Check an aspect cost](kubejs-thaumaturge/thaum-aspect-afford.md)
 - [Check discovered aspects](kubejs-thaumaturge/thaum-aspect-discovered.md)
 - [Clear a focus](kubejs-thaumaturge/thaum-focus-clear.md)
 - [Clear a tube filter](kubejs-thaumaturge/thaum-clear-filter.md)
-- [Combine two aspect costs](kubejs-thaumaturge/thaum-aspect-cost.md)
 - [Compare focus budgets](kubejs-thaumaturge/thaum-budgets.md)
 - [Copy a wand with stored vis](kubejs-thaumaturge/thaum-copy-vis.md)
 - [Drain a partially filled jar](kubejs-thaumaturge/thaum-jar-drain.md)
@@ -359,7 +339,6 @@ Check the exact addon name before copying a script. KubeCurios and KubeJSCurios 
 - [Get the Collect seal](kubejs-thaumaturge/thaum-seal-pickup.md)
 - [Handle an unknown seal](kubejs-thaumaturge/thaum-seal-missing.md)
 - [Identify a catalyst patch](kubejs-thaumaturge/thaum-patch-field.md)
-- [Pause Alumentum research completion](kubejs-thaumaturge/thaumaturge-hold-alumentum.md)
 - [Read an aspect balance](kubejs-thaumaturge/thaum-aspect-balance.md)
 - [Read spell node order](kubejs-thaumaturge/thaum-spell-order.md)
 - [Read spell problems](kubejs-thaumaturge/thaum-problems.md)
@@ -409,13 +388,10 @@ Check the exact addon name before copying a script. KubeCurios and KubeJSCurios 
 <summary>KubeThaum<span>Research prerequisites, recipe notes and Infernal Furnace bonuses</span></summary>
 
 - [KubeThaum](kubethaum/overview.md)
-- [Add a recipe note to research](kubethaum/kubethaum-addendum.md)
 - [Add an Infernal Furnace bonus](kubethaum/kubethaum-infernal-bonus.md)
 - [Check research on a crucible recipe](kubethaum/thaum-gate-copy.md)
 - [Keep a positive research gate](kubethaum/thaum-positive.md)
 - [Negate a research gate](kubethaum/thaum-negative.md)
-- [Read a research category](kubethaum/kubethaum-categories.md)
-- [Replace the stages of a research entry](kubethaum/kubethaum-replace-stages.md)
 - [Require a research entry](kubethaum/thaum-entry.md)
 - [Require a specific research stage](kubethaum/kubethaum-gate.md)
 - [Select a research stage](kubethaum/thaum-stage.md)
@@ -485,18 +461,15 @@ Check the exact addon name before copying a script. KubeCurios and KubeJSCurios 
 - [Add bonus chest loot for a hotbar item](lootjs/lootjs-hotbar.md)
 - [Add loot for fire damage](lootjs/lootjs-damage-source.md)
 - [Add loot when a roll contains a diamond hoe](lootjs/add-loot-when-a-roll-contains-a-diamond-hoe.md)
-- [Check a mob’s Speed effect](lootjs/lootjs-speed-filter.md)
 - [Check the minimum loot weight and quality](lootjs/lootjs-weight-floor.md)
 - [Check time with a JSON loot condition](lootjs/check-time-with-a-json-loot-condition.md)
 - [Choose a loot count format](lootjs/lootjs-count-inputs.md)
 - [Combine a weather check and a loot condition](lootjs/combine-a-weather-check-and-a-loot-condition.md)
-- [Convert a loot filter to an item predicate](lootjs/lootjs-food-predicate.md)
 - [Filter entity loot by who caused the drop](lootjs/filter-entity-loot-by-who-caused-the-drop.md)
 - [Group alternatives and sequence entries](lootjs/group-alternatives-and-sequence-entries.md)
 - [Limit a stack of sticks](lootjs/lootjs-limit.md)
 - [Match all or any tool actions](lootjs/lootjs-tool-actions.md)
 - [Modify a rolled stack](lootjs/modify-a-rolled-stack.md)
-- [Preserve a custom name when replacing loot](lootjs/lootjs-preserve.md)
 - [Remove loot by index](lootjs/lootjs-index.md)
 - [Remove one loot entry by position](lootjs/lootjs-list-removal.md)
 - [Remove or replace rolled loot](lootjs/remove-or-replace-rolled-loot.md)
@@ -532,7 +505,6 @@ Check the exact addon name before copying a script. KubeCurios and KubeJSCurios 
 
 - [Neo Vitae](neovitae/overview.md)
 - [Check one Magician orb against two minimum tiers](neovitae/neovitae-minimum.md)
-- [Compare listed orbs with stacks that pass the tier check](neovitae/neovitae-orb-tier.md)
 - [Compare two blood orbs at tier two](neovitae/neovitae-orb.md)
 - [Inspect an alchemy table recipe](neovitae/neovitae-alchemy-input.md)
 
@@ -546,7 +518,6 @@ Check the exact addon name before copying a script. KubeCurios and KubeJSCurios 
 - [Occultism KubeJS](occultism-kubejs/overview.md)
 - [Change the entity data in a ritual](occultism-kubejs/occultism-ritual-data.md)
 - [Give a summoned allay a glowing outline](occultism-kubejs/occultism-glowing-allay.md)
-- [Read an Occultism result string](occultism-kubejs/occultism-parse-result.md)
 - [Read the default result weight](occultism-kubejs/occultism-weight-default.md)
 - [Set an Occultism result weight](occultism-kubejs/occultism-weight-result.md)
 - [Set the count of a ritual result](occultism-kubejs/occultism-results.md)
@@ -572,8 +543,7 @@ Check the exact addon name before copying a script. KubeCurios and KubeJSCurios 
 - [Read Magmator fuel energy](powahjs/powah-fuel.md)
 - [Register an energizing recipe](powahjs/powah-niotic.md)
 - [Restrict reactor catalysts to blocks](powahjs/powah-reactor-slots.md)
-- [Scale the cost of a single energizing recipe](powahjs/powah-one-cost.md)
-- [Scale the cost of every energizing recipe](powahjs/powah-all-costs.md)
+- [Scale energizing recipe costs](powahjs/powah-all-costs.md)
 - [Set a block heat source](powahjs/powah-heat.md)
 - [Set a fluid coolant temperature](powahjs/powah-coolant.md)
 
@@ -614,7 +584,6 @@ Check the exact addon name before copying a script. KubeCurios and KubeJSCurios 
 - [Pack a GUI color](renderjs/renderjs-color.md)
 - [Read the camera position](renderjs/renderjs-camera.md)
 - [Read the scaled window size](renderjs/renderjs-window.md)
-- [Register a diamond hoe decoration](renderjs/renderjs-item-decoration.md)
 
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/renderjs) &#183; [Modrinth](https://modrinth.com/mod/renderjs) &#183; [Source code](https://github.com/ch1335/RenderJS) &#183; [Documentation](https://github.com/ch1335/RenderJS/wiki)
 
@@ -624,10 +593,6 @@ Check the exact addon name before copying a script. KubeCurios and KubeJSCurios 
 <summary>SchemaJS<span>Recipe fields and ingredient order for modded machines</span></summary>
 
 - [SchemaJS](schema-js/overview.md)
-- [Check default entity weights](schema-js/schemajs-weighted-entities.md)
-- [Check the active Matter Cannon schema](schema-js/schemajs-owner.md)
-- [Check the order of inscriber ingredients](schema-js/schemajs-inscriber-slots.md)
-- [Read the chance of an Ender IO output](schema-js/schemajs-output-chance.md)
 - [Register Matter Cannon ammunition](schema-js/schemajs-ammo.md)
 
 - [CurseForge](https://www.curseforge.com/minecraft/mc-mods/schema-js) &#183; [Modrinth](https://modrinth.com/mod/schemajs) &#183; [Source code](https://github.com/benbenlaw/Schema-JS) &#183; [Documentation](https://github.com/benbenlaw/Schema-JS/wiki)
@@ -667,8 +632,6 @@ Check the exact addon name before copying a script. KubeCurios and KubeJSCurios 
 <summary>Theurgy KubeJS<span>Theurgy recipes, sulfur and results</span></summary>
 
 - [Theurgy KubeJS](theurgy-kubejs/overview.md)
-- [Choose the Theurgy result wrapper](theurgy-kubejs/theurgy-count.md)
-- [Keep a namespaced Theurgy result](theurgy-kubejs/theurgy-stack-wrapper.md)
 - [Register alchemical sulfur](theurgy-kubejs/theurgy-sulfur.md)
 - [Use a tag as the source of sulfur](theurgy-kubejs/theurgy-log-sulfur.md)
 

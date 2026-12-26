@@ -16,6 +16,27 @@ Use this helper to initialize a score once and increase it on each call.
 
 ## Syntax
 
+`mob.addSyncedData(type, key, initialValue)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `type` | `'int'` | Data type stored under the new key. |
+| `key` | `'example_points'` | Name used to read or update the synchronized value. |
+| `initialValue` | `0` | Starting value of the synchronized field. |
+
+`mob.getSyncedData(key)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `'example_points'` | Name of the synchronized field to read. |
+
+`mob.setSyncedData(key, value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `'example_points'` | Name of the synchronized field to change. |
+| `value` | `points + 1` | New contents of the synchronized field. |
+
 Declare the field with `mob.addSyncedData(type, key, initialValue)`. Read it with `getSyncedData(key)` and update it with `setSyncedData(key, value)`. The example defines a helper. It runs when called with a mob.
 
 ## Example

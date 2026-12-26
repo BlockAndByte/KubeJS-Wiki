@@ -18,6 +18,12 @@ related:
 
 ## Syntax
 
+`PlayerEvents.respawned(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `PlayerEvents.respawned` fires. |
+
 Read `event.endConquered` inside `PlayerEvents.respawned`. The example logs the flag alongside the respawning player’s name.
 
 ## Example

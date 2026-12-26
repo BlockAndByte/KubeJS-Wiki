@@ -16,8 +16,8 @@ Save this in `kubejs/client_scripts/stick-model.js`. Restart Minecraft and open 
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `id` | `minecraft:stick` | The item whose model file you want to generate. |
-| `builder` | `model => { ... }` | Choose the parent and the textures for the model. |
+| `id` | `'minecraft:stick'` | The item whose model file you want to generate. |
+| `builder` | `model => { … }` | Choose the parent and the textures for the model. |
 
 ## Example
 

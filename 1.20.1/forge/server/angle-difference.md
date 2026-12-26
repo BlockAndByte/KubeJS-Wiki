@@ -14,7 +14,20 @@ Save this in `kubejs/server_scripts/angle-difference.js`. Start the server.
 
 ## Syntax
 
-`KMath.degreesDifference(start, end)`
+`k.degreesDifference(start, end)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `start` | `170` | Starting angle in degrees. |
+| `end` | `-170` | Target angle in degrees. |
+
+`k.approachDegrees(start, end, step)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `start` | `170` | Starting angle in degrees. |
+| `end` | `-170` | Target angle in degrees. |
+| `step` | `5` | Maximum angular change per step. |
 
 Read the signed shortest turn in degrees. `approachDegrees(start, end, step)` limits the turn to the supplied step.
 

@@ -8,7 +8,6 @@ examples:
   - core.startup.mob-effect-category.example
 section: Startup scripts
 related:
-  - core.startup.potion-explicit
   - core.startup.potion-basic
   - core.startup.potion-multiple
   - core.startup.mob-effect-beneficial
@@ -18,11 +17,12 @@ related:
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).category(category)`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.category('neutral')`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:mob_effect_category'` | Registry name for the new entry. |
+| `category` | `'neutral'` | Category assigned to the entry. |
 
 ## Example
 

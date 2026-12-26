@@ -20,16 +20,18 @@ Right-click an emerald block with your main hand. Read the result in the server 
 
 ## Syntax
 
-Compare `player.username` with the optional profile name and the plain text of the name and display name components.
-
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:emerald_block'` | Limits the callback to this target. |
+| `target` | `'minecraft:emerald_block'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
 `event.hand.name()`
+
+`player.profile.name()`
+
+Compare `player.username` with the optional profile name and the plain text of the name and display name components.
 
 ## Example
 

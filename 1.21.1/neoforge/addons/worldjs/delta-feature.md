@@ -16,6 +16,17 @@ Save this in `kubejs/server_scripts/worldjs_delta-feature.js`. Restart Minecraft
 
 ## Syntax
 
+`event.create(id, type).size(value).rimSize(rimSize).rim(rim).contents(contents)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:lava_pool'` | Registry name for the new entry. |
+| `type` | `'delta_feature'` | Selects the builder type. |
+| `value` | `5` | Size of the configured entry. |
+| `rimSize` | `1` | Thickness of the boundary around the feature. |
+| `rim` | `'minecraft:calcite'` | Material used at the edge of the feature. |
+| `contents` | `'minecraft:lava'` | Material used to fill the interior. |
+
 `create(id, type)` names the feature and chooses the delta builder. `size` and `rimSize` accept integer providers. `contents` and `rim` set block states.
 
 ## Example

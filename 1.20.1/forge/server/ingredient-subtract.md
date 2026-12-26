@@ -14,7 +14,12 @@ Save this in `kubejs/server_scripts/ingredient-subtract.js`. Start the server.
 
 ## Syntax
 
-`pair.subtract(simple)`
+`pair.subtract(simple).test(input)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `simple` | `simple` | Alternative that the resulting ingredient must reject. |
+| `input` | `coal` | Candidate value to check against the predicate. |
 
 Exclude sticks from the pair. Read the last two results.
 

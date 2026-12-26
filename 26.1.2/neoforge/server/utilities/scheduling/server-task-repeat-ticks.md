@@ -9,14 +9,19 @@ examples:
 section: Server scripts
 related:
   - core.server.server-task-cancel-id
-  - core.server.scheduler-order
-  - core.server.server-task-repeat-time
   - core.server.server-task-again
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`event.server.scheduleRepeatingInTicks(delay, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `delay` | `2` | Time to wait before running the callback. |
+| `callback` | `task => { … }` | Runs at each scheduled interval until the task stops. |
 
 `server.scheduleRepeatingInTicks(delay, callback)` repeats the callback every two ticks. The callback receives its task handle.
 

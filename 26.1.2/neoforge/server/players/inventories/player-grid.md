@@ -8,9 +8,6 @@ examples:
   - core.server.player-grid.example
 section: Server scripts
 related:
-  - core.server.inventory-local-contents
-  - core.server.inventory-local-dimensions
-  - core.server.inventory-local-limit
   - core.server.player-slot
 ---
 
@@ -20,16 +17,16 @@ Right-click an emerald block with your main hand. Read the result in the server 
 
 ## Syntax
 
-`player.craftingGrid` exposes the dimensions of the player's crafting area.
-
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:emerald_block'` | Limits the callback to this target. |
+| `target` | `'minecraft:emerald_block'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
 `event.hand.name()`
+
+`player.craftingGrid` exposes the dimensions of the player's crafting area.
 
 ## Example
 

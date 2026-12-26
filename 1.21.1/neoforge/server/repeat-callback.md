@@ -12,12 +12,12 @@ Save this in `kubejs/server_scripts/repeat-callback.js`. Restart Minecraft and o
 
 ## Syntax
 
-`server.scheduleRepeatingInTicks(ticks, callback)`
+`event.server.scheduleRepeatingInTicks(ticks, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `ticks` | `3` | Wait three game ticks between calls. |
-| `callback` | `timer => { ... }` | Receive the timer so the callback can stop it. |
+| `callback` | `timer => { … }` | Receive the timer so the callback can stop it. |
 
 ## Example
 
@@ -56,6 +56,6 @@ Keep the timer returned by the scheduling call if you need to cancel it later. I
 | `server.scheduleRepeating(duration, callback)` | Repeats using an elapsed-time delay. |
 | `timer.clear()` | Cancels the pending callback or stops further repetitions. |
 
-For an elapsed-time delay, the server check used `Java.loadClass('java.time.Duration').ofMillis(100)`. A busy game can process the callback later than the requested delay.
+A busy server can process a timer later than requested.
 
 The same four scheduling calls work on `Client` in a client script. On both sides, clearing a timer before it fired prevented the callback. Clearing a repeating timer inside its third callback stopped the fourth call.

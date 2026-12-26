@@ -16,6 +16,23 @@ Save this in `kubejs/server_scripts/worldjs_define-a-flat-sandstone-world-preset
 
 ## Syntax
 
+`event.create(id).addToNormalPresetList().withDimension(id, type, generator, configure)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `create.id` | `'kubejs:sample_preset'` | Registry name for the new entry. |
+| `withDimension.id` | `'minecraft:overworld'` | Identifies the entry. |
+| `type` | `'minecraft:overworld'` | Dimension type that supplies the world’s settings. |
+| `generator` | `'minecraft:flat'` | World generator used for this dimension. |
+| `configure` | `flat => { … }` | Configures the generator for the new dimension. |
+
+`flat.addLayer(height, block)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `height` | `1` | Thickness of this layer in blocks. |
+| `block` | `'minecraft:bedrock'` | Block to use. |
+
 `withDimension(id, type, generator, configure)` defines one dimension of a preset. `addLayer(height, block)` adds a layer above the previous one.
 
 ## Example

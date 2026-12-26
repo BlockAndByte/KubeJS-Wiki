@@ -19,7 +19,7 @@ To try the emerald example, save the [slot](kubejs-curios-slots.md) and [item](k
 
 ## Guides
 
-<span id="related-guides"></span>[Browse all addons](../index.md)
+[Browse all addons](../index.md)
 
 - [Check an armor bonus while equipped](check-an-armor-bonus-while-equipped.md)
 - [Check attribute and slot tooltips](check-attribute-and-slot-tooltips.md)

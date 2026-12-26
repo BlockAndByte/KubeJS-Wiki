@@ -10,8 +10,6 @@ section: Server scripts
 related:
   - core.server.guide-parts-bundle
   - core.server.guide-parts-unbreakable
-  - core.server.data-component-visual
-  - core.server.data-component-read-type
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
@@ -22,9 +20,13 @@ Read the result in the server log. Changes apply only to the temporary stack.
 
 `ServerEvents.loaded(callback)`
 
-Runs when the server finishes loading.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
 
-`stack.attributeModifiers.modifiers()`
+`stack.attributeModifiers.modifiers().size()`
+
+Runs when the server finishes loading.
 
 ## Example
 

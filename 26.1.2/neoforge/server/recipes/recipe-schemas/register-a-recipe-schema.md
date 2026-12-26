@@ -8,7 +8,6 @@ examples:
   - core.server.register-a-recipe-schema.example
 section: Server scripts
 related:
-  - core.server.recipe-shape-type
   - core.server.recipe-shape-key-role
 ---
 
@@ -17,6 +16,17 @@ related:
 ## Syntax
 
 `ServerEvents.recipeSchemaRegistry(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.recipeSchemaRegistry` fires. |
+
+`event.register(id, schema)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:smelting'` | Identifier to register. |
+| `schema` | `furnace.schema` | Schema assigned to the recipe type. |
 
 Runs while recipe schemas are registered.
 

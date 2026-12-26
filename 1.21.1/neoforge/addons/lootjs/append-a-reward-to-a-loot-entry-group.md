@@ -16,6 +16,19 @@ Save this in `kubejs/server_scripts/lootjs_append-a-reward-to-a-loot-entry-group
 
 ## Syntax
 
+`rewards.addEntry(entry)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `entry` | `LootEntry.of('minecraft:stick')` | Entry to include in the pool. |
+
+`event.addTableModifier(table).addLoot(group)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `table` | `'minecraft:chests/simple_dungeon'` | Loot table that receives the modifier. |
+| `group` | `rewards` | Group whose entries are inspected. |
+
 `addEntry(entry)` appends an entry to an existing group. `addLoot(group)` adds that group to the table modifier.
 
 ## Example

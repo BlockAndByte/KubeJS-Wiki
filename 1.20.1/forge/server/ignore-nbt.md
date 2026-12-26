@@ -14,6 +14,12 @@ Save this in `kubejs/server_scripts/ignore-nbt.js`. Start the server.
 
 ## Syntax
 
+`marked.ignoreNBT().test(input)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `input` | `plain` | Candidate value to check against the predicate. |
+
 `stack.ignoreNBT()` builds a filter that ignores extra data on the same item.
 
 ## Example

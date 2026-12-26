@@ -16,6 +16,12 @@ Install [Reply to a client request](commonjs-reply.md) on the server first. Save
 
 ## Syntax
 
+`fruitChannel.sendToServer(data)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `data` | `{ question: 'fruit' }` | Message contents delivered to the receiver. |
+
 `fruitChannel.sendToServer(data)` sends the question once a player is present. Read `data.answer` in `fruitChannel.onClient`. Use the same channel ID on both sides.
 
 ## Example

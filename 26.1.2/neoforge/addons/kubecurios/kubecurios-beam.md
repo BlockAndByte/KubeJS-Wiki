@@ -16,6 +16,18 @@ Stand in an open area, look toward the horizon and run `/showbeam` after reloadi
 
 ## Syntax
 
+`CuriosUtils.spawnBeam(level, start, end, color, radius, durationTicks, options)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `level` | `player.level` | World where the operation takes place. |
+| `start` | `start` | Position where the beam begins. |
+| `end` | `end` | Position where the beam ends. |
+| `color` | `0x55FF55` | Colour used for rendering. |
+| `radius` | `0.15` | Distance from the beam’s center line. |
+| `durationTicks` | `400` | Length of time in ticks. |
+| `options` | `{ viewer: player }` | Additional settings for the beam. |
+
 `CuriosUtils.spawnBeam(level, start, end, color, radius, durationTicks, options)` draws between two positions. The example uses a radius of 0.15 and requests 400 ticks for the specified viewer.
 
 ## Example

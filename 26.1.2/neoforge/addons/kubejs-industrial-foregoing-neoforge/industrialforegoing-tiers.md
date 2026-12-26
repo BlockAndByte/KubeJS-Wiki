@@ -16,14 +16,16 @@ Use the tier helpers to configure an Industrial Foregoing addon item. Restart Mi
 
 ## Syntax
 
-`event.create(id, type)`
+`event.create(id, type).speedTier(speedTier).efficiencyTier(efficiencyTier).processingTier(processingTier).rangeTier(rangeTier)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `id` | `'kubejs:combined_addon'` | The registry name for the new entry. |
 | `type` | `'industrialforegoing:addon'` | Selects the builder type. |
-
-Builder calls in order — `.speedTier(2)`, `.efficiencyTier(2)`, `.processingTier(3)`, `.rangeTier(5)`.
+| `speedTier` | `2` | Tier controlling machine speed. |
+| `efficiencyTier` | `2` | Tier controlling machine efficiency. |
+| `processingTier` | `3` | Tier controlling processing capacity. |
+| `rangeTier` | `5` | Tier controlling operating range. |
 
 ## Example
 

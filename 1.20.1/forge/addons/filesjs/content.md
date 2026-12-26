@@ -16,6 +16,13 @@ Requires [FilesJS 1.3](https://modrinth.com/mod/filesjs/version/E3cCzPpn).
 
 ## Syntax
 
+`FilesJS.watchContentChanges(path, threshold)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `path` | `path` | Location of the resource or file. |
+| `threshold` | `0.1` | Threshold the watcher uses to detect a content change. |
+
 `FilesJS.watchContentChanges(path, threshold)` watches the selected file. This check uses a threshold of `0.1` and logs the result 100 ticks after setup.
 
 ## Example

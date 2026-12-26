@@ -18,6 +18,18 @@ related:
 
 `ServerEvents.loaded(callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
+
+`mob.addMotion(x, y, z)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `x` | `0.5` | Change in velocity along this axis. |
+| `y` | `0` | Change in velocity along this axis. |
+| `z` | `1` | Change in velocity along this axis. |
+
 Runs when the server finishes loading.
 
 `mob.addMotion(0.5, 0, 1)` Supply the X, Y and Z velocity components in order.

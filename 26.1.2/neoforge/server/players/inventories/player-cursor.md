@@ -8,9 +8,7 @@ examples:
   - core.server.player-cursor.example
 section: Server scripts
 related:
-  - core.server.inventory-local-simulate-extract
   - core.server.player-inventory
-  - core.server.inventory-local-contents
   - core.server.player-update
 ---
 
@@ -20,16 +18,16 @@ Right-click a white wool with your main hand. Read the result in the server log.
 
 ## Syntax
 
-`player.mouseItem` reads or replaces the stack on the menu cursor.
-
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:white_wool'` | Limits the callback to this target. |
+| `target` | `'minecraft:white_wool'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
 `event.hand.name()`
+
+`player.mouseItem` reads or replaces the stack on the menu cursor.
 
 ## Example
 

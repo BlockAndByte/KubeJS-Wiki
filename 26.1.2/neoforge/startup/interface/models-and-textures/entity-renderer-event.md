@@ -20,7 +20,9 @@ related:
 
 `ClientEvents.entityRendererRegistry(callback)`
 
-Runs when `ClientEvents.entityRendererRegistry` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ClientEvents.entityRendererRegistry` fires. |
 
 The example reads `event.register` from the callback parameter.
 

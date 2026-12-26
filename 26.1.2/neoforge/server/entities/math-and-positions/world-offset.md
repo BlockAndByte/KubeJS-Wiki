@@ -10,8 +10,6 @@ section: Server scripts
 related:
   - core.server.math-limit
   - core.server.world-center
-  - core.server.math-direction-yaw
-  - core.server.math-direction-pitch
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
@@ -20,14 +18,35 @@ Right-click an oak log with your main hand. Read the result in the server log.
 
 ## Syntax
 
-Use `block.offset(direction)` for one step, `block.offset(direction, distance)` for several steps or `block.offset(dx, dy, dz)` for coordinate offsets.
+`block.offset(direction)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `direction` | `'up'` | Direction to move from the original position. |
+
+`block.offset(direction, distance)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `direction` | `'up'` | Direction to move from the original position. |
+| `distance` | `3` | Distance to move in the selected direction. |
+
+`block.offset(dx, dy, dz)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `dx` | `4` | Displacement along the corresponding axis. |
+| `dy` | `0` | Displacement along the corresponding axis. |
+| `dz` | `0` | Displacement along the corresponding axis. |
 
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:oak_log'` | Limits the callback to this target. |
+| `target` | `'minecraft:oak_log'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
+
+Use `block.offset(direction)` for one step, `block.offset(direction, distance)` for several steps or `block.offset(dx, dy, dz)` for coordinate offsets.
 
 `block.offset('up')` Move one block up.
 

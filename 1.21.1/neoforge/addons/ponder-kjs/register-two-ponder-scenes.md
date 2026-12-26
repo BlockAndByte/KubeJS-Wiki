@@ -16,6 +16,31 @@ Save this in `kubejs/client_scripts/ponder-kjs_register-two-ponder-scenes.js`. R
 
 ## Syntax
 
+`event.create(item).tag(tag)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `'minecraft:diamond_hoe'` | Item or stack to use. |
+| `tag` | `'kubejs:farm_tools'` | Identifies the tag. |
+
+`tools.scene(id, title, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'soil'` | Identifier used to refer to the scene. |
+| `title` | `'Prepare soil'` | Title displayed to the player. |
+| `callback` | `scene => { … }` | Defines the steps shown in the scene. |
+
+`tools.scene(id, title, structure, callback, location)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'farm'` | Identifier used to refer to the scene. |
+| `title` | `'Farm tools'` | Title displayed to the player. |
+| `structure` | `'ponderjs:basic'` | Structure to load for the scene. |
+| `callback` | `scene => { … }` | Defines the steps shown in the scene. |
+| `location` | `'kubejs:farm_tools'` | Tag under which the scene is listed. |
+
 `create(item)` selects the item. `scene(id, title, callback)` uses the default structure. The longer form accepts a structure ID before the callback and tag IDs after it.
 
 ## Example

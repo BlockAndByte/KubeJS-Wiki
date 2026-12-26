@@ -18,7 +18,9 @@ related:
 
 ## Syntax
 
-`ingredient.asList().allowEmpty()` checks whether an empty list is permitted.
+`ingredient.asList().allowEmpty()`
+
+Checks whether an empty list is permitted.
 
 This handler takes the first match for `minecraft:glass` during `ServerEvents.recipes`. Keep that recipe loaded.
 

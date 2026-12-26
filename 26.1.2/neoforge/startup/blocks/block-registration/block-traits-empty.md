@@ -21,13 +21,24 @@ Save the registration in the startup folder. Restart Minecraft after saving both
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).noCollision()`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.noCollision()`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_traits_empty'` | Registry name for the new entry. |
 
 `ServerEvents.loaded(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
+
+`state.getCollisionShape(level, pos)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `level` | `level` | World where the operation takes place. |
+| `pos` | `pos` | Block position in the level. |
 
 Runs when the server finishes loading.
 

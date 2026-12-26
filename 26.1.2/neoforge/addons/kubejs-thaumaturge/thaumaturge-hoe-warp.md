@@ -16,6 +16,13 @@ Give diamond hoes a warp value in Thaumaturge’s item data.
 
 ## Syntax
 
+`ThaumaturgeData.itemWarp(event, values)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `event` | `event` | Provides the current event. |
+| `values` | `{ 'minecraft:diamond_hoe': 2 }` | Item identifiers paired with the warp each item supplies. |
+
 `ThaumaturgeData.itemWarp(event, values)` takes the data event and a map of item IDs to warp values.
 
 ## Example

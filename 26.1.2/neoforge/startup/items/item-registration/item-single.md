@@ -18,11 +18,11 @@ related:
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).unstackable()`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.unstackable()`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:item_single'` | Registry name for the new entry. |
 
 ## Example
 

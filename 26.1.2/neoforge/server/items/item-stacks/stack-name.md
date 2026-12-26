@@ -11,12 +11,23 @@ related:
   - core.server.stack-block
   - core.server.stack-find
   - core.server.stack-glint
-  - core.server.stack-item-parser
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`hoe.areItemsEqual(other)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `other` | `named` | Second value to compare. |
+
+`hoe.areComponentsEqual(other)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `other` | `named` | Second value to compare. |
 
 Compare `areItemsEqual(other)` for the item type and `areComponentsEqual(other)` for stack data. Only one hoe has a custom name.
 

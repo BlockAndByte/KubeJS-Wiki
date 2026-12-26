@@ -14,6 +14,12 @@ Save the following script before starting Minecraft. Restart after changing star
 
 ## Syntax
 
+`event.removeSpawns(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `settings => { … }` | Selects spawn rules to remove from the biome. |
+
 `event.removeSpawns(callback)` narrows removal by biome and mob.
 
 ## Example

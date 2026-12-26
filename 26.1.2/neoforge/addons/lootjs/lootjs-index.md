@@ -16,6 +16,12 @@ Select the integer version of `remove` explicitly when editing a group of loot e
 
 ## Syntax
 
+`group.getEntries()['remove(int)'](index)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `index` | `1` | Position in the collection. |
+
 `group.getEntries()['remove(int)'](index)` selects the integer overload. Index 1 removes the second entry.
 
 ## Example

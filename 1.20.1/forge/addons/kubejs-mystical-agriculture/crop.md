@@ -18,7 +18,9 @@ Requires [KubeJS Mystical Agriculture 0.1.0](https://modrinth.com/mod/kubejs-mys
 
 `MysticalAgricultureStartupEvents.crop(callback)`
 
-Runs when `MysticalAgricultureStartupEvents.crop` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `MysticalAgricultureStartupEvents.crop` fires. |
 
 ## Example
 

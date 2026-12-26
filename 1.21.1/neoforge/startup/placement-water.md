@@ -12,7 +12,15 @@ Save this in `kubejs/startup_scripts/placement-water.js`. Restart Minecraft and 
 
 ## Syntax
 
-`block.placementState(callback)`
+`event.create(id).property(property).placementState(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'tidal_block'` | Registry name for the new entry. |
+| `property` | `BlockProperties.WATERLOGGED` | State property to add to the block. |
+| `callback` | `state => { … }` | Returns the state used when this block is placed. |
+
+`state.waterlogged()`
 
 `state.waterlogged()` reads the fluid at the placement position. Add `BlockProperties.WATERLOGGED` before the callback.
 

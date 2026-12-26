@@ -16,6 +16,16 @@ Save this in `kubejs/server_scripts/worldjs_set-the-spread-of-twisting-vines.js`
 
 ## Syntax
 
+`event.create(id, type).spreadWidth(width).spreadHeight(height).maxHeight(height)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:vine_patch'` | Registry name for the new entry. |
+| `type` | `'minecraft:twisting_vines'` | Selects the builder type. |
+| `width` | `5` | Horizontal size of the area. |
+| `spreadHeight.height` | `3` | Vertical size of the area. |
+| `maxHeight.height` | `9` | Vertical size of the area. |
+
 `spreadWidth(width)` controls horizontal spread. `spreadHeight(height)` controls vertical spread. `maxHeight(height)` sets the height parameter for the vines.
 
 ## Example

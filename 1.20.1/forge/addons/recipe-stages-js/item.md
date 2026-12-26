@@ -20,6 +20,17 @@ Recipe Stages JS 1.0.0 needs a resource fix on this Forge build. The stock file 
 
 `ServerEvents.recipes(callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.recipes` fires. |
+
+`RecipeStaging.stageItem(stage, target)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stage` | `'armor'` | Stage a player needs to access the selected entries. |
+| `target` | `'minecraft:diamond_chestplate'` | Items restricted by the stage. |
+
 Runs while recipes are being built.
 
 `RecipeStaging.stageItem('armor', 'minecraft:diamond_chestplate')` Assign the armor stage to a diamond chestplate.

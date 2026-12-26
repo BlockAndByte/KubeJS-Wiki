@@ -16,7 +16,7 @@ Save this in `kubejs/server_scripts/custom-command.js`. Start the server.
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'pingprobe'` | Limits the callback to this target. |
+| `target` | `'pingprobe'` | Command name that selects this handler. |
 | `callback` | `event => { … }` | Runs when `ServerEvents.customCommand` fires. |
 
 The example reads `event.id` from the callback parameter.

@@ -14,4 +14,3 @@ PortalJS 1.21.1-1.2.0 for Minecraft 1.21.1 NeoForge.
 
 - [Configure a portal frame](configure-a-portal-frame.md)
 - [Register a glowstone portal frame](glowstone-frame.md)
-- [Select a portal ignition object](select-a-portal-ignition-object.md)

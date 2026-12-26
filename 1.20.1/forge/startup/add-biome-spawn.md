@@ -12,6 +12,12 @@ Save this in `kubejs/startup_scripts/add-biome-spawn.js`. Restart the server.
 
 ## Syntax
 
+`event.addSpawn(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `spawn => { … }` | Defines the spawn rule to add to the selected biomes. |
+
 `event.addSpawn(callback)` supplies spawn settings. Weight affects relative selection and the two counts bound the group size.
 
 ## Example

@@ -9,14 +9,14 @@ examples:
 section: Server scripts
 related:
   - core.server.fluid-holder
-  - core.server.fluid-format-read
-  - core.server.fluid-read-token
   - core.server.fluid-threshold
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`parsed.orThrow.toNestedJson().toString()`
 
 `parsed.orThrow.toNestedJson()` serializes a successfully parsed sized ingredient.
 

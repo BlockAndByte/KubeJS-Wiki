@@ -20,6 +20,12 @@ Use a disposable player. This example clears existing stages and does not restor
 
 ## Syntax
 
+`stages.removeNoUpdate(name)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `name` | `'trial'` | Name used to identify the entry. |
+
 `stages.removeNoUpdate(name)` removes one stage. The sample then replaces and clears the stage set.
 
 ## Example

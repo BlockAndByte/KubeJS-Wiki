@@ -16,6 +16,21 @@ Save this in `kubejs/server_scripts/morejs_choose-a-map-trade-destination.js`. R
 
 ## Syntax
 
+`VillagerUtils.createCustomMapTrade(inputs, finder)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `inputs` | `[cost]` | Stacks the buyer must supply. |
+| `finder` | `(level, merchant) => { … }` | Handles the finder callback. |
+
+`trade.displayName(text).noPreview().scale(level).marker(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `text` | `Text.of('Camp')` | Name shown in game for the registered entry. |
+| `level` | `1` | Zoom level of the map produced by the trade. |
+| `id` | `'minecraft:blue_marker'` | Identifies the entry. |
+
 `createCustomMapTrade(inputs, finder)` calls the finder when generating an offer. `marker(id)` sets the map decoration and `scale(level)` sets the map scale.
 
 ## Example

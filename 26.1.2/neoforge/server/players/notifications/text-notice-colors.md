@@ -11,12 +11,18 @@ related:
   - core.server.text-notice-shadow
   - core.server.text-notice-icon
   - core.server.text-notice-duration
-  - core.server.player-toast-data
+  - core.server.player-toast
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`Notification.ofText(component)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `component` | `Text.of('Ready')` | Text component to use. |
 
 Create a notification with `Notification.ofText(component)`. Check `.present` on the outline, border and background color options before reading a value.
 

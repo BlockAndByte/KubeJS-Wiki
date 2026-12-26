@@ -18,7 +18,9 @@ Requires [SlashBlade JS 1.1.5](https://modrinth.com/mod/slashblade-js/version/v4
 
 `SlashBladeJSEvents.comboStateRegistry(callback)`
 
-Runs when `SlashBladeJSEvents.comboStateRegistry` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `SlashBladeJSEvents.comboStateRegistry` fires. |
 
 ## Example
 

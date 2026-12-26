@@ -18,6 +18,32 @@ related:
 
 ## Syntax
 
+`Text.keybind(key)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `'key.jump'` | Key to look up or store. |
+
+`Text.score(name, objective)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `name` | `'Alex'` | Name used to identify the entry. |
+| `objective` | `'points'` | Scoreboard objective whose score should be displayed. |
+
+`Text.selector(selector)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `selector` | `'@a'` | Selector expression used to identify matching entities. |
+
+`Text.selector(selector, separator)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `selector` | `'@a'` | Selector expression used to identify matching entities. |
+| `separator` | `', '` | Text between the names of matched entities. |
+
 `Text.keybind(key)` identifies a control. `Text.score(name, objective)` builds a score reference. `Text.selector(selector, separator)` accepts an optional separator.
 
 ## Example

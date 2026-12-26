@@ -11,7 +11,6 @@ related:
   - core.server.stat-mobs
   - core.server.stat-damage
   - core.server.stat-timers
-  - core.server.util-stat
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
@@ -20,16 +19,16 @@ Right-click an emerald block with your main hand. Read the result in the server 
 
 ## Syntax
 
-`player.stats` exposes play time and jump count alongside the walking, sprinting, swimming and crouching distances.
-
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:emerald_block'` | Limits the callback to this target. |
+| `target` | `'minecraft:emerald_block'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
 `event.hand.name()`
+
+`player.stats` exposes play time and jump count alongside the walking, sprinting, swimming and crouching distances.
 
 ## Example
 

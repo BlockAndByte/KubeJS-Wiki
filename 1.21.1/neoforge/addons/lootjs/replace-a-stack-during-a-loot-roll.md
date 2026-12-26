@@ -16,6 +16,15 @@ Save this in `kubejs/server_scripts/lootjs_replace-a-stack-during-a-loot-roll.js
 
 ## Syntax
 
+`event.addTableModifier(table).addLoot(loot).modifyLoot(filter, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `table` | `'minecraft:chests/simple_dungeon'` | Loot table that receives the modifier. |
+| `loot` | `'minecraft:diamond_hoe'` | Loot entry to add. |
+| `filter` | `'minecraft:diamond_hoe'` | Limits which entries the call affects. |
+| `callback` | `stack => { … }` | Changes the generated loot before it is returned. |
+
 `modifyLoot(filter, callback)` passes each matching stack to the callback. Return the stack to put in its place.
 
 ## Example

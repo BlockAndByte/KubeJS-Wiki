@@ -21,15 +21,23 @@ Save the registration in the startup folder. Restart Minecraft after saving both
 
 ## Syntax
 
-Call `.waterlogged()` at registration. The second script checks support with `canBeWaterlogged()` on the builder.
+`event.create(id).waterlogged()`
 
-`event.create(id)`
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_traits_water'` | Registry name for the new entry. |
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.waterlogged()`.
+`block.blockBuilder.canBeWaterlogged()`
 
 `ServerEvents.loaded(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
+
+`event.server.overworld()`
+
+Call `.waterlogged()` at registration. The second script checks support with `canBeWaterlogged()` on the builder.
 
 Runs when the server finishes loading.
 

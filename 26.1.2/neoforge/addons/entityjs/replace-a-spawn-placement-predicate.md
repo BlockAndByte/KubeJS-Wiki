@@ -14,6 +14,15 @@ Put this example in `kubejs/startup_scripts/`.
 
 ## Syntax
 
+`event.replace(type, placement, heightmap, predicate)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `type` | `'minecraft:pig'` | Selects the type to use. |
+| `placement` | `'on_ground'` | Replacement placement configuration for the structure. |
+| `heightmap` | `'motion_blocking_no_leaves'` | Heightmap used to select the placement height. |
+| `predicate` | `(type, level, reason, pos, random) => { … }` | Decides which values match. |
+
 `event.replace(type, placement, heightmap, predicate)` replaces the pig placement rule. The predicate receives the entity type, level, spawn reason, position and random source. It accepts even X coordinates.
 
 ## Example

@@ -16,6 +16,13 @@ Load this server script before opening the test world.
 
 ## Syntax
 
+`EntityEvents.spawned(id, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:pig'` | Identifies the entry. |
+| `callback` | `event => { … }` | Runs when `EntityEvents.spawned` fires. |
+
 `EntityEvents.spawned(id, callback)` can reject the pig by canceling while the spawn check is active.
 
 ## Example

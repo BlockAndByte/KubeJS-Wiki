@@ -7,8 +7,6 @@ folders:
 examples:
   - core.server.util-tab.example
 section: Server scripts
-related:
-  - core.startup.creative-tab-contents
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
@@ -17,9 +15,17 @@ related:
 
 `ServerEvents.loaded(callback)`
 
-Runs when the server finishes loading.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
 
-`Utils.findCreativeTab('minecraft:tools_and_utilities')`
+`Utils.findCreativeTab(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:tools_and_utilities'` | Identifies the entry. |
+
+Runs when the server finishes loading.
 
 ## Example
 

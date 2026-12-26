@@ -18,11 +18,12 @@ related:
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).bool(defaultValue)`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.bool(true)`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:attribute_boolean'` | Registry name for the new entry. |
+| `defaultValue` | `true` | Starting value of the boolean attribute. |
 
 ## Example
 

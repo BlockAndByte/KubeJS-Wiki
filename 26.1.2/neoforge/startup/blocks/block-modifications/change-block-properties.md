@@ -18,14 +18,14 @@ related:
 
 ## Syntax
 
-Inside the modification callback, set `block.destroySpeed` to `2` and `block.explosionResistance` to `3`.
-
 `event.modify(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `target` | `'minecraft:dirt'` | Selects the entries to modify. |
 | `callback` | `block => { … }` | Receives the selected entry so its properties can be changed. |
+
+Inside the modification callback, set `block.destroySpeed` to `2` and `block.explosionResistance` to `3`.
 
 ## Example
 

@@ -16,6 +16,10 @@ Save this in `kubejs/server_scripts/combine-filters.js`. Start the server.
 
 `event.countRecipes(filter)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `filter` | `{ output: 'minecraft:diamond_hoe', input: 'minecraft:diamond' }` | Limits which entries the call affects. |
+
 Combine conditions in one object to require all of them. Pass an array to accept any of its filters. Use `not` to exclude a match.
 
 ## Example

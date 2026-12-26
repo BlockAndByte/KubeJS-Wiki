@@ -14,6 +14,13 @@ Load this server script before opening the test world.
 
 ## Syntax
 
+`dispatcher.parse(text, source)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `text` | `'time set noon'` | Input string to parse. |
+| `source` | `source` | Source text to parse. |
+
 `dispatcher.parse(text, source)` parses replacement text as the original source. This changes `/time set day` to noon.
 
 ## Example

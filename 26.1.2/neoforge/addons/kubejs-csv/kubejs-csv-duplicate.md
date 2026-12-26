@@ -16,6 +16,12 @@ Check which value survives when two columns share a name.
 
 ## Syntax
 
+`CsvIO.parse(text)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `text` | `'material,material\noak,spruce'` | Input string to parse. |
+
 `CsvIO.parse(text)` produces a row with one property per distinct heading. Read `materials[0].material` after login.
 
 ## Example

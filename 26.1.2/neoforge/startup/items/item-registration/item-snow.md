@@ -10,7 +10,6 @@ section: Startup scripts
 related:
   - core.startup.item-tooltip
   - core.startup.item-immune
-  - core.startup.item-dynamic-life
   - core.startup.item-snow-check
 ---
 
@@ -18,11 +17,12 @@ related:
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).canWalkOnPowderedSnow(enabled)`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.canWalkOnPowderedSnow(true)`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:item_snow'` | Registry name for the new entry. |
+| `enabled` | `true` | Controls whether the wearer can walk over powdered snow. |
 
 ## Example
 

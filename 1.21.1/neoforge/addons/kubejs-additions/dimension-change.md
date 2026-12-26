@@ -16,6 +16,16 @@ Save this in `kubejs/server_scripts/kubejs-additions_dimension-change.js`. Resta
 
 ## Syntax
 
+`CommonAddedEvents.playerChangeDimension(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `CommonAddedEvents.playerChangeDimension` fires. |
+
+`event.oldWorldKey.location()`
+
+`event.newWorldKey.location()`
+
 `CommonAddedEvents.playerChangeDimension(callback)` supplies the old and new dimension keys. Call `location()` on each key to read its ID.
 
 ## Example

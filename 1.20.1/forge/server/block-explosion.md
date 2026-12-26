@@ -22,6 +22,15 @@ Save the following files before starting Minecraft. Restart after changing start
 
 `b.createExplosion()`
 
+`blast.exploder(pig).strength(strength).causesFire(enabled).explosionMode(explosionMode).explode()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `pig` | `pig` | Entity responsible for the explosion. |
+| `strength` | `2` | Strength of the effect. |
+| `enabled` | `false` | Controls whether the explosion can start fires. |
+| `explosionMode` | `'block'` | Controls how the explosion interacts with blocks. |
+
 Use the block center, specify the source, strength, fire setting and interaction mode, then call `explode()`.
 
 ## Examples

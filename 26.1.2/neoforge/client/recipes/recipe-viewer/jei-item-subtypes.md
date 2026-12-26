@@ -20,14 +20,21 @@ With JEI installed, choose which stack details count toward identity. These exam
 
 ## Syntax
 
-`event.register(item, callback)` gives JEI a client-side way to distinguish stacks. Server scripts have different restrictions.
+`event.register(item, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `'minecraft:stick'` | Item or stack to use. |
+| `callback` | `stack => { … }` | Handles the selected entry when the registered hook runs. |
 
 `RecipeViewerEvents.registerSubtypes(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'item'` | Limits the callback to this target. |
+| `target` | `'item'` | Viewer entry type to work with, such as items or fluids. |
 | `callback` | `event => { … }` | Runs when `RecipeViewerEvents.registerSubtypes` fires. |
+
+`event.register(item, callback)` gives JEI a client-side way to distinguish stacks. Server scripts have different restrictions.
 
 ## Example
 

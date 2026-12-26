@@ -16,6 +16,13 @@ Listen for the scripted action `kubejs:example`. The handler runs when that acti
 
 ## Syntax
 
+`IronsJewelryEvents.action(id, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:example'` | Identifies the entry. |
+| `callback` | `event => { … }` | Runs when `IronsJewelryEvents.action` fires. |
+
 `IronsJewelryEvents.action(id, callback)` listens for an existing action. Compare `event.target` with `event.other` and read `event.value`. The separate [extra fields example](ironsjewelry-extras.md) uses the same ID but targets the wearer.
 
 ## Example

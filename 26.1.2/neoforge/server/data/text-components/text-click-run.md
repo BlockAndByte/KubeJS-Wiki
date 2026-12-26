@@ -18,6 +18,13 @@ related:
 
 ## Syntax
 
+`Text.of(value).clickRunCommand(command)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'Details'` | Content of the new text component. |
+| `command` | `'/help'` | Command to run. |
+
 Call `.clickRunCommand(command)` on a text label. Read `style.clickEvent` to inspect the stored action without activating it.
 
 ## Example

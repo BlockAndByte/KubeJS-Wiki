@@ -8,10 +8,7 @@ examples:
   - core.server.string-case.example
 section: Server scripts
 related:
-  - core.server.guide-patterns-flag-i
-  - core.server.guide-patterns-roundtrip
   - core.server.util-regex
-  - core.server.guide-patterns-match
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
@@ -20,9 +17,17 @@ related:
 
 `ServerEvents.loaded(callback)`
 
-Runs when the server finishes loading.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
 
 `StringUtils.snakeCaseToCamelCase(name)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `name` | `name` | Name used to identify the entry. |
+
+Runs when the server finishes loading.
 
 ## Example
 

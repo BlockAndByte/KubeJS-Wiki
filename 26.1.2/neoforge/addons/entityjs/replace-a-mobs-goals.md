@@ -14,6 +14,8 @@ Put this example in `kubejs/server_scripts/`.
 
 ## Syntax
 
+`event.removeAllGoals()`
+
 In `EntityJSEvents.addGoalSelectors`, select pigs and call `event.removeAllGoals()` before adding the swimming goal with priority zero.
 
 ## Example

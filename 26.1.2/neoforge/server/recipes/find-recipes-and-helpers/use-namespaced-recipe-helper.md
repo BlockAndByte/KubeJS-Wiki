@@ -18,9 +18,23 @@ Use `event.recipes.minecraft.smelting` with the vanilla smooth stone recipe. The
 
 ## Syntax
 
-`event.recipes.minecraft.smelting(output, input)` selects smelting from the Minecraft namespace.
+`event.recipes.minecraft.smelting(output, input).xp(xp).cookingTime(ticks).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `output` | `'minecraft:smooth_stone'` | Item or stack produced by the recipe. |
+| `input` | `'minecraft:stone'` | Ingredient to process. |
+| `xp` | `0.1` | Experience awarded by the recipe. |
+| `ticks` | `200` | Number of ticks needed to finish cooking. |
+| `id` | `id` | Sets the recipe identifier. |
 
 `ServerEvents.recipes(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.recipes` fires. |
+
+`event.recipes.minecraft.smelting(output, input)` selects smelting from the Minecraft namespace.
 
 Runs while recipes are being built.
 

@@ -8,9 +8,6 @@ examples:
   - core.server.guide-collections-tag-event.example
 section: Server scripts
 related:
-  - core.server.tag-key-entitytype
-  - core.server.tag-key-item
-  - core.server.guide-collections-tag-stick
   - core.server.guide-collections-tag-id
 ---
 
@@ -20,7 +17,7 @@ Read the result in the server log.
 
 ## Syntax
 
-`tag.event()` returns the event that supplied this wrapper.
+`tag.event()`
 
 `ServerEvents.tags(registry, callback)`
 
@@ -29,7 +26,7 @@ Read the result in the server log.
 | `registry` | `'item'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Runs when tags for this registry are loaded. |
 
-`tag.event()`
+`tag.event()` returns the event that supplied this wrapper.
 
 ## Example
 

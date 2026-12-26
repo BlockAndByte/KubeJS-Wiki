@@ -21,13 +21,20 @@ Save the registration in the startup folder. Restart Minecraft after saving both
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).fullBlock(enabled)`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.fullBlock(true)`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_traits_plain'` | Registry name for the new entry. |
+| `enabled` | `true` | Controls whether the block is treated as a full block. |
 
 `ServerEvents.loaded(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
+
+`block.defaultBlockState()`
 
 Runs when the server finishes loading.
 

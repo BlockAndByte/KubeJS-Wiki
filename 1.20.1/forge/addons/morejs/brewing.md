@@ -16,6 +16,22 @@ Requires [MoreJS 0.10.1](https://modrinth.com/mod/morejs/version/KsTniWUD).
 
 ## Syntax
 
+`event.removeByPotion(basePotion, ingredient, result)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `basePotion` | `'minecraft:awkward'` | Potion that serves as the brewing input. |
+| `ingredient` | `'minecraft:sugar'` | Ingredient to match. |
+| `result` | `'minecraft:swiftness'` | Item or stack produced by the recipe. |
+
+`event.addPotionBrewing(ingredient, basePotion, result)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `ingredient` | `'minecraft:feather'` | Ingredient to match. |
+| `basePotion` | `'minecraft:awkward'` | Potion that serves as the brewing input. |
+| `result` | `'minecraft:swiftness'` | Item or stack produced by the recipe. |
+
 `event.removeByPotion(basePotion, ingredient, result)` takes the potion first. `event.addPotionBrewing(ingredient, basePotion, result)` takes the ingredient first. Keep the base and result the same to swap sugar for a feather.
 
 ## Example

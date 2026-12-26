@@ -16,6 +16,11 @@ Load this client script before joining the test world.
 
 `ItemEvents.firstLeftClicked(target, callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:stick'` | Selects the target of the call. |
+| `callback` | `event => { … }` | Runs when `ItemEvents.firstLeftClicked` fires. |
+
 Hold a stick in the main hand and press the attack button. The target selects the stick and the callback logs the hand. This file registers only the client listener. The server observation used a separate listener.
 
 ## Example

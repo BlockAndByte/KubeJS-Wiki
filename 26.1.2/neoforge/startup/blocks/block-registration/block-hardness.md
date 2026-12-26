@@ -18,11 +18,12 @@ related:
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).hardness(hardness)`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.hardness(4.5)`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_hardness'` | Registry name for the new entry. |
+| `hardness` | `4.5` | Controls how long the block takes to mine. |
 
 ## Example
 

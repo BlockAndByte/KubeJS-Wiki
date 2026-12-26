@@ -14,7 +14,9 @@ Load this server script before opening the test world.
 
 ## Syntax
 
-`node.toJson()` serializes the component tree. Convert the result to a string before parsing it.
+`node.toJson()`
+
+Serializes the component tree. Convert the result to a string before parsing it.
 
 ## Example
 

@@ -8,7 +8,6 @@ examples:
   - core.server.reg-entry.example
 section: Server scripts
 related:
-  - core.server.guide-access-damage
   - core.server.reg-holders
   - core.server.reg-sample
   - core.server.reg-random
@@ -17,6 +16,18 @@ related:
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`items.contains(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:diamond_hoe'` | Identifies the entry. |
+
+`items.containsValue(item)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `hoe` | Item or stack to use. |
 
 `items.contains(id)` tests an identifier. `items.containsValue(item)` checks the registered object.
 

@@ -20,9 +20,13 @@ Add `output` to match a recipe that produces the given item.
 
 ## Syntax
 
-`output` selects the result.
-
 `event.countRecipes(filter)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `filter` | `{ id: 'minecraft:glass', output: 'minecraft:glass' }` | Limits which entries the call affects. |
+
+`output` selects the result.
 
 `filter` — Selects the recipes this call applies to.
 

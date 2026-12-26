@@ -16,6 +16,20 @@ Save this in `kubejs/server_scripts/progressivestages_reset-a-player-counter.js`
 
 ## Syntax
 
+`ProgressiveStages.resetCounter(player, key)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `player` | `event.player` | Player affected by the operation. |
+| `key` | `'session_points'` | Key to look up or store. |
+
+`ProgressiveStages.counter(player, key)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `player` | `event.player` | Player affected by the operation. |
+| `key` | `'session_points'` | Key to look up or store. |
+
 `resetCounter(player, key)` clears the stored count. `counter(player, key)` reads its current value.
 
 ## Example

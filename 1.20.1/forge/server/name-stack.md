@@ -14,6 +14,12 @@ Save this in `kubejs/server_scripts/name-stack.js`. Start the server.
 
 ## Syntax
 
+`tool.withName(text)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `text` | `'Garden'` | Text to display. |
+
 `tool.withName(text)` returns the renamed stack. Read the hover name on that result.
 
 ## Example

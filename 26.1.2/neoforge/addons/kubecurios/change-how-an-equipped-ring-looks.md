@@ -16,6 +16,22 @@ Use the [ring slot setup](assign-and-validate-the-ring-slot.md) and put this scr
 
 ## Syntax
 
+`event.create(id, type).slot(slot).texture(texture).armorAppearance(part, asset).itemAppearance(anchor, x, y, z, scale)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'emerald_appearance_ring'` | Registry name for the new entry. |
+| `type` | `'kubecurios:curio'` | Selects the builder type. |
+| `slot` | `'ring'` | Slot to which this rule applies. |
+| `texture` | `'minecraft:item/emerald'` | Resource location of the texture. |
+| `part` | `'head'` | Armor part whose appearance is configured. |
+| `asset` | `'minecraft:iron'` | Asset used to draw the armor. |
+| `anchor` | `'right_arm'` | Attachment point for the displayed item. |
+| `x` | `0` | X coordinate. |
+| `y` | `0.6` | Y coordinate. |
+| `z` | `0.3` | Z coordinate. |
+| `scale` | `0.8` | Size multiplier for the displayed item. |
+
 `.armorAppearance(part, asset)` sets the armor layer. `.itemAppearance(anchor, x, y, z, scale)` positions and scales the item relative to the selected body part.
 
 ## Example

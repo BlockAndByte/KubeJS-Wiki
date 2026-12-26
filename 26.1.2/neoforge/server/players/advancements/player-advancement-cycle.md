@@ -7,11 +7,6 @@ folders:
 examples:
   - core.server.player-advancement-cycle.example
 section: Server scripts
-related:
-  - core.server.server-advancement-children
-  - core.server.server-advancement-icon
-  - core.server.server-advancement-text
-  - core.server.server-advancement-description
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
@@ -20,16 +15,26 @@ related:
 
 ## Syntax
 
-`player.unlockAdvancement(id)` grants the advancement. Check the result before calling `player.revokeAdvancement(id)`.
+`player.unlockAdvancement(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `id` | Identifies the advancement or milestone. |
+
+`player.revokeAdvancement(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `id` | Identifies the advancement or milestone. |
 
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:purple_concrete'` | Limits the callback to this target. |
+| `target` | `'minecraft:purple_concrete'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
-`player.revokeAdvancement(id)`
+`player.unlockAdvancement(id)` grants the advancement. Check the result before calling `player.revokeAdvancement(id)`.
 
 ## Example
 

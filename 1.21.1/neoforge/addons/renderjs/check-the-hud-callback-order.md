@@ -16,6 +16,18 @@ Save this in `kubejs/client_scripts/renderjs_check-the-hud-callback-order.js`. R
 
 ## Syntax
 
+`event.pre(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `frame => { … }` | Runs before the selected rendering stage. |
+
+`event.post(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `frame => { … }` | Runs after the selected rendering stage. |
+
 `pre(callback)` runs before the HUD draws and `post(callback)` runs afterward. The flags keep these per-frame events from filling the log.
 
 ## Example

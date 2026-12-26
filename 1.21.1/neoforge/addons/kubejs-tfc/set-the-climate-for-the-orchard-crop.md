@@ -16,6 +16,13 @@ Save this in `kubejs/server_scripts/kubejs-tfc_set-the-climate-for-the-orchard-c
 
 ## Syntax
 
+`event.climateRange(limits, id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `limits` | Object shown in the example | Hydration and temperature bounds and their tolerances. |
+| `id` | `'kubejs:orchard_crop'` | Must match the registered crop or bush. |
+
 Install this alongside the [pickable crop](choose-the-fruit-of-a-pickable-crop.md). The climate range uses the same ID as the crop.
 
 ## Example

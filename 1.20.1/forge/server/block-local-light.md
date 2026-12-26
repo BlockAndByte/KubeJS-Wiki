@@ -16,6 +16,16 @@ Load this server script before opening the test world.
 
 ## Syntax
 
+`b.getLight()`
+
+`l.getBlock(x, y, z).getLight()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `x` | `0` | X coordinate. |
+| `y` | `95` | Y coordinate. |
+| `z` | `0` | Z coordinate. |
+
 `b.getLight()` reads local light at the block position.
 
 ## Example

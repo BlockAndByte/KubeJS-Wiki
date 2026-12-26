@@ -16,6 +16,15 @@ Save this in `kubejs/server_scripts/lootjs_attach-conditions-to-a-loot-entry.js`
 
 ## Syntax
 
+`entry.killedByPlayer()`
+
+`entry.isLightLevel(min, max)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `min` | `1` | Lower bound of the range. |
+| `max` | `7` | Upper bound of the range. |
+
 `killedByPlayer()` adds a player kill requirement. `isLightLevel(min, max)` adds a light range.
 
 ## Example

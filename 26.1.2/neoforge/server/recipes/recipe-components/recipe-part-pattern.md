@@ -18,6 +18,8 @@ related:
 
 ## Syntax
 
+`ingredient.asPatternKey().typeInfo().toString()`
+
 `ingredient.asPatternKey()` describes the mapping from pattern symbols to ingredients.
 
 This handler takes the first match for `minecraft:glass` during `ServerEvents.recipes`. Keep that recipe loaded.

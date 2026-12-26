@@ -16,7 +16,18 @@ One script registers three commands. Use `/testbasic` for numbers and text, `/te
 
 ## Syntax
 
-`A.INTEGER.create(event)` creates the integer argument. Read the value later with `A.INTEGER.getResult(ctx, name)`.
+`A.INTEGER.create(event)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `event` | `event` | Command registration event that supplies the argument context. |
+
+`A.INTEGER.getResult(ctx, name)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `ctx` | `ctx` | Command context containing the parsed result. |
+| `name` | `'a' + j` | Name of the argument to read. |
 
 ## Example
 

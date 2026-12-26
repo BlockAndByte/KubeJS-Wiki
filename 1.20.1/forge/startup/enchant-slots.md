@@ -12,6 +12,13 @@ Save this in `kubejs/startup_scripts/enchant-slots.js`. Restart the server.
 
 ## Syntax
 
+`event.create(id).breakable().slots(names)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'second_hand'` | Registry name for the new entry. |
+| `names` | `['offhand']` | Equipment slots where the enchantment applies. |
+
 `.slots(names)` limits the equipment slots considered by the enchantment.
 
 ## Example

@@ -12,6 +12,13 @@ Save this in `kubejs/startup_scripts/thin-fluid.js`. Restart the server.
 
 ## Syntax
 
+`event.create(id).thinTexture(rgb)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'juice'` | Registry name for the new entry. |
+| `rgb` | `0x00ff00` | Tint applied to the thin fluid texture. |
+
 `.thinTexture(rgb)` selects the thin textures and supplies their tint.
 
 ## Example

@@ -14,6 +14,12 @@ Save this in `kubejs/server_scripts/fluid-chance.js`. Start the server.
 
 ## Syntax
 
+`small.withChance(chance)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `chance` | `0.25` | Probability that this entry is selected. |
+
 `stack.withChance(chance)` attaches a fractional chance to the returned stack. This example reads metadata without rolling a random outcome.
 
 ## Example

@@ -16,6 +16,16 @@ Use a key list to choose what an infinity cell can supply. Restart Minecraft aft
 
 ## Syntax
 
+`event.create(id, type).setKeys(keys).setName(name).texture(texture)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:supplies_cell'` | Registry name for the new entry. |
+| `type` | `'meinfinitycell:infinities_cell'` | Selects the builder type. |
+| `keys` | `keys` | Keys to include in the definition. |
+| `name` | `Text.of('Supplies')` | Name used to identify the entry. |
+| `texture` | `'minecraft:item/water_bucket'` | Resource location of the texture. |
+
 Pass a `KeyList` of item and fluid keys to `.setKeys(keys)` on the `meinfinitycell:infinities_cell` builder. The plural builder accepts multiple keys.
 
 ## Example

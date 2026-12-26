@@ -12,6 +12,18 @@ Save this in `kubejs/startup_scripts/apple-nutrition.js`. Restart the server.
 
 ## Syntax
 
+`item.setFoodProperties(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `food => { … }` | Configures the item’s food properties. |
+
+`food.hunger(hunger)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `hunger` | `7` | Hunger points restored. |
+
 `item.setFoodProperties(callback)` passes the food builder to the callback. `hunger(7)` sets the nutrition.
 
 ## Example

@@ -25,6 +25,19 @@ related:
 | `registry` | `'fluid'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
 
+`event.create(id).type(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:fluid_rarity'` | Registry name for the new entry. |
+| `callback` | `type => { … }` | Configures the properties of the fluid type. |
+
+`type.rarity(rarity)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `rarity` | `'rare'` | Rarity assigned to the entry. |
+
 `type.rarity('rare')` Register kubejs:fluid_rarity with the settings below.
 
 ## Example

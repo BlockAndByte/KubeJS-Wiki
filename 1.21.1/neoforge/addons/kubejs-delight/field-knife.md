@@ -16,6 +16,15 @@ Save this in `kubejs/startup_scripts/kubejs-delight_field-knife.js`. Restart Min
 
 ## Syntax
 
+`event.create(id, type).displayName(text).tier(material)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:field_knife'` | Registry name for the new entry. |
+| `type` | `'farmersdelight:knife'` | Selects the builder type. |
+| `text` | `'Field Knife'` | Name shown in game for the registered entry. |
+| `material` | `'diamond'` | Material used to build the entry. |
+
 `create(id, type)` selects the knife builder. `tier(material)` sets its tool tier. Supply a matching item texture for a finished resource pack.
 
 ## Example

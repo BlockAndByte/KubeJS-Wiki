@@ -14,6 +14,27 @@ Load this server script before opening the test world.
 
 ## Syntax
 
+`z.damageEquipment(damageEquipment)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `damageEquipment` | `'head'` | Equipment slot containing the item to damage. |
+
+`z.damageEquipment(slot, amount)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `slot` | `'head'` | Inventory or equipment slot. |
+| `amount` | `2` | Durability points to remove. |
+
+`z.damageEquipment(slot, amount, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `slot` | `'head'` | Inventory or equipment slot. |
+| `amount` | `2000` | Durability points to remove. |
+| `callback` | `stack => { … }` | Handles the equipment or held item breaking. |
+
 `z.damageEquipment(slot, amount, callback)` selects the armor slot, damage and optional break callback.
 
 ## Example

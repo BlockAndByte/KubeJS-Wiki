@@ -16,6 +16,14 @@ Read the complexity budget for each of the three focus tiers.
 
 ## Syntax
 
+`Spells.analyze(player, focus, spell).budget()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `player` | `event.player` | Player affected by the operation. |
+| `focus` | `focus` | Focus stack containing the spell. |
+| `spell` | `spell` | Spell configuration for the focus. |
+
 Use `Spells.analyze(player, focus, spell).budget()` with the same spell for each focus tier.
 
 This runs once per script load for the first player whose tick reaches the callback.

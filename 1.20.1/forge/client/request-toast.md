@@ -14,7 +14,11 @@ Install the [server notification script](../server/notification-colors.md) along
 
 ## Syntax
 
-`Client.player.sendData('toast')`
+`Client.player.sendData(sendData)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `sendData` | `'toast'` | Message channel shared with the receiver. |
 
 Use the message ID handled by the linked server script.
 

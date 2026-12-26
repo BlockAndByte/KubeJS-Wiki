@@ -20,22 +20,27 @@ Shaped and shapeless recipes accept `.buildingCategory()`, `.equipmentCategory()
 
 ## Syntax
 
-`.equipmentCategory()` selects the crafting equipment category. Use `.category('food')` for the cooking example.
-
-`event.shaped(output, pattern, key)`
+`event.shaped(output, pattern, key).equipmentCategory().id(id)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `output` | `'minecraft:diamond_hoe'` | The item or stack produced by the recipe. |
-| `pattern` | `[ 'DD', ' S', ' S' ]` | Rows from top to bottom. Each space leaves a slot empty. |
+| `pattern` | Array shown in the example | Rows from top to bottom. Each space leaves a slot empty. |
 | `key` | `{ D: '#minecraft:diamond_tool_materials', S: 'minecraft:stick' }` | Maps each letter in the pattern to an ingredient. |
+| `id` | `id` | Sets the recipe identifier. |
 
-`event.smelting(output, input)`
+`event.smelting(output, input).category(category).xp(xp).cookingTime(ticks).id(id)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `output` | `'minecraft:baked_potato'` | The item or stack produced by the recipe. |
 | `input` | `'minecraft:potato'` | The ingredient to process. |
+| `category` | `'food'` | Category assigned to the entry. |
+| `xp` | `0.35` | Experience awarded by the recipe. |
+| `ticks` | `200` | Number of ticks needed to finish cooking. |
+| `id` | `id` | Sets the recipe identifier. |
+
+`.equipmentCategory()` selects the crafting equipment category. Use `.category('food')` for the cooking example.
 
 `.cookingTime(ticks)` sets the processing time in game ticks. At normal speed, 20 ticks take one second.
 

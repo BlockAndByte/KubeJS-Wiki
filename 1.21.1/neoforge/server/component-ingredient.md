@@ -12,7 +12,7 @@ Use `Ingredient.withData` to match an item and its component values. The optiona
 
 `Ingredient.withData(base, data, strict)`
 
-| Argument | Value in the check | Purpose |
+| Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `base` | `'minecraft:stick'` | The item to match. |
 | `data` | `{ 'minecraft:custom_name': 'Twig' }` | Require the name Twig. |

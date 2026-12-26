@@ -14,6 +14,19 @@ Save this in `kubejs/client_scripts/rei-hide.js`. Restart Minecraft.
 
 ## Syntax
 
+`REIEvents.hide(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:item'` | Selects the target of the call. |
+| `callback` | `event => { … }` | Runs when `REIEvents.hide` fires. |
+
+`event.hide(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:coal'` | Identifies the entry. |
+
 `event.hide(id)` filters an entry from the visible REI list without deleting its registry entry.
 
 ## Example

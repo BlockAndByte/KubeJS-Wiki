@@ -20,9 +20,17 @@ The timed example needs a connected player when the command runs. You can also r
 
 `ClientEvents.tick(callback)`
 
-Runs on each client tick.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ClientEvents.tick` fires. |
 
-`Client.player.connection.sendCommand('kjs export')`
+`Client.player.connection.sendCommand(command)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `command` | `'kjs export'` | Command to run. |
+
+Runs on each client tick.
 
 ## Example
 
@@ -37,4 +45,4 @@ ClientEvents.tick(event => {
 
 ## What it does
 
-`/kjs export` reloaded the server data and wrote files under `local/kubejs/export`. The index included `mods.json` and `registries/item.json`. The first listed Minecraft and KubeJS, and the second mapped `minecraft:diamond_hoe` to `net.minecraft.world.item.HoeItem`. The export uses the same output directory each time.
+`/kjs export` reloaded server data and wrote files under `local/kubejs/export`. Check `mods.json` for loaded mods and `registries/item.json` for registered items.

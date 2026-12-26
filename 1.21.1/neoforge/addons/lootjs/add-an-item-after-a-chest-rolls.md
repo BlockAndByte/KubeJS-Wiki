@@ -16,6 +16,18 @@ Save this in `kubejs/server_scripts/lootjs_add-an-item-after-a-chest-rolls.js`. 
 
 ## Syntax
 
+`dungeon.onDrop(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `(context, bucket) => { … }` | Handles the item being dropped. |
+
+`bucket.addItem(stack)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `Item.of('minecraft:diamond_hoe')` | Item stack to use. |
+
 `table.onDrop(callback)` passes the loot context and generated bucket to the callback. `addItem(stack)` adds a stack to that roll.
 
 ## Example

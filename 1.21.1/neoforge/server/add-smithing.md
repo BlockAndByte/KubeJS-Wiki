@@ -12,7 +12,7 @@ Save this in `kubejs/server_scripts/add-smithing.js`. Restart Minecraft and open
 
 ## Syntax
 
-`event.smithing(output, template, base, addition)`
+`event.smithing(output, template, base, addition).id(id)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
@@ -20,6 +20,7 @@ Save this in `kubejs/server_scripts/add-smithing.js`. Restart Minecraft and open
 | `template` | `'minecraft:netherite_upgrade_smithing_template'` | The upgrade template. |
 | `base` | `'minecraft:diamond_hoe'` | The tool to upgrade. |
 | `addition` | `'minecraft:netherite_ingot'` | The ingot used for the upgrade. |
+| `id` | `'kubejs:sample_smithing'` | Sets the recipe identifier. |
 
 ## Example
 

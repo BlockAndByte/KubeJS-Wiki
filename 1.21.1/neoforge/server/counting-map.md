@@ -10,14 +10,30 @@ Store the result of `Utils.newCountingMap()` in `map`. Run the operations below 
 
 ## Syntax
 
-| Operation | Result |
-| --- | --- |
-| `map.set('a', 2)` | Start key a at two. |
-| `map.add('a', 3)` | Increase the count for a to five. |
-| `map.add('b', 4)` | Give key b a count of four. |
-| `map.get('a')` | Read five. |
-| `map.size` | Read two distinct keys. |
-| `map.totalCount` | Read nine across both keys. |
-| `map.clear()` | Remove all keys. The size drops to zero. |
+`map.set(key, count)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `'a'` | Entry to initialize. |
+| `count` | `2` | Starting count. |
+
+`map.add(key, amount)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `'a'`, then `'b'` | Entry to increment. |
+| `amount` | `3`, then `4` | The first addition raises a to five. The second gives b a count of four. |
+
+`map.get(key)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `'a'` | Selects the count to read. Returns five. |
+
+`map.size` reports two keys and `map.totalCount` reports nine.
+
+`map.clear()`
+
+Removes every key and returns the size to zero.
 
 The callback for `map.forEach` receives an entry. Read `entry.value` for the count.

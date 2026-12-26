@@ -14,6 +14,20 @@ section: Addons
 
 ## Syntax
 
+`group.addAlternativesLoot(first, second)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `first` | `LootEntry.of('minecraft:apple')` | First entry to try. |
+| `second` | `LootEntry.of('minecraft:carrot')` | Entry tried if the first alternative fails. |
+
+`group.addSequenceLoot(first, second)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `first` | `LootEntry.of('minecraft:stick')` | First entry in the sequence. |
+| `second` | `LootEntry.of('minecraft:feather')` | Entry attempted if the preceding step succeeds. |
+
 Use `addAlternativesLoot` to try entries in order until one succeeds. `addSequenceLoot` adds the stick and feather in sequence in this example.
 
 ## Example

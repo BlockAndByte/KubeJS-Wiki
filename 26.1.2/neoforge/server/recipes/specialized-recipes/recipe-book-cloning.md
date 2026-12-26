@@ -19,6 +19,14 @@ Recreate the vanilla `minecraft:crafting_special_bookcloning` recipe under its o
 
 ## Syntax
 
+`event.custom(json).merge(fields).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `json` | `{ type: 'minecraft:crafting_special_bookcloning' }` | JSON definition to register. |
+| `fields` | `{ material: '#minecraft:book_cloning_target', result: { id: 'minecraft:written_book' }, source: 'minecraft:written_book' }` | Fields to add or replace while retaining other fields. |
+| `id` | `id` | Sets the recipe identifier. |
+
 `event.custom({ type: … })` selects the vanilla serializer. Supply its fields with `.merge(fields)` and set the recipe ID with `.id(id)`.
 
 `source` selects the written book and `material` selects the copy target.

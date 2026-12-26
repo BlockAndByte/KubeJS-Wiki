@@ -18,6 +18,13 @@ related:
 
 ## Syntax
 
+`Text.of(value).font(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'Diamond'` | Content of the new text component. |
+| `id` | `'minecraft:uniform'` | Identifies the entry. |
+
 `.font(id)` selects a font by its resource ID. The example reads the selection from `style.font`.
 
 ## Example

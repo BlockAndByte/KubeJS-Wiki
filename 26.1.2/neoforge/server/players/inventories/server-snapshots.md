@@ -7,24 +7,23 @@ folders:
 examples:
   - core.server.server-snapshots.example
 section: Server scripts
-related:
-  - core.server.inventory-local-find-missing
-  - core.server.inventory-local-mutable
-  - core.server.inventory-local-validate
-  - core.server.check-slot-permissions
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
 
-`event.server.restoreInventories().size()` counts restoration entries. Zero also passes this check.
+`event.server.restoreInventories().size()`
 
 `ServerEvents.loaded(callback)`
 
-Runs when the server finishes loading.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
 
-`event.server.restoreInventories()`
+`event.server.restoreInventories().size()` counts restoration entries. Zero also passes this check.
+
+Runs when the server finishes loading.
 
 ## Example
 

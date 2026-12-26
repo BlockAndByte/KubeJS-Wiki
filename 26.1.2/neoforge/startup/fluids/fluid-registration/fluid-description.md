@@ -25,7 +25,18 @@ related:
 | `registry` | `'fluid'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
 
-`type.descriptionId('block.minecraft.water')`
+`event.create(id).type(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:fluid_description'` | Registry name for the new entry. |
+| `callback` | `type => { … }` | Configures the properties of the fluid type. |
+
+`type.descriptionId(descriptionId)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `descriptionId` | `'block.minecraft.water'` | Translation key used for the fluid name. |
 
 ## Example
 

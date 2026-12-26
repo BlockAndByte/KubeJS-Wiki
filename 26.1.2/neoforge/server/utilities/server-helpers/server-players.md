@@ -20,16 +20,26 @@ Right-click an emerald block with your main hand. Read the result in the server 
 
 ## Syntax
 
-Read `server.players.size()` and `server.mcPlayers.size()` for the connection counts. `server.getPlayer(uuid)` checks for one specific player.
+`server.players.size()`
+
+`server.mcPlayers.size()`
+
+`server.getPlayer(uuid)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `uuid` | `'00000000-0000-0000-0000-000000000000'` | Unique identifier of the player to look up. |
 
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:emerald_block'` | Limits the callback to this target. |
+| `target` | `'minecraft:emerald_block'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
 `event.hand.name()`
+
+Read `server.players.size()` and `server.mcPlayers.size()` for the connection counts. `server.getPlayer(uuid)` checks for one specific player.
 
 ## Example
 

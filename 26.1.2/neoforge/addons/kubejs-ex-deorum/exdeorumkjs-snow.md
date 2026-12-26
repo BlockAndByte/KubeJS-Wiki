@@ -16,6 +16,16 @@ Use a text value for a numeric property passed to the generic state helper. This
 
 ## Syntax
 
+`event.recipes.exdeorum.crucible_heat_source(block, heat).state(property, value).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `block` | `ExDeorumKJS.block('minecraft:snow')` | Block to use. |
+| `heat` | `5` | Heat value assigned to the block beneath the crucible. |
+| `property` | `'layers'` | State property used to distinguish matching blocks. |
+| `value` | `'3'` | Block state to use. |
+| `id` | `'kubejs:pa_exstate_text'` | Recipe ID used to look up or replace this recipe. |
+
 `state(property, value)` Use the string `'3'` for the snow layer count on the heat source predicate.
 
 ## Example

@@ -16,6 +16,20 @@ Save this in `kubejs/startup_scripts/kubejs-curios_track-the-order-of-curios-equ
 
 ## Syntax
 
+`CuriosJSCapabilityBuilder.create().curioTick(callback).onEquip(callback).onUnequip(callback).clearCurioTick().clearOnEquip().clearOnUnequip().curioTick(callback).afterTick(callback).onEquip(callback).afterEquip(callback).onUnequip(callback).afterUnequip(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `curioTick.callback` | `() => { … }` | Runs each tick while the accessory is equipped. |
+| `onEquip.callback` | `() => { … }` | Handles the item being equipped. |
+| `onUnequip.callback` | `() => { … }` | Handles the item being removed from its slot. |
+| `curioTick.callback (2)` | `() => { … }` | Runs each tick while the accessory is equipped. |
+| `afterTick.callback` | `() => { … }` | Runs after the equipped item’s tick. |
+| `onEquip.callback (2)` | `() => { … }` | Handles the item being equipped. |
+| `afterEquip.callback` | `() => { … }` | Runs after the item is equipped. |
+| `onUnequip.callback (2)` | `() => { … }` | Handles the item being removed from its slot. |
+| `afterUnequip.callback` | `() => { … }` | Runs after the item is unequipped. |
+
 `onEquip` and `afterEquip` run when the item is equipped. `onUnequip` and `afterUnequip` cover removal. This example assumes a ring slot and the emerald in the `curios:ring` tag.
 
 ## Example

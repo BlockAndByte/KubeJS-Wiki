@@ -16,6 +16,37 @@ Save this in `kubejs/server_scripts/worldjs_set-biome-climate-targets-in-a-world
 
 ## Syntax
 
+`list.forBiome(id).temperature(value).humidity(humidity).continentalness(continentalness).erosion(erosion).depth(depth).weirdness(weirdness).offset(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:plains'` | Biome to place at the specified climate target. |
+| `temperature.value` | `-0.5` | Temperature assigned to the entry. |
+| `humidity` | `-0.25` | Target value on this climate axis for biome placement. |
+| `continentalness` | `0.125` | Target value on this climate axis for biome placement. |
+| `erosion` | `0.25` | Target value on this climate axis for biome placement. |
+| `depth` | `0.5` | Depth of the area. |
+| `weirdness` | `0.75` | Target value on this climate axis for biome placement. |
+| `offset.value` | `0.125` | Displacement from the current position. |
+
+`list.forBiome(id).temperature(min, max).humidity(minimum, maximum).continentalness(minimum, maximum).erosion(minimum, maximum).depth(minimum, maximum).weirdness(minimum, maximum)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:desert'` | Biome to place at the specified climate target. |
+| `min` | `0.25` | Lower bound of the range. |
+| `max` | `0.75` | Upper bound of the range. |
+| `humidity.minimum` | `0.25` | Lower bound of the range. |
+| `humidity.maximum` | `0.75` | Upper bound of the range. |
+| `continentalness.minimum` | `0.25` | Lower bound of the range. |
+| `continentalness.maximum` | `0.75` | Upper bound of the range. |
+| `erosion.minimum` | `0.25` | Lower bound of the range. |
+| `erosion.maximum` | `0.75` | Upper bound of the range. |
+| `depth.minimum` | `0.25` | Lower bound of the range. |
+| `depth.maximum` | `0.75` | Upper bound of the range. |
+| `weirdness.minimum` | `0.25` | Lower bound of the range. |
+| `weirdness.maximum` | `0.75` | Upper bound of the range. |
+
 `forBiome(id)` adds a climate target. Each climate axis takes one value or a minimum and maximum. `offset(value)` supplies a separate distance penalty.
 
 ## Example

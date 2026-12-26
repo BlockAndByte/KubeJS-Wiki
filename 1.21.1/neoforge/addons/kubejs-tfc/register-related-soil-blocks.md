@@ -16,6 +16,23 @@ Save this in `kubejs/startup_scripts/kubejs-tfc_register-related-soil-blocks.js`
 
 ## Syntax
 
+`event.create(id, type).grass(id, callback).farmland(id, callback).mud(id, callback).rooted(id, callback).path(id, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `create.id` | `'kubejs:field_soil'` | Registry name for the new entry. |
+| `type` | `'tfc:dirt'` | Selects the builder type. |
+| `grass.id` | `'kubejs:field_grass'` | Identifies the entry. |
+| `grass.callback` | `block => { … }` | Configures the grass-covered soil variant. |
+| `farmland.id` | `'kubejs:field_farmland'` | Identifies the entry. |
+| `farmland.callback` | `block => { … }` | Configures the tilled soil variant. |
+| `mud.id` | `'kubejs:field_mud'` | Identifies the entry. |
+| `mud.callback` | `block => { … }` | Configures the mud variant. |
+| `rooted.id` | `'kubejs:field_rooted'` | Identifies the entry. |
+| `rooted.callback` | `block => { … }` | Configures the rooted soil variant. |
+| `path.id` | `'kubejs:field_path'` | Identifies the entry. |
+| `path.callback` | `block => { … }` | Configures the path variant. |
+
 `event.create(id, "tfc:dirt")` defines the main block. Each chained call accepts a related block ID and a callback. Omit the ID to use a suffix generated from the parent ID.
 
 ## Example

@@ -18,7 +18,15 @@ This custom interaction exchanges a carrot for bone meal when you use it on a pi
 
 `PowahEvents.registerEntityTransforms(callback)`
 
-Runs when `PowahEvents.registerEntityTransforms` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `PowahEvents.registerEntityTransforms` fires. |
+
+`Item.of(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:bone_meal'` | Item ID or stack used to create the stack. |
 
 `event.add('kubejs:feed_pig', 'minecraft:carrot', 'minecraft:pig', Item.of('minecraft:bone_meal'))` ID, input item, target entity, output item.
 

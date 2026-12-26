@@ -7,14 +7,19 @@ folders:
 examples:
   - core.server.math-block.example
 section: Server scripts
-related:
-  - core.server.math-direction-steps
-  - core.server.math-direction-index
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`KMath.block(x, y, z)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `x` | `1.9` | X coordinate. |
+| `y` | `-2.1` | Y coordinate. |
+| `z` | `3.5` | Z coordinate. |
 
 `KMath.block(x, y, z)` converts three coordinates into a block position by rounding down.
 

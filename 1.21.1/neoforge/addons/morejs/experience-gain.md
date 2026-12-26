@@ -16,6 +16,12 @@ Save this in `kubejs/server_scripts/morejs_experience-gain.js`. Restart Minecraf
 
 ## Syntax
 
+`MoreJS.playerXpChange(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Handles changes to a player’s experience points. |
+
 `MoreJS.playerXpChange(callback)` exposes the signed point change through `event.amount`. Only positive amounts pass the condition.
 
 ## Example

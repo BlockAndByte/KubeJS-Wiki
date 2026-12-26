@@ -12,7 +12,11 @@ Save this in `kubejs/server_scripts/player-by-uuid.js`. Restart Minecraft and op
 
 ## Syntax
 
-`server.getPlayer(id)`
+`event.server.getPlayer(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `id` | Identifies the player to look up. |
 
 Pass a UUID object or UUID text with or without hyphens. The example uses `event.player.uuid`.
 

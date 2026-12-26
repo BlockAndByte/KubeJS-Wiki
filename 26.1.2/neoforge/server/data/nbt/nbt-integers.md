@@ -10,12 +10,59 @@ section: Server scripts
 related:
   - core.server.nbt-convert
   - core.server.nbt-decimals
-  - core.server.guide-quotes-id
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`NBT.byteTag(byteTag)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `byteTag` | `7` | Number to store in the specified numeric tag. |
+
+`NBT.b(b)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `b` | `7` | Number to store in the specified numeric tag. |
+
+`NBT.shortTag(shortTag)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `shortTag` | `7` | Number to store in the specified numeric tag. |
+
+`NBT.s(s)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `s` | `7` | Number to store in the specified numeric tag. |
+
+`NBT.intTag(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `7` | Number to store in the numeric tag. |
+
+`NBT.i(i)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `i` | `7` | Number to store in the specified numeric tag. |
+
+`NBT.longTag(longTag)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `longTag` | `7` | Number to store in the specified numeric tag. |
+
+`NBT.l(l)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `l` | `7` | Number to store in the specified numeric tag. |
 
 The constructors `byteTag`, `shortTag`, `intTag` and `longTag` have the aliases `b`, `s`, `i` and `l` on `NBT`. Each pair stores the same number here.
 

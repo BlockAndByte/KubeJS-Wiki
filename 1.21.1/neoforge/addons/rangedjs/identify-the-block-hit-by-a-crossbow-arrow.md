@@ -16,6 +16,18 @@ Save this in `kubejs/server_scripts/rangedjs_identify-the-block-hit-by-a-crossbo
 
 ## Syntax
 
+`properties.onArrowHit(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `hit => { … }` | Handles an arrow hitting a target. |
+
+`hit.hitBlock(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Handles a projectile hitting a block. |
+
 `onArrowHit(callback)` configures impacts. `hitBlock(callback)` receives the struck block.
 
 ## Example

@@ -16,6 +16,14 @@ Save this in `kubejs/startup_scripts/kubejs-curios_set-curios-fortune-and-lootin
 
 ## Syntax
 
+`CurioCapability.create().modifyFortuneLevel(callback).modifyLootingLevel(callback).isEnderMask(predicate)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `modifyFortuneLevel.callback` | `slot => { … }` | Adjusts the effective Fortune level. |
+| `modifyLootingLevel.callback` | `slot => { … }` | Adjusts the effective Looting level. |
+| `predicate` | `slot => { … }` | Decides whether the equipped item protects the player from an Enderman’s gaze. |
+
 `modifyFortuneLevel(callback)` and `modifyLootingLevel(callback)` return integer levels. `isEnderMask(predicate)` returns a boolean. Slot eligibility is configured separately.
 
 ## Example

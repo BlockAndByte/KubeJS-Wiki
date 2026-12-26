@@ -18,7 +18,9 @@ related:
 
 ## Syntax
 
-`source.functions.size()` counts functions on the schema itself. Individual keys can also supply methods.
+`source.functions.size()`
+
+Counts functions on the schema itself. Individual keys can also supply methods.
 
 The example takes the first match for `minecraft:glass` during `ServerEvents.recipes`. It requires that recipe to be present.
 

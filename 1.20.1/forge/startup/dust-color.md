@@ -12,14 +12,13 @@ Save this in `kubejs/startup_scripts/dust-color.js`. Restart the server.
 
 ## Syntax
 
-`event.create(id, type)`
+`event.create(id, type).dustColor(dustColor)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `id` | `'powder'` | The registry name for the new entry. |
 | `type` | `'falling'` | Selects the builder type. |
-
-Builder calls in order — `.dustColor(0xff0000)`.
+| `dustColor` | `0xff0000` | Colour of the particles released as the block falls. |
 
 ## Example
 

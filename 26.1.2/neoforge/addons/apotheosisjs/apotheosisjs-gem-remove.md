@@ -16,6 +16,13 @@ Recover a Ballast gem from the first socket of a sword with Apotheosis installed
 
 ## Syntax
 
+`ApothGem.removeGem(stack, index)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `filled` | Item stack to use. |
+| `index` | `0` | Position in the collection. |
+
 `ApothGem.removeGem(stack, index)` returns the gem removed from the indicated socket. Index zero selects the first socket.
 
 ## Example

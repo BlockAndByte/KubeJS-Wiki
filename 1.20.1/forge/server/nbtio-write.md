@@ -14,6 +14,13 @@ Reserve `kubejs/audit-compound.dat` for this script. It writes to that file on s
 
 ## Syntax
 
+`NBTIO.write(path, data)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `path` | `path` | Location of the resource or file. |
+| `data` | `data` | Data supplied to the call. |
+
 `NBTIO.write(path, data)` saves the compound at the specified game-relative path.
 
 ## Example

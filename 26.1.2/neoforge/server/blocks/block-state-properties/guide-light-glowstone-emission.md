@@ -8,8 +8,6 @@ examples:
   - core.server.guide-light-glowstone-emission.example
 section: Server scripts
 related:
-  - core.server.count-matching-blocks
-  - core.server.list-block-states
   - core.server.world-state
   - core.server.block-facing
 ---
@@ -21,6 +19,16 @@ Read the result in the server log. This reads the default block state without pl
 ## Syntax
 
 `ServerEvents.loaded(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
+
+`Block.getBlock(value).defaultBlockState()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:glowstone'` | Block identifier to resolve before reading its properties. |
 
 Runs when the server finishes loading.
 

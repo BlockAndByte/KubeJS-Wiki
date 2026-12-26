@@ -16,6 +16,13 @@ Save this in `kubejs/server_scripts/kubejs-oritech_create-a-fluid-output-stack.j
 
 ## Syntax
 
+`FluidOutput.of(fluid, amount)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `fluid` | `'minecraft:lava'` | Fluid to use. |
+| `amount` | `500` | Quantity of fluid in the stack. |
+
 `FluidOutput.of(fluid, amount)` takes a fluid ID and a quantity.
 
 ## Example

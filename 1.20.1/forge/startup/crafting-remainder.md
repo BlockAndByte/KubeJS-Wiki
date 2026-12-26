@@ -12,6 +12,16 @@ Save this in `kubejs/startup_scripts/crafting-remainder.js`. Restart the server.
 
 ## Syntax
 
+`event.create(id).maxStackSize(count).fireResistant().rarity(rarity).tag(tag).containerItem(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `create.id` | `'token'` | Registry name for the new entry. |
+| `count` | `8` | Largest number of items permitted in one stack. |
+| `rarity` | `'rare'` | Rarity assigned to the entry. |
+| `tag` | `'kubejs:tokens'` | Identifies the tag. |
+| `containerItem.id` | `'minecraft:stick'` | Item identifier used by the builder. |
+
 `.containerItem(id)` sets the remainder on the item definition.
 
 ## Example

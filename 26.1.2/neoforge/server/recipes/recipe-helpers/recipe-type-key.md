@@ -16,6 +16,12 @@ related:
 
 ## Syntax
 
+`ServerEvents.recipes(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.recipes` fires. |
+
 `recipe.typeKey` identifies the serializer registry entry rather than the individual recipe.
 
 This handler takes the first match for `minecraft:glass` during `ServerEvents.recipes`. Keep that recipe loaded.

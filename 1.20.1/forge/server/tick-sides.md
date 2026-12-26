@@ -16,7 +16,9 @@ Load this server script before opening the test world.
 
 `LevelEvents.tick(callback)`
 
-Runs when `LevelEvents.tick` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `LevelEvents.tick` fires. |
 
 ## Example
 

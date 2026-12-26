@@ -20,6 +20,13 @@ Reserve (1, 80, 1) in the player’s dimension. The open handler places a chest 
 
 ## Syntax
 
+`p.openInventoryGUI(inventory, title)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `inventory` | `inventory` | Inventory to display to the player. |
+| `title` | `Text.of('Fruit')` | Title displayed to the player. |
+
 `p.openInventoryGUI(inventory, title)` opens the supplied chest inventory using the given title.
 
 ## Example

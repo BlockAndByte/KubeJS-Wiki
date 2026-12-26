@@ -14,6 +14,12 @@ Save this in `kubejs/server_scripts/item-count-map.js`. Start the server.
 
 `ServerEvents.loaded(callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
+
+`Utils.newMap()`
+
 Runs when the server finishes loading.
 
 `Utils.newMap()` Associate the first item ID with a stack size of four.

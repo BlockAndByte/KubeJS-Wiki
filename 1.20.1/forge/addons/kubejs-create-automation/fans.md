@@ -16,6 +16,12 @@ Requires [KubeJS Create Automation 0.9.0-forge](https://modrinth.com/mod/kubejs-
 
 ## Syntax
 
+`KJSCAutoEvents.customFanRegistry(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `KJSCAutoEvents.customFanRegistry` fires. |
+
 `KJSCAutoEvents.customFanRegistry(callback)` runs during fan registration. The script sets a flag without adding a fan.
 
 ## Example

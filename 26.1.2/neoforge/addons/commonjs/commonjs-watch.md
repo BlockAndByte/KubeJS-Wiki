@@ -16,6 +16,12 @@ Use a temporary listener to inspect updates to a shared value.
 
 ## Syntax
 
+`score.onChange(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `(value, key) => { … }` | Receives the new value and the key that changed. |
+
 `score.onChange(callback)` passes the value and key, in that order. Call the returned function to unsubscribe.
 
 ## Example

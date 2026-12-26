@@ -14,7 +14,11 @@ Load this server script before opening the test world.
 
 ## Syntax
 
-`r.writeInputFluid(r.readInputFluid(water))`
+`r.readInputFluid(water)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `water` | `water` | Fluid definition to read as a recipe input. |
 
 Read the third value on the fluid line. The diamond hoe recipe supplies the context for the conversion.
 

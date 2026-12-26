@@ -7,9 +7,6 @@ folders:
 examples:
   - core.server.guide-parts-resistance.example
 section: Server scripts
-related:
-  - core.server.data-component-map
-  - core.server.data-component-patch
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
@@ -24,6 +21,12 @@ Read the result in the server log. Changes apply only to the temporary stack. Ch
 | --- | --- | --- |
 | `item` | `'minecraft:stick'` | The item ID or stack to use. |
 | `properties` | `{ 'minecraft:damage_resistant': { types: '#minecraft:is_fire' } }` | The values to apply to this stack. |
+
+`Item.of(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:stick'` | Item ID or stack used to create the stack. |
 
 ## Example
 

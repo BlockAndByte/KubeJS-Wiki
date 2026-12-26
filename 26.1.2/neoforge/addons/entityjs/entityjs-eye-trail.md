@@ -16,6 +16,18 @@ Restart Minecraft with this startup script, then run `/summon kubejs:quiet_eye ~
 
 ## Syntax
 
+`event.create(id, type).noItem().renderScale(x, y, z).textureLocation(callback).getItem(callback).disableTrailParticles()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:quiet_eye'` | Registry name for the new entry. |
+| `type` | `'minecraft:eye_of_ender'` | Selects the builder type. |
+| `x` | `0.18` | X component of the render scale. |
+| `y` | `0.18` | Y component of the render scale. |
+| `z` | `0.18` | Z component of the render scale. |
+| `textureLocation.callback` | `eye => { … }` | Returns the texture to use for this entity. |
+| `getItem.callback` | `eye => { … }` | Returns the item stack represented by the eye. |
+
 Call `.disableTrailParticles()` on the new eye type. Set the texture with `.textureLocation` and supply the item stack separately with `.getItem`.
 
 ## Example

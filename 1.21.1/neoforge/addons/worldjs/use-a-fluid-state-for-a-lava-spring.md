@@ -16,6 +16,18 @@ Save this in `kubejs/server_scripts/worldjs_use-a-fluid-state-for-a-lava-spring.
 
 ## Syntax
 
+`event.create(id, type).rawFluidState(state).holeCount(count).rockCount(count).requiresBlockBelow(enabled).validBlocks(validBlocks)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:lava_vent'` | Registry name for the new entry. |
+| `type` | `'minecraft:spring'` | Selects the builder type. |
+| `state` | `lava` | Fluid state supplied directly to the generator. |
+| `holeCount.count` | `1` | Number of entries or units. |
+| `rockCount.count` | `4` | Number of entries or units. |
+| `enabled` | `true` | Requires a supporting block under the spring when enabled. |
+| `validBlocks` | `['minecraft:basalt']` | Blocks accepted by this rule. |
+
 `rawFluidState(state)` takes the fluid state itself. Read it from a block state with `fluidState`.
 
 ## Example

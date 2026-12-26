@@ -18,7 +18,7 @@ Load this server script before opening the test world.
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:apple'` | Limits the callback to this target. |
+| `target` | `'minecraft:apple'` | Item that must be used for this handler to run. |
 | `callback` | `event => { … }` | Runs when `ItemEvents.rightClicked` fires. |
 
 The example reads `event.item` from the callback parameter.

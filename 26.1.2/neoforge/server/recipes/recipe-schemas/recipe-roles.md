@@ -10,13 +10,14 @@ section: Server scripts
 related:
   - core.server.recipe-input-index
   - core.server.recipe-shape-key-role
-  - core.server.recipe-shape-type
   - core.server.register-a-recipe-schema
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`k.role.name()`
 
 `key.role.name()` reads the field’s role. Result and experience are outputs, ingredient and cooking time are inputs, and category is classified separately.
 

@@ -18,11 +18,20 @@ related:
 
 ## Syntax
 
-`item.setCustomModelData(channel, values)` takes the channel name and a list. The example stores one float without supplying a new model.
+`item.setCustomModelData(channel, values)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `channel` | `'float'` | Message channel shared by sender and receiver. |
+| `values` | `[1.5]` | Custom model values to store on the stack. |
 
 `ItemEvents.modification(callback)`
 
-Runs when `ItemEvents.modification` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ItemEvents.modification` fires. |
+
+`item.setCustomModelData(channel, values)` takes the channel name and a list. The example stores one float without supplying a new model.
 
 `item.setCustomModelData('float', [1.5])` Type, values.
 

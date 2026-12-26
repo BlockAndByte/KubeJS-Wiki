@@ -20,16 +20,22 @@ Right-click tuff with your main hand and check the server log.
 
 ## Syntax
 
-`event.level.players.find(predicate)` searches the current dimension. Trim the input and compare both names in lowercase.
+`event.level.players.find(predicate)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `predicate` | `player => { … }` | Decides which values match. |
 
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:tuff'` | Limits the callback to this target. |
+| `target` | `'minecraft:tuff'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
 `event.hand.name()`
+
+`event.level.players.find(predicate)` searches the current dimension. Trim the input and compare both names in lowercase.
 
 ## Example
 

@@ -16,6 +16,12 @@ Save this in `kubejs/server_scripts/kubejs-curios_control-equipping-and-removing
 
 ## Syntax
 
+`event.setResult(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'true'` | Result passed back to the caller. |
+
 `event.setResult(value)` overrides the decision in each event. `event.types` lists affected slot types. Use a disposable test item when blocking removal.
 
 ## Example

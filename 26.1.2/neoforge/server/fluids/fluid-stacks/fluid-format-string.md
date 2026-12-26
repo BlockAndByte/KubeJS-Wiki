@@ -20,6 +20,16 @@ related:
 
 `ServerEvents.loaded(callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
+
+`Fluid.ingredientOfString(ingredientOfString)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `ingredientOfString` | `'minecraft:water'` | Ingredient expression to parse. |
+
 Runs when the server finishes loading.
 
 `Fluid.ingredientOfString('minecraft:water')` Store the ingredient of string result in parsed.

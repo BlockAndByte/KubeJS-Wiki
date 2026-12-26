@@ -16,6 +16,15 @@ Save this in `kubejs/startup_scripts/occultism-kubejs_register-a-ritual-display-
 
 ## Syntax
 
+`event.create(id, type).pentacleType(name).ritualTooltip(text)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:demo_ritual'` | Registry name for the new entry. |
+| `type` | `'occultism:ritual_dummy'` | Selects the builder type. |
+| `name` | `'misc'` | Name used to identify the entry. |
+| `text` | `Text.of('Offer a diamond')` | Text to display. |
+
 `pentacleType(name)` selects the pentacle model suffix. `ritualTooltip(text)` supplies the tooltip component.
 
 ## Example

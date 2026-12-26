@@ -18,6 +18,12 @@ Reserve the chest position at (1, 80, 1) and its east and west neighbors. The ex
 
 ## Syntax
 
+`b.mergeEntityData(fields)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `fields` | `{ Lock: 'key' }` | Fields to merge into the existing data. |
+
 `b.mergeEntityData(fields)` merges a lock into the chest data after the example sets its name.
 
 ## Example

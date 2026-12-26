@@ -20,16 +20,16 @@ Restart the server, join as a player and run `/garden_status`. Check the server 
 
 ## Syntax
 
-The example registers a public command. Read the command details inside the separate `ServerEvents.command` listener.
-
-`event.exception` holds the command exception if present.
-
 `ServerEvents.basicPublicCommand(command, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `command` | `'garden_status'` | The command name without a leading slash. |
 | `callback` | `event => { … }` | Handles an invocation of the public command. |
+
+The example registers a public command. Read the command details inside the separate `ServerEvents.command` listener.
+
+`event.exception` holds the command exception if present.
 
 The example reads `event.exception` from the callback parameter.
 

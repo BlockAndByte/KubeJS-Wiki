@@ -16,6 +16,12 @@ Save this in `kubejs/server_scripts/kubejs-tfc_check-whether-an-item-stores-heat
 
 ## Syntax
 
+`TFC.data.hasHeat(stack)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `ingot` | Item stack to use. |
+
 `hasHeat(stack)` tests for heat support. `getHeat(stack)` looks up the heat data.
 
 ## Example

@@ -20,6 +20,10 @@ Load this server script before opening the test world.
 
 `l.setTime(ticks)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `ticks` | `7000` | Elapsed game time to set, in ticks. |
+
 Set elapsed game time. Compare `gametime` with the two daytime readings.
 
 ## Example

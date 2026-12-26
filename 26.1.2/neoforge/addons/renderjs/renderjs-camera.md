@@ -16,6 +16,12 @@ Get the camera position during level rendering.
 
 ## Syntax
 
+`RenderJSEvents.onLevelRender(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `RenderJSEvents.onLevelRender` fires. |
+
 Read `event.cameraPosition` during `RenderJSEvents.onLevelRender`. Compare the position with `event.camera.pos` on the same frame.
 
 ## Example

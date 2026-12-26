@@ -20,10 +20,16 @@ Run just one copy of this handler. It intercepts successive `/time` commands. Ca
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'time'` | Limits the callback to this target. |
+| `target` | `'time'` | Command name that selects this handler. |
 | `callback` | `event => { … }` | Runs when `ServerEvents.command` fires. |
 
 `event.exit()`
+
+`event.exit(exit)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `exit` | `'Exit'` | Response passed back to the caller when the event ends. |
 
 ## Example
 

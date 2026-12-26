@@ -18,6 +18,12 @@ Use a disposable world. The shared example removes carrots from all item tags an
 
 ## Syntax
 
+`event.removeAllTagsFrom(item)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `'minecraft:carrot'` | Item or stack to use. |
+
 `event.removeAllTagsFrom(item)` removes one item from every matching tag.
 
 ## Example

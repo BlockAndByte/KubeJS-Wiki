@@ -9,7 +9,6 @@ examples:
 section: Server scripts
 related:
   - core.server.player-held
-  - core.server.inventory-local-find-missing
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
@@ -18,14 +17,20 @@ related:
 
 ## Syntax
 
-`player.captureInventory(false)` **clears the inventory** and returns its contents. Restore the items yourself.
+`player.captureInventory(enabled)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `enabled` | `false` | Controls how inventory capture handles the original items. With false the tested items were removed and returned in the snapshot. |
 
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:cyan_concrete'` | Limits the callback to this target. |
+| `target` | `'minecraft:cyan_concrete'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`player.captureInventory(false)` **clears the inventory** and returns its contents. Restore the items yourself.
 
 `player.captureInventory(false)` Move the items to a temporary container without queuing restoration.
 

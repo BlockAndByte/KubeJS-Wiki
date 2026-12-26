@@ -14,12 +14,12 @@ Save this in `kubejs/server_scripts/parrot-sound.js`. Restart Minecraft and open
 
 `event.setParrotImitation(type, sound)`
 
-The surrounding `ServerEvents.generateData` callback runs at `'after_mods'`, after mods supply their data maps.
-
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `type` | `'minecraft:creeper'` | Mob the parrot imitates. |
-| `sound` | `'minecraft:entity.cat.ambient'` | Sound event to use for that mob. |
+| `type` | `'minecraft:creeper'` | Mob imitated by the parrot. |
+| `sound` | `'minecraft:entity.cat.ambient'` | Sound to play. |
+
+The surrounding `ServerEvents.generateData` callback runs at `'after_mods'`, after mods supply their data maps.
 
 ## Example
 

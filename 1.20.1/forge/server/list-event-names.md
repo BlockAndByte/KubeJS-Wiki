@@ -14,6 +14,13 @@ Load this server script before opening the test world.
 
 ## Syntax
 
+`Object.keys(group).sort().join(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `group` | `x` | Group whose entries are inspected. |
+| `value` | `','` | Separator between adjacent entries. |
+
 `Object.keys(group).sort()` lists the names in alphabetical order.
 
 ## Example

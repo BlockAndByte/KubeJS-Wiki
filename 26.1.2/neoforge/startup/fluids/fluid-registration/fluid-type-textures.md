@@ -18,14 +18,33 @@ related:
 
 ## Syntax
 
-Inside `.type(callback)`, set `stillTexture(id)` and `flowingTexture(id)` separately. The tint callback supplies the color.
-
 `StartupEvents.registry(registry, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `registry` | `'fluid'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
+
+`event.create(id).type(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:probe_stream'` | Registry name for the new entry. |
+| `callback` | `type => { … }` | Configures the properties of the fluid type. |
+
+`type.stillTexture(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:block/lava_still'` | Resource identifier of the texture to use. |
+
+`type.flowingTexture(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:block/lava_flow'` | Resource identifier of the texture to use. |
+
+Inside `.type(callback)`, set `stillTexture(id)` and `flowingTexture(id)` separately. The tint callback supplies the color.
 
 ## Example
 

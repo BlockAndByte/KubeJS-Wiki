@@ -8,17 +8,16 @@ examples:
   - core.server.reg-size.example
 section: Server scripts
 related:
-  - core.server.guide-access-registry
-  - core.server.guide-access-list
   - core.server.util-registry
-  - core.server.guide-access-access
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
 
-`items.entrySet.size()` counts entries. Compare it with the counts of keys and values.
+`items.entrySet.size()`
+
+Counts entries. Compare it with the counts of keys and values.
 
 ## Example
 

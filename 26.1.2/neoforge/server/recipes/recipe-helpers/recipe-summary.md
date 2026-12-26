@@ -18,6 +18,12 @@ related:
 
 ## Syntax
 
+`ServerEvents.recipes(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.recipes` fires. |
+
 `recipe.fromToString` contains a readable conversion summary. Splitting on ` -> ` depends on its display format.
 
 This handler takes the first match for `minecraft:glass` during `ServerEvents.recipes`. Keep that recipe loaded.

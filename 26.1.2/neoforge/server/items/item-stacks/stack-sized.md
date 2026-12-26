@@ -18,6 +18,19 @@ related:
 
 ## Syntax
 
+`Ingredient.of(id, count)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:stick'` | Identifier of the item to match. |
+| `count` | `3` | Minimum number of matching items required. |
+
+`sticks.ingredient().test(input)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `input` | `Item.of('minecraft:stick')` | Candidate value to check against the predicate. |
+
 `Ingredient.of(id, count)` stores a required count. Calling `.ingredient()` returns the underlying ingredient, so the final test checks the item alone.
 
 ## Example

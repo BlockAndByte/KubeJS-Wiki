@@ -16,6 +16,15 @@ Build an entropy cooling recipe from a fluid input and a block output.
 
 ## Syntax
 
+`event.recipes.ae2.entropy(mode, output, input).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `mode` | `EntropyRecipe.COOL` | Selects the transformation used by the entropy manipulator. |
+| `output` | `EntropyRecipe.createWithBlock('minecraft:ice').buildAsOutput()` | Item or stack produced by the recipe. |
+| `input` | `EntropyRecipe.createWithFluid('minecraft:water').buildAsInput()` | Ingredient to process. |
+| `id` | `'kubejs:example_entropy'` | Sets the recipe identifier. |
+
 `event.recipes.ae2.entropy(mode, output, input)` takes the cooling mode, ice block output and water fluid input in that order.
 
 ## Example

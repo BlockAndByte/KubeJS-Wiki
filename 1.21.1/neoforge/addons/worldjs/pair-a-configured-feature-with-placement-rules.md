@@ -16,6 +16,24 @@ Save this in `kubejs/server_scripts/worldjs_pair-a-configured-feature-with-place
 
 ## Syntax
 
+`event.create(id, type).spreadWidth(width).spreadHeight(height).maxHeight(height).withPlacement(id, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `create.id` | `'kubejs:short_vines'` | Registry name for the new entry. |
+| `type` | `'minecraft:twisting_vines'` | Selects the builder type. |
+| `width` | `3` | Horizontal size of the area. |
+| `spreadHeight.height` | `2` | Vertical size of the area. |
+| `maxHeight.height` | `4` | Vertical size of the area. |
+| `withPlacement.id` | `'kubejs:vine_sites'` | Identifies the entry. |
+| `callback` | `placement => { … }` | Defines where the generated feature can be placed. |
+
+`placement.jsonModifier(json)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `json` | `{ type: 'minecraft:rarity_filter', chance: 4 }` | JSON definition to register. |
+
 `withPlacement(id, callback)` gives the placement a separate ID. `withPlacement(callback)` uses the configured feature ID. `jsonModifier(json)` appends one placement rule.
 
 ## Example

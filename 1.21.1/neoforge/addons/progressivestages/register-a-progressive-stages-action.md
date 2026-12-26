@@ -16,6 +16,14 @@ Save this in `kubejs/server_scripts/progressivestages_register-a-progressive-sta
 
 ## Syntax
 
+`ProgressiveStages.action(id, callback, metadata)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:mark'` | Identifies the entry. |
+| `callback` | `player => { … }` | Defines the action performed when triggered. |
+| `metadata` | `{ displayName: 'Mark the player' }` | Additional data supplied when performing the action. |
+
 `action(id, callback, metadata)` registers a callback. A stage or an action dispatcher must invoke the action.
 
 ## Example

@@ -14,6 +14,13 @@ section: Addons
 
 ## Syntax
 
+`FilesJS.watchDirectory(directory, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `directory` | `dir` | Directory to monitor for changes. |
+| `callback` | `path => { … }` | Receives file changes in the monitored directory. |
+
 `FilesJS.watchDirectory(directory, callback)` supplies a changed path to the callback. The example schedules logging on the server thread.
 
 ## Example

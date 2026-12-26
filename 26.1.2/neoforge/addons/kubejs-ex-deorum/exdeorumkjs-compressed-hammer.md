@@ -16,6 +16,15 @@ Replace the original recipe using the values from Ex Deorum.
 
 ## Syntax
 
+`event.recipes.exdeorum.compressed_hammer(result, input, amount).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `result` | `'exdeorum:crushed_blackstone'` | Item or stack produced by the recipe. |
+| `input` | `'#exdeorum:compressed/blackstone'` | Ingredient to process. |
+| `amount` | `ExDeorumKJS.constant(9)` | Number provider that determines how many items drop. |
+| `id` | `'kubejs:example_compressed_hammer'` | Recipe ID used to look up or replace this recipe. |
+
 `compressed_hammer(result, input, amount)` Supply the compressed block tag as the input and a constant result count of nine.
 
 ## Example

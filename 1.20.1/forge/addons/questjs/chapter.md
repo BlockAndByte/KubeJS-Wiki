@@ -18,7 +18,9 @@ Requires [FTB Quests KubeJS Events 2.1.2](https://www.curseforge.com/minecraft/m
 
 `FTBQuestsKubeJSEvents.openChapter(callback)`
 
-Runs when `FTBQuestsKubeJSEvents.openChapter` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `FTBQuestsKubeJSEvents.openChapter` fires. |
 
 ## Example
 

@@ -14,6 +14,12 @@ section: Addons
 
 ## Syntax
 
+`Files.fileCreated(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when a new file appears in the watched location. |
+
 `Files.fileCreated(callback)` receives the event after file creation. Read `event.path` inside the callback.
 
 ## Example

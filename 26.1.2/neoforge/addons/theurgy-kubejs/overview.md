@@ -14,7 +14,5 @@ Use KubeJS with Theurgy on Minecraft 26.1.2 NeoForge.
 
 ## Guides
 
-- [Choose the Theurgy result wrapper](theurgy-count.md)
-- [Keep a namespaced Theurgy result](theurgy-stack-wrapper.md)
 - [Register alchemical sulfur](theurgy-sulfur.md)
 - [Use a tag as the source of sulfur](theurgy-log-sulfur.md)

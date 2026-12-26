@@ -19,6 +19,16 @@ related:
 
 `ServerEvents.afterRecipes(callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.afterRecipes` fires. |
+
+`event.remove(filter)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `filter` | `{ id: 'minecraft:melon_seeds' }` | Limits which entries the call affects. |
+
 Runs after the recipe manager loads its recipes.
 
 `event.remove({ id: 'minecraft:melon_seeds' })` Remove the entries matching this filter.

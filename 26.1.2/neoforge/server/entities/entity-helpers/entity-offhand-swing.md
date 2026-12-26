@@ -19,9 +19,17 @@ related:
 
 `ServerEvents.loaded(callback)`
 
-Runs when the server finishes loading.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
 
-`mob.swing('off_hand')`
+`mob.swing(swing)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `swing` | `'off_hand'` | Hand to swing. |
+
+Runs when the server finishes loading.
 
 ## Example
 

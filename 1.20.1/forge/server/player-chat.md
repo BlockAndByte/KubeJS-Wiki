@@ -16,7 +16,9 @@ Load this server script before opening the test world.
 
 `PlayerEvents.chat(callback)`
 
-Runs when `PlayerEvents.chat` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `PlayerEvents.chat` fires. |
 
 The example reads `event.message` from the callback parameter.
 

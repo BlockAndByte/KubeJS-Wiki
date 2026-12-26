@@ -25,6 +25,14 @@ With KubeUI 0.4.0 installed, run `/warmup` as a player and check the server log.
 | `command` | `'warmup'` | The command name without a leading slash. |
 | `callback` | `event => { … }` | Runs when someone enters this command. The example requires a player. |
 
+`KubeUIActions.applyStatus(player, status, duration)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `player` | `event.player` | Player affected by the operation. |
+| `status` | `'example:warm'` | Status to apply to the player. |
+| `duration` | `100` | Duration of the applied effect. |
+
 `KubeUIActions.applyStatus(event.player, 'example:warm', 100)` Apply the named status to this player for 100 ticks.
 
 ## Example

@@ -14,7 +14,12 @@ Save the following script before starting Minecraft. Restart after changing star
 
 ## Syntax
 
-`comp.write(null, value)`
+`comp.write(context, value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `context` | `null` | The example passes null for the serialization context. |
+| `value` | `value` | Block state to serialize. |
 
 The helper reads a block state and writes it back using the selected component. Compare the `structured` and `text` lines.
 

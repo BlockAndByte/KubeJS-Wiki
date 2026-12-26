@@ -25,6 +25,19 @@ related:
 | `registry` | `'fluid'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
 
+`event.create(id).type(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:fluid_fall'` | Registry name for the new entry. |
+| `callback` | `type => { … }` | Configures the properties of the fluid type. |
+
+`type.fallDistanceModifier(fallDistanceModifier)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `fallDistanceModifier` | `0.25` | Factor applied to an entity’s fall distance in this fluid. |
+
 `type.fallDistanceModifier(0.25)` Register kubejs:fluid_fall with the settings below.
 
 ## Example

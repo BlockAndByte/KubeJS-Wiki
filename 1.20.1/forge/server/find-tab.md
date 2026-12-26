@@ -14,6 +14,12 @@ Load this server script before opening the test world.
 
 ## Syntax
 
+`Utils.findCreativeTab(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:combat'` | Identifies the entry. |
+
 `Utils.findCreativeTab(id)` resolves a tab by its resource ID. Look for the `tab` log line.
 
 ## Example

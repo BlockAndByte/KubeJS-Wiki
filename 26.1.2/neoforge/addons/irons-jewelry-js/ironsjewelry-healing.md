@@ -16,6 +16,13 @@ Save this script before opening the world. Look in the exported folder under kub
 
 ## Syntax
 
+`action.heal(base, scalar).targetOther()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `base` | `4` | Starting amount before the action is scaled. |
+| `scalar` | `0.5` | Factor used to scale the action’s amount. |
+
 `action.heal(base, scalar)` configures the healing action. Call `.targetOther()` last to select the other entity.
 
 ## Example

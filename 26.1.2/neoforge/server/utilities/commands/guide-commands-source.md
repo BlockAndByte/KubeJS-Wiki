@@ -10,7 +10,6 @@ section: Server scripts
 related:
   - core.server.guide-commands-parse
   - core.server.guide-commands-remaining
-  - core.server.register-a-command-with-an-argument
   - core.server.guide-commands-reset
 ---
 
@@ -22,16 +21,16 @@ Run this example from player chat. A console command source has no player to rea
 
 ## Syntax
 
-The example registers a public command. Read the command details inside the separate `ServerEvents.command` listener.
-
-`event.parseResults.context.source.player.name.string` reads the command source's player name.
-
 `ServerEvents.basicPublicCommand(command, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `command` | `'garden_status'` | The command name without a leading slash. |
 | `callback` | `event => { … }` | Handles an invocation of the public command. |
+
+The example registers a public command. Read the command details inside the separate `ServerEvents.command` listener.
+
+`event.parseResults.context.source.player.name.string` reads the command source's player name.
 
 The example reads `event.parseResults` from the callback parameter.
 

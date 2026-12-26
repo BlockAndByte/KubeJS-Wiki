@@ -11,18 +11,24 @@ related:
   - core.startup.add-item
   - core.startup.item-immune
   - core.startup.item-snow
-  - core.startup.item-dynamic-life
 ---
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).tooltip(text)`
 
-`id` — The registry name for the new entry.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:item_tooltip'` | Registry name for the new entry. |
+| `text` | `Text.of('Harvest')` | Text to display. |
 
-Builder calls in order — `.tooltip(Text.of('Harvest'))`.
+`Text.of(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'Harvest'` | Content of the new text component. |
 
 ## Example
 

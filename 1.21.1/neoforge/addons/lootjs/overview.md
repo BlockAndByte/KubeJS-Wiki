@@ -13,7 +13,6 @@ LootJS 1.21.1-3.7.0+neoforge for Minecraft 1.21.1 NeoForge.
 ## Examples
 
 - [Add a reward only when missing](add-a-reward-only-when-missing.md)
-- [Add an attribute to a chest reward](add-an-attribute-to-a-chest-reward.md)
 - [Add an item after a chest rolls](add-an-item-after-a-chest-rolls.md)
 - [Add an item to dungeon chest loot](dungeon-loot.md)
 - [Append a reward to a loot entry group](append-a-reward-to-a-loot-entry-group.md)
@@ -23,13 +22,11 @@ LootJS 1.21.1-3.7.0+neoforge for Minecraft 1.21.1 NeoForge.
 - [Attach conditions to a loot entry](attach-conditions-to-a-loot-entry.md)
 - [Attach functions to a loot entry](attach-functions-to-a-loot-entry.md)
 - [Change the item in a loot entry](change-the-item-in-a-loot-entry.md)
-- [Check a tool for Fortune II](check-a-tool-for-fortune-ii.md)
 - [Find a loot pool by name](find-a-loot-pool-by-name.md)
 - [Find a loot table by ID](find-a-loot-table-by-id.md)
 - [Identify a loot entry](identify-a-loot-entry.md)
 - [Limit the size of a dungeon reward](limit-the-size-of-a-dungeon-reward.md)
-- [List LootType options](list-loottype-options.md)
-- [Match an applied enchantment](match-an-applied-enchantment.md)
+- [Match an enchantment with or without a level](match-an-applied-enchantment.md)
 - [Match loot by item tag](match-loot-by-item-tag.md)
 - [Remove a matching entry from a loot group](remove-a-matching-entry-from-a-loot-group.md)
 - [Replace a stack during a loot roll](replace-a-stack-during-a-loot-roll.md)

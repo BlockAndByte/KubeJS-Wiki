@@ -14,6 +14,12 @@ Save this in `kubejs/server_scripts/compare-stacks.js`. Start the server.
 
 ## Syntax
 
+`s.areItemsEqual(other)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `other` | `tagged` | Second value to compare. |
+
 `s.areItemsEqual(other)` compares item identity. Check `isNBTEqual` separately for tag data.
 
 ## Example

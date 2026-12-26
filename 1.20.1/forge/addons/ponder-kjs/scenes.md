@@ -18,6 +18,10 @@ Requires [PonderJS 1.20.1-2.1.0+forge](https://modrinth.com/mod/ponder-kjs/versi
 
 `Ponder.registry(callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Registers the scenes and their associated items. |
+
 Runs when `Ponder.registry` fires.
 
 ## Example

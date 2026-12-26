@@ -20,14 +20,36 @@ In a test world, place a fresh block in an empty space with `/setblock ~ ~ ~1 ku
 
 ## Syntax
 
-`inv.insertItem(slot, stack, simulate)` returns the leftover stack. The second number in the log is the final slot count.
-
 `StartupEvents.registry(registry, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `registry` | `'block'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
+
+`event.create(id).blockEntity(callback).rightClick(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_hook_storage_insert'` | Registry name for the new entry. |
+| `blockEntity.callback` | `info => { … }` | Configures the block entity attached to this block. |
+| `rightClick.callback` | `ctx => { … }` | Handles a right-click on the registered object. |
+
+`Item.of(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'60x minecraft:stick'` | Item ID or stack used to create the stack. |
+
+`inv.insertItem(slot, stack, simulate)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `slot` | `0` | Inventory or equipment slot. |
+| `stack` | `Item.of('6x minecraft:stick')` | Item stack to use. |
+| `simulate` | `false` | When true, calculate the result without applying the change. |
+
+`inv.insertItem(slot, stack, simulate)` returns the leftover stack. The second number in the log is the final slot count.
 
 `inv.insertItem(0, Item.of('6x minecraft:stick'), false)` Index, stack, simulate only.
 

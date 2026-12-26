@@ -16,6 +16,13 @@ Change one field while keeping the other fields.
 
 ## Syntax
 
+`CommonSync.assign(target, source)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `stock` | Object that receives the copied fields. |
+| `source` | `{ apples: 5 }` | Object whose fields are copied to the target. |
+
 `CommonSync.assign(stock, { apples: 5 })` Target, properties to copy.
 
 ## Example

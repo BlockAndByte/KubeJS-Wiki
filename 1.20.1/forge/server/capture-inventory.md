@@ -20,6 +20,12 @@ Use a fresh test player with an empty inventory. This overwrites slot 4, capture
 
 ## Syntax
 
+`p.captureInventory(enabled)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `enabled` | `false` | Controls how inventory capture handles the original items. With false the tested items were removed and returned in the snapshot. |
+
 `p.captureInventory(false)` moves the contents out of the player inventory. The script manually copies back just one slot.
 
 ## Example

@@ -14,7 +14,9 @@ Save this in `kubejs/server_scripts/modify-block-loot.js`. Start the server.
 
 `ServerEvents.blockLootTables(callback)`
 
-Runs when `ServerEvents.blockLootTables` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.blockLootTables` fires. |
 
 ## Example
 

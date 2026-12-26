@@ -16,6 +16,14 @@ Save this in `kubejs/startup_scripts/entityjs_choose-an-eye-entity-s-item-stack.
 
 ## Syntax
 
+`event.create(id, type).noItem().getItem(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:pearl_eye'` | Registry name for the new entry. |
+| `type` | `'minecraft:eye_of_ender'` | Selects the builder type. |
+| `callback` | `eye => { … }` | Returns the item stack represented by the eye. |
+
 `noItem()` skips registration of a new item. `getItem(callback)` supplies the stack for the entity.
 
 ## Example

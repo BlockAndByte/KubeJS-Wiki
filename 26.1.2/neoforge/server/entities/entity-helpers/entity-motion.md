@@ -19,14 +19,20 @@ Right-click an oak log with your main hand. The example uses an unspawned entity
 
 ## Syntax
 
-Set `motionX`, `motionY` and `motionZ` separately to change individual velocity components.
-
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:oak_log'` | Limits the callback to this target. |
+| `target` | `'minecraft:oak_log'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`block.createEntity(entityType)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `entityType` | `'minecraft:chicken'` | Entity type to create. |
+
+Set `motionX`, `motionY` and `motionZ` separately to change individual velocity components.
 
 `block.createEntity('minecraft:chicken')` Create the entity used by this example.
 

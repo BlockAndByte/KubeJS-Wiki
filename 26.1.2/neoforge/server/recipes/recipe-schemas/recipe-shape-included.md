@@ -8,8 +8,6 @@ examples:
   - core.server.recipe-shape-included.example
 section: Server scripts
 related:
-  - core.server.recipe-shape-unique-id
-  - core.server.recipe-shape-unique-ids
   - core.server.recipe-schema-inputs
   - core.server.recipe-schema-outputs
 ---
@@ -18,7 +16,9 @@ related:
 
 ## Syntax
 
-`source.includedKeys.size()` counts fields after exclusions.
+`source.includedKeys.size()`
+
+Counts fields after exclusions.
 
 The example takes the first match for `minecraft:glass` during `ServerEvents.recipes`. It requires that recipe to be present.
 

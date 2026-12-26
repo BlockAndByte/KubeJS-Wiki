@@ -14,6 +14,10 @@ Save this in `kubejs/startup_scripts/fuel-time.js`. Restart Minecraft and open a
 
 `item.setBurnTime(ticks)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `ticks` | `1234` | Number of ticks the item burns as fuel. |
+
 Pass the burn duration in ticks. The script changes the diamond item during startup.
 
 ## Example

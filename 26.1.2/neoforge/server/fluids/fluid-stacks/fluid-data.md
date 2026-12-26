@@ -8,7 +8,7 @@ examples:
   - core.server.fluid-data.example
 section: Server scripts
 related:
-  - core.server.fluid-component-match
+  - core.server.fluid-test
   - core.server.fluid-amounts
   - core.server.fluid-format-sized
   - core.server.fluid-format-string
@@ -17,6 +17,21 @@ related:
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`Fluid.of(id, components)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:water'` | Identifier of the fluid. |
+| `components` | `data` | Components to add to the new stack. |
+
+`Fluid.of(fluid, amount, data)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `fluid` | `'minecraft:water'` | Fluid to use. |
+| `amount` | `500` | Volume of fluid in millibuckets. |
+| `data` | `data` | Component data supplied alongside the item or fluid. |
 
 `Fluid.of(id, components)` uses the default amount. To supply the amount, place it between the ID and the components.
 

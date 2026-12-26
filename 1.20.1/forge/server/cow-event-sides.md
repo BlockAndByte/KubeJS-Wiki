@@ -18,7 +18,7 @@ Load this server script before opening the test world.
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:cow'` | Limits the callback to this target. |
+| `target` | `'minecraft:cow'` | Entity type that the listener accepts. |
 | `callback` | `event => { … }` | Runs when `EntityEvents.spawned` fires. |
 
 The example reads `event.entity` from the callback parameter.

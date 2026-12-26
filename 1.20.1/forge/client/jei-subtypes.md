@@ -14,6 +14,13 @@ Save this in `kubejs/client_scripts/jei-subtypes.js`. Restart Minecraft.
 
 ## Syntax
 
+`event.useNBTKey(item, key)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `'minecraft:stick'` | Item or stack to use. |
+| `key` | `'grade'` | NBT field used to distinguish entries. |
+
 `event.useNBTKey(item, key)` tells JEI which NBT field distinguishes stacks of this item.
 
 ## Example

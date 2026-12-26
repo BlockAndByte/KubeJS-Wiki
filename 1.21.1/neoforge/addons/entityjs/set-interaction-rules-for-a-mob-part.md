@@ -16,6 +16,15 @@ Save this in `kubejs/startup_scripts/entityjs_set-interaction-rules-for-a-mob-pa
 
 ## Syntax
 
+`mob.addPartEntity(name, width, height, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `name` | `'nose'` | Name used to identify the entry. |
+| `width` | `0.5` | Horizontal size of the area. |
+| `height` | `0.5` | Vertical size of the area. |
+| `callback` | `part => { … }` | Configures the additional part of the entity. |
+
 `addPartEntity(name, width, height, callback)` attaches a named part to its parent. `isPickable` takes a boolean and `isAttackable` takes a callback.
 
 ## Example

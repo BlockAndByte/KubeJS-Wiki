@@ -16,6 +16,10 @@ Save this in `kubejs/server_scripts/applied-kubejs_count-tracked-storage-network
 
 ## Syntax
 
+`AE2Network.grids()`
+
+`grids.size()`
+
 `AE2Network.grids()` returns the list of tracked grids. `size()` counts the entries.
 
 ## Example

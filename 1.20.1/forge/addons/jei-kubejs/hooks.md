@@ -18,7 +18,9 @@ Requires [JEI KubeJS 1.1.0](https://www.curseforge.com/minecraft/mc-mods/jei-kub
 
 `JEIKubeJSEvents.registerCategories(callback)`
 
-Runs when `JEIKubeJSEvents.registerCategories` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `JEIKubeJSEvents.registerCategories` fires. |
 
 ## Example
 

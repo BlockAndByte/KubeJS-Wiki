@@ -18,6 +18,12 @@ related:
 
 ## Syntax
 
+`Platform.mods.containsKey(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft'` | Value to check with `containsKey`. |
+
 Read `Platform.mods.containsKey('minecraft')` when the server loads. Use the mod ID as the lookup key.
 
 ## Example

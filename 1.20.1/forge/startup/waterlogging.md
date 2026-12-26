@@ -14,6 +14,15 @@ Use one registration per block ID. Other examples reuse the same ID with differe
 
 ## Syntax
 
+`event.create(id).waterlogged().placementState(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'grate'` | Registry name for the new entry. |
+| `callback` | `ctx => { … }` | Returns the state used when this block is placed. |
+
+`ctx.waterlogged()`
+
 `.waterlogged()` adds the property. `ctx.waterlogged()` computes its value during placement.
 
 ## Example

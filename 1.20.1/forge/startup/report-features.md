@@ -16,9 +16,17 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `WorldgenEvents.remove(callback)`
 
-Runs when `WorldgenEvents.remove` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `WorldgenEvents.remove` fires. |
 
 `event.printFeatures()`
+
+`event.printFeatures(printFeatures)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `printFeatures` | `'lakes'` | Generation step whose features should be printed. |
 
 ## Example
 

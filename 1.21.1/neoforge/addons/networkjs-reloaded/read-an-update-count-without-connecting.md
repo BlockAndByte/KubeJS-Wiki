@@ -16,6 +16,12 @@ Save this in `kubejs/server_scripts/networkjs-reloaded_read-an-update-count-with
 
 ## Syntax
 
+`PostgresResult.okUpdate(count)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `count` | `4` | Number of entries or units. |
+
 `PostgresResult.okUpdate(count)` creates a local result with the supplied update count.
 
 ## Example

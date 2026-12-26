@@ -11,7 +11,7 @@ related:
   - core.server.ingredient-format-union-custom
   - core.server.ingredient-format-intersect-custom
   - core.server.ingredient-format-tag-custom
-  - core.server.ingredient-strict
+  - core.server.ingredient-data
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)

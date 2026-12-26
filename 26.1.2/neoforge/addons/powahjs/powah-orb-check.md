@@ -16,6 +16,12 @@ Run this example on its own with the standard Powah recipes. Use the input guard
 
 ## Syntax
 
+`PowahEvents.energizingCheck(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `PowahEvents.energizingCheck` fires. |
+
 In `PowahEvents.energizingCheck`, skip empty inputs and match the recipe ID. Set `event.energy` to the total cost in FE for that check.
 
 ## Example

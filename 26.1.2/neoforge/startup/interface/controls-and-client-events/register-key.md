@@ -16,6 +16,20 @@ related:
 
 ## Syntax
 
+`event.register(id).inGame().defaultKey(key)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'queue_audit_core'` | Identifier to register. |
+| `key` | `'KEY_F12'` | Key to look up or store. |
+
+`event.register(id, key).inGame()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'example_log'` | Identifier to register. |
+| `key` | `'KEY_F8'` | Key to look up or store. |
+
 Inside `KeyBindEvents.registry`, use `event.register(id).inGame().defaultKey(key)` or `event.register(id, key).inGame()`. The client listener uses the binding ID, not the key name.
 
 ## Examples

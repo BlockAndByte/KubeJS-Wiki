@@ -14,6 +14,18 @@ section: Addons
 
 ## Syntax
 
+`CsvIO.parse(text)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `text` | `'item,count\nminecraft:torch,4\n'` | Input string to parse. |
+
+`CsvIO.toString(rows)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `rows` | `[{ item: 'minecraft:torch', count: 4 }]` | Records to serialize as CSV text. |
+
 `CsvIO.parse(text)` turns the header and data into rows. `CsvIO.toString(rows)` converts an array of row objects back to CSV text.
 
 ## Example

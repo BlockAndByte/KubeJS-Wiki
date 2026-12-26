@@ -16,6 +16,19 @@ Register a sulfur item with a source chosen from the vanilla logs tag. Restart M
 
 ## Syntax
 
+`event.create(id, type).sourceItem(id).sourceTag(id).sourceName(sourceName).derivativeTier(derivativeTier).sulfurType(sulfurType).jarIcon(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `create.id` | `'kubejs:log_sulfur'` | Registry name for the new entry. |
+| `type` | `'theurgy:alchemical_sulfur'` | Selects the builder type. |
+| `sourceItem.id` | `null` | Clears the individual source item before assigning the source tag. |
+| `sourceTag.id` | `'minecraft:logs'` | Tag supplying the allowed source entries. |
+| `sourceName` | `'Logs'` | Display name of the source material. |
+| `derivativeTier` | `'common'` | Processing tier assigned to the derivative. |
+| `sulfurType` | `'logs'` | Sulfur category for the material. |
+| `jarIcon.id` | `'minecraft:glass_bottle'` | Identifies the entry. |
+
 Clear the default item with `.sourceItem(null)` before calling `.sourceTag(id)`. Use the tag ID without a leading hash.
 
 ## Example

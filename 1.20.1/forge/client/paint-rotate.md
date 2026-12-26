@@ -16,6 +16,10 @@ Load this client script before joining the test world.
 
 `event.rotateDeg(angle)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `angle` | `90` | Angle of rotation in degrees. |
+
 Pass degrees here and radians to `rotateRad`. Opposite quarter turns cancel.
 
 ## Example

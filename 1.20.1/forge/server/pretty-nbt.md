@@ -14,6 +14,12 @@ Load this server script before opening the test world.
 
 ## Syntax
 
+`Text.prettyPrintNbt(nbt)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `nbt` | `nbt` | NBT data to apply. |
+
 `Text.prettyPrintNbt(nbt)` formats a tag as a text component. Read `.string` to inspect the plain text.
 
 ## Example

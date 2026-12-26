@@ -8,7 +8,6 @@ examples:
   - core.server.player-equipment.example
 section: Server scripts
 related:
-  - core.server.inventory-local-limit
   - core.server.player-slot
   - core.server.inventory-insert
   - core.server.inventory-extract
@@ -20,16 +19,16 @@ Right-click an emerald block with your main hand. Start with an empty inventory.
 
 ## Syntax
 
-`player.headArmorItem` reads or replaces the helmet. Chest, leg and foot slots have separate properties.
-
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:emerald_block'` | Limits the callback to this target. |
+| `target` | `'minecraft:emerald_block'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
 `event.hand.name()`
+
+`player.headArmorItem` reads or replaces the helmet. Chest, leg and foot slots have separate properties.
 
 ## Example
 

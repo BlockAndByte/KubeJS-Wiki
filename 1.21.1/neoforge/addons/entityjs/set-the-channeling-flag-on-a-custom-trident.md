@@ -16,6 +16,14 @@ Save this in `kubejs/startup_scripts/entityjs_set-the-channeling-flag-on-a-custo
 
 ## Syntax
 
+`event.create(id, type).noItem().setIsChanneling(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:storm'` | Registry name for the new entry. |
+| `type` | `'minecraft:trident'` | Selects the builder type. |
+| `callback` | `trident => { … }` | Determines whether channeling applies. |
+
 `noItem()` skips item registration. `setIsChanneling(callback)` supplies a boolean for the projectile.
 
 ## Example

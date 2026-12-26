@@ -18,6 +18,13 @@ related:
 
 ## Syntax
 
+`Text.of(value).clickCopy(text)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'Details'` | Content of the new text component. |
+| `text` | `'Diamond'` | Text copied to the clipboard when clicked. |
+
 Call `.clickCopy(text)` on a text label. Read `style.clickEvent` to inspect the stored action without activating it.
 
 ## Example

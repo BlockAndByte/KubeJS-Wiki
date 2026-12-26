@@ -16,6 +16,16 @@ Save this in `kubejs/server_scripts/modifyjs_run-a-final-action-after-a-task.js`
 
 ## Syntax
 
+`TryCatchPipe.pipeWithVoidAndFinally(task, onError, onFinish)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `task` | `() => { … }` | Handles the task callback. |
+| `onError` | `error => { … }` | Handles the on error callback. |
+| `onFinish` | `() => { … }` | Handles the on finish callback. |
+
+`task.run()`
+
 `pipeWithVoid(task, onError)` creates a task. `pipeWithVoidAndFinally(task, onError, onFinish)` adds a final action. Call `run()` to execute it.
 
 ## Example

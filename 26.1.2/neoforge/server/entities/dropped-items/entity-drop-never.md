@@ -17,6 +17,10 @@ related:
 
 ## Syntax
 
+`drop.setInfinitePickUpDelay()`
+
+`drop.hasPickUpDelay()`
+
 `drop.setInfinitePickUpDelay()` sets the delay on the item entity. `hasPickUpDelay()` checks whether a delay is active.
 
 ## Example

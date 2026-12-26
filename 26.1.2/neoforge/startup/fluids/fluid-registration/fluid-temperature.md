@@ -25,6 +25,19 @@ related:
 | `registry` | `'fluid'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
 
+`event.create(id).type(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:fluid_temperature'` | Registry name for the new entry. |
+| `callback` | `type => { … }` | Configures the properties of the fluid type. |
+
+`type.temperature(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `330` | Temperature assigned to the entry. |
+
 `type.temperature(330)` Register kubejs:fluid_temperature with the settings below.
 
 ## Example

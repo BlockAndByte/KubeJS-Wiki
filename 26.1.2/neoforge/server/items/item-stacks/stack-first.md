@@ -8,15 +8,24 @@ examples:
   - core.server.stack-first.example
 section: Server scripts
 related:
-  - core.server.stack-item-json
-  - core.server.stack-item-reader
   - core.server.stack-identity
-  - core.server.round-trip-stack-codec
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`Ingredient.first(ingredient)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `ingredient` | `sticks` | Ingredient to match. |
+
+`Ingredient.tagKeyOf(ingredient)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `ingredient` | `Ingredient.of('#minecraft:planks')` | Ingredient to match. |
 
 `Ingredient.first(ingredient)` returns the first matching stack. `Ingredient.tagKeyOf(ingredient)` reads the key from a tag ingredient.
 

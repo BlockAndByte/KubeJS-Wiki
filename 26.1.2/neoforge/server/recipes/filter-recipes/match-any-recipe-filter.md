@@ -18,9 +18,13 @@ Use `or` with a list of alternative filters.
 
 ## Syntax
 
-`or` accepts an array of alternative filters. A recipe needs to satisfy only one.
-
 `event.countRecipes(filter)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `filter` | `{ or: [{ id: 'minecraft:glass' }, { id: 'minecraft:stone' }] }` | Limits which entries the call affects. |
+
+`or` accepts an array of alternative filters. A recipe needs to satisfy only one.
 
 `filter` — Selects the recipes this call applies to.
 

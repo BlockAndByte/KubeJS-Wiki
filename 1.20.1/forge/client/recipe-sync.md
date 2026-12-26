@@ -18,9 +18,17 @@ This script inspects existing recipes. It assumes the server still has the vanil
 
 `ClientEvents.tick(callback)`
 
-Runs on each client tick.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ClientEvents.tick` fires. |
 
-`Client.level.recipeManager.byKey(Utils.id('minecraft:' + name))`
+`Utils.id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:' + name` | Sets the identifier. |
+
+Runs on each client tick.
 
 ## Example
 

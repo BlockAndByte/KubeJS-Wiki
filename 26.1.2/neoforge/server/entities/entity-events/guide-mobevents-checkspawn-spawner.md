@@ -20,16 +20,16 @@ Save this script before starting the world. Check the server log when a chicken 
 
 ## Syntax
 
-Check `event.spawner` first. In this command spawn the wrapper existed, so the other two examples could check its block and entity separately.
-
 `EntityEvents.checkSpawn(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:chicken'` | Limits the callback to this target. |
+| `target` | `'minecraft:chicken'` | Entity type that the listener accepts. |
 | `callback` | `event => { … }` | Runs when `EntityEvents.checkSpawn` fires. |
 
 `event.spawner.block()`
+
+Check `event.spawner` first. In this command spawn the wrapper existed, so the other two examples could check its block and entity separately.
 
 ## Example
 

@@ -22,10 +22,14 @@ After joining, send `Client.player.sendData('spawner')` once from a client tick 
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:pig'` | Limits the callback to this target. |
+| `target` | `'minecraft:pig'` | Entity type that the listener accepts. |
 | `callback` | `event => { … }` | Runs when `EntityEvents.checkSpawn` fires. |
 
-`s.runCommandSilent('time set day')`
+`s.runCommandSilent(command)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `command` | `'time set day'` | Command to run. |
 
 ## Example
 

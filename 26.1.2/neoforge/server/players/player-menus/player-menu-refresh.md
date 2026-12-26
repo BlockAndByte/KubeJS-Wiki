@@ -10,7 +10,6 @@ section: Server scripts
 related:
   - core.server.player-menu
   - core.server.player-menu-click-position
-  - core.server.player-menu-size
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
@@ -19,14 +18,22 @@ Run this example on its own. Right-click lime concrete with your main hand, left
 
 ## Syntax
 
-`player.openChestGUI(title, rows, callback)` can reuse the open menu when its title and row count stay the same.
+`player.openChestGUI(title, rows, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `title` | `Text.of(title)` | Title displayed to the player. |
+| `rows` | `1` | Number of slot rows in the inventory. |
+| `callback` | `menu => { … }` | Configures the slots in the chest menu. |
 
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:lime_concrete'` | Limits the callback to this target. |
+| `target` | `'minecraft:lime_concrete'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`player.openChestGUI(title, rows, callback)` can reuse the open menu when its title and row count stay the same.
 
 The example reads `event.hand` from the callback parameter.
 

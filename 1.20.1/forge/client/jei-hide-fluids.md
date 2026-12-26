@@ -14,6 +14,12 @@ Save this in `kubejs/client_scripts/jei-hide-fluids.js`. Restart Minecraft.
 
 ## Syntax
 
+`event.hide(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:water'` | Identifies the entry. |
+
 `event.hide(id)` hides an entry in JEI’s list. The event determines whether the ID identifies an item or a fluid.
 
 ## Example

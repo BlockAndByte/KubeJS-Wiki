@@ -18,13 +18,21 @@ related:
 
 ## Syntax
 
-`event.recipeStream(filter).count()` consumes the stream and returns the number of matches.
+`event.recipeStream(filter).count()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `filter` | `{ id: 'minecraft:glass' }` | Limits which entries the call affects. |
 
 `ServerEvents.recipes(callback)`
 
-Runs while recipes are being built.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.recipes` fires. |
 
-`event.recipeStream({ id: 'minecraft:glass' })`
+`event.recipeStream(filter).count()` consumes the stream and returns the number of matches.
+
+Runs while recipes are being built.
 
 ## Example
 

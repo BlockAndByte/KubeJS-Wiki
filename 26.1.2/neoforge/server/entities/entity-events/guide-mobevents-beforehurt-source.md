@@ -24,7 +24,7 @@ Save this script before starting the world. Watch the server log when a pig take
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:pig'` | Limits the callback to this target. |
+| `target` | `'minecraft:pig'` | Entity type that the listener accepts. |
 | `callback` | `event => { … }` | Runs when `EntityEvents.beforeHurt` fires. |
 
 `event.source.getType()`

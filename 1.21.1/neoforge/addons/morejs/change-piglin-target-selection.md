@@ -16,6 +16,8 @@ Save this in `kubejs/server_scripts/morejs_change-piglin-target-selection.js`. R
 
 ## Syntax
 
+`event.ignoreHoldingCheck()`
+
 `event.behavior` sets the target decision. `ignoreHoldingCheck()` skips the holding check. The example stores the first event under `policy`.
 
 ## Example

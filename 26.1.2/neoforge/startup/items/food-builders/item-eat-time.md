@@ -18,6 +18,21 @@ related:
 
 ## Syntax
 
+`event.create(id).food(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:item_eat_time'` | Registry name for the new entry. |
+| `callback` | `food => { … }` | Configures what happens when the item is eaten. |
+
+`food.nutrition(nutrition).saturation(saturation).eatSeconds(seconds)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `nutrition` | `3` | Hunger points restored by the food. |
+| `saturation` | `0.5` | Saturation supplied by the food. |
+| `seconds` | `2.5` | Length of time in seconds. |
+
 Use `.food(callback)` on the item builder. `.eatSeconds(seconds)` sets the time to finish eating.
 
 ## Example

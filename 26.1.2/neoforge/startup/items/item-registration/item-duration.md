@@ -16,6 +16,13 @@ related:
 
 ## Syntax
 
+`event.create(id).useDuration(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:item_duration'` | Registry name for the new entry. |
+| `callback` | `(stack, user) => { … }` | Returns how long the item can be used. |
+
 `.useDuration(callback)` passes the stack and user. Return the duration in ticks.
 
 ## Example

@@ -14,7 +14,9 @@ Load this server script before opening the test world.
 
 ## Syntax
 
-`node.rawCopy()` gives a separate component that can be extended without appending to the original.
+`node.rawCopy()`
+
+Gives a separate component that can be extended without appending to the original.
 
 ## Example
 

@@ -18,7 +18,9 @@ related:
 
 ## Syntax
 
-Read `side.name()` on the Overworld to identify the side running the callback.
+`side.name()`
+
+Identifies which side runs the callback in the Overworld.
 
 ## Example
 

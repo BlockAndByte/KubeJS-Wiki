@@ -18,11 +18,11 @@ related:
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).requiresTool()`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.requiresTool()`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_tool'` | Registry name for the new entry. |
 
 ## Example
 

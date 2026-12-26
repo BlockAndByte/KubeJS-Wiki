@@ -14,6 +14,10 @@ Use one registration per block ID. Other examples reuse the same ID with differe
 
 ## Syntax
 
+`info.enableSync()`
+
+`be.sync()`
+
 `info.enableSync()` enables synchronization. Call `be.sync()` after writing the signal on the server.
 
 ## Example

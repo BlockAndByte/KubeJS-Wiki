@@ -14,7 +14,13 @@ Save this in `kubejs/server_scripts/vector.js`. Start the server.
 
 ## Syntax
 
-`KMath.v3(x, y, z)`
+`k.v3(x, y, z)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `x` | `1` | Component of the vector along this axis. |
+| `y` | `2` | Component of the vector along this axis. |
+| `z` | `3` | Component of the vector along this axis. |
 
 Create a Minecraft vector from three coordinates. The example compares the component accessors of several vector types.
 

@@ -16,6 +16,11 @@ Save the following script before starting Minecraft. Restart after changing star
 
 `c.checkEmpty(key, value)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `c.key('materials')` | Key to look up or store. |
+| `value` | `c.read(null, x)` | Value to check with `checkEmpty`. |
+
 Pass the component key and the value read from the input. An empty error string means validation succeeded.
 
 ## Example

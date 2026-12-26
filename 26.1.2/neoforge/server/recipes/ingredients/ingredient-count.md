@@ -17,6 +17,16 @@ related:
 
 ## Syntax
 
+`stick.withCount(count)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `count` | `3` | Number of items in the resulting stack. |
+
+`stick.asStack().count()`
+
+`three.count()`
+
 `ingredient.withCount(count)` creates a sized requirement. Read `count()` on that result for the quantity.
 
 ## Example

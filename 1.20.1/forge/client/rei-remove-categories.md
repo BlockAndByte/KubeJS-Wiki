@@ -14,6 +14,12 @@ Save this in `kubejs/client_scripts/rei-remove-categories.js`. Restart Minecraft
 
 ## Syntax
 
+`event.remove(category)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `category` | `'minecraft:plugins/smelting'` | Category from which to remove the entries. |
+
 `event.remove(category)` hides a display category. Use REI’s `minecraft:plugins/smelting` ID for smelting.
 
 ## Example

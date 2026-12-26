@@ -20,15 +20,16 @@ Use `.noMirror()` or `.kjsMirror(false)` on an asymmetric shaped recipe. A diamo
 
 ## Syntax
 
-`.noMirror()` requires the given orientation. The pattern can still move within the grid.
-
-`event.shaped(output, pattern, key)`
+`event.shaped(output, pattern, key).noMirror().equipmentCategory().id(id)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `output` | `'minecraft:diamond_hoe'` | The item or stack produced by the recipe. |
-| `pattern` | `[ 'DD', ' S', ' S' ]` | Rows from top to bottom. Each space leaves a slot empty. |
+| `pattern` | Array shown in the example | Rows from top to bottom. Each space leaves a slot empty. |
 | `key` | `{ D: '#minecraft:diamond_tool_materials', S: 'minecraft:stick' }` | Maps each letter in the pattern to an ingredient. |
+| `id` | `id` | Sets the recipe identifier. |
+
+`.noMirror()` requires the given orientation. The pattern can still move within the grid.
 
 ## Example
 

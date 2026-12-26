@@ -16,6 +16,12 @@ Save this in `kubejs/server_scripts/morejs_remove-one-farmer-trade-by-output.js`
 
 ## Syntax
 
+`event.removeTrades(filter)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `filter` | `{ professions: ['minecraft:farmer'], level: 1, output: 'minecraft:bread' }` | Limits which entries the call affects. |
+
 `removeTrades(filter)` accepts profession IDs, a trade level and an output ingredient. All supplied conditions must match.
 
 ## Example

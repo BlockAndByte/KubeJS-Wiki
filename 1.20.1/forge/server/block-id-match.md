@@ -16,6 +16,13 @@ Load this server script before opening the test world.
 
 ## Syntax
 
+`b.specialEquals(value, flag)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `id` | Other value to compare with the current object. |
+| `flag` | `false` | Comparison option supplied to the equality check. See the tested matches below. |
+
 `b.specialEquals(value, flag)` compares the block with another value. The example also tries direct equality with an ID string.
 
 ## Example

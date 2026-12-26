@@ -23,8 +23,10 @@ Read the server log when the Overworld loads. A world can load more than once.
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:overworld'` | Limits the callback to this target. |
+| `target` | `'minecraft:overworld'` | Dimension whose events should reach this listener. |
 | `callback` | `event => { … }` | Runs when `LevelEvents.loaded` fires. |
+
+`event.server.overworld()`
 
 `event.server.overworld()` Returns the server’s Overworld.
 

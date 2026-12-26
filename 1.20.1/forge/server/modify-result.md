@@ -12,17 +12,17 @@ Save this in `kubejs/server_scripts/modify-result.js`. Start the server.
 
 ## Syntax
 
-`recipe.modifyResult((grid, result) => { … })`
-
-The first argument to the callback is the crafting grid. Change the output stack in `result` and return it.
-
-`event.shaped(output, pattern, key)`
+`event.shaped(output, pattern, key).modifyResult(callback).id(id)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `output` | `'minecraft:diamond_hoe'` | The item or stack produced by the recipe. |
 | `pattern` | `[ 'DD', ' S', ' S' ]` | Rows from top to bottom. Each space leaves a slot empty. |
 | `key` | `{D:'minecraft:diamond', S:'minecraft:stick'}` | Maps each letter in the pattern to an ingredient. |
+| `callback` | `(grid, result) => { … }` | Calculates the final stack when the recipe is crafted. |
+| `id` | `'kubejs:dynamic_hoe'` | Sets the recipe identifier. |
+
+The first argument to the callback is the crafting grid. Change the output stack in `result` and return it.
 
 ## Example
 

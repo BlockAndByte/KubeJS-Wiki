@@ -20,14 +20,26 @@ Right-click an oak log with your main hand. The example uses an unspawned entity
 
 ## Syntax
 
-Save `mob.nbt` before calling `mob.mergeNbt(changes)`. Assign the saved data back to restore the previous state.
+`mob.mergeNbt(changes)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `changes` | `{ Silent: true }` | Fields to merge into the existing NBT. |
 
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:oak_log'` | Limits the callback to this target. |
+| `target` | `'minecraft:oak_log'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`block.createEntity(entityType)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `entityType` | `'minecraft:chicken'` | Entity type to create. |
+
+Save `mob.nbt` before calling `mob.mergeNbt(changes)`. Assign the saved data back to restore the previous state.
 
 `block.createEntity('minecraft:chicken')` Create the entity used by this example.
 

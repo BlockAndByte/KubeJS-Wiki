@@ -16,6 +16,19 @@ Save this in `kubejs/server_scripts/applied-kubejs_validate-a-charger-recipe.js`
 
 ## Syntax
 
+`AE2Recipes.charger(input, result)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `input` | `'ae2:certus_quartz_crystal'` | Ingredient to process. |
+| `result` | `'ae2:charged_certus_quartz_crystal'` | Item or stack produced by the recipe. |
+
+`AE2Recipes.isValid(recipe)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `recipe` | `recipe` | Recipe to check for validity. |
+
 `charger(input, result)` builds a recipe object. `isValid(recipe)` asks the addon to check its structure.
 
 ## Example

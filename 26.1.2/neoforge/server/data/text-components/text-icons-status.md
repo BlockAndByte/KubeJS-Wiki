@@ -18,6 +18,16 @@ related:
 
 ## Syntax
 
+`TextIcons.yes()`
+
+`TextIcons.no()`
+
+`TextIcons.warn()`
+
+`TextIcons.error()`
+
+`TextIcons.info()`
+
 Read `.string` on the components returned by `TextIcons.yes()`, `TextIcons.no()`, `TextIcons.warn()`, `TextIcons.error()`, `TextIcons.info()`. The log shows the underlying characters.
 
 ## Example

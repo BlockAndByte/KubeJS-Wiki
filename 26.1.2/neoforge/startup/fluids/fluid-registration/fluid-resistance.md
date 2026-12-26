@@ -18,11 +18,12 @@ related:
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).explosionResistance(explosionResistance)`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.explosionResistance(8)`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:fluid_resistance'` | Registry name for the new entry. |
+| `explosionResistance` | `8` | Resistance to explosions. |
 
 ## Example
 

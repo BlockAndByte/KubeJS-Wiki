@@ -16,6 +16,15 @@ Save this in `kubejs/client_scripts/ponder-kjs_hoe-scene.js`. Restart Minecraft.
 
 ## Syntax
 
+`event.create(ingredient).scene(id, title, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `ingredient` | `'minecraft:diamond_hoe'` | Ingredient to match. |
+| `id` | `'tilling'` | Identifier used to refer to the scene. |
+| `title` | `'Tilling soil'` | Title displayed to the player. |
+| `callback` | `(scene, util) => { … }` | Defines the steps shown in the scene. |
+
 `create(ingredient)` selects the item. `scene(id, title, callback)` supplies the storyboard. The callback shows the base plate and waits 20 ticks.
 
 ## Example

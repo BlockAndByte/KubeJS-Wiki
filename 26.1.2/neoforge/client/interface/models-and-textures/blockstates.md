@@ -18,7 +18,19 @@ related:
 
 ## Syntax
 
-`state.simpleVariant(key, model)` uses an empty key for the default variant. `state.part(condition, model)` uses an empty condition for the unconditional part.
+`state.simpleVariant(key, model)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `''` | Key to look up or store. |
+| `model` | `'minecraft:block/stone'` | Model resource to use. |
+
+`state.part(condition, model)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `condition` | `''` | Condition required for the action. |
+| `model` | `'minecraft:block/stone'` | Model resource to use. |
 
 `ClientEvents.generateAssets(stage, callback)`
 
@@ -26,6 +38,8 @@ related:
 | --- | --- | --- |
 | `stage` | `'after_mods'` | Selects the generation stage. |
 | `callback` | `event => { … }` | Runs when `ClientEvents.generateAssets` fires. |
+
+`state.simpleVariant(key, model)` uses an empty key for the default variant. `state.part(condition, model)` uses an empty condition for the unconditional part.
 
 ## Example
 

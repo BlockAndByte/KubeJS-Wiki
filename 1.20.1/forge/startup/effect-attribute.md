@@ -12,11 +12,16 @@ Save this in `kubejs/startup_scripts/effect-attribute.js`. Restart the server.
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).category(category).modifyAttribute(attribute, id, amount, operation)`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.category('beneficial')`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `create.id` | `'heart'` | Registry name for the new entry. |
+| `category` | `'beneficial'` | Category assigned to the entry. |
+| `attribute` | `'minecraft:generic.max_health'` | Attribute to modify. |
+| `modifyAttribute.id` | `'kubejs:heart_health'` | Identifier that distinguishes this modifier from others on the same attribute. |
+| `amount` | `2` | Modifier magnitude interpreted according to the operation. |
+| `operation` | `'addition'` | How the modifier changes the attribute. |
 
 ## Example
 

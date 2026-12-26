@@ -16,6 +16,15 @@ Read the count range and chance for a fire crafting result.
 
 ## Syntax
 
+`FireCraftingResult.of(stack, min, max, chance)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `Item.of('minecraft:bone_meal')` | Item stack to use. |
+| `min` | `2` | Lower bound of the range. |
+| `max` | `6` | Upper bound of the range. |
+| `chance` | `0.5` | Chance of producing this result, expressed as a fraction. |
+
 `FireCraftingResult.of(stack, min, max, chance)` Supply the result stack, lower and upper counts and chance as a fraction.
 
 ## Example

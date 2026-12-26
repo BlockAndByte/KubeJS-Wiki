@@ -16,6 +16,21 @@ Save this in `kubejs/server_scripts/entityjs_change-a-synced-value-on-an-entity.
 
 ## Syntax
 
+`pig.addSyncedData(type, key, initialValue)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `type` | `'string'` | Data type stored under the new key. |
+| `key` | `'stage'` | Name used to read or update the synchronized value. |
+| `initialValue` | `'ready'` | Starting value of the synchronized field. |
+
+`pig.setSyncedData(key, value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `'stage'` | Name of the synchronized field to change. |
+| `value` | `'finished'` | New contents of the synchronized field. |
+
 `addSyncedData(type, key, initialValue)` defines the value. `setSyncedData(key, value)` updates it on the same entity.
 
 ## Example

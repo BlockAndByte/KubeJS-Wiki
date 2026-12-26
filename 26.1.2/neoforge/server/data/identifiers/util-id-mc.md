@@ -20,9 +20,17 @@ related:
 
 `ServerEvents.loaded(callback)`
 
-Runs when the server finishes loading.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
 
-`ID.mc('diamond_hoe')`
+`ID.mc(mc)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `mc` | `'diamond_hoe'` | Path used to build a Minecraft identifier. |
+
+Runs when the server finishes loading.
 
 ## Example
 

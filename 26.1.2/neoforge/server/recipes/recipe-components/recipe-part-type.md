@@ -17,6 +17,8 @@ related:
 
 ## Syntax
 
+`ingredient.typeInfo().toString()`
+
 `ingredient.typeInfo()` describes the type expected by the field.
 
 This handler takes the first match for `minecraft:glass` during `ServerEvents.recipes`. Keep that recipe loaded.

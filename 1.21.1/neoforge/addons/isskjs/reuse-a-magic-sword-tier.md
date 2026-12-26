@@ -16,6 +16,13 @@ Save this in `kubejs/startup_scripts/isskjs_reuse-a-magic-sword-tier.js`. Restar
 
 ## Syntax
 
+`tier.useBaseTier(name, mergeAttributes)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `name` | `'claymore'` | Tier whose properties form the starting point. |
+| `mergeAttributes` | `true` | Controls whether the base tier’s attributes are merged. |
+
 `useBaseTier(name, mergeAttributes)` selects a base weapon tier and whether to merge attributes.
 
 ## Example

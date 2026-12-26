@@ -1,5 +1,5 @@
 ---
-title: "Select an inscriber overload"
+title: "Create an inscriber recipe without a bottom ingredient"
 topic_id: addon.applied-kubejs.inscriber-arguments
 kind: reference
 addon_id: applied-kubejs
@@ -14,4 +14,4 @@ With no bottom ingredient, use `inscriberNoBottom` with the recipe event, mode, 
 
 ## Issues
 
-> The five-argument `inscriber` call with the event and four strings was ambiguous in Rhino. Selecting `inscriber(dev.latvian.mods.kubejs.recipe.RecipesEventJS,java.lang.String,java.lang.Object,java.lang.Object,java.lang.Object)` explicitly also worked.
+> Passing the event and four strings to `inscriber` was ambiguous. Use `inscriberNoBottom` for recipes without a bottom ingredient.

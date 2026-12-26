@@ -14,6 +14,13 @@ Load this server script before opening the test world.
 
 ## Syntax
 
+`Text.of(value).clickSuggestCommand(command)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'b'` | Content of the new text component. |
+| `command` | `'/list'` | Command placed in chat for the player to edit or submit. |
+
 `component.clickSuggestCommand(command)` stores a suggestion. This example inspects actions without clicking them.
 
 ## Example

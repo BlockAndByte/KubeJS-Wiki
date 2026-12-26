@@ -16,7 +16,9 @@ Load this server script before opening the test world.
 
 `PlayerEvents.inventoryChanged(callback)`
 
-Runs when `PlayerEvents.inventoryChanged` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `PlayerEvents.inventoryChanged` fires. |
 
 The example reads `event.slot` from the callback parameter.
 

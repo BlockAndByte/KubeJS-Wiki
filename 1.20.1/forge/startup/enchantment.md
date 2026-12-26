@@ -12,11 +12,13 @@ Save this in `kubejs/startup_scripts/enchantment.js`. Restart the server.
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).weapon().minLevel(minLevel).maxLevel(maxLevel).rare().treasureOnly().untradeable().undiscoverable()`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.weapon()`, `.minLevel(1)`, `.maxLevel(4)`, `.rare()`, `.treasureOnly()`, `.untradeable()`, `.undiscoverable()`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'sunlight'` | Registry name for the new entry. |
+| `minLevel` | `1` | Lowest permitted level. |
+| `maxLevel` | `4` | Highest permitted level. |
 
 ## Example
 

@@ -18,14 +18,14 @@ related:
 
 ## Syntax
 
-Filter on the resulting `minecraft:dirt` block. The event exposes the falling entity and fall distance.
-
 `BlockEvents.farmlandTrampled(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `target` | `'minecraft:dirt'` | Limits the callback to this target. |
 | `callback` | `event => { … }` | Runs when `BlockEvents.farmlandTrampled` fires. |
+
+Filter on the resulting `minecraft:dirt` block. The event exposes the falling entity and fall distance.
 
 The example reads `event.entity` from the callback parameter.
 

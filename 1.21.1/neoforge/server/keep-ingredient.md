@@ -12,7 +12,15 @@ Save this in `kubejs/server_scripts/keep-ingredient.js`. Restart Minecraft and o
 
 ## Syntax
 
-`recipe.keepIngredient(filter)`
+`event.shaped(output, pattern, key).keepIngredient(filter).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `output` | `'minecraft:diamond_pickaxe'` | Item or stack produced by the recipe. |
+| `pattern` | `[ 'DDD', ' S ', ' S ' ]` | Rows of the crafting grid, starting at the top. |
+| `key` | `{ D: 'minecraft:diamond', S: 'minecraft:stick' }` | Maps each pattern letter to an ingredient. |
+| `filter` | `'minecraft:diamond'` | Limits which entries the call affects. |
+| `id` | `'kubejs:diamond_pickaxe'` | Sets the recipe identifier. |
 
 `filter` selects which ingredient to return. Here `'minecraft:diamond'` matches all three diamonds.
 

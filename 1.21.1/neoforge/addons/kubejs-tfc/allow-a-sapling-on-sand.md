@@ -16,6 +16,14 @@ Save this in `kubejs/startup_scripts/kubejs-tfc_allow-a-sapling-on-sand.js`. Res
 
 ## Syntax
 
+`sapling.placeableOnSand()`
+
+`sapling.tree(feature)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `feature` | `'minecraft:oak'` | Configured feature used to generate the tree. |
+
 `placeableOnSand()` changes the ground check. `tree(feature)` selects a configured tree feature.
 
 ## Example

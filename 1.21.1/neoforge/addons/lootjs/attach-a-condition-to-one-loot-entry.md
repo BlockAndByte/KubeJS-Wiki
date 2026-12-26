@@ -16,6 +16,12 @@ Save this in `kubejs/server_scripts/lootjs_attach-a-condition-to-one-loot-entry.
 
 ## Syntax
 
+`hoe.addCondition(condition)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `condition` | `LootCondition.killedByPlayer()` | Condition required for the action. |
+
 `entry.addCondition(condition)` applies the check to that entry.
 
 ## Example

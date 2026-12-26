@@ -16,6 +16,19 @@ Save this in `kubejs/server_scripts/lootjs_replace-an-item-in-a-loot-group.js`. 
 
 ## Syntax
 
+`group.replaceItem(filter, item)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `filter` | `filter` | Limits which entries the call affects. |
+| `item` | `Item.of('minecraft:stick').item` | Item or stack to use. |
+
+`group.hasItem(filter)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `filter` | `filter` | Limits which entries the call affects. |
+
 `replaceItem(filter, item)` changes matching entries. `hasItem(filter)` checks the group afterward.
 
 ## Example

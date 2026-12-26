@@ -16,6 +16,18 @@ Save this in `kubejs/startup_scripts/entityjs_register-a-triggerable-animation.j
 
 ## Syntax
 
+`event.create(id, type).addTriggerableAnimationController(controller, ticks, animation, trigger, mode)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:signal_cow'` | Registry name for the new entry. |
+| `type` | `'minecraft:cow'` | Uses the cow as the base entity type. |
+| `controller` | `'action'` | Identifies the controller that handles this trigger. |
+| `ticks` | `0` | Duration of the transition between animations in ticks. |
+| `animation` | `'animation.wave'` | Animation to play when triggered. |
+| `trigger` | `'wave'` | Trigger name used to start this animation. |
+| `mode` | `'play_once'` | Playback behavior of the animation. |
+
 `addTriggerableAnimationController(controller, ticks, animation, trigger, mode)` maps a trigger ID to an animation. Use `triggerAnim(controller, trigger)` and `stopTriggeredAnim(controller, trigger)` on the entity.
 
 ## Example

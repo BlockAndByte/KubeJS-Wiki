@@ -18,6 +18,8 @@ related:
 
 ## Syntax
 
+`mob.extinguish()`
+
 Set `remainingFireTicks` to start a timer, then call `extinguish()` to clear it.
 
 ## Example

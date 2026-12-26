@@ -12,12 +12,13 @@ Save this in `kubejs/startup_scripts/fluid-textures.js`. Restart Minecraft and o
 
 ## Syntax
 
-`stream.stillTexture(still).flowingTexture(flowing)`
+`stream.stillTexture(still).flowingTexture(flowing).tint(rgb).translucent()`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `still` | `'minecraft:block/water_still'` | Source sprite for still fluid. |
-| `flowing` | `'minecraft:block/water_flow'` | Source sprite for flowing fluid. |
+| `flowing` | `'minecraft:block/water_flow'` | Texture resource used while the fluid flows. |
+| `rgb` | `0x0000FF` | Combined red, green and blue tint. |
 
 ## Example
 

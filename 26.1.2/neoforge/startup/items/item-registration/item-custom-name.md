@@ -18,11 +18,14 @@ related:
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).name(callback)`
 
-`id` — The registry name for the new entry.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:item_custom_name'` | Registry name for the new entry. |
+| `callback` | `stack => { … }` | Calculates the name shown for the current stack. |
 
-Builder calls in order — `.name(stack => Text.of('Harvest ' + stack.getCount()))`.
+`stack.getCount()`
 
 ## Example
 

@@ -24,6 +24,13 @@ related:
 | `stage` | `'after_mods'` | Selects the generation stage. |
 | `callback` | `event => { … }` | Runs when `ServerEvents.generateData` fires. |
 
+`event.json(id, data)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:advancement/audit_torch'` | Resource identifier that determines where the JSON is written. |
+| `data` | `{ criteria: { script: { trigger: 'minecraft:impossible' } } }` | JSON contents of the resource. |
+
 `event.json('kubejs:advancement/audit_torch', { criteria: { script: { trigger: 'minecraft:impossible' } } })` ID, data.
 
 ## Example

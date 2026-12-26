@@ -14,6 +14,14 @@ Run one example per registry ID. Other articles reuse this ID with different cal
 
 ## Syntax
 
+`event.create(id).armor().uncommon().curse().minCost(callback).maxCost(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'type0'` | Registry name for the new entry. |
+| `minCost.callback` | `level => { … }` | Calculates the minimum enchanting cost for a level. |
+| `maxCost.callback` | `level => { … }` | Calculates the maximum enchanting cost for a level. |
+
 `.minCost(callback)` and `.maxCost(callback)` each receive the enchantment level.
 
 ## Example

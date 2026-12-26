@@ -9,7 +9,6 @@ examples:
 section: Startup scripts
 related:
   - core.startup.block-hook-random
-  - core.startup.block-hook-placement
   - core.startup.block-hook-velocity
 ---
 
@@ -17,11 +16,12 @@ related:
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).bounciness(factor)`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.bounciness(0.6)`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_hook_bouncy'` | Registry name for the new entry. |
+| `factor` | `0.6` | Multiplier applied to the original value. |
 
 ## Example
 

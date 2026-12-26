@@ -16,6 +16,15 @@ Requires [CustomMeteorJS 0.0.3](https://modrinth.com/mod/custommeteorjs/version/
 
 ## Syntax
 
+`event.clearShell()`
+
+`event.shell(blockId, weight)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `blockId` | `'minecraft:stone'` | Block used to form the shell. |
+| `weight` | `5` | Relative weight when choosing among entries. |
+
 Call `event.clearShell()` before `event.shell(blockId, weight)` to replace the existing palette with weighted stone.
 
 ## Example

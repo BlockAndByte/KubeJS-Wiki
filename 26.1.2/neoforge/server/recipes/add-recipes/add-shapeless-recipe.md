@@ -20,12 +20,22 @@ Use `event.shapeless` to recreate two vanilla recipes. Birch planks use one ingr
 
 ## Syntax
 
-`event.shapeless(output, ingredients)`
+`event.shapeless(output, ingredients).group(group).id(id)`
 
-| Argument | Birch planks | Mushroom stew |
+| Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `output` | Four birch planks | One bowl of mushroom stew |
-| `ingredients` | One item in `#minecraft:birch_logs` | A brown mushroom, a red mushroom and a bowl in separate slots |
+| `output` | `'4x minecraft:birch_planks'` | Item or stack produced by the recipe. |
+| `ingredients` | `['#minecraft:birch_logs']` | Ingredients consumed by the recipe. |
+| `group` | `'planks'` | Recipe book group for related recipes. |
+| `id` | `id` | Sets the recipe identifier. |
+
+`event.shapeless(output, ingredients).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `output` | `'minecraft:mushroom_stew'` | Item or stack produced by the recipe. |
+| `ingredients` | `[ 'minecraft:brown_mushroom', 'minecraft:red_mushroom', 'minecraft:bowl' ]` | Ingredients consumed by the recipe. |
+| `id` | `id` | Sets the recipe identifier. |
 
 Use `.group('planks')` to group the planks in the recipe book. Both examples use `.id(id)` to restore the original recipe ID.
 

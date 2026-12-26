@@ -16,6 +16,12 @@ Create Aer crystals and identify their aspect.
 
 ## Syntax
 
+`Essentia.crystalAspect(stack)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `airCrystals` | Item stack to use. |
+
 `Essentia.crystalAspect(stack)` returns the aspect ID stored on the crystal stack.
 
 ## Example

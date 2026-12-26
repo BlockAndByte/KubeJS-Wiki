@@ -18,6 +18,14 @@ related:
 
 ## Syntax
 
+`event.create(id).maxDamage(durability).barWidth(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:item_width'` | Registry name for the new entry. |
+| `durability` | `60` | Maximum damage the item can take before it breaks. |
+| `callback` | `stack => { … }` | Returns the displayed width of the durability bar. |
+
 `.maxDamage(60)` gives the item durability. `.barWidth(callback)` receives the stack and returns the bar width.
 
 ## Example

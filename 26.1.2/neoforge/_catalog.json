@@ -67,10 +67,8 @@
     ],
     "Work with entities and worlds": [
       "Dropped items",
-      "Entity effects",
       "Entity events",
       "Entity helpers",
-      "Entity lists",
       "Entity spawning",
       "Level and server events",
       "Level helpers",
@@ -97,7 +95,6 @@
     ],
     "Run commands and automate tasks": [
       "Commands",
-      "NeoForge events",
       "Network messages",
       "Platform",
       "Scheduling",

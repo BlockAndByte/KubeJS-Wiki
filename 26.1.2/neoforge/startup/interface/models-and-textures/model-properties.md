@@ -10,13 +10,32 @@ section: Startup scripts
 related:
   - core.client.blockstates
   - core.client.item-textures
-  - core.client.model-tints
   - core.startup.tint-an-item-texture
 ---
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
 ## Syntax
+
+`ItemEvents.modelProperties(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ItemEvents.modelProperties` fires. |
+
+`event.register(id, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'example:first'` | Identifier to register. |
+| `callback` | `() => { … }` | Handles the selected entry when the registered hook runs. |
+
+`event.registerAll(id, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'example:second'` | Identifier shared by the registered entries. |
+| `callback` | `() => { … }` | Computes the model property for any item stack. |
 
 Inside `ItemEvents.modelProperties`, pass the property ID and a function returning a boolean to `register` or `registerAll`.
 

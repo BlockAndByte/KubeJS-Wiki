@@ -20,9 +20,13 @@ related:
 
 `ServerEvents.loaded(callback)`
 
-Runs when the server finishes loading.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
 
 `hoe.typeData.size()`
+
+Runs when the server finishes loading.
 
 ## Example
 

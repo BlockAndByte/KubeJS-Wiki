@@ -18,7 +18,9 @@ Requires [TConstructJS 1.0.6](https://www.curseforge.com/minecraft/mc-mods/tcons
 
 `TConJSEvents.materialDefinition(callback)`
 
-Runs when `TConJSEvents.materialDefinition` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `TConJSEvents.materialDefinition` fires. |
 
 ## Example
 

@@ -16,8 +16,8 @@ Save this in `kubejs/server_scripts/villager-style.js`. Restart Minecraft and op
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `id` | `neoforge:data_maps/worldgen/biome/villager_types` | The NeoForge map that assigns villager types to biomes. |
-| `data` | `{ values: { … } }` | Each biome ID maps to a record containing its villager type. |
+| `id` | `'neoforge:data_maps/worldgen/biome/villager_types'` | The NeoForge map that assigns villager types to biomes. |
+| `data` | `{ values: { 'minecraft:plains': { villager_type: 'minecraft:desert' } } }` | Each biome ID maps to a record containing its villager type. |
 
 ## Example
 

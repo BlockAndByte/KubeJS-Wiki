@@ -17,6 +17,19 @@ related:
 
 ## Syntax
 
+`ClientEvents.atlasSpriteRegistry(atlasId, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `atlasId` | `'minecraft:blocks'` | Atlas into which the new sprite is registered. |
+| `callback` | `event => { … }` | Runs when `ClientEvents.atlasSpriteRegistry` fires. |
+
+`event.register(spriteId)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `spriteId` | `'minecraft:item/diamond_hoe'` | Resource identifier for the sprite. |
+
 `ClientEvents.atlasSpriteRegistry(atlasId, callback)` targets the blocks atlas. Inside a directly dispatched callback, `event.register(spriteId)` passes an ID to the consumer. See [Issues](#issues) for the startup limitation.
 
 ## Example

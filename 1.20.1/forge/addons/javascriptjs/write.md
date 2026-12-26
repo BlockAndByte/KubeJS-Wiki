@@ -16,6 +16,20 @@ Requires [JavaScriptJS 1.0.1](https://modrinth.com/mod/javascriptjs/version/fK7Q
 
 ## Syntax
 
+`JSIO.write(file, lines)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `file` | `file` | File to write to. |
+| `lines` | `['// Fruit', 'console.info("apple")']` | Text lines to display. |
+
+`JSIO.read(file).get(key)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `file` | `file` | File to read from. |
+| `key` | `1` | Selects the entry to read. |
+
 `JSIO.write(file, lines)` writes the supplied lines. Reserve `kubejs/export/orchard/example.js` for this example. `JSIO.read(file).get(1)` selects the second line.
 
 ## Example

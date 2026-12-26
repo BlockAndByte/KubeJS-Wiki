@@ -18,6 +18,10 @@ Use an isolated client. This timer example also clears every Painter object.
 
 `clearTimeout(cancel)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `cancel` | `cancel` | Timer handle returned when scheduling the timeout. |
+
 Pass the handle returned by `setTimeout`. Read the last field in `final` for the canceled callback count.
 
 ## Example

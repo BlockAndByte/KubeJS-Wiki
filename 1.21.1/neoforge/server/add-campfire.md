@@ -12,7 +12,7 @@ Save this in `kubejs/server_scripts/add-campfire.js`. Restart Minecraft and open
 
 ## Syntax
 
-`event.campfireCooking(output, input, experience, ticks)`
+`event.campfireCooking(output, input, experience, ticks).id(id)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
@@ -20,6 +20,7 @@ Save this in `kubejs/server_scripts/add-campfire.js`. Restart Minecraft and open
 | `input` | `'minecraft:cod'` | The ingredient to process. |
 | `experience` | `0.35` | Experience value stored on the recipe. |
 | `ticks` | `600` | The cooking time in ticks. |
+| `id` | `'kubejs:sample_campfire'` | Sets the recipe identifier. |
 
 ## Example
 

@@ -16,6 +16,19 @@ Pair this server script with [Request an item ID from the server](commonjs-reque
 
 ## Syntax
 
+`fruitChannel.onServer(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `(player, data) => { … }` | Runs on the server side of the channel or script. |
+
+`fruitChannel.sendTo(player, data)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `player` | `player` | Player affected by the operation. |
+| `data` | `{ answer: 'minecraft:apple' }` | Message contents delivered to the receiver. |
+
 `fruitChannel.onServer(callback)` supplies the sender and payload. Use `fruitChannel.sendTo(player, data)` to reply to just that player.
 
 ## Example

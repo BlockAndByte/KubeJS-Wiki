@@ -16,14 +16,15 @@ Requires [KubeJS Alchemistry and ChemLib 1.20.1-1.0-R](https://modrinth.com/mod/
 
 ## Syntax
 
-`event.create(id, type)`
+`event.create(id, type).elementColor(elementColor).abbreviation(abbreviation).atomicNumber(atomicNumber).artificial()`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `id` | `'sample_element'` | The registry name for the new entry. |
 | `type` | `'chemlib:element'` | Selects the builder type. |
-
-Builder calls in order — `.elementColor('33AAFF')`, `.abbreviation('Ex')`, `.atomicNumber(130)`, `.artificial()`.
+| `elementColor` | `'33AAFF'` | Colour used to display the element. |
+| `abbreviation` | `'Ex'` | Short symbol identifying the element. |
+| `atomicNumber` | `130` | Atomic number assigned to the element. |
 
 ## Example
 

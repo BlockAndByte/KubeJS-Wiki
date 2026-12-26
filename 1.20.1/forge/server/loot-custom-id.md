@@ -14,7 +14,15 @@ Save this in `kubejs/server_scripts/loot-custom-id.js`. Start the server.
 
 `ServerEvents.chestLootTables(callback)`
 
-Runs when `ServerEvents.chestLootTables` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.chestLootTables` fires. |
+
+`move(move)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `move` | `'chest'` | Loot table category used by the example helper. |
 
 `event.addChest('kubejs:old_chest', move('chest'))` Create a chest table and override its path with moved_chest.
 

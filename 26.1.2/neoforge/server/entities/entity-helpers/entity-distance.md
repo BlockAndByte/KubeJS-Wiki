@@ -20,14 +20,40 @@ Right-click an oak log with your main hand. The example uses an unspawned entity
 
 ## Syntax
 
-`distanceToBlock(pos)` measures to the center of the block. `distanceTo(x, y, z)` measures to the supplied coordinates. The squared forms skip the square root.
+`mob.distanceToBlock(pos)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `pos` | `pos` | Block position in the level. |
+
+`mob.distanceTo(x, y, z)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `x` | `block.x` | X coordinate. |
+| `y` | `block.y` | Y coordinate. |
+| `z` | `block.z` | Z coordinate. |
+
+`mob.distanceTo(distanceTo)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `distanceTo` | `KMath.v3(block.x, block.y, block.z)` | Position to measure the distance to. |
 
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:oak_log'` | Limits the callback to this target. |
+| `target` | `'minecraft:oak_log'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`block.createEntity(entityType)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `entityType` | `'minecraft:chicken'` | Entity type to create. |
+
+`distanceToBlock(pos)` measures to the center of the block. `distanceTo(x, y, z)` measures to the supplied coordinates. The squared forms skip the square root.
 
 `block.createEntity('minecraft:chicken')` Create the entity used by this example.
 

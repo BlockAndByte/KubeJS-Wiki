@@ -18,7 +18,12 @@ related:
 
 ## Syntax
 
-`event.setMonsterRoomMobs(entityType, weight)` sets a relative selection weight. A weight of 7 does not mean a 7% chance.
+`event.setMonsterRoomMobs(entityType, weight)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `entityType` | `'minecraft:zombie'` | Entity types available to monster room spawners. |
+| `weight` | `7` | Relative weight when choosing among entries. |
 
 `ServerEvents.generateData(stage, callback)`
 
@@ -26,6 +31,8 @@ related:
 | --- | --- | --- |
 | `stage` | `'after_mods'` | Selects the generation stage. |
 | `callback` | `event => { … }` | Runs when `ServerEvents.generateData` fires. |
+
+`event.setMonsterRoomMobs(entityType, weight)` sets a relative selection weight. A weight of 7 does not mean a 7% chance.
 
 `event.setMonsterRoomMobs('minecraft:zombie', 7)` Entity type, weight.
 

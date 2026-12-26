@@ -16,6 +16,13 @@ Describe a condition for the second stage of Alumentum research.
 
 ## Syntax
 
+`Thaumaturge.gate(entryId, stage)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `entryId` | `'thaumaturge:alumentum'` | Research entry that controls access. |
+| `stage` | `2` | Required progress within the named research entry. |
+
 `Thaumaturge.gate('thaumaturge:alumentum', 2)` Entry, stage.
 
 ## Example

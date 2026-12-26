@@ -17,6 +17,23 @@ Use only one flint and steel example at a time. Start the ritual with flint and 
 
 ## Syntax
 
+`event.recipes.summoningrituals.altar(activator).input(input).output(output).conditions(callback).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `activator` | `'minecraft:flint'` | Item used to activate the altar. |
+| `input` | `'minecraft:iron_ingot'` | Ingredient to process. |
+| `output` | `SummoningItem.of('minecraft:flint_and_steel')` | Item or stack produced by the recipe. |
+| `callback` | `c => { … }` | Configures the conditions the ritual must satisfy. |
+| `id` | `'kubejs:ritual_light'` | Recipe ID used to look up or replace this recipe. |
+
+`c.lightLevel(min, max)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `min` | `2` | Lower bound of the range. |
+| `max` | `6` | Upper bound of the range. |
+
 `.conditions(callback)` passes a condition builder to the callback. Use `c.lightLevel(min, max)` on that builder. Supply the lower and upper light levels. The check covers the registered condition.
 
 ## Example

@@ -18,7 +18,7 @@ Load this server script before opening the test world.
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:oak_planks'` | Limits the callback to this target. |
+| `target` | `'minecraft:oak_planks'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Runs when `BlockEvents.broken` fires. |
 
 The example reads `event.block` from the callback parameter.

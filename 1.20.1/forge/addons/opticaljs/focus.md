@@ -16,6 +16,14 @@ Requires [OpticalJS 1.1.1](https://www.curseforge.com/minecraft/mc-mods/opticalj
 
 ## Syntax
 
+`event.recipes.create_optical.focusing(outputs, inputs, ticks)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `outputs` | `['create_optical:mirror']` | Results produced by the recipe. |
+| `inputs` | `['#forge:glass_panes']` | Ingredients consumed by the recipe. |
+| `ticks` | `50` | Length of time in ticks. |
+
 `event.recipes.create_optical.focusing(outputs, inputs, ticks)` takes a mirror output list, a glass pane input list and 50 ticks of processing time.
 
 ## Example

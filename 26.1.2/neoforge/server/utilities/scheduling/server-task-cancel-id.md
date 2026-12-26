@@ -10,13 +10,18 @@ section: Server scripts
 related:
   - core.server.scheduler-cancel-id
   - core.server.server-task-cancel
-  - core.server.scheduler-order
   - core.server.server-task-repeat-ticks
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`pending.scheduledEvents.clear(clear)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `clear` | `pending.id` | Identifier of the scheduled task to cancel. |
 
 `pending.scheduledEvents.clear(pending.id)` removes the selected task by its numeric ID. The second callback checks the result after six ticks.
 

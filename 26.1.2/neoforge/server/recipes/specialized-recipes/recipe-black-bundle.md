@@ -20,6 +20,15 @@ Recreate the vanilla `minecraft:crafting_transmute` recipe under its original ID
 
 ## Syntax
 
+`event.custom(json).merge(fields).group(group).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `json` | `{ type: 'minecraft:crafting_transmute' }` | JSON definition to register. |
+| `fields` | `{ category: 'equipment', input: '#minecraft:bundles', material: 'minecraft:black_dye', result: { id: 'minecraft:black_bundle' } }` | Fields to add or replace while retaining other fields. |
+| `group` | `'bundle_dye'` | Recipe book group for related recipes. |
+| `id` | `id` | Sets the recipe identifier. |
+
 `event.custom({ type: … })` selects the vanilla serializer. Supply its fields with `.merge(fields)` and set the recipe ID with `.id(id)`.
 
 `input` selects the bundle, `material` supplies the dye and `result` sets the new bundle color.

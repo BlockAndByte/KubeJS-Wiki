@@ -10,7 +10,6 @@ section: Server scripts
 related:
   - core.server.stack-ability
   - core.server.stack-loot-table
-  - core.server.round-trip-stack-codec
   - core.server.stack-custom-name
 ---
 

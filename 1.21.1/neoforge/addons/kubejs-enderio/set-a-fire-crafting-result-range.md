@@ -16,6 +16,15 @@ Save this in `kubejs/server_scripts/kubejs-enderio_set-a-fire-crafting-result-ra
 
 ## Syntax
 
+`FireCraftingResult.of(item, minimum, maximum, chance)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `Item.of('minecraft:flint')` | Item or stack to use. |
+| `minimum` | `2` | Lower bound of the range. |
+| `maximum` | `4` | Upper bound of the range. |
+| `chance` | `0.5` | Chance of producing this result, expressed as a fraction. |
+
 `FireCraftingResult.of(stack)` uses the stack count. A second argument sets a fixed count. Supply minimum and maximum counts for a range, followed by an optional chance.
 
 ## Example

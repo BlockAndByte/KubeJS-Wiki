@@ -26,6 +26,14 @@ Use `event.setCompostable()` during server data generation. The second argument 
 | `stage` | `'after_mods'` | Selects the generation stage. |
 | `callback` | `event => { … }` | Runs when `ServerEvents.generateData` fires. |
 
+`event.setCompostable(items, chance, canVillagerCompost)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `items` | `'minecraft:feather'` | Items that can be composted. |
+| `chance` | `0.5` | Chance of raising the compost level when the item is added. |
+| `canVillagerCompost` | `true` | Controls whether villagers can compost these items. |
+
 `event.setCompostable('minecraft:feather', 0.5, true)` Select feathers, set a 50% chance and allow villagers to compost them.
 
 ## Example

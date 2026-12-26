@@ -20,18 +20,18 @@ Call `.keepIngredient(slotFilter)` on a crafting recipe to return the matching i
 
 ## Syntax
 
-`event.shapeless(output, ingredients)`
+`event.shapeless(output, ingredients).keepIngredient(filter).id(id)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `output` | `'minecraft:mushroom_stew'` | The item or stack produced by the recipe. |
 | `ingredients` | `[ 'minecraft:brown_mushroom', 'minecraft:red_mushroom', 'minecraft:bowl' ]` | Required ingredients, in any order. Ingredient actions determine what remains after crafting. |
+| `filter` | `'minecraft:bowl'` | Limits which entries the call affects. |
+| `id` | `id` | Sets the recipe identifier. |
 
 `.keepIngredient('minecraft:bowl')` — Keeps the selected ingredient after crafting.
 
-`.ingredientAction(ingredient, action)` is the Java alternative. Use one version at a time.
-
-## Examples
+## Example
 
 ```javascript
 // Run this handler when the server loads or reloads recipes.
@@ -60,39 +60,6 @@ ServerEvents.recipes(event => {
 ## What it does
 
 Crafts mushroom stew and returns the bowl. Both mushrooms are consumed.
-
-## Use a Java ingredient action
-{: #java-action}
-
-Run this alternative on its own. The built-in keep action returns the same bowl as `.keepIngredient()`.
-
-```javascript
-// Load the KeepAction Java class.
-const $KeepAction = Java.loadClass('dev.latvian.mods.kubejs.recipe.ingredientaction.KeepAction')
-
-// Run this handler when the server loads or reloads recipes.
-ServerEvents.recipes(event => {
-	// Store the identifier for reuse below.
-	const id = 'minecraft:mushroom_stew'
-	// Remove the entries matching this filter.
-	event.remove({ id })
-	// Add a shapeless recipe using the output and ingredients below.
-	// Result, ingredients in any order.
-	event.shapeless(
-		'minecraft:mushroom_stew',
-		[
-			'minecraft:brown_mushroom',
-			'minecraft:red_mushroom',
-			'minecraft:bowl'
-		]
-	// Filter, action.
-	).ingredientAction('minecraft:bowl', $KeepAction.INSTANCE).id(id)
-})
-```
-
-### Recipe preview
-
-{% include recipes.html ids="mushroom_stew" %}
 
 ## Modifiers
 

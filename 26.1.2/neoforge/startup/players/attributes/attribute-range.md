@@ -8,8 +8,6 @@ examples:
   - core.startup.attribute-range.example
 section: Startup scripts
 related:
-  - core.server.entity-speed-total
-  - core.startup.attribute-filter
   - core.server.entity-speed-base
   - core.startup.attribute-negative
 ---
@@ -18,13 +16,16 @@ related:
 
 ## Syntax
 
+`event.create(id).range(defaultValue, minimum, maximum)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:attribute_range'` | Registry name for the new entry. |
+| `defaultValue` | `3` | Starting value of the attribute. |
+| `minimum` | `1` | Lower bound of the range. |
+| `maximum` | `9` | Upper bound of the range. |
+
 `.range(defaultValue, minimum, maximum)` sets the starting value first and the permitted bounds second.
-
-`event.create(id)`
-
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.range(3, 1, 9)`.
 
 ## Example
 

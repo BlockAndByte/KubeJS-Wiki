@@ -16,6 +16,18 @@ This KubeCurios example uses an existing ring slot that accepts the new item.
 
 ## Syntax
 
+`event.create(id, type).slot(slot).outgoingDamagePercent(outgoingDamagePercent).incomingDamagePercent(incomingDamagePercent).incomingDamageTypePercent(type, percent)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:combat_ring'` | Registry name for the new entry. |
+| `create.type` | `'kubecurios:curio'` | Selects the builder type. |
+| `slot` | `'ring'` | Slot to which this rule applies. |
+| `outgoingDamagePercent` | `25` | Percentage adjustment to damage dealt. |
+| `incomingDamagePercent` | `-50` | Percentage adjustment to damage received. |
+| `incomingDamageTypePercent.type` | `'minecraft:fall'` | Damage type affected by the percentage adjustment. |
+| `percent` | `-50` | Percentage adjustment to damage received from the selected type. |
+
 `.incomingDamageTypePercent(type, percent)` applies the extra fall damage reduction after the general reduction.
 
 ## Example

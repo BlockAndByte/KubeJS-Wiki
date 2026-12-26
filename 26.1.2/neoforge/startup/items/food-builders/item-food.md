@@ -18,6 +18,14 @@ related:
 
 ## Syntax
 
+`event.create(id).food(nutrition, saturationModifier)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:item_food'` | Registry name for the new entry. |
+| `nutrition` | `5` | Hunger points restored by the food. |
+| `saturationModifier` | `0.4` | Multiplier used to calculate the saturation restored. |
+
 `.food(nutrition, saturationModifier)` uses the second value as a multiplier.
 
 ## Example

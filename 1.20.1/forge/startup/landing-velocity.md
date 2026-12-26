@@ -14,6 +14,14 @@ Use one registration per block ID. Other examples reuse the same ID with differe
 
 ## Syntax
 
+`ctx.setVelocity(x, y, z)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `x` | `0` | Velocity component along this axis. |
+| `y` | `0.75` | Velocity component along this axis. |
+| `z` | `0` | Velocity component along this axis. |
+
 `ctx.setVelocity(x, y, z)` replaces the velocity components. Positive Y sends the entity upward.
 
 ## Example

@@ -18,14 +18,23 @@ related:
 
 ## Syntax
 
-`maxTickets(count)` sets ticket capacity. `validRange(range)` sets a separate distance value.
-
 `StartupEvents.registry(registry, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `registry` | `'point_of_interest_type'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
+
+`event.create(id).block(block).maxTickets(count).validRange(range)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:point_of_interest_type_limits'` | Registry name for the new entry. |
+| `block` | `'minecraft:diamond_block'` | Block to use. |
+| `count` | `4` | Number of tickets available at the point of interest. |
+| `range` | `7` | Range around the point of interest considered valid. |
+
+`maxTickets(count)` sets ticket capacity. `validRange(range)` sets a separate distance value.
 
 ## Example
 

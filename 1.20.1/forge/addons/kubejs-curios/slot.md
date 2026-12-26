@@ -16,6 +16,13 @@ Requires [KubeJSCurios 2.0.0](https://www.curseforge.com/minecraft/mc-mods/kubej
 
 ## Syntax
 
+`event.addCurioSlot(id).size(count)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'charm_pouch'` | Identifies the accessory slot being created. |
+| `count` | `2` | Number of entries or units. |
+
 `event.addCurioSlot(id).size(count)` defines a slot type and sets its size. Here `charm_pouch` has two positions.
 
 ## Example

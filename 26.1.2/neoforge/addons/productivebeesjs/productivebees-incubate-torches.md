@@ -16,6 +16,16 @@ Adapt the coal and stick torch recipe for the incubator. This adds a custom mach
 
 ## Syntax
 
+`event.recipes.productivebees.incubation(result, input, catalyst, ticks).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `result` | `'4x minecraft:torch'` | Item or stack produced by the recipe. |
+| `input` | `'minecraft:coal'` | Ingredient to process. |
+| `catalyst` | `'minecraft:stick'` | Item used as the incubation catalyst. |
+| `ticks` | `40` | Length of time in ticks. |
+| `id` | `'kubejs:incubate_torches'` | Sets the recipe identifier. |
+
 `incubation(result, input, catalyst, ticks)` specifies four torches, coal, a stick and 40 ticks of processing.
 
 ## Example

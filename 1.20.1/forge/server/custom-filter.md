@@ -16,6 +16,10 @@ Load this server script before opening the test world.
 
 `event.customFilter(predicate)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `predicate` | `r => { … }` | Decides which values match. |
+
 Compare the count against the wildcard before trusting a filter. The script removes and recreates the chestplate by exact ID only.
 
 ## Example

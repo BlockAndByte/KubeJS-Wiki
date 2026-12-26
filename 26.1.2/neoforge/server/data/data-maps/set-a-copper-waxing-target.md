@@ -25,6 +25,13 @@ related:
 | `stage` | `'after_mods'` | Selects the generation stage. |
 | `callback` | `event => { … }` | Runs when `ServerEvents.generateData` fires. |
 
+`event.setWaxable(from, to)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `from` | `'minecraft:copper_block'` | Unwaxed block to match. |
+| `to` | `'minecraft:waxed_exposed_copper'` | Waxed block to use in its place. |
+
 `event.setWaxable('minecraft:copper_block', 'minecraft:waxed_exposed_copper')` From, to.
 
 ## Example

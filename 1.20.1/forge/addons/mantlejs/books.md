@@ -18,7 +18,9 @@ Requires [MantleJS 0.1-alpha.3](https://modrinth.com/mod/mantlejs/version/IxdcqM
 
 `MantleJSEvents.bookRegistry(callback)`
 
-Runs when `MantleJSEvents.bookRegistry` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `MantleJSEvents.bookRegistry` fires. |
 
 ## Example
 

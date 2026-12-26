@@ -23,19 +23,18 @@ First save the [startup script](#startup-script) below. Save the listener in the
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'audit_detector'` | Limits the callback to this target. |
+| `target` | `'audit_detector'` | Detector name that must match the registered block. |
 | `callback` | `event => { … }` | Runs when `BlockEvents.detectorChanged` fires. |
 
-The example reads `event.detectorId` from the callback parameter.
-
-`event.create(id, type)`
+`event.create(id, type).detectorId(detectorId)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `id` | `'audit_detector'` | The registry name for the new entry. |
 | `type` | `'detector'` | Selects the builder type. |
+| `detectorId` | `'audit_detector'` | Name shared with the detector event listener. |
 
-Builder calls in order — `.detectorId('audit_detector')`.
+The example reads `event.detectorId` from the callback parameter.
 
 ## Examples
 

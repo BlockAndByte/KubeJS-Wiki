@@ -62,7 +62,6 @@ directory: true
 - [Read an item’s attack modifiers](../startup/attack-modifiers.md)
 - [Set an item’s crafting remainder](../startup/crafting-remainder.md)
 - [Set an item’s fuel time](../startup/fuel-time.md)
-- [Set dropped item lifetime by stack size](../startup/coal-lifespan.md)
 - [Set lore on an existing item](../startup/item-lore.md)
 - [Set smithing template prompts](../startup/smithing-template-text.md)
 - [Set the color of an item bar](../startup/bar-color.md)

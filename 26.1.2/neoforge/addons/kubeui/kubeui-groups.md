@@ -25,6 +25,12 @@ With KubeUI 0.4.0 installed, run `/myclaims` as a player and check the server lo
 | `command` | `'myclaims'` | The command name without a leading slash. |
 | `callback` | `event => { … }` | Runs when someone enters this command. The example requires a player. |
 
+`KubeUIActions.claimsOf(claimsOf)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `claimsOf` | `event.player` | Owner whose claims are requested. |
+
 `KubeUIActions.claimsOf(event.player)` Count the land claims owned by this player.
 
 ## Example

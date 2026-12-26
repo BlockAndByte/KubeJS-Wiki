@@ -18,11 +18,11 @@ related:
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).unbreakable()`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.unbreakable()`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_unbreakable'` | Registry name for the new entry. |
 
 ## Example
 

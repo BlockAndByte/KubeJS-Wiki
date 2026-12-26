@@ -16,6 +16,12 @@ Save this in `kubejs/server_scripts/kubejs-curios_look-up-player-ring-slots.js`.
 
 ## Syntax
 
+`event.player.getEntityCuriosRegistrySlots().containsKey(name)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `name` | `'ring'` | Name used to identify the entry. |
+
 `getEntityCuriosRegistrySlots()` returns slot definitions for the entity. `containsKey(name)` checks for a slot identifier.
 
 ## Example

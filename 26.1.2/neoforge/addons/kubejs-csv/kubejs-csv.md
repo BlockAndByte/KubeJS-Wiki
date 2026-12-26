@@ -14,7 +14,7 @@ Use KubeJS on Minecraft 26.1.2 NeoForge. The examples use KubeJS CSV 26.1.2-1.0.
 
 ## Guides
 
-<span id="related-guides"></span>[Browse all addons](../index.md)
+[Browse all addons](../index.md)
 
 - [Check the CSV separator](kubejs-csv-separator.md)
 - [Compare CSV numbers](kubejs-csv-compare.md)

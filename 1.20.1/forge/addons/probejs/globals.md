@@ -178,10 +178,6 @@ Each group lists the mods loaded together. A name appears only where it resolved
 
 ### classjs, configjs, enchantjs, filesjs, javascriptjs, kube-utils, kubejs-csv, netjs-kubejs-addon, randomjs
 
-**startup**
-
-`ClassCreator`
-
 **startup, server, client**
 
 `ConfigJS`, `CsvIO`, `JSIO`, `Ku`, `NetJS`
@@ -310,11 +306,6 @@ The local JSON report included stats, grids and threshold watches.
 
 Checked `dumpSummaryToFile`.
 
-### AE2Devices (server)
-
-The crafting terminal class name matched. A Java string class name did not.
-
-Checked `isTerminalMenuClass`.
 
 ### AE2Keys (server)
 
@@ -402,15 +393,6 @@ The local JSON report included stats, grids and threshold watches.
 
 Checked `dumpSummaryToFile`.
 
-### AppliedKJSDevices (server)
-
-The crafting terminal class name matched.
-
-Checked `isTerminalMenuClass`.
-
-Inspecting the player position away from a device returned a result object.
-
-Checked `inspect`.
 
 ### AppliedKJSKeys (server)
 
@@ -492,7 +474,7 @@ Checked `create`, `of`.
 
 ### BookElement (client)
 
-Four image forms, two item forms, the text elements, tooltip, listing, structure, arrow, toggle and selection returned objects. The five-argument item test selected the Java signature explicitly. Both page-icon link forms rejected a standalone page without a parent section. This checked construction and missing-parent behavior only.
+Four image forms, two item forms, the text elements, tooltip, listing, structure, arrow, toggle and selection returned objects. Both page-icon link forms rejected a standalone page without a parent section. This checked construction and missing-parent behavior only.
 
 Checked `image`, `item`, `text`, `textComponent`, `listingLeft`, `tooltip`, `structure`, `arrow`, `animationToggle`, `selection`, `pageIconLink`.
 
@@ -744,11 +726,6 @@ The uppercase name `SOLID` resolved successfully. The lowercase form `solid` rai
 
 Checked `of`.
 
-### MerchantJSUtils (server)
-
-Explicit Java signatures for MerchantOffers and a singleton list opened separate merchant menus. Both offered a book.
-
-Checked `openMerchant`.
 
 ### MetalType (server)
 
@@ -944,7 +921,7 @@ Checked `create`.
 
 ### SimpleTCon (server)
 
-A wooden pickaxe had three wood entries and zero levels of the diamond modifier. Its main-hand stack resolved, and player data reached the callback. Selecting `getModifierEntry(slimeknights.tconstruct.library.modifiers.Modifier,int)` returned level 2 for the modifier object. The `getModifierEntry(java.lang.String,int)` form returned level 1 for the ID.
+A wooden pickaxe had three wood entries and zero levels of the diamond modifier. The main-hand stack resolved and player data reached the callback.
 
 Checked `getLocationKey`, `getModifierId`, `getModifier`, `getModifiersFromGame`, `getModifiersFromTag`, `getModifierEntry`, `newBuilder`, `getToolStack`, `castToolStack`, `getToolInSlot`, `hasMaterialInTool`, `getMaterialsInTool`, `hasModifier`, `getModifierLevel`, `getTinkerData`.
 
@@ -1038,7 +1015,7 @@ Checked `enqueue`.
 
 ### TipTriggers (server)
 
-The one-page tip and singleton list worked with explicit Java signatures, with and without variables. Direct overload selection for a single tip was ambiguous. The ID and trigger calls returned normally with one tip in the registry. These checks do not confirm display.
+Direct overload selection for a single tip was ambiguous. The ID and trigger calls returned normally with one tip in the registry. These checks do not confirm display.
 
 Checked `show`, `showById`, `trigger`, `triggerById`.
 

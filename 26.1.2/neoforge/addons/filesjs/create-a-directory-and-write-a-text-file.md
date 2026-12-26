@@ -14,6 +14,20 @@ section: Addons
 
 ## Syntax
 
+`FilesJS.writeLines(path, lines)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `path` | `path` | Location of the resource or file. |
+| `lines` | `['minecraft:torch', 'minecraft:stick']` | Text lines to display. |
+
+`FilesJS.appendLine(path, text)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `path` | `path` | Location of the resource or file. |
+| `text` | `'minecraft:coal'` | Text to append to the file. |
+
 `FilesJS.writeLines(path, lines)` writes the supplied list to the file. Use `FilesJS.appendLine(path, text)` to add another line.
 
 ## Example

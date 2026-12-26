@@ -23,8 +23,21 @@ Right-click an oak log with your main hand. Read the result in the server log.
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:oak_log'` | Limits the callback to this target. |
+| `target` | `'minecraft:oak_log'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`Item.of(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:iron_axe'` | Item ID or stack used to create the stack. |
+
+`Item.of(value).getHarvestSpeed(block)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:iron_axe'` | Item ID or stack used to create the stack. |
+| `block` | `block` | Block to use. |
 
 `block.getDrops(event.player, Item.of('minecraft:iron_axe'))` Entity, held item.
 

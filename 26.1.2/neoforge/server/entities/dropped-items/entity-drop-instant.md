@@ -16,6 +16,10 @@ related:
 
 ## Syntax
 
+`drop.setNoPickUpDelay()`
+
+`drop.setDefaultPickUpDelay()`
+
 `drop.setNoPickUpDelay()` clears the delay previously applied by `drop.setDefaultPickUpDelay()`.
 
 ## Example

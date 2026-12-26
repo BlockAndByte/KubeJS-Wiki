@@ -16,6 +16,12 @@ Inspect the processing time on a copy of the bone recipe.
 
 ## Syntax
 
+`copy.seconds(seconds)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `seconds` | `3` | Length of time in seconds. |
+
 `copy.seconds(seconds)` updates a copy. Serialize the copy and read `time` in ticks.
 
 ## Example

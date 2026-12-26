@@ -18,6 +18,22 @@ related:
 
 ## Syntax
 
+`event.create(id).food(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:item_edible'` | Registry name for the new entry. |
+| `callback` | `food => { … }` | Configures what happens when the item is eaten. |
+
+`food.nutrition(nutrition).saturation(saturation).alwaysEdible(enabled).alwaysEdible(enabled)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `nutrition` | `3` | Hunger points restored by the food. |
+| `saturation` | `0.5` | Saturation supplied by the food. |
+| `alwaysEdible.enabled` | `true` | Determines whether a player with full hunger can eat this food. |
+| `alwaysEdible.enabled (2)` | `false` | Determines whether a player with full hunger can eat this food. |
+
 Use `.food(callback)` on the item builder. `.alwaysEdible(enabled)` controls whether a full player can eat the item. The last call wins.
 
 ## Example

@@ -16,6 +16,12 @@ Save this in `kubejs/server_scripts/kubejs-tfc_look-up-the-server-calendar.js`. 
 
 ## Syntax
 
+`TFC.calendar.getCalendar(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `event.player` | Level whose calendar to read. |
+
 `TFC.calendar.getCalendar` accepts a player, a level, a block entity, a client-side flag or no argument.
 
 ## Example

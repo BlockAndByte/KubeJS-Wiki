@@ -18,6 +18,13 @@ related:
 
 ## Syntax
 
+`Item.of(id, components)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:diamond_hoe'` | Identifier of the item. |
+| `components` | `{ 'minecraft:damage': 7 }` | Components to add to the new stack. |
+
 Pass `minecraft:damage` in the component object supplied to `Item.of(id, components)`. The value is damage already taken.
 
 ## Example

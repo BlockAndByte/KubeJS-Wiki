@@ -19,14 +19,27 @@ With JEI installed, attach text to items and fluids. These examples use core Kub
 
 ## Syntax
 
-`event.add(filter, lines)` supplies the item or fluid and a list of text lines to JEI.
+`event.add(filter, lines)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `filter` | `'minecraft:diamond_hoe'` | Limits which entries the call affects. |
+| `lines` | `[Text.of('Garden notes')]` | Text lines to display. |
 
 `RecipeViewerEvents.addInformation(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'item'` | Limits the callback to this target. |
+| `target` | `'item'` | Viewer entry type to work with, such as items or fluids. |
 | `callback` | `event => { … }` | Runs when `RecipeViewerEvents.addInformation` fires. |
+
+`Text.of(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'Garden notes'` | Content of the new text component. |
+
+`event.add(filter, lines)` supplies the item or fluid and a list of text lines to JEI.
 
 `event.add('minecraft:diamond_hoe', [Text.of('Garden notes')])` Entry, information lines.
 

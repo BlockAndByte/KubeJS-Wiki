@@ -16,8 +16,14 @@ Save this in `kubejs/client_scripts/add-tooltip-line.js`. Restart Minecraft and 
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `filter` | `minecraft:diamond_hoe` | Item to match. |
+| `filter` | `'minecraft:diamond_hoe'` | Item to match. |
 | `lines` | `[Text.of('Use on dirt to make farmland.')]` | Text to append. |
+
+`Text.of(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'Use on dirt to make farmland.'` | Content of the new text component. |
 
 ## Example
 

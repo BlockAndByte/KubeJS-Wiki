@@ -16,6 +16,12 @@ Requires [TaCZ JS 1.5.0+mc1.20.1](https://modrinth.com/mod/tacz-js/version/lejyY
 
 ## Syntax
 
+`TaCZJSUtils.mainHandHoldGun(player)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `player` | `event.player` | Player affected by the operation. |
+
 `TaCZJSUtils.mainHandHoldGun(player)` checks the joining player’s selected item.
 
 ## Example

@@ -18,6 +18,12 @@ related:
 
 ## Syntax
 
+`PlayerEvents.cloned(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `PlayerEvents.cloned` fires. |
+
 `PlayerEvents.cloned(callback)` exposes the previous player as `event.oldPlayer` and the replacement as `event.entity`. Read `event.keepData` for the transfer flag.
 
 ## Example

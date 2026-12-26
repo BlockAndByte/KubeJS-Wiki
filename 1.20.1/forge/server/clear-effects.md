@@ -16,7 +16,9 @@ Load this server script before opening the test world.
 
 ## Syntax
 
-`effects.clear()` removes active effects from this entity. Compare the size before and after.
+`effects.clear()`
+
+Removes active effects from this entity. Compare the size before and after.
 
 ## Example
 

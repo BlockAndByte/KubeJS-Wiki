@@ -16,6 +16,16 @@ Save this in `kubejs/startup_scripts/kubejs-curios_read-and-write-curios-sync-da
 
 ## Syntax
 
+`CurioCapability.create().canSync(callback).writeSyncData(callback).readSyncData(callback).onEquipFromUse(callback).curioBreak(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `canSync.callback` | `() => { … }` | Decides whether this accessory’s data needs synchronization. |
+| `writeSyncData.callback` | `(slot, stack) => { … }` | Writes the accessory data that should be synchronized. |
+| `readSyncData.callback` | `(slot, data, stack) => { … }` | Applies the synchronized data to the accessory. |
+| `onEquipFromUse.callback` | `slot => { … }` | Handles equipping the accessory by using it. |
+| `curioBreak.callback` | `(slot, stack) => { … }` | Runs when the accessory breaks. |
+
 `writeSyncData(callback)` supplies a tag for `readSyncData(callback)`. The global variables hold the last callback values on the side receiving them.
 
 ## Example

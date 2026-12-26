@@ -20,6 +20,10 @@ Remove one recipe by ID with `event.remove({ id: ... })`. This example removes t
 
 `event.remove(filter)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `filter` | `{ id: 'minecraft:wooden_shovel' }` | Limits which entries the call affects. |
+
 `filter` — Selects the recipes this call applies to.
 
 ## Example

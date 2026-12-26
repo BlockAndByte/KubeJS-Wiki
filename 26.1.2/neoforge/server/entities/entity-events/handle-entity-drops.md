@@ -18,14 +18,20 @@ related:
 
 ## Syntax
 
-This listener adds a tag to the cow during drop processing. It leaves `event.drops` unchanged.
-
 `EntityEvents.drops(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:cow'` | Limits the callback to this target. |
+| `target` | `'minecraft:cow'` | Entity type that the listener accepts. |
 | `callback` | `event => { … }` | Runs when `EntityEvents.drops` fires. |
+
+`event.entity.addTag(tag)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `tag` | `'kubejs_cow_drops'` | Scoreboard tag added to the entity. |
+
+This listener adds a tag to the cow during drop processing. It leaves `event.drops` unchanged.
 
 `event.entity.addTag('kubejs_cow_drops')` Adds this scoreboard tag to the entity.
 

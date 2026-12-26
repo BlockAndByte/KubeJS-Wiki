@@ -16,6 +16,25 @@ Save this in `kubejs/client_scripts/renderjs_draw-an-item-and-label-on-the-hud.j
 
 ## Syntax
 
+`painter.renderItem(stack, x, y)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `Item.of('minecraft:apple')` | Item stack to use. |
+| `x` | `8` | X coordinate. |
+| `y` | `8` | Y coordinate. |
+
+`painter.drawString(font, text, x, y, color, shadow)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `font` | `event.client.font` | Font used to draw the text. |
+| `text` | `Text.of('Apple')` | Text to display. |
+| `x` | `28` | X coordinate. |
+| `y` | `12` | Y coordinate. |
+| `color` | `-1` | Colour used for rendering. |
+| `shadow` | `true` | Controls whether a shadow is drawn behind the text. |
+
 `renderItem(stack, x, y)` draws an item. `drawString(font, text, x, y, color, shadow)` draws a label using the client font.
 
 ## Example

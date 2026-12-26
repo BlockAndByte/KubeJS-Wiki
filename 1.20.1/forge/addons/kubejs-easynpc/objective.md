@@ -18,7 +18,9 @@ Requires [KubeJS Easy NPC 1.0.0](https://www.curseforge.com/minecraft/mc-mods/ku
 
 `EasyNPCStartupEvents.registerObjective(callback)`
 
-Runs when `EasyNPCStartupEvents.registerObjective` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `EasyNPCStartupEvents.registerObjective` fires. |
 
 ## Example
 

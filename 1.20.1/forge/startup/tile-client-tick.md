@@ -16,6 +16,20 @@ Use one registration per block ID. Other examples reuse the same ID with differe
 
 ## Syntax
 
+`info.clientTick(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `be => { … }` | Runs at the configured interval. |
+
+`info.clientTick(interval, offset, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `interval` | `3` | Time between calls. |
+| `offset` | `1` | Initial offset within the tick interval. |
+| `callback` | `be => { … }` | Runs at the configured interval. |
+
 `info.clientTick(callback)` registers a client-only ticker on `timer_2`. Its empty callback does not print a count.
 
 ## Example

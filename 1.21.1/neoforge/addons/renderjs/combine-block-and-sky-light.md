@@ -16,6 +16,13 @@ Save this in `kubejs/client_scripts/renderjs_combine-block-and-sky-light.js`. Re
 
 ## Syntax
 
+`event.levelRenderHelper.packLight(blockLight, skyLight)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `blockLight` | `15` | Light level supplied by nearby blocks. |
+| `skyLight` | `15` | Light level contributed by the sky. |
+
 `packLight(blockLight, skyLight)` combines two light levels into a single rendering value.
 
 ## Example

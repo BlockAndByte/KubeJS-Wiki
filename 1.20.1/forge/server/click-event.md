@@ -12,6 +12,12 @@ Save this in `kubejs/server_scripts/click-event.js`. Start the server.
 
 ## Syntax
 
+`Text.clickEventOf(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `{action:'suggest_command',value:'/help'}` | Click action and the value it should receive. |
+
 `Text.clickEventOf(value)` converts an action description or URL into click metadata.
 
 ## Example

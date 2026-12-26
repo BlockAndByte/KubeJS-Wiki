@@ -16,6 +16,16 @@ Insert one iron ingot into a Summoning Altar. Add flint last to start the ritual
 
 ## Syntax
 
+`event.recipes.summoningrituals.altar(activator).input(ingredient).output(result).time(ticks).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `activator` | `'minecraft:flint'` | Item used to activate the altar. |
+| `ingredient` | `'minecraft:iron_ingot'` | Ingredient to match. |
+| `result` | `SummoningItem.of('minecraft:flint_and_steel')` | Item or stack produced by the recipe. |
+| `ticks` | `800` | Length of time in ticks. |
+| `id` | `'kubejs:altar_flint_and_steel'` | Recipe ID used to look up or replace this recipe. |
+
 `altar(activator)` selects flint to start the ritual. `.input(ingredient)` adds iron, `.output(result)` sets the product and `.time(ticks)` sets its duration.
 
 ## Example

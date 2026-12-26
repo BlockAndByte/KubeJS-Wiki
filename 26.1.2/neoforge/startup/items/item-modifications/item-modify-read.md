@@ -18,7 +18,11 @@ related:
 
 ## Syntax
 
-Read `item.get(componentId)` before setting `item.maxStackSize` so the calculation uses the starting limit.
+`item.get(componentId)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `componentId` | `'minecraft:max_stack_size'` | Identifier of the component to read. |
 
 `event.modify(target, callback)`
 
@@ -26,6 +30,8 @@ Read `item.get(componentId)` before setting `item.maxStackSize` so the calculati
 | --- | --- | --- |
 | `target` | `'minecraft:leather'` | Selects the entries to modify. |
 | `callback` | `item => { … }` | Receives the selected entry so its properties can be changed. |
+
+Read `item.get(componentId)` before setting `item.maxStackSize` so the calculation uses the starting limit.
 
 ## Example
 

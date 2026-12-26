@@ -9,7 +9,6 @@ examples:
 section: Server scripts
 related:
   - core.server.guide-light-stone-dampening
-  - core.server.rotate-mirror-stairs
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
@@ -18,14 +17,21 @@ Right-click an oak log with your main hand. Read the result in the server log.
 
 ## Syntax
 
-Save `block.blockState` before assigning the changed state. `block.setBlockState(state, flags)` restores the saved state.
+`block.setBlockState(state, flags)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `state` | `state` | Block state to place at the selected position. |
+| `flags` | `3` | Flags that control updates when the block changes. |
 
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:oak_log'` | Limits the callback to this target. |
+| `target` | `'minecraft:oak_log'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
+
+Save `block.blockState` before assigning the changed state. `block.setBlockState(state, flags)` restores the saved state.
 
 `block.setBlockState(state, 3)` State, flags.
 

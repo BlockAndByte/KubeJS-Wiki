@@ -18,6 +18,15 @@ This example replaces all original bonus chest loot. Run it separately from othe
 
 ## Syntax
 
+`LootEntry.of(value).setCount(count).limitCount(min, max)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:stick'` | Item supplied by this loot entry. |
+| `count` | `7` | Number of items in the resulting stack. |
+| `min` | `2` | Lower bound of the range. |
+| `max` | `4` | Upper bound of the range. |
+
 `.limitCount(min, max)` clamps the count after `.setCount(7)` sets the initial stack size.
 
 ## Example

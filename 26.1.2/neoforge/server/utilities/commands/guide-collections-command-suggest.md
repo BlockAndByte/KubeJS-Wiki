@@ -10,7 +10,6 @@ section: Server scripts
 related:
   - core.server.guide-commands-lazy
   - core.server.guide-collections-command-arguments
-  - core.server.guide-collections-command-commands
   - core.server.guide-commands-level
 ---
 
@@ -19,6 +18,12 @@ related:
 Read the server log during command registration.
 
 ## Syntax
+
+`ServerEvents.commandRegistry(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.commandRegistry` fires. |
 
 In `ServerEvents.commandRegistry(callback)`, `event.builtinSuggestions` provides access to suggestion helpers. The null check does not attach suggestions.
 

@@ -16,6 +16,18 @@ Save this in `kubejs/server_scripts/kubejs-tfc_add-heat-to-a-stack-provider.js`.
 
 ## Syntax
 
+`TFC.isp.of(stack)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `Item.of('minecraft:iron_ingot')` | Item stack to use. |
+
+`output.addHeat(temperature)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `temperature` | `400` | Temperature assigned by the heat definition. |
+
 `TFC.isp.of(stack)` starts an output provider. `addHeat(temperature)` attaches a heat modifier.
 
 ## Example

@@ -20,7 +20,12 @@ Pass the vanilla green dye recipe JSON to `event.custom`. The script removes the
 
 ## Syntax
 
-`event.custom(recipe)`
+`event.custom(recipe).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `recipe` | Object shown in the example | Recipe definition to register, including its serializer type. |
+| `id` | `id` | Sets the recipe identifier. |
 
 `recipe` — The recipe definition, including its type.
 

@@ -16,6 +16,20 @@ Use unused paths. The script creates and deletes `kubejs/temp-nullwrites.json` a
 
 ## Syntax
 
+`JsonIO.write(path, data)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `path` | `json` | Location of the resource or file. |
+| `data` | `JsonIO.parseRaw('{"n":37}')` | Data supplied to the call. |
+
+`NBTIO.write(path, data)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `path` | `nbt` | Location of the resource or file. |
+| `data` | `NBT.compoundTag({ n: 21 })` | Data supplied to the call. |
+
 `NBTIO.write(path, null)` deletes the file at the supplied path.
 
 ## Example

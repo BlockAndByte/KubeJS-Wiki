@@ -9,12 +9,13 @@ examples:
 section: Server scripts
 related:
   - core.server.recipe-part-either-list
-  - core.server.recipe-part-double
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`ingredient.asListOrSelf().canWriteSelf()`
 
 `ingredient.asListOrSelf()` creates a list component with single-value support.
 

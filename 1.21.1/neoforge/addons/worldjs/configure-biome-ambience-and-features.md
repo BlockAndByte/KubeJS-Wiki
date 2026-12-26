@@ -16,6 +16,29 @@ Save this in `kubejs/server_scripts/worldjs_configure-biome-ambience-and-feature
 
 ## Syntax
 
+`event.create(id).ambientSound(sound).moodSound(sound, delay, extent, offset).additionsSound(sound, chance).music(sound, minimumDelay, maximumDelay, replace).particle(type, probability).carving(step, carvers).features(step, features)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:quiet_grove'` | Registry name for the new entry. |
+| `ambientSound.sound` | `'minecraft:ambient.cave'` | Sound to play. |
+| `moodSound.sound` | `'minecraft:ambient.cave'` | Sound to play. |
+| `delay` | `500` | Delay setting in ticks for the ambient mood sound. |
+| `extent` | `7` | Extent of the area sampled for the ambient sound. |
+| `offset` | `1.5` | Additional offset for the ambient sound. |
+| `additionsSound.sound` | `'minecraft:block.grass.step'` | Sound to play. |
+| `chance` | `0.125` | Chance of playing the additional biome sound. |
+| `music.sound` | `'minecraft:music.overworld.forest'` | Sound to play. |
+| `minimumDelay` | `200` | Shortest delay before the music can start. |
+| `maximumDelay` | `400` | Longest delay before the music can start. |
+| `replace` | `false` | Controls whether to interrupt the music already playing. |
+| `type` | `'minecraft:happy_villager'` | Particle emitted by the biome. |
+| `probability` | `0.25` | Chance of generating the ambient particle. |
+| `carving.step` | `'air'` | Generation stage in which carving takes place. |
+| `carvers` | `['minecraft:cave']` | Carvers to run during this stage. |
+| `features.step` | `'vegetal_decoration'` | Generation step where the features are placed. |
+| `features` | `['minecraft:trees_plains']` | Features to place during the specified step. |
+
 `ambientSound(sound)` selects the ambient loop. `moodSound(sound, delay, extent, offset)` configures mood sounds. `particle(type, probability)` sets ambient particles.
 
 ## Example

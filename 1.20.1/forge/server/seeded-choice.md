@@ -14,6 +14,16 @@ Save this in `kubejs/server_scripts/seeded-choice.js`. Start the server.
 
 `ServerEvents.loaded(callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
+
+`Utils.newRandom(seed)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `seed` | `42` | Initial seed for the random sequence. |
+
 Runs when the server finishes loading.
 
 `Utils.newRandom(42)` Reuse the same seed to repeat a sequence of choices.

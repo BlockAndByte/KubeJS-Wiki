@@ -16,6 +16,22 @@ Save this in `kubejs/startup_scripts/toolsjs_set-the-speed-and-capacity-of-garde
 
 ## Syntax
 
+`event.create(id, type).breakingSpeed(speed)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:garden_crook'` | Registry name for the new entry. |
+| `type` | `'exdeorum:crook'` | Selects the builder type. |
+| `speed` | `7` | Speed at which the block can be broken. |
+
+`event.create(id, type).capacity(amount)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:garden_can'` | Registry name for the new entry. |
+| `type` | `'exdeorum:watering_can'` | Selects the builder type. |
+| `amount` | `1234` | Maximum amount the storage can hold. |
+
 `breakingSpeed(speed)` sets the speed on leaves. `capacity(amount)` configures a watering can.
 
 ## Example

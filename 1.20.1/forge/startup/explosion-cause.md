@@ -14,6 +14,14 @@ Save the following script before starting Minecraft. Restart after changing star
 
 ## Syntax
 
+`event.create(id).resistance(resistance).exploded(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'fragile'` | Registry name for the new entry. |
+| `resistance` | `0` | Resistance to explosion damage. |
+| `callback` | `ctx => { … }` | Handles the explosion affecting this block. |
+
 `.exploded(callback)` supplies the explosion context. Check for missing entities before reading the cause or igniter.
 
 ## Example

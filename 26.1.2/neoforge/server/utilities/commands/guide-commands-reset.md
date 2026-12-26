@@ -9,7 +9,6 @@ examples:
 section: Server scripts
 related:
   - core.server.guide-commands-source
-  - core.server.register-a-command-with-an-argument
   - core.server.player-cmd
   - core.server.player-cmd-silent
 ---
@@ -20,16 +19,16 @@ Restart the server, join as a player and run `/garden_status`. Check the server 
 
 ## Syntax
 
-The example registers a public command. Read the command details inside the separate `ServerEvents.command` listener.
-
-`event.parseResults` can be assigned the saved parse result. This example restores the same object without reparsing.
-
 `ServerEvents.basicPublicCommand(command, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `command` | `'garden_status'` | The command name without a leading slash. |
 | `callback` | `event => { … }` | Handles an invocation of the public command. |
+
+The example registers a public command. Read the command details inside the separate `ServerEvents.command` listener.
+
+`event.parseResults` can be assigned the saved parse result. This example restores the same object without reparsing.
 
 The example reads `event.parseResults` from the callback parameter.
 

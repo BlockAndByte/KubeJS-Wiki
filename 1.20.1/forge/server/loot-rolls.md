@@ -12,6 +12,13 @@ Save this in `kubejs/server_scripts/loot-rolls.js`. Start the server.
 
 ## Syntax
 
+`pool.setUniformRolls(min, max)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `min` | `2` | Lower bound of the range. |
+| `max` | `2` | Upper bound of the range. |
+
 `pool.setUniformRolls(min, max)` sets the roll range. The carrot arguments are the item ID, weight and stack count. The apple pool uses three trials with success probability one.
 
 ## Example

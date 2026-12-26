@@ -9,7 +9,6 @@ examples:
 section: Server scripts
 related:
   - core.server.fluid-threshold
-  - core.server.fluid-codec
   - core.server.fluid-test
   - core.server.fluid-format-water-test
 ---
@@ -17,6 +16,25 @@ related:
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`water.withAmount(amount)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `amount` | `500` | New quantity assigned to the fluid stack. |
+
+`Fluid.sizedIngredientOf(water, amount)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `water` | `water` | Fluid to match before applying the minimum quantity. |
+| `amount` | `500` | Minimum amount required for the fluid to match. |
+
+`Fluid.sizedIngredientOf(sizedIngredientOf)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `sizedIngredientOf` | `b` | Existing sized ingredient to copy. |
 
 `water.withAmount(amount)` and `Fluid.sizedIngredientOf(water, amount)` set the same minimum. Pass a sized ingredient alone to the second helper to copy it.
 

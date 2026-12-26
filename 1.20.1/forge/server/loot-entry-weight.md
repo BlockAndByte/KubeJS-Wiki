@@ -16,9 +16,19 @@ Load this server script before opening the test world.
 
 `ServerEvents.chestLootTables(callback)`
 
-Runs when `ServerEvents.chestLootTables` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.chestLootTables` fires. |
 
-`pool.addEntry({ type: 'minecraft:item', name: 'minecraft:apple' })`
+`pool.addEntry(entry).weight(weight).quality(quality).addCondition(condition).addFunction(addFunction)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `entry` | `{ type: 'minecraft:item', name: 'minecraft:apple' }` | Entry to include in the pool. |
+| `weight` | `4` | Relative weight when choosing among entries. |
+| `quality` | `2` | Quality used in the loot weight calculation. |
+| `condition` | `{ condition: 'minecraft:random_chance', chance: 1 }` | Condition required for the action. |
+| `addFunction` | `{ function: 'minecraft:set_count', count: 2 }` | Function that changes the generated loot. |
 
 ## Example
 

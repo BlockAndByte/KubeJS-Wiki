@@ -14,6 +14,10 @@ Save this in `kubejs/server_scripts/inventory-limits.js`. Restart Minecraft and 
 
 `inventory.getSlotLimit(slot)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `slot` | `0` | Slot whose maximum stack size is requested. |
+
 Slot 0 is the first position in the inventory.
 
 ## Example

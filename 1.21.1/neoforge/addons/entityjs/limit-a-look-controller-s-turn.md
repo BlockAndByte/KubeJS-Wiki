@@ -16,6 +16,14 @@ Save this in `kubejs/server_scripts/entityjs_limit-a-look-controller-s-turn.js`.
 
 ## Syntax
 
+`look.rotateTowards(current, target, limit)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `current` | `0` | Current angle before turning. |
+| `target` | `40` | Angle to turn toward. |
+| `limit` | `5` | Maximum turn allowed in one step. |
+
 `rotateTowards(current, target, limit)` returns the next angle in degrees.
 
 ## Example

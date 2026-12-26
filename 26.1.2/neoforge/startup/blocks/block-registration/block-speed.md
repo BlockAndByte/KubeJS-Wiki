@@ -18,11 +18,12 @@ related:
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).speedFactor(speedFactor)`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.speedFactor(0.65)`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_speed'` | Registry name for the new entry. |
+| `speedFactor` | `0.65` | Movement speed multiplier while on the block. |
 
 ## Example
 

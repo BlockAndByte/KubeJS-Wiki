@@ -18,6 +18,12 @@ This example replaces all original bonus chest loot. Run it separately from othe
 
 ## Syntax
 
+`LootEntry.of(value).smelt()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:iron_ore'` | Item supplied by this loot entry. |
+
 Use `.smelt()` on the iron ore entry to return the smelting result.
 
 ## Example

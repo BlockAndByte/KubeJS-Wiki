@@ -24,7 +24,7 @@ Right-click yellow concrete with your main hand and check the server log. The sc
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:yellow_concrete'` | Limits the callback to this target. |
+| `target` | `'minecraft:yellow_concrete'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
 `event.hand.name()`

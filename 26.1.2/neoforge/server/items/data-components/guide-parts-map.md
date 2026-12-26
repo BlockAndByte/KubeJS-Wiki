@@ -8,8 +8,6 @@ examples:
   - core.server.guide-parts-map.example
 section: Server scripts
 related:
-  - core.server.data-component-map-text
-  - core.server.data-component-patch-text
   - core.server.guide-parts-sound
   - core.server.guide-parts-cost
 ---

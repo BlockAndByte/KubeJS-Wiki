@@ -16,6 +16,20 @@ Save this in `kubejs/startup_scripts/kubejs-tfc_read-fallen-leaf-model-ids.js`. 
 
 ## Syntax
 
+`part.str()`
+
+`part.model(surface)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `surface` | `surface` | Surface on which the model is displayed. |
+
+`part.modelEx(surface)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `surface` | `surface` | Surface on which the model is displayed. |
+
 `part.str()` identifies the variant. Pass the child builder to `part.model(surface)` and `part.modelEx(surface)` to read the two identifiers.
 
 ## Example

@@ -16,6 +16,12 @@ related:
 
 ## Syntax
 
+`JsonUtils.primitiveOf(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `3` | Input to convert to a JSON primitive. |
+
 `JsonUtils.primitiveOf(value)` wraps a single value. Use `arrayOf` for an ordered list and `objectOf` for named fields.
 
 ## Example

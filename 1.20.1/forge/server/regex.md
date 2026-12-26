@@ -14,6 +14,21 @@ Load this server script before opening the test world.
 
 ## Syntax
 
+`Utils.regex(regex).matcher(value).find()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `regex` | `'^a'` | Pattern to compile as a regular expression. |
+| `value` | `'apple'` | Value to check with `matcher`. |
+
+`Utils.regex(pattern, flags).matcher(value).find()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `pattern` | `'^a'` | Pattern used to select matching entries. |
+| `flags` | `2` | Matching options for the regular expression. |
+| `value` | `'Apple'` | Value to check with `matcher`. |
+
 `Utils.regex(pattern, flags)` builds the pattern. Omit the flags for the default comparison.
 
 ## Example

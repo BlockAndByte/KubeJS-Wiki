@@ -10,7 +10,6 @@ section: Server scripts
 related:
   - core.server.text-notice-icon
   - core.server.text-notice-colors
-  - core.server.player-toast-data
   - core.server.player-toast
 ---
 
@@ -20,9 +19,13 @@ related:
 
 `ServerEvents.loaded(callback)`
 
-Runs when the server finishes loading.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
 
-`note.duration()`
+`note.duration().toMillis()`
+
+Runs when the server finishes loading.
 
 ## Example
 

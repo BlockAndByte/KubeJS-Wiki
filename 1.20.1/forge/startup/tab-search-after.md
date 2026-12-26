@@ -12,6 +12,14 @@ Save this in `kubejs/startup_scripts/tab-search-after.js`. Restart the server.
 
 ## Syntax
 
+`event.addAfter(anchor, items, visibility)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `anchor` | `'minecraft:iron_hoe'` | Existing entry immediately before the new items. |
+| `items` | `['minecraft:potato']` | Items to add to the creative tab. |
+| `visibility` | `'search_tab_only'` | Controls where the creative entries are visible. |
+
 `event.addAfter(anchor, items, visibility)` inserts the new entries after the anchor in the search view.
 
 ## Example

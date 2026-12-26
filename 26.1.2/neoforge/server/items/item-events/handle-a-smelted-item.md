@@ -22,8 +22,14 @@ related:
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:baked_potato'` | Limits the callback to this target. |
+| `target` | `'minecraft:baked_potato'` | Item produced by the recipe that triggers this listener. |
 | `callback` | `event => { … }` | Runs when `ItemEvents.smelted` fires. |
+
+`event.player.addTag(tag)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `tag` | `'kubejs_baked_potato_smelted'` | Scoreboard tag added to the entity. |
 
 `event.player.addTag('kubejs_baked_potato_smelted')` Adds this scoreboard tag to the player.
 

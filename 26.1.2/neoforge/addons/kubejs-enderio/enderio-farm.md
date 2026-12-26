@@ -16,6 +16,15 @@ Change the soul data that Ender IO loads for this entity.
 
 ## Syntax
 
+`event.farm(entity, boneMeal, seeds, power)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `entity` | `'minecraft:pig'` | Entity to use for this operation. |
+| `boneMeal` | `1.25` | Bone meal accepted by the farm. |
+| `seeds` | `2` | Seeds accepted by the farm. |
+| `power` | `3.5` | Power assigned to the farm. |
+
 `event.farm(entity, boneMeal, seeds, power)` Set the bone meal, seed and power values on the pig soul entry.
 
 ## Example

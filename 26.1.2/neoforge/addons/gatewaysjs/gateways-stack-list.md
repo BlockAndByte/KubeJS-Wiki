@@ -16,6 +16,12 @@ Use an item array to prepare a reward for completing a gateway. This example onl
 
 ## Syntax
 
+`draft.addStackListReward(items)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `items` | `items` | Item stacks granted together. |
+
 `draft.addStackListReward(items)` Check whether the reward builder returns the original draft.
 
 ## Example

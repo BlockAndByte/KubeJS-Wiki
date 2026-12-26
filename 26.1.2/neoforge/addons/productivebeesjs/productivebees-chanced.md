@@ -16,6 +16,15 @@ Create an output definition and inspect its limits in the server log. This examp
 
 ## Syntax
 
+`ProductiveBees.chancedOutput(stack, min, max, chance)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `diamondComb` | Item stack to use. |
+| `min` | `1` | Lower bound of the range. |
+| `max` | `3` | Upper bound of the range. |
+| `chance` | `0.25` | Chance of producing this result, expressed as a fraction. |
+
 `ProductiveBees.chancedOutput(stack, min, max, chance)` supplies the product stack, both count limits and the probability as a fraction.
 
 ## Example

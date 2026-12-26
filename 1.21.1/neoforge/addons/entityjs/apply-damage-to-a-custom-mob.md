@@ -16,6 +16,13 @@ Save this in `kubejs/server_scripts/entityjs_apply-damage-to-a-custom-mob.js`. R
 
 ## Syntax
 
+`cow.attack(source, amount)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `source` | `cow.damageSources().generic()` | Damage source responsible for the attack. |
+| `amount` | `2` | Incoming damage before the target processes the hit. |
+
 `attack(source, amount)` enters the normal damage handler. This test requires a custom cow registered as `kubejs:sample_cow`. First [register the cow variant](create-a-cow-variant.md).
 
 ## Example

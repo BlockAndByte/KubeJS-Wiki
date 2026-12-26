@@ -16,6 +16,12 @@ With Apothic Attributes installed, change the multiplier for player attacks agai
 
 ## Syntax
 
+`ApothEvents.criticalStrike(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ApothEvents.criticalStrike` fires. |
+
 In `ApothEvents.criticalStrike`, check the attacker and target first. Set `event.critMultiplier` to 2 and `event.sendParticles` to false for the selected hits.
 
 ## Example

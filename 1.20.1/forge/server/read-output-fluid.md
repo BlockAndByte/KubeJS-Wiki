@@ -14,7 +14,11 @@ Load this server script before opening the test world.
 
 ## Syntax
 
-`r.writeOutputFluid(r.readOutputFluid(lava))`
+`r.readOutputFluid(lava)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `lava` | `lava` | Fluid definition to read as a recipe output. |
 
 Read the fourth value on the fluid line. The diamond hoe recipe supplies the context for the conversion.
 

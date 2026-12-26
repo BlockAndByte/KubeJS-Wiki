@@ -16,6 +16,18 @@ Save this in `kubejs/startup_scripts/entityjs_register-texture-layers-on-a-livin
 
 ## Syntax
 
+`mob.newGeoLayer(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `layer => { … }` | Configures an additional layer on the animated model. |
+
+`mob.newGlowingGeoLayer(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `layer => { … }` | Configures an additional layer on the animated model. |
+
 `newGeoLayer(callback)` registers a regular layer. `newGlowingGeoLayer(callback)` configures a glowing layer. Supply matching geometry before displaying the mob.
 
 ## Example

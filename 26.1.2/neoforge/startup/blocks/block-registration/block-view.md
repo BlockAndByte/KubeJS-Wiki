@@ -16,11 +16,12 @@ related:
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).viewBlocking(enabled)`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.viewBlocking(false)`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_view'` | Registry name for the new entry. |
+| `enabled` | `false` | Controls whether the block obstructs a view through it. |
 
 ## Example
 

@@ -20,6 +20,17 @@ Recipe Stages JS 1.0.0 needs a resource fix on this Forge build. The stock file 
 
 `ServerEvents.recipes(callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.recipes` fires. |
+
+`RecipeStaging.stageRecipes(stage, target)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stage` | `'mining'` | Stage a player needs to access the selected entries. |
+| `target` | `['minecraft:iron_pickaxe', 'minecraft:diamond_pickaxe']` | Recipes restricted by the stage. |
+
 Runs while recipes are being built.
 
 `RecipeStaging.stageRecipes('mining', ['minecraft:iron_pickaxe', 'minecraft:diamond_pickaxe'])` Assign the mining stage to both pickaxe recipes.

@@ -16,6 +16,13 @@ Save this in `kubejs/startup_scripts/entityjs_create-a-horse-variant.js`. Restar
 
 ## Syntax
 
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:sample_horse'` | Registry name for the new entry. |
+| `type` | `'minecraft:horse'` | Selects the builder type. |
+
 `event.create(id, builder)` uses a new entity ID and a builder ID. The second argument selects the horse base.
 
 ## Example

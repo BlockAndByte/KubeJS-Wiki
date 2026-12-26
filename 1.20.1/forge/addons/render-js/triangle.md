@@ -16,6 +16,12 @@ Requires [RenderJS (Forge) 1.0.5](https://modrinth.com/mod/render-js/version/v9j
 
 ## Syntax
 
+`RenderObjectManager.register(objects)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `objects` | Object shown in the example | Objects to register together. |
+
 `RenderObjectManager.register(objects)` associates `blue_marker` with a triangle. The color uses red, green, blue and alpha channels. Each group of three coordinates in `vertices` describes one point.
 
 ## Example

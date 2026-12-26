@@ -16,6 +16,19 @@ Save this in `kubejs/startup_scripts/entityjs_pig-health.js`. Restart Minecraft.
 
 ## Syntax
 
+`EntityJSEvents.attributes(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `EntityJSEvents.attributes` fires. |
+
+`event.modify(type, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `type` | `'minecraft:pig'` | Selects the type to use. |
+| `callback` | `attributes => { … }` | Receives the selected entry so its properties can be changed. |
+
 `EntityJSEvents.attributes(callback)` lets you select an entity type with `modify(type, callback)`. Pass the attribute ID and its base value to `add`.
 
 ## Example

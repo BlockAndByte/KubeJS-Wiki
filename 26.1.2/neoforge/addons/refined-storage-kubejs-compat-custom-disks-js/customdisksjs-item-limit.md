@@ -16,6 +16,13 @@ Restart Minecraft after saving the startup script. Look for Small Disk in the it
 
 ## Syntax
 
+`RSDisks.item(id, options)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'small_disk'` | Item identifier used by the builder. |
+| `options` | `{ capacity: 16, name: 'Small Disk' }` | Settings for the new item, including its capacity. |
+
 `RSDisks.item('small_disk', { capacity: 16, name: 'Small Disk' })` ID, settings.
 
 ## Example

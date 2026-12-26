@@ -16,6 +16,10 @@ Save this in `kubejs/server_scripts/contains-recipe.js`. Start the server.
 
 `event.containsRecipe(filter)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `filter` | `exact` | Limits which entries the call affects. |
+
 Pass an ID filter to ask whether any recipe matches.
 
 ## Example

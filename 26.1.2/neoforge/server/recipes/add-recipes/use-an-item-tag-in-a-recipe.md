@@ -18,12 +18,14 @@ Prefix a vanilla ingredient tag with `#`. The script removes the existing entry 
 
 ## Syntax
 
-`event.shapeless(output, ingredients)`
+`event.shapeless(output, ingredients).group(group).id(id)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `output` | `'4x minecraft:oak_planks'` | The item or stack produced by the recipe. |
 | `ingredients` | `[ '#minecraft:oak_logs' ]` | Required ingredients, in any order. Ingredient actions determine what remains after crafting. |
+| `group` | `'planks'` | Recipe book group for related recipes. |
+| `id` | `id` | Sets the recipe identifier. |
 
 `.group('planks')` — Sets the recipe book group.
 

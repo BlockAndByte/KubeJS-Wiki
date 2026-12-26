@@ -25,6 +25,14 @@ related:
 | `stage` | `'after_mods'` | Selects the generation stage. |
 | `callback` | `event => { … }` | Runs when `ClientEvents.generateAssets` fires. |
 
+`event.itemDefinition(id, model, tints)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'example:tool'` | Identifier of the item whose model definition is written. |
+| `model` | `'minecraft:item/diamond_hoe'` | Model resource to use. |
+| `tints` | `null` | Colour sources for the model. |
+
 `event.itemDefinition('example:tool', 'minecraft:item/diamond_hoe', null)` ID, model, tints.
 
 ## Example

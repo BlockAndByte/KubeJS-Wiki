@@ -12,4 +12,4 @@ Forbidden Arcanus JS 2001.1.1 for Minecraft 1.20.1 Forge.
 
 ## Examples
 
-- [Inspect a Clibano recipe](clibano.md)
+- [Find a Clibano recipe by ID](clibano.md)

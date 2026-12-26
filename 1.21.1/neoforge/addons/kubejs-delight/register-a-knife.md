@@ -16,6 +16,13 @@ Save this in `kubejs/startup_scripts/kubejs-delight_register-a-knife.js`. Restar
 
 ## Syntax
 
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:field_knife'` | Registry name for the new entry. |
+| `type` | `'farmersdelight:knife'` | Selects the builder type. |
+
 `create(id, "farmersdelight:knife")` selects a knife builder for this ID.
 
 ## Example

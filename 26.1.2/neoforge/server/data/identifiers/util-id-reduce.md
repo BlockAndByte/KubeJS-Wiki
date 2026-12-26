@@ -19,9 +19,17 @@ related:
 
 `ServerEvents.loaded(callback)`
 
-Runs when the server finishes loading.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
 
-`ID.reduce('minecraft:diamond_hoe')`
+`ID.reduce(reduce)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `reduce` | `'minecraft:diamond_hoe'` | Identifier to shorten by removing the default minecraft namespace. |
+
+Runs when the server finishes loading.
 
 ## Example
 

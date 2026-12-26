@@ -14,6 +14,10 @@ Save this in `kubejs/server_scripts/player-logged-in.js`. Restart Minecraft and 
 
 `PlayerEvents.loggedIn(callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `PlayerEvents.loggedIn` fires. |
+
 The callback receives the login event. `event.player` identifies the player who joined.
 
 ## Example

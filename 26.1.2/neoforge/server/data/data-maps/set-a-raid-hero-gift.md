@@ -24,6 +24,13 @@ related:
 | `stage` | `'after_mods'` | Selects the generation stage. |
 | `callback` | `event => { … }` | Runs when `ServerEvents.generateData` fires. |
 
+`event.setRaidHeroGifts(profession, lootTable)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `profession` | `'minecraft:farmer'` | Villager profession that gives the gift. |
+| `lootTable` | `'minecraft:gameplay/hero_of_the_village/librarian_gift'` | Identifies the loot table. |
+
 `event.setRaidHeroGifts('minecraft:farmer', 'minecraft:gameplay/hero_of_the_village/librarian_gift')` Profession, loot table.
 
 ## Example

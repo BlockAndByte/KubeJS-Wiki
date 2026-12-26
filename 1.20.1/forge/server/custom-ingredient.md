@@ -16,6 +16,17 @@ Save this in `kubejs/server_scripts/custom-ingredient.js`. Start the server.
 
 `Ingredient.custom(parent, predicate)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `parent` | `'minecraft:stick'` | Base ingredient that must match before the additional condition is checked. |
+| `predicate` | `stack => { … }` | Decides which values match. |
+
+`Ingredient.custom(predicate)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `predicate` | `stack => { … }` | Decides which values match. |
+
 Test the parent ingredient and stack condition together. The single-argument form supplies just the predicate.
 
 ## Example

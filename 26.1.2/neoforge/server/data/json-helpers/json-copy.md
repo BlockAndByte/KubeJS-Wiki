@@ -18,6 +18,12 @@ related:
 
 ## Syntax
 
+`JsonUtils.copy(original)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `original` | `original` | Original data to duplicate. |
+
 `JsonUtils.copy(original)` gives the example a separate object. Changing its `count` field leaves the source object alone.
 
 ## Example

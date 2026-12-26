@@ -18,6 +18,19 @@ Use a disposable world. The shared example removes carrots from all item tags an
 
 ## Syntax
 
+`event.get(tagId).getObjectIds()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `tagId` | `'kubejs:nested'` | Tag whose contents should be read. |
+
+`event.get(tagId).add(value).removeAll()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `tagId` | `'kubejs:second'` | Tag whose contents should be read. |
+| `value` | `'minecraft:apple'` | Entry to add to the current collection. |
+
 `event.get(tagId).getObjectIds()` resolves nested entries to item identifiers.
 
 ## Example

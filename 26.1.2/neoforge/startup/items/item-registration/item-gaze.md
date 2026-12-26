@@ -18,11 +18,12 @@ related:
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).protectFromGaze(enabled)`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.protectFromGaze(true)`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:item_gaze'` | Registry name for the new entry. |
+| `enabled` | `true` | Controls whether the wearer is protected from an Enderman’s gaze. |
 
 ## Example
 

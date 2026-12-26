@@ -16,6 +16,14 @@ Save this in `kubejs/server_scripts/lootjs_set-a-chance-for-an-extra-chest-rewar
 
 ## Syntax
 
+`event.addTableModifier(table).randomChance(probability).addLoot(loot)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `table` | `'minecraft:chests/simple_dungeon'` | Loot table that receives the modifier. |
+| `probability` | `1` | Chance that the loot condition passes. |
+| `loot` | `'minecraft:diamond_hoe'` | Loot entry to add. |
+
 `randomChance(probability)` adds a condition. A value of `1` makes the example deterministic.
 
 ## Example

@@ -16,6 +16,13 @@ Assign a range value to a vanilla block.
 
 ## Syntax
 
+`event.add(block, range)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `block` | `'minecraft:copper_block'` | Block to use. |
+| `range` | `19` | Range assigned to the specified extender block. |
+
 `event.add(block, range)` Set the range value for the specified block in the extender data.
 
 ## Example

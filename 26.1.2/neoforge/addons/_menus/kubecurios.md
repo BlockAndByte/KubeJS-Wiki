@@ -6,7 +6,6 @@
 - [Assign and validate the ring slot](../kubecurios/assign-and-validate-the-ring-slot.md)
 - [Change how an equipped ring looks](../kubecurios/change-how-an-equipped-ring-looks.md)
 - [Check whether a ring is equipped](../kubecurios/check-whether-a-ring-is-equipped.md)
-- [Distinguish damage tags from damage types](../kubecurios/kubecurios-filter.md)
 - [Grant resistance when hurt](../kubecurios/kubecurios-resistance.md)
 - [Handle equip and unequip callbacks](../kubecurios/handle-equip-and-unequip-callbacks.md)
 - [Increase outgoing damage](../kubecurios/kubecurios-bonus.md)

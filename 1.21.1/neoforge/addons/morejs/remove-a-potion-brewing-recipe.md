@@ -16,6 +16,12 @@ Save this in `kubejs/server_scripts/morejs_remove-a-potion-brewing-recipe.js`. R
 
 ## Syntax
 
+`event.removePotionBrewing(filter)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `filter` | `{ ingredient: 'minecraft:sugar', input: 'minecraft:awkward', output: 'minecraft:swiftness' }` | Limits which entries the call affects. |
+
 `removePotionBrewing(filter)` matches a brewing ingredient and potion IDs. `input` and `output` describe the potion contents.
 
 ## Example

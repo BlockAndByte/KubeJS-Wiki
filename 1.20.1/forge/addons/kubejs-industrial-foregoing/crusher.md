@@ -16,6 +16,14 @@ Requires [KubeJS Industrial Foregoing 1.0](https://www.curseforge.com/minecraft/
 
 ## Syntax
 
+`event.recipes.industrialforegoing.crusher(input, output).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `input` | `'#forge:gravel'` | Ingredient to process. |
+| `output` | `'minecraft:sand'` | Item or stack produced by the recipe. |
+| `id` | `'kubejs:gravel_sand'` | Recipe ID used to look up or replace this recipe. |
+
 `event.recipes.industrialforegoing.crusher(input, output)` accepts gravel from the Forge tag and returns sand.
 
 ## Example

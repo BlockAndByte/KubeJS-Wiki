@@ -16,6 +16,12 @@ Load this server script before opening the test world.
 
 ## Syntax
 
+`pig.setPosition(block)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `block` | `point` | Block to use. |
+
 `pig.setPosition(block)` moves the pig to the supplied block coordinates.
 
 ## Example

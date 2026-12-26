@@ -20,7 +20,22 @@ Use `event.custom()` with the vanilla smithing trim serializer to register a pat
 
 ## Syntax
 
-`event.custom(recipe)`
+`event.custom(recipe).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `recipe` | Object shown in the example | Recipe definition to register, including its serializer type. |
+| `id` | `id` | Sets the recipe identifier. |
+
+`event.custom(recipe).merge(fields).set(name, value).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `recipe` | Object shown in the example | Recipe definition to register, including its serializer type. |
+| `fields` | Object shown in the example | Fields to add or replace while retaining other fields. |
+| `name` | `'base'` | Name used to identify the entry. |
+| `value` | `'#minecraft:trimmable_armor'` | Replacement value to store. |
+| `id` | `id` | Sets the recipe identifier. |
 
 `recipe` — The recipe definition, including its type.
 

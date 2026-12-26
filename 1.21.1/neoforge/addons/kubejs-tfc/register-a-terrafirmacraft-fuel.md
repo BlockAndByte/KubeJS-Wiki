@@ -16,6 +16,12 @@ Save this in `kubejs/server_scripts/kubejs-tfc_register-a-terrafirmacraft-fuel.j
 
 ## Syntax
 
+`event.fuel(definition)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `definition` | `{ ingredient: 'minecraft:stick', duration: 400, temperature: 650, purity: 0.75 }` | Properties that determine how the fuel burns. |
+
 `fuel(definition)` uses an automatically assigned ID. `fuel(definition, id)` gives the data entry an explicit ID.
 
 ## Example

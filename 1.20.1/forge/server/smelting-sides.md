@@ -22,6 +22,11 @@ After joining, send `Client.player.sendData('craft')` once from a client tick ha
 
 `ItemEvents.smelted(target, callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:iron_ingot'` | Item produced by the recipe that triggers this listener. |
+| `callback` | `event => { … }` | Runs when `ItemEvents.smelted` fires. |
+
 The target is `minecraft:iron_ingot`. The callback increments the matching server counter. The `end` message logs the crafted count, smelted count and inventory ingot count in that order.
 
 ## Example

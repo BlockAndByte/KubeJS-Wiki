@@ -12,6 +12,12 @@ Save this in `kubejs/startup_scripts/armor-knockback.js`. Restart the server.
 
 ## Syntax
 
+`item.setArmorKnockbackResistance(amount)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `amount` | `0.25` | Amount of knockback resistance supplied by the armor. |
+
 `item.setArmorKnockbackResistance(amount)` sets knockback resistance on the selected chestplate.
 
 ## Example

@@ -17,6 +17,8 @@ related:
 
 ## Syntax
 
+`console.getWriteToFile()`
+
 Read `console.getWriteToFile()` when the server loads. The logged value describes this run.
 
 ## Example

@@ -18,6 +18,10 @@ Reserve (0, 80, 0) in the Overworld. This script replaces the block there on ser
 
 ## Syntax
 
+`inv.asContainer()`
+
+`b.entity.asContainer().getContainerSize()`
+
 `inv.asContainer()` can return `null` on the Forge wrapper. The chest block entity provides another path to the container.
 
 ## Example

@@ -18,14 +18,13 @@ related:
 
 ## Syntax
 
-`event.create(id, type)`
+`event.create(id, type).maxDamage(durability)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `id` | `'kubejs:tool_shears'` | The registry name for the new entry. |
 | `type` | `'shears'` | Selects the builder type. |
-
-Builder calls in order — `.maxDamage(155)`.
+| `durability` | `155` | Maximum damage the item can take before it breaks. |
 
 ## Example
 

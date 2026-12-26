@@ -16,7 +16,9 @@ Load this server script before opening the test world.
 
 `PlayerEvents.decorateChat(callback)`
 
-Runs when `PlayerEvents.decorateChat` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `PlayerEvents.decorateChat` fires. |
 
 The example reads `event.message` from the callback parameter.
 

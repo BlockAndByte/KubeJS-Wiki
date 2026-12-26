@@ -16,6 +16,12 @@ Use EntityJS to set the scale value for one species.
 
 ## Syntax
 
+`builder.scale(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `entity => { … }` | Returns the size multiplier for the rendered model. |
+
 Pass a callback to `builder.scale`. The example returns a scale factor of 1.5 for cows.
 
 ## Example

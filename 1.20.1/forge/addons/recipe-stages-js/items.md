@@ -20,6 +20,17 @@ Recipe Stages JS 1.0.0 needs a resource fix on this Forge build. The stock file 
 
 `ServerEvents.recipes(callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.recipes` fires. |
+
+`RecipeStaging.stageItems(stage, target)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stage` | `'travel'` | Stage a player needs to access the selected entries. |
+| `target` | `['minecraft:iron_boots', 'minecraft:diamond_boots']` | Items restricted by the stage. |
+
 Runs while recipes are being built.
 
 `RecipeStaging.stageItems('travel', ['minecraft:iron_boots', 'minecraft:diamond_boots'])` Assign the travel stage to both boot items.

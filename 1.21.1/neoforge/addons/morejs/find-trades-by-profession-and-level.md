@@ -16,6 +16,13 @@ Save this in `kubejs/server_scripts/morejs_find-trades-by-profession-and-level.j
 
 ## Syntax
 
+`VillagerUtils.getVillagerTrades(profession, level)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `profession` | `farmer` | Profession whose existing trades should be returned. |
+| `level` | `1` | Villager trading level whose offers should be returned. |
+
 `getVillagerTrades(profession, level)` returns listings for one level. Omit the level to get all levels.
 
 ## Example

@@ -18,6 +18,19 @@ Absorb both the particle and its item at granite.
 
 ## Syntax
 
+`OritechEvents.particleImpact(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:granite'` | Selects the target of the call. |
+| `callback` | `event => { … }` | Runs when `OritechEvents.particleImpact` fires. |
+
+`event.absorb(enabled)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `enabled` | `true` | Controls whether the impact absorbs the incoming particle. |
+
 `OritechEvents.particleImpact(target, callback)` selects the block that triggers the handler. `event.absorb(true)` absorbs the particle and consumes the active item.
 
 ## Example

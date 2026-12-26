@@ -20,14 +20,14 @@ Read the result in the server log. Changes apply only to the temporary stack. Ch
 
 ## Syntax
 
-Compare the count in the first stack with the size of the bundle’s stack list. Two sticks in a single stack occupy one entry.
-
 `Item.of(item, properties)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `item` | `'minecraft:bundle'` | The item ID or stack to use. |
 | `properties` | `{ 'minecraft:bundle_contents': [{ id: 'minecraft:stick', count: 2 }] }` | The values to apply to this stack. |
+
+Compare the count in the first stack with the size of the bundle’s stack list. Two sticks in a single stack occupy one entry.
 
 ## Example
 

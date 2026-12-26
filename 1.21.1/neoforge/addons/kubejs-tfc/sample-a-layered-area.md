@@ -16,6 +16,20 @@ Save this in `kubejs/server_scripts/kubejs-tfc_sample-a-layered-area.js`. Restar
 
 ## Syntax
 
+`TFC.worldgen.layeredArea(source, seed)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `source` | `(context, x, z) => { … }` | Handles the source callback. |
+| `seed` | `23` | Initial seed for the random sequence. |
+
+`field.getAt(x, z)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `x` | `9` | X coordinate. |
+| `z` | `4` | Z coordinate. |
+
 `layeredArea(source, seed)` creates an integer field. `getAt(x, z)` reads one value.
 
 ## Example

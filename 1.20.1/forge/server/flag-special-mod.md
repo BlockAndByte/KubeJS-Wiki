@@ -14,7 +14,11 @@ Load this server script before opening the test world.
 
 ## Syntax
 
-`event.addSpecialMod('minecraft')`
+`event.addSpecialMod(addSpecialMod)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `addSpecialMod` | `'minecraft'` | Mod namespace whose recipes should be treated as special. |
 
 Pass a namespace to classify its recipes as special. This affects the whole namespace.
 

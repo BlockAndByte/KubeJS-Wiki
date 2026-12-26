@@ -16,6 +16,13 @@ Prepare a stack of two diamonds for an altar recipe.
 
 ## Syntax
 
+`SummoningItem.of(item, count)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `'minecraft:diamond'` | Item or stack to use. |
+| `count` | `2` | Number of units in the resulting stack or ingredient. |
+
 `SummoningItem.of(item, count)` builds the output stack. Supply an array of X, Y and Z offsets to `.offset`.
 
 ## Example

@@ -18,6 +18,18 @@ related:
 
 `ServerEvents.loaded(callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
+
+`KMath.approach(current, target, step)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `current` | `1` | Starting value for this step. |
+| `target` | `10` | Value to move toward without overshooting. |
+| `step` | `3` | Maximum change toward the target. |
+
 Runs when the server finishes loading.
 
 `KMath.approach(1, 10, 3)` Current, target, speed.

@@ -18,7 +18,9 @@ related:
 
 `ServerEvents.unloaded(callback)`
 
-Runs when `ServerEvents.unloaded` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.unloaded` fires. |
 
 ## Example
 

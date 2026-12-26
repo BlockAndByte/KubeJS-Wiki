@@ -18,6 +18,10 @@ Use the server callback to identify which script context is running.
 
 `Common.onServer(callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `() => { … }` | Runs on the server side of the channel or script. |
+
 Runs when `Common.onServer` fires.
 
 ## Example

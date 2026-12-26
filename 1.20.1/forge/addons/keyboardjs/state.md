@@ -16,6 +16,18 @@ Requires [KeyboardJS 1.0.0](https://modrinth.com/mod/keyboardjs/version/vFkhlsru
 
 ## Syntax
 
+`Keyboard.pressed(key)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `Keys.F8` | Key to look up or store. |
+
+`Keyboard.released(key)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `Keys.F8` | Key to look up or store. |
+
 `Keyboard.pressed(key)` and `Keyboard.released(key)` sample the key when the client joins the world. The script checks F8 just once per login.
 
 ## Example

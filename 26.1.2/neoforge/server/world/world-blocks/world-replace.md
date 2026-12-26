@@ -19,14 +19,47 @@ related:
 
 ## Syntax
 
-`block.set(id, properties, flags)` changes the clicked position. Supply just the ID for stone. The two log changes demonstrate the forms with and without explicit update flags.
+`block.set(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:stone'` | Replacement value to store. |
+
+`block.set(id, properties, flags)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:oak_log'` | Identifies the entry. |
+| `properties` | `{ axis: 'x' }` | State properties to apply when placing the block. |
+| `flags` | `3` | Update flags to use when setting the block. |
+
+`block.set(key, value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `'minecraft:oak_log'` | Block identifier to place. |
+| `value` | `{ axis: 'z' }` | Properties to apply to the new block state. |
 
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:gold_block'` | Limits the callback to this target. |
+| `target` | `'minecraft:gold_block'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`level.getBlock(pos)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `pos` | `pos` | Block position in the level. |
+
+`level.getBlock(pos).toBlockStateString()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `pos` | `pos` | Block position in the level. |
+
+`block.set(id, properties, flags)` changes the clicked position. Supply just the ID for stone. The two log changes demonstrate the forms with and without explicit update flags.
 
 `level.getBlock(pos)` Read the block ID after placing stone.
 

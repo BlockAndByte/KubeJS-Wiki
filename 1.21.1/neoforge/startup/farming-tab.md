@@ -16,8 +16,17 @@ Save this in `kubejs/startup_scripts/farming-tab.js`. Restart Minecraft and open
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `registry` | `creative_mode_tab` | Register a tab in the creative inventory. |
-| `callback` | `event => { ... }` | Choose an ID, label, icon and the items to display. |
+| `registry` | `'creative_mode_tab'` | Register a tab in the creative inventory. |
+| `callback` | `event => { … }` | Choose an ID, label, icon and the items to display. |
+
+`event.create(id).displayName(text).icon(drawable).content(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:farming'` | Registry name for the new entry. |
+| `text` | `'Farming'` | Name shown in game for the registered entry. |
+| `drawable` | `() => { … }` | Handles the drawable callback. |
+| `callback` | `() => { … }` | Supplies items for the creative tab. |
 
 ## Example
 

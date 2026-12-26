@@ -10,7 +10,6 @@ section: Server scripts
 related:
   - core.server.guide-matches-inputs
   - core.server.recipe-summary
-  - core.server.guide-matches-record
   - core.server.guide-matches-group
 ---
 
@@ -19,6 +18,8 @@ related:
 Read the result in the server log. The example assumes the vanilla recipe is present.
 
 ## Syntax
+
+`recipe.outputValues()`
 
 `recipe.outputValues().length` counts output values, including experience for smelting.
 

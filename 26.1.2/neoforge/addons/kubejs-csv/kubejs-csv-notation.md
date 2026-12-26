@@ -16,6 +16,13 @@ Read a decimal fraction and an exponent.
 
 ## Syntax
 
+`CsvIO.parse(text).get(key)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `text` | `'fraction,scale\n.25,2E-3'` | Input string to parse. |
+| `key` | `0` | Selects the entry to read. |
+
 `CsvIO.parse(text).get(0)` reads the first data row. Compare the decimal `.25` with the scientific notation `2E-3`.
 
 ## Example

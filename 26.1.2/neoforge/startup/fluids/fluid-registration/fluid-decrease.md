@@ -18,11 +18,12 @@ related:
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).levelDecreasePerBlock(levelDecreasePerBlock)`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.levelDecreasePerBlock(2)`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:fluid_decrease'` | Registry name for the new entry. |
+| `levelDecreasePerBlock` | `2` | Amount the fluid level decreases as it spreads to another block. |
 
 ## Example
 

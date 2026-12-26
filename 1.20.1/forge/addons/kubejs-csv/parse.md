@@ -16,6 +16,12 @@ Requires [KubeJS CSV 1.0.0](https://www.curseforge.com/minecraft/mc-mods/kubejs-
 
 ## Syntax
 
+`CsvIO.parse(text)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `text` | `'item,count,enabled\napple,3,true\npear,2,false'` | Input string to parse. |
+
 `CsvIO.parse(text)` uses the first line for the field names. `rows[0]` reads the first data row and `rows[1]` reads the second.
 
 ## Example

@@ -24,13 +24,14 @@ This example **replaces the two vanilla recipes**. It removes the diamond pickax
 
 ## Syntax
 
-`event.shaped(output, pattern, key)`
+`event.shaped(output, pattern, key).id(pickaxe)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `output` | `'minecraft:diamond_pickaxe'` | The item or stack produced by the recipe. |
-| `pattern` | `[ 'XXX', ' S ', ' S ' ]` | Rows from top to bottom. Each space leaves a slot empty. |
+| `pattern` | Array shown in the example | Rows from top to bottom. Each space leaves a slot empty. |
 | `key` | `{ X: '#minecraft:diamond_tool_materials', S: 'minecraft:stick' }` | Maps each letter in the pattern to an ingredient. |
+| `pickaxe` | `pickaxe` | Recipe ID assigned to the pickaxe recipe. |
 
 `.id(pickaxe)` — Sets the recipe ID.
 

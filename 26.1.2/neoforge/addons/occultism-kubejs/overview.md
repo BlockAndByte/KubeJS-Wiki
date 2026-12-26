@@ -16,7 +16,6 @@ Use KubeJS with Occultism on Minecraft 26.1.2 NeoForge.
 
 - [Change the entity data in a ritual](occultism-ritual-data.md)
 - [Give a summoned allay a glowing outline](occultism-glowing-allay.md)
-- [Read an Occultism result string](occultism-parse-result.md)
 - [Read the default result weight](occultism-weight-default.md)
 - [Set an Occultism result weight](occultism-weight-result.md)
 - [Set the count of a ritual result](occultism-results.md)

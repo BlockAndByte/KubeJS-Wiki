@@ -12,14 +12,13 @@ Save this in `kubejs/startup_scripts/detector-id.js`. Restart the server.
 
 ## Syntax
 
-`event.create(id, type)`
+`event.create(id, type).detectorId(detectorId)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `id` | `'bell_detector'` | The registry name for the new entry. |
 | `type` | `'detector'` | Selects the builder type. |
-
-Builder calls in order — `.detectorId('alarm')`.
+| `detectorId` | `'alarm'` | Name shared with the detector event listener. |
 
 ## Example
 

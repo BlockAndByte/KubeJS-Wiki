@@ -14,6 +14,8 @@ Save this in `kubejs/server_scripts/to-item-string.js`. Start the server.
 
 ## Syntax
 
+`pair.toItemString()`
+
 `stack.toItemString()` formats the item and its quantity for use in a script.
 
 ## Example

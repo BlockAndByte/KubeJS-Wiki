@@ -16,6 +16,12 @@ Save this in `kubejs/client_scripts/rangedjs_bow-model.js`. Restart Minecraft.
 
 ## Syntax
 
+`event.easyBowModel(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:field_bow'` | Identifies the entry. |
+
 `easyBowModel(id)` generates model data for a bow ID. Provide the matching item, base texture and pulling textures separately. This example only generates assets.
 
 ## Example

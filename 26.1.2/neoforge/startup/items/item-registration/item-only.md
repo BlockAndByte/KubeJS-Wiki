@@ -18,11 +18,12 @@ related:
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).onlyHurtBy(onlyHurtBy)`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.onlyHurtBy(['minecraft:cactus'])`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:item_only'` | Registry name for the new entry. |
+| `onlyHurtBy` | `['minecraft:cactus']` | Restricts damage to the supplied damage types. |
 
 ## Example
 

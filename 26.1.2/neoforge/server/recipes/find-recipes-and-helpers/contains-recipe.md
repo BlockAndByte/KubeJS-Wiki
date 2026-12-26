@@ -18,13 +18,21 @@ related:
 
 ## Syntax
 
-`event.containsRecipe(filter)` returns a Boolean. Use it when you only need to know whether a match exists.
+`event.containsRecipe(filter)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `filter` | `{ id: 'minecraft:glass' }` | Limits which entries the call affects. |
 
 `ServerEvents.recipes(callback)`
 
-Runs while recipes are being built.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.recipes` fires. |
 
-`event.containsRecipe({ id: 'minecraft:glass' })`
+`event.containsRecipe(filter)` returns a Boolean. Use it when you only need to know whether a match exists.
+
+Runs while recipes are being built.
 
 ## Example
 

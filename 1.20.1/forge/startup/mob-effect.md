@@ -12,11 +12,12 @@ Save this in `kubejs/startup_scripts/mob-effect.js`. Restart the server.
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).beneficial().color(color)`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.beneficial()`, `.color(0xFF0000)`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'test_boost'` | Registry name for the new entry. |
+| `color` | `0xFF0000` | Colour used for rendering. |
 
 ## Example
 

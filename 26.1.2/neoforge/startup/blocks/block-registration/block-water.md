@@ -18,11 +18,11 @@ related:
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).waterlogged()`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.waterlogged()`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_water'` | Registry name for the new entry. |
 
 ## Example
 

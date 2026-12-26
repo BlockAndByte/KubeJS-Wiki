@@ -20,16 +20,18 @@ Right-click a light blue concrete with your main hand. Read the result in the se
 
 ## Syntax
 
-`player.isSelf()` checks whether this is the local player. The example runs on the server.
+`player.isSelf()`
 
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:light_blue_concrete'` | Limits the callback to this target. |
+| `target` | `'minecraft:light_blue_concrete'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
 `event.hand.name()`
+
+`player.isSelf()` checks whether this is the local player. The example runs on the server.
 
 ## Example
 

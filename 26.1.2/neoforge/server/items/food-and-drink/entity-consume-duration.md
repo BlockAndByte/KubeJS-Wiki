@@ -18,6 +18,12 @@ related:
 
 ## Syntax
 
+`stack.getUseDuration(mob)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `mob` | `mob` | Entity using the item. |
+
 `stack.getUseDuration(mob)` reads the use time in ticks for the supplied consumer.
 
 ## Example

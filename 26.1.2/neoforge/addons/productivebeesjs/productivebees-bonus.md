@@ -16,6 +16,12 @@ Use an advanced oak beehive with a diamond bee. The script checks the bee type b
 
 ## Syntax
 
+`event.addOutput(stack)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `Item.of('minecraft:diamond')` | Item stack to use. |
+
 Call `event.addOutput(stack)` in `ProductiveBeesEvents.hiveProduce` after filtering by bee ID. This appends the diamond.
 
 ## Example

@@ -16,6 +16,14 @@ Load this server script before opening the test world.
 
 ## Syntax
 
+`level.getBlock(x, y, z)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `x` | `0` | X coordinate. |
+| `y` | `80` | Y coordinate. |
+| `z` | `0` | Z coordinate. |
+
 `level.getBlock(x, y, z)` obtains a fresh view. Compare it with the wrapper read before replacing the chest.
 
 ## Example

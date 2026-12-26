@@ -18,6 +18,8 @@ related:
 
 ## Syntax
 
+`recipe.schema.outputCount()`
+
 `schema.outputCount()` counts fields with the output role, including experience in this example.
 
 The example takes the first match for `minecraft:glass` during `ServerEvents.recipes`. It requires that recipe to be present.

@@ -18,11 +18,18 @@ related:
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).type(callback)`
 
-`id` — The registry name for the new entry.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:fluid_extinguish'` | Registry name for the new entry. |
+| `callback` | `type => { … }` | Configures the properties of the fluid type. |
 
-Builder calls in order — `.type(type => type.canExtinguish(true))`.
+`type.canExtinguish(enabled)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `enabled` | `true` | Controls whether the fluid extinguishes fire. |
 
 ## Example
 

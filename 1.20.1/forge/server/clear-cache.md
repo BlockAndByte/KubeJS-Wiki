@@ -16,7 +16,9 @@ Load this server script before opening the test world.
 
 ## Syntax
 
-`copy.clearCache()` refreshes a previously read wrapper on its next lookup.
+`copy.clearCache()`
+
+Refreshes a previously read wrapper on its next lookup.
 
 ## Example
 

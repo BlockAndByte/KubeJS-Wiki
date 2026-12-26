@@ -14,6 +14,18 @@ Save this in `kubejs/client_scripts/lookup-block.js`. Restart Minecraft.
 
 `Client.level.getBlock(pos)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `pos` | `pos` | Block position in the level. |
+
+`Client.level.getBlock(x, y, z)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `x` | `pos.x` | X coordinate. |
+| `y` | `pos.y` | Y coordinate. |
+| `z` | `pos.z` | Z coordinate. |
+
 Pass the block position or supply X, Y and Z separately. Compare the positions after login.
 
 ## Example

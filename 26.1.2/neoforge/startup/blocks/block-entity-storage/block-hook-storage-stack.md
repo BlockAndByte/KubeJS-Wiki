@@ -25,6 +25,27 @@ In a test world, place a fresh block in an empty space with `/setblock ~ ~ ~1 ku
 | `registry` | `'block'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
 
+`event.create(id).blockEntity(callback).rightClick(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_hook_storage_stack'` | Registry name for the new entry. |
+| `blockEntity.callback` | `info => { … }` | Configures the block entity attached to this block. |
+| `rightClick.callback` | `ctx => { … }` | Handles a right-click on the registered object. |
+
+`inv.setStackInSlot(slot, stack)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `slot` | `0` | Slot whose contents are replaced. |
+| `stack` | `Item.of('3x minecraft:stick')` | Item stack to use. |
+
+`Item.of(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'3x minecraft:stick'` | Item ID or stack used to create the stack. |
+
 `inv.setStackInSlot(0, Item.of('3x minecraft:stick'))` Index, stack.
 
 ## Example

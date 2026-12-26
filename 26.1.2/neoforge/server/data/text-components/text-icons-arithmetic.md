@@ -18,6 +18,12 @@ related:
 
 ## Syntax
 
+`TextIcons.plus()`
+
+`TextIcons.minus()`
+
+`TextIcons.tilde()`
+
 Read `.string` on the components returned by `TextIcons.plus()`, `TextIcons.minus()`, `TextIcons.tilde()`. The log shows the underlying characters.
 
 ## Example

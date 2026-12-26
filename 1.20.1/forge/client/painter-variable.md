@@ -20,6 +20,11 @@ The final update moves every Painter object to X = 11.
 
 `Painter.setVariable(name, unit)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `name` | `'$audit'` | Key used to refer to this variable in later expressions. |
+| `unit` | `v` | Value or expression assigned to the variable. |
+
 Store the unit under `$audit` and read it from `Painter.variables`.
 
 ## Example

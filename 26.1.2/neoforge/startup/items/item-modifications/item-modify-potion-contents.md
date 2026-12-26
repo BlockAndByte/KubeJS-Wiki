@@ -18,14 +18,14 @@ related:
 
 ## Syntax
 
-Set `item.potionContents` to `{ potion: 'minecraft:healing' }` inside the modification callback to change the default for new stacks.
-
 `event.modify(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `target` | `'minecraft:splash_potion'` | Selects the entries to modify. |
 | `callback` | `item => { … }` | Receives the selected entry so its properties can be changed. |
+
+Set `item.potionContents` to `{ potion: 'minecraft:healing' }` inside the modification callback to change the default for new stacks.
 
 ## Example
 

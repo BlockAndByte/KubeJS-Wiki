@@ -14,6 +14,14 @@ Save this in `kubejs/server_scripts/lava.js`. Start the server.
 
 ## Syntax
 
+`Fluid.lava()`
+
+`Fluid.lava(amount)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `amount` | `600` | Amount of fluid to include. |
+
 `Fluid.lava(amount)` takes millibuckets. Omit the amount for one bucket.
 
 ## Example

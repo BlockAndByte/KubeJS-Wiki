@@ -15,11 +15,19 @@ related:
 
 ## Syntax
 
-`event.ignoreSpecialFlag(serializerId)` changes how KubeJS treats the serializer. The original vanilla flag remains separate.
+`event.ignoreSpecialFlag(serializerId)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `serializerId` | `'minecraft:crafting_special_bookcloning'` | Recipe serializer whose special handling should change. |
 
 `ServerEvents.specialRecipeSerializers(callback)`
 
-Runs when `ServerEvents.specialRecipeSerializers` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.specialRecipeSerializers` fires. |
+
+`event.ignoreSpecialFlag(serializerId)` changes how KubeJS treats the serializer. The original vanilla flag remains separate.
 
 `event.ignoreSpecialFlag('minecraft:crafting_special_bookcloning')` Ignores the special flag for the book cloning recipe.
 

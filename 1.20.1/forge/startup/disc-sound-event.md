@@ -12,6 +12,15 @@ Save this in `kubejs/startup_scripts/disc-sound-event.js`. Restart the server.
 
 ## Syntax
 
+`event.create(id, type).song(soundId, seconds)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'sample_record'` | Registry name for the new entry. |
+| `type` | `'music_disc'` | Selects the builder type. |
+| `soundId` | `'minecraft:music_disc.cat'` | Sound event played by the jukebox. |
+| `seconds` | `185` | Length of time in seconds. |
+
 `.song(soundId, seconds)` sets the sound and duration on the saved builder. The lookup was checked separately.
 
 ## Example

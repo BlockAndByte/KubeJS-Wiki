@@ -12,7 +12,12 @@ Save this in `kubejs/server_scripts/ingredient-count.js`. Restart Minecraft and 
 
 ## Syntax
 
-`ingredient.withCount(count)`
+`Ingredient.of(value).withCount(count).count()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:stick'` | Item, tag or list of alternatives accepted by the ingredient. |
+| `count` | `4` | Number of items in the resulting stack. |
 
 The number of matching items required by the sized ingredient.
 

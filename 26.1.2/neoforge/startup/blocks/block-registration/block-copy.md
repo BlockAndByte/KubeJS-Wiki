@@ -11,18 +11,18 @@ related:
   - core.startup.block-traits-join
   - core.startup.block-item
   - core.startup.block-box
-  - core.startup.block-box-units
 ---
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).copyPropertiesFrom(copyPropertiesFrom)`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.copyPropertiesFrom('minecraft:ice')`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_copy'` | Registry name for the new entry. |
+| `copyPropertiesFrom` | `'minecraft:ice'` | Block whose properties are copied to the new block. |
 
 ## Example
 

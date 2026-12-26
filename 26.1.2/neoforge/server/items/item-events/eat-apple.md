@@ -21,8 +21,14 @@ related:
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:apple'` | Limits the callback to this target. |
+| `target` | `'minecraft:apple'` | Food that triggers the handler. |
 | `callback` | `event => { … }` | Runs when `ItemEvents.foodEaten` fires. |
+
+`event.entity.addTag(tag)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `tag` | `'audit_apple_eaten'` | Scoreboard tag added to the entity. |
 
 `event.entity.addTag('audit_apple_eaten')` Adds this scoreboard tag to the entity.
 

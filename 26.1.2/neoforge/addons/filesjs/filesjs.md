@@ -14,7 +14,7 @@ FilesJS 1.1.0 requires KubeJS and Better Advanced Tooltips on both the client an
 
 ## Guides
 
-<span id="related-guides"></span>[Browse all addons](../index.md)
+[Browse all addons](../index.md)
 
 - [Check for a script folder](filesjs-directory.md)
 - <span id="copy-move-and-rename-files"></span>[Copy, move, and rename files](copy-move-and-rename-files.md)

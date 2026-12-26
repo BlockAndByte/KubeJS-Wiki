@@ -16,9 +16,17 @@ Load this server script before opening the test world.
 
 `ServerEvents.loaded(callback)`
 
-Runs when the server finishes loading.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
 
-`Block.getTaggedIds('minecraft:logs')`
+`Block.getTaggedIds(tagId)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `tagId` | `'minecraft:logs'` | Tag whose entries should be returned. |
+
+Runs when the server finishes loading.
 
 ## Example
 

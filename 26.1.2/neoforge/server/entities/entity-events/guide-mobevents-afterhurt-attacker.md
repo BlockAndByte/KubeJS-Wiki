@@ -19,14 +19,14 @@ Save this script before starting the world. Watch the server log after a pig tak
 
 ## Syntax
 
-Read `event.source.actual` for the responsible entity and `event.source.immediate` for the direct source. Each example logs whether its value is missing.
-
 `EntityEvents.afterHurt(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:pig'` | Limits the callback to this target. |
+| `target` | `'minecraft:pig'` | Entity type that the listener accepts. |
 | `callback` | `event => { … }` | Runs when `EntityEvents.afterHurt` fires. |
+
+Read `event.source.actual` for the responsible entity and `event.source.immediate` for the direct source. Each example logs whether its value is missing.
 
 The example reads `event.source` from the callback parameter.
 

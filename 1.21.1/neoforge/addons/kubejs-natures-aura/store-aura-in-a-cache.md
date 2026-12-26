@@ -16,6 +16,22 @@ Save this in `kubejs/server_scripts/kubejs-natures-aura_store-aura-in-a-cache.js
 
 ## Syntax
 
+`AuraItem.storeAura(stack, amount, simulate)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `cache` | Item stack to use. |
+| `amount` | `500` | Aura offered for storage. |
+| `simulate` | `false` | When true, calculate the result without applying the change. |
+
+`AuraItem.drainAura(stack, amount, simulate)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `cache` | Item stack to use. |
+| `amount` | `200` | Amount of aura requested. |
+| `simulate` | `false` | When true, calculate the result without applying the change. |
+
 `storeAura(stack, amount, simulate)` adds aura. `drainAura(stack, amount, simulate)` removes it. Use `true` for a dry run.
 
 ## Example

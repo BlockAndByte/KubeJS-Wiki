@@ -17,6 +17,22 @@ Use only one flint and steel example at a time. Start the ritual with flint and 
 
 ## Syntax
 
+`event.recipes.summoningrituals.altar(activator).input(input).output(output).conditions(callback).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `activator` | `'minecraft:flint'` | Item used to activate the altar. |
+| `input` | `'minecraft:iron_ingot'` | Ingredient to process. |
+| `output` | `SummoningItem.of('minecraft:flint_and_steel')` | Item or stack produced by the recipe. |
+| `callback` | `c => { … }` | Configures the conditions the ritual must satisfy. |
+| `id` | `'kubejs:ritual_phase'` | Recipe ID used to look up or replace this recipe. |
+
+`c.moonPhase(name)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `name` | `'full_moon'` | Name used to identify the entry. |
+
 `.conditions(callback)` passes a condition builder to the callback. Use `c.moonPhase(name)` on that builder. Select the phase by name. The full moon is phase zero. The check covers the registered condition.
 
 ## Example

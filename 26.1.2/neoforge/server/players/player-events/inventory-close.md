@@ -19,7 +19,9 @@ related:
 
 `PlayerEvents.inventoryClosed(callback)`
 
-Runs when `PlayerEvents.inventoryClosed` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `PlayerEvents.inventoryClosed` fires. |
 
 The example reads `event.player` from the callback parameter.
 

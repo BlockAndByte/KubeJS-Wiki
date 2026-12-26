@@ -18,6 +18,12 @@ related:
 
 ## Syntax
 
+`mob.damageSources().mobAttack(mob)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `mob` | `mob` | Mob responsible for the attack. |
+
 `mob.damageSources().mobAttack(mob)` builds a damage source. Read `source.actual` for the entity responsible.
 
 ## Example

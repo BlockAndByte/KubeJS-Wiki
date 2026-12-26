@@ -8,7 +8,6 @@ examples:
   - core.server.recipe-part-self.example
 section: Server scripts
 related:
-  - core.server.compare-object-builders
   - core.server.recipe-part-conditional-flag
   - core.server.recipe-part-allow-empty
   - core.server.recipe-part-list-type
@@ -17,6 +16,8 @@ related:
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`ingredient.asList().orSelf().canWriteSelf()`
 
 `ingredient.asList().orSelf()` enables a single value on an existing list component.
 

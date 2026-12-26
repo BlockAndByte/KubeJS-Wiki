@@ -14,12 +14,12 @@ Save this in `kubejs/server_scripts/oxidation-stage.js`. Restart Minecraft and o
 
 `event.setOxidizable(from, to)`
 
-The surrounding `ServerEvents.generateData` callback runs at `'after_mods'`, after mods supply their data maps.
-
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `from` | `'minecraft:granite'` | Current block. |
-| `to` | `'minecraft:polished_granite'` | Next block in the sequence. |
+| `from` | `'minecraft:granite'` | Original block before oxidation. |
+| `to` | `'minecraft:polished_granite'` | Block that replaces it after oxidation. |
+
+The surrounding `ServerEvents.generateData` callback runs at `'after_mods'`, after mods supply their data maps.
 
 ## Example
 

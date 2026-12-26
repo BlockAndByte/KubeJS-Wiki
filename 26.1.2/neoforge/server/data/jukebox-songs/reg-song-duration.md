@@ -11,14 +11,11 @@ related:
   - core.server.reg-song-signal
   - core.server.reg-song-description
   - core.server.reg-song-sound
-  - core.server.validate-song-data
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
-
-`song(soundId, seconds)` takes a sound event ID and a duration in seconds. Compare the registered length in seconds and ticks.
 
 `ServerEvents.registry(registry, callback)`
 
@@ -27,7 +24,19 @@ related:
 | `registry` | `'minecraft:jukebox_song'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Runs when `ServerEvents.registry` fires. |
 
+`event.create(id).song(soundId, seconds).description(text).comparatorOutput(strength)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:song_duration'` | Registry name for the new entry. |
+| `soundId` | `'minecraft:music_disc.cat'` | Sound event played by the jukebox. |
+| `seconds` | `185` | Length of time in seconds. |
+| `text` | `Text.of('C418 - cat')` | Text to display. |
+| `strength` | `2` | Signal strength reported by a comparator. |
+
 `value.lengthInSeconds()`
+
+`song(soundId, seconds)` takes a sound event ID and a duration in seconds. Compare the registered length in seconds and ticks.
 
 ## Example
 

@@ -16,6 +16,14 @@ related:
 
 ## Syntax
 
+`Notification.ofText(component)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `component` | `Text.of('Ready')` | Text component to use. |
+
+`note.text()`
+
 `Notification.ofText(component)` creates a message. Read `note.text().string` for its plain text.
 
 ## Example

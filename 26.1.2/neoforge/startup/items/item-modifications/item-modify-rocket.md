@@ -18,14 +18,14 @@ related:
 
 ## Syntax
 
-Set `item.fireworks` with `flight_duration` and a list of `explosions`. This rocket has no explosion entries.
-
 `event.modify(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `target` | `'minecraft:firework_rocket'` | Selects the entries to modify. |
 | `callback` | `item => { … }` | Receives the selected entry so its properties can be changed. |
+
+Set `item.fireworks` with `flight_duration` and a list of `explosions`. This rocket has no explosion entries.
 
 ## Example
 

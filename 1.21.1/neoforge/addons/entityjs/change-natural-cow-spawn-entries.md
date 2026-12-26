@@ -16,6 +16,23 @@ Save this in `kubejs/server_scripts/entityjs_change-natural-cow-spawn-entries.js
 
 ## Syntax
 
+`event.addSpawn(type, biomes, weight, minimum, maximum)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `type` | `'minecraft:cow'` | Type of mob affected by the biome spawn change. |
+| `biomes` | `['minecraft:desert']` | Biomes whose spawn lists should change. |
+| `weight` | `11` | Relative frequency within the spawn category. |
+| `minimum` | `2` | Smallest group that can spawn. |
+| `maximum` | `4` | Largest group that can spawn. |
+
+`event.removeSpawn(type, biomes)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `type` | `'minecraft:cow'` | Type of mob affected by the biome spawn change. |
+| `biomes` | `['minecraft:plains']` | Biomes whose spawn lists should change. |
+
 `addSpawn(type, biomes, weight, minimum, maximum)` adds a spawn entry. `removeSpawn(type, biomes)` removes matching entries.
 
 ## Example

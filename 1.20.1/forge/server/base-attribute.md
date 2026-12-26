@@ -14,6 +14,13 @@ Load this server script before opening the test world.
 
 ## Syntax
 
+`mob.setAttributeBaseValue(id, value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:generic.follow_range'` | Attribute whose value changes. |
+| `value` | `60` | Base attribute value before modifiers. |
+
 `mob.setAttributeBaseValue(id, value)` changes the base attribute independently of modifiers.
 
 ## Example

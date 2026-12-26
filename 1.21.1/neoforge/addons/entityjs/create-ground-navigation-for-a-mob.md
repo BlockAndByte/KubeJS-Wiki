@@ -16,6 +16,13 @@ Save this in `kubejs/server_scripts/entityjs_create-ground-navigation-for-a-mob.
 
 ## Syntax
 
+`EntityJSUtils.createGroundPathNavigation(mob, level)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `mob` | `pig` | Mob whose movement the controller manages. |
+| `level` | `level` | World where the operation takes place. |
+
 `createGroundPathNavigation(mob, level)` builds a navigation object. Creating it does not install it on the mob.
 
 ## Example

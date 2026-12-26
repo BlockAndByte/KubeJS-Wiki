@@ -25,7 +25,11 @@ From a client tick handler, send `Client.player.sendData('try', {cancel:true})` 
 | `channel` | `'try'` | The message name that the sender and receiver must share. |
 | `callback` | `e => { … }` | Handles a message on the named channel. |
 
-`e.data.getBoolean('cancel')`
+`e.data.getBoolean(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'cancel'` | Key of the stored field to read. |
 
 ## Example
 

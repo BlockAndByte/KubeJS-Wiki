@@ -16,6 +16,12 @@ Print the wave number and the active enemy count.
 
 ## Syntax
 
+`GatewaysEvents.waveStarted(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `GatewaysEvents.waveStarted` fires. |
+
 `GatewaysEvents.waveStarted(callback)` Read the zero-based wave number and current enemy count from `event.wave` and `event.activeEnemies`.
 
 ## Example

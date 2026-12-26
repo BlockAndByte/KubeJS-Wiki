@@ -16,6 +16,10 @@ Use an isolated game. This temporarily edits the shared item definitions, affect
 
 ## Syntax
 
+`item.kjs$getAttributeMap()`
+
+`item.kjs$getAttributeMap().size()`
+
 `item.kjs$getAttributeMap()` reads the item definition’s attribute map. The test assumes it has at least one entry.
 
 ## Example

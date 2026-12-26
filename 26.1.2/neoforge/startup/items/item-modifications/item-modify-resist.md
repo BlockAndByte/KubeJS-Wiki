@@ -18,14 +18,14 @@ related:
 
 ## Syntax
 
-Set `item.damageResistance` to `'#minecraft:is_fire'` inside the modification callback to change the default for new stacks.
-
 `event.modify(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `target` | `'minecraft:raw_iron'` | Selects the entries to modify. |
 | `callback` | `item => { … }` | Receives the selected entry so its properties can be changed. |
+
+Set `item.damageResistance` to `'#minecraft:is_fire'` inside the modification callback to change the default for new stacks.
 
 ## Example
 

@@ -20,11 +20,26 @@ With JEI installed, choose recipes by ID or narrow the search to a category. The
 
 ## Syntax
 
-`event.removeFromCategory(category, ids)` limits hiding to one JEI category. Server recipes are unchanged.
+`event.removeFromCategory(category, ids)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `category` | `'minecraft:crafting'` | Viewer category to edit. |
+| `ids` | `['minecraft:diamond_pickaxe']` | Identifiers to remove from that category. |
 
 `RecipeViewerEvents.removeRecipes(callback)`
 
-Runs when `RecipeViewerEvents.removeRecipes` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `RecipeViewerEvents.removeRecipes` fires. |
+
+`event.remove(filter)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `filter` | `['minecraft:torch']` | Limits which entries the call affects. |
+
+`event.removeFromCategory(category, ids)` limits hiding to one JEI category. Server recipes are unchanged.
 
 `event.remove(['minecraft:torch'])` Hide the torch recipe by ID
 

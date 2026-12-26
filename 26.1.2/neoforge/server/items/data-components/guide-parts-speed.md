@@ -20,6 +20,12 @@ Read the result in the server log. Changes apply only to the temporary stack. Ch
 
 ## Syntax
 
+`Item.of(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:diamond_hoe'` | Item ID or stack used to create the stack. |
+
 `Item.of(item, properties)`
 
 | Argument | Value in this example | Purpose |

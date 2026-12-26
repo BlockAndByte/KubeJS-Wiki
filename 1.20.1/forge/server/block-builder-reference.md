@@ -18,6 +18,12 @@ Save the following files before starting Minecraft. Restart after changing start
 
 ## Syntax
 
+`event.create(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'first_tile'` | Registry name for the new entry. |
+
 `event.create(id)` registers each test block or item at startup. Use a disposable world. The server check writes to `1 80 1` and `0 80 0` and temporarily changes the builders on stone and sticks.
 
 ## Examples

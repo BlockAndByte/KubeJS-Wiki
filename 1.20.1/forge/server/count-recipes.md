@@ -16,6 +16,10 @@ Run this example before replacing the vanilla recipe ID. The [shaped recipe exam
 
 `event.countRecipes(filter)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `filter` | `{ id: 'minecraft:diamond_hoe', output: 'minecraft:diamond_hoe' }` | Limits which entries the call affects. |
+
 Inside `ServerEvents.afterRecipes`, the `id` field selects a recipe and `output` checks what it makes. Both conditions must match.
 
 ## Example

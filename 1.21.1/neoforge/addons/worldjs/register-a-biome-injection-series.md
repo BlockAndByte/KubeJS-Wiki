@@ -16,6 +16,22 @@ Save this in `kubejs/server_scripts/worldjs_register-a-biome-injection-series.js
 
 ## Syntax
 
+`event.create(id).levels(ids).withSquisher(id, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `create.id` | `'kubejs:hill_series'` | Registry name for the new entry. |
+| `ids` | `['minecraft:overworld']` | Dimensions affected by the change. |
+| `withSquisher.id` | `'kubejs:hill_plains'` | Identifies the entry. |
+| `callback` | `rule => { … }` | Configures how this rule changes biome placement. |
+
+`rule.injection(space, radius)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `space` | Object shown in the example | Target ranges along the six climate axes. |
+| `radius` | `0.125` | Extent of the injection around the climate target. |
+
 `levels(ids)` limits the series to selected dimensions. `withSquisher(id, callback)` adds a rule. `injection(space, radius)` supplies the six axes and the radius.
 
 ## Example

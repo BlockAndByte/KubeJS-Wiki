@@ -16,8 +16,8 @@ Save this in `kubejs/server_scripts/prevent-pickup.js`. Restart Minecraft and op
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `item` | `minecraft:diamond` | Item that triggers the listener. |
-| `callback` | `event => { ... }` | Runs before a player picks up a diamond. |
+| `item` | `'minecraft:diamond'` | Item that triggers the listener. |
+| `callback` | `event => { … }` | Runs before a player picks up a diamond. |
 
 ## Example
 

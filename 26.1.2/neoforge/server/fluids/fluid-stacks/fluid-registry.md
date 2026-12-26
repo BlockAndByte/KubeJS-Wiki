@@ -9,9 +9,8 @@ examples:
 section: Server scripts
 related:
   - core.server.fluid-format-missing
-  - core.server.fluid-pattern
   - core.server.fluid-types
-  - core.server.fluid-filter
+  - core.server.fluid-test
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)

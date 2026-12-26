@@ -8,21 +8,19 @@ examples:
   - core.startup.mob-effect-color.example
 section: Startup scripts
 related:
-  - core.startup.potion-level
-  - core.startup.potion-time
-  - core.startup.potion-particles
-  - core.startup.potion-icon
+  - core.startup.potion-basic
 ---
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).color(color)`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.color(0x12ab34)`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:mob_effect_color'` | Registry name for the new entry. |
+| `color` | `0x12ab34` | Colour used for rendering. |
 
 ## Example
 

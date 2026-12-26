@@ -16,6 +16,13 @@ Compare two minimum tier requirements using the same Magician orb.
 
 ## Syntax
 
+`minimum(tier).test(stack)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `tier` | `2` | Material tier to use. |
+| `stack` | `magician` | Item stack to use. |
+
 `minimum(tier)` is a local helper. It creates a `neovitae:orb_tier` ingredient for the requested minimum. Compare the same stack with `.test(stack)` at two thresholds.
 
 ## Example

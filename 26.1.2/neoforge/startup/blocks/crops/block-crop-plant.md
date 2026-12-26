@@ -16,16 +16,14 @@ related:
 
 ## Syntax
 
-`.farmersCanPlant()` adds the seed to the villager planting tag. The check reads the tag without observing a farmer planting.
-
-`event.create(id, type)`
+`event.create(id, type).farmersCanPlant()`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `id` | `'kubejs:block_crop_plant'` | The registry name for the new entry. |
 | `type` | `'crop'` | Selects the builder type. |
 
-Builder calls in order — `.farmersCanPlant()`.
+`.farmersCanPlant()` adds the seed to the villager planting tag. The check reads the tag without observing a farmer planting.
 
 ## Example
 

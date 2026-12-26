@@ -16,6 +16,13 @@ Requires [TooltipJS 1.0.1](https://www.curseforge.com/minecraft/mc-mods/tooltipj
 
 ## Syntax
 
+`tjs$TooltipUtil.itemTooltip(stack, size)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `Item.of('minecraft:diamond_hoe')` | Item stack to use. |
+| `size` | `24` | Size used to display the tooltip. |
+
 `tjs$TooltipUtil.itemTooltip(stack, size)` builds the item tooltip. Read `height` to check its size in pixels.
 
 ## Example

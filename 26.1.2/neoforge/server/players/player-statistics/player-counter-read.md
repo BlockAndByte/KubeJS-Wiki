@@ -9,7 +9,6 @@ examples:
 section: Server scripts
 related:
   - core.server.stat-timers
-  - core.server.util-stat
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
@@ -18,16 +17,16 @@ Right-click a smooth stone with your main hand. Read the result in the server lo
 
 ## Syntax
 
-Check `player.statsCounter` for a statistics counter before reading any individual statistic.
-
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:smooth_stone'` | Limits the callback to this target. |
+| `target` | `'minecraft:smooth_stone'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
 `event.hand.name()`
+
+Check `player.statsCounter` for a statistics counter before reading any individual statistic.
 
 ## Example
 

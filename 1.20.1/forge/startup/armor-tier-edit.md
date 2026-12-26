@@ -12,6 +12,15 @@ Save this in `kubejs/startup_scripts/armor-tier-edit.js`. Restart the server.
 
 ## Syntax
 
+`event.create(id, type).tier(tier).modifyTier(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'trial_hat'` | Registry name for the new entry. |
+| `type` | `'helmet'` | Selects the builder type. |
+| `tier` | `'iron'` | Material tier to use. |
+| `callback` | `tier => { … }` | Changes the properties of the selected tier. |
+
 `.modifyTier(callback)` adjusts the helmet after selecting its starting tier.
 
 ## Example

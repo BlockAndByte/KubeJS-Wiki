@@ -19,7 +19,15 @@ Offer the nonempty main hand stack as an additional charging source.
 
 `PowahEvents.chargeableItems(callback)`
 
-Runs when `PowahEvents.chargeableItems` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `PowahEvents.chargeableItems` fires. |
+
+`event.addStack(stack)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `stack` | Item stack to use. |
 
 `event.addStack(stack)` Offer the held item to the charging queue.
 

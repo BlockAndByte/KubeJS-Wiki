@@ -41,7 +41,6 @@ directory: true
 - [Count the original crafting slots](../server/recipe-original-grid.md)
 - [Distinguish numbers from numeric strings](../server/number-priority.md)
 - [Inspect shaped recipe keys](../server/recipe-schema-keys.md)
-- [Limit a numeric recipe component](../server/numeric-range.md)
 - [Match items from a populated creative tab](../server/creative-ingredient-matching.md)
 - [Name a recipe key’s functions](../server/recipe-key-names.md)
 - [Read a recipe character](../server/character-recipe-value.md)

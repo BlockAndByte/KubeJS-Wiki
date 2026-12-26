@@ -14,6 +14,14 @@ Load this server script before opening the test world.
 
 ## Syntax
 
+`f.createRecipe(createRecipe).group(group).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `createRecipe` | `['4x minecraft:birch_planks', ['#minecraft:birch_logs']]` | Recipe arguments in the order required by the selected recipe type. |
+| `group` | `'planks'` | Recipe book group for related recipes. |
+| `id` | `'minecraft:birch_planks'` | Sets the recipe identifier. |
+
 `typeof f.createRecipe`
 
 Check whether the function exposes a callable `createRecipe` member before trying to replace the recipe.

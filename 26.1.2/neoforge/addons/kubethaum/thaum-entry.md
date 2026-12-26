@@ -16,6 +16,12 @@ Create a research condition for Alumentum.
 
 ## Syntax
 
+`Thaumaturge.gate(entryId)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `entryId` | `'thaumaturge:alumentum'` | Research entry that controls access. |
+
 `Thaumaturge.gate(entryId)` creates a condition without a stage number.
 
 ## Example
@@ -32,5 +38,3 @@ PlayerEvents.loggedIn(event => {
 ## What it does
 
 Only the research entry appears in the condition. This creates data without applying it to a recipe.
-
-See [Read a research category](kubethaum-categories.md) for when the research callback runs.

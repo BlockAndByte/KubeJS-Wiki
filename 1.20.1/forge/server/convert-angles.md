@@ -14,7 +14,17 @@ Save this in `kubejs/server_scripts/convert-angles.js`. Start the server.
 
 ## Syntax
 
-`KMath.rad(degrees)`
+`k.rad(degrees)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `degrees` | `180` | Angle in degrees to convert to radians. |
+
+`k.deg(radians)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `radians` | `k.PI` | Angle in radians to convert to degrees. |
 
 Convert degrees to radians. Use `KMath.deg(radians)` for the reverse conversion.
 

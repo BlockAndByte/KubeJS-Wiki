@@ -18,6 +18,13 @@ related:
 
 ## Syntax
 
+`Text.of(value).clickChangePage(page)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'Details'` | Content of the new text component. |
+| `page` | `'2'` | Page number to display when the text is clicked. |
+
 Call `.clickChangePage(page)` on a text label. Read `style.clickEvent` to inspect the stored action without activating it.
 
 ## Example

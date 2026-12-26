@@ -16,14 +16,13 @@ Requires [ModifyJS 1.1.0.2-fix0.7](https://modrinth.com/mod/modifyjs/version/RRe
 
 ## Syntax
 
-`event.create(id, type)`
+`event.create(id, type).maxStackSize(count)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `id` | `'example:badge'` | The registry name for the new entry. |
 | `type` | `'render_basic'` | Selects the builder type. |
-
-Builder calls in order — `.maxStackSize(12)`.
+| `count` | `12` | Largest number of items permitted in one stack. |
 
 ## Example
 

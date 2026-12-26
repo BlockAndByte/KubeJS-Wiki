@@ -17,6 +17,18 @@ Log which chapter group event fired and check the object it carries.
 
 ## Syntax
 
+`FTBQuestsKubeJSEvents.openChapterGroup(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `FTBQuestsKubeJSEvents.openChapterGroup` fires. |
+
+`FTBQuestsKubeJSEvents.closeChapterGroup(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `FTBQuestsKubeJSEvents.closeChapterGroup` fires. |
+
 Register `FTBQuestsKubeJSEvents.openChapterGroup` and `FTBQuestsKubeJSEvents.closeChapterGroup` on the client. Compare `event.openedObject` or `event.closedObject` with `event.chapterGroup` in the corresponding callback.
 
 ## Example

@@ -18,6 +18,12 @@ related:
 
 ## Syntax
 
+`items.getRandom(random)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `random` | `Utils.newRandom(7)` | Source of randomness for the selection. |
+
 `items.getRandom(random)` uses a random source. A fresh source with the same seed repeated the choice on the same registry.
 
 ## Example

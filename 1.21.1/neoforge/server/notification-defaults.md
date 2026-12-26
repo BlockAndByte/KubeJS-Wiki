@@ -6,4 +6,4 @@ folders:
   - server_scripts
 ---
 
-Load `NotificationToastData` with `Java.loadClass("dev.latvian.mods.kubejs.util.NotificationToastData")`. A notification built with `NotificationToastData.ofText` had a five-second duration, no icon, a default icon size of 16 and no text shadow. Its optional color fields were empty. `ofTitle` placed the message on a new line below the title. Passing a null message kept the title alone.
+A text notification defaults to five seconds with no icon or text shadow. Its default icon size is 16. The title form puts the message on a second line. With a null message only the title appears.

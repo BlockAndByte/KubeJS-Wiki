@@ -14,6 +14,12 @@ Save this in `kubejs/client_scripts/jei-add-fluids.js`. Restart Minecraft.
 
 ## Syntax
 
+`event.add(fluid)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `fluid` | `Fluid.of('minecraft:lava')` | Fluid to use. |
+
 `event.add(fluid)` puts a fluid in JEI’s list. Pair this with the hiding example to see lava return.
 
 ## Example

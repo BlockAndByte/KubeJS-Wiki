@@ -14,6 +14,18 @@ Save the following script before starting Minecraft. Restart after changing star
 
 ## Syntax
 
+`event.create(id, type).age(maximum, callback).crop(itemId, count).dropSeed(enabled)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'stalk'` | Registry name for the new entry. |
+| `type` | `'crop'` | Selects the builder type. |
+| `maximum` | `3` | Upper bound of the range. |
+| `callback` | `shapes => { … }` | Defines the shape of the crop at each growth stage. |
+| `itemId` | `'minecraft:carrot'` | Item harvested from this crop. |
+| `count` | `1` | Quantity of the crop produced. |
+| `enabled` | `false` | Controls whether the crop drops seeds. |
+
 `.age(maximum, callback)` includes age zero. Supply the age first, then the two corners of its shape.
 
 ## Example

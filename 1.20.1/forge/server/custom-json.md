@@ -14,7 +14,13 @@ Load this server script before opening the test world.
 
 ## Syntax
 
-`event.custom(json)`
+`event.custom(json).id(id).group(group)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `json` | Object shown in the example | JSON definition to register. |
+| `id` | `'kubejs:steel_json'` | Sets the recipe identifier. |
+| `group` | `'tools'` | Recipe book group for related recipes. |
 
 Supply a recipe object with its type, ingredients and result. Look for `kubejs:steel_json`. This shared script edits both hoe recipes and adds flint and steel and diamond pickaxe recipes.
 

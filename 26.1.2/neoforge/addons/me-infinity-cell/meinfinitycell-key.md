@@ -16,6 +16,18 @@ Compare a direct item key and a key obtained from a stack supplier.
 
 ## Syntax
 
+`AEKeyHelper.item(id).get()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:stick'` | Item identifier used by the builder. |
+
+`AEKeyHelper.ofItem(supplier).get()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `supplier` | `() => { … }` | Function that supplies the response when needed. |
+
 Use `AEKeyHelper.item(id)` for an item ID or `AEKeyHelper.ofItem(supplier)` for a function returning a stack. Compare the resulting keys.
 
 ## Example

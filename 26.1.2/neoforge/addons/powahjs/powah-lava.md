@@ -16,6 +16,12 @@ Check the configured heat of lava.
 
 ## Syntax
 
+`Powah.getHeatSource(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:lava'` | Block whose heat value is requested. |
+
 `Powah.getHeatSource(id)` reads the heat value. Compare it with [the Magmator fuel setting](powah-fuel.md).
 
 ## Example

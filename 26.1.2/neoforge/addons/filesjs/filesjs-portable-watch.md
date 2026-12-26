@@ -16,6 +16,19 @@ Edit an existing file in the `watch_example` folder under kubejs during the firs
 
 ## Syntax
 
+`FilesJS.watchDirectory(path, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `path` | `String(path)` | Location of the resource or file. |
+| `callback` | `changed => { … }` | Receives file changes in the monitored directory. |
+
+`FilesJS.stopWatching(path)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `path` | `String(path)` | Location of the resource or file. |
+
 `FilesJS.watchDirectory(path, callback)` starts the watcher. Pass the same path from `listDirectories` to `FilesJS.stopWatching(path)` after 120 server ticks.
 
 ## Example

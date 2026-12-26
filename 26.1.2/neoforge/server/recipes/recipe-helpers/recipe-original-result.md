@@ -18,6 +18,12 @@ related:
 
 ## Syntax
 
+`ServerEvents.recipes(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.recipes` fires. |
+
 `recipe.originalRecipeResult.id` reads the item identifier for the original shaped recipe.
 
 This handler takes the first match for `minecraft:diamond_hoe` during `ServerEvents.recipes`. Keep that recipe loaded.

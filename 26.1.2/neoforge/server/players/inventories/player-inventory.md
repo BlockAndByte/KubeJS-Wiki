@@ -9,9 +9,6 @@ examples:
 section: Server scripts
 related:
   - core.server.player-cursor
-  - core.server.inventory-local-contents
-  - core.server.inventory-local-dimensions
-  - core.server.inventory-local-simulate-extract
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
@@ -20,16 +17,16 @@ Right-click an emerald block with your main hand. Read the result in the server 
 
 ## Syntax
 
-`player.inventory.slots` counts slots. Read `player.selectedSlot` for the active hotbar index.
-
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:emerald_block'` | Limits the callback to this target. |
+| `target` | `'minecraft:emerald_block'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
 `event.hand.name()`
+
+`player.inventory.slots` counts slots. Read `player.selectedSlot` for the active hotbar index.
 
 ## Example
 

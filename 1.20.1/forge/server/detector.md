@@ -27,7 +27,7 @@ Save the following files before starting Minecraft. Restart after changing start
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'gate'` | Limits the callback to this target. |
+| `target` | `'gate'` | Detector name that must match the registered block. |
 | `callback` | `event => { … }` | Runs when `BlockEvents.detectorChanged` fires. |
 
 The example reads `event.detectorId` from the callback parameter.

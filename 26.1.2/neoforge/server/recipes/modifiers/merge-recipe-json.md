@@ -20,7 +20,20 @@ Use `recipe.merge(fields)` to replace top-level fields in the recipe JSON. The k
 
 ## Syntax
 
-`.merge(fields)` applies several fields together. Use the names expected by the selected serializer.
+`recipe.merge(fields)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `fields` | `{ cookingtime: 80, experience: 0.5 }` | Fields to add or replace while retaining other fields. |
+
+`event.custom(recipe).merge(fields).group(group).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `recipe` | `{ type: 'minecraft:crafting_transmute' }` | Recipe definition to register, including its serializer type. |
+| `fields` | `{ category: 'equipment', input: '#minecraft:bundles', material: 'minecraft:black_dye', result: { id: 'minecraft:black_bundle' } }` | Fields to add or replace while retaining other fields. |
+| `group` | `'bundle_dye'` | Recipe book group for related recipes. |
+| `id` | `id` | Sets the recipe identifier. |
 
 `event.forEachRecipe(filter, callback)`
 
@@ -29,7 +42,7 @@ Use `recipe.merge(fields)` to replace top-level fields in the recipe JSON. The k
 | `filter` | `{ id: 'minecraft:dried_kelp_from_smelting' }` | Selects the recipes this call applies to. |
 | `callback` | `recipe => { … }` | Runs once for each matching recipe. |
 
-`event.custom(recipe)`
+`.merge(fields)` applies several fields together. Use the names expected by the selected serializer.
 
 `recipe` — The recipe definition, including its type.
 

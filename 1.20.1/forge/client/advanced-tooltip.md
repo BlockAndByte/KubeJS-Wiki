@@ -12,6 +12,13 @@ Save this in `kubejs/client_scripts/advanced-tooltip.js`. Restart Minecraft.
 
 ## Syntax
 
+`event.addAdvanced(item, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `'minecraft:diamond_hoe'` | Item or stack to use. |
+| `callback` | `(stack,advanced,lines) => { … }` | Edits the tooltip lines for matching stacks. |
+
 `event.addAdvanced(item, callback)` supplies the stack, advanced flag and editable lines to the callback.
 
 ## Example

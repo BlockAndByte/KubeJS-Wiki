@@ -16,6 +16,17 @@ Register a cell that supplies two resources. Restart Minecraft after saving the 
 
 ## Syntax
 
+`event.create(id, type).texture(texture).setName(name).setKeys(keys).setNeedTip(enabled)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:orchard_cell'` | Registry name for the new entry. |
+| `type` | `'meinfinitycell:infinities_cell'` | Selects the builder type. |
+| `texture` | `'minecraft:item/apple'` | Resource location of the texture. |
+| `name` | `Text.of('Orchard')` | Name used to identify the entry. |
+| `keys` | `KeyList.create().add(AEKeyHelper.item('minecraft:apple')).add(AEKeyHelper.fluid('minecraft:water'))` | Keys to include in the definition. |
+| `enabled` | `true` | Controls whether the item shows its information tip. |
+
 Pass the apple and water keys to `.setKeys(keys)` on the `meinfinitycell:infinities_cell` builder. Use `.setNeedTip(true)` for the tooltip check.
 
 ## Example

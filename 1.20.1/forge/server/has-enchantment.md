@@ -14,6 +14,20 @@ Save this in `kubejs/server_scripts/has-enchantment.js`. Start the server.
 
 ## Syntax
 
+`tool.hasEnchantment(id, level)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:unbreaking'` | Enchantment whose level should be applied or tested. |
+| `level` | `1` | Minimum enchantment level the stack must have to match. |
+
+`basic.hasEnchantment(id, level)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:unbreaking'` | Enchantment whose level should be applied or tested. |
+| `level` | `1` | Minimum enchantment level the stack must have to match. |
+
 `tool.hasEnchantment(id, level)` checks the minimum level. The example compares three thresholds for Unbreaking II.
 
 ## Example

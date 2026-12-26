@@ -14,6 +14,15 @@ section: Addons
 
 ## Syntax
 
+`event.addTableModifier(table).removeLoot(filter).replaceLoot(filter, replacement)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `table` | `'minecraft:chests/simple_dungeon'` | Loot table that receives the modifier. |
+| `removeLoot.filter` | `'minecraft:stick'` | Limits which entries the call affects. |
+| `replaceLoot.filter` | `'minecraft:coal'` | Limits which entries the call affects. |
+| `replacement` | `'minecraft:charcoal'` | Stack that replaces matching loot. |
+
 `.removeLoot(filter)` removes matching stacks. `.replaceLoot(filter, replacement)` changes coal to charcoal in the dungeon chest roll.
 
 ## Example

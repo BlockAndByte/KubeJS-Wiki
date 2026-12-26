@@ -16,6 +16,24 @@ Save this in `kubejs/startup_scripts/kubejs-tfc_limit-a-flask-to-water.js`. Rest
 
 ## Syntax
 
+`flask.capacity(amount)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `amount` | `750` | Maximum amount the storage can hold. |
+
+`vial.capacity(amount)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `amount` | `250` | Maximum amount the storage can hold. |
+
+`flask.allowedFluids(tag)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `tag` | `'minecraft:water'` | Identifies the tag. |
+
 `capacity(amount)` sets the volume in millibuckets. `allowedFluids(tag)` takes a fluid tag without a leading hash.
 
 ## Example

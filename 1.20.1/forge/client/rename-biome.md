@@ -12,6 +12,13 @@ Save this in `kubejs/client_scripts/rename-biome.js`. Restart Minecraft.
 
 ## Syntax
 
+`event.renameBiome(id, name)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:plains'` | Registered entry whose display name will be replaced. |
+| `name` | `'Grasslands'` | Replacement display name. |
+
 `event.renameBiome(id, name)` replaces the displayed biome name for the selected language. The biome ID stays the same.
 
 ## Example

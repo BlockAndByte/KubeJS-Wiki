@@ -14,6 +14,18 @@ Save this in `kubejs/server_scripts/fluid-amount.js`. Start the server.
 
 ## Syntax
 
+`small.withAmount(amount)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `amount` | `400` | New quantity assigned to the fluid stack. |
+
+`small.withAmount(amount).isEmpty()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `amount` | `0` | New quantity assigned to the fluid stack. |
+
 `stack.withAmount(amount)` returns a stack with the requested volume in millibuckets.
 
 ## Example

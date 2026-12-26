@@ -16,6 +16,10 @@ related:
 
 ## Syntax
 
+`Utils.newList()`
+
+`Utils.newMap()`
+
 `Utils.newList()` stores values by position. `Utils.newMap()` creates a map for looking them up by key.
 
 ## Example

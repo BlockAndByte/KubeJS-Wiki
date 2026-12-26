@@ -19,16 +19,18 @@ related:
 
 ## Syntax
 
-Check the starting game mode before changing `player.creativeMode`. Setting it to `false` selects Survival even if the player started in Adventure.
-
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:red_concrete'` | Limits the callback to this target. |
+| `target` | `'minecraft:red_concrete'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
 `event.hand.name()`
+
+`player.gameMode().name()`
+
+Check the starting game mode before changing `player.creativeMode`. Setting it to `false` selects Survival even if the player started in Adventure.
 
 ## Example
 

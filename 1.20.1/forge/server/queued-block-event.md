@@ -20,6 +20,29 @@ This example force-loads the Overworld chunk at (3, 1) and places test blocks. U
 
 ## Syntax
 
+`tile.entity.sendEvent(id, value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `7` | Numeric code that selects the event handler. |
+| `value` | `34` | Data passed to the event handler. |
+
+`b.blockState.triggerEvent(level, position, eventId, data)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `level` | `level` | World where the operation takes place. |
+| `position` | `b.pos` | Block position in the level. |
+| `eventId` | `7` | Numeric identifier used to route the block event. |
+| `data` | `41` | Numeric payload delivered to the block event handler. |
+
+`b.entity.triggerEvent(id, value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `7` | Numeric code that selects the event handler. |
+| `value` | `52` | Data passed to the event handler. |
+
 `tile.entity.sendEvent(id, value)` queues an event. Compare forwarding through the state with calling `b.entity.triggerEvent(id, value)` directly.
 
 ## Examples

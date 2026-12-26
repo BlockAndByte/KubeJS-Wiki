@@ -20,6 +20,12 @@ The test used the player name `ForgeAudit`.
 
 ## Syntax
 
+`p.kick(message)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `message` | `Text.of('Session finished')` | Text to display. |
+
 `p.kick(message)` disconnects the sender only if their profile name matches `ForgeAudit`.
 
 ## Example

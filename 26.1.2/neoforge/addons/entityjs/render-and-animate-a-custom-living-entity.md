@@ -14,6 +14,20 @@ Put this example in `kubejs/startup_scripts/`. It uses the wyrm assets bundled w
 
 ## Syntax
 
+`event.create(id, type).modelResource(callback).textureResource(callback).animationResource(callback).newGeoLayer(callback).addAnimationController(name, transitionTicks, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'visual_wyrm'` | Registry name for the new entry. |
+| `type` | `'entityjs:living'` | Selects the builder type. |
+| `modelResource.callback` | `() => { … }` | Selects the model resource to render. |
+| `textureResource.callback` | `() => { … }` | Selects the texture applied to the model. |
+| `animationResource.callback` | `() => { … }` | Selects the animation resource for the model. |
+| `newGeoLayer.callback` | `layer => { … }` | Configures an additional layer on the animated model. |
+| `name` | `'idle'` | Name that identifies this animation controller. |
+| `transitionTicks` | `0` | Transition time between animations, in ticks. |
+| `addAnimationController.callback` | `animation => { … }` | Evaluates the animation state for the controller. |
+
 Use the model, texture and animation resources bundled in EntityJS 2.4.6. `.addAnimationController(name, transitionTicks, callback)` registers the idle controller. The callback loops the named animation.
 
 ## Example

@@ -16,6 +16,12 @@ Save this in `kubejs/server_scripts/cobblemon-kubejs_read-the-health-restored-to
 
 ## Syntax
 
+`CobblemonEvents.pokemonHealed(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `CobblemonEvents.pokemonHealed` fires. |
+
 `pokemonHealed` reports the Pokémon and amount healed. `isFullHeal` indicates a full heal.
 
 ## Example

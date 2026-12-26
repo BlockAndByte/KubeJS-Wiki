@@ -12,6 +12,13 @@ Save this in `kubejs/startup_scripts/smithing-icon-sets.js`. Restart the server.
 
 ## Syntax
 
+`event.create(id, type).armorIcons().ingotAndCrystalIcons()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'armor_set'` | Registry name for the new entry. |
+| `type` | `'smithing_template'` | Selects the builder type. |
+
 `.armorIcons()` selects the armor preset. The other builders compare tool and combined presets.
 
 ## Example

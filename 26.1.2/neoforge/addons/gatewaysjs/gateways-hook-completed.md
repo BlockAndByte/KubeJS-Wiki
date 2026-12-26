@@ -16,6 +16,12 @@ Print the gateway name on completion.
 
 ## Syntax
 
+`GatewaysEvents.completed(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `GatewaysEvents.completed` fires. |
+
 `GatewaysEvents.completed(callback)` Read the gateway name after the final wave.
 
 ## Example

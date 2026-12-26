@@ -16,6 +16,24 @@ Define a new barrel material and specify which tool should mine it. Restart Mine
 
 ## Syntax
 
+`ExDeorumEvents.registry(registry, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `registry` | `'barrel'` | Selects the registry to work with. |
+| `callback` | `event => { … }` | Runs when `ExDeorumEvents.registry` fires. |
+
+`event.create(id).soundType(soundType).strength(strength).mapColor(mapColor).needsCorrectTool(enabled).mineableWith(mineableWith).noRecipe()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'sample_stone'` | Registry name for the new entry. |
+| `soundType` | `'stone'` | Sound set used for block interactions. |
+| `strength` | `3.5` | Strength of the effect. |
+| `mapColor` | `'stone'` | Colour representing the block on a map. |
+| `enabled` | `true` | Controls whether collecting drops requires the correct tool. |
+| `mineableWith` | `'pickaxe'` | Tool required to mine the block. |
+
 `ExDeorumEvents.registry('barrel', callback)` Choose the sound, strength, map color and required tool on the barrel builder. Disable automatic crafting with `.noRecipe()`.
 
 ## Example

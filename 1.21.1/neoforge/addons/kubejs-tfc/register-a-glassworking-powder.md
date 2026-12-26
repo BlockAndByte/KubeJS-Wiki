@@ -16,6 +16,25 @@ Save this in `kubejs/startup_scripts/kubejs-tfc_register-a-glassworking-powder.j
 
 ## Syntax
 
+`finish.items(first, second)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `first` | `'minecraft:flint'` | Item accepted as powder for this glassworking operation. |
+| `second` | `'minecraft:quartz'` | Item accepted as powder for this glassworking operation. |
+
+`finish.powder(texture)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `texture` | `'minecraft:item/flint'` | Resource location of the texture. |
+
+`finish.workingTemperature(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `800` | Temperature required for processing. |
+
 `items(...items)` lists the accepted items. `powder(texture)` supplies the powder texture. `workingTemperature(value)` sets the required heat.
 
 ## Example

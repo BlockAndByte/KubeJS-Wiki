@@ -12,11 +12,14 @@ Save this in `kubejs/startup_scripts/poi.js`. Restart the server.
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).block(block).maxTickets(count).validRange(range)`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.block('minecraft:oak_log')`, `.maxTickets(2)`, `.validRange(8)`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'desk'` | Registry name for the new entry. |
+| `block` | `'minecraft:oak_log'` | Block to use. |
+| `count` | `2` | Number of tickets available at the point of interest. |
+| `range` | `8` | Range around the point of interest considered valid. |
 
 ## Example
 

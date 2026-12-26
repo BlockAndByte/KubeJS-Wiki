@@ -8,8 +8,6 @@ examples:
   - core.server.player-menu.example
 section: Server scripts
 related:
-  - core.server.player-menu-rows
-  - core.server.player-menu-inventory
   - core.server.player-menu-click-position
   - core.server.player-menu-refresh
 ---
@@ -20,16 +18,16 @@ Right-click a gray concrete with your main hand. Read the result in the server l
 
 ## Syntax
 
-Read `player.openInventory.containerId` for the current menu ID.
-
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:gray_concrete'` | Limits the callback to this target. |
+| `target` | `'minecraft:gray_concrete'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
 `event.hand.name()`
+
+Read `player.openInventory.containerId` for the current menu ID.
 
 ## Example
 

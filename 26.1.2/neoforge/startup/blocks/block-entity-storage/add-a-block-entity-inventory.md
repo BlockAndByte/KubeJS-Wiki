@@ -24,6 +24,23 @@ related:
 | `registry` | `'block'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
 
+`event.create(id).blockEntity(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:add_a_block_entity_inventory'` | Registry name for the new entry. |
+| `callback` | `info => { … }` | Configures the block entity attached to this block. |
+
+`info.inventory(name, faces, columns, rows, filter)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `name` | `'storage'` | Name used to identify the entry. |
+| `faces` | `['up']` | Block faces that provide access. |
+| `columns` | `2` | Number of columns in the grid. |
+| `rows` | `1` | Number of slot rows in the inventory. |
+| `filter` | `'minecraft:stick'` | Limits which entries the call affects. |
+
 `info.inventory('storage', ['up'], 2, 1, 'minecraft:stick')` ID, accessible sides, columns, rows, item filter.
 
 ## Example

@@ -18,14 +18,25 @@ related:
 
 ## Syntax
 
-Call `.leggingsIcon()` on the `smithing_template` builder to add an icon for the empty base slot. The template text and icons do not restrict recipe inputs.
-
 `StartupEvents.registry(registry, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `registry` | `'item'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
+
+`event.create(id, type).appliesTo(text).ingredients(text).appliesToSlotDescription(text).ingredientsSlotDescription(text).leggingsIcon()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:template_leggings_icon'` | Registry name for the new entry. |
+| `type` | `'smithing_template'` | Selects the builder type. |
+| `appliesTo.text` | `'Diamond tools'` | Description of the equipment that accepts the smithing template. |
+| `ingredients.text` | `'Diamond'` | Text describing the required smithing ingredients. |
+| `appliesToSlotDescription.text` | `'Add a tool'` | Prompt for the base item slot in the smithing interface. |
+| `ingredientsSlotDescription.text` | `'Add a diamond'` | Prompt for the material slot in the smithing interface. |
+
+Call `.leggingsIcon()` on the `smithing_template` builder to add an icon for the empty base slot. The template text and icons do not restrict recipe inputs.
 
 ## Example
 

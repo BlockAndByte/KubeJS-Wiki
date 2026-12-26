@@ -16,6 +16,12 @@ Reserve `kubejs/audit-compound.dat` for this script. It writes to that file on s
 
 ## Syntax
 
+`NBTIO.read(path)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `path` | `path` | Location of the resource or file. |
+
 `NBTIO.read(path)` reads the saved compound. The initial null check only succeeds if the file is absent.
 
 ## Example

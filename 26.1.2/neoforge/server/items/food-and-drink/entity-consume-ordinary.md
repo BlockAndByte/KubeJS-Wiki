@@ -10,7 +10,6 @@ section: Server scripts
 related:
   - core.server.entity-consume-goldfull
   - core.server.entity-consume-plainfull
-  - core.server.entity-consume-empty
   - core.server.entity-consume-bottle
 ---
 

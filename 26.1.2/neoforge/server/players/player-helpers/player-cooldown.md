@@ -18,14 +18,27 @@ Right-click an ice with your main hand. Read the result in the server log.
 
 ## Syntax
 
-`player.addItemCooldown(itemId, ticks)` sets the delay by item ID. Pass a stack to `player.cooldowns.isOnCooldown(stack)` to check it.
+`player.addItemCooldown(itemId, ticks)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `itemId` | `'minecraft:diamond_hoe'` | Item placed on cooldown. |
+| `ticks` | `40` | Length of the item cooldown in game ticks. |
+
+`player.cooldowns.isOnCooldown(stack)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `stack` | Item stack to use. |
 
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:ice'` | Limits the callback to this target. |
+| `target` | `'minecraft:ice'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`player.addItemCooldown(itemId, ticks)` sets the delay by item ID. Pass a stack to `player.cooldowns.isOnCooldown(stack)` to check it.
 
 `player.addItemCooldown('minecraft:diamond_hoe', 40)` Item, cooldown in ticks.
 

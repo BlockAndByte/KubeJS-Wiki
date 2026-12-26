@@ -14,7 +14,12 @@ Load this client script before joining the test world.
 
 ## Syntax
 
-`Object.keys(ClientEvents)`
+`Object.keys(ClientEvents).sort().join(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `ClientEvents` | `ClientEvents` | Event group whose available names are listed. |
+| `value` | `','` | Separator between adjacent entries. |
 
 Read and sort the exposed keys of an event group.
 

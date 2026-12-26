@@ -16,6 +16,16 @@ Save this in `kubejs/server_scripts/kubejs-curios_count-ring-slots-through-curio
 
 ## Syntax
 
+`event.player.curios()`
+
+`slots.hasInventory()`
+
+`slots.getSlotCount(name)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `name` | `'ring'` | Identifies the slot type to count. |
+
 `curios()` exposes the player’s Curios inventory helpers. Check `hasInventory()` before reading `getSlotCount(name)`.
 
 ## Example

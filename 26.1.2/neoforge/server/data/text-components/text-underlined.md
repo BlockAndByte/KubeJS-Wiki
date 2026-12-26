@@ -17,6 +17,19 @@ related:
 
 ## Syntax
 
+`Text.of(value).underlined()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'Diamond'` | Content of the new text component. |
+
+`Text.of(value).underlined(enabled)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'Diamond'` | Content of the new text component. |
+| `enabled` | `false` | Controls the line beneath the text. |
+
 Call `.underlined()` to enable the style on a text component. Pass `false` to disable it. The example compares `style.underlined` on two labels.
 
 ## Example

@@ -14,7 +14,11 @@ Load this server script before opening the test world.
 
 ## Syntax
 
-`r.writeInputItem(r.readInputItem(input))`
+`r.readInputItem(input)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `input` | `input` | Ingredient to process. |
 
 Read the third value on the item line. The diamond hoe recipe supplies the context for the conversion.
 

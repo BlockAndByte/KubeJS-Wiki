@@ -15,7 +15,33 @@ related:
 
 ## Syntax
 
-Inside `ClientEvents.lang`, use `add(key, text)` for a single entry or `addAll(entries)` for a group. Both forms also accept a namespace before the other arguments.
+`event.add(key, text)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `'example.single'` | Translation key used to find the localized text. |
+| `text` | `'Single'` | Text to display. |
+
+`event.add(namespace, key, text)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `namespace` | `'example'` | Namespace that owns the entry. |
+| `key` | `'example.named'` | Translation key used to find the localized text. |
+| `text` | `'Named'` | Text to display. |
+
+`event.addAll(entries)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `entries` | `{ 'example.first': 'First', 'example.second': 'Second' }` | Entries to include in the collection. |
+
+`event.addAll(namespace, map)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `namespace` | `'example'` | Namespace that owns the entry. |
+| `map` | `{ 'example.third': 'Third' }` | Translation keys paired with their localized text. |
 
 `ClientEvents.lang(locale, callback)`
 
@@ -23,6 +49,10 @@ Inside `ClientEvents.lang`, use `add(key, text)` for a single entry or `addAll(e
 | --- | --- | --- |
 | `locale` | `'en_us'` | The language code to update. |
 | `callback` | `event => { … }` | Runs when `ClientEvents.lang` fires. |
+
+`event.lang()`
+
+Inside `ClientEvents.lang`, use `add(key, text)` for a single entry or `addAll(entries)` for a group. Both forms also accept a namespace before the other arguments.
 
 `event.add('example.single', 'Single')` Translation key, displayed text.
 

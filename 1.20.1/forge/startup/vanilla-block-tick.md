@@ -12,6 +12,12 @@ Save this in `kubejs/startup_scripts/vanilla-block-tick.js`. Restart the server.
 
 ## Syntax
 
+`block.setIsRandomlyTicking(enabled)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `enabled` | `true` | Controls whether the block receives random ticks. |
+
 `block.setIsRandomlyTicking(true)` enables random ticks. The callback replaces affected granite with diorite.
 
 ## Example

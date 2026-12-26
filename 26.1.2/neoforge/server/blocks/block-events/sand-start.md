@@ -22,7 +22,7 @@ related:
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:sand'` | Limits the callback to this target. |
+| `target` | `'minecraft:sand'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Runs when `BlockEvents.startedFalling` fires. |
 
 The example reads `event.block` from the callback parameter.

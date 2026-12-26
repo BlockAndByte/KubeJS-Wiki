@@ -18,16 +18,16 @@ related:
 
 ## Syntax
 
-Assign `level.time` to change the game counter. The example saves the old value and restores it in `finally`.
-
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:mossy_cobblestone'` | Limits the callback to this target. |
+| `target` | `'minecraft:mossy_cobblestone'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
 `event.hand.name()`
+
+Assign `level.time` to change the game counter. The example saves the old value and restores it in `finally`.
 
 ## Example
 

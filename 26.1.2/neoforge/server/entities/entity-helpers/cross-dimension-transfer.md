@@ -23,6 +23,23 @@ This runs on each login. The last command releases the forced chunks. If the scr
 
 ## Syntax
 
+`bird.teleportTo(dimension, x, y, z, yaw, pitch)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `dimension` | `'minecraft:the_nether'` | Dimension to teleport to. |
+| `x` | `2` | X coordinate. |
+| `y` | `80` | Y coordinate. |
+| `z` | `4` | Z coordinate. |
+| `yaw` | `45` | Horizontal rotation in degrees. |
+| `pitch` | `20` | Vertical rotation in degrees. |
+
+`server.getEntityByUUID(uuid)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `uuid` | `uuid` | Unique identifier of the entity to find. |
+
 `bird.teleportTo(dimension, x, y, z, yaw, pitch)` moves the chicken after a 35-tick wait. Save its UUID first and use `server.getEntityByUUID(uuid)` afterward to find the destination entity.
 
 ## Example

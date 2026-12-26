@@ -14,6 +14,14 @@ Run one example per registry ID. Other articles reuse this ID with different cal
 
 ## Syntax
 
+`event.create(id).weapon().maxLevel(maxLevel).damageProtection(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'guard'` | Registry name for the new entry. |
+| `maxLevel` | `3` | Highest permitted level. |
+| `callback` | `(level,source) => { … }` | Calculates protection against the incoming damage source. |
+
 `.damageProtection(callback)` passes the level and damage source. This example uses only the level.
 
 ## Example

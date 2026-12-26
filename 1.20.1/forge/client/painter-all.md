@@ -18,7 +18,11 @@ The final update moves every Painter object to X = 11.
 
 ## Syntax
 
-`Painter.paint({'*': {x: 11}})`
+`Painter.paint(paint)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `paint` | `{'$':{'$audit':7},label:{type:'text',text:'Count',x:'$audit * 2',y:8}}` | Painter entries and properties to update. |
 
 The wildcard update changes X for every object.
 

@@ -19,14 +19,21 @@ Right-click a hay block with your main hand. Read the result in the server log.
 
 ## Syntax
 
-`player.addFood(points, saturationModifier)` adds food using a multiplier for saturation. The example uses a modifier of 0.5.
+`player.addFood(points, saturationModifier)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `points` | `3` | Hunger points to add. |
+| `saturationModifier` | `0.5` | Multiplier used to calculate the saturation restored. |
 
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:hay_block'` | Limits the callback to this target. |
+| `target` | `'minecraft:hay_block'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`player.addFood(points, saturationModifier)` adds food using a multiplier for saturation. The example uses a modifier of 0.5.
 
 `player.addFood(3, 0.5)` Nutrition, saturation.
 

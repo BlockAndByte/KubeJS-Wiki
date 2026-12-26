@@ -16,6 +16,12 @@ Save this in `kubejs/server_scripts/cobblemon-kubejs_read-a-pok-dex-ownership-ch
 
 ## Syntax
 
+`CobblemonEvents.pokedexChanged(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `CobblemonEvents.pokedexChanged` fires. |
+
 `pokedexChanged` supplies the affected player, species, form and progress. `isOwned` and `isCaught` both report ownership in this build.
 
 ## Example

@@ -20,16 +20,24 @@ Right-click an emerald block with your main hand. Read the result in the server 
 
 ## Syntax
 
-`player.stages.has(id)` checks one stage. `player.stages.all.size()` counts the whole collection.
+`stages.has(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'example_stage'` | Identifies the entry. |
+
+`stages.all.size()`
 
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:emerald_block'` | Limits the callback to this target. |
+| `target` | `'minecraft:emerald_block'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
 `stages.getPlayer()`
+
+`player.stages.has(id)` checks one stage. `player.stages.all.size()` counts the whole collection.
 
 ## Example
 

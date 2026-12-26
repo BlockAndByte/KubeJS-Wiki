@@ -16,6 +16,19 @@ Save this in `kubejs/server_scripts/lootjs_attach-functions-to-a-loot-entry.js`.
 
 ## Syntax
 
+`entry.setCount(count)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `count` | `3` | Number of items in the resulting stack. |
+
+`entry.limitCount(min, max)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `min` | `1` | Lower bound of the range. |
+| `max` | `2` | Upper bound of the range. |
+
 `setCount(count)` sets a quantity. `limitCount(min, max)` restricts the quantity when the loot is rolled.
 
 ## Example

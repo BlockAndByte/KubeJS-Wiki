@@ -18,11 +18,20 @@ related:
 
 ## Syntax
 
-`item.setBlockEntityData(type, data)` takes the block entity ID and the fields to store. The item ID and block entity ID differ here.
+`item.setBlockEntityData(type, data)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `type` | `'minecraft:shulker_box'` | Block entity type associated with the supplied data. |
+| `data` | `{ CustomName: 'Garden' }` | Fields to write to the block entity. |
 
 `ItemEvents.modification(callback)`
 
-Runs when `ItemEvents.modification` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ItemEvents.modification` fires. |
+
+`item.setBlockEntityData(type, data)` takes the block entity ID and the fields to store. The item ID and block entity ID differ here.
 
 `item.setBlockEntityData('minecraft:shulker_box', { CustomName: 'Garden' })` Type, data.
 

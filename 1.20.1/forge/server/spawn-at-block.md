@@ -14,6 +14,12 @@ Save this in `kubejs/server_scripts/spawn-at-block.js`. Start the server.
 
 `event.block.up.createEntity(type)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `type` | `'minecraft:pig'` | Entity type to create. |
+
+`pig.spawn()`
+
 Create the pig one block above the clicked hay bale. Call `spawn()` to add it to the level.
 
 ## Example

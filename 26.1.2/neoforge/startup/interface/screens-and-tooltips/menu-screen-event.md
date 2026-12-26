@@ -18,7 +18,9 @@ related:
 
 `ClientEvents.menuScreenRegistry(callback)`
 
-Runs when `ClientEvents.menuScreenRegistry` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ClientEvents.menuScreenRegistry` fires. |
 
 The example reads `event.register` from the callback parameter.
 

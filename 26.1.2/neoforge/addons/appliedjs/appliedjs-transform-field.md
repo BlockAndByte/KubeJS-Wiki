@@ -16,6 +16,12 @@ Read the original recipe data without changing the recipe.
 
 ## Syntax
 
+`data.has(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'circumstance'` | Value to check with `has`. |
+
 Read `recipe.json` from `event.originalRecipes`. Check `data.has('circumstance')` before using the transform schema.
 
 ## Example

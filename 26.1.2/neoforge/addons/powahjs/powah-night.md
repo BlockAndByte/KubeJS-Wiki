@@ -16,6 +16,12 @@ This example overrides the usual daylight check for basic panels. It changes the
 
 ## Syntax
 
+`PowahEvents.solarGeneration(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `PowahEvents.solarGeneration` fires. |
+
 In `PowahEvents.solarGeneration`, select `basic` with `event.tierName`. Set `event.canGenerate` to true and `event.generation` to 40 FE per tick. The script applies whenever this tier is checked, including during daylight.
 
 ## Example

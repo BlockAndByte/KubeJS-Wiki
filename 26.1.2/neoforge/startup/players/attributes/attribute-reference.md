@@ -109,7 +109,7 @@ NeoForge adds three entity attributes. The defaults below are registry values. T
 
 ## Registering custom attributes with KubeJS
 
-KubeJS adds no entity attributes by default. In a startup script, [register a player attribute](register-a-player-attribute.md) and choose which entities receive it. Use an [entity category](attribute-category.md) or a [filter](attribute-filter.md) to narrow the selection. A registered ID alone does not give every entity a value.
+KubeJS adds no entity attributes by default. In a startup script, [register a player attribute](register-a-player-attribute.md) and choose which entities receive it. Use an [entity category](attribute-category.md) to narrow the selection. A registered ID alone does not give every entity a value.
 
 ### Related tasks
 

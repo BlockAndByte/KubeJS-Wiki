@@ -16,6 +16,19 @@ Save this in `kubejs/server_scripts/modifyjs_choose-a-value-with-switchmap.js`. 
 
 ## Syntax
 
+`SwitchMap.caseOf(key, value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `'gem'` | Key to look up or store. |
+| `value` | `'diamond'` | Value to compare against the cases. |
+
+`SwitchMap.defOf(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `() => { … }` | Supplies the fallback value when no case matches. |
+
 `caseOf(key, value)` pairs a key and value. `defOf(callback)` supplies the default.
 
 ## Example

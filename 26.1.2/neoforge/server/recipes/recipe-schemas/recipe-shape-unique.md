@@ -10,13 +10,18 @@ section: Server scripts
 related:
   - core.server.recipe-schema-required
   - core.server.recipe-schema-key
-  - core.server.recipe-shape-override
-  - core.server.recipe-shape-type
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`source.uniqueIds().toArray().map(callback).join(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `k => { … }` | Converts each element to the value returned by this function. |
+| `value` | `', '` | Separator between adjacent entries. |
 
 `source.uniqueIds()` reads the selected ID keys without changing them.
 

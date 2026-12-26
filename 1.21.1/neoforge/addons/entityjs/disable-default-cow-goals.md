@@ -16,6 +16,14 @@ Save this in `kubejs/startup_scripts/entityjs_disable-default-cow-goals.js`. Res
 
 ## Syntax
 
+`event.create(id, type).defaultGoals(enabled)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:still_cow'` | Registry name for the new entry. |
+| `type` | `'minecraft:cow'` | Uses the cow as the base entity type. |
+| `enabled` | `false` | Controls whether the entity receives its default AI goals. |
+
 `defaultGoals(false)` skips the cow’s normal goal registration. It does not disable physics.
 
 ## Example

@@ -14,6 +14,13 @@ Put this example in `kubejs/startup_scripts/`.
 
 ## Syntax
 
+`event.modify(type, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `type` | `'minecraft:rabbit'` | Selects the type to use. |
+| `callback` | `builder => { … }` | Receives the selected entry so its properties can be changed. |
+
 Select rabbits in `event.modify(type, callback)`. The function passed to `builder.onRemovedFromWorld` receives the removed rabbit.
 
 ## Example

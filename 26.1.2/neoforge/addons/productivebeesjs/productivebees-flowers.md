@@ -16,6 +16,19 @@ Register extra flower rules for a specific bee. An entity rule checks the kind o
 
 ## Syntax
 
+`ProductiveBeesEvents.registerCustomFlowers(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ProductiveBeesEvents.registerCustomFlowers` fires. |
+
+`event.addBlock(block, temperature)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `block` | `bee` | Block to use. |
+| `temperature` | `'#minecraft:wool'` | Temperature assigned to the heat source. |
+
 In `ProductiveBeesEvents.registerCustomFlowers`, each helper takes the bee ID first. Pass a block tag to `addBlock` or an item, fluid or entity ID to its corresponding helper.
 
 ## Example

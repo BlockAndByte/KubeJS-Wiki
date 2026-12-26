@@ -21,15 +21,28 @@ Save the registration in the startup folder. Restart Minecraft after saving both
 
 ## Syntax
 
-The script omits `.waterlogged()` and checks `canBeWaterlogged()` on the builder. The opacity setting is independent of that check.
+`block.blockBuilder.canBeWaterlogged()`
 
-`event.create(id)`
+`event.create(id).opaque(enabled)`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.opaque(true)`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_traits_dry'` | Registry name for the new entry. |
+| `enabled` | `true` | Controls whether the block is treated as opaque. |
 
 `ServerEvents.loaded(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
+
+`Block.getBlock(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `id` | Block identifier to resolve before reading its properties. |
+
+The script omits `.waterlogged()` and checks `canBeWaterlogged()` on the builder. The opacity setting is independent of that check.
 
 Runs when the server finishes loading.
 

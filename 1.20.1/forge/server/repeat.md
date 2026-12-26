@@ -12,7 +12,12 @@ Save this in `kubejs/server_scripts/repeat.js`. Start the server.
 
 ## Syntax
 
-`server.scheduleRepeatingInTicks(interval, callback)`
+`event.server.scheduleRepeatingInTicks(interval, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `interval` | `2` | Time between calls. |
+| `callback` | `task => { … }` | Runs at each scheduled interval until the task stops. |
 
 Pass the number of ticks between calls and a function that receives the task handle.
 

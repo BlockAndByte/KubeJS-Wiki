@@ -18,16 +18,15 @@ related:
 
 ## Syntax
 
-Use `.material('iron')` on the `helmet` builder. The damage limit here measures durability.
-
-`event.create(id, type)`
+`event.create(id, type).material(material)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `id` | `'kubejs:tool_helmet'` | The registry name for the new entry. |
 | `type` | `'helmet'` | Selects the builder type. |
+| `material` | `'iron'` | Material used to build the entry. |
 
-Builder calls in order — `.material('iron')`.
+Use `.material('iron')` on the `helmet` builder. The damage limit here measures durability.
 
 ## Example
 

@@ -20,6 +20,15 @@ Recreate the vanilla `minecraft:crafting_dye` recipe under its original ID.
 
 ## Syntax
 
+`event.custom(json).merge(fields).group(group).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `json` | `{ type: 'minecraft:crafting_dye' }` | JSON definition to register. |
+| `fields` | `{ category: 'misc', dye: '#minecraft:dyes', result: { id: 'minecraft:leather_boots' }, target: 'minecraft:leather_boots' }` | Fields to add or replace while retaining other fields. |
+| `group` | `'dyed_armor'` | Recipe book group for related recipes. |
+| `id` | `id` | Sets the recipe identifier. |
+
 `event.custom({ type: … })` selects the vanilla serializer. Supply its fields with `.merge(fields)` and set the recipe ID with `.id(id)`.
 
 `target` selects the boots and `dye` allows items from the dye tag. `group` controls recipe book grouping.

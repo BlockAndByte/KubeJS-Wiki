@@ -20,14 +20,30 @@ In a test world, place a fresh block in an empty space with `/setblock ~ ~ ~1 ku
 
 ## Syntax
 
-`inv.extractItem(slot, count, false)` takes items from the given slot and returns the extracted stack.
-
 `StartupEvents.registry(registry, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `registry` | `'block'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
+
+`event.create(id).blockEntity(callback).rightClick(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_hook_storage_extract'` | Registry name for the new entry. |
+| `blockEntity.callback` | `info => { … }` | Configures the block entity attached to this block. |
+| `rightClick.callback` | `ctx => { … }` | Handles a right-click on the registered object. |
+
+`inv.extractItem(slot, amount, simulate)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `slot` | `0` | Inventory or equipment slot. |
+| `amount` | `2` | Maximum number of items requested from the slot. |
+| `simulate` | `false` | When true, calculate the result without applying the change. |
+
+`inv.extractItem(slot, count, false)` takes items from the given slot and returns the extracted stack.
 
 `inv.extractItem(0, 2, false)` Index, amount, simulate only.
 

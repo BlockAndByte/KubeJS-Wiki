@@ -17,6 +17,14 @@ related:
 
 ## Syntax
 
+`NBT.listTag(values)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `values` | `['diamond', 'stick']` | Values to store in the list tag. |
+
+`NBT.listTag().size()`
+
 `NBT.listTag(values)` keeps the supplied strings in order. Use `NBT.listTag()` to start empty.
 
 ## Example

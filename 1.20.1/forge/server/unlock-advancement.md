@@ -20,6 +20,12 @@ Use a fresh test player with an empty inventory. This overwrites slot 4, capture
 
 ## Syntax
 
+`p.unlockAdvancement(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `id` | Identifies the advancement or milestone. |
+
 `p.unlockAdvancement(id)` grants the story root. The script revokes it after checking completion.
 
 ## Example

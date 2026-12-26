@@ -18,6 +18,19 @@ related:
 
 ## Syntax
 
+`Text.of(value).obfuscated()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'Diamond'` | Content of the new text component. |
+
+`Text.of(value).obfuscated(enabled)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'Diamond'` | Content of the new text component. |
+| `enabled` | `false` | Controls whether the characters appear scrambled. |
+
 Call `.obfuscated()` to enable the style on a text component. Pass `false` to disable it. The example compares `style.obfuscated` on two labels.
 
 ## Example

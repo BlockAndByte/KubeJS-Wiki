@@ -16,6 +16,18 @@ Adapt the cobblestone and stick sword recipe for the incubator. This adds a cust
 
 ## Syntax
 
+`event.recipes.productivebees.incubation(result, input, catalyst, ticks).catalystCount(catalystCount).energy(cost).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `result` | `'minecraft:stone_sword'` | Item or stack produced by the recipe. |
+| `input` | `'minecraft:stick'` | Ingredient to process. |
+| `catalyst` | `'minecraft:cobblestone'` | Item used as the incubation catalyst. |
+| `ticks` | `50` | Length of time in ticks. |
+| `catalystCount` | `2` | Number of catalysts required per operation. |
+| `cost` | `17` | Energy cost of the operation. |
+| `id` | `'kubejs:incubate_sword'` | Sets the recipe identifier. |
+
 `incubation(result, input, catalyst, ticks)` requests 50 ticks. `.catalystCount(2)` requires two cobblestone and `.energy(17)` sets the energy cost per tick.
 
 ## Example

@@ -14,6 +14,19 @@ Load this server script before opening the test world.
 
 ## Syntax
 
+`Utils.toTitleCase(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'blade of iron'` | Text to convert to title case. |
+
+`Utils.toTitleCase(text, flag)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `text` | `'blade of iron'` | Text whose capitalization should change. |
+| `flag` | `true` | Passing true capitalized the single word `of` to `Of`. |
+
 `Utils.toTitleCase(text, flag)` optionally changes how a short word is capitalized. Compare the two calls on `of`.
 
 ## Example

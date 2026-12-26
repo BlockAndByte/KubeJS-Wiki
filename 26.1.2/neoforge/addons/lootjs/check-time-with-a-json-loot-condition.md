@@ -14,6 +14,14 @@ section: Addons
 
 ## Syntax
 
+`event.addTableModifier(table).matchCustomCondition(value).addLoot(loot)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `table` | `'minecraft:chests/spawn_bonus_chest'` | Loot table that receives the modifier. |
+| `value` | `{ condition: 'minecraft:time_check', clock: 'minecraft:overworld', period: 1, value: 0 }` | Value to check with `matchCustomCondition`. |
+| `loot` | `'minecraft:gold_nugget'` | Loot entry to add. |
+
 Pass a `minecraft:time_check` object to `.matchCustomCondition`. Set the clock, period and value to compare. With period 1 the remainder is always zero.
 
 ## Example

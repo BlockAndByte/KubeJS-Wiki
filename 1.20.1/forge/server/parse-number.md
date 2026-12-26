@@ -14,6 +14,13 @@ Load this server script before opening the test world.
 
 ## Syntax
 
+`Utils.parseInt(value, fallback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'42'` | Text to convert into an integer. |
+| `fallback` | `-1` | Value used when the requested entry is missing. |
+
 `Utils.parseInt(value, fallback)` returns the fallback if parsing fails. Use `parseDouble` for decimal values.
 
 ## Example

@@ -18,6 +18,8 @@ related:
 
 ## Syntax
 
+`TextIcons.smallSpace()`
+
 Read `.string` on the components returned by `TextIcons.smallSpace()`. The log shows the underlying characters.
 
 ## Example

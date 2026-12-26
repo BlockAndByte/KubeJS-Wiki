@@ -16,6 +16,12 @@ Requires [AdvancementJS 2.9.4](https://modrinth.com/mod/advancementjs/version/VQ
 
 ## Syntax
 
+`AdvJSEvents.advancement(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `AdvJSEvents.advancement` fires. |
+
 Use `AdvJSEvents.advancement` to define the dirt trigger and register it as `dig`. The root entry uses the generated `/root` suffix.
 
 ## Example

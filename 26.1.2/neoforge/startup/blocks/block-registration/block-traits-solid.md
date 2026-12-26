@@ -21,13 +21,26 @@ Save the registration in the startup folder. Restart Minecraft after saving both
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).fullBlock(enabled).opaque(enabled)`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.fullBlock(true)`, `.opaque(true)`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_traits_solid'` | Registry name for the new entry. |
+| `fullBlock.enabled` | `true` | Controls whether the block is treated as a full block. |
+| `opaque.enabled` | `true` | Controls whether the block is treated as opaque. |
 
 `ServerEvents.loaded(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
+
+`state.isCollisionShapeFullBlock(level, pos)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `level` | `level` | World where the operation takes place. |
+| `pos` | `pos` | Block position in the level. |
 
 Runs when the server finishes loading.
 

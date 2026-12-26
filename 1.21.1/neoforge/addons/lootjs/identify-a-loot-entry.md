@@ -16,6 +16,17 @@ Save this in `kubejs/server_scripts/lootjs_identify-a-loot-entry.js`. Restart Mi
 
 ## Syntax
 
+`LootEntry.group(first, second)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `first` | `LootEntry.of('minecraft:diamond')` | Loot entry included in the group. |
+| `second` | `LootEntry.of('minecraft:stick')` | Loot entry included in the group. |
+
+`group.isGroup()`
+
+`group.isItem()`
+
 `LootEntry.group(first, second)` groups two entries. Use `isGroup()` and `isItem()` to distinguish a group from a single item.
 
 ## Example

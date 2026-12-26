@@ -25,10 +25,14 @@ related:
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'example_stage'` | Limits the callback to this target. |
+| `target` | `'example_stage'` | Name of the stage that activates this listener. |
 | `callback` | `event => { … }` | Runs when `PlayerEvents.stageAdded` fires. |
 
-`event.playerStages.has(event.stage)`
+`event.playerStages.has(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `event.stage` | Value to check with `has`. |
 
 ## Example
 

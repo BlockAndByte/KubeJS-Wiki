@@ -16,6 +16,20 @@ Save this in `kubejs/startup_scripts/kubejs-create_set-boiler-heat-for-a-block.j
 
 ## Syntax
 
+`event.add(block, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `block` | `'minecraft:iron_block'` | Block to use. |
+| `callback` | `block => { … }` | Configures the entry being added. |
+
+`event.addAdvanced(predicate, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `predicate` | `'minecraft:gold_block'` | Decides which values match. |
+| `callback` | `block => { … }` | Edits the tooltip lines for matching stacks. |
+
 `add(block, callback)` handles one block. `addAdvanced(predicate, callback)` matches block states. The callback returns a heat value.
 
 ## Example

@@ -14,6 +14,12 @@ Load this server script before opening the test world.
 
 ## Syntax
 
+`Platform.isLoaded(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `id` | Mod ID to check against the loaded mod list. |
+
 `Platform.isLoaded(id)` checks installation. Perform this check before creating a metadata entry for an unknown ID.
 
 ## Example

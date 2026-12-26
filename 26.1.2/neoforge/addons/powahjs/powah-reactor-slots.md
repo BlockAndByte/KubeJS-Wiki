@@ -18,7 +18,13 @@ Use this example alone to replace the default catalyst rules for both reactor sl
 
 `PowahEvents.registerReactorCatalysts(callback)`
 
-Runs when `PowahEvents.registerReactorCatalysts` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `PowahEvents.registerReactorCatalysts` fires. |
+
+`event.disableDefaultCarbon()`
+
+`event.disableDefaultRedstone()`
 
 `event.disableDefaultCarbon()` clears the default carbon choices. `event.disableDefaultRedstone()` clears the default redstone choices.
 

@@ -18,6 +18,21 @@ Adapt the vanilla book recipe for a custom gem cutting recipe.
 
 `ServerEvents.recipes(callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.recipes` fires. |
+
+`event.recipes.apotheosis.basic_gem_cutting(output, base, top, left, right).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `output` | `'minecraft:book'` | Item or stack produced by the recipe. |
+| `base` | `'minecraft:leather'` | Ingredient placed in the base slot of the cutting table. |
+| `top` | `['minecraft:paper']` | Ingredients accepted in the top slot. |
+| `left` | `['minecraft:paper']` | Ingredients accepted in the left slot. |
+| `right` | `['minecraft:paper']` | Ingredients accepted in the right slot. |
+| `id` | `'kubejs:cut_book'` | Recipe ID used to look up or replace this recipe. |
+
 Runs while recipes are being built.
 
 `event.recipes.apotheosis.basic_gem_cutting('minecraft:book', 'minecraft:leather', ['minecraft:paper'], ['minecraft:paper'], ['minecraft:paper'])` Output, base, top ingredients, left ingredients, right ingredients.

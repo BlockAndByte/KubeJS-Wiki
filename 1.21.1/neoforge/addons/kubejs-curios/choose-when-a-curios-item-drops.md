@@ -16,6 +16,18 @@ Save this in `kubejs/startup_scripts/kubejs-curios_choose-when-a-curios-item-dro
 
 ## Syntax
 
+`CurioCapability.create().canDrop(predicate)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `predicate` | `(slot, source, recentlyHit) => { … }` | Decides whether the equipped item drops on death. |
+
+`CurioCapability.create().dropRule(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `(slot, source, recentlyHit) => { … }` | Determines what happens to the equipped item on death. |
+
 `canDrop(predicate)` converts a boolean into a drop rule. `dropRule(callback)` accepts an explicit rule.
 
 ## Example

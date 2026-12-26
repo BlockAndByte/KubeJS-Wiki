@@ -16,6 +16,8 @@ Load this server script before opening the test world.
 
 ## Syntax
 
+`a.getProfile()`
+
 `entity.getProfile()` reads the entity’s profile. Look for the `profile` line after the separate tab check.
 
 ## Example

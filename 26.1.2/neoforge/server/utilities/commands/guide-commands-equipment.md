@@ -22,7 +22,11 @@ Run this example from player chat. A console command source has no player to rea
 
 ## Syntax
 
-`event.player.getEquipment('head').empty` checks whether the player has anything equipped on their head.
+`event.player.getEquipment(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'head'` | Equipment slot to inspect. |
 
 `ServerEvents.basicPublicCommand(command, callback)`
 
@@ -31,7 +35,7 @@ Run this example from player chat. A console command source has no player to rea
 | `command` | `'garden_status'` | The command name without a leading slash. |
 | `callback` | `event => { … }` | Handles an invocation of the public command. |
 
-`event.player.getEquipment('head')`
+`event.player.getEquipment('head').empty` checks whether the player has anything equipped on their head.
 
 ## Example
 

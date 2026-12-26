@@ -16,6 +16,12 @@ Save this in `kubejs/server_scripts/applied-kubejs_identify-an-ae2-item.js`. Res
 
 ## Syntax
 
+`AE2Utils.isAe2Item(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'ae2:logic_processor'` | Identifies the entry. |
+
 `AE2Utils.isAe2Item(id)` checks an item ID. Use `isAe2Block(id)` for a block ID.
 
 ## Example

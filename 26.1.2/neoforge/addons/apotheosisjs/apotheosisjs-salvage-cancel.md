@@ -16,6 +16,8 @@ Place an affixed diamond chestplate in an Apotheosis salvaging table and press t
 
 ## Syntax
 
+`event.cancel()`
+
 Filter `event.input.id` in `ApothEvents.salvageItem`. Call `event.cancel()` to prevent the selected item from being salvaged. Run only one chestplate salvage example at a time.
 
 ## Example

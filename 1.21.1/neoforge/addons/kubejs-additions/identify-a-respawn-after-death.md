@@ -16,6 +16,8 @@ Save this in `kubejs/server_scripts/kubejs-additions_identify-a-respawn-after-de
 
 ## Syntax
 
+`event.causedByDeath()`
+
 `causedByDeath()` identifies a death. The clone event gives access to `oldPlayer` and `newPlayer` before the respawn event.
 
 ## Example

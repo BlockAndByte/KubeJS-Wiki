@@ -12,6 +12,12 @@ Save this in `kubejs/client_scripts/handheld-model.js`. Restart Minecraft.
 
 ## Syntax
 
+`event.defaultHandheldItemModel(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:wand'` | Identifies the entry. |
+
 `event.defaultHandheldItemModel(id)` generates a model with the handheld parent. It does not create the item or its texture.
 
 ## Example

@@ -18,7 +18,16 @@ Register a fluid as a coolant and set its temperature.
 
 `PowahEvents.registerCoolants(callback)`
 
-Runs when `PowahEvents.registerCoolants` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `PowahEvents.registerCoolants` fires. |
+
+`event.addFluid(fluid, temperature)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `fluid` | `'minecraft:water'` | Fluid to use. |
+| `temperature` | `-20` | Temperature assigned to the coolant. |
 
 `event.addFluid('minecraft:water', -20)` Fluid, temperature.
 

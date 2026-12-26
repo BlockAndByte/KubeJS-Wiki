@@ -16,6 +16,14 @@ Read the weight assigned to an item string.
 
 ## Syntax
 
+`WeightedRecipeResult.ofString(itemId)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `itemId` | `'minecraft:iron_ingot'` | Item identifier to parse as a loot entry. |
+
+`output.weight()`
+
 `WeightedRecipeResult.ofString(itemId)` creates an output with the default weight. Read it with `.weight()`.
 
 ## Example

@@ -16,6 +16,12 @@ Save this in `kubejs/startup_scripts/kubejs-tfc_copy-the-input-count-to-a-stack.
 
 ## Syntax
 
+`amount.applicatorWithInput(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `(output, input, context) => { … }` | Receives the output, original input and context so the result can use input data. |
+
 `applicatorWithInput(callback)` supplies the output, input and crafting context. Return the updated output stack.
 
 ## Example

@@ -16,14 +16,16 @@ Register a jar with room for 500 units of essentia. Restart the game after savin
 
 ## Syntax
 
-`event.create(id, type)`
+`event.create(id, type).capacity(amount).sideTexture(sideTexture).topTexture(value).bottomTexture(bottomTexture)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `id` | `'kubejs:large_jar'` | The registry name for the new entry. |
 | `type` | `'thaumaturge:jar'` | Selects the builder type. |
-
-Builder calls in order — `.capacity(500)`, `.sideTexture('minecraft:block/glass')`, `.topTexture('minecraft:block/iron_block')`, `.bottomTexture('minecraft:block/stone')`.
+| `amount` | `500` | Maximum amount the storage can hold. |
+| `sideTexture` | `'minecraft:block/glass'` | Texture used on the sides. |
+| `value` | `'minecraft:block/iron_block'` | Texture resource for the upper face. |
+| `bottomTexture` | `'minecraft:block/stone'` | Texture used on the bottom. |
 
 ## Example
 

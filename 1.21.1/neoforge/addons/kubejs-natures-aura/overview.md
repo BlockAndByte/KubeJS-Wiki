@@ -18,6 +18,5 @@ KubeJS Nature’s Aura 1.0.3 for Minecraft 1.21.1 NeoForge.
 - [Infuse iron at a natural altar](infused-iron.md)
 - [Measure aura around a player](measure-aura-around-a-player.md)
 - [Read altar aura capacity](read-altar-aura-capacity.md)
-- [Register a multiblock pattern](register-a-multiblock-pattern.md)
 - [Register an aura type](register-an-aura-type.md)
 - [Store aura in a cache](store-aura-in-a-cache.md)

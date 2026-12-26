@@ -7,16 +7,17 @@ folders:
 examples:
   - core.server.util-time.example
 section: Server scripts
-related:
-  - core.server.guide-clock-temporal
-  - core.server.guide-clock-integer
-  - core.server.guide-clock-subtract
-  - core.server.guide-clock-zero
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`Utils.isWrapped(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `Item.of('minecraft:stick')` | Value to check with `isWrapped`. |
 
 Read `Utils.systemTime` to check the clock. The two `Utils.isWrapped(value)` calls are separate checks on a stack and a string.
 

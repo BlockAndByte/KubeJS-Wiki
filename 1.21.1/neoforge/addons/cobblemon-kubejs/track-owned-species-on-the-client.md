@@ -16,6 +16,10 @@ Save this in `kubejs/client_scripts/cobblemon-kubejs_track-owned-species-on-the-
 
 ## Syntax
 
+`dex.countOwned()`
+
+`dex.isReady()`
+
 `countOwned()` reads the local Pokédex after `isReady()` succeeds.
 
 ## Example

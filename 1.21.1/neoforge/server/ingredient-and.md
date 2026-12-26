@@ -12,7 +12,13 @@ Save this in `kubejs/server_scripts/ingredient-and.js`. Restart Minecraft and op
 
 ## Syntax
 
-`ingredient.and(other)`
+`Ingredient.of(value).and(other).test(input)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'#minecraft:planks'` | Item, tag or list of alternatives accepted by the ingredient. |
+| `other` | `'minecraft:oak_planks'` | Second ingredient condition that must also match. |
+| `input` | `Item.of('minecraft:birch_planks')` | Candidate value to check against the predicate. |
 
 The item must satisfy both ingredients. The first ingredient here is the planks tag. The second matches only oak planks.
 

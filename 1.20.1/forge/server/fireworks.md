@@ -18,6 +18,19 @@ Use an isolated world. This runs on server load near (0, 80, 0) in the Overworld
 
 `b.spawnFireworks(rockets)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `rockets` | `rockets` | Firework definitions to launch at the supplied coordinates. |
+
+`l.spawnFireworks(x, y, z, rockets)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `x` | `0` | X coordinate. |
+| `y` | `82` | Y coordinate. |
+| `z` | `0` | Z coordinate. |
+| `rockets` | `rockets` | Firework definitions to launch at the supplied coordinates. |
+
 Create the settings with `Item.fireworks` and pass them to the block or level helper.
 
 ## Example

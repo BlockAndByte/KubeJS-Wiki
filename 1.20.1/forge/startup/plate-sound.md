@@ -12,6 +12,14 @@ Save this in `kubejs/startup_scripts/plate-sound.js`. Restart the server.
 
 ## Syntax
 
+`event.create(id, type).behaviour(name)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'test_plate'` | Registry name for the new entry. |
+| `type` | `'pressure_plate'` | Selects the builder type. |
+| `name` | `'stone'` | Name used to identify the entry. |
+
 `.behaviour(name)` selects pressure plate behavior. The typed comparison used `BlockSetType.STONE`.
 
 ## Example

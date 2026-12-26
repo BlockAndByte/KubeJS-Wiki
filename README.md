@@ -88,7 +88,7 @@ The formatting conventions draw on the [KubeJS contribution guide](https://kubej
 ## Site structure
 
 - The root [`index.md`](index.md) lists editions from [`_data/releases.yml`](_data/releases.yml). Each edition’s own `index.md` links to its task guides.
-- Keep script-specific instructions in the article. Jekyll uses the edition defaults and generated data to render navigation, run instructions and related guides.
+- Keep script-specific instructions in the article. Jekyll uses the edition defaults and generated data to render navigation and run instructions.
 - Use Markdown tables and fenced code in articles. Keep common markup in `_includes/` and presentation in `styles.css`. The shared layout is `_layouts/wiki.html`.
 - `_includes/modifiers.md` contains the shared Markdown reference. The include type selects the applicable methods.
 - To display a recipe, put `{% include recipes.html ids="diamond_pickaxe diamond_chestplate" %}` below the preview heading with a blank line in between. Use IDs from `_data/recipes.json`. Jekyll builds each grid and its accessible item labels through the shared recipe and slot includes. The published JSON URL still serves the same data.

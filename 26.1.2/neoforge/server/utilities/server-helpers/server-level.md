@@ -18,16 +18,22 @@ Right-click an emerald block with your main hand. Read the result in the server 
 
 ## Syntax
 
-Compare `server.getOverworld()` with `server.getLevel(id)` using the Overworld dimension ID.
+`server.getOverworld()`
+
+`server.getLevel(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:overworld'` | Dimension whose level should be returned. |
 
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:emerald_block'` | Limits the callback to this target. |
+| `target` | `'minecraft:emerald_block'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
-`server.getOverworld()`
+Compare `server.getOverworld()` with `server.getLevel(id)` using the Overworld dimension ID.
 
 ## Example
 

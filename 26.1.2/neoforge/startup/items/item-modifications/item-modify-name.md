@@ -16,7 +16,11 @@ related:
 
 ## Syntax
 
-Set `item.customName` to `Text.of('Sea glass')` inside the modification callback to change the default for new stacks.
+`Text.of(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'Sea glass'` | Content of the new text component. |
 
 `event.modify(target, callback)`
 
@@ -24,6 +28,8 @@ Set `item.customName` to `Text.of('Sea glass')` inside the modification callback
 | --- | --- | --- |
 | `target` | `'minecraft:prismarine_crystals'` | Selects the entries to modify. |
 | `callback` | `item => { … }` | Receives the selected entry so its properties can be changed. |
+
+Set `item.customName` to `Text.of('Sea glass')` inside the modification callback to change the default for new stacks.
 
 ## Example
 

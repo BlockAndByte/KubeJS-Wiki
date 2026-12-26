@@ -23,6 +23,32 @@ Use one registration per block ID. Other examples reuse the same ID with differe
 | `registry` | `'block'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
 
+`event.create(id).material(material).setWaterlogged(enabled).setWaterlogged(enabled).transparent(enabled).steppedOn(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'old_tile'` | Registry name for the new entry. |
+| `material` | `'metal'` | Material used to build the entry. |
+| `setWaterlogged.enabled` | `true` | Controls the block’s waterlogged setting. |
+| `setWaterlogged.enabled (2)` | `false` | Controls the block’s waterlogged setting. |
+| `transparent.enabled` | `true` | Controls whether the block is marked transparent. |
+| `callback` | `ctx => { … }` | Runs when an entity steps on the block. |
+
+`tag.putInt(key, value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `'steps'` | Name under which the value is stored. |
+| `value` | `tag.getInt('steps') + (ctx.isSuppressingBounce() ? 2 : 1)` | Value stored under the specified key. |
+
+`tag.getInt(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'steps'` | Key of the stored field to read. |
+
+`ctx.isSuppressingBounce()`
+
 `tag.putInt('steps', tag.getInt('steps') + (ctx.isSuppressingBounce() ? 2 : 1))` Store the integer under the specified key.
 
 ## Example

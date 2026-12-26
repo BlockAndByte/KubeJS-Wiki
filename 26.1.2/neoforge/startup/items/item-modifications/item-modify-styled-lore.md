@@ -18,11 +18,32 @@ related:
 
 ## Syntax
 
-`item.setLore(lines, styledLines)` takes the original lines first and their formatted versions second.
+`item.setLore(lines, styledLines)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `lines` | `[Text.of('Garden')]` | Text lines to display. |
+| `styledLines` | `[Text.of('Garden').gold()]` | Separate list of styled lore components. |
 
 `ItemEvents.modification(callback)`
 
-Runs when `ItemEvents.modification` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ItemEvents.modification` fires. |
+
+`Text.of(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'Garden'` | Content of the new text component. |
+
+`Text.of(value).gold()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'Garden'` | Content of the new text component. |
+
+`item.setLore(lines, styledLines)` takes the original lines first and their formatted versions second.
 
 `item.setLore([Text.of('Garden')], [Text.of('Garden').gold()])` Lines, styled lines.
 

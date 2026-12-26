@@ -8,7 +8,6 @@ examples:
   - core.server.guide-matches-input-sand.example
 section: Server scripts
 related:
-  - core.server.guide-matches-input
   - core.server.exclude-recipe-matches
   - core.server.filter-recipe-ids-by-pattern
   - core.server.filter-recipes-by-input
@@ -21,6 +20,22 @@ Read the result in the server log. The example assumes the vanilla recipe is pre
 ## Syntax
 
 `ServerEvents.recipes(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.recipes` fires. |
+
+`event.findRecipes(filter).iterator().next()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `filter` | `{ id: 'minecraft:glass' }` | Limits which entries the call affects. |
+
+`event.findRecipes(filter).size()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `filter` | `{ id: 'minecraft:glass', input: 'minecraft:sand' }` | Limits which entries the call affects. |
 
 Runs while recipes are being built.
 

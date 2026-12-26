@@ -16,6 +16,8 @@ Save this in `kubejs/client_scripts/keybindjs_open-the-keybindjs-debug-screen.js
 
 ## Syntax
 
+`KeyBindUtil.openKubeJSDebugScreen()`
+
 `openKubeJSDebugScreen()` opens the debug screen on the client. The flag stops the script from reopening it every tick.
 
 ## Example

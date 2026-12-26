@@ -14,6 +14,18 @@ Run only one syrup registration example at a time. They reuse the same fluid ID.
 
 ## Syntax
 
+`event.create(id).density(value).temperature(value).viscosity(viscosity).luminosity(luminosity).rarity(rarity).tag(tag)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'syrup'` | Registry name for the new entry. |
+| `density.value` | `1400` | Sets the fluid density. |
+| `temperature.value` | `355` | Temperature assigned to the entry. |
+| `viscosity` | `2300` | Resistance of the fluid to flow. |
+| `luminosity` | `7` | Light level emitted by the fluid. |
+| `rarity` | `'rare'` | Rarity assigned to the entry. |
+| `tag` | `'kubejs:liquids'` | Identifies the tag. |
+
 `.density(value)` sets density. Temperature, viscosity, light level, rarity and the fluid tag are separate settings on the same builder.
 
 ## Example

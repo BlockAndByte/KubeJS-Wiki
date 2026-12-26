@@ -14,6 +14,16 @@ Save this in `kubejs/server_scripts/special-recipe-flags.js`. Start the server.
 
 `event.addSpecialFlag(serializerId)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `serializerId` | `'minecraft:smelting'` | Recipe serializer whose special handling should change. |
+
+`event.ignoreSpecialFlag(serializerId)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `serializerId` | `'minecraft:crafting_special_armordye'` | Recipe serializer whose special handling should change. |
+
 Mark smelting as special. Use `event.ignoreSpecialFlag(serializerId)` to remove that classification from armor dyeing.
 
 ## Example

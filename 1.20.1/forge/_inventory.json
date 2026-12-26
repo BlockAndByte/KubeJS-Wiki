@@ -442,21 +442,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.startup.recipe-alias": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.recipeSchemaRegistry"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": true,
-    "examples": 1
-  },
   "core.server.special-recipe-flags": {
     "goal": "Craft and change recipes",
     "topic": "Recipe serializers",
@@ -787,21 +772,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.client.window-title": {
-    "goal": "Customize the client",
-    "topic": "Client lifecycle",
-    "also": [],
-    "sides": [
-      "client"
-    ],
-    "events": [
-      "ClientEvents.tick"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
   "core.client.lookup-block": {
     "goal": "Customize the client",
     "topic": "Client lifecycle",
@@ -841,21 +811,6 @@
     ],
     "events": [
       "ClientEvents.loggedIn"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.client.tick": {
-    "goal": "Customize the client",
-    "topic": "Client lifecycle",
-    "also": [],
-    "sides": [
-      "client"
-    ],
-    "events": [
-      "ClientEvents.tick"
     ],
     "status": "Example",
     "mod": "General",
@@ -2051,21 +2006,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.server.reschedule": {
-    "goal": "Manage world events",
-    "topic": "Scheduling",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.tick"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
   "core.server.repeat": {
     "goal": "Manage world events",
     "topic": "Scheduling",
@@ -2075,21 +2015,6 @@
     ],
     "events": [
       "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": true,
-    "examples": 1
-  },
-  "core.server.timeout": {
-    "goal": "Manage world events",
-    "topic": "Scheduling",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.tick"
     ],
     "status": "Example",
     "mod": "General",
@@ -2692,7 +2617,7 @@
       "server"
     ],
     "events": [
-      "ServerEvents.loaded"
+      "PlayerEvents.loggedIn"
     ],
     "status": "Example",
     "mod": "General",
@@ -2707,7 +2632,7 @@
       "server"
     ],
     "events": [
-      "ServerEvents.loaded"
+      "PlayerEvents.loggedIn"
     ],
     "status": "Example",
     "mod": "General",
@@ -2722,67 +2647,7 @@
       "server"
     ],
     "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.nbt-text": {
-    "goal": "Work with data",
-    "topic": "Text",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.join-text": {
-    "goal": "Work with data",
-    "topic": "Text",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": true,
-    "examples": 1
-  },
-  "core.server.translate-text": {
-    "goal": "Work with data",
-    "topic": "Text",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.text-colors": {
-    "goal": "Work with data",
-    "topic": "Text",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
+      "PlayerEvents.loggedIn"
     ],
     "status": "Example",
     "mod": "General",
@@ -3404,21 +3269,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.startup.rotate-state": {
-    "goal": "Change items and blocks",
-    "topic": "Blocks",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
   "core.startup.create-tab": {
     "goal": "Customize the client",
     "topic": "Item display",
@@ -3464,36 +3314,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.server.copy-stack": {
-    "goal": "Change items and blocks",
-    "topic": "Item stacks",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": true,
-    "examples": 1
-  },
-  "core.server.stat-id": {
-    "goal": "Manage world events",
-    "topic": "Players",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": true,
-    "examples": 1
-  },
   "core.server.system-time": {
     "goal": "Work with data",
     "topic": "Utilities",
@@ -3527,96 +3347,6 @@
   "core.server.seeded-choice": {
     "goal": "Work with data",
     "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.lazy": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.parse-state": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.player-statistics": {
-    "goal": "Manage world events",
-    "topic": "Players",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.stat-add": {
-    "goal": "Manage world events",
-    "topic": "Players",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.damage-statistics": {
-    "goal": "Manage world events",
-    "topic": "Players",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.stats-by-type": {
-    "goal": "Manage world events",
-    "topic": "Players",
     "also": [],
     "sides": [
       "server"
@@ -4002,51 +3732,6 @@
     "status": "Example",
     "mod": "General",
     "issues": false,
-    "examples": 1
-  },
-  "core.server.player-head": {
-    "goal": "Change items and blocks",
-    "topic": "Item stacks",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.head-texture": {
-    "goal": "Change items and blocks",
-    "topic": "Item stacks",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.ray-trace": {
-    "goal": "Manage world events",
-    "topic": "Living entities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": true,
     "examples": 1
   },
   "core.server.player-mode": {
@@ -4437,22 +4122,7 @@
     "status": "Example",
     "mod": "General",
     "issues": false,
-    "examples": 1
-  },
-  "core.startup.remove-feature-layer": {
-    "goal": "Manage world events",
-    "topic": "World generation",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "WorldgenEvents.remove"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
+    "examples": 3
   },
   "core.startup.remove-ore": {
     "goal": "Manage world events",
@@ -4529,36 +4199,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.server.entities-in-box": {
-    "goal": "Manage world events",
-    "topic": "Entities and explosions",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.filter-entities": {
-    "goal": "Manage world events",
-    "topic": "Entities and explosions",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
   "core.startup.waterlogging": {
     "goal": "Change items and blocks",
     "topic": "Blocks",
@@ -4613,38 +4253,6 @@
     ],
     "events": [
       "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.client.paint-matrix": {
-    "goal": "Customize the client",
-    "topic": "Screen drawing",
-    "also": [],
-    "sides": [
-      "client"
-    ],
-    "events": [
-      "ClientEvents.paintScreen",
-      "ClientEvents.tick"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.client.shader-color": {
-    "goal": "Customize the client",
-    "topic": "Screen drawing",
-    "also": [],
-    "sides": [
-      "client"
-    ],
-    "events": [
-      "ClientEvents.paintScreen",
-      "ClientEvents.tick"
     ],
     "status": "Example",
     "mod": "General",
@@ -4712,51 +4320,6 @@
     "examples": 1
   },
   "core.startup.filtered-string": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.recipeSchemaRegistry"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.schema-tag": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.recipeSchemaRegistry"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.schema-registry": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.recipeSchemaRegistry"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.schema-enum": {
     "goal": "Craft and change recipes",
     "topic": "Recipe serializers",
     "also": [],
@@ -4894,21 +4457,6 @@
   "core.startup.item-modifier": {
     "goal": "Change items and blocks",
     "topic": "Equipment",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.custom-object": {
-    "goal": "Change items and blocks",
-    "topic": "Registries",
     "also": [],
     "sides": [
       "startup"
@@ -5337,26 +4885,11 @@
       "server"
     ],
     "events": [
-      "NetworkEvents.dataReceived"
+      "PlayerEvents.loggedIn"
     ],
     "status": "Example",
     "mod": "General",
     "issues": false,
-    "examples": 1
-  },
-  "core.server.sync-stages": {
-    "goal": "Manage world events",
-    "topic": "Players",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "NetworkEvents.dataReceived"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": true,
     "examples": 1
   },
   "core.server.command-player": {
@@ -5387,51 +4920,6 @@
     "status": "Example",
     "mod": "General",
     "issues": true,
-    "examples": 1
-  },
-  "core.client.current-screen": {
-    "goal": "Customize the client",
-    "topic": "Client lifecycle",
-    "also": [],
-    "sides": [
-      "client"
-    ],
-    "events": [
-      "ClientEvents.tick"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.client.command": {
-    "goal": "Customize the client",
-    "topic": "Client lifecycle",
-    "also": [],
-    "sides": [
-      "client"
-    ],
-    "events": [
-      "ClientEvents.tick"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.change-dimension": {
-    "goal": "Manage world events",
-    "topic": "Entity movement",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.tick"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
     "examples": 1
   },
   "core.server.clear-loot-pools": {
@@ -5884,36 +5372,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.server.fluid-json": {
-    "goal": "Change items and blocks",
-    "topic": "Fluid stacks",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": true,
-    "examples": 1
-  },
-  "core.server.fluid-remove-chance": {
-    "goal": "Change items and blocks",
-    "topic": "Fluid stacks",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
   "core.startup.vanilla-block-tick": {
     "goal": "Change items and blocks",
     "topic": "Blocks",
@@ -5928,22 +5386,6 @@
     "mod": "General",
     "issues": false,
     "examples": 1
-  },
-  "core.server.type-data": {
-    "goal": "Change items and blocks",
-    "topic": "Blocks",
-    "also": [],
-    "sides": [
-      "startup",
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 2
   },
   "core.startup.change-food": {
     "goal": "Change items and blocks",
@@ -5984,36 +5426,6 @@
     ],
     "events": [
       "ItemEvents.modification"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.elytra-boost": {
-    "goal": "Manage world events",
-    "topic": "Entity movement",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.swing-arm": {
-    "goal": "Manage world events",
-    "topic": "Living entities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
     ],
     "status": "Example",
     "mod": "General",
@@ -6111,21 +5523,6 @@
     "issues": true,
     "examples": 1
   },
-  "core.server.custom-menu": {
-    "goal": "Manage world events",
-    "topic": "Players",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "NetworkEvents.dataReceived"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
   "core.server.item-lifespan": {
     "goal": "Manage world events",
     "topic": "Entities and explosions",
@@ -6159,53 +5556,6 @@
   "core.server.item-delay": {
     "goal": "Manage world events",
     "topic": "Entities and explosions",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.run-async": {
-    "goal": "Manage world events",
-    "topic": "Scheduling",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded",
-      "ServerEvents.tick"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": true,
-    "examples": 1
-  },
-  "core.server.supply-async": {
-    "goal": "Manage world events",
-    "topic": "Scheduling",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded",
-      "ServerEvents.tick"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.queue-io": {
-    "goal": "Manage world events",
-    "topic": "Scheduling",
     "also": [],
     "sides": [
       "server"
@@ -6388,105 +5738,40 @@
     "topic": "Players",
     "also": [],
     "sides": [
-      "startup",
       "server"
     ],
     "events": [
-      "ForgeEvents.onEvent",
-      "NetworkEvents.dataReceived"
+      "PlayerEvents.loggedIn"
     ],
     "status": "Example",
     "mod": "General",
     "issues": false,
-    "examples": 2
+    "examples": 1
   },
   "core.server.status-message": {
     "goal": "Manage world events",
     "topic": "Players",
     "also": [],
     "sides": [
-      "startup",
       "server"
     ],
     "events": [
-      "ForgeEvents.onEvent",
-      "NetworkEvents.dataReceived"
+      "PlayerEvents.loggedIn"
     ],
     "status": "Example",
     "mod": "General",
     "issues": false,
-    "examples": 2
+    "examples": 1
   },
   "core.server.player-lookup": {
     "goal": "Manage world events",
     "topic": "Players",
     "also": [],
     "sides": [
-      "startup",
       "server"
     ],
     "events": [
-      "NetworkEvents.dataReceived"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 2
-  },
-  "core.startup.global-feature": {
-    "goal": "Manage world events",
-    "topic": "World generation",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "WorldgenEvents.remove"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.feature-logs": {
-    "goal": "Manage world events",
-    "topic": "World generation",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "WorldgenEvents.remove"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.placement-angles": {
-    "goal": "Change items and blocks",
-    "topic": "Blocks",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.placement-fluid": {
-    "goal": "Change items and blocks",
-    "topic": "Blocks",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
+      "PlayerEvents.loggedIn"
     ],
     "status": "Example",
     "mod": "General",
@@ -6506,7 +5791,7 @@
     "status": "Example",
     "mod": "General",
     "issues": false,
-    "examples": 1
+    "examples": 2
   },
   "core.startup.remove-every-spawn": {
     "goal": "Manage world events",
@@ -6523,69 +5808,9 @@
     "issues": false,
     "examples": 1
   },
-  "core.server.try-java": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
   "core.server.counting-map": {
     "goal": "Work with data",
     "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.custom-console": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.is-wrapped": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.recipes.ingredient-json": {
-    "goal": "Craft and change recipes",
-    "topic": "Ingredients",
     "also": [],
     "sides": [
       "server"
@@ -6627,54 +5852,6 @@
     "mod": "General",
     "issues": false,
     "examples": 1
-  },
-  "core.server.entity-sound": {
-    "goal": "Manage world events",
-    "topic": "Entities and explosions",
-    "also": [],
-    "sides": [
-      "startup",
-      "server"
-    ],
-    "events": [
-      "NetworkEvents.dataReceived"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 2
-  },
-  "core.client.modifier-keys": {
-    "goal": "Customize the client",
-    "topic": "Input",
-    "also": [],
-    "sides": [
-      "startup",
-      "client"
-    ],
-    "events": [
-      "ClientEvents.tick"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 2
-  },
-  "core.client.identify-self": {
-    "goal": "Customize the client",
-    "topic": "Input",
-    "also": [],
-    "sides": [
-      "startup",
-      "client"
-    ],
-    "events": [
-      "ClientEvents.tick"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 2
   },
   "core.server.tab-title": {
     "goal": "Change items and blocks",
@@ -7007,128 +6184,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.client.multipart-state": {
-    "goal": "Customize the client",
-    "topic": "Language and resources",
-    "also": [],
-    "sides": [
-      "client"
-    ],
-    "events": [
-      "ClientEvents.highPriorityAssets"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": true,
-    "examples": 1
-  },
-  "core.client.vertex-buffer": {
-    "goal": "Customize the client",
-    "topic": "Screen drawing",
-    "also": [],
-    "sides": [
-      "client"
-    ],
-    "events": [
-      "ClientEvents.paintScreen",
-      "ClientEvents.tick"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.client.texture-vertices": {
-    "goal": "Customize the client",
-    "topic": "Screen drawing",
-    "also": [],
-    "sides": [
-      "client"
-    ],
-    "events": [
-      "ClientEvents.paintScreen",
-      "ClientEvents.tick"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.chest-renderer": {
-    "goal": "Customize the client",
-    "topic": "Client lifecycle",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "ClientEvents.init"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.pig-renderer": {
-    "goal": "Customize the client",
-    "topic": "Client lifecycle",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "ClientEvents.init"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": true,
-    "examples": 1
-  },
-  "core.startup.poi-states": {
-    "goal": "Change items and blocks",
-    "topic": "Registries",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.profession-tag": {
-    "goal": "Change items and blocks",
-    "topic": "Registries",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.potion-instance": {
-    "goal": "Change items and blocks",
-    "topic": "Registries",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
   "core.server.add-drop": {
     "goal": "Manage loot and data",
     "topic": "Loot tables",
@@ -7153,21 +6208,6 @@
     ],
     "events": [
       "EntityEvents.drops"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.recipes.item-error-flag": {
-    "goal": "Craft and change recipes",
-    "topic": "Finding recipes",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.recipes"
     ],
     "status": "Example",
     "mod": "General",
@@ -7219,21 +6259,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.recipes.reserve-id": {
-    "goal": "Craft and change recipes",
-    "topic": "Finding recipes",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.recipes"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
   "core.recipes.stage-marker": {
     "goal": "Craft and change recipes",
     "topic": "Finding recipes",
@@ -7243,96 +6268,6 @@
     ],
     "events": [
       "ServerEvents.recipes"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.log-group": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.mute-console": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.console-summary": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.bounce-entity": {
-    "goal": "Change items and blocks",
-    "topic": "Blocks",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.set-landing-speed": {
-    "goal": "Change items and blocks",
-    "topic": "Blocks",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.fall-damage": {
-    "goal": "Change items and blocks",
-    "topic": "Blocks",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
     ],
     "status": "Example",
     "mod": "General",
@@ -7387,36 +6322,6 @@
     "examples": 2
   },
   "core.startup.explosion-cause": {
-    "goal": "Change items and blocks",
-    "topic": "Blocks",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.mirror-facing": {
-    "goal": "Change items and blocks",
-    "topic": "Blocks",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.optional-property": {
     "goal": "Change items and blocks",
     "topic": "Blocks",
     "also": [],
@@ -7781,36 +6686,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.server.timer-id": {
-    "goal": "Manage world events",
-    "topic": "Scheduling",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.tick"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.duration-queue": {
-    "goal": "Manage world events",
-    "topic": "Scheduling",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.tick"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
   "core.client.all-tooltips": {
     "goal": "Customize the client",
     "topic": "Item display",
@@ -7871,136 +6746,6 @@
     "mod": "General",
     "issues": false,
     "examples": 1
-  },
-  "core.client.button-texture": {
-    "goal": "Customize the client",
-    "topic": "Input",
-    "also": [],
-    "sides": [
-      "client"
-    ],
-    "events": [
-      "ClientEvents.tick"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.server-resources": {
-    "goal": "Manage world events",
-    "topic": "Server lifecycle",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.entity-script-type": {
-    "goal": "Manage world events",
-    "topic": "Server lifecycle",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.recipes.component-copy": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "startup",
-      "server"
-    ],
-    "events": [
-      "StartupEvents.recipeSchemaRegistry",
-      "ServerEvents.recipes"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 2
-  },
-  "core.recipes.component-priority": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "startup",
-      "server"
-    ],
-    "events": [
-      "StartupEvents.recipeSchemaRegistry",
-      "ServerEvents.recipes"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 2
-  },
-  "core.recipes.component-roundtrip": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "startup",
-      "server"
-    ],
-    "events": [
-      "StartupEvents.recipeSchemaRegistry",
-      "ServerEvents.recipes"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 2
-  },
-  "core.recipes.component-input": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "startup",
-      "server"
-    ],
-    "events": [
-      "StartupEvents.recipeSchemaRegistry",
-      "ServerEvents.recipes"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 2
-  },
-  "core.recipes.component-output": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "startup",
-      "server"
-    ],
-    "events": [
-      "StartupEvents.recipeSchemaRegistry",
-      "ServerEvents.recipes"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 2
   },
   "core.recipes.read-input-item": {
     "goal": "Craft and change recipes",
@@ -8124,52 +6869,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.startup.menu-screen": {
-    "goal": "Customize the client",
-    "topic": "Client lifecycle",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry",
-      "ClientEvents.init"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.client.toast-texture": {
-    "goal": "Customize the client",
-    "topic": "Screen drawing",
-    "also": [],
-    "sides": [
-      "client"
-    ],
-    "events": [
-      "ClientEvents.tick"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.client.toast-atlas": {
-    "goal": "Customize the client",
-    "topic": "Screen drawing",
-    "also": [],
-    "sides": [
-      "client"
-    ],
-    "events": [
-      "ClientEvents.tick"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
   "core.client.texture-stencil": {
     "goal": "Customize the client",
     "topic": "Language and resources",
@@ -8185,84 +6884,20 @@
     "issues": false,
     "examples": 1
   },
-  "core.recipes.slot-filter": {
-    "goal": "Craft and change recipes",
-    "topic": "Crafting remainders",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.recipes"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
   "core.server.notify-list": {
     "goal": "Manage world events",
     "topic": "Players",
     "also": [],
     "sides": [
-      "startup",
       "server"
     ],
     "events": [
-      "NetworkEvents.dataReceived"
+      "PlayerEvents.loggedIn"
     ],
     "status": "Example",
     "mod": "General",
     "issues": false,
-    "examples": 2
-  },
-  "core.client.local-chat": {
-    "goal": "Customize the client",
-    "topic": "Screen drawing",
-    "also": [],
-    "sides": [
-      "startup",
-      "client"
-    ],
-    "events": [
-      "ClientEvents.tick"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 2
-  },
-  "core.client.local-overlay": {
-    "goal": "Customize the client",
-    "topic": "Screen drawing",
-    "also": [],
-    "sides": [
-      "startup",
-      "client"
-    ],
-    "events": [
-      "ClientEvents.tick"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 2
-  },
-  "core.client.script-type": {
-    "goal": "Customize the client",
-    "topic": "Client lifecycle",
-    "also": [],
-    "sides": [
-      "startup",
-      "client"
-    ],
-    "events": [
-      "ClientEvents.tick"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 2
+    "examples": 1
   },
   "core.recipes.pin-pattern": {
     "goal": "Craft and change recipes",
@@ -8302,38 +6937,7 @@
       "server"
     ],
     "events": [
-      "ServerEvents.recipes",
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.type-stack-map": {
-    "goal": "Change items and blocks",
-    "topic": "Item stacks",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.item-string": {
-    "goal": "Change items and blocks",
-    "topic": "Item stacks",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
+      "ServerEvents.recipes"
     ],
     "status": "Example",
     "mod": "General",
@@ -8353,21 +6957,6 @@
     "status": "Example",
     "mod": "General",
     "issues": false,
-    "examples": 1
-  },
-  "core.startup.button-sound": {
-    "goal": "Change items and blocks",
-    "topic": "Blocks",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": true,
     "examples": 1
   },
   "core.startup.plate-sound": {
@@ -8539,607 +7128,7 @@
     "issues": false,
     "examples": 1
   },
-  "core.startup.recipe-namespace": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.recipeSchemaRegistry"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.register-recipe-schema": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.recipeSchemaRegistry"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.resource-recipe-alias": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.recipeSchemaRegistry"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.id-defaults": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.id-parts": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.strip-event-name": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.regex-parse": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.parse-long": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.tick-duration": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.ingredient-from-json": {
-    "goal": "Craft and change recipes",
-    "topic": "Ingredients",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.stack-from-recipe-json": {
-    "goal": "Craft and change recipes",
-    "topic": "Ingredients",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.schema-arguments": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.recipeSchemaRegistry"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.schema-constructors": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.recipeSchemaRegistry"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": true,
-    "examples": 1
-  },
   "core.startup.basic-recipe-keys": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.recipeSchemaRegistry"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.schema-normalize-id": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.recipeSchemaRegistry"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.console-trace": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.console-class": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.console-object": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.integer-provider": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.number-provider-json": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": true,
-    "examples": 1
-  },
-  "core.server.vector-center": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.vector-floor": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.mob-type-id": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.java-list-fallback": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.json-container": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.component-map-in": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.recipeSchemaRegistry"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.component-map-out": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.recipeSchemaRegistry"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.component-map-both": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.recipeSchemaRegistry"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.component-roles": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.recipeSchemaRegistry"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.schema-key-alias": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.recipeSchemaRegistry"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": true,
-    "examples": 1
-  },
-  "core.startup.exclude-optional-key": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.recipeSchemaRegistry"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.component-array": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.recipeSchemaRegistry"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.component-scalar": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.recipeSchemaRegistry"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.component-map-keys": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.recipeSchemaRegistry"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.component-pattern-key": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.recipeSchemaRegistry"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.component-simple-map": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.recipeSchemaRegistry"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": true,
-    "examples": 1
-  },
-  "core.startup.schema-add-constructor": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.recipeSchemaRegistry"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.int-recipe-range": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.recipeSchemaRegistry"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.long-recipe-range": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.recipeSchemaRegistry"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.float-recipe-range": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.recipeSchemaRegistry"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.double-recipe-range": {
     "goal": "Craft and change recipes",
     "topic": "Recipe serializers",
     "also": [],
@@ -9179,19 +7168,6 @@
     "events": [
       "StartupEvents.registry"
     ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.generic-forge-listener": {
-    "goal": "Manage world events",
-    "topic": "Living entities",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [],
     "status": "Example",
     "mod": "General",
     "issues": false,
@@ -9257,40 +7233,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.server.explosion-size": {
-    "goal": "Manage world events",
-    "topic": "Entities and explosions",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "LevelEvents.beforeExplosion",
-      "LevelEvents.afterExplosion",
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.explosion-exclude-block": {
-    "goal": "Manage world events",
-    "topic": "Entities and explosions",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "LevelEvents.afterExplosion",
-      "LevelEvents.beforeExplosion",
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
   "core.server.explosion-clear-blocks": {
     "goal": "Manage world events",
     "topic": "Entities and explosions",
@@ -9300,23 +7242,6 @@
     ],
     "events": [
       "LevelEvents.afterExplosion"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.explosion-exclude-entity": {
-    "goal": "Manage world events",
-    "topic": "Entities and explosions",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "LevelEvents.afterExplosion",
-      "LevelEvents.beforeExplosion",
-      "ServerEvents.loaded"
     ],
     "status": "Example",
     "mod": "General",
@@ -9520,186 +7445,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.server.tags-by-stack": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.tags-by-block": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.tags-by-fluid": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.tags-by-entity": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.tags-biome-key": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.model-parent": {
-    "goal": "Customize the client",
-    "topic": "Language and resources",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.model-textures": {
-    "goal": "Customize the client",
-    "topic": "Language and resources",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.model-element": {
-    "goal": "Customize the client",
-    "topic": "Language and resources",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.model-cull": {
-    "goal": "Customize the client",
-    "topic": "Language and resources",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.model-uv": {
-    "goal": "Customize the client",
-    "topic": "Language and resources",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.output-roll-bounds": {
-    "goal": "Craft and change recipes",
-    "topic": "Ingredients",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.input-match-valid": {
-    "goal": "Craft and change recipes",
-    "topic": "Ingredients",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
   "core.startup.armor-equip-sound": {
     "goal": "Change items and blocks",
     "topic": "Equipment",
@@ -9725,36 +7470,6 @@
     ],
     "events": [
       "ServerEvents.specialRecipeSerializers"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.ignore-special-mod": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.reset-special-flags": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
     ],
     "status": "Example",
     "mod": "General",
@@ -9836,173 +7551,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.server.player-selector-fuzzy": {
-    "goal": "Manage world events",
-    "topic": "Players",
-    "also": [],
-    "sides": [
-      "startup",
-      "server"
-    ],
-    "events": [
-      "NetworkEvents.dataReceived"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 2
-  },
-  "core.server.player-selector-fallback": {
-    "goal": "Manage world events",
-    "topic": "Players",
-    "also": [],
-    "sides": [
-      "startup",
-      "server"
-    ],
-    "events": [
-      "NetworkEvents.dataReceived"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": true,
-    "examples": 2
-  },
-  "core.server.stack-set": {
-    "goal": "Change items and blocks",
-    "topic": "Item stacks",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.stack-set-list": {
-    "goal": "Change items and blocks",
-    "topic": "Item stacks",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.main-inventory-view": {
-    "goal": "Change items and blocks",
-    "topic": "Container inventories",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.insert-stacked": {
-    "goal": "Change items and blocks",
-    "topic": "Container inventories",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.preferred-slot": {
-    "goal": "Change items and blocks",
-    "topic": "Container inventories",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.can-stack-relaxed": {
-    "goal": "Change items and blocks",
-    "topic": "Container inventories",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.block-predicate-axis": {
-    "goal": "Change items and blocks",
-    "topic": "Blocks",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.state-list-filter": {
-    "goal": "Change items and blocks",
-    "topic": "Blocks",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.state-rule": {
-    "goal": "Change items and blocks",
-    "topic": "Blocks",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
   "core.startup.spawn-category": {
     "goal": "Manage world events",
     "topic": "Biome spawns",
@@ -10012,36 +7560,6 @@
     ],
     "events": [
       "WorldgenEvents.add"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.map-color-lookup": {
-    "goal": "Change items and blocks",
-    "topic": "Blocks",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.map-color-closest": {
-    "goal": "Change items and blocks",
-    "topic": "Blocks",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
     ],
     "status": "Example",
     "mod": "General",
@@ -10072,111 +7590,6 @@
     ],
     "events": [
       "EntityEvents.checkSpawn"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.temporal-amount": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.cached-states": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.stack-cache": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.vector-length": {
-    "goal": "Work with data",
-    "topic": "Math",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.relative-position": {
-    "goal": "Work with data",
-    "topic": "Math",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.axis-rotation": {
-    "goal": "Work with data",
-    "topic": "Math",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.matrix-translation": {
-    "goal": "Work with data",
-    "topic": "Math",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
     ],
     "status": "Example",
     "mod": "General",
@@ -10246,21 +7659,6 @@
   "core.server.nbt-array": {
     "goal": "Work with data",
     "topic": "NBT",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.uuid-string": {
-    "goal": "Work with data",
-    "topic": "Utilities",
     "also": [],
     "sides": [
       "server"
@@ -10348,21 +7746,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.server.ingredient-wildcard-test": {
-    "goal": "Craft and change recipes",
-    "topic": "Ingredients",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
   "core.server.ingredient-helper-or": {
     "goal": "Craft and change recipes",
     "topic": "Ingredients",
@@ -10402,81 +7785,6 @@
     ],
     "events": [
       "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.helper-custom-predicate": {
-    "goal": "Craft and change recipes",
-    "topic": "Ingredients",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": true,
-    "examples": 1
-  },
-  "core.server.nbt-to-json": {
-    "goal": "Work with data",
-    "topic": "NBT",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.nbt-collection": {
-    "goal": "Work with data",
-    "topic": "NBT",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.nbt-from-tag": {
-    "goal": "Work with data",
-    "topic": "NBT",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.client.creative-tab-ingredient": {
-    "goal": "Craft and change recipes",
-    "topic": "Ingredients",
-    "also": [],
-    "sides": [
-      "client"
-    ],
-    "events": [
-      "ClientEvents.tick"
     ],
     "status": "Example",
     "mod": "General",
@@ -10723,21 +8031,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.server.parallel-java": {
-    "goal": "Manage world events",
-    "topic": "Scheduling",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": true,
-    "examples": 1
-  },
   "core.server.block-loot-pool": {
     "goal": "Manage loot and data",
     "topic": "Loot tables",
@@ -10753,38 +8046,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.server.armor-material-lookup": {
-    "goal": "Change items and blocks",
-    "topic": "Equipment",
-    "also": [],
-    "sides": [
-      "startup",
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 2
-  },
-  "core.server.tool-tier-lookup": {
-    "goal": "Change items and blocks",
-    "topic": "Equipment",
-    "also": [],
-    "sides": [
-      "startup",
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 2
-  },
   "core.startup.disc-sound-event": {
     "goal": "Change items and blocks",
     "topic": "Items",
@@ -10794,67 +8055,6 @@
     ],
     "events": [
       "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.event-list": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "startup",
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 2
-  },
-  "core.server.platform-breakpoint": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.console-warning": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.console-write": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
     ],
     "status": "Example",
     "mod": "General",
@@ -10906,66 +8106,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.server.ingredient-action-filter": {
-    "goal": "Craft and change recipes",
-    "topic": "Crafting remainders",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": true,
-    "examples": 1
-  },
-  "core.server.parse-ingredient-actions": {
-    "goal": "Craft and change recipes",
-    "topic": "Crafting remainders",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.nbt-tag-collection": {
-    "goal": "Work with data",
-    "topic": "NBT",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.nbt-quote-js": {
-    "goal": "Work with data",
-    "topic": "NBT",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
   "core.startup.block-item-translation-key": {
     "goal": "Change items and blocks",
     "topic": "Registries",
@@ -10994,55 +8134,6 @@
     "status": "Example",
     "mod": "General",
     "issues": false,
-    "examples": 1
-  },
-  "core.server.player-data-isolation": {
-    "goal": "Manage world events",
-    "topic": "Players",
-    "also": [],
-    "sides": [
-      "startup",
-      "server"
-    ],
-    "events": [
-      "ForgeEvents.onEvent",
-      "NetworkEvents.dataReceived"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 2
-  },
-  "core.server.message-audience": {
-    "goal": "Manage world events",
-    "topic": "Players",
-    "also": [],
-    "sides": [
-      "startup",
-      "server"
-    ],
-    "events": [
-      "ForgeEvents.onEvent",
-      "NetworkEvents.dataReceived"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 2
-  },
-  "core.server.command-argument-lookup": {
-    "goal": "Manage world events",
-    "topic": "Commands",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.commandRegistry"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": true,
     "examples": 1
   },
   "core.server.list-event-names": {
@@ -11078,54 +8169,6 @@
     "issues": false,
     "examples": 2
   },
-  "core.server.recipe-input-id": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.recipes",
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.recipe-output-id": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.recipes",
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.recipe-custom-id-function": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.recipes",
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
   "core.startup.recipe-output-array-id": {
     "goal": "Craft and change recipes",
     "topic": "Recipe serializers",
@@ -11135,57 +8178,6 @@
     ],
     "events": [
       "StartupEvents.recipeSchemaRegistry"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.override-stage-creation": {
-    "goal": "Manage world events",
-    "topic": "Players",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "Hooks.overrideCreation",
-      "Hooks.added",
-      "Hooks.removed"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.stage-added": {
-    "goal": "Manage world events",
-    "topic": "Players",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "Hooks.added",
-      "Hooks.overrideCreation",
-      "Hooks.removed"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.stage-removed": {
-    "goal": "Manage world events",
-    "topic": "Players",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "Hooks.removed",
-      "Hooks.overrideCreation",
-      "Hooks.added"
     ],
     "status": "Example",
     "mod": "General",
@@ -11237,66 +8229,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.server.ingredient-match-stack": {
-    "goal": "Craft and change recipes",
-    "topic": "Ingredients",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": true,
-    "examples": 1
-  },
-  "core.server.ingredient-match-any": {
-    "goal": "Craft and change recipes",
-    "topic": "Ingredients",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.tick-duration-units": {
-    "goal": "Manage world events",
-    "topic": "Scheduling",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": true,
-    "examples": 1
-  },
-  "core.server.tick-duration-arithmetic": {
-    "goal": "Manage world events",
-    "topic": "Scheduling",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
   "core.server.ingredient-tag-context": {
     "goal": "Manage loot and data",
     "topic": "Item tags",
@@ -11310,129 +8242,6 @@
     "status": "Example",
     "mod": "General",
     "issues": false,
-    "examples": 1
-  },
-  "core.server.single-item-match": {
-    "goal": "Craft and change recipes",
-    "topic": "Ingredients",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.recipe-computed-default": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.recipeSchemaRegistry"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.integer-block-state": {
-    "goal": "Change items and blocks",
-    "topic": "Blocks",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.block-from-entity": {
-    "goal": "Change items and blocks",
-    "topic": "Blocks",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": true,
-    "examples": 1
-  },
-  "core.server.path-overloads": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.primitive-arrays": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.custom-ingredient-timing": {
-    "goal": "Craft and change recipes",
-    "topic": "Ingredients",
-    "also": [],
-    "sides": [
-      "startup",
-      "server"
-    ],
-    "events": [
-      "StartupEvents.init",
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": true,
-    "examples": 2
-  },
-  "core.server.custom-ingredient-recipe": {
-    "goal": "Craft and change recipes",
-    "topic": "Ingredients",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.recipes",
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": true,
     "examples": 1
   },
   "core.server.conditional-hoe-result": {
@@ -11459,97 +8268,6 @@
     ],
     "events": [
       "ServerEvents.tags"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.particle-deserializer": {
-    "goal": "Change items and blocks",
-    "topic": "Registries",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.fill-forge-tank": {
-    "goal": "Change items and blocks",
-    "topic": "Fluid stacks",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.drain-forge-tank": {
-    "goal": "Change items and blocks",
-    "topic": "Fluid stacks",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.forge-mod-events": {
-    "goal": "Manage world events",
-    "topic": "Server lifecycle",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "ForgeModEvents.onEvent"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.forge-server-starting": {
-    "goal": "Manage world events",
-    "topic": "Server lifecycle",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "ForgeModEvents.onEvent",
-      "ForgeEvents.onEvent"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.forge-client-setup": {
-    "goal": "Customize the client",
-    "topic": "Client lifecycle",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "ForgeModEvents.onEvent"
     ],
     "status": "Example",
     "mod": "General",
@@ -11651,40 +8369,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.server.block-placer-id": {
-    "goal": "Change items and blocks",
-    "topic": "Container inventories",
-    "also": [],
-    "sides": [
-      "startup",
-      "server"
-    ],
-    "events": [
-      "StartupEvents.registry",
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 2
-  },
-  "core.server.attachment-inventory": {
-    "goal": "Change items and blocks",
-    "topic": "Container inventories",
-    "also": [],
-    "sides": [
-      "startup",
-      "server"
-    ],
-    "events": [
-      "StartupEvents.registry",
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 2
-  },
   "core.server.ray-hit-vector": {
     "goal": "Manage world events",
     "topic": "Living entities",
@@ -11694,36 +8378,6 @@
     ],
     "events": [
       "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.client.toast-style": {
-    "goal": "Customize the client",
-    "topic": "Screen drawing",
-    "also": [],
-    "sides": [
-      "client"
-    ],
-    "events": [
-      "ClientEvents.tick"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.client.toast-dimensions": {
-    "goal": "Customize the client",
-    "topic": "Screen drawing",
-    "also": [],
-    "sides": [
-      "client"
-    ],
-    "events": [
-      "ClientEvents.tick"
     ],
     "status": "Example",
     "mod": "General",
@@ -11894,74 +8548,6 @@
     "mod": "General",
     "issues": false,
     "examples": 1
-  },
-  "core.server.command-hand": {
-    "goal": "Manage world events",
-    "topic": "Commands",
-    "also": [],
-    "sides": [
-      "startup",
-      "server"
-    ],
-    "events": [
-      "ForgeEvents.onEvent",
-      "NetworkEvents.dataReceived"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 2
-  },
-  "core.server.command-offhand": {
-    "goal": "Manage world events",
-    "topic": "Commands",
-    "also": [],
-    "sides": [
-      "startup",
-      "server"
-    ],
-    "events": [
-      "ForgeEvents.onEvent",
-      "NetworkEvents.dataReceived"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 2
-  },
-  "core.server.command-inventory": {
-    "goal": "Manage world events",
-    "topic": "Commands",
-    "also": [],
-    "sides": [
-      "startup",
-      "server"
-    ],
-    "events": [
-      "ForgeEvents.onEvent",
-      "NetworkEvents.dataReceived"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 2
-  },
-  "core.server.command-hotbar": {
-    "goal": "Manage world events",
-    "topic": "Commands",
-    "also": [],
-    "sides": [
-      "startup",
-      "server"
-    ],
-    "events": [
-      "ForgeEvents.onEvent",
-      "NetworkEvents.dataReceived"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 2
   },
   "core.server.command-reload-server-scripts": {
     "goal": "Manage world events",
@@ -12241,23 +8827,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.client.command-client-errors": {
-    "goal": "Manage world events",
-    "topic": "Commands",
-    "also": [],
-    "sides": [
-      "startup",
-      "client"
-    ],
-    "events": [
-      "ForgeEvents.onEvent",
-      "ClientEvents.tick"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 2
-  },
   "core.server.header-priority": {
     "goal": "Manage world events",
     "topic": "Server lifecycle",
@@ -12324,99 +8893,6 @@
     "mod": "General",
     "issues": false,
     "examples": 5
-  },
-  "core.server.registry-builder-types": {
-    "goal": "Change items and blocks",
-    "topic": "Registries",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.registry-check-id": {
-    "goal": "Change items and blocks",
-    "topic": "Registries",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.recipe-component-copy": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.recipes"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.recipe-component-roles": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.recipes"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.recipe-component-key-identity": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "startup",
-      "server"
-    ],
-    "events": [
-      "StartupEvents.recipeSchemaRegistry",
-      "ServerEvents.recipes"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 2
-  },
-  "core.server.script-log-file": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "startup",
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 2
   },
   "core.startup.equipment-builder-fields": {
     "goal": "Change items and blocks",
@@ -12503,10 +8979,7 @@
       "server"
     ],
     "events": [
-      "BlockEvents.placed",
-      "BlockEvents.broken",
-      "BlockEvents.rightClicked",
-      "ServerEvents.loaded"
+      "BlockEvents.placed"
     ],
     "status": "Example",
     "mod": "General",
@@ -12521,10 +8994,7 @@
       "server"
     ],
     "events": [
-      "BlockEvents.placed",
-      "BlockEvents.broken",
-      "BlockEvents.rightClicked",
-      "ServerEvents.loaded"
+      "BlockEvents.broken"
     ],
     "status": "Example",
     "mod": "General",
@@ -12539,10 +9009,7 @@
       "server"
     ],
     "events": [
-      "BlockEvents.placed",
-      "BlockEvents.broken",
-      "BlockEvents.rightClicked",
-      "ServerEvents.loaded"
+      "BlockEvents.rightClicked"
     ],
     "status": "Example",
     "mod": "General",
@@ -12593,30 +9060,7 @@
       "server"
     ],
     "events": [
-      "ItemEvents.rightClicked",
-      "ItemEvents.foodEaten",
-      "ItemEvents.entityInteracted",
-      "BlockEvents.farmlandTrampled",
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.food-eaten-cancel": {
-    "goal": "Change items and blocks",
-    "topic": "Using items",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ItemEvents.rightClicked",
-      "ItemEvents.foodEaten",
-      "ItemEvents.entityInteracted",
-      "BlockEvents.farmlandTrampled",
-      "ServerEvents.loaded"
+      "ItemEvents.rightClicked"
     ],
     "status": "Example",
     "mod": "General",
@@ -12631,11 +9075,7 @@
       "server"
     ],
     "events": [
-      "ItemEvents.rightClicked",
-      "ItemEvents.foodEaten",
-      "ItemEvents.entityInteracted",
-      "BlockEvents.farmlandTrampled",
-      "ServerEvents.loaded"
+      "ItemEvents.entityInteracted"
     ],
     "status": "Example",
     "mod": "General",
@@ -12655,42 +9095,6 @@
     "status": "Example",
     "mod": "General",
     "issues": false,
-    "examples": 1
-  },
-  "core.server.cancel-pickup": {
-    "goal": "Change items and blocks",
-    "topic": "Item movement",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ItemEvents.dropped",
-      "ItemEvents.canPickUp",
-      "ItemEvents.pickedUp",
-      "NetworkEvents.dataReceived"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.cancel-toss": {
-    "goal": "Change items and blocks",
-    "topic": "Item movement",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ItemEvents.dropped",
-      "ItemEvents.canPickUp",
-      "ItemEvents.pickedUp",
-      "NetworkEvents.dataReceived"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": true,
     "examples": 1
   },
   "core.server.cancel-advancement": {
@@ -12746,23 +9150,7 @@
       "server"
     ],
     "events": [
-      "BlockEvents.leftClicked",
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.component-description": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.recipeSchemaRegistry"
+      "BlockEvents.leftClicked"
     ],
     "status": "Example",
     "mod": "General",
@@ -12956,87 +9344,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.server.type-description": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.recipe-alias-io": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "startup",
-      "server"
-    ],
-    "events": [
-      "StartupEvents.recipeSchemaRegistry",
-      "ServerEvents.recipes"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 2
-  },
-  "core.server.lookup-component-value": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "startup",
-      "server"
-    ],
-    "events": [
-      "StartupEvents.recipeSchemaRegistry",
-      "ServerEvents.recipes"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 2
-  },
-  "core.server.output-count-field": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "startup",
-      "server"
-    ],
-    "events": [
-      "StartupEvents.recipeSchemaRegistry",
-      "ServerEvents.recipes"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 2
-  },
-  "core.server.action-priority": {
-    "goal": "Craft and change recipes",
-    "topic": "Crafting remainders",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
   "core.client.list-event-names": {
     "goal": "Customize the client",
     "topic": "Client lifecycle",
@@ -13110,72 +9417,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.server.schema-factory-values": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "startup",
-      "server"
-    ],
-    "events": [
-      "StartupEvents.recipeSchemaRegistry",
-      "ServerEvents.recipes"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": true,
-    "examples": 2
-  },
-  "core.server.recipe-optional-default": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "startup",
-      "server"
-    ],
-    "events": [
-      "StartupEvents.recipeSchemaRegistry",
-      "ServerEvents.recipes"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 2
-  },
-  "core.startup.dynamic-component": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.recipeSchemaRegistry"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.recipe-mapping-lookup": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "startup",
-      "server"
-    ],
-    "events": [
-      "StartupEvents.recipeSchemaRegistry",
-      "ServerEvents.recipes"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 2
-  },
   "core.server.json-null-write": {
     "goal": "Work with data",
     "topic": "JSON files",
@@ -13194,96 +9435,6 @@
   "core.server.nbt-null-write": {
     "goal": "Work with data",
     "topic": "NBT",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.lazy-cache": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.attached-map": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.tiny-map": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": true,
-    "examples": 1
-  },
-  "core.server.create-voxel-shape": {
-    "goal": "Change items and blocks",
-    "topic": "Blocks",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.copy-food-properties": {
-    "goal": "Change items and blocks",
-    "topic": "Using items",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.self-reference": {
-    "goal": "Work with data",
-    "topic": "Utilities",
     "also": [],
     "sides": [
       "server"
@@ -13330,156 +9481,6 @@
     "issues": false,
     "examples": 2
   },
-  "core.server.on-match-do": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.entity-selector-identity": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.mute-console-errors": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.wrap-json": {
-    "goal": "Work with data",
-    "topic": "JSON files",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.filter-tag-reference": {
-    "goal": "Manage loot and data",
-    "topic": "Item tags",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.tags"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.predicate-state-match": {
-    "goal": "Change items and blocks",
-    "topic": "Blocks",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.biome-filter-parts": {
-    "goal": "Manage world events",
-    "topic": "Biome spawns",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.mob-filter-parts": {
-    "goal": "Manage world events",
-    "topic": "Biome spawns",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.client.read-config": {
-    "goal": "Customize the client",
-    "topic": "Client lifecycle",
-    "also": [],
-    "sides": [
-      "client"
-    ],
-    "events": [
-      "ClientEvents.tick"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.client.menu-values": {
-    "goal": "Customize the client",
-    "topic": "Client lifecycle",
-    "also": [],
-    "sides": [
-      "client"
-    ],
-    "events": [
-      "ClientEvents.tick"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
   "core.server.inventory-attachment-read": {
     "goal": "Change items and blocks",
     "topic": "Container inventories",
@@ -13498,302 +9499,6 @@
     "issues": false,
     "examples": 2
   },
-  "core.server.ticker-frequency": {
-    "goal": "Change items and blocks",
-    "topic": "Blocks",
-    "also": [],
-    "sides": [
-      "startup",
-      "server"
-    ],
-    "events": [
-      "StartupEvents.registry",
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 2
-  },
-  "core.client.rectangle-pixels": {
-    "goal": "Customize the client",
-    "topic": "Screen drawing",
-    "also": [],
-    "sides": [
-      "client"
-    ],
-    "events": [
-      "ClientEvents.paintScreen",
-      "ClientEvents.tick"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.client.text-pixels": {
-    "goal": "Customize the client",
-    "topic": "Screen drawing",
-    "also": [],
-    "sides": [
-      "client"
-    ],
-    "events": [
-      "ClientEvents.paintScreen",
-      "ClientEvents.tick"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.client.mirror-texture": {
-    "goal": "Customize the client",
-    "topic": "Screen drawing",
-    "also": [],
-    "sides": [
-      "client"
-    ],
-    "events": [
-      "ClientEvents.paintScreen",
-      "ClientEvents.tick"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.client.painter-gradient-direction": {
-    "goal": "Customize the client",
-    "topic": "Screen drawing",
-    "also": [],
-    "sides": [
-      "client"
-    ],
-    "events": [
-      "ClientEvents.paintScreen",
-      "ClientEvents.tick"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.client.opaque-black": {
-    "goal": "Customize the client",
-    "topic": "Screen drawing",
-    "also": [],
-    "sides": [
-      "client"
-    ],
-    "events": [
-      "ClientEvents.paintScreen",
-      "ClientEvents.tick"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": true,
-    "examples": 1
-  },
-  "core.client.group-layout": {
-    "goal": "Customize the client",
-    "topic": "Screen drawing",
-    "also": [],
-    "sides": [
-      "client"
-    ],
-    "events": [
-      "ClientEvents.paintScreen",
-      "ClientEvents.tick"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.client.line-spacing": {
-    "goal": "Customize the client",
-    "topic": "Screen drawing",
-    "also": [],
-    "sides": [
-      "client"
-    ],
-    "events": [
-      "ClientEvents.paintScreen",
-      "ClientEvents.tick"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.client.item-center": {
-    "goal": "Customize the client",
-    "topic": "Screen drawing",
-    "also": [],
-    "sides": [
-      "client"
-    ],
-    "events": [
-      "ClientEvents.paintScreen",
-      "ClientEvents.tick"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.client.group-visibility": {
-    "goal": "Customize the client",
-    "topic": "Screen drawing",
-    "also": [],
-    "sides": [
-      "client"
-    ],
-    "events": [
-      "ClientEvents.tick"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": true,
-    "examples": 1
-  },
-  "core.client.painter-unit-default": {
-    "goal": "Customize the client",
-    "topic": "Screen drawing",
-    "also": [],
-    "sides": [
-      "client"
-    ],
-    "events": [
-      "ClientEvents.tick"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.client.painter-draw-mode": {
-    "goal": "Customize the client",
-    "topic": "Screen drawing",
-    "also": [],
-    "sides": [
-      "client"
-    ],
-    "events": [
-      "ClientEvents.tick"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.client.painter-storage": {
-    "goal": "Customize the client",
-    "topic": "Screen drawing",
-    "also": [],
-    "sides": [
-      "client"
-    ],
-    "events": [
-      "ClientEvents.tick"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": true,
-    "examples": 1
-  },
-  "core.client.toast-icon-offset": {
-    "goal": "Customize the client",
-    "topic": "Screen drawing",
-    "also": [],
-    "sides": [
-      "client"
-    ],
-    "events": [
-      "ClientEvents.paintScreen",
-      "ClientEvents.tick"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.component-role-order": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.recipeSchemaRegistry"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.tag-component-registry": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.recipeSchemaRegistry"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.action-transform": {
-    "goal": "Craft and change recipes",
-    "topic": "Crafting remainders",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.enum-conversion": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.recipeSchemaRegistry"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.registry-component-lookup": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.recipeSchemaRegistry"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
   "core.server.recipe-type-exposure": {
     "goal": "Craft and change recipes",
     "topic": "Recipe serializers",
@@ -13804,98 +9509,6 @@
     "events": [
       "ServerEvents.recipes",
       "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.input-transformer": {
-    "goal": "Craft and change recipes",
-    "topic": "Ingredients",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.recipes",
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": true,
-    "examples": 1
-  },
-  "core.server.output-transformer": {
-    "goal": "Craft and change recipes",
-    "topic": "Ingredients",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.recipes",
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.shaped-from-json": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.shapeless-from-json": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.nested-delay": {
-    "goal": "Manage world events",
-    "topic": "Scheduling",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.client.painter-mode-visibility": {
-    "goal": "Customize the client",
-    "topic": "Screen drawing",
-    "also": [],
-    "sides": [
-      "client"
-    ],
-    "events": [
-      "ClientEvents.tick"
     ],
     "status": "Example",
     "mod": "General",
@@ -13947,36 +9560,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.server.common-config-defaults": {
-    "goal": "Manage world events",
-    "topic": "Server lifecycle",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.persist-pack-mode": {
-    "goal": "Manage world events",
-    "topic": "Server lifecycle",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
   "core.server.server-only-serializer": {
     "goal": "Craft and change recipes",
     "topic": "Recipe serializers",
@@ -13986,52 +9569,6 @@
     ],
     "events": [
       "ServerEvents.recipes"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.json-match-config": {
-    "goal": "Craft and change recipes",
-    "topic": "Finding recipes",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.recipes"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.ignore-unique-ids": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.recipes",
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.client.null-tint": {
-    "goal": "Customize the client",
-    "topic": "Item display",
-    "also": [],
-    "sides": [
-      "client"
-    ],
-    "events": [
-      "ClientEvents.tick"
     ],
     "status": "Example",
     "mod": "General",
@@ -14051,36 +9588,6 @@
     "status": "Example",
     "mod": "General",
     "issues": true,
-    "examples": 1
-  },
-  "core.client.tooltip-empty": {
-    "goal": "Customize the client",
-    "topic": "Item display",
-    "also": [],
-    "sides": [
-      "client"
-    ],
-    "events": [
-      "ClientEvents.tick"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.client.tag-instance": {
-    "goal": "Customize the client",
-    "topic": "Item display",
-    "also": [],
-    "sides": [
-      "client"
-    ],
-    "events": [
-      "ClientEvents.tick"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
     "examples": 1
   },
   "core.server.block-id-axis": {
@@ -14188,156 +9695,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.server.capture-trace": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.menu-dispatch": {
-    "goal": "Manage world events",
-    "topic": "Players",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.type-buffer": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.timestamp-buffer": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.resource-id-conversion": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.file-resolution": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.map-recipe-key": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": true,
-    "examples": 1
-  },
-  "core.server.map-json-key": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.refresh-stack-lists": {
-    "goal": "Change items and blocks",
-    "topic": "Item stacks",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.raw-item-lookup": {
-    "goal": "Change items and blocks",
-    "topic": "Item stacks",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
   "core.server.loot-bonus-rolls": {
     "goal": "Manage loot and data",
     "topic": "Loot tables",
@@ -14347,113 +9704,6 @@
     ],
     "events": [
       "ServerEvents.genericLootTables"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.chest-slot-backing": {
-    "goal": "Manage world events",
-    "topic": "Players",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.gui-inventory-size": {
-    "goal": "Manage world events",
-    "topic": "Players",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.dev-logging-defaults": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.default-tag-flag": {
-    "goal": "Change items and blocks",
-    "topic": "Registries",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry",
-      "StartupEvents.recipeSchemaRegistry"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.startup.registry-wrapper-flags": {
-    "goal": "Change items and blocks",
-    "topic": "Registries",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry",
-      "StartupEvents.recipeSchemaRegistry"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.input-ingredient": {
-    "goal": "Craft and change recipes",
-    "topic": "Ingredients",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.rotation-vector": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
     ],
     "status": "Example",
     "mod": "General",
@@ -14507,22 +9757,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.server.recipe-function-view": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe serializers",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.recipes",
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
   "core.server.notification-colors": {
     "goal": "Manage world events",
     "topic": "Players",
@@ -14568,53 +9802,6 @@
     "issues": true,
     "examples": 1
   },
-  "core.server.function-proxy": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.builder-vs-registration": {
-    "goal": "Change items and blocks",
-    "topic": "Registries",
-    "also": [],
-    "sides": [
-      "startup",
-      "server"
-    ],
-    "events": [
-      "StartupEvents.registry",
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 2
-  },
-  "core.startup.attachment-index": {
-    "goal": "Change items and blocks",
-    "topic": "Registries",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
   "core.client.repeat-ticks": {
     "goal": "Customize the client",
     "topic": "Client lifecycle",
@@ -14645,22 +9832,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.client.stencil-metadata": {
-    "goal": "Customize the client",
-    "topic": "Language and resources",
-    "also": [],
-    "sides": [
-      "client"
-    ],
-    "events": [
-      "ClientEvents.highPriorityAssets",
-      "ClientEvents.tick"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
   "core.startup.ore-layer": {
     "goal": "Manage world events",
     "topic": "World generation",
@@ -14674,126 +9845,6 @@
     "status": "Example",
     "mod": "General",
     "issues": false,
-    "examples": 1
-  },
-  "core.server.event-result-flags": {
-    "goal": "Manage world events",
-    "topic": "Server lifecycle",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.event-handler-view": {
-    "goal": "Manage world events",
-    "topic": "Server lifecycle",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.client.pack-window-icons": {
-    "goal": "Customize the client",
-    "topic": "Language and resources",
-    "also": [],
-    "sides": [
-      "client"
-    ],
-    "events": [
-      "ClientEvents.tick"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.tag-load-view": {
-    "goal": "Manage loot and data",
-    "topic": "Item tags",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.dev-properties-location": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.property-defaults": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.console-context": {
-    "goal": "Work with data",
-    "topic": "Utilities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": true,
-    "examples": 1
-  },
-  "core.server.legacy-bindings": {
-    "goal": "Manage world events",
-    "topic": "Server lifecycle",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": true,
     "examples": 1
   },
   "core.server.diamond-pickup-sides": {
@@ -14835,23 +9886,6 @@
     ],
     "events": [
       "BlockEvents.rightClicked"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.eating-sides": {
-    "goal": "Change items and blocks",
-    "topic": "Using items",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ItemEvents.rightClicked",
-      "ItemEvents.foodEaten",
-      "NetworkEvents.dataReceived"
     ],
     "status": "Example",
     "mod": "General",
@@ -14920,24 +9954,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.server.spawn-check-sides": {
-    "goal": "Manage world events",
-    "topic": "Living entities",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "EntityEvents.checkSpawn",
-      "EntityEvents.spawned",
-      "BlockEvents.farmlandTrampled",
-      "NetworkEvents.dataReceived"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
   "core.server.crafting-sides": {
     "goal": "Craft and change recipes",
     "topic": "Taking results",
@@ -14999,81 +10015,6 @@
     ],
     "events": [
       "BlockEvents.farmlandTrampled"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.client.ingredient-json": {
-    "goal": "Craft and change recipes",
-    "topic": "Ingredients",
-    "also": [],
-    "sides": [
-      "client"
-    ],
-    "events": [
-      "ClientEvents.tick"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": true,
-    "examples": 1
-  },
-  "core.client.synced-ingredient-tests": {
-    "goal": "Craft and change recipes",
-    "topic": "Ingredients",
-    "also": [],
-    "sides": [
-      "client"
-    ],
-    "events": [
-      "ClientEvents.tick"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": true,
-    "examples": 1
-  },
-  "core.server.constant-filter": {
-    "goal": "Craft and change recipes",
-    "topic": "Finding recipes",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.client.tag-instance-label": {
-    "goal": "Customize the client",
-    "topic": "Item display",
-    "also": [],
-    "sides": [
-      "client"
-    ],
-    "events": [
-      "ClientEvents.tick"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.client.language-key-fields": {
-    "goal": "Customize the client",
-    "topic": "Language and resources",
-    "also": [],
-    "sides": [
-      "client"
-    ],
-    "events": [
-      "ClientEvents.tick"
     ],
     "status": "Example",
     "mod": "General",
@@ -15200,21 +10141,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.client.jei-hide-custom": {
-    "goal": "Use mod integrations",
-    "topic": "Just Enough Items (JEI)",
-    "also": [],
-    "sides": [
-      "client"
-    ],
-    "events": [
-      "JEIEvents.hideCustom"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
   "core.client.jei-remove-categories": {
     "goal": "Use mod integrations",
     "topic": "Just Enough Items (JEI)",
@@ -15269,21 +10195,6 @@
     ],
     "events": [
       "JEIEvents.addFluids"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.client.rei-add": {
-    "goal": "Use mod integrations",
-    "topic": "Roughly Enough Items (REI)",
-    "also": [],
-    "sides": [
-      "client"
-    ],
-    "events": [
-      "REIEvents.add"
     ],
     "status": "Example",
     "mod": "General",
@@ -15816,30 +10727,6 @@
     "issues": false,
     "examples": 0
   },
-  "addon.buddycardsjs.folders": {
-    "goal": "Use addons",
-    "topic": "BuddycardsJS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [],
-    "status": "Example",
-    "mod": "BuddycardsJS",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.buddycardsjs.overview": {
-    "goal": "Use addons",
-    "topic": "BuddycardsJS",
-    "also": [],
-    "sides": [],
-    "events": [],
-    "status": "Reference",
-    "mod": "BuddycardsJS",
-    "issues": false,
-    "examples": 0
-  },
   "addon.capejs.cape": {
     "goal": "Use addons",
     "topic": "CapeJS",
@@ -15885,69 +10772,6 @@
     "events": [],
     "status": "Reference",
     "mod": "ChatJS",
-    "issues": false,
-    "examples": 0
-  },
-  "addon.classjs.class": {
-    "goal": "Use addons",
-    "topic": "ClassJS",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [],
-    "status": "Example",
-    "mod": "ClassJS",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.classjs.stack-name": {
-    "goal": "Use addons",
-    "topic": "ClassJS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [],
-    "status": "Example",
-    "mod": "ClassJS",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.classjs.field-descriptor": {
-    "goal": "Use addons",
-    "topic": "ClassJS",
-    "also": [],
-    "sides": [
-      "client"
-    ],
-    "events": [],
-    "status": "Example",
-    "mod": "ClassJS",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.classjs.type-variable": {
-    "goal": "Use addons",
-    "topic": "ClassJS",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [],
-    "status": "Example",
-    "mod": "ClassJS",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.classjs.overview": {
-    "goal": "Use addons",
-    "topic": "ClassJS",
-    "also": [],
-    "sides": [],
-    "events": [],
-    "status": "Reference",
-    "mod": "ClassJS",
     "issues": false,
     "examples": 0
   },
@@ -16211,95 +11035,6 @@
     "issues": false,
     "examples": 0
   },
-  "addon.eventjs.join": {
-    "goal": "Use addons",
-    "topic": "EventJS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [],
-    "status": "Example",
-    "mod": "EventJS",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.eventjs.priority": {
-    "goal": "Use addons",
-    "topic": "EventJS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [],
-    "status": "Example",
-    "mod": "EventJS",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.eventjs.bus": {
-    "goal": "Use addons",
-    "topic": "EventJS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [],
-    "status": "Example",
-    "mod": "EventJS",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.eventjs.capability": {
-    "goal": "Use addons",
-    "topic": "EventJS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [],
-    "status": "Example",
-    "mod": "EventJS",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.eventjs.genericpriority": {
-    "goal": "Use addons",
-    "topic": "EventJS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [],
-    "status": "Example",
-    "mod": "EventJS",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.eventjs.genericbus": {
-    "goal": "Use addons",
-    "topic": "EventJS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [],
-    "status": "Example",
-    "mod": "EventJS",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.eventjs.overview": {
-    "goal": "Use addons",
-    "topic": "EventJS",
-    "also": [],
-    "sides": [],
-    "events": [],
-    "status": "Reference",
-    "mod": "EventJS",
-    "issues": false,
-    "examples": 0
-  },
   "addon.filesjs.notifications": {
     "goal": "Use addons",
     "topic": "FilesJS",
@@ -16410,10 +11145,10 @@
       "server"
     ],
     "events": [],
-    "status": "Example",
+    "status": "Reference",
     "mod": "Forbidden Arcanus JS",
     "issues": false,
-    "examples": 1
+    "examples": 0
   },
   "addon.forbidden-arcanus-js.overview": {
     "goal": "Use addons",
@@ -16652,28 +11387,6 @@
     "events": [],
     "status": "Reference",
     "mod": "KeyboardJS",
-    "issues": false,
-    "examples": 0
-  },
-  "addon.kjsgen.editor": {
-    "goal": "Use addons",
-    "topic": "KubeJS Generator",
-    "also": [],
-    "sides": [],
-    "events": [],
-    "status": "Reference",
-    "mod": "KubeJS Generator",
-    "issues": false,
-    "examples": 0
-  },
-  "addon.kjsgen.overview": {
-    "goal": "Use addons",
-    "topic": "KubeJS Generator",
-    "also": [],
-    "sides": [],
-    "events": [],
-    "status": "Reference",
-    "mod": "KubeJS Generator",
     "issues": false,
     "examples": 0
   },
@@ -17255,30 +11968,6 @@
     "issues": false,
     "examples": 0
   },
-  "addon.kubejs-figura.avatar": {
-    "goal": "Use addons",
-    "topic": "KubeJS Figura",
-    "also": [],
-    "sides": [
-      "client"
-    ],
-    "events": [],
-    "status": "Example",
-    "mod": "KubeJS Figura",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.kubejs-figura.overview": {
-    "goal": "Use addons",
-    "topic": "KubeJS Figura",
-    "also": [],
-    "sides": [],
-    "events": [],
-    "status": "Reference",
-    "mod": "KubeJS Figura",
-    "issues": false,
-    "examples": 0
-  },
   "addon.kubejs-goety.scroll": {
     "goal": "Use addons",
     "topic": "KubeJS Goety",
@@ -17324,28 +12013,6 @@
     "events": [],
     "status": "Reference",
     "mod": "KubeJS GT Dynamic Render",
-    "issues": false,
-    "examples": 0
-  },
-  "addon.kubejs-gui.service": {
-    "goal": "Use addons",
-    "topic": "KubeJS GUI Overhauled",
-    "also": [],
-    "sides": [],
-    "events": [],
-    "status": "Reference",
-    "mod": "KubeJS GUI Overhauled",
-    "issues": false,
-    "examples": 0
-  },
-  "addon.kubejs-gui.overview": {
-    "goal": "Use addons",
-    "topic": "KubeJS GUI Overhauled",
-    "also": [],
-    "sides": [],
-    "events": [],
-    "status": "Reference",
-    "mod": "KubeJS GUI Overhauled",
     "issues": false,
     "examples": 0
   },
@@ -17447,28 +12114,6 @@
     "issues": false,
     "examples": 0
   },
-  "addon.kubejs-lab.connection": {
-    "goal": "Use addons",
-    "topic": "KubeJS Lab",
-    "also": [],
-    "sides": [],
-    "events": [],
-    "status": "Reference",
-    "mod": "KubeJS Lab",
-    "issues": false,
-    "examples": 0
-  },
-  "addon.kubejs-lab.overview": {
-    "goal": "Use addons",
-    "topic": "KubeJS Lab",
-    "also": [],
-    "sides": [],
-    "events": [],
-    "status": "Reference",
-    "mod": "KubeJS Lab",
-    "issues": false,
-    "examples": 0
-  },
   "addon.kubejs-mna.mana-battery": {
     "goal": "Use addons",
     "topic": "KubeJS MNA",
@@ -17540,19 +12185,6 @@
     "mod": "KubeJS Nature’s Aura",
     "issues": false,
     "examples": 0
-  },
-  "addon.kubejs-pluscc-tweaked.pair": {
-    "goal": "Use addons",
-    "topic": "KubeJS + CC Tweaked",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [],
-    "status": "Example",
-    "mod": "KubeJS + CC Tweaked",
-    "issues": false,
-    "examples": 1
   },
   "addon.kubejs-pluscc-tweaked.peripheral": {
     "goal": "Use addons",
@@ -18370,19 +13002,6 @@
     "issues": false,
     "examples": 0
   },
-  "addon.originjs.actions": {
-    "goal": "Use addons",
-    "topic": "OriginJS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [],
-    "status": "Example",
-    "mod": "OriginJS",
-    "issues": false,
-    "examples": 1
-  },
   "addon.originjs.overview": {
     "goal": "Use addons",
     "topic": "OriginJS",
@@ -18461,30 +13080,6 @@
     "events": [],
     "status": "Reference",
     "mod": "PonderJS",
-    "issues": false,
-    "examples": 0
-  },
-  "addon.pops.message": {
-    "goal": "Use addons",
-    "topic": "Pop",
-    "also": [],
-    "sides": [
-      "client"
-    ],
-    "events": [],
-    "status": "Example",
-    "mod": "Pop",
-    "issues": true,
-    "examples": 1
-  },
-  "addon.pops.overview": {
-    "goal": "Use addons",
-    "topic": "Pop",
-    "also": [],
-    "sides": [],
-    "events": [],
-    "status": "Reference",
-    "mod": "Pop",
     "issues": false,
     "examples": 0
   },
@@ -18887,30 +13482,6 @@
     "events": [],
     "status": "Reference",
     "mod": "SlashBlade JS",
-    "issues": false,
-    "examples": 0
-  },
-  "addon.startres.camera": {
-    "goal": "Use addons",
-    "topic": "Startres",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [],
-    "status": "Example",
-    "mod": "Startres",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.startres.overview": {
-    "goal": "Use addons",
-    "topic": "Startres",
-    "also": [],
-    "sides": [],
-    "events": [],
-    "status": "Reference",
-    "mod": "Startres",
     "issues": false,
     "examples": 0
   },

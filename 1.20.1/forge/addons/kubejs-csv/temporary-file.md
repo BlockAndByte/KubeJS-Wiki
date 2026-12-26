@@ -16,6 +16,25 @@ Requires [KubeJS CSV 1.0.0](https://www.curseforge.com/minecraft/mc-mods/kubejs-
 
 ## Syntax
 
+`CsvIO.read(path)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `path` | `path` | Location of the resource or file. |
+
+`CsvIO.write(path, rows)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `path` | `path` | Location of the resource or file. |
+| `rows` | `[{ item: 'apple', count: 3 }, { item: 'pear', count: 2 }]` | Records to write as CSV rows. |
+
+`CsvIO.delete(path)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `path` | `path` | Location of the resource or file. |
+
 Reserve `kubejs/fruit-example.csv` for this check. On login, `CsvIO.read(path)` checks for existing rows. If the result is `null`, `CsvIO.write(path, rows)` saves the two records and `CsvIO.delete(path)` removes the file after the readback.
 
 ## Example

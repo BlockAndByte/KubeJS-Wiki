@@ -12,6 +12,17 @@ Save this in `kubejs/startup_scripts/face-textures.js`. Restart the server.
 
 ## Syntax
 
+`event.create(id).textureAll(textureAll).textureSide(face, id).texture(face, texture)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `create.id` | `'timber'` | Registry name for the new entry. |
+| `textureAll` | `'minecraft:block/oak_log'` | Texture resource shared by every face. |
+| `textureSide.face` | `'up'` | Face on which to apply the texture. |
+| `textureSide.id` | `'minecraft:block/oak_log_top'` | Resource identifier of the texture to use. |
+| `texture.face` | `'north'` | Face on which to apply the texture. |
+| `texture` | `'minecraft:block/birch_log'` | Resource location of the texture. |
+
 `.textureSide(face, id)` replaces one face of a block model after the shared texture is assigned. This example belongs in the block registry.
 
 ## Example

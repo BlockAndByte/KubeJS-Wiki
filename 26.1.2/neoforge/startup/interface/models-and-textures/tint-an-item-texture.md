@@ -9,18 +9,19 @@ examples:
 section: Startup scripts
 related:
   - core.startup.model-properties
-  - core.client.model-tints
 ---
 
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).texture(texture).color(color)`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.texture('minecraft:item/paper')`, `.color(0x477bff)`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'blue_paper'` | Registry name for the new entry. |
+| `texture` | `'minecraft:item/paper'` | Resource location of the texture. |
+| `color` | `0x477bff` | Colour used for rendering. |
 
 ## Example
 

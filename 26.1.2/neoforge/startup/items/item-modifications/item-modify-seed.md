@@ -18,11 +18,20 @@ related:
 
 ## Syntax
 
-`item.setContainerLootTable(table, seed)` stores the loot table ID and a numeric seed. The example checks the seed without generating loot.
+`item.setContainerLootTable(table, seed)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `table` | `'minecraft:chests/simple_dungeon'` | Loot table the container uses when generating its contents. |
+| `seed` | `42` | Initial seed for the random sequence. |
 
 `ItemEvents.modification(callback)`
 
-Runs when `ItemEvents.modification` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ItemEvents.modification` fires. |
+
+`item.setContainerLootTable(table, seed)` stores the loot table ID and a numeric seed. The example checks the seed without generating loot.
 
 `item.setContainerLootTable('minecraft:chests/simple_dungeon', 42)` Table, seed.
 

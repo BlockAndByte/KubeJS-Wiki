@@ -18,7 +18,11 @@ related:
 
 ## Syntax
 
-Set `item.lore` to `[Text.of('Ocean treasure')]` inside the modification callback to change the default for new stacks.
+`Text.of(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'Ocean treasure'` | Content of the new text component. |
 
 `event.modify(target, callback)`
 
@@ -26,6 +30,8 @@ Set `item.lore` to `[Text.of('Ocean treasure')]` inside the modification callbac
 | --- | --- | --- |
 | `target` | `'minecraft:nautilus_shell'` | Selects the entries to modify. |
 | `callback` | `item => { … }` | Receives the selected entry so its properties can be changed. |
+
+Set `item.lore` to `[Text.of('Ocean treasure')]` inside the modification callback to change the default for new stacks.
 
 ## Example
 

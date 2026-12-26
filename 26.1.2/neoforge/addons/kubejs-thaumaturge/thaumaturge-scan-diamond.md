@@ -16,6 +16,13 @@ Request a scan when a player right-clicks with a diamond.
 
 ## Syntax
 
+`Scanning.scan(player, item)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `player` | `event.player` | Player affected by the operation. |
+| `item` | `event.item` | Item or stack to use. |
+
 In the diamond right-click callback, pass the player and held stack to `Scanning.scan(player, item)`.
 
 ## Example

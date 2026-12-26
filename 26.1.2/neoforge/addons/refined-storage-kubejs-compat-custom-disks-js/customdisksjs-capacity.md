@@ -16,6 +16,12 @@ Register a Refined Storage item disk and change its capacity before item registr
 
 ## Syntax
 
+`K(K)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `K` | `2` | Capacity in thousands of storage units. |
+
 `RSDisks.modify('pa_item', { capacity: K(4), name: 'Test Item' })` Disk ID, settings.
 
 ## Example
@@ -43,4 +49,4 @@ The registered disk reported 4,000 units of capacity and retained both tooltip l
 
 In separate checks, new item and fluid disks stored 3,000 and 2,000,000 units. Their definitions reported rare and epic respectively, but both stacks reported common. Overriding an existing disk changed its reported capacity without changing its storage limit.
 
-See the storage checks for [16 apples](customdisksjs-item-limit.md) and [1,000 units of water](customdisksjs-fluid-limit.md).
+See the storage checks for [16 apples](customdisksjs-item-limit.md) and [Set fluid disk capacity](customdisksjs-fluid.md).

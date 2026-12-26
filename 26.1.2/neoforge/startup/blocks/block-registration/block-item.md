@@ -18,6 +18,19 @@ related:
 
 ## Syntax
 
+`event.create(id).item(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_item'` | Registry name for the new entry. |
+| `callback` | `item => { … }` | Configures the item form of the registered block. |
+
+`item.maxStackSize(count)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `count` | `16` | Largest number of items permitted in one stack. |
+
 `.item(callback)` gives access to the block’s item builder. `.maxStackSize(16)` sets the inventory stack limit.
 
 ## Example

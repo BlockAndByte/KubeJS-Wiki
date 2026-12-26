@@ -16,6 +16,22 @@ Use a ring slot configured for KubeCurios. Equip the ring and hit a living targe
 
 ## Syntax
 
+`CurioScripts.define(id, callbacks)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:hit_log'` | Identifies the entry. |
+| `callbacks` | Object shown in the example | Functions to run for the accessory’s supported events. |
+
+`event.create(id, type).slot(slot).script(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `create.id` | `'kubejs:hit_ring'` | Registry name for the new entry. |
+| `type` | `'kubecurios:curio'` | Selects the builder type. |
+| `slot` | `'ring'` | Slot to which this rule applies. |
+| `script.id` | `'kubejs:hit_log'` | Identifies the entry. |
+
 `CurioScripts.define(id, callbacks)` registers the hit handler. Pass that same ID to `.script(id)` on the ring.
 
 ## Example

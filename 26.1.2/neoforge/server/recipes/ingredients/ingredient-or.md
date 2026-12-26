@@ -16,6 +16,18 @@ related:
 
 ## Syntax
 
+`stick.or(other)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `other` | `'minecraft:diamond'` | Alternative ingredient to accept. |
+
+`either.test(stack)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `Item.of('minecraft:' + id)` | Item stack to use. |
+
 `ingredient.or(other)` accepts either filter. Use `test(stack)` to check a candidate.
 
 ## Example

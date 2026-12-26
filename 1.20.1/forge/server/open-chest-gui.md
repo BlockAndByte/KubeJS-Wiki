@@ -20,6 +20,14 @@ Use a fresh test player with an empty inventory. This overwrites slot 4, capture
 
 ## Syntax
 
+`p.openChestGUI(title, rows, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `title` | `'Test chest'` | Title displayed to the player. |
+| `rows` | `2` | Number of slot rows in the inventory. |
+| `callback` | `gui => { … }` | Configures the slots in the chest menu. |
+
 `p.openChestGUI(title, rows, callback)` configures the title and row count before passing the menu to the callback.
 
 ## Example

@@ -19,14 +19,22 @@ Right-click green concrete with your main hand. Left-click the diamond hoe twice
 
 ## Syntax
 
-`player.openChestGUI(title, rows, callback)` replaces the current menu when the row count changes. Expect the previous close handler to run.
+`player.openChestGUI(title, rows, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `title` | `Text.of('Garden')` | Title displayed to the player. |
+| `rows` | `rows` | Number of slot rows in the inventory. |
+| `callback` | `menu => { … }` | Configures the slots in the chest menu. |
 
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:green_concrete'` | Limits the callback to this target. |
+| `target` | `'minecraft:green_concrete'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
+
+`player.openChestGUI(title, rows, callback)` replaces the current menu when the row count changes. Expect the previous close handler to run.
 
 The example reads `event.hand` from the callback parameter.
 

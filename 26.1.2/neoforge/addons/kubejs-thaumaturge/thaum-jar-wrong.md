@@ -16,6 +16,8 @@ Request Ignis from a jar of Aer.
 
 ## Syntax
 
+`drain.amountMoved()`
+
 Pass the filled stack, the other aspect ID and the requested amount to `Essentia.drainItem`. Check `amountMoved()` for the result.
 
 ## Example

@@ -14,6 +14,15 @@ Load this server script before opening the test world.
 
 ## Syntax
 
+`z.modifyAttribute(attribute, id, amount, operation)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `attribute` | `'minecraft:generic.max_health'` | Attribute to modify. |
+| `id` | `'kubejs:bonus'` | Identifier that distinguishes this modifier from others on the same attribute. |
+| `amount` | `5` | Modifier magnitude interpreted according to the operation. |
+| `operation` | `'addition'` | How the modifier changes the attribute. |
+
 `z.modifyAttribute(attribute, id, amount, operation)` applies a named modifier to maximum health.
 
 ## Example

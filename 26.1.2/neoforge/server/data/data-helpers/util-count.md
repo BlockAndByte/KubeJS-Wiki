@@ -10,12 +10,25 @@ section: Server scripts
 related:
   - core.server.util-reset
   - core.server.util-list
-  - core.server.convert-json-java-nbt
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`counts.set(key, number)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `'stick'` | Key to look up or store. |
+| `number` | `2` | Number assigned to the key or added to its previous value. |
+
+`counts.add(key, number)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `'stick'` | Translation key used to find the localized text. |
+| `number` | `3` | Number assigned to the key or added to its previous value. |
 
 `counts.set(key, number)` assigns a count. `counts.add(key, number)` increases it. Compare `size` for distinct keys with `totalCount` for all items.
 

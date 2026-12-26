@@ -16,6 +16,23 @@ Requires [ConfigJS 1.0.3](https://modrinth.com/mod/configjs/version/YdXVW2FK).
 
 ## Syntax
 
+`event.push(section)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `section` | `'crops'` | Configuration section that subsequent entries belong to. |
+
+`event.pop()`
+
+`event.intValue(key, defaultValue, min, max)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `'bonus'` | Key to look up or store. |
+| `defaultValue` | `3` | Starting value before any changes. |
+| `min` | `0` | Lower bound of the range. |
+| `max` | `10` | Upper bound of the range. |
+
 Use `event.push(section)` and `event.pop()` to group settings. `event.intValue(key, defaultValue, min, max)` defines the bounded bonus. The mode is declared after the section closes.
 
 ## Example

@@ -8,7 +8,6 @@ examples:
   - core.startup.block-hook-velocity.example
 section: Startup scripts
 related:
-  - core.startup.block-hook-placement
   - core.startup.block-hook-bouncy
 ---
 
@@ -16,14 +15,29 @@ related:
 
 ## Syntax
 
-`ctx.setVelocity(x, y, z)` sets the three velocity components after landing. The example sets only the vertical component above zero.
-
 `StartupEvents.registry(registry, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `registry` | `'block'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
+
+`event.create(id).afterFallenOn(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_hook_velocity'` | Registry name for the new entry. |
+| `callback` | `ctx => { … }` | Handles the entity after it lands on the block. |
+
+`ctx.setVelocity(x, y, z)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `x` | `0` | Velocity component along this axis. |
+| `y` | `0.75` | Velocity component along this axis. |
+| `z` | `0` | Velocity component along this axis. |
+
+`ctx.setVelocity(x, y, z)` sets the three velocity components after landing. The example sets only the vertical component above zero.
 
 `ctx.setVelocity(0, 0.75, 0)` Velocity, y velocity, z velocity.
 

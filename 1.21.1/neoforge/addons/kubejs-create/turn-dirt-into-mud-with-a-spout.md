@@ -16,6 +16,14 @@ Save this in `kubejs/startup_scripts/kubejs-create_turn-dirt-into-mud-with-a-spo
 
 ## Syntax
 
+`event.add(id, block, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:wet_dirt'` | Identifies the entry. |
+| `block` | `'minecraft:dirt'` | Block to use. |
+| `callback` | `(block, fluid, simulate) => { … }` | Configures the entry being added. |
+
 `add(id, block, callback)` registers a handler. The callback returns the millibuckets required and changes the block only when `simulate` is false.
 
 ## Example

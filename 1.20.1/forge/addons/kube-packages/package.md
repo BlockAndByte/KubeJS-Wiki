@@ -16,6 +16,12 @@ Requires [KubePackages 1.0.0](https://modrinth.com/mod/kube_packages/version/sGy
 
 ## Syntax
 
+`ServerEvents.loaded(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
+
 `ServerEvents.loaded(callback)` sets a flag and prints a message when the server loads the package. Use the package directory above and disable KubeLoader before starting Forge.
 
 ## Example

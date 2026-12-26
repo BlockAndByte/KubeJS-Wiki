@@ -20,6 +20,12 @@ Read the server log during command registration.
 
 ## Syntax
 
+`ServerEvents.commandRegistry(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.commandRegistry` fires. |
+
 In `ServerEvents.commandRegistry(callback)`, `event.forSinglePlayer` and `event.forMultiPlayer` describe the registration environment.
 
 ## Example

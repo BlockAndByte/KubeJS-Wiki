@@ -21,7 +21,9 @@ related:
 
 `event.create(id)`
 
-`id` — The registry name for the new entry.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'example:token'` | Registry name for the new entry. |
 
 ## Example
 

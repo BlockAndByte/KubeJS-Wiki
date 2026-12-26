@@ -9,13 +9,16 @@ examples:
 section: Server scripts
 related:
   - core.server.data-item
-  - core.server.data-types
   - core.server.data-compost
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`compost.keys().count()`
+
+`compost.byKey().size()`
 
 `compost.keys().count()` counts mapped keys. Compare it with `compost.byKey().size()` to check the backing map.
 

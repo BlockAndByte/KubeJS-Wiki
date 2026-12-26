@@ -12,6 +12,14 @@ Save this in `kubejs/startup_scripts/shears.js`. Restart the server.
 
 ## Syntax
 
+`event.create(id, type).maxDamage(uses)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'durable_shears'` | Registry name for the new entry. |
+| `type` | `'shears'` | Selects the builder type. |
+| `uses` | `238` | Total durability of the tool. |
+
 `.maxDamage(uses)` gives the newly registered shears explicit durability.
 
 ## Example

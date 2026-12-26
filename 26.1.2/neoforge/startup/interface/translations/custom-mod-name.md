@@ -17,6 +17,12 @@ Set the display name during startup. Restart the game after saving.
 
 ## Syntax
 
+`Platform.getInfo(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft'` | Identifies the entry. |
+
 `Platform.getInfo('minecraft')` Give Minecraft a custom display name
 
 ## Example

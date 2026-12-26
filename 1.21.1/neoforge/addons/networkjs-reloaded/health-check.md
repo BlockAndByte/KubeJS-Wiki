@@ -16,6 +16,12 @@ Save this in `kubejs/server_scripts/networkjs-reloaded_health-check.js`. Restart
 
 ## Syntax
 
+`fetch(url)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `url` | `'http://127.0.0.1:18761/health'` | Address to request. |
+
 `fetch(url)` performs a synchronous GET. Use only a trusted, responsive endpoint. This example requires a local service listening on port 18761 with a `/health` route. In singleplayer an operator must enable NetworkJS with `/networkjs enable` before the check. Review all installed scripts first. Use `/networkjs disable` when finished.
 
 ## Example

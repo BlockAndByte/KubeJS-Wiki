@@ -18,6 +18,15 @@ related:
 
 ## Syntax
 
+`Item.of(value).get(key)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:apple'` | Item ID or stack used to create the stack. |
+| `key` | `'minecraft:food'` | Selects the entry to read. |
+
+`food.saturation()`
+
 Read `stack.get('minecraft:food')` first. Call `saturation()` for the configured saturation points.
 
 ## Example

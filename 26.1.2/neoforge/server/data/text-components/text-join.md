@@ -18,6 +18,20 @@ related:
 
 ## Syntax
 
+`Text.join(first, second)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `first` | `Text.of('A')` | First value passed to `join`. |
+| `second` | `Text.of('B')` | Second value passed to `join`. |
+
+`Text.joinSep(separator, components)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `separator` | `', '` | Text placed between adjacent components. |
+| `components` | `[Text.of('Diamond'), Text.of('Stick')]` | Components to combine in the supplied order. |
+
 `Text.join(first, second)` puts two components side by side. `Text.joinSep(separator, components)` takes the separator followed by an array of text components.
 
 ## Example

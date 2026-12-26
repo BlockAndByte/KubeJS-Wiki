@@ -20,9 +20,17 @@ related:
 
 `ServerEvents.loaded(callback)`
 
-Runs when the server finishes loading.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
 
 `Item.isItemStackLike(v)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `v` | `v` | Candidate to check for compatibility with an item stack. |
+
+Runs when the server finishes loading.
 
 ## Example
 

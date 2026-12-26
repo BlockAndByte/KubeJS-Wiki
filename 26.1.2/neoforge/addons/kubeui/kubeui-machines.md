@@ -26,6 +26,20 @@ With KubeUI 0.4.0 installed, run `/previewloot` as a player and check the server
 | `command` | `'previewloot'` | The command name without a leading slash. |
 | `callback` | `event => { … }` | Runs when someone enters this command. The example requires a player. |
 
+`KubeUIActions.defineLootTable(id, entries)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'example_sticks'` | Identifier to use when rolling this table. |
+| `entries` | `[{ item: 'minecraft:stick', count: 3, weight: 1 }]` | Possible entries in the new loot table. |
+
+`KubeUIActions.rollLoot(tableId, rolls)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `tableId` | `'example_sticks'` | Identifier of the loot table to roll. |
+| `rolls` | `1` | Number of times to roll the table. |
+
 `KubeUIActions.defineLootTable('example_sticks', [{ item: 'minecraft:stick', count: 3, weight: 1 }])` Name the table and give its only entry an item, count and selection weight.
 
 `KubeUIActions.rollLoot(tableId, rolls)` selects the named table and rolls it once when `rolls` is 1.

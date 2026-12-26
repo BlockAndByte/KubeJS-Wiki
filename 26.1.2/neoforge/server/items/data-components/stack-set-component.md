@@ -8,9 +8,6 @@ examples:
   - core.server.stack-set-component.example
 section: Server scripts
 related:
-  - core.server.data-component-patch-text
-  - core.server.data-component-map-text
-  - core.server.data-component-type
   - core.server.guide-parts-stack
 ---
 

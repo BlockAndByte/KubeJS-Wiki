@@ -25,6 +25,12 @@ related:
 | `target` | `'minecraft:wooden_pickaxe'` | Limits the callback to this target. |
 | `callback` | `event => { … }` | Runs when `ItemEvents.destroyed` fires. |
 
+`event.player.addTag(tag)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `tag` | `'kubejs_wooden_pickaxe_destroyed'` | Scoreboard tag added to the entity. |
+
 `event.player.addTag('kubejs_wooden_pickaxe_destroyed')` Adds this scoreboard tag to the player.
 
 ## Example

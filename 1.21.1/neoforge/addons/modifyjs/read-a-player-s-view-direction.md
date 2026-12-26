@@ -16,6 +16,13 @@ Save this in `kubejs/server_scripts/modifyjs_read-a-player-s-view-direction.js`.
 
 ## Syntax
 
+`MJSRenderUtils.getPlayerRayTrace(player, distance)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `player` | `event.player` | Player affected by the operation. |
+| `distance` | `5` | Maximum distance to trace from the player. |
+
 `getPlayerRayTrace(player, distance)` returns start and end positions and a direction vector.
 
 ## Example

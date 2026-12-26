@@ -9,7 +9,6 @@ examples:
 section: Server scripts
 related:
   - core.server.entity-consume-ordinary
-  - core.server.entity-consume-empty
   - core.server.entity-consume-honey
   - core.server.entity-consume-duration
 ---

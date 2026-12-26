@@ -14,6 +14,13 @@ Run one example per registry ID. Other articles reuse this ID with different cal
 
 ## Syntax
 
+`event.create(id).unstackable().hurtEnemy(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'wand'` | Registry name for the new entry. |
+| `callback` | `ctx => { … }` | Handles an attack that hits a living target. |
+
 `.hurtEnemy(callback)` gives the handler access to the target and weapon stack.
 
 ## Example

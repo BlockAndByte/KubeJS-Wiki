@@ -16,6 +16,18 @@ Save this in `kubejs/startup_scripts/kubejs-tfc_list-terrafirmacraft-leaves-mode
 
 ## Syntax
 
+`block.dynamicModel(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `(part, model) => { … }` | Selects the model at render time. |
+
+`part.model(block)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `block` | `block` | Block to use. |
+
 `dynamicModel(callback)` receives the model part and generator. `part.model(block)` returns its resource ID. The example uses the vanilla stone model as a placeholder.
 
 ## Example

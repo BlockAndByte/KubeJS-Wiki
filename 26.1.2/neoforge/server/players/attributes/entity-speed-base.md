@@ -8,7 +8,6 @@ examples:
   - core.server.entity-speed-base.example
 section: Server scripts
 related:
-  - core.startup.attribute-filter
   - core.startup.attribute-range
   - core.startup.attribute-negative
   - core.startup.attribute-neutral
@@ -19,6 +18,12 @@ related:
 ## Syntax
 
 `ServerEvents.loaded(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
+
+`event.server.overworld()`
 
 Runs when the server finishes loading.
 

@@ -20,7 +20,11 @@ Read the result in the server log.
 
 ## Syntax
 
-`event.removeAll(tagId)` leaves the stick added earlier in this callback in place. Check the final tag after loading.
+`event.removeAll(tagId)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `tagId` | `'kubejs:example_clear_event'` | Tag whose entries should be cleared. |
 
 `ServerEvents.tags(registry, callback)`
 
@@ -28,6 +32,8 @@ Read the result in the server log.
 | --- | --- | --- |
 | `registry` | `'item'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Runs when tags for this registry are loaded. |
+
+`event.removeAll(tagId)` leaves the stick added earlier in this callback in place. Check the final tag after loading.
 
 `event.removeAll('kubejs:example_clear_event')` Requests a clear of the named tag. The stick added earlier in this callback remained in the tag.
 

@@ -16,6 +16,12 @@ Save this in `kubejs/server_scripts/progressivestages_log-a-stage-grant.js`. Res
 
 ## Syntax
 
+`ProgressiveStages.onGranted(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `(player, stage) => { … }` | Runs when the player receives the stage. |
+
 `onGranted(callback)` passes the player and stage ID to the callback.
 
 ## Example

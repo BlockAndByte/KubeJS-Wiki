@@ -9,9 +9,6 @@ examples:
 section: Server scripts
 related:
   - core.server.guide-parts-default
-  - core.server.data-component-info
-  - core.server.data-component-type
-  - core.server.data-component-map-text
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
@@ -20,16 +17,16 @@ Right-click orange concrete with an empty main hand. The example creates a test 
 
 ## Syntax
 
-`resetComponents()` discards all component overrides on the receiving stack. Make a copy first if you need to keep the edited values.
+`hoe.resetComponents()`
 
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:orange_concrete'` | Limits the callback to this target. |
+| `target` | `'minecraft:orange_concrete'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
-`hoe.resetComponents()`
+`resetComponents()` discards all component overrides on the receiving stack. Make a copy first if you need to keep the edited values.
 
 ## Example
 

@@ -18,11 +18,12 @@ related:
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).tickRate(tickRate)`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.tickRate(11)`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:fluid_tick'` | Registry name for the new entry. |
+| `tickRate` | `11` | Delay in ticks between fluid updates. |
 
 ## Example
 

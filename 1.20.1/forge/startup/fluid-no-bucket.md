@@ -16,6 +16,19 @@ Run only one syrup registration example at a time. They reuse the same fluid ID.
 
 ## Syntax
 
+`event.create(id).density(value).noBucket().noBlock()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'light'` | Registry name for the new entry. |
+| `value` | `-100` | Sets the fluid density. |
+
+`event.create(id).gaseous().noBlock().noBucket()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'mist'` | Registry name for the new entry. |
+
 `.noBucket()` skips bucket registration. The example separately calls `.noBlock()` to omit the block.
 
 ## Example

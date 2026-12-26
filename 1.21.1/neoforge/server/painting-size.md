@@ -12,12 +12,14 @@ Save this in `kubejs/server_scripts/painting-size.js`. Restart Minecraft and ope
 
 ## Syntax
 
-`builder.size(width, height)`
+`event.create(id).size(width, height).assetId(id)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
+| `create.id` | `'postcard'` | Registry name for the new entry. |
 | `width` | `1` | Width in blocks. |
 | `height` | `1` | Height in blocks. |
+| `assetId.id` | `'minecraft:kebab'` | Identifies the asset used by this entry. |
 
 ## Example
 

@@ -16,14 +16,14 @@ This KubeCurios example uses an existing ring slot that accepts the new item.
 
 ## Syntax
 
-`event.create(id, type)`
+`event.create(id, type).slot(slot).damageBonusPercent(damageBonusPercent)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `id` | `'kubejs:power_ring'` | The registry name for the new entry. |
 | `type` | `'kubecurios:curio'` | Selects the builder type. |
-
-Builder calls in order — `.slot('ring')`, `.damageBonusPercent(50)`.
+| `slot` | `'ring'` | Slot to which this rule applies. |
+| `damageBonusPercent` | `50` | Percentage adjustment to the damage bonus. |
 
 ## Example
 

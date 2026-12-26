@@ -16,6 +16,10 @@ Load this server script before opening the test world.
 
 `PlayerEvents.tick(callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `PlayerEvents.tick` fires. |
+
 Runs for each player tick.
 
 ## Example

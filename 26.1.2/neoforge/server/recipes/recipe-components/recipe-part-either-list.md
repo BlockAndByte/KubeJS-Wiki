@@ -9,13 +9,15 @@ examples:
 section: Server scripts
 related:
   - core.server.recipe-part-single
-  - core.server.recipe-part-double
-  - core.server.recipe-part-float
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`ingredient.asConditionalListOrSelf().canWriteSelf()`
+
+`ingredient.asConditionalListOrSelf().conditional()`
 
 `ingredient.asConditionalListOrSelf()` combines conditional entries with support for a single value.
 

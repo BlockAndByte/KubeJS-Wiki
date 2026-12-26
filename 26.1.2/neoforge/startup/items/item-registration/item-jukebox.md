@@ -18,11 +18,12 @@ related:
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).jukeboxPlayable(jukeboxPlayable)`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.jukeboxPlayable('minecraft:cat')`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:item_jukebox'` | Registry name for the new entry. |
+| `jukeboxPlayable` | `'minecraft:cat'` | Jukebox song associated with this item. |
 
 ## Example
 

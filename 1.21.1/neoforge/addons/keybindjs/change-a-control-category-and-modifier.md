@@ -16,6 +16,20 @@ Save this in `kubejs/client_scripts/keybindjs_change-a-control-category-and-modi
 
 ## Syntax
 
+`event.modifyCategory(key, category)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `'key.sprint'` | Key to look up or store. |
+| `category` | `'key.categories.misc'` | Category under which the key binding appears. |
+
+`event.modifyModifier(key, modifier)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `'key.sprint'` | Key to look up or store. |
+| `modifier` | `KeyModifier.ALT` | Modifier key required with the binding. |
+
 `modifyCategory(key, category)` uses translation keys. `modifyModifier(key, modifier)` changes the modifier for that action.
 
 ## Example

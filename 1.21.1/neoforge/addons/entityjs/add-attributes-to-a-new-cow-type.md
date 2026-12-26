@@ -16,6 +16,41 @@ Save this in `kubejs/startup_scripts/entityjs_add-attributes-to-a-new-cow-type.j
 
 ## Syntax
 
+`event.create(id, type).attributes(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:health_cow'` | Registry name for the new entry. |
+| `type` | `'minecraft:cow'` | Uses the cow as the base entity type. |
+| `callback` | `attributes => { … }` | Sets the starting attribute values for the new entity. |
+
+`attributes.add(attribute, baseValue)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `attribute` | `'minecraft:generic.max_health'` | Attribute to modify. |
+| `baseValue` | `32` | Sets the starting attribute value before modifiers. |
+
+`event.create(type, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `type` | `'kubejs:health_cow'` | Entity type whose attributes are being defined. |
+| `callback` | `attributes => { … }` | Defines the attributes for the selected entity type. |
+
+`attributes.add(attribute, baseValue)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `attribute` | `'minecraft:generic.attack_damage'` | Attribute to modify. |
+| `baseValue` | `5` | Sets the starting attribute value before modifiers. |
+
+`attributes.add(attribute)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `attribute` | `'minecraft:generic.attack_speed'` | Attribute to modify. |
+
 `attributes(callback)` sets the starting values. `event.create(type, callback)` updates the type at attribute creation. `add(attribute)` uses the default value and `add(attribute, value)` supplies a number.
 
 ## Example

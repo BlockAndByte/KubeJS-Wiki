@@ -14,6 +14,34 @@ Save this in `kubejs/server_scripts/fluid-of.js`. Start the server.
 
 ## Syntax
 
+`Fluid.of(id, amount, nbt)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:water'` | Identifier of the fluid. |
+| `amount` | `500` | Volume of fluid in millibuckets. |
+| `nbt` | `{ test: 7 }` | NBT data to apply. |
+
+`Fluid.of(id, nbt)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:lava'` | Fluid identifier. |
+| `nbt` | `{ hot: 1 }` | Tag data for the stack when no volume is supplied. |
+
+`Fluid.of(id, amount)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:water'` | Fluid to put in the stack. |
+| `amount` | `90` | Volume in millibuckets. |
+
+`Fluid.of(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:lava'` | Fluid used to create the stack. |
+
 `Fluid.of(id, amount, nbt)` takes the fluid ID, volume in millibuckets and tag data. The lava example also passes a tag as the second argument.
 
 ## Example

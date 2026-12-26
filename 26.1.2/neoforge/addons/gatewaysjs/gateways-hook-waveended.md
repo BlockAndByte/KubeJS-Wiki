@@ -16,6 +16,19 @@ Drop one diamond hoe when the first wave of any gateway ends.
 
 ## Syntax
 
+`GatewaysEvents.waveEnded(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `GatewaysEvents.waveEnded` fires. |
+
+`event.addReward(itemId, count)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `itemId` | `'minecraft:diamond_hoe'` | Item awarded when the reward is granted. |
+| `count` | `1` | Number of items granted as a reward. |
+
 `GatewaysEvents.waveEnded(callback)` Check for wave zero before calling `event.addReward(itemId, count)`.
 
 ## Example

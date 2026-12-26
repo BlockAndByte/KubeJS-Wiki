@@ -23,6 +23,12 @@ related:
 | `stage` | `'after_mods'` | Selects the generation stage. |
 | `callback` | `event => { … }` | Runs when `ServerEvents.generateData` fires. |
 
+`event.removeCompostable(items)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `items` | `'minecraft:wheat_seeds'` | Items to remove from the composting list. |
+
 `event.removeCompostable('minecraft:wheat_seeds')` Removes wheat seeds from the compostable items.
 
 ## Example

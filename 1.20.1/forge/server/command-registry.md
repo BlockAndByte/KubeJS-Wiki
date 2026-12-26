@@ -14,7 +14,9 @@ Save this in `kubejs/server_scripts/command-registry.js`. Start the server.
 
 `ServerEvents.commandRegistry(callback)`
 
-Runs when `ServerEvents.commandRegistry` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.commandRegistry` fires. |
 
 The example reads `event.commands` from the callback parameter.
 

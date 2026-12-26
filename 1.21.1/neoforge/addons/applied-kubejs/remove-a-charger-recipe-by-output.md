@@ -16,6 +16,14 @@ Save this in `kubejs/server_scripts/applied-kubejs_remove-a-charger-recipe-by-ou
 
 ## Syntax
 
+`AE2Recipes.removeByOutput(event, type, item)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `event` | `event` | Provides the current event. |
+| `type` | `'ae2:charger'` | Restricts removal to this recipe type. |
+| `item` | `'ae2:charged_certus_quartz_crystal'` | Item or stack to use. |
+
 `removeByOutput(event, type, item)` selects recipes by machine type and result item.
 
 ## Example

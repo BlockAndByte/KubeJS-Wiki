@@ -18,7 +18,14 @@ related:
 
 ## Syntax
 
-`.getEntityLifespan(ticks)` sets a fixed lifetime on the builder. See [the callback form](item-dynamic-life.md) for a lifetime based on stack size.
+`event.create(id).getEntityLifespan(ticks)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:item_lifespan'` | Registry name for the new entry. |
+| `ticks` | `900` | Lifetime of the dropped item in ticks. |
+
+`.getEntityLifespan(ticks)` sets a fixed lifetime on the builder.
 
 ## Example
 

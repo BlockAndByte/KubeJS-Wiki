@@ -16,6 +16,10 @@ The server listener requires a client packet named `icon`. Loading this script a
 
 `n.setItemIcon(item)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `'minecraft:diamond'` | Item or stack to use. |
+
 Supply the diamond item ID in the notification callback.
 
 ## Example

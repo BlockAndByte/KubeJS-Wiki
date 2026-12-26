@@ -18,6 +18,12 @@ related:
 
 ## Syntax
 
+`recipe.originalJson.get(key)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `'type'` | Selects the entry to read. |
+
 `recipe.originalJson.get('type').asString` reads the type from the original JSON.
 
 This handler takes the first match for `minecraft:glass` during `ServerEvents.recipes`. Keep that recipe loaded.

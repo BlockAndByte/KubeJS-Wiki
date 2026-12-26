@@ -16,6 +16,16 @@ Use one registration per block ID. Other examples reuse the same ID with differe
 
 ## Syntax
 
+`event.create(id).resistance(resistance).pickBlock(callback).rightClick(callback).exploded(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'target'` | Registry name for the new entry. |
+| `resistance` | `0` | Resistance to explosion damage. |
+| `pickBlock.callback` | `ctx => { … }` | Selects the stack returned by the pick-block action. |
+| `rightClick.callback` | `e => { … }` | Handles a right-click on the registered object. |
+| `exploded.callback` | `ctx => { … }` | Handles the explosion affecting this block. |
+
 `.rightClick(callback)` passes the clicked block and face through the event.
 
 ## Example

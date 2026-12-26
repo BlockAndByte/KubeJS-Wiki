@@ -16,6 +16,13 @@ Save this in `kubejs/server_scripts/lootjs_attach-a-fortune-ore-bonus.js`. Resta
 
 ## Syntax
 
+`LootEntry.of(value).applyOreBonus(enchantment)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:diamond'` | Item supplied by this loot entry. |
+| `enchantment` | `'minecraft:fortune'` | Enchantment whose level determines the ore bonus. |
+
 `applyOreBonus(enchantment)` attaches the ore bonus calculation to an entry.
 
 ## Example

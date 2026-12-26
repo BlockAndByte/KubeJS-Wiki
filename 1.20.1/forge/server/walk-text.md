@@ -14,6 +14,12 @@ Load this server script before opening the test world.
 
 ## Syntax
 
+`node.asIterable().forEach(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `x => { … }` | Runs once per element in the collection. |
+
 `node.asIterable()` visits nested components. Each component’s string includes its descendants.
 
 ## Example

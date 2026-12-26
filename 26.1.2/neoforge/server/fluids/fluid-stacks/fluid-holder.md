@@ -10,13 +10,20 @@ section: Server scripts
 related:
   - core.server.fluid-format-string
   - core.server.fluid-parse-units
-  - core.server.fluid-format-read
   - core.server.fluid-format-decode
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`water.registry.getKey(name)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `name` | `water.fluid` | Name used to identify the entry. |
+
+`water.asHolder().value()`
 
 `water.registry.getKey(water.fluid)` looks up the registry ID. `water.asHolder().value()` reads the held fluid.
 

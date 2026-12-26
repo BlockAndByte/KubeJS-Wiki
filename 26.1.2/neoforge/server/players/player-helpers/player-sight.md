@@ -20,16 +20,22 @@ Right-click an emerald block with your main hand. Read the result in the server 
 
 ## Syntax
 
-The example uses the same player as observer and target in `player.canEntityBeSeen(target)`.
+`player.canEntityBeSeen(target)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `event.player` | Entity whose visibility is being checked. |
 
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:emerald_block'` | Limits the callback to this target. |
+| `target` | `'minecraft:emerald_block'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
 `event.hand.name()`
+
+The example uses the same player as observer and target in `player.canEntityBeSeen(target)`.
 
 ## Example
 

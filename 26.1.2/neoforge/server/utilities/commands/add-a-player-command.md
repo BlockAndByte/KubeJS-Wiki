@@ -25,7 +25,11 @@ On a dedicated server, this command requires gamemaster permission. Run `/reload
 | `command` | `'example_hoe'` | The command name without a leading slash. |
 | `callback` | `event => { … }` | Runs when `ServerEvents.basicCommand` fires. |
 
-`player.inventory.add(Item.of('minecraft:diamond_hoe'))`
+`Item.of(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:diamond_hoe'` | Item ID or stack used to create the stack. |
 
 ## Example
 

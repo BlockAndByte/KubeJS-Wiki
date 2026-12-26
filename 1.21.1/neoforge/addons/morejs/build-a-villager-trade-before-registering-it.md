@@ -16,6 +16,14 @@ Save this in `kubejs/server_scripts/morejs_build-a-villager-trade-before-registe
 
 ## Syntax
 
+`VillagerUtils.createSimpleTrade(inputs, output).maxUses(count)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `inputs` | `[cost]` | Stacks the buyer must supply. |
+| `output` | `result` | Stack received by the buyer. |
+| `count` | `8` | Number of uses before the trade is exhausted. |
+
 `createSimpleTrade(inputs, output)` builds a trade from trade items. `maxUses(count)` limits uses before restocking.
 
 ## Example

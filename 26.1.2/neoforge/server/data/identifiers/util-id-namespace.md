@@ -9,7 +9,6 @@ examples:
 section: Server scripts
 related:
   - core.server.util-id-default
-  - core.server.util-id-reader
   - core.server.util-id-path
   - core.server.util-uuid
 ---
@@ -20,9 +19,17 @@ related:
 
 `ServerEvents.loaded(callback)`
 
-Runs when the server finishes loading.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
 
-`ID.namespace('minecraft:diamond_hoe')`
+`ID.namespace(namespace)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `namespace` | `'minecraft:diamond_hoe'` | Resource identifier whose namespace should be returned. |
+
+Runs when the server finishes loading.
 
 ## Example
 

@@ -16,6 +16,13 @@ Create a gene item and inspect its stored purity without spawning a bee.
 
 ## Syntax
 
+`ProductiveBees.typeGene(type, weight)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `type` | `'diamond'` | Bee type represented by the gene. |
+| `weight` | `75` | Relative weight when choosing among entries. |
+
 `ProductiveBees.typeGene('diamond', 75)` Bee ID, purity.
 
 ## Example

@@ -19,16 +19,16 @@ Right-click an emerald block with your main hand. Read the result in the server 
 
 ## Syntax
 
-Read `player.foodLevel` and `player.saturation` separately. The log prints the food level first.
-
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:emerald_block'` | Limits the callback to this target. |
+| `target` | `'minecraft:emerald_block'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
 `event.hand.name()`
+
+Read `player.foodLevel` and `player.saturation` separately. The log prints the food level first.
 
 ## Example
 

@@ -14,12 +14,12 @@ Save this in `kubejs/server_scripts/wax-block.js`. Restart Minecraft and open a 
 
 `event.setWaxable(from, to)`
 
-The surrounding `ServerEvents.generateData` callback runs at `'after_mods'`, after mods supply their data maps.
-
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `from` | `'minecraft:stone'` | Block before waxing. |
-| `to` | `'minecraft:polished_andesite'` | Block recorded as its waxed form. |
+| `from` | `'minecraft:stone'` | Unwaxed block to match. |
+| `to` | `'minecraft:polished_andesite'` | Waxed block to use in its place. |
+
+The surrounding `ServerEvents.generateData` callback runs at `'after_mods'`, after mods supply their data maps.
 
 ## Example
 

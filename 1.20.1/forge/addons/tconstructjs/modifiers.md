@@ -18,7 +18,9 @@ Requires [TConstructJS 1.0.6](https://www.curseforge.com/minecraft/mc-mods/tcons
 
 `TConJSEvents.modifierRegistry(callback)`
 
-Runs when `TConJSEvents.modifierRegistry` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `TConJSEvents.modifierRegistry` fires. |
 
 ## Example
 

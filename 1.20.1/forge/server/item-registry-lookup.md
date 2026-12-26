@@ -14,6 +14,12 @@ Load this server script before opening the test world.
 
 ## Syntax
 
+`Item.getItem(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'stick'` | Item identifier to resolve. |
+
 `Item.getItem(id)` resolves an item definition. Compare it with the item behind a stack.
 
 ## Example

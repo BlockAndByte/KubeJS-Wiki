@@ -16,6 +16,18 @@ Compare two LootJS filters in the server log. This example leaves chest contents
 
 ## Syntax
 
+`ItemFilter.toolAction(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `['axe_strip', 'axe_scrape']` | Action the tool must support. |
+
+`ItemFilter.anyToolAction(anyToolAction)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `anyToolAction` | `['axe_strip', 'shears_dig']` | Matches if the item supports at least one listed tool action. |
+
 Pass a list of action IDs to `ItemFilter.toolAction` to require all of them. Use `ItemFilter.anyToolAction` to accept any one.
 
 ## Example

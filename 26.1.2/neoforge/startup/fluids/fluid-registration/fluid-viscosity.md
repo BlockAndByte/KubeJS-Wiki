@@ -25,6 +25,19 @@ related:
 | `registry` | `'fluid'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
 
+`event.create(id).type(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:fluid_viscosity'` | Registry name for the new entry. |
+| `callback` | `type => { … }` | Configures the properties of the fluid type. |
+
+`type.viscosity(viscosity)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `viscosity` | `2000` | Resistance of the fluid to flow. |
+
 `type.viscosity(2000)` Register kubejs:fluid_viscosity with the settings below.
 
 ## Example

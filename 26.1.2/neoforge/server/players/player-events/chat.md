@@ -18,7 +18,15 @@ related:
 
 `PlayerEvents.chat(callback)`
 
-Runs when `PlayerEvents.chat` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `PlayerEvents.chat` fires. |
+
+`Text.of(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'[chat] ' + event.message` | Content of the new text component. |
 
 `Text.of('[chat] ' + event.message)` Prefixes the message with [chat] and creates a text component.
 

@@ -734,21 +734,6 @@
     "issues": true,
     "examples": 0
   },
-  "core.startup.coal-lifespan": {
-    "goal": "Change items and blocks",
-    "topic": "Item stacks",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "ItemEvents.modification"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": true,
-    "examples": 1
-  },
   "core.startup.fuel-time": {
     "goal": "Change items and blocks",
     "topic": "Item stacks",
@@ -929,19 +914,6 @@
   "core.server.player-stats": {
     "goal": "Manage world events",
     "topic": "Players",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [],
-    "status": "Reference",
-    "mod": "General",
-    "issues": true,
-    "examples": 0
-  },
-  "core.server.numeric-range": {
-    "goal": "Craft and change recipes",
-    "topic": "Recipe components",
     "also": [],
     "sides": [
       "server"
@@ -2656,36 +2628,6 @@
     "issues": false,
     "examples": 1
   },
-  "core.server.function-proxy": {
-    "goal": "Manage world events",
-    "topic": "Verification tools",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "PlayerEvents.loggedIn"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.print-class": {
-    "goal": "Manage world events",
-    "topic": "Verification tools",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "PlayerEvents.loggedIn"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
   "core.server.print-object": {
     "goal": "Manage world events",
     "topic": "Verification tools",
@@ -2854,21 +2796,6 @@
     ],
     "events": [
       "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "General",
-    "issues": false,
-    "examples": 1
-  },
-  "core.server.chain-map-callback": {
-    "goal": "Manage loot and data",
-    "topic": "NeoForge data maps",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.generateData"
     ],
     "status": "Example",
     "mod": "General",
@@ -3198,7 +3125,7 @@
     "events": [],
     "status": "Reference",
     "mod": "Applied KubeJS",
-    "issues": false,
+    "issues": true,
     "examples": 0
   },
   "addon.applied-kubejs.logic-processor": {
@@ -3322,18 +3249,18 @@
   },
   "addon.kubejs-natures-aura.overview": {
     "goal": "Use addons",
-    "topic": "KubeJS Nature\u2019s Aura",
+    "topic": "KubeJS Nature’s Aura",
     "also": [],
     "sides": [],
     "events": [],
     "status": "Reference",
-    "mod": "KubeJS Nature\u2019s Aura",
+    "mod": "KubeJS Nature’s Aura",
     "issues": false,
     "examples": 0
   },
   "addon.kubejs-natures-aura.infused-iron": {
     "goal": "Use addons",
-    "topic": "KubeJS Nature\u2019s Aura",
+    "topic": "KubeJS Nature’s Aura",
     "also": [],
     "sides": [
       "server"
@@ -3342,7 +3269,7 @@
       "event.recipes.naturesaura.altar"
     ],
     "status": "Example",
-    "mod": "KubeJS Nature\u2019s Aura",
+    "mod": "KubeJS Nature’s Aura",
     "issues": false,
     "examples": 1
   },
@@ -3400,18 +3327,18 @@
   },
   "addon.isskjs.overview": {
     "goal": "Use addons",
-    "topic": "Iron\u2019s Spells JS",
+    "topic": "Iron’s Spells JS",
     "also": [],
     "sides": [],
     "events": [],
     "status": "Reference",
-    "mod": "Iron\u2019s Spells JS",
+    "mod": "Iron’s Spells JS",
     "issues": false,
     "examples": 0
   },
   "addon.isskjs.mana-gain": {
     "goal": "Use addons",
-    "topic": "Iron\u2019s Spells JS",
+    "topic": "Iron’s Spells JS",
     "also": [],
     "sides": [
       "server"
@@ -3420,7 +3347,7 @@
       "ISSEvents.changeMana"
     ],
     "status": "Example",
-    "mod": "Iron\u2019s Spells JS",
+    "mod": "Iron’s Spells JS",
     "issues": false,
     "examples": 1
   },
@@ -4012,7 +3939,7 @@
   },
   "addon.isskjs.limit-mana-regeneration": {
     "goal": "Use addons",
-    "topic": "Iron\u2019s Spells JS",
+    "topic": "Iron’s Spells JS",
     "also": [],
     "sides": [
       "server"
@@ -4021,7 +3948,7 @@
       "ISSEvents.changeMana"
     ],
     "status": "Example",
-    "mod": "Iron\u2019s Spells JS",
+    "mod": "Iron’s Spells JS",
     "issues": false,
     "examples": 1
   },
@@ -4042,7 +3969,7 @@
   },
   "addon.kubejs-natures-aura.measure-aura-around-a-player": {
     "goal": "Use addons",
-    "topic": "KubeJS Nature\u2019s Aura",
+    "topic": "KubeJS Nature’s Aura",
     "also": [],
     "sides": [
       "server"
@@ -4051,7 +3978,7 @@
       "AuraChunk.getAuraInArea"
     ],
     "status": "Example",
-    "mod": "KubeJS Nature\u2019s Aura",
+    "mod": "KubeJS Nature’s Aura",
     "issues": false,
     "examples": 1
   },
@@ -4097,21 +4024,6 @@
     ],
     "status": "Example",
     "mod": "ToolsJS",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.rangedjs.chain-crossbow-charge-settings": {
-    "goal": "Use addons",
-    "topic": "RangedJS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "fullChargeTick"
-    ],
-    "status": "Example",
-    "mod": "RangedJS",
     "issues": false,
     "examples": 1
   },
@@ -4297,7 +4209,7 @@
   },
   "addon.kubejs-natures-aura.estimate-aura-near-a-player": {
     "goal": "Use addons",
-    "topic": "KubeJS Nature\u2019s Aura",
+    "topic": "KubeJS Nature’s Aura",
     "also": [],
     "sides": [
       "server"
@@ -4306,13 +4218,13 @@
       "PlayerEvents.loggedIn"
     ],
     "status": "Example",
-    "mod": "KubeJS Nature\u2019s Aura",
+    "mod": "KubeJS Nature’s Aura",
     "issues": false,
     "examples": 1
   },
   "addon.kubejs-natures-aura.store-aura-in-a-cache": {
     "goal": "Use addons",
-    "topic": "KubeJS Nature\u2019s Aura",
+    "topic": "KubeJS Nature’s Aura",
     "also": [],
     "sides": [
       "server"
@@ -4321,7 +4233,7 @@
       "ServerEvents.loaded"
     ],
     "status": "Example",
-    "mod": "KubeJS Nature\u2019s Aura",
+    "mod": "KubeJS Nature’s Aura",
     "issues": false,
     "examples": 1
   },
@@ -4447,7 +4359,7 @@
   },
   "addon.kubejs-natures-aura.register-an-aura-type": {
     "goal": "Use addons",
-    "topic": "KubeJS Nature\u2019s Aura",
+    "topic": "KubeJS Nature’s Aura",
     "also": [],
     "sides": [
       "startup"
@@ -4456,7 +4368,7 @@
       "NaturesAuraEvents.init"
     ],
     "status": "Example",
-    "mod": "KubeJS Nature\u2019s Aura",
+    "mod": "KubeJS Nature’s Aura",
     "issues": false,
     "examples": 1
   },
@@ -4582,7 +4494,7 @@
   },
   "addon.isskjs.configure-a-practice-spell": {
     "goal": "Use addons",
-    "topic": "Iron\u2019s Spells JS",
+    "topic": "Iron’s Spells JS",
     "also": [],
     "sides": [
       "startup"
@@ -4591,7 +4503,7 @@
       "StartupEvents.registry"
     ],
     "status": "Example",
-    "mod": "Iron\u2019s Spells JS",
+    "mod": "Iron’s Spells JS",
     "issues": false,
     "examples": 1
   },
@@ -4612,7 +4524,7 @@
   },
   "addon.isskjs.configure-a-magic-sword-tier": {
     "goal": "Use addons",
-    "topic": "Iron\u2019s Spells JS",
+    "topic": "Iron’s Spells JS",
     "also": [],
     "sides": [
       "startup"
@@ -4621,7 +4533,7 @@
       "StartupEvents.registry"
     ],
     "status": "Example",
-    "mod": "Iron\u2019s Spells JS",
+    "mod": "Iron’s Spells JS",
     "issues": false,
     "examples": 1
   },
@@ -4687,7 +4599,7 @@
   },
   "addon.isskjs.tag-the-caster-of-a-spell": {
     "goal": "Use addons",
-    "topic": "Iron\u2019s Spells JS",
+    "topic": "Iron’s Spells JS",
     "also": [],
     "sides": [
       "startup"
@@ -4696,7 +4608,7 @@
       "StartupEvents.registry"
     ],
     "status": "Example",
-    "mod": "Iron\u2019s Spells JS",
+    "mod": "Iron’s Spells JS",
     "issues": false,
     "examples": 1
   },
@@ -4820,21 +4732,6 @@
     "issues": false,
     "examples": 1
   },
-  "addon.morejs.read-a-villager-offer": {
-    "goal": "Use addons",
-    "topic": "MoreJS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "MoreJS",
-    "issues": false,
-    "examples": 1
-  },
   "addon.entityjs.select-an-animal-s-food": {
     "goal": "Use addons",
     "topic": "EntityJS",
@@ -4947,26 +4844,9 @@
     "sides": [
       "server"
     ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
+    "events": [],
     "status": "Example",
     "mod": "LootJS",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.occultism-kubejs.create-an-occultism-output-key": {
-    "goal": "Use addons",
-    "topic": "Occultism KubeJS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "Occultism KubeJS",
     "issues": false,
     "examples": 1
   },
@@ -4983,21 +4863,6 @@
     "status": "Example",
     "mod": "Occultism KubeJS",
     "issues": true,
-    "examples": 1
-  },
-  "addon.occultism-kubejs.create-an-overworld-condition": {
-    "goal": "Use addons",
-    "topic": "Occultism KubeJS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "IsInDimensionCondition.of"
-    ],
-    "status": "Example",
-    "mod": "Occultism KubeJS",
-    "issues": false,
     "examples": 1
   },
   "addon.kubejs-tfc.read-the-local-temperature": {
@@ -5042,21 +4907,6 @@
     ],
     "status": "Example",
     "mod": "MoreJS",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.entityjs.create-a-timed-idle-behavior": {
-    "goal": "Use addons",
-    "topic": "EntityJS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.loaded"
-    ],
-    "status": "Example",
-    "mod": "EntityJS",
     "issues": false,
     "examples": 1
   },
@@ -5105,21 +4955,6 @@
     "issues": false,
     "examples": 1
   },
-  "addon.kubejs-curios.apply-a-collection-of-accessory-slot-modifiers": {
-    "goal": "Use addons",
-    "topic": "KubeJSCurios",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "slots.addTransientSlotModifiers"
-    ],
-    "status": "Example",
-    "mod": "KubeJSCurios",
-    "issues": false,
-    "examples": 1
-  },
   "addon.cobblemon-kubejs.log-a-newly-acquired-pok-mon": {
     "goal": "Use addons",
     "topic": "Cobblemon KubeJS",
@@ -5132,21 +4967,6 @@
     ],
     "status": "Example",
     "mod": "Cobblemon KubeJS",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.applied-kubejs.validate-a-charger-definition": {
-    "goal": "Use addons",
-    "topic": "Applied KubeJS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "builder.isValid"
-    ],
-    "status": "Example",
-    "mod": "Applied KubeJS",
     "issues": false,
     "examples": 1
   },
@@ -5255,141 +5075,6 @@
     "issues": false,
     "examples": 1
   },
-  "addon.progressivestages.list-stagecause-options": {
-    "goal": "Use addons",
-    "topic": "ProgressiveStages",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "Options.valueOf"
-    ],
-    "status": "Example",
-    "mod": "ProgressiveStages",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.lootjs.list-loottype-options": {
-    "goal": "Use addons",
-    "topic": "LootJS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "Options.valueOf"
-    ],
-    "status": "Example",
-    "mod": "LootJS",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.morejs.list-enchantmentstate-options": {
-    "goal": "Use addons",
-    "topic": "MoreJS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "Options.valueOf"
-    ],
-    "status": "Example",
-    "mod": "MoreJS",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.kubejs-tfc.list-aqueductmodelpart-options": {
-    "goal": "Use addons",
-    "topic": "KubeJS TFC",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "Options.valueOf"
-    ],
-    "status": "Example",
-    "mod": "KubeJS TFC",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.entityjs.list-spawnplacementtypeenum-options": {
-    "goal": "Use addons",
-    "topic": "EntityJS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "Options.valueOf"
-    ],
-    "status": "Example",
-    "mod": "EntityJS",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.kubejs-curios.list-operation-options": {
-    "goal": "Use addons",
-    "topic": "KubeJSCurios",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "Options.valueOf"
-    ],
-    "status": "Example",
-    "mod": "KubeJSCurios",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.rangedjs.list-result-options": {
-    "goal": "Use addons",
-    "topic": "RangedJS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "Options.valueOf"
-    ],
-    "status": "Example",
-    "mod": "RangedJS",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.modifyjs.list-slots-options": {
-    "goal": "Use addons",
-    "topic": "ModifyJS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "Options.valueOf"
-    ],
-    "status": "Example",
-    "mod": "ModifyJS",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.isskjs.list-extendedweapontierenum-options": {
-    "goal": "Use addons",
-    "topic": "Iron\u2019s Spells JS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "Options.valueOf"
-    ],
-    "status": "Example",
-    "mod": "Iron\u2019s Spells JS",
-    "issues": false,
-    "examples": 1
-  },
   "addon.entityjs.add-a-part-to-a-custom-cow": {
     "goal": "Use addons",
     "topic": "EntityJS",
@@ -5402,96 +5087,6 @@
     ],
     "status": "Example",
     "mod": "EntityJS",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.entityjs.reject-speed-on-a-pig": {
-    "goal": "Use addons",
-    "topic": "EntityJS",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "EntityJSEvents.modifyEntity"
-    ],
-    "status": "Example",
-    "mod": "EntityJS",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.morejs.inspect-a-proposed-experience-award": {
-    "goal": "Use addons",
-    "topic": "MoreJS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "new Award"
-    ],
-    "status": "Example",
-    "mod": "MoreJS",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.kubejs-additions.inspect-the-animal-in-a-taming-event": {
-    "goal": "Use addons",
-    "topic": "KubeJS Additions",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "Tame.of"
-    ],
-    "status": "Example",
-    "mod": "KubeJS Additions",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.kubejs-curios.inspect-the-wearer-of-an-accessory": {
-    "goal": "Use addons",
-    "topic": "KubeJSCurios",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "new Change"
-    ],
-    "status": "Example",
-    "mod": "KubeJSCurios",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.kubejs-actually-additions.read-the-empowerer-recipe-id": {
-    "goal": "Use addons",
-    "topic": "KubeJS Actually Additions",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "new Empower"
-    ],
-    "status": "Example",
-    "mod": "KubeJS Actually Additions",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.isskjs.read-the-difference-between-two-mana-values": {
-    "goal": "Use addons",
-    "topic": "Iron\u2019s Spells JS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "new Wrap"
-    ],
-    "status": "Example",
-    "mod": "Iron\u2019s Spells JS",
     "issues": false,
     "examples": 1
   },
@@ -5523,21 +5118,6 @@
     "status": "Example",
     "mod": "Cobblemon KubeJS",
     "issues": false,
-    "examples": 1
-  },
-  "addon.morejs.match-an-enchantment-level-range": {
-    "goal": "Use addons",
-    "topic": "MoreJS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "new Range"
-    ],
-    "status": "Example",
-    "mod": "MoreJS",
-    "issues": true,
     "examples": 1
   },
   "addon.kubejs-enderio.set-a-powered-spawner-soul-cost": {
@@ -5583,21 +5163,6 @@
     "status": "Example",
     "mod": "WorldJS",
     "issues": true,
-    "examples": 1
-  },
-  "addon.worldjs.configure-a-cactus-column": {
-    "goal": "Use addons",
-    "topic": "WorldJS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "WorldJS",
-    "issues": false,
     "examples": 1
   },
   "addon.worldjs.configure-a-random-grass-patch": {
@@ -5646,21 +5211,6 @@
     "examples": 1
   },
   "addon.worldjs.choose-between-two-tree-placements": {
-    "goal": "Use addons",
-    "topic": "WorldJS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "WorldJS",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.worldjs.configure-an-amethyst-geode": {
     "goal": "Use addons",
     "topic": "WorldJS",
     "also": [],
@@ -5765,21 +5315,6 @@
     "issues": false,
     "examples": 1
   },
-  "addon.entityjs.inspect-the-axolotl-builder": {
-    "goal": "Use addons",
-    "topic": "EntityJS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "new Axolotl"
-    ],
-    "status": "Example",
-    "mod": "EntityJS",
-    "issues": false,
-    "examples": 1
-  },
   "addon.kubejs-tfc.define-a-climate-range": {
     "goal": "Use addons",
     "topic": "KubeJS TFC",
@@ -5807,21 +5342,6 @@
     ],
     "status": "Example",
     "mod": "KubeJS TFC",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.morejs.find-novice-farmer-trade-listings": {
-    "goal": "Use addons",
-    "topic": "MoreJS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "Trades.getVillagerTrades"
-    ],
-    "status": "Example",
-    "mod": "MoreJS",
     "issues": false,
     "examples": 1
   },
@@ -5883,21 +5403,6 @@
     "status": "Example",
     "mod": "LootJS",
     "issues": false,
-    "examples": 1
-  },
-  "addon.lootjs.add-an-attribute-to-a-chest-reward": {
-    "goal": "Use addons",
-    "topic": "LootJS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "LootJS.modifiers"
-    ],
-    "status": "Example",
-    "mod": "LootJS",
-    "issues": true,
     "examples": 1
   },
   "addon.lootjs.remove-a-matching-entry-from-a-loot-group": {
@@ -5975,24 +5480,9 @@
     "issues": false,
     "examples": 1
   },
-  "addon.kubejs-mekanism.parse-a-chemical-stack-from-text": {
-    "goal": "Use addons",
-    "topic": "KubeJS Mekanism",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "MekanismChemical.readStack"
-    ],
-    "status": "Example",
-    "mod": "KubeJS Mekanism",
-    "issues": false,
-    "examples": 1
-  },
   "addon.kubejs-natures-aura.read-altar-aura-capacity": {
     "goal": "Use addons",
-    "topic": "KubeJS Nature\u2019s Aura",
+    "topic": "KubeJS Nature’s Aura",
     "also": [],
     "sides": [
       "server"
@@ -6001,7 +5491,7 @@
       "AuraBlock.getMaxAura"
     ],
     "status": "Example",
-    "mod": "KubeJS Nature\u2019s Aura",
+    "mod": "KubeJS Nature’s Aura",
     "issues": false,
     "examples": 1
   },
@@ -6212,8 +5702,8 @@
     ],
     "status": "Example",
     "mod": "LootJS",
-    "issues": false,
-    "examples": 1
+    "issues": true,
+    "examples": 2
   },
   "addon.morejs.remove-novice-farmer-trades": {
     "goal": "Use addons",
@@ -6605,24 +6095,9 @@
     "issues": false,
     "examples": 1
   },
-  "addon.lootjs.check-a-tool-for-fortune-ii": {
-    "goal": "Use addons",
-    "topic": "LootJS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ItemFilter.hasEnchantment"
-    ],
-    "status": "Example",
-    "mod": "LootJS",
-    "issues": true,
-    "examples": 1
-  },
   "addon.kubejs-natures-aura.add-a-dimension-to-an-aura-type": {
     "goal": "Use addons",
-    "topic": "KubeJS Nature\u2019s Aura",
+    "topic": "KubeJS Nature’s Aura",
     "also": [],
     "sides": [
       "startup"
@@ -6631,7 +6106,7 @@
       "NaturesAuraEvents.init"
     ],
     "status": "Example",
-    "mod": "KubeJS Nature\u2019s Aura",
+    "mod": "KubeJS Nature’s Aura",
     "issues": false,
     "examples": 1
   },
@@ -6667,7 +6142,7 @@
   },
   "addon.isskjs.check-whether-a-spell-is-enabled": {
     "goal": "Use addons",
-    "topic": "Iron\u2019s Spells JS",
+    "topic": "Iron’s Spells JS",
     "also": [],
     "sides": [
       "server"
@@ -6676,13 +6151,13 @@
       "Spell.checkStatus"
     ],
     "status": "Example",
-    "mod": "Iron\u2019s Spells JS",
+    "mod": "Iron’s Spells JS",
     "issues": false,
     "examples": 1
   },
   "addon.isskjs.choose-focus-items-for-a-magic-school": {
     "goal": "Use addons",
-    "topic": "Iron\u2019s Spells JS",
+    "topic": "Iron’s Spells JS",
     "also": [],
     "sides": [
       "startup"
@@ -6691,13 +6166,13 @@
       "StartupEvents.registry"
     ],
     "status": "Example",
-    "mod": "Iron\u2019s Spells JS",
+    "mod": "Iron’s Spells JS",
     "issues": false,
     "examples": 1
   },
   "addon.isskjs.create-a-spellbook-with-fireball": {
     "goal": "Use addons",
-    "topic": "Iron\u2019s Spells JS",
+    "topic": "Iron’s Spells JS",
     "also": [],
     "sides": [
       "startup"
@@ -6706,7 +6181,7 @@
       "StartupEvents.registry"
     ],
     "status": "Example",
-    "mod": "Iron\u2019s Spells JS",
+    "mod": "Iron’s Spells JS",
     "issues": false,
     "examples": 1
   },
@@ -7220,21 +6695,6 @@
     "issues": false,
     "examples": 1
   },
-  "addon.kubejs-curios.choose-a-curios-equip-sound": {
-    "goal": "Use addons",
-    "topic": "KubeJSCurios",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "ItemEvents.modification"
-    ],
-    "status": "Example",
-    "mod": "KubeJSCurios",
-    "issues": false,
-    "examples": 1
-  },
   "addon.morejs.look-up-a-nearby-biome-with-morejs": {
     "goal": "Use addons",
     "topic": "MoreJS",
@@ -7415,21 +6875,6 @@
     "issues": false,
     "examples": 1
   },
-  "addon.entityjs.register-a-custom-pig-from-an-existing-class": {
-    "goal": "Use addons",
-    "topic": "EntityJS",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "EntityJS",
-    "issues": false,
-    "examples": 1
-  },
   "addon.entityjs.map-armor-bones-to-equipment-slots": {
     "goal": "Use addons",
     "topic": "EntityJS",
@@ -7446,21 +6891,6 @@
     "examples": 1
   },
   "addon.entityjs.register-texture-layers-on-a-living-entity": {
-    "goal": "Use addons",
-    "topic": "EntityJS",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "EntityJS",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.entityjs.register-texture-layers-on-a-custom-cow": {
     "goal": "Use addons",
     "topic": "EntityJS",
     "also": [],
@@ -7656,21 +7086,6 @@
     "examples": 1
   },
   "addon.entityjs.select-a-walking-animation-for-a-nonliving-object": {
-    "goal": "Use addons",
-    "topic": "EntityJS",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "EntityJS",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.entityjs.select-a-walking-animation-for-a-custom-cow": {
     "goal": "Use addons",
     "topic": "EntityJS",
     "also": [],
@@ -8270,51 +7685,6 @@
     "issues": false,
     "examples": 1
   },
-  "addon.worldjs.set-sea-level-in-a-noise-settings-entry": {
-    "goal": "Use addons",
-    "topic": "WorldJS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "WorldJS",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.worldjs.configure-an-oak-tree-feature": {
-    "goal": "Use addons",
-    "topic": "WorldJS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "WorldJS",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.worldjs.place-a-feature-only-in-air": {
-    "goal": "Use addons",
-    "topic": "WorldJS",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "WorldJS",
-    "issues": false,
-    "examples": 1
-  },
   "addon.worldjs.register-a-biome-injection-series": {
     "goal": "Use addons",
     "topic": "WorldJS",
@@ -8525,21 +7895,6 @@
     "issues": false,
     "examples": 1
   },
-  "addon.kubejs-natures-aura.register-a-multiblock-pattern": {
-    "goal": "Use addons",
-    "topic": "KubeJS Nature\u2019s Aura",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "NaturesAuraEvents.init"
-    ],
-    "status": "Example",
-    "mod": "KubeJS Nature\u2019s Aura",
-    "issues": false,
-    "examples": 1
-  },
   "addon.keybindjs.open-the-keybindjs-debug-screen": {
     "goal": "Use addons",
     "topic": "KeyBindJS",
@@ -8570,24 +7925,9 @@
     "issues": false,
     "examples": 1
   },
-  "addon.portaljs.select-a-portal-ignition-object": {
-    "goal": "Use addons",
-    "topic": "PortalJS",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "PortalEvents.register"
-    ],
-    "status": "Example",
-    "mod": "PortalJS",
-    "issues": true,
-    "examples": 1
-  },
   "addon.isskjs.check-the-spell-level-before-casting": {
     "goal": "Use addons",
-    "topic": "Iron\u2019s Spells JS",
+    "topic": "Iron’s Spells JS",
     "also": [],
     "sides": [
       "startup"
@@ -8596,13 +7936,13 @@
       "StartupEvents.registry"
     ],
     "status": "Example",
-    "mod": "Iron\u2019s Spells JS",
+    "mod": "Iron’s Spells JS",
     "issues": false,
     "examples": 1
   },
   "addon.isskjs.reuse-a-magic-sword-tier": {
     "goal": "Use addons",
-    "topic": "Iron\u2019s Spells JS",
+    "topic": "Iron’s Spells JS",
     "also": [],
     "sides": [
       "startup"
@@ -8611,13 +7951,13 @@
       "StartupEvents.registry"
     ],
     "status": "Example",
-    "mod": "Iron\u2019s Spells JS",
+    "mod": "Iron’s Spells JS",
     "issues": false,
     "examples": 1
   },
   "addon.isskjs.read-spell-details-on-the-client": {
     "goal": "Use addons",
-    "topic": "Iron\u2019s Spells JS",
+    "topic": "Iron’s Spells JS",
     "also": [],
     "sides": [
       "startup"
@@ -8626,23 +7966,8 @@
       "StartupEvents.registry"
     ],
     "status": "Example",
-    "mod": "Iron\u2019s Spells JS",
+    "mod": "Iron’s Spells JS",
     "issues": false,
-    "examples": 1
-  },
-  "addon.isskjs.add-a-spell-selection-option": {
-    "goal": "Use addons",
-    "topic": "Iron\u2019s Spells JS",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "ISSEvents.spellSelection"
-    ],
-    "status": "Example",
-    "mod": "Iron\u2019s Spells JS",
-    "issues": true,
     "examples": 1
   },
   "addon.entityjs.set-boat-movement-for-each-paddle-input": {
@@ -8735,66 +8060,6 @@
     "issues": false,
     "examples": 1
   },
-  "addon.entityjs.register-a-desert-spawn-entry": {
-    "goal": "Use addons",
-    "topic": "EntityJS",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "EntityJS",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.entityjs.set-a-custom-spawn-egg-stack-size": {
-    "goal": "Use addons",
-    "topic": "EntityJS",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "EntityJS",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.entityjs.extend-an-inherited-entity-calculation": {
-    "goal": "Use addons",
-    "topic": "EntityJS",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "EntityJS",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.entityjs.pass-a-different-item-to-an-inherited-food-check": {
-    "goal": "Use addons",
-    "topic": "EntityJS",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "EntityJS",
-    "issues": false,
-    "examples": 1
-  },
   "addon.kubejs-additions.set-a-tooltip-for-a-jei-category": {
     "goal": "Use addons",
     "topic": "KubeJS Additions",
@@ -8804,21 +8069,6 @@
     ],
     "events": [
       "JEIAddedEvents.registerCategories"
-    ],
-    "status": "Example",
-    "mod": "KubeJS Additions",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.kubejs-additions.listen-for-an-architectury-player-join": {
-    "goal": "Use addons",
-    "topic": "KubeJS Additions",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "ArchEvents.registry"
     ],
     "status": "Example",
     "mod": "KubeJS Additions",
@@ -8927,21 +8177,6 @@
     ],
     "status": "Example",
     "mod": "KubeJS TFC",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.entityjs.register-an-animation-on-a-custom-cow-class": {
-    "goal": "Use addons",
-    "topic": "EntityJS",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [
-      "StartupEvents.registry"
-    ],
-    "status": "Example",
-    "mod": "EntityJS",
     "issues": false,
     "examples": 1
   },
@@ -9277,7 +8512,7 @@
   },
   "addon.kubejs-natures-aura.configure-a-pillager-outpost-finder": {
     "goal": "Use addons",
-    "topic": "KubeJS Nature\u2019s Aura",
+    "topic": "KubeJS Nature’s Aura",
     "also": [],
     "sides": [
       "startup"
@@ -9286,7 +8521,7 @@
       "StartupEvents.registry"
     ],
     "status": "Example",
-    "mod": "KubeJS Nature\u2019s Aura",
+    "mod": "KubeJS Nature’s Aura",
     "issues": true,
     "examples": 1
   },

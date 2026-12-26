@@ -59,4 +59,4 @@ global.extensions.push('depth11')
 
 ## What it does
 
-The server loaded a nested `.js` file and JavaScript saved in a `.ts` file. This only tested JavaScript syntax. It skipped `.d.ts`, `.js.disabled` and `.JS`. Counting from `server_scripts`, a file inside nine nested folders loaded. A file inside ten nested folders was skipped. The server class filter blocked direct Java class lookup for script files, packs and platform metadata.
+The server loaded a nested `.js` file and JavaScript saved in a `.ts` file. This only tested JavaScript syntax. It skipped `.d.ts`, `.js.disabled` and `.JS`. Counting from `server_scripts`, a file inside nine nested folders loaded. A file inside ten nested folders was skipped.

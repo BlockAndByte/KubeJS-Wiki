@@ -14,6 +14,12 @@ Save this in `kubejs/server_scripts/lore.js`. Start the server.
 
 ## Syntax
 
+`named.withLore(lines)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `lines` | `['First', 'Second']` | Text lines to display. |
+
 `named.withLore(lines)` returns a stack with the supplied lore lines in order.
 
 ## Example

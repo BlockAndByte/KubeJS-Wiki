@@ -22,8 +22,14 @@ related:
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:stone'` | Limits the callback to this target. |
+| `target` | `'minecraft:stone'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Runs when `BlockEvents.picked` fires. |
+
+`Item.of(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'minecraft:diamond_hoe'` | Item ID or stack used to create the stack. |
 
 `event.exit(Item.of('minecraft:diamond_hoe'))` Returns a diamond hoe as the pick-block result.
 

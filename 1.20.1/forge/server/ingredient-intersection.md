@@ -14,7 +14,12 @@ Save this in `kubejs/server_scripts/ingredient-intersection.js`. Start the serve
 
 ## Syntax
 
-`pair.and(simple)`
+`pair.and(simple).test(input)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `simple` | `simple` | Second ingredient condition that must also match. |
+| `input` | `stick` | Candidate value to check against the predicate. |
 
 Keep the stick from the pair. Read the third and fourth results.
 

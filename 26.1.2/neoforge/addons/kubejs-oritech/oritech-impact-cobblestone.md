@@ -18,6 +18,15 @@ Read the ordinary impact cost for cobblestone.
 
 ## Syntax
 
+`OritechEvents.particleImpact(target, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `target` | `'minecraft:cobblestone'` | Selects the target of the call. |
+| `callback` | `event => { … }` | Runs when `OritechEvents.particleImpact` fires. |
+
+`event.runDefaultImpact()`
+
 `OritechEvents.particleImpact(target, callback)` selects the block that triggers the handler. `event.runDefaultImpact()` applies the normal impact and returns its result.
 
 ## Example

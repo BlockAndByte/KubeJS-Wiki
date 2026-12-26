@@ -24,10 +24,22 @@ Right-click an emerald block with your main hand. Read the result in the server 
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:emerald_block'` | Limits the callback to this target. |
+| `target` | `'minecraft:emerald_block'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
-`level.getBlock(block.x, block.y, block.z)`
+`level.getBlock(x, y, z)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `x` | `block.x` | X coordinate. |
+| `y` | `block.y` | Y coordinate. |
+| `z` | `block.z` | Z coordinate. |
+
+`level.getBlock(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `block.pos` | Position of the block to read. |
 
 ## Example
 

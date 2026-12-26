@@ -69,7 +69,6 @@ Folder: `kubejs/startup_scripts/`
 - [Read an item’s attack modifiers](attack-modifiers.md)
 - [Set an item’s crafting remainder](crafting-remainder.md)
 - [Set an item’s fuel time](fuel-time.md)
-- [Set dropped item lifetime by stack size](coal-lifespan.md)
 - [Set lore on an existing item](item-lore.md)
 - [Set smithing template prompts](smithing-template-text.md)
 - [Set the color of an item bar](bar-color.md)

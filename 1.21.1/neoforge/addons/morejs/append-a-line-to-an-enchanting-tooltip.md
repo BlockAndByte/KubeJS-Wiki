@@ -16,6 +16,12 @@ Save this in `kubejs/client_scripts/morejs_append-a-line-to-an-enchanting-toolti
 
 ## Syntax
 
+`event.addComponent(text)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `text` | `Text.of('Bring lapis lazuli')` | Text to display. |
+
 `addComponent(text)` appends one line to the tooltip.
 
 ## Example

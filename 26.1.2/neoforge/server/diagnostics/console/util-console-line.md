@@ -8,7 +8,6 @@ examples:
   - core.server.util-console-line.example
 section: Server scripts
 related:
-  - core.server.filter-diagnostic-lines
   - core.client.log-message
   - core.server.util-console-debug
   - core.server.util-console-file

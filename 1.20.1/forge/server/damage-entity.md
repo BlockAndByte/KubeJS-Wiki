@@ -14,6 +14,10 @@ Save this in `kubejs/server_scripts/damage-entity.js`. Start the server.
 
 `event.entity.attack(amount)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `amount` | `4` | Incoming damage before the target processes the hit. |
+
 Apply four health points of damage to each newly spawned creeper.
 
 ## Example

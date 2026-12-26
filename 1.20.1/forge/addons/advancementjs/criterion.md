@@ -10,4 +10,4 @@ Requires [AdvancementJS 2.9.4](https://modrinth.com/mod/advancementjs/version/VQ
 
 ## What it does
 
-`AdvHelper.advDone` reported false after revoking `minecraft:story/mine_stone` and true after granting it. The criterion `get_stone` also returned true when checked by resource ID or by advancement object. With the object, the test selected the exact method `advDone(net.minecraft.server.level.ServerPlayer,net.minecraft.advancements.Advancement,java.lang.String)`.
+`AdvHelper.advDone` returned false after revoking `minecraft:story/mine_stone` and true after granting it. The `get_stone` criterion could be checked by ID or advancement.

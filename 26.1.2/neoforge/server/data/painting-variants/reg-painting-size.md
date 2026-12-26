@@ -17,13 +17,16 @@ related:
 
 ## Syntax
 
+`event.create(id).size(width, height).assetId(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `create.id` | `'kubejs:painting_size'` | Registry name for the new entry. |
+| `width` | `2` | Horizontal size of the area. |
+| `height` | `2` | Vertical size of the area. |
+| `assetId.id` | `'minecraft:fire'` | Identifies the asset used by this entry. |
+
 `size(width, height)` takes dimensions in blocks, with width first.
-
-`event.create(id)`
-
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.size(2, 2)`, `.assetId('minecraft:fire')`.
 
 ## Example
 

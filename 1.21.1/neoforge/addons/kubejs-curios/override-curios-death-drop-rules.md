@@ -16,6 +16,13 @@ Save this in `kubejs/server_scripts/kubejs-curios_override-curios-death-drop-rul
 
 ## Syntax
 
+`event.addOverride(predicate, rule)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `predicate` | `stack => { … }` | Decides which values match. |
+| `rule` | `'always_keep'` | Determines what happens to this slot on death. |
+
 `event.addOverride(predicate, rule)` adds an item filter and a drop policy. `CuriosJSEvents.drops` exposes the looting level separately.
 
 ## Example

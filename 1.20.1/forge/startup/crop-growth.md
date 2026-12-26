@@ -12,14 +12,17 @@ Save this in `kubejs/startup_scripts/crop-growth.js`. Restart the server.
 
 ## Syntax
 
-`event.create(id, type)`
+`event.create(id, type).age(age).crop(item).growTick(callback).bonemeal(callback).survive(callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `id` | `'quick_crop'` | The registry name for the new entry. |
 | `type` | `'crop'` | Selects the builder type. |
-
-Builder calls in order — `.age(4)`, `.crop('minecraft:carrot')`, `.growTick(ctx => 26)`, `.bonemeal(ctx => 2)`.
+| `age` | `4` | Highest growth stage to register for the crop. |
+| `item` | `'minecraft:carrot'` | Item harvested from the crop. |
+| `growTick.callback` | `ctx => { … }` | Handles a growth tick for the crop. |
+| `bonemeal.callback` | `ctx => { … }` | Handles the application of bone meal to the crop. |
+| `survive.callback` | `(state, level, pos) => { … }` | Returns whether the crop can remain at this position. |
 
 ## Example
 

@@ -10,9 +10,13 @@ Use `item.setLore(lines)` or `item.setLore(lines, styledLines)` in an `ItemEvent
 
 ## Syntax
 
-| Argument | Value in the two-list example | Purpose |
+`item.setLore(lines)`
+
+`item.setLore(lines, styledLines)`
+
+| Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `lines` | `['Dark']` | The list of base text components. |
-| `styledLines` | `['Blue']` | The separate list of styled components. |
+| `styledLines` | `['Blue']` | Optional separate list of styled components. |
 
 The first entry in the stored styled list contained the word Blue. A color name in the text does not set its formatting.

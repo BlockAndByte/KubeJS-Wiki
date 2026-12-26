@@ -14,6 +14,10 @@ Save this in `kubejs/startup_scripts/inventory-block.js`. Restart Minecraft and 
 
 `entity.rightClickOpensInventory(id)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'supplies'` | Identifies the entry. |
+
 The ID must match the inventory created on the block entity. `supplies` has nine columns and one row. The direction list allows access from above.
 
 ## Example

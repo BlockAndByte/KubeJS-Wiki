@@ -9,7 +9,6 @@ examples:
 section: Server scripts
 related:
   - core.server.recipe-part-union
-  - core.server.compare-object-builders
   - core.server.recipe-part-self
   - core.server.recipe-part-allow-empty
 ---
@@ -17,6 +16,8 @@ related:
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
 ## Syntax
+
+`ingredient.asList().asConditional().conditional()`
 
 `ingredient.asList().asConditional()` converts an existing list component to a conditional one.
 

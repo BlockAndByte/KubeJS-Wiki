@@ -29,7 +29,7 @@ The counters stay in memory. The excerpt does not print or reproduce the separat
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'signal'` | Limits the callback to this target. |
+| `target` | `'signal'` | Detector name that must match the registered block. |
 | `callback` | `event => { … }` | Runs when `BlockEvents.detectorChanged` fires. |
 
 ## Examples

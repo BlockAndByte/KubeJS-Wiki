@@ -14,7 +14,15 @@ Save this in `kubejs/server_scripts/chat-bean-delivery.js`. Start the server.
 
 `PlayerEvents.decorateChat(callback)`
 
-Runs when `PlayerEvents.decorateChat` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `PlayerEvents.decorateChat` fires. |
+
+`Text.of(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'Visible fruit'` | Content of the new text component. |
 
 `Text.of('Visible fruit')` Replace the matching message with a text component.
 

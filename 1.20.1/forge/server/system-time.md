@@ -14,6 +14,12 @@ Save this in `kubejs/server_scripts/system-time.js`. Start the server.
 
 `ServerEvents.loaded(callback)`
 
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
+
+`Utils.getSystemTime()`
+
 Runs when the server finishes loading.
 
 `Utils.getSystemTime()` Read the current time in milliseconds.

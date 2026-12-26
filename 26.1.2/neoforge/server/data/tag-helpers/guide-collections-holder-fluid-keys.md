@@ -10,8 +10,6 @@ section: Server scripts
 related:
   - core.server.guide-collections-holder-block-keys
   - core.server.guide-collections-holder-item-keys
-  - core.server.tag-stream-byblock
-  - core.server.tag-stream-byblockstate
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
@@ -20,7 +18,9 @@ Read the result in the server log.
 
 ## Syntax
 
-`obj.tagKeys.size()` counts the tag keys on the fluid. The example checks only whether the count is positive.
+`obj.tagKeys.size()`
+
+Counts the tag keys on the fluid. The example checks only whether the count is positive.
 
 ## Example
 

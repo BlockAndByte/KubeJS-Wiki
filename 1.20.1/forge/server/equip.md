@@ -14,6 +14,13 @@ Load this server script before opening the test world.
 
 ## Syntax
 
+`mob.setHeldItem(hand, stack)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `hand` | `'main_hand'` | Hand whose current item will change. |
+| `stack` | `'minecraft:stick'` | Item stack to use. |
+
 `mob.setHeldItem(hand, stack)` changes a hand stack. Equipment slot names differ from hand names.
 
 ## Example

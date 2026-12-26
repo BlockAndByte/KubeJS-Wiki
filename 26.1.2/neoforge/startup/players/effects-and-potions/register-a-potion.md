@@ -18,11 +18,14 @@ related:
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).effect(effect, duration, amplifier)`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.effect('minecraft:speed', 120, 1)`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:audit_potion'` | Registry name for the new entry. |
+| `effect` | `'minecraft:speed'` | Effect to apply. |
+| `duration` | `120` | Duration of the status effect in ticks. |
+| `amplifier` | `1` | Effect strength, starting at zero for level I. |
 
 ## Example
 

@@ -12,17 +12,16 @@ Save this in `kubejs/server_scripts/no-mirror.js`. Start the server.
 
 ## Syntax
 
-`recipe.noMirror()`
-
-Disallow the reflected pattern. To preserve the empty column too, [combine both modifiers](pin-pattern.md).
-
-`event.shaped(output, pattern, key)`
+`event.shaped(output, pattern, key).noMirror().id(id)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `output` | `'minecraft:diamond_hoe'` | The item or stack produced by the recipe. |
-| `pattern` | `[ 'DD ', ' S ', ' S ' ]` | Rows from top to bottom. Each space leaves a slot empty. |
+| `pattern` | Array shown in the example | Rows from top to bottom. Each space leaves a slot empty. |
 | `key` | `{D:'minecraft:diamond',S:'minecraft:stick'}` | Maps each letter in the pattern to an ingredient. |
+| `id` | `'minecraft:diamond_hoe'` | Sets the recipe identifier. |
+
+Disallow the reflected pattern. To preserve the empty column too, [combine both modifiers](pin-pattern.md).
 
 ## Example
 

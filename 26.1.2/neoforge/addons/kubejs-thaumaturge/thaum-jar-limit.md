@@ -16,6 +16,13 @@ Request one unit more than the capacity of a normal jar.
 
 ## Syntax
 
+`Essentia.itemCapacity(stack, aspectId)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `jar` | Item stack to use. |
+| `aspectId` | `'thaumaturge:aer'` | Identifies the aspect the operation acts on. |
+
 Read `Essentia.itemCapacity(stack, aspectId)` and request one unit more with `Essentia.fillItem`. Compare the amount moved with the capacity.
 
 ## Example

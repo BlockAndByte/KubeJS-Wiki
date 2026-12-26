@@ -16,6 +16,15 @@ Requires [KubeJS Powah Reborn 1.20.1-1.0.0](https://www.curseforge.com/minecraft
 
 ## Syntax
 
+`event.recipes.powah.energizing(inputs, output, energy).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `inputs` | `['minecraft:blaze_rod']` | Ingredients consumed by the recipe. |
+| `output` | `'powah:crystal_blazing'` | Item or stack produced by the recipe. |
+| `energy` | `90000` | Energy required for the operation. |
+| `id` | `'kubejs:blazing_crystal'` | Recipe ID used to look up or replace this recipe. |
+
 `event.recipes.powah.energizing(inputs, output, energy)` uses a list containing one blaze rod to make one blazing crystal for 90,000 energy. Use only one version of this example because both integrations replace the same recipe ID.
 
 ## Example

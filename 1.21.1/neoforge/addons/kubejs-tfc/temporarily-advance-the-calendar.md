@@ -16,6 +16,18 @@ Save this in `kubejs/server_scripts/kubejs-tfc_temporarily-advance-the-calendar.
 
 ## Syntax
 
+`calendar.transaction(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `step => { … }` | Runs the operation within a temporary calendar change. |
+
+`step.add(ticks)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `ticks` | `125` | Length of time in ticks. |
+
 `transaction(callback)` passes a temporary calendar transaction to the callback. `add(ticks)` advances the calendar within it.
 
 ## Example

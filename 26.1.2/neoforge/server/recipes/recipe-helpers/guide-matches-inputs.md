@@ -11,7 +11,6 @@ related:
   - core.server.recipe-function
   - core.server.guide-matches-outputs
   - core.server.recipe-summary
-  - core.server.guide-matches-record
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
@@ -19,6 +18,8 @@ related:
 Read the result in the server log. The example assumes the vanilla recipe is present.
 
 ## Syntax
+
+`recipe.inputValues()`
 
 `recipe.inputValues().length` counts input values. Compare that with the number of input fields declared by the schema.
 

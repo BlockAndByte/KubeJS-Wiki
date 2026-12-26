@@ -18,6 +18,19 @@ Reserve (0, 80, 0) in the Overworld. This script replaces the block there on ser
 
 ## Syntax
 
+`Block.entity(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:chest'` | Entity type selected by the modifier. |
+
+`Block.entity(id).data(predicate)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:chest'` | Entity type selected by the modifier. |
+| `predicate` | `n => { … }` | Decides which values match. |
+
 `Block.entity(id).data(predicate)` combines the block entity type with a condition on its saved data.
 
 ## Example

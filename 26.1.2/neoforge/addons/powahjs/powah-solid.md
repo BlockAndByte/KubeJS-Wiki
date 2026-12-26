@@ -16,6 +16,16 @@ Inspect the amount and temperature of blue ice.
 
 ## Syntax
 
+`Powah.getSolidCoolant(itemId)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `itemId` | `'minecraft:blue_ice'` | Item to look up in the solid coolant registry. |
+
+`ice.amount()`
+
+`ice.temperature()`
+
 `Powah.getSolidCoolant(itemId)` looks up a coolant by item. Read `amount()` and `temperature()` on the result.
 
 ## Example

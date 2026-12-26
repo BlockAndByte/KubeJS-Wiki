@@ -18,6 +18,12 @@ related:
 
 ## Syntax
 
+`ingredient.asMap(ingredient).typeInfo().toString()`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `ingredient` | `ingredient` | Ingredient to match. |
+
 `ingredient.asMap(ingredient)` uses the same component for both sides of a map.
 
 This handler takes the first match for `minecraft:glass` during `ServerEvents.recipes`. Keep that recipe loaded.

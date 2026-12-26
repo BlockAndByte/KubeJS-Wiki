@@ -16,6 +16,13 @@ Read the research condition from a copy of the Alumentum recipe.
 
 ## Syntax
 
+`Thaumaturge.requireResearch(copy, entryId)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `copy` | `copy` | Temporary recipe copy to which the research requirement is added. |
+| `entryId` | `'thaumaturge:alumentum'` | Research entry required to proceed. |
+
 `Thaumaturge.requireResearch(copy, entryId)` sets an entry requirement on the temporary recipe. Serialize the copy to inspect it.
 
 ## Example

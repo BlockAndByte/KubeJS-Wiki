@@ -18,8 +18,6 @@ Register a block entity in a startup script. The block entity runs on the server
 
 ## Syntax
 
-Enable `info.serverTicking()`, then set the interval with `info.tickFrequency(ticks)`.
-
 `StartupEvents.registry(registry, callback)`
 
 | Argument | Value in this example | Purpose |
@@ -27,7 +25,22 @@ Enable `info.serverTicking()`, then set the interval with `info.tickFrequency(ti
 | `registry` | `'block'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
 
+`event.create(id).blockEntity(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'example:ticking_block'` | Registry name for the new entry. |
+| `callback` | `info => { … }` | Configures the block entity attached to this block. |
+
 `info.serverTicking()`
+
+`info.tickFrequency(ticks)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `ticks` | `20` | Interval between updates, in game ticks. |
+
+Enable `info.serverTicking()`, then set the interval with `info.tickFrequency(ticks)`.
 
 ## Example
 

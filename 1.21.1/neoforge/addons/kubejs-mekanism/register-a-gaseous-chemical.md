@@ -16,6 +16,17 @@ Save this in `kubejs/startup_scripts/kubejs-mekanism_register-a-gaseous-chemical
 
 ## Syntax
 
+`event.create(id).texture(texture).gaseous().tint(rgb).radiation(value).fuel(ticks, density)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:amber_gas'` | Registry name for the new entry. |
+| `texture` | `'mekanism:chemical/hydrogen'` | Resource location of the texture. |
+| `rgb` | `0xffbb44` | Combined red, green and blue tint. |
+| `value` | `0.25` | Radiation level to apply. |
+| `ticks` | `20` | Length of time in ticks. |
+| `density` | `100` | Fuel energy density supplied to the chemical builder. |
+
 `tint(rgb)` accepts a hexadecimal color. `radiation(value)` configures radioactivity. `fuel(ticks, density)` supplies fuel settings.
 
 ## Example

@@ -16,6 +16,15 @@ Use one registration per block ID. Other examples reuse the same ID with differe
 
 ## Syntax
 
+`event.create(id).canBeReplaced(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'pad'` | Registry name for the new entry. |
+| `callback` | `ctx => { … }` | Decides whether a new placement may replace the block. |
+
+`ctx.canBeReplaced()`
+
 `ctx.canBeReplaced()` reads the default decision inside the callback. Return that value to preserve it.
 
 ## Example

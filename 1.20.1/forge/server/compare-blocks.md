@@ -16,6 +16,18 @@ Load this server script before opening the test world.
 
 ## Syntax
 
+`copy.equals(other)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `other` | `b` | Second value to compare. |
+
+`copy.pos.equals(other)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `other` | `b.pos` | Second value to compare. |
+
 `copy.pos.equals(b.pos)` compares positions. Check the dimension separately for blocks from different worlds.
 
 ## Example

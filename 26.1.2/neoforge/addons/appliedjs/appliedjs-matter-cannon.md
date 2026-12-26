@@ -16,6 +16,14 @@ Assign the standard weight to a matter ball.
 
 ## Syntax
 
+`event.recipes.ae2.matter_cannon(item, weight).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `'ae2:matter_ball'` | Item or stack to use. |
+| `weight` | `32` | Projectile weight supplied to the matter cannon. |
+| `id` | `'kubejs:example_matter_cannon'` | Recipe ID used to look up or replace this recipe. |
+
 `event.recipes.ae2.matter_cannon(item, weight)` registers the matter ball as ammunition with a weight of 32.
 
 ## Example

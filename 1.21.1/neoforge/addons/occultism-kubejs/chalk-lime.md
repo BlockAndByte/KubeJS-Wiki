@@ -16,6 +16,14 @@ Save this in `kubejs/server_scripts/occultism-kubejs_chalk-lime.js`. Restart Min
 
 ## Syntax
 
+`event.recipes.occultism.spirit_fire(result, ingredient).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `result` | `'occultism:chalk_lime'` | Item or stack produced by the recipe. |
+| `ingredient` | `'occultism:chalk_lime_impure'` | Ingredient to match. |
+| `id` | `'kubejs:spirit_fire/chalk_lime'` | Recipe ID used to look up or replace this recipe. |
+
 `spirit_fire(result, ingredient)` puts the purified item first.
 
 ## Example

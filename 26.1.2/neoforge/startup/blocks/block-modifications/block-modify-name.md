@@ -18,14 +18,14 @@ related:
 
 ## Syntax
 
-Inside the modification callback, set `block.nameKey` to `'block.minecraft.terracotta'`.
-
 `event.modify(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `target` | `'minecraft:purple_glazed_terracotta'` | Selects the entries to modify. |
 | `callback` | `block => { … }` | Receives the selected entry so its properties can be changed. |
+
+Inside the modification callback, set `block.nameKey` to `'block.minecraft.terracotta'`.
 
 ## Example
 

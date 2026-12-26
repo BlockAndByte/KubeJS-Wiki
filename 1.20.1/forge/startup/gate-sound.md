@@ -12,6 +12,14 @@ Save this in `kubejs/startup_scripts/gate-sound.js`. Restart the server.
 
 ## Syntax
 
+`event.create(id, type).behaviour(name)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'test_gate'` | Registry name for the new entry. |
+| `type` | `'fence_gate'` | Selects the builder type. |
+| `name` | `'bamboo'` | Name used to identify the entry. |
+
 `.behaviour(name)` chooses gate behavior by wood name. The typed comparison used `WoodType.BAMBOO`.
 
 ## Example

@@ -12,11 +12,11 @@ Save this in `kubejs/startup_scripts/translucent-block.js`. Restart the server.
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).defaultTranslucent()`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.defaultTranslucent()`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'crystal'` | Registry name for the new entry. |
 
 ## Example
 

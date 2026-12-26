@@ -14,6 +14,10 @@ Load this server script before opening the test world.
 
 ## Syntax
 
+`console.group()`
+
+`console.groupEnd()`
+
 `console.group()` indents subsequent entries until `console.groupEnd()`.
 
 ## Example

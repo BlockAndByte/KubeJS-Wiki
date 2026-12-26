@@ -25,16 +25,17 @@ First save the [startup script](#startup-script) below. Save the listener in the
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'kubejs:audit_random_tick'` | Limits the callback to this target. |
+| `target` | `'kubejs:audit_random_tick'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Runs when `BlockEvents.randomTick` fires. |
 
+`event.create(id).randomTick(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'audit_random_tick'` | Registry name for the new entry. |
+| `callback` | `() => { … }` | Runs when `BlockEvents.randomTick` fires. |
+
 The example reads `event.block` from the callback parameter.
-
-`event.create(id)`
-
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.randomTick(() => {})`.
 
 ## Examples
 

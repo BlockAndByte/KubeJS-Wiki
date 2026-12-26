@@ -17,6 +17,8 @@ Cancel pollination for the diamond bee only.
 
 ## Syntax
 
+`event.cancel()`
+
 Match `event.beeId` before calling `event.cancel()` inside `ProductiveBeesEvents.beePollination`.
 
 ## Example

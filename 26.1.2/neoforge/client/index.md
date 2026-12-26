@@ -33,7 +33,6 @@ Use client scripts for local input, tooltips and display changes. Some features 
 - [Generate an item model](interface/models-and-textures/item-model.md)
 - [Generate blockstates](interface/models-and-textures/blockstates.md)
 - [Generate item textures](interface/models-and-textures/item-textures.md)
-- [Supply an item tint array](interface/models-and-textures/model-tints.md)
 
 ### Network messages
 

@@ -8,7 +8,6 @@ examples:
   - core.startup.item-action.example
 section: Startup scripts
 related:
-  - core.startup.item-dynamic-life
   - core.startup.item-gaze-check
   - core.startup.item-piglin-check
   - core.startup.item-snow
@@ -17,6 +16,13 @@ related:
 **Folder** [`kubejs/startup_scripts/`](../../index.md)
 
 ## Syntax
+
+`event.create(id).canPerformAction(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:item_action'` | Registry name for the new entry. |
+| `callback` | `(stack, ability) => { … }` | Determines whether the stack supports the requested action. |
 
 `.canPerformAction(callback)` passes the stack and ability. Return `true` only when the ability name is `hoe_till`. This check queries the ability without tilling a block.
 

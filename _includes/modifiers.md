@@ -10,7 +10,6 @@
 {% endif %}{% if include.type == 'shaped' or include.type == 'shapeless' %}| [`.consumeIngredient(filter)`](../modifiers/consume-a-crafting-ingredient.html) | Use up a matching ingredient, including its container. |
 {% endif %}{% if include.type == 'shaped' or include.type == 'shapeless' %}| [`.customIngredientAction(filter, id)`](../modifiers/customize-a-crafting-remainder.html) | Call a named handler to choose the remainder. |
 {% endif %}{% if include.type == 'shaped' or include.type == 'shapeless' %}| [`.damageIngredient(filter, amount)`](../modifiers/damage-a-crafting-ingredient.html) | Return a tool with durability used. Omitting the amount costs one point. |
-{% endif %}{% if include.type == 'shaped' or include.type == 'shapeless' %}| [`.ingredientAction(filter, action)`](../modifiers/keep-a-crafting-ingredient.html#java-action) | Supply an ingredient action object from Java. |
 {% endif %}{% if include.type == 'shaped' or include.type == 'shapeless' %}| [`.keepIngredient(filter)`](../modifiers/keep-a-crafting-ingredient.html) | Return the matching ingredient unchanged. |
 {% endif %}{% if include.type == 'shaped' or include.type == 'shapeless' %}| [`.modifyResult(id)`](../modifiers/modify-a-crafting-result.html) | Call a named handler to choose the crafted output. |
 {% endif %}{% if include.type == 'shaped' or include.type == 'shapeless' %}| [`.replaceIngredient(filter, stack)`](../modifiers/return-an-item-from-crafting.html) | Leave a different stack in the matching slot. |

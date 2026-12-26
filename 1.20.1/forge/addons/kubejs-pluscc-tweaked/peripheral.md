@@ -18,7 +18,9 @@ Requires [KubeJS + CC Tweaked 1.0.1-beta](https://modrinth.com/mod/kubejs-pluscc
 
 `ComputerCraftEvents.peripheral(callback)`
 
-Runs when `ComputerCraftEvents.peripheral` fires.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ComputerCraftEvents.peripheral` fires. |
 
 ## Example
 

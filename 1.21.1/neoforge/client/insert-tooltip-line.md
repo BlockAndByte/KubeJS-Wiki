@@ -19,6 +19,12 @@ Save this in `kubejs/client_scripts/insert-tooltip-line.js`. Restart Minecraft a
 | `index` | `1` | Position after the item name. Counting starts at zero. |
 | `lines` | `[Text.of('Collect water or lava.')]` | Text to insert. |
 
+`Text.of(value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `value` | `'Collect water or lava.'` | Content of the new text component. |
+
 ## Example
 
 ```javascript

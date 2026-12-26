@@ -16,6 +16,22 @@ Save this in `kubejs/startup_scripts/kubejs-tfc_name-the-related-blocks-for-a-te
 
 ## Syntax
 
+`event.create(id, type).decayLengthSupplier(callback).wall(id, callback).dead(id, callback).deadWall(id, callback).deadItem(id, callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `create.id` | `'kubejs:path_light'` | Registry name for the new entry. |
+| `type` | `'tfc:torch'` | Selects the builder type. |
+| `decayLengthSupplier.callback` | `() => { … }` | Supplies the time before decay. |
+| `wall.id` | `'kubejs:wall_light'` | Identifies the entry. |
+| `wall.callback` | `wall => { … }` | Configures the wall-mounted form. |
+| `dead.id` | `'kubejs:spent_light'` | Identifies the entry. |
+| `dead.callback` | `torch => { … }` | Configures the extinguished form. |
+| `deadWall.id` | `'kubejs:spent_wall'` | Identifies the entry. |
+| `deadWall.callback` | `wall => { … }` | Configures the extinguished wall-mounted form. |
+| `deadItem.id` | `'kubejs:spent_item'` | Identifies the entry. |
+| `deadItem.callback` | `item => { … }` | Configures the item left when the torch goes out. |
+
 `wall`, `dead`, `deadWall` and `deadItem` accept an ID and callback. The callback-only forms use derived IDs.
 
 ## Example

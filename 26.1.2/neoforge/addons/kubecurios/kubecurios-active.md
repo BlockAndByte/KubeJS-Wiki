@@ -16,6 +16,16 @@ Use a ring slot configured for KubeCurios. Activate this ring to give the wearer
 
 ## Syntax
 
+`event.create(id, type).slot(slot).onActiveCommand(command, cooldownTicks)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:signal_ring'` | Registry name for the new entry. |
+| `type` | `'kubecurios:curio'` | Selects the builder type. |
+| `slot` | `'ring'` | Slot to which this rule applies. |
+| `command` | `'tag @s add signal_ring_active'` | Command to run. |
+| `cooldownTicks` | `40` | Minimum interval between command activations in ticks. |
+
 `.onActiveCommand(command, cooldownTicks)` runs the tag command with a 40-tick cooldown.
 
 ## Example

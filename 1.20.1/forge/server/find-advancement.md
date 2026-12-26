@@ -14,6 +14,12 @@ Load this server script before opening the test world.
 
 ## Syntax
 
+`s.getAdvancement(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:story/root'` | Identifies the advancement or milestone. |
+
 `server.getAdvancement(id)` looks up one ID. Check for null on an unknown ID.
 
 ## Example

@@ -16,6 +16,14 @@ Save this in `kubejs/server_scripts/kubejs-create_iron-ingot.js`. Restart Minecr
 
 ## Syntax
 
+`event.recipes.create.pressing(output, input).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `output` | `'create:iron_sheet'` | Item or stack produced by the recipe. |
+| `input` | `Ingredient.of('#c:ingots/iron')` | Ingredient to process. |
+| `id` | `'kubejs:pressing/iron_ingot'` | Recipe ID used to look up or replace this recipe. |
+
 `pressing(output, input)` takes the sheet first and the ingredient second. The leading `#` selects an item tag. Wrap the tag in `Ingredient.of` to specify an item ingredient.
 
 ## Example

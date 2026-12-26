@@ -16,6 +16,20 @@ Save this in `kubejs/server_scripts/entityjs_override-a-look-controller-s-turn-c
 
 ## Syntax
 
+`builder.setRotateTowards(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `context => { … }` | Handles rotation toward the selected target. |
+
+`look.rotateTowards(current, target, limit)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `current` | `0` | Current angle before turning. |
+| `target` | `40` | Angle to turn toward. |
+| `limit` | `5` | Maximum turn allowed in one step. |
+
 `setRotateTowards(callback)` supplies the computed angle. `rotateTowards(current, target, limit)` requests one turn step.
 
 ## Example

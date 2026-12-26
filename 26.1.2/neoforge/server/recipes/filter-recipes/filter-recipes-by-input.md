@@ -20,9 +20,13 @@ Add `input` to match a recipe that accepts the given ingredient.
 
 ## Syntax
 
-`input` selects a required ingredient.
-
 `event.countRecipes(filter)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `filter` | `{ id: 'minecraft:stone', input: 'minecraft:cobblestone' }` | Limits which entries the call affects. |
+
+`input` selects a required ingredient.
 
 `filter` — Selects the recipes this call applies to.
 

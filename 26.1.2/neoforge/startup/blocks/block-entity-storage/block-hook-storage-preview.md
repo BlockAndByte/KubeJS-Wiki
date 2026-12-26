@@ -8,8 +8,6 @@ examples:
   - core.startup.block-hook-storage-preview.example
 section: Startup scripts
 related:
-  - core.startup.block-hook-energy-tx-extract-rollback
-  - core.startup.block-hook-energy-tx-insert-rollback
   - core.startup.block-hook-energy-simulate
   - core.startup.block-hook-energy-preview
 ---
@@ -20,14 +18,40 @@ In a test world, place a fresh block in an empty space with `/setblock ~ ~ ~1 ku
 
 ## Syntax
 
-`inv.extractItem(slot, count, true)` returns a preview of the extracted stack. Read the original slot again to confirm the count.
-
 `StartupEvents.registry(registry, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `registry` | `'block'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
+
+`event.create(id).blockEntity(callback).rightClick(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_hook_storage_preview'` | Registry name for the new entry. |
+| `blockEntity.callback` | `info => { … }` | Configures the block entity attached to this block. |
+| `rightClick.callback` | `ctx => { … }` | Handles a right-click on the registered object. |
+
+`info.inventory(name, faces, columns, rows, filter)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `name` | `'garden'` | Name used to identify the entry. |
+| `faces` | `['up']` | Block faces that provide access. |
+| `columns` | `3` | Number of columns in the grid. |
+| `rows` | `2` | Number of slot rows in the inventory. |
+| `filter` | `'minecraft:stick'` | Limits which entries the call affects. |
+
+`inv.extractItem(slot, amount, simulate)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `slot` | `0` | Inventory or equipment slot. |
+| `amount` | `2` | Maximum number of items requested from the slot. |
+| `simulate` | `true` | When true, calculate the result without applying the change. |
+
+`inv.extractItem(slot, count, true)` returns a preview of the extracted stack. Read the original slot again to confirm the count.
 
 `info.inventory('garden', ['up'], 3, 2, 'minecraft:stick')` ID, accessible sides, columns, rows, item filter.
 

@@ -16,6 +16,18 @@ Save this in `kubejs/startup_scripts/kubejs-tfc_register-a-spreading-wild-crop-w
 
 ## Syntax
 
+`vine.fruitBlock(block)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `block` | `'minecraft:melon'` | Block to use. |
+
+`vine.models(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `(part, model) => { … }` | Defines the models to generate. |
+
 `fruitBlock(block)` selects the fruit block. `models(callback)` configures each model part. The example uses a melon block as a placeholder and disables drops.
 
 ## Example

@@ -12,6 +12,15 @@ Save this in `kubejs/startup_scripts/sided-inventories.js`. Restart Minecraft an
 
 ## Syntax
 
+`entity.inventory(name, sides, width, height)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `name` | `'supplies'` | A name for this inventory on the block entity. |
+| `sides` | `['up']` | Faces where the capability is available. |
+| `width` | `3` | Horizontal size of the area. |
+| `height` | `2` | Vertical size of the area. |
+
 `entity.inventory(name, faces, columns, rows, filter)`
 
 | Argument | Value in this example | Purpose |

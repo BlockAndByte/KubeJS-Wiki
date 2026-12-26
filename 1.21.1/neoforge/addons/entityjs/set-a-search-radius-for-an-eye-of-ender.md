@@ -16,6 +16,13 @@ Save this in `kubejs/startup_scripts/entityjs_set-a-search-radius-for-an-eye-of-
 
 ## Syntax
 
+`item.signalToStructure(id, radius)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:fortress'` | Identifies the entry. |
+| `radius` | `24` | Search radius for locating the target structure. |
+
 `signalToStructure(id, radius)` selects a structure. `signalToStructureTag(tag, radius)` selects a group. Omitting the radius sets it to 100 chunks in this build.
 
 ## Example

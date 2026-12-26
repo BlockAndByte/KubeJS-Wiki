@@ -16,6 +16,13 @@ Save this in `kubejs/startup_scripts/entityjs_create-a-cow-variant.js`. Restart 
 
 ## Syntax
 
+`event.create(id, type)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:sample_cow'` | Registry name for the new entry. |
+| `type` | `'minecraft:cow'` | Uses the cow as the base entity type. |
+
 `event.create(id, builder)` uses a new entity ID and a builder ID. The second argument selects the cow base.
 
 ## Example

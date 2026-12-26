@@ -16,14 +16,28 @@ related:
 
 ## Syntax
 
-Use `.modifyTier(callback)` on this item builder. The callback calls `tier.setUses(321)` before registration.
-
 `StartupEvents.registry(registry, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `registry` | `'item'` | Selects the registry to work with. |
 | `callback` | `event => { … }` | Registers entries in the selected registry at startup. |
+
+`event.create(id, type).modifyTier(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:tool_durability'` | Registry name for the new entry. |
+| `type` | `'hoe'` | Selects the builder type. |
+| `callback` | `tier => { … }` | Changes the properties of the selected tier. |
+
+`tier.setUses(uses)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `uses` | `321` | Total durability of the tool. |
+
+Use `.modifyTier(callback)` on this item builder. The callback calls `tier.setUses(321)` before registration.
 
 `tier.setUses(321)` Give the entry its ID first, then select the builder type.
 

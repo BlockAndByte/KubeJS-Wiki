@@ -16,6 +16,16 @@ Save this in `kubejs/server_scripts/kubejs-enderio_set-grinding-ball-properties.
 
 ## Syntax
 
+`event.add(item, output, bonus, power, durability)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `'minecraft:flint'` | Item or stack to use. |
+| `output` | `2` | Multiplier applied to the main milling output. |
+| `bonus` | `1.5` | Multiplier for bonus outputs from milling. |
+| `power` | `0.75` | Multiplier for energy used during milling. |
+| `durability` | `5000` | Durability assigned to the grinding ball. |
+
 `add(item, output, bonus, power, durability)` sets three multipliers and a durability value for the matching item.
 
 ## Example

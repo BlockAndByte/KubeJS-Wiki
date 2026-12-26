@@ -14,6 +14,12 @@ Load this server script before opening the test world.
 
 ## Syntax
 
+`root.addChild(other)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `other` | `other` | Child to attach to this parent. |
+
 `root.addChild(other)` edits the child collection on a loaded advancement. Use a test world because the script changes the live tree.
 
 ## Example

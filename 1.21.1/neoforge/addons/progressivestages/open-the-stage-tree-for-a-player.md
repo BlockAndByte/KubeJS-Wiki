@@ -16,6 +16,12 @@ Save this in `kubejs/server_scripts/progressivestages_open-the-stage-tree-for-a-
 
 ## Syntax
 
+`ProgressiveStages.openGui(player)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `player` | `event.player` | Player affected by the operation. |
+
 `openGui(player)` requests the stage screen for a server player. This listener responds to a client packet named `open_stages`.
 
 ## Example

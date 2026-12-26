@@ -10,7 +10,6 @@ section: Server scripts
 related:
   - core.server.stat-damage
   - core.server.player-stats
-  - core.server.util-stat
   - core.server.player-counter-read
 ---
 
@@ -20,16 +19,16 @@ Right-click an emerald block with your main hand. Read the result in the server 
 
 ## Syntax
 
-Use `player.stats` to compare total play time with the time since death or rest and time spent crouching.
-
 `BlockEvents.rightClicked(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:emerald_block'` | Limits the callback to this target. |
+| `target` | `'minecraft:emerald_block'` | Block that the event must involve. |
 | `callback` | `event => { … }` | Handles a right-click on a block. |
 
 `event.hand.name()`
+
+Use `player.stats` to compare total play time with the time since death or rest and time spent crouching.
 
 ## Example
 

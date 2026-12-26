@@ -21,15 +21,27 @@ Save the registration in the startup folder. Restart Minecraft after saving both
 
 ## Syntax
 
-The server check calls `state.isCollisionShapeFullBlock(level, pos)` to measure the result of changing the builder flag alone.
+`state.isCollisionShapeFullBlock(level, pos)`
 
-`event.create(id)`
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `level` | `level` | World where the operation takes place. |
+| `pos` | `pos` | Block position in the level. |
 
-`id` — The registry name for the new entry.
+`event.create(id).fullBlock(enabled)`
 
-Builder calls in order — `.fullBlock(false)`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_traits_full'` | Registry name for the new entry. |
+| `enabled` | `false` | Controls whether the block is treated as a full block. |
 
 `ServerEvents.loaded(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
+
+The server check calls `state.isCollisionShapeFullBlock(level, pos)` to measure the result of changing the builder flag alone.
 
 Runs when the server finishes loading.
 

@@ -17,6 +17,22 @@ Use only one flint and steel example at a time. Start the ritual with flint and 
 
 ## Syntax
 
+`event.recipes.summoningrituals.altar(activator).input(input).output(output).conditions(callback).id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `activator` | `'minecraft:flint'` | Item used to activate the altar. |
+| `input` | `'minecraft:iron_ingot'` | Ingredient to process. |
+| `output` | `SummoningItem.of('minecraft:flint_and_steel')` | Item or stack produced by the recipe. |
+| `callback` | `c => { … }` | Configures the conditions the ritual must satisfy. |
+| `id` | `'kubejs:ritual_sky'` | Recipe ID used to look up or replace this recipe. |
+
+`c.setOpenSky(required)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `required` | `true` | Controls whether the altar needs a clear view of the sky. |
+
 `.conditions(callback)` passes a condition builder to the callback. Use `c.setOpenSky(required)` on that builder. Pass true to require open sky. The check covers the registered condition.
 
 ## Example

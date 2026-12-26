@@ -18,6 +18,23 @@ related:
 
 ## Syntax
 
+`event.create(id).maxDamage(durability).barColor(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:item_color'` | Registry name for the new entry. |
+| `durability` | `60` | Maximum damage the item can take before it breaks. |
+| `callback` | `stack => { … }` | Returns the colour of the durability bar. |
+
+`Color.rgba(red, green, blue, alpha)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `red` | `0` | Intensity of the red channel. |
+| `green` | `255` | Intensity of the green channel. |
+| `blue` | `0` | Intensity of the blue channel. |
+| `alpha` | `255` | Opacity of the colour. |
+
 `.barColor(callback)` takes a function that receives the stack and returns a KubeJS color. Here `Color.rgba(red, green, blue, alpha)` supplies opaque green.
 
 ## Example

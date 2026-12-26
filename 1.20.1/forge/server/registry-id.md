@@ -14,6 +14,19 @@ Load this server script before opening the test world.
 
 ## Syntax
 
+`Utils.id(namespace, path)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `namespace` | `'minecraft'` | Namespace that owns the entry. |
+| `path` | `'diamond_hoe'` | Location of the resource or file. |
+
+`Utils.id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'minecraft:stick'` | Sets the identifier. |
+
 `Utils.id(namespace, path)` builds a resource ID from two parts. The single-argument form takes a complete ID.
 
 ## Example

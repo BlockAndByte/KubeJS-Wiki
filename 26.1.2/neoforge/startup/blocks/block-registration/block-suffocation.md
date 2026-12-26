@@ -18,11 +18,12 @@ related:
 
 ## Syntax
 
-`event.create(id)`
+`event.create(id).suffocating(enabled)`
 
-`id` — The registry name for the new entry.
-
-Builder calls in order — `.suffocating(false)`.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:block_suffocation'` | Registry name for the new entry. |
+| `enabled` | `false` | Controls whether entities inside the block can suffocate. |
 
 ## Example
 
