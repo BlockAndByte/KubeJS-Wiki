@@ -12,4 +12,6 @@ KubeJS Actually Additions 1.21.1-0.4.0+neoforge for Minecraft 1.21.1 NeoForge.
 
 ## Examples
 
+- [Build a coffee effect](build-a-coffee-effect.md)
 - [Convert diamonds to Diamatine Crystals](crystalize-diamatine-crystal.md)
+- [Read the Empowerer recipe ID](read-the-empowerer-recipe-id.md)

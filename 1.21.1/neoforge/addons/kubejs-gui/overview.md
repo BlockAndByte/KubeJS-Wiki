@@ -12,4 +12,5 @@ KubeJS GUI Overhauled 2.0.1 for Minecraft 1.21.1 NeoForge.
 
 ## Examples
 
+- [Inspect a chest selection flag](inspect-a-chest-selection-flag.md)
 - [Select a recipe chest with bedrock](select-chest.md)

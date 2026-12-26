@@ -12,4 +12,8 @@ NetworkJS-Reloaded 1.2.0 for Minecraft 1.21.1 NeoForge.
 
 ## Examples
 
+- [Check the PostgreSQL connection](check-the-postgresql-connection.md)
 - [Read a local HTTP status](health-check.md)
+- [Read a local JSON response](read-a-local-json-response.md)
+- [Read an update count without connecting](read-an-update-count-without-connecting.md)
+- [Send a welcome message to one player](send-a-welcome-message-to-one-player.md)

@@ -2,6 +2,7 @@
   "version": "2001.6.5-build.26",
   "goals": {
     "Get started": [
+      "Setup and first steps",
       "About this wiki"
     ],
     "Craft and change recipes": [
@@ -2854,9 +2855,75 @@
       "issues": false,
       "examples": 1
     },
+    "get-started/first-script.html": {
+      "goal": "Get started",
+      "topic": "Setup and first steps",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "Core",
+      "issues": false,
+      "examples": 0
+    },
     "get-started/how-we-test.html": {
       "goal": "Get started",
       "topic": "About this wiki",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "Core",
+      "issues": false,
+      "examples": 0
+    },
+    "get-started/index.html": {
+      "goal": "Get started",
+      "topic": "Setup and first steps",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "Core",
+      "issues": false,
+      "examples": 0
+    },
+    "get-started/installation.html": {
+      "goal": "Get started",
+      "topic": "Setup and first steps",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "Core",
+      "issues": false,
+      "examples": 0
+    },
+    "get-started/logs.html": {
+      "goal": "Get started",
+      "topic": "Setup and first steps",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "Core",
+      "issues": false,
+      "examples": 0
+    },
+    "get-started/reload.html": {
+      "goal": "Get started",
+      "topic": "Setup and first steps",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "Core",
+      "issues": false,
+      "examples": 0
+    },
+    "get-started/script-folders.html": {
+      "goal": "Get started",
+      "topic": "Setup and first steps",
       "also": [],
       "sides": [],
       "events": [],

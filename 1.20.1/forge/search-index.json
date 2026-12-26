@@ -8,7 +8,7 @@
   {
     "title": "KubeJS reference",
     "path": "index.html",
-    "text": "\nChoose a task for Minecraft 1.20.1 on Forge 47.4.28. The integration guides cover support built into KubeJS for Game Stages, JEI and REI. JEI and REI were checked separately. Enable one recipe viewer at a time to reproduce the examples. For extensions installed separately, browse the [addon directory](addons/index.md).\n\n- [**Get started with KubeJS** *How we test*](tasks/get-started.md)\n- [**Craft and change recipes** *Crafting · Recipe serializers · Taking results · Finding recipes · Cooking · Workstations · Crafting remainders · Ingredients*](tasks/craft-and-change-recipes.md)\n- [**Change items and blocks** *Items · Blocks · Item movement · Using items · Item stacks · Fluid stacks · Equipment · Container inventories · Registries*](tasks/change-items-and-blocks.md)\n- [**Manage world events** *Server lifecycle · Entities and explosions · Biome spawns · Players · Scheduling · Entity movement · Living entities · World generation · Commands*](tasks/manage-world-events.md)\n- [**Manage loot and data** *Loot tables · Composting · Item tags*](tasks/manage-loot-and-data.md)\n- [**Customize the client** *Language and resources · Client lifecycle · Debug display · Input · Item display · Screen drawing*](tasks/customize-the-client.md)\n- [**Work with data** *Text · Utilities · JSON files · Math · NBT*](tasks/work-with-data.md)\n- [**Use mod integrations** *Game Stages · Just Enough Items (JEI) · Roughly Enough Items (REI)*](tasks/use-mod-integrations.md)\n\n[Credits](credits.md)\n",
+    "text": "\nChoose a task for Minecraft 1.20.1 on Forge 47.4.28. The integration guides cover support built into KubeJS for Game Stages, JEI and REI. JEI and REI were checked separately. Enable one recipe viewer at a time to reproduce the examples. For extensions installed separately, browse the [addon directory](addons/index.md).\n\n- [**Get started with KubeJS** *First script · Folders · Script errors · How we test*](tasks/get-started.md)\n- [**Craft and change recipes** *Crafting · Recipe serializers · Taking results · Finding recipes · Cooking · Workstations · Crafting remainders · Ingredients*](tasks/craft-and-change-recipes.md)\n- [**Change items and blocks** *Items · Blocks · Item movement · Using items · Item stacks · Fluid stacks · Equipment · Container inventories · Registries*](tasks/change-items-and-blocks.md)\n- [**Manage world events** *Server lifecycle · Entities and explosions · Biome spawns · Players · Scheduling · Entity movement · Living entities · World generation · Commands*](tasks/manage-world-events.md)\n- [**Manage loot and data** *Loot tables · Composting · Item tags*](tasks/manage-loot-and-data.md)\n- [**Customize the client** *Language and resources · Client lifecycle · Debug display · Input · Item display · Screen drawing*](tasks/customize-the-client.md)\n- [**Work with data** *Text · Utilities · JSON files · Math · NBT*](tasks/work-with-data.md)\n- [**Use mod integrations** *Game Stages · Just Enough Items (JEI) · Roughly Enough Items (REI)*](tasks/use-mod-integrations.md)\n\n[Credits](credits.md)\n",
     "folder": "index.html"
   },
   {
@@ -762,9 +762,45 @@
     "folder": "client"
   },
   {
+    "title": "Your first script",
+    "path": "get-started/first-script.html",
+    "text": "\nUse a login event for your first check. Entering a world gives you a clear way to trigger it.\n\n1. Open [**Read a joining player**](../server/player-login.md) and copy the JavaScript under **Example**.\n2. Save it as `kubejs/server_scripts/player-login.js` in [your instance](installation.md).\n3. Start Minecraft and join a world. Open `logs/kubejs/server.log` and search for `join ` followed by your player name.\n\n## If nothing happens\n\nThe callback runs when a player joins. If you saved the script while playing, restart Minecraft and enter the world again. [Check the server log](logs.md) for the file name if you still see no result.\n\n## Try a client script\n\n[Add a tooltip line](../client/add-tooltip.md) and hover over a stick in your inventory.\n",
+    "folder": "get-started"
+  },
+  {
     "title": "How we test",
     "path": "get-started/how-we-test.html",
     "text": "\nWe run our examples in Minecraft and check what changes in the game. A script can load without errors and still leave the game exactly as it was.\n\nTake a recipe that turns a block of clay into four clay balls. If we replace that recipe, we check that the old recipe ID is gone, the new one accepts clay, and the result is **four** clay balls. That tells us what the game registered. To check the machine itself, we also need to put clay in it, let it finish, and inspect the output.\n\n## How we set up a test\n\nWe keep a separate Minecraft instance for each version and record the exact builds of the mod loader, KubeJS, and the other mods involved. We enable the addon we’re checking and the mods it needs. If two recipe viewers conflict, we test them separately.\n\nWe use disposable worlds so we can change game rules, clear inventories, and repeat a test without disturbing an existing save. Independent checks can run in separate instances at the same time.\n\n## How we choose what to test\n\nWe start with the mod’s documentation, source code, and installed JAR. Community scripts give us examples of how people use a feature in a modpack.\n\nWhere supported, we regenerate **ProbeJS** and **KubeJS Offline Documentation** whenever the active mod list changes. These tools help us find events, properties, methods, and the different ways a method can be called. We still need to try each call in a script. A method listed in the Java source may be unavailable to JavaScript.\n\n## How we run an example\n\nBefore we start Minecraft, we decide what result would count as a pass. We keep the script small and use vanilla items, blocks, and existing recipes wherever possible.\n\n| Script folder | What we check there |\n| --- | --- |\n| `kubejs/startup_scripts` | Registrations and changes that happen when Minecraft starts |\n| `kubejs/server_scripts` | Recipes, loot, player actions, and world events |\n| `kubejs/client_scripts` | Controls, screens, models, and rendering |\n\nWe use GameTests, commands, logs, and direct checks of game data where they can answer the question. When timing matters, we wait for the action to finish. For example, a brewing stand needs time to turn its ingredients into potions.\n\nWe also check what should stay the same. When we changed a pig’s maximum health to 30, we created a cow alongside it. The pig had 30 health points and the cow still had 10. Checking both helped us confirm that the change applied to the intended mob.\n\nSome questions need a different test. We open the game window to inspect a texture, connect a second player to check who receives a message, or restart the world to see whether saved data survives.\n\n## What happens when a check fails\n\nWe read the logs, check the installed versions and dependencies, and reduce the script to the smallest example that still shows the problem. Then we try again. This helps us tell a mistake in the example from a limitation in that version of the mod.\n\nWe describe confirmed problems under **Issues**. If we find a workaround, we test it separately before recommending it.\n\n## What a verified example means\n\nWe keep the script, expected result, actual result, logs, and file hashes so we can trace a check back to the files we used. Before publishing, we check the rendered examples against the tested scripts and validate the wiki’s links and navigation.\n\nRead **What it does** to see what we observed. A working example covers the behavior and version described on that page. Other argument combinations, mod combinations, and Minecraft versions need their own checks.\n\nWhen a mod updates, we compare the versions and focus on features that changed or were added.\n",
+    "folder": "get-started"
+  },
+  {
+    "title": "Set up your scripts",
+    "path": "get-started/index.html",
+    "text": "\nUse the Minecraft instance where you play **1.20.1 on Forge**. The examples here assume KubeJS is already installed.\n\n1. [Find the game folder](installation.md) and open its `kubejs` directory.\n2. [Choose a script folder](script-folders.md) based on what you want to change.\n3. [Try a login script](first-script.md) and check the result when you enter the world.\n\nIf the change is missing, [check the logs](logs.md) before adding another script. Use [Reload or restart](reload.md) to decide when to test it again.\n",
+    "folder": "get-started"
+  },
+  {
+    "title": "Find your Minecraft instance",
+    "path": "get-started/installation.html",
+    "text": "\nOpen the game folder for the instance you launched. Look for the directory containing `mods`, `logs` and `kubejs`. On a dedicated server, use the server directory for server-side changes.\n\nIf you have several instances of the same version, check the time on `logs/latest.log` after launching. A recent entry helps confirm which copy you opened.\n\nOpen [Script folders](script-folders.md) to choose where to save the file.\n",
+    "folder": "get-started"
+  },
+  {
+    "title": "Find script errors",
+    "path": "get-started/logs.html",
+    "text": "\nStart with the log that matches the folder where you saved your file.\n\n| Script folder | Log file |\n| --- | --- |\n| `server_scripts` | `logs/kubejs/server.log` |\n| `startup_scripts` | `logs/kubejs/startup.log` |\n| `client_scripts` | `logs/kubejs/client.log` |\n\nSearch for the file name and read the first error near it. If a line number is shown, check that line and the one above it for a missing quote, bracket or comma.\n\nA file can load correctly without its event firing. For [the login example](first-script.md), enter the world after the script loads.\n",
+    "folder": "get-started"
+  },
+  {
+    "title": "Reload or restart",
+    "path": "get-started/reload.html",
+    "text": "\nFor a first test, save your file, restart Minecraft and open the world. This loads all three script folders.\n\n| Change | What to do |\n| --- | --- |\n| Register an item or block | Restart Minecraft. Restart the dedicated server too if it uses the registration. |\n| Edit a server script | Restart the server or reopen the single-player world. Follow the example’s reload instructions if it gives a shorter route. |\n| Edit a client tooltip | Restart the client and hover over the item again. |\n\nLoading a script and triggering its event are separate steps. For example, the [login script](first-script.md) needs a player to join.\n",
+    "folder": "get-started"
+  },
+  {
+    "title": "Script folders",
+    "path": "get-started/script-folders.html",
+    "text": "\nRead the path above the example before saving it. Each path starts in the game folder.\n\n| Folder | When to use it | Example |\n| --- | --- | --- |\n| `kubejs/server_scripts/` | Respond to a player joining or change crafting recipes | [Add a shaped recipe](../server/add-shaped.md) |\n| `kubejs/startup_scripts/` | Register content as Minecraft starts | [Register an item](../startup/register-item.md) |\n| `kubejs/client_scripts/` | Change what the player sees | [Add a tooltip to a stick](../client/add-tooltip.md) |\n\nSave the example as a plain text file ending in `.js`. If your editor adds `.txt`, remove that extra extension. Then [restart and check the result](reload.md).\n",
     "folder": "get-started"
   },
   {
@@ -8006,7 +8042,7 @@
   {
     "title": "Get started with KubeJS",
     "path": "tasks/get-started.html",
-    "text": "\n## About this wiki\n\n- [How we test](../get-started/how-we-test.md)\n",
+    "text": "\n## Setup and first steps\n\n- [Set up your scripts](../get-started/index.md)\n- [Find your Minecraft instance](../get-started/installation.md)\n- [Script folders](../get-started/script-folders.md)\n- [Your first script](../get-started/first-script.md)\n- [Find script errors](../get-started/logs.md)\n- [Reload or restart](../get-started/reload.md)\n\n## About this wiki\n\n- [How we test](../get-started/how-we-test.md)\n",
     "folder": "tasks"
   },
   {

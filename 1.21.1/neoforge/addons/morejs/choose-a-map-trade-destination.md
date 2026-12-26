@@ -1,0 +1,40 @@
+---
+title: "Choose a map trade destination"
+topic_id: addon.morejs.choose-a-map-trade-destination
+kind: guide
+addon_id: morejs
+section: Addons
+folders:
+  - server_scripts
+examples:
+  - addon.morejs.choose-a-map-trade-destination.example1
+---
+
+Requires [MoreJS 1.21.1-0.16.0+neoforge](overview.md).
+
+Save this in `kubejs/server_scripts/morejs_choose-a-map-trade-destination.js`. Restart Minecraft.
+
+## Syntax
+
+`createCustomMapTrade(inputs, finder)` calls the finder when generating an offer. `marker(id)` sets the map decoration and `scale(level)` sets the map scale.
+
+## Example
+
+```javascript
+// Build a map trade with a fixed destination.
+ServerEvents.loaded(event => {
+	// Use one emerald as payment.
+	const cost = TradeItem.of('minecraft:emerald')
+	// Supply the payment list and a destination callback that receives the level and merchant.
+	const trade = VillagerUtils.createCustomMapTrade([cost], (level, merchant) => {
+		// Set the destination’s X, Y and Z coordinates.
+		return BlockPos(128, 64, 256)
+	})
+	trade.displayName(Text.of('Camp')).noPreview().scale(1).marker('minecraft:blue_marker')
+	console.info('Map listing ready: ' + (trade != null))
+})
+```
+
+## What it does
+
+The generated offer contained a filled map named Camp at scale one. Its blue marker pointed to X 128 and Z 256. The example builds the listing without adding it to a profession.

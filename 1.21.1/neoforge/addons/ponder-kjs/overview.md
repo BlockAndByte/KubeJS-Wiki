@@ -13,3 +13,6 @@ PonderJS 1.21.1-2.4.0+neoforge for Minecraft 1.21.1 NeoForge.
 ## Examples
 
 - [Attach a Ponder scene to a hoe](hoe-scene.md)
+- [Change the items in a Ponder tag](change-the-items-in-a-ponder-tag.md)
+- [Group items with Ponder tags](group-items-with-ponder-tags.md)
+- [Register two Ponder scenes](register-two-ponder-scenes.md)

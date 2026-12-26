@@ -2,6 +2,7 @@
   "version": "2101.7.2-build.381",
   "goals": {
     "Get started": [
+      "Setup and first steps",
       "About this wiki"
     ],
     "Craft and change recipes": [

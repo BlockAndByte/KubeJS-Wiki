@@ -12,4 +12,6 @@ KubeJS Oritech 1.0.0 for Minecraft 1.21.1 NeoForge.
 
 ## Examples
 
+- [Build a fluid input](build-a-fluid-input.md)
+- [Create a fluid output stack](create-a-fluid-output-stack.md)
 - [Grind iron ingots into dust](iron.md)

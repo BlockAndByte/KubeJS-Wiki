@@ -3588,7 +3588,7 @@
     "events": [],
     "status": "Reference",
     "mod": "ModifyJS",
-    "issues": false,
+    "issues": true,
     "examples": 0
   },
   "addon.modifyjs.item-lookup": {
@@ -3687,6 +3687,5712 @@
   "core.get-started.how-we-test": {
     "goal": "Get started",
     "topic": "About this wiki",
+    "also": [],
+    "sides": [],
+    "events": [],
+    "status": "Reference",
+    "mod": "Core",
+    "issues": false,
+    "examples": 0
+  },
+  "addon.lootjs.match-loot-by-item-tag": {
+    "goal": "Use addons",
+    "topic": "LootJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ItemFilter.tag"
+    ],
+    "status": "Example",
+    "mod": "LootJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.morejs.set-a-trade-item-count": {
+    "goal": "Use addons",
+    "topic": "MoreJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "TradeItem.of"
+    ],
+    "status": "Example",
+    "mod": "MoreJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.cobblemon-kubejs.read-a-species-types": {
+    "goal": "Use addons",
+    "topic": "Cobblemon KubeJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "CobblemonJS.species.getTypes"
+    ],
+    "status": "Example",
+    "mod": "Cobblemon KubeJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-create.set-a-processing-output-chance": {
+    "goal": "Use addons",
+    "topic": "KubeJS Create",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "CreateProcessingOutput.of"
+    ],
+    "status": "Example",
+    "mod": "KubeJS Create",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-mekanism.create-a-chemical-stack": {
+    "goal": "Use addons",
+    "topic": "KubeJS Mekanism",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "MekanismChemical.stack"
+    ],
+    "status": "Example",
+    "mod": "KubeJS Mekanism",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-actually-additions.build-a-coffee-effect": {
+    "goal": "Use addons",
+    "topic": "KubeJS Actually Additions",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "EffectInstance.ofId"
+    ],
+    "status": "Example",
+    "mod": "KubeJS Actually Additions",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-enderio.set-a-fire-crafting-result-range": {
+    "goal": "Use addons",
+    "topic": "KubeJS Ender IO",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "FireCraftingResult.of"
+    ],
+    "status": "Example",
+    "mod": "KubeJS Ender IO",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.progressivestages.read-a-stage-variable": {
+    "goal": "Use addons",
+    "topic": "ProgressiveStages",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ProgressiveStages.variable"
+    ],
+    "status": "Example",
+    "mod": "ProgressiveStages",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-curios.count-slots-of-one-accessory-type": {
+    "goal": "Use addons",
+    "topic": "KubeJSCurios",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "getCuriosSlotCount"
+    ],
+    "status": "Example",
+    "mod": "KubeJSCurios",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.create-ground-navigation-for-a-mob": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "EntityJSUtils.createGroundPathNavigation"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.worldjs.register-an-underground-dimension-type": {
+    "goal": "Use addons",
+    "topic": "WorldJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "WorldJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-delight.build-a-chance-result": {
+    "goal": "Use addons",
+    "topic": "KubeJS Delight",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ChanceResult.of"
+    ],
+    "status": "Example",
+    "mod": "KubeJS Delight",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-oritech.build-a-fluid-input": {
+    "goal": "Use addons",
+    "topic": "KubeJS Oritech",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "FluidInput.of"
+    ],
+    "status": "Example",
+    "mod": "KubeJS Oritech",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-additions.read-the-levels-on-a-dimension-change": {
+    "goal": "Use addons",
+    "topic": "KubeJS Additions",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "CommonAddedEvents.playerChangeDimension"
+    ],
+    "status": "Example",
+    "mod": "KubeJS Additions",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.look-up-the-server-calendar": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "TFC.calendar.getCalendar"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.portaljs.configure-a-portal-frame": {
+    "goal": "Use addons",
+    "topic": "PortalJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "PortalEvents.register"
+    ],
+    "status": "Example",
+    "mod": "PortalJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.modifyjs.run-a-final-action-after-a-task": {
+    "goal": "Use addons",
+    "topic": "ModifyJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "TryCatchPipe.pipeWithVoidAndFinally"
+    ],
+    "status": "Example",
+    "mod": "ModifyJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-gui.inspect-a-chest-selection-flag": {
+    "goal": "Use addons",
+    "topic": "KubeJS GUI Overhauled",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "streetskubegui$isTagged"
+    ],
+    "status": "Example",
+    "mod": "KubeJS GUI Overhauled",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.applied-kubejs.identify-an-ae2-item": {
+    "goal": "Use addons",
+    "topic": "Applied KubeJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "AE2Utils.isAe2Item"
+    ],
+    "status": "Example",
+    "mod": "Applied KubeJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.renderjs.check-the-hud-callback-order": {
+    "goal": "Use addons",
+    "topic": "RenderJS",
+    "also": [],
+    "sides": [
+      "client"
+    ],
+    "events": [
+      "RenderJSClientEvents.renderGuiEvent"
+    ],
+    "status": "Example",
+    "mod": "RenderJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.networkjs-reloaded.read-a-local-json-response": {
+    "goal": "Use addons",
+    "topic": "NetworkJS-Reloaded",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "FetchBinding.fetch"
+    ],
+    "status": "Example",
+    "mod": "NetworkJS-Reloaded",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.isskjs.limit-mana-regeneration": {
+    "goal": "Use addons",
+    "topic": "Iron\u2019s Spells JS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ISSEvents.changeMana"
+    ],
+    "status": "Example",
+    "mod": "Iron\u2019s Spells JS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.occultism-kubejs.construct-an-occultism-result": {
+    "goal": "Use addons",
+    "topic": "Occultism KubeJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "RecipeResult.ofString"
+    ],
+    "status": "Example",
+    "mod": "Occultism KubeJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-natures-aura.measure-aura-around-a-player": {
+    "goal": "Use addons",
+    "topic": "KubeJS Nature\u2019s Aura",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "AuraChunk.getAuraInArea"
+    ],
+    "status": "Example",
+    "mod": "KubeJS Nature\u2019s Aura",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.keybindjs.change-a-control-category-and-modifier": {
+    "goal": "Use addons",
+    "topic": "KeyBindJS",
+    "also": [],
+    "sides": [
+      "client"
+    ],
+    "events": [
+      "KeyBindJSEvents.modify"
+    ],
+    "status": "Example",
+    "mod": "KeyBindJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.ponder-kjs.group-items-with-ponder-tags": {
+    "goal": "Use addons",
+    "topic": "PonderJS",
+    "also": [],
+    "sides": [
+      "client"
+    ],
+    "events": [
+      "Ponder.tags"
+    ],
+    "status": "Example",
+    "mod": "PonderJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.toolsjs.set-a-bow-s-aiming-zoom-flag": {
+    "goal": "Use addons",
+    "topic": "ToolsJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "changeFovWhileAiming"
+    ],
+    "status": "Example",
+    "mod": "ToolsJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.rangedjs.chain-crossbow-charge-settings": {
+    "goal": "Use addons",
+    "topic": "RangedJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "fullChargeTick"
+    ],
+    "status": "Example",
+    "mod": "RangedJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.lootjs.identify-a-loot-entry": {
+    "goal": "Use addons",
+    "topic": "LootJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "LootEntry.group"
+    ],
+    "status": "Example",
+    "mod": "LootJS",
+    "issues": true,
+    "examples": 1
+  },
+  "addon.morejs.find-trades-by-profession-and-level": {
+    "goal": "Use addons",
+    "topic": "MoreJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "VillagerUtils.getVillagerTrades"
+    ],
+    "status": "Example",
+    "mod": "MoreJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.lootjs.attach-conditions-to-a-loot-entry": {
+    "goal": "Use addons",
+    "topic": "LootJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.loaded"
+    ],
+    "status": "Example",
+    "mod": "LootJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.lootjs.attach-functions-to-a-loot-entry": {
+    "goal": "Use addons",
+    "topic": "LootJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.loaded"
+    ],
+    "status": "Example",
+    "mod": "LootJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.register-a-living-entity": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": true,
+    "examples": 1
+  },
+  "addon.entityjs.register-a-nonliving-entity": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": true,
+    "examples": 1
+  },
+  "addon.worldjs.register-a-dry-meadow-biome": {
+    "goal": "Use addons",
+    "topic": "WorldJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "WorldJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.lootjs.restrict-a-dungeon-reward-by-dimension": {
+    "goal": "Use addons",
+    "topic": "LootJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "LootJS.modifiers"
+    ],
+    "status": "Example",
+    "mod": "LootJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.lootjs.limit-the-size-of-a-dungeon-reward": {
+    "goal": "Use addons",
+    "topic": "LootJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "LootJS.modifiers"
+    ],
+    "status": "Example",
+    "mod": "LootJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-mekanism.register-a-gaseous-chemical": {
+    "goal": "Use addons",
+    "topic": "KubeJS Mekanism",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "KubeJS Mekanism",
+    "issues": true,
+    "examples": 1
+  },
+  "addon.kubejs-delight.register-food-blocks-with-servings": {
+    "goal": "Use addons",
+    "topic": "KubeJS Delight",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "KubeJS Delight",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.toolsjs.set-a-horse-armor-material": {
+    "goal": "Use addons",
+    "topic": "ToolsJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "ToolsJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-natures-aura.estimate-aura-near-a-player": {
+    "goal": "Use addons",
+    "topic": "KubeJS Nature\u2019s Aura",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "PlayerEvents.loggedIn"
+    ],
+    "status": "Example",
+    "mod": "KubeJS Nature\u2019s Aura",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-natures-aura.store-aura-in-a-cache": {
+    "goal": "Use addons",
+    "topic": "KubeJS Nature\u2019s Aura",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.loaded"
+    ],
+    "status": "Example",
+    "mod": "KubeJS Nature\u2019s Aura",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.progressivestages.reset-a-player-counter": {
+    "goal": "Use addons",
+    "topic": "ProgressiveStages",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "PlayerEvents.loggedIn"
+    ],
+    "status": "Example",
+    "mod": "ProgressiveStages",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.applied-kubejs.validate-a-charger-recipe": {
+    "goal": "Use addons",
+    "topic": "Applied KubeJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "AE2Recipes.charger"
+    ],
+    "status": "Example",
+    "mod": "Applied KubeJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-curios.look-up-player-ring-slots": {
+    "goal": "Use addons",
+    "topic": "KubeJSCurios",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "PlayerEvents.loggedIn"
+    ],
+    "status": "Example",
+    "mod": "KubeJSCurios",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.morejs.double-an-experience-award": {
+    "goal": "Use addons",
+    "topic": "MoreJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "MoreJS.playerXpChange"
+    ],
+    "status": "Example",
+    "mod": "MoreJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.morejs.offset-an-ender-pearl-destination": {
+    "goal": "Use addons",
+    "topic": "MoreJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "MoreJS.teleport"
+    ],
+    "status": "Example",
+    "mod": "MoreJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-additions.log-a-change-of-chunk-section": {
+    "goal": "Use addons",
+    "topic": "KubeJS Additions",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "CommonAddedEvents.entityEnterChunk"
+    ],
+    "status": "Example",
+    "mod": "KubeJS Additions",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-create.set-boiler-heat-for-a-block": {
+    "goal": "Use addons",
+    "topic": "KubeJS Create",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "CreateEvents.boilerHeatHandler"
+    ],
+    "status": "Example",
+    "mod": "KubeJS Create",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.set-the-default-spawn-center": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "TFCEvents.defaultWorldSettings"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-natures-aura.register-an-aura-type": {
+    "goal": "Use addons",
+    "topic": "KubeJS Nature\u2019s Aura",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "NaturesAuraEvents.init"
+    ],
+    "status": "Example",
+    "mod": "KubeJS Nature\u2019s Aura",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-enderio.change-range-extender-blocks": {
+    "goal": "Use addons",
+    "topic": "KubeJS Ender IO",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "EnderIOEvents.rangeExtenders"
+    ],
+    "status": "Example",
+    "mod": "KubeJS Ender IO",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.tag-a-pig-when-it-heals": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "EntityJSEvents.modifyEntity"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.applied-kubejs.register-a-charger-recipe": {
+    "goal": "Use addons",
+    "topic": "Applied KubeJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "AE2Recipes.charger"
+    ],
+    "status": "Example",
+    "mod": "Applied KubeJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.check-whether-an-item-stores-heat": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "PlayerEvents.loggedIn"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.cobblemon-kubejs.read-a-player-s-party": {
+    "goal": "Use addons",
+    "topic": "Cobblemon KubeJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "CobblemonJS.pokemon.getParty"
+    ],
+    "status": "Example",
+    "mod": "Cobblemon KubeJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.mark-a-food-stack-as-rotten": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "PlayerEvents.loggedIn"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.sample-a-seeded-noise-field": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "PlayerEvents.loggedIn"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.match-food-that-has-not-spoiled": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "PlayerEvents.loggedIn"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.isskjs.configure-a-practice-spell": {
+    "goal": "Use addons",
+    "topic": "Iron\u2019s Spells JS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "Iron\u2019s Spells JS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.keybindjs.register-a-modified-keyboard-shortcut": {
+    "goal": "Use addons",
+    "topic": "KeyBindJS",
+    "also": [],
+    "sides": [
+      "client"
+    ],
+    "events": [
+      "KeyBindJSEvents.register"
+    ],
+    "status": "Example",
+    "mod": "KeyBindJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.isskjs.configure-a-magic-sword-tier": {
+    "goal": "Use addons",
+    "topic": "Iron\u2019s Spells JS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "Iron\u2019s Spells JS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-oritech.create-a-fluid-output-stack": {
+    "goal": "Use addons",
+    "topic": "KubeJS Oritech",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "FluidOutput.of"
+    ],
+    "status": "Example",
+    "mod": "KubeJS Oritech",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-curios.count-ring-slots-through-curios-access": {
+    "goal": "Use addons",
+    "topic": "KubeJSCurios",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "PlayerEvents.loggedIn"
+    ],
+    "status": "Example",
+    "mod": "KubeJSCurios",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-delight.register-a-knife": {
+    "goal": "Use addons",
+    "topic": "KubeJS Delight",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "KubeJS Delight",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.toolsjs.register-a-brush": {
+    "goal": "Use addons",
+    "topic": "ToolsJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "ToolsJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.isskjs.tag-the-caster-of-a-spell": {
+    "goal": "Use addons",
+    "topic": "Iron\u2019s Spells JS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "Iron\u2019s Spells JS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.mark-a-pig-during-an-ai-step": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "EntityJSEvents.modifyEntity"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.mark-a-pig-during-a-tick": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "EntityJSEvents.modifyEntity"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.toolsjs.set-the-speed-and-capacity-of-gardening-tools": {
+    "goal": "Use addons",
+    "topic": "ToolsJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "ToolsJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.tag-a-pig-after-damage": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "EntityJSEvents.modifyEntity"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.lootjs.set-loot-weight-and-quality": {
+    "goal": "Use addons",
+    "topic": "LootJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "LootEntry.of"
+    ],
+    "status": "Example",
+    "mod": "LootJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.register-a-torch-with-a-decay-setting": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "Events.registry"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.register-an-animal-type": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "Events.registry"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.worldjs.set-biome-climate-and-grass-modifiers": {
+    "goal": "Use addons",
+    "topic": "WorldJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "Events.registry"
+    ],
+    "status": "Example",
+    "mod": "WorldJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.morejs.read-a-villager-offer": {
+    "goal": "Use addons",
+    "topic": "MoreJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.loaded"
+    ],
+    "status": "Example",
+    "mod": "MoreJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.select-an-animal-s-food": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.lootjs.attach-a-luck-threshold": {
+    "goal": "Use addons",
+    "topic": "LootJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.loaded"
+    ],
+    "status": "Example",
+    "mod": "LootJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.lootjs.attach-a-fortune-ore-bonus": {
+    "goal": "Use addons",
+    "topic": "LootJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.loaded"
+    ],
+    "status": "Example",
+    "mod": "LootJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.register-a-projectile-without-an-item": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.worldjs.set-placement-rules-for-flowers": {
+    "goal": "Use addons",
+    "topic": "WorldJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "WorldJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.lootjs.replace-an-item-in-a-loot-group": {
+    "goal": "Use addons",
+    "topic": "LootJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.loaded"
+    ],
+    "status": "Example",
+    "mod": "LootJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-curios.add-a-player-accessory-slot": {
+    "goal": "Use addons",
+    "topic": "KubeJSCurios",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.generateData"
+    ],
+    "status": "Example",
+    "mod": "KubeJSCurios",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.lootjs.find-a-loot-pool-by-name": {
+    "goal": "Use addons",
+    "topic": "LootJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.loaded"
+    ],
+    "status": "Example",
+    "mod": "LootJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.occultism-kubejs.create-an-occultism-output-key": {
+    "goal": "Use addons",
+    "topic": "Occultism KubeJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.loaded"
+    ],
+    "status": "Example",
+    "mod": "Occultism KubeJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.occultism-kubejs.build-a-weighted-result": {
+    "goal": "Use addons",
+    "topic": "Occultism KubeJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "WeightedRecipeResult.of"
+    ],
+    "status": "Example",
+    "mod": "Occultism KubeJS",
+    "issues": true,
+    "examples": 1
+  },
+  "addon.occultism-kubejs.create-an-overworld-condition": {
+    "goal": "Use addons",
+    "topic": "Occultism KubeJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "IsInDimensionCondition.of"
+    ],
+    "status": "Example",
+    "mod": "Occultism KubeJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.read-the-local-temperature": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "PlayerEvents.loggedIn"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.add-heat-to-a-stack-provider": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.loaded"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.morejs.inspect-updated-farmer-trades": {
+    "goal": "Use addons",
+    "topic": "MoreJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "MoreJS.postUpdateOffers"
+    ],
+    "status": "Example",
+    "mod": "MoreJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.create-a-timed-idle-behavior": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.loaded"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.add-a-temptation-goal": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "EntityJSEvents.addGoalSelectors"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-additions.identify-a-respawn-after-death": {
+    "goal": "Use addons",
+    "topic": "KubeJS Additions",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "CommonAddedEvents.playerClone"
+    ],
+    "status": "Example",
+    "mod": "KubeJS Additions",
+    "issues": true,
+    "examples": 1
+  },
+  "addon.kubejs-curios.detect-a-change-of-accessories": {
+    "goal": "Use addons",
+    "topic": "KubeJSCurios",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "CuriosJSEvents.change"
+    ],
+    "status": "Example",
+    "mod": "KubeJSCurios",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-curios.apply-a-collection-of-accessory-slot-modifiers": {
+    "goal": "Use addons",
+    "topic": "KubeJSCurios",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "slots.addTransientSlotModifiers"
+    ],
+    "status": "Example",
+    "mod": "KubeJSCurios",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.cobblemon-kubejs.log-a-newly-acquired-pok-mon": {
+    "goal": "Use addons",
+    "topic": "Cobblemon KubeJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "CobblemonEvents.pokemonGained"
+    ],
+    "status": "Example",
+    "mod": "Cobblemon KubeJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.applied-kubejs.validate-a-charger-definition": {
+    "goal": "Use addons",
+    "topic": "Applied KubeJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "builder.isValid"
+    ],
+    "status": "Example",
+    "mod": "Applied KubeJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.applied-kubejs.remove-a-charger-recipe-by-output": {
+    "goal": "Use addons",
+    "topic": "Applied KubeJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "AE2Recipes.removeByOutput"
+    ],
+    "status": "Example",
+    "mod": "Applied KubeJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.create-a-cow-variant": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.create-a-zombie-variant": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.create-a-horse-variant": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.create-a-boat-variant": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.progressivestages.check-a-player-s-stage": {
+    "goal": "Use addons",
+    "topic": "ProgressiveStages",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ProgressiveStages.has"
+    ],
+    "status": "Example",
+    "mod": "ProgressiveStages",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.progressivestages.list-the-dependencies-of-a-stage": {
+    "goal": "Use addons",
+    "topic": "ProgressiveStages",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ProgressiveStages.dependencies"
+    ],
+    "status": "Example",
+    "mod": "ProgressiveStages",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.progressivestages.list-stagecause-options": {
+    "goal": "Use addons",
+    "topic": "ProgressiveStages",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "Options.valueOf"
+    ],
+    "status": "Example",
+    "mod": "ProgressiveStages",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.lootjs.list-loottype-options": {
+    "goal": "Use addons",
+    "topic": "LootJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "Options.valueOf"
+    ],
+    "status": "Example",
+    "mod": "LootJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.morejs.list-enchantmentstate-options": {
+    "goal": "Use addons",
+    "topic": "MoreJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "Options.valueOf"
+    ],
+    "status": "Example",
+    "mod": "MoreJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.list-aqueductmodelpart-options": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "Options.valueOf"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.list-spawnplacementtypeenum-options": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "Options.valueOf"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-curios.list-operation-options": {
+    "goal": "Use addons",
+    "topic": "KubeJSCurios",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "Options.valueOf"
+    ],
+    "status": "Example",
+    "mod": "KubeJSCurios",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.rangedjs.list-result-options": {
+    "goal": "Use addons",
+    "topic": "RangedJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "Options.valueOf"
+    ],
+    "status": "Example",
+    "mod": "RangedJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.modifyjs.list-slots-options": {
+    "goal": "Use addons",
+    "topic": "ModifyJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "Options.valueOf"
+    ],
+    "status": "Example",
+    "mod": "ModifyJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.isskjs.list-extendedweapontierenum-options": {
+    "goal": "Use addons",
+    "topic": "Iron\u2019s Spells JS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "Options.valueOf"
+    ],
+    "status": "Example",
+    "mod": "Iron\u2019s Spells JS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.add-a-part-to-a-custom-cow": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.reject-speed-on-a-pig": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "EntityJSEvents.modifyEntity"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.morejs.inspect-a-proposed-experience-award": {
+    "goal": "Use addons",
+    "topic": "MoreJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "new Award"
+    ],
+    "status": "Example",
+    "mod": "MoreJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-additions.inspect-the-animal-in-a-taming-event": {
+    "goal": "Use addons",
+    "topic": "KubeJS Additions",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "Tame.of"
+    ],
+    "status": "Example",
+    "mod": "KubeJS Additions",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-curios.inspect-the-wearer-of-an-accessory": {
+    "goal": "Use addons",
+    "topic": "KubeJSCurios",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "new Change"
+    ],
+    "status": "Example",
+    "mod": "KubeJSCurios",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-actually-additions.read-the-empowerer-recipe-id": {
+    "goal": "Use addons",
+    "topic": "KubeJS Actually Additions",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "new Empower"
+    ],
+    "status": "Example",
+    "mod": "KubeJS Actually Additions",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.isskjs.read-the-difference-between-two-mana-values": {
+    "goal": "Use addons",
+    "topic": "Iron\u2019s Spells JS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "new Wrap"
+    ],
+    "status": "Example",
+    "mod": "Iron\u2019s Spells JS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.cobblemon-kubejs.count-owned-species-by-type": {
+    "goal": "Use addons",
+    "topic": "Cobblemon KubeJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "CobblemonJS.pokedex.countOwnedByType"
+    ],
+    "status": "Example",
+    "mod": "Cobblemon KubeJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.cobblemon-kubejs.report-levels-gained": {
+    "goal": "Use addons",
+    "topic": "Cobblemon KubeJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "CobblemonEvents.levelUp"
+    ],
+    "status": "Example",
+    "mod": "Cobblemon KubeJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.morejs.match-an-enchantment-level-range": {
+    "goal": "Use addons",
+    "topic": "MoreJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "new Range"
+    ],
+    "status": "Example",
+    "mod": "MoreJS",
+    "issues": true,
+    "examples": 1
+  },
+  "addon.kubejs-enderio.set-a-powered-spawner-soul-cost": {
+    "goal": "Use addons",
+    "topic": "KubeJS Ender IO",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "EnderIOEvents.soulData"
+    ],
+    "status": "Example",
+    "mod": "KubeJS Ender IO",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.lootjs.add-a-reward-only-when-missing": {
+    "goal": "Use addons",
+    "topic": "LootJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "LootJS.modifiers"
+    ],
+    "status": "Example",
+    "mod": "LootJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.worldjs.configure-pointed-dripstone": {
+    "goal": "Use addons",
+    "topic": "WorldJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "WorldJS",
+    "issues": true,
+    "examples": 1
+  },
+  "addon.worldjs.configure-a-cactus-column": {
+    "goal": "Use addons",
+    "topic": "WorldJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "WorldJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.worldjs.configure-a-random-grass-patch": {
+    "goal": "Use addons",
+    "topic": "WorldJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "WorldJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.worldjs.set-the-stem-of-a-huge-fungus": {
+    "goal": "Use addons",
+    "topic": "WorldJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.generateData"
+    ],
+    "status": "Example",
+    "mod": "WorldJS",
+    "issues": true,
+    "examples": 1
+  },
+  "addon.worldjs.configure-a-water-spring": {
+    "goal": "Use addons",
+    "topic": "WorldJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "WorldJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.worldjs.choose-between-two-tree-placements": {
+    "goal": "Use addons",
+    "topic": "WorldJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "WorldJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.worldjs.configure-an-amethyst-geode": {
+    "goal": "Use addons",
+    "topic": "WorldJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "WorldJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.register-a-triggerable-animation": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.disable-default-cow-goals": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.set-a-tamable-mob-s-anger-timer": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "PlayerEvents.loggedIn"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.apply-damage-to-a-custom-mob": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "PlayerEvents.loggedIn"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": true,
+    "examples": 1
+  },
+  "addon.entityjs.register-a-tamable-mob": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.register-a-terrafirmacraft-fuel": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "TFCEvents.data"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.inspect-the-axolotl-builder": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "new Axolotl"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.define-a-climate-range": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "TFCEvents.data"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.define-structural-support-distances": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "TFCEvents.data"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.morejs.find-novice-farmer-trade-listings": {
+    "goal": "Use addons",
+    "topic": "MoreJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "Trades.getVillagerTrades"
+    ],
+    "status": "Example",
+    "mod": "MoreJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.lootjs.roll-a-group-of-loot-actions-twice": {
+    "goal": "Use addons",
+    "topic": "LootJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "LootJS.modifiers"
+    ],
+    "status": "Example",
+    "mod": "LootJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.lootjs.append-a-reward-to-a-loot-entry-group": {
+    "goal": "Use addons",
+    "topic": "LootJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "LootJS.modifiers"
+    ],
+    "status": "Example",
+    "mod": "LootJS",
+    "issues": true,
+    "examples": 1
+  },
+  "addon.lootjs.find-a-loot-table-by-id": {
+    "goal": "Use addons",
+    "topic": "LootJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "LootJS.lootTables"
+    ],
+    "status": "Example",
+    "mod": "LootJS",
+    "issues": true,
+    "examples": 1
+  },
+  "addon.lootjs.set-a-chance-for-an-extra-chest-reward": {
+    "goal": "Use addons",
+    "topic": "LootJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "LootJS.modifiers"
+    ],
+    "status": "Example",
+    "mod": "LootJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.lootjs.add-an-attribute-to-a-chest-reward": {
+    "goal": "Use addons",
+    "topic": "LootJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "LootJS.modifiers"
+    ],
+    "status": "Example",
+    "mod": "LootJS",
+    "issues": true,
+    "examples": 1
+  },
+  "addon.lootjs.remove-a-matching-entry-from-a-loot-group": {
+    "goal": "Use addons",
+    "topic": "LootJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "group.removeItem"
+    ],
+    "status": "Example",
+    "mod": "LootJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.networkjs-reloaded.send-a-welcome-message-to-one-player": {
+    "goal": "Use addons",
+    "topic": "NetworkJS-Reloaded",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "Server.sendRawMessageToPlayer"
+    ],
+    "status": "Example",
+    "mod": "NetworkJS-Reloaded",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-enderio.set-grinding-ball-properties": {
+    "goal": "Use addons",
+    "topic": "KubeJS Ender IO",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "EnderIOEvents.grindingBalls"
+    ],
+    "status": "Example",
+    "mod": "KubeJS Ender IO",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.keybindjs.hide-or-remove-a-control": {
+    "goal": "Use addons",
+    "topic": "KeyBindJS",
+    "also": [],
+    "sides": [
+      "client"
+    ],
+    "events": [
+      "KeyBindJSEvents.modify"
+    ],
+    "status": "Example",
+    "mod": "KeyBindJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-create.turn-dirt-into-mud-with-a-spout": {
+    "goal": "Use addons",
+    "topic": "KubeJS Create",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "CreateEvents.spoutHandler"
+    ],
+    "status": "Example",
+    "mod": "KubeJS Create",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-mekanism.parse-a-chemical-stack-from-text": {
+    "goal": "Use addons",
+    "topic": "KubeJS Mekanism",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "MekanismChemical.readStack"
+    ],
+    "status": "Example",
+    "mod": "KubeJS Mekanism",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-natures-aura.read-altar-aura-capacity": {
+    "goal": "Use addons",
+    "topic": "KubeJS Nature\u2019s Aura",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "AuraBlock.getMaxAura"
+    ],
+    "status": "Example",
+    "mod": "KubeJS Nature\u2019s Aura",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-enderio.build-a-sag-mill-output-from-a-tag": {
+    "goal": "Use addons",
+    "topic": "KubeJS Ender IO",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "SagMillOutput.ofTag"
+    ],
+    "status": "Example",
+    "mod": "KubeJS Ender IO",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-mekanism.set-heated-coolant-properties": {
+    "goal": "Use addons",
+    "topic": "KubeJS Mekanism",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "KubeJS Mekanism",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-enderio.configure-a-capacitor": {
+    "goal": "Use addons",
+    "topic": "KubeJS Ender IO",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "KubeJS Ender IO",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-enderio.register-an-item-conduit": {
+    "goal": "Use addons",
+    "topic": "KubeJS Ender IO",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "EnderIOEvents.conduits"
+    ],
+    "status": "Example",
+    "mod": "KubeJS Ender IO",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.applied-kubejs.compare-storage-keys": {
+    "goal": "Use addons",
+    "topic": "Applied KubeJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "AE2Keys.fromString"
+    ],
+    "status": "Example",
+    "mod": "Applied KubeJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.applied-kubejs.record-a-player-milestone": {
+    "goal": "Use addons",
+    "topic": "Applied KubeJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "AE2Progression.grantMilestone"
+    ],
+    "status": "Example",
+    "mod": "Applied KubeJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.cobblemon-kubejs.track-owned-species-on-the-client": {
+    "goal": "Use addons",
+    "topic": "Cobblemon KubeJS",
+    "also": [],
+    "sides": [
+      "client"
+    ],
+    "events": [
+      "CobblemonClientJS.pokedex"
+    ],
+    "status": "Example",
+    "mod": "Cobblemon KubeJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.morejs.add-a-novice-farmer-trade": {
+    "goal": "Use addons",
+    "topic": "MoreJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "MoreJS.villagerTrades"
+    ],
+    "status": "Example",
+    "mod": "MoreJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.morejs.add-a-wandering-trader-trade": {
+    "goal": "Use addons",
+    "topic": "MoreJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "MoreJS.wandererTrades"
+    ],
+    "status": "Example",
+    "mod": "MoreJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.applied-kubejs.count-tracked-storage-networks": {
+    "goal": "Use addons",
+    "topic": "Applied KubeJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "AE2Network.grids"
+    ],
+    "status": "Example",
+    "mod": "Applied KubeJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.lootjs.change-the-item-in-a-loot-entry": {
+    "goal": "Use addons",
+    "topic": "LootJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.loaded"
+    ],
+    "status": "Example",
+    "mod": "LootJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.modifyjs.read-a-player-s-view-direction": {
+    "goal": "Use addons",
+    "topic": "ModifyJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "MJSRenderUtils.getPlayerRayTrace"
+    ],
+    "status": "Example",
+    "mod": "ModifyJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.lootjs.set-a-fixed-loot-count": {
+    "goal": "Use addons",
+    "topic": "LootJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "LootJS.modifiers"
+    ],
+    "status": "Example",
+    "mod": "LootJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.lootjs.match-an-applied-enchantment": {
+    "goal": "Use addons",
+    "topic": "LootJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ItemFilter.hasEnchantment"
+    ],
+    "status": "Example",
+    "mod": "LootJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.morejs.remove-novice-farmer-trades": {
+    "goal": "Use addons",
+    "topic": "MoreJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "MoreJS.villagerTrades"
+    ],
+    "status": "Example",
+    "mod": "MoreJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.morejs.remove-first-pool-wandering-trades": {
+    "goal": "Use addons",
+    "topic": "MoreJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "MoreJS.wandererTrades"
+    ],
+    "status": "Example",
+    "mod": "MoreJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.progressivestages.log-a-stage-grant": {
+    "goal": "Use addons",
+    "topic": "ProgressiveStages",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ProgressiveStages.onGranted"
+    ],
+    "status": "Example",
+    "mod": "ProgressiveStages",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.set-climate-limits-for-fauna": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "TFCEvents.data"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.set-food-values-for-a-cookie": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "TFCEvents.data"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.add-combat-attributes-to-pigs": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "EntityJSEvents.attributes"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.choose-the-main-arm-of-a-living-entity": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.applied-kubejs.write-an-applied-kubejs-log-message": {
+    "goal": "Use addons",
+    "topic": "Applied KubeJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "AE2Utils.info"
+    ],
+    "status": "Example",
+    "mod": "Applied KubeJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.change-natural-cow-spawn-entries": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "EntityJSEvents.biomeSpawns"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.lootjs.attach-a-condition-to-one-loot-entry": {
+    "goal": "Use addons",
+    "topic": "LootJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "LootJS.modifiers"
+    ],
+    "status": "Example",
+    "mod": "LootJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.occultism-kubejs.register-a-ritual-display-item": {
+    "goal": "Use addons",
+    "topic": "Occultism KubeJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "Occultism KubeJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.find-the-month-at-a-calendar-tick": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "TFC.calendar.getMonthOfYear"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.worldjs.set-heat-and-fire-rules-for-a-dimension-type": {
+    "goal": "Use addons",
+    "topic": "WorldJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "WorldJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.sample-a-layered-area": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "TFC.worldgen.layeredArea"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.check-the-reach-of-a-support-beam": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "TFC.data.support.getCheckRange"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.swap-axes-in-a-noise-field": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "TFC.noise.customNoise2D"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.handle-a-jump-request": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "EntityJSUtils.createJumpControl"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.limit-a-look-controller-s-turn": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "EntityJSUtils.createLookControl"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.morejs.build-a-villager-trade-before-registering-it": {
+    "goal": "Use addons",
+    "topic": "MoreJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "VillagerUtils.createSimpleTrade"
+    ],
+    "status": "Example",
+    "mod": "MoreJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.morejs.roll-a-weighted-list": {
+    "goal": "Use addons",
+    "topic": "MoreJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "MoreUtils.weightedList"
+    ],
+    "status": "Example",
+    "mod": "MoreJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.morejs.choose-a-potion-for-a-villager-trade": {
+    "goal": "Use addons",
+    "topic": "MoreJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "VillagerUtils.createPotionTrade"
+    ],
+    "status": "Example",
+    "mod": "MoreJS",
+    "issues": true,
+    "examples": 1
+  },
+  "addon.morejs.choose-a-map-trade-destination": {
+    "goal": "Use addons",
+    "topic": "MoreJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "VillagerUtils.createCustomMapTrade"
+    ],
+    "status": "Example",
+    "mod": "MoreJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-additions.register-a-jei-category-with-a-wheat-icon": {
+    "goal": "Use addons",
+    "topic": "KubeJS Additions",
+    "also": [],
+    "sides": [
+      "client"
+    ],
+    "events": [
+      "JEIAddedEvents.registerCategories"
+    ],
+    "status": "Example",
+    "mod": "KubeJS Additions",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.temporarily-advance-the-calendar": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "TFC.calendar.getCalendar"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-additions.populate-a-jei-category": {
+    "goal": "Use addons",
+    "topic": "KubeJS Additions",
+    "also": [],
+    "sides": [
+      "client"
+    ],
+    "events": [
+      "JEIAddedEvents.registerRecipes"
+    ],
+    "status": "Example",
+    "mod": "KubeJS Additions",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.ponder-kjs.register-two-ponder-scenes": {
+    "goal": "Use addons",
+    "topic": "PonderJS",
+    "also": [],
+    "sides": [
+      "client"
+    ],
+    "events": [
+      "Ponder.registry"
+    ],
+    "status": "Example",
+    "mod": "PonderJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.lootjs.check-a-tool-for-fortune-ii": {
+    "goal": "Use addons",
+    "topic": "LootJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ItemFilter.hasEnchantment"
+    ],
+    "status": "Example",
+    "mod": "LootJS",
+    "issues": true,
+    "examples": 1
+  },
+  "addon.kubejs-natures-aura.add-a-dimension-to-an-aura-type": {
+    "goal": "Use addons",
+    "topic": "KubeJS Nature\u2019s Aura",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "NaturesAuraEvents.init"
+    ],
+    "status": "Example",
+    "mod": "KubeJS Nature\u2019s Aura",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-enderio.register-chemical-and-me-conduits": {
+    "goal": "Use addons",
+    "topic": "KubeJS Ender IO",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "EnderIOEvents.conduits"
+    ],
+    "status": "Example",
+    "mod": "KubeJS Ender IO",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.lootjs.add-an-item-after-a-chest-rolls": {
+    "goal": "Use addons",
+    "topic": "LootJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "LootJS.lootTables"
+    ],
+    "status": "Example",
+    "mod": "LootJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.isskjs.check-whether-a-spell-is-enabled": {
+    "goal": "Use addons",
+    "topic": "Iron\u2019s Spells JS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "Spell.checkStatus"
+    ],
+    "status": "Example",
+    "mod": "Iron\u2019s Spells JS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.isskjs.choose-focus-items-for-a-magic-school": {
+    "goal": "Use addons",
+    "topic": "Iron\u2019s Spells JS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "Iron\u2019s Spells JS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.isskjs.create-a-spellbook-with-fireball": {
+    "goal": "Use addons",
+    "topic": "Iron\u2019s Spells JS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "Iron\u2019s Spells JS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.worldjs.configure-biome-ambience-and-features": {
+    "goal": "Use addons",
+    "topic": "WorldJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "WorldJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.worldjs.define-a-flat-sandstone-world-preset": {
+    "goal": "Use addons",
+    "topic": "WorldJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "WorldJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.worldjs.set-biome-climate-targets-in-a-world-preset": {
+    "goal": "Use addons",
+    "topic": "WorldJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "WorldJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.worldjs.alternate-biomes-in-a-checkerboard": {
+    "goal": "Use addons",
+    "topic": "WorldJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "WorldJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.check-the-tool-used-to-start-a-fire": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "TFCEvents.startFire"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.read-a-prospecting-pick-result": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "TFCEvents.prospect"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.change-an-animal-product-in-an-event": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "TFCEvents.animalProduct"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.identify-a-fire-targeted-for-dousing": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "TFCEvents.douseFire"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.rangedjs.change-vanilla-crossbow-charge-settings": {
+    "goal": "Use addons",
+    "topic": "RangedJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.loaded"
+    ],
+    "status": "Example",
+    "mod": "RangedJS",
+    "issues": true,
+    "examples": 1
+  },
+  "addon.rangedjs.inspect-the-arrow-when-drawing-a-bow": {
+    "goal": "Use addons",
+    "topic": "RangedJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.loaded"
+    ],
+    "status": "Example",
+    "mod": "RangedJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.rangedjs.read-the-projectile-from-a-bow": {
+    "goal": "Use addons",
+    "topic": "RangedJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.loaded"
+    ],
+    "status": "Example",
+    "mod": "RangedJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.rangedjs.read-the-projectile-from-a-crossbow": {
+    "goal": "Use addons",
+    "topic": "RangedJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.loaded"
+    ],
+    "status": "Example",
+    "mod": "RangedJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.rangedjs.identify-the-block-hit-by-an-arrow": {
+    "goal": "Use addons",
+    "topic": "RangedJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.loaded"
+    ],
+    "status": "Example",
+    "mod": "RangedJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.rangedjs.generate-bow-and-crossbow-model-files": {
+    "goal": "Use addons",
+    "topic": "RangedJS",
+    "also": [],
+    "sides": [
+      "client"
+    ],
+    "events": [
+      "ClientEvents.generateAssets"
+    ],
+    "status": "Example",
+    "mod": "RangedJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.morejs.set-experience-level-and-progress-together": {
+    "goal": "Use addons",
+    "topic": "MoreJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "MoreJS.playerXpChange"
+    ],
+    "status": "Example",
+    "mod": "MoreJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.morejs.read-the-enchantments-chosen-at-a-table": {
+    "goal": "Use addons",
+    "topic": "MoreJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "MoreJS.playerEnchant"
+    ],
+    "status": "Example",
+    "mod": "MoreJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.morejs.remove-a-potion-brewing-recipe": {
+    "goal": "Use addons",
+    "topic": "MoreJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "MoreJS.registerPotionBrewing"
+    ],
+    "status": "Example",
+    "mod": "MoreJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.morejs.count-offers-when-trading-starts": {
+    "goal": "Use addons",
+    "topic": "MoreJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "MoreJS.playerStartTrading"
+    ],
+    "status": "Example",
+    "mod": "MoreJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.morejs.inspect-a-structure-template-as-it-loads": {
+    "goal": "Use addons",
+    "topic": "MoreJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "MoreJS.structureLoad"
+    ],
+    "status": "Example",
+    "mod": "MoreJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.morejs.inspect-a-structure-after-placement": {
+    "goal": "Use addons",
+    "topic": "MoreJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "MoreJS.structureAfterPlace"
+    ],
+    "status": "Example",
+    "mod": "MoreJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.morejs.remove-blocks-from-a-structure-palette": {
+    "goal": "Use addons",
+    "topic": "MoreJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "MoreJS.structureLoad"
+    ],
+    "status": "Example",
+    "mod": "MoreJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.morejs.remove-one-farmer-trade-by-output": {
+    "goal": "Use addons",
+    "topic": "MoreJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "MoreJS.villagerTrades"
+    ],
+    "status": "Example",
+    "mod": "MoreJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-curios.restrict-a-curios-item-to-ring-slots": {
+    "goal": "Use addons",
+    "topic": "KubeJSCurios",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "ItemEvents.modification"
+    ],
+    "status": "Example",
+    "mod": "KubeJSCurios",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-curios.track-the-order-of-curios-equipment-callbacks": {
+    "goal": "Use addons",
+    "topic": "KubeJSCurios",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "ItemEvents.modification"
+    ],
+    "status": "Example",
+    "mod": "KubeJSCurios",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-curios.change-maximum-health-while-wearing-a-curios-item": {
+    "goal": "Use addons",
+    "topic": "KubeJSCurios",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "ItemEvents.modification"
+    ],
+    "status": "Example",
+    "mod": "KubeJSCurios",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-curios.read-and-write-curios-sync-data": {
+    "goal": "Use addons",
+    "topic": "KubeJSCurios",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "ItemEvents.modification"
+    ],
+    "status": "Example",
+    "mod": "KubeJSCurios",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-curios.set-curios-fortune-and-looting-bonuses": {
+    "goal": "Use addons",
+    "topic": "KubeJSCurios",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "ItemEvents.modification"
+    ],
+    "status": "Example",
+    "mod": "KubeJSCurios",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-curios.choose-when-a-curios-item-drops": {
+    "goal": "Use addons",
+    "topic": "KubeJSCurios",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "ItemEvents.modification"
+    ],
+    "status": "Example",
+    "mod": "KubeJSCurios",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-curios.clear-curios-attribute-bonuses": {
+    "goal": "Use addons",
+    "topic": "KubeJSCurios",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "CuriosJSEvents.attributeModifier"
+    ],
+    "status": "Example",
+    "mod": "KubeJSCurios",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-curios.control-equipping-and-removing-a-curios-ring": {
+    "goal": "Use addons",
+    "topic": "KubeJSCurios",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "CuriosJSEvents.canEquip"
+    ],
+    "status": "Example",
+    "mod": "KubeJSCurios",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-curios.override-curios-death-drop-rules": {
+    "goal": "Use addons",
+    "topic": "KubeJSCurios",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "CuriosJSEvents.dropRules"
+    ],
+    "status": "Example",
+    "mod": "KubeJSCurios",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.morejs.prevent-enchanting-a-particular-tool": {
+    "goal": "Use addons",
+    "topic": "MoreJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "MoreJS.isEnchantable"
+    ],
+    "status": "Example",
+    "mod": "MoreJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-curios.add-lines-to-curios-tooltips": {
+    "goal": "Use addons",
+    "topic": "KubeJSCurios",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "ItemEvents.modification"
+    ],
+    "status": "Example",
+    "mod": "KubeJSCurios",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-curios.register-and-remove-a-curios-renderer": {
+    "goal": "Use addons",
+    "topic": "KubeJSCurios",
+    "also": [],
+    "sides": [
+      "client"
+    ],
+    "events": [
+      "CuriosJSEvents.registerRenderer"
+    ],
+    "status": "Example",
+    "mod": "KubeJSCurios",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-curios.choose-a-curios-equip-sound": {
+    "goal": "Use addons",
+    "topic": "KubeJSCurios",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "ItemEvents.modification"
+    ],
+    "status": "Example",
+    "mod": "KubeJSCurios",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.morejs.look-up-a-nearby-biome-with-morejs": {
+    "goal": "Use addons",
+    "topic": "MoreJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "PlayerEvents.loggedIn"
+    ],
+    "status": "Example",
+    "mod": "MoreJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.morejs.build-a-fixed-trade-cost": {
+    "goal": "Use addons",
+    "topic": "MoreJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.loaded"
+    ],
+    "status": "Example",
+    "mod": "MoreJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.morejs.change-piglin-target-selection": {
+    "goal": "Use addons",
+    "topic": "MoreJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "MoreJS.piglinPlayerBehavior"
+    ],
+    "status": "Example",
+    "mod": "MoreJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.worldjs.change-biome-spawn-lists-with-worldjs": {
+    "goal": "Use addons",
+    "topic": "WorldJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "WorldJS",
+    "issues": true,
+    "examples": 1
+  },
+  "addon.worldjs.define-a-debug-world-preset": {
+    "goal": "Use addons",
+    "topic": "WorldJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "WorldJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.worldjs.add-and-remove-a-placed-biome-feature": {
+    "goal": "Use addons",
+    "topic": "WorldJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "WorldJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.rangedjs.identify-the-block-hit-by-a-crossbow-arrow": {
+    "goal": "Use addons",
+    "topic": "RangedJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.loaded"
+    ],
+    "status": "Example",
+    "mod": "RangedJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.modifyjs.look-up-an-inventory-model-with-modifyjs": {
+    "goal": "Use addons",
+    "topic": "ModifyJS",
+    "also": [],
+    "sides": [
+      "client"
+    ],
+    "events": [
+      "ClientEvents.loggedIn"
+    ],
+    "status": "Example",
+    "mod": "ModifyJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.modifyjs.choose-a-modifyjs-task-or-fallback": {
+    "goal": "Use addons",
+    "topic": "ModifyJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.loaded"
+    ],
+    "status": "Example",
+    "mod": "ModifyJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.modifyjs.choose-a-value-with-switchmap": {
+    "goal": "Use addons",
+    "topic": "ModifyJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.loaded"
+    ],
+    "status": "Example",
+    "mod": "ModifyJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.let-pigs-breathe-underwater": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "EntityJSEvents.modifyEntity"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.tag-boats-when-they-enter-the-world": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "EntityJSEvents.modifyEntity"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.register-a-custom-pig-from-an-existing-class": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.map-armor-bones-to-equipment-slots": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.register-texture-layers-on-a-living-entity": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.register-texture-layers-on-a-custom-cow": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.set-custom-arrow-damage-and-knockback": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": true,
+    "examples": 1
+  },
+  "addon.entityjs.set-the-channeling-flag-on-a-custom-trident": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.trigger-an-animation-on-an-entityjs-projectile": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.register-an-entityjs-projectile-item": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.select-taming-food-by-ingredient-or-predicate": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.tag-an-entity-after-taming": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.choose-a-filled-bucket-for-a-water-creature": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.choose-a-skeleton-s-arrow-type": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.set-a-chicken-s-initial-egg-timer": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.add-attributes-to-a-new-cow-type": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.configure-a-custom-mob-s-brain": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "EntityJSEvents.buildBrain"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.select-a-walking-animation-for-a-living-mob": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.select-a-walking-animation-for-a-nonliving-object": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.select-a-walking-animation-for-a-custom-cow": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.register-a-mob-for-brain-events": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.progressivestages.register-a-stage-condition-and-progress-value": {
+    "goal": "Use addons",
+    "topic": "ProgressiveStages",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ProgressiveStages.condition"
+    ],
+    "status": "Example",
+    "mod": "ProgressiveStages",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.progressivestages.register-a-progressive-stages-action": {
+    "goal": "Use addons",
+    "topic": "ProgressiveStages",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ProgressiveStages.action"
+    ],
+    "status": "Example",
+    "mod": "ProgressiveStages",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.progressivestages.check-whether-an-item-rule-matches": {
+    "goal": "Use addons",
+    "topic": "ProgressiveStages",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ProgressiveStages.explain"
+    ],
+    "status": "Example",
+    "mod": "ProgressiveStages",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.set-javelin-throwing-damage": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.set-fishing-rod-strength": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.name-the-related-blocks-for-a-terrafirmacraft-torch": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.register-related-soil-blocks": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.register-machines-with-an-axle": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.list-terrafirmacraft-lamp-model-variants": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.list-terrafirmacraft-aqueduct-model-variants": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.list-terrafirmacraft-rock-spike-model-variants": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.list-terrafirmacraft-loose-rock-model-variants": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.name-a-crop-s-seed-and-spent-block": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.set-the-climate-for-the-garden-crop": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "TFCEvents.data"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.list-terrafirmacraft-leaves-model-variants": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.configure-a-wild-grain": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.set-the-tier-of-a-terrafirmacraft-anvil": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.register-a-spreading-wild-crop-without-drops": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": true,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.register-a-terrafirmacraft-climate-model": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.define-the-blocks-in-a-rock-type": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.add-a-granite-layer-to-land": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "TFCEvents.defaultWorldSettings"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.limit-a-flask-to-water": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.set-a-food-trait-s-decay-modifier": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.choose-the-fruit-of-a-pickable-crop": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.set-the-climate-for-the-orchard-crop": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "TFCEvents.data"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.choose-a-berry-bush-product": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.select-a-clutch-model-by-power-state": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.read-connected-grass-model-ids": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.read-fallen-leaf-model-ids": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.set-the-climate-for-the-sweet-bush": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "TFCEvents.data"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.change-a-synced-value-on-an-entity": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.loaded"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.set-interaction-rules-for-a-mob-part": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.register-a-dolphin-animation-trigger": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.register-an-arrow-without-an-item": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.set-a-search-radius-for-an-eye-of-ender": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.override-a-look-controller-s-turn-calculation": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.loaded"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.worldjs.set-the-spread-of-twisting-vines": {
+    "goal": "Use addons",
+    "topic": "WorldJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "WorldJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.worldjs.pair-a-configured-feature-with-placement-rules": {
+    "goal": "Use addons",
+    "topic": "WorldJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "WorldJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.worldjs.set-sea-level-in-a-noise-settings-entry": {
+    "goal": "Use addons",
+    "topic": "WorldJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "WorldJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.worldjs.configure-an-oak-tree-feature": {
+    "goal": "Use addons",
+    "topic": "WorldJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "WorldJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.worldjs.place-a-feature-only-in-air": {
+    "goal": "Use addons",
+    "topic": "WorldJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "WorldJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.worldjs.register-a-biome-injection-series": {
+    "goal": "Use addons",
+    "topic": "WorldJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "WorldJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.worldjs.weight-two-placed-tree-features": {
+    "goal": "Use addons",
+    "topic": "WorldJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "WorldJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.cobblemon-kubejs.give-a-starter-to-a-player-with-an-empty-party": {
+    "goal": "Use addons",
+    "topic": "Cobblemon KubeJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "PlayerEvents.loggedIn"
+    ],
+    "status": "Example",
+    "mod": "Cobblemon KubeJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.renderjs.draw-an-item-and-label-on-the-hud": {
+    "goal": "Use addons",
+    "topic": "RenderJS",
+    "also": [],
+    "sides": [
+      "client"
+    ],
+    "events": [
+      "RenderJSClientEvents.renderGuiEvent"
+    ],
+    "status": "Example",
+    "mod": "RenderJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.renderjs.combine-block-and-sky-light": {
+    "goal": "Use addons",
+    "topic": "RenderJS",
+    "also": [],
+    "sides": [
+      "client"
+    ],
+    "events": [
+      "RenderJSClientEvents.renderLevelStageEvent"
+    ],
+    "status": "Example",
+    "mod": "RenderJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.cobblemon-kubejs.read-a-pok-dex-ownership-change": {
+    "goal": "Use addons",
+    "topic": "Cobblemon KubeJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "CobblemonEvents.pokedexChanged"
+    ],
+    "status": "Example",
+    "mod": "Cobblemon KubeJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.cobblemon-kubejs.read-where-a-pok-mon-appears": {
+    "goal": "Use addons",
+    "topic": "Cobblemon KubeJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "CobblemonEvents.pokemonSent"
+    ],
+    "status": "Example",
+    "mod": "Cobblemon KubeJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.cobblemon-kubejs.read-the-health-restored-to-a-pok-mon": {
+    "goal": "Use addons",
+    "topic": "Cobblemon KubeJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "CobblemonEvents.pokemonHealed"
+    ],
+    "status": "Example",
+    "mod": "Cobblemon KubeJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.renderjs.detect-when-a-hud-layer-finishes": {
+    "goal": "Use addons",
+    "topic": "RenderJS",
+    "also": [],
+    "sides": [
+      "client"
+    ],
+    "events": [
+      "RenderJSClientEvents.renderGuiEvent"
+    ],
+    "status": "Example",
+    "mod": "RenderJS",
+    "issues": true,
+    "examples": 1
+  },
+  "addon.renderjs.add-a-mark-to-apple-icons": {
+    "goal": "Use addons",
+    "topic": "RenderJS",
+    "also": [],
+    "sides": [
+      "client"
+    ],
+    "events": [
+      "RenderJSClientEvents.registerItemDecorationsEvent"
+    ],
+    "status": "Example",
+    "mod": "RenderJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.renderjs.set-a-block-entity-renderer-s-view-distance": {
+    "goal": "Use addons",
+    "topic": "RenderJS",
+    "also": [],
+    "sides": [
+      "client"
+    ],
+    "events": [
+      "RenderJSBlockEntityRenderer.create"
+    ],
+    "status": "Example",
+    "mod": "RenderJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.renderjs.set-a-renderer-option-after-resource-reload": {
+    "goal": "Use addons",
+    "topic": "RenderJS",
+    "also": [],
+    "sides": [
+      "client"
+    ],
+    "events": [
+      "RenderJSClientEvents.blockEntityRenderReloadEvent"
+    ],
+    "status": "Example",
+    "mod": "RenderJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.renderjs.submit-an-item-during-world-rendering": {
+    "goal": "Use addons",
+    "topic": "RenderJS",
+    "also": [],
+    "sides": [
+      "client"
+    ],
+    "events": [
+      "RenderJSClientEvents.renderLevelStageEvent"
+    ],
+    "status": "Example",
+    "mod": "RenderJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.renderjs.register-a-furnace-renderer": {
+    "goal": "Use addons",
+    "topic": "RenderJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "ClientEvents.blockEntityRendererRegistry"
+    ],
+    "status": "Example",
+    "mod": "RenderJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-natures-aura.register-a-multiblock-pattern": {
+    "goal": "Use addons",
+    "topic": "KubeJS Nature\u2019s Aura",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "NaturesAuraEvents.init"
+    ],
+    "status": "Example",
+    "mod": "KubeJS Nature\u2019s Aura",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.keybindjs.open-the-keybindjs-debug-screen": {
+    "goal": "Use addons",
+    "topic": "KeyBindJS",
+    "also": [],
+    "sides": [
+      "client"
+    ],
+    "events": [
+      "ClientEvents.tick"
+    ],
+    "status": "Example",
+    "mod": "KeyBindJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.ponder-kjs.change-the-items-in-a-ponder-tag": {
+    "goal": "Use addons",
+    "topic": "PonderJS",
+    "also": [],
+    "sides": [
+      "client"
+    ],
+    "events": [
+      "Ponder.tags"
+    ],
+    "status": "Example",
+    "mod": "PonderJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.portaljs.select-a-portal-ignition-object": {
+    "goal": "Use addons",
+    "topic": "PortalJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "PortalEvents.register"
+    ],
+    "status": "Example",
+    "mod": "PortalJS",
+    "issues": true,
+    "examples": 1
+  },
+  "addon.isskjs.check-the-spell-level-before-casting": {
+    "goal": "Use addons",
+    "topic": "Iron\u2019s Spells JS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "Iron\u2019s Spells JS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.isskjs.reuse-a-magic-sword-tier": {
+    "goal": "Use addons",
+    "topic": "Iron\u2019s Spells JS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "Iron\u2019s Spells JS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.isskjs.read-spell-details-on-the-client": {
+    "goal": "Use addons",
+    "topic": "Iron\u2019s Spells JS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "Iron\u2019s Spells JS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.isskjs.add-a-spell-selection-option": {
+    "goal": "Use addons",
+    "topic": "Iron\u2019s Spells JS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "ISSEvents.spellSelection"
+    ],
+    "status": "Example",
+    "mod": "Iron\u2019s Spells JS",
+    "issues": true,
+    "examples": 1
+  },
+  "addon.entityjs.set-boat-movement-for-each-paddle-input": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.choose-an-eye-entity-s-item-stack": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.worldjs.select-a-default-world-preset": {
+    "goal": "Use addons",
+    "topic": "WorldJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "WorldJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.worldjs.use-a-fluid-state-for-a-lava-spring": {
+    "goal": "Use addons",
+    "topic": "WorldJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "WorldJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.make-bats-sensitive-to-water": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "EntityJSEvents.modifyEntity"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.disable-default-horse-behavior-goals": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.register-a-desert-spawn-entry": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.set-a-custom-spawn-egg-stack-size": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.extend-an-inherited-entity-calculation": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.pass-a-different-item-to-an-inherited-food-check": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-additions.set-a-tooltip-for-a-jei-category": {
+    "goal": "Use addons",
+    "topic": "KubeJS Additions",
+    "also": [],
+    "sides": [
+      "client"
+    ],
+    "events": [
+      "JEIAddedEvents.registerCategories"
+    ],
+    "status": "Example",
+    "mod": "KubeJS Additions",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-additions.listen-for-an-architectury-player-join": {
+    "goal": "Use addons",
+    "topic": "KubeJS Additions",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "ArchEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "KubeJS Additions",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-additions.check-a-jei-drawing-decorator": {
+    "goal": "Use addons",
+    "topic": "KubeJS Additions",
+    "also": [],
+    "sides": [
+      "client"
+    ],
+    "events": [
+      "JEIAddedEvents.registerAdvanced"
+    ],
+    "status": "Example",
+    "mod": "KubeJS Additions",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.lootjs.replace-a-stack-during-a-loot-roll": {
+    "goal": "Use addons",
+    "topic": "LootJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "LootJS.modifiers"
+    ],
+    "status": "Example",
+    "mod": "LootJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.allow-a-sapling-on-sand": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.give-groundcover-a-collision-shape": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.configure-a-thin-spike": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.configure-spring-water": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.set-the-reach-of-a-support-block": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "TFCEvents.data"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.entityjs.register-an-animation-on-a-custom-cow-class": {
+    "goal": "Use addons",
+    "topic": "EntityJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "EntityJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.progressivestages.open-the-stage-tree-for-a-player": {
+    "goal": "Use addons",
+    "topic": "ProgressiveStages",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "NetworkEvents.dataReceived"
+    ],
+    "status": "Example",
+    "mod": "ProgressiveStages",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.networkjs-reloaded.read-an-update-count-without-connecting": {
+    "goal": "Use addons",
+    "topic": "NetworkJS-Reloaded",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.loaded"
+    ],
+    "status": "Example",
+    "mod": "NetworkJS-Reloaded",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.name-the-stripped-variant-of-a-log": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.choose-the-placed-state-of-a-chisel-mode": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.register-a-glassworking-powder": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.networkjs-reloaded.check-the-postgresql-connection": {
+    "goal": "Use addons",
+    "topic": "NetworkJS-Reloaded",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.loaded"
+    ],
+    "status": "Example",
+    "mod": "NetworkJS-Reloaded",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.copy-the-input-count-to-a-stack": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.group-prospecting-results-under-one-block": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "TFCEvents.prospectRepresentatives"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.select-a-model-for-a-placed-item": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "client"
+    ],
+    "events": [
+      "TFCEvents.placedItemModels"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.set-the-bowl-on-a-food-stack": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.loaded"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.inspect-the-player-nutrition-factory": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "TFCEvents.customNutrition"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.set-the-tfc-level-on-a-tool-tier": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "ItemEvents.toolTierRegistry"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.read-the-axe-in-a-logging-event": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "TFCEvents.log"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.name-noise-functions-for-inspection": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.loaded"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubejs-tfc.handle-an-item-used-on-a-block": {
+    "goal": "Use addons",
+    "topic": "KubeJS TFC",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "TFCEvents.interactions"
+    ],
+    "status": "Example",
+    "mod": "KubeJS TFC",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.cobblemon-kubejs.read-the-species-and-level-on-capture": {
+    "goal": "Use addons",
+    "topic": "Cobblemon KubeJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "CobblemonEvents.pokemonCaptured"
+    ],
+    "status": "Example",
+    "mod": "Cobblemon KubeJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.cobblemon-kubejs.compare-species-after-evolution": {
+    "goal": "Use addons",
+    "topic": "Cobblemon KubeJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "CobblemonEvents.evolutionComplete"
+    ],
+    "status": "Example",
+    "mod": "Cobblemon KubeJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.cobblemon-kubejs.identify-a-player-defeat-in-a-wild-battle": {
+    "goal": "Use addons",
+    "topic": "Cobblemon KubeJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "CobblemonEvents.battleDefeat"
+    ],
+    "status": "Example",
+    "mod": "Cobblemon KubeJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.morejs.append-a-line-to-an-enchanting-tooltip": {
+    "goal": "Use addons",
+    "topic": "MoreJS",
+    "also": [],
+    "sides": [
+      "client"
+    ],
+    "events": [
+      "MoreJS.enchantmentTableTooltip"
+    ],
+    "status": "Example",
+    "mod": "MoreJS",
+    "issues": true,
+    "examples": 1
+  },
+  "addon.modifyjs.register-an-additional-model": {
+    "goal": "Use addons",
+    "topic": "ModifyJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "MJSRenderEvents.modelAdderRegister"
+    ],
+    "status": "Example",
+    "mod": "ModifyJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.modifyjs.look-up-a-horse-model": {
+    "goal": "Use addons",
+    "topic": "ModifyJS",
+    "also": [],
+    "sides": [
+      "client"
+    ],
+    "events": [
+      "ClientEvents.loggedIn"
+    ],
+    "status": "Example",
+    "mod": "ModifyJS",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.modifyjs.check-an-item-s-energy-capacity": {
+    "goal": "Use addons",
+    "topic": "ModifyJS",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.loaded"
+    ],
+    "status": "Example",
+    "mod": "ModifyJS",
+    "issues": true,
+    "examples": 1
+  },
+  "addon.kubejs-natures-aura.configure-a-pillager-outpost-finder": {
+    "goal": "Use addons",
+    "topic": "KubeJS Nature\u2019s Aura",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "KubeJS Nature\u2019s Aura",
+    "issues": true,
+    "examples": 1
+  },
+  "addon.modifyjs.register-a-modifyjs-helmet-module": {
+    "goal": "Use addons",
+    "topic": "ModifyJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "ModifyJS",
+    "issues": true,
+    "examples": 1
+  },
+  "addon.rangedjs.set-bow-ammunition-and-repair-rules": {
+    "goal": "Use addons",
+    "topic": "RangedJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "RangedJS",
+    "issues": true,
+    "examples": 1
+  },
+  "addon.rangedjs.configure-a-crossbow-charge-time": {
+    "goal": "Use addons",
+    "topic": "RangedJS",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "RangedJS",
+    "issues": false,
+    "examples": 1
+  },
+  "core.get-started.index": {
+    "goal": "Get started",
+    "topic": "Setup and first steps",
+    "also": [],
+    "sides": [],
+    "events": [],
+    "status": "Reference",
+    "mod": "Core",
+    "issues": false,
+    "examples": 0
+  },
+  "core.get-started.installation": {
+    "goal": "Get started",
+    "topic": "Setup and first steps",
+    "also": [],
+    "sides": [],
+    "events": [],
+    "status": "Reference",
+    "mod": "Core",
+    "issues": false,
+    "examples": 0
+  },
+  "core.get-started.script-folders": {
+    "goal": "Get started",
+    "topic": "Setup and first steps",
+    "also": [],
+    "sides": [],
+    "events": [],
+    "status": "Reference",
+    "mod": "Core",
+    "issues": false,
+    "examples": 0
+  },
+  "core.get-started.first-script": {
+    "goal": "Get started",
+    "topic": "Setup and first steps",
+    "also": [],
+    "sides": [],
+    "events": [],
+    "status": "Reference",
+    "mod": "Core",
+    "issues": false,
+    "examples": 0
+  },
+  "core.get-started.logs": {
+    "goal": "Get started",
+    "topic": "Setup and first steps",
+    "also": [],
+    "sides": [],
+    "events": [],
+    "status": "Reference",
+    "mod": "Core",
+    "issues": false,
+    "examples": 0
+  },
+  "core.get-started.reload": {
+    "goal": "Get started",
+    "topic": "Setup and first steps",
     "also": [],
     "sides": [],
     "events": [],

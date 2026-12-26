@@ -1,0 +1,34 @@
+---
+title: "Add a temptation goal"
+topic_id: addon.entityjs.add-a-temptation-goal
+kind: guide
+addon_id: entityjs
+section: Addons
+folders:
+  - server_scripts
+examples:
+  - addon.entityjs.add-a-temptation-goal.example1
+---
+
+Requires [EntityJS 1.5.4](overview.md).
+
+Save this in `kubejs/server_scripts/entityjs_add-a-temptation-goal.js`. Restart Minecraft.
+
+## Syntax
+
+`tempt(priority, speed, ingredient, canScare)` adds a goal for following an item.
+
+## Example
+
+```javascript
+// Add a temptation goal to pigs.
+EntityJSEvents.addGoalSelectors('minecraft:pig', event => {
+	// Supply priority, speed, the tempting ingredient and whether movement startles the pig.
+	event.tempt(3, 1, Ingredient.of('minecraft:apple'), false)
+	console.info('Apple goal added')
+})
+```
+
+## What it does
+
+Creating a pig triggered the selector callback. A separate selector gained a goal when the method was called. This does not measure how far a pig will follow a player.

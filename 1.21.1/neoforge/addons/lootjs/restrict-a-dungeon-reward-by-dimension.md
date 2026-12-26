@@ -1,0 +1,39 @@
+---
+title: "Restrict a dungeon reward by dimension"
+topic_id: addon.lootjs.restrict-a-dungeon-reward-by-dimension
+kind: guide
+addon_id: lootjs
+section: Addons
+folders:
+  - server_scripts
+examples:
+  - addon.lootjs.restrict-a-dungeon-reward-by-dimension.example1
+---
+
+Requires [LootJS 1.21.1-3.7.0+neoforge](overview.md).
+
+Save this in `kubejs/server_scripts/lootjs_restrict-a-dungeon-reward-by-dimension.js`. Restart Minecraft.
+
+## Syntax
+
+`matchDimension(id)` restricts the modifier to that dimension. `addLoot(item)` adds the reward.
+
+## Example
+
+```javascript
+// Give one table a reward only in the Overworld.
+LootJS.modifiers(event => {
+	// Restrict the new reward by dimension.
+	event.addTableModifier('minecraft:chests/simple_dungeon')
+		.matchDimension('minecraft:overworld')
+		.addLoot('minecraft:diamond_hoe')
+	// Use the same table with a different dimension and item.
+	event.addTableModifier('minecraft:chests/simple_dungeon')
+		.matchDimension('minecraft:the_nether')
+		.addLoot('minecraft:netherite_hoe')
+})
+```
+
+## What it does
+
+In the Overworld the roll contained one diamond hoe and no netherite hoe.

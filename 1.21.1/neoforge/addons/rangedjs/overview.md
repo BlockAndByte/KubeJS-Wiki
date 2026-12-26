@@ -12,4 +12,15 @@ RangedJS 1.3.1-neoforge-1.21.1 for Minecraft 1.21.1 NeoForge.
 
 ## Examples
 
+- [Chain crossbow charge settings](chain-crossbow-charge-settings.md)
+- [Change vanilla crossbow charge settings](change-vanilla-crossbow-charge-settings.md)
+- [Configure a crossbow charge time](configure-a-crossbow-charge-time.md)
+- [Generate bow and crossbow model files](generate-bow-and-crossbow-model-files.md)
 - [Generate bow pulling models](bow-model.md)
+- [Identify the block hit by a crossbow arrow](identify-the-block-hit-by-a-crossbow-arrow.md)
+- [Identify the block hit by an arrow](identify-the-block-hit-by-an-arrow.md)
+- [Inspect the arrow when drawing a bow](inspect-the-arrow-when-drawing-a-bow.md)
+- [List Result options](list-result-options.md)
+- [Read the projectile from a bow](read-the-projectile-from-a-bow.md)
+- [Read the projectile from a crossbow](read-the-projectile-from-a-crossbow.md)
+- [Set bow ammunition and repair rules](set-bow-ammunition-and-repair-rules.md)

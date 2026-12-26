@@ -1,0 +1,51 @@
+---
+title: "Set bow ammunition and repair rules"
+topic_id: addon.rangedjs.set-bow-ammunition-and-repair-rules
+kind: guide
+addon_id: rangedjs
+section: Addons
+folders:
+  - startup_scripts
+examples:
+  - addon.rangedjs.set-bow-ammunition-and-repair-rules.example1
+---
+
+Requires [RangedJS 1.3.1-neoforge-1.21.1](overview.md).
+
+Save this in `kubejs/startup_scripts/rangedjs_set-bow-ammunition-and-repair-rules.js`. Restart Minecraft.
+
+## Syntax
+
+Requires **KubeJS 2101.7.2-build.368**. `ammo(predicate)` configures inventory ammunition. `ammoHeld(predicate)` configures held ammunition. `repairWith(ingredient)` sets a repair ingredient.
+
+## Example
+
+```javascript
+// Register a bow with separate inventory and held ammunition rules.
+StartupEvents.registry('item', event => {
+	// Supply the item ID and bow builder type.
+	event.create('kubejs:practice_bow', 'bow')
+		.bow(properties => {
+			properties.modifyBow(settings => {
+				settings.fullChargeTick(16)
+				settings.baseDamage(4)
+				settings.arrowSpeed(1.5)
+				settings.enchantmentValue(17)
+				settings.ammo(stack => stack.id == 'minecraft:arrow')
+				settings.ammoHeld(stack => stack.id == 'minecraft:spectral_arrow')
+				// Retain the settings for inspection.
+				global.practiceSettings = settings
+			})
+		})
+		.shootSound('minecraft:entity.arrow.shoot')
+		.repairWith('minecraft:stick')
+})
+```
+
+## What it does
+
+The inventory predicate accepted a normal arrow and rejected a spectral arrow. The bow accepted sticks for repair. The enchantment value was 17. Damage, sound and shot timing were not measured.
+
+## Issues
+
+> The held projectile check accepted a normal arrow and rejected a spectral arrow despite the spectral-only setting. On KubeJS build 381 the bow failed to register because UseAnim anim is missing.

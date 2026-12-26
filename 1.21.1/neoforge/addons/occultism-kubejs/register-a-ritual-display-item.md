@@ -1,0 +1,35 @@
+---
+title: "Register a ritual display item"
+topic_id: addon.occultism-kubejs.register-a-ritual-display-item
+kind: guide
+addon_id: occultism-kubejs
+section: Addons
+folders:
+  - startup_scripts
+examples:
+  - addon.occultism-kubejs.register-a-ritual-display-item.example1
+---
+
+Requires [Occultism KubeJS 1.21.1-neoforge-1.11.0](overview.md).
+
+Save this in `kubejs/startup_scripts/occultism-kubejs_register-a-ritual-display-item.js`. Restart Minecraft.
+
+## Syntax
+
+`pentacleType(name)` selects the pentacle model suffix. `ritualTooltip(text)` supplies the tooltip component.
+
+## Example
+
+```javascript
+// Register a display item for a ritual.
+StartupEvents.registry('item', event => {
+	// Supply the item ID and the Occultism builder type.
+	event.create('kubejs:demo_ritual', 'occultism:ritual_dummy')
+		.pentacleType('misc')
+		.ritualTooltip(Text.of('Offer a diamond'))
+})
+```
+
+## What it does
+
+The ritual dummy registered as `kubejs:demo_ritual`. Registering the display item does not create a ritual recipe.

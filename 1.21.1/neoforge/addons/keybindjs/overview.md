@@ -12,4 +12,8 @@ KeyBindJS 2101-1.0.1 for Minecraft 1.21.1 NeoForge.
 
 ## Examples
 
+- [Change a control category and modifier](change-a-control-category-and-modifier.md)
+- [Hide or remove a control](hide-or-remove-a-control.md)
+- [Open the KeyBindJS debug screen](open-the-keybindjs-debug-screen.md)
+- [Register a modified keyboard shortcut](register-a-modified-keyboard-shortcut.md)
 - [Set the default sprint key to H](sprint-key.md)

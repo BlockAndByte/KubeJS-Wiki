@@ -19232,5 +19232,71 @@
     "mod": "Core",
     "issues": false,
     "examples": 0
+  },
+  "core.get-started.index": {
+    "goal": "Get started",
+    "topic": "Setup and first steps",
+    "also": [],
+    "sides": [],
+    "events": [],
+    "status": "Reference",
+    "mod": "Core",
+    "issues": false,
+    "examples": 0
+  },
+  "core.get-started.installation": {
+    "goal": "Get started",
+    "topic": "Setup and first steps",
+    "also": [],
+    "sides": [],
+    "events": [],
+    "status": "Reference",
+    "mod": "Core",
+    "issues": false,
+    "examples": 0
+  },
+  "core.get-started.script-folders": {
+    "goal": "Get started",
+    "topic": "Setup and first steps",
+    "also": [],
+    "sides": [],
+    "events": [],
+    "status": "Reference",
+    "mod": "Core",
+    "issues": false,
+    "examples": 0
+  },
+  "core.get-started.first-script": {
+    "goal": "Get started",
+    "topic": "Setup and first steps",
+    "also": [],
+    "sides": [],
+    "events": [],
+    "status": "Reference",
+    "mod": "Core",
+    "issues": false,
+    "examples": 0
+  },
+  "core.get-started.logs": {
+    "goal": "Get started",
+    "topic": "Setup and first steps",
+    "also": [],
+    "sides": [],
+    "events": [],
+    "status": "Reference",
+    "mod": "Core",
+    "issues": false,
+    "examples": 0
+  },
+  "core.get-started.reload": {
+    "goal": "Get started",
+    "topic": "Setup and first steps",
+    "also": [],
+    "sides": [],
+    "events": [],
+    "status": "Reference",
+    "mod": "Core",
+    "issues": false,
+    "examples": 0
   }
 }

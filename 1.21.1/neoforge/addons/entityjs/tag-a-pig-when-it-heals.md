@@ -1,0 +1,38 @@
+---
+title: "Tag a pig when it heals"
+topic_id: addon.entityjs.tag-a-pig-when-it-heals
+kind: guide
+addon_id: entityjs
+section: Addons
+folders:
+  - startup_scripts
+examples:
+  - addon.entityjs.tag-a-pig-when-it-heals.example1
+---
+
+Requires [EntityJS 1.5.4](overview.md).
+
+Save this in `kubejs/startup_scripts/entityjs_tag-a-pig-when-it-heals.js`. Restart Minecraft.
+
+## Syntax
+
+`modify(entityId, callback)` exposes the builder. `onLivingHeal(callback)` gives the callback an entity and a healing amount.
+
+## Example
+
+```javascript
+// Listen for healing on pigs.
+EntityJSEvents.modifyEntity(event => {
+	// Supply the pig entity ID and its builder callback.
+	event.modify('minecraft:pig', builder => {
+		// Tag pigs that receive a positive heal.
+		builder.onLivingHeal(context => {
+			if (context.healAmount > 0) context.entity.addTag('healed')
+		})
+	})
+})
+```
+
+## What it does
+
+A pig healed from three to five health and gained the healed tag.

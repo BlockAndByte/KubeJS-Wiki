@@ -12,4 +12,7 @@ KubeJS Delight 1.21.1-1.1.6 for Minecraft 1.21.1 NeoForge.
 
 ## Examples
 
+- [Build a chance result](build-a-chance-result.md)
 - [Register a diamond-tier field knife](field-knife.md)
+- [Register a knife](register-a-knife.md)
+- [Register food blocks with servings](register-food-blocks-with-servings.md)

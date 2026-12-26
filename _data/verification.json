@@ -7051,48 +7051,652 @@
         "topic_id": "core.startup.worn-hoe",
         "blocks": 1
       },
+      "addon.applied-kubejs.compare-storage-keys.example1": {
+        "topic_id": "addon.applied-kubejs.compare-storage-keys",
+        "blocks": 1
+      },
+      "addon.applied-kubejs.count-tracked-storage-networks.example1": {
+        "topic_id": "addon.applied-kubejs.count-tracked-storage-networks",
+        "blocks": 1
+      },
+      "addon.applied-kubejs.identify-an-ae2-item.example1": {
+        "topic_id": "addon.applied-kubejs.identify-an-ae2-item",
+        "blocks": 1
+      },
       "addon.applied-kubejs.logic-processor.example1": {
         "topic_id": "addon.applied-kubejs.logic-processor",
+        "blocks": 1
+      },
+      "addon.applied-kubejs.record-a-player-milestone.example1": {
+        "topic_id": "addon.applied-kubejs.record-a-player-milestone",
+        "blocks": 1
+      },
+      "addon.applied-kubejs.register-a-charger-recipe.example1": {
+        "topic_id": "addon.applied-kubejs.register-a-charger-recipe",
+        "blocks": 1
+      },
+      "addon.applied-kubejs.remove-a-charger-recipe-by-output.example1": {
+        "topic_id": "addon.applied-kubejs.remove-a-charger-recipe-by-output",
+        "blocks": 1
+      },
+      "addon.applied-kubejs.validate-a-charger-definition.example1": {
+        "topic_id": "addon.applied-kubejs.validate-a-charger-definition",
+        "blocks": 1
+      },
+      "addon.applied-kubejs.validate-a-charger-recipe.example1": {
+        "topic_id": "addon.applied-kubejs.validate-a-charger-recipe",
+        "blocks": 1
+      },
+      "addon.applied-kubejs.write-an-applied-kubejs-log-message.example1": {
+        "topic_id": "addon.applied-kubejs.write-an-applied-kubejs-log-message",
+        "blocks": 1
+      },
+      "addon.cobblemon-kubejs.compare-species-after-evolution.example1": {
+        "topic_id": "addon.cobblemon-kubejs.compare-species-after-evolution",
+        "blocks": 1
+      },
+      "addon.cobblemon-kubejs.count-owned-species-by-type.example1": {
+        "topic_id": "addon.cobblemon-kubejs.count-owned-species-by-type",
+        "blocks": 1
+      },
+      "addon.cobblemon-kubejs.give-a-starter-to-a-player-with-an-empty-party.example1": {
+        "topic_id": "addon.cobblemon-kubejs.give-a-starter-to-a-player-with-an-empty-party",
+        "blocks": 1
+      },
+      "addon.cobblemon-kubejs.identify-a-player-defeat-in-a-wild-battle.example1": {
+        "topic_id": "addon.cobblemon-kubejs.identify-a-player-defeat-in-a-wild-battle",
+        "blocks": 1
+      },
+      "addon.cobblemon-kubejs.log-a-newly-acquired-pok-mon.example1": {
+        "topic_id": "addon.cobblemon-kubejs.log-a-newly-acquired-pok-mon",
+        "blocks": 1
+      },
+      "addon.cobblemon-kubejs.read-a-player-s-party.example1": {
+        "topic_id": "addon.cobblemon-kubejs.read-a-player-s-party",
+        "blocks": 1
+      },
+      "addon.cobblemon-kubejs.read-a-pok-dex-ownership-change.example1": {
+        "topic_id": "addon.cobblemon-kubejs.read-a-pok-dex-ownership-change",
+        "blocks": 1
+      },
+      "addon.cobblemon-kubejs.read-a-species-types.example1": {
+        "topic_id": "addon.cobblemon-kubejs.read-a-species-types",
+        "blocks": 1
+      },
+      "addon.cobblemon-kubejs.read-the-health-restored-to-a-pok-mon.example1": {
+        "topic_id": "addon.cobblemon-kubejs.read-the-health-restored-to-a-pok-mon",
+        "blocks": 1
+      },
+      "addon.cobblemon-kubejs.read-the-species-and-level-on-capture.example1": {
+        "topic_id": "addon.cobblemon-kubejs.read-the-species-and-level-on-capture",
+        "blocks": 1
+      },
+      "addon.cobblemon-kubejs.read-where-a-pok-mon-appears.example1": {
+        "topic_id": "addon.cobblemon-kubejs.read-where-a-pok-mon-appears",
+        "blocks": 1
+      },
+      "addon.cobblemon-kubejs.report-levels-gained.example1": {
+        "topic_id": "addon.cobblemon-kubejs.report-levels-gained",
         "blocks": 1
       },
       "addon.cobblemon-kubejs.species-lookup.example1": {
         "topic_id": "addon.cobblemon-kubejs.species-lookup",
         "blocks": 1
       },
+      "addon.cobblemon-kubejs.track-owned-species-on-the-client.example1": {
+        "topic_id": "addon.cobblemon-kubejs.track-owned-species-on-the-client",
+        "blocks": 1
+      },
+      "addon.entityjs.add-a-part-to-a-custom-cow.example1": {
+        "topic_id": "addon.entityjs.add-a-part-to-a-custom-cow",
+        "blocks": 1
+      },
+      "addon.entityjs.add-a-temptation-goal.example1": {
+        "topic_id": "addon.entityjs.add-a-temptation-goal",
+        "blocks": 1
+      },
+      "addon.entityjs.add-attributes-to-a-new-cow-type.example1": {
+        "topic_id": "addon.entityjs.add-attributes-to-a-new-cow-type",
+        "blocks": 1
+      },
+      "addon.entityjs.add-combat-attributes-to-pigs.example1": {
+        "topic_id": "addon.entityjs.add-combat-attributes-to-pigs",
+        "blocks": 1
+      },
+      "addon.entityjs.apply-damage-to-a-custom-mob.example1": {
+        "topic_id": "addon.entityjs.apply-damage-to-a-custom-mob",
+        "blocks": 1
+      },
+      "addon.entityjs.change-a-synced-value-on-an-entity.example1": {
+        "topic_id": "addon.entityjs.change-a-synced-value-on-an-entity",
+        "blocks": 1
+      },
+      "addon.entityjs.change-natural-cow-spawn-entries.example1": {
+        "topic_id": "addon.entityjs.change-natural-cow-spawn-entries",
+        "blocks": 1
+      },
+      "addon.entityjs.choose-a-filled-bucket-for-a-water-creature.example1": {
+        "topic_id": "addon.entityjs.choose-a-filled-bucket-for-a-water-creature",
+        "blocks": 1
+      },
+      "addon.entityjs.choose-a-skeleton-s-arrow-type.example1": {
+        "topic_id": "addon.entityjs.choose-a-skeleton-s-arrow-type",
+        "blocks": 1
+      },
+      "addon.entityjs.choose-an-eye-entity-s-item-stack.example1": {
+        "topic_id": "addon.entityjs.choose-an-eye-entity-s-item-stack",
+        "blocks": 1
+      },
+      "addon.entityjs.choose-the-main-arm-of-a-living-entity.example1": {
+        "topic_id": "addon.entityjs.choose-the-main-arm-of-a-living-entity",
+        "blocks": 1
+      },
+      "addon.entityjs.configure-a-custom-mob-s-brain.example1": {
+        "topic_id": "addon.entityjs.configure-a-custom-mob-s-brain",
+        "blocks": 1
+      },
+      "addon.entityjs.create-a-boat-variant.example1": {
+        "topic_id": "addon.entityjs.create-a-boat-variant",
+        "blocks": 1
+      },
+      "addon.entityjs.create-a-cow-variant.example1": {
+        "topic_id": "addon.entityjs.create-a-cow-variant",
+        "blocks": 1
+      },
+      "addon.entityjs.create-a-horse-variant.example1": {
+        "topic_id": "addon.entityjs.create-a-horse-variant",
+        "blocks": 1
+      },
+      "addon.entityjs.create-a-timed-idle-behavior.example1": {
+        "topic_id": "addon.entityjs.create-a-timed-idle-behavior",
+        "blocks": 1
+      },
+      "addon.entityjs.create-a-zombie-variant.example1": {
+        "topic_id": "addon.entityjs.create-a-zombie-variant",
+        "blocks": 1
+      },
+      "addon.entityjs.create-ground-navigation-for-a-mob.example1": {
+        "topic_id": "addon.entityjs.create-ground-navigation-for-a-mob",
+        "blocks": 1
+      },
+      "addon.entityjs.disable-default-cow-goals.example1": {
+        "topic_id": "addon.entityjs.disable-default-cow-goals",
+        "blocks": 1
+      },
+      "addon.entityjs.disable-default-horse-behavior-goals.example1": {
+        "topic_id": "addon.entityjs.disable-default-horse-behavior-goals",
+        "blocks": 1
+      },
+      "addon.entityjs.extend-an-inherited-entity-calculation.example1": {
+        "topic_id": "addon.entityjs.extend-an-inherited-entity-calculation",
+        "blocks": 1
+      },
+      "addon.entityjs.handle-a-jump-request.example1": {
+        "topic_id": "addon.entityjs.handle-a-jump-request",
+        "blocks": 1
+      },
+      "addon.entityjs.inspect-the-axolotl-builder.example1": {
+        "topic_id": "addon.entityjs.inspect-the-axolotl-builder",
+        "blocks": 1
+      },
+      "addon.entityjs.let-pigs-breathe-underwater.example1": {
+        "topic_id": "addon.entityjs.let-pigs-breathe-underwater",
+        "blocks": 1
+      },
+      "addon.entityjs.limit-a-look-controller-s-turn.example1": {
+        "topic_id": "addon.entityjs.limit-a-look-controller-s-turn",
+        "blocks": 1
+      },
+      "addon.entityjs.list-spawnplacementtypeenum-options.example1": {
+        "topic_id": "addon.entityjs.list-spawnplacementtypeenum-options",
+        "blocks": 1
+      },
+      "addon.entityjs.make-bats-sensitive-to-water.example1": {
+        "topic_id": "addon.entityjs.make-bats-sensitive-to-water",
+        "blocks": 1
+      },
+      "addon.entityjs.map-armor-bones-to-equipment-slots.example1": {
+        "topic_id": "addon.entityjs.map-armor-bones-to-equipment-slots",
+        "blocks": 1
+      },
+      "addon.entityjs.mark-a-pig-during-a-tick.example1": {
+        "topic_id": "addon.entityjs.mark-a-pig-during-a-tick",
+        "blocks": 1
+      },
+      "addon.entityjs.mark-a-pig-during-an-ai-step.example1": {
+        "topic_id": "addon.entityjs.mark-a-pig-during-an-ai-step",
+        "blocks": 1
+      },
+      "addon.entityjs.override-a-look-controller-s-turn-calculation.example1": {
+        "topic_id": "addon.entityjs.override-a-look-controller-s-turn-calculation",
+        "blocks": 1
+      },
+      "addon.entityjs.pass-a-different-item-to-an-inherited-food-check.example1": {
+        "topic_id": "addon.entityjs.pass-a-different-item-to-an-inherited-food-check",
+        "blocks": 1
+      },
       "addon.entityjs.pig-health.example1": {
         "topic_id": "addon.entityjs.pig-health",
+        "blocks": 1
+      },
+      "addon.entityjs.register-a-custom-pig-from-an-existing-class.example1": {
+        "topic_id": "addon.entityjs.register-a-custom-pig-from-an-existing-class",
+        "blocks": 1
+      },
+      "addon.entityjs.register-a-desert-spawn-entry.example1": {
+        "topic_id": "addon.entityjs.register-a-desert-spawn-entry",
+        "blocks": 1
+      },
+      "addon.entityjs.register-a-dolphin-animation-trigger.example1": {
+        "topic_id": "addon.entityjs.register-a-dolphin-animation-trigger",
+        "blocks": 1
+      },
+      "addon.entityjs.register-a-living-entity.example1": {
+        "topic_id": "addon.entityjs.register-a-living-entity",
+        "blocks": 1
+      },
+      "addon.entityjs.register-a-mob-for-brain-events.example1": {
+        "topic_id": "addon.entityjs.register-a-mob-for-brain-events",
+        "blocks": 1
+      },
+      "addon.entityjs.register-a-nonliving-entity.example1": {
+        "topic_id": "addon.entityjs.register-a-nonliving-entity",
+        "blocks": 1
+      },
+      "addon.entityjs.register-a-projectile-without-an-item.example1": {
+        "topic_id": "addon.entityjs.register-a-projectile-without-an-item",
+        "blocks": 1
+      },
+      "addon.entityjs.register-a-tamable-mob.example1": {
+        "topic_id": "addon.entityjs.register-a-tamable-mob",
+        "blocks": 1
+      },
+      "addon.entityjs.register-a-triggerable-animation.example1": {
+        "topic_id": "addon.entityjs.register-a-triggerable-animation",
+        "blocks": 1
+      },
+      "addon.entityjs.register-an-animal-type.example1": {
+        "topic_id": "addon.entityjs.register-an-animal-type",
+        "blocks": 1
+      },
+      "addon.entityjs.register-an-animation-on-a-custom-cow-class.example1": {
+        "topic_id": "addon.entityjs.register-an-animation-on-a-custom-cow-class",
+        "blocks": 1
+      },
+      "addon.entityjs.register-an-arrow-without-an-item.example1": {
+        "topic_id": "addon.entityjs.register-an-arrow-without-an-item",
+        "blocks": 1
+      },
+      "addon.entityjs.register-an-entityjs-projectile-item.example1": {
+        "topic_id": "addon.entityjs.register-an-entityjs-projectile-item",
+        "blocks": 1
+      },
+      "addon.entityjs.register-texture-layers-on-a-custom-cow.example1": {
+        "topic_id": "addon.entityjs.register-texture-layers-on-a-custom-cow",
+        "blocks": 1
+      },
+      "addon.entityjs.register-texture-layers-on-a-living-entity.example1": {
+        "topic_id": "addon.entityjs.register-texture-layers-on-a-living-entity",
+        "blocks": 1
+      },
+      "addon.entityjs.reject-speed-on-a-pig.example1": {
+        "topic_id": "addon.entityjs.reject-speed-on-a-pig",
+        "blocks": 1
+      },
+      "addon.entityjs.select-a-walking-animation-for-a-custom-cow.example1": {
+        "topic_id": "addon.entityjs.select-a-walking-animation-for-a-custom-cow",
+        "blocks": 1
+      },
+      "addon.entityjs.select-a-walking-animation-for-a-living-mob.example1": {
+        "topic_id": "addon.entityjs.select-a-walking-animation-for-a-living-mob",
+        "blocks": 1
+      },
+      "addon.entityjs.select-a-walking-animation-for-a-nonliving-object.example1": {
+        "topic_id": "addon.entityjs.select-a-walking-animation-for-a-nonliving-object",
+        "blocks": 1
+      },
+      "addon.entityjs.select-an-animal-s-food.example1": {
+        "topic_id": "addon.entityjs.select-an-animal-s-food",
+        "blocks": 1
+      },
+      "addon.entityjs.select-taming-food-by-ingredient-or-predicate.example1": {
+        "topic_id": "addon.entityjs.select-taming-food-by-ingredient-or-predicate",
+        "blocks": 1
+      },
+      "addon.entityjs.set-a-chicken-s-initial-egg-timer.example1": {
+        "topic_id": "addon.entityjs.set-a-chicken-s-initial-egg-timer",
+        "blocks": 1
+      },
+      "addon.entityjs.set-a-custom-spawn-egg-stack-size.example1": {
+        "topic_id": "addon.entityjs.set-a-custom-spawn-egg-stack-size",
+        "blocks": 1
+      },
+      "addon.entityjs.set-a-search-radius-for-an-eye-of-ender.example1": {
+        "topic_id": "addon.entityjs.set-a-search-radius-for-an-eye-of-ender",
+        "blocks": 1
+      },
+      "addon.entityjs.set-a-tamable-mob-s-anger-timer.example1": {
+        "topic_id": "addon.entityjs.set-a-tamable-mob-s-anger-timer",
+        "blocks": 1
+      },
+      "addon.entityjs.set-boat-movement-for-each-paddle-input.example1": {
+        "topic_id": "addon.entityjs.set-boat-movement-for-each-paddle-input",
+        "blocks": 1
+      },
+      "addon.entityjs.set-custom-arrow-damage-and-knockback.example1": {
+        "topic_id": "addon.entityjs.set-custom-arrow-damage-and-knockback",
+        "blocks": 1
+      },
+      "addon.entityjs.set-interaction-rules-for-a-mob-part.example1": {
+        "topic_id": "addon.entityjs.set-interaction-rules-for-a-mob-part",
+        "blocks": 1
+      },
+      "addon.entityjs.set-the-channeling-flag-on-a-custom-trident.example1": {
+        "topic_id": "addon.entityjs.set-the-channeling-flag-on-a-custom-trident",
+        "blocks": 1
+      },
+      "addon.entityjs.tag-a-pig-after-damage.example1": {
+        "topic_id": "addon.entityjs.tag-a-pig-after-damage",
+        "blocks": 1
+      },
+      "addon.entityjs.tag-a-pig-when-it-heals.example1": {
+        "topic_id": "addon.entityjs.tag-a-pig-when-it-heals",
+        "blocks": 1
+      },
+      "addon.entityjs.tag-an-entity-after-taming.example1": {
+        "topic_id": "addon.entityjs.tag-an-entity-after-taming",
+        "blocks": 1
+      },
+      "addon.entityjs.tag-boats-when-they-enter-the-world.example1": {
+        "topic_id": "addon.entityjs.tag-boats-when-they-enter-the-world",
+        "blocks": 1
+      },
+      "addon.entityjs.trigger-an-animation-on-an-entityjs-projectile.example1": {
+        "topic_id": "addon.entityjs.trigger-an-animation-on-an-entityjs-projectile",
+        "blocks": 1
+      },
+      "addon.isskjs.add-a-spell-selection-option.example1": {
+        "topic_id": "addon.isskjs.add-a-spell-selection-option",
+        "blocks": 1
+      },
+      "addon.isskjs.check-the-spell-level-before-casting.example1": {
+        "topic_id": "addon.isskjs.check-the-spell-level-before-casting",
+        "blocks": 1
+      },
+      "addon.isskjs.check-whether-a-spell-is-enabled.example1": {
+        "topic_id": "addon.isskjs.check-whether-a-spell-is-enabled",
+        "blocks": 1
+      },
+      "addon.isskjs.choose-focus-items-for-a-magic-school.example1": {
+        "topic_id": "addon.isskjs.choose-focus-items-for-a-magic-school",
+        "blocks": 1
+      },
+      "addon.isskjs.configure-a-magic-sword-tier.example1": {
+        "topic_id": "addon.isskjs.configure-a-magic-sword-tier",
+        "blocks": 1
+      },
+      "addon.isskjs.configure-a-practice-spell.example1": {
+        "topic_id": "addon.isskjs.configure-a-practice-spell",
+        "blocks": 1
+      },
+      "addon.isskjs.create-a-spellbook-with-fireball.example1": {
+        "topic_id": "addon.isskjs.create-a-spellbook-with-fireball",
+        "blocks": 1
+      },
+      "addon.isskjs.limit-mana-regeneration.example1": {
+        "topic_id": "addon.isskjs.limit-mana-regeneration",
+        "blocks": 1
+      },
+      "addon.isskjs.list-extendedweapontierenum-options.example1": {
+        "topic_id": "addon.isskjs.list-extendedweapontierenum-options",
         "blocks": 1
       },
       "addon.isskjs.mana-gain.example1": {
         "topic_id": "addon.isskjs.mana-gain",
         "blocks": 1
       },
+      "addon.isskjs.read-spell-details-on-the-client.example1": {
+        "topic_id": "addon.isskjs.read-spell-details-on-the-client",
+        "blocks": 1
+      },
+      "addon.isskjs.read-the-difference-between-two-mana-values.example1": {
+        "topic_id": "addon.isskjs.read-the-difference-between-two-mana-values",
+        "blocks": 1
+      },
+      "addon.isskjs.reuse-a-magic-sword-tier.example1": {
+        "topic_id": "addon.isskjs.reuse-a-magic-sword-tier",
+        "blocks": 1
+      },
+      "addon.isskjs.tag-the-caster-of-a-spell.example1": {
+        "topic_id": "addon.isskjs.tag-the-caster-of-a-spell",
+        "blocks": 1
+      },
+      "addon.keybindjs.change-a-control-category-and-modifier.example1": {
+        "topic_id": "addon.keybindjs.change-a-control-category-and-modifier",
+        "blocks": 1
+      },
+      "addon.keybindjs.hide-or-remove-a-control.example1": {
+        "topic_id": "addon.keybindjs.hide-or-remove-a-control",
+        "blocks": 1
+      },
+      "addon.keybindjs.open-the-keybindjs-debug-screen.example1": {
+        "topic_id": "addon.keybindjs.open-the-keybindjs-debug-screen",
+        "blocks": 1
+      },
+      "addon.keybindjs.register-a-modified-keyboard-shortcut.example1": {
+        "topic_id": "addon.keybindjs.register-a-modified-keyboard-shortcut",
+        "blocks": 1
+      },
       "addon.keybindjs.sprint-key.example1": {
         "topic_id": "addon.keybindjs.sprint-key",
+        "blocks": 1
+      },
+      "addon.kubejs-actually-additions.build-a-coffee-effect.example1": {
+        "topic_id": "addon.kubejs-actually-additions.build-a-coffee-effect",
         "blocks": 1
       },
       "addon.kubejs-actually-additions.crystalize-diamatine-crystal.example1": {
         "topic_id": "addon.kubejs-actually-additions.crystalize-diamatine-crystal",
         "blocks": 1
       },
+      "addon.kubejs-actually-additions.read-the-empowerer-recipe-id.example1": {
+        "topic_id": "addon.kubejs-actually-additions.read-the-empowerer-recipe-id",
+        "blocks": 1
+      },
+      "addon.kubejs-additions.check-a-jei-drawing-decorator.example1": {
+        "topic_id": "addon.kubejs-additions.check-a-jei-drawing-decorator",
+        "blocks": 1
+      },
       "addon.kubejs-additions.dimension-change.example1": {
         "topic_id": "addon.kubejs-additions.dimension-change",
+        "blocks": 1
+      },
+      "addon.kubejs-additions.identify-a-respawn-after-death.example1": {
+        "topic_id": "addon.kubejs-additions.identify-a-respawn-after-death",
+        "blocks": 1
+      },
+      "addon.kubejs-additions.inspect-the-animal-in-a-taming-event.example1": {
+        "topic_id": "addon.kubejs-additions.inspect-the-animal-in-a-taming-event",
+        "blocks": 1
+      },
+      "addon.kubejs-additions.listen-for-an-architectury-player-join.example1": {
+        "topic_id": "addon.kubejs-additions.listen-for-an-architectury-player-join",
+        "blocks": 1
+      },
+      "addon.kubejs-additions.log-a-change-of-chunk-section.example1": {
+        "topic_id": "addon.kubejs-additions.log-a-change-of-chunk-section",
+        "blocks": 1
+      },
+      "addon.kubejs-additions.populate-a-jei-category.example1": {
+        "topic_id": "addon.kubejs-additions.populate-a-jei-category",
+        "blocks": 1
+      },
+      "addon.kubejs-additions.read-the-levels-on-a-dimension-change.example1": {
+        "topic_id": "addon.kubejs-additions.read-the-levels-on-a-dimension-change",
+        "blocks": 1
+      },
+      "addon.kubejs-additions.register-a-jei-category-with-a-wheat-icon.example1": {
+        "topic_id": "addon.kubejs-additions.register-a-jei-category-with-a-wheat-icon",
+        "blocks": 1
+      },
+      "addon.kubejs-additions.set-a-tooltip-for-a-jei-category.example1": {
+        "topic_id": "addon.kubejs-additions.set-a-tooltip-for-a-jei-category",
         "blocks": 1
       },
       "addon.kubejs-create.iron-ingot.example1": {
         "topic_id": "addon.kubejs-create.iron-ingot",
         "blocks": 1
       },
+      "addon.kubejs-create.set-a-processing-output-chance.example1": {
+        "topic_id": "addon.kubejs-create.set-a-processing-output-chance",
+        "blocks": 1
+      },
+      "addon.kubejs-create.set-boiler-heat-for-a-block.example1": {
+        "topic_id": "addon.kubejs-create.set-boiler-heat-for-a-block",
+        "blocks": 1
+      },
+      "addon.kubejs-create.turn-dirt-into-mud-with-a-spout.example1": {
+        "topic_id": "addon.kubejs-create.turn-dirt-into-mud-with-a-spout",
+        "blocks": 1
+      },
+      "addon.kubejs-curios.add-a-player-accessory-slot.example1": {
+        "topic_id": "addon.kubejs-curios.add-a-player-accessory-slot",
+        "blocks": 1
+      },
+      "addon.kubejs-curios.add-lines-to-curios-tooltips.example1": {
+        "topic_id": "addon.kubejs-curios.add-lines-to-curios-tooltips",
+        "blocks": 1
+      },
+      "addon.kubejs-curios.apply-a-collection-of-accessory-slot-modifiers.example1": {
+        "topic_id": "addon.kubejs-curios.apply-a-collection-of-accessory-slot-modifiers",
+        "blocks": 1
+      },
+      "addon.kubejs-curios.change-maximum-health-while-wearing-a-curios-item.example1": {
+        "topic_id": "addon.kubejs-curios.change-maximum-health-while-wearing-a-curios-item",
+        "blocks": 1
+      },
+      "addon.kubejs-curios.choose-a-curios-equip-sound.example1": {
+        "topic_id": "addon.kubejs-curios.choose-a-curios-equip-sound",
+        "blocks": 1
+      },
+      "addon.kubejs-curios.choose-when-a-curios-item-drops.example1": {
+        "topic_id": "addon.kubejs-curios.choose-when-a-curios-item-drops",
+        "blocks": 1
+      },
+      "addon.kubejs-curios.clear-curios-attribute-bonuses.example1": {
+        "topic_id": "addon.kubejs-curios.clear-curios-attribute-bonuses",
+        "blocks": 1
+      },
+      "addon.kubejs-curios.control-equipping-and-removing-a-curios-ring.example1": {
+        "topic_id": "addon.kubejs-curios.control-equipping-and-removing-a-curios-ring",
+        "blocks": 1
+      },
       "addon.kubejs-curios.count-accessory-slots.example1": {
         "topic_id": "addon.kubejs-curios.count-accessory-slots",
+        "blocks": 1
+      },
+      "addon.kubejs-curios.count-ring-slots-through-curios-access.example1": {
+        "topic_id": "addon.kubejs-curios.count-ring-slots-through-curios-access",
+        "blocks": 1
+      },
+      "addon.kubejs-curios.count-slots-of-one-accessory-type.example1": {
+        "topic_id": "addon.kubejs-curios.count-slots-of-one-accessory-type",
+        "blocks": 1
+      },
+      "addon.kubejs-curios.detect-a-change-of-accessories.example1": {
+        "topic_id": "addon.kubejs-curios.detect-a-change-of-accessories",
+        "blocks": 1
+      },
+      "addon.kubejs-curios.inspect-the-wearer-of-an-accessory.example1": {
+        "topic_id": "addon.kubejs-curios.inspect-the-wearer-of-an-accessory",
+        "blocks": 1
+      },
+      "addon.kubejs-curios.list-operation-options.example1": {
+        "topic_id": "addon.kubejs-curios.list-operation-options",
+        "blocks": 1
+      },
+      "addon.kubejs-curios.look-up-player-ring-slots.example1": {
+        "topic_id": "addon.kubejs-curios.look-up-player-ring-slots",
+        "blocks": 1
+      },
+      "addon.kubejs-curios.override-curios-death-drop-rules.example1": {
+        "topic_id": "addon.kubejs-curios.override-curios-death-drop-rules",
+        "blocks": 1
+      },
+      "addon.kubejs-curios.read-and-write-curios-sync-data.example1": {
+        "topic_id": "addon.kubejs-curios.read-and-write-curios-sync-data",
+        "blocks": 1
+      },
+      "addon.kubejs-curios.register-and-remove-a-curios-renderer.example1": {
+        "topic_id": "addon.kubejs-curios.register-and-remove-a-curios-renderer",
+        "blocks": 1
+      },
+      "addon.kubejs-curios.restrict-a-curios-item-to-ring-slots.example1": {
+        "topic_id": "addon.kubejs-curios.restrict-a-curios-item-to-ring-slots",
+        "blocks": 1
+      },
+      "addon.kubejs-curios.set-curios-fortune-and-looting-bonuses.example1": {
+        "topic_id": "addon.kubejs-curios.set-curios-fortune-and-looting-bonuses",
+        "blocks": 1
+      },
+      "addon.kubejs-curios.track-the-order-of-curios-equipment-callbacks.example1": {
+        "topic_id": "addon.kubejs-curios.track-the-order-of-curios-equipment-callbacks",
+        "blocks": 1
+      },
+      "addon.kubejs-delight.build-a-chance-result.example1": {
+        "topic_id": "addon.kubejs-delight.build-a-chance-result",
         "blocks": 1
       },
       "addon.kubejs-delight.field-knife.example1": {
         "topic_id": "addon.kubejs-delight.field-knife",
         "blocks": 1
       },
+      "addon.kubejs-delight.register-a-knife.example1": {
+        "topic_id": "addon.kubejs-delight.register-a-knife",
+        "blocks": 1
+      },
+      "addon.kubejs-delight.register-food-blocks-with-servings.example1": {
+        "topic_id": "addon.kubejs-delight.register-food-blocks-with-servings",
+        "blocks": 1
+      },
+      "addon.kubejs-enderio.build-a-sag-mill-output-from-a-tag.example1": {
+        "topic_id": "addon.kubejs-enderio.build-a-sag-mill-output-from-a-tag",
+        "blocks": 1
+      },
+      "addon.kubejs-enderio.change-range-extender-blocks.example1": {
+        "topic_id": "addon.kubejs-enderio.change-range-extender-blocks",
+        "blocks": 1
+      },
       "addon.kubejs-enderio.clear-glass.example1": {
         "topic_id": "addon.kubejs-enderio.clear-glass",
+        "blocks": 1
+      },
+      "addon.kubejs-enderio.configure-a-capacitor.example1": {
+        "topic_id": "addon.kubejs-enderio.configure-a-capacitor",
+        "blocks": 1
+      },
+      "addon.kubejs-enderio.register-an-item-conduit.example1": {
+        "topic_id": "addon.kubejs-enderio.register-an-item-conduit",
+        "blocks": 1
+      },
+      "addon.kubejs-enderio.register-chemical-and-me-conduits.example1": {
+        "topic_id": "addon.kubejs-enderio.register-chemical-and-me-conduits",
+        "blocks": 1
+      },
+      "addon.kubejs-enderio.set-a-fire-crafting-result-range.example1": {
+        "topic_id": "addon.kubejs-enderio.set-a-fire-crafting-result-range",
+        "blocks": 1
+      },
+      "addon.kubejs-enderio.set-a-powered-spawner-soul-cost.example1": {
+        "topic_id": "addon.kubejs-enderio.set-a-powered-spawner-soul-cost",
+        "blocks": 1
+      },
+      "addon.kubejs-enderio.set-grinding-ball-properties.example1": {
+        "topic_id": "addon.kubejs-enderio.set-grinding-ball-properties",
+        "blocks": 1
+      },
+      "addon.kubejs-gui.inspect-a-chest-selection-flag.example1": {
+        "topic_id": "addon.kubejs-gui.inspect-a-chest-selection-flag",
         "blocks": 1
       },
       "addon.kubejs-gui.select-chest.example1": {
@@ -7103,64 +7707,964 @@
         "topic_id": "addon.kubejs-mekanism.clay-ball",
         "blocks": 1
       },
+      "addon.kubejs-mekanism.create-a-chemical-stack.example1": {
+        "topic_id": "addon.kubejs-mekanism.create-a-chemical-stack",
+        "blocks": 1
+      },
+      "addon.kubejs-mekanism.parse-a-chemical-stack-from-text.example1": {
+        "topic_id": "addon.kubejs-mekanism.parse-a-chemical-stack-from-text",
+        "blocks": 1
+      },
+      "addon.kubejs-mekanism.register-a-gaseous-chemical.example1": {
+        "topic_id": "addon.kubejs-mekanism.register-a-gaseous-chemical",
+        "blocks": 1
+      },
+      "addon.kubejs-mekanism.set-heated-coolant-properties.example1": {
+        "topic_id": "addon.kubejs-mekanism.set-heated-coolant-properties",
+        "blocks": 1
+      },
+      "addon.kubejs-natures-aura.add-a-dimension-to-an-aura-type.example1": {
+        "topic_id": "addon.kubejs-natures-aura.add-a-dimension-to-an-aura-type",
+        "blocks": 1
+      },
+      "addon.kubejs-natures-aura.configure-a-pillager-outpost-finder.example1": {
+        "topic_id": "addon.kubejs-natures-aura.configure-a-pillager-outpost-finder",
+        "blocks": 1
+      },
+      "addon.kubejs-natures-aura.estimate-aura-near-a-player.example1": {
+        "topic_id": "addon.kubejs-natures-aura.estimate-aura-near-a-player",
+        "blocks": 1
+      },
       "addon.kubejs-natures-aura.infused-iron.example1": {
         "topic_id": "addon.kubejs-natures-aura.infused-iron",
+        "blocks": 1
+      },
+      "addon.kubejs-natures-aura.measure-aura-around-a-player.example1": {
+        "topic_id": "addon.kubejs-natures-aura.measure-aura-around-a-player",
+        "blocks": 1
+      },
+      "addon.kubejs-natures-aura.read-altar-aura-capacity.example1": {
+        "topic_id": "addon.kubejs-natures-aura.read-altar-aura-capacity",
+        "blocks": 1
+      },
+      "addon.kubejs-natures-aura.register-a-multiblock-pattern.example1": {
+        "topic_id": "addon.kubejs-natures-aura.register-a-multiblock-pattern",
+        "blocks": 1
+      },
+      "addon.kubejs-natures-aura.register-an-aura-type.example1": {
+        "topic_id": "addon.kubejs-natures-aura.register-an-aura-type",
+        "blocks": 1
+      },
+      "addon.kubejs-natures-aura.store-aura-in-a-cache.example1": {
+        "topic_id": "addon.kubejs-natures-aura.store-aura-in-a-cache",
+        "blocks": 1
+      },
+      "addon.kubejs-oritech.build-a-fluid-input.example1": {
+        "topic_id": "addon.kubejs-oritech.build-a-fluid-input",
+        "blocks": 1
+      },
+      "addon.kubejs-oritech.create-a-fluid-output-stack.example1": {
+        "topic_id": "addon.kubejs-oritech.create-a-fluid-output-stack",
         "blocks": 1
       },
       "addon.kubejs-oritech.iron.example1": {
         "topic_id": "addon.kubejs-oritech.iron",
         "blocks": 1
       },
+      "addon.kubejs-tfc.add-a-granite-layer-to-land.example1": {
+        "topic_id": "addon.kubejs-tfc.add-a-granite-layer-to-land",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.add-heat-to-a-stack-provider.example1": {
+        "topic_id": "addon.kubejs-tfc.add-heat-to-a-stack-provider",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.allow-a-sapling-on-sand.example1": {
+        "topic_id": "addon.kubejs-tfc.allow-a-sapling-on-sand",
+        "blocks": 1
+      },
       "addon.kubejs-tfc.bone-meal.example1": {
         "topic_id": "addon.kubejs-tfc.bone-meal",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.change-an-animal-product-in-an-event.example1": {
+        "topic_id": "addon.kubejs-tfc.change-an-animal-product-in-an-event",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.check-the-reach-of-a-support-beam.example1": {
+        "topic_id": "addon.kubejs-tfc.check-the-reach-of-a-support-beam",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.check-the-tool-used-to-start-a-fire.example1": {
+        "topic_id": "addon.kubejs-tfc.check-the-tool-used-to-start-a-fire",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.check-whether-an-item-stores-heat.example1": {
+        "topic_id": "addon.kubejs-tfc.check-whether-an-item-stores-heat",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.choose-a-berry-bush-product.example1": {
+        "topic_id": "addon.kubejs-tfc.choose-a-berry-bush-product",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.choose-the-fruit-of-a-pickable-crop.example1": {
+        "topic_id": "addon.kubejs-tfc.choose-the-fruit-of-a-pickable-crop",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.choose-the-placed-state-of-a-chisel-mode.example1": {
+        "topic_id": "addon.kubejs-tfc.choose-the-placed-state-of-a-chisel-mode",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.configure-a-thin-spike.example1": {
+        "topic_id": "addon.kubejs-tfc.configure-a-thin-spike",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.configure-a-wild-grain.example1": {
+        "topic_id": "addon.kubejs-tfc.configure-a-wild-grain",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.configure-spring-water.example1": {
+        "topic_id": "addon.kubejs-tfc.configure-spring-water",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.copy-the-input-count-to-a-stack.example1": {
+        "topic_id": "addon.kubejs-tfc.copy-the-input-count-to-a-stack",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.define-a-climate-range.example1": {
+        "topic_id": "addon.kubejs-tfc.define-a-climate-range",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.define-structural-support-distances.example1": {
+        "topic_id": "addon.kubejs-tfc.define-structural-support-distances",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.define-the-blocks-in-a-rock-type.example1": {
+        "topic_id": "addon.kubejs-tfc.define-the-blocks-in-a-rock-type",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.find-the-month-at-a-calendar-tick.example1": {
+        "topic_id": "addon.kubejs-tfc.find-the-month-at-a-calendar-tick",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.give-groundcover-a-collision-shape.example1": {
+        "topic_id": "addon.kubejs-tfc.give-groundcover-a-collision-shape",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.group-prospecting-results-under-one-block.example1": {
+        "topic_id": "addon.kubejs-tfc.group-prospecting-results-under-one-block",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.handle-an-item-used-on-a-block.example1": {
+        "topic_id": "addon.kubejs-tfc.handle-an-item-used-on-a-block",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.identify-a-fire-targeted-for-dousing.example1": {
+        "topic_id": "addon.kubejs-tfc.identify-a-fire-targeted-for-dousing",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.inspect-the-player-nutrition-factory.example1": {
+        "topic_id": "addon.kubejs-tfc.inspect-the-player-nutrition-factory",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.limit-a-flask-to-water.example1": {
+        "topic_id": "addon.kubejs-tfc.limit-a-flask-to-water",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.list-aqueductmodelpart-options.example1": {
+        "topic_id": "addon.kubejs-tfc.list-aqueductmodelpart-options",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.list-terrafirmacraft-aqueduct-model-variants.example1": {
+        "topic_id": "addon.kubejs-tfc.list-terrafirmacraft-aqueduct-model-variants",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.list-terrafirmacraft-lamp-model-variants.example1": {
+        "topic_id": "addon.kubejs-tfc.list-terrafirmacraft-lamp-model-variants",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.list-terrafirmacraft-leaves-model-variants.example1": {
+        "topic_id": "addon.kubejs-tfc.list-terrafirmacraft-leaves-model-variants",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.list-terrafirmacraft-loose-rock-model-variants.example1": {
+        "topic_id": "addon.kubejs-tfc.list-terrafirmacraft-loose-rock-model-variants",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.list-terrafirmacraft-rock-spike-model-variants.example1": {
+        "topic_id": "addon.kubejs-tfc.list-terrafirmacraft-rock-spike-model-variants",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.look-up-the-server-calendar.example1": {
+        "topic_id": "addon.kubejs-tfc.look-up-the-server-calendar",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.mark-a-food-stack-as-rotten.example1": {
+        "topic_id": "addon.kubejs-tfc.mark-a-food-stack-as-rotten",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.match-food-that-has-not-spoiled.example1": {
+        "topic_id": "addon.kubejs-tfc.match-food-that-has-not-spoiled",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.name-a-crop-s-seed-and-spent-block.example1": {
+        "topic_id": "addon.kubejs-tfc.name-a-crop-s-seed-and-spent-block",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.name-noise-functions-for-inspection.example1": {
+        "topic_id": "addon.kubejs-tfc.name-noise-functions-for-inspection",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.name-the-related-blocks-for-a-terrafirmacraft-torch.example1": {
+        "topic_id": "addon.kubejs-tfc.name-the-related-blocks-for-a-terrafirmacraft-torch",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.name-the-stripped-variant-of-a-log.example1": {
+        "topic_id": "addon.kubejs-tfc.name-the-stripped-variant-of-a-log",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.read-a-prospecting-pick-result.example1": {
+        "topic_id": "addon.kubejs-tfc.read-a-prospecting-pick-result",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.read-connected-grass-model-ids.example1": {
+        "topic_id": "addon.kubejs-tfc.read-connected-grass-model-ids",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.read-fallen-leaf-model-ids.example1": {
+        "topic_id": "addon.kubejs-tfc.read-fallen-leaf-model-ids",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.read-the-axe-in-a-logging-event.example1": {
+        "topic_id": "addon.kubejs-tfc.read-the-axe-in-a-logging-event",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.read-the-local-temperature.example1": {
+        "topic_id": "addon.kubejs-tfc.read-the-local-temperature",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.register-a-glassworking-powder.example1": {
+        "topic_id": "addon.kubejs-tfc.register-a-glassworking-powder",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.register-a-spreading-wild-crop-without-drops.example1": {
+        "topic_id": "addon.kubejs-tfc.register-a-spreading-wild-crop-without-drops",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.register-a-terrafirmacraft-climate-model.example1": {
+        "topic_id": "addon.kubejs-tfc.register-a-terrafirmacraft-climate-model",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.register-a-terrafirmacraft-fuel.example1": {
+        "topic_id": "addon.kubejs-tfc.register-a-terrafirmacraft-fuel",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.register-a-torch-with-a-decay-setting.example1": {
+        "topic_id": "addon.kubejs-tfc.register-a-torch-with-a-decay-setting",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.register-machines-with-an-axle.example1": {
+        "topic_id": "addon.kubejs-tfc.register-machines-with-an-axle",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.register-related-soil-blocks.example1": {
+        "topic_id": "addon.kubejs-tfc.register-related-soil-blocks",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.sample-a-layered-area.example1": {
+        "topic_id": "addon.kubejs-tfc.sample-a-layered-area",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.sample-a-seeded-noise-field.example1": {
+        "topic_id": "addon.kubejs-tfc.sample-a-seeded-noise-field",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.select-a-clutch-model-by-power-state.example1": {
+        "topic_id": "addon.kubejs-tfc.select-a-clutch-model-by-power-state",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.select-a-model-for-a-placed-item.example1": {
+        "topic_id": "addon.kubejs-tfc.select-a-model-for-a-placed-item",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.set-a-food-trait-s-decay-modifier.example1": {
+        "topic_id": "addon.kubejs-tfc.set-a-food-trait-s-decay-modifier",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.set-climate-limits-for-fauna.example1": {
+        "topic_id": "addon.kubejs-tfc.set-climate-limits-for-fauna",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.set-fishing-rod-strength.example1": {
+        "topic_id": "addon.kubejs-tfc.set-fishing-rod-strength",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.set-food-values-for-a-cookie.example1": {
+        "topic_id": "addon.kubejs-tfc.set-food-values-for-a-cookie",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.set-javelin-throwing-damage.example1": {
+        "topic_id": "addon.kubejs-tfc.set-javelin-throwing-damage",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.set-the-bowl-on-a-food-stack.example1": {
+        "topic_id": "addon.kubejs-tfc.set-the-bowl-on-a-food-stack",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.set-the-climate-for-the-garden-crop.example1": {
+        "topic_id": "addon.kubejs-tfc.set-the-climate-for-the-garden-crop",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.set-the-climate-for-the-orchard-crop.example1": {
+        "topic_id": "addon.kubejs-tfc.set-the-climate-for-the-orchard-crop",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.set-the-climate-for-the-sweet-bush.example1": {
+        "topic_id": "addon.kubejs-tfc.set-the-climate-for-the-sweet-bush",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.set-the-default-spawn-center.example1": {
+        "topic_id": "addon.kubejs-tfc.set-the-default-spawn-center",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.set-the-reach-of-a-support-block.example1": {
+        "topic_id": "addon.kubejs-tfc.set-the-reach-of-a-support-block",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.set-the-tfc-level-on-a-tool-tier.example1": {
+        "topic_id": "addon.kubejs-tfc.set-the-tfc-level-on-a-tool-tier",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.set-the-tier-of-a-terrafirmacraft-anvil.example1": {
+        "topic_id": "addon.kubejs-tfc.set-the-tier-of-a-terrafirmacraft-anvil",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.swap-axes-in-a-noise-field.example1": {
+        "topic_id": "addon.kubejs-tfc.swap-axes-in-a-noise-field",
+        "blocks": 1
+      },
+      "addon.kubejs-tfc.temporarily-advance-the-calendar.example1": {
+        "topic_id": "addon.kubejs-tfc.temporarily-advance-the-calendar",
+        "blocks": 1
+      },
+      "addon.lootjs.add-a-reward-only-when-missing.example1": {
+        "topic_id": "addon.lootjs.add-a-reward-only-when-missing",
+        "blocks": 1
+      },
+      "addon.lootjs.add-an-attribute-to-a-chest-reward.example1": {
+        "topic_id": "addon.lootjs.add-an-attribute-to-a-chest-reward",
+        "blocks": 1
+      },
+      "addon.lootjs.add-an-item-after-a-chest-rolls.example1": {
+        "topic_id": "addon.lootjs.add-an-item-after-a-chest-rolls",
+        "blocks": 1
+      },
+      "addon.lootjs.append-a-reward-to-a-loot-entry-group.example1": {
+        "topic_id": "addon.lootjs.append-a-reward-to-a-loot-entry-group",
+        "blocks": 1
+      },
+      "addon.lootjs.attach-a-condition-to-one-loot-entry.example1": {
+        "topic_id": "addon.lootjs.attach-a-condition-to-one-loot-entry",
+        "blocks": 1
+      },
+      "addon.lootjs.attach-a-fortune-ore-bonus.example1": {
+        "topic_id": "addon.lootjs.attach-a-fortune-ore-bonus",
+        "blocks": 1
+      },
+      "addon.lootjs.attach-a-luck-threshold.example1": {
+        "topic_id": "addon.lootjs.attach-a-luck-threshold",
+        "blocks": 1
+      },
+      "addon.lootjs.attach-conditions-to-a-loot-entry.example1": {
+        "topic_id": "addon.lootjs.attach-conditions-to-a-loot-entry",
+        "blocks": 1
+      },
+      "addon.lootjs.attach-functions-to-a-loot-entry.example1": {
+        "topic_id": "addon.lootjs.attach-functions-to-a-loot-entry",
+        "blocks": 1
+      },
+      "addon.lootjs.change-the-item-in-a-loot-entry.example1": {
+        "topic_id": "addon.lootjs.change-the-item-in-a-loot-entry",
+        "blocks": 1
+      },
+      "addon.lootjs.check-a-tool-for-fortune-ii.example1": {
+        "topic_id": "addon.lootjs.check-a-tool-for-fortune-ii",
         "blocks": 1
       },
       "addon.lootjs.dungeon-loot.example1": {
         "topic_id": "addon.lootjs.dungeon-loot",
         "blocks": 1
       },
+      "addon.lootjs.find-a-loot-pool-by-name.example1": {
+        "topic_id": "addon.lootjs.find-a-loot-pool-by-name",
+        "blocks": 1
+      },
+      "addon.lootjs.find-a-loot-table-by-id.example1": {
+        "topic_id": "addon.lootjs.find-a-loot-table-by-id",
+        "blocks": 1
+      },
+      "addon.lootjs.identify-a-loot-entry.example1": {
+        "topic_id": "addon.lootjs.identify-a-loot-entry",
+        "blocks": 1
+      },
+      "addon.lootjs.limit-the-size-of-a-dungeon-reward.example1": {
+        "topic_id": "addon.lootjs.limit-the-size-of-a-dungeon-reward",
+        "blocks": 1
+      },
+      "addon.lootjs.list-loottype-options.example1": {
+        "topic_id": "addon.lootjs.list-loottype-options",
+        "blocks": 1
+      },
+      "addon.lootjs.match-an-applied-enchantment.example1": {
+        "topic_id": "addon.lootjs.match-an-applied-enchantment",
+        "blocks": 1
+      },
+      "addon.lootjs.match-loot-by-item-tag.example1": {
+        "topic_id": "addon.lootjs.match-loot-by-item-tag",
+        "blocks": 1
+      },
+      "addon.lootjs.remove-a-matching-entry-from-a-loot-group.example1": {
+        "topic_id": "addon.lootjs.remove-a-matching-entry-from-a-loot-group",
+        "blocks": 1
+      },
+      "addon.lootjs.replace-a-stack-during-a-loot-roll.example1": {
+        "topic_id": "addon.lootjs.replace-a-stack-during-a-loot-roll",
+        "blocks": 1
+      },
+      "addon.lootjs.replace-an-item-in-a-loot-group.example1": {
+        "topic_id": "addon.lootjs.replace-an-item-in-a-loot-group",
+        "blocks": 1
+      },
+      "addon.lootjs.restrict-a-dungeon-reward-by-dimension.example1": {
+        "topic_id": "addon.lootjs.restrict-a-dungeon-reward-by-dimension",
+        "blocks": 1
+      },
+      "addon.lootjs.roll-a-group-of-loot-actions-twice.example1": {
+        "topic_id": "addon.lootjs.roll-a-group-of-loot-actions-twice",
+        "blocks": 1
+      },
+      "addon.lootjs.set-a-chance-for-an-extra-chest-reward.example1": {
+        "topic_id": "addon.lootjs.set-a-chance-for-an-extra-chest-reward",
+        "blocks": 1
+      },
+      "addon.lootjs.set-a-fixed-loot-count.example1": {
+        "topic_id": "addon.lootjs.set-a-fixed-loot-count",
+        "blocks": 1
+      },
+      "addon.lootjs.set-loot-weight-and-quality.example1": {
+        "topic_id": "addon.lootjs.set-loot-weight-and-quality",
+        "blocks": 1
+      },
+      "addon.modifyjs.check-an-item-s-energy-capacity.example1": {
+        "topic_id": "addon.modifyjs.check-an-item-s-energy-capacity",
+        "blocks": 1
+      },
+      "addon.modifyjs.choose-a-modifyjs-task-or-fallback.example1": {
+        "topic_id": "addon.modifyjs.choose-a-modifyjs-task-or-fallback",
+        "blocks": 1
+      },
+      "addon.modifyjs.choose-a-value-with-switchmap.example1": {
+        "topic_id": "addon.modifyjs.choose-a-value-with-switchmap",
+        "blocks": 1
+      },
       "addon.modifyjs.item-lookup.example1": {
         "topic_id": "addon.modifyjs.item-lookup",
+        "blocks": 1
+      },
+      "addon.modifyjs.list-slots-options.example1": {
+        "topic_id": "addon.modifyjs.list-slots-options",
+        "blocks": 1
+      },
+      "addon.modifyjs.look-up-a-horse-model.example1": {
+        "topic_id": "addon.modifyjs.look-up-a-horse-model",
+        "blocks": 1
+      },
+      "addon.modifyjs.look-up-an-inventory-model-with-modifyjs.example1": {
+        "topic_id": "addon.modifyjs.look-up-an-inventory-model-with-modifyjs",
+        "blocks": 1
+      },
+      "addon.modifyjs.read-a-player-s-view-direction.example1": {
+        "topic_id": "addon.modifyjs.read-a-player-s-view-direction",
+        "blocks": 1
+      },
+      "addon.modifyjs.register-a-modifyjs-helmet-module.example1": {
+        "topic_id": "addon.modifyjs.register-a-modifyjs-helmet-module",
+        "blocks": 1
+      },
+      "addon.modifyjs.register-an-additional-model.example1": {
+        "topic_id": "addon.modifyjs.register-an-additional-model",
+        "blocks": 1
+      },
+      "addon.modifyjs.run-a-final-action-after-a-task.example1": {
+        "topic_id": "addon.modifyjs.run-a-final-action-after-a-task",
+        "blocks": 1
+      },
+      "addon.morejs.add-a-novice-farmer-trade.example1": {
+        "topic_id": "addon.morejs.add-a-novice-farmer-trade",
+        "blocks": 1
+      },
+      "addon.morejs.add-a-wandering-trader-trade.example1": {
+        "topic_id": "addon.morejs.add-a-wandering-trader-trade",
+        "blocks": 1
+      },
+      "addon.morejs.append-a-line-to-an-enchanting-tooltip.example1": {
+        "topic_id": "addon.morejs.append-a-line-to-an-enchanting-tooltip",
+        "blocks": 1
+      },
+      "addon.morejs.build-a-fixed-trade-cost.example1": {
+        "topic_id": "addon.morejs.build-a-fixed-trade-cost",
+        "blocks": 1
+      },
+      "addon.morejs.build-a-villager-trade-before-registering-it.example1": {
+        "topic_id": "addon.morejs.build-a-villager-trade-before-registering-it",
+        "blocks": 1
+      },
+      "addon.morejs.change-piglin-target-selection.example1": {
+        "topic_id": "addon.morejs.change-piglin-target-selection",
+        "blocks": 1
+      },
+      "addon.morejs.choose-a-map-trade-destination.example1": {
+        "topic_id": "addon.morejs.choose-a-map-trade-destination",
+        "blocks": 1
+      },
+      "addon.morejs.choose-a-potion-for-a-villager-trade.example1": {
+        "topic_id": "addon.morejs.choose-a-potion-for-a-villager-trade",
+        "blocks": 1
+      },
+      "addon.morejs.count-offers-when-trading-starts.example1": {
+        "topic_id": "addon.morejs.count-offers-when-trading-starts",
+        "blocks": 1
+      },
+      "addon.morejs.double-an-experience-award.example1": {
+        "topic_id": "addon.morejs.double-an-experience-award",
         "blocks": 1
       },
       "addon.morejs.experience-gain.example1": {
         "topic_id": "addon.morejs.experience-gain",
         "blocks": 1
       },
+      "addon.morejs.find-novice-farmer-trade-listings.example1": {
+        "topic_id": "addon.morejs.find-novice-farmer-trade-listings",
+        "blocks": 1
+      },
+      "addon.morejs.find-trades-by-profession-and-level.example1": {
+        "topic_id": "addon.morejs.find-trades-by-profession-and-level",
+        "blocks": 1
+      },
+      "addon.morejs.inspect-a-proposed-experience-award.example1": {
+        "topic_id": "addon.morejs.inspect-a-proposed-experience-award",
+        "blocks": 1
+      },
+      "addon.morejs.inspect-a-structure-after-placement.example1": {
+        "topic_id": "addon.morejs.inspect-a-structure-after-placement",
+        "blocks": 1
+      },
+      "addon.morejs.inspect-a-structure-template-as-it-loads.example1": {
+        "topic_id": "addon.morejs.inspect-a-structure-template-as-it-loads",
+        "blocks": 1
+      },
+      "addon.morejs.inspect-updated-farmer-trades.example1": {
+        "topic_id": "addon.morejs.inspect-updated-farmer-trades",
+        "blocks": 1
+      },
+      "addon.morejs.list-enchantmentstate-options.example1": {
+        "topic_id": "addon.morejs.list-enchantmentstate-options",
+        "blocks": 1
+      },
+      "addon.morejs.look-up-a-nearby-biome-with-morejs.example1": {
+        "topic_id": "addon.morejs.look-up-a-nearby-biome-with-morejs",
+        "blocks": 1
+      },
+      "addon.morejs.match-an-enchantment-level-range.example1": {
+        "topic_id": "addon.morejs.match-an-enchantment-level-range",
+        "blocks": 1
+      },
+      "addon.morejs.offset-an-ender-pearl-destination.example1": {
+        "topic_id": "addon.morejs.offset-an-ender-pearl-destination",
+        "blocks": 1
+      },
+      "addon.morejs.prevent-enchanting-a-particular-tool.example1": {
+        "topic_id": "addon.morejs.prevent-enchanting-a-particular-tool",
+        "blocks": 1
+      },
+      "addon.morejs.read-a-villager-offer.example1": {
+        "topic_id": "addon.morejs.read-a-villager-offer",
+        "blocks": 1
+      },
+      "addon.morejs.read-the-enchantments-chosen-at-a-table.example1": {
+        "topic_id": "addon.morejs.read-the-enchantments-chosen-at-a-table",
+        "blocks": 1
+      },
+      "addon.morejs.remove-a-potion-brewing-recipe.example1": {
+        "topic_id": "addon.morejs.remove-a-potion-brewing-recipe",
+        "blocks": 1
+      },
+      "addon.morejs.remove-blocks-from-a-structure-palette.example1": {
+        "topic_id": "addon.morejs.remove-blocks-from-a-structure-palette",
+        "blocks": 1
+      },
+      "addon.morejs.remove-first-pool-wandering-trades.example1": {
+        "topic_id": "addon.morejs.remove-first-pool-wandering-trades",
+        "blocks": 1
+      },
+      "addon.morejs.remove-novice-farmer-trades.example1": {
+        "topic_id": "addon.morejs.remove-novice-farmer-trades",
+        "blocks": 1
+      },
+      "addon.morejs.remove-one-farmer-trade-by-output.example1": {
+        "topic_id": "addon.morejs.remove-one-farmer-trade-by-output",
+        "blocks": 1
+      },
+      "addon.morejs.roll-a-weighted-list.example1": {
+        "topic_id": "addon.morejs.roll-a-weighted-list",
+        "blocks": 1
+      },
+      "addon.morejs.set-a-trade-item-count.example1": {
+        "topic_id": "addon.morejs.set-a-trade-item-count",
+        "blocks": 1
+      },
+      "addon.morejs.set-experience-level-and-progress-together.example1": {
+        "topic_id": "addon.morejs.set-experience-level-and-progress-together",
+        "blocks": 1
+      },
+      "addon.networkjs-reloaded.check-the-postgresql-connection.example1": {
+        "topic_id": "addon.networkjs-reloaded.check-the-postgresql-connection",
+        "blocks": 1
+      },
       "addon.networkjs-reloaded.health-check.example1": {
         "topic_id": "addon.networkjs-reloaded.health-check",
+        "blocks": 1
+      },
+      "addon.networkjs-reloaded.read-a-local-json-response.example1": {
+        "topic_id": "addon.networkjs-reloaded.read-a-local-json-response",
+        "blocks": 1
+      },
+      "addon.networkjs-reloaded.read-an-update-count-without-connecting.example1": {
+        "topic_id": "addon.networkjs-reloaded.read-an-update-count-without-connecting",
+        "blocks": 1
+      },
+      "addon.networkjs-reloaded.send-a-welcome-message-to-one-player.example1": {
+        "topic_id": "addon.networkjs-reloaded.send-a-welcome-message-to-one-player",
+        "blocks": 1
+      },
+      "addon.occultism-kubejs.build-a-weighted-result.example1": {
+        "topic_id": "addon.occultism-kubejs.build-a-weighted-result",
         "blocks": 1
       },
       "addon.occultism-kubejs.chalk-lime.example1": {
         "topic_id": "addon.occultism-kubejs.chalk-lime",
         "blocks": 1
       },
+      "addon.occultism-kubejs.construct-an-occultism-result.example1": {
+        "topic_id": "addon.occultism-kubejs.construct-an-occultism-result",
+        "blocks": 1
+      },
+      "addon.occultism-kubejs.create-an-occultism-output-key.example1": {
+        "topic_id": "addon.occultism-kubejs.create-an-occultism-output-key",
+        "blocks": 1
+      },
+      "addon.occultism-kubejs.create-an-overworld-condition.example1": {
+        "topic_id": "addon.occultism-kubejs.create-an-overworld-condition",
+        "blocks": 1
+      },
+      "addon.occultism-kubejs.register-a-ritual-display-item.example1": {
+        "topic_id": "addon.occultism-kubejs.register-a-ritual-display-item",
+        "blocks": 1
+      },
+      "addon.ponder-kjs.change-the-items-in-a-ponder-tag.example1": {
+        "topic_id": "addon.ponder-kjs.change-the-items-in-a-ponder-tag",
+        "blocks": 1
+      },
+      "addon.ponder-kjs.group-items-with-ponder-tags.example1": {
+        "topic_id": "addon.ponder-kjs.group-items-with-ponder-tags",
+        "blocks": 1
+      },
       "addon.ponder-kjs.hoe-scene.example1": {
         "topic_id": "addon.ponder-kjs.hoe-scene",
+        "blocks": 1
+      },
+      "addon.ponder-kjs.register-two-ponder-scenes.example1": {
+        "topic_id": "addon.ponder-kjs.register-two-ponder-scenes",
+        "blocks": 1
+      },
+      "addon.portaljs.configure-a-portal-frame.example1": {
+        "topic_id": "addon.portaljs.configure-a-portal-frame",
         "blocks": 1
       },
       "addon.portaljs.glowstone-frame.example1": {
         "topic_id": "addon.portaljs.glowstone-frame",
         "blocks": 1
       },
+      "addon.portaljs.select-a-portal-ignition-object.example1": {
+        "topic_id": "addon.portaljs.select-a-portal-ignition-object",
+        "blocks": 1
+      },
+      "addon.progressivestages.check-a-player-s-stage.example1": {
+        "topic_id": "addon.progressivestages.check-a-player-s-stage",
+        "blocks": 1
+      },
+      "addon.progressivestages.check-whether-an-item-rule-matches.example1": {
+        "topic_id": "addon.progressivestages.check-whether-an-item-rule-matches",
+        "blocks": 1
+      },
+      "addon.progressivestages.list-stagecause-options.example1": {
+        "topic_id": "addon.progressivestages.list-stagecause-options",
+        "blocks": 1
+      },
+      "addon.progressivestages.list-the-dependencies-of-a-stage.example1": {
+        "topic_id": "addon.progressivestages.list-the-dependencies-of-a-stage",
+        "blocks": 1
+      },
+      "addon.progressivestages.log-a-stage-grant.example1": {
+        "topic_id": "addon.progressivestages.log-a-stage-grant",
+        "blocks": 1
+      },
       "addon.progressivestages.login-count.example1": {
         "topic_id": "addon.progressivestages.login-count",
+        "blocks": 1
+      },
+      "addon.progressivestages.open-the-stage-tree-for-a-player.example1": {
+        "topic_id": "addon.progressivestages.open-the-stage-tree-for-a-player",
+        "blocks": 1
+      },
+      "addon.progressivestages.read-a-stage-variable.example1": {
+        "topic_id": "addon.progressivestages.read-a-stage-variable",
+        "blocks": 1
+      },
+      "addon.progressivestages.register-a-progressive-stages-action.example1": {
+        "topic_id": "addon.progressivestages.register-a-progressive-stages-action",
+        "blocks": 1
+      },
+      "addon.progressivestages.register-a-stage-condition-and-progress-value.example1": {
+        "topic_id": "addon.progressivestages.register-a-stage-condition-and-progress-value",
+        "blocks": 1
+      },
+      "addon.progressivestages.reset-a-player-counter.example1": {
+        "topic_id": "addon.progressivestages.reset-a-player-counter",
         "blocks": 1
       },
       "addon.rangedjs.bow-model.example1": {
         "topic_id": "addon.rangedjs.bow-model",
         "blocks": 1
       },
+      "addon.rangedjs.chain-crossbow-charge-settings.example1": {
+        "topic_id": "addon.rangedjs.chain-crossbow-charge-settings",
+        "blocks": 1
+      },
+      "addon.rangedjs.change-vanilla-crossbow-charge-settings.example1": {
+        "topic_id": "addon.rangedjs.change-vanilla-crossbow-charge-settings",
+        "blocks": 1
+      },
+      "addon.rangedjs.configure-a-crossbow-charge-time.example1": {
+        "topic_id": "addon.rangedjs.configure-a-crossbow-charge-time",
+        "blocks": 1
+      },
+      "addon.rangedjs.generate-bow-and-crossbow-model-files.example1": {
+        "topic_id": "addon.rangedjs.generate-bow-and-crossbow-model-files",
+        "blocks": 1
+      },
+      "addon.rangedjs.identify-the-block-hit-by-a-crossbow-arrow.example1": {
+        "topic_id": "addon.rangedjs.identify-the-block-hit-by-a-crossbow-arrow",
+        "blocks": 1
+      },
+      "addon.rangedjs.identify-the-block-hit-by-an-arrow.example1": {
+        "topic_id": "addon.rangedjs.identify-the-block-hit-by-an-arrow",
+        "blocks": 1
+      },
+      "addon.rangedjs.inspect-the-arrow-when-drawing-a-bow.example1": {
+        "topic_id": "addon.rangedjs.inspect-the-arrow-when-drawing-a-bow",
+        "blocks": 1
+      },
+      "addon.rangedjs.list-result-options.example1": {
+        "topic_id": "addon.rangedjs.list-result-options",
+        "blocks": 1
+      },
+      "addon.rangedjs.read-the-projectile-from-a-bow.example1": {
+        "topic_id": "addon.rangedjs.read-the-projectile-from-a-bow",
+        "blocks": 1
+      },
+      "addon.rangedjs.read-the-projectile-from-a-crossbow.example1": {
+        "topic_id": "addon.rangedjs.read-the-projectile-from-a-crossbow",
+        "blocks": 1
+      },
+      "addon.rangedjs.set-bow-ammunition-and-repair-rules.example1": {
+        "topic_id": "addon.rangedjs.set-bow-ammunition-and-repair-rules",
+        "blocks": 1
+      },
+      "addon.renderjs.add-a-mark-to-apple-icons.example1": {
+        "topic_id": "addon.renderjs.add-a-mark-to-apple-icons",
+        "blocks": 1
+      },
+      "addon.renderjs.check-the-hud-callback-order.example1": {
+        "topic_id": "addon.renderjs.check-the-hud-callback-order",
+        "blocks": 1
+      },
+      "addon.renderjs.combine-block-and-sky-light.example1": {
+        "topic_id": "addon.renderjs.combine-block-and-sky-light",
+        "blocks": 1
+      },
+      "addon.renderjs.detect-when-a-hud-layer-finishes.example1": {
+        "topic_id": "addon.renderjs.detect-when-a-hud-layer-finishes",
+        "blocks": 1
+      },
+      "addon.renderjs.draw-an-item-and-label-on-the-hud.example1": {
+        "topic_id": "addon.renderjs.draw-an-item-and-label-on-the-hud",
+        "blocks": 1
+      },
       "addon.renderjs.hud-frame.example1": {
         "topic_id": "addon.renderjs.hud-frame",
+        "blocks": 1
+      },
+      "addon.renderjs.register-a-furnace-renderer.example1": {
+        "topic_id": "addon.renderjs.register-a-furnace-renderer",
+        "blocks": 1
+      },
+      "addon.renderjs.set-a-block-entity-renderer-s-view-distance.example1": {
+        "topic_id": "addon.renderjs.set-a-block-entity-renderer-s-view-distance",
+        "blocks": 1
+      },
+      "addon.renderjs.set-a-renderer-option-after-resource-reload.example1": {
+        "topic_id": "addon.renderjs.set-a-renderer-option-after-resource-reload",
+        "blocks": 1
+      },
+      "addon.renderjs.submit-an-item-during-world-rendering.example1": {
+        "topic_id": "addon.renderjs.submit-an-item-during-world-rendering",
         "blocks": 1
       },
       "addon.toolsjs.dusting-brush.example1": {
         "topic_id": "addon.toolsjs.dusting-brush",
         "blocks": 1
       },
+      "addon.toolsjs.register-a-brush.example1": {
+        "topic_id": "addon.toolsjs.register-a-brush",
+        "blocks": 1
+      },
+      "addon.toolsjs.set-a-bow-s-aiming-zoom-flag.example1": {
+        "topic_id": "addon.toolsjs.set-a-bow-s-aiming-zoom-flag",
+        "blocks": 1
+      },
+      "addon.toolsjs.set-a-horse-armor-material.example1": {
+        "topic_id": "addon.toolsjs.set-a-horse-armor-material",
+        "blocks": 1
+      },
+      "addon.toolsjs.set-the-speed-and-capacity-of-gardening-tools.example1": {
+        "topic_id": "addon.toolsjs.set-the-speed-and-capacity-of-gardening-tools",
+        "blocks": 1
+      },
+      "addon.worldjs.add-and-remove-a-placed-biome-feature.example1": {
+        "topic_id": "addon.worldjs.add-and-remove-a-placed-biome-feature",
+        "blocks": 1
+      },
+      "addon.worldjs.alternate-biomes-in-a-checkerboard.example1": {
+        "topic_id": "addon.worldjs.alternate-biomes-in-a-checkerboard",
+        "blocks": 1
+      },
+      "addon.worldjs.change-biome-spawn-lists-with-worldjs.example1": {
+        "topic_id": "addon.worldjs.change-biome-spawn-lists-with-worldjs",
+        "blocks": 1
+      },
+      "addon.worldjs.choose-between-two-tree-placements.example1": {
+        "topic_id": "addon.worldjs.choose-between-two-tree-placements",
+        "blocks": 1
+      },
+      "addon.worldjs.configure-a-cactus-column.example1": {
+        "topic_id": "addon.worldjs.configure-a-cactus-column",
+        "blocks": 1
+      },
+      "addon.worldjs.configure-a-random-grass-patch.example1": {
+        "topic_id": "addon.worldjs.configure-a-random-grass-patch",
+        "blocks": 1
+      },
+      "addon.worldjs.configure-a-water-spring.example1": {
+        "topic_id": "addon.worldjs.configure-a-water-spring",
+        "blocks": 1
+      },
+      "addon.worldjs.configure-an-amethyst-geode.example1": {
+        "topic_id": "addon.worldjs.configure-an-amethyst-geode",
+        "blocks": 1
+      },
+      "addon.worldjs.configure-an-oak-tree-feature.example1": {
+        "topic_id": "addon.worldjs.configure-an-oak-tree-feature",
+        "blocks": 1
+      },
+      "addon.worldjs.configure-biome-ambience-and-features.example1": {
+        "topic_id": "addon.worldjs.configure-biome-ambience-and-features",
+        "blocks": 1
+      },
+      "addon.worldjs.configure-pointed-dripstone.example1": {
+        "topic_id": "addon.worldjs.configure-pointed-dripstone",
+        "blocks": 1
+      },
+      "addon.worldjs.define-a-debug-world-preset.example1": {
+        "topic_id": "addon.worldjs.define-a-debug-world-preset",
+        "blocks": 1
+      },
+      "addon.worldjs.define-a-flat-sandstone-world-preset.example1": {
+        "topic_id": "addon.worldjs.define-a-flat-sandstone-world-preset",
+        "blocks": 1
+      },
       "addon.worldjs.delta-feature.example1": {
         "topic_id": "addon.worldjs.delta-feature",
+        "blocks": 1
+      },
+      "addon.worldjs.pair-a-configured-feature-with-placement-rules.example1": {
+        "topic_id": "addon.worldjs.pair-a-configured-feature-with-placement-rules",
+        "blocks": 1
+      },
+      "addon.worldjs.place-a-feature-only-in-air.example1": {
+        "topic_id": "addon.worldjs.place-a-feature-only-in-air",
+        "blocks": 1
+      },
+      "addon.worldjs.register-a-biome-injection-series.example1": {
+        "topic_id": "addon.worldjs.register-a-biome-injection-series",
+        "blocks": 1
+      },
+      "addon.worldjs.register-a-dry-meadow-biome.example1": {
+        "topic_id": "addon.worldjs.register-a-dry-meadow-biome",
+        "blocks": 1
+      },
+      "addon.worldjs.register-an-underground-dimension-type.example1": {
+        "topic_id": "addon.worldjs.register-an-underground-dimension-type",
+        "blocks": 1
+      },
+      "addon.worldjs.select-a-default-world-preset.example1": {
+        "topic_id": "addon.worldjs.select-a-default-world-preset",
+        "blocks": 1
+      },
+      "addon.worldjs.set-biome-climate-and-grass-modifiers.example1": {
+        "topic_id": "addon.worldjs.set-biome-climate-and-grass-modifiers",
+        "blocks": 1
+      },
+      "addon.worldjs.set-biome-climate-targets-in-a-world-preset.example1": {
+        "topic_id": "addon.worldjs.set-biome-climate-targets-in-a-world-preset",
+        "blocks": 1
+      },
+      "addon.worldjs.set-heat-and-fire-rules-for-a-dimension-type.example1": {
+        "topic_id": "addon.worldjs.set-heat-and-fire-rules-for-a-dimension-type",
+        "blocks": 1
+      },
+      "addon.worldjs.set-placement-rules-for-flowers.example1": {
+        "topic_id": "addon.worldjs.set-placement-rules-for-flowers",
+        "blocks": 1
+      },
+      "addon.worldjs.set-sea-level-in-a-noise-settings-entry.example1": {
+        "topic_id": "addon.worldjs.set-sea-level-in-a-noise-settings-entry",
+        "blocks": 1
+      },
+      "addon.worldjs.set-the-spread-of-twisting-vines.example1": {
+        "topic_id": "addon.worldjs.set-the-spread-of-twisting-vines",
+        "blocks": 1
+      },
+      "addon.worldjs.set-the-stem-of-a-huge-fungus.example1": {
+        "topic_id": "addon.worldjs.set-the-stem-of-a-huge-fungus",
+        "blocks": 1
+      },
+      "addon.worldjs.use-a-fluid-state-for-a-lava-spring.example1": {
+        "topic_id": "addon.worldjs.use-a-fluid-state-for-a-lava-spring",
+        "blocks": 1
+      },
+      "addon.worldjs.weight-two-placed-tree-features.example1": {
+        "topic_id": "addon.worldjs.weight-two-placed-tree-features",
         "blocks": 1
       }
     }

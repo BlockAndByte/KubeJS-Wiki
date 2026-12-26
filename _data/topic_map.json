@@ -20,7 +20,9 @@
     "mc_1_20_1_forge": "/1.20.1/forge/client/index.html"
   },
   "core.get-started.first-script": {
-    "mc_26_1_2_neoforge": "/26.1.2/neoforge/get-started/first-script.html"
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/get-started/first-script.html",
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/get-started/first-script.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/get-started/first-script.html"
   },
   "core.get-started.how-we-test": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/get-started/how-we-test.html",
@@ -28,19 +30,29 @@
     "mc_1_20_1_forge": "/1.20.1/forge/get-started/how-we-test.html"
   },
   "core.get-started.index": {
-    "mc_26_1_2_neoforge": "/26.1.2/neoforge/get-started/index.html"
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/get-started/index.html",
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/get-started/index.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/get-started/index.html"
   },
   "core.get-started.installation": {
-    "mc_26_1_2_neoforge": "/26.1.2/neoforge/get-started/installation.html"
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/get-started/installation.html",
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/get-started/installation.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/get-started/installation.html"
   },
   "core.get-started.logs": {
-    "mc_26_1_2_neoforge": "/26.1.2/neoforge/get-started/logs.html"
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/get-started/logs.html",
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/get-started/logs.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/get-started/logs.html"
   },
   "core.get-started.reload": {
-    "mc_26_1_2_neoforge": "/26.1.2/neoforge/get-started/reload.html"
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/get-started/reload.html",
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/get-started/reload.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/get-started/reload.html"
   },
   "core.get-started.script-folders": {
-    "mc_26_1_2_neoforge": "/26.1.2/neoforge/get-started/script-folders.html"
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/get-started/script-folders.html",
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/get-started/script-folders.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/get-started/script-folders.html"
   },
   "core.scripting.beans": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/scripting/beans.html"
@@ -6058,6 +6070,15 @@
   "core.startup.worn-hoe": {
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/startup/worn-hoe.html"
   },
+  "addon.applied-kubejs.compare-storage-keys": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/applied-kubejs/compare-storage-keys.html"
+  },
+  "addon.applied-kubejs.count-tracked-storage-networks": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/applied-kubejs/count-tracked-storage-networks.html"
+  },
+  "addon.applied-kubejs.identify-an-ae2-item": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/applied-kubejs/identify-an-ae2-item.html"
+  },
   "addon.applied-kubejs.logic-processor": {
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/applied-kubejs/logic-processor.html"
   },
@@ -6065,14 +6086,296 @@
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/applied-kubejs/overview.html",
     "mc_1_20_1_forge": "/1.20.1/forge/addons/applied-kubejs/overview.html"
   },
+  "addon.applied-kubejs.record-a-player-milestone": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/applied-kubejs/record-a-player-milestone.html"
+  },
+  "addon.applied-kubejs.register-a-charger-recipe": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/applied-kubejs/register-a-charger-recipe.html"
+  },
+  "addon.applied-kubejs.remove-a-charger-recipe-by-output": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/applied-kubejs/remove-a-charger-recipe-by-output.html"
+  },
+  "addon.applied-kubejs.validate-a-charger-definition": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/applied-kubejs/validate-a-charger-definition.html"
+  },
+  "addon.applied-kubejs.validate-a-charger-recipe": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/applied-kubejs/validate-a-charger-recipe.html"
+  },
+  "addon.applied-kubejs.write-an-applied-kubejs-log-message": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/applied-kubejs/write-an-applied-kubejs-log-message.html"
+  },
+  "addon.cobblemon-kubejs.compare-species-after-evolution": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/cobblemon-kubejs/compare-species-after-evolution.html"
+  },
+  "addon.cobblemon-kubejs.count-owned-species-by-type": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/cobblemon-kubejs/count-owned-species-by-type.html"
+  },
+  "addon.cobblemon-kubejs.give-a-starter-to-a-player-with-an-empty-party": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/cobblemon-kubejs/give-a-starter-to-a-player-with-an-empty-party.html"
+  },
+  "addon.cobblemon-kubejs.identify-a-player-defeat-in-a-wild-battle": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/cobblemon-kubejs/identify-a-player-defeat-in-a-wild-battle.html"
+  },
+  "addon.cobblemon-kubejs.log-a-newly-acquired-pok-mon": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/cobblemon-kubejs/log-a-newly-acquired-pok-mon.html"
+  },
   "addon.cobblemon-kubejs.overview": {
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/cobblemon-kubejs/overview.html"
+  },
+  "addon.cobblemon-kubejs.read-a-player-s-party": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/cobblemon-kubejs/read-a-player-s-party.html"
+  },
+  "addon.cobblemon-kubejs.read-a-pok-dex-ownership-change": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/cobblemon-kubejs/read-a-pok-dex-ownership-change.html"
+  },
+  "addon.cobblemon-kubejs.read-a-species-types": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/cobblemon-kubejs/read-a-species-types.html"
+  },
+  "addon.cobblemon-kubejs.read-the-health-restored-to-a-pok-mon": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/cobblemon-kubejs/read-the-health-restored-to-a-pok-mon.html"
+  },
+  "addon.cobblemon-kubejs.read-the-species-and-level-on-capture": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/cobblemon-kubejs/read-the-species-and-level-on-capture.html"
+  },
+  "addon.cobblemon-kubejs.read-where-a-pok-mon-appears": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/cobblemon-kubejs/read-where-a-pok-mon-appears.html"
+  },
+  "addon.cobblemon-kubejs.report-levels-gained": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/cobblemon-kubejs/report-levels-gained.html"
   },
   "addon.cobblemon-kubejs.species-lookup": {
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/cobblemon-kubejs/species-lookup.html"
   },
+  "addon.cobblemon-kubejs.track-owned-species-on-the-client": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/cobblemon-kubejs/track-owned-species-on-the-client.html"
+  },
+  "addon.entityjs.add-a-part-to-a-custom-cow": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/add-a-part-to-a-custom-cow.html"
+  },
+  "addon.entityjs.add-a-temptation-goal": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/add-a-temptation-goal.html"
+  },
+  "addon.entityjs.add-attributes-to-a-new-cow-type": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/add-attributes-to-a-new-cow-type.html"
+  },
+  "addon.entityjs.add-combat-attributes-to-pigs": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/add-combat-attributes-to-pigs.html"
+  },
+  "addon.entityjs.apply-damage-to-a-custom-mob": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/apply-damage-to-a-custom-mob.html"
+  },
+  "addon.entityjs.change-a-synced-value-on-an-entity": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/change-a-synced-value-on-an-entity.html"
+  },
+  "addon.entityjs.change-natural-cow-spawn-entries": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/change-natural-cow-spawn-entries.html"
+  },
+  "addon.entityjs.choose-a-filled-bucket-for-a-water-creature": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/choose-a-filled-bucket-for-a-water-creature.html"
+  },
+  "addon.entityjs.choose-a-skeleton-s-arrow-type": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/choose-a-skeleton-s-arrow-type.html"
+  },
+  "addon.entityjs.choose-an-eye-entity-s-item-stack": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/choose-an-eye-entity-s-item-stack.html"
+  },
+  "addon.entityjs.choose-the-main-arm-of-a-living-entity": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/choose-the-main-arm-of-a-living-entity.html"
+  },
+  "addon.entityjs.configure-a-custom-mob-s-brain": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/configure-a-custom-mob-s-brain.html"
+  },
+  "addon.entityjs.create-a-boat-variant": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/create-a-boat-variant.html"
+  },
+  "addon.entityjs.create-a-cow-variant": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/create-a-cow-variant.html"
+  },
+  "addon.entityjs.create-a-horse-variant": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/create-a-horse-variant.html"
+  },
+  "addon.entityjs.create-a-timed-idle-behavior": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/create-a-timed-idle-behavior.html"
+  },
+  "addon.entityjs.create-a-zombie-variant": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/create-a-zombie-variant.html"
+  },
+  "addon.entityjs.create-ground-navigation-for-a-mob": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/create-ground-navigation-for-a-mob.html"
+  },
+  "addon.entityjs.disable-default-cow-goals": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/disable-default-cow-goals.html"
+  },
+  "addon.entityjs.disable-default-horse-behavior-goals": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/disable-default-horse-behavior-goals.html"
+  },
+  "addon.entityjs.extend-an-inherited-entity-calculation": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/extend-an-inherited-entity-calculation.html"
+  },
+  "addon.entityjs.handle-a-jump-request": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/handle-a-jump-request.html"
+  },
+  "addon.entityjs.inspect-the-axolotl-builder": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/inspect-the-axolotl-builder.html"
+  },
+  "addon.entityjs.let-pigs-breathe-underwater": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/let-pigs-breathe-underwater.html"
+  },
+  "addon.entityjs.limit-a-look-controller-s-turn": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/limit-a-look-controller-s-turn.html"
+  },
+  "addon.entityjs.list-spawnplacementtypeenum-options": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/list-spawnplacementtypeenum-options.html"
+  },
+  "addon.entityjs.make-bats-sensitive-to-water": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/make-bats-sensitive-to-water.html"
+  },
+  "addon.entityjs.map-armor-bones-to-equipment-slots": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/map-armor-bones-to-equipment-slots.html"
+  },
+  "addon.entityjs.mark-a-pig-during-a-tick": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/mark-a-pig-during-a-tick.html"
+  },
+  "addon.entityjs.mark-a-pig-during-an-ai-step": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/mark-a-pig-during-an-ai-step.html"
+  },
+  "addon.entityjs.override-a-look-controller-s-turn-calculation": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/override-a-look-controller-s-turn-calculation.html"
+  },
+  "addon.entityjs.pass-a-different-item-to-an-inherited-food-check": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/pass-a-different-item-to-an-inherited-food-check.html"
+  },
   "addon.entityjs.pig-health": {
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/pig-health.html"
+  },
+  "addon.entityjs.register-a-custom-pig-from-an-existing-class": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/register-a-custom-pig-from-an-existing-class.html"
+  },
+  "addon.entityjs.register-a-desert-spawn-entry": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/register-a-desert-spawn-entry.html"
+  },
+  "addon.entityjs.register-a-dolphin-animation-trigger": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/register-a-dolphin-animation-trigger.html"
+  },
+  "addon.entityjs.register-a-living-entity": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/register-a-living-entity.html"
+  },
+  "addon.entityjs.register-a-mob-for-brain-events": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/register-a-mob-for-brain-events.html"
+  },
+  "addon.entityjs.register-a-nonliving-entity": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/register-a-nonliving-entity.html"
+  },
+  "addon.entityjs.register-a-projectile-without-an-item": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/register-a-projectile-without-an-item.html"
+  },
+  "addon.entityjs.register-a-tamable-mob": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/register-a-tamable-mob.html"
+  },
+  "addon.entityjs.register-a-triggerable-animation": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/register-a-triggerable-animation.html"
+  },
+  "addon.entityjs.register-an-animal-type": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/register-an-animal-type.html"
+  },
+  "addon.entityjs.register-an-animation-on-a-custom-cow-class": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/register-an-animation-on-a-custom-cow-class.html"
+  },
+  "addon.entityjs.register-an-arrow-without-an-item": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/register-an-arrow-without-an-item.html"
+  },
+  "addon.entityjs.register-an-entityjs-projectile-item": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/register-an-entityjs-projectile-item.html"
+  },
+  "addon.entityjs.register-texture-layers-on-a-custom-cow": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/register-texture-layers-on-a-custom-cow.html"
+  },
+  "addon.entityjs.register-texture-layers-on-a-living-entity": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/register-texture-layers-on-a-living-entity.html"
+  },
+  "addon.entityjs.reject-speed-on-a-pig": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/reject-speed-on-a-pig.html"
+  },
+  "addon.entityjs.select-a-walking-animation-for-a-custom-cow": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/select-a-walking-animation-for-a-custom-cow.html"
+  },
+  "addon.entityjs.select-a-walking-animation-for-a-living-mob": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/select-a-walking-animation-for-a-living-mob.html"
+  },
+  "addon.entityjs.select-a-walking-animation-for-a-nonliving-object": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/select-a-walking-animation-for-a-nonliving-object.html"
+  },
+  "addon.entityjs.select-an-animal-s-food": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/select-an-animal-s-food.html"
+  },
+  "addon.entityjs.select-taming-food-by-ingredient-or-predicate": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/select-taming-food-by-ingredient-or-predicate.html"
+  },
+  "addon.entityjs.set-a-chicken-s-initial-egg-timer": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/set-a-chicken-s-initial-egg-timer.html"
+  },
+  "addon.entityjs.set-a-custom-spawn-egg-stack-size": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/set-a-custom-spawn-egg-stack-size.html"
+  },
+  "addon.entityjs.set-a-search-radius-for-an-eye-of-ender": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/set-a-search-radius-for-an-eye-of-ender.html"
+  },
+  "addon.entityjs.set-a-tamable-mob-s-anger-timer": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/set-a-tamable-mob-s-anger-timer.html"
+  },
+  "addon.entityjs.set-boat-movement-for-each-paddle-input": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/set-boat-movement-for-each-paddle-input.html"
+  },
+  "addon.entityjs.set-custom-arrow-damage-and-knockback": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/set-custom-arrow-damage-and-knockback.html"
+  },
+  "addon.entityjs.set-interaction-rules-for-a-mob-part": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/set-interaction-rules-for-a-mob-part.html"
+  },
+  "addon.entityjs.set-the-channeling-flag-on-a-custom-trident": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/set-the-channeling-flag-on-a-custom-trident.html"
+  },
+  "addon.entityjs.tag-a-pig-after-damage": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/tag-a-pig-after-damage.html"
+  },
+  "addon.entityjs.tag-a-pig-when-it-heals": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/tag-a-pig-when-it-heals.html"
+  },
+  "addon.entityjs.tag-an-entity-after-taming": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/tag-an-entity-after-taming.html"
+  },
+  "addon.entityjs.tag-boats-when-they-enter-the-world": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/tag-boats-when-they-enter-the-world.html"
+  },
+  "addon.entityjs.trigger-an-animation-on-an-entityjs-projectile": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/entityjs/trigger-an-animation-on-an-entityjs-projectile.html"
+  },
+  "addon.isskjs.add-a-spell-selection-option": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/isskjs/add-a-spell-selection-option.html"
+  },
+  "addon.isskjs.check-the-spell-level-before-casting": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/isskjs/check-the-spell-level-before-casting.html"
+  },
+  "addon.isskjs.check-whether-a-spell-is-enabled": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/isskjs/check-whether-a-spell-is-enabled.html"
+  },
+  "addon.isskjs.choose-focus-items-for-a-magic-school": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/isskjs/choose-focus-items-for-a-magic-school.html"
+  },
+  "addon.isskjs.configure-a-magic-sword-tier": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/isskjs/configure-a-magic-sword-tier.html"
+  },
+  "addon.isskjs.configure-a-practice-spell": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/isskjs/configure-a-practice-spell.html"
+  },
+  "addon.isskjs.create-a-spellbook-with-fireball": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/isskjs/create-a-spellbook-with-fireball.html"
+  },
+  "addon.isskjs.limit-mana-regeneration": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/isskjs/limit-mana-regeneration.html"
+  },
+  "addon.isskjs.list-extendedweapontierenum-options": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/isskjs/list-extendedweapontierenum-options.html"
   },
   "addon.isskjs.mana-gain": {
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/isskjs/mana-gain.html"
@@ -6081,8 +6384,35 @@
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/isskjs/overview.html",
     "mc_1_20_1_forge": "/1.20.1/forge/addons/isskjs/overview.html"
   },
+  "addon.isskjs.read-spell-details-on-the-client": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/isskjs/read-spell-details-on-the-client.html"
+  },
+  "addon.isskjs.read-the-difference-between-two-mana-values": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/isskjs/read-the-difference-between-two-mana-values.html"
+  },
+  "addon.isskjs.reuse-a-magic-sword-tier": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/isskjs/reuse-a-magic-sword-tier.html"
+  },
+  "addon.isskjs.tag-the-caster-of-a-spell": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/isskjs/tag-the-caster-of-a-spell.html"
+  },
+  "addon.keybindjs.change-a-control-category-and-modifier": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/keybindjs/change-a-control-category-and-modifier.html"
+  },
+  "addon.keybindjs.hide-or-remove-a-control": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/keybindjs/hide-or-remove-a-control.html"
+  },
+  "addon.keybindjs.open-the-keybindjs-debug-screen": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/keybindjs/open-the-keybindjs-debug-screen.html"
+  },
+  "addon.keybindjs.register-a-modified-keyboard-shortcut": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/keybindjs/register-a-modified-keyboard-shortcut.html"
+  },
   "addon.keybindjs.sprint-key": {
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/keybindjs/sprint-key.html"
+  },
+  "addon.kubejs-actually-additions.build-a-coffee-effect": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-actually-additions/build-a-coffee-effect.html"
   },
   "addon.kubejs-actually-additions.crystalize-diamatine-crystal": {
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-actually-additions/crystalize-diamatine-crystal.html"
@@ -6090,12 +6420,42 @@
   "addon.kubejs-actually-additions.overview": {
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-actually-additions/overview.html"
   },
+  "addon.kubejs-actually-additions.read-the-empowerer-recipe-id": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-actually-additions/read-the-empowerer-recipe-id.html"
+  },
+  "addon.kubejs-additions.check-a-jei-drawing-decorator": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-additions/check-a-jei-drawing-decorator.html"
+  },
   "addon.kubejs-additions.dimension-change": {
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-additions/dimension-change.html"
+  },
+  "addon.kubejs-additions.identify-a-respawn-after-death": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-additions/identify-a-respawn-after-death.html"
+  },
+  "addon.kubejs-additions.inspect-the-animal-in-a-taming-event": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-additions/inspect-the-animal-in-a-taming-event.html"
+  },
+  "addon.kubejs-additions.listen-for-an-architectury-player-join": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-additions/listen-for-an-architectury-player-join.html"
+  },
+  "addon.kubejs-additions.log-a-change-of-chunk-section": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-additions/log-a-change-of-chunk-section.html"
   },
   "addon.kubejs-additions.overview": {
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-additions/overview.html",
     "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-additions/overview.html"
+  },
+  "addon.kubejs-additions.populate-a-jei-category": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-additions/populate-a-jei-category.html"
+  },
+  "addon.kubejs-additions.read-the-levels-on-a-dimension-change": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-additions/read-the-levels-on-a-dimension-change.html"
+  },
+  "addon.kubejs-additions.register-a-jei-category-with-a-wheat-icon": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-additions/register-a-jei-category-with-a-wheat-icon.html"
+  },
+  "addon.kubejs-additions.set-a-tooltip-for-a-jei-category": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-additions/set-a-tooltip-for-a-jei-category.html"
   },
   "addon.kubejs-create.iron-ingot": {
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-create/iron-ingot.html"
@@ -6104,8 +6464,80 @@
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-create/overview.html",
     "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-create/overview.html"
   },
+  "addon.kubejs-create.set-a-processing-output-chance": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-create/set-a-processing-output-chance.html"
+  },
+  "addon.kubejs-create.set-boiler-heat-for-a-block": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-create/set-boiler-heat-for-a-block.html"
+  },
+  "addon.kubejs-create.turn-dirt-into-mud-with-a-spout": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-create/turn-dirt-into-mud-with-a-spout.html"
+  },
+  "addon.kubejs-curios.add-a-player-accessory-slot": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-curios/add-a-player-accessory-slot.html"
+  },
+  "addon.kubejs-curios.add-lines-to-curios-tooltips": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-curios/add-lines-to-curios-tooltips.html"
+  },
+  "addon.kubejs-curios.apply-a-collection-of-accessory-slot-modifiers": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-curios/apply-a-collection-of-accessory-slot-modifiers.html"
+  },
+  "addon.kubejs-curios.change-maximum-health-while-wearing-a-curios-item": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-curios/change-maximum-health-while-wearing-a-curios-item.html"
+  },
+  "addon.kubejs-curios.choose-a-curios-equip-sound": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-curios/choose-a-curios-equip-sound.html"
+  },
+  "addon.kubejs-curios.choose-when-a-curios-item-drops": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-curios/choose-when-a-curios-item-drops.html"
+  },
+  "addon.kubejs-curios.clear-curios-attribute-bonuses": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-curios/clear-curios-attribute-bonuses.html"
+  },
+  "addon.kubejs-curios.control-equipping-and-removing-a-curios-ring": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-curios/control-equipping-and-removing-a-curios-ring.html"
+  },
   "addon.kubejs-curios.count-accessory-slots": {
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-curios/count-accessory-slots.html"
+  },
+  "addon.kubejs-curios.count-ring-slots-through-curios-access": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-curios/count-ring-slots-through-curios-access.html"
+  },
+  "addon.kubejs-curios.count-slots-of-one-accessory-type": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-curios/count-slots-of-one-accessory-type.html"
+  },
+  "addon.kubejs-curios.detect-a-change-of-accessories": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-curios/detect-a-change-of-accessories.html"
+  },
+  "addon.kubejs-curios.inspect-the-wearer-of-an-accessory": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-curios/inspect-the-wearer-of-an-accessory.html"
+  },
+  "addon.kubejs-curios.list-operation-options": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-curios/list-operation-options.html"
+  },
+  "addon.kubejs-curios.look-up-player-ring-slots": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-curios/look-up-player-ring-slots.html"
+  },
+  "addon.kubejs-curios.override-curios-death-drop-rules": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-curios/override-curios-death-drop-rules.html"
+  },
+  "addon.kubejs-curios.read-and-write-curios-sync-data": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-curios/read-and-write-curios-sync-data.html"
+  },
+  "addon.kubejs-curios.register-and-remove-a-curios-renderer": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-curios/register-and-remove-a-curios-renderer.html"
+  },
+  "addon.kubejs-curios.restrict-a-curios-item-to-ring-slots": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-curios/restrict-a-curios-item-to-ring-slots.html"
+  },
+  "addon.kubejs-curios.set-curios-fortune-and-looting-bonuses": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-curios/set-curios-fortune-and-looting-bonuses.html"
+  },
+  "addon.kubejs-curios.track-the-order-of-curios-equipment-callbacks": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-curios/track-the-order-of-curios-equipment-callbacks.html"
+  },
+  "addon.kubejs-delight.build-a-chance-result": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-delight/build-a-chance-result.html"
   },
   "addon.kubejs-delight.field-knife": {
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-delight/field-knife.html"
@@ -6114,8 +6546,41 @@
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-delight/overview.html",
     "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-delight/overview.html"
   },
+  "addon.kubejs-delight.register-a-knife": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-delight/register-a-knife.html"
+  },
+  "addon.kubejs-delight.register-food-blocks-with-servings": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-delight/register-food-blocks-with-servings.html"
+  },
+  "addon.kubejs-enderio.build-a-sag-mill-output-from-a-tag": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-enderio/build-a-sag-mill-output-from-a-tag.html"
+  },
+  "addon.kubejs-enderio.change-range-extender-blocks": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-enderio/change-range-extender-blocks.html"
+  },
   "addon.kubejs-enderio.clear-glass": {
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-enderio/clear-glass.html"
+  },
+  "addon.kubejs-enderio.configure-a-capacitor": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-enderio/configure-a-capacitor.html"
+  },
+  "addon.kubejs-enderio.register-an-item-conduit": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-enderio/register-an-item-conduit.html"
+  },
+  "addon.kubejs-enderio.register-chemical-and-me-conduits": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-enderio/register-chemical-and-me-conduits.html"
+  },
+  "addon.kubejs-enderio.set-a-fire-crafting-result-range": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-enderio/set-a-fire-crafting-result-range.html"
+  },
+  "addon.kubejs-enderio.set-a-powered-spawner-soul-cost": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-enderio/set-a-powered-spawner-soul-cost.html"
+  },
+  "addon.kubejs-enderio.set-grinding-ball-properties": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-enderio/set-grinding-ball-properties.html"
+  },
+  "addon.kubejs-gui.inspect-a-chest-selection-flag": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-gui/inspect-a-chest-selection-flag.html"
   },
   "addon.kubejs-gui.overview": {
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-gui/overview.html",
@@ -6127,42 +6592,492 @@
   "addon.kubejs-mekanism.clay-ball": {
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-mekanism/clay-ball.html"
   },
+  "addon.kubejs-mekanism.create-a-chemical-stack": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-mekanism/create-a-chemical-stack.html"
+  },
   "addon.kubejs-mekanism.overview": {
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-mekanism/overview.html"
   },
+  "addon.kubejs-mekanism.parse-a-chemical-stack-from-text": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-mekanism/parse-a-chemical-stack-from-text.html"
+  },
+  "addon.kubejs-mekanism.register-a-gaseous-chemical": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-mekanism/register-a-gaseous-chemical.html"
+  },
+  "addon.kubejs-mekanism.set-heated-coolant-properties": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-mekanism/set-heated-coolant-properties.html"
+  },
+  "addon.kubejs-natures-aura.add-a-dimension-to-an-aura-type": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-natures-aura/add-a-dimension-to-an-aura-type.html"
+  },
+  "addon.kubejs-natures-aura.configure-a-pillager-outpost-finder": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-natures-aura/configure-a-pillager-outpost-finder.html"
+  },
+  "addon.kubejs-natures-aura.estimate-aura-near-a-player": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-natures-aura/estimate-aura-near-a-player.html"
+  },
   "addon.kubejs-natures-aura.infused-iron": {
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-natures-aura/infused-iron.html"
+  },
+  "addon.kubejs-natures-aura.measure-aura-around-a-player": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-natures-aura/measure-aura-around-a-player.html"
   },
   "addon.kubejs-natures-aura.overview": {
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-natures-aura/overview.html",
     "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-natures-aura/overview.html"
   },
+  "addon.kubejs-natures-aura.read-altar-aura-capacity": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-natures-aura/read-altar-aura-capacity.html"
+  },
+  "addon.kubejs-natures-aura.register-a-multiblock-pattern": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-natures-aura/register-a-multiblock-pattern.html"
+  },
+  "addon.kubejs-natures-aura.register-an-aura-type": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-natures-aura/register-an-aura-type.html"
+  },
+  "addon.kubejs-natures-aura.store-aura-in-a-cache": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-natures-aura/store-aura-in-a-cache.html"
+  },
+  "addon.kubejs-oritech.build-a-fluid-input": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-oritech/build-a-fluid-input.html"
+  },
+  "addon.kubejs-oritech.create-a-fluid-output-stack": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-oritech/create-a-fluid-output-stack.html"
+  },
   "addon.kubejs-oritech.iron": {
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-oritech/iron.html"
   },
+  "addon.kubejs-tfc.add-a-granite-layer-to-land": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/add-a-granite-layer-to-land.html"
+  },
+  "addon.kubejs-tfc.add-heat-to-a-stack-provider": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/add-heat-to-a-stack-provider.html"
+  },
+  "addon.kubejs-tfc.allow-a-sapling-on-sand": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/allow-a-sapling-on-sand.html"
+  },
   "addon.kubejs-tfc.bone-meal": {
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/bone-meal.html"
+  },
+  "addon.kubejs-tfc.change-an-animal-product-in-an-event": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/change-an-animal-product-in-an-event.html"
+  },
+  "addon.kubejs-tfc.check-the-reach-of-a-support-beam": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/check-the-reach-of-a-support-beam.html"
+  },
+  "addon.kubejs-tfc.check-the-tool-used-to-start-a-fire": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/check-the-tool-used-to-start-a-fire.html"
+  },
+  "addon.kubejs-tfc.check-whether-an-item-stores-heat": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/check-whether-an-item-stores-heat.html"
+  },
+  "addon.kubejs-tfc.choose-a-berry-bush-product": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/choose-a-berry-bush-product.html"
+  },
+  "addon.kubejs-tfc.choose-the-fruit-of-a-pickable-crop": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/choose-the-fruit-of-a-pickable-crop.html"
+  },
+  "addon.kubejs-tfc.choose-the-placed-state-of-a-chisel-mode": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/choose-the-placed-state-of-a-chisel-mode.html"
+  },
+  "addon.kubejs-tfc.configure-a-thin-spike": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/configure-a-thin-spike.html"
+  },
+  "addon.kubejs-tfc.configure-a-wild-grain": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/configure-a-wild-grain.html"
+  },
+  "addon.kubejs-tfc.configure-spring-water": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/configure-spring-water.html"
+  },
+  "addon.kubejs-tfc.copy-the-input-count-to-a-stack": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/copy-the-input-count-to-a-stack.html"
+  },
+  "addon.kubejs-tfc.define-a-climate-range": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/define-a-climate-range.html"
+  },
+  "addon.kubejs-tfc.define-structural-support-distances": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/define-structural-support-distances.html"
+  },
+  "addon.kubejs-tfc.define-the-blocks-in-a-rock-type": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/define-the-blocks-in-a-rock-type.html"
+  },
+  "addon.kubejs-tfc.find-the-month-at-a-calendar-tick": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/find-the-month-at-a-calendar-tick.html"
+  },
+  "addon.kubejs-tfc.give-groundcover-a-collision-shape": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/give-groundcover-a-collision-shape.html"
+  },
+  "addon.kubejs-tfc.group-prospecting-results-under-one-block": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/group-prospecting-results-under-one-block.html"
+  },
+  "addon.kubejs-tfc.handle-an-item-used-on-a-block": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/handle-an-item-used-on-a-block.html"
+  },
+  "addon.kubejs-tfc.identify-a-fire-targeted-for-dousing": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/identify-a-fire-targeted-for-dousing.html"
+  },
+  "addon.kubejs-tfc.inspect-the-player-nutrition-factory": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/inspect-the-player-nutrition-factory.html"
+  },
+  "addon.kubejs-tfc.limit-a-flask-to-water": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/limit-a-flask-to-water.html"
+  },
+  "addon.kubejs-tfc.list-aqueductmodelpart-options": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/list-aqueductmodelpart-options.html"
+  },
+  "addon.kubejs-tfc.list-terrafirmacraft-aqueduct-model-variants": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/list-terrafirmacraft-aqueduct-model-variants.html"
+  },
+  "addon.kubejs-tfc.list-terrafirmacraft-lamp-model-variants": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/list-terrafirmacraft-lamp-model-variants.html"
+  },
+  "addon.kubejs-tfc.list-terrafirmacraft-leaves-model-variants": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/list-terrafirmacraft-leaves-model-variants.html"
+  },
+  "addon.kubejs-tfc.list-terrafirmacraft-loose-rock-model-variants": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/list-terrafirmacraft-loose-rock-model-variants.html"
+  },
+  "addon.kubejs-tfc.list-terrafirmacraft-rock-spike-model-variants": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/list-terrafirmacraft-rock-spike-model-variants.html"
+  },
+  "addon.kubejs-tfc.look-up-the-server-calendar": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/look-up-the-server-calendar.html"
+  },
+  "addon.kubejs-tfc.mark-a-food-stack-as-rotten": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/mark-a-food-stack-as-rotten.html"
+  },
+  "addon.kubejs-tfc.match-food-that-has-not-spoiled": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/match-food-that-has-not-spoiled.html"
+  },
+  "addon.kubejs-tfc.name-a-crop-s-seed-and-spent-block": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/name-a-crop-s-seed-and-spent-block.html"
+  },
+  "addon.kubejs-tfc.name-noise-functions-for-inspection": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/name-noise-functions-for-inspection.html"
+  },
+  "addon.kubejs-tfc.name-the-related-blocks-for-a-terrafirmacraft-torch": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/name-the-related-blocks-for-a-terrafirmacraft-torch.html"
+  },
+  "addon.kubejs-tfc.name-the-stripped-variant-of-a-log": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/name-the-stripped-variant-of-a-log.html"
   },
   "addon.kubejs-tfc.overview": {
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/overview.html",
     "mc_1_20_1_forge": "/1.20.1/forge/addons/kubejs-tfc/overview.html"
   },
+  "addon.kubejs-tfc.read-a-prospecting-pick-result": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/read-a-prospecting-pick-result.html"
+  },
+  "addon.kubejs-tfc.read-connected-grass-model-ids": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/read-connected-grass-model-ids.html"
+  },
+  "addon.kubejs-tfc.read-fallen-leaf-model-ids": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/read-fallen-leaf-model-ids.html"
+  },
+  "addon.kubejs-tfc.read-the-axe-in-a-logging-event": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/read-the-axe-in-a-logging-event.html"
+  },
+  "addon.kubejs-tfc.read-the-local-temperature": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/read-the-local-temperature.html"
+  },
+  "addon.kubejs-tfc.register-a-glassworking-powder": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/register-a-glassworking-powder.html"
+  },
+  "addon.kubejs-tfc.register-a-spreading-wild-crop-without-drops": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/register-a-spreading-wild-crop-without-drops.html"
+  },
+  "addon.kubejs-tfc.register-a-terrafirmacraft-climate-model": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/register-a-terrafirmacraft-climate-model.html"
+  },
+  "addon.kubejs-tfc.register-a-terrafirmacraft-fuel": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/register-a-terrafirmacraft-fuel.html"
+  },
+  "addon.kubejs-tfc.register-a-torch-with-a-decay-setting": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/register-a-torch-with-a-decay-setting.html"
+  },
+  "addon.kubejs-tfc.register-machines-with-an-axle": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/register-machines-with-an-axle.html"
+  },
+  "addon.kubejs-tfc.register-related-soil-blocks": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/register-related-soil-blocks.html"
+  },
+  "addon.kubejs-tfc.sample-a-layered-area": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/sample-a-layered-area.html"
+  },
+  "addon.kubejs-tfc.sample-a-seeded-noise-field": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/sample-a-seeded-noise-field.html"
+  },
+  "addon.kubejs-tfc.select-a-clutch-model-by-power-state": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/select-a-clutch-model-by-power-state.html"
+  },
+  "addon.kubejs-tfc.select-a-model-for-a-placed-item": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/select-a-model-for-a-placed-item.html"
+  },
+  "addon.kubejs-tfc.set-a-food-trait-s-decay-modifier": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/set-a-food-trait-s-decay-modifier.html"
+  },
+  "addon.kubejs-tfc.set-climate-limits-for-fauna": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/set-climate-limits-for-fauna.html"
+  },
+  "addon.kubejs-tfc.set-fishing-rod-strength": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/set-fishing-rod-strength.html"
+  },
+  "addon.kubejs-tfc.set-food-values-for-a-cookie": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/set-food-values-for-a-cookie.html"
+  },
+  "addon.kubejs-tfc.set-javelin-throwing-damage": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/set-javelin-throwing-damage.html"
+  },
+  "addon.kubejs-tfc.set-the-bowl-on-a-food-stack": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/set-the-bowl-on-a-food-stack.html"
+  },
+  "addon.kubejs-tfc.set-the-climate-for-the-garden-crop": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/set-the-climate-for-the-garden-crop.html"
+  },
+  "addon.kubejs-tfc.set-the-climate-for-the-orchard-crop": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/set-the-climate-for-the-orchard-crop.html"
+  },
+  "addon.kubejs-tfc.set-the-climate-for-the-sweet-bush": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/set-the-climate-for-the-sweet-bush.html"
+  },
+  "addon.kubejs-tfc.set-the-default-spawn-center": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/set-the-default-spawn-center.html"
+  },
+  "addon.kubejs-tfc.set-the-reach-of-a-support-block": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/set-the-reach-of-a-support-block.html"
+  },
+  "addon.kubejs-tfc.set-the-tfc-level-on-a-tool-tier": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/set-the-tfc-level-on-a-tool-tier.html"
+  },
+  "addon.kubejs-tfc.set-the-tier-of-a-terrafirmacraft-anvil": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/set-the-tier-of-a-terrafirmacraft-anvil.html"
+  },
+  "addon.kubejs-tfc.swap-axes-in-a-noise-field": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/swap-axes-in-a-noise-field.html"
+  },
+  "addon.kubejs-tfc.temporarily-advance-the-calendar": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/temporarily-advance-the-calendar.html"
+  },
+  "addon.lootjs.add-a-reward-only-when-missing": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/lootjs/add-a-reward-only-when-missing.html"
+  },
+  "addon.lootjs.add-an-attribute-to-a-chest-reward": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/lootjs/add-an-attribute-to-a-chest-reward.html"
+  },
+  "addon.lootjs.add-an-item-after-a-chest-rolls": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/lootjs/add-an-item-after-a-chest-rolls.html"
+  },
+  "addon.lootjs.append-a-reward-to-a-loot-entry-group": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/lootjs/append-a-reward-to-a-loot-entry-group.html"
+  },
+  "addon.lootjs.attach-a-condition-to-one-loot-entry": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/lootjs/attach-a-condition-to-one-loot-entry.html"
+  },
+  "addon.lootjs.attach-a-fortune-ore-bonus": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/lootjs/attach-a-fortune-ore-bonus.html"
+  },
+  "addon.lootjs.attach-a-luck-threshold": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/lootjs/attach-a-luck-threshold.html"
+  },
+  "addon.lootjs.attach-conditions-to-a-loot-entry": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/lootjs/attach-conditions-to-a-loot-entry.html"
+  },
+  "addon.lootjs.attach-functions-to-a-loot-entry": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/lootjs/attach-functions-to-a-loot-entry.html"
+  },
+  "addon.lootjs.change-the-item-in-a-loot-entry": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/lootjs/change-the-item-in-a-loot-entry.html"
+  },
+  "addon.lootjs.check-a-tool-for-fortune-ii": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/lootjs/check-a-tool-for-fortune-ii.html"
+  },
   "addon.lootjs.dungeon-loot": {
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/lootjs/dungeon-loot.html"
   },
+  "addon.lootjs.find-a-loot-pool-by-name": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/lootjs/find-a-loot-pool-by-name.html"
+  },
+  "addon.lootjs.find-a-loot-table-by-id": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/lootjs/find-a-loot-table-by-id.html"
+  },
+  "addon.lootjs.identify-a-loot-entry": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/lootjs/identify-a-loot-entry.html"
+  },
+  "addon.lootjs.limit-the-size-of-a-dungeon-reward": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/lootjs/limit-the-size-of-a-dungeon-reward.html"
+  },
+  "addon.lootjs.list-loottype-options": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/lootjs/list-loottype-options.html"
+  },
+  "addon.lootjs.match-an-applied-enchantment": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/lootjs/match-an-applied-enchantment.html"
+  },
+  "addon.lootjs.match-loot-by-item-tag": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/lootjs/match-loot-by-item-tag.html"
+  },
+  "addon.lootjs.remove-a-matching-entry-from-a-loot-group": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/lootjs/remove-a-matching-entry-from-a-loot-group.html"
+  },
+  "addon.lootjs.replace-a-stack-during-a-loot-roll": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/lootjs/replace-a-stack-during-a-loot-roll.html"
+  },
+  "addon.lootjs.replace-an-item-in-a-loot-group": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/lootjs/replace-an-item-in-a-loot-group.html"
+  },
+  "addon.lootjs.restrict-a-dungeon-reward-by-dimension": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/lootjs/restrict-a-dungeon-reward-by-dimension.html"
+  },
+  "addon.lootjs.roll-a-group-of-loot-actions-twice": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/lootjs/roll-a-group-of-loot-actions-twice.html"
+  },
+  "addon.lootjs.set-a-chance-for-an-extra-chest-reward": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/lootjs/set-a-chance-for-an-extra-chest-reward.html"
+  },
+  "addon.lootjs.set-a-fixed-loot-count": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/lootjs/set-a-fixed-loot-count.html"
+  },
+  "addon.lootjs.set-loot-weight-and-quality": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/lootjs/set-loot-weight-and-quality.html"
+  },
+  "addon.modifyjs.check-an-item-s-energy-capacity": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/modifyjs/check-an-item-s-energy-capacity.html"
+  },
+  "addon.modifyjs.choose-a-modifyjs-task-or-fallback": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/modifyjs/choose-a-modifyjs-task-or-fallback.html"
+  },
+  "addon.modifyjs.choose-a-value-with-switchmap": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/modifyjs/choose-a-value-with-switchmap.html"
+  },
   "addon.modifyjs.item-lookup": {
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/modifyjs/item-lookup.html"
+  },
+  "addon.modifyjs.list-slots-options": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/modifyjs/list-slots-options.html"
+  },
+  "addon.modifyjs.look-up-a-horse-model": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/modifyjs/look-up-a-horse-model.html"
+  },
+  "addon.modifyjs.look-up-an-inventory-model-with-modifyjs": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/modifyjs/look-up-an-inventory-model-with-modifyjs.html"
   },
   "addon.modifyjs.overview": {
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/modifyjs/overview.html",
     "mc_1_20_1_forge": "/1.20.1/forge/addons/modifyjs/overview.html"
   },
+  "addon.modifyjs.read-a-player-s-view-direction": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/modifyjs/read-a-player-s-view-direction.html"
+  },
+  "addon.modifyjs.register-a-modifyjs-helmet-module": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/modifyjs/register-a-modifyjs-helmet-module.html"
+  },
+  "addon.modifyjs.register-an-additional-model": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/modifyjs/register-an-additional-model.html"
+  },
+  "addon.modifyjs.run-a-final-action-after-a-task": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/modifyjs/run-a-final-action-after-a-task.html"
+  },
+  "addon.morejs.add-a-novice-farmer-trade": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/morejs/add-a-novice-farmer-trade.html"
+  },
+  "addon.morejs.add-a-wandering-trader-trade": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/morejs/add-a-wandering-trader-trade.html"
+  },
+  "addon.morejs.append-a-line-to-an-enchanting-tooltip": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/morejs/append-a-line-to-an-enchanting-tooltip.html"
+  },
+  "addon.morejs.build-a-fixed-trade-cost": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/morejs/build-a-fixed-trade-cost.html"
+  },
+  "addon.morejs.build-a-villager-trade-before-registering-it": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/morejs/build-a-villager-trade-before-registering-it.html"
+  },
+  "addon.morejs.change-piglin-target-selection": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/morejs/change-piglin-target-selection.html"
+  },
+  "addon.morejs.choose-a-map-trade-destination": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/morejs/choose-a-map-trade-destination.html"
+  },
+  "addon.morejs.choose-a-potion-for-a-villager-trade": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/morejs/choose-a-potion-for-a-villager-trade.html"
+  },
+  "addon.morejs.count-offers-when-trading-starts": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/morejs/count-offers-when-trading-starts.html"
+  },
+  "addon.morejs.double-an-experience-award": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/morejs/double-an-experience-award.html"
+  },
   "addon.morejs.experience-gain": {
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/morejs/experience-gain.html"
+  },
+  "addon.morejs.find-novice-farmer-trade-listings": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/morejs/find-novice-farmer-trade-listings.html"
+  },
+  "addon.morejs.find-trades-by-profession-and-level": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/morejs/find-trades-by-profession-and-level.html"
+  },
+  "addon.morejs.inspect-a-proposed-experience-award": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/morejs/inspect-a-proposed-experience-award.html"
+  },
+  "addon.morejs.inspect-a-structure-after-placement": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/morejs/inspect-a-structure-after-placement.html"
+  },
+  "addon.morejs.inspect-a-structure-template-as-it-loads": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/morejs/inspect-a-structure-template-as-it-loads.html"
+  },
+  "addon.morejs.inspect-updated-farmer-trades": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/morejs/inspect-updated-farmer-trades.html"
+  },
+  "addon.morejs.list-enchantmentstate-options": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/morejs/list-enchantmentstate-options.html"
+  },
+  "addon.morejs.look-up-a-nearby-biome-with-morejs": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/morejs/look-up-a-nearby-biome-with-morejs.html"
+  },
+  "addon.morejs.match-an-enchantment-level-range": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/morejs/match-an-enchantment-level-range.html"
+  },
+  "addon.morejs.offset-an-ender-pearl-destination": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/morejs/offset-an-ender-pearl-destination.html"
   },
   "addon.morejs.overview": {
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/morejs/overview.html",
     "mc_1_20_1_forge": "/1.20.1/forge/addons/morejs/overview.html"
+  },
+  "addon.morejs.prevent-enchanting-a-particular-tool": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/morejs/prevent-enchanting-a-particular-tool.html"
+  },
+  "addon.morejs.read-a-villager-offer": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/morejs/read-a-villager-offer.html"
+  },
+  "addon.morejs.read-the-enchantments-chosen-at-a-table": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/morejs/read-the-enchantments-chosen-at-a-table.html"
+  },
+  "addon.morejs.remove-a-potion-brewing-recipe": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/morejs/remove-a-potion-brewing-recipe.html"
+  },
+  "addon.morejs.remove-blocks-from-a-structure-palette": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/morejs/remove-blocks-from-a-structure-palette.html"
+  },
+  "addon.morejs.remove-first-pool-wandering-trades": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/morejs/remove-first-pool-wandering-trades.html"
+  },
+  "addon.morejs.remove-novice-farmer-trades": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/morejs/remove-novice-farmer-trades.html"
+  },
+  "addon.morejs.remove-one-farmer-trade-by-output": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/morejs/remove-one-farmer-trade-by-output.html"
+  },
+  "addon.morejs.roll-a-weighted-list": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/morejs/roll-a-weighted-list.html"
+  },
+  "addon.morejs.set-a-trade-item-count": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/morejs/set-a-trade-item-count.html"
+  },
+  "addon.morejs.set-experience-level-and-progress-together": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/morejs/set-experience-level-and-progress-together.html"
+  },
+  "addon.networkjs-reloaded.check-the-postgresql-connection": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/networkjs-reloaded/check-the-postgresql-connection.html"
   },
   "addon.networkjs-reloaded.health-check": {
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/networkjs-reloaded/health-check.html"
@@ -6170,8 +7085,38 @@
   "addon.networkjs-reloaded.overview": {
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/networkjs-reloaded/overview.html"
   },
+  "addon.networkjs-reloaded.read-a-local-json-response": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/networkjs-reloaded/read-a-local-json-response.html"
+  },
+  "addon.networkjs-reloaded.read-an-update-count-without-connecting": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/networkjs-reloaded/read-an-update-count-without-connecting.html"
+  },
+  "addon.networkjs-reloaded.send-a-welcome-message-to-one-player": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/networkjs-reloaded/send-a-welcome-message-to-one-player.html"
+  },
+  "addon.occultism-kubejs.build-a-weighted-result": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/occultism-kubejs/build-a-weighted-result.html"
+  },
   "addon.occultism-kubejs.chalk-lime": {
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/occultism-kubejs/chalk-lime.html"
+  },
+  "addon.occultism-kubejs.construct-an-occultism-result": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/occultism-kubejs/construct-an-occultism-result.html"
+  },
+  "addon.occultism-kubejs.create-an-occultism-output-key": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/occultism-kubejs/create-an-occultism-output-key.html"
+  },
+  "addon.occultism-kubejs.create-an-overworld-condition": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/occultism-kubejs/create-an-overworld-condition.html"
+  },
+  "addon.occultism-kubejs.register-a-ritual-display-item": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/occultism-kubejs/register-a-ritual-display-item.html"
+  },
+  "addon.ponder-kjs.change-the-items-in-a-ponder-tag": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/ponder-kjs/change-the-items-in-a-ponder-tag.html"
+  },
+  "addon.ponder-kjs.group-items-with-ponder-tags": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/ponder-kjs/group-items-with-ponder-tags.html"
   },
   "addon.ponder-kjs.hoe-scene": {
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/ponder-kjs/hoe-scene.html"
@@ -6180,27 +7125,126 @@
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/ponder-kjs/overview.html",
     "mc_1_20_1_forge": "/1.20.1/forge/addons/ponder-kjs/overview.html"
   },
+  "addon.ponder-kjs.register-two-ponder-scenes": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/ponder-kjs/register-two-ponder-scenes.html"
+  },
+  "addon.portaljs.configure-a-portal-frame": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/portaljs/configure-a-portal-frame.html"
+  },
   "addon.portaljs.glowstone-frame": {
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/portaljs/glowstone-frame.html"
   },
   "addon.portaljs.overview": {
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/portaljs/overview.html"
   },
+  "addon.portaljs.select-a-portal-ignition-object": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/portaljs/select-a-portal-ignition-object.html"
+  },
+  "addon.progressivestages.check-a-player-s-stage": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/progressivestages/check-a-player-s-stage.html"
+  },
+  "addon.progressivestages.check-whether-an-item-rule-matches": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/progressivestages/check-whether-an-item-rule-matches.html"
+  },
+  "addon.progressivestages.list-stagecause-options": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/progressivestages/list-stagecause-options.html"
+  },
+  "addon.progressivestages.list-the-dependencies-of-a-stage": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/progressivestages/list-the-dependencies-of-a-stage.html"
+  },
+  "addon.progressivestages.log-a-stage-grant": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/progressivestages/log-a-stage-grant.html"
+  },
   "addon.progressivestages.login-count": {
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/progressivestages/login-count.html"
+  },
+  "addon.progressivestages.open-the-stage-tree-for-a-player": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/progressivestages/open-the-stage-tree-for-a-player.html"
   },
   "addon.progressivestages.overview": {
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/progressivestages/overview.html"
   },
+  "addon.progressivestages.read-a-stage-variable": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/progressivestages/read-a-stage-variable.html"
+  },
+  "addon.progressivestages.register-a-progressive-stages-action": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/progressivestages/register-a-progressive-stages-action.html"
+  },
+  "addon.progressivestages.register-a-stage-condition-and-progress-value": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/progressivestages/register-a-stage-condition-and-progress-value.html"
+  },
+  "addon.progressivestages.reset-a-player-counter": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/progressivestages/reset-a-player-counter.html"
+  },
   "addon.rangedjs.bow-model": {
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/rangedjs/bow-model.html"
+  },
+  "addon.rangedjs.chain-crossbow-charge-settings": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/rangedjs/chain-crossbow-charge-settings.html"
+  },
+  "addon.rangedjs.change-vanilla-crossbow-charge-settings": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/rangedjs/change-vanilla-crossbow-charge-settings.html"
+  },
+  "addon.rangedjs.configure-a-crossbow-charge-time": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/rangedjs/configure-a-crossbow-charge-time.html"
+  },
+  "addon.rangedjs.generate-bow-and-crossbow-model-files": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/rangedjs/generate-bow-and-crossbow-model-files.html"
+  },
+  "addon.rangedjs.identify-the-block-hit-by-a-crossbow-arrow": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/rangedjs/identify-the-block-hit-by-a-crossbow-arrow.html"
+  },
+  "addon.rangedjs.identify-the-block-hit-by-an-arrow": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/rangedjs/identify-the-block-hit-by-an-arrow.html"
+  },
+  "addon.rangedjs.inspect-the-arrow-when-drawing-a-bow": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/rangedjs/inspect-the-arrow-when-drawing-a-bow.html"
+  },
+  "addon.rangedjs.list-result-options": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/rangedjs/list-result-options.html"
   },
   "addon.rangedjs.overview": {
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/rangedjs/overview.html",
     "mc_1_20_1_forge": "/1.20.1/forge/addons/rangedjs/overview.html"
   },
+  "addon.rangedjs.read-the-projectile-from-a-bow": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/rangedjs/read-the-projectile-from-a-bow.html"
+  },
+  "addon.rangedjs.read-the-projectile-from-a-crossbow": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/rangedjs/read-the-projectile-from-a-crossbow.html"
+  },
+  "addon.rangedjs.set-bow-ammunition-and-repair-rules": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/rangedjs/set-bow-ammunition-and-repair-rules.html"
+  },
+  "addon.renderjs.add-a-mark-to-apple-icons": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/renderjs/add-a-mark-to-apple-icons.html"
+  },
+  "addon.renderjs.check-the-hud-callback-order": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/renderjs/check-the-hud-callback-order.html"
+  },
+  "addon.renderjs.combine-block-and-sky-light": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/renderjs/combine-block-and-sky-light.html"
+  },
+  "addon.renderjs.detect-when-a-hud-layer-finishes": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/renderjs/detect-when-a-hud-layer-finishes.html"
+  },
+  "addon.renderjs.draw-an-item-and-label-on-the-hud": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/renderjs/draw-an-item-and-label-on-the-hud.html"
+  },
   "addon.renderjs.hud-frame": {
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/renderjs/hud-frame.html"
+  },
+  "addon.renderjs.register-a-furnace-renderer": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/renderjs/register-a-furnace-renderer.html"
+  },
+  "addon.renderjs.set-a-block-entity-renderer-s-view-distance": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/renderjs/set-a-block-entity-renderer-s-view-distance.html"
+  },
+  "addon.renderjs.set-a-renderer-option-after-resource-reload": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/renderjs/set-a-renderer-option-after-resource-reload.html"
+  },
+  "addon.renderjs.submit-an-item-during-world-rendering": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/renderjs/submit-an-item-during-world-rendering.html"
   },
   "addon.toolsjs.dusting-brush": {
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/toolsjs/dusting-brush.html"
@@ -6208,11 +7252,107 @@
   "addon.toolsjs.overview": {
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/toolsjs/overview.html"
   },
+  "addon.toolsjs.register-a-brush": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/toolsjs/register-a-brush.html"
+  },
+  "addon.toolsjs.set-a-bow-s-aiming-zoom-flag": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/toolsjs/set-a-bow-s-aiming-zoom-flag.html"
+  },
+  "addon.toolsjs.set-a-horse-armor-material": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/toolsjs/set-a-horse-armor-material.html"
+  },
+  "addon.toolsjs.set-the-speed-and-capacity-of-gardening-tools": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/toolsjs/set-the-speed-and-capacity-of-gardening-tools.html"
+  },
+  "addon.worldjs.add-and-remove-a-placed-biome-feature": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/worldjs/add-and-remove-a-placed-biome-feature.html"
+  },
+  "addon.worldjs.alternate-biomes-in-a-checkerboard": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/worldjs/alternate-biomes-in-a-checkerboard.html"
+  },
+  "addon.worldjs.change-biome-spawn-lists-with-worldjs": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/worldjs/change-biome-spawn-lists-with-worldjs.html"
+  },
+  "addon.worldjs.choose-between-two-tree-placements": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/worldjs/choose-between-two-tree-placements.html"
+  },
+  "addon.worldjs.configure-a-cactus-column": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/worldjs/configure-a-cactus-column.html"
+  },
+  "addon.worldjs.configure-a-random-grass-patch": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/worldjs/configure-a-random-grass-patch.html"
+  },
+  "addon.worldjs.configure-a-water-spring": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/worldjs/configure-a-water-spring.html"
+  },
+  "addon.worldjs.configure-an-amethyst-geode": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/worldjs/configure-an-amethyst-geode.html"
+  },
+  "addon.worldjs.configure-an-oak-tree-feature": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/worldjs/configure-an-oak-tree-feature.html"
+  },
+  "addon.worldjs.configure-biome-ambience-and-features": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/worldjs/configure-biome-ambience-and-features.html"
+  },
+  "addon.worldjs.configure-pointed-dripstone": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/worldjs/configure-pointed-dripstone.html"
+  },
+  "addon.worldjs.define-a-debug-world-preset": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/worldjs/define-a-debug-world-preset.html"
+  },
+  "addon.worldjs.define-a-flat-sandstone-world-preset": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/worldjs/define-a-flat-sandstone-world-preset.html"
+  },
   "addon.worldjs.delta-feature": {
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/worldjs/delta-feature.html"
   },
   "addon.worldjs.overview": {
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/worldjs/overview.html"
+  },
+  "addon.worldjs.pair-a-configured-feature-with-placement-rules": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/worldjs/pair-a-configured-feature-with-placement-rules.html"
+  },
+  "addon.worldjs.place-a-feature-only-in-air": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/worldjs/place-a-feature-only-in-air.html"
+  },
+  "addon.worldjs.register-a-biome-injection-series": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/worldjs/register-a-biome-injection-series.html"
+  },
+  "addon.worldjs.register-a-dry-meadow-biome": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/worldjs/register-a-dry-meadow-biome.html"
+  },
+  "addon.worldjs.register-an-underground-dimension-type": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/worldjs/register-an-underground-dimension-type.html"
+  },
+  "addon.worldjs.select-a-default-world-preset": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/worldjs/select-a-default-world-preset.html"
+  },
+  "addon.worldjs.set-biome-climate-and-grass-modifiers": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/worldjs/set-biome-climate-and-grass-modifiers.html"
+  },
+  "addon.worldjs.set-biome-climate-targets-in-a-world-preset": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/worldjs/set-biome-climate-targets-in-a-world-preset.html"
+  },
+  "addon.worldjs.set-heat-and-fire-rules-for-a-dimension-type": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/worldjs/set-heat-and-fire-rules-for-a-dimension-type.html"
+  },
+  "addon.worldjs.set-placement-rules-for-flowers": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/worldjs/set-placement-rules-for-flowers.html"
+  },
+  "addon.worldjs.set-sea-level-in-a-noise-settings-entry": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/worldjs/set-sea-level-in-a-noise-settings-entry.html"
+  },
+  "addon.worldjs.set-the-spread-of-twisting-vines": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/worldjs/set-the-spread-of-twisting-vines.html"
+  },
+  "addon.worldjs.set-the-stem-of-a-huge-fungus": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/worldjs/set-the-stem-of-a-huge-fungus.html"
+  },
+  "addon.worldjs.use-a-fluid-state-for-a-lava-spring": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/worldjs/use-a-fluid-state-for-a-lava-spring.html"
+  },
+  "addon.worldjs.weight-two-placed-tree-features": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/worldjs/weight-two-placed-tree-features.html"
   },
   "tasks.change-items-and-blocks": {
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/tasks/change-items-and-blocks.html",
