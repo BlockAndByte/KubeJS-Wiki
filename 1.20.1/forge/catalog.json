@@ -14475,7 +14475,7 @@
       "events": [],
       "status": "Reference",
       "mod": "Tactical JS",
-      "issues": false,
+      "issues": true,
       "examples": 0
     },
     "addons/tacz-js/aim-shoot.html": {

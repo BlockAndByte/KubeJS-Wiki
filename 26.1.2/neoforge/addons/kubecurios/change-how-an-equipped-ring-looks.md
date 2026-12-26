@@ -55,3 +55,13 @@ StartupEvents.registry('item', event => {
 ## What it does
 
 While the ring is equipped, the player model shows an iron helmet and an emerald at the right arm. The slot’s visibility toggle hides both appearances while keeping the ring equipped.
+
+## HUD and tooltips in KubeCurios 1.4.1
+
+Use `.hudDisplay()` with an active skill to show its icon. Three copies of the amber ring and one blue ring produced two HUD icons. Unequipping everything cleared both icons.
+
+- `.slotGlow(0x00ff00, 'ready')` gave the ready ring a green glow. An unknown mode was rejected.
+- `.slotBadge(ctx => ctx.getInt('hits', 0) > 0 ? 'H' : ctx.onCooldown() ? 'C' : 'A', 0xffffff)` changed the badge to H after a hit updated the equipped stack.
+- `.slotBar(ctx => 0.5, 0xff0000)` drew a half-length red bar.
+
+In `dynamicTooltip`, `ctx.slot()` and `ctx.slotIndex()` identified ring position 0. The tooltip received the updated hit count, decimal value and boolean flag. `ctx.onCooldown()` and `ctx.onFatalDamageCooldown()` changed independently. `ctx.wearTicks()` increased while equipped. The held-tooltip callback also read the slot and index when invoked directly.

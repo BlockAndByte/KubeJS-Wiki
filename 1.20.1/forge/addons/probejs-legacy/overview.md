@@ -13,3 +13,7 @@ ProbeJS Legacy 6.3.4 for Minecraft 1.20.1 Forge.
 ## Examples
 
 - [Export declarations without the full class scan](bindings.md)
+
+## Forge scanning
+
+If a dump finishes with a filesystem error, [clear forced full scanning](bindings.md) and keep event scanning enabled. The failure was reproduced in ProbeJS Legacy 6.3.4 on Forge 47.4.28.

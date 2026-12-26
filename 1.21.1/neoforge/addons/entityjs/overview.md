@@ -10,6 +10,10 @@ EntityJS 1.5.4 for Minecraft 1.21.1 NeoForge.
 
 [CurseForge](https://www.curseforge.com/minecraft/mc-mods/entityjs) · [Modrinth](https://modrinth.com/mod/entityjs) · [Source code](https://github.com/liopyu/EntityJS) · [Documentation](https://github.com/liopyu/EntityJS/wiki)
 
+## EntityJS 1.5.5
+
+In `EntityJSEvents.createAttributes`, adding `minecraft:generic.attack_damage` with base value 5 to `minecraft:cow` preserved its 10 maximum health and movement speed attribute. A pig used for comparison kept 10 maximum health. This check covers an existing vanilla type. The earlier examples below were recorded on 1.5.4.
+
 ## Examples
 
 - [Add a part to a custom cow](add-a-part-to-a-custom-cow.md)

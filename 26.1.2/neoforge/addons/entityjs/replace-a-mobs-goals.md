@@ -34,3 +34,7 @@ EntityJSEvents.addGoalSelectors('minecraft:pig', event => {
 ## What it does
 
 The spawned pig has just the float goal. The cow control retains its normal goals.
+
+## Custom cows in EntityJS 2.4.8
+
+A cow created with the `minecraft:cow` builder also kept just `FloatGoal` after the same two calls. Vanilla goals no longer returned after the callback in this test. The unmodified cow retained eight goals.

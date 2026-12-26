@@ -60,3 +60,20 @@ ServerEvents.basicPublicCommand('audit_curio_skill_effect', event => {
 ## What it does
 
 Server-side activation runs the command once and starts a 40-tick cooldown. An immediate second request has no effect. Once the cooldown ends, the next request runs the command again.
+
+## Selecting a skill in KubeCurios 1.4.1
+
+Hold **Left Alt**, scroll to an item and release to confirm. Press **V** to activate it. These are the default bindings. The wheel offered all skills together and one choice per active item ID, even with three copies of one item equipped. Pressing V with the wheel open did nothing. The selected ring ran its command once and the cooldown blocked a second request.
+
+### Change the remaining time
+
+Use the registry ID of the item, such as `'kubejs:amber_ring'`, for `id`. These calls run on the server.
+
+| Call | Observed result |
+| --- | --- |
+| `CuriosUtils.activeSkillCooldownDeadline(player, id)` | Returns the ending game tick. It returned 0 after reset. |
+| `CuriosUtils.setActiveSkillCooldownPercent(player, id, 50)` | Set half of the 120-tick duration. |
+| `CuriosUtils.setActiveSkillCooldownSeconds(player, id, 1.25)` | Changed the remaining time to 25 ticks, 35 fewer than the half-duration setting. |
+| `CuriosUtils.resetActiveSkillCooldown(player, id)` | Cleared the active cooldown. |
+
+The percentage must be between 0 and 100. Negative seconds were rejected. Inside `onActivate`, `ctx.setActiveSkillCooldown(80)` left 80 ticks on the activated item. This is separate from [death protection](kubecurios-damage.md).

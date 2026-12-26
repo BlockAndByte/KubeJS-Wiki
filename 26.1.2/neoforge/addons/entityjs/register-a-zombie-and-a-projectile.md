@@ -38,3 +38,7 @@ StartupEvents.registry('entity_type', event => {
 ## What it does
 
 The server instantiates the registered types as a zombie and a projectile.
+
+## Projectile items in EntityJS 2.4.8
+
+The `entityjs:projectile` builder registered an item with the projectile’s ID. Chain `.noItem()` to skip that item. To customize it, use `.item(i => i.maxStackSize(7))`. The three checks found a default item, no item and a custom item with a stack limit of seven, respectively.

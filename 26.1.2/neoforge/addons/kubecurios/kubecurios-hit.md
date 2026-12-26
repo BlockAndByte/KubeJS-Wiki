@@ -63,3 +63,20 @@ StartupEvents.registry('item', event => {
 ## What it does
 
 The callback identified the wearer as the attacker, a cow as the target and a player attack as the damage source. The reported amount was 3.
+
+## KubeCurios 1.4.1 and duplicate equipment
+
+Chain `.slot('ring').slot('charm').distinctBySlot()` on the item builder to apply the effect once per slot type. With one ring and two charms of the same item, `onTick`, `onHit` and `onKill` each used charm 0 and ring 0. Charm 1 did not add another effect. `equipmentModifiers` supplied two armor from the ring and three from the charms. Removing the items returned armor from five to zero.
+
+In a hit callback, `ctx.slot()` gives the slot name and `ctx.slotIndex()` gives the position. Use stack data to track the individual item.
+
+| Write during the hit | Read on the same stack | Result |
+| --- | --- | --- |
+| `ctx.setInt('hits', 3)` | `ctx.getInt('hits', 0)` | 3 |
+| `ctx.setDouble('level', 1.25)` | `ctx.getDouble('level', 0)` | 1.25 |
+| `ctx.setString('label', ctx.slot())` | `ctx.getString('label', 'none')` | The matching slot name |
+| `ctx.setBoolean('lit', true)` | `ctx.getBoolean('lit', false)` | `true` |
+
+The kill callback read the slot label written during the hit. `ctx.setString('label', null)` removed it. The next read returned the supplied fallback. An empty key and a nonfinite double were rejected.
+
+`ctx.replaceCurio('kubejs:blue_ring')` replaced the triggering ring. `ctx.consumeCurio()` emptied the triggering charm position. After either change, another write through the old context returned `false`. An unknown replacement ID also returned `false`.

@@ -2291,7 +2291,7 @@
       "events": [],
       "status": "Reference",
       "mod": "KubeCurios",
-      "issues": false,
+      "issues": true,
       "examples": 0
     },
     "addons/kubecurios/percentage-display.html": {

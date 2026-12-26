@@ -1541,7 +1541,7 @@
     "events": [],
     "status": "Reference",
     "mod": "KubeCurios",
-    "issues": false,
+    "issues": true,
     "examples": 0
   },
   "addon.kubejei.kubejei-configuration": {

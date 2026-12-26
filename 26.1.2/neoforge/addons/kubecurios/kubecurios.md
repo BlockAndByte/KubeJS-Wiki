@@ -6,11 +6,25 @@ addon_id: kubecurios
 section: Addons
 ---
 
-Register a ring, configure its slot and respond to equipment or combat events. These examples use KubeCurios 1.3.4. If you installed [KubeJSCurios](../kubejs-curios/kubejs-curios.md), use its separate API.
+Register a ring, configure its slot and respond to equipment or combat events. The original examples use KubeCurios 1.3.4. Sections marked 1.4.1 cover the newer behavior. If you installed [KubeJSCurios](../kubejs-curios/kubejs-curios.md), use its separate API.
 
 ## Dependencies
 
-Use KubeJS with Curios API on Minecraft 26.1.2 NeoForge.
+KubeCurios 1.4.1 was tested with NeoForge 26.1.2.130, KubeJS 8.0.8, Curios 15.0.0+26.1.2 and Better Advanced Tooltips 2601.1.0-build.11.
+
+## Issues
+
+> KubeCurios 1.4.1 requires those exact KubeJS and Curios versions. NeoForge rejected KubeJS 8.0.9 and Curios 15.0.1 before scripts loaded. Keep KubeCurios disabled on that combination.
+
+## Choosing a 1.4.1 feature
+
+- [Find, replace or clear a specific equipped stack](check-whether-a-ring-is-equipped.md).
+- [Track hits separately for a ring and a charm](kubecurios-hit.md).
+- [Set up death protection and choose which item fires first](kubecurios-damage.md).
+- [Select an active skill and change its cooldown](run-an-active-command-with-a-cooldown.md).
+- [Show item data on the HUD and in a tooltip](change-how-an-equipped-ring-looks.md).
+
+Use `/kubecurios inspect @p` to see active items, slots, cooldowns and wear time. `/kubecurios validate` checks the whitelist. `/kubecurios fatalorder` lists death protection priorities. Check `/kubecurios diagnostics list` before clearing recorded diagnostics.
 
 ## Guides
 

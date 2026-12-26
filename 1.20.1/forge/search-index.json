@@ -4520,7 +4520,7 @@
   {
     "title": "EntityJS",
     "path": "addons/entityjs/overview.html",
-    "text": "\nEntityJS 0.7.6 for Minecraft 1.20.1 Forge.\n\n[Modrinth](https://modrinth.com/mod/entityjs/version/Jvo8lbqP) · [Source](https://github.com/liopyu/EntityJS)\n\n## Examples\n\n- [Register an animal](animal.md)\n- [Set animal properties](animal-properties.md)\n",
+    "text": "\nEntityJS 0.7.6 for Minecraft 1.20.1 Forge.\n\n[Modrinth](https://modrinth.com/mod/entityjs/version/Jvo8lbqP) · [Source](https://github.com/liopyu/EntityJS)\n\n## EntityJS 0.7.7\n\nIn `EntityJSEvents.createAttributes`, adding `minecraft:generic.attack_damage` with base value 5 to `minecraft:cow` preserved its 10 maximum health and movement speed attribute. A pig used for comparison kept 10 maximum health. This check covers an existing vanilla type. The earlier examples below were recorded on 0.7.6.\n\n## Examples\n\n- [Register an animal](animal.md)\n- [Set animal properties](animal-properties.md)\n",
     "folder": "addons"
   },
   {
@@ -5594,13 +5594,13 @@
   {
     "title": "Export declarations without the full class scan",
     "path": "addons/probejs-legacy/bindings.html",
-    "text": "\nRequires [ProbeJS Legacy 6.3.4](https://modrinth.com/mod/probejs-legacy/version/SxXTcfMD).\n\n## What it does\n\nUse ProbeJS Legacy on its own. Close Minecraft and open `.probe/probe-settings.json` in the game folder. Set `\"Class Scanner\"` to `\"NONE\"` and `\"Mods with forced Full Scanning\"` to `[]`. Keep the remaining settings intact. Restart, open a world and run `/probejs dump`.\n\nThe export wrote declarations under `.probe/startup`, `.probe/server`, `.probe/client` and `.probe/shared`. Classes discovered only by scanning may be absent.\n\n## Issues\n\n> On this Forge installation, the default forced Minecraft scan raised a filesystem error. Changing the class scanner alone left the forced scan enabled.\n",
+    "text": "\nRequires [ProbeJS Legacy 6.3.4](https://modrinth.com/mod/probejs-legacy/version/SxXTcfMD).\n\n## Keep event scanning enabled\n\nClose Minecraft and open `.probe/probe-settings.json` in the game folder. Keep `\"Class Scanner\"` set to `\"EVENTS\"` and set `\"Mods with forced Full Scanning\"` to `[]`. Restart Minecraft, enter the world and run `/probejs dump`.\n\nTwo exports produced the same 2,173 declaration files across `.probe/startup`, `.probe/server`, `.probe/client` and `.probe/shared`. Setting the scanner to `\"NONE\"` with the forced list empty also worked, but produced 1,981 files. Counts depend on the loaded mods.\n\n## Issues\n\n> On Forge 47.4.28, forced scanning logged `UnsupportedOperationException: Path not associated with default file system.` The dump can finish while skipping classes. Changing only the scanner to `\"NONE\"` leaves the forced list active.\n\nA direct check of the Legacy scanner found 354 classes in the EntityJS 0.7.7 JAR and 752 in the KubeJS build 26 JAR using ordinary file paths. Opening those same archives as virtual filesystems returned zero classes and logged an exception. Forge supplies the paths for an in-game export. Moving the instance to another directory has not been shown to fix this.\n",
     "folder": "addons"
   },
   {
     "title": "ProbeJS Legacy",
     "path": "addons/probejs-legacy/overview.html",
-    "text": "\nProbeJS Legacy 6.3.4 for Minecraft 1.20.1 Forge.\n\n[Modrinth](https://modrinth.com/mod/probejs-legacy/version/SxXTcfMD) · [Source](https://github.com/ZZZank/ProbeJS-Legacy)\n\n## Examples\n\n- [Export declarations without the full class scan](bindings.md)\n",
+    "text": "\nProbeJS Legacy 6.3.4 for Minecraft 1.20.1 Forge.\n\n[Modrinth](https://modrinth.com/mod/probejs-legacy/version/SxXTcfMD) · [Source](https://github.com/ZZZank/ProbeJS-Legacy)\n\n## Examples\n\n- [Export declarations without the full class scan](bindings.md)\n\n## Forge scanning\n\nIf a dump finishes with a filesystem error, [clear forced full scanning](bindings.md) and keep event scanning enabled. The failure was reproduced in ProbeJS Legacy 6.3.4 on Forge 47.4.28.\n",
     "folder": "addons"
   },
   {
@@ -5750,13 +5750,13 @@
   {
     "title": "Detect melee index loading",
     "path": "addons/tactical-js/melee.html",
-    "text": "\nRequires [Tactical JS 1.0.0](https://modrinth.com/mod/tactical-js/version/Ssb53n0w).\n\n`kubejs/startup_scripts/tactical-js_melee.js`\n\n## Syntax\n\n`TacticalJSEvents.meleeIndexLoad(callback)`\n\n| Argument | Value in this example | Purpose |\n| --- | --- | --- |\n| `callback` | `event => { … }` | Runs when `TacticalJSEvents.meleeIndexLoad` fires. |\n\n## Example\n\n```javascript\n// Record whether a melee index entry was loaded.\nTacticalJSEvents.meleeIndexLoad(event => {\n\tglobal.hasMeleeEntry = true\n})\n```\n\n## What it does\n\nThe startup callback set `global.hasMeleeEntry` to true when an entry loaded.\n",
+    "text": "\nRequires [Tactical JS 1.1.0 beta](https://modrinth.com/mod/tactical-js/version/5il5XGKL).\n\n`kubejs/startup_scripts/tactical-js_melee.js`\n\n## Syntax\n\n`TJSServerEvents.meleeIndexLoad(callback)`\n\n| Argument | Value in this example | Purpose |\n| --- | --- | --- |\n| `callback` | `event => { … }` | Runs when `TJSServerEvents.meleeIndexLoad` fires. |\n\n## Example\n\n```javascript\n// Record each melee index entry as it loads.\nTJSServerEvents.meleeIndexLoad(event => {\n  global.hasMeleeEntry = true\n  console.info('Melee entry loaded')\n})\n```\n\n## What it does\n\nThe startup callback sets `global.hasMeleeEntry` and logs a line for each loaded entry. The test pack logged three entries. In Tactical JS 1.0.0 the group was named `TacticalJSEvents`.\n",
     "folder": "addons"
   },
   {
     "title": "Tactical JS",
     "path": "addons/tactical-js/overview.html",
-    "text": "\nTactical JS 1.0.0 for Minecraft 1.20.1 Forge.\n\n[Modrinth](https://modrinth.com/mod/tactical-js/version/Ssb53n0w) · [Source](https://github.com/CHJWOS/TacticalJS)\n\n## Examples\n\n- [Detect melee index loading](melee.md)\n",
+    "text": "\nTactical JS 1.1.0 beta for Minecraft 1.20.1 Forge.\n\n[Modrinth](https://modrinth.com/mod/tactical-js/version/5il5XGKL) · [Source](https://github.com/CHJWOS/TacticalJS)\n\n## Choosing an event\n\nWhen upgrading from 1.0.0, change `TacticalJSEvents` to `TJSServerEvents`. The startup events `meleeIndexLoad`, `throwableIndexLoad` and `consumableIndexLoad` fired as their entries loaded.\n\nUse `TJSServerEvents.meleeAttack` and `TJSServerEvents.throwableThrow` in server scripts to observe combat. In controlled item calls, the melee event reported combo 3 and an empty target list. The throw event exposed the player, item and world.\n\n## Issues\n\n> Both combat events fire, but 1.1.0 beta rejects `event.cancelAttack()` on a melee attack and `event.cancel()` on a throw. KubeJS reports `Event returned result when it's not cancellable`. Avoid these calls when writing listeners.\n\n## Examples\n\n- [Detect melee index loading](melee.md)\n",
     "folder": "addons"
   },
   {

@@ -50,3 +50,15 @@ StartupEvents.registry('item', event => {
 ## What it does
 
 A four-point outgoing hit deals five points. A four-point incoming hit deals two. The fall reduction halves the remaining two points again, leaving one point of fall damage.
+
+## Death protection in KubeCurios 1.4.1
+
+Return `CurioEffects.preventDeath(7)` from `onFatalDamage` to restore seven **health points**. The optional success callback ran after protection succeeded. Use `.fatalDamagePriority(8)` to give the item precedence over a priority-zero backup.
+
+The first lethal hit restored seven health. The handler called `ctx.setFatalDamageCooldown(180)`, overriding the configured 300 ticks. A second lethal hit during that cooldown triggered the backup and restored four health. All three copies of the first item shared its cooldown, even with `distinctBySlot()`.
+
+Inside the fatal damage decision, writing stack data, consuming the item and replacing it all returned `false`. The cooldown override succeeded.
+
+For a known item ID, `CuriosUtils.setFatalDamageCooldown(player, id, 75)` set 75 ticks. `CuriosUtils.fatalDamageCooldownRemaining(player, id)` confirmed that value. `CuriosUtils.resetFatalDamageCooldown(player, id)` brought it back to zero.
+
+With `.hostileDetectionRangePercent(-25)`, the visibility multiplier fell from 1 to 0.75 for a zombie and stayed at 1 for a cow. The multiplier does not specify a distance in blocks.

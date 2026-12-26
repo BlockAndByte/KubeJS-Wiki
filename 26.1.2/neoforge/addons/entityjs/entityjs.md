@@ -12,6 +12,10 @@ Register an entity type or change the behavior of an existing mob. Use the spawn
 
 Use KubeJS with GeckoLib on Minecraft 26.1.2 NeoForge. The examples use EntityJS 26.1.2-2.4.6.
 
+## EntityJS 2.4.8
+
+In `EntityJSEvents.createAttributes`, adding `minecraft:attack_damage` with base value 5 to `minecraft:cow` preserved its 10 maximum health and movement speed attribute. A pig used for comparison kept 10 maximum health. This check covers an existing vanilla type. The earlier examples below were recorded on 2.4.6. See [goal replacement](replace-a-mobs-goals.md) and [projectile items](register-a-zombie-and-a-projectile.md) for the other changes.
+
 ## Guides
 
 <span id="navigation"></span>[Browse all addons](../index.md)

@@ -10,27 +10,28 @@ examples:
   - addon.tactical-js.melee.example1
 ---
 
-Requires [Tactical JS 1.0.0](https://modrinth.com/mod/tactical-js/version/Ssb53n0w).
+Requires [Tactical JS 1.1.0 beta](https://modrinth.com/mod/tactical-js/version/5il5XGKL).
 
 `kubejs/startup_scripts/tactical-js_melee.js`
 
 ## Syntax
 
-`TacticalJSEvents.meleeIndexLoad(callback)`
+`TJSServerEvents.meleeIndexLoad(callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `callback` | `event => { … }` | Runs when `TacticalJSEvents.meleeIndexLoad` fires. |
+| `callback` | `event => { … }` | Runs when `TJSServerEvents.meleeIndexLoad` fires. |
 
 ## Example
 
 ```javascript
-// Record whether a melee index entry was loaded.
-TacticalJSEvents.meleeIndexLoad(event => {
-	global.hasMeleeEntry = true
+// Record each melee index entry as it loads.
+TJSServerEvents.meleeIndexLoad(event => {
+  global.hasMeleeEntry = true
+  console.info('Melee entry loaded')
 })
 ```
 
 ## What it does
 
-The startup callback set `global.hasMeleeEntry` to true when an entry loaded.
+The startup callback sets `global.hasMeleeEntry` and logs a line for each loaded entry. The test pack logged three entries. In Tactical JS 1.0.0 the group was named `TacticalJSEvents`.

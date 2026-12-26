@@ -3320,7 +3320,7 @@
         "issues": false,
         "examples": 0
       },
-      "source_hash": "3d5349e3e1bd7dbef7ad8c569a7c755eccb570c9699cfa9d6038e71b7a22a5a2",
+      "source_hash": "82403ff8ff6463ad926b2835969bcbe27b5f9aebeec302090585a867724de74a",
       "code_hashes": [],
       "addon_scope": "Entity types, behavior and interactions",
       "menu": "entityjs",
@@ -3341,7 +3341,7 @@
       },
       "overview": null,
       "style": "",
-      "outline": "<a href=\"#dependencies\">Dependencies</a><a href=\"#guides\">Guides</a>",
+      "outline": "<a href=\"#dependencies\">Dependencies</a><a href=\"#entityjs-248\">EntityJS 2.4.8</a><a href=\"#guides\">Guides</a>",
       "show_run": true,
       "related": [],
       "source": "26.1.2/neoforge/addons/entityjs/entityjs.md"
@@ -3494,7 +3494,7 @@
         "issues": false,
         "examples": 1
       },
-      "source_hash": "fce7d669e36f24420f878f9f9de052945dd2c16172d238fb7f0421de1a21f35e",
+      "source_hash": "e17bc2f365489723b64381e4a51b3d907eaa47920dc144007585e5b7218bd2a3",
       "code_hashes": [
         "1b8a7dfc37192315eb596cccd72cec8494c375dea8033a629aa2e852c472485c"
       ],
@@ -3517,7 +3517,7 @@
       },
       "overview": "addons/entityjs/entityjs.html",
       "style": "",
-      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a>",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a><a href=\"#projectile-items-in-entityjs-248\">Projectile items in EntityJS 2.4.8</a>",
       "show_run": true,
       "related": [],
       "source": "26.1.2/neoforge/addons/entityjs/register-a-zombie-and-a-projectile.md"
@@ -3582,7 +3582,7 @@
         "issues": false,
         "examples": 1
       },
-      "source_hash": "699aad9d124c99d8c78e43226fd452723dbce40f41c0cddcc54c1e0bf8a746e6",
+      "source_hash": "ef636116aea69ec2c80d17189fcdd492d2c5285660de8fb4cb5bc1ee95d4f744",
       "code_hashes": [
         "234233e6e3dec33b36cf2de82151bb141e6df1bb898913e4f6b4c11679669650"
       ],
@@ -3605,7 +3605,7 @@
       },
       "overview": "addons/entityjs/entityjs.html",
       "style": "",
-      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a>",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a><a href=\"#custom-cows-in-entityjs-248\">Custom cows in EntityJS 2.4.8</a>",
       "show_run": true,
       "related": [],
       "source": "26.1.2/neoforge/addons/entityjs/replace-a-mobs-goals.md"
@@ -5469,7 +5469,7 @@
         "issues": false,
         "examples": 1
       },
-      "source_hash": "9c8bf6d313f2fb183aad94205ad2a588d29c250930844949a1174b220790e4d5",
+      "source_hash": "6f5ff07eac9af1bd5c7dbc5f6a83e10744e6859241676f3db5f8433edd361690",
       "code_hashes": [
         "3c375f98857cbc816cef9f50b0bd53ed707efb8cb363c5d2e4de5ac5e2854c2e"
       ],
@@ -5492,7 +5492,7 @@
       },
       "overview": "addons/kubecurios/kubecurios.html",
       "style": "",
-      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a>",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a><a href=\"#hud-and-tooltips-in-kubecurios-141\">HUD and tooltips in KubeCurios 1.4.1</a>",
       "show_run": true,
       "related": [],
       "source": "26.1.2/neoforge/addons/kubecurios/change-how-an-equipped-ring-looks.md"
@@ -5511,7 +5511,7 @@
         "issues": false,
         "examples": 0
       },
-      "source_hash": "a5cf29c14e680c6aaa5e43122520867782e083b291c476f6057be564b759859f",
+      "source_hash": "28ae93c3018a05f02c02230eeca6077e1b6722d861c3abe220e38af7b4753e63",
       "code_hashes": [],
       "addon_scope": "Ring callbacks and CuriosUtils helpers in KubeCurios 1.3.4",
       "menu": "kubecurios",
@@ -5532,7 +5532,7 @@
       },
       "overview": "addons/kubecurios/kubecurios.html",
       "style": "",
-      "outline": "",
+      "outline": "<a href=\"#address-a-slot-in-kubecurios-141\">Address a slot in KubeCurios 1.4.1</a>",
       "show_run": true,
       "related": [],
       "source": "26.1.2/neoforge/addons/kubecurios/check-whether-a-ring-is-equipped.md"
@@ -5773,7 +5773,7 @@
         "issues": false,
         "examples": 1
       },
-      "source_hash": "8f1d88bf6b408518e1419e4b93f464c48180d177aac1babdd570e3500ee0b9fe",
+      "source_hash": "f11b5530ab13f74fc71fabde0c7045af86cedfe5d3440d08fb9561c096e3247e",
       "code_hashes": [
         "ab5d6af0b0d22b900cf5660af3d29859711c3d9c77a2c25c82db440a61220a6e"
       ],
@@ -5796,7 +5796,7 @@
       },
       "overview": "addons/kubecurios/kubecurios.html",
       "style": "",
-      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a>",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a><a href=\"#death-protection-in-kubecurios-141\">Death protection in KubeCurios 1.4.1</a>",
       "show_run": true,
       "related": [],
       "source": "26.1.2/neoforge/addons/kubecurios/kubecurios-damage.md"
@@ -5817,7 +5817,7 @@
         "issues": false,
         "examples": 1
       },
-      "source_hash": "3824edd6795d5fc6f98e4274987e31e2ea81dab5cd4af076f94240fc812c79ad",
+      "source_hash": "23d923fc7c9006d9d8729f2a16c19cc1ee5b346616c3271b7444629a7a495aac",
       "code_hashes": [
         "2169a5141a7582a2a74cf431b72cd1c5218b5652a99a64babbfde1f3e4a32e87"
       ],
@@ -5840,7 +5840,7 @@
       },
       "overview": "addons/kubecurios/kubecurios.html",
       "style": "",
-      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a>",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a><a href=\"#kubecurios-141-and-duplicate-equipment\">KubeCurios 1.4.1 and duplicate equipment</a>",
       "show_run": true,
       "related": [],
       "source": "26.1.2/neoforge/addons/kubecurios/kubecurios-hit.md"
@@ -5898,10 +5898,10 @@
         "events": [],
         "status": "Reference",
         "mod": "KubeCurios",
-        "issues": false,
+        "issues": true,
         "examples": 0
       },
-      "source_hash": "433ebd19029e786104ad012e054c19156062929c1b00d5b7ceef951bb088288b",
+      "source_hash": "66ce68090caf6e69ad47cdb8a92eb207b45a238e229db87c1b56c9c0757c15ec",
       "code_hashes": [],
       "addon_scope": "Ring callbacks and CuriosUtils helpers in KubeCurios 1.3.4",
       "menu": "kubecurios",
@@ -5922,7 +5922,7 @@
       },
       "overview": null,
       "style": "",
-      "outline": "<a href=\"#dependencies\">Dependencies</a><a href=\"#guides\">Guides</a>",
+      "outline": "<a href=\"#dependencies\">Dependencies</a><a href=\"#issues\">Issues</a><a href=\"#choosing-a-141-feature\">Choosing a 1.4.1 feature</a><a href=\"#guides\">Guides</a>",
       "show_run": true,
       "related": [],
       "source": "26.1.2/neoforge/addons/kubecurios/kubecurios.md"
@@ -6029,7 +6029,7 @@
         "issues": false,
         "examples": 1
       },
-      "source_hash": "4d3e83c342d8f0dcf05a9a36adcb3f721969d87e38ee4320d25e6e73acef4a16",
+      "source_hash": "2f6a364145043c6213504cb040bd3515bbe79412a6ca6c25a77d3ef9741e3429",
       "code_hashes": [
         "4abc7196007ad63c49a004e59bdbf88fc276f7cfa44f381f6b9d1b4cf3e9389f",
         "d5e9cfb5aac5ea3c4b5185a8237b6c9cf7e8a69385a2506a11b6c4cc2f74b827"
@@ -6053,7 +6053,7 @@
       },
       "overview": "addons/kubecurios/kubecurios.html",
       "style": "",
-      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#examples\">Examples</a><a href=\"#what-it-does\">What it does</a>",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#examples\">Examples</a><a href=\"#what-it-does\">What it does</a><a href=\"#selecting-a-skill-in-kubecurios-141\">Selecting a skill in KubeCurios 1.4.1</a>",
       "show_run": true,
       "related": [],
       "source": "26.1.2/neoforge/addons/kubecurios/run-an-active-command-with-a-cooldown.md"
@@ -10518,7 +10518,7 @@
         "issues": false,
         "examples": 0
       },
-      "source_hash": "c2e2d55e5dfd22b5e239f0ad12583e4ec9d2b79596b1ba1352f4ace83fd06970",
+      "source_hash": "dfe8e8fe86bed1cd337c4d8302e0d795dbdd16e9e8508f8d637fa6359c20f9d3",
       "code_hashes": [],
       "addon_scope": "Research prerequisites, recipe notes and Infernal Furnace bonuses",
       "menu": "kubethaum",
@@ -10539,7 +10539,7 @@
       },
       "overview": null,
       "style": "",
-      "outline": "<a href=\"#dependencies\">Dependencies</a><a href=\"#guides\">Guides</a>",
+      "outline": "<a href=\"#dependencies\">Dependencies</a><a href=\"#kubethaum-14\">KubeThaum 1.4</a><a href=\"#guides\">Guides</a>",
       "show_run": true,
       "related": [],
       "source": "26.1.2/neoforge/addons/kubethaum/overview.md"
@@ -89234,7 +89234,7 @@
         "issues": false,
         "examples": 0
       },
-      "source_hash": "f2cb6d69c9ad8cc062a95cdd6b1fff409e2e1166b03767de4699836af25ff463",
+      "source_hash": "0993f3a7b32cca9db44177aa8bc20ec764225e28fb93d55c81b040240b57db51",
       "code_hashes": [],
       "addon_scope": "Mob attributes",
       "menu": "entityjs",
@@ -89251,7 +89251,7 @@
       },
       "overview": null,
       "style": "",
-      "outline": "<a href=\"#examples\">Examples</a>",
+      "outline": "<a href=\"#entityjs-155\">EntityJS 1.5.5</a><a href=\"#examples\">Examples</a>",
       "show_run": true,
       "related": [],
       "source": "1.21.1/neoforge/addons/entityjs/overview.md"
@@ -133322,7 +133322,7 @@
         "issues": false,
         "examples": 0
       },
-      "source_hash": "8a846b2773e7f5940be7c80f2aa728159004d273ce7b4a4babacd27b13d301c6",
+      "source_hash": "3aaab384379164ce65dd46506a94951de0aafdf810d99f8a851cc0e8fa366732",
       "code_hashes": [],
       "addon_scope": "Custom animals",
       "menu": "entityjs",
@@ -133341,7 +133341,7 @@
       },
       "overview": null,
       "style": "",
-      "outline": "<a href=\"#examples\">Examples</a>",
+      "outline": "<a href=\"#entityjs-077\">EntityJS 0.7.7</a><a href=\"#examples\">Examples</a>",
       "show_run": true,
       "related": [],
       "source": "1.20.1/forge/addons/entityjs/overview.md"
@@ -140124,7 +140124,7 @@
         "issues": true,
         "examples": 0
       },
-      "source_hash": "dc4d0831e0d2f3502eb070b2d11cf5a014c3032c90e528c9976a972fc70ace6e",
+      "source_hash": "05f8f6c033c07198b6af9de0906ce3c4c7413c51dc41b8c10cba8142863420f0",
       "code_hashes": [],
       "addon_scope": "Editor declarations",
       "menu": "probejs-legacy",
@@ -140143,8 +140143,8 @@
       },
       "overview": "addons/probejs-legacy/overview.html",
       "style": "",
-      "outline": "<a href=\"#what-it-does\">What it does</a><a href=\"#issues\">Issues</a>",
-      "show_run": true,
+      "outline": "<a href=\"#keep-event-scanning-enabled\">Keep event scanning enabled</a><a href=\"#issues\">Issues</a>",
+      "show_run": false,
       "related": [],
       "source": "1.20.1/forge/addons/probejs-legacy/bindings.md"
     },
@@ -140160,7 +140160,7 @@
         "issues": false,
         "examples": 0
       },
-      "source_hash": "23a15de80d3c8feae5a22d8045bc046991e2ed424f7c8a095082858f9a3d9f7d",
+      "source_hash": "87312c2cb1f77a6eb2831b280e59072c76ac3bc7a41a2fd23c788b9450276ad4",
       "code_hashes": [],
       "addon_scope": "Editor declarations",
       "menu": "probejs-legacy",
@@ -140179,7 +140179,7 @@
       },
       "overview": null,
       "style": "",
-      "outline": "<a href=\"#examples\">Examples</a>",
+      "outline": "<a href=\"#examples\">Examples</a><a href=\"#forge-scanning\">Forge scanning</a>",
       "show_run": true,
       "related": [],
       "source": "1.20.1/forge/addons/probejs-legacy/overview.md"
@@ -141114,9 +141114,9 @@
         "issues": false,
         "examples": 1
       },
-      "source_hash": "a42ff2d2e753f3193941886af428a2d840923a20b83773669bc12a4d3ef43fb1",
+      "source_hash": "70dabb3154b21a5a3d5e9de6f26ae33bb2d9cc28b956c57fe62cb1685e70b572",
       "code_hashes": [
-        "aca4301bedbd15eef439e5e92a8d1e67479fc50f986095b4626da9a39cc650cb"
+        "6e59e89d2c8cb0ee468ee7d9808fbe4c4351c9322a0a8207f6c4368ecb2a9aaa"
       ],
       "addon_scope": "Melee item data",
       "menu": "tactical-js",
@@ -141149,10 +141149,10 @@
         "events": [],
         "status": "Reference",
         "mod": "Tactical JS",
-        "issues": false,
+        "issues": true,
         "examples": 0
       },
-      "source_hash": "95a81507d4189040323c13c24ab9abafdde022b46fd6e6d393c2b6204445314b",
+      "source_hash": "882682af4abb099dd895373122744ffa1914efd838601556fb6aef312c593605",
       "code_hashes": [],
       "addon_scope": "Melee item data",
       "menu": "tactical-js",
@@ -141171,7 +141171,7 @@
       },
       "overview": null,
       "style": "",
-      "outline": "<a href=\"#examples\">Examples</a>",
+      "outline": "<a href=\"#choosing-an-event\">Choosing an event</a><a href=\"#issues\">Issues</a><a href=\"#examples\">Examples</a>",
       "show_run": true,
       "related": [],
       "source": "1.20.1/forge/addons/tactical-js/overview.md"
