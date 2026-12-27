@@ -1,6 +1,6 @@
 ---
 title: Handle an item pickup
-check_scope: Direct event and in-world pickup
+check_scope: Full and partial in-world pickups
 topic_id: core.server.handle-an-item-pickup
 kind: guide
 folders:
@@ -17,40 +17,69 @@ related:
 
 **Folder** [`kubejs/server_scripts/`](../../index.md)
 
-On build 26.1.2-8.0.8, this listener responded to a directly posted event. Ordinary pickups did not add the tag. See [Issues](#issues).
+Mark a dropped stick before Minecraft moves it into the inventory. Read the marker after pickup so that approaching the stick alone does not tag the player.
 
 ## Syntax
 
-`ItemEvents.pickedUp(target, callback)`
+`ItemEvents.canPickUp(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `target` | `'minecraft:stick'` | Item whose inventory interaction triggers the listener. |
-| `callback` | `event => { … }` | Runs when `ItemEvents.pickedUp` fires. |
+| `target` | `'minecraft:stick'` | Matches a dropped stick while its stack still has an item ID. |
+| `callback` | `event => { … }` | Marks this item entity before collection. |
+
+`event.itemEntity.persistentData.putBoolean(key, value)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `'kubejs_stick'` | Names the marker on the dropped item. |
+| `value` | `true` | Records that this drop held sticks. |
+
+`ItemEvents.pickedUp(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Checks the marker after collection. |
+
+`event.itemEntity.persistentData.getBooleanOr(key, fallback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `key` | `'kubejs_stick'` | Reads the marker on that same entity. |
+| `fallback` | `false` | Ignores unmarked items. |
 
 `event.player.addTag(tag)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `tag` | `'kubejs_stick_picked_up'` | Scoreboard tag added to the entity. |
-
-`event.player.addTag('kubejs_stick_picked_up')` Adds this scoreboard tag to the player.
+| `tag` | `'kubejs_stick_picked_up'` | Adds a scoreboard tag to the player. |
 
 ## Example
 
 ```javascript
-// Handle ItemEvents.pickedUp with the callback below.
+// Mark the dropped stick while its stack still has an item ID.
 // Filter, event handler.
-ItemEvents.pickedUp('minecraft:stick', event => {
-	// Player using the values below.
-	event.player.addTag('kubejs_stick_picked_up')
+ItemEvents.canPickUp('minecraft:stick', event => {
+	// Store the marker on this dropped item.
+	// Key, value.
+	event.itemEntity.persistentData.putBoolean('kubejs_stick', true)
+})
+
+// Only tag the player after the marked item is picked up.
+ItemEvents.pickedUp(event => {
+	// Key, default value.
+	if (event.itemEntity.persistentData.getBooleanOr('kubejs_stick', false)) {
+		event.player.addTag('kubejs_stick_picked_up')
+	}
 })
 ```
 
 ## What it does
 
-Tags the player when the stick pickup event runs.
+On KubeJS 8.0.8 and 8.0.9, collecting a stack of three sticks added `kubejs_stick_picked_up`. Collecting dirt left the player untagged. Check with `/tag @s list`.
 
 ## Issues
 
-> In KubeJS 26.1.2-8.0.8, the targeted listener ran when the test posted the NeoForge event directly. During complete and partial in-world stick pickups, the inventory gained sticks and the listener did not add the tag.
+When only one stick fit, the inventory reached 64 and two sticks remained on the ground. The partial transfer did not add the tag. After space opened up on 8.0.9, the last two sticks entered the inventory and the tag appeared.
+
+Using `ItemEvents.pickedUp('minecraft:stick', ...)` alone missed complete pickups on both builds. The unfiltered listener saw `minecraft:air` after the last stick moved into the inventory. Keep the item filter on `canPickUp`.

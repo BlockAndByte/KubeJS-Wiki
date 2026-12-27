@@ -47,6 +47,8 @@ ServerEvents.loaded(event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('A')` with `Text.of('A').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 The deprecated methods `rawComponent()` and `component()` returned the original ABC text. Appending D to `rawCopy()` changed only the copy. KubeJS recommends using the component directly and calling `copy()` when you need a separate value.

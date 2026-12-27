@@ -122,6 +122,8 @@ ServerEvents.loaded(event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Hi')` with `Text.of('Hi').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 The helpers `clickRunCommand`, `clickSuggestCommand`, `clickCopy`, `clickChangePage`, `clickOpenUrl` and `clickOpenFile` produced the corresponding click metadata. The check inspected the stored actions only. Passing a suggestion to `click()` preserved the action and the text `/help`.

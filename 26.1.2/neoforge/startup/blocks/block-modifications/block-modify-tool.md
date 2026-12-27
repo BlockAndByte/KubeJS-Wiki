@@ -38,6 +38,12 @@ BlockEvents.modification(event => {
 })
 ```
 
+To combine settings for `minecraft:brown_glazed_terracotta`, add these lines at the start of the `block => { … }` callback.
+
+- `block.destroySpeed = 4`
+- `block.explosionResistance = 18`
+- `block.soundType = 'wood'`
+
 ## What it does
 
 The correct-tool requirement on brown glazed terracotta is `false` after startup.

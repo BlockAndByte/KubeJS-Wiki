@@ -35,6 +35,16 @@ StartupEvents.registry('item', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('kubejs:item_glow')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('kubejs:item_glow').rarity('rare').fireResistant(true).maxStackSize(8)`
+
+- `.rarity('rare')` Uses the rare item name color.
+- `.fireResistant(true)` Protects the dropped item from fire.
+- `.maxStackSize(8)` Limits a stack to eight items.
+
 ## What it does
 
 The registered stack reports that it has a glint.

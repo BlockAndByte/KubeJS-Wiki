@@ -28,10 +28,12 @@ Folder: `kubejs/startup_scripts/`
 
 ### Blocks
 
+- [Change the hardness of stone](change-block-hardness.md)
 - [Register a family of building blocks](building-material.md)
 
 ### Creative tabs
 
+- [Control which items appear in a creative tab](creative-tab-visibility.md)
 - [Add an item to a creative tab](add-to-tab.md)
 - [Create a creative inventory tab](farming-tab.md)
 
@@ -42,6 +44,7 @@ Folder: `kubejs/startup_scripts/`
 
 ### Entities
 
+- [Run an effect callback on each tick](recurring-effect.md)
 - [Mark a custom effect as instant](instant-effect.md)
 
 ### Fluids
@@ -75,6 +78,9 @@ Folder: `kubejs/startup_scripts/`
 
 ### Items
 
+- [Change nutrition for an existing food](modify-food.md)
+- [Register an edible item](register-food.md)
+- [Change a mod display name](custom-mod-name.md)
 - [Register an item](register-item.md)
 - [Set item texture layers](item-texture-layers.md)
 

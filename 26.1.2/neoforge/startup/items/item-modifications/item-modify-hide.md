@@ -38,6 +38,11 @@ ItemEvents.modification(event => {
 })
 ```
 
+To combine settings for `minecraft:kelp`, add these lines at the start of the `item => { … }` callback.
+
+- `item.itemName = Text.of('Garden tool')`
+- `item.lore = [Text.of('Garden')]`
+
 ## What it does
 
 The kelp tooltip display component has its hide flag enabled.

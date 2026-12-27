@@ -14,6 +14,8 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/rectangle-uv.js`
 
+Run this example separately from other Painter examples. `Painter.clear()` removes their objects too. A later lookup by another tick handler can then return `null`.
+
 ## Syntax
 
 `u0, v0, u1, v1`

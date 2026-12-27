@@ -45,6 +45,16 @@ StartupEvents.registry('item', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('pattern', 'smithing_template')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('pattern', 'smithing_template').rarity('rare').fireResistant().glow(true)`
+
+- `.rarity('rare')` Uses the rare item name color.
+- `.fireResistant()` Protects the dropped item from fire.
+- `.glow(true)` Adds an enchantment glint.
+
 ## What it does
 
 The template stored the hoe and pickaxe icons for the base slot and the diamond and emerald icons for the addition slot. The inventory model resolved to the vanilla netherite upgrade template sprite. `displayName` set the Garden line in the tooltip. The item’s standard name stayed separate. `appliesTo` and `ingredients` supplied Tools and Gems, and the two slot descriptions read Place a tool and Place a gem. The language generator added five entries, including the display name, the target and the ingredient label.

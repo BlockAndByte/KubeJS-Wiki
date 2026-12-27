@@ -10,7 +10,7 @@ examples:
   - addon.rangedjs.generate-bow-and-crossbow-model-files.example1
 ---
 
-Requires [RangedJS 1.3.1-neoforge-1.21.1](overview.md).
+Tested with [RangedJS 1.3.2+1.21.1](overview.md).
 
 Save this in `kubejs/client_scripts/rangedjs_generate-bow-and-crossbow-model-files.js`. Restart Minecraft.
 

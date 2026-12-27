@@ -36,6 +36,17 @@ StartupEvents.registry('block', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('tidal_block')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('tidal_block').hardness(2).resistance(6).soundType('wood').lightLevel(0.6)`
+
+- `.hardness(2)` Sets the mining hardness to 2.
+- `.resistance(6)` Sets blast resistance to 6.
+- `.soundType('wood')` Uses wood sounds.
+- `.lightLevel(0.6)` Sets the light level to 0.6 on the builder’s fractional scale.
+
 ## What it does
 
 The tidal block was waterlogged when placed in water and dry when placed in air. The separate `waterlogged(true)` overload sets the flag even in air.

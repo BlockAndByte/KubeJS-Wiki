@@ -39,4 +39,6 @@ ApothEvents.criticalStrike(event => {
 
 ## What it does
 
-A two-point player hit took four health points from the pig. The same hit on a cow took two. Later effects such as a successful dodge can still prevent damage.
+With attack damage set to 2 and critical chance set to 0, the callback still ran. The pig lost 4 health and the cow lost 2. At critical chance 1 the pig still lost 4, while the cow lost 3 from the normal 1.5 multiplier.
+
+For triple damage with a particle request, use `event.critMultiplier = 3` and `event.sendParticles = true` inside the same condition. The pig lost 6 health and the event reported the particle flag as true. Later effects such as a successful dodge can still prevent damage.

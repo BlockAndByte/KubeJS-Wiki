@@ -40,6 +40,14 @@ StartupEvents.registry('attribute', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('kubejs:attribute_category')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('kubejs:attribute_category').syncable(true)`
+
+- `.syncable(true)` Sends the attribute value to the client.
+
 ## What it does
 
 The creature category included a chicken and a cow. A zombie did not receive the attribute.

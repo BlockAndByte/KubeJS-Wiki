@@ -39,6 +39,12 @@ BlockEvents.modification(event => {
 })
 ```
 
+To combine settings for `minecraft:gray_glazed_terracotta`, add these lines at the start of the `block => { … }` callback.
+
+- `block.destroySpeed = 4`
+- `block.explosionResistance = 18`
+- `block.soundType = 'wood'`
+
 ## What it does
 
 The default gray glazed terracotta state emits light level 11.

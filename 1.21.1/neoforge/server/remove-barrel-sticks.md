@@ -48,3 +48,7 @@ Right-clicking with a diamond hoe removed the sticks in the first and last slots
 ## Issues
 
 > On build 381, both `inventory.clear()` and `inventory.clear('minecraft:stick')` tried to access slot 27 in a barrel with slots 0 through 26. Both calls threw an exception before removing anything. Use `slot < inventory.slots` as shown above. The same error did not occur in the player inventory checks.
+
+## Related tasks
+
+- [Cancel farmland trampling](cancel-trampling.md)

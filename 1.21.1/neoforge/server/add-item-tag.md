@@ -32,3 +32,7 @@ ServerEvents.tags('item', event => {
 ## What it does
 
 The diamond hoe belongs to `kubejs:gardening_tools`. A stick does not.
+
+## Related tasks
+
+- [Clear one tag](clear-one-tag.md)

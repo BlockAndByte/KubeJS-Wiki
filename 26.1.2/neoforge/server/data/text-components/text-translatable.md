@@ -67,3 +67,5 @@ ServerEvents.loaded(event => {
 ## What it does
 
 Resolves the hoe name and formats a chat translation. The missing key uses the supplied fallback, including the `%s` argument in the last call. These strings were read in English.
+
+For fixed wording without a translation key, see [create plain text](text-literal.md).

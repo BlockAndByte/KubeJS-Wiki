@@ -48,6 +48,17 @@ StartupEvents.registry('item', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('gem')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('gem').rarity('rare').fireResistant().glow(true).maxStackSize(8)`
+
+- `.rarity('rare')` Uses the rare item name color.
+- `.fireResistant()` Protects the dropped item from fire.
+- `.glow(true)` Adds an enchantment glint.
+- `.maxStackSize(8)` Limits a stack to eight items.
+
 ## What it does
 
 On the gem builder, `newID('cut_', '_piece')` returned `kubejs:cut_gem_piece`. Empty prefix and suffix strings returned the original `kubejs:gem` ID. Passing empty strings to `newID()` preserved the ID. With `raw_` and `_2`, the path `spring_token` became `raw_spring_token_2` in the same namespace.

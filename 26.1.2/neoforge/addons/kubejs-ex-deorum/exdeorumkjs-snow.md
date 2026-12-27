@@ -14,6 +14,8 @@ section: Addons
 
 Use a text value for a numeric property passed to the generic state helper. This example adds a crucible heat source for a snow block with three layers.
 
+> Ex Deorum 4.0 reports a missing `ExDeorumKubeJsPlugin` at startup. The separate ExDeorumKJS 2601.2.0 plugin loaded and the world opened with this example. Check both plugin entries in the log when diagnosing registration problems.
+
 ## Syntax
 
 `event.recipes.exdeorum.crucible_heat_source(block, heat).state(property, value).id(id)`

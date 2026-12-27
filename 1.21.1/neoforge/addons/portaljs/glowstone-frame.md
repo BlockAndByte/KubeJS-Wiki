@@ -40,4 +40,8 @@ PortalEvents.register(event => {
 
 ## What it does
 
-The portal registry linked glowstone to the Nether and had no frame entry for dirt. This check covered registration only.
+The portal registry linked glowstone to the Nether and had no frame entry for dirt. With a 2 by 4 opening, placing water on the bottom edge created portal blocks. Stepping into the opening took the player to the Nether.
+
+### Example with optional settings
+
+Replace `.lightWithWater()` in the chain above with `.forcedSize(2, 4).tint(0x336699).returnDim('minecraft:overworld').lightWithWater()`. This sets the opening size, packed tint and return dimension. Water still activated the portal and the player reached the Nether. After the cooldown, re-entering the Nether-side portal returned the player to the original Overworld opening.

@@ -39,6 +39,11 @@ ItemEvents.modification(event => {
 })
 ```
 
+To combine settings for `minecraft:salmon_bucket`, add these lines at the start of the `item => { … }` callback.
+
+- `item.glintOverride = true`
+- `item.rarity = 'epic'`
+
 ## What it does
 
 The salmon bucket stores health 2 in its bucket entity data.

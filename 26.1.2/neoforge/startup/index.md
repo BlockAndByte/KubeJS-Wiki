@@ -411,6 +411,7 @@ Use startup scripts to register or modify content such as items and blocks. Rest
 
 ### Tool materials
 
+- [Share durability settings between tools](items/tool-materials/share-tier-settings.md)
 - [Set a tool repair tag](items/tool-materials/tool-repair.md)
 - [Set the incorrect drops tag](items/tool-materials/tool-drops.md)
 - [Set tool enchantability](items/tool-materials/tool-enchantability.md)
@@ -430,3 +431,8 @@ Use startup scripts to register or modify content such as items and blocks. Rest
 - [Select job sites by tag](entities/villagers-and-job-sites/villager-profession-tag.md)
 - [Set a secondary villager job site](entities/villagers-and-job-sites/villager-profession-secondary.md)
 - [Set villager requested items](entities/villagers-and-job-sites/villager-profession-request.md)
+
+### Creative tabs
+
+- [Create a creative tab with two items](items/creative-tabs/orchard-tab.md)
+- [Control which items appear in a creative tab](items/creative-tabs/creative-tab-visibility.md)

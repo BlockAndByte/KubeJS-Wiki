@@ -50,6 +50,8 @@ ServerEvents.loaded(event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Camp')` with `Text.of('Camp').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 The generated offer contained a filled map named Camp at scale one. Its blue marker pointed to X 128 and Z 256. The example builds the listing without adding it to a profession.

@@ -248,12 +248,6 @@ Each group lists the mods loaded together. A name appears only where it resolved
 
 `CastType`, `GustDefenseGoal`, `IronsSpellsParticleHelper`, `ISSAnimationHolder`, `ISSPotionRegistry`, `ISSUtils`, `ItemTags`, `Player`, `Potions`, `SchoolRegistry`, `Spell`, `SpellBarrageGoal`, `SpellData`, `SpellRarity`, `SpellRegistry`, `TargetEntityCastData`, `WarlockAttackGoal`, `WispAttackGoal`, `WizardAttackGoal`, `WizardRecoverGoal`, `WizardSupportGoal`
 
-### recipe-stages-js
-
-**startup, server, client**
-
-`RecipeStaging`
-
 ### mutil, pufferfishskillsjs, puffish-skills, tetra, tetra-data-kubejs
 
 **startup, server, client**

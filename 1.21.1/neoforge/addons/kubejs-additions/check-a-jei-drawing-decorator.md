@@ -14,6 +14,8 @@ Requires [KubeJS Additions kubejsadditions-neoforge-6.0.0](overview.md).
 
 Save this in `kubejs/client_scripts/kubejs-additions_check-a-jei-drawing-decorator.js`. Restart Minecraft.
 
+Install JEI on the client before starting Minecraft. Without JEI, the script failed because `JEIAddedEvents` was undefined. The check used JEI 19.76.1.484.
+
 ## Syntax
 
 `event.categoryDecorator(draw)`

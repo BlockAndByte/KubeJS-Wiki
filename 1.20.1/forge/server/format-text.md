@@ -131,6 +131,8 @@ ServerEvents.loaded(event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Hi')` with `Text.of('Hi').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 Calling `bold()`, `italic()`, `underlined()`, `strikethrough()` and `obfuscated()` enabled their style flags. Passing false to the same methods disabled them.

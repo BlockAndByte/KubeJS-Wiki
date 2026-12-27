@@ -38,6 +38,8 @@ PlayerEvents.decorateChat(event=>{
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Visible fruit')` with `Text.of('Visible fruit').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 Setting `event.component` changed the delivered message from Visible seed to Visible fruit. The client saw only the replacement. Other messages were unchanged.

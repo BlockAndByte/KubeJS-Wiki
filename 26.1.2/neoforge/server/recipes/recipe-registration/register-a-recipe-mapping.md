@@ -58,6 +58,12 @@ Creates a namespaced alias for the smelting helper. The resulting furnace recipe
 
 ## Modifiers
 
+Replace the indicated ending in the original example. Try one row at a time. Each variant registered in game.
+
+| Change | Original ending | Replacement |
+| --- | --- | --- |
+| Category, group, XP and duration | `.id('kubejs:audit_mapped_glass')` | `.category('blocks').group('garden').experience(0.5).time(80).id('kubejs:audit_mapped_glass')` |
+
 [Compare modifiers by recipe type](../modifiers/recipe-modifier-guide.md)
 
 Choose a modifier below for its full script. Chain it after the recipe call, as in `.id(id)`.

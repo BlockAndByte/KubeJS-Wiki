@@ -52,6 +52,22 @@ StartupEvents.registry('item', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('kubejs:tool_durability', 'hoe')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('kubejs:tool_durability', 'hoe').rarity('rare').fireResistant(true).glow(true)`
+
+- `.rarity('rare')` Uses the rare item name color.
+- `.fireResistant(true)` Protects the dropped item from fire.
+- `.glow(true)` Adds an enchantment glint.
+
 ## What it does
 
 The registered hoe has a maximum damage value of 321.
+
+Here `modifyTier` passes the new tool’s tier to the callback. Set its durability with `tier.setUses(321)`.
+
+## Related tasks
+
+- [Apply the same durability to two tools](share-tier-settings.md)

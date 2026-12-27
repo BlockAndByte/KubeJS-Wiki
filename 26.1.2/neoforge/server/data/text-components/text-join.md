@@ -50,6 +50,8 @@ ServerEvents.loaded(event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('A')` with `Text.of('A').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 `join` joins adjacent components. `joinSep` inserts a separator between components.

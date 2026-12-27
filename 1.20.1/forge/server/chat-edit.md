@@ -48,6 +48,8 @@ PlayerEvents.decorateChat(event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('First edit')` with `Text.of('First edit').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 During decoration, `event.setMessage(Text.of('First edit'))` changed the text read back from the event. Calling `event.setComponent(Text.of('Second edit'))` replaced it again. The subsequent chat handler received Second edit.

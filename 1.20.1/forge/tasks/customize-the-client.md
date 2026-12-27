@@ -49,6 +49,7 @@ directory: true
 
 ## Item display
 
+- [Change a mod display name](../startup/custom-mod-name.md)
 - [Add a line to all item tooltips](../client/all-tooltips.md)
 - [Add a tooltip line](../client/add-tooltip.md)
 - [Change individual block faces](../startup/face-textures.md)

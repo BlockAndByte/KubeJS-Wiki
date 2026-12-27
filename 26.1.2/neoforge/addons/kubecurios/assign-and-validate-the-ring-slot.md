@@ -12,6 +12,8 @@ section: Addons
 
 Put this example in `kubejs/server_scripts/` alongside the [startup item](register-a-ring-item.md). It sets the whitelist validator and assigns the ring slot to players.
 
+> KubeCurios 1.4.1 requires KubeJS 8.0.8 and Curios 15.0.0. NeoForge refused to load it with KubeJS 8.0.9 and Curios 15.0.1. See [KubeCurios dependencies](kubecurios.md#dependencies).
+
 ## Syntax
 
 `ServerEvents.generateData(stage, callback)`
@@ -56,4 +58,4 @@ ServerEvents.generateData('after_mods', event => {
 
 ## What it does
 
-The player slot lookup returns the ring slot. The validator accepts the scripted ring and rejects a stick. Adding `.attribute('minecraft:armor', 2, 'add_value')` to the startup builder supplies a +2 armor modifier when Curios queries the item.
+The player slot lookup returns the ring slot. The validator accepts the scripted ring and rejects a stick. The administrative `/curios replace` command could still put a stick in the slot. Use normal inventory interaction when testing the validator. Adding `.attribute('minecraft:armor', 2, 'add_value')` to the startup builder supplies a +2 armor modifier when Curios queries the item.

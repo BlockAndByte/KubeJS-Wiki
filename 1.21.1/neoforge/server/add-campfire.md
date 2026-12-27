@@ -32,6 +32,10 @@ ServerEvents.recipes(event => {
 })
 ```
 
+### Example with optional settings
+
+Change the recipe ending from `.id('kubejs:sample_campfire')` to `.group('garden').category('food').id('kubejs:sample_campfire')`. The group name is `garden`. Recipes can share a group while keeping distinct IDs. The recipe uses the food category.
+
 ## What it does
 
 The new recipe produces cooked cod. Its ID is `kubejs:sample_campfire`. The vanilla recipe stays available. The fourth argument matters. In a separate baked-potato check, omitting it gave 100 ticks with or without an experience value. Passing 600 ticks matched the vanilla baked-potato recipe.

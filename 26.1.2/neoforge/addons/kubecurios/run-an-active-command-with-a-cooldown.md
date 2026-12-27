@@ -15,6 +15,8 @@ section: Addons
 
 Add this to `kubejs/startup_scripts/` with the [ring slot configured](assign-and-validate-the-ring-slot.md).
 
+> KubeCurios 1.4.1 requires KubeJS 8.0.8 and Curios 15.0.0. NeoForge refused to load it with KubeJS 8.0.9 and Curios 15.0.1. See [KubeCurios dependencies](kubecurios.md#dependencies).
+
 ## Syntax
 
 `event.create(id, type).slot(slot).onActiveCommand(command, cooldownTicks)`

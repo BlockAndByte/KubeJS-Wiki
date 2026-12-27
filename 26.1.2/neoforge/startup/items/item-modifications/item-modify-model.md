@@ -48,6 +48,11 @@ ItemEvents.modification(event => {
 })
 ```
 
+To combine settings for `minecraft:quartz`, add these lines at the start of the `item => { … }` callback.
+
+- `item.glintOverride = true`
+- `item.rarity = 'epic'`
+
 ## What it does
 
 Quartz has a float value of `1.5` in its custom model data.

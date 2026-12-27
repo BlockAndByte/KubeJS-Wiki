@@ -40,6 +40,14 @@ StartupEvents.registry('attribute', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('kubejs:attribute_monster')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('kubejs:attribute_monster').syncable(true)`
+
+- `.syncable(true)` Sends the attribute value to the client.
+
 ## What it does
 
 A zombie had the new attribute. A chicken and a cow did not.

@@ -28,6 +28,18 @@ StartupEvents.registry('item',event=>{
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Garden tools')` with `Text.of('Garden tools').gold().bold().italic(false)`. Keep any following calls on the same component.
+
+### Example with optional settings
+
+Replace `event.create('orchard_pattern','smithing_template')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('orchard_pattern','smithing_template').rarity('rare').fireResistant().glow(true)`
+
+- `.rarity('rare')` Uses the rare item name color.
+- `.fireResistant()` Protects the dropped item from fire.
+- `.glow(true)` Adds an enchantment glint.
+
 ## What it does
 
 The registered template used both slot descriptions. The client tooltip included Garden tools and Gems, and the builder held the bold and italic styles. This example leaves icon lists at their defaults.

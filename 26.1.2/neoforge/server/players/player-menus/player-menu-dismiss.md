@@ -50,6 +50,8 @@ BlockEvents.rightClicked('minecraft:cobblestone', event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Garden')` with `Text.of('Garden').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 Opens a one-row chest menu, then closes it. The server switched back to the player inventory menu.

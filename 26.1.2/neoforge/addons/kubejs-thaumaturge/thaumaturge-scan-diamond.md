@@ -39,4 +39,4 @@ ItemEvents.rightClicked('minecraft:diamond', event => {
 
 ## What it does
 
-Dispatching a right-click with a diamond added research for an isolated test player. A stick did not trigger this handler. A scanned diamond can remain scannable.
+Right-clicking with a diamond added research. After a stick click followed by a diamond click, the player’s knowledge included the completed entry `thaumaturge:scanned/aspect/thaumaturge/vitreus`. A stick did not trigger this handler. A scanned diamond can remain scannable.

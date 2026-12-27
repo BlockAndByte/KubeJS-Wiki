@@ -50,3 +50,7 @@ To set hardness for the whole family, add `properties: b => b.hardness(3.5)` to 
 If you keep the button, try `{ behaviour: 'stone', ticksToStayPressed: 14 }`. The button was still powered after 13 game ticks and off by tick 15. The default button stayed powered through tick 29 and was off by tick 31. The verified option names are `slab`, `stairs`, `fence`, `fenceGate`, `wall`, `pressurePlate`, `button`, `trapdoor` and `door`. `baseBlock` sits outside `blocks`.
 
 The script registers new blocks. It does not supply custom textures.
+
+## Related tasks
+
+- [Modify an existing block](change-block-hardness.md)

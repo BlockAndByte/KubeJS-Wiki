@@ -32,6 +32,16 @@ StartupEvents.registry('fluid', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('sap')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('sap').density(1400).temperature(355).viscosity(2300)`
+
+- `.density(1400)` Sets fluid density to 1,400.
+- `.temperature(355)` Sets fluid temperature to 355.
+- `.viscosity(2300)` Sets fluid viscosity to 2,300.
+
 ## What it does
 
 The thick fluid had a red tint. The bucket's second layer used green and its first layer stayed white.

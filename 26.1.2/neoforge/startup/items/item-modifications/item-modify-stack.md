@@ -39,6 +39,13 @@ ItemEvents.modification(event => {
 })
 ```
 
+To combine settings for `minecraft:rabbit_hide`, add these lines at the start of the `item => { … }` callback.
+
+- `item.glintOverride = true`
+- `item.rarity = 'epic'`
+
 ## What it does
 
 Rabbit hide stacks now hold up to 32 items.
+
+For a new item, [set the limit during registration](../item-registration/item-stack.md).

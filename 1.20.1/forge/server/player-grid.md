@@ -59,6 +59,8 @@ NetworkEvents.dataReceived('close', event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Fruit')` with `Text.of('Fruit').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 The properties `player.craftingGrid.width`, `height` and `slots` reported two columns, two rows and four slots for the personal grid. The client reported a two-by-two grid with four slots and the current player menu open.

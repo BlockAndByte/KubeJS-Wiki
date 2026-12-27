@@ -15,6 +15,8 @@ directory: true
 
 ## Creative tabs
 
+- [Create a creative tab with two items](../startup/items/creative-tabs/orchard-tab.md)
+- [Control which items appear in a creative tab](../startup/items/creative-tabs/creative-tab-visibility.md)
 - [Find a creative tab](../server/items/creative-tabs/util-tab.md)
 
 ## Data components
@@ -235,6 +237,7 @@ directory: true
 
 ## Tool materials
 
+- [Share durability settings between tools](../startup/items/tool-materials/share-tier-settings.md)
 - [Set a tool repair tag](../startup/items/tool-materials/tool-repair.md)
 - [Set the incorrect drops tag](../startup/items/tool-materials/tool-drops.md)
 - [Set tool enchantability](../startup/items/tool-materials/tool-enchantability.md)

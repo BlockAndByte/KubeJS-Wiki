@@ -10,7 +10,7 @@ examples:
   - addon.rangedjs.set-bow-ammunition-and-repair-rules.example1
 ---
 
-Requires [RangedJS 1.3.1-neoforge-1.21.1](overview.md).
+Tested with [RangedJS 1.3.2+1.21.1](overview.md).
 
 Save this in `kubejs/startup_scripts/rangedjs_set-bow-ammunition-and-repair-rules.js`. Restart Minecraft.
 
@@ -66,8 +66,10 @@ StartupEvents.registry('item', event => {
 
 ## What it does
 
-The inventory predicate accepted a normal arrow and rejected a spectral arrow. The bow accepted sticks for repair. The enchantment value was 17. Damage, sound and shot timing were not measured.
+In Survival with only one arrow type available, a standard arrow worked in either the off hand or the hotbar. A spectral arrow in either location prevented the draw. Both successful shots spawned `minecraft:arrow`.
+
+The inventory predicate accepted a normal arrow and rejected a spectral arrow. The bow accepted sticks for repair. The enchantment value was 17. The fired arrow reported base damage 4 and a forward velocity near 1.5 blocks per tick. The test did not measure sound or the minimum draw time.
 
 ## Issues
 
-> The held projectile check accepted a normal arrow and rejected a spectral arrow despite the spectral-only setting. On KubeJS build 381 the bow failed to register because UseAnim anim is missing.
+> The held projectile check accepted a normal arrow and rejected a spectral arrow despite the spectral-only setting. RangedJS 1.3.2 and KubeJS build 381 registered and fired the bow. The missing `UseAnim anim` failure occurred with RangedJS 1.3.1.

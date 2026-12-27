@@ -450,6 +450,17 @@
       "issues": false,
       "examples": 0
     },
+    "get-started/default-options.html": {
+      "goal": "Get started",
+      "topic": "Setup and first steps",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "Core",
+      "issues": false,
+      "examples": 0
+    },
     "get-started/first-script.html": {
       "goal": "Get started",
       "topic": "Setup and first steps",
@@ -484,6 +495,17 @@
       "events": [],
       "status": "Reference",
       "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "get-started/inspect-held-item.html": {
+      "goal": "Get started",
+      "topic": "Setup and first steps",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "Core",
       "issues": false,
       "examples": 0
     },
@@ -534,6 +556,17 @@
       "events": [],
       "status": "Reference",
       "mod": "General",
+      "issues": false,
+      "examples": 0
+    },
+    "get-started/window-branding.html": {
+      "goal": "Get started",
+      "topic": "Setup and first steps",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "Core",
       "issues": false,
       "examples": 0
     },
@@ -20277,6 +20310,36 @@
       "issues": false,
       "examples": 1
     },
+    "startup/items/creative-tabs/creative-tab-visibility.html": {
+      "goal": "Create and modify items",
+      "topic": "Creative tabs",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "StartupEvents.modifyCreativeTab"
+      ],
+      "status": "Example",
+      "mod": "Core",
+      "issues": false,
+      "examples": 1
+    },
+    "startup/items/creative-tabs/orchard-tab.html": {
+      "goal": "Create and modify items",
+      "topic": "Creative tabs",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "StartupEvents.registry"
+      ],
+      "status": "Example",
+      "mod": "Core",
+      "issues": false,
+      "examples": 1
+    },
     "startup/items/food-builders/item-eat-time.html": {
       "goal": "Create and modify items",
       "topic": "Food builders",
@@ -21551,6 +21614,21 @@
       "status": "Example",
       "mod": "Core",
       "issues": false,
+      "examples": 1
+    },
+    "startup/items/tool-materials/share-tier-settings.html": {
+      "goal": "Create and modify items",
+      "topic": "Tool materials",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "StartupEvents.registry"
+      ],
+      "status": "Example",
+      "mod": "Core",
+      "issues": true,
       "examples": 1
     },
     "startup/items/tool-materials/tool-drops.html": {

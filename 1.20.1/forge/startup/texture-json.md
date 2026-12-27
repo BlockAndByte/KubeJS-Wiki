@@ -34,6 +34,17 @@ StartupEvents.registry('item', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('gem')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('gem').rarity('rare').fireResistant().glow(true).maxStackSize(8)`
+
+- `.rarity('rare')` Uses the rare item name color.
+- `.fireResistant()` Protects the dropped item from fire.
+- `.glow(true)` Adds an enchantment glint.
+- `.maxStackSize(8)` Limits a stack to eight items.
+
 ## What it does
 
 The registered item model used the diamond texture on layer zero. Its tint callback returned green.

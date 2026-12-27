@@ -55,6 +55,15 @@ BlockEvents.detectorChanged('audit_detector', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('audit_detector', 'detector')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('audit_detector', 'detector').hardness(2).resistance(6)`
+
+- `.hardness(2)` Sets the mining hardness to 2.
+- `.resistance(6)` Sets blast resistance to 6.
+
 ## What it does
 
 Logs both the rising and falling edges. The test printed `true` when a redstone block was placed next to the detector and `false` when it was removed.

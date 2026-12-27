@@ -42,3 +42,7 @@ ServerEvents.loaded(event => {
 ## What it does
 
 Reads the display name of the tools and utilities tab on the server.
+
+## Related tasks
+
+- [Edit the tab contents](../../../startup/items/creative-tabs/creative-tab-visibility.md)

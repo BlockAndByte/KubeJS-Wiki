@@ -33,7 +33,7 @@ Save this in `kubejs/startup_scripts/portaljs_configure-a-portal-frame.js`. Rest
 | --- | --- | --- |
 | `frameBlock.id` | `'minecraft:iron_block'` | Block that forms the portal frame. |
 | `item` | `'minecraft:flint'` | Item or stack to use. |
-| `callback` | `item => { … }` | Configures the item used to light the portal. |
+| `callback` | `item => { … }` | Receives the ignition item. Calling `shrink(1)` here raises a type error. |
 | `setDestination.id` | `'minecraft:the_nether'` | Identifies the entry. |
 | `returnDim.id` | `'minecraft:overworld'` | Destination for the return trip. |
 | `restrictIgnition` | `true` | Controls whether ignition is restricted. |
@@ -54,8 +54,8 @@ PortalEvents.register(event => {
 		.setDestination('minecraft:the_nether')
 		.returnDim('minecraft:overworld')
 		.tint(0x336699)
-	// Use flint as the activator and consume one on ignition.
-	event.create().frameBlock('minecraft:iron_block').lightWithItem('minecraft:flint', item => item.shrink(1))
+	// Use flint as the activator and log the item on ignition.
+	event.create().frameBlock('minecraft:iron_block').lightWithItem('minecraft:flint', item => console.info('Ignition item ' + item))
 		.setDestination('minecraft:the_nether')
 		// Set the return dimension and restrict ignition to that dimension.
 		.returnDim('minecraft:overworld', true)
@@ -74,4 +74,6 @@ PortalEvents.register(event => {
 
 ## What it does
 
-The gold frame stored width 3, height 4, the Nether destination and the overworld return dimension. The three color forms stored matching values. This checks registration only.
+The gold frame stored width 3, height 4, the Nether destination and the overworld return dimension. The three color forms stored matching values. Use a 3 by 4 **opening** inside the gold frame. With a 2 by 4 opening, the water stayed in the frame. With a 3 by 4 opening, water activated both the gold and diamond frames. Right-clicking with flint activated the iron frame and logged `Ignition item minecraft:flint`. The player kept the flint. A stick activated the emerald frame.
+
+The tint values matched in the registry. The gold portal looked pale in game, so the stored color alone does not establish the visible hue.

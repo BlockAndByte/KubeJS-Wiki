@@ -54,3 +54,5 @@ ServerEvents.registry('minecraft:worldgen/configured_feature', event => {
 ## What it does
 
 Registers `kubejs:audit_stone_feature`. Calling the loaded feature places stone.
+
+Calling the feature tests placement at a chosen position. Natural generation also depends on placement rules and biome selection. This check did not sample newly generated terrain.

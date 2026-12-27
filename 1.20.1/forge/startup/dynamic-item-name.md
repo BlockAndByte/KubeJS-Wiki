@@ -35,6 +35,14 @@ StartupEvents.registry('item', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('charge')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('charge').rarity('rare')`
+
+- `.rarity('rare')` Uses the rare item name color.
+
 ## What it does
 
 The item name changed from Full to Used after three damage points.

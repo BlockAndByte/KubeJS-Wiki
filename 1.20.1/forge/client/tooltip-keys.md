@@ -35,4 +35,6 @@ ItemEvents.tooltip(event=>{
 
 ## What it does
 
+With no modifier keys held, the diamond hoe tooltip displayed `Keys false/false/false` below the shared line.
+
 The shared dynamic tooltip reported false for Shift, Ctrl and Alt on the diamond hoe and stick when no modifier was held.

@@ -34,6 +34,10 @@ ServerEvents.recipes(event => {
 })
 ```
 
+### Example with optional settings
+
+Change the recipe ending from `.id('kubejs:cod')` to `.group('garden').id('kubejs:cod')`. The group name is `garden`. Recipes can share a group while keeping distinct IDs.
+
 ## What it does
 
 This script adds a recipe under a new ID and leaves the vanilla recipe in place. Cod matched and produced cooked cod. The recipe stores 0.35 XP and 600 ticks. Dirt did not match.

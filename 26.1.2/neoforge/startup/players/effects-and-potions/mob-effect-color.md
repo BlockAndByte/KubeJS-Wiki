@@ -32,6 +32,14 @@ StartupEvents.registry('mob_effect', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('kubejs:mob_effect_color')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('kubejs:mob_effect_color').beneficial()`
+
+- `.beneficial()` Classifies the effect as beneficial.
+
 ## What it does
 
 Stores `#12AB34` as the color value `1223476`.

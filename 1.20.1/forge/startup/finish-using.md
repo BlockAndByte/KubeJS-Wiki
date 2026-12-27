@@ -41,6 +41,16 @@ StartupEvents.registry('item', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('wand')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('wand').rarity('rare').fireResistant().glow(true)`
+
+- `.rarity('rare')` Uses the rare item name color.
+- `.fireResistant()` Protects the dropped item from fire.
+- `.glow(true)` Adds an enchantment glint.
+
 ## What it does
 
 The finish hook returned a stick when the wand finished use.

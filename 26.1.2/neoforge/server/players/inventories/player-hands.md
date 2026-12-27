@@ -65,3 +65,7 @@ BlockEvents.rightClicked('minecraft:emerald_block', event => {
 ## What it does
 
 Starts with an empty inventory. The main hand held a diamond hoe and then an iron hoe. The offhand kept the stick. The script empties both hands at the end.
+
+## Related tasks
+
+- [Inspect the stack in chat](../../../get-started/inspect-held-item.md)

@@ -36,6 +36,8 @@ ServerEvents.registry('jukebox_song', event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Cat')` with `Text.of('Cat').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 Registers `kubejs:disc_trial` with the title Cat and comparator strength 2. Assigning a song to a playable item is a separate step. Minecraft may ask you to confirm experimental settings when opening the world.

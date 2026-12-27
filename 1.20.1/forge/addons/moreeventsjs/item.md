@@ -37,6 +37,8 @@ ItemEntityEvents.tick(event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Orchard')` with `Text.of('Orchard').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 The server gives an apple entity the name Orchard after ten ticks. A stick dropped at the same time kept its name.

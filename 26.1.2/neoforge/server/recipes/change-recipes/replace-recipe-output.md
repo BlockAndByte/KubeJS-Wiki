@@ -48,3 +48,7 @@ ServerEvents.recipes(event => {
 ## What it does
 
 Keeps the vanilla wooden pickaxe recipe ID and ingredients, and changes the result to one diamond hoe.
+
+## Related tasks
+
+- [Edit ingredients and results together](../modifiers/change-recipe-ingredients.md)

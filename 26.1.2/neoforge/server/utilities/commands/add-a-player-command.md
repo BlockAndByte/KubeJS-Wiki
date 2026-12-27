@@ -55,6 +55,8 @@ ServerEvents.basicCommand('example_hoe', event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Run this command as a player.')` with `Text.of('Run this command as a player.').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 Gives the player one diamond hoe if there is room in their inventory. The console receives a message asking for a player.

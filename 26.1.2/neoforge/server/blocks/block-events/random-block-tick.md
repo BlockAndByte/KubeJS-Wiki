@@ -49,6 +49,17 @@ BlockEvents.randomTick('kubejs:audit_random_tick', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('audit_random_tick')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('audit_random_tick').hardness(2).resistance(6).soundType('wood').lightLevel(0.6)`
+
+- `.hardness(2)` Sets the mining hardness to 2.
+- `.resistance(6)` Sets blast resistance to 6.
+- `.soundType('wood')` Uses wood sounds.
+- `.lightLevel(0.6)` Sets the light level to 0.6 on the builder’s fractional scale.
+
 ## What it does
 
 Prints the block ID each time the registered block receives a random tick. Random ticks have no fixed interval.

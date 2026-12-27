@@ -49,3 +49,7 @@ BlockEvents.rightClicked('minecraft:crafting_table', event => {
 ## What it does
 
 A main-hand click on a crafting table gives one diamond hoe when the player has inventory space. Offhand clicks and clicks on stone do not grant the item.
+
+## Related tasks
+
+- [Cancel a farmland event](farmland-trampled.md)

@@ -36,6 +36,16 @@ StartupEvents.registry('item', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('garden_cap', 'helmet')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('garden_cap', 'helmet').rarity('rare').fireResistant().glow(true)`
+
+- `.rarity('rare')` Uses the rare item name color.
+- `.fireResistant()` Protects the dropped item from fire.
+- `.glow(true)` Adds an enchantment glint.
+
 ## What it does
 
 The helmet builder exposed `armorType` and `armorTier`. The diamond helmet shared that material and provided three defense points. On the iron shovel builder, `toolTier` and `anim` were undefined. Reading the finished shovel’s `item.tier.uses` gave 250.

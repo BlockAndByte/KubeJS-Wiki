@@ -36,6 +36,8 @@ ServerEvents.loaded(event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Diamond')` with `Text.of('Diamond').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 Assigns the `minecraft:uniform` font to the text and reads the font ID from the style.

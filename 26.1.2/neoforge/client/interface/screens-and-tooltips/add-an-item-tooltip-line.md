@@ -64,7 +64,11 @@ ItemEvents.modifyTooltips(event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Use on dirt to till it.')` with `Text.of('Use on dirt to till it.').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
+
+With both examples installed, hovering over a new diamond hoe showed the tilling hint followed by `Remaining durability: 1561` below the attack attributes.
 
 Adds a line to the diamond hoe tooltip below its usual item information. Hover over a diamond hoe in your inventory to see it.
 
@@ -93,3 +97,7 @@ ItemEvents.dynamicTooltips('hoe_durability', event => {
 ```
 
 The tooltip displays the remaining durability of the diamond hoe you hover over. The dynamic handler uses the ID passed to `lines.dynamic()`.
+
+## Related tasks
+
+- [Set tooltip text during registration](../../../startup/items/item-registration/item-tooltip.md)

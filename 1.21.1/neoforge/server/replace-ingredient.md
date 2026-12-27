@@ -53,3 +53,5 @@ ServerEvents.recipes(event => {
 ## What it does
 
 The output is a diamond chestplate. An emerald replaces the top left diamond. The other tested diamond slots were empty.
+
+This changes what remains in the crafting grid. To change what the recipe accepts, [replace an input](replace-recipe-input.md).

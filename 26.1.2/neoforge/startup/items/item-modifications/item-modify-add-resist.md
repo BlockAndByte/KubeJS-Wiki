@@ -41,6 +41,11 @@ ItemEvents.modification(event => {
 })
 ```
 
+To combine settings for `minecraft:raw_gold`, add these lines at the start of the `item => { … }` callback.
+
+- `item.maxStackSize = 8`
+- `item.rarity = 'rare'`
+
 ## What it does
 
 The resulting damage resistance on raw gold includes the `minecraft:is_fire` tag.

@@ -54,6 +54,8 @@ ServerEvents.basicPublicCommand('garden_status', event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Command received')` with `Text.of('Command received').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 Supplies a callback that creates the reply text. The counter reached one for the tested invocation.

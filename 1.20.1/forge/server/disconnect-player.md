@@ -44,6 +44,8 @@ NetworkEvents.dataReceived('disconnect', event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Session finished')` with `Text.of('Session finished').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 Calling `player.kick(Text.of('Session finished'))` disconnected the selected test player. The server recorded the supplied reason and both sides received the logout event. Calling `player.kick()` without an argument used the default message, Kicked by an operator.

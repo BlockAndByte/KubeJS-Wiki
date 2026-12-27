@@ -119,6 +119,8 @@ ClientEvents.tick(event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('One')` with `Text.of('One').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 For a width of ten and an offset of three, `event.alignX(3, 10, 'center')` returned half the available width plus three. For a height of sixteen and an offset of four, `event.alignY(4, 16, 'end')` returned the screen height minus twelve. The alignment names are `START`, `CENTER` and `END`. Each name resolved back to its value.

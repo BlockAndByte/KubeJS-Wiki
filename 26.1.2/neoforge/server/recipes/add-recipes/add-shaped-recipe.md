@@ -92,11 +92,23 @@ ServerEvents.recipes(event => {
 
 {% include recipes.html ids="diamond_pickaxe diamond_chestplate" %}
 
+### Example with optional settings
+
+Change the first recipe ending from `.id(pickaxe)` to `.group('garden').noMirror().equipmentCategory().id(pickaxe)`. The group name is `garden`. Recipes can share a group while keeping distinct IDs. The grid must match the given orientation. The pickaxe uses the equipment category.
+
 ## What it does
 
 Crafts one diamond pickaxe from three diamonds and two sticks, or one diamond chestplate from eight diamonds. The chestplate pattern leaves the top-center slot empty.
 
 ## Modifiers
+
+Replace the indicated ending in the original example. Try one row at a time. Each variant registered in game.
+
+| Change | Original ending | Replacement |
+| --- | --- | --- |
+| Pickaxe settings | `.id(pickaxe)` | `.group('garden').buildingCategory().showNotification(false).consumeIngredient('minecraft:stick').id(pickaxe)` |
+| Pickaxe settings | `.id(pickaxe)` | `.pattern(['DDD', ' S ', ' S ']).key({ D: 'minecraft:diamond', S: 'minecraft:stick' }).result('minecraft:diamond_pickaxe').noShrink().noMirror().noNotification().id(pickaxe)` |
+| Pickaxe settings | `.id(pickaxe)` | `.group('tools').kjsMirror(false).kjsShrink(false).showNotification(false).equipmentCategory().keepIngredient('minecraft:stick').id(pickaxe)` |
 
 [Compare modifiers by recipe type](../modifiers/recipe-modifier-guide.md)
 

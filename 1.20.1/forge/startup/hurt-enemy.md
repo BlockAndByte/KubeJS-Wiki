@@ -38,6 +38,16 @@ StartupEvents.registry('item', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('wand')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('wand').rarity('rare').fireResistant().glow(true)`
+
+- `.rarity('rare')` Uses the rare item name color.
+- `.fireResistant()` Protects the dropped item from fire.
+- `.glow(true)` Adds an enchantment glint.
+
 ## What it does
 
 The callback recorded the wand's ID on the target pig and returned true.

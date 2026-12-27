@@ -56,11 +56,21 @@ ServerEvents.recipes(event => {
 
 {% include recipes.html ids="baked_potato_from_smoking" %}
 
+### Example with optional settings
+
+Change the recipe ending from `.id(id)` to `.group('garden').category('food').id(id)`. The group name is `garden`. Recipes can share a group while keeping distinct IDs. The recipe uses the food category.
+
 ## What it does
 
 Smokes one potato into one baked potato in 100 ticks.
 
 ## Modifiers
+
+Replace the indicated ending in the original example. Try one row at a time. Each variant registered in game.
+
+| Change | Original ending | Replacement |
+| --- | --- | --- |
+| Cooking settings | `.id(id)` | `.category('food').time(80).experience(0.5).id(id)` |
 
 [Compare modifiers by recipe type](../modifiers/recipe-modifier-guide.md)
 

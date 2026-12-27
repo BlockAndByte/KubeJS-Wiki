@@ -39,6 +39,19 @@ StartupEvents.registry('item', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('kubejs:item_food')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('kubejs:item_food').rarity('rare').fireResistant(true).glow(true).maxStackSize(8)`
+
+- `.rarity('rare')` Uses the rare item name color.
+- `.fireResistant(true)` Protects the dropped item from fire.
+- `.glow(true)` Adds an enchantment glint.
+- `.maxStackSize(8)` Limits a stack to eight items.
+
 ## What it does
 
 Sets nutrition to 5. The saturation modifier of 0.4 produced 4 saturation points. The food is not marked as always edible.
+
+Use the [food builder callback](item-meal.md) for additional settings such as eating at full hunger. To change an existing food, see [modify beetroot](../item-modifications/item-modify-food.md).

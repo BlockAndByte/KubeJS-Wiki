@@ -30,6 +30,17 @@ StartupEvents.registry('block',event=>{
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('sample_tile')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('sample_tile').hardness(2).resistance(6).soundType('wood').lightLevel(0.6)`
+
+- `.hardness(2)` Sets the mining hardness to 2.
+- `.resistance(6)` Sets blast resistance to 6.
+- `.soundType('wood')` Uses wood sounds.
+- `.lightLevel(0.6)` Sets the light level to 0.6 on the builder’s fractional scale.
+
 ## What it does
 
 The client displayed Amber Tile for both the block translation and its held item. Calling `tag()` added both forms to the amber tiles tag. Neither belonged to the logs tag.

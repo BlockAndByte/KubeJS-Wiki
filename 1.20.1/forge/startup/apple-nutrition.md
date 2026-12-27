@@ -38,6 +38,11 @@ ItemEvents.modification(event => {
 })
 ```
 
+To combine settings for `minecraft:apple`, add these lines at the start of the `item => { … }` callback.
+
+- `item.burnTime = 800`
+- `item.maxStackSize = 16`
+
 ## What it does
 
 The apple reports seven nutrition points. A carrot still reports three.

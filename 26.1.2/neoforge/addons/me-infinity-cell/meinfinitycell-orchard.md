@@ -44,6 +44,8 @@ StartupEvents.registry('item', event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Orchard')` with `Text.of('Orchard').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 A simulated request for 13 units returned 13 for apples, 13 for water and zero for sticks. With JEI installed, the information layout has one input for the cell and two outputs for the apple and water. With `setNeedTip(true)`, the apple and water bucket tooltips mention Orchard. Hold Shift and use the cell to list both resources in chat.

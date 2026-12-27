@@ -73,4 +73,6 @@ BlockEvents.rightClicked('minecraft:blue_concrete', event => {
 
 ## What it does
 
-In Survival with an empty main hand, the script temporarily equips a diamond hoe. The three calls raised its damage to 1, 3 and 4 before removing it. The item did not break, so the callback was not exercised.
+In Survival with an empty main hand, the script temporarily equips a diamond hoe. The three calls raised its damage to 1, 3 and 4 before removing it. The item survives these calls. A separate test exceeded its remaining durability. The callback ran once and received an empty stack (`0 minecraft:air`). The slot was empty afterward.
+
+Use `damageHeldItem()` for one point of main-hand damage. To select the other hand, supply both arguments. `damageHeldItem('off_hand', 2)` dealt two points of damage to the sword. Passing only `'off_hand'` failed because there is no single-argument overload.

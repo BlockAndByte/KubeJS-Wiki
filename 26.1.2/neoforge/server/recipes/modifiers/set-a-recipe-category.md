@@ -74,6 +74,10 @@ ServerEvents.recipes(event => {
 
 {% include recipes.html ids="fixed_hoe" %}
 
+### Example with optional settings
+
+Change the recipe ending from `.id(id)` to `.group('garden').id(id)`. The group name is `garden`. Recipes can share a group while keeping distinct IDs.
+
 ## What it does
 
 Assigns the diamond hoe to Equipment in the crafting recipe book.

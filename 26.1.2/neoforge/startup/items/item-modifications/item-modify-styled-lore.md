@@ -60,6 +60,12 @@ ItemEvents.modification(event => {
 })
 ```
 
+To combine settings for `minecraft:fire_charge`, add this line at the start of the `item => { … }` callback.
+
+- `item.itemName = Text.of('Garden tool')`
+
+For bold gold text with italics turned off, replace `Text.of('Garden')` with `Text.of('Garden').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 The raw lore contains `Garden`. The corresponding styled line has the gold color.

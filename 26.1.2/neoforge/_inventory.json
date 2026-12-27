@@ -22007,5 +22007,83 @@
     "mod": "Core",
     "issues": false,
     "examples": 0
+  },
+  "core.get-started.inspect-held-item": {
+    "goal": "Get started",
+    "topic": "Setup and first steps",
+    "also": [],
+    "sides": [],
+    "events": [],
+    "status": "Reference",
+    "mod": "Core",
+    "issues": false,
+    "examples": 0
+  },
+  "core.get-started.default-options": {
+    "goal": "Get started",
+    "topic": "Setup and first steps",
+    "also": [],
+    "sides": [],
+    "events": [],
+    "status": "Reference",
+    "mod": "Core",
+    "issues": false,
+    "examples": 0
+  },
+  "core.get-started.window-branding": {
+    "goal": "Get started",
+    "topic": "Setup and first steps",
+    "also": [],
+    "sides": [],
+    "events": [],
+    "status": "Reference",
+    "mod": "Core",
+    "issues": false,
+    "examples": 0
+  },
+  "core.startup.creative-tab-visibility": {
+    "goal": "Create and modify items",
+    "topic": "Creative tabs",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.modifyCreativeTab"
+    ],
+    "status": "Example",
+    "mod": "Core",
+    "issues": false,
+    "examples": 1
+  },
+  "core.startup.orchard-tab": {
+    "goal": "Create and modify items",
+    "topic": "Creative tabs",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "Core",
+    "issues": false,
+    "examples": 1
+  },
+  "core.startup.share-tier-settings": {
+    "goal": "Create and modify items",
+    "topic": "Tool materials",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [
+      "StartupEvents.registry"
+    ],
+    "status": "Example",
+    "mod": "Core",
+    "issues": true,
+    "examples": 1
   }
 }

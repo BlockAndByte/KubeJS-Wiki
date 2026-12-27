@@ -39,6 +39,11 @@ ItemEvents.modification(event => {
 })
 ```
 
+To combine settings for `minecraft:clay_ball`, add these lines at the start of the `item => { … }` callback.
+
+- `item.glintOverride = true`
+- `item.rarity = 'epic'`
+
 ## What it does
 
 Clay ball stacks contain `garden` set to true in their custom data.

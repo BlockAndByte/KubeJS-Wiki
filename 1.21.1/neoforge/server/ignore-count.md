@@ -34,3 +34,7 @@ ServerEvents.loaded(event => {
 ## What it does
 
 One stick and three sticks match when the count is ignored. On server startup the log shows `ignore-count true`.
+
+## Related tasks
+
+- [Inspect counts and stack data](../get-started/inspect-held-item.md)

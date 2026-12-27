@@ -56,11 +56,22 @@ ServerEvents.recipes(event => {
 
 {% include recipes.html ids="glass" %}
 
+### Example with optional settings
+
+Change the recipe ending from `.id(id)` to `.group('garden').category('misc').id(id)`. The group name is `garden`. Recipes can share a group while keeping distinct IDs. The recipe uses the miscellaneous category.
+
 ## What it does
 
 Smelts an item in the vanilla glass ingredient tag into one glass in 200 ticks for 0.1 experience.
 
 ## Modifiers
+
+Replace the indicated ending in the original example. Try one row at a time. Each variant registered in game.
+
+| Change | Original ending | Replacement |
+| --- | --- | --- |
+| Cooking settings | `.id(id)` | `.merge({ cookingtime: 80, experience: 0.5 }).set('cookingtime', 120).id(id)` |
+| Cooking settings | `.id(id)` | `.ingredient('minecraft:sand').time(120).experience(0.25).id(id)` |
 
 [Compare modifiers by recipe type](../modifiers/recipe-modifier-guide.md)
 

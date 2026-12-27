@@ -39,6 +39,10 @@ ItemEvents.modification(event => {
 })
 ```
 
+To combine settings for `minecraft:golden_hoe`, add this line at the start of the `item => { … }` callback.
+
+- `item.repairCost = 5`
+
 ## What it does
 
 A golden hoe reports 505 maximum damage.

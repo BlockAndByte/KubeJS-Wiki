@@ -11,6 +11,7 @@ directory: true
 
 ## Block behavior
 
+- [Cancel a farmland trampling event](../server/cancel-trampling.md)
 - [Read a detector signal](../server/detector-signal.md)
 - [Refresh a cached block state](../server/refresh-block-cache.md)
 
@@ -32,6 +33,7 @@ directory: true
 
 ## Entities
 
+- [Run an effect callback on each tick](../startup/recurring-effect.md)
 - [Add an extra entity drop](../server/extra-entity-drop.md)
 - [Change a dropped item’s pickup delay](../server/drop-delay.md)
 - [Change damage before a hit](../server/modify-damage-before-hit.md)
@@ -51,6 +53,8 @@ directory: true
 
 ## Players
 
+- [Detect when a player eats an apple](../server/food-eaten.md)
+- [Replace a matching chat message](../server/decorate-chat.md)
 - [Avoid duplicate chest notifications](../server/chest-callback-order.md)
 - [Cancel a chat message](../server/cancel-chat-message.md)
 - [Capture and restore a player inventory](../server/capture-inventory.md)

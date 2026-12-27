@@ -35,6 +35,16 @@ StartupEvents.registry('item', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('kubejs:item_durability')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('kubejs:item_durability').rarity('rare').fireResistant(true).glow(true)`
+
+- `.rarity('rare')` Uses the rare item name color.
+- `.fireResistant(true)` Protects the dropped item from fire.
+- `.glow(true)` Adds an enchantment glint.
+
 ## What it does
 
 Sets maximum damage to 60.

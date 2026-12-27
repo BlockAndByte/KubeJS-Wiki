@@ -30,6 +30,8 @@ PlayerEvents.loggedIn(event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Welcome to the world!')` with `Text.of('Welcome to the world!').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 When a player joins, the greeting appears in the action bar above their hotbar.

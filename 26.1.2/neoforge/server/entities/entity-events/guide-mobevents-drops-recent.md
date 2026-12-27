@@ -41,4 +41,6 @@ EntityEvents.drops('minecraft:cow', event => {
 
 ## What it does
 
+A lethal hit attributed to the nearest player returned `true`.
+
 The cow’s drops event returned `false` for generic damage without a player hit.

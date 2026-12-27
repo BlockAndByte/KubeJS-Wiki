@@ -14,6 +14,8 @@ section: Addons
 
 Use a ring slot configured for KubeCurios. Activate this ring to give the wearer a scoreboard tag.
 
+> KubeCurios 1.4.1 requires KubeJS 8.0.8 and Curios 15.0.0. NeoForge refused to load it with KubeJS 8.0.9 and Curios 15.0.1. See [KubeCurios dependencies](kubecurios.md#dependencies).
+
 ## Syntax
 
 `event.create(id, type).slot(slot).onActiveCommand(command, cooldownTicks)`
@@ -45,4 +47,4 @@ StartupEvents.registry('item', event => {
 
 ## What it does
 
-The command added `signal_ring_active` to the wearer. After the tag was removed, an immediate second activation did not add it back. The cooldown was 40 ticks.
+The command added `signal_ring_active` to the wearer. After the tag was removed, an immediate second activation did not add it back. The cooldown was 40 ticks. With the ring equipped, pressing **V** again after 55 ticks restored the tag.

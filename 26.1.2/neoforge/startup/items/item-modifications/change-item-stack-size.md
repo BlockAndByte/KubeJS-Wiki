@@ -41,6 +41,11 @@ ItemEvents.modification(event => {
 })
 ```
 
+To combine settings for `minecraft:feather`, add these lines at the start of the `item => { … }` callback.
+
+- `item.glintOverride = true`
+- `item.rarity = 'epic'`
+
 ## What it does
 
 Sets feathers to a maximum stack size of 16. Sticks still stack to 64.

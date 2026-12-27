@@ -40,6 +40,11 @@ BlockEvents.modification(event => {
 })
 ```
 
+To combine settings for `minecraft:orange_glazed_terracotta`, add these lines at the start of the `block => { … }` callback.
+
+- `block.friction = 0.875`
+- `block.jumpFactor = 1.5`
+
 ## What it does
 
 The movement speed factor of orange glazed terracotta becomes 0.75.

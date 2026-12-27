@@ -35,6 +35,16 @@ StartupEvents.registry('item', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('kubejs:item_rarity')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('kubejs:item_rarity').fireResistant(true).glow(true).maxStackSize(8)`
+
+- `.fireResistant(true)` Protects the dropped item from fire.
+- `.glow(true)` Adds an enchantment glint.
+- `.maxStackSize(8)` Limits a stack to eight items.
+
 ## What it does
 
 The registered item reports `EPIC` rarity.

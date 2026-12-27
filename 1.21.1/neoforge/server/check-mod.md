@@ -9,3 +9,7 @@ folders:
 Pass the mod ID to `Platform.isLoaded(id)`. The call returned true for `kubejs` and false for an absent mod. Use `Platform.getInfo('kubejs').version` to read the installed KubeJS build.
 
 The legacy `Platform.isForge()` returned true on NeoForge. That flag alone cannot distinguish Forge from NeoForge.
+
+## Related tasks
+
+- [Set a custom label](../startup/custom-mod-name.md)

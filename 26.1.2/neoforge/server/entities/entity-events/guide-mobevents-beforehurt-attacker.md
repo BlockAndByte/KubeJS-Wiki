@@ -55,4 +55,6 @@ EntityEvents.beforeHurt('minecraft:pig', event => {
 
 ## What it does
 
+With a player as both the attacker and the direct source, both null checks returned `false`.
+
 Checks whether the responsible entity and the immediate source are absent. Both checks returned `true` for generic damage with no attacker.

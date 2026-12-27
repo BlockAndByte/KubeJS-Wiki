@@ -32,6 +32,16 @@ StartupEvents.registry('item',event=>{
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('scissors','shears')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('scissors','shears').rarity('rare').fireResistant().glow(true)`
+
+- `.rarity('rare')` Uses the rare item name color.
+- `.fireResistant()` Protects the dropped item from fire.
+- `.glow(true)` Adds an enchantment glint.
+
 ## What it does
 
 With a baseline of 10 the custom shears returned a mining speed of 10 for wool, 30 for cobwebs, 4 for vines and glow lichen and 15 for oak leaves.

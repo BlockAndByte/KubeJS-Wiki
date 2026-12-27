@@ -61,6 +61,8 @@ BlockEvents.rightClicked('minecraft:brown_concrete', event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Garden')` with `Text.of('Garden').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ### What it does
 
 Places a diamond hoe in the first menu slot. The server read back `minecraft:diamond_hoe` at index zero.

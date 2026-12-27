@@ -62,6 +62,8 @@ RecipeViewerEvents.addInformation('fluid', event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Garden notes')` with `Text.of('Garden notes').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 JEI registers Garden notes for the diamond hoe and Spring water for water.

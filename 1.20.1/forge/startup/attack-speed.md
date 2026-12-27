@@ -32,6 +32,11 @@ ItemEvents.modification(event => {
 })
 ```
 
+To combine settings for `minecraft:diamond_hoe`, add these lines at the start of the `item => { … }` callback.
+
+- `item.setAttackDamage(6)`
+- `item.maxDamage = 750`
+
 ## What it does
 
 The main-hand attack speed modifier reported minus two.

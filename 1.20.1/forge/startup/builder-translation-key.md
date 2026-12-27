@@ -48,6 +48,17 @@ StartupEvents.registry('item', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('gem')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('gem').rarity('rare').fireResistant().glow(true).maxStackSize(8)`
+
+- `.rarity('rare')` Uses the rare item name color.
+- `.fireResistant()` Protects the dropped item from fire.
+- `.glow(true)` Adds an enchantment glint.
+- `.maxStackSize(8)` Limits a stack to eight items.
+
 ## What it does
 
 The lamp builder returned `item.kubejs.lamp` from `builderTranslationKey`. Setting `translationKey('custom.audit.gem')` changed the gem builder's key. The custom translation resolved to Translated Gem when read directly. The gem item itself kept `item.kubejs.gem` as its description ID and displayed that untranslated key. Generating an English language map from the builder produced one entry with the assigned name. The builder returned the custom translation key.

@@ -37,6 +37,19 @@ StartupEvents.registry('block', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('field_crop', 'crop')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('field_crop', 'crop').hardness(2).resistance(6)`
+
+- `.hardness(2)` Sets the mining hardness to 2.
+- `.resistance(6)` Sets blast resistance to 6.
+
 ## What it does
 
 The crop has four age values, 0 through 3. The survival check accepts farmland and rejects both stone and dirt. Its seed item is `kubejs:field_crop_seeds`. This example supplies the survival rule and leaves the crop artwork up to the resource pack.
+
+## Related tasks
+
+- [Change seed drops](crop-seed-drops.md)

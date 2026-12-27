@@ -38,4 +38,6 @@ LootJS.modifiers(event => {
 
 ## What it does
 
-Replaces each matching charcoal stack with three charcoal. Apply the callback after replacing coal with charcoal to get the final count of three.
+Replaces each matching charcoal stack with three charcoal. The vanilla dungeon table can supply coal. To make this example work on those rolls, insert `.replaceLoot('minecraft:coal', 'minecraft:charcoal')` immediately before `.modifyLoot(...)` in the same chain.
+
+In twelve rolls, four contained charcoal and each stack had three items. Running the replacement in a separate modifier after this callback yielded one charcoal on each of the four matching rolls.

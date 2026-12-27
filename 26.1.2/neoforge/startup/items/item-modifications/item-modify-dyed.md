@@ -39,6 +39,11 @@ ItemEvents.modification(event => {
 })
 ```
 
+To combine settings for `minecraft:leather_leggings`, add these lines at the start of the `item => { … }` callback.
+
+- `item.glintOverride = true`
+- `item.rarity = 'epic'`
+
 ## What it does
 
 New leather leggings store dye color `#12AB34`.

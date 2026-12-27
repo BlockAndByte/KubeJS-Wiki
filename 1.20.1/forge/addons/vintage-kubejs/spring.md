@@ -37,4 +37,4 @@ StartupEvents.registry('item', event => {
 
 ## What it does
 
-The item lookup returned `kubejs:fine_spring`. The item needs a texture for its inventory icon.
+The item lookup returned `kubejs:fine_spring`. For a visible inventory icon, append `.texture('minecraft:item/iron_nugget')` to the `event.create(...)` call. The spring still registered and the missing texture warning disappeared.

@@ -32,6 +32,10 @@ ItemEvents.modification(event => {
 })
 ```
 
+To combine settings for `minecraft:diamond`, add this line at the start of the `item => { … }` callback.
+
+- `item.setCraftingRemainder('minecraft:stick')`
+
 ## What it does
 
 The diamond reported a fuel duration of 1,234 ticks. This check read the item’s fuel value.

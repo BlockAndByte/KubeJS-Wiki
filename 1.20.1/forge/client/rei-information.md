@@ -34,6 +34,8 @@ REIEvents.information(event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Garden tool')` with `Text.of('Garden tool').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 REI registered an information display titled “Garden tool” with the line “Tills soil for crops” for the diamond hoe.

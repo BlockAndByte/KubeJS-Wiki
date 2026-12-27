@@ -51,6 +51,15 @@ StartupEvents.registry('mob_effect', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('kubejs:mob_effect_instant')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('kubejs:mob_effect_instant').beneficial().color(0x12ab34)`
+
+- `.beneficial()` Classifies the effect as beneficial.
+- `.color(0x12ab34)` Uses the effect color #12AB34.
+
 ## What it does
 
 The registered effect reports that it is instantaneous. Supply `effectTick` as well as `instant()`. The instant flag alone returned `false` without a callback.

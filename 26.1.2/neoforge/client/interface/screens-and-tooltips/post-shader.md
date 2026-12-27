@@ -43,4 +43,6 @@ ClientEvents.tick(event => {
 
 ## What it does
 
+The test captured inverted world colors after tick 25, a blurred world after tick 36 and a clear view after tick 47. The crosshair and hearts remained sharp throughout.
+
 The client and player both change the same screen effect. Assigning blur replaces invert. Assigning `null` clears the effect. The health icons stay sharp. The counter runs once per script load.

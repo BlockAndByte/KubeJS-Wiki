@@ -36,6 +36,14 @@ StartupEvents.registry('enchantment', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('guard')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('guard').uncommon()`
+
+- `.uncommon()` Sets the enchantment rarity to uncommon.
+
 ## What it does
 
 The first argument received the hurt marker with the supplied level of three when the post-hurt hook was called.

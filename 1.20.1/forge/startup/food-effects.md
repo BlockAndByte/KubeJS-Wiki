@@ -40,6 +40,17 @@ StartupEvents.registry('item', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('meal')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('meal').rarity('rare').fireResistant().glow(true).maxStackSize(8)`
+
+- `.rarity('rare')` Uses the rare item name color.
+- `.fireResistant()` Protects the dropped item from fire.
+- `.glow(true)` Adds an enchantment glint.
+- `.maxStackSize(8)` Limits a stack to eight items.
+
 ## What it does
 
 The meal restores four hunger points. Starting at zero saturation and ten hunger, the player gained four saturation points. Eating the meal applied Speed and left Strength inactive.

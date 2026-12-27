@@ -4910,6 +4910,14 @@
         "topic_id": "core.startup.tool-leggings",
         "blocks": 1
       },
+      "core.startup.creative-tab-visibility.example1": {
+        "topic_id": "core.startup.creative-tab-visibility",
+        "blocks": 1
+      },
+      "core.startup.orchard-tab.example1": {
+        "topic_id": "core.startup.orchard-tab",
+        "blocks": 1
+      },
       "core.startup.item-eat-time.example": {
         "topic_id": "core.startup.item-eat-time",
         "blocks": 1
@@ -5246,6 +5254,10 @@
         "topic_id": "core.startup.tool-shears",
         "blocks": 1
       },
+      "core.startup.share-tier-settings.example1": {
+        "topic_id": "core.startup.share-tier-settings",
+        "blocks": 1
+      },
       "core.startup.tool-drops.example": {
         "topic_id": "core.startup.tool-drops",
         "blocks": 1
@@ -5547,6 +5559,14 @@
         "topic_id": "core.server.box-size",
         "blocks": 1
       },
+      "core.server.cancel-trampling.example1": {
+        "topic_id": "core.server.cancel-trampling",
+        "blocks": 1
+      },
+      "core.server.clear-one-tag.example1": {
+        "topic_id": "core.server.clear-one-tag",
+        "blocks": 1
+      },
       "core.server.compost-sticks.example1": {
         "topic_id": "core.server.compost-sticks",
         "blocks": 1
@@ -5559,8 +5579,16 @@
         "topic_id": "core.server.count-death-returns",
         "blocks": 1
       },
+      "core.server.custom-shapeless.example1": {
+        "topic_id": "core.server.custom-shapeless",
+        "blocks": 1
+      },
       "core.recipes.damage-ingredient.example1": {
         "topic_id": "core.recipes.damage-ingredient",
+        "blocks": 1
+      },
+      "core.server.decorate-chat.example1": {
+        "topic_id": "core.server.decorate-chat",
         "blocks": 1
       },
       "core.server.double-number.example1": {
@@ -5581,6 +5609,10 @@
       },
       "core.server.fluid-water.example1": {
         "topic_id": "core.server.fluid-water",
+        "blocks": 1
+      },
+      "core.server.food-eaten.example1": {
+        "topic_id": "core.server.food-eaten",
         "blocks": 1
       },
       "core.server.format-uuid.example1": {
@@ -5691,12 +5723,24 @@
         "topic_id": "core.server.remove-coal-fuel",
         "blocks": 1
       },
+      "core.server.remove-item-tags.example1": {
+        "topic_id": "core.server.remove-item-tags",
+        "blocks": 1
+      },
       "core.server.repeat-callback.example1": {
         "topic_id": "core.server.repeat-callback",
         "blocks": 1
       },
       "core.recipes.replace-ingredient.example1": {
         "topic_id": "core.recipes.replace-ingredient",
+        "blocks": 1
+      },
+      "core.server.replace-recipe-input.example1": {
+        "topic_id": "core.server.replace-recipe-input",
+        "blocks": 1
+      },
+      "core.server.replace-recipe-output.example1": {
+        "topic_id": "core.server.replace-recipe-output",
         "blocks": 1
       },
       "core.server.return-first-diamond.example1": {
@@ -5751,8 +5795,20 @@
         "topic_id": "core.startup.building-material",
         "blocks": 1
       },
+      "core.startup.change-block-hardness.example1": {
+        "topic_id": "core.startup.change-block-hardness",
+        "blocks": 1
+      },
       "core.startup.crafting-remainder.example1": {
         "topic_id": "core.startup.crafting-remainder",
+        "blocks": 1
+      },
+      "core.startup.creative-tab-visibility.example1": {
+        "topic_id": "core.startup.creative-tab-visibility",
+        "blocks": 1
+      },
+      "core.startup.custom-mod-name.example1": {
+        "topic_id": "core.startup.custom-mod-name",
         "blocks": 1
       },
       "core.startup.farming-tab.example1": {
@@ -5779,12 +5835,24 @@
         "topic_id": "core.startup.inventory-block",
         "blocks": 1
       },
+      "core.startup.modify-food.example1": {
+        "topic_id": "core.startup.modify-food",
+        "blocks": 1
+      },
       "core.startup.placement-water.example1": {
         "topic_id": "core.startup.placement-water",
         "blocks": 1
       },
       "core.startup.quick-shears.example1": {
         "topic_id": "core.startup.quick-shears",
+        "blocks": 1
+      },
+      "core.startup.recurring-effect.example1": {
+        "topic_id": "core.startup.recurring-effect",
+        "blocks": 1
+      },
+      "core.startup.register-food.example1": {
+        "topic_id": "core.startup.register-food",
         "blocks": 1
       },
       "core.startup.register-item.example1": {
@@ -9536,6 +9604,10 @@
         "topic_id": "core.startup.crop-shape",
         "blocks": 1
       },
+      "core.startup.custom-mod-name.example1": {
+        "topic_id": "core.startup.custom-mod-name",
+        "blocks": 1
+      },
       "core.startup.custom-stat.example1": {
         "topic_id": "core.startup.custom-stat",
         "blocks": 1
@@ -10088,14 +10160,6 @@
         "topic_id": "addon.animationjs.hand",
         "blocks": 1
       },
-      "addon.apotheosisjs.categories.example1": {
-        "topic_id": "addon.apotheosisjs.categories",
-        "blocks": 1
-      },
-      "addon.apotheosisjs.stats.example1": {
-        "topic_id": "addon.apotheosisjs.stats",
-        "blocks": 1
-      },
       "addon.applied-kubejs.checks.example1": {
         "topic_id": "addon.applied-kubejs.checks",
         "blocks": 1
@@ -10534,22 +10598,6 @@
       },
       "addon.rangedjs.bows.example1": {
         "topic_id": "addon.rangedjs.bows",
-        "blocks": 1
-      },
-      "addon.recipe-stages-js.item.example1": {
-        "topic_id": "addon.recipe-stages-js.item",
-        "blocks": 1
-      },
-      "addon.recipe-stages-js.items.example1": {
-        "topic_id": "addon.recipe-stages-js.items",
-        "blocks": 1
-      },
-      "addon.recipe-stages-js.recipe.example1": {
-        "topic_id": "addon.recipe-stages-js.recipe",
-        "blocks": 1
-      },
-      "addon.recipe-stages-js.recipes.example1": {
-        "topic_id": "addon.recipe-stages-js.recipes",
         "blocks": 1
       },
       "addon.render-js.triangle.example1": {

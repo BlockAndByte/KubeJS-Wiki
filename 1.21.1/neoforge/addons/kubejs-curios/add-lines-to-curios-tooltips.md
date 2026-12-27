@@ -47,6 +47,8 @@ ItemEvents.modification(event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Ring gem')` with `Text.of('Ring gem').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 With mutable input lists, the slot callback retained the original line and appended “Ring gem”. The empty attribute list gained “Diamond accessory”. These checks inspected the returned text without checking the rendered tooltip.

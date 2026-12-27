@@ -34,6 +34,14 @@ StartupEvents.registry('item', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('token')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('token').glow(true)`
+
+- `.glow(true)` Adds an enchantment glint.
+
 ## What it does
 
 The registered token reported a stick as its crafting remainder. It also reported the rare item tier, fire resistance, a maximum stack size of eight and membership in the tokens tag. This checks item properties. A custom recipe can handle its own remainders.

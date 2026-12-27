@@ -35,3 +35,7 @@ BlockEvents.rightClicked('minecraft:stone', event =>
 ## What it does
 
 Using oak planks against stone triggered the listener filtered to `minecraft:stone`. The clicked block was stone even though the new block was planks. The right-click event distinguished the main hand and the north face of the target block.
+
+## Related tasks
+
+- [Prevent placement on a click](cancel-block-click.md)

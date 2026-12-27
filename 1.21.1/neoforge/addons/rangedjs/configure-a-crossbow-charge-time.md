@@ -10,7 +10,7 @@ examples:
   - addon.rangedjs.configure-a-crossbow-charge-time.example1
 ---
 
-Requires [RangedJS 1.3.1-neoforge-1.21.1](overview.md).
+Tested with [RangedJS 1.3.2+1.21.1](overview.md).
 
 Save this in `kubejs/startup_scripts/rangedjs_configure-a-crossbow-charge-time.js`. Restart Minecraft.
 
@@ -30,9 +30,9 @@ Save this in `kubejs/startup_scripts/rangedjs_configure-a-crossbow-charge-time.j
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `ticks` | `40` | Base time in ticks to charge the weapon without enchantments. |
-| `factor` | `3` | Quick Charge factor supplied to the builder. The enchanted charge time was not measured. |
+| `factor` | `3` | Quick Charge factor supplied to the builder. Quick Charge III increased the observed loading time with this setting. |
 
-Requires **KubeJS 2101.7.2-build.368**. `config(callback)` and `crossbow(callback)` expose the same properties. `fullChargeTick(ticks, factor)` sets the base charge time and Quick Charge factor.
+Tested with **KubeJS 2101.7.2-build.381**. `config(callback)` and `crossbow(callback)` expose the same properties. `fullChargeTick(ticks, factor)` sets the base charge time and Quick Charge factor.
 
 ## Example
 
@@ -58,6 +58,14 @@ StartupEvents.registry('item', event => {
 })
 ```
 
+### Example with optional settings
+
+Use `settings.fullChargeTick(40)` to specify only the base charge time. The one-argument version also loaded and fired an arrow without Quick Charge. Keep the two-argument version when testing the factor separately.
+
 ## What it does
 
-The unenchanted crossbow reported a charge duration of 40 ticks. The Quick Charge effect, damage and projectile speed were not measured.
+The unenchanted crossbow reported a charge duration of 40 ticks. The fired arrow reported base damage 5 and forward velocity about 1.24 blocks per tick. Base damage is a projectile property. The final damage depends on the impact.
+
+## Quick Charge III
+
+With `fullChargeTick(40, 3)`, two tests showed an unusually long charge. After about 495 ticks the crossbow still had no loaded arrow. After about 535 ticks it held one arrow and fired normally. The same behavior occurred with the vanilla crossbow modification omitted.

@@ -39,6 +39,11 @@ ItemEvents.modification(event => {
 })
 ```
 
+To combine settings for `minecraft:cyan_shulker_box`, add these lines at the start of the `item => { … }` callback.
+
+- `item.glintOverride = true`
+- `item.rarity = 'epic'`
+
 ## What it does
 
 The cyan shulker box item carries a reference to the simple dungeon loot table. Reading the table ID leaves the loot ungenerated.

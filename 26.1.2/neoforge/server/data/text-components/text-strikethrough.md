@@ -49,6 +49,8 @@ ServerEvents.loaded(event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Diamond')` with `Text.of('Diamond').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 Calling `.strikethrough()` enables the style. Passing `false` explicitly disables it on the second label. The server log shows `true / false`.

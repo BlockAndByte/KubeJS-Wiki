@@ -71,6 +71,13 @@ Recreates the vanilla Sentry trim recipe under its original ID. A Sentry templat
 
 ## Modifiers
 
+Replace the indicated ending in the original example. Try one row at a time. Each variant registered in game.
+
+| Change | Original ending | Replacement |
+| --- | --- | --- |
+| Gold ingot in the second example | `.id(id)` | `.set('addition', 'minecraft:gold_ingot').id(id)` |
+| Iron chestplate and iron ingot in the first example | `.id(id)` | `.set('base', 'minecraft:iron_chestplate').set('addition', 'minecraft:iron_ingot').id(id)` |
+
 [Compare modifiers by recipe type](../modifiers/recipe-modifier-guide.md)
 
 This example sets the pattern, template, base and addition in the trim JSON. The trim keeps the base item.

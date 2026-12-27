@@ -40,6 +40,17 @@ StartupEvents.registry('block', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('spring')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('spring').hardness(2).resistance(6).soundType('wood').lightLevel(0.6)`
+
+- `.hardness(2)` Sets the mining hardness to 2.
+- `.resistance(6)` Sets blast resistance to 6.
+- `.soundType('wood')` Uses wood sounds.
+- `.lightLevel(0.6)` Sets the light level to 0.6 on the builder’s fractional scale.
+
 ## What it does
 
 The landing callback replaced a pig's descending motion with an upward velocity of 0.75 and zero horizontal motion. The step and fall hooks each wrote their own marker when invoked separately.

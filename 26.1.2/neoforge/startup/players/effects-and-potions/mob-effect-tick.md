@@ -51,6 +51,15 @@ StartupEvents.registry('mob_effect', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('kubejs:mob_effect_tick')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('kubejs:mob_effect_tick').beneficial().color(0x12ab34)`
+
+- `.beneficial()` Classifies the effect as beneficial.
+- `.color(0x12ab34)` Uses the effect color #12AB34.
+
 ## What it does
 
 The callback adds a tag containing the amplifier. Calling the effect tick with amplifier 2 added `effect_level_2` to an unspawned chicken.

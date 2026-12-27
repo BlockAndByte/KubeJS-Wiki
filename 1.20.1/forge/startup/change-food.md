@@ -32,6 +32,11 @@ ItemEvents.modification(event => {
 })
 ```
 
+To combine settings for `minecraft:stick`, add these lines at the start of the `item => { … }` callback.
+
+- `item.burnTime = 800`
+- `item.maxStackSize = 16`
+
 ## What it does
 
 The stick became edible with a nutrition value of three. The same setter changed an apple's nutrition to eight.
@@ -39,3 +44,7 @@ The stick became edible with a nutrition value of three. The same setter changed
 ## Issues
 
 > The assignment `item.foodProperties = ...` raised a missing property error. Use the explicit setter shown here.
+
+## Related tasks
+
+- [Observe consumption](../server/food-eaten.md)

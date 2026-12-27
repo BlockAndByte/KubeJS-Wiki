@@ -69,6 +69,17 @@ StartupEvents.registry('block', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('kubejs:block_hook_storage_data_unknown')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('kubejs:block_hook_storage_data_unknown').hardness(2).resistance(6).soundType('wood').lightLevel(0.6)`
+
+- `.hardness(2)` Sets the mining hardness to 2.
+- `.resistance(6)` Sets blast resistance to 6.
+- `.soundType('wood')` Uses wood sounds.
+- `.lightLevel(0.6)` Sets the light level to 0.6 on the builder’s fractional scale.
+
 ## What it does
 
 Registers handler `11` and triggers `12`. The log shows `false / 0` because no handler ran and the read used its fallback value.

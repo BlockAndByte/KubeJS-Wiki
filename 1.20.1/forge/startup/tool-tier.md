@@ -40,6 +40,20 @@ StartupEvents.registry('item', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('trial_pick', 'pickaxe')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('trial_pick', 'pickaxe').rarity('rare').fireResistant().glow(true)`
+
+- `.rarity('rare')` Uses the rare item name color.
+- `.fireResistant()` Protects the dropped item from fire.
+- `.glow(true)` Adds an enchantment glint.
+
 ## What it does
 
 The pickaxe reports 321 durability, speed 7 and mining level 2. A MutableToolTier built from diamond copied its mining level, attack bonus, speed, durability, enchantability and repair ingredient. Read that ingredient with `vanillaRepairIngredient`. Changing the copy to 400 uses and speed 6 left diamond at 1,561 uses and speed 8. Iron and diamond tier copies kept mining levels 2 and 3. `getTag()` returned null on both copies, even though the original tiers exposed `minecraft:needs_iron_tool` and `minecraft:needs_diamond_tool`. With durability changed to 500 uses, both iron and diamond pickaxes recovered a gold block. Only the diamond pickaxe recovered obsidian. Each matched its vanilla counterpart for these two blocks.
+
+## Related tasks
+
+- [Change one existing tool](edit-tier.md)

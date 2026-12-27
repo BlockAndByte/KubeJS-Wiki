@@ -67,6 +67,8 @@ ServerEvents.loaded(event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Fire')` with `Text.of('Fire').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 Stores `Fire` as the painting title.

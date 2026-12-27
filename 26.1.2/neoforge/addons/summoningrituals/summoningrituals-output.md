@@ -12,34 +12,70 @@ section: Addons
 
 **Folder** [`kubejs/server_scripts/`](../../server/index.md)
 
-Prepare a stack of two diamonds for an altar recipe.
+Create the diamond stack inside `ServerEvents.recipes`. On Minecraft 26.1.2, calling `SummoningItem.of` at the top of this file can fail with `Components not bound yet` before the recipe loads.
 
 ## Syntax
+
+`ServerEvents.recipes(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Builds the output when the recipe event runs. |
 
 `SummoningItem.of(item, count)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `item` | `'minecraft:diamond'` | Item or stack to use. |
-| `count` | `2` | Number of units in the resulting stack or ingredient. |
+| `item` | `'minecraft:diamond'` | Selects the output item. |
+| `count` | `2` | Sets the number of diamonds in the stack. |
 
-`SummoningItem.of(item, count)` builds the output stack. Supply an array of X, Y and Z offsets to `.offset`.
+`diamonds.offset(offset)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `offset` | `[0, 2, 0]` | Moves the output two blocks up without moving it along X or Z. |
+
+`event.recipes.summoningrituals.altar(catalyst)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `catalyst` | `'minecraft:flint'` | Selects the item used to start the ritual. |
+
+`.input(ingredient)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `ingredient` | `'minecraft:iron_ingot'` | Requires an iron ingot on the altar. |
+
+`.output(item)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `diamonds` | Uses the prepared stack with its position offset. |
+
+`.id(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:altar_diamonds'` | Identifies this recipe for replacement or removal. |
 
 ## Example
 
 ```javascript
-// Prepare two diamonds as a single altar output.
-// Item, count.
-const diamonds = SummoningItem.of('minecraft:diamond', 2)
-
-// Place the output two blocks above the altar.
-diamonds.offset([0, 2, 0])
+// Wait until item components are available.
+ServerEvents.recipes(event => {
+	// Prepare a stack of two diamonds.
+	const diamonds = SummoningItem.of('minecraft:diamond', 2)
+	// Place the stack two blocks above the altar.
+	diamonds.offset([0, 2, 0])
+	// Use flint to start the ritual and an iron ingot as input.
+	event.recipes.summoningrituals.altar('minecraft:flint')
+		.input('minecraft:iron_ingot')
+		.output(diamonds)
+		.id('kubejs:altar_diamonds')
+})
 ```
 
 ## What it does
 
-The output contains two diamonds with a vertical offset of two blocks. Pass it to the output method of an altar recipe. This snippet alone registers no recipe.
-
-## Altar recipe data
-
-An altar definition retained a duration of 75 ticks, a zone width of four and a single combined condition. Its entity output kept a Z offset of three. This checks recipe data before a ritual runs.
+The recipe uses flint to start a ritual with an iron ingot as input. It sets the output to two diamonds two blocks above the altar. The server registered one recipe with no failures using Summoning Rituals 3.15.1 and KubeJS 8.0.9.

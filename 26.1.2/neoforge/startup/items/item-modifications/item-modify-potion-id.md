@@ -38,6 +38,11 @@ ItemEvents.modification(event => {
 })
 ```
 
+To combine settings for `minecraft:lingering_potion`, add these lines at the start of the `item => { … }` callback.
+
+- `item.glintOverride = true`
+- `item.rarity = 'epic'`
+
 ## What it does
 
 The default lingering potion holds Swiftness.

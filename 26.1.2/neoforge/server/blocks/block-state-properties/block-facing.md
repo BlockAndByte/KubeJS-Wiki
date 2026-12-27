@@ -45,3 +45,15 @@ ServerEvents.loaded(event => {
 ## What it does
 
 Looks up north and up in the facing map.
+
+## Direction and coordinates
+
+A one-block step changes only the coordinate shown below.
+
+| Axis | Decrease by 1 | Increase by 1 |
+| --- | --- | --- |
+| X | West | East |
+| Y | Down | Up |
+| Z | North | South |
+
+The example looks up north and up. To move from a position by a direction or distance, see [offset a block position](../../entities/math-and-positions/world-offset.md).

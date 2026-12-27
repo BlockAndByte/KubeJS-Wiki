@@ -53,6 +53,16 @@ StartupEvents.registry('item', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('kubejs:tool_mining', 'pickaxe')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('kubejs:tool_mining', 'pickaxe').rarity('rare').fireResistant(true).glow(true)`
+
+- `.rarity('rare')` Uses the rare item name color.
+- `.fireResistant(true)` Protects the dropped item from fire.
+- `.glow(true)` Adds an enchantment glint.
+
 ## What it does
 
 The pickaxe reports a destroy speed of 7.5 against vanilla stone.

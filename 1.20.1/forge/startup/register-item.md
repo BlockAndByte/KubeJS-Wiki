@@ -31,6 +31,21 @@ StartupEvents.registry('item', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('kubejs:probe_token')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('kubejs:probe_token').rarity('rare').fireResistant().glow(true)`
+
+- `.rarity('rare')` Uses the rare item name color.
+- `.fireResistant()` Protects the dropped item from fire.
+- `.glow(true)` Adds an enchantment glint.
+
 ## What it does
 
 The token stacks to 13. The vanilla stick still stacks to 64. Each call to `builder.createItemProperties()` returned a fresh properties object. Its `itemBuilder` field pointed back to the original builder.
+
+## Related tasks
+
+- [Return an item after use](finish-using.md)
+- [Adjust food effects](food-effects.md)

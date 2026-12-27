@@ -56,4 +56,6 @@ Logs the stage ID, player name and current membership for `example_stage`. The l
 
 ## Issues
 
+> On KubeJS 26.1.2-8.0.9, calling `player.stages.remove('example_stage')` raised `You must specify which script type to post event to`. The callback produced no log line. A separate membership check after the error returned `false` on both 8.0.8 and 8.0.9. The client also reported a stage synchronization error.
+
 > On KubeJS 26.1.2-8.0.8, ordinary `player.stages.remove(...)` changed membership but raised `You must specify which script type to post event to`. The listener did not run through that path. Check membership directly with `player.stages.has('example_stage')` before relying on it.

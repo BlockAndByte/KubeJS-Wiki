@@ -39,6 +39,15 @@ ItemEvents.modification(event => {
 })
 ```
 
+To combine settings for `minecraft:sweet_berries`, add these lines at the start of the `item => { … }` callback.
+
+- `item.glintOverride = true`
+- `item.rarity = 'epic'`
+
 ## What it does
 
 Sweet berries now provide 4 nutrition and 3 saturation points. The food component allows eating at full hunger.
+
+## Related tasks
+
+- [Observe consumption](../../../server/items/item-events/eat-apple.md)

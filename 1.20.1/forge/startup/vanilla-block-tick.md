@@ -34,6 +34,11 @@ BlockEvents.modification(event => {
 })
 ```
 
+To combine settings for `minecraft:granite`, add these lines at the start of the `block => { … }` callback.
+
+- `block.destroySpeed = 4`
+- `block.explosionResistance = 18`
+
 ## What it does
 
 Granite reported wood sounds and random ticking. Invoking the tick changed the block to diorite.

@@ -14,6 +14,8 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/painter-text-lines.js`
 
+Run this example separately from other Painter examples. `Painter.clear()` removes their objects too. A later lookup by another tick handler can then return `null`.
+
 ## Syntax
 
 `textLines, moveX, moveY`
@@ -129,6 +131,10 @@ ClientEvents.tick(event => {
 	}
 })
 ```
+
+### Example with optional settings
+
+At 854 × 480 the centered label extended beyond the left edge, and the two lines overlapped. In the `tools` group add `x: 26, y: 20`. In `label`, use `x: 64, y: 42, scale: 2, centered: true, lineSpacing: 12`. The rotated hoe and both lines were fully visible with these settings.
 
 ## What it does
 

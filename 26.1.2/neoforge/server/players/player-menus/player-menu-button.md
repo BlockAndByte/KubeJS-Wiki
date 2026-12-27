@@ -52,6 +52,8 @@ BlockEvents.rightClicked('minecraft:pink_terracotta', event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Garden')` with `Text.of('Garden').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 Creates a named item in slot zero and registers a left-click handler. The server read back the name `Harvest`.

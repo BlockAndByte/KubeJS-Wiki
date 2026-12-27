@@ -75,6 +75,17 @@ StartupEvents.registry('block', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('timer_0')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('timer_0').hardness(2).resistance(6).soundType('wood').lightLevel(0.6)`
+
+- `.hardness(2)` Sets the mining hardness to 2.
+- `.resistance(6)` Sets blast resistance to 6.
+- `.soundType('wood')` Uses wood sounds.
+- `.lightLevel(0.6)` Sets the light level to 0.6 on the builder’s fractional scale.
+
 ## What it does
 
 Inside a block entity builder, `info.tick(callback)` advanced the server and client tick counters. The form `info.tick(4, 1, callback)` also ran on both sides. Its server callback sent the value 73 on tick 9. On the server, the first three calls of `tick(callback)` occurred on ticks 0, 1 and 2. Passing interval three and offset two before the callback moved them to ticks 2, 5 and 8. The same interval and offset also produced ticks 2, 5 and 8 on the client.

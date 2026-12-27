@@ -64,6 +64,12 @@ Accepts leather boots and dyes. The result stays in the `dyed_armor` recipe book
 
 ## Modifiers
 
+Replace the indicated ending in the original example. Try one row at a time. Each variant registered in game.
+
+| Change | Original ending | Replacement |
+| --- | --- | --- |
+| Equipment category | `.id(id)` | `.merge({ category: 'equipment' }).id(id)` |
+
 Use the field names in the example when changing this recipe.
 
 {% include modifiers.md type="component" %}

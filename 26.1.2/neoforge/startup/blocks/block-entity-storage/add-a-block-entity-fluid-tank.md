@@ -55,6 +55,17 @@ StartupEvents.registry('block', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('kubejs:add_a_block_entity_fluid_tank')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('kubejs:add_a_block_entity_fluid_tank').hardness(2).resistance(6).soundType('wood').lightLevel(0.6)`
+
+- `.hardness(2)` Sets the mining hardness to 2.
+- `.resistance(6)` Sets blast resistance to 6.
+- `.soundType('wood')` Uses wood sounds.
+- `.lightLevel(0.6)` Sets the light level to 0.6 on the builder’s fractional scale.
+
 ## What it does
 
 Exposes a north-facing tank that accepts up to 1,000 mB of water and rejects lava. Right-click the block with a water bucket to fill the tank and receive an empty bucket.

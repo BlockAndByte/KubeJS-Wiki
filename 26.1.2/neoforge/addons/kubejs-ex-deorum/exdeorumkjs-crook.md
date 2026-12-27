@@ -14,6 +14,8 @@ section: Addons
 
 Replace the original recipe using the values from Ex Deorum.
 
+> Ex Deorum 4.0 reports a missing `ExDeorumKubeJsPlugin` at startup. The separate ExDeorumKJS 2601.2.0 plugin loaded and the world opened with this example. Check both plugin entries in the log when diagnosing registration problems.
+
 ## Syntax
 
 `event.recipes.exdeorum.crook(result, predicate, chance).id(id)`
@@ -45,6 +47,8 @@ ServerEvents.recipes(event => {
 ```
 
 ## What it does
+
+For a guaranteed drop, change the final chance argument from `0.01` to `1`. Breaking oak leaves with a bone crook then dropped one silkworm.
 
 The leaves predicate uses a one percent chance for a silkworm. The replacement registered under its new ID.
 

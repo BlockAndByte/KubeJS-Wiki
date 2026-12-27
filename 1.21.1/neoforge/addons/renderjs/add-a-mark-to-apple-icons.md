@@ -44,4 +44,4 @@ RenderJSClientEvents.registerItemDecorationsEvent(event => {
 
 ## What it does
 
-The apple-specific callback ran for an apple and skipped a stick. The unfiltered callback ran for both. The mark’s appearance was not checked.
+The apple-specific callback ran for an apple and skipped a stick. The unfiltered callback ran for both. With four apples in the first hotbar slot, the screenshot showed a short white line at the upper left of the icon. The count stayed visible at the lower right.

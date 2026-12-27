@@ -30,6 +30,15 @@ StartupEvents.registry('block',event=>{
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('bell_detector','detector')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('bell_detector','detector').hardness(2).resistance(6)`
+
+- `.hardness(2)` Sets the mining hardness to 2.
+- `.resistance(6)` Sets blast resistance to 6.
+
 ## What it does
 
 The bell detector sent its powered and unpowered transitions to the alarm listener. The bell listener received neither event. The detector builder generated a blockstate and an item model under its own ID.

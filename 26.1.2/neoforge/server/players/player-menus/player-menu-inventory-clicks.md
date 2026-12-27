@@ -54,6 +54,8 @@ BlockEvents.rightClicked('minecraft:lime_concrete', event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Inventory check')` with `Text.of('Inventory check').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 Setting `playerSlots` to true sends inventory clicks to `inventoryClicked`. The log shows the inventory index, item ID and stack size. The two chest rows do not count toward that index. On the server, menu slots 44 and 52 mapped to inventory slots 35 and 7. A click in the chest area did not increase the count. The `closed` callback logged a total of two. Read the clicked stack through `click.getItem()`. In a separate server check the player inventory was still empty inside `closed`. The original stacks were back in their slots when checked two server ticks later.

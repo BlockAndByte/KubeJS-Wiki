@@ -34,6 +34,16 @@ StartupEvents.registry('item', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('record','music_disc')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('record','music_disc').rarity('rare').fireResistant().glow(true)`
+
+- `.rarity('rare')` Uses the rare item name color.
+- `.fireResistant()` Protects the dropped item from fire.
+- `.glow(true)` Adds an enchantment glint.
+
 ## What it does
 
 The item reported the Cat sound event, 240 ticks for the configured 12 seconds and an analog output of seven. This checks the stored settings only.

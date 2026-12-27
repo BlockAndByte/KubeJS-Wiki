@@ -46,3 +46,8 @@ ServerEvents.recipes(event => {
 ## What it does
 
 Taking the dispenser left a bow with three points of damage in the center slot. Calling `damageIngredient` with only the bow filter applied one point in the separate remainder check.
+
+## Related tasks
+
+- [Define the original pattern](add-shaped.md)
+- [Load a recipe from JSON](custom-json.md)

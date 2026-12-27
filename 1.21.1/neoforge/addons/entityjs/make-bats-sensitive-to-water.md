@@ -39,4 +39,4 @@ EntityJSEvents.modifyEntity(event => {
 
 ## What it does
 
-A newly created bat reported water sensitivity. This checks the flag before any damage ticks.
+A newly created bat reported water sensitivity. After 40 ticks under water with AI disabled and air starting at 4, the sensitive bat had one health point left. A control bat had four. Both had −16 air.

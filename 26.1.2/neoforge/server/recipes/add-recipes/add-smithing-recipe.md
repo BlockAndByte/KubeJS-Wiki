@@ -62,6 +62,12 @@ Upgrades a diamond hoe to a netherite hoe using the vanilla template and upgrade
 
 ## Modifiers
 
+Replace the indicated ending in the original example. Try one row at a time. Each variant registered in game.
+
+| Change | Original ending | Replacement |
+| --- | --- | --- |
+| Diamond hoe and netherite ingot | `.id(id)` | `.set('base', 'minecraft:diamond_hoe').set('addition', 'minecraft:netherite_ingot').id(id)` |
+
 [Compare modifiers by recipe type](../modifiers/recipe-modifier-guide.md)
 
 Choose a modifier below for its full script. Chain it after the recipe call, as in `.id(id)`.

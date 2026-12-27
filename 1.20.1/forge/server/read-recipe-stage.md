@@ -8,7 +8,9 @@ examples:
   - core.server.read-recipe-stage.example1
 ---
 
-Load this server script before opening the test world.
+Replace both vanilla recipes with KubeJS crafting recipes before opening the world. The vanilla recipes lack the methods used here. If you see `Cannot find function kjs$getStage`, check that both replacements loaded under their original IDs.
+
+Each log line shows the recipe name followed by `stage/action count/has result callback`. With one keep action and a result callback on each recipe, the test logged `diamond_pickaxe mining/1/true` and `birch_planks wood/1/true`.
 
 `kubejs/server_scripts/read-recipe-stage.js`
 

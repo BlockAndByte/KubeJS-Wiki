@@ -40,6 +40,16 @@ StartupEvents.registry('fluid', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('syrup')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('syrup').density(1400).temperature(355).viscosity(2300)`
+
+- `.density(1400)` Sets fluid density to 1,400.
+- `.temperature(355)` Sets fluid temperature to 355.
+- `.viscosity(2300)` Sets fluid viscosity to 2,300.
+
 ## What it does
 
 The syrup builder exposed `flowingFluid`, `block` and `bucketItem` for flowing syrup, the syrup block and the syrup bucket. The flowing and bucket builders both referenced the original builder. Repeated access to `createAttributes()` returned the stored attributes. A separate FluidBuilder created with the same ID was a distinct object with the same fluid registry type. With automatic bucket creation disabled, a separately registered `FluidBucketItemBuilder` produced a bucket pointing to the source fluid. The bucket builder generated an item model under `models/item/spring_water_bucket.json` in the test namespace. The flowing variant used the flowing_ prefix. The block kept the original fluid ID, generated a particle texture and rejected a block item callback.

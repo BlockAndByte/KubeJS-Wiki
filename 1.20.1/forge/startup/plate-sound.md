@@ -32,6 +32,15 @@ StartupEvents.registry('block',event=>{
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('test_plate','pressure_plate')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('test_plate','pressure_plate').hardness(2).resistance(6)`
+
+- `.hardness(2)` Sets the mining hardness to 2.
+- `.resistance(6)` Sets blast resistance to 6.
+
 ## What it does
 
 Both the string and typed selections produced the stone pressure plate activation sound when a cow stepped on the plate.

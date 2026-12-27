@@ -47,6 +47,15 @@ StartupEvents.registry('mob_effect', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('kubejs:mob_effect_modifier')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('kubejs:mob_effect_modifier').beneficial().color(0x12ab34)`
+
+- `.beneficial()` Classifies the effect as beneficial.
+- `.color(0x12ab34)` Uses the effect color #12AB34.
+
 ## What it does
 
 Applying the effect’s attribute modifiers at amplifier 0 increased a test chicken’s maximum health by 4.

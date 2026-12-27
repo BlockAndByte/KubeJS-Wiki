@@ -43,6 +43,16 @@ StartupEvents.registry('block', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('sound0')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('sound0').hardness(2).resistance(6).lightLevel(0.6)`
+
+- `.hardness(2)` Sets the mining hardness to 2.
+- `.resistance(6)` Sets blast resistance to 6.
+- `.lightLevel(0.6)` Sets the light level to 0.6 on the builder’s fractional scale.
+
 ## What it does
 
 The registered blocks reported the sound types for metal, wood, stone, gravel, grass, sand, crops and glass. This check compared the registered values without playing audio.

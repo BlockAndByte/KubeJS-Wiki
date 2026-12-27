@@ -33,6 +33,8 @@ JEIEvents.information(event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Tills soil for crops')` with `Text.of('Tills soil for crops').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 The JEI information recipes included the text “Tills soil for crops” for the diamond hoe. The array contains the description lines.

@@ -68,6 +68,8 @@ ServerEvents.loaded(event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Equipment')` with `Text.of('Equipment').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 The call `tab.kjs$setIcon(Item.of('minecraft:diamond_hoe'))` changed the server's tab icon item to a diamond hoe. The saved icon was restored afterward.

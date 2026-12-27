@@ -24,10 +24,12 @@ directory: true
 
 ## Blocks
 
+- [Change the hardness of stone](../startup/change-block-hardness.md)
 - [Register a family of building blocks](../startup/building-material.md)
 
 ## Creative tabs
 
+- [Control which items appear in a creative tab](../startup/creative-tab-visibility.md)
 - [Add an item to a creative tab](../startup/add-to-tab.md)
 - [Create a creative inventory tab](../startup/farming-tab.md)
 
@@ -68,6 +70,9 @@ directory: true
 
 ## Items
 
+- [Change nutrition for an existing food](../startup/modify-food.md)
+- [Register an edible item](../startup/register-food.md)
+- [Change a mod display name](../startup/custom-mod-name.md)
 - [Register an item](../startup/register-item.md)
 - [Set item texture layers](../startup/item-texture-layers.md)
 

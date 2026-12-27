@@ -24,13 +24,39 @@ related:
 | --- | --- | --- |
 | `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
 
+`Text.of(component)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `component` | `'Hoe'` | Supplies the text KubeJS converts into a component. |
+
 `Text.string(string)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `string` | `'Hoe'` | Resource path to convert to a string identifier. |
+| `string` | `'Hoe'` | Sets the literal text shown to the reader. |
 
-Runs when the server finishes loading.
+`Text.literal(text)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `text` | `'Hoe'` | Uses the characters as written, without looking up a translation. |
+
+`Text.ofString(text)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `text` | `'Hoe'` | Creates a text component from this string. |
+
+`Text.empty()` creates an empty component. The example passes that result to the check below.
+
+`Text.isEmpty(component)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `component` | `Text.empty()` | Selects the component to check for empty content. |
+
+The `.string` property reads the plain text from each component.
 
 ## Example
 
@@ -52,6 +78,10 @@ ServerEvents.loaded(event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Hoe')` with `Text.of('Hoe').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
-All four constructors returned text reading **Hoe**. `Text.isEmpty` recognized the empty component.
+All four calls returned text reading **Hoe**. `Text.isEmpty` recognized the empty component.
+
+For a name that depends on a translation key, see [resolve a translation](text-translatable.md).

@@ -38,6 +38,17 @@ StartupEvents.registry('block',event=>{
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('ghost')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('ghost').hardness(2).resistance(6).soundType('wood').lightLevel(0.6)`
+
+- `.hardness(2)` Sets the mining hardness to 2.
+- `.resistance(6)` Sets blast resistance to 6.
+- `.soundType('wood')` Uses wood sounds.
+- `.lightLevel(0.6)` Sets the light level to 0.6 on the builder’s fractional scale.
+
 ## What it does
 
 The ghost block had an empty collision shape. The comparison block with only `notSolid()` retained full collision.

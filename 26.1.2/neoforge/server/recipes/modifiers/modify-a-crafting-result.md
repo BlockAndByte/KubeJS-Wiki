@@ -81,11 +81,24 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-The callback supplies the crafting result. A valid mushroom stew grid produces two bowls of stew.
+The callback supplies the crafting result. A valid mushroom stew grid shows a result count of two. How you take the output affects where it goes.
+
+| Action | Observed result |
+| --- | --- |
+| Pick up the result and place it in the inventory | Two stews occupied separate slots after closing the menu. |
+| Shift-click the result | One stew entered the inventory and one dropped on the ground. |
+
+Mushroom stew has a stack limit of one. For a stackable result, change the callback to `event.exit(Item.of('2x minecraft:bread'))`. Both methods put two bread in the inventory.
 
 Use this script on its own. The other mushroom stew examples also replace the same recipe ID.
 
 ## Modifiers
+
+Replace the indicated ending in the original example. Try one row at a time. Each variant registered in game.
+
+| Change | Original ending | Replacement |
+| --- | --- | --- |
+| Return the bowl with the custom result | `.id(id)` | `.group('stews').keepIngredient('minecraft:bowl').id(id)` |
 
 [Compare modifiers by recipe type](recipe-modifier-guide.md)
 

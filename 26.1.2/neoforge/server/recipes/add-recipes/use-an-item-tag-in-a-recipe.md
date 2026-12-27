@@ -59,6 +59,13 @@ Crafts four oak planks from any item in the oak logs tag.
 
 ## Modifiers
 
+Replace the indicated ending in the original example. Try one row at a time. Each variant registered in game.
+
+| Change | Original ending | Replacement |
+| --- | --- | --- |
+| Plank count and category | `.id(id)` | `.category('building').result('5x minecraft:oak_planks').id(id)` |
+| Plank count and category | `.id(id)` | `.buildingCategory().result('6x minecraft:oak_planks').id(id)` |
+
 [Compare modifiers by recipe type](../modifiers/recipe-modifier-guide.md)
 
 Choose a modifier below for its full script. Chain it after the recipe call, as in `.id(id)`.

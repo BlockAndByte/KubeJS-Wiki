@@ -71,6 +71,15 @@ ServerEvents.loaded(event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('kubejs:block_traits_wood', 'door')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('kubejs:block_traits_wood', 'door').hardness(2).resistance(6)`
+
+- `.hardness(2)` Sets the mining hardness to 2.
+- `.resistance(6)` Sets blast resistance to 6.
+
 ## What it does
 
 Registers a door with `wooden()` and reads its block set type. The server reports `oak`.

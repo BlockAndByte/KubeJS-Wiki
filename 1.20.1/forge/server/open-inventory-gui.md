@@ -66,6 +66,8 @@ NetworkEvents.dataReceived('close', event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Fruit')` with `Text.of('Fruit').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 Calling `player.openInventoryGUI(inventory, Text.of('Fruit'))` with the inventory of a single chest exposed 63 slots including the player's inventory. Slot zero showed four apples and the chest retained them after the menu closed.

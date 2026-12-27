@@ -39,6 +39,11 @@ BlockEvents.modification(event => {
 })
 ```
 
+To combine settings for `minecraft:white_glazed_terracotta`, add these lines at the start of the `block => { … }` callback.
+
+- `block.jumpFactor = 1.5`
+- `block.speedFactor = 0.75`
+
 ## What it does
 
 White glazed terracotta has a friction value of 0.875.

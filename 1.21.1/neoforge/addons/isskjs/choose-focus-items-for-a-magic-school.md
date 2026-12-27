@@ -52,6 +52,8 @@ StartupEvents.registry('irons_spellbooks:schools', event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Embers')` with `Text.of('Embers').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 The Embers school accepted a blaze rod and an oak log as focuses and rejected a stick. The registered damage type was `minecraft:in_fire`. Learning and loot effects were not exercised.

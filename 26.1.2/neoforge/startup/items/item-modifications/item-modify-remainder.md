@@ -39,6 +39,11 @@ ItemEvents.modification(event => {
 })
 ```
 
+To combine settings for `minecraft:honey_bottle`, add these lines at the start of the `item => { … }` callback.
+
+- `item.glintOverride = true`
+- `item.rarity = 'epic'`
+
 ## What it does
 
 A honey bottle reports a bowl as its crafting remainder.

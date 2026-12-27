@@ -34,6 +34,14 @@ StartupEvents.registry('fluid', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('kubejs:fluid_bucket')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('kubejs:fluid_bucket').translucent()`
+
+- `.translucent()` Enables translucent fluid rendering.
+
 ## What it does
 
 The registered fluid returns `minecraft:air` as its bucket item.

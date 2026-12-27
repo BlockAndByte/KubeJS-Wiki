@@ -16,6 +16,19 @@ After joining, send `Client.player.sendData('menu')` once from a client tick han
 
 `kubejs/server_scripts/chest-button.js`
 
+The last argument to `slot.clicked` controls whether the slot handles the click automatically. With `true`, the menu skipped `gui.anyClicked`. With `false`, the menu ran that fallback unless the callback called `setHandled()`. A slot without a handler also reached the fallback.
+
+| Click tested | Action | Button |
+| --- | --- | --- |
+| Left | `PICKUP` | 0 |
+| Right | `PICKUP` | 1 |
+| Middle | `CLONE` | 2 |
+| Swap with first hotbar slot | `SWAP` | 0 |
+| Drop one | `THROW` | 0 |
+| Shift-left | `QUICK_MOVE` | 0 |
+| Shift-right | `QUICK_MOVE` | 1 |
+| Double | `PICKUP_ALL` | 0 |
+
 ## Syntax
 
 `gui.button(x, y, stack, label, callback)`
@@ -71,5 +84,12 @@ NetworkEvents.dataReceived('close', event => event.player.closeMenu())
 ```
 
 ## What it does
+
+To compare automatic handling, replace the slot 2 registration inside the menu callback with these two lines. Leave `gui.anyClicked` in place.
+
+- `gui.getSlot(2, 0).clicked('pickup', 0, e => console.info('slot two'), true)` logs the click and stops it from reaching the fallback.
+- `gui.getSlot(3, 0).clicked('pickup', 0, e => console.info('slot three'), false)` logs the click and lets the fallback log `catch 3`.
+
+The last argument controls automatic handling. With `false`, the callback can still call `e.setHandled()` to stop the fallback.
 
 Calling `gui.button` with the column, row, stack, display name and left-click callback registered a button. Clicking the diamond hoe returned its display name Garden in the callback. In a separate inventory callback, setting a stick through the click event also changed slot 1 in the backing inventory.

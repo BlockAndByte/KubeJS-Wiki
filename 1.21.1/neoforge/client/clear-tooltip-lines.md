@@ -29,6 +29,8 @@ ItemEvents.modifyTooltips(event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Stick for crafting')` with `Text.of('Stick for crafting').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 The stick shows the replacement line instead of its usual name.

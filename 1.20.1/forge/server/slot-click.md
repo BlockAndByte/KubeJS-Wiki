@@ -16,9 +16,22 @@ After joining, send `Client.player.sendData('menu')` once from a client tick han
 
 `kubejs/server_scripts/slot-click.js`
 
+The last argument to `slot.clicked` controls whether the slot handles the click automatically. With `true`, the menu skipped `gui.anyClicked`. With `false`, the menu ran that fallback unless the callback called `setHandled()`. A slot without a handler also reached the fallback.
+
+| Click tested | Action | Button |
+| --- | --- | --- |
+| Left | `PICKUP` | 0 |
+| Right | `PICKUP` | 1 |
+| Middle | `CLONE` | 2 |
+| Swap with first hotbar slot | `SWAP` | 0 |
+| Drop one | `THROW` | 0 |
+| Shift-left | `QUICK_MOVE` | 0 |
+| Shift-right | `QUICK_MOVE` | 1 |
+| Double | `PICKUP_ALL` | 0 |
+
 ## Syntax
 
-`gui.getSlot(x, y).clicked(action, button, callback, flag)`
+`gui.getSlot(x, y).clicked(action, button, callback, autoHandle)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
@@ -27,7 +40,7 @@ After joining, send `Client.player.sendData('menu')` once from a client tick han
 | `action` | `'pickup'` | Inventory action that the click handler listens for. |
 | `button` | `0` | Button that triggers the action. |
 | `callback` | `e => { … }` | Handles clicks matching the action and button. |
-| `flag` | `false` | The example passes false. The check isolated actions and buttons, without comparing this option. |
+| `autoHandle` | `false` | Leaves the click unhandled until the callback calls `setHandled()`. Use `true` to handle it automatically. |
 
 `gui.getSlot(x, y)` selects the slot. Compare the action type and button reported by its click handlers.
 
@@ -72,5 +85,12 @@ NetworkEvents.dataReceived('close', event => event.player.closeMenu())
 ```
 
 ## What it does
+
+To compare automatic handling, replace the slot 2 registration inside the menu callback with these two lines. Leave `gui.anyClicked` in place.
+
+- `gui.getSlot(2, 0).clicked('pickup', 0, e => console.info('slot two'), true)` logs the click and stops it from reaching the fallback.
+- `gui.getSlot(3, 0).clicked('pickup', 0, e => console.info('slot three'), false)` logs the click and lets the fallback log `catch 3`.
+
+The last argument controls automatic handling. With `false`, the callback can still call `e.setHandled()` to stop the fallback.
 
 On a custom chest slot, the left and right handlers received pickup buttons 0 and 1. The shift variants received quick-move buttons 0 and 1. The middle click used clone button 2. Swap, throw and double-click handlers also ran. The callback read the diamond hoe from slot 11, at column 2 and row 1 using zero-based coordinates. Resetting the slot removed its only handler.

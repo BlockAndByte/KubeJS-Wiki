@@ -35,6 +35,16 @@ StartupEvents.registry('item', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('custom_set','smithing_template')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('custom_set','smithing_template').rarity('rare').fireResistant().glow(true)`
+
+- `.rarity('rare')` Uses the rare item name color.
+- `.fireResistant()` Protects the dropped item from fire.
+- `.glow(true)` Adds an enchantment glint.
+
 ## What it does
 
 The base slot stored the hoe resource and the additional slot stored the diamond resource. This confirms resource assignment only.

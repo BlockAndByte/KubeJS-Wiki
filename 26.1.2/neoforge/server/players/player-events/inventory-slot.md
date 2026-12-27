@@ -46,4 +46,6 @@ PlayerEvents.inventoryChanged('minecraft:feather', event => {
 
 ## What it does
 
+Giving the player a feather with the first two hotbar slots occupied logged slot `2`. Slot indices start at zero.
+
 Placing a feather in the first hotbar slot logged `minecraft:feather` and slot `0`.

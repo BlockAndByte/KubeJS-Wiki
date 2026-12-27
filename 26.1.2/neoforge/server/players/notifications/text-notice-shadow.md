@@ -39,6 +39,8 @@ ServerEvents.loaded(event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Ready')` with `Text.of('Ready').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 The text shadow flag defaults to `false`. This example inspects the data without displaying a notification.

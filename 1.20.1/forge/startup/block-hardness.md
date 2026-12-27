@@ -31,6 +31,15 @@ BlockEvents.modification(event => {
 })
 ```
 
+To combine settings for `minecraft:stone`, add these lines at the start of the `block => { … }` callback.
+
+- `block.explosionResistance = 18`
+- `block.soundType = 'wood'`
+
 ## What it does
 
 Stone reported a destroy speed of four. On the server, changing the stone state’s destroy speed to 3 and removing its tool requirement changed both readings. Restoring them returned the speed to 1.5 and reinstated the tool requirement.
+
+## Related tasks
+
+- [Change friction independently](block-friction.md)

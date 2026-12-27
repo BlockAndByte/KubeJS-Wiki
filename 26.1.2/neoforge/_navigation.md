@@ -12,6 +12,9 @@
 
 ### Setup and first steps
 
+- [Change the window title and icon](get-started/window-branding.md)
+- [Set default options for new players](get-started/default-options.md)
+- [Inspect the item in either hand](get-started/inspect-held-item.md)
 - [Set up your scripts](get-started/index.md)
 - [Find script errors](get-started/logs.md)
 - [Find your Minecraft instance](get-started/installation.md)
@@ -271,6 +274,8 @@
 
 ### Creative tabs
 
+- [Create a creative tab with two items](startup/items/creative-tabs/orchard-tab.md)
+- [Control which items appear in a creative tab](startup/items/creative-tabs/creative-tab-visibility.md)
 - [Find a creative tab](server/items/creative-tabs/util-tab.md)
 
 ### Data components
@@ -491,6 +496,7 @@
 
 ### Tool materials
 
+- [Share durability settings between tools](startup/items/tool-materials/share-tier-settings.md)
 - [Set a tool repair tag](startup/items/tool-materials/tool-repair.md)
 - [Set the incorrect drops tag](startup/items/tool-materials/tool-drops.md)
 - [Set tool enchantability](startup/items/tool-materials/tool-enchantability.md)

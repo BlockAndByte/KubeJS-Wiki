@@ -48,4 +48,4 @@ EntityJSEvents.modifyEntity(event => {
 
 ## What it does
 
-A pig healed from three to five health and gained the healed tag.
+A pig healed from three to five health and gained the healed tag. A second pig healed from 5 to 9 after Instant Health and had the same tag. Check after the effect has ticked.

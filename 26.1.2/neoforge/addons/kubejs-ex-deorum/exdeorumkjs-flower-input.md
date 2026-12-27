@@ -14,6 +14,8 @@ section: Addons
 
 Read the original recipe data without changing the recipe.
 
+> Ex Deorum 4.0 reports a missing `ExDeorumKubeJsPlugin` at startup. The separate ExDeorumKJS 2601.2.0 plugin loaded and the world opened with this example. Check both plugin entries in the log when diagnosing registration problems.
+
 ## Syntax
 
 `data.get(key)`
@@ -41,7 +43,7 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-The compost recipe names a tag.
+The original recipe logged `#minecraft:tall_flowers`. Ex Deorum 4.0 reported that the tag was missing even with only ExDeorumKJS and the required scripting dependencies loaded alongside Yeetus Experimentus.
 
 ## Issues
 

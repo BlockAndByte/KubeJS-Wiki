@@ -34,6 +34,17 @@ StartupEvents.registry('item', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('kubejs:item_animation')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('kubejs:item_animation').rarity('rare').fireResistant(true).glow(true).maxStackSize(8)`
+
+- `.rarity('rare')` Uses the rare item name color.
+- `.fireResistant(true)` Protects the dropped item from fire.
+- `.glow(true)` Adds an enchantment glint.
+- `.maxStackSize(8)` Limits a stack to eight items.
+
 ## What it does
 
 The item reports `DRINK` as its use animation.

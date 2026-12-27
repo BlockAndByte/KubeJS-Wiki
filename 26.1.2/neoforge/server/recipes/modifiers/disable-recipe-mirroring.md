@@ -61,11 +61,22 @@ ServerEvents.recipes(event => {
 
 {% include recipes.html ids="fixed_hoe" %}
 
+### Example with optional settings
+
+Change the recipe ending from `.id(id)` to `.group('garden').id(id)`. The group name is `garden`. Recipes can share a group while keeping distinct IDs.
+
 ## What it does
 
-Place the two sticks below the right diamond. Placing them under the left diamond fails. The pattern can still move within the grid.
+Place the two sticks below the right diamond. Placing them under the left diamond fails. The pattern can still move within the grid. To return both sticks after crafting, append `.keepIngredient('minecraft:stick')` before `.id(id)`. With the fixed orientation, the mirrored pattern still left the output slot empty.
 
 ## Modifiers
+
+Replace the indicated ending in the original example. Try one row at a time. Each variant registered in game.
+
+| Change | Original ending | Replacement |
+| --- | --- | --- |
+| Orientation or category settings | `.id(id)` | `.redstoneCategory().noNotification().id(id)` |
+| Orientation or category settings | `.id(id)` | `.noShrink().showNotification(false).keepIngredient('minecraft:stick').id(id)` |
 
 [Compare modifiers by recipe type](recipe-modifier-guide.md)
 

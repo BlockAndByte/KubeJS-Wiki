@@ -46,6 +46,17 @@ StartupEvents.registry('block', event => {
 })
 ```
 
+#### Example with optional settings
+
+Replace `event.create('kubejs:block_box')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('kubejs:block_box').hardness(2).resistance(6).soundType('wood').lightLevel(0.6)`
+
+- `.hardness(2)` Sets the mining hardness to 2.
+- `.resistance(6)` Sets blast resistance to 6.
+- `.soundType('wood')` Uses wood sounds.
+- `.lightLevel(0.6)` Sets the light level to 0.6 on the builder’s fractional scale.
+
 ### What it does
 
 The box fills the footprint and reaches half a block high. The outline’s maximum Y is 0.5.
@@ -81,6 +92,17 @@ StartupEvents.registry('block', event => {
 	event.create('kubejs:block_box_units').box(0, 0, 0, 1, 0.5, 1, false)
 })
 ```
+
+#### Example with optional settings
+
+Replace `event.create('kubejs:block_box_units')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('kubejs:block_box_units').hardness(2).resistance(6).soundType('wood').lightLevel(0.6)`
+
+- `.hardness(2)` Sets the mining hardness to 2.
+- `.resistance(6)` Sets blast resistance to 6.
+- `.soundType('wood')` Uses wood sounds.
+- `.lightLevel(0.6)` Sets the light level to 0.6 on the builder’s fractional scale.
 
 ### What it does
 

@@ -41,4 +41,6 @@ EntityEvents.drops('minecraft:cow', event => {
 
 ## What it does
 
+A hit attributed to the nearest player with `minecraft:player_attack` produced the type ID `player`.
+
 The source reported `generic` for generic damage. Other sources can return different type IDs.

@@ -14,6 +14,8 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/gradient-precedence.js`
 
+Run this example separately from other Painter examples. `Painter.clear()` removes their objects too. A later lookup by another tick handler can then return `null`.
+
 ## Syntax
 
 `colorT, colorB, colorR`

@@ -14,6 +14,9 @@ directory: true
 
 ## Crafting
 
+- [Load a shapeless recipe from JSON](../server/custom-shapeless.md)
+- [Change the result of one recipe](../server/replace-recipe-output.md)
+- [Replace one crafting ingredient](../server/replace-recipe-input.md)
 - [Add a shaped recipe](../server/add-shaped.md)
 - [Add a shapeless recipe](../server/add-shapeless.md)
 

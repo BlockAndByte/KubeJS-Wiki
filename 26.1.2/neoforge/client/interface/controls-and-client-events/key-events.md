@@ -62,6 +62,8 @@ KeyBindEvents.released('queue_audit_core', () => queueCoreKeyReleased++)
 
 ## What it does
 
+Holding F8 for nine ticks printed `Example pressed`, then held counts from 0 through 8, followed by `Example released 9`.
+
 First [register the key](../../../startup/interface/controls-and-client-events/register-key.md). These counters record presses, ticks while held and releases separately. One test press produced one press, eight held ticks and one release. The tick count varies with how long you hold the key.
 
 ## Read the tick count

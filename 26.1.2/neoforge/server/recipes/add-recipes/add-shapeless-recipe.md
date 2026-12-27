@@ -41,6 +41,8 @@ Use `.group('planks')` to group the planks in the recipe book. Both examples use
 
 ## Birch planks
 
+Change the recipe ending from `.id(id)` to `.category('misc').id(id)`. The recipe uses the miscellaneous category.
+
 ### Example
 
 ```javascript
@@ -64,6 +66,10 @@ ServerEvents.recipes(event => {
 Crafts four birch planks from any item in the birch logs tag.
 
 ## Mushroom stew
+
+Replace `.id(id)` with `.ingredients(['minecraft:red_mushroom', 'minecraft:bowl']).result('minecraft:mushroom_stew').keepIngredient('minecraft:bowl').id(id)` to use one red mushroom and a bowl, then return the bowl.
+
+Change the recipe ending from `.id(id)` to `.group('garden').category('misc').id(id)`. The group name is `garden`. Recipes can share a group while keeping distinct IDs. The recipe uses the miscellaneous category.
 
 ### Example
 

@@ -33,6 +33,16 @@ StartupEvents.registry('block', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('target')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('target').hardness(2).soundType('wood').lightLevel(0.6)`
+
+- `.hardness(2)` Sets the mining hardness to 2.
+- `.soundType('wood')` Uses wood sounds.
+- `.lightLevel(0.6)` Sets the light level to 0.6 on the builder’s fractional scale.
+
 ## What it does
 
 The target block returned a diamond hoe when the game requested its clone stack. This does not change its loot table. The callback retained its original level, position and state after the picked item was changed to a diamond hoe.

@@ -38,6 +38,8 @@ ServerEvents.loaded(event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Item')` with `Text.of('Item').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 Stores `minecraft:diamond` as the insertion text on the label `Item`.

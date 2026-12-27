@@ -36,6 +36,15 @@ StartupEvents.registry('block', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('kubejs:block_button_time', 'button')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('kubejs:block_button_time', 'button').hardness(2).resistance(6)`
+
+- `.hardness(2)` Sets the mining hardness to 2.
+- `.resistance(6)` Sets blast resistance to 6.
+
 ## What it does
 
 The registered button stores a press duration of 40 ticks.

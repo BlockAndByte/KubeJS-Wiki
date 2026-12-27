@@ -43,4 +43,6 @@ EntityEvents.afterHurt('minecraft:pig', event => {
 
 ## What it does
 
+A four-point hit logged `4` when the damage-changing listener was absent. With that listener registered first, the same hit logged `1`.
+
 Logs the amount at this stage of the event. A separate handler had reduced the hit to 1, so this callback read `1`. This example only reads the value.

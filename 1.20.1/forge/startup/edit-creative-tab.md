@@ -50,3 +50,10 @@ The Tools and Utilities tab gained an apple and lost the diamond hoe. A carrot a
 ## Issues
 
 > Using the old `.group()` method on an item builder stopped the server during startup. Use `StartupEvents.modifyCreativeTab` as shown above. This restriction concerns item registration. Recipe grouping is a separate operation.
+
+To keep an item in only one list, remove it from both lists first and add it back with explicit visibility. In the Forge check, the wooden hoe appeared only in the parent tab and the diamond hoe only in search. Calling `removeSearch` alone left the stone hoe in both lists.
+
+## Related tasks
+
+- [Keep an entry only in the tab](tab-parent-only.md)
+- [Keep an entry only in search](tab-search-only.md)

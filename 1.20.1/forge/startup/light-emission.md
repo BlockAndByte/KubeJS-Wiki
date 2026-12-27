@@ -31,6 +31,12 @@ BlockEvents.modification(event => {
 })
 ```
 
+To combine settings for `minecraft:stone`, add these lines at the start of the `block => { … }` callback.
+
+- `block.destroySpeed = 4`
+- `block.explosionResistance = 18`
+- `block.soundType = 'wood'`
+
 ## What it does
 
 The stone block state reported a light emission of nine. Setting the stone state to 9 changed its reported emission from zero to 9. Restoring the value returned it to zero. This checks the state value only.

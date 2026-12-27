@@ -50,6 +50,15 @@ StartupEvents.registry('fluid', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('kubejs:fluid_description')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('kubejs:fluid_description').translucent().noBucket()`
+
+- `.translucent()` Enables translucent fluid rendering.
+- `.noBucket()` Skips automatic bucket registration.
+
 ## What it does
 
 The fluid type returns `block.minecraft.water` as its translation key.

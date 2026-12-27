@@ -51,6 +51,8 @@ BlockEvents.rightClicked('minecraft:tuff', event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Meadow')` with `Text.of('Meadow').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 The cow's username, name and display name read `Meadow` after the change. Its type remained `minecraft:cow`. Clearing the custom name restored `minecraft:cow` as its username. The cow never enters the world.

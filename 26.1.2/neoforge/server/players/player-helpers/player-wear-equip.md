@@ -20,11 +20,11 @@ Right-click a yellow concrete with your main hand. Read the result in the server
 
 ## Syntax
 
-`player.damageEquipment(damageEquipment)`
+`player.damageEquipment(slot)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `damageEquipment` | `'head'` | Equipment slot containing the item to damage. |
+| `slot` | `'head'` | Equipment slot containing the item to damage. |
 
 `player.damageEquipment(slot, amount)`
 
@@ -80,4 +80,6 @@ BlockEvents.rightClicked('minecraft:yellow_concrete', event => {
 
 ## What it does
 
-In Survival with an empty helmet slot, the script temporarily equips an iron helmet. The three calls raised its damage to 1, 3 and 4 before removing it. The item did not break, so the callback was not exercised.
+In Survival with an empty helmet slot, the script temporarily equips an iron helmet. The three calls raised its damage to 1, 3 and 4 before removing it. The item survives these calls. A separate test exceeded its remaining durability. The callback ran once and received an empty stack (`0 minecraft:air`). The slot was empty afterward.
+
+For an offhand item, use the equipment slot `offhand`. Calling `damageEquipment('offhand', 3)` raised the sword’s damage from 2 to 5.

@@ -38,4 +38,4 @@ ServerEvents.loaded(event => {
 
 ## What it does
 
-The example uses a diamond hoe item entity without spawning it. Clearing the default pickup delay makes the delay check return `false`.
+The example uses a diamond hoe item entity without spawning it. Clearing the default pickup delay makes the delay check return `false`. In a separate test, the player picked up an iron hoe within three ticks of spawning it at their feet. A stone hoe with the default delay was still on the ground at that point.

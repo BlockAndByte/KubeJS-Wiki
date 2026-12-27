@@ -55,3 +55,7 @@ Saving the file or reloading scripts while you stay connected does not itself tr
 - [Add a shaped recipe](../server/recipes/add-recipes/add-shaped-recipe.md)
 - [Give a first-visit reward using persistent data](../scripting/persistent-data.md)
 - [Find script errors](logs.md)
+
+For help reading `callback` and `message` in the tables above, see [Reading syntax](../scripting/index.md#reading-syntax).
+
+To identify an item for your next script, [inspect the held stack](inspect-held-item.md).

@@ -43,6 +43,13 @@ ItemEvents.modification(event => {
 })
 ```
 
+To combine settings for `minecraft:prismarine_crystals`, add these lines at the start of the `item => { … }` callback.
+
+- `item.itemName = Text.of('Garden tool')`
+- `item.lore = [Text.of('Garden')]`
+
+For bold gold text with italics turned off, replace `Text.of('Sea glass')` with `Text.of('Sea glass').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 The custom name on a new stack of prismarine crystals is `Sea glass`.

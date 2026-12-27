@@ -37,6 +37,8 @@ ItemEvents.dynamicTooltips('clock_hint', event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Shows the time of day.')` with `Text.of('Shows the time of day.').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 The clock shows a line about the time of day. Both callbacks use the same action ID.

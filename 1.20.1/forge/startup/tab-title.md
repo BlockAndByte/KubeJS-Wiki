@@ -37,6 +37,8 @@ StartupEvents.modifyCreativeTab('minecraft:tools_and_utilities',event=>{
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Useful Tools')` with `Text.of('Useful Tools').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 The tools tab reported the title Useful Tools. In a separate check, the event changed a test tab’s title to Farm and its icon to a diamond hoe.

@@ -36,6 +36,21 @@ StartupEvents.registry('block', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('kubejs:block_type_crop', 'crop')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('kubejs:block_type_crop', 'crop').hardness(2).resistance(6)`
+
+- `.hardness(2)` Sets the mining hardness to 2.
+- `.resistance(6)` Sets blast resistance to 6.
+
 ## What it does
 
 Registers `kubejs:block_type_crop` with the following state properties — `age`. The seed item is `kubejs:block_type_crop_seeds`. There is no item under the block’s own ID.
+
+## Related tasks
+
+- [Configure growth](../crops/block-crop-growth.md)
+- [Change the shape](../crops/block-crop-shape.md)
+- [Select valid soil](../crops/block-crop-soil.md)

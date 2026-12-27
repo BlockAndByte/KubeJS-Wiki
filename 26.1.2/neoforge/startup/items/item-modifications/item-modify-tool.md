@@ -44,6 +44,11 @@ ItemEvents.modification(event => {
 })
 ```
 
+To combine settings for `minecraft:wooden_shovel`, add these lines at the start of the `item => { … }` callback.
+
+- `item.maxDamage = 505`
+- `item.repairCost = 5`
+
 ## What it does
 
 The wooden shovel has a default mining speed of 2.5 with an empty list of special rules.

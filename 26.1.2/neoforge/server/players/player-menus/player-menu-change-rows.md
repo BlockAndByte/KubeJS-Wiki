@@ -64,6 +64,8 @@ BlockEvents.rightClicked('minecraft:green_concrete', event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Garden')` with `Text.of('Garden').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 The menu switches from one row to three and back to one. The title stays the same. Changing the row count creates a new server menu and calls the previous close handler. The last slot index changes from 8 to 26 and back to 8.

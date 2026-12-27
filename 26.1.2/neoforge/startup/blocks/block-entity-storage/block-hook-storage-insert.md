@@ -81,6 +81,17 @@ StartupEvents.registry('block', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('kubejs:block_hook_storage_insert')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('kubejs:block_hook_storage_insert').hardness(2).resistance(6).soundType('wood').lightLevel(0.6)`
+
+- `.hardness(2)` Sets the mining hardness to 2.
+- `.resistance(6)` Sets blast resistance to 6.
+- `.soundType('wood')` Uses wood sounds.
+- `.lightLevel(0.6)` Sets the light level to 0.6 on the builder’s fractional scale.
+
 ## What it does
 
 Offers six sticks to a stack of 60. The log shows `2 / 64` for the remainder and final count.

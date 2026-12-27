@@ -32,6 +32,11 @@ ItemEvents.modification(event => {
 })
 ```
 
+To combine settings for `minecraft:diamond_hoe`, add these lines at the start of the `item => { … }` callback.
+
+- `item.setAttackSpeed(-2)`
+- `item.maxDamage = 750`
+
 ## What it does
 
 The main-hand modifier on the hoe reported six. The offhand collection was empty.

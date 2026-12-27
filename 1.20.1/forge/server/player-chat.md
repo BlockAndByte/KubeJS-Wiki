@@ -32,3 +32,9 @@ PlayerEvents.chat(event => console.info('chat ' + event.message))
 ## What it does
 
 The client sent `Hello Forge` in the integrated world. The chat event exposed that text in `event.message` after decoration.
+
+## Related tasks
+
+- [Read the message before delivery](decorate-chat.md)
+- [Check cancellation](chat-cancel-delivery.md)
+- [Register a command](command-registry.md)

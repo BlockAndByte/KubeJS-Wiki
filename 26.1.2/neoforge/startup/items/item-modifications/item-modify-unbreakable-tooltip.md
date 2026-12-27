@@ -36,6 +36,11 @@ ItemEvents.modification(event => {
 })
 ```
 
+To combine settings for `minecraft:iron_hoe`, add these lines at the start of the `item => { … }` callback.
+
+- `item.glintOverride = true`
+- `item.rarity = 'epic'`
+
 ## What it does
 
 The iron hoe has the unbreakable component. Only the component’s presence was checked.

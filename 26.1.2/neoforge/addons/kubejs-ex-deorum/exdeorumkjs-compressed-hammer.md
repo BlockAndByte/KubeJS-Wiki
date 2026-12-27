@@ -14,6 +14,8 @@ section: Addons
 
 Replace the original recipe using the values from Ex Deorum.
 
+> Ex Deorum 4.0 reports a missing `ExDeorumKubeJsPlugin` at startup. The separate ExDeorumKJS 2601.2.0 plugin loaded and the world opened with this example. Check both plugin entries in the log when diagnosing registration problems.
+
 ## Syntax
 
 `event.recipes.exdeorum.compressed_hammer(result, input, amount).id(id)`
@@ -46,7 +48,7 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-The compressed hammer recipe specifies nine crushed blackstone. The replacement registered under its new ID.
+The compressed hammer recipe specifies nine crushed blackstone. Breaking `exdeorum:compressed_blackstone` with a compressed diamond hammer dropped nine individual units of crushed blackstone in one stack.
 
 ## Issues
 

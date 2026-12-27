@@ -38,6 +38,10 @@ ServerEvents.recipes(event => {
 })
 ```
 
+### Example with optional settings
+
+Change the recipe ending from `.id('kubejs:probe_hoe')` to `.group('garden').noMirror().id('kubejs:probe_hoe')`. The group name is `garden`. Recipes can share a group while keeping distinct IDs. The grid must match the given orientation.
+
 ## What it does
 
 Place two diamonds across the top and two sticks below the right diamond. The script replaces `minecraft:diamond_hoe` with `kubejs:probe_hoe` as the recipe ID. The output item stays `minecraft:diamond_hoe`. The diamond pickaxe recipe remains available.

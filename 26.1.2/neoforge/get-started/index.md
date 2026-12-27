@@ -10,6 +10,9 @@ Start with an existing Minecraft instance that has KubeJS installed. Choose wher
 
 ## Articles
 
+- [Change the window title and icon](window-branding.md)
+- [Set default options for new players](default-options.md)
+- [Inspect the item in either hand](inspect-held-item.md)
 - [Find script errors](logs.md)
 - [Find your Minecraft instance](installation.md)
 - [Reload or restart](reload.md)

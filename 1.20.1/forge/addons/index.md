@@ -33,13 +33,11 @@ Choose an addon for its verified examples.
 </details>
 
 <details class="addon-group" id="apotheosisjs" markdown="1">
-<summary>ApotheosisJS<span>Startup events with a test mapping resource</span></summary>
+<summary>ApotheosisJS<span>Affixes, gems, charms, enchanting and spawners</span></summary>
 
 - [ApotheosisJS](apotheosisjs/overview.md)
 - [Assign a registered rarity](apotheosisjs/affix-rarity.md)
 - [Check whether an item is a gem](apotheosisjs/gem-validation.md)
-- [Detect loot category registration](apotheosisjs/categories.md)
-- [Detect spawner stat registration](apotheosisjs/stats.md)
 - [Enable and disable potion charms](apotheosisjs/charm-state.md)
 - [Observe the socket count](apotheosisjs/socket-count.md)
 - [Read and set enchantment library points](apotheosisjs/library-points.md)
@@ -831,17 +829,6 @@ Choose an addon for its verified examples.
 
 - [RangedJS](rangedjs/overview.md)
 - [Register ranged weapons](rangedjs/bows.md)
-
-</details>
-
-<details class="addon-group" id="recipe-stages-js" markdown="1">
-<summary>Recipe Stages JS<span>Stage assignments with a classpath correction</span></summary>
-
-- [Recipe Stages JS](recipe-stages-js/overview.md)
-- [Assign a stage to one item](recipe-stages-js/item.md)
-- [Assign a stage to one recipe](recipe-stages-js/recipe.md)
-- [Assign a stage to several items](recipe-stages-js/items.md)
-- [Assign a stage to several recipes](recipe-stages-js/recipes.md)
 
 </details>
 

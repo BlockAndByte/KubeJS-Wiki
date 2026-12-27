@@ -33,6 +33,17 @@ StartupEvents.registry('item', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('small_hammer')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('small_hammer').rarity('rare').fireResistant().glow(true).maxStackSize(8)`
+
+- `.rarity('rare')` Uses the rare item name color.
+- `.fireResistant()` Protects the dropped item from fire.
+- `.glow(true)` Adds an enchantment glint.
+- `.maxStackSize(8)` Limits a stack to eight items.
+
 ## What it does
 
 `/kjs reload startup_scripts` ran the top-level code a second time. `StartupEvents.init` and the item registry callback each stayed at one execution. The registered item was still available. Restart Minecraft to run startup registration again.

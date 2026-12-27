@@ -18,3 +18,5 @@ The callback runs when a player joins. If you saved the script while playing, re
 ## Try a client script
 
 [Add a tooltip line](../client/add-tooltip.md) and hover over a stick in your inventory.
+
+To identify an item for your next script, [inspect the held stack](inspect-held-item.md).

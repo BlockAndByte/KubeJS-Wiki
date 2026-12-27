@@ -26,6 +26,10 @@ ItemEvents.modification(event => {
 })
 ```
 
+To combine settings for `minecraft:stick`, add this line at the start of the `item => { … }` callback.
+
+- `item.burnTime = 800`
+
 ## What it does
 
 A stick reported a maximum of 16 after startup.

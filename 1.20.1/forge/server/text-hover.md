@@ -124,6 +124,8 @@ ServerEvents.loaded(event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Hi')` with `Text.of('Hi').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 Calling `.hover('note')` stored a show-text hover event. The component kept the selected uniform font and insertion string.

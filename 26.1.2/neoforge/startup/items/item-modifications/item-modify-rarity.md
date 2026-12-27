@@ -39,6 +39,10 @@ ItemEvents.modification(event => {
 })
 ```
 
+To combine settings for `minecraft:prismarine_shard`, add this line at the start of the `item => { … }` callback.
+
+- `item.glintOverride = true`
+
 ## What it does
 
 Prismarine shards report `EPIC` rarity.

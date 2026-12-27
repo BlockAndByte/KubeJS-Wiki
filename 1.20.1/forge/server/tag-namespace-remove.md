@@ -57,6 +57,17 @@ ServerEvents.tags('item', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('marker')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('marker').rarity('rare').fireResistant().glow(true).maxStackSize(8)`
+
+- `.rarity('rare')` Uses the rare item name color.
+- `.fireResistant()` Protects the dropped item from fire.
+- `.glow(true)` Adds an enchantment glint.
+- `.maxStackSize(8)` Limits a stack to eight items.
+
 ## What it does
 
 Using `event.remove('kubejs:local', '@minecraft')` removed the vanilla stick while preserving the item registered under another namespace.

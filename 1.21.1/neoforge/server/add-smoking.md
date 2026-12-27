@@ -32,6 +32,10 @@ ServerEvents.recipes(event => {
 })
 ```
 
+### Example with optional settings
+
+Change the recipe ending from `.id('kubejs:sample_smoking')` to `.group('garden').category('food').id('kubejs:sample_smoking')`. The group name is `garden`. Recipes can share a group while keeping distinct IDs. The recipe uses the food category.
+
 ## What it does
 
 The new recipe produces cooked beef. Its ID is `kubejs:sample_smoking`. The vanilla recipe stays available.

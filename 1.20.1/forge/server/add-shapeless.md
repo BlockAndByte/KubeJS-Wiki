@@ -34,6 +34,10 @@ ServerEvents.recipes(event => {
 })
 ```
 
+### Example with optional settings
+
+Change the recipe ending from `.id('kubejs:steel')` to `.group('garden').id('kubejs:steel')`. The group name is `garden`. Recipes can share a group while keeping distinct IDs.
+
 ## What it does
 
 Place one iron ingot and one flint in any two slots. Both tested arrangements produced flint and steel after a reload. Coal in place of iron gave no output.

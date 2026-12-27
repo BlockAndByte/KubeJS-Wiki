@@ -32,6 +32,10 @@ ServerEvents.recipes(event => {
 })
 ```
 
+### Example with optional settings
+
+Change the recipe ending from `.id('kubejs:sample_blasting')` to `.group('garden').category('misc').id('kubejs:sample_blasting')`. The group name is `garden`. Recipes can share a group while keeping distinct IDs. The recipe uses the miscellaneous category.
+
 ## What it does
 
 The new recipe produces an iron ingot. Its ID is `kubejs:sample_blasting`. The vanilla recipe stays available.

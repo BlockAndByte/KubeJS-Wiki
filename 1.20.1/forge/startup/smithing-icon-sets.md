@@ -35,6 +35,16 @@ StartupEvents.registry('item', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('armor_set','smithing_template')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('armor_set','smithing_template').rarity('rare').fireResistant().glow(true)`
+
+- `.rarity('rare')` Uses the rare item name color.
+- `.fireResistant()` Protects the dropped item from fire.
+- `.glow(true)` Adds an enchantment glint.
+
 ## What it does
 
 The armor preset stored four base icons, tools stored five and equipment combined all nine. The crystal preset provided six additional slot icons and the ingot and crystal preset provided seven. The individual icon helpers produced the same sets. The helmet, chestplate, leggings, boots and five tool helpers each supplied one base-slot icon. The seven material helpers each supplied one additional-slot icon. `dustIcon()` selected redstone dust, `shardIcon()` selected amethyst and `lapisIcon()` selected lapis lazuli.

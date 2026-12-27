@@ -65,6 +65,19 @@ StartupEvents.registry('block', event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Garden Box')` with `Text.of('Garden Box').gold().bold().italic(false)`. Keep any following calls on the same component.
+
+### Example with optional settings
+
+Replace `event.create('kubejs:block_hook_storage_data_named')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('kubejs:block_hook_storage_data_named').hardness(2).resistance(6).soundType('wood').lightLevel(0.6)`
+
+- `.hardness(2)` Sets the mining hardness to 2.
+- `.resistance(6)` Sets blast resistance to 6.
+- `.soundType('wood')` Uses wood sounds.
+- `.lightLevel(0.6)` Sets the light level to 0.6 on the builder’s fractional scale.
+
 ## What it does
 
 Sets the display name to Garden Box. Reading the name on the isolated test server returned the translation key `block.kubejs.block_hook_storage_data_named`. The client display has not been checked.

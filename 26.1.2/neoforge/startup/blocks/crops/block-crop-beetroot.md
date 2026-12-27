@@ -51,6 +51,15 @@ StartupEvents.registry('block', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('kubejs:block_crop_beetroot', 'crop')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('kubejs:block_crop_beetroot', 'crop').hardness(2).resistance(6)`
+
+- `.hardness(2)` Sets the mining hardness to 2.
+- `.resistance(6)` Sets blast resistance to 6.
+
 ## What it does
 
 The beetroot outline starts at 2 of 16 units high and reaches 8 of 16 at the final age.

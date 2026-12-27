@@ -14,6 +14,8 @@ section: Addons
 
 Use the ExDeorumKJS mesh builder to register an item and leave its recipe to a separate script.
 
+> Ex Deorum 4.0 reports a missing `ExDeorumKubeJsPlugin` at startup. The separate ExDeorumKJS 2601.2.0 plugin loaded and the world opened with this example. Check both plugin entries in the log when diagnosing registration problems.
+
 ## Syntax
 
 `ExDeorumEvents.registry(registry, callback)`
@@ -51,7 +53,7 @@ ExDeorumEvents.registry('mesh', event => {
 
 ## What it does
 
-The mesh appeared in the item registry without an automatically generated recipe.
+The mesh appeared in the item registry without an automatically generated recipe. Right-clicking an empty oak sieve with it put `kubejs:flint_mesh` in the sieve’s mesh slot.
 
 ## Issues
 

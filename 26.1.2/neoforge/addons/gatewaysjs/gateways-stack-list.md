@@ -12,39 +12,49 @@ section: Addons
 
 **Folder** [`kubejs/server_scripts/`](../../server/index.md)
 
-Use an item array to prepare a reward for completing a gateway. This example only builds a draft.
+Prepare a completion reward for a gateway without registering the draft. Create the stacks inside `ServerEvents.loaded`. On Minecraft 26.1.2 a top-level `Item.of` call here fails with `Components not bound yet`.
 
 ## Syntax
+
+`ServerEvents.loaded(callback)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `callback` | `event => { … }` | Waits until the server has finished loading. |
+
+`Gateway.customBuilder(id)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `id` | `'kubejs:reward_preview'` | Names the draft gateway. |
+
+`Item.of(item, count)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `item` | `'minecraft:apple'` | Selects the item for the second stack. |
+| `count` | `2` | Creates two apples. The hoe uses the one-argument form for one item. |
 
 `draft.addStackListReward(items)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `items` | `items` | Item stacks granted together. |
-
-`draft.addStackListReward(items)` Check whether the reward builder returns the original draft.
+| `items` | `items` | Groups the diamond hoe and two apples into one reward. |
 
 ## Example
 
 ```javascript
-// Prepare the completion reward when server scripts load.
-function previewGateReward() {
+// Wait until the server has loaded the item components.
+ServerEvents.loaded(event => {
 	// Keep this draft separate from registered gateways.
 	const draft = Gateway.customBuilder('kubejs:reward_preview')
-
 	// Include a diamond hoe and two apples in one reward.
-	// Item, count.
 	const items = [Item.of('minecraft:diamond_hoe'), Item.of('minecraft:apple', 2)]
-
 	// Check whether the reward builder returns the original draft.
 	console.info('Completion reward accepted ' + (draft.addStackListReward(items) === draft))
-}
-
-previewGateReward()
+})
 ```
 
 ## What it does
 
-The server logs `Completion reward accepted true`. An item array works directly. A JSON string passed to this same call can trigger an item lookup error. The draft never opens a gateway or gives the player items.
-
-In a separate check, a reward wrapper returned the original reward object. This check did not open a gateway.
+The server logged `Completion reward accepted true`. The method returned the same draft, so you can continue configuring it. The example leaves the draft unregistered.

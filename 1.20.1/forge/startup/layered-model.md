@@ -41,6 +41,17 @@ StartupEvents.registry('item', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('garden')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('garden').rarity('rare').fireResistant().glow(true).maxStackSize(8)`
+
+- `.rarity('rare')` Uses the rare item name color.
+- `.fireResistant()` Protects the dropped item from fire.
+- `.glow(true)` Adds an enchantment glint.
+- `.maxStackSize(8)` Limits a stack to eight items.
+
 ## What it does
 
 The client loaded the handheld parent, a diamond hoe on layer zero and a stick on layer one. The tint callback for layer one returned red.

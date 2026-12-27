@@ -10,7 +10,7 @@ examples:
   - addon.rangedjs.identify-the-block-hit-by-a-crossbow-arrow.example1
 ---
 
-Requires [RangedJS 1.3.1-neoforge-1.21.1](overview.md).
+Tested with [RangedJS 1.3.2+1.21.1](overview.md).
 
 Save this in `kubejs/server_scripts/rangedjs_identify-the-block-hit-by-a-crossbow-arrow.js`. Restart Minecraft.
 

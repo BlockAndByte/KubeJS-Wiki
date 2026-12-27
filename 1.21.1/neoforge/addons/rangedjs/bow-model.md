@@ -10,7 +10,7 @@ examples:
   - addon.rangedjs.bow-model.example1
 ---
 
-Requires [RangedJS 1.3.1-neoforge-1.21.1](overview.md).
+Tested with [RangedJS 1.3.2+1.21.1](overview.md).
 
 Save this in `kubejs/client_scripts/rangedjs_bow-model.js`. Restart Minecraft.
 
@@ -35,6 +35,8 @@ ClientEvents.generateAssets('after_mods', event => {
 ```
 
 ## What it does
+
+RangedJS 1.3.2 and KubeJS build 381 registered both a bow and a crossbow in the same test. The earlier startup failure below concerns RangedJS 1.3.1.
 
 The generated field bow model had three pulling overrides. The last referenced the third pulling model, ending in `bow_pulling_2`.
 

@@ -65,3 +65,7 @@ ServerEvents.loaded(event => {
 The `reload` branch contained `client_scripts`, `config`, `lang`, `server_scripts`, `startup_scripts` and `textures`. The `errors` branch listed `client`, `server` and `startup`.
 
 The command tree lacked `input_recipes`, `output_recipes` and `check_recipe_conflicts`.
+
+## Related tasks
+
+- [Inspect a held stack](../get-started/inspect-held-item.md)

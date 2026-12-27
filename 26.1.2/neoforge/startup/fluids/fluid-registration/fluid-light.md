@@ -50,6 +50,15 @@ StartupEvents.registry('fluid', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('kubejs:fluid_light')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('kubejs:fluid_light').translucent().noBucket()`
+
+- `.translucent()` Enables translucent fluid rendering.
+- `.noBucket()` Skips automatic bucket registration.
+
 ## What it does
 
 The fluid type reports light level 9.

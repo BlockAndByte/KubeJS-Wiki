@@ -39,6 +39,8 @@ ServerEvents.loaded(event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Ready')` with `Text.of('Ready').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 The default icon is absent and the configured icon size is 16. This example inspects the data without displaying a notification.

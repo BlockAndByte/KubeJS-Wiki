@@ -73,3 +73,12 @@ ServerEvents.loaded(event => {
 ## What it does
 
 The default water and lava stacks contain 1,000 mB each. Pass an amount to either shortcut or to `Fluid.of` to change it.
+
+## Compare the example volumes
+
+| Call | Volume in mB | Fraction of a 1,000 mB bucket |
+| --- | ---: | ---: |
+| `Fluid.water()` or `Fluid.lava()` | 1,000 | 1 |
+| `Fluid.water(250)` | 250 | 1/4 |
+| `Fluid.lava(500)` | 500 | 1/2 |
+| `Fluid.of('minecraft:lava', 100)` | 100 | 1/10 |

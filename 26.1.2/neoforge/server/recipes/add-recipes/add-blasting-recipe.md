@@ -54,11 +54,21 @@ ServerEvents.recipes(event => {
 
 {% include recipes.html ids="iron_ingot_from_blasting_raw_iron" %}
 
+### Example with optional settings
+
+Change the recipe ending from `.id(id)` to `.group('garden').category('misc').id(id)`. The group name is `garden`. Recipes can share a group while keeping distinct IDs. The recipe uses the miscellaneous category.
+
 ## What it does
 
 Processes raw iron in a blast furnace for 100 ticks and produces one iron ingot.
 
 ## Modifiers
+
+Replace the indicated ending in the original example. Try one row at a time. Each variant registered in game.
+
+| Change | Original ending | Replacement |
+| --- | --- | --- |
+| Cooking settings | `.id(id)` | `.ingredient('minecraft:raw_iron').result('2x minecraft:iron_ingot').time(80).experience(0.5).id(id)` |
 
 [Compare modifiers by recipe type](../modifiers/recipe-modifier-guide.md)
 

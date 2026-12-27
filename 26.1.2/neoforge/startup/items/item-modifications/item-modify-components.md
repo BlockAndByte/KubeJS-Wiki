@@ -46,6 +46,10 @@ ItemEvents.modification(event => {
 })
 ```
 
+To combine settings for `minecraft:rabbit_foot`, add this line at the start of the `item => { … }` callback.
+
+- `item.rarity = 'epic'`
+
 ## What it does
 
 New rabbit foot stacks report a glint.

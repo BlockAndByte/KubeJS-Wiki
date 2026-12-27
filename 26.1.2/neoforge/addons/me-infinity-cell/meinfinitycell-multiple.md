@@ -47,6 +47,8 @@ StartupEvents.registry('item', event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Supplies')` with `Text.of('Supplies').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 Simulated extraction returned seven units each for sticks and water and zero for lava. AE2 adds ME before the name and Infinity Cell after it.

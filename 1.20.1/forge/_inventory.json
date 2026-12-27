@@ -10469,32 +10469,6 @@
     "issues": false,
     "examples": 0
   },
-  "addon.apotheosisjs.categories": {
-    "goal": "Use addons",
-    "topic": "ApotheosisJS",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [],
-    "status": "Example",
-    "mod": "ApotheosisJS",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.apotheosisjs.stats": {
-    "goal": "Use addons",
-    "topic": "ApotheosisJS",
-    "also": [],
-    "sides": [
-      "startup"
-    ],
-    "events": [],
-    "status": "Example",
-    "mod": "ApotheosisJS",
-    "issues": false,
-    "examples": 1
-  },
   "addon.apotheosisjs.overview": {
     "goal": "Use addons",
     "topic": "ApotheosisJS",
@@ -13313,69 +13287,6 @@
     "issues": false,
     "examples": 0
   },
-  "addon.recipe-stages-js.recipe": {
-    "goal": "Use addons",
-    "topic": "Recipe Stages JS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [],
-    "status": "Example",
-    "mod": "Recipe Stages JS",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.recipe-stages-js.recipes": {
-    "goal": "Use addons",
-    "topic": "Recipe Stages JS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [],
-    "status": "Example",
-    "mod": "Recipe Stages JS",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.recipe-stages-js.item": {
-    "goal": "Use addons",
-    "topic": "Recipe Stages JS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [],
-    "status": "Example",
-    "mod": "Recipe Stages JS",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.recipe-stages-js.items": {
-    "goal": "Use addons",
-    "topic": "Recipe Stages JS",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [],
-    "status": "Example",
-    "mod": "Recipe Stages JS",
-    "issues": false,
-    "examples": 1
-  },
-  "addon.recipe-stages-js.overview": {
-    "goal": "Use addons",
-    "topic": "Recipe Stages JS",
-    "also": [],
-    "sides": [],
-    "events": [],
-    "status": "Reference",
-    "mod": "Recipe Stages JS",
-    "issues": false,
-    "examples": 0
-  },
   "addon.render-js.triangle": {
     "goal": "Use addons",
     "topic": "RenderJS (Forge)",
@@ -13869,5 +13780,51 @@
     "mod": "Core",
     "issues": false,
     "examples": 0
+  },
+  "core.get-started.inspect-held-item": {
+    "goal": "Get started",
+    "topic": "Setup and first steps",
+    "also": [],
+    "sides": [],
+    "events": [],
+    "status": "Reference",
+    "mod": "Core",
+    "issues": false,
+    "examples": 0
+  },
+  "core.get-started.default-options": {
+    "goal": "Get started",
+    "topic": "Setup and first steps",
+    "also": [],
+    "sides": [],
+    "events": [],
+    "status": "Reference",
+    "mod": "Core",
+    "issues": false,
+    "examples": 0
+  },
+  "core.get-started.window-branding": {
+    "goal": "Get started",
+    "topic": "Setup and first steps",
+    "also": [],
+    "sides": [],
+    "events": [],
+    "status": "Reference",
+    "mod": "Core",
+    "issues": false,
+    "examples": 0
+  },
+  "core.startup.custom-mod-name": {
+    "goal": "Customize the client",
+    "topic": "Item display",
+    "also": [],
+    "sides": [
+      "startup"
+    ],
+    "events": [],
+    "status": "Example",
+    "mod": "Core",
+    "issues": false,
+    "examples": 1
   }
 }

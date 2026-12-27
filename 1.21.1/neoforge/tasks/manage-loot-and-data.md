@@ -30,6 +30,8 @@ directory: true
 
 ## Item tags
 
+- [Remove one item from all tags](../server/remove-item-tags.md)
+- [Clear one item tag](../server/clear-one-tag.md)
 - [Add an item to a tag](../server/add-item-tag.md)
 - [Filter an item tag with a regular expression](../server/filter-planks.md)
 

@@ -56,6 +56,10 @@ ServerEvents.recipes(event => {
 
 {% include recipes.html ids="gold_ingot_from_smelting_raw_gold" %}
 
+### Example with optional settings
+
+Change the recipe ending from `.id(id)` to `.group('garden').category('misc').id(id)`. The group name is `garden`. Recipes can share a group while keeping distinct IDs. The recipe uses the miscellaneous category.
+
 ## What it does
 
 Smelts raw gold into a gold ingot in 200 ticks.

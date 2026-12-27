@@ -39,6 +39,11 @@ ItemEvents.modification(event => {
 })
 ```
 
+To combine settings for `minecraft:raw_iron`, add these lines at the start of the `item => { … }` callback.
+
+- `item.maxStackSize = 8`
+- `item.rarity = 'rare'`
+
 ## What it does
 
 Raw iron has a damage resistance component referencing `minecraft:is_fire`.

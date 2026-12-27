@@ -37,6 +37,16 @@ StartupEvents.registry('block', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('kubejs:audit_light')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('kubejs:audit_light').hardness(2).resistance(6).soundType('wood')`
+
+- `.hardness(2)` Sets the mining hardness to 2.
+- `.resistance(6)` Sets blast resistance to 6.
+- `.soundType('wood')` Uses wood sounds.
+
 ## What it does
 
 Registers a block that emits light at level 9 and has no inventory item. In a test world, choose an empty space one block toward positive Z and place it with `/setblock ~ ~ ~1 kubejs:audit_light`.

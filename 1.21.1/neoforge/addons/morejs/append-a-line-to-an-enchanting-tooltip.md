@@ -33,6 +33,8 @@ MoreJS.enchantmentTableTooltip(event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Bring lapis lazuli')` with `Text.of('Bring lapis lazuli').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 The client opened an enchanting table with a diamond sword and lapis. The tooltip’s component list contained the reminder. A control inserted a line at index zero, removed it and restored the original lines.

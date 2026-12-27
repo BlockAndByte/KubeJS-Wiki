@@ -34,3 +34,8 @@ StartupEvents.registry('mob_effect', event => {
 ## What it does
 
 The first effect was beneficial with red as its color. The second was harmful.
+
+## Related tasks
+
+- [Run an effect each tick](effect-tick.md)
+- [Modify an attribute](effect-attribute.md)

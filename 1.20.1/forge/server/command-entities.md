@@ -14,6 +14,8 @@ Load this server script before opening the test world.
 
 Use `/probeblocks` for the block and item arguments. `/probetarget` takes a single entity, an entity selection, a particle and an existing scoreboard objective.
 
+Run this example by itself. Other examples register the same command. With permission to use selectors, run `/scoreboard objectives add orchard dummy` once, then `/probetarget @s @a minecraft:flame orchard`. With one player online the log showed `target minecraft:player/1/minecraft:flame/orchard`.
+
 ## Syntax
 
 `A.ENTITY` requires one entity. Use `A.ENTITIES` to accept several.

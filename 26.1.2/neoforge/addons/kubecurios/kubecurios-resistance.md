@@ -14,6 +14,8 @@ section: Addons
 
 This KubeCurios example uses an existing ring slot that accepts the new item.
 
+> KubeCurios 1.4.1 requires KubeJS 8.0.8 and Curios 15.0.0. NeoForge refused to load it with KubeJS 8.0.9 and Curios 15.0.1. See [KubeCurios dependencies](kubecurios.md#dependencies).
+
 ## Syntax
 
 `event.create(id, type).slot(slot).resistanceOnHurt(durationTicks, cooldownTicks)`
@@ -45,4 +47,4 @@ StartupEvents.registry('item', event => {
 
 ## What it does
 
-A hit grants the wearer Resistance for 60 ticks. The second argument sets a separate 16-tick cooldown for the trigger.
+A hit from a zombie granted the wearer Resistance for 60 ticks. The effect had 59 ticks remaining at the next check. A mob attack attributed to a pig also worked. Generic damage without an attacker gave no effect in either test. The second argument sets a separate 16-tick cooldown for the trigger.

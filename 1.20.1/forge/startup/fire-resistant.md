@@ -39,6 +39,16 @@ StartupEvents.registry('item', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('ember_token')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('ember_token').rarity('rare').glow(true).maxStackSize(8)`
+
+- `.rarity('rare')` Uses the rare item name color.
+- `.glow(true)` Adds an enchantment glint.
+- `.maxStackSize(8)` Limits a stack to eight items.
+
 ## What it does
 
 The ember and iron tokens both survived 50 ticks in lava. Calling `fireResistant()` has the same effect as passing `true`. The paper token used `false` and was destroyed.

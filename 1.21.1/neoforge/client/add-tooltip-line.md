@@ -35,8 +35,16 @@ ItemEvents.modifyTooltips(event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Use on dirt to make farmland.')` with `Text.of('Use on dirt to make farmland.').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 The diamond hoe shows a farming hint at the bottom of its normal tooltip.
 
 The rendered tooltip placed the new line below attack damage and attack speed.
+
+## Related tasks
+
+- [Choose the line position](insert-tooltip-line.md)
+- [Clear existing text](clear-tooltip-lines.md)
+- [Update a tooltip dynamically](dynamic-tooltip-line.md)

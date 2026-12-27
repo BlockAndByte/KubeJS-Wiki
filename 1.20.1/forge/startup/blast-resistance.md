@@ -26,6 +26,11 @@ BlockEvents.modification(event => {
 })
 ```
 
+To combine settings for `minecraft:stone`, add these lines at the start of the `block => { … }` callback.
+
+- `block.destroySpeed = 4`
+- `block.soundType = 'wood'`
+
 ## What it does
 
 Stone reports an explosion resistance of 12. Cobblestone remains at 6.

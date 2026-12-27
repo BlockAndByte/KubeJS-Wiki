@@ -56,6 +56,15 @@ BlockEvents.detectorPowered('signal', event => on++)
 BlockEvents.detectorUnpowered('signal', event => off++)
 ```
 
+### Example with optional settings
+
+Replace `event.create('signal_detector', 'detector')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('signal_detector', 'detector').hardness(2).resistance(6)`
+
+- `.hardness(2)` Sets the mining hardness to 2.
+- `.resistance(6)` Sets blast resistance to 6.
+
 ## What it does
 
 The client observed the detector’s powered state turn on and off. Only the server received two change callbacks, one powered callback and one unpowered callback.

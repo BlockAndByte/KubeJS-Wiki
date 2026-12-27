@@ -32,6 +32,16 @@ StartupEvents.registry('item', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('durable_shears', 'shears')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('durable_shears', 'shears').rarity('rare').fireResistant().glow(true)`
+
+- `.rarity('rare')` Uses the rare item name color.
+- `.fireResistant()` Protects the dropped item from fire.
+- `.glow(true)` Adds an enchantment glint.
+
 ## What it does
 
 Shears created without a durability setting reported zero maximum damage. Explicitly setting it to 238 gave the second pair 238 durability.

@@ -46,6 +46,16 @@ StartupEvents.registry('block', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('fragile')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('fragile').hardness(2).soundType('wood').lightLevel(0.6)`
+
+- `.hardness(2)` Sets the mining hardness to 2.
+- `.soundType('wood')` Uses wood sounds.
+- `.lightLevel(0.6)` Sets the light level to 0.6 on the builder’s fractional scale.
+
 ## What it does
 
 The exploded callback received an explosion object, a damage source and a radius of two. Its `ctx.cause.type` identified the pig supplied by the explosion builder. A constructed explosion context reported the pig as both cause and igniter and a radius of three. The saved `blockState` retained stone after the live `block` changed to granite. The context did not detonate the explosion.

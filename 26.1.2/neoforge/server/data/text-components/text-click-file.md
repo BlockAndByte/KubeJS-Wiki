@@ -38,6 +38,8 @@ ServerEvents.loaded(event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Details')` with `Text.of('Details').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 Attaches `OpenFile[path=latest.log]` to the label `Details`. The script inspects the click event on the server without sending the label to a client or triggering the action.

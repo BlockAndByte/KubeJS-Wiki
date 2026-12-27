@@ -63,6 +63,14 @@ StartupEvents.registry('enchantment', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('type0')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('type0').maxLevel(3)`
+
+- `.maxLevel(3)` Caps the enchantment at level 3.
+
 ## What it does
 
 Use `armor()` for armor or select a slot with `armorHead()`, `armorChest()`, `armorLegs()` or `armorFeet()`. A helmet also passed `wearable()`. The matching fishing rod, trident, bow and crossbow passed `fishingRod()`, `trident()`, `bow()` and `crossbow()` respectively. A diamond hoe passed both `breakable()` and `vanishable()`. All twelve rejected a stick.

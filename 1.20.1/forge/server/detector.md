@@ -59,6 +59,15 @@ BlockEvents.detectorUnpowered('gate', event =>
 )
 ```
 
+### Example with optional settings
+
+Replace `event.create('gate_detector', 'detector')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('gate_detector', 'detector').hardness(2).resistance(6)`
+
+- `.hardness(2)` Sets the mining hardness to 2.
+- `.resistance(6)` Sets blast resistance to 6.
+
 ## What it does
 
 Register a block with `event.create('gate_detector', 'detector')` in the startup block registry. Listen for `'gate'` in server scripts. The suffix is stripped from the detector ID. A detector event created with power on retained its detector ID, block position and level.

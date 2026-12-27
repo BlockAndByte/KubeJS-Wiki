@@ -32,6 +32,15 @@ StartupEvents.registry('item', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('ember')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('ember').rarity('rare').glow(true)`
+
+- `.rarity('rare')` Uses the rare item name color.
+- `.glow(true)` Adds an enchantment glint.
+
 ## What it does
 
 The furnace accepted the ember as fuel and rejected the charge item. Forge reported 400 ticks of smelting fuel for the ember and zero for an unconfigured item. The ember with `unstackable()` stacked to one and the control stacked to 64.

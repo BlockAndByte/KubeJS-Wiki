@@ -19,7 +19,7 @@ Save the following files before starting Minecraft. Restart after changing start
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `recipe` | `recipe` | Deserialized recipe to add after initialization. |
-| `flag` | `true` | The example passes true when registering the deserialized recipe. The false case was not tested. |
+| `flag` | `true` | With `logAddedRecipes` enabled, `true` adds the `[json]` marker to the log entry. With `false` the marker is absent. Both values registered the recipe. |
 | `id` | `'minecraft:diamond_hoe'` | Sets the recipe identifier. |
 
 `recipe.afterLoaded()`

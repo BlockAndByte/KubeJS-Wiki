@@ -34,6 +34,14 @@ StartupEvents.registry('enchantment', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('type0')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('type0').maxLevel(3)`
+
+- `.maxLevel(3)` Caps the enchantment at level 3.
+
 ## What it does
 
 Calling the cost functions with level two returned a minimum of six and a maximum of seventeen. The enchantment also reported uncommon rarity and the curse flag.

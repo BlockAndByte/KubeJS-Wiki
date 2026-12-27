@@ -45,6 +45,12 @@ ItemEvents.modification(event => {
 })
 ```
 
+To combine settings for `minecraft:flint`, add this line at the start of the `item => { … }` callback.
+
+- `item.lore = [Text.of('Garden')]`
+
+For bold gold text with italics turned off, replace `Text.of('Flint chip')` with `Text.of('Flint chip').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 The name of a new flint stack reads `Flint chip`.

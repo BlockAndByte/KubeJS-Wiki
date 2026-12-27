@@ -42,6 +42,14 @@ StartupEvents.registry('block', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('tile')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('tile').soundType('wood')`
+
+- `.soundType('wood')` Uses wood sounds.
+
 ## What it does
 
 The tile collision box extended across the full width and depth and reached half a block in height. Both item and block carried the tiles tag. The light level of 0.6 gave light emission 9.

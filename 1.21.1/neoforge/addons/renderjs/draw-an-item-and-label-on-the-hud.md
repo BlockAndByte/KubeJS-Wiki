@@ -55,6 +55,8 @@ RenderJSClientEvents.renderGuiEvent(event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Apple')` with `Text.of('Apple').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
-The HUD callback ran with a player present. Both text calls returned positions beyond the starting X coordinate. The check did not compare rendered pixels.
+The HUD callback ran with a player present. Both text calls returned positions beyond the starting X coordinate. The screenshot showed the apple icon followed by the white label `Apple` at the upper left of the HUD.

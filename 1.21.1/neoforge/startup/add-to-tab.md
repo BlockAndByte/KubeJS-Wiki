@@ -36,3 +36,9 @@ The script adds coal to Tools & Utilities. The tab’s search entries include co
 ## Issues
 
 > On this build, `ItemBuilder.group()` logs an error even though it returns the builder. Use `StartupEvents.modifyCreativeTab` to place the item in a tab.
+
+Adding an item to this tab also adds it to the tab’s search entries. To choose only one destination, change the two lists separately.
+
+## Related tasks
+
+- [Separate parent and search entries](creative-tab-visibility.md)

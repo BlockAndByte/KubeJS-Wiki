@@ -38,6 +38,11 @@ ItemEvents.modification(event => {
 })
 ```
 
+To combine settings for `minecraft:iron_shovel`, add these lines at the start of the `item => { … }` callback.
+
+- `item.maxDamage = 505`
+- `item.repairCost = 5`
+
 ## What it does
 
 The iron shovel reports `false` for combination repair.

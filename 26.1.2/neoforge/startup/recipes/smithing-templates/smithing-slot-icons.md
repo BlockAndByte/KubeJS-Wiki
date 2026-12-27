@@ -55,6 +55,16 @@ StartupEvents.registry('item', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('kubejs:diamond_test', 'smithing_template')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('kubejs:diamond_test', 'smithing_template').rarity('rare').fireResistant(true).glow(true)`
+
+- `.rarity('rare')` Uses the rare item name color.
+- `.fireResistant(true)` Protects the dropped item from fire.
+- `.glow(true)` Adds an enchantment glint.
+
 ## What it does
 
 The template tooltip lists Diamond tools and Emerald. The smithing screen shows pickaxe and emerald outlines with the two hints on hover. A template alone does not add a recipe.

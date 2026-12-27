@@ -34,6 +34,15 @@ StartupEvents.registry('block', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('kubejs:block_type_button', 'button')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('kubejs:block_type_button', 'button').hardness(2).resistance(6)`
+
+- `.hardness(2)` Sets the mining hardness to 2.
+- `.resistance(6)` Sets blast resistance to 6.
+
 ## What it does
 
 Registers `kubejs:block_type_button` with the following state properties — `face`, `facing`, `powered`. The matching inventory item uses the same ID.

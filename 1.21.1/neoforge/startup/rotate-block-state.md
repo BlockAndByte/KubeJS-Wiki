@@ -44,6 +44,17 @@ StartupEvents.registry('block', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('compass_block')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('compass_block').hardness(2).resistance(6).soundType('wood').lightLevel(0.6)`
+
+- `.hardness(2)` Sets the mining hardness to 2.
+- `.resistance(6)` Sets blast resistance to 6.
+- `.soundType('wood')` Uses wood sounds.
+- `.lightLevel(0.6)` Sets the light level to 0.6 on the builder’s fractional scale.
+
 ## What it does
 
 The compass block starts facing north. A clockwise quarter turn produced east, and mirroring the original state left to right produced south. The original state stayed north.

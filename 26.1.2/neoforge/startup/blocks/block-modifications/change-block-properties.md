@@ -41,6 +41,12 @@ BlockEvents.modification(event => {
 })
 ```
 
+To combine settings for `minecraft:dirt`, add this line at the start of the `block => { … }` callback.
+
+- `block.soundType = 'wood'`
+
 ## What it does
 
 Sets dirt destruction speed to 2 and explosion resistance to 3.
+
+For a new block, [set hardness during registration](../block-registration/block-hardness.md).

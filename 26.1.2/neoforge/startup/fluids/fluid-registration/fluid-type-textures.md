@@ -61,6 +61,15 @@ StartupEvents.registry('fluid', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('kubejs:probe_stream')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('kubejs:probe_stream').translucent().noBucket()`
+
+- `.translucent()` Enables translucent fluid rendering.
+- `.noBucket()` Skips automatic bucket registration.
+
 ## What it does
 
 The `type` callback sets separate texture IDs for still and flowing fluid. The registered type stores `minecraft:block/lava_still` and `minecraft:block/lava_flow`. Its tint callback returns RGB (192, 96, 48).

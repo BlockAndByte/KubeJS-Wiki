@@ -14,6 +14,8 @@ Requires [KubeJS Create Crafts & Additions 1.20.1](https://www.curseforge.com/mi
 
 `kubejs/server_scripts/kubejs-cca_rods.js`
 
+The working setup included Create 6.0.8, Create Crafts & Additions 1.3.3, KubeJS Create, KubeJS Create Crafts & Additions and JEI. Keep the KubeJS integration installed. The rolling recipe failed to build without it.
+
 ## Syntax
 
 `event.recipes.createaddition.rolling(input, output).id(id)`

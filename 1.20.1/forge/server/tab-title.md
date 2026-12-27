@@ -76,6 +76,8 @@ ServerEvents.loaded(event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Equipment')` with `Text.of('Equipment').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 Calling `tab.kjs$setDisplayName(Text.of('Equipment'))` changed the server-side display name of Combat to Equipment. Restoring the saved component returned it to Combat. This does not establish client synchronization.

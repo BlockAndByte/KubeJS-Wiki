@@ -117,6 +117,8 @@ ClientEvents.tick(event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('One')` with `Text.of('One').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 The calls `event.rotateDeg(90)` and `event.rotateRad(-1.57079632679)` canceled each other. The final matrix retained the requested translation and scaling.

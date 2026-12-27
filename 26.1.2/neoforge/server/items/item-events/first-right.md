@@ -41,3 +41,7 @@ ItemEvents.firstRightClicked('minecraft:feather', event => {
 ## What it does
 
 Logs the player name on the right-click signal while holding a feather. Verified by sending the corresponding first-click packet from the test client.
+
+## Related tasks
+
+- [Compare regular use](handle-an-item-right-click.md)

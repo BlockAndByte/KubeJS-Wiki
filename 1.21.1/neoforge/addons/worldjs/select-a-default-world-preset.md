@@ -51,4 +51,4 @@ ServerEvents.registry('worldgen/world_preset', event => {
 
 ## What it does
 
-The builder accepted the default setting for `kubejs:flat_hills` and the preset registry contained that key. The creation screen reads this setting. Which option appeared selected was not verified.
+The builder accepted the default setting for `kubejs:flat_hills` and the preset registry contained that key. The creation screen reads this setting. Opening Create New World and switching to the World tab showed the custom preset already selected. Without a translation, the button displayed the key `generator.kubejs.flat_hills`.

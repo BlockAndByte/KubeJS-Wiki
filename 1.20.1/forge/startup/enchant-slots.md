@@ -31,6 +31,16 @@ StartupEvents.registry('enchantment',event=>{
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('second_hand')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('second_hand').weapon().maxLevel(3).uncommon()`
+
+- `.weapon()` Uses the weapon enchantment category.
+- `.maxLevel(3)` Caps the enchantment at level 3.
+- `.uncommon()` Sets the enchantment rarity to uncommon.
+
 ## What it does
 
 With both hands occupied, the enchantment returned only the stick in the off hand from its slot lookup.

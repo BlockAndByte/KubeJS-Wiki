@@ -34,6 +34,8 @@ REIEvents.groupEntries(event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Garden tools')` with `Text.of('Garden tools').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 The collapsible entry registry contained `kubejs:garden_tools` under the name “Garden tools”. The ingredient selects the iron and diamond hoes. The registration check covered the group ID and label.

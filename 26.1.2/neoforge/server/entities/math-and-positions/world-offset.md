@@ -74,3 +74,5 @@ BlockEvents.rightClicked('minecraft:oak_log', event => {
 ## What it does
 
 The direction-only form moves one block up. Passing a distance moves three blocks up. The coordinate form moves four blocks east.
+
+See [direction and coordinates](../../blocks/block-state-properties/block-facing.md) to choose the sign of an offset.

@@ -28,4 +28,6 @@ EntityEvents.drops('minecraft:pig', event => {
 
 ## What it does
 
+With a player credited for the lethal hit and no Looting enchantment, the event logged `Looting level 0` and `Hit by player true`.
+
 In a separate test with lethal damage and no player attack, `event.lootingLevel` was zero and `event.isRecentlyHit()` returned false.

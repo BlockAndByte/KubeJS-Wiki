@@ -60,6 +60,8 @@ ServerEvents.loaded(event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('C418 - cat')` with `Text.of('C418 - cat').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 The song references the vanilla `minecraft:music_disc.cat` sound event. This registers a song without changing a disc.

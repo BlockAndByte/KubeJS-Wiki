@@ -44,4 +44,4 @@ LootJS.modifiers(event => {
 
 ## What it does
 
-In the Overworld the roll contained one diamond hoe and no netherite hoe.
+The Overworld roll contained one diamond hoe and no netherite hoe. Running the same dungeon table in the Nether gave one netherite hoe and no diamond hoe.

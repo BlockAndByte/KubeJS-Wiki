@@ -66,6 +66,12 @@ Smelts one cactus into one green dye in 200 ticks for 1 experience.
 
 ## Modifiers
 
+Replace the indicated ending in the original example. Try one row at a time. Each variant registered in game.
+
+| Change | Original ending | Replacement |
+| --- | --- | --- |
+| 80 ticks and 0.5 XP | `.id(id)` | `.group('garden').category('misc').experience(0.5).time(80).id(id)` |
+
 [Compare modifiers by recipe type](../modifiers/recipe-modifier-guide.md)
 
 The JSON type selects the modifiers. These apply to the `minecraft:smelting` example above.

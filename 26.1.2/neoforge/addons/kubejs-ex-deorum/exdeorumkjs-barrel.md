@@ -14,6 +14,8 @@ section: Addons
 
 Define a new barrel material and specify which tool should mine it. Restart Minecraft after saving.
 
+> Ex Deorum 4.0 reports a missing `ExDeorumKubeJsPlugin` at startup. The separate ExDeorumKJS 2601.2.0 plugin loaded and the world opened with this example. Check both plugin entries in the log when diagnosing registration problems.
+
 ## Syntax
 
 `ExDeorumEvents.registry(registry, callback)`

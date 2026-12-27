@@ -43,6 +43,8 @@ BlockEvents.rightClicked('minecraft:yellow_wool', event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Ready')` with `Text.of('Ready').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 Sends **Ready** to the player’s overlay message handler and prints the player name to the server log.

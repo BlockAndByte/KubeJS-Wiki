@@ -33,6 +33,16 @@ StartupEvents.registry('item',event=>{
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('sample_record','music_disc')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('sample_record','music_disc').rarity('rare').fireResistant().glow(true)`
+
+- `.rarity('rare')` Uses the rare item name color.
+- `.fireResistant()` Protects the dropped item from fire.
+- `.glow(true)` Adds an enchantment glint.
+
 ## What it does
 
 The builder returned the Cat sound event on both lookups. This checks the registered sound ID.

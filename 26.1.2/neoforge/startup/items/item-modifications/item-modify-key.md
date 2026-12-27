@@ -39,6 +39,11 @@ ItemEvents.modification(event => {
 })
 ```
 
+To combine settings for `minecraft:amethyst_shard`, add these lines at the start of the `item => { … }` callback.
+
+- `item.itemName = Text.of('Garden tool')`
+- `item.lore = [Text.of('Garden')]`
+
 ## What it does
 
 The amethyst shard uses the diamond translation key. Its item ID stays the same.

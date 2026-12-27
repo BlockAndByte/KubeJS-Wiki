@@ -30,6 +30,10 @@ ServerEvents.recipes(event => {
 })
 ```
 
+### Example with optional settings
+
+Change the recipe ending from `.id('kubejs:sample_shapeless')` to `.group('garden').id('kubejs:sample_shapeless')`. The group name is `garden`. Recipes can share a group while keeping distinct IDs.
+
 ## What it does
 
 The new recipe produces flint and steel. Its ID is `kubejs:sample_shapeless`. The vanilla recipe stays available.

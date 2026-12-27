@@ -84,6 +84,17 @@ ServerEvents.loaded(event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('kubejs:block_traits_collision')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('kubejs:block_traits_collision').hardness(2).resistance(6).soundType('wood').lightLevel(0.6)`
+
+- `.hardness(2)` Sets the mining hardness to 2.
+- `.resistance(6)` Sets blast resistance to 6.
+- `.soundType('wood')` Uses wood sounds.
+- `.lightLevel(0.6)` Sets the light level to 0.6 on the builder’s fractional scale.
+
 ## What it does
 
 A four-unit-high box produces a collision shape whose upper face is a quarter of a block above its base.

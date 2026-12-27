@@ -43,3 +43,5 @@ ServerEvents.loaded(event => {
 ## What it does
 
 Returns `block/stone` without the namespace.
+
+For the part before the colon, see [read the namespace](util-id-namespace.md).

@@ -38,6 +38,8 @@ ItemEvents.modifyTooltips(event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Collect water or lava.')` with `Text.of('Collect water or lava.').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 The empty bucket shows a hint directly below its name.

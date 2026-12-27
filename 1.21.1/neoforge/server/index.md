@@ -15,6 +15,7 @@ Folder: `kubejs/server_scripts/`
 
 ### Block behavior
 
+- [Cancel a farmland trampling event](cancel-trampling.md)
 - [Read a detector signal](detector-signal.md)
 - [Refresh a cached block state](refresh-block-cache.md)
 
@@ -55,6 +56,9 @@ Folder: `kubejs/server_scripts/`
 
 ### Crafting
 
+- [Load a shapeless recipe from JSON](custom-shapeless.md)
+- [Change the result of one recipe](replace-recipe-output.md)
+- [Replace one crafting ingredient](replace-recipe-input.md)
 - [Add a shaped recipe](add-shaped.md)
 - [Add a shapeless recipe](add-shapeless.md)
 
@@ -117,6 +121,8 @@ Folder: `kubejs/server_scripts/`
 
 ### Item tags
 
+- [Remove one item from all tags](remove-item-tags.md)
+- [Clear one item tag](clear-one-tag.md)
 - [Add an item to a tag](add-item-tag.md)
 - [Filter an item tag with a regular expression](filter-planks.md)
 
@@ -142,6 +148,8 @@ Folder: `kubejs/server_scripts/`
 
 ### Players
 
+- [Detect when a player eats an apple](food-eaten.md)
+- [Replace a matching chat message](decorate-chat.md)
 - [Avoid duplicate chest notifications](chest-callback-order.md)
 - [Cancel a chat message](cancel-chat-message.md)
 - [Capture and restore a player inventory](capture-inventory.md)

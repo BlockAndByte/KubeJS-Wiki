@@ -48,6 +48,11 @@ ItemEvents.modification(event => {
 })
 ```
 
+To combine settings for `minecraft:orange_shulker_box`, add these lines at the start of the `item => { … }` callback.
+
+- `item.glintOverride = true`
+- `item.rarity = 'epic'`
+
 ## What it does
 
 The orange shulker box item’s block entity data includes the stored custom name `Garden`.

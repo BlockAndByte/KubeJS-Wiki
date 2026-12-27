@@ -46,4 +46,6 @@ ItemEvents.entityInteracted('minecraft:stick', event => {
 
 ## What it does
 
+Aim at the animal’s body before using the stick. A hit on the cow added `kubejs_stick_interaction`. A click above its back targeted the block behind it and left the player untagged.
+
 Tags the player when they interact with an entity using a stick.

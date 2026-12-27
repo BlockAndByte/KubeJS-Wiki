@@ -60,6 +60,8 @@ ServerEvents.loaded(event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Example Artist')` with `Text.of('Example Artist').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 Sets the author field to the example text `Example Artist`.

@@ -75,6 +75,17 @@ StartupEvents.registry('block', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('timer_0')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('timer_0').hardness(2).resistance(6).soundType('wood').lightLevel(0.6)`
+
+- `.hardness(2)` Sets the mining hardness to 2.
+- `.resistance(6)` Sets blast resistance to 6.
+- `.soundType('wood')` Uses wood sounds.
+- `.lightLevel(0.6)` Sets the light level to 0.6 on the builder’s fractional scale.
+
 ## What it does
 
 With only `info.clientTick(callback)`, the client counter advanced and the server counter stayed at zero. The three-argument form `info.clientTick(3, 1, callback)` also advanced the client counter. The callback-only form ran on client ticks 0, 1 and 2. Interval four and offset one produced ticks 1, 5 and 9. Interval three and offset three produced no calls in the test.

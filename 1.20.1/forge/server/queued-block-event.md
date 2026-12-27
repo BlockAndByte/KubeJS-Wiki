@@ -111,6 +111,15 @@ ServerEvents.tick(event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('bell_detector', 'detector')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('bell_detector', 'detector').hardness(2).resistance(6)`
+
+- `.hardness(2)` Sets the mining hardness to 2.
+- `.resistance(6)` Sets blast resistance to 6.
+
 ## What it does
 
 Calling `tile.triggerEvent(7, 52)` directly returned true and the registered handler stored 52.

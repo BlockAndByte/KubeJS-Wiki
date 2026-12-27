@@ -12,6 +12,8 @@ Load this server script before opening the test world.
 
 `kubejs/server_scripts/command-player.js`
 
+With permission to use selectors, run `/testplayers ForgeAudit @a ForgeAudit` using your own player name in both places. With one player online the log showed `selected 1/true/1/true`.
+
 ## Syntax
 
 `A.PLAYER` selects one player. `/testplayers` then expects a player selection and game profiles.

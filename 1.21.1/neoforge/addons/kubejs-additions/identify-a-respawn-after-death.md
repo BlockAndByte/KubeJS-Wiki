@@ -48,4 +48,4 @@ The player UUID stayed the same.
 
 ## Issues
 
-> After a command killed the player, the clone event reported death as false and all three portal flags as true. The respawn event correctly reported death. Use the respawn event to distinguish a death in this case.
+> After either a lethal fall or a kill command, the clone event reported death as false and all three portal flags as true. The respawn event correctly reported death. Use the respawn event to distinguish a death in this case.

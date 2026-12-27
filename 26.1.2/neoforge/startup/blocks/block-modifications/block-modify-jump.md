@@ -38,6 +38,11 @@ BlockEvents.modification(event => {
 })
 ```
 
+To combine settings for `minecraft:pink_glazed_terracotta`, add these lines at the start of the `block => { … }` callback.
+
+- `block.friction = 0.875`
+- `block.speedFactor = 0.75`
+
 ## What it does
 
 Pink glazed terracotta reports a jump factor of 1.5.

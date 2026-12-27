@@ -37,6 +37,14 @@ StartupEvents.registry('mob_effect', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('heart')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('heart').color(0x12ab34)`
+
+- `.color(0x12ab34)` Uses the effect color #12AB34.
+
 ## What it does
 
 A pig with this effect for eight ticks accumulated eight pulses. The callback received amplifier one on the tested effect. The registered effect kept the harmful category selected by its builder.

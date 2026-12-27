@@ -51,3 +51,9 @@ PlayerEvents.chat(event => {
 ## What it does
 
 Sets and reads back a component prefixed with `[chat]`. This example replaces the component with plain text.
+
+## Related tasks
+
+- [Change the displayed message](decorate-chat.md)
+- [Restrict a command](../../utilities/commands/add-a-player-command.md)
+- [Allow a public command](../../utilities/commands/add-a-public-command.md)

@@ -47,6 +47,17 @@ ItemEvents.modification(event => {
 })
 ```
 
+To combine settings for `minecraft:beetroot`, add these lines at the start of the `item => { … }` callback.
+
+- `item.glintOverride = true`
+- `item.rarity = 'epic'`
+
 ## What it does
 
 Beetroot has 5 nutrition and 5 saturation points after applying a 0.5 saturation modifier.
+
+To register a new food, see [set food values](../food-builders/item-food.md).
+
+## Related tasks
+
+- [Observe consumption](../../../server/items/item-events/eat-apple.md)

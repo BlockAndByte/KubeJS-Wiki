@@ -62,6 +62,8 @@ BlockEvents.rightClicked('minecraft:purple_concrete', event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('two')` with `Text.of('two').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 `asIterable()` visits the root and then the nested text components. Each component’s `.string` includes that component’s children. This example logs `onetwothree/twothree/three`. Joining those strings would repeat the ending. For the complete message once, call `getString()` on the root. A single component produces one entry.

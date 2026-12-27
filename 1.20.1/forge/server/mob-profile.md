@@ -64,6 +64,8 @@ ServerEvents.loaded(event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Equipment')` with `Text.of('Equipment').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 The pig's `getProfile()` returned its UUID as the profile ID and the same UUID in string form as the name.

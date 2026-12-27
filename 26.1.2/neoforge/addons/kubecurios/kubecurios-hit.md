@@ -14,6 +14,8 @@ section: Addons
 
 Use a ring slot configured for KubeCurios. Equip the ring and hit a living target to log the attack.
 
+> KubeCurios 1.4.1 requires KubeJS 8.0.8 and Curios 15.0.0. NeoForge refused to load it with KubeJS 8.0.9 and Curios 15.0.1. See [KubeCurios dependencies](kubecurios.md#dependencies).
+
 ## Syntax
 
 `CurioScripts.define(id, callbacks)`

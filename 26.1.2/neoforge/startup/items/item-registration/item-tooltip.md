@@ -40,6 +40,19 @@ StartupEvents.registry('item', event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Harvest')` with `Text.of('Harvest').gold().bold().italic(false)`. Keep any following calls on the same component.
+
+### Example with optional settings
+
+Replace `event.create('kubejs:item_tooltip')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('kubejs:item_tooltip').rarity('rare').fireResistant(true).glow(true).maxStackSize(8)`
+
+- `.rarity('rare')` Uses the rare item name color.
+- `.fireResistant(true)` Protects the dropped item from fire.
+- `.glow(true)` Adds an enchantment glint.
+- `.maxStackSize(8)` Limits a stack to eight items.
+
 ## What it does
 
 The server-generated tooltip contains `Harvest` after the item name.

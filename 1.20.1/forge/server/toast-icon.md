@@ -35,6 +35,8 @@ NetworkEvents.dataReceived('icon',event=>{
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Diamond')` with `Text.of('Diamond').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 The callback sets the text and requests a diamond icon. A client sending the `icon` packet received a 28-pixel-high notification. The check measured the toast in the queue. A notification with an item icon produced identical bytes after decoding and encoding it again. It kept the 12-pixel icon size, two-second duration and disabled text shadow.

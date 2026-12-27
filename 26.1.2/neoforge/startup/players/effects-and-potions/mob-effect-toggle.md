@@ -50,6 +50,15 @@ StartupEvents.registry('mob_effect', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('kubejs:mob_effect_toggle')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('kubejs:mob_effect_toggle').beneficial().color(0x12ab34)`
+
+- `.beneficial()` Classifies the effect as beneficial.
+- `.color(0x12ab34)` Uses the effect color #12AB34.
+
 ## What it does
 
 Disables the instant flag after enabling it. The registered effect reports `false` with the callback present.

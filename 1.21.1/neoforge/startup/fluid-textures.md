@@ -35,6 +35,14 @@ StartupEvents.registry('fluid', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('blue_stream')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('blue_stream').noBucket()`
+
+- `.noBucket()` Skips automatic bucket registration.
+
 ## What it does
 
 The builder uses the two water sprites as inputs. `tint(0x0000FF)` selects blue. The client looks up generated sprites in the block atlas.
@@ -47,3 +55,8 @@ The builder uses the two water sprites as inputs. `tint(0x0000FF)` selects blue.
 The source and generated IDs differ even when the fluid uses vanilla textures.
 
 In the world, the blue source spread across a sandstone platform. Both the source and the flowing surface showed the blue tint.
+
+## Related tasks
+
+- [Configure fluid behavior](fluid-behavior.md)
+- [Adjust flow distance](fluid-flow-distance.md)

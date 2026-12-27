@@ -62,3 +62,5 @@ BlockEvents.rightClicked('minecraft:oak_log', event => {
 ## What it does
 
 Temporarily sets the log axis to X and restores the original state with flag 3. An upright log returned to Y.
+
+To inspect a different axis without placing a block, [work with the state in memory](block-state.md).

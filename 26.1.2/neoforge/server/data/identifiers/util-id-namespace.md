@@ -23,11 +23,11 @@ related:
 | --- | --- | --- |
 | `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
 
-`ID.namespace(namespace)`
+`ID.namespace(id)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `namespace` | `'minecraft:diamond_hoe'` | Resource identifier whose namespace should be returned. |
+| `id` | `'minecraft:diamond_hoe'` | Supplies the full identifier. The part before the colon is the namespace. |
 
 Runs when the server finishes loading.
 
@@ -43,3 +43,5 @@ ServerEvents.loaded(event => {
 ## What it does
 
 Returns the namespace `minecraft`.
+
+To read the part after the colon, see [read the identifier path](util-id-path.md).

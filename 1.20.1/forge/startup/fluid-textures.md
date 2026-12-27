@@ -34,6 +34,21 @@ StartupEvents.registry('fluid', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('clear')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('clear').density(1400).temperature(355).viscosity(2300)`
+
+- `.density(1400)` Sets fluid density to 1,400.
+- `.temperature(355)` Sets fluid temperature to 355.
+- `.viscosity(2300)` Sets fluid viscosity to 2,300.
+
 ## What it does
 
 The client returned the vanilla still and flowing water textures for this fluid with a blue tint. The check inspected resource names and tint values. The client selected the translucent layer for both the source and flowing forms after `translucent()`. Calling `renderType('cutout')` selected the cutout layer on a second source fluid.
+
+## Related tasks
+
+- [Configure fluid behavior](fluid-properties.md)
+- [Omit the bucket and block](fluid-no-bucket.md)

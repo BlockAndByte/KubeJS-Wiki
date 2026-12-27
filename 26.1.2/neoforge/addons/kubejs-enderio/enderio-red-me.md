@@ -38,6 +38,8 @@ EnderIOEvents.conduits(event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Red Link')` with `Text.of('Red Link').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 The Red Link conduit joined the two devices into a single AE2 network. The drive became powered and active. Removing the conduit separated the devices and cut power to the drive. This setup checks connectivity with one drive.

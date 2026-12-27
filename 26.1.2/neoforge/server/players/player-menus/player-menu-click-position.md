@@ -56,6 +56,8 @@ BlockEvents.rightClicked('minecraft:blue_concrete', event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Tool shelf')` with `Text.of('Tool shelf').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 The slot reports coordinates 6 and 1 and index 15. Counting starts at zero. A left click leaves the diamond hoe in place. A right click changes the menu item to an iron hoe without adding it to the player inventory.

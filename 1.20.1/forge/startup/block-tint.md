@@ -55,6 +55,17 @@ StartupEvents.registry('block',event=>{
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('fern_tile')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('fern_tile').hardness(2).resistance(6).soundType('wood').lightLevel(0.6)`
+
+- `.hardness(2)` Sets the mining hardness to 2.
+- `.resistance(6)` Sets blast resistance to 6.
+- `.soundType('wood')` Uses wood sounds.
+- `.lightLevel(0.6)` Sets the light level to 0.6 on the builder’s fractional scale.
+
 ## What it does
 
 The client returned green for the first block's tint at index zero and blue for the second block at index one. A model needs a matching tint index to show the color. These checks read the color provider directly. A fixed tint returned the same red on layers zero and one. Two fixed tints using the same color compared equal. A blue tint compared unequal. These checks read the color values without inspecting the rendered block.

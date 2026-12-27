@@ -37,6 +37,8 @@ ServerEvents.loaded(event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('A')` with `Text.of('A').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 The component has a blue style, has a sibling after `append`, and is nonempty.

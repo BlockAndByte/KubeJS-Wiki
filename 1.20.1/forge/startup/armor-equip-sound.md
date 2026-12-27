@@ -38,6 +38,16 @@ StartupEvents.registry('item',event=>{
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('smith_helm','helmet')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('smith_helm','helmet').rarity('rare').fireResistant().glow(true)`
+
+- `.rarity('rare')` Uses the rare item name color.
+- `.fireResistant()` Protects the dropped item from fire.
+- `.glow(true)` Adds an enchantment glint.
+
 ## What it does
 
 The smith helmet's material reported the gold armor equip sound and the name gold. It retained the chosen enchantment value of 18 and accepted gold ingots for repair instead of iron.

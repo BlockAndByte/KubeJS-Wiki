@@ -40,4 +40,4 @@ EntityJSEvents.addGoalSelectors('minecraft:pig', event => {
 
 ## What it does
 
-Creating a pig triggered the selector callback. A separate selector gained a goal when the method was called. This does not measure how far a pig will follow a player.
+Creating a pig triggered the selector callback. A separate selector gained a goal when the method was called. With an apple in hand, the pig approached from about seven blocks away and followed again after the player moved back three blocks. The control pig without this goal stayed at its spawn point throughout the same trial.

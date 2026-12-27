@@ -51,3 +51,8 @@ StartupEvents.registry('fluid', event => {
 ## What it does
 
 Both the still pool and the flowing surface appear orange. Blocks remain visible through the moving fluid.
+
+## Related tasks
+
+- [Set the texture resources](fluid-type-textures.md)
+- [Change viscosity](fluid-viscosity.md)

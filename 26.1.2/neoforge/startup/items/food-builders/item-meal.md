@@ -23,14 +23,14 @@ related:
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `id` | `'kubejs:item_meal'` | Registry name for the new entry. |
-| `callback` | `food => { … }` | Configures what happens when the item is eaten. |
+| `callback` | `food => { … }` | Receives the food builder during item registration. |
 
 `food.nutrition(nutrition).saturation(saturation).alwaysEdible()`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `nutrition` | `4` | Hunger points restored by the food. |
-| `saturation` | `0.5` | Saturation supplied by the food. |
+| `saturation` | `0.5` | Multiplier used with nutrition to calculate saturation points. |
 
 Use `.food(callback)` on the item builder. `.alwaysEdible()` allows eating at full hunger. The saturation modifier is 0.5.
 
@@ -44,6 +44,19 @@ StartupEvents.registry('item', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('kubejs:item_meal')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('kubejs:item_meal').rarity('rare').fireResistant(true).glow(true).maxStackSize(8)`
+
+- `.rarity('rare')` Uses the rare item name color.
+- `.fireResistant(true)` Protects the dropped item from fire.
+- `.glow(true)` Adds an enchantment glint.
+- `.maxStackSize(8)` Limits a stack to eight items.
+
 ## What it does
 
 Sets nutrition to 4 and saturation to 4 points. The food component allows eating at full hunger.
+
+The calculation is 4 × 0.5 × 2 = 4 saturation points. For just the two numbers, use [the shorter form](item-food.md). To set the flag explicitly, see [the boolean form](item-edible.md).

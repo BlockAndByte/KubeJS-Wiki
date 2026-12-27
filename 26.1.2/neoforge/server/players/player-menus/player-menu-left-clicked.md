@@ -56,6 +56,8 @@ BlockEvents.rightClicked('minecraft:yellow_terracotta', event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Garden')` with `Text.of('Garden').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 The callback marks the input as handled and logs the action and button number. Dispatching the input through the server menu produced `PICKUP / 0`.

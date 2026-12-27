@@ -36,3 +36,10 @@ WorldgenEvents.remove(event => {
 ## What it does
 
 In the birch forest generation settings the regular diamond feature disappeared while the middle iron feature remained.
+
+The check compares loaded biome generation settings. To evaluate ore distribution, examine newly generated terrain separately.
+
+## Related tasks
+
+- [Limit removal by generation step](ore-layer.md)
+- [Compare removing entire features](remove-every-feature.md)

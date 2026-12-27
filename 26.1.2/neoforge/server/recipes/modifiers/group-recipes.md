@@ -61,6 +61,12 @@ Sets the recipe book group to `planks`. Each matching birch log still produces f
 
 ## Modifiers
 
+Replace the indicated ending in the original example. Try one row at a time. Each variant registered in game.
+
+| Change | Original ending | Replacement |
+| --- | --- | --- |
+| Six birch planks | `.id(id)` | `.buildingCategory().result('6x minecraft:birch_planks').id(id)` |
+
 [Compare modifiers by recipe type](recipe-modifier-guide.md)
 
 Choose a modifier below for its full script. Chain it after the recipe call, as in `.id(id)`.

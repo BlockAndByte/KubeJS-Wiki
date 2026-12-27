@@ -37,6 +37,8 @@ ServerEvents.loaded(event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Item')` with `Text.of('Item').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 Attaches a show-text event containing `Diamond` to the label `Item`. The log shows the event stored on the style.

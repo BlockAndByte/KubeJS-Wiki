@@ -79,6 +79,8 @@ KubeJEIEvents.registerRecipes(event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Hoe crafting showcase')` with `Text.of('Hoe crafting showcase').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 This is a display-only example. It adds a JEI category that displays the vanilla diamond hoe ingredients, output, and a hover tooltip.

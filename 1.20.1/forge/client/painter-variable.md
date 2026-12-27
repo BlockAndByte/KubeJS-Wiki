@@ -16,6 +16,8 @@ Load this client script before joining the test world.
 
 The final update moves every Painter object to X = 11.
 
+Run this example separately from other Painter examples. `Painter.clear()` removes their objects too. A later lookup by another tick handler can then return `null`.
+
 ## Syntax
 
 `Painter.setVariable(name, unit)`

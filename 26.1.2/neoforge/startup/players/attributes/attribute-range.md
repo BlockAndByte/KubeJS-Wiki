@@ -38,6 +38,14 @@ StartupEvents.registry('attribute', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('kubejs:attribute_range')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('kubejs:attribute_range').syncable(true)`
+
+- `.syncable(true)` Sends the attribute value to the client.
+
 ## What it does
 
 Sets the default to 3, the minimum to 1 and the maximum to 9.

@@ -123,7 +123,6 @@ Versions identify the builds used for this edition. Each project belongs to its 
 | RandomJS | 1.0.0-A | [Modrinth](https://modrinth.com/mod/randomjs/version/Ra4rZuly) · [Source](https://github.com/skyraah/RandomJS) |
 | RangedJS | 1.2.5 | [Modrinth](https://modrinth.com/mod/rangedjs/version/F9FuRulY) · [Source](https://github.com/vomiter-scp-zh/RangedJS) |
 | RarityJS | 1.1.7 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/custom-rarity/files/9017112) |
-| Recipe Stages JS | 1.0.0 | [Modrinth](https://modrinth.com/mod/recipe-stages-js/version/5gqiOolt) |
 | RenderJS (Forge) | 1.0.5 | [Modrinth](https://modrinth.com/mod/render-js/version/v9j92B70) · [Source](https://github.com/3093FengMing/RenderJs) |
 | RevelationaryJS | 2001forge-1.1.0 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/revelationaryjs/files/5109611) |
 | SlashBlade JS | 1.1.5 | [Modrinth](https://modrinth.com/mod/slashblade-js/version/v4BEsHIb) · [Source](https://github.com/mrqx0195/slashblade-js) |

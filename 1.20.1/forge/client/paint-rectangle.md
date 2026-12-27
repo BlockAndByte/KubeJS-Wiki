@@ -137,6 +137,8 @@ ClientEvents.tick(event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('One')` with `Text.of('One').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 The test used `event['beginQuads(boolean)'](false)` for a solid rectangle and true for a textured rectangle. The rectangle takes X, Y, Z, width, height and color. For a texture, append the starting and ending U and V coordinates. Calling `event.end()` closed the buffer. This check did not assess the rendered pixels.

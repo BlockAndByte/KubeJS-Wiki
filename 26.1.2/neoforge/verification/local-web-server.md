@@ -122,6 +122,6 @@ Reads the running instance over localhost. The root page lists the endpoints reg
 ## Response from the test server
 {: #live-test-result}
 
-The test instance returned the item registry and planks tag with HTTP 200. The authenticated reload returned HTTP 204. The game log confirmed completion, and the authenticated error endpoint returned an empty array.
+The setup block returns two results in order, the item keys and the server errors. The test instance returned 1,506 keys including `minecraft:diamond` and an empty error list. The item count depends on installed mods. Both the registry and planks tag requests returned HTTP 200. The authenticated reload returned HTTP 204. The game log confirmed completion, and the authenticated error endpoint returned an empty array.
 
 See also [list registered items](list-items.md), [read a tag](check-tag.md), [read server errors](read-errors.md), and [reload server resources](reload-server.md).

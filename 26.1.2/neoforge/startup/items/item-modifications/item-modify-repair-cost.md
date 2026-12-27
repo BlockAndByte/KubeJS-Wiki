@@ -39,6 +39,10 @@ ItemEvents.modification(event => {
 })
 ```
 
+To combine settings for `minecraft:golden_pickaxe`, add this line at the start of the `item => { … }` callback.
+
+- `item.maxDamage = 505`
+
 ## What it does
 
 A golden pickaxe starts with a repair cost value of 5.

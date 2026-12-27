@@ -4,6 +4,9 @@
 
 ### Setup and first steps
 
+- [Change the window title and icon](get-started/window-branding.md)
+- [Set default options for new players](get-started/default-options.md)
+- [Inspect the item in either hand](get-started/inspect-held-item.md)
 - [Set up your scripts](get-started/index.md)
 - [Find your Minecraft instance](get-started/installation.md)
 - [Script folders](get-started/script-folders.md)
@@ -699,6 +702,7 @@
 
 ### Item display
 
+- [Change a mod display name](startup/custom-mod-name.md)
 - [Add a line to all item tooltips](client/all-tooltips.md)
 - [Add a tooltip line](client/add-tooltip.md)
 - [Change individual block faces](startup/face-textures.md)

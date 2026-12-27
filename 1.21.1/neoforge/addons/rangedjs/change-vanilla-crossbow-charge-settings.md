@@ -10,7 +10,7 @@ examples:
   - addon.rangedjs.change-vanilla-crossbow-charge-settings.example1
 ---
 
-Requires [RangedJS 1.3.1-neoforge-1.21.1](overview.md).
+Tested with [RangedJS 1.3.2+1.21.1](overview.md).
 
 Save this in `kubejs/server_scripts/rangedjs_change-vanilla-crossbow-charge-settings.js`. Restart Minecraft.
 
@@ -48,6 +48,8 @@ ServerEvents.loaded(event => {
 ```
 
 ## What it does
+
+RangedJS 1.3.2 and KubeJS build 381 registered both a bow and a crossbow in the same test. The earlier startup failure below concerns RangedJS 1.3.1.
 
 Both `fullChargeTick(ticks)` and `fullChargeTick(ticks, factor)` return the settings object for chaining. The second argument specifies the Quick Charge factor.
 

@@ -5,7 +5,7 @@ kind: directory
 directory: true
 ---
 
-Choose a task for Minecraft 1.20.1 on Forge 47.4.28. The integration guides cover support built into KubeJS for Game Stages, JEI and REI. JEI and REI were checked separately. Enable one recipe viewer at a time to reproduce the examples. For extensions installed separately, browse the [addon directory](addons/index.md).
+The Minecraft 1.20.1 test instance runs Forge 47.4.32. The original examples were checked on 47.4.28. On both builds, [ApotheosisJS](addons/apotheosisjs/overview.md) failed during startup. The integration guides cover support built into KubeJS for Game Stages, JEI and REI. JEI and REI were checked separately. Enable one recipe viewer at a time to reproduce the examples. For extensions installed separately, browse the [addon directory](addons/index.md).
 
 - [**Get started with KubeJS** *First script · Folders · Script errors · How we test*](tasks/get-started.md)
 - [**Craft and change recipes** *Crafting · Recipe serializers · Taking results · Finding recipes · Cooking · Workstations · Crafting remainders · Ingredients*](tasks/craft-and-change-recipes.md)

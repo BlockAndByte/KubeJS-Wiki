@@ -46,6 +46,8 @@ NetworkEvents.dataReceived('toast',event=>{
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Tools')` with `Text.of('Tools').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 The server sent a notification to a separate Forge client. The client rendered a blue outline, a red border and a green background with the exact RGB values in the script. The notification was 28 units tall. Install the [matching client script](../client/request-toast.html) to request the notification.

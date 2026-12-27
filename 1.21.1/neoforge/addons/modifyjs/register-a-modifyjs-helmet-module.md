@@ -16,15 +16,17 @@ Save this in `kubejs/startup_scripts/modifyjs_register-a-modifyjs-helmet-module.
 
 ## Syntax
 
-`event.create(id, type).setModuleData(callback)`
+`event.create(id, type).maxStackSize(count).texture(resource).setModuleData(callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `id` | `'kubejs:lamp_unit'` | Registry name for the new entry. |
 | `type` | `'modifyjs:mek_unit'` | Selects the builder type. |
+| `count` | `16` | Limits the inventory stack to 16 units. |
+| `resource` | `'minecraft:item/redstone'` | Uses the vanilla redstone icon. |
 | `callback` | `module => { … }` | Defines the data stored on this module. |
 
-Requires **Mekanism 10.7.8.70**. `setModuleData(callback)` configures a Mekanism module. `slot` selects the equipment type and `maxStackSize` caps the installed count.
+Requires **Mekanism 10.7.8.70**. `setModuleData(callback)` configures a Mekanism module. `slot` selects the equipment type and the inner `module.maxStackSize(2)` caps the installed count. Keep the outer `.maxStackSize(16)` on the item builder. Without it, the give command reported a limit of −100. With it, the inventory accepted two units in one stack and the item reported a stack limit of 16.
 
 ## Example
 
@@ -33,6 +35,8 @@ Requires **Mekanism 10.7.8.70**. `setModuleData(callback)` configures a Mekanism
 StartupEvents.registry('item', event => {
 	// Supply the new item ID and the ModifyJS unit type.
 	event.create('kubejs:lamp_unit', 'modifyjs:mek_unit')
+		.maxStackSize(16)
+		.texture('minecraft:item/redstone')
 		.setModuleData(module => {
 			module.slot('mek_suit_helmet')
 				.maxStackSize(2)

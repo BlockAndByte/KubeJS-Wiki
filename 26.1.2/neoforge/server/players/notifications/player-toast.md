@@ -53,6 +53,8 @@ BlockEvents.rightClicked('minecraft:orange_wool', event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Garden')` with `Text.of('Garden').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ### What it does
 
 The server sent a notification containing **Garden** and **Ready**. The default duration in the packet was five seconds.

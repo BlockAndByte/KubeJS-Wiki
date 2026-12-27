@@ -555,6 +555,17 @@
       "issues": false,
       "examples": 0
     },
+    "get-started/default-options.html": {
+      "goal": "Get started",
+      "topic": "Setup and first steps",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "Core",
+      "issues": false,
+      "examples": 0
+    },
     "get-started/first-script.html": {
       "goal": "Get started",
       "topic": "Setup and first steps",
@@ -578,6 +589,17 @@
       "examples": 0
     },
     "get-started/index.html": {
+      "goal": "Get started",
+      "topic": "Setup and first steps",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "Core",
+      "issues": false,
+      "examples": 0
+    },
+    "get-started/inspect-held-item.html": {
       "goal": "Get started",
       "topic": "Setup and first steps",
       "also": [],
@@ -622,6 +644,17 @@
       "examples": 0
     },
     "get-started/script-folders.html": {
+      "goal": "Get started",
+      "topic": "Setup and first steps",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "Core",
+      "issues": false,
+      "examples": 0
+    },
+    "get-started/window-branding.html": {
       "goal": "Get started",
       "topic": "Setup and first steps",
       "also": [],
@@ -881,6 +914,21 @@
       "issues": false,
       "examples": 0
     },
+    "server/cancel-trampling.html": {
+      "goal": "Manage world events",
+      "topic": "Block behavior",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "BlockEvents.farmlandTrampled"
+      ],
+      "status": "Example",
+      "mod": "Core",
+      "issues": false,
+      "examples": 1
+    },
     "server/capture-inventory.html": {
       "goal": "Manage world events",
       "topic": "Players",
@@ -978,6 +1026,21 @@
       "mod": "General",
       "issues": false,
       "examples": 0
+    },
+    "server/clear-one-tag.html": {
+      "goal": "Manage loot and data",
+      "topic": "Item tags",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.tags"
+      ],
+      "status": "Example",
+      "mod": "Core",
+      "issues": false,
+      "examples": 1
     },
     "server/command-arguments.html": {
       "goal": "Manage world events",
@@ -1162,6 +1225,21 @@
       "issues": false,
       "examples": 0
     },
+    "server/custom-shapeless.html": {
+      "goal": "Craft and change recipes",
+      "topic": "Crafting",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.recipes"
+      ],
+      "status": "Example",
+      "mod": "Core",
+      "issues": false,
+      "examples": 1
+    },
     "server/damage-equipment.html": {
       "goal": "Manage world events",
       "topic": "Entities",
@@ -1187,6 +1265,21 @@
       ],
       "status": "Example",
       "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/decorate-chat.html": {
+      "goal": "Manage world events",
+      "topic": "Players",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "PlayerEvents.decorateChat"
+      ],
+      "status": "Example",
+      "mod": "Core",
       "issues": false,
       "examples": 1
     },
@@ -1474,6 +1567,21 @@
       ],
       "status": "Example",
       "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/food-eaten.html": {
+      "goal": "Manage world events",
+      "topic": "Players",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ItemEvents.foodEaten"
+      ],
+      "status": "Example",
+      "mod": "Core",
       "issues": false,
       "examples": 1
     },
@@ -2259,6 +2367,21 @@
       "issues": false,
       "examples": 1
     },
+    "server/remove-item-tags.html": {
+      "goal": "Manage loot and data",
+      "topic": "Item tags",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.tags"
+      ],
+      "status": "Example",
+      "mod": "Core",
+      "issues": false,
+      "examples": 1
+    },
     "server/repeat-callback.html": {
       "goal": "Manage world events",
       "topic": "Scheduling",
@@ -2286,6 +2409,36 @@
       ],
       "status": "Example",
       "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "server/replace-recipe-input.html": {
+      "goal": "Craft and change recipes",
+      "topic": "Crafting",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.recipes"
+      ],
+      "status": "Example",
+      "mod": "Core",
+      "issues": false,
+      "examples": 1
+    },
+    "server/replace-recipe-output.html": {
+      "goal": "Craft and change recipes",
+      "topic": "Crafting",
+      "also": [],
+      "sides": [
+        "server"
+      ],
+      "events": [
+        "ServerEvents.recipes"
+      ],
+      "status": "Example",
+      "mod": "Core",
       "issues": false,
       "examples": 1
     },
@@ -2725,6 +2878,21 @@
       "issues": false,
       "examples": 1
     },
+    "startup/change-block-hardness.html": {
+      "goal": "Change items and blocks",
+      "topic": "Blocks",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "BlockEvents.modification"
+      ],
+      "status": "Example",
+      "mod": "Core",
+      "issues": false,
+      "examples": 1
+    },
     "startup/component-default.html": {
       "goal": "Change items and blocks",
       "topic": "Item stacks",
@@ -2755,6 +2923,21 @@
       "issues": false,
       "examples": 1
     },
+    "startup/creative-tab-visibility.html": {
+      "goal": "Change items and blocks",
+      "topic": "Creative tabs",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "StartupEvents.modifyCreativeTab"
+      ],
+      "status": "Example",
+      "mod": "Core",
+      "issues": false,
+      "examples": 1
+    },
     "startup/crop-seed-drops.html": {
       "goal": "Change items and blocks",
       "topic": "Crops",
@@ -2769,6 +2952,19 @@
       "mod": "General",
       "issues": false,
       "examples": 0
+    },
+    "startup/custom-mod-name.html": {
+      "goal": "Change items and blocks",
+      "topic": "Items",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "Core",
+      "issues": false,
+      "examples": 1
     },
     "startup/energy-cost.html": {
       "goal": "Change items and blocks",
@@ -3037,6 +3233,21 @@
       "issues": false,
       "examples": 0
     },
+    "startup/modify-food.html": {
+      "goal": "Change items and blocks",
+      "topic": "Items",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "ItemEvents.modification"
+      ],
+      "status": "Example",
+      "mod": "Core",
+      "issues": false,
+      "examples": 1
+    },
     "startup/placement-water.html": {
       "goal": "Change items and blocks",
       "topic": "Block behavior",
@@ -3064,6 +3275,36 @@
       ],
       "status": "Example",
       "mod": "General",
+      "issues": false,
+      "examples": 1
+    },
+    "startup/recurring-effect.html": {
+      "goal": "Manage world events",
+      "topic": "Entities",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "StartupEvents.registry"
+      ],
+      "status": "Example",
+      "mod": "Core",
+      "issues": false,
+      "examples": 1
+    },
+    "startup/register-food.html": {
+      "goal": "Change items and blocks",
+      "topic": "Items",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [
+        "StartupEvents.registry"
+      ],
+      "status": "Example",
+      "mod": "Core",
       "issues": false,
       "examples": 1
     },

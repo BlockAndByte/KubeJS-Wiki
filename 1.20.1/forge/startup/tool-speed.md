@@ -40,6 +40,16 @@ StartupEvents.registry('item', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('trial_a','pickaxe')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('trial_a','pickaxe').rarity('rare').fireResistant().glow(true)`
+
+- `.rarity('rare')` Uses the rare item name color.
+- `.fireResistant()` Protects the dropped item from fire.
+- `.glow(true)` Adds an enchantment glint.
+
 ## What it does
 
 The two iron pickaxes reported mining speeds of 7 and 13. Both reported an attack speed modifier of minus two from `speedBaseline(-2)`. Both also had an attack damage modifier of nine from the baseline of four plus a tier bonus of five.

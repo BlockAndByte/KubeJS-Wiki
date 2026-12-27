@@ -32,6 +32,10 @@ ItemEvents.modification(event => {
 })
 ```
 
+To combine settings for `minecraft:emerald`, add this line at the start of the `item => { … }` callback.
+
+- `item.setBurnTime(1234)`
+
 ## What it does
 
 The emerald reported a stick as its crafting remainder. An iron ingot still had no remainder. This changes the ingredient across recipes.

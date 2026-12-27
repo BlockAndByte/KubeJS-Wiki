@@ -38,6 +38,14 @@ StartupEvents.registry('attribute', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('kubejs:audit_attribute')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('kubejs:audit_attribute').syncable(true)`
+
+- `.syncable(true)` Sends the attribute value to the client.
+
 ## What it does
 
 Attaches a ranged attribute to players. Its default value is 3 and its range is 0 to 10.

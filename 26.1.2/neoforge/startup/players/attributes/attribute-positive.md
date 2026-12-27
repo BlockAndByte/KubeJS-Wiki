@@ -40,6 +40,14 @@ StartupEvents.registry('attribute', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('kubejs:attribute_positive')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('kubejs:attribute_positive').syncable(true)`
+
+- `.syncable(true)` Sends the attribute value to the client.
+
 ## What it does
 
 The positive change style is blue and the negative change style is red.

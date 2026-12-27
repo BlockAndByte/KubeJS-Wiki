@@ -37,6 +37,16 @@ StartupEvents.registry('item', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('quick_shears', 'shears')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('quick_shears', 'shears').rarity('rare').fireResistant(true).glow(true)`
+
+- `.rarity('rare')` Uses the rare item name color.
+- `.fireResistant(true)` Protects the dropped item from fire.
+- `.glow(true)` Adds an enchantment glint.
+
 ## What it does
 
 The new item is `kubejs:quick_shears`. These values are the tool’s destroy speed for each block, not a duration in ticks.

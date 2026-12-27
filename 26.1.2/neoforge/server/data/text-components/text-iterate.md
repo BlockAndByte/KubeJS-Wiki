@@ -38,6 +38,8 @@ ServerEvents.loaded(event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('A')` with `Text.of('A').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 Visits the root and then its sibling. The root’s `.string` already includes the sibling, so the log reads `AB, B`.

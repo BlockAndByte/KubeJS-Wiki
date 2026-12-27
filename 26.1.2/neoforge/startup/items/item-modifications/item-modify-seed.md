@@ -48,6 +48,11 @@ ItemEvents.modification(event => {
 })
 ```
 
+To combine settings for `minecraft:pink_shulker_box`, add these lines at the start of the `item => { … }` callback.
+
+- `item.glintOverride = true`
+- `item.rarity = 'epic'`
+
 ## What it does
 
 The pink shulker box item stores loot table seed 42.

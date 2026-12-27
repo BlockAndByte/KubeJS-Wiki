@@ -35,3 +35,7 @@ ItemEvents.entityInteracted('minecraft:wheat', event =>
 ## What it does
 
 Filter the event by the held item, such as `minecraft:wheat`. Feeding a cow gave `minecraft:cow` in `event.target.type`, consumed one wheat and put the cow in love mode. The event distinguished the target pig from the diamond hoe in the main hand.
+
+## Related tasks
+
+- [Choose the side for feeding](feeding-sides.md)

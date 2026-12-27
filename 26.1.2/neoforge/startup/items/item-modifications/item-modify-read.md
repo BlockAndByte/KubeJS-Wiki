@@ -45,6 +45,11 @@ ItemEvents.modification(event => {
 })
 ```
 
+To combine settings for `minecraft:leather`, add these lines at the start of the `item => { … }` callback.
+
+- `item.glintOverride = true`
+- `item.rarity = 'epic'`
+
 ## What it does
 
 Reads the default maximum stack size and divides it by two. Leather stacks had a limit of 32 after startup.

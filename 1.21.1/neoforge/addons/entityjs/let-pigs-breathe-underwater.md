@@ -38,4 +38,4 @@ EntityJSEvents.modifyEntity(event => {
 
 ## What it does
 
-The pig reported underwater breathing while a cow retained its original false flag. This check reads the flag directly.
+The pig reported underwater breathing while a cow retained its original false flag. In a submerged test with AI disabled and air set to 4, the pig still had 4 air after 40 ticks. A cow under the same conditions had −16 air and had lost two health points.

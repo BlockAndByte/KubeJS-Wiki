@@ -35,3 +35,7 @@ Platform.getInfo('minecraft').name = 'Copper Valley'
 ## What it does
 
 Jade resolves the Minecraft name to Copper Valley. Mod Name Tooltip includes it on a stick. In a separate run with REI, its name lookup returned Copper Valley for Minecraft and left KubeJS unchanged. The mod ID stays the same.
+
+## Related tasks
+
+- [Look up the original mod ID](../../../server/diagnostics/mod-information/util-mod-info.md)

@@ -245,6 +245,7 @@ Folder: `kubejs/startup_scripts/`
 
 ### Item display
 
+- [Change a mod display name](custom-mod-name.md)
 - [Change individual block faces](face-textures.md)
 - [Check the creative tab permission flag](creative-tab-restrictions.md)
 - [Create a creative inventory tab](create-tab.md)

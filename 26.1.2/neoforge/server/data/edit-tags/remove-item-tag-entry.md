@@ -53,3 +53,9 @@ ServerEvents.tags('item', event => {
 ## What it does
 
 Removes birch planks from the planks item tag while keeping oak planks in it.
+
+Choose the tag you intend to edit. The 8.0.9 tag event has no `removeAllTagsFrom` helper. To keep the tag and remove just one member, use the targeted removal above.
+
+## Related tasks
+
+- [Clear the entire tag](guide-collections-clear-event.md)

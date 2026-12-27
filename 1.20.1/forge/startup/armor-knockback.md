@@ -32,6 +32,11 @@ ItemEvents.modification(event => {
 })
 ```
 
+To combine settings for `minecraft:diamond_chestplate`, add these lines at the start of the `item => { … }` callback.
+
+- `item.setArmorProtection(11)`
+- `item.setArmorToughness(4)`
+
 ## What it does
 
 The chest-slot knockback resistance modifier reported 0.25.

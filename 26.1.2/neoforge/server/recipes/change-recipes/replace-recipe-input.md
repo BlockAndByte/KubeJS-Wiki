@@ -45,3 +45,8 @@ ServerEvents.recipes(event => {
 ## What it does
 
 Changes the vanilla paper recipe to use three bamboo in a row. It still produces three paper. The original sugar cane no longer matches this recipe.
+
+## Related tasks
+
+- [Change the output](replace-recipe-output.md)
+- [Change ingredients and results together](../modifiers/change-recipe-ingredients.md)

@@ -51,6 +51,8 @@ TipEvents.register(event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Harvest')` with `Text.of('Harvest').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 This builds a tip and logs its ID and page count. The example does not display the tip.

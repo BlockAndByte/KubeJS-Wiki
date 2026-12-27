@@ -31,6 +31,11 @@ BlockEvents.modification(event => {
 })
 ```
 
+To combine settings for `minecraft:stone`, add these lines at the start of the `block => { … }` callback.
+
+- `block.friction = 0.875`
+- `block.speedFactor = 0.75`
+
 ## What it does
 
 Stone reported a jump factor of 1.5.

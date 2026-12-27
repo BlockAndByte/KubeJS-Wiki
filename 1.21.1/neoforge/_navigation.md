@@ -4,6 +4,9 @@
 
 ### Setup and first steps
 
+- [Change the window title and icon](get-started/window-branding.md)
+- [Set default options for new players](get-started/default-options.md)
+- [Inspect the item in either hand](get-started/inspect-held-item.md)
 - [Set up your scripts](get-started/index.md)
 - [Find your Minecraft instance](get-started/installation.md)
 - [Script folders](get-started/script-folders.md)
@@ -36,10 +39,12 @@
 
 ### Blocks
 
+- [Change the hardness of stone](startup/change-block-hardness.md)
 - [Register a family of building blocks](startup/building-material.md)
 
 ### Creative tabs
 
+- [Control which items appear in a creative tab](startup/creative-tab-visibility.md)
 - [Add an item to a creative tab](startup/add-to-tab.md)
 - [Create a creative inventory tab](startup/farming-tab.md)
 
@@ -80,6 +85,9 @@
 
 ### Items
 
+- [Change nutrition for an existing food](startup/modify-food.md)
+- [Register an edible item](startup/register-food.md)
+- [Change a mod display name](startup/custom-mod-name.md)
 - [Register an item](startup/register-item.md)
 - [Set item texture layers](startup/item-texture-layers.md)
 
@@ -99,6 +107,9 @@
 
 ### Crafting
 
+- [Load a shapeless recipe from JSON](server/custom-shapeless.md)
+- [Change the result of one recipe](server/replace-recipe-output.md)
+- [Replace one crafting ingredient](server/replace-recipe-input.md)
 - [Add a shaped recipe](server/add-shaped.md)
 - [Add a shapeless recipe](server/add-shapeless.md)
 
@@ -237,6 +248,8 @@
 
 ### Item tags
 
+- [Remove one item from all tags](server/remove-item-tags.md)
+- [Clear one item tag](server/clear-one-tag.md)
 - [Add an item to a tag](server/add-item-tag.md)
 - [Filter an item tag with a regular expression](server/filter-planks.md)
 
@@ -277,6 +290,7 @@
 
 ### Block behavior
 
+- [Cancel a farmland trampling event](server/cancel-trampling.md)
 - [Read a detector signal](server/detector-signal.md)
 - [Refresh a cached block state](server/refresh-block-cache.md)
 
@@ -298,6 +312,7 @@
 
 ### Entities
 
+- [Run an effect callback on each tick](startup/recurring-effect.md)
 - [Add an extra entity drop](server/extra-entity-drop.md)
 - [Change a dropped item’s pickup delay](server/drop-delay.md)
 - [Change damage before a hit](server/modify-damage-before-hit.md)
@@ -317,6 +332,8 @@
 
 ### Players
 
+- [Detect when a player eats an apple](server/food-eaten.md)
+- [Replace a matching chat message](server/decorate-chat.md)
 - [Avoid duplicate chest notifications](server/chest-callback-order.md)
 - [Cancel a chat message](server/cancel-chat-message.md)
 - [Capture and restore a player inventory](server/capture-inventory.md)

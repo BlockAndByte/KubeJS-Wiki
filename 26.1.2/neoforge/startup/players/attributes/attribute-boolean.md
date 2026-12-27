@@ -35,6 +35,15 @@ StartupEvents.registry('attribute', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('kubejs:attribute_boolean')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('kubejs:attribute_boolean').range(1, 0, 4).syncable(true)`
+
+- `.range(1, 0, 4)` Sets a default of 1 and a range from 0 to 4.
+- `.syncable(true)` Sends the attribute value to the client.
+
 ## What it does
 
 The boolean attribute starts at `true`, represented by the value 1.

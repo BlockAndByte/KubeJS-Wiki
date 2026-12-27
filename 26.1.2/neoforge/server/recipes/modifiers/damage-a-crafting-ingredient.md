@@ -61,9 +61,16 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-Crafts a dispenser and returns the bow with one point of durability used. The optional second argument sets the damage amount. A fresh bow loses one point when you omit it.
+Crafts a dispenser and returns the bow with one point of durability used. The optional second argument sets the damage amount. A fresh bow loses one point when you omit it. Replace `.damageIngredient('minecraft:bow')` with `.damageIngredient('minecraft:bow', 3)` to use three points instead. The inventory held the dispenser and the original bow with damage 3.
 
 ## Modifiers
+
+Replace the indicated ending in the original example. Try one row at a time. Each variant registered in game.
+
+| Change | Original ending | Replacement |
+| --- | --- | --- |
+| Dispenser group and notifications | `.id(id)` | `.group('machines').kjsMirror(false).kjsShrink(false).noNotification().id(id)` |
+| Dispenser group and notifications | `.id(id)` | `.group('machines').showNotification(false).id(id)` |
 
 [Compare modifiers by recipe type](recipe-modifier-guide.md)
 

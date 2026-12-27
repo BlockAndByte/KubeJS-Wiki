@@ -14,6 +14,8 @@ section: Addons
 
 Replace the original recipe using the values from Ex Deorum.
 
+> Ex Deorum 4.0 reports a missing `ExDeorumKubeJsPlugin` at startup. The separate ExDeorumKJS 2601.2.0 plugin loaded and the world opened with this example. Check both plugin entries in the log when diagnosing registration problems.
+
 ## Syntax
 
 `event.recipes.exdeorum.sieve(result, input, mesh, amount, handOnly).id(id)`
@@ -51,7 +53,7 @@ ServerEvents.recipes(event => {
 
 ## What it does
 
-The diamond mesh recipe specifies one trial at six percent probability. The final argument leaves the hand-only restriction off. The replacement registered under its new ID.
+The diamond mesh recipe specifies one trial at six percent probability. The final argument leaves the hand-only restriction off. The oak sieve accepted crushed blackstone and a diamond mesh. Two completed rolls gave no ancient debris at six percent. To test a guaranteed hand-sieving result, use `ExDeorumKJS.binomial(1, 1)` and set the last argument to `true`. Both completed rolls then dropped one ancient debris each. This test did not measure automated sieving.
 
 ## Issues
 

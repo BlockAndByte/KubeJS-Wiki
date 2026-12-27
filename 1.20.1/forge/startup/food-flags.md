@@ -33,6 +33,17 @@ StartupEvents.registry('item', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('snack')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('snack').rarity('rare').fireResistant().glow(true).maxStackSize(8)`
+
+- `.rarity('rare')` Uses the rare item name color.
+- `.fireResistant()` Protects the dropped item from fire.
+- `.glow(true)` Adds an enchantment glint.
+- `.maxStackSize(8)` Limits a stack to eight items.
+
 ## What it does
 
 The snack reports false for meat, always edible and fast eating. Calling the same three methods with no arguments on the meal enabled all three.

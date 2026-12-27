@@ -26,6 +26,11 @@ BlockEvents.modification(event => {
 })
 ```
 
+To combine settings for `minecraft:stone`, add these lines at the start of the `block => { … }` callback.
+
+- `block.destroySpeed = 4`
+- `block.soundType = 'wood'`
+
 ## What it does
 
 Stone reported blast resistance 15 after startup. Granite kept its original value of six. This property controls resistance to explosions. Mining hardness is a separate setting.

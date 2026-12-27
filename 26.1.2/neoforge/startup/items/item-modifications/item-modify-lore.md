@@ -45,6 +45,12 @@ ItemEvents.modification(event => {
 })
 ```
 
+To combine settings for `minecraft:nautilus_shell`, add this line at the start of the `item => { … }` callback.
+
+- `item.itemName = Text.of('Garden tool')`
+
+For bold gold text with italics turned off, replace `Text.of('Ocean treasure')` with `Text.of('Ocean treasure').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 A nautilus shell has a first lore line reading `Ocean treasure`.

@@ -34,6 +34,10 @@ ServerEvents.recipes(event => {
 })
 ```
 
+### Example with optional settings
+
+Change the recipe ending from `.id('kubejs:iron')` to `.group('garden').id('kubejs:iron')`. The group name is `garden`. Recipes can share a group while keeping distinct IDs.
+
 ## What it does
 
 This script adds a recipe under a new ID and leaves the vanilla recipe in place. Raw iron matched and produced an iron ingot. The recipe stores 0.7 XP and 200 ticks. Dirt did not match.

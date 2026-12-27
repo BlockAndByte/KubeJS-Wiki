@@ -38,6 +38,11 @@ ItemEvents.modification(event => {
 })
 ```
 
+To combine settings for `minecraft:golden_boots`, add these lines at the start of the `item => { … }` callback.
+
+- `item.itemName = Text.of('Garden tool')`
+- `item.lore = [Text.of('Garden')]`
+
 ## What it does
 
 The tooltip display on golden boots lists five hidden components.

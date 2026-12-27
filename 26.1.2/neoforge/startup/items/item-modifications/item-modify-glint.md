@@ -39,6 +39,10 @@ ItemEvents.modification(event => {
 })
 ```
 
+To combine settings for `minecraft:echo_shard`, add this line at the start of the `item => { … }` callback.
+
+- `item.rarity = 'epic'`
+
 ## What it does
 
 A new echo shard reports a glint.

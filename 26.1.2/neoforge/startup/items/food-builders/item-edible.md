@@ -23,14 +23,14 @@ related:
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `id` | `'kubejs:item_edible'` | Registry name for the new entry. |
-| `callback` | `food => { … }` | Configures what happens when the item is eaten. |
+| `callback` | `food => { … }` | Receives the food builder during item registration. |
 
 `food.nutrition(nutrition).saturation(saturation).alwaysEdible(enabled).alwaysEdible(enabled)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
 | `nutrition` | `3` | Hunger points restored by the food. |
-| `saturation` | `0.5` | Saturation supplied by the food. |
+| `saturation` | `0.5` | Multiplier used with nutrition to calculate saturation points. |
 | `alwaysEdible.enabled` | `true` | Determines whether a player with full hunger can eat this food. |
 | `alwaysEdible.enabled (2)` | `false` | Determines whether a player with full hunger can eat this food. |
 
@@ -47,6 +47,17 @@ StartupEvents.registry('item', event => {
 		.food(food => food.nutrition(3).saturation(0.5).alwaysEdible(true).alwaysEdible(false))
 })
 ```
+
+### Example with optional settings
+
+Replace `event.create('kubejs:item_edible')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('kubejs:item_edible').rarity('rare').fireResistant(true).glow(true).maxStackSize(8)`
+
+- `.rarity('rare')` Uses the rare item name color.
+- `.fireResistant(true)` Protects the dropped item from fire.
+- `.glow(true)` Adds an enchantment glint.
+- `.maxStackSize(8)` Limits a stack to eight items.
 
 ## What it does
 

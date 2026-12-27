@@ -14,3 +14,7 @@ A single right-click can run the same item listener twice. If you award an item 
 | Stick in both hands | One match | Two matches |
 
 Both listeners filtered for `minecraft:stick`. The server handler checked only the main hand for the left click and checked each hand for the right click. These counts came from passing click messages directly to the server handler. They do not measure how often a client sends messages while a button is held.
+
+## Related tasks
+
+- [Filter for the main hand](right-click-main-hand.md)

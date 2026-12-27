@@ -44,6 +44,14 @@ ServerEvents.recipes(event => {
 })
 ```
 
+### Example with optional settings
+
+Change the recipe ending from `.id('kubejs:diamond_pickaxe')` to `.group('garden').noMirror().id('kubejs:diamond_pickaxe')`. The group name is `garden`. Recipes can share a group while keeping distinct IDs. The grid must match the given orientation.
+
 ## What it does
 
 The script replaces the vanilla diamond pickaxe recipe with the same pattern under a new ID. The chained `.id('kubejs:diamond_pickaxe')` sets the recipe ID. The item ID stays `minecraft:diamond_pickaxe`.
+
+## Related tasks
+
+- [Define a JSON recipe](custom-shapeless.md)

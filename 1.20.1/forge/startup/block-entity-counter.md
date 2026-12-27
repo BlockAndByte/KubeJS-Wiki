@@ -42,6 +42,17 @@ StartupEvents.registry('block', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('counter')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('counter').hardness(2).resistance(6).soundType('wood').lightLevel(0.6)`
+
+- `.hardness(2)` Sets the mining hardness to 2.
+- `.resistance(6)` Sets blast resistance to 6.
+- `.soundType('wood')` Uses wood sounds.
+- `.lightLevel(0.6)` Sets the light level to 0.6 on the builder’s fractional scale.
+
 ## What it does
 
 Place the counter block in a loaded chunk. Its counter starts at three and increases as the server ticks. The block entity also exposes a six-slot inventory that accepts sticks and rejects coal. Event 7 stores its numeric payload under `signal`. The callback-only `serverTick` form ran on ticks 0, 1 and 2. With an interval of four and offset one, the first calls were on ticks 1, 5 and 9. A negative offset acted like zero. Keep the offset below the interval. With interval three and offset three the callback never ran during the check. Calling `save()` marked the containing chunk for saving. A second block entity built with the same information kept the supplied position and configuration.

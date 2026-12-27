@@ -10,7 +10,7 @@ examples:
   - addon.rangedjs.read-the-projectile-from-a-bow.example1
 ---
 
-Requires [RangedJS 1.3.1-neoforge-1.21.1](overview.md).
+Tested with [RangedJS 1.3.2+1.21.1](overview.md).
 
 Save this in `kubejs/server_scripts/rangedjs_read-the-projectile-from-a-bow.js`. Restart Minecraft.
 
@@ -42,5 +42,7 @@ ServerEvents.loaded(event => {
 ```
 
 ## What it does
+
+With Progressive Stages 3.2.0 in the test pack, the bow displayed `This item is locked!`. The draw hook could still report the selected arrow. Without that restriction, releasing the bow fired a vanilla arrow and the impact callback reported `minecraft:stone`.
 
 The callback reported a vanilla arrow. In a separate draw the use callback ran during charging and the projectile callback fired once.

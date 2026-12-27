@@ -61,6 +61,8 @@ BlockEvents.rightClicked('minecraft:green_terracotta', event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Garden')` with `Text.of('Garden').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 Column 2 and row 1 select index 11. The server read back the diamond hoe there.

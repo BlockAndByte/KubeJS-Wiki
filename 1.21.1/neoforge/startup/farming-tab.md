@@ -44,3 +44,7 @@ StartupEvents.registry('creative_mode_tab', event => {
 ## What it does
 
 The Farming tab uses a diamond hoe as its icon. Its item list contains a diamond hoe, wheat seeds and bone meal.
+
+## Related tasks
+
+- [Change a vanilla tab](creative-tab-visibility.md)

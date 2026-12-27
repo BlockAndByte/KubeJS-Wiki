@@ -40,6 +40,11 @@ BlockEvents.modification(event => {
 })
 ```
 
+To combine settings for `minecraft:green_glazed_terracotta`, add these lines at the start of the `block => { … }` callback.
+
+- `block.explosionResistance = 18`
+- `block.soundType = 'wood'`
+
 ## What it does
 
 Green glazed terracotta reports a destroy speed of 4.

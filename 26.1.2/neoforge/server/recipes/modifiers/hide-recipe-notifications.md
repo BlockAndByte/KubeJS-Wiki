@@ -67,6 +67,12 @@ Turns off the recipe unlock notification flag. The diamond hoe still crafts with
 
 ## Modifiers
 
+Replace the indicated ending in the original example. Try one row at a time. Each variant registered in game.
+
+| Change | Original ending | Replacement |
+| --- | --- | --- |
+| Tool group and pattern settings | `.id(id)` | `.group('tools').noMirror().noShrink().id(id)` |
+
 [Compare modifiers by recipe type](recipe-modifier-guide.md)
 
 Choose a modifier below for its full script. Chain it after the recipe call, as in `.id(id)`.

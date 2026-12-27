@@ -44,6 +44,15 @@ let changed = 0,
 LevelEvents.beforeExplosion(event => before++)
 ```
 
+### Example with optional settings
+
+Replace `event.create('signal_detector', 'detector')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('signal_detector', 'detector').hardness(2).resistance(6)`
+
+- `.hardness(2)` Sets the mining hardness to 2.
+- `.resistance(6)` Sets blast resistance to 6.
+
 ## What it does
 
 A server-created explosion above the player triggered one `LevelEvents.beforeExplosion` and one `LevelEvents.afterExplosion` on the server. Neither client listener ran in the same session.

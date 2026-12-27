@@ -14,6 +14,8 @@ Load this client script before joining the test world.
 
 Use an isolated client. This timer example also clears every Painter object.
 
+Run one timer example at a time. These examples reuse the same counter names and Painter object IDs. The final log entry should read `final 0/1/3/0`.
+
 ## Syntax
 
 `clearInterval(loop)`

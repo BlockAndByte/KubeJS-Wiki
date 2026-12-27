@@ -32,3 +32,7 @@ ServerEvents.tags('item', event => {
 ## What it does
 
 Oak and bamboo planks leave the tag. Dark oak and birch remain. Recipes using this tag may accept fewer items.
+
+## Related tasks
+
+- [Remove one item across tags](remove-item-tags.md)

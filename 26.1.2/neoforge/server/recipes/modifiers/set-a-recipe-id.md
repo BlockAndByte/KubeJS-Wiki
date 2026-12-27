@@ -58,6 +58,12 @@ Removes the original stonecutting recipe and registers its replacement under the
 
 ## Modifiers
 
+Replace the indicated ending in the original example. Try one row at a time. Each variant registered in game.
+
+| Change | Original ending | Replacement |
+| --- | --- | --- |
+| Two stone bricks | `.id(id)` | `.set('ingredient', 'minecraft:stone').result('2x minecraft:stone_bricks').id(id)` |
+
 [Compare modifiers by recipe type](recipe-modifier-guide.md)
 
 Choose a modifier below for its full script. Chain it after the recipe call, as in `.id(id)`.

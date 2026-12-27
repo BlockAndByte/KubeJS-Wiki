@@ -39,6 +39,8 @@ StartupEvents.registry('item', event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Offer a diamond')` with `Text.of('Offer a diamond').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 The ritual dummy registered as `kubejs:demo_ritual`. Registering the display item does not create a ritual recipe.

@@ -89,6 +89,12 @@ Use this script on its own. The other mushroom stew examples also replace the sa
 
 ## Modifiers
 
+Replace the indicated ending in the original example. Try one row at a time. Each variant registered in game.
+
+| Change | Original ending | Replacement |
+| --- | --- | --- |
+| Soup group and category | `.id(id)` | `.group('soups').category('misc').id(id)` |
+
 [Compare modifiers by recipe type](recipe-modifier-guide.md)
 
 Choose a modifier below for its full script. Chain it after the recipe call, as in `.id(id)`.

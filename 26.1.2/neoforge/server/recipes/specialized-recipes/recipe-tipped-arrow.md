@@ -64,6 +64,12 @@ Uses a lingering potion as the source and arrows as the material. Sets the outpu
 
 ## Modifiers
 
+Replace the indicated ending in the original example. Try one row at a time. Each variant registered in game.
+
+| Change | Original ending | Replacement |
+| --- | --- | --- |
+| Arrow group and equipment category | `.id(id)` | `.merge({ category: 'equipment' }).group('arrows').id(id)` |
+
 Use the field names in the example when changing this recipe.
 
 {% include modifiers.md type="component" %}

@@ -38,6 +38,16 @@ StartupEvents.registry('item', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('trial_hat','helmet')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('trial_hat','helmet').rarity('rare').fireResistant().glow(true)`
+
+- `.rarity('rare')` Uses the rare item name color.
+- `.fireResistant()` Protects the dropped item from fire.
+- `.glow(true)` Adds an enchantment glint.
+
 ## What it does
 
 The helmet had 220 durability, four toughness and a knockback resistance modifier of 0.25. The durability multiplier of 20 was applied to a helmet base of eleven.

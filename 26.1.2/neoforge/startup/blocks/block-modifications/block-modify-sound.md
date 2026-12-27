@@ -40,6 +40,13 @@ BlockEvents.modification(event => {
 })
 ```
 
+To combine settings for `minecraft:black_glazed_terracotta`, add these lines at the start of the `block => { … }` callback.
+
+- `block.destroySpeed = 4`
+- `block.explosionResistance = 18`
+
 ## What it does
 
 Black glazed terracotta returns `minecraft:block.wood.break` for its break sound.
+
+For a new block, [choose a sound group during registration](../block-sounds/block-sound.md).

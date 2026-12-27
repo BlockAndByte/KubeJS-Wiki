@@ -14,6 +14,8 @@ Requires [KubeJS Additions kubejsadditions-neoforge-6.0.0](overview.md).
 
 Save this in `kubejs/client_scripts/kubejs-additions_register-a-jei-category-with-a-wheat-icon.js`. Restart Minecraft.
 
+Install JEI on the client before starting Minecraft. Without JEI, the script failed because `JEIAddedEvents` was undefined. The check used JEI 19.76.1.484.
+
 ## Syntax
 
 `event.custom(id, configure)`
@@ -61,6 +63,8 @@ JEIAddedEvents.registerCategories(event => {
 	})
 })
 ```
+
+For bold gold text with italics turned off, replace `Text.of('Crops')` with `Text.of('Crops').gold().bold().italic(false)`. Keep any following calls on the same component.
 
 ## What it does
 

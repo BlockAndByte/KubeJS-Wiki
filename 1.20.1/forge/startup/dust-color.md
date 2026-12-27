@@ -30,6 +30,15 @@ StartupEvents.registry('block',event=>{
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('powder','falling')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('powder','falling').hardness(2).resistance(6)`
+
+- `.hardness(2)` Sets the mining hardness to 2.
+- `.resistance(6)` Sets blast resistance to 6.
+
 ## What it does
 
 The block returned red as its dust color. The check read the color value directly.

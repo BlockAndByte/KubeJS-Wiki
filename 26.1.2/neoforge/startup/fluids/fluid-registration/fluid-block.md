@@ -33,6 +33,15 @@ StartupEvents.registry('fluid', event => {
 })
 ```
 
+### Example with optional settings
+
+Replace `event.create('kubejs:fluid_block')` with the following expression. Keep the rest of the chain in place.
+
+`event.create('kubejs:fluid_block').translucent().noBucket()`
+
+- `.translucent()` Enables translucent fluid rendering.
+- `.noBucket()` Skips automatic bucket registration.
+
 ## What it does
 
 The fluid’s default state maps to air when converted to a block state.

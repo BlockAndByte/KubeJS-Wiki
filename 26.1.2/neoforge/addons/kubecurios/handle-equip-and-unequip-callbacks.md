@@ -12,6 +12,8 @@ section: Addons
 
 Put this ring registration in `kubejs/startup_scripts/`. Keep the slot configuration in the [ring slot script](assign-and-validate-the-ring-slot.md).
 
+> KubeCurios 1.4.1 requires KubeJS 8.0.8 and Curios 15.0.0. NeoForge refused to load it with KubeJS 8.0.9 and Curios 15.0.1. See [KubeCurios dependencies](kubecurios.md#dependencies).
+
 ## Syntax
 
 `event.create(id, type).slot(slot).onEquip(callback).onUnequip(callback)`
@@ -43,4 +45,4 @@ StartupEvents.registry('item', event => {
 
 ## What it does
 
-Use the [ring slot setup](assign-and-validate-the-ring-slot.md). Calling the Curios callbacks directly on a headless server set both player tags. This only verifies direct calls.
+Use the [ring slot setup](assign-and-validate-the-ring-slot.md). Equipping `kubejs:tagged_ring` with `/curios replace ring 0 @s with kubejs:tagged_ring` added `ring_equipped`. Replacing it with another ring added `ring_unequipped` and left the first tag in place.

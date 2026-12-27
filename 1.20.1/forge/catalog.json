@@ -159,7 +159,6 @@
       "RandomJS",
       "RangedJS",
       "RarityJS",
-      "Recipe Stages JS",
       "RenderJS (Forge)",
       "RevelationaryJS",
       "SlashBlade JS",
@@ -779,12 +778,6 @@
       "id": "custom-rarity",
       "links": {
         "CurseForge": "https://www.curseforge.com/minecraft/mc-mods/custom-rarity"
-      }
-    },
-    "Recipe Stages JS": {
-      "id": "recipe-stages-js",
-      "links": {
-        "Modrinth": "https://modrinth.com/mod/recipe-stages-js"
       }
     },
     "RenderJS (Forge)": {
@@ -2050,6 +2043,17 @@
       "issues": false,
       "examples": 1
     },
+    "get-started/default-options.html": {
+      "goal": "Get started",
+      "topic": "Setup and first steps",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "Core",
+      "issues": false,
+      "examples": 0
+    },
     "get-started/first-script.html": {
       "goal": "Get started",
       "topic": "Setup and first steps",
@@ -2073,6 +2077,17 @@
       "examples": 0
     },
     "get-started/index.html": {
+      "goal": "Get started",
+      "topic": "Setup and first steps",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "Core",
+      "issues": false,
+      "examples": 0
+    },
+    "get-started/inspect-held-item.html": {
       "goal": "Get started",
       "topic": "Setup and first steps",
       "also": [],
@@ -2117,6 +2132,17 @@
       "examples": 0
     },
     "get-started/script-folders.html": {
+      "goal": "Get started",
+      "topic": "Setup and first steps",
+      "also": [],
+      "sides": [],
+      "events": [],
+      "status": "Reference",
+      "mod": "Core",
+      "issues": false,
+      "examples": 0
+    },
+    "get-started/window-branding.html": {
       "goal": "Get started",
       "topic": "Setup and first steps",
       "also": [],
@@ -9252,6 +9278,19 @@
       "issues": false,
       "examples": 1
     },
+    "startup/custom-mod-name.html": {
+      "goal": "Customize the client",
+      "topic": "Item display",
+      "also": [],
+      "sides": [
+        "startup"
+      ],
+      "events": [],
+      "status": "Example",
+      "mod": "Core",
+      "issues": false,
+      "examples": 1
+    },
     "startup/custom-stat.html": {
       "goal": "Change items and blocks",
       "topic": "Registries",
@@ -11383,19 +11422,6 @@
       "issues": false,
       "examples": 0
     },
-    "addons/apotheosisjs/categories.html": {
-      "goal": "Use addons",
-      "topic": "ApotheosisJS",
-      "also": [],
-      "sides": [
-        "startup"
-      ],
-      "events": [],
-      "status": "Example",
-      "mod": "ApotheosisJS",
-      "issues": false,
-      "examples": 1
-    },
     "addons/apotheosisjs/charm-state.html": {
       "goal": "Use addons",
       "topic": "ApotheosisJS",
@@ -11461,19 +11487,6 @@
       "mod": "ApotheosisJS",
       "issues": false,
       "examples": 0
-    },
-    "addons/apotheosisjs/stats.html": {
-      "goal": "Use addons",
-      "topic": "ApotheosisJS",
-      "also": [],
-      "sides": [
-        "startup"
-      ],
-      "events": [],
-      "status": "Example",
-      "mod": "ApotheosisJS",
-      "issues": false,
-      "examples": 1
     },
     "addons/applied-kubejs/checks.html": {
       "goal": "Use addons",
@@ -14281,69 +14294,6 @@
       "mod": "RangedJS",
       "issues": false,
       "examples": 0
-    },
-    "addons/recipe-stages-js/item.html": {
-      "goal": "Use addons",
-      "topic": "Recipe Stages JS",
-      "also": [],
-      "sides": [
-        "server"
-      ],
-      "events": [],
-      "status": "Example",
-      "mod": "Recipe Stages JS",
-      "issues": false,
-      "examples": 1
-    },
-    "addons/recipe-stages-js/items.html": {
-      "goal": "Use addons",
-      "topic": "Recipe Stages JS",
-      "also": [],
-      "sides": [
-        "server"
-      ],
-      "events": [],
-      "status": "Example",
-      "mod": "Recipe Stages JS",
-      "issues": false,
-      "examples": 1
-    },
-    "addons/recipe-stages-js/overview.html": {
-      "goal": "Use addons",
-      "topic": "Recipe Stages JS",
-      "also": [],
-      "sides": [],
-      "events": [],
-      "status": "Reference",
-      "mod": "Recipe Stages JS",
-      "issues": false,
-      "examples": 0
-    },
-    "addons/recipe-stages-js/recipe.html": {
-      "goal": "Use addons",
-      "topic": "Recipe Stages JS",
-      "also": [],
-      "sides": [
-        "server"
-      ],
-      "events": [],
-      "status": "Example",
-      "mod": "Recipe Stages JS",
-      "issues": false,
-      "examples": 1
-    },
-    "addons/recipe-stages-js/recipes.html": {
-      "goal": "Use addons",
-      "topic": "Recipe Stages JS",
-      "also": [],
-      "sides": [
-        "server"
-      ],
-      "events": [],
-      "status": "Example",
-      "mod": "Recipe Stages JS",
-      "issues": false,
-      "examples": 1
     },
     "addons/render-js/overview.html": {
       "goal": "Use addons",

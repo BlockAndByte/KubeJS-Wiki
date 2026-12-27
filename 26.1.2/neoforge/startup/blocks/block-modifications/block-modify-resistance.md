@@ -40,6 +40,11 @@ BlockEvents.modification(event => {
 })
 ```
 
+To combine settings for `minecraft:red_glazed_terracotta`, add these lines at the start of the `block => { … }` callback.
+
+- `block.destroySpeed = 4`
+- `block.soundType = 'wood'`
+
 ## What it does
 
 Red glazed terracotta reports blast resistance 18.

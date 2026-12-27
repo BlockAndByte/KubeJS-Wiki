@@ -49,6 +49,8 @@ BlockEvents.rightClicked('minecraft:green_wool', event => {
 })
 ```
 
+For bold gold text with italics turned off, replace `Text.of('Garden ready')` with `Text.of('Garden ready').gold().bold().italic(false)`. Keep any following calls on the same component.
+
 ## What it does
 
 Sends **Garden ready** to the player’s system message handler and prints the player name.
