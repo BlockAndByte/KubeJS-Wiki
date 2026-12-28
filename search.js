@@ -105,6 +105,7 @@ function prepareSearch(p){
 function rankPages(pages,terms,{goal,sides,mod,status},catalog){
   const addonFilter = goal==="Use addons" || Object.hasOwn(catalog.addons,mod);
   const matches=pages.filter(p=>
+    !p.advanced &&
     (!sides || addonFilter || !isAddon(p)) &&
     (!goal||goalsFor(p).includes(goal)) && (!sides||p.sides.includes(sides)) &&
     (!mod||p.mod===mod) && (!status||(status==="With issues"?p.issues:p.status===status)) &&

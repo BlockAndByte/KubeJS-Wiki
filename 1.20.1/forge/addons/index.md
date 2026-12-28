@@ -907,7 +907,6 @@ Choose an addon for its verified examples.
 <summary>TooltipJS<span>Item tooltips</span></summary>
 
 - [TooltipJS](tooltipjs/overview.md)
-- [Build an item tooltip](tooltipjs/item.md)
 
 </details>
 

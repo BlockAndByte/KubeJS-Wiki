@@ -4564,6 +4564,11 @@
   "core.startup.run-a-startup-lifecycle-script": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/startup/utilities/script-lifecycle/run-a-startup-lifecycle-script.html"
   },
+  "tasks.advanced-hackery": {
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/tasks/advanced-hackery.html",
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/tasks/advanced-hackery.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/tasks/advanced-hackery.html"
+  },
   "tasks.get-started": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/tasks/get-started.html",
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/tasks/get-started.html",

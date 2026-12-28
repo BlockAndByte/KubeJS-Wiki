@@ -38,7 +38,6 @@ KubeJS TFC 2.1.0 for Minecraft 1.21.1 NeoForge.
 - [Inspect the player nutrition factory](inspect-the-player-nutrition-factory.md)
 - [Limit a flask to water](limit-a-flask-to-water.md)
 - [List TerraFirmaCraft aqueduct model variants](list-terrafirmacraft-aqueduct-model-variants.md)
-- [List TerraFirmaCraft lamp model variants](list-terrafirmacraft-lamp-model-variants.md)
 - [List TerraFirmaCraft leaves model variants](list-terrafirmacraft-leaves-model-variants.md)
 - [List TerraFirmaCraft loose rock model variants](list-terrafirmacraft-loose-rock-model-variants.md)
 - [List TerraFirmaCraft rock spike model variants](list-terrafirmacraft-rock-spike-model-variants.md)

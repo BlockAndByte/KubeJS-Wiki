@@ -453,7 +453,8 @@ pre.wrapped,pre.wrapped code {white-space:pre-wrap;overflow-wrap:anywhere}
 article table {max-width:100%}
 article>table {display:block;overflow:auto}
 #rail {scrollbar-width:thin}
-@media(max-width:1000px){.section-link {display:none}}
+@media(max-width:1180px){header:has(#search-form) .section-link {display:none}}
+@media(max-width:670px){.portal .section-link {display:none}}
 @media(max-width:670px){
  header .version-picker div {position:fixed;right:10px;top:54px}
  .portal header {height:62px}

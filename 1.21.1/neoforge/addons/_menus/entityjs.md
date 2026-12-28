@@ -32,7 +32,6 @@
 - [Register a dolphin animation trigger](../entityjs/register-a-dolphin-animation-trigger.md)
 - [Register a living entity](../entityjs/register-a-living-entity.md)
 - [Register a mob for brain events](../entityjs/register-a-mob-for-brain-events.md)
-- [Register a nonliving entity](../entityjs/register-a-nonliving-entity.md)
 - [Register a projectile without an item](../entityjs/register-a-projectile-without-an-item.md)
 - [Register a tamable mob](../entityjs/register-a-tamable-mob.md)
 - [Register a triggerable animation](../entityjs/register-a-triggerable-animation.md)

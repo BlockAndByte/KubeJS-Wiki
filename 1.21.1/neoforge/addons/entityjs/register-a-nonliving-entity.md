@@ -3,7 +3,7 @@ title: "Register a nonliving entity"
 topic_id: addon.entityjs.register-a-nonliving-entity
 kind: guide
 addon_id: entityjs
-section: Addons
+section: Advanced Hackery
 folders:
   - startup_scripts
 examples:

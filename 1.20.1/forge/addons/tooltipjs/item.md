@@ -3,7 +3,7 @@ title: "Build an item tooltip"
 topic_id: addon.tooltipjs.item
 kind: guide
 addon_id: tooltipjs
-section: Addons
+section: Advanced Hackery
 folders:
   - client_scripts
 examples:

@@ -29,6 +29,9 @@ def check_list(label, urls, expected):
     need(set(urls)==expected, label+' differs: '+str(sorted(set(urls)^expected)[:5]))
 
 topics,records = load('topic_map'),load('records')
+advanced=set(load('advanced'))
+hubs={url.lstrip('/') for url in topics['tasks.advanced-hackery'].values()}
+need(len(advanced)==9 and len(hubs)==len(records),'Check Advanced Hackery membership')
 pages={'index.html':None}
 by_env=defaultdict(set)
 for topic,versions in topics.items():
@@ -51,6 +54,8 @@ for env,ids in by_env.items():
         p=root+e['path']
         _,key=pages[p]
         record=records[env][key]
+        need(bool(e.get('advanced'))==(p in advanced),'Incorrect search visibility '+p)
+        need((record['menu']=='advanced')==(p in advanced|hubs),'Incorrect Advanced Hackery menu '+p)
         text=read(source/record['source'])
         try:
             syntax_counts[p]=syntax_format.audit(text)
@@ -127,6 +132,12 @@ for p in sorted(actual):
             continue
         graph[p].add(q)
         if u.fragment:refs.append((p,q,unquote(u.fragment)))
+need(advanced <= set(pages),'Missing Advanced Hackery guide')
+for p in pages:
+    if p in hubs:
+        need(advanced <= graph[p],'Incomplete Advanced Hackery directory '+p)
+    elif p not in advanced:
+        need(not graph[p]&advanced,'Outside link to Advanced Hackery article '+p+' '+str(graph[p]&advanced))
 for p,q,key in refs:
     need(key in anchors[q],p+' → '+q+'#'+key)
 seen=set()

@@ -90,7 +90,7 @@
         "issues": false,
         "examples": 0
       },
-      "source_hash": "578a3c84b056ecbff3b5ccd62e6df78d50e8350a01409ff2d7c4867627da1f1b",
+      "source_hash": "0a206289873f234d8ed2221b3c55371e2932625ae9386bed17bbb72862891622",
       "code_hashes": [],
       "menu": "addons",
       "marker": "href=\"/KubeJS-Wiki/26.1.2/neoforge/addons/index.html\"",
@@ -13212,7 +13212,7 @@
     },
     "addon.lootjs.lootjs-index": {
       "guide": {
-        "goal": "Use addons",
+        "goal": "Advanced Hackery",
         "topic": "LootJS",
         "also": [],
         "sides": [
@@ -13224,15 +13224,15 @@
         "issues": false,
         "examples": 1
       },
-      "source_hash": "d42f64bbfe59a2512fb82515e27bb5df4350c6cbc1561f30e81ed932a9084bfd",
+      "source_hash": "72f994b6c5d6a70f0eae00d798aea5729e67cc9111df93e4eaab17f7a60684a9",
       "code_hashes": [
         "f92e612b3bf82604814c642f5ae41f25f95dffb1d48c5953da3fbc2355fdece7"
       ],
       "addon_scope": "Loot tables and drop modifiers",
-      "menu": "lootjs",
+      "menu": "advanced",
       "marker": "href=\"/KubeJS-Wiki/26.1.2/neoforge/addons/lootjs/lootjs-index.html\"",
       "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/26.1.2/neoforge/addons/lootjs/lootjs-index.html\"",
-      "task": "addons/index.html",
+      "task": "tasks/advanced-hackery.html",
       "also": {
         "Get started": "tasks/get-started.html",
         "Craft and change recipes": "tasks/craft-and-change-recipes.html",
@@ -13245,7 +13245,7 @@
         "Customize the client": "tasks/customize-the-client.html",
         "Test and troubleshoot": "tasks/test-and-troubleshoot.html"
       },
-      "overview": "addons/lootjs/lootjs.html",
+      "overview": null,
       "style": "",
       "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a>",
       "show_run": true,
@@ -13558,7 +13558,7 @@
         "issues": true,
         "examples": 0
       },
-      "source_hash": "feaf432a3915de45d1ac218d45221074c80330d6ee95ac9aa7620a63afbb1e18",
+      "source_hash": "3b071e6f79b9eb1bb1048fbe32a685d6c705e227c7c2102e66ca4dcc235877fc",
       "code_hashes": [],
       "addon_scope": "Loot tables and drop modifiers",
       "menu": "lootjs",
@@ -79349,6 +79349,42 @@
       "related": [],
       "source": "26.1.2/neoforge/startup/utilities/script-lifecycle/run-a-startup-lifecycle-script.md"
     },
+    "tasks.advanced-hackery": {
+      "guide": {
+        "goal": "Directory",
+        "topic": "Directory",
+        "sides": [],
+        "also": [],
+        "events": [],
+        "mod": "Core",
+        "status": "Reference",
+        "examples": 0
+      },
+      "source_hash": "969707cd84ff2e4543a80ecd8a7e0b25e75c67857c5599e33771d329a8cc83b7",
+      "code_hashes": [],
+      "menu": "advanced",
+      "marker": "href=\"/KubeJS-Wiki/26.1.2/neoforge/tasks/advanced-hackery.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/26.1.2/neoforge/tasks/advanced-hackery.html\"",
+      "task": null,
+      "also": {
+        "Get started": "tasks/get-started.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Create and modify items": "tasks/create-and-modify-items.html",
+        "Build blocks and fluids": "tasks/build-blocks-and-fluids.html",
+        "Manage players and inventories": "tasks/manage-players-and-inventories.html",
+        "Work with entities and worlds": "tasks/work-with-entities-and-worlds.html",
+        "Organize data and tags": "tasks/organize-data-and-tags.html",
+        "Run commands and automate tasks": "tasks/run-commands-and-automate-tasks.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Test and troubleshoot": "tasks/test-and-troubleshoot.html"
+      },
+      "overview": null,
+      "style": "",
+      "outline": "<a href=\"#2612-neoforge\">26.1.2 NeoForge</a><a href=\"#1211-neoforge\">1.21.1 NeoForge</a><a href=\"#1201-forge\">1.20.1 Forge</a>",
+      "show_run": true,
+      "related": [],
+      "source": "26.1.2/neoforge/tasks/advanced-hackery.md"
+    },
     "tasks.get-started": {
       "guide": {
         "goal": "Directory",
@@ -79789,7 +79825,7 @@
         "issues": false,
         "examples": 0
       },
-      "source_hash": "6aa402eee10c62aa0dc39f4dfffb99417cc58d43d9cd9f83b7f64312ff70f7bd",
+      "source_hash": "c9f18dd98abac2e4782e129506733d6786a520ee4bfa1f52756fea100db083b5",
       "code_hashes": [],
       "menu": "addons",
       "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/index.html\"",
@@ -90157,7 +90193,7 @@
         "issues": false,
         "examples": 0
       },
-      "source_hash": "0993f3a7b32cca9db44177aa8bc20ec764225e28fb93d55c81b040240b57db51",
+      "source_hash": "9c99d7aea2a647b5461cfee4245a9020c3892d2ef61fcefef5bcf9bc714acfd3",
       "code_hashes": [],
       "addon_scope": "Mob attributes",
       "menu": "entityjs",
@@ -90341,7 +90377,7 @@
     },
     "addon.entityjs.register-a-nonliving-entity": {
       "guide": {
-        "goal": "Use addons",
+        "goal": "Advanced Hackery",
         "topic": "EntityJS",
         "also": [],
         "sides": [
@@ -90355,15 +90391,15 @@
         "issues": true,
         "examples": 1
       },
-      "source_hash": "350aec2e70399ba514e5e4551c28d836b10d0c168eabe1754cde17099a52784b",
+      "source_hash": "46c5ec70f4ef59ab65c947cf8b94f82459e0b202ed144486a1bebde669bd7079",
       "code_hashes": [
         "1d08bae648989929840ae17903102ad3b8e7dd21d9bfb2b595d5f5c6fce99688"
       ],
       "addon_scope": "Mob attributes",
-      "menu": "entityjs",
+      "menu": "advanced",
       "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/entityjs/register-a-nonliving-entity.html\"",
       "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/entityjs/register-a-nonliving-entity.html\"",
-      "task": "addons/index.html",
+      "task": "tasks/advanced-hackery.html",
       "also": {
         "Get started": "tasks/get-started.html",
         "Change items and blocks": "tasks/change-items-and-blocks.html",
@@ -90372,7 +90408,7 @@
         "Manage loot and data": "tasks/manage-loot-and-data.html",
         "Manage world events": "tasks/manage-world-events.html"
       },
-      "overview": "addons/entityjs/overview.html",
+      "overview": null,
       "style": "",
       "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a><a href=\"#issues\">Issues</a>",
       "show_run": false,
@@ -93973,7 +94009,7 @@
     },
     "addon.kubejs-gui.inspect-a-chest-selection-flag": {
       "guide": {
-        "goal": "Use addons",
+        "goal": "Advanced Hackery",
         "topic": "KubeJS GUI Overhauled",
         "also": [],
         "sides": [
@@ -93987,15 +94023,15 @@
         "issues": false,
         "examples": 1
       },
-      "source_hash": "5552c25d9d7f51c81a0312784cd2eda0135a693d76b681b71c554f386586f4dd",
+      "source_hash": "74096cbb609dd1fa64db5067e20ab9105b576c5d87652e20a444ea88c89697d3",
       "code_hashes": [
         "df366f70997aa54538757404ab163b43514f3e08444a99bbfaaff2376de37d3b"
       ],
       "addon_scope": "Recipe editor",
-      "menu": "kubejs-gui",
+      "menu": "advanced",
       "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubejs-gui/inspect-a-chest-selection-flag.html\"",
       "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubejs-gui/inspect-a-chest-selection-flag.html\"",
-      "task": "addons/index.html",
+      "task": "tasks/advanced-hackery.html",
       "also": {
         "Get started": "tasks/get-started.html",
         "Change items and blocks": "tasks/change-items-and-blocks.html",
@@ -94004,7 +94040,7 @@
         "Manage loot and data": "tasks/manage-loot-and-data.html",
         "Manage world events": "tasks/manage-world-events.html"
       },
-      "overview": "addons/kubejs-gui/overview.html",
+      "overview": null,
       "style": "",
       "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a>",
       "show_run": false,
@@ -94023,7 +94059,7 @@
         "issues": false,
         "examples": 0
       },
-      "source_hash": "0ebbc894ad0cd01b39545a3cbfc2bc873e738f5b5249e32898f360e0d34688b3",
+      "source_hash": "7b3f7d6172f7357cbcb6f5e22d836b689624624cf34aeecdfd48db0c59be7312",
       "code_hashes": [],
       "addon_scope": "Recipe editor",
       "menu": "kubejs-gui",
@@ -95829,7 +95865,7 @@
     },
     "addon.kubejs-tfc.list-terrafirmacraft-lamp-model-variants": {
       "guide": {
-        "goal": "Use addons",
+        "goal": "Advanced Hackery",
         "topic": "KubeJS TFC",
         "also": [],
         "sides": [
@@ -95843,15 +95879,15 @@
         "issues": false,
         "examples": 1
       },
-      "source_hash": "080724a2f8e560596fdbca3facdcc1bb619db0a1be89fabdb3de607e796b05b1",
+      "source_hash": "ce09ee2b8596601b09493db1b74479cc8e9201589028ff391fffc66f29999401",
       "code_hashes": [
         "cc259137e210b514749ca71e1938c1f4b46d808115050e5166e07e7999bb8882"
       ],
       "addon_scope": "Quern",
-      "menu": "kubejs-tfc",
+      "menu": "advanced",
       "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubejs-tfc/list-terrafirmacraft-lamp-model-variants.html\"",
       "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubejs-tfc/list-terrafirmacraft-lamp-model-variants.html\"",
-      "task": "addons/index.html",
+      "task": "tasks/advanced-hackery.html",
       "also": {
         "Get started": "tasks/get-started.html",
         "Change items and blocks": "tasks/change-items-and-blocks.html",
@@ -95860,7 +95896,7 @@
         "Manage loot and data": "tasks/manage-loot-and-data.html",
         "Manage world events": "tasks/manage-world-events.html"
       },
-      "overview": "addons/kubejs-tfc/overview.html",
+      "overview": null,
       "style": "",
       "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a>",
       "show_run": false,
@@ -96279,7 +96315,7 @@
         "issues": false,
         "examples": 0
       },
-      "source_hash": "0241ea5fd4c5735b54d47b0773f7c9834df3551ac88ce2bb95399d9073acbdfc",
+      "source_hash": "109b43d6c3bde86c6a64d2d2be9b386ee67d48d32fe710e08be18175e171ea0b",
       "code_hashes": [],
       "addon_scope": "Quern",
       "menu": "kubejs-tfc",
@@ -111104,6 +111140,38 @@
       "related": [],
       "source": "1.21.1/neoforge/addons/worldjs/weight-two-placed-tree-features.md"
     },
+    "tasks.advanced-hackery": {
+      "guide": {
+        "goal": "Directory",
+        "topic": "Directory",
+        "sides": [],
+        "also": [],
+        "events": [],
+        "mod": "Core",
+        "status": "Reference",
+        "examples": 0
+      },
+      "source_hash": "1b6592a782c75900e9d0271ed80e00a716240ae228f6f3e071f3655fdb73bc9e",
+      "code_hashes": [],
+      "menu": "advanced",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/tasks/advanced-hackery.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/tasks/advanced-hackery.html\"",
+      "task": null,
+      "also": {
+        "Get started": "tasks/get-started.html",
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": null,
+      "style": "",
+      "outline": "<a href=\"#1211-neoforge\">1.21.1 NeoForge</a><a href=\"#2612-neoforge\">26.1.2 NeoForge</a><a href=\"#1201-forge\">1.20.1 Forge</a>",
+      "show_run": true,
+      "related": [],
+      "source": "1.21.1/neoforge/tasks/advanced-hackery.md"
+    },
     "tasks.get-started": {
       "guide": {
         "goal": "Directory",
@@ -111380,7 +111448,7 @@
         "issues": false,
         "examples": 0
       },
-      "source_hash": "f4027f20e8abae4cc6e8c1a40f186e3fad3c449609131b711429982d7ff06a85",
+      "source_hash": "0e665337c272b987e3a00c0635fc04099f1e9fea1a786841ca552df8603dbff0",
       "code_hashes": [],
       "menu": "addons",
       "marker": "href=\"/KubeJS-Wiki/1.20.1/forge/addons/index.html\"",
@@ -112407,7 +112475,7 @@
         "issues": false,
         "examples": 0
       },
-      "source_hash": "e47199df0c508b7f4aa6840990e714b81dcdc6ab2d34101ed81d614a80e0a0ba",
+      "source_hash": "67d3cf9ddec5ea538edd35f56bb237e3e099e68ddb61ec4819dd99c1142d14e8",
       "code_hashes": [],
       "menu": "client-folder",
       "marker": "href=\"/KubeJS-Wiki/1.20.1/forge/client/index.html\"",
@@ -113832,7 +113900,7 @@
     },
     "core.client.recipe-sync": {
       "guide": {
-        "goal": "Craft and change recipes",
+        "goal": "Advanced Hackery",
         "topic": "Recipe serializers",
         "also": [],
         "sides": [
@@ -113850,10 +113918,10 @@
       "code_hashes": [
         "fdd86ff4d454f6188ccfe5dedb946d60baefcf2cdabbfd3878754fcbe5d4e784"
       ],
-      "menu": "craft-and-change-recipes-recipe-serializers",
+      "menu": "advanced",
       "marker": "href=\"/KubeJS-Wiki/1.20.1/forge/client/recipe-sync.html\"",
       "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.20.1/forge/client/recipe-sync.html\"",
-      "task": "tasks/craft-and-change-recipes.html",
+      "task": "tasks/advanced-hackery.html",
       "also": {
         "Get started": "tasks/get-started.html",
         "Craft and change recipes": "tasks/craft-and-change-recipes.html",
@@ -123210,7 +123278,7 @@
         "issues": false,
         "examples": 0
       },
-      "source_hash": "ef36ec70086f94fdc80dcf522a02eb97c67f07a9d6eadfb154d5df85f1323ba7",
+      "source_hash": "9c4f6a8c8c4f39712ed08bb9e3765d120087a625d5de6af2b7be0d553c21ae7d",
       "code_hashes": [],
       "menu": "server-folder",
       "marker": "href=\"/KubeJS-Wiki/1.20.1/forge/server/index.html\"",
@@ -127893,7 +127961,7 @@
     },
     "core.server.read-ingredient-actions": {
       "guide": {
-        "goal": "Craft and change recipes",
+        "goal": "Advanced Hackery",
         "topic": "Recipe serializers",
         "also": [],
         "sides": [
@@ -127911,10 +127979,10 @@
       "code_hashes": [
         "eea9b038ded4eab645d6dbe44b62974a87fa0c8f7425d6817d486a39f035e2d1"
       ],
-      "menu": "craft-and-change-recipes-recipe-serializers",
+      "menu": "advanced",
       "marker": "href=\"/KubeJS-Wiki/1.20.1/forge/server/read-ingredient-actions.html\"",
       "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.20.1/forge/server/read-ingredient-actions.html\"",
-      "task": "tasks/craft-and-change-recipes.html",
+      "task": "tasks/advanced-hackery.html",
       "also": {
         "Get started": "tasks/get-started.html",
         "Craft and change recipes": "tasks/craft-and-change-recipes.html",
@@ -128180,7 +128248,7 @@
     },
     "core.server.read-recipe-stage": {
       "guide": {
-        "goal": "Craft and change recipes",
+        "goal": "Advanced Hackery",
         "topic": "Recipe serializers",
         "also": [],
         "sides": [
@@ -128198,10 +128266,10 @@
       "code_hashes": [
         "afe3da972fc16e0442e8ed38e09f5bea491a0cdc8936262a8be0785936e8a1cb"
       ],
-      "menu": "craft-and-change-recipes-recipe-serializers",
+      "menu": "advanced",
       "marker": "href=\"/KubeJS-Wiki/1.20.1/forge/server/read-recipe-stage.html\"",
       "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.20.1/forge/server/read-recipe-stage.html\"",
-      "task": "tasks/craft-and-change-recipes.html",
+      "task": "tasks/advanced-hackery.html",
       "also": {
         "Get started": "tasks/get-started.html",
         "Craft and change recipes": "tasks/craft-and-change-recipes.html",
@@ -128221,7 +128289,7 @@
     },
     "core.server.read-result-callback": {
       "guide": {
-        "goal": "Craft and change recipes",
+        "goal": "Advanced Hackery",
         "topic": "Recipe serializers",
         "also": [],
         "sides": [
@@ -128239,10 +128307,10 @@
       "code_hashes": [
         "b125755cb0e623986f3abc35ebb0a290179c6644ab6e2ee8b0bfa240cdd7e36c"
       ],
-      "menu": "craft-and-change-recipes-recipe-serializers",
+      "menu": "advanced",
       "marker": "href=\"/KubeJS-Wiki/1.20.1/forge/server/read-result-callback.html\"",
       "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.20.1/forge/server/read-result-callback.html\"",
-      "task": "tasks/craft-and-change-recipes.html",
+      "task": "tasks/advanced-hackery.html",
       "also": {
         "Get started": "tasks/get-started.html",
         "Craft and change recipes": "tasks/craft-and-change-recipes.html",
@@ -150185,7 +150253,7 @@
     },
     "addon.tooltipjs.item": {
       "guide": {
-        "goal": "Use addons",
+        "goal": "Advanced Hackery",
         "topic": "TooltipJS",
         "also": [],
         "sides": [
@@ -150197,15 +150265,15 @@
         "issues": false,
         "examples": 1
       },
-      "source_hash": "8f2c881bf455ab16f41955e5113e747f13a1e732c7fa01c15e2042daafecd10f",
+      "source_hash": "ceba6b69270534fe867b1b21070355ea32777abefd9ee9988e14636d3249dfec",
       "code_hashes": [
         "d273d6a955400dfb43c1eacba9bb7d1d6fc07c1a682748a74577dee236d95fd4"
       ],
       "addon_scope": "Item tooltips",
-      "menu": "tooltipjs",
+      "menu": "advanced",
       "marker": "href=\"/KubeJS-Wiki/1.20.1/forge/addons/tooltipjs/item.html\"",
       "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.20.1/forge/addons/tooltipjs/item.html\"",
-      "task": "addons/index.html",
+      "task": "tasks/advanced-hackery.html",
       "also": {
         "Get started": "tasks/get-started.html",
         "Craft and change recipes": "tasks/craft-and-change-recipes.html",
@@ -150216,7 +150284,7 @@
         "Work with data": "tasks/work-with-data.html",
         "Use mod integrations": "tasks/use-mod-integrations.html"
       },
-      "overview": "addons/tooltipjs/overview.html",
+      "overview": null,
       "style": "",
       "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a>",
       "show_run": true,
@@ -150235,7 +150303,7 @@
         "issues": false,
         "examples": 0
       },
-      "source_hash": "42d3c821d573143386c51d2232d380c955942f379237be474e8cf4cd85dd292a",
+      "source_hash": "e0889e0c7cc7ea53083c8612347f4cddaabe156d77ed3ffd832ecd7465dbe6d5",
       "code_hashes": [],
       "addon_scope": "Item tooltips",
       "menu": "tooltipjs",
@@ -150254,7 +150322,7 @@
       },
       "overview": null,
       "style": "",
-      "outline": "<a href=\"#examples\">Examples</a>",
+      "outline": "",
       "show_run": true,
       "related": [],
       "source": "1.20.1/forge/addons/tooltipjs/overview.md"
@@ -150555,6 +150623,40 @@
       "related": [],
       "source": "1.20.1/forge/addons/worldjs-kubejs-addon/overview.md"
     },
+    "tasks.advanced-hackery": {
+      "guide": {
+        "goal": "Directory",
+        "topic": "Directory",
+        "sides": [],
+        "also": [],
+        "events": [],
+        "mod": "Core",
+        "status": "Reference",
+        "examples": 0
+      },
+      "source_hash": "c4900267942d602a8c0bce073b6bbb28276125d37ec555035cccaa63dfd7d2cd",
+      "code_hashes": [],
+      "menu": "advanced",
+      "marker": "href=\"/KubeJS-Wiki/1.20.1/forge/tasks/advanced-hackery.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.20.1/forge/tasks/advanced-hackery.html\"",
+      "task": null,
+      "also": {
+        "Get started": "tasks/get-started.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Manage world events": "tasks/manage-world-events.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Work with data": "tasks/work-with-data.html",
+        "Use mod integrations": "tasks/use-mod-integrations.html"
+      },
+      "overview": null,
+      "style": "",
+      "outline": "<a href=\"#1201-forge\">1.20.1 Forge</a><a href=\"#2612-neoforge\">26.1.2 NeoForge</a><a href=\"#1211-neoforge\">1.21.1 NeoForge</a>",
+      "show_run": true,
+      "related": [],
+      "source": "1.20.1/forge/tasks/advanced-hackery.md"
+    },
     "tasks.get-started": {
       "guide": {
         "goal": "Directory",
@@ -150600,7 +150702,7 @@
         "status": "Reference",
         "examples": 0
       },
-      "source_hash": "c8b7fa728b84aad2ccbfeb4d41bc5ff36b4a0af1e93fc88d44d983542760790a",
+      "source_hash": "7695754aca5ceb7583e2a139103166171e1890b278a56c29ca5f09d1d955849b",
       "code_hashes": [],
       "menu": "craft-and-change-recipes",
       "marker": "href=\"/KubeJS-Wiki/1.20.1/forge/tasks/craft-and-change-recipes.html\"",

@@ -3878,7 +3878,7 @@
     "examples": 1
   },
   "addon.kubejs-gui.inspect-a-chest-selection-flag": {
-    "goal": "Use addons",
+    "goal": "Advanced Hackery",
     "topic": "KubeJS GUI Overhauled",
     "also": [],
     "sides": [
@@ -4103,7 +4103,7 @@
     "examples": 1
   },
   "addon.entityjs.register-a-nonliving-entity": {
-    "goal": "Use addons",
+    "goal": "Advanced Hackery",
     "topic": "EntityJS",
     "also": [],
     "sides": [
@@ -7236,7 +7236,7 @@
     "examples": 1
   },
   "addon.kubejs-tfc.list-terrafirmacraft-lamp-model-variants": {
-    "goal": "Use addons",
+    "goal": "Advanced Hackery",
     "topic": "KubeJS TFC",
     "also": [],
     "sides": [

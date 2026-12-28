@@ -29,7 +29,6 @@ Use KubeJS on Minecraft 26.1.2 NeoForge. The examples use LootJS 26.1.2-4.0.0.
 - [Limit a stack of sticks](lootjs-limit.md)
 - [Match all or any tool actions](lootjs-tool-actions.md)
 - <span id="modify-a-rolled-stack"></span>[Modify a rolled stack](modify-a-rolled-stack.md)
-- [Remove loot by index](lootjs-index.md)
 - [Remove one loot entry by position](lootjs-list-removal.md)
 - <span id="remove-or-replace-rolled-loot"></span>[Remove or replace rolled loot](remove-or-replace-rolled-loot.md)
 - [Repeat a loot action when food is present](lootjs-group-food.md)

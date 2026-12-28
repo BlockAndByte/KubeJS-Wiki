@@ -27,7 +27,6 @@
 - [Inspect the player nutrition factory](../kubejs-tfc/inspect-the-player-nutrition-factory.md)
 - [Limit a flask to water](../kubejs-tfc/limit-a-flask-to-water.md)
 - [List TerraFirmaCraft aqueduct model variants](../kubejs-tfc/list-terrafirmacraft-aqueduct-model-variants.md)
-- [List TerraFirmaCraft lamp model variants](../kubejs-tfc/list-terrafirmacraft-lamp-model-variants.md)
 - [List TerraFirmaCraft leaves model variants](../kubejs-tfc/list-terrafirmacraft-leaves-model-variants.md)
 - [List TerraFirmaCraft loose rock model variants](../kubejs-tfc/list-terrafirmacraft-loose-rock-model-variants.md)
 - [List TerraFirmaCraft rock spike model variants](../kubejs-tfc/list-terrafirmacraft-rock-spike-model-variants.md)

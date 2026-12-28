@@ -3,7 +3,7 @@ title: "Inspect a chest selection flag"
 topic_id: addon.kubejs-gui.inspect-a-chest-selection-flag
 kind: guide
 addon_id: kubejs-gui
-section: Addons
+section: Advanced Hackery
 folders:
   - server_scripts
 examples:

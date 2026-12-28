@@ -9,10 +9,6 @@ Folder: `kubejs/client_scripts/`
 
 ## Articles
 
-### Recipe serializers
-
-- [Check which crafting changes reach the client](recipe-sync.md)
-
 ### Commands
 
 - [Check for script errors](../server/command-errors.md)

@@ -7084,7 +7084,7 @@
     "examples": 1
   },
   "core.server.read-recipe-stage": {
-    "goal": "Craft and change recipes",
+    "goal": "Advanced Hackery",
     "topic": "Recipe serializers",
     "also": [],
     "sides": [
@@ -7099,7 +7099,7 @@
     "examples": 1
   },
   "core.server.read-ingredient-actions": {
-    "goal": "Craft and change recipes",
+    "goal": "Advanced Hackery",
     "topic": "Recipe serializers",
     "also": [],
     "sides": [
@@ -7114,7 +7114,7 @@
     "examples": 1
   },
   "core.server.read-result-callback": {
-    "goal": "Craft and change recipes",
+    "goal": "Advanced Hackery",
     "topic": "Recipe serializers",
     "also": [],
     "sides": [
@@ -7567,7 +7567,7 @@
     "examples": 1
   },
   "core.client.recipe-sync": {
-    "goal": "Craft and change recipes",
+    "goal": "Advanced Hackery",
     "topic": "Recipe serializers",
     "also": [],
     "sides": [
@@ -13567,7 +13567,7 @@
     "examples": 0
   },
   "addon.tooltipjs.item": {
-    "goal": "Use addons",
+    "goal": "Advanced Hackery",
     "topic": "TooltipJS",
     "also": [],
     "sides": [

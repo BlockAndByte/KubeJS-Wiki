@@ -79,7 +79,6 @@ Choose an addon for its examples and installation links.
 - [Register a dolphin animation trigger](entityjs/register-a-dolphin-animation-trigger.md)
 - [Register a living entity](entityjs/register-a-living-entity.md)
 - [Register a mob for brain events](entityjs/register-a-mob-for-brain-events.md)
-- [Register a nonliving entity](entityjs/register-a-nonliving-entity.md)
 - [Register a projectile without an item](entityjs/register-a-projectile-without-an-item.md)
 - [Register a tamable mob](entityjs/register-a-tamable-mob.md)
 - [Register a triggerable animation](entityjs/register-a-triggerable-animation.md)
@@ -202,7 +201,6 @@ Choose an addon for its examples and installation links.
 <summary>KubeJS GUI Overhauled<span>Recipe editor</span></summary>
 
 - [KubeJS GUI Overhauled](kubejs-gui/overview.md)
-- [Inspect a chest selection flag](kubejs-gui/inspect-a-chest-selection-flag.md)
 - [Select a recipe chest with bedrock](kubejs-gui/select-chest.md)
 
 </details>
@@ -273,7 +271,6 @@ Choose an addon for its examples and installation links.
 - [Inspect the player nutrition factory](kubejs-tfc/inspect-the-player-nutrition-factory.md)
 - [Limit a flask to water](kubejs-tfc/limit-a-flask-to-water.md)
 - [List TerraFirmaCraft aqueduct model variants](kubejs-tfc/list-terrafirmacraft-aqueduct-model-variants.md)
-- [List TerraFirmaCraft lamp model variants](kubejs-tfc/list-terrafirmacraft-lamp-model-variants.md)
 - [List TerraFirmaCraft leaves model variants](kubejs-tfc/list-terrafirmacraft-leaves-model-variants.md)
 - [List TerraFirmaCraft loose rock model variants](kubejs-tfc/list-terrafirmacraft-loose-rock-model-variants.md)
 - [List TerraFirmaCraft rock spike model variants](kubejs-tfc/list-terrafirmacraft-rock-spike-model-variants.md)
