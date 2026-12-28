@@ -70,4 +70,4 @@ The diamond returned 30 aspect units. Eligibility stayed `true` immediately afte
 
 ## Issues
 
-In KubeThaum 1.4, passing a list containing a diamond item stack to `Scanning.scanSilently` raised a type error. The single-target example on this page uses `Scanning.scan`.
+In KubeThaum 1.4, passing a list containing a diamond item stack to `Scanning.scanSilently` raised a type error. The single-target example on this page uses `Scanning.scan`. A separate test with a typed scan target and all prerequisite aspects discovered made the diamond ineligible for a second scan.

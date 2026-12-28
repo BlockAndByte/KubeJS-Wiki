@@ -6867,6 +6867,10 @@
         "topic_id": "addon.kubethaum.bench-no-aura",
         "blocks": 1
       },
+      "addon.kubethaum.bench-pair.example1": {
+        "topic_id": "addon.kubethaum.bench-pair",
+        "blocks": 1
+      },
       "addon.kubethaum.bench-pass.example1": {
         "topic_id": "addon.kubethaum.bench-pass",
         "blocks": 1
@@ -6931,6 +6935,10 @@
         "topic_id": "addon.kubethaum.coal-dropper",
         "blocks": 1
       },
+      "addon.kubethaum.codec-aspect.example1": {
+        "topic_id": "addon.kubethaum.codec-aspect",
+        "blocks": 1
+      },
       "addon.kubethaum.construct.example1": {
         "topic_id": "addon.kubethaum.construct",
         "blocks": 1
@@ -6989,6 +6997,26 @@
       },
       "addon.kubethaum.drain-vis.example1": {
         "topic_id": "addon.kubethaum.drain-vis",
+        "blocks": 1
+      },
+      "addon.kubethaum.dust-clay.example1": {
+        "topic_id": "addon.kubethaum.dust-clay",
+        "blocks": 1
+      },
+      "addon.kubethaum.dust-furnace.example1": {
+        "topic_id": "addon.kubethaum.dust-furnace",
+        "blocks": 1
+      },
+      "addon.kubethaum.dust-ice.example1": {
+        "topic_id": "addon.kubethaum.dust-ice",
+        "blocks": 1
+      },
+      "addon.kubethaum.dust-sand.example1": {
+        "topic_id": "addon.kubethaum.dust-sand",
+        "blocks": 1
+      },
+      "addon.kubethaum.fibre-growth.example1": {
+        "topic_id": "addon.kubethaum.fibre-growth",
         "blocks": 1
       },
       "addon.kubethaum.field-notes.example1": {
@@ -7105,6 +7133,22 @@
       },
       "addon.kubethaum.kubethaum-infernal-bonus.example1": {
         "topic_id": "addon.kubethaum.kubethaum-infernal-bonus",
+        "blocks": 1
+      },
+      "addon.kubethaum.matrix-log.example1": {
+        "topic_id": "addon.kubethaum.matrix-log",
+        "blocks": 1
+      },
+      "addon.kubethaum.matrix-repair.example1": {
+        "topic_id": "addon.kubethaum.matrix-repair",
+        "blocks": 1
+      },
+      "addon.kubethaum.matrix-shield.example1": {
+        "topic_id": "addon.kubethaum.matrix-shield",
+        "blocks": 1
+      },
+      "addon.kubethaum.matrix-swift.example1": {
+        "topic_id": "addon.kubethaum.matrix-swift",
         "blocks": 1
       },
       "addon.kubethaum.meter-block.example1": {
@@ -7239,6 +7283,18 @@
         "topic_id": "addon.kubethaum.scan-aspects",
         "blocks": 1
       },
+      "addon.kubethaum.scan-award.example1": {
+        "topic_id": "addon.kubethaum.scan-award",
+        "blocks": 1
+      },
+      "addon.kubethaum.scan-frost.example1": {
+        "topic_id": "addon.kubethaum.scan-frost",
+        "blocks": 1
+      },
+      "addon.kubethaum.scan-listener.example1": {
+        "topic_id": "addon.kubethaum.scan-listener",
+        "blocks": 1
+      },
       "addon.kubethaum.scan-progress.example1": {
         "topic_id": "addon.kubethaum.scan-progress",
         "blocks": 1
@@ -7247,8 +7303,16 @@
         "topic_id": "addon.kubethaum.scan-stack",
         "blocks": 1
       },
+      "addon.kubethaum.script-targets.example1": {
+        "topic_id": "addon.kubethaum.script-targets",
+        "blocks": 1
+      },
       "addon.kubethaum.scripted-spell.example1": {
         "topic_id": "addon.kubethaum.scripted-spell",
+        "blocks": 1
+      },
+      "addon.kubethaum.seed-position.example1": {
+        "topic_id": "addon.kubethaum.seed-position",
         "blocks": 1
       },
       "addon.kubethaum.skip-notes.example1": {
@@ -7319,6 +7383,10 @@
         "topic_id": "addon.kubethaum.spell-weak-effect",
         "blocks": 1
       },
+      "addon.kubethaum.stage-components.example1": {
+        "topic_id": "addon.kubethaum.stage-components",
+        "blocks": 1
+      },
       "addon.kubethaum.stage-edit.example1": {
         "topic_id": "addon.kubethaum.stage-edit",
         "blocks": 1
@@ -7353,6 +7421,10 @@
       },
       "addon.kubethaum.tube-terra.example1": {
         "topic_id": "addon.kubethaum.tube-terra",
+        "blocks": 1
+      },
+      "addon.kubethaum.victus-part.example1": {
+        "topic_id": "addon.kubethaum.victus-part",
         "blocks": 1
       },
       "addon.kubethaum.wand-aura-check.example1": {

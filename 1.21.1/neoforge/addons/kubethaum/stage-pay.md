@@ -49,4 +49,4 @@ The Survival player started with no alchemy theory points. Only the successful t
 
 ## Issues
 
-In a separate trial, `Scanning.addKnowledge` returned `true` but the measured theory balance stayed at zero. The example uses `ThaumProgress.addKnowledge`.
+In a separate trial, `Scanning.addKnowledge` returned `true` but the measured theory balance stayed at zero. The points went to the [aspect pool](scan-award.md). Use `ThaumProgress.addKnowledge` for the category balance.

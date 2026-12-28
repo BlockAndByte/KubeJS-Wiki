@@ -79789,7 +79789,7 @@
         "issues": false,
         "examples": 0
       },
-      "source_hash": "88cf2c47065b1752da099106bc454bf9fe8b32bc82b4fe5dfd2c55995a7be99b",
+      "source_hash": "bcfe731b7a84066670c135bb812fe4ac68addf20e755be7c16e6a49d681debfc",
       "code_hashes": [],
       "menu": "addons",
       "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/index.html\"",
@@ -98501,6 +98501,46 @@
       "related": [],
       "source": "1.21.1/neoforge/addons/kubethaum/bench-no-aura.md"
     },
+    "addon.kubethaum.bench-pair": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "KubeThaum",
+        "also": [],
+        "sides": [
+          "server"
+        ],
+        "events": [
+          "ServerEvents.recipes"
+        ],
+        "status": "Example",
+        "mod": "KubeThaum",
+        "issues": true,
+        "examples": 1
+      },
+      "source_hash": "1e3ed6519da724f9919b8775a3533b792a5eea58259aa80703d48ed92db71a6c",
+      "code_hashes": [
+        "d10405348f919822634bdb458e30122fd5a9bb6a8906915f1ec8da43d8cc5249"
+      ],
+      "addon_scope": "Thaumaturge research and recipes",
+      "menu": "kubethaum",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubethaum/bench-pair.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubethaum/bench-pair.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Get started": "tasks/get-started.html",
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": "addons/kubethaum/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a><a href=\"#issues\">Issues</a>",
+      "show_run": true,
+      "related": [],
+      "source": "1.21.1/neoforge/addons/kubethaum/bench-pair.md"
+    },
     "addon.kubethaum.bench-pass": {
       "guide": {
         "goal": "Use addons",
@@ -99141,6 +99181,46 @@
       "related": [],
       "source": "1.21.1/neoforge/addons/kubethaum/coal-dropper.md"
     },
+    "addon.kubethaum.codec-aspect": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "KubeThaum",
+        "also": [],
+        "sides": [
+          "server"
+        ],
+        "events": [
+          "ServerEvents.registry"
+        ],
+        "status": "Example",
+        "mod": "KubeThaum",
+        "issues": false,
+        "examples": 1
+      },
+      "source_hash": "c3635ea5a7b11b6ee2233b9364b782bbca3a7506eab25183eeabaebe668430c7",
+      "code_hashes": [
+        "1e992ef2ce851d7e6731f992884cae80a19fc4b772ff54b2646aba2b9f7f8b3a"
+      ],
+      "addon_scope": "Thaumaturge research and recipes",
+      "menu": "kubethaum",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubethaum/codec-aspect.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubethaum/codec-aspect.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Get started": "tasks/get-started.html",
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": "addons/kubethaum/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a>",
+      "show_run": true,
+      "related": [],
+      "source": "1.21.1/neoforge/addons/kubethaum/codec-aspect.md"
+    },
     "addon.kubethaum.construct": {
       "guide": {
         "goal": "Use addons",
@@ -99740,6 +99820,206 @@
       "show_run": true,
       "related": [],
       "source": "1.21.1/neoforge/addons/kubethaum/drain-vis.md"
+    },
+    "addon.kubethaum.dust-clay": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "KubeThaum",
+        "also": [],
+        "sides": [
+          "server"
+        ],
+        "events": [
+          "ServerEvents.recipes"
+        ],
+        "status": "Example",
+        "mod": "KubeThaum",
+        "issues": false,
+        "examples": 1
+      },
+      "source_hash": "893a74134c5e48be36df5b3a137b0bb86eb450df49970cb21b09dbc1c54c5930",
+      "code_hashes": [
+        "45b23b7aeb69ff9c5a976372fbcfda6936d1804718623bde2a357e61b0fe6cef"
+      ],
+      "addon_scope": "Thaumaturge research and recipes",
+      "menu": "kubethaum",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubethaum/dust-clay.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubethaum/dust-clay.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Get started": "tasks/get-started.html",
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": "addons/kubethaum/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a>",
+      "show_run": true,
+      "related": [],
+      "source": "1.21.1/neoforge/addons/kubethaum/dust-clay.md"
+    },
+    "addon.kubethaum.dust-furnace": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "KubeThaum",
+        "also": [],
+        "sides": [
+          "server"
+        ],
+        "events": [
+          "ServerEvents.recipes"
+        ],
+        "status": "Example",
+        "mod": "KubeThaum",
+        "issues": false,
+        "examples": 1
+      },
+      "source_hash": "a5b168d99f96d039ee50e34795b267eff5c8a8f4c65ed4d45e7057506f63fc38",
+      "code_hashes": [
+        "eaf4fc9acb2e2f7f5c95c2ce98f12695390d0267ce027ec574a791d7dfa11707"
+      ],
+      "addon_scope": "Thaumaturge research and recipes",
+      "menu": "kubethaum",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubethaum/dust-furnace.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubethaum/dust-furnace.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Get started": "tasks/get-started.html",
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": "addons/kubethaum/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a>",
+      "show_run": true,
+      "related": [],
+      "source": "1.21.1/neoforge/addons/kubethaum/dust-furnace.md"
+    },
+    "addon.kubethaum.dust-ice": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "KubeThaum",
+        "also": [],
+        "sides": [
+          "server"
+        ],
+        "events": [
+          "ServerEvents.generateData"
+        ],
+        "status": "Example",
+        "mod": "KubeThaum",
+        "issues": false,
+        "examples": 1
+      },
+      "source_hash": "83665dc027f86a9bb01a289d98bffd5cd9191fdf8caabe7890dd38b1e971c21f",
+      "code_hashes": [
+        "237f396cfd565b80bb71fa122242f81c6059e63e1796b466ed0a299ff6326770"
+      ],
+      "addon_scope": "Thaumaturge research and recipes",
+      "menu": "kubethaum",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubethaum/dust-ice.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubethaum/dust-ice.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Get started": "tasks/get-started.html",
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": "addons/kubethaum/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a>",
+      "show_run": false,
+      "related": [],
+      "source": "1.21.1/neoforge/addons/kubethaum/dust-ice.md"
+    },
+    "addon.kubethaum.dust-sand": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "KubeThaum",
+        "also": [],
+        "sides": [
+          "server"
+        ],
+        "events": [
+          "ServerEvents.recipes"
+        ],
+        "status": "Example",
+        "mod": "KubeThaum",
+        "issues": false,
+        "examples": 1
+      },
+      "source_hash": "07ce2ba9bee2d4bc49219323238d7774a0b572aa6d8c226eed15f9ee70bc74a1",
+      "code_hashes": [
+        "b1b9675be46d0ead0d5a848c3b5310ec597a6dd278ac7d57664aa61b3331d331"
+      ],
+      "addon_scope": "Thaumaturge research and recipes",
+      "menu": "kubethaum",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubethaum/dust-sand.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubethaum/dust-sand.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Get started": "tasks/get-started.html",
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": "addons/kubethaum/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a>",
+      "show_run": true,
+      "related": [],
+      "source": "1.21.1/neoforge/addons/kubethaum/dust-sand.md"
+    },
+    "addon.kubethaum.fibre-growth": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "KubeThaum",
+        "also": [],
+        "sides": [
+          "server"
+        ],
+        "events": [
+          "ThaumaturgeEvents.spellCasted"
+        ],
+        "status": "Example",
+        "mod": "KubeThaum",
+        "issues": false,
+        "examples": 1
+      },
+      "source_hash": "da23630281b5ec2c96344ddaf272182342c513f73834fc57345371dd5d8895a4",
+      "code_hashes": [
+        "b0de849b17bdb5cc24f7397f382e2aad213ad10ce4d026cc997aa71f660c5bea"
+      ],
+      "addon_scope": "Thaumaturge research and recipes",
+      "menu": "kubethaum",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubethaum/fibre-growth.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubethaum/fibre-growth.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Get started": "tasks/get-started.html",
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": "addons/kubethaum/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a>",
+      "show_run": true,
+      "related": [],
+      "source": "1.21.1/neoforge/addons/kubethaum/fibre-growth.md"
     },
     "addon.kubethaum.field-notes": {
       "guide": {
@@ -100902,6 +101182,166 @@
       "related": [],
       "source": "1.21.1/neoforge/addons/kubethaum/kubethaum-infernal-bonus.md"
     },
+    "addon.kubethaum.matrix-log": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "KubeThaum",
+        "also": [],
+        "sides": [
+          "server"
+        ],
+        "events": [
+          "ThaumaturgeEvents.infusionCrafted"
+        ],
+        "status": "Example",
+        "mod": "KubeThaum",
+        "issues": false,
+        "examples": 1
+      },
+      "source_hash": "54f34a811320befce0e3c4c6ca3c227203bab5d29656bbac2d8b2aaeee56c2d1",
+      "code_hashes": [
+        "4c8db6fd00b60a15f6ec1108b2f7c8fcd1c079a4dc3a8d6ebc2c3fb75bb10812"
+      ],
+      "addon_scope": "Thaumaturge research and recipes",
+      "menu": "kubethaum",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubethaum/matrix-log.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubethaum/matrix-log.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Get started": "tasks/get-started.html",
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": "addons/kubethaum/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a>",
+      "show_run": true,
+      "related": [],
+      "source": "1.21.1/neoforge/addons/kubethaum/matrix-log.md"
+    },
+    "addon.kubethaum.matrix-repair": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "KubeThaum",
+        "also": [],
+        "sides": [
+          "server"
+        ],
+        "events": [
+          "ServerEvents.recipes"
+        ],
+        "status": "Example",
+        "mod": "KubeThaum",
+        "issues": true,
+        "examples": 1
+      },
+      "source_hash": "6a69a8d33a6b5ecb9f8070d3f3c295152e61b09388522059fcebdfdb4668d479",
+      "code_hashes": [
+        "b03793b945c7670eb5330a2acb235309e95f1fd776c32a246b1da2a334c33020"
+      ],
+      "addon_scope": "Thaumaturge research and recipes",
+      "menu": "kubethaum",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubethaum/matrix-repair.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubethaum/matrix-repair.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Get started": "tasks/get-started.html",
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": "addons/kubethaum/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a><a href=\"#issues\">Issues</a>",
+      "show_run": true,
+      "related": [],
+      "source": "1.21.1/neoforge/addons/kubethaum/matrix-repair.md"
+    },
+    "addon.kubethaum.matrix-shield": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "KubeThaum",
+        "also": [],
+        "sides": [
+          "server"
+        ],
+        "events": [
+          "ServerEvents.recipes"
+        ],
+        "status": "Example",
+        "mod": "KubeThaum",
+        "issues": false,
+        "examples": 1
+      },
+      "source_hash": "c9aa27b03324aa701dd376cf3e0deb112f2cec671f39f4b9e39dd6d8c109a2d2",
+      "code_hashes": [
+        "15cd5ee506f032aa21b4276fbb66c986ff6aefd69c5e48ede872b3e345f5594f"
+      ],
+      "addon_scope": "Thaumaturge research and recipes",
+      "menu": "kubethaum",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubethaum/matrix-shield.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubethaum/matrix-shield.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Get started": "tasks/get-started.html",
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": "addons/kubethaum/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a>",
+      "show_run": true,
+      "related": [],
+      "source": "1.21.1/neoforge/addons/kubethaum/matrix-shield.md"
+    },
+    "addon.kubethaum.matrix-swift": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "KubeThaum",
+        "also": [],
+        "sides": [
+          "server"
+        ],
+        "events": [
+          "ServerEvents.recipes"
+        ],
+        "status": "Example",
+        "mod": "KubeThaum",
+        "issues": false,
+        "examples": 1
+      },
+      "source_hash": "8d7303d614d35c702cb663e1040301f92ac5aab6589be73b07ab4c3dd399c108",
+      "code_hashes": [
+        "32140e727f25f44b0b24d6aebaef8b7deaede35869a289931ca688023e3fc11f"
+      ],
+      "addon_scope": "Thaumaturge research and recipes",
+      "menu": "kubethaum",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubethaum/matrix-swift.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubethaum/matrix-swift.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Get started": "tasks/get-started.html",
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": "addons/kubethaum/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a>",
+      "show_run": true,
+      "related": [],
+      "source": "1.21.1/neoforge/addons/kubethaum/matrix-swift.md"
+    },
     "addon.kubethaum.meter-block": {
       "guide": {
         "goal": "Use addons",
@@ -101274,7 +101714,7 @@
         "issues": false,
         "examples": 0
       },
-      "source_hash": "9f0a62c7dbbfa55a00a2d6ce2da913c0a5ce30b489aa6aa0ab0d7b20be39d127",
+      "source_hash": "dfd482beb066b2257b70769ada717a886df6e8f54fc8dbeb9e1468853a562a00",
       "code_hashes": [],
       "addon_scope": "Thaumaturge research and recipes",
       "menu": "kubethaum",
@@ -101291,8 +101731,8 @@
       },
       "overview": null,
       "style": "",
-      "outline": "<a href=\"#tested-versions\">Tested versions</a><a href=\"#guides\">Guides</a><a href=\"#wands-jars-and-essentia\">Wands, jars and essentia</a><a href=\"#research-entries-and-categories\">Research entries and categories</a><a href=\"#recipes-and-data-maps\">Recipes and data maps</a><a href=\"#aura-taint-warp-and-scanning\">Aura, taint, warp and scanning</a><a href=\"#research-progress-and-knowledge\">Research progress and knowledge</a><a href=\"#spells-and-focus-inscription\">Spells and focus inscription</a><a href=\"#crafting-callbacks\">Crafting callbacks</a><a href=\"#casting-with-a-wand-in-survival\">Casting with a wand in Survival</a><a href=\"#crucible-crafting-in-survival\">Crucible crafting in Survival</a><a href=\"#wand-charging-and-scanning-in-survival\">Wand charging and scanning in Survival</a><a href=\"#arcane-workbench-crafting-in-survival\">Arcane workbench crafting in Survival</a><a href=\"#focus-inscription-in-survival\">Focus inscription in Survival</a><a href=\"#smelting-and-essentia-transport-in-survival\">Smelting and essentia transport in Survival</a>",
-      "show_run": true,
+      "outline": "<a href=\"#tested-versions\">Tested versions</a><a href=\"#start-here\">Start here</a><a href=\"#when-a-change-does-not-appear\">When a change does not appear</a><a href=\"#guides\">Guides</a><a href=\"#wands-jars-and-essentia\">Wands, jars and essentia</a><a href=\"#research-entries-and-categories\">Research entries and categories</a><a href=\"#recipes-and-data-maps\">Recipes and data maps</a><a href=\"#aura-taint-warp-and-scanning\">Aura, taint, warp and scanning</a><a href=\"#research-progress-and-knowledge\">Research progress and knowledge</a><a href=\"#spells-and-focus-inscription\">Spells and focus inscription</a><a href=\"#crafting-callbacks\">Crafting callbacks</a><a href=\"#casting-with-a-wand-in-survival\">Casting with a wand in Survival</a><a href=\"#crucible-crafting-in-survival\">Crucible crafting in Survival</a><a href=\"#wand-charging-and-scanning-in-survival\">Wand charging and scanning in Survival</a><a href=\"#arcane-workbench-crafting-in-survival\">Arcane workbench crafting in Survival</a><a href=\"#focus-inscription-in-survival\">Focus inscription in Survival</a><a href=\"#smelting-and-essentia-transport-in-survival\">Smelting and essentia transport in Survival</a>",
+      "show_run": false,
       "related": [],
       "source": "1.21.1/neoforge/addons/kubethaum/overview.md"
     },
@@ -102069,10 +102509,10 @@
         ],
         "status": "Example",
         "mod": "KubeThaum",
-        "issues": false,
+        "issues": true,
         "examples": 1
       },
-      "source_hash": "0667c149f8dc33416de748808d2be4f477efe37f49dd0222fccdb2277be596a4",
+      "source_hash": "aa5bd235c51f5e83725c989c5ff07c75c2a2edaef18cb9d1daf8ba033cf4fe63",
       "code_hashes": [
         "ad0915f3264c3f7df469f9e936c72c3d661321538e2cf25859a2bf1bd1b40dad"
       ],
@@ -102091,7 +102531,7 @@
       },
       "overview": "addons/kubethaum/overview.html",
       "style": "",
-      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a>",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a><a href=\"#issues\">Issues</a>",
       "show_run": true,
       "related": [],
       "source": "1.21.1/neoforge/addons/kubethaum/research-rule.md"
@@ -102256,6 +102696,126 @@
       "related": [],
       "source": "1.21.1/neoforge/addons/kubethaum/scan-aspects.md"
     },
+    "addon.kubethaum.scan-award": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "KubeThaum",
+        "also": [],
+        "sides": [
+          "server"
+        ],
+        "events": [
+          "PlayerEvents.loggedIn"
+        ],
+        "status": "Example",
+        "mod": "KubeThaum",
+        "issues": false,
+        "examples": 1
+      },
+      "source_hash": "ffa28824d974797463039e1472a1aba39fd171b3a2345c7e0ca69b2ef11c685a",
+      "code_hashes": [
+        "fad8332b29f6c2ed5d7fe75357145dd934078494008ec8dc3e7edb2a4ab495f0"
+      ],
+      "addon_scope": "Thaumaturge research and recipes",
+      "menu": "kubethaum",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubethaum/scan-award.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubethaum/scan-award.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Get started": "tasks/get-started.html",
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": "addons/kubethaum/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a>",
+      "show_run": true,
+      "related": [],
+      "source": "1.21.1/neoforge/addons/kubethaum/scan-award.md"
+    },
+    "addon.kubethaum.scan-frost": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "KubeThaum",
+        "also": [],
+        "sides": [
+          "server"
+        ],
+        "events": [
+          "ServerEvents.generateData"
+        ],
+        "status": "Example",
+        "mod": "KubeThaum",
+        "issues": false,
+        "examples": 1
+      },
+      "source_hash": "a4fd824c587fa5c27e5456e3a6c64ed7312a9c380fce6aea7cfe005efafab491",
+      "code_hashes": [
+        "6280a2d7cdd78c0ded3530e25b693654a8b20b6443e25fe2de27de2eb1467aab"
+      ],
+      "addon_scope": "Thaumaturge research and recipes",
+      "menu": "kubethaum",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubethaum/scan-frost.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubethaum/scan-frost.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Get started": "tasks/get-started.html",
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": "addons/kubethaum/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a>",
+      "show_run": false,
+      "related": [],
+      "source": "1.21.1/neoforge/addons/kubethaum/scan-frost.md"
+    },
+    "addon.kubethaum.scan-listener": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "KubeThaum",
+        "also": [],
+        "sides": [
+          "server"
+        ],
+        "events": [
+          "Scanning.register"
+        ],
+        "status": "Example",
+        "mod": "KubeThaum",
+        "issues": false,
+        "examples": 1
+      },
+      "source_hash": "b3e7a77c5bc53dc16526a90fe4b297b725de306dc9b83f09b4e4bb2195616dbd",
+      "code_hashes": [
+        "c8b133360df8cfd68e9f499605381db94eb4484b41338dc26498445d0b3df41f"
+      ],
+      "addon_scope": "Thaumaturge research and recipes",
+      "menu": "kubethaum",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubethaum/scan-listener.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubethaum/scan-listener.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Get started": "tasks/get-started.html",
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": "addons/kubethaum/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a>",
+      "show_run": true,
+      "related": [],
+      "source": "1.21.1/neoforge/addons/kubethaum/scan-listener.md"
+    },
     "addon.kubethaum.scan-progress": {
       "guide": {
         "goal": "Use addons",
@@ -102312,7 +102872,7 @@
         "issues": true,
         "examples": 1
       },
-      "source_hash": "d81115602596dd52e2f08d11d916ad288f2a150a06013cd899f06582e24f873d",
+      "source_hash": "a5752443dba5fa4c2b590e8eb20dab706bbfee5b22e2e63efcb3ab403c6cb427",
       "code_hashes": [
         "ea05ab1e98175be89eeb65050e4b159a6a7709b0e151be21fb8049f58fc1bccd"
       ],
@@ -102335,6 +102895,46 @@
       "show_run": true,
       "related": [],
       "source": "1.21.1/neoforge/addons/kubethaum/scan-stack.md"
+    },
+    "addon.kubethaum.script-targets": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "KubeThaum",
+        "also": [],
+        "sides": [
+          "server"
+        ],
+        "events": [
+          "ThaumaturgeEvents.scriptedSpell"
+        ],
+        "status": "Example",
+        "mod": "KubeThaum",
+        "issues": false,
+        "examples": 1
+      },
+      "source_hash": "8bac83bf6b04a6e97b67dec82283bc3c2a6ef4d5fc8e6f0fdc6b8518e103899f",
+      "code_hashes": [
+        "d2802db4045c8c8a76690c04cf1725219549caf4f5aa95a56d4be27da0c1ada9"
+      ],
+      "addon_scope": "Thaumaturge research and recipes",
+      "menu": "kubethaum",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubethaum/script-targets.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubethaum/script-targets.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Get started": "tasks/get-started.html",
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": "addons/kubethaum/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a>",
+      "show_run": false,
+      "related": [],
+      "source": "1.21.1/neoforge/addons/kubethaum/script-targets.md"
     },
     "addon.kubethaum.scripted-spell": {
       "guide": {
@@ -102375,6 +102975,46 @@
       "show_run": true,
       "related": [],
       "source": "1.21.1/neoforge/addons/kubethaum/scripted-spell.md"
+    },
+    "addon.kubethaum.seed-position": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "KubeThaum",
+        "also": [],
+        "sides": [
+          "server"
+        ],
+        "events": [
+          "ItemEvents.rightClicked"
+        ],
+        "status": "Example",
+        "mod": "KubeThaum",
+        "issues": false,
+        "examples": 1
+      },
+      "source_hash": "ad02a9ed3888ca4071cef59d3299d971feadb3df65b3f7a97ac95dd907e07e1d",
+      "code_hashes": [
+        "81868ec838a725d493ff1c86724324d892aa582eea691cd2b95486996dd28773"
+      ],
+      "addon_scope": "Thaumaturge research and recipes",
+      "menu": "kubethaum",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubethaum/seed-position.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubethaum/seed-position.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Get started": "tasks/get-started.html",
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": "addons/kubethaum/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a>",
+      "show_run": true,
+      "related": [],
+      "source": "1.21.1/neoforge/addons/kubethaum/seed-position.md"
     },
     "addon.kubethaum.skip-notes": {
       "guide": {
@@ -103056,6 +103696,46 @@
       "related": [],
       "source": "1.21.1/neoforge/addons/kubethaum/spell-weak-effect.md"
     },
+    "addon.kubethaum.stage-components": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "KubeThaum",
+        "also": [],
+        "sides": [
+          "server"
+        ],
+        "events": [
+          "ThaumaturgeEvents.research"
+        ],
+        "status": "Example",
+        "mod": "KubeThaum",
+        "issues": false,
+        "examples": 1
+      },
+      "source_hash": "cfdfc3cee6b43cade5524ad9f411b508e3aedfd2d691d996df982810a2892111",
+      "code_hashes": [
+        "957e1690361dcda0d4876d93771730de6d29b4fb974bc3c0a6ef4c23086d62ba"
+      ],
+      "addon_scope": "Thaumaturge research and recipes",
+      "menu": "kubethaum",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubethaum/stage-components.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubethaum/stage-components.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Get started": "tasks/get-started.html",
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": "addons/kubethaum/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a>",
+      "show_run": true,
+      "related": [],
+      "source": "1.21.1/neoforge/addons/kubethaum/stage-components.md"
+    },
     "addon.kubethaum.stage-edit": {
       "guide": {
         "goal": "Use addons",
@@ -103152,7 +103832,7 @@
         "issues": true,
         "examples": 1
       },
-      "source_hash": "7f36daa9055e3230f3ab14a66fd2e757579d5ac9aa59e9b01f3f13c650c5747d",
+      "source_hash": "ad173db32bd5c4ab9390160e24a43e06a96809d37fabed665d5bcb9a44c78429",
       "code_hashes": [
         "7aafea78816b2db12383c5961903dcb1403635feaa12f34f912669e4dd30f75f"
       ],
@@ -103415,6 +104095,46 @@
       "show_run": false,
       "related": [],
       "source": "1.21.1/neoforge/addons/kubethaum/tube-terra.md"
+    },
+    "addon.kubethaum.victus-part": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "KubeThaum",
+        "also": [],
+        "sides": [
+          "server"
+        ],
+        "events": [
+          "ServerEvents.generateData"
+        ],
+        "status": "Example",
+        "mod": "KubeThaum",
+        "issues": false,
+        "examples": 1
+      },
+      "source_hash": "522e50885660984056021aedd9f51f3836c5ca07cf526b9f73dece110de14a05",
+      "code_hashes": [
+        "80f55f0f72ed9acf55214dd031771309c0779257857375c4c541846eb3c5cc7a"
+      ],
+      "addon_scope": "Thaumaturge research and recipes",
+      "menu": "kubethaum",
+      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubethaum/victus-part.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubethaum/victus-part.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Get started": "tasks/get-started.html",
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Manage world events": "tasks/manage-world-events.html"
+      },
+      "overview": "addons/kubethaum/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a>",
+      "show_run": true,
+      "related": [],
+      "source": "1.21.1/neoforge/addons/kubethaum/victus-part.md"
     },
     "addon.kubethaum.wand-aura-check": {
       "guide": {

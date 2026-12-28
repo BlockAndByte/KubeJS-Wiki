@@ -14,6 +14,33 @@ These examples ran in a local Minecraft 1.21.1 world with NeoForge 21.1.268, Kub
 
 [CurseForge](https://www.curseforge.com/minecraft/mc-mods/kubethaum) · [Source code](https://github.com/BMProjects-Development/KubeThaum)
 
+## Start here
+
+Save the scripts on these pages in `kubejs/server_scripts/`. Use a test world with commands enabled. Start with one example and install any prerequisites linked on its page.
+
+| What do you want to do? | Start with | How to check it |
+| --- | --- | --- |
+| Create a Thaumonomicon entry | [Field Notes](field-notes.md) | Run `/kubethaum check` with permission level 2, then reopen the world. |
+| Connect a scan to research | [Unlock Field Notes with dirt](dirt-notes.md) | Tap Use, then hold it for a full scan. |
+| Craft a shaped recipe | [Make a brick](bench-pair.md) | Compare one clay ball with two side by side. |
+| Define a blueprint | [Freeze ice](dust-ice.md) | Use the dust on stone and then ice. Check both blocks after a few seconds. |
+| Choose a knowledge reward | [Award aspect points](scan-award.md) | Compare the aspect pool with the [category balance](stage-pay.md). |
+| Add a recipe | [Transform clay with Salis Mundus](dust-clay.md) | Run `/reload`, use the dust on clay and wait for terracotta. |
+| Change an infusion result | [Repair an axe](matrix-repair.md) | Compare damage before and after the infusion. |
+| Add runic shielding | [Add a runic charge](matrix-shield.md) | Check the charge on the finished item. |
+| Add an aspect | [Register an aspect](codec-aspect.md) | Reopen the world and compare both color values in `logs/kubejs/server.log`. |
+| Check a spell | [Read Heal power](heal-setting.md) | Compare two settings with the same wand. |
+
+## When a change does not appear
+
+The research checker reads research callbacks. It cannot validate every recipe or spell. Reopen the world after research or registry changes. Use `/reload` for recipe changes. Check `logs/latest.log` for decoding errors. If a registry entry refers to another entry loading at the same time, try [generating a registry file](registry-entry.md).
+
+If you see a translation key instead of a title, check the selected game language and put the `ClientEvents.lang` listener in `kubejs/client_scripts/`. In an English client test, `research.kubejs.freeze` resolved to “Ice studies” with an `en_us` entry. This checked the translated text only. See the [Frost translation example](https://github.com/BMProjects-Development/KubeThaum/blob/main/examples/standalone/08_registries/client_scripts/frost_lang.js).
+
+KubeThaum 1.4 was tested here without the separate KubeJS Thaumaturge addon. Look for `ThaumProgress` and `ThaumData` in the examples on these pages.
+
+The addon authors also maintain [research](https://github.com/BMProjects-Development/KubeThaum/blob/main/docs/guide-en.md), [recipe](https://github.com/BMProjects-Development/KubeThaum/blob/main/docs/recipes-en.md) and [API guides](https://github.com/BMProjects-Development/KubeThaum/blob/main/docs/api-en.md), plus [standalone examples](https://github.com/BMProjects-Development/KubeThaum/tree/main/examples/standalone). See the [recipe scripts](https://github.com/BMProjects-Development/KubeThaum/tree/main/examples/standalone/07_recipes) and [registry scripts](https://github.com/BMProjects-Development/KubeThaum/tree/main/examples/standalone/08_registries) for more setups. Check their examples against the version installed in your pack.
+
 ## Guides
 
 Use the examples individually in a test world. Some commands grant or erase research. The Survival guides use game interactions such as casting a wand or dropping items into crucibles. The other spell and crafting guides identify tests that dispatched events directly. Each guide describes what the test observed.
@@ -40,6 +67,7 @@ Use the examples individually in a test world. Some commands grant or erase rese
 - [Create a research entry](field-notes.md)
 - [Edit the requirements of a research stage](stage-edit.md)
 - [Inspect raw research data](inspect-tree.md)
+- [Match item components and charge for a research structure](stage-components.md)
 - [Reorder the stages of a research copy](stage-order.md)
 - [Replace an existing research entry](replace-entry.md)
 - [Require a structure in a research stage](construct.md)
@@ -49,12 +77,20 @@ Use the examples individually in a test world. Some commands grant or erase rese
 ## Recipes and data maps
 
 - [Add an Infernal Furnace bonus](kubethaum-infernal-bonus.md)
+- [Add runic shielding with a flint offering](matrix-shield.md)
 - [Adjust a crucible aspect cost](aspect-cost.md)
 - [Assign base aspects to an item](base-aspects.md)
+- [Change an aspect field before registration](codec-aspect.md)
 - [Create a research condition without a stage](gate-entry.md)
+- [Define a scripted Victus spell effect](victus-part.md)
+- [Fire a clay block with Salis Mundus](dust-clay.md)
+- [Freeze ice with a custom blueprint](dust-ice.md)
+- [Infuse iron boots with Swift](matrix-swift.md)
 - [Keep a stage condition positive](gate-positive.md)
 - [Load a research entry from JSON](registry-entry.md)
 - [Negate a stage condition](gate-negative.md)
+- [Rebuild the Infernal Furnace trigger](dust-furnace.md)
+- [Reduce iron axe damage to one at an infusion altar](matrix-repair.md)
 - [Remove an Infernal Furnace bonus](remove-infernal-bonus.md)
 - [Remove the base aspect entry for sticks](remove-aspects.md)
 - [Replace an Infernal Furnace bonus](replace-infernal-bonus.md)
@@ -62,21 +98,26 @@ Use the examples individually in a test world. Some commands grant or erase rese
 - [Require a particular research stage](require-stage.md)
 - [Require research on a crucible recipe](require-entry.md)
 - [Set research on the recipe builder](recipe-stage.md)
+- [Transform a block from a tag with Salis Mundus](dust-sand.md)
 - [Turn gravel into clay in a crucible](crucible-gravel.md)
 
 ## Aura, taint, warp and scanning
 
+- [Award two aspect points with Scanning](scan-award.md)
 - [Change ecological pressure](pressure.md)
 - [Check whether a chunk can accept more vis](aura-room.md)
 - [Compare equipped warp with the boots in hand](boots-warp.md)
 - [Compare sanity soap with and without Warp Ward](soap-ward.md)
 - [Give a player normal warp once](warp.md)
+- [Give blue ice a scan key](scan-frost.md)
 - [Inspect a location for taint](taint-check.md)
 - [Measure temporary warp after using sanity soap](soap-warp.md)
+- [Observe blue ice scan checks](scan-listener.md)
 - [Preview a vis drain and restore it](drain-vis.md)
 - [Preview and remove flux](flux.md)
 - [Read the aspects of an item and an entity](scan-aspects.md)
 - [Read the local aura](aura.md)
+- [Register and remove a taint seed position](seed-position.md)
 - [Scan an item for a player](scan-stack.md)
 
 ## Research progress and knowledge
@@ -135,6 +176,7 @@ Use the examples individually in a test world. Some commands grant or erase rese
 - [Change an infusion result](infusion-result.md)
 - [Change the aspects of a dissolved item](decompose.md)
 - [Change the crystals required for arcane crafting](arcane-crystals.md)
+- [Log an infusion result at its matrix](matrix-log.md)
 - [Read a crucible result](crucible-result.md)
 - [Set the aura cost of an arcane craft](arcane-aura.md)
 - [Waive an arcane crafting cost](arcane-cost.md)
@@ -168,8 +210,10 @@ Use the examples individually in a test world. Some commands grant or erase rese
 - [Read the aspect and color of a Heal effect](heal-context.md)
 - [Read the configured power of a Heal node](heal-setting.md)
 - [Read the power of a charged wand spell](wand-charged.md)
+- [Read the targets of a scripted spell](script-targets.md)
 - [Redirect a healing bolt from a cow to yourself](wand-route.md)
 - [Remove up to three flux after an instant cast](wand-cleanup.md)
+- [Request taint fibre growth after a cast](fibre-growth.md)
 - [Require nearby aura without spending it](wand-aura-check.md)
 - [Require the second page of Field Notes to cast](wand-notes.md)
 - [Stop a channeled spell at half health](wand-cutoff.md)
@@ -209,6 +253,7 @@ Use the examples individually in a test world. Some commands grant or erase rese
 - [Require two kinds of crystal at the arcane workbench](bench-crystals.md)
 - [Set a wand payment and clear the aura cost](bench-no-aura.md)
 - [Test a high aura requirement](bench-expensive.md)
+- [Turn two clay balls into bricks in a row](bench-pair.md)
 - [Waive an unaffordable arcane workbench cost](bench-waiver.md)
 
 ## Focus inscription in Survival
