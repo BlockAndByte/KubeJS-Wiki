@@ -53,7 +53,7 @@ ClientEvents.paintScreen(event => {
 		event.scale(2)
 		// Rotate a drawing.
 		event.scale(1, 1.5)
-		console.info('before ' + event.matrix + ' pi ' + Math.PI)
+		console.info('before ' + event.matrix)
 		// Turn a quarter circle in degrees.
 		event.rotateDeg(90)
 		console.info('after degrees ' + event.matrix)
@@ -79,7 +79,7 @@ ClientEvents.paintScreen(event => {
 	event.blend(true)
 	// Choose the solid shader.
 	event.setPositionColorShader()
-	event['beginQuads(boolean)'](false)
+	event.beginQuads(false)
 	try {
 		// Rotate a drawing.
 		event.rectangle(5, 5, 0, 12, 12, -65536)
@@ -91,7 +91,7 @@ ClientEvents.paintScreen(event => {
 	event.setPositionColorTextureShader()
 	// Bind the diamond hoe texture.
 	event.setShaderTexture('minecraft:textures/item/diamond_hoe.png')
-	event['beginQuads(boolean)'](true)
+	event.beginQuads(true)
 	try {
 		// Rotate a drawing.
 		event.rectangle(20, 5, 0, 16, 16, -1, 0, 0, 1, 1)
@@ -122,3 +122,5 @@ For bold gold text with italics turned off, replace `Text.of('One')` with `Text.
 ## What it does
 
 The calls `event.rotateDeg(90)` and `event.rotateRad(-1.57079632679)` canceled each other. The final matrix retained the requested translation and scaling.
+
+Use one copy of this drawing example. The alignment, rotation and rectangle guides share the same tick counter and drawing flag.

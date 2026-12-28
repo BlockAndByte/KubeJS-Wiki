@@ -1,5 +1,5 @@
 ---
-title: "Read an item attribute map"
+title: "Read an item’s attack damage modifiers"
 topic_id: core.server.attribute-map-original
 kind: guide
 folders:
@@ -8,57 +8,30 @@ examples:
   - core.server.attribute-map-original.example1
 ---
 
-Load this server script before opening the test world.
+Load this server script before opening the world.
 
 `kubejs/server_scripts/attribute-map-original.js`
 
-Use an isolated game. This temporarily edits the shared item definitions, affecting more than one stack.
-
 ## Syntax
 
-`item.kjs$getAttributeMap()`
+`item.getAttributes(attribute)`
 
-`item.kjs$getAttributeMap().size()`
-
-`item.kjs$getAttributeMap()` reads the item definition’s attribute map. The test assumes it has at least one entry.
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `attribute` | `'minecraft:generic.attack_damage'` | Attribute whose modifiers to read. |
 
 ## Example
 
 ```javascript
-// Read an item attribute map.
+// Inspect the attack damage modifiers on a diamond sword.
 ServerEvents.loaded(event => {
-	function check(id) {
-		// Select the underlying item definition.
-		let item = Item.of('minecraft:' + id).item
-		// Save its original attribute map.
-		let original = item.kjs$getAttributeMap()
-		// Record the initial number of entries.
-		let count = original.size()
-		// Request the editable map.
-		let map = item.kjs$getMutableAttributeMap()
-		// Choose one entry to remove.
-		let first = map.entries().iterator().next()
-		try {
-			// Read an item attribute map.
-			map.remove(first.getKey(), first.getValue())
-			return [count, item.kjs$getAttributeMap().size(), original.size()].join(':')
-		} finally {
-			item.kjs$setAttributeMap(original)
-			if (item.kjs$getAttributeMap().size() !== count) throw new Error('restore failed')
-		}
-	}
-	console.info(
-		'map ' +
-			[
-				check('diamond_hoe'),
-				check('diamond_sword'),
-				check('diamond_chestplate'),
-				check('trident')
-			].join('/')
-	)
+  let item = Item.of('minecraft:diamond_sword').item
+  let modifiers = item.getAttributes('minecraft:generic.attack_damage')
+  console.info('Damage modifiers: ' + modifiers.size())
+  modifiers.forEach(modifier => console.info('Damage amount: ' + modifier.amount))
 })
 ```
 
 ## What it does
 
-Use `Item.of('minecraft:diamond_hoe').item.kjs$getAttributeMap()` to read the item definition. The diamond hoe, diamond sword, diamond chestplate and trident each had two entries.
+The diamond sword had one attack damage modifier with an amount of six. Other sources can contribute to the player’s total damage. The returned list is a snapshot for one attribute.

@@ -12,7 +12,7 @@ Load this client script before joining the test world.
 
 `kubejs/client_scripts/recipe-sync.js`
 
-This script inspects existing recipes. It assumes the server still has the vanilla diamond pickaxe and birch planks IDs. To reproduce the stage values, use the server examples for [the pickaxe](../server/stage-shaped.md) and [birch planks](../server/stage-shapeless.md).
+Replace the vanilla recipes with KubeJS crafting recipes under their original IDs before running this script. To reproduce the stage values, use the server examples for [the pickaxe](../server/stage-shaped.md) and [birch planks](../server/stage-shapeless.md).
 
 ## Syntax
 
@@ -63,4 +63,13 @@ ClientEvents.tick(event => {
 
 On the 40th client tick with a player and level available, the script logs each recipe’s stage, ingredient action count and whether its result callback is missing.
 
-The server used for comparison also supplied one ingredient action and a result callback per recipe. The client retained the stages and actions, but both result callbacks were absent. Keep result-changing logic on the server.
+The stage examples supply only the stage. For the full check, the test recipes also used one keep action and a result callback each. Both clients saw the stage and one action. The last field checks whether the callback is missing.
+
+| Connection | Diamond pickaxe | Birch planks |
+| --- | --- | --- |
+| Dedicated server | `mining/1/true` | `wood/1/true` |
+| Singleplayer | `mining/1/false` | `wood/1/false` |
+
+Only the singleplayer client could see the callbacks. Keep result-changing logic on the server.
+
+These checks read an already loaded KubeJS recipe. The functions used to set a stage, keep ingredients and modify the result during registration do not read back the synchronized values.

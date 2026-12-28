@@ -73,7 +73,7 @@ ClientEvents.paintScreen(event => {
 		event.scale(2)
 		// Submit rectangles to the drawing buffer.
 		event.scale(1, 1.5)
-		console.info('before ' + event.matrix + ' pi ' + Math.PI)
+		console.info('before ' + event.matrix)
 		// Turn a quarter circle in degrees.
 		event.rotateDeg(90)
 		console.info('after degrees ' + event.matrix)
@@ -99,7 +99,7 @@ ClientEvents.paintScreen(event => {
 	event.blend(true)
 	// Choose the solid shader.
 	event.setPositionColorShader()
-	event['beginQuads(boolean)'](false)
+	event.beginQuads(false)
 	try {
 		// Submit rectangles to the drawing buffer.
 		event.rectangle(5, 5, 0, 12, 12, -65536)
@@ -111,7 +111,7 @@ ClientEvents.paintScreen(event => {
 	event.setPositionColorTextureShader()
 	// Bind the diamond hoe texture.
 	event.setShaderTexture('minecraft:textures/item/diamond_hoe.png')
-	event['beginQuads(boolean)'](true)
+	event.beginQuads(true)
 	try {
 		// Submit rectangles to the drawing buffer.
 		event.rectangle(20, 5, 0, 16, 16, -1, 0, 0, 1, 1)
@@ -141,4 +141,6 @@ For bold gold text with italics turned off, replace `Text.of('One')` with `Text.
 
 ## What it does
 
-The test used `event['beginQuads(boolean)'](false)` for a solid rectangle and true for a textured rectangle. The rectangle takes X, Y, Z, width, height and color. For a texture, append the starting and ending U and V coordinates. Calling `event.end()` closed the buffer. This check did not assess the rendered pixels.
+The test used `event.beginQuads(false)` for a solid rectangle and true for a textured rectangle. The rectangle takes X, Y, Z, width, height and color. For a texture, append the starting and ending U and V coordinates. Calling `event.end()` closed the buffer. This check did not assess the rendered pixels.
+
+Use one copy of this drawing example. The alignment, rotation and rectangle guides share the same tick counter and drawing flag.

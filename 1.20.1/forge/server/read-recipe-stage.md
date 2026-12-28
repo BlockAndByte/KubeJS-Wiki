@@ -47,3 +47,5 @@ ServerEvents.loaded(event => {
 ## What it does
 
 On a loaded KubeJS crafting recipe, `recipe.kjs$getStage()` returned the stage name for both a shaped pickaxe and shapeless birch planks.
+
+The loaded shaped recipe did not expose `getStage()` in Forge 1.20.1. Keep the `kjs$` prefix for this lookup.

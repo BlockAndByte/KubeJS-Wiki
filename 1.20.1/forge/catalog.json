@@ -8015,10 +8015,10 @@
       "topic": "Items",
       "also": [],
       "sides": [
-        "server"
+        "startup"
       ],
       "events": [
-        "ServerEvents.loaded"
+        "StartupEvents.modifyCreativeTab"
       ],
       "status": "Example",
       "mod": "General",
@@ -8030,10 +8030,10 @@
       "topic": "Items",
       "also": [],
       "sides": [
-        "server"
+        "startup"
       ],
       "events": [
-        "ServerEvents.loaded"
+        "StartupEvents.modifyCreativeTab"
       ],
       "status": "Example",
       "mod": "General",

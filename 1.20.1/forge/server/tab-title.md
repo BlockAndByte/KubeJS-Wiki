@@ -1,83 +1,41 @@
 ---
-title: "Change a creative tab title in memory"
+title: "Set the Combat tab title"
 topic_id: core.server.tab-title
 kind: guide
 folders:
-  - server_scripts
+  - startup_scripts
 examples:
   - core.server.tab-title.example1
 ---
 
-> Use an isolated test world.
+Restart Minecraft after saving this startup script.
 
-Load this server script before opening the test world.
-
-`kubejs/server_scripts/tab-title.js`
-
-`tab.kjs$setDisplayName(text)` updates the server definition temporarily. The sample saves and restores the title and icon.
+`kubejs/startup_scripts/tab-title.js`
 
 ## Syntax
 
-`ServerEvents.loaded(callback)`
+`StartupEvents.modifyCreativeTab(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
+| `target` | `'minecraft:combat'` | ID of the tab to change. |
+| `callback` | `event => { … }` | Runs when Minecraft builds the tab contents. |
 
-`Utils.findCreativeTab(id)`
+`event.setDisplayName(text)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `id` | `'minecraft:combat'` | Identifies the entry. |
-
-Runs when the server finishes loading.
+| `text` | `Text.of('Equipment')` | New title for the tab. |
 
 ## Example
 
 ```javascript
-// Change a creative tab title in memory.
-ServerEvents.loaded(event => {
-	// Find the Combat tab.
-	let tab = Utils.findCreativeTab('minecraft:combat')
-	// Save its title.
-	let prev = tab.displayName
-	// Save its icon.
-	let icon = tab.iconItem
-	tab.kjs$setDisplayName(Text.of('Equipment'))
-	tab.kjs$setIcon(Item.of('minecraft:diamond_hoe'))
-	// Read the temporary title.
-	let title = tab.displayName.string
-	// Read the temporary icon.
-	let item = tab.iconItem.id
-	tab.kjs$setDisplayName(prev)
-	tab.kjs$setIcon(icon)
-	// Use the Overworld for the separate entity check.
-	let l = event.server.overworld()
-	// Prepare the pig.
-	let a = l.createEntity('minecraft:pig')
-	// Prepare the cow.
-	let b = l.createEntity('minecraft:cow')
-	// Move to the given X, Y and Z coordinates. Y sets the height.
-	a.setPosition(0, 80, 0)
-	// Move to the given X, Y and Z coordinates. Y sets the height.
-	b.setPosition(1, 80, 0)
-	console.info(
-		'tab ' +
-			[title, item, tab.displayName.string, tab.iconItem.id === icon.id].join('/')
-	)
-	console.info(
-		'profile ' +
-			[
-				a.getProfile().id.equals(a.uuid),
-				a.getProfile().name === String(a.uuid),
-				a.canEntityBeSeen(b)
-			].join('/')
-	)
+// Rename the Combat tab when Minecraft builds its contents.
+StartupEvents.modifyCreativeTab('minecraft:combat', event => {
+  event.setDisplayName(Text.of('Equipment'))
 })
 ```
 
-For bold gold text with italics turned off, replace `Text.of('Equipment')` with `Text.of('Equipment').gold().bold().italic(false)`. Keep any following calls on the same component.
-
 ## What it does
 
-Calling `tab.kjs$setDisplayName(Text.of('Equipment'))` changed the server-side display name of Combat to Equipment. Restoring the saved component returned it to Combat. This does not establish client synchronization.
+The Combat tab reported `Equipment` after each rebuild. The event supplies the setter, so call it on `event` inside the startup callback.

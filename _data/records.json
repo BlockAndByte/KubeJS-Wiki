@@ -13224,7 +13224,7 @@
         "issues": false,
         "examples": 1
       },
-      "source_hash": "21c19cb1699bb6f79f9234c716d81578d5de0e50f7786a1958d42165212c3f89",
+      "source_hash": "d42f64bbfe59a2512fb82515e27bb5df4350c6cbc1561f30e81ed932a9084bfd",
       "code_hashes": [
         "f92e612b3bf82604814c642f5ae41f25f95dffb1d48c5953da3fbc2355fdece7"
       ],
@@ -93987,7 +93987,7 @@
         "issues": false,
         "examples": 1
       },
-      "source_hash": "88bb5dbafd34f8703e7bb8f09485125c71491ad09b45662ab3c957a0a6eba436",
+      "source_hash": "5552c25d9d7f51c81a0312784cd2eda0135a693d76b681b71c554f386586f4dd",
       "code_hashes": [
         "df366f70997aa54538757404ab163b43514f3e08444a99bbfaaff2376de37d3b"
       ],
@@ -113061,9 +113061,9 @@
         "issues": false,
         "examples": 1
       },
-      "source_hash": "376f1e42218471b4f999a005c4617ff3ef4aad274859c2c47644fd6287315a24",
+      "source_hash": "862aa465052dc6867fc46c7a7248d02b611ed124554d7c70abb1d9427a691787",
       "code_hashes": [
-        "6703d3a1a7aba7f5e7035af6c381ea02935c58369a66ad4ded7b523dbae1f8ec"
+        "f7f329b1c8828d9caa8d1fd67a595eb7564ee29d6267d87401e5f6c7cc34202b"
       ],
       "menu": "customize-the-client-screen-drawing",
       "marker": "href=\"/KubeJS-Wiki/1.20.1/forge/client/paint-align.html\"",
@@ -113145,9 +113145,9 @@
         "issues": false,
         "examples": 1
       },
-      "source_hash": "9ef4970348a3eda0ae4608797ebfeee6728f301c6bc2151966b809323e0b3f61",
+      "source_hash": "7a056b7d8029f37a88d5b104a8184748c67b3fbb22c64c782cf1245af77adc61",
       "code_hashes": [
-        "7c3f4be64601f8979cbf7f67166779a17a06741664f5e8c773fa6f79a0850ce5"
+        "02217cbfc0e6c8b7ff035c8f4dfcd25c9213cbf51e5348401a33ed015ae20710"
       ],
       "menu": "customize-the-client-screen-drawing",
       "marker": "href=\"/KubeJS-Wiki/1.20.1/forge/client/paint-rectangle.html\"",
@@ -113187,9 +113187,9 @@
         "issues": false,
         "examples": 1
       },
-      "source_hash": "67df1f27c86c1252f2f6770b4697827482da068cdaf7f806c1d9373713c88810",
+      "source_hash": "261eea98c85eda8a55d5dc0a5c964c5f1ee0cab70947f262d011c0cc11fc8c5a",
       "code_hashes": [
-        "110f49adf2894093e1b5e2db50f3f3030724e794b2dc11c7e7ba774a1347783c"
+        "3bc5b232f4756717587dbb064c6bb23192f4d6152ad4897553b21a5268ff9d75"
       ],
       "menu": "customize-the-client-screen-drawing",
       "marker": "href=\"/KubeJS-Wiki/1.20.1/forge/client/paint-rotate.html\"",
@@ -113846,7 +113846,7 @@
         "issues": false,
         "examples": 1
       },
-      "source_hash": "e36149afe5f21ad2de584c8a10829ca43c349cb817f82e8757fa478dbf24025a",
+      "source_hash": "164a017172bc627c0973e881fc39d8a0bec7d91bbd3712aca8411b24ff7e7046",
       "code_hashes": [
         "fdd86ff4d454f6188ccfe5dedb946d60baefcf2cdabbfd3878754fcbe5d4e784"
       ],
@@ -115595,9 +115595,9 @@
         "issues": false,
         "examples": 1
       },
-      "source_hash": "22bc7e437441104f75c42ab68d49b41ae0bbbc8692565d837ddff695b69ebef0",
+      "source_hash": "df3d9e4f9142e82dfa4eca9ce2721aed48d67b4f8b8d994336d48c0922f8e8f2",
       "code_hashes": [
-        "a0e058bd1948d94d0b58f3920efcf6f19fde92c1670afeeced3e9cd09a2530fc"
+        "eed01d81a11fa2834d7ee4982b27653183f5d4ab6693201b71f5a38ba62a2d34"
       ],
       "menu": "change-items-and-blocks-equipment",
       "marker": "href=\"/KubeJS-Wiki/1.20.1/forge/server/attribute-map-edit.html\"",
@@ -115636,9 +115636,9 @@
         "issues": false,
         "examples": 1
       },
-      "source_hash": "222d3487d97252df1d9ea5039aba58d6dc9cd32b23236861ebb5ce4f14ad7151",
+      "source_hash": "e252b1d7e4d1e54e3ae4b3e9238ddce131f9ed60dc49586f2c49b6fe6e55a2ac",
       "code_hashes": [
-        "3e09ae4485048d0f20df04c8bfdbb7014ca2adac052f6eb9050dbdaaacd424dc"
+        "499ecee01291ba5362906f726701c3d94ce481f3d86c715ecdcd190415039ebb"
       ],
       "menu": "change-items-and-blocks-equipment",
       "marker": "href=\"/KubeJS-Wiki/1.20.1/forge/server/attribute-map-original.html\"",
@@ -115677,9 +115677,9 @@
         "issues": false,
         "examples": 1
       },
-      "source_hash": "037af59394e54e52c59ef169466e209e82652643398085bedd7dbbf5102f9975",
+      "source_hash": "8926dc4e8cde464f75138e6199b66b37eabd1f91652b74b8c85b76ccf7fca8d4",
       "code_hashes": [
-        "e100db42b99e2481d7654ef3d6c8cea41f593a93d6d31ac94ea956c882c70617"
+        "e6949f00aadffd0e91f9d633248cb10504ca3a7398f3cc02eca2d1861046c622"
       ],
       "menu": "change-items-and-blocks-equipment",
       "marker": "href=\"/KubeJS-Wiki/1.20.1/forge/server/attribute-map-restore.html\"",
@@ -123210,7 +123210,7 @@
         "issues": false,
         "examples": 0
       },
-      "source_hash": "be40637a9ae5306f9f623f4589760c39ee966cd60c2f7520c05282a9a3c6a08b",
+      "source_hash": "ef36ec70086f94fdc80dcf522a02eb97c67f07a9d6eadfb154d5df85f1323ba7",
       "code_hashes": [],
       "menu": "server-folder",
       "marker": "href=\"/KubeJS-Wiki/1.20.1/forge/server/index.html\"",
@@ -125765,9 +125765,9 @@
         "issues": false,
         "examples": 1
       },
-      "source_hash": "53343e5533e85eab640198ad883769a058484c475c408544ab5939168a5edca2",
+      "source_hash": "cfb536acc3a72048b1b19ac0dd0781e7a650d47ffb09216bc64333727eda3410",
       "code_hashes": [
-        "feb6b165d9e1a0dc8991ca38b1fe2b737d04dbae8eae0dafafa4e6812bcf7043"
+        "6bd4698e985c310e748d72b328fc37b931e749bd47aa11a80300cbc8530a86b3"
       ],
       "menu": "manage-world-events-living-entities",
       "marker": "href=\"/KubeJS-Wiki/1.20.1/forge/server/mob-profile.html\"",
@@ -127907,7 +127907,7 @@
         "issues": false,
         "examples": 1
       },
-      "source_hash": "375e1508a64acd81403054a1a29a482d52fe85865568d9d89413bd323b1c5764",
+      "source_hash": "f556e8669b405b3074aa7e7d97232fe44fb5bc022efbd0e0eaca50a1cc74457b",
       "code_hashes": [
         "eea9b038ded4eab645d6dbe44b62974a87fa0c8f7425d6817d486a39f035e2d1"
       ],
@@ -128194,7 +128194,7 @@
         "issues": false,
         "examples": 1
       },
-      "source_hash": "032bb34d0c3f27810b14804f855eaf2a15a1ff9fabaab2fc7aeb048e2307b455",
+      "source_hash": "89d96f6513b6b2e1158c49e5c9110343217af6f6a6f08d233930ac30bd6a1efa",
       "code_hashes": [
         "afe3da972fc16e0442e8ed38e09f5bea491a0cdc8936262a8be0785936e8a1cb"
       ],
@@ -128235,7 +128235,7 @@
         "issues": false,
         "examples": 1
       },
-      "source_hash": "d830cdb32a1255e9c8211aa5ab0127d1a584666298842c3d610fc09ef2ecf36d",
+      "source_hash": "30170cd8934a711f16270f99ae40a5ea196cb99c90c487c5e65a5023e26aa27e",
       "code_hashes": [
         "b125755cb0e623986f3abc35ebb0a290179c6644ab6e2ee8b0bfa240cdd7e36c"
       ],
@@ -129390,9 +129390,9 @@
         "issues": false,
         "examples": 1
       },
-      "source_hash": "6656120569b5231990d804f85216726105dfc8cf6b22400fb37e4466cffa3525",
+      "source_hash": "61cd6cd3494f26456870981743efa6ac7ae5956210a99c9c6bf56dd0d64a363f",
       "code_hashes": [
-        "a2aba16bee66c49ec2ba9530aaf288c8047cfeacc25761ea10e348a48eb49e6d"
+        "54ba56a5eef62338176ccb338703d560105beb497d847136c519c10595d5fa82"
       ],
       "menu": "manage-world-events-server-lifecycle",
       "marker": "href=\"/KubeJS-Wiki/1.20.1/forge/server/rule-read.html\"",
@@ -129431,9 +129431,9 @@
         "issues": false,
         "examples": 1
       },
-      "source_hash": "c3d816602203103b0dce4479e61bb0a3eb11b9fab9168fc46f7df8ecad24e285",
+      "source_hash": "e750bcf0986b9d9e94591dd77fee55dc913b3883495db339ac1a35ef4e66c3d1",
       "code_hashes": [
-        "2c1ee0acf6ea4502c1bfc016b394f72277c18c5141c3ad77239fc69e24eb1479"
+        "7b4a85d9c60c25628c9e9cf3e7bc4e0c6518bf3947ed5d815790ecd65e7e5a04"
       ],
       "menu": "manage-world-events-server-lifecycle",
       "marker": "href=\"/KubeJS-Wiki/1.20.1/forge/server/rule-write.html\"",
@@ -129452,7 +129452,7 @@
       "overview": null,
       "style": "",
       "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a>",
-      "show_run": false,
+      "show_run": true,
       "related": [],
       "source": "1.20.1/forge/server/rule-write.md"
     },
@@ -130825,19 +130825,19 @@
         "topic": "Items",
         "also": [],
         "sides": [
-          "server"
+          "startup"
         ],
         "events": [
-          "ServerEvents.loaded"
+          "StartupEvents.modifyCreativeTab"
         ],
         "status": "Example",
         "mod": "General",
         "issues": false,
         "examples": 1
       },
-      "source_hash": "5214d2ed00143b66ba441941ec53e9a8fd07aab566efb2d595591bd858077307",
+      "source_hash": "0952d2aee89344878c5366c5ea3e417f61458cabb2e39fd704bca707fde5992a",
       "code_hashes": [
-        "38134c6f0e9049cc20ca4c27574a00e8eb42d7cca3411b95183714be86f28854"
+        "e8b98e1a4ea2f44303ea17cdfe166cea40e0c5c0c212bc6c741cf22660822532"
       ],
       "menu": "change-items-and-blocks-items",
       "marker": "href=\"/KubeJS-Wiki/1.20.1/forge/server/tab-icon.html\"",
@@ -130856,7 +130856,7 @@
       "overview": null,
       "style": "",
       "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a>",
-      "show_run": true,
+      "show_run": false,
       "related": [],
       "source": "1.20.1/forge/server/tab-icon.md"
     },
@@ -130866,19 +130866,19 @@
         "topic": "Items",
         "also": [],
         "sides": [
-          "server"
+          "startup"
         ],
         "events": [
-          "ServerEvents.loaded"
+          "StartupEvents.modifyCreativeTab"
         ],
         "status": "Example",
         "mod": "General",
         "issues": false,
         "examples": 1
       },
-      "source_hash": "8758ce4265ad4c350bbf8df726c485759a52becebb6a989848d876e27559ff80",
+      "source_hash": "2bd2694b083b858f68ea8c046ad150df7e046ad508e36843600f107a958dd134",
       "code_hashes": [
-        "5f40b43b3c0835a930617d791ef25863666491edb9841c7e1a181de73f06fb15"
+        "ad8f62223f5878bee02782e1818be542fa10d183d2e4ebc14734ad20aac37020"
       ],
       "menu": "change-items-and-blocks-items",
       "marker": "href=\"/KubeJS-Wiki/1.20.1/forge/server/tab-title.html\"",
@@ -130897,7 +130897,7 @@
       "overview": null,
       "style": "",
       "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a>",
-      "show_run": true,
+      "show_run": false,
       "related": [],
       "source": "1.20.1/forge/server/tab-title.md"
     },
@@ -136086,7 +136086,7 @@
         "issues": false,
         "examples": 0
       },
-      "source_hash": "b364b7f46bcaf6c43637e97aae88612d568a32cd6283443d461366d17656fba9",
+      "source_hash": "dbe882acfa901f6c5f7562827a5be9f23d14e366a93e237d1870140d91b389ee",
       "code_hashes": [],
       "menu": "startup-folder",
       "marker": "href=\"/KubeJS-Wiki/1.20.1/forge/startup/index.html\"",
@@ -150197,7 +150197,7 @@
         "issues": false,
         "examples": 1
       },
-      "source_hash": "7bad77680d809aa27fab1021d3e5c44c5eddca5b5e1d0876b52c82a3e8fd083b",
+      "source_hash": "8f2c881bf455ab16f41955e5113e747f13a1e732c7fa01c15e2042daafecd10f",
       "code_hashes": [
         "d273d6a955400dfb43c1eacba9bb7d1d6fc07c1a682748a74577dee236d95fd4"
       ],
@@ -150634,7 +150634,7 @@
         "status": "Reference",
         "examples": 0
       },
-      "source_hash": "eda687f4843697d96db55a2ed52269d557b2fe4ec20b0a78cc57d5fd57cf9fae",
+      "source_hash": "e76ea8def02868f359fa49dc19065ad8a09390c6bbb0fd26fe1ded163757b49a",
       "code_hashes": [],
       "menu": "change-items-and-blocks",
       "marker": "href=\"/KubeJS-Wiki/1.20.1/forge/tasks/change-items-and-blocks.html\"",

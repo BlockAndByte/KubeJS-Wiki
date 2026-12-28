@@ -41,3 +41,5 @@ ClientEvents.loggedIn(event => {
 ## What it does
 
 The client reported 24 pixels.
+
+TooltipJS registers `tjs$TooltipUtil` as its script binding. Calling `tjs$TooltipUtil.itemTooltip(stack)` uses a height of 10 pixels. Pass `24` as the second argument for the larger icon shown here.

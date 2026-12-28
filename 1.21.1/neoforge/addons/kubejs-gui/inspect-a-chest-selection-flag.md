@@ -34,3 +34,5 @@ BlockEvents.rightClicked('minecraft:chest', event => {
 ## What it does
 
 A fresh chest reported false. Changing the internal flag to true and back produced the expected values. Use the bedrock interaction to select a chest in normal play.
+
+The tested chest exposed no `isTagged()`, `getTagged()` or `tagged` shortcut. The flag belongs to the GUI editor and is separate from Minecraft block tags.

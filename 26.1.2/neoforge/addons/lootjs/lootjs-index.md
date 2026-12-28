@@ -43,3 +43,5 @@ LootJS.modifiers(event => {
 ## What it does
 
 The chest roll included one emerald and one diamond hoe. It contained no gold ingot. Positions start at zero, so index 1 removes the second entry.
+
+A plain `remove(1)` tried to interpret the number as a resource filter. To remove every matching item regardless of position, use `group.getEntries().removeItem('minecraft:gold_ingot')`. In a separate four-entry group with two gold ingots, that call removed both.

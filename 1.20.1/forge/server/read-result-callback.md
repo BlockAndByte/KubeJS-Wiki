@@ -47,3 +47,5 @@ ServerEvents.loaded(event => {
 ## What it does
 
 On the server, `recipe.kjs$getModifyResult() != null` was true for both KubeJS recipes registered with a result callback.
+
+The loaded shaped recipe did not expose `getModifyResult()` in Forge 1.20.1. Keep the `kjs$` prefix for this lookup.

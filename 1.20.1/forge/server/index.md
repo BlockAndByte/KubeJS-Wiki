@@ -116,8 +116,6 @@ Folder: `kubejs/server_scripts/`
 
 ### Items
 
-- [Change a creative tab icon in memory](tab-icon.md)
-- [Change a creative tab title in memory](tab-title.md)
 - [Find a creative tab by ID](find-tab.md)
 - [Identify an item's builder](item-origin.md)
 - [Look up an item by ID](item-registry-lookup.md)
@@ -204,9 +202,9 @@ Folder: `kubejs/server_scripts/`
 
 ### Equipment
 
-- [Edit a mutable attribute map](attribute-map-edit.md)
-- [Read an item attribute map](attribute-map-original.md)
-- [Restore an item attribute map](attribute-map-restore.md)
+- [Add a luck modifier by UUID](attribute-map-edit.md)
+- [Read an item’s attack damage modifiers](attribute-map-original.md)
+- [Restore a removed attack damage modifier](attribute-map-restore.md)
 
 ### Container inventories
 

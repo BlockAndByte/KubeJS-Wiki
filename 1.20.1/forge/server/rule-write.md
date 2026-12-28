@@ -8,45 +8,44 @@ examples:
   - core.server.rule-write.example1
 ---
 
-Save this in `kubejs/server_scripts/rule-write.js`. Start the server.
+Load this server script before opening the world.
+
+`kubejs/server_scripts/rule-write.js`
 
 ## Syntax
 
-`ServerEvents.loaded(callback)`
+`rules.get(name)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `callback` | `event => { … }` | Runs when `ServerEvents.loaded` fires. |
+| `name` | `'keepInventory'` | Name of the rule to look up. |
 
-`rules.set(key, value)`
+`rules.set(name, value)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `key` | `'keepInventory'` | Key to look up or store. |
-| `value` | `'true'` | Replacement value to store. |
-
-Runs when the server finishes loading.
-
-`rules.set('keepInventory', 'true')` Pass the rule name and true as a string.
+| `name` | `'keepInventory'` | Rule to update. |
+| `value` | `'true'` | New value as a string. |
 
 ## Example
 
 ```javascript
-// Run this temporary change during server startup.
+// Temporarily enable keepInventory and restore its previous value.
 ServerEvents.loaded(event => {
-	// Read the server game rules.
-	let rules=event.server.gameRules
-	// Save the original value as a string.
-	let old=rules.kjs$getString('keepInventory')
-	// Pass the rule name and true as a string.
-	rules.set('keepInventory','true')
-	// Read the current Boolean value.
-	let flag=rules.kjs$getBoolean('keepInventory')
-	// Pass the rule name and the original value to restore it.
-	rules.set('keepInventory',old)
+  let rules = event.server.gameRules
+  let old = rules.get('keepInventory').get()
+  try {
+    // The setter takes a rule name and a string.
+    rules.set('keepInventory', 'true')
+    console.info('Temporary keepInventory: ' + rules.get('keepInventory').get())
+  } finally {
+    // Convert the saved Boolean back to the format the setter accepts.
+    rules.set('keepInventory', String(old))
+  }
+  console.info('Restored keepInventory: ' + (rules.get('keepInventory').get() === old))
 })
 ```
 
 ## What it does
 
-The script turns on keepInventory, reads it back as true and restores the original value in the same callback. The setter takes a rule name and a string value.
+The temporary value was `true`. The `finally` block passed `String(old)` to the setter and the final comparison confirmed that the original value was restored.

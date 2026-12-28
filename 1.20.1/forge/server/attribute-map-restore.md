@@ -1,5 +1,5 @@
 ---
-title: "Restore an item attribute map"
+title: "Restore a removed attack damage modifier"
 topic_id: core.server.attribute-map-restore
 kind: guide
 folders:
@@ -8,59 +8,59 @@ examples:
   - core.server.attribute-map-restore.example1
 ---
 
-Load this server script before opening the test world.
+Load this server script before opening the world. Use a test world because this changes the shared item definition for every stack.
 
 `kubejs/server_scripts/attribute-map-restore.js`
 
-Use an isolated game. This temporarily edits the shared item definitions, affecting more than one stack.
-
 ## Syntax
 
-`item.kjs$setAttributeMap(original)`
+`item.getAttributes(attribute)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `original` | `original` | Previously saved attribute map to restore. |
+| `attribute` | `'minecraft:generic.attack_damage'` | Attribute whose modifiers to read. |
 
-`item.kjs$setAttributeMap(original)` restores the saved map in a `finally` block. The final check compares entry counts.
+`item.removeAttribute(attribute, uuid)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `attribute` | `damage` | Attribute to change. |
+| `uuid` | `modifier.id` | ID of the modifier to remove. |
+
+`item.addAttribute(attribute, uuid, name, amount, operation)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `attribute` | `damage` | Attribute to change. |
+| `uuid` | `modifier.id` | Unique ID for this modifier. |
+| `name` | `modifier.name` | Label for this modifier. |
+| `amount` | `modifier.amount` | Size of the change. |
+| `operation` | `modifier.operation` | How the modifier affects the attribute. |
+
+`damage` holds the attack damage ID. The saved list retains the original modifier while the live definition changes.
 
 ## Example
 
 ```javascript
-// Restore an item attribute map.
+// Remove one attack damage modifier and put it back.
 ServerEvents.loaded(event => {
-	function check(id) {
-		// Select the underlying item definition.
-		let item = Item.of('minecraft:' + id).item
-		// Save its original attribute map.
-		let original = item.kjs$getAttributeMap()
-		// Record the initial number of entries.
-		let count = original.size()
-		// Request the editable map.
-		let map = item.kjs$getMutableAttributeMap()
-		// Choose one entry to remove.
-		let first = map.entries().iterator().next()
-		try {
-			// Restore an item attribute map.
-			map.remove(first.getKey(), first.getValue())
-			return [count, item.kjs$getAttributeMap().size(), original.size()].join(':')
-		} finally {
-			item.kjs$setAttributeMap(original)
-			if (item.kjs$getAttributeMap().size() !== count) throw new Error('restore failed')
-		}
-	}
-	console.info(
-		'map ' +
-			[
-				check('diamond_hoe'),
-				check('diamond_sword'),
-				check('diamond_chestplate'),
-				check('trident')
-			].join('/')
-	)
+  let item = Item.of('minecraft:diamond_sword').item
+  let damage = 'minecraft:generic.attack_damage'
+  let saved = item.getAttributes(damage)
+  if (saved.isEmpty()) return
+  let modifier = saved.get(0)
+  try {
+    // Remove only the modifier identified by this UUID.
+    item.removeAttribute(damage, modifier.id)
+    console.info('During removal: ' + item.getAttributes(damage).size())
+  } finally {
+    // Restore the saved modifier with its original operation.
+    item.addAttribute(damage, modifier.id, modifier.name, modifier.amount, modifier.operation)
+  }
+  console.info('After restoration: ' + item.getAttributes(damage).size())
 })
 ```
 
 ## What it does
 
-Save the original map before requesting a mutable one. Calling `item.kjs$setAttributeMap(original)` in a finally block restored both entries on all four tested items.
+The diamond sword had zero attack damage modifiers during removal and one after restoration. The restored amount was six. This restores one modifier by UUID and leaves other attributes alone.

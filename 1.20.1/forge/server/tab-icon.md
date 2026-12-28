@@ -1,75 +1,41 @@
 ---
-title: "Change a creative tab icon in memory"
+title: "Set the Combat tab icon"
 topic_id: core.server.tab-icon
 kind: guide
 folders:
-  - server_scripts
+  - startup_scripts
 examples:
   - core.server.tab-icon.example1
 ---
 
-> Use an isolated test world.
+Restart Minecraft after saving this startup script.
 
-Load this server script before opening the test world.
-
-`kubejs/server_scripts/tab-icon.js`
+`kubejs/startup_scripts/tab-icon.js`
 
 ## Syntax
 
-`tab.kjs$setIcon(stack)`
+`StartupEvents.modifyCreativeTab(target, callback)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `stack` | `Item.of('minecraft:diamond_hoe')` | Item stack to use. |
+| `target` | `'minecraft:combat'` | ID of the tab to change. |
+| `callback` | `event => { … }` | Runs when Minecraft builds the tab contents. |
 
-`tab.kjs$setIcon(stack)` temporarily replaces the Combat icon on the server. Save the previous icon first.
+`event.setIcon(stack)`
+
+| Argument | Value in this example | Purpose |
+| --- | --- | --- |
+| `stack` | `Item.of('minecraft:diamond_hoe')` | Stack to display on the tab. |
 
 ## Example
 
 ```javascript
-// Change a creative tab icon in memory.
-ServerEvents.loaded(event => {
-	// Find the Combat tab.
-	let tab = Utils.findCreativeTab('minecraft:combat')
-	// Save its title.
-	let prev = tab.displayName
-	// Save its icon.
-	let icon = tab.iconItem
-	tab.kjs$setDisplayName(Text.of('Equipment'))
-	tab.kjs$setIcon(Item.of('minecraft:diamond_hoe'))
-	// Read the temporary title.
-	let title = tab.displayName.string
-	// Read the temporary icon.
-	let item = tab.iconItem.id
-	tab.kjs$setDisplayName(prev)
-	tab.kjs$setIcon(icon)
-	// Use the Overworld for the separate entity check.
-	let l = event.server.overworld()
-	// Prepare the pig.
-	let a = l.createEntity('minecraft:pig')
-	// Prepare the cow.
-	let b = l.createEntity('minecraft:cow')
-	// Move to the given X, Y and Z coordinates. Y sets the height.
-	a.setPosition(0, 80, 0)
-	// Move to the given X, Y and Z coordinates. Y sets the height.
-	b.setPosition(1, 80, 0)
-	console.info(
-		'tab ' +
-			[title, item, tab.displayName.string, tab.iconItem.id === icon.id].join('/')
-	)
-	console.info(
-		'profile ' +
-			[
-				a.getProfile().id.equals(a.uuid),
-				a.getProfile().name === String(a.uuid),
-				a.canEntityBeSeen(b)
-			].join('/')
-	)
+// Use a diamond hoe as the Combat tab icon.
+StartupEvents.modifyCreativeTab('minecraft:combat', event => {
+  event.setIcon(Item.of('minecraft:diamond_hoe'))
 })
 ```
 
-For bold gold text with italics turned off, replace `Text.of('Equipment')` with `Text.of('Equipment').gold().bold().italic(false)`. Keep any following calls on the same component.
-
 ## What it does
 
-The call `tab.kjs$setIcon(Item.of('minecraft:diamond_hoe'))` changed the server's tab icon item to a diamond hoe. The saved icon was restored afterward.
+The Combat tab used a diamond hoe after the rebuild. Changing the icon leaves the tab contents alone.

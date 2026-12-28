@@ -8,69 +8,32 @@ examples:
   - core.server.rule-read.example1
 ---
 
-Load this server script before opening the test world.
+Load this server script before opening the world.
 
 `kubejs/server_scripts/rule-read.js`
 
 ## Syntax
 
-`rules.kjs$getInt(name)`
+`rules.get(name)`
 
 | Argument | Value in this example | Purpose |
 | --- | --- | --- |
-| `name` | `'randomTickSpeed'` | Name used to identify the entry. |
+| `name` | `'keepInventory'` | Name of the rule to look up. |
 
-`rules.kjs$getInt(name)` reads a numeric rule. Use `kjs$getBoolean` for flags. The example temporarily changes and restores two rules.
+`rules.get(name)` returns the rule or `null`. Call `.get()` on a known rule to read its current value. Check for `null` first when the name comes from another script.
 
 ## Example
 
 ```javascript
-// Read typed game rules.
+// Read a flag and an integer without changing the world.
 ServerEvents.loaded(event => {
-	// Get the game rules.
-	let rules = event.server.gameRules
-	// Save the original inventory rule.
-	let old = rules.kjs$getString('keepInventory')
-	// Save the current tick speed.
-	let speed = rules.kjs$getInt('randomTickSpeed')
-	// Read typed game rules.
-	rules.set('keepInventory', 'true')
-	// Read typed game rules.
-	rules.set('randomTickSpeed', '7')
-	// Read the updated flag.
-	let flag = rules.kjs$getBoolean('keepInventory')
-	// Read the updated speed.
-	let now = rules.kjs$getInt('randomTickSpeed')
-	// Try the boolean accessor on a numeric rule.
-	let wrong = rules.kjs$getBoolean('randomTickSpeed')
-	// Read typed game rules.
-	rules.set('keepInventory', old)
-	// Read typed game rules.
-	rules.set('randomTickSpeed', String(speed))
-	// Read typed game rules.
-	rules.set('missingRule', 'true')
-	console.info(
-		'rule ' +
-			[
-				flag,
-				now,
-				wrong,
-				rules.kjs$getString('keepInventory') === old,
-				rules.kjs$getInt('randomTickSpeed') === speed
-			].join('/')
-	)
-	console.info(
-		'unknown ' +
-			[
-				rules.get('missingRule') == null,
-				rules.kjs$getBoolean('missingRule'),
-				rules.kjs$getInt('missingRule'),
-				rules.kjs$getString('missingRule') === ''
-			].join('/')
-	)
+  let rules = event.server.gameRules
+  console.info('Keep inventory: ' + rules.get('keepInventory').get())
+  console.info('Random tick speed: ' + rules.get('randomTickSpeed').get())
+  console.info('Unknown rule: ' + (rules.get('missingRule') == null))
 })
 ```
 
 ## What it does
 
-Use `rules.kjs$getInt('randomTickSpeed')` for the integer and `rules.kjs$getBoolean('keepInventory')` for the switch. After setting randomTickSpeed to 7 the integer getter returned 7 and the Boolean getter returned false. For an unknown name, `rules.get()` with that name returned null and the typed readers returned zero, false and an empty string.
+In the test world, `keepInventory` was `false` and `randomTickSpeed` was `3`. The lookup for `missingRule` returned `null`. Your world can have different values.

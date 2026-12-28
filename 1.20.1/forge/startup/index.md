@@ -29,6 +29,8 @@ Folder: `kubejs/startup_scripts/`
 
 ### Items
 
+- [Set the Combat tab icon](../server/tab-icon.md)
+- [Set the Combat tab title](../server/tab-title.md)
 - [Add tooltip lines during registration](item-tooltip.md)
 - [Change a stack limit](stack-size.md)
 - [Change food nutrition](apple-nutrition.md)

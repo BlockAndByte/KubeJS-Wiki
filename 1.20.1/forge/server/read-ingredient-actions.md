@@ -47,3 +47,5 @@ ServerEvents.loaded(event => {
 ## What it does
 
 Use `recipe.kjs$getIngredientActions().size()` on a KubeJS crafting recipe. Keeping an ingredient added one action to each tested recipe.
+
+The loaded shaped recipe did not expose `getIngredientActions()` in Forge 1.20.1. Keep the `kjs$` prefix for this lookup.
