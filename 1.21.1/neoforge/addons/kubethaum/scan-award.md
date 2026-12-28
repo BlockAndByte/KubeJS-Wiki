@@ -38,4 +38,4 @@ PlayerEvents.loggedIn(event => {
 
 ## What it does
 
-The combined aspect pool rose by two. The alchemy theory balance stayed unchanged. In Thaumaturge 1.1.1 this call ignores the category and converts theory into aspect points. Use [the stage reward](stage-pay.md) for category knowledge.
+The combined aspect pool rose by two points. The logged boolean reports acceptance. The test measured the pool separately. For a category-specific reward, see [Award alchemy theory](stage-pay.md).

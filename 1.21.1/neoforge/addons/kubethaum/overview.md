@@ -24,9 +24,9 @@ Save the scripts on these pages in `kubejs/server_scripts/`. Use a test world wi
 | Connect a scan to research | [Unlock Field Notes with dirt](dirt-notes.md) | Tap Use, then hold it for a full scan. |
 | Craft a shaped recipe | [Make a brick](bench-pair.md) | Compare one clay ball with two side by side. |
 | Define a blueprint | [Freeze ice](dust-ice.md) | Use the dust on stone and then ice. Check both blocks after a few seconds. |
+| Scan a diamond | [Check scan eligibility](scan-stack.md) | Look for `true false` after the aspect count. |
 | Choose a knowledge reward | [Award aspect points](scan-award.md) | Compare the aspect pool with the [category balance](stage-pay.md). |
 | Add a recipe | [Transform clay with Salis Mundus](dust-clay.md) | Run `/reload`, use the dust on clay and wait for terracotta. |
-| Change an infusion result | [Repair an axe](matrix-repair.md) | Compare damage before and after the infusion. |
 | Add runic shielding | [Add a runic charge](matrix-shield.md) | Check the charge on the finished item. |
 | Add an aspect | [Register an aspect](codec-aspect.md) | Reopen the world and compare both color values in `logs/kubejs/server.log`. |
 | Check a spell | [Read Heal power](heal-setting.md) | Compare two settings with the same wand. |
@@ -53,7 +53,7 @@ Use the examples individually in a test world. Some commands grant or erase rese
 - [Create and identify Aer crystals](aer-crystals.md)
 - [Fill and drain a jar item](jar-item.md)
 - [Inspect a placed essentia jar](jar-check.md)
-- [Set an essentia filter on a tube](tube-filter.md)
+- [Read and copy the aspect filter on a tube item](tube-filter.md)
 - [Transfer essentia between placed jars](jar-transfer.md)
 
 ## Research entries and categories
@@ -90,7 +90,6 @@ Use the examples individually in a test world. Some commands grant or erase rese
 - [Load a research entry from JSON](registry-entry.md)
 - [Negate a stage condition](gate-negative.md)
 - [Rebuild the Infernal Furnace trigger](dust-furnace.md)
-- [Reduce iron axe damage to one at an infusion altar](matrix-repair.md)
 - [Remove an Infernal Furnace bonus](remove-infernal-bonus.md)
 - [Remove the base aspect entry for sticks](remove-aspects.md)
 - [Replace an Infernal Furnace bonus](replace-infernal-bonus.md)
@@ -268,7 +267,6 @@ Use the examples individually in a test world. Some commands grant or erase rese
 ## Smelting and essentia transport in Survival
 
 - [Apply an Aer label to a placed jar](jar-mark.md)
-- [Check a filter tube before and after placement](tube-terra.md)
 - [Check a jar filter after placement](jar-label.md)
 - [Check how much Aer a phial can collect](phial-test.md)
 - [Check whether a full phial fits in a normal jar](phial-room.md)

@@ -73,7 +73,3 @@ ThaumaturgeEvents.spellCasted(event => {
 ## What it does
 
 The test used a prepared wand with all research granted and natural regeneration off. The two lookups agreed on base, vis and flux after a successful cast.
-
-## Issues
-
-In KubeThaum 1.4, passing the chunk coordinates from `local.getChunkPos()` into `Aura.of` raised an ambiguous method error in Rhino. Use the player’s block position as shown.

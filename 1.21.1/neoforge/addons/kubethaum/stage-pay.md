@@ -45,8 +45,4 @@ ThaumaturgeEvents.researchStageAdvanced(event => {
 
 ## What it does
 
-The Survival player started with no alchemy theory points. Only the successful transition from stage zero to one awarded two points. The failed attempt and repeat click did not change the balance.
-
-## Issues
-
-In a separate trial, `Scanning.addKnowledge` returned `true` but the measured theory balance stayed at zero. The points went to the [aspect pool](scan-award.md). Use `ThaumProgress.addKnowledge` for the category balance.
+The Survival player started with no alchemy theory points. Only the successful transition from stage zero to one awarded two points. The failed attempt and repeat click did not change the balance. Check the alchemy theory balance after the first successful advancement.

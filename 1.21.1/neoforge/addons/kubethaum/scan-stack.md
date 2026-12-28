@@ -66,8 +66,4 @@ PlayerEvents.loggedIn(event => {
 
 ## What it does
 
-The diamond returned 30 aspect units. Eligibility stayed `true` immediately after the scan request. This check does not establish a successful discovery or a knowledge reward.
-
-## Issues
-
-In KubeThaum 1.4, passing a list containing a diamond item stack to `Scanning.scanSilently` raised a type error. The single-target example on this page uses `Scanning.scan`. A separate test with a typed scan target and all prerequisite aspects discovered made the diamond ineligible for a second scan.
+With all aspects discovered, the log showed `Scan minecraft:diamond 30 true false`. The diamond had 30 aspect units. The player gained 30 aspect points and the diamond became ineligible for another scan. The two booleans show eligibility before and after the request.

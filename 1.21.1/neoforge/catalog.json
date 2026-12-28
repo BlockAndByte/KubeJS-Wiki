@@ -7210,7 +7210,7 @@
       ],
       "status": "Example",
       "mod": "KubeThaum",
-      "issues": true,
+      "issues": false,
       "examples": 1
     },
     "addons/kubethaum/aura-cast-flux.html": {
@@ -7390,7 +7390,7 @@
       ],
       "status": "Example",
       "mod": "KubeThaum",
-      "issues": true,
+      "issues": false,
       "examples": 1
     },
     "addons/kubethaum/bench-pass.html": {
@@ -8399,21 +8399,6 @@
       "issues": false,
       "examples": 1
     },
-    "addons/kubethaum/matrix-repair.html": {
-      "goal": "Use addons",
-      "topic": "KubeThaum",
-      "also": [],
-      "sides": [
-        "server"
-      ],
-      "events": [
-        "ServerEvents.recipes"
-      ],
-      "status": "Example",
-      "mod": "KubeThaum",
-      "issues": true,
-      "examples": 1
-    },
     "addons/kubethaum/matrix-shield.html": {
       "goal": "Use addons",
       "topic": "KubeThaum",
@@ -8887,7 +8872,7 @@
       ],
       "status": "Example",
       "mod": "KubeThaum",
-      "issues": true,
+      "issues": false,
       "examples": 1
     },
     "addons/kubethaum/research-state.html": {
@@ -9022,7 +9007,7 @@
       ],
       "status": "Example",
       "mod": "KubeThaum",
-      "issues": true,
+      "issues": false,
       "examples": 1
     },
     "addons/kubethaum/script-targets.html": {
@@ -9382,7 +9367,7 @@
       ],
       "status": "Example",
       "mod": "KubeThaum",
-      "issues": true,
+      "issues": false,
       "examples": 1
     },
     "addons/kubethaum/taint-check.html": {
@@ -9427,7 +9412,7 @@
       ],
       "status": "Example",
       "mod": "KubeThaum",
-      "issues": true,
+      "issues": false,
       "examples": 1
     },
     "addons/kubethaum/tube-monitor.html": {
@@ -9458,21 +9443,6 @@
       "status": "Example",
       "mod": "KubeThaum",
       "issues": false,
-      "examples": 1
-    },
-    "addons/kubethaum/tube-terra.html": {
-      "goal": "Use addons",
-      "topic": "KubeThaum",
-      "also": [],
-      "sides": [
-        "server"
-      ],
-      "events": [
-        "ServerEvents.commandRegistry"
-      ],
-      "status": "Example",
-      "mod": "KubeThaum",
-      "issues": true,
       "examples": 1
     },
     "addons/kubethaum/victus-part.html": {
@@ -9607,7 +9577,7 @@
       ],
       "status": "Example",
       "mod": "KubeThaum",
-      "issues": true,
+      "issues": false,
       "examples": 1
     },
     "addons/kubethaum/wand-dry.html": {

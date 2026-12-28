@@ -79789,7 +79789,7 @@
         "issues": false,
         "examples": 0
       },
-      "source_hash": "bcfe731b7a84066670c135bb812fe4ac68addf20e755be7c16e6a49d681debfc",
+      "source_hash": "6aa402eee10c62aa0dc39f4dfffb99417cc58d43d9cd9f83b7f64312ff70f7bd",
       "code_hashes": [],
       "menu": "addons",
       "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/index.html\"",
@@ -98034,10 +98034,10 @@
         ],
         "status": "Example",
         "mod": "KubeThaum",
-        "issues": true,
+        "issues": false,
         "examples": 1
       },
-      "source_hash": "ebc49939cd89ee8fceb90f147c47989489a84ce980ea28792f9cf8f5b2311b4f",
+      "source_hash": "8a284a51743e20e375a122a3c12e71c4c5071fbdb8aa6a9ca38a044671f45890",
       "code_hashes": [
         "0231e9b228a85d11c7e703de7fdae8367d6cead38e7fb0d9733e831324e25a6f"
       ],
@@ -98056,7 +98056,7 @@
       },
       "overview": "addons/kubethaum/overview.html",
       "style": "",
-      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a><a href=\"#issues\">Issues</a>",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a>",
       "show_run": true,
       "related": [],
       "source": "1.21.1/neoforge/addons/kubethaum/aura-cast-chunk.md"
@@ -98514,10 +98514,10 @@
         ],
         "status": "Example",
         "mod": "KubeThaum",
-        "issues": true,
+        "issues": false,
         "examples": 1
       },
-      "source_hash": "1e3ed6519da724f9919b8775a3533b792a5eea58259aa80703d48ed92db71a6c",
+      "source_hash": "051e5fc79834c75e0bf8161e6791a8acffd5783271111eec424cf3a19bc3b90c",
       "code_hashes": [
         "d10405348f919822634bdb458e30122fd5a9bb6a8906915f1ec8da43d8cc5249"
       ],
@@ -98536,7 +98536,7 @@
       },
       "overview": "addons/kubethaum/overview.html",
       "style": "",
-      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a><a href=\"#issues\">Issues</a>",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a>",
       "show_run": true,
       "related": [],
       "source": "1.21.1/neoforge/addons/kubethaum/bench-pair.md"
@@ -101222,46 +101222,6 @@
       "related": [],
       "source": "1.21.1/neoforge/addons/kubethaum/matrix-log.md"
     },
-    "addon.kubethaum.matrix-repair": {
-      "guide": {
-        "goal": "Use addons",
-        "topic": "KubeThaum",
-        "also": [],
-        "sides": [
-          "server"
-        ],
-        "events": [
-          "ServerEvents.recipes"
-        ],
-        "status": "Example",
-        "mod": "KubeThaum",
-        "issues": true,
-        "examples": 1
-      },
-      "source_hash": "6a69a8d33a6b5ecb9f8070d3f3c295152e61b09388522059fcebdfdb4668d479",
-      "code_hashes": [
-        "b03793b945c7670eb5330a2acb235309e95f1fd776c32a246b1da2a334c33020"
-      ],
-      "addon_scope": "Thaumaturge research and recipes",
-      "menu": "kubethaum",
-      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubethaum/matrix-repair.html\"",
-      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubethaum/matrix-repair.html\"",
-      "task": "addons/index.html",
-      "also": {
-        "Get started": "tasks/get-started.html",
-        "Change items and blocks": "tasks/change-items-and-blocks.html",
-        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
-        "Customize the client": "tasks/customize-the-client.html",
-        "Manage loot and data": "tasks/manage-loot-and-data.html",
-        "Manage world events": "tasks/manage-world-events.html"
-      },
-      "overview": "addons/kubethaum/overview.html",
-      "style": "",
-      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a><a href=\"#issues\">Issues</a>",
-      "show_run": true,
-      "related": [],
-      "source": "1.21.1/neoforge/addons/kubethaum/matrix-repair.md"
-    },
     "addon.kubethaum.matrix-shield": {
       "guide": {
         "goal": "Use addons",
@@ -101714,7 +101674,7 @@
         "issues": false,
         "examples": 0
       },
-      "source_hash": "dfd482beb066b2257b70769ada717a886df6e8f54fc8dbeb9e1468853a562a00",
+      "source_hash": "1ff4e2dbfdfb92186814737e9a07d956acfbbf1b17216e5ebbd5972e08eab0c6",
       "code_hashes": [],
       "addon_scope": "Thaumaturge research and recipes",
       "menu": "kubethaum",
@@ -102509,10 +102469,10 @@
         ],
         "status": "Example",
         "mod": "KubeThaum",
-        "issues": true,
+        "issues": false,
         "examples": 1
       },
-      "source_hash": "aa5bd235c51f5e83725c989c5ff07c75c2a2edaef18cb9d1daf8ba033cf4fe63",
+      "source_hash": "0667c149f8dc33416de748808d2be4f477efe37f49dd0222fccdb2277be596a4",
       "code_hashes": [
         "ad0915f3264c3f7df469f9e936c72c3d661321538e2cf25859a2bf1bd1b40dad"
       ],
@@ -102531,7 +102491,7 @@
       },
       "overview": "addons/kubethaum/overview.html",
       "style": "",
-      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a><a href=\"#issues\">Issues</a>",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a>",
       "show_run": true,
       "related": [],
       "source": "1.21.1/neoforge/addons/kubethaum/research-rule.md"
@@ -102712,7 +102672,7 @@
         "issues": false,
         "examples": 1
       },
-      "source_hash": "ffa28824d974797463039e1472a1aba39fd171b3a2345c7e0ca69b2ef11c685a",
+      "source_hash": "3789924054e6cf9eb50c5dcec4d48be689d7ecabf08dbfe630a60c5628a153ab",
       "code_hashes": [
         "fad8332b29f6c2ed5d7fe75357145dd934078494008ec8dc3e7edb2a4ab495f0"
       ],
@@ -102752,7 +102712,7 @@
         "issues": false,
         "examples": 1
       },
-      "source_hash": "a4fd824c587fa5c27e5456e3a6c64ed7312a9c380fce6aea7cfe005efafab491",
+      "source_hash": "905a13033d547f784eba680cb8a0e06ebb4e6c2c2e8fcdc1ccfe833cf9bffd10",
       "code_hashes": [
         "6280a2d7cdd78c0ded3530e25b693654a8b20b6443e25fe2de27de2eb1467aab"
       ],
@@ -102869,10 +102829,10 @@
         ],
         "status": "Example",
         "mod": "KubeThaum",
-        "issues": true,
+        "issues": false,
         "examples": 1
       },
-      "source_hash": "a5752443dba5fa4c2b590e8eb20dab706bbfee5b22e2e63efcb3ab403c6cb427",
+      "source_hash": "1af86f372bcfaa805bf1c2c99d1eb248d04b5ff925de84aecc152767f1bcfbd7",
       "code_hashes": [
         "ea05ab1e98175be89eeb65050e4b159a6a7709b0e151be21fb8049f58fc1bccd"
       ],
@@ -102891,7 +102851,7 @@
       },
       "overview": "addons/kubethaum/overview.html",
       "style": "",
-      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a><a href=\"#issues\">Issues</a>",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a>",
       "show_run": true,
       "related": [],
       "source": "1.21.1/neoforge/addons/kubethaum/scan-stack.md"
@@ -103829,10 +103789,10 @@
         ],
         "status": "Example",
         "mod": "KubeThaum",
-        "issues": true,
+        "issues": false,
         "examples": 1
       },
-      "source_hash": "ad173db32bd5c4ab9390160e24a43e06a96809d37fabed665d5bcb9a44c78429",
+      "source_hash": "eae9c13a24e021bea596bd638c4998b5ae606cd75afb10ecfd6245f37d75515d",
       "code_hashes": [
         "7aafea78816b2db12383c5961903dcb1403635feaa12f34f912669e4dd30f75f"
       ],
@@ -103851,7 +103811,7 @@
       },
       "overview": "addons/kubethaum/overview.html",
       "style": "",
-      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a><a href=\"#issues\">Issues</a>",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a>",
       "show_run": true,
       "related": [],
       "source": "1.21.1/neoforge/addons/kubethaum/stage-pay.md"
@@ -103949,10 +103909,10 @@
         ],
         "status": "Example",
         "mod": "KubeThaum",
-        "issues": true,
+        "issues": false,
         "examples": 1
       },
-      "source_hash": "f5cfcc32dbbd37466a1709c1014173ffc97de3b066e7fdb7daa9065b234db735",
+      "source_hash": "0d1a302c38b3f70d31c7848ab37fbc72b9d2fb67d1f0a17bcb50a020797ece6a",
       "code_hashes": [
         "d18b636d67d7fc3dc744f477a6583ba398da845f2a01f4701a30e114d2525c63"
       ],
@@ -103971,7 +103931,7 @@
       },
       "overview": "addons/kubethaum/overview.html",
       "style": "",
-      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a><a href=\"#issues\">Issues</a>",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a>",
       "show_run": true,
       "related": [],
       "source": "1.21.1/neoforge/addons/kubethaum/tube-filter.md"
@@ -104055,46 +104015,6 @@
       "show_run": false,
       "related": [],
       "source": "1.21.1/neoforge/addons/kubethaum/tube-phial.md"
-    },
-    "addon.kubethaum.tube-terra": {
-      "guide": {
-        "goal": "Use addons",
-        "topic": "KubeThaum",
-        "also": [],
-        "sides": [
-          "server"
-        ],
-        "events": [
-          "ServerEvents.commandRegistry"
-        ],
-        "status": "Example",
-        "mod": "KubeThaum",
-        "issues": true,
-        "examples": 1
-      },
-      "source_hash": "b0193743e9f6897482ac2cafccba5be2fcf7d492d9ad5a49a85547957e562831",
-      "code_hashes": [
-        "edc6c2e23feed1d6e6925b87677ac4314ec7908c16fc4cf6559da78db4d70812"
-      ],
-      "addon_scope": "Thaumaturge research and recipes",
-      "menu": "kubethaum",
-      "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubethaum/tube-terra.html\"",
-      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubethaum/tube-terra.html\"",
-      "task": "addons/index.html",
-      "also": {
-        "Get started": "tasks/get-started.html",
-        "Change items and blocks": "tasks/change-items-and-blocks.html",
-        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
-        "Customize the client": "tasks/customize-the-client.html",
-        "Manage loot and data": "tasks/manage-loot-and-data.html",
-        "Manage world events": "tasks/manage-world-events.html"
-      },
-      "overview": "addons/kubethaum/overview.html",
-      "style": "",
-      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a><a href=\"#issues\">Issues</a>",
-      "show_run": false,
-      "related": [],
-      "source": "1.21.1/neoforge/addons/kubethaum/tube-terra.md"
     },
     "addon.kubethaum.victus-part": {
       "guide": {
@@ -104429,10 +104349,10 @@
         ],
         "status": "Example",
         "mod": "KubeThaum",
-        "issues": true,
+        "issues": false,
         "examples": 1
       },
-      "source_hash": "27657535d09bb609081938d0d67195902222257c008538ccfb95775e3e3f1fcd",
+      "source_hash": "813a935f914fa8e700c05e5ec32f468b17f3f9710d12ca9e5ca491bced82c779",
       "code_hashes": [
         "c70d5a0b3c3e4fe51012c3dd2e6c13b4f1d87262ff5953cdb305932ca2ea0c43"
       ],
@@ -104451,7 +104371,7 @@
       },
       "overview": "addons/kubethaum/overview.html",
       "style": "",
-      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a><a href=\"#issues\">Issues</a>",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a>",
       "show_run": true,
       "related": [],
       "source": "1.21.1/neoforge/addons/kubethaum/wand-discount.md"

@@ -41,7 +41,3 @@ ThaumaturgeEvents.spellCast(event => {
 ## What it does
 
 The test client used a prepared wand in Survival with all research granted and natural regeneration off. The player started at 8 health. The player gained 2.5 health on both casts. The wand spent 86 centivis with an empty off hand and 42 with a diamond. Halving the base cost did not halve the final payment exactly.
-
-## Issues
-
-In a separate check, calling `event.setVisCost(0)` consumed no vis but also produced no healing. Use a positive cost for this setup.

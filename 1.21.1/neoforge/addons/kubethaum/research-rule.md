@@ -43,7 +43,3 @@ ThaumaturgeEvents.research(event => {
 ## What it does
 
 A player with an empty hand could not unlock the entry. Switching to a book allowed the unlock.
-
-## Issues
-
-KubeThaum 1.4 hides `ThaumProgress.clear()` from scripts. The addon calls it internally before server scripts load to clear custom access rules. It does not erase a player’s research. Remove the unwanted rule from your script and reopen the test world.

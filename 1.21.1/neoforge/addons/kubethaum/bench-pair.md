@@ -45,7 +45,3 @@ ServerEvents.recipes(event => {
 ## What it does
 
 The test prepared an arcane workbench for a Survival player with all research granted. The client clicked the result slot. A single clay ball left the output empty. Adding its neighbor showed a brick. Taking it consumed both inputs.
-
-## Issues
-
-In KubeThaum 1.4 both shaped and shapeless arcane workbench builders rejected `.showNotification(false)`. Leave it off when using this recipe.

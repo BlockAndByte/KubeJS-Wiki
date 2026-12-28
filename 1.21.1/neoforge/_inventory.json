@@ -9036,7 +9036,7 @@
     ],
     "status": "Example",
     "mod": "KubeThaum",
-    "issues": true,
+    "issues": false,
     "examples": 1
   },
   "addon.kubethaum.jar-item": {
@@ -9831,7 +9831,7 @@
     ],
     "status": "Example",
     "mod": "KubeThaum",
-    "issues": true,
+    "issues": false,
     "examples": 1
   },
   "addon.kubethaum.research-rule": {
@@ -9846,7 +9846,7 @@
     ],
     "status": "Example",
     "mod": "KubeThaum",
-    "issues": true,
+    "issues": false,
     "examples": 1
   },
   "addon.kubethaum.filter-targets": {
@@ -10326,7 +10326,7 @@
     ],
     "status": "Example",
     "mod": "KubeThaum",
-    "issues": true,
+    "issues": false,
     "examples": 1
   },
   "addon.kubethaum.wand-boost": {
@@ -10901,21 +10901,6 @@
     "issues": false,
     "examples": 1
   },
-  "addon.kubethaum.tube-terra": {
-    "goal": "Use addons",
-    "topic": "KubeThaum",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.commandRegistry"
-    ],
-    "status": "Example",
-    "mod": "KubeThaum",
-    "issues": true,
-    "examples": 1
-  },
   "addon.kubethaum.jar-place": {
     "goal": "Use addons",
     "topic": "KubeThaum",
@@ -11438,7 +11423,7 @@
     ],
     "status": "Example",
     "mod": "KubeThaum",
-    "issues": true,
+    "issues": false,
     "examples": 1
   },
   "addon.kubethaum.aura-cast-flux": {
@@ -11468,7 +11453,7 @@
     ],
     "status": "Example",
     "mod": "KubeThaum",
-    "issues": true,
+    "issues": false,
     "examples": 1
   },
   "addon.kubethaum.award-reader": {
@@ -11696,21 +11681,6 @@
     "issues": false,
     "examples": 1
   },
-  "addon.kubethaum.matrix-repair": {
-    "goal": "Use addons",
-    "topic": "KubeThaum",
-    "also": [],
-    "sides": [
-      "server"
-    ],
-    "events": [
-      "ServerEvents.recipes"
-    ],
-    "status": "Example",
-    "mod": "KubeThaum",
-    "issues": true,
-    "examples": 1
-  },
   "addon.kubethaum.matrix-shield": {
     "goal": "Use addons",
     "topic": "KubeThaum",
@@ -11738,7 +11708,7 @@
     ],
     "status": "Example",
     "mod": "KubeThaum",
-    "issues": true,
+    "issues": false,
     "examples": 1
   },
   "addon.kubethaum.matrix-swift": {

@@ -1,5 +1,5 @@
 ---
-title: "Set an essentia filter on a tube"
+title: "Read and copy the aspect filter on a tube item"
 topic_id: addon.kubethaum.tube-filter
 kind: guide
 addon_id: kubethaum
@@ -10,7 +10,7 @@ examples:
   - addon.kubethaum.tube-filter.example1
 ---
 
-Prepare a filter tube stack that selects Aer.
+Compare the filter on two item stacks in the server log. This example only reads and changes item data.
 
 Save this in `kubejs/server_scripts/tube-filter.js`. Join a test world to run it. The callback runs on each login.
 
@@ -43,10 +43,4 @@ PlayerEvents.loggedIn(event => {
 
 ## What it does
 
-The source had no filter and returned `null`. The copy returned `thaumaturge:aer`. The test inspected item stacks before placement.
-
-## Issues
-
-A separate [placement test](tube-terra.md) found that the item filter was lost on placement. Check the block before relying on it to separate aspects.
-
-To set the filter after placement, [use a filled phial on the tube](tube-phial.md).
+The original stack returned `null`. The copy returned `thaumaturge:aer`. This checks the item in memory only. For a placed tube, see [Set a filter with a filled phial](tube-phial.md).

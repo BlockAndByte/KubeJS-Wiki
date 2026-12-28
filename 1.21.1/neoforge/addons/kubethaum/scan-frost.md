@@ -47,4 +47,4 @@ ServerEvents.generateData('before_mods', event => {
 
 ## What it does
 
-Two Survival tests used a fresh player and a player with all aspects discovered. Both started without `kubejs:scanned_ice`. A short tap left the block scannable and the key unknown. Only the full scan granted the custom key. Check `ThaumProgress.isKnown(player, 'kubejs:scanned_ice')` to distinguish this key from the normal scan. In a separate test, using `items` instead of `blocks` left the key unknown after scanning placed blue ice.
+Two Survival tests used a fresh player and a player with all aspects discovered. Both started without `kubejs:scanned_ice`. A short tap left the block scannable and the key unknown. Only the full scan granted the custom key. Check `ThaumProgress.isKnown(player, 'kubejs:scanned_ice')` to distinguish this key from the normal scan.
