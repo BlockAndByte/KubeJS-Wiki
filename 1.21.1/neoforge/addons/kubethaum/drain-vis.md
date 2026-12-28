@@ -14,6 +14,8 @@ Simulate a three-unit drain, then return the amount actually taken. Test this in
 
 Save this in `kubejs/server_scripts/drain-vis.js`. Join a test world to run it. The callback runs on each login.
 
+Stay in the same chunk and dimension for 40 ticks after joining. The callback drains and restores vis at the player’s position when it runs. In a modpack, look up the player by UUID when the delay ends and skip the action if they disconnected or changed dimensions.
+
 ## Syntax
 
 `Aura.getVis(level, pos)`

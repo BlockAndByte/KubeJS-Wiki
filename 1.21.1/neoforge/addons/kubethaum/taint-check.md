@@ -14,6 +14,8 @@ Check for taint, an active source and nearby seeds without changing any blocks.
 
 Save this in `kubejs/server_scripts/taint-check.js`. Join a test world to run it. The callback runs on each login.
 
+Stay in the same chunk and dimension for 40 ticks after joining. The callback checks for taint at the player’s position when it runs. In a modpack, look up the player by UUID when the delay ends and skip the action if they disconnected or changed dimensions.
+
 ## Syntax
 
 `Taint.isTainted(level, pos)`

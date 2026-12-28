@@ -14,6 +14,8 @@ Check capacity, flux saturation and the preservation decision after the player j
 
 Save this in `kubejs/server_scripts/aura-room.js`. Join a test world to run it. The callback runs on each login.
 
+Stay in the same chunk and dimension for 40 ticks after joining. The callback checks capacity at the player’s position when it runs. In a modpack, look up the player by UUID when the delay ends and skip the action if they disconnected or changed dimensions.
+
 ## Syntax
 
 `Aura.capacityRemaining(level, pos)`

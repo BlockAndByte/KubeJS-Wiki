@@ -16,6 +16,8 @@ After joining, send `Client.player.sendData('paint')` once from a client tick ha
 
 `kubejs/server_scripts/command-painter.js`
 
+Test with one player. Each server command selects the player nearest the command source with `@p`. That player can differ from the message sender, and the erase command can select someone else if players move.
+
 ## Syntax
 
 `NetworkEvents.dataReceived(channel, callback)`

@@ -10,9 +10,11 @@ examples:
   - addon.kubethaum.aura.example1
 ---
 
-Check the balance of vis and flux in the chunk where a player joins.
+Check the balance of vis and flux in the player’s chunk shortly after login.
 
 Save this in `kubejs/server_scripts/aura.js`. Join a test world to run it. The callback runs on each login.
+
+Stay in the same chunk and dimension for 40 ticks after joining. The callback reads the aura at the player’s position when it runs. In a modpack, look up the player by UUID when the delay ends and skip the action if they disconnected or changed dimensions.
 
 ## Syntax
 

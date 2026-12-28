@@ -14,6 +14,8 @@ Measure a temporary flux increase in a disposable world. This example runs on ea
 
 Save this in `kubejs/server_scripts/flux.js`. Join a test world to run it. The callback runs on each login.
 
+Stay in the same chunk and dimension for 40 ticks after joining. The callback adds and drains flux at the player’s position when it runs. In a modpack, look up the player by UUID when the delay ends and skip the action if they disconnected or changed dimensions.
+
 ## Syntax
 
 `Aura.addFlux(level, pos, amount)`

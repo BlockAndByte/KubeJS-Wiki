@@ -16,6 +16,8 @@ After joining, send `Client.player.sendData('export')` once from a client tick h
 
 `kubejs/server_scripts/command-export-zips.js`
 
+Run only one of the three export examples at a time. They share the `export` message handler. Each request writes event descriptions to `local/kubejs/event_groups` and exports both unpacked folders and ZIP archives to `local/kubejs/exported_packs`.
+
 ## Syntax
 
 `ServerEvents.highPriorityData(callback)`

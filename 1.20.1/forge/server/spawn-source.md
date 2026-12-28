@@ -16,6 +16,8 @@ After joining, send `Client.player.sendData('spawner')` once from a client tick 
 
 `kubejs/server_scripts/spawn-source.js`
 
+Send both messages from the same test player in the Overworld. The server runs the placement commands using coordinates calculated from the sender’s position, then the script looks up the spawner in the sender’s dimension. On level ground, leave room for a grass block four blocks east and one block down and a spawner seven blocks east at foot height. The test sets the time to day and leaves both blocks in place.
+
 ## Syntax
 
 `EntityEvents.checkSpawn(target, callback)`
