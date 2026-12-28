@@ -31,12 +31,12 @@ Change `data.entity_nbt.RitualSource` on a copy of the recipe JSON. Remove the o
 // Replace the rain ritual under its existing ID.
 ServerEvents.recipes(event => {
 	// Find the installed recipe before removing it.
-	const id = 'occultism:ritual/summon_afrit_rain_weather'
+	let id = 'occultism:ritual/summon_afrit_rain_weather'
 	// Copy the existing ingredients and settings.
 	// Filter, recipe callback.
 	event.forEachRecipe({ id: id }, recipe => {
 		// Preserve other entity data while adding a marker.
-		const data = JSON.parse(String(recipe.json))
+		let data = JSON.parse(String(recipe.json))
 		data.entity_nbt = data.entity_nbt || {}
 		data.entity_nbt.RitualSource = 'rain'
 		// Remove only the original recipe.

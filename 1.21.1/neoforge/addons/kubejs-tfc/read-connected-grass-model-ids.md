@@ -41,7 +41,7 @@ global.surfaceParts = {}
 // Register the parent block for the grass.
 StartupEvents.registry('block', event => {
 	// Supply the parent ID and its TFC block type.
-	const block = event.create('kubejs:grove_dirt', 'tfc:dirt')
+	let block = event.create('kubejs:grove_dirt', 'tfc:dirt')
 	block.grass(surface => {
 		// Read the variant and its model generator.
 		surface.models((part, model) => {

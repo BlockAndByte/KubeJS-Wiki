@@ -31,7 +31,7 @@ Requires [LycheeJS 0.2.1-1.20.1](https://www.curseforge.com/minecraft/mc-mods/ly
 // Check a range when the server starts.
 ServerEvents.loaded(event => {
 	// Set the lower bound to 2 and the upper bound to 5.
-	const range = IntBounds.of(2, 5)
+	let range = IntBounds.of(2, 5)
 	console.info(range.min)
 	console.info(range.max)
 })

@@ -32,9 +32,9 @@ Save this in `kubejs/server_scripts/occultism-kubejs_build-a-weighted-result.js`
 // Create a weighted recipe result.
 ServerEvents.loaded(event => {
 	// Start with a single diamond.
-	const diamond = 'minecraft:diamond'
+	let diamond = 'minecraft:diamond'
 	// Supply the base item, stack count and relative weight.
-	const result = WeightedRecipeResult.of(diamond, 2, 7)
+	let result = WeightedRecipeResult.of(diamond, 2, 7)
 	console.info('Weighted count: ' + result.stack.count)
 })
 ```

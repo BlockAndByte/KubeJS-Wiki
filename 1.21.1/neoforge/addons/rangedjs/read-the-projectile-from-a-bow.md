@@ -30,7 +30,7 @@ Save this in `kubejs/server_scripts/rangedjs_read-the-projectile-from-a-bow.js`.
 // Listen for a projectile fired by the vanilla bow.
 ServerEvents.loaded(event => {
 	// Select the vanilla weapon.
-	const weapon = Item.of('minecraft:bow').item
+	let weapon = Item.of('minecraft:bow').item
 	weapon.bow(properties => {
 		properties.onUse(behavior => {
 			behavior.release(context => {

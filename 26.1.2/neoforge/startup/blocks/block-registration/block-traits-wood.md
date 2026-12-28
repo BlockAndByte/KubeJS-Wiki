@@ -55,15 +55,15 @@ To check the registered block, save this second script in [`kubejs/server_script
 ServerEvents.loaded(event => {
 	try {
 		// Store the identifier for reuse below.
-		const id = 'kubejs:block_traits_wood'
+		let id = 'kubejs:block_traits_wood'
 		// Use the Overworld for the state checks.
-		const level = event.server.overworld()
+		let level = event.server.overworld()
 		// Use the world origin as the sample position.
-		const pos = BlockPos.ZERO
+		let pos = BlockPos.ZERO
 		// Look up the block registered at startup.
-		const block = Block.getBlock(id)
+		let block = Block.getBlock(id)
 		// Read the default state without placing the block.
-		const state = block.defaultBlockState()
+		let state = block.defaultBlockState()
 		console.info('block-traits-wood ' + block.type().name())
 	} catch (e) {
 		console.info('STARTFAIL block-traits-wood ' + e)

@@ -35,11 +35,11 @@ let tick = 0
 ServerEvents.tick(event => {
 	if (++tick !== 25) return
 	// Get the running server.
-	const s = event.server
+	let s = event.server
 	// Read the Overworld.
-	const l = s.overworld()
+	let l = s.overworld()
 	// Look up the Nether.
-	const nether = s.getLevel('minecraft:the_nether')
+	let nether = s.getLevel('minecraft:the_nether')
 	console.info('server ' + s.persistentData.getInt('testVisits'))
 	console.info(
 		'levels ' +

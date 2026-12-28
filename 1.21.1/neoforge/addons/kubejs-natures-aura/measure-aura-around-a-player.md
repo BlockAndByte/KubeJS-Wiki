@@ -32,7 +32,7 @@ Save this in `kubejs/server_scripts/kubejs-natures-aura_measure-aura-around-a-pl
 // Check the aura around the player at login.
 PlayerEvents.loggedIn(event => {
 	// Use the player's level, block position and a radius of 16.
-	const amount = AuraChunk.getAuraInArea(event.level, event.player.blockPosition(), 16)
+	let amount = AuraChunk.getAuraInArea(event.level, event.player.blockPosition(), 16)
 	console.info('Aura reading available: ' + (amount != null))
 })
 ```

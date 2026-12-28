@@ -24,7 +24,7 @@ Check the `empty` line to see the difference between an empty string and one con
 // Validate a recipe string.
 StartupEvents.recipeSchemaRegistry(event => {
 	// Access the recipe component factories.
-	const c = event.components
+	let c = event.components
 	function accepts(comp, value) {
 		try {
 			// Validate a recipe string.
@@ -34,7 +34,7 @@ StartupEvents.recipeSchemaRegistry(event => {
 		}
 	}
 	// Accept only the exact string yes.
-	const custom = c.filteredString({
+	let custom = c.filteredString({
 		error: 'expected yes',
 		filter: s => String(s) === 'yes'
 	})

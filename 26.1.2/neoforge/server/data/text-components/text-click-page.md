@@ -33,7 +33,7 @@ Call `.clickChangePage(page)` on a text label. Read `style.clickEvent` to inspec
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Build the text component used below.
-	const line = Text.of('Details').clickChangePage('2')
+	let line = Text.of('Details').clickChangePage('2')
 	console.info('text-click-page ' + line.style.clickEvent)
 })
 ```

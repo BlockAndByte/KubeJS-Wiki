@@ -42,7 +42,7 @@ Runs when the server finishes loading.
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the entity used by this example.
-	const mob = event.server.overworld().createEntity('minecraft:chicken')
+	let mob = event.server.overworld().createEntity('minecraft:chicken')
 	// mob.snapToBlockPos: position, yaw, pitch. BlockPos: x, y, z.
 	mob.snapToBlockPos(new BlockPos(3, 66, 5), 90, 30)
 	console.info(

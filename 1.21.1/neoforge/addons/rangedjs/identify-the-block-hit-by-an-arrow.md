@@ -36,7 +36,7 @@ Save this in `kubejs/server_scripts/rangedjs_identify-the-block-hit-by-an-arrow.
 // Identify the block hit by an arrow.
 ServerEvents.loaded(event => {
 	// Select the vanilla bow.
-	const bow = Item.of('minecraft:bow').item
+	let bow = Item.of('minecraft:bow').item
 	bow.bow(properties => {
 		properties.onArrowHit(hit => {
 			hit.hitBlock(event => {

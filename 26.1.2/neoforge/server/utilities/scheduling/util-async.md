@@ -37,7 +37,7 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Keep the future for the multiplication result.
-	const task = Utils.supplyAsync(() => 6 * 7)
+	let task = Utils.supplyAsync(() => 6 * 7)
 	task.thenAccept(result => {
 		console.info('util-async ' + result)
 	})

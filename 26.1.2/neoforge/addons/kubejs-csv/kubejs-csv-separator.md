@@ -36,7 +36,7 @@ PlayerEvents.tick(event => {
 	if (separatorChecked) return
 	separatorChecked = true
 	// Read a semicolon as part of the field.
-	const row = CsvIO.parse('item;count\nminecraft:stick;4').get(0)
+	let row = CsvIO.parse('item;count\nminecraft:stick;4').get(0)
 	console.info('One column ' + row.get('item;count'))
 })
 ```

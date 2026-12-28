@@ -29,9 +29,9 @@ Reserve `kubejs/audit-compound.dat` for this script. It writes to that file on s
 // Write the file when the server loads.
 ServerEvents.loaded(event => {
 	// Create a compound with a name field.
-	const data=NBT.compoundTag({name:'Oak'})
+	let data=NBT.compoundTag({name:'Oak'})
 	// Choose a file in the kubejs directory.
-	const path='kubejs/audit-compound.dat'
+	let path='kubejs/audit-compound.dat'
 	// Set the value field to the integer 42.
 	data.putInt('value',42)
 	// Write the compound to the chosen path.

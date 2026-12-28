@@ -45,16 +45,16 @@ ServerEvents.recipes(event => {
 	// Remove the original hoe recipe before reusing its ID.
 	event.remove({ id: 'minecraft:diamond_hoe' })
 	// Choose the vanilla shaped recipe function.
-	const type = event.getRecipeFunction('minecraft:crafting_shaped')
+	let type = event.getRecipeFunction('minecraft:crafting_shaped')
 	// Parse the two-column diamond hoe pattern.
-	const json = JsonIO.parseRaw(
+	let json = JsonIO.parseRaw(
 		'{"type":"minecraft:crafting_shaped","pattern":["DD"," S"," S"],"key":{"D":{"item":"minecraft:diamond"},"S":{"item":"minecraft:stick"}},"result":{"item":"minecraft:diamond_hoe"}}'
 	)
 	// Add a deserialized shaped recipe.
-	const recipe = global.shapedSchema.deserialize(type, null, json)
+	let recipe = global.shapedSchema.deserialize(type, null, json)
 	recipe.afterLoaded()
 	// Add a deserialized shaped recipe.
-	const added = event.addRecipe(recipe, true).id('minecraft:diamond_hoe')
+	let added = event.addRecipe(recipe, true).id('minecraft:diamond_hoe')
 	console.info(
 		'added ' +
 			[added === recipe, added.getId(), added.getType()].join('/')
@@ -63,7 +63,7 @@ ServerEvents.recipes(event => {
 // Inspect the recipe after the server has loaded it.
 ServerEvents.loaded(event => {
 	// Look up the restored diamond hoe recipe.
-	const r = event.server.recipeManager.byKey(Utils.id('minecraft:diamond_hoe')).get()
+	let r = event.server.recipeManager.byKey(Utils.id('minecraft:diamond_hoe')).get()
 	console.info(
 		'recipe ' +
 			[

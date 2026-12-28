@@ -38,7 +38,7 @@ ServerEvents.recipes(event=>{
 	// Remove the original flint and steel recipe by ID.
 	event.remove({id:'minecraft:flint_and_steel'})
 	// Pass the output and ingredient list, then reuse the original recipe ID.
-	const recipe=event.shapeless('minecraft:flint_and_steel',['minecraft:iron_ingot','minecraft:flint']).id('minecraft:flint_and_steel')
+	let recipe=event.shapeless('minecraft:flint_and_steel',['minecraft:iron_ingot','minecraft:flint']).id('minecraft:flint_and_steel')
 	// Assign the tools group.
 	recipe.setGroup('tools')
 })

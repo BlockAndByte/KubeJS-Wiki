@@ -30,7 +30,7 @@ Save this in `kubejs/server_scripts/networkjs-reloaded_read-an-update-count-with
 // Check a result without opening a database connection.
 ServerEvents.loaded(event => {
 	// Simulate an update that affected four rows.
-	const result = PostgresResult.okUpdate(4)
+	let result = PostgresResult.okUpdate(4)
 	if (result.isOk()) console.info('Rows changed: ' + result.updateCount)
 })
 ```

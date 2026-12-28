@@ -30,15 +30,15 @@ Save this in `kubejs/server_scripts/weak-nbt.js`. Start the server.
 // Match part of a stack tag.
 ServerEvents.loaded(event => {
 	// Start with an untagged stick.
-	const plain = Item.of('minecraft:stick')
+	let plain = Item.of('minecraft:stick')
 	// Require grade one.
-	const marked = plain.withNBT({ grade: 1 })
+	let marked = plain.withNBT({ grade: 1 })
 	// Add a second field.
-	const extra = marked.withNBT({ counted: 2 })
+	let extra = marked.withNBT({ counted: 2 })
 	// Create the partial filter.
-	const weak = marked.weakNBT()
+	let weak = marked.weakNBT()
 	// The first argument identifies the item. The second supplies its NBT.
-	const identical = Item.of('minecraft:stick', { grade: 1 })
+	let identical = Item.of('minecraft:stick', { grade: 1 })
 	console.info(
 		'weak-nbt repeated ' +
 			[

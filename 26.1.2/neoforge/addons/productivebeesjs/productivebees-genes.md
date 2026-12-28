@@ -44,10 +44,10 @@ Create the stack inside `ServerEvents.loaded`. At the top level, the stack can f
 ServerEvents.loaded(event => {
 	// Make a diamond bee type gene with 75 percent purity.
 	// Bee ID, purity.
-	const diamondGene = ProductiveBees.typeGene('diamond', 75)
+	let diamondGene = ProductiveBees.typeGene('diamond', 75)
 
 	// Read the first gene from the stack.
-	const geneData = ProductiveBees.readItemGenes(diamondGene).get(0)
+	let geneData = ProductiveBees.readItemGenes(diamondGene).get(0)
 	console.info('Diamond gene purity ' + geneData.get('purity'))
 })
 ```

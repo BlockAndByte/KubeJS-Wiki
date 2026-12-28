@@ -30,7 +30,7 @@ BlockEvents.rightClicked('minecraft:hay_block', event => {
 	if (event.hand != 'main_hand') return
 
 	// Create a pig one block above the hay bale.
-	const pig = event.block.up.createEntity('minecraft:pig')
+	let pig = event.block.up.createEntity('minecraft:pig')
 	pig.spawn()
 })
 ```

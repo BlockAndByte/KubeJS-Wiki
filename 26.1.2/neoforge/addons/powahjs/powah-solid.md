@@ -34,7 +34,7 @@ Inspect the amount and temperature of blue ice.
 // Read reactor coolant data when a player joins.
 PlayerEvents.loggedIn(event => {
 	// Get the settings for blue ice.
-	const ice = Powah.getSolidCoolant('minecraft:blue_ice')
+	let ice = Powah.getSolidCoolant('minecraft:blue_ice')
 	console.info('Blue ice coolant ' + ice.amount() + '/' + ice.temperature())
 })
 ```

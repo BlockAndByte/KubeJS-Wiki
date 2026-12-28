@@ -35,13 +35,13 @@ Test the parent ingredient and stack condition together. The single-argument for
 // Filter stacks with a predicate.
 ServerEvents.loaded(event => {
 	// Prepare a single stick.
-	const stick = Item.of('minecraft:stick')
+	let stick = Item.of('minecraft:stick')
 	// Use coal to check the parent restriction.
-	const coal = Item.of('minecraft:coal')
+	let coal = Item.of('minecraft:coal')
 	// Filter stacks with a predicate.
-	const extra = Ingredient.custom('minecraft:stick', stack => stack.count > 1)
+	let extra = Ingredient.custom('minecraft:stick', stack => stack.count > 1)
 	// Match coal by ID without a parent.
-	const custom = Ingredient.custom(stack => stack.id === 'minecraft:coal')
+	let custom = Ingredient.custom(stack => stack.id === 'minecraft:coal')
 	console.info(
 		'custom-ingredient custom ' +
 			[

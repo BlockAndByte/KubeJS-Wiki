@@ -28,7 +28,7 @@ Read `.string` on the components returned by `TextIcons.smallSpace()`. The log s
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Collect the icon components in log order.
-	const icons = [TextIcons.smallSpace()]
+	let icons = [TextIcons.smallSpace()]
 	console.info('text-icons-space ' + icons.map(icon => icon.string).join(' '))
 })
 ```

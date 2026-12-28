@@ -29,19 +29,19 @@ The helper reads a block state and writes it back using the selected component. 
 // Write a block state in a recipe schema.
 StartupEvents.recipeSchemaRegistry(event => {
 	// Access the recipe component factories.
-	const c = event.components
+	let c = event.components
 	function round(name, source) {
 		// Select the component by its factory name.
-		const comp = c[name]()
+		let comp = c[name]()
 		// Write a block state in a recipe schema.
-		const value = comp.read(null, source)
+		let value = comp.read(null, source)
 		// Write a block state in a recipe schema.
 		return String(comp.write(null, value))
 	}
 	// Check input, output and other roles.
-	const roles = ['input', 'output', 'other']
+	let roles = ['input', 'output', 'other']
 	// Use a horizontal log to make the axis easy to check.
-	const log = 'minecraft:oak_log[axis=x]'
+	let log = 'minecraft:oak_log[axis=x]'
 	console.info(
 		'plain ' +
 			roles

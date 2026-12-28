@@ -30,7 +30,7 @@ Create a research condition for Alumentum.
 // Create a research condition for Alumentum.
 PlayerEvents.loggedIn(event => {
 	// Prepare the condition without changing a recipe.
-	const gate = Thaumaturge.gate('thaumaturge:alumentum')
+	let gate = Thaumaturge.gate('thaumaturge:alumentum')
 	console.info('Gate entry ' + String(gate))
 })
 ```

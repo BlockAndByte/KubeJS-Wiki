@@ -36,7 +36,7 @@ ServerEvents.tags('item', event => {
 	// Remove an item from all item tags.
 	event.add('kubejs:nested', '#kubejs:food')
 	// Resolve the nested food entries.
-	const ids = event.get('kubejs:nested').getObjectIds()
+	let ids = event.get('kubejs:nested').getObjectIds()
 	if (event.getElementIds().size() > 0) {
 		console.info(
 			'nested ' +

@@ -34,7 +34,7 @@ This handler takes the first match for `minecraft:diamond_hoe` during `ServerEve
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
 	// Find the minecraft:diamond_hoe recipe.
-	const recipe = event.findRecipes({ id: 'minecraft:diamond_hoe' }).iterator().next()
+	let recipe = event.findRecipes({ id: 'minecraft:diamond_hoe' }).iterator().next()
 	console.info('recipe-original-result ' + recipe.originalRecipeResult.id)
 })
 ```

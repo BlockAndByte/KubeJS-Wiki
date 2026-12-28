@@ -37,7 +37,7 @@ Read the result in the server log.
 // Registry, tag callback.
 ServerEvents.tags('item', event => {
 	// Look up minecraft:planks in event.
-	const tag = event.get('minecraft:planks')
+	let tag = event.get('minecraft:planks')
 	console.info('Read a tag wrappers identifier = ' + tag.id().toString())
 })
 ```

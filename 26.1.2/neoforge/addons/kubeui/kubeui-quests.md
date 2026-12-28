@@ -46,7 +46,7 @@ ServerEvents.basicCommand('huntstate', event => {
 		objectives: [{ id: 'hits', type: 'kill', entity: 'minecraft:zombie', target: 2 }]
 	})
 	// Read this player's state for the hunt.
-	const state = KubeUIActions.questState(event.player, 'example_hunt')
+	let state = KubeUIActions.questState(event.player, 'example_hunt')
 	console.info('Hunt: ' + state)
 })
 ```

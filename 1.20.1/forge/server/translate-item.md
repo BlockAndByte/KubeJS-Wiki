@@ -28,15 +28,15 @@ Load this server script before opening the test world.
 // Look up a translated item name.
 ServerEvents.loaded(event => {
 	// Suggest the help command.
-	const a = Text.clickEventOf({ action: 'suggest_command', value: '/help' })
+	let a = Text.clickEventOf({ action: 'suggest_command', value: '/help' })
 	// Create a clipboard action.
-	const b = Text.clickEventOf('copy_to_clipboard:minecraft:diamond')
+	let b = Text.clickEventOf('copy_to_clipboard:minecraft:diamond')
 	// Prepare a link action.
-	const c = Text.clickEventOf('https://minecraft.net/')
+	let c = Text.clickEventOf('https://minecraft.net/')
 	// Attach the suggestion to Help.
-	const d = Text.of({ text: 'Help', click: a, extra: ['!'] })
+	let d = Text.of({ text: 'Help', click: a, extra: ['!'] })
 	// Look up the combat tab.
-	const tab = Utils.findCreativeTab('minecraft:combat')
+	let tab = Utils.findCreativeTab('minecraft:combat')
 	console.info(
 		'click ' +
 			[a.action.name(), a.value, b.action.name(), b.value, c.action.name()].join('/')

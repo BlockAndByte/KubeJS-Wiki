@@ -27,9 +27,9 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Open the item registry.
-	const items = Registry.of('minecraft:item')
+	let items = Registry.of('minecraft:item')
 	// List the items in the planks tag.
-	const planks = items.getValues('#minecraft:planks')
+	let planks = items.getValues('#minecraft:planks')
 	console.info(
 		'reg-holders ' +
 			[planks.registry().key().identifier(), planks.holders().size() === planks.size()].join(

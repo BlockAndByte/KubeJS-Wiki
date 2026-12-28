@@ -32,9 +32,9 @@ Use a test world. This runs for every player who logs in and temporarily replace
 // Change the joining player's EMC temporarily, then restore the original balance.
 PlayerEvents.loggedIn(event => {
 	// Use the player associated with this login.
-	const player = event.player
+	let player = event.player
 	// Save the balance as a string to preserve large numbers.
-	const saved = ProjectE.getPlayerEMC(player)
+	let saved = ProjectE.getPlayerEMC(player)
 	try {
 		// Set this player's EMC to 128.
 		ProjectE.setPlayerEMC(player, '128')

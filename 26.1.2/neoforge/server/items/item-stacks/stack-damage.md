@@ -34,7 +34,7 @@ Pass `minecraft:damage` in the component object supplied to `Item.of(id, compone
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
 	// Item ID, component values.
-	const hoe = Item.of('minecraft:diamond_hoe', { 'minecraft:damage': 7 })
+	let hoe = Item.of('minecraft:diamond_hoe', { 'minecraft:damage': 7 })
 	console.info('damage ' + hoe.toItemString())
 })
 ```

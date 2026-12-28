@@ -39,7 +39,7 @@ Use `event.campfireCooking` with the vanilla potato recipe. The script removes t
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
 	// Store the identifier for reuse below.
-	const id = 'minecraft:baked_potato_from_campfire_cooking'
+	let id = 'minecraft:baked_potato_from_campfire_cooking'
 	// Remove the entries matching this filter.
 	event.remove({ id })
 	// Add the campfire cooking recipe configured below.

@@ -31,7 +31,7 @@ Save this in `kubejs/server_scripts/kubejs-oritech_create-a-fluid-output-stack.j
 // Check the amount on an output stack.
 ServerEvents.loaded(event => {
 	// Select lava and request an output amount of 500.
-	const lava = FluidOutput.of('minecraft:lava', 500)
+	let lava = FluidOutput.of('minecraft:lava', 500)
 	console.info('Lava output: ' + lava.amount)
 })
 ```

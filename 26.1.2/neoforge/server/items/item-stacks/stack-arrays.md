@@ -34,7 +34,7 @@ related:
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
 	// Lines, styled lines.
-	const hoe = Item.of('minecraft:diamond_hoe').withLore(['Plain'], ['Styled'])
+	let hoe = Item.of('minecraft:diamond_hoe').withLore(['Plain'], ['Styled'])
 	console.info('styled ' + hoe.toItemString())
 })
 ```

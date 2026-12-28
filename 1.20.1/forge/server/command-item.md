@@ -26,9 +26,9 @@ Run this example by itself. Other examples register the same command. With permi
 // Read an item argument.
 ServerEvents.commandRegistry(event => {
 	// Get command builders.
-	const C = event.commands
+	let C = event.commands
 	// Get the argument helpers.
-	const A = event.arguments
+	let A = event.arguments
 	// Parse blocks and items.
 	event.register(
 		C.literal('probeblocks').then(
@@ -41,13 +41,13 @@ ServerEvents.commandRegistry(event => {
 						// Read an item argument.
 						C.argument('val3', A.ITEM_PREDICATE.create(event)).executes(ctx => {
 							// Read an item argument.
-							const v0 = A.BLOCK_STATE.getResult(ctx, 'val0')
+							let v0 = A.BLOCK_STATE.getResult(ctx, 'val0')
 							// Read an item argument.
-							const v1 = A.BLOCK_PREDICATE.getResult(ctx, 'val1')
+							let v1 = A.BLOCK_PREDICATE.getResult(ctx, 'val1')
 							// Read an item argument.
-							const v2 = A.ITEM_STACK.getResult(ctx, 'val2')
+							let v2 = A.ITEM_STACK.getResult(ctx, 'val2')
 							// Read an item argument.
-							const v3 = A.ITEM_PREDICATE.getResult(ctx, 'val3')
+							let v3 = A.ITEM_PREDICATE.getResult(ctx, 'val3')
 							console.info(
 								'blocks ' +
 									[
@@ -78,13 +78,13 @@ ServerEvents.commandRegistry(event => {
 						// Read an item argument.
 						C.argument('val3', A.OBJECTIVE.create(event)).executes(ctx => {
 							// Read an item argument.
-							const v0 = A.ENTITY.getResult(ctx, 'val0')
+							let v0 = A.ENTITY.getResult(ctx, 'val0')
 							// Read an item argument.
-							const v1 = A.ENTITIES.getResult(ctx, 'val1')
+							let v1 = A.ENTITIES.getResult(ctx, 'val1')
 							// Read an item argument.
-							const v2 = A.PARTICLE.getResult(ctx, 'val2')
+							let v2 = A.PARTICLE.getResult(ctx, 'val2')
 							// Read an item argument.
-							const v3 = A.OBJECTIVE.getResult(ctx, 'val3')
+							let v3 = A.OBJECTIVE.getResult(ctx, 'val3')
 							console.info(
 								'target ' +
 									[v0.type, v1.size(), v2.writeToString(), v3.name].join(

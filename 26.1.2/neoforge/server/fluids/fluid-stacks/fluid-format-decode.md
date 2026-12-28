@@ -26,7 +26,7 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Store the sized ingredient of string result in parsed.
-	const parsed = Fluid.sizedIngredientOfString('500x minecraft:water')
+	let parsed = Fluid.sizedIngredientOfString('500x minecraft:water')
 	console.info('fluid-format-decode ' + parsed.orThrow.toNestedJson().toString())
 })
 ```

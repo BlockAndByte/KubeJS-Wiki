@@ -38,7 +38,7 @@ Runs when the server finishes loading.
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
-	const hoe = Item.of('minecraft:diamond_hoe')
+	let hoe = Item.of('minecraft:diamond_hoe')
 	console.info(
 		'identity ' +
 			hoe.id +

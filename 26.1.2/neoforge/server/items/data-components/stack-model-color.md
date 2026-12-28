@@ -32,7 +32,7 @@ related:
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
 	// Item ID, component values.
-	const stack = Item.of('minecraft:diamond_hoe', {
+	let stack = Item.of('minecraft:diamond_hoe', {
 		'minecraft:custom_model_data': { colors: [16711680] }
 	})
 	console.info('stack-model-color ' + stack.toItemString())

@@ -40,7 +40,7 @@ Use `event.smelting` with the vanilla glass recipe. The script removes the exist
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
 	// Store the identifier for reuse below.
-	const id = 'minecraft:glass'
+	let id = 'minecraft:glass'
 	// Remove the entries matching this filter.
 	event.remove({ id })
 	// Add the furnace smelting recipe configured below.

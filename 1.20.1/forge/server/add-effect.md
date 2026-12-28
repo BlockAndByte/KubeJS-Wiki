@@ -55,9 +55,9 @@ Load this server script before opening the test world.
 // Apply an effect.
 ServerEvents.loaded(event => {
 	// Prepare a pig.
-	const pig = event.server.overworld().createEntity('minecraft:pig')
+	let pig = event.server.overworld().createEntity('minecraft:pig')
 	// Read the effect container.
-	const effects = pig.potionEffects
+	let effects = pig.potionEffects
 	effects.add('minecraft:speed')
 	// Apply an effect.
 	effects.add('minecraft:jump_boost', 120)
@@ -66,19 +66,19 @@ ServerEvents.loaded(event => {
 	// Apply an effect.
 	effects.add('minecraft:haste', 60, 3, true, false)
 	// Inspect Haste.
-	const lev = effects.getActive('minecraft:haste')
+	let lev = effects.getActive('minecraft:haste')
 	// Count active effects.
-	const count = effects.getActive().size()
+	let count = effects.getActive().size()
 	// Compare the effect map size.
-	const mapSize = effects.map.size()
+	let mapSize = effects.map.size()
 	// Check the default duration.
-	const speed = effects.getDuration('minecraft:speed')
+	let speed = effects.getDuration('minecraft:speed')
 	// Read the jump duration.
-	const jump = effects.getDuration('minecraft:jump_boost')
+	let jump = effects.getDuration('minecraft:jump_boost')
 	// Check the Strength amplifier.
-	const str = effects.getActive('minecraft:strength').amplifier
+	let str = effects.getActive('minecraft:strength').amplifier
 	// Test whether Haste is applicable.
-	const ok = effects.isApplicable(lev)
+	let ok = effects.isApplicable(lev)
 	effects.clear()
 	console.info(
 		'time ' + [speed, jump, str, lev.duration, lev.amplifier].join('/')

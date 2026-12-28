@@ -35,7 +35,7 @@ ServerEvents.recipes(event => {
 	event.originalRecipes.forEach((id, recipe) => {
 		if (String(id) !== 'exdeorum:barrel_compost/tall_flowers') return
 		// Read the fields directly from the original JSON.
-		const data = recipe.json
+		let data = recipe.json
 		console.info('compost ingredient ' + (data.get('ingredient').asString))
 	})
 })

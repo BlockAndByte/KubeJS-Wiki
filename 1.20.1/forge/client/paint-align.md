@@ -35,9 +35,9 @@ ClientEvents.paintScreen(event => {
 	if (n < 30 || drawn || event.inventory) return
 	drawn = true
 	// Align an overlay with the screen.
-	const x = event.alignX(3, 10, 'center')
+	let x = event.alignX(3, 10, 'center')
 	// Align an overlay with the screen.
-	const y = event.alignY(4, 16, 'end')
+	let y = event.alignY(4, 16, 'end')
 	console.info(
 		'align ' +
 			[
@@ -63,7 +63,7 @@ ClientEvents.paintScreen(event => {
 		event.rotateRad(-1.57079632679)
 		console.info('after radians ' + event.matrix)
 		// Read the resulting matrix.
-		const m = event.matrix
+		let m = event.matrix
 		console.info(
 			'transform ' +
 				[

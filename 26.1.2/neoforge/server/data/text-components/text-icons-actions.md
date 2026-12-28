@@ -34,7 +34,7 @@ Read `.string` on the components returned by `TextIcons.copy()`, `TextIcons.came
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Collect the icon components in log order.
-	const icons = [TextIcons.copy(), TextIcons.camera(), TextIcons.crafting(), TextIcons.vscode()]
+	let icons = [TextIcons.copy(), TextIcons.camera(), TextIcons.crafting(), TextIcons.vscode()]
 	console.info('text-icons-actions ' + icons.map(icon => icon.string).join(' '))
 })
 ```

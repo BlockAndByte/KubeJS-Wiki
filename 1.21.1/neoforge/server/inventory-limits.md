@@ -26,10 +26,10 @@ Slot 0 is the first position in the inventory.
 // Compare slot and item limits when a player joins.
 PlayerEvents.loggedIn(event => {
 	// Read the inventory without changing its contents.
-	const inventory = event.player.inventory
+	let inventory = event.player.inventory
 
 	// Create a diamond hoe in memory to check its stack size.
-	const stack = Item.of('minecraft:diamond_hoe')
+	let stack = Item.of('minecraft:diamond_hoe')
 
 	console.info('Player slots ' + inventory.slots)
 	console.info('First slot limit ' + inventory.getSlotLimit(0))

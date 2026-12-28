@@ -32,7 +32,7 @@ Save this in `kubejs/server_scripts/kubejs-actually-additions_build-a-coffee-eff
 // Inspect the result after the server loads.
 ServerEvents.loaded(event => {
 	// Choose Speed, a duration of 80 and an amplifier of 1.
-	const speed = EffectInstance.ofId('minecraft:speed', 80, 1)
+	let speed = EffectInstance.ofId('minecraft:speed', 80, 1)
 	console.info('Speed amplifier: ' + speed.amplifier())
 })
 ```

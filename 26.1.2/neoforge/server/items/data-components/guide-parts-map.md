@@ -32,7 +32,7 @@ Read the result in the server log. Changes apply only to the temporary stack.
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
 	// Item ID, component values.
-	const stack = Item.of('minecraft:filled_map', { 'minecraft:map_color': 795192 })
+	let stack = Item.of('minecraft:filled_map', { 'minecraft:map_color': 795192 })
 	console.info(
 		'Set a filled maps color component = ' + (stack.get('minecraft:map_color') != null)
 	)

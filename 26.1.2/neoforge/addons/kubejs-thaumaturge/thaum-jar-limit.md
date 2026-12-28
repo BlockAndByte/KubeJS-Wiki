@@ -31,13 +31,13 @@ Read `Essentia.itemCapacity(stack, aspectId)` and request one unit more with `Es
 // Request one unit more than the capacity of a normal jar.
 PlayerEvents.loggedIn(event => {
 	// Use a fresh jar without changing the player's inventory.
-	const jar = Item.of('thaumaturge:jar_normal')
+	let jar = Item.of('thaumaturge:jar_normal')
 	// Read the capacity for Aer.
 	// Stack, aspect.
-	const limit = Essentia.itemCapacity(jar, 'thaumaturge:aer')
+	let limit = Essentia.itemCapacity(jar, 'thaumaturge:aer')
 	// Ask for one extra unit.
 	// Stack, aspect, amount.
-	const fill = Essentia.fillItem(jar, 'thaumaturge:aer', limit + 1)
+	let fill = Essentia.fillItem(jar, 'thaumaturge:aer', limit + 1)
 	console.info('Jar limit ' + (limit > 0 && fill.amountMoved() === limit))
 })
 ```

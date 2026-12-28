@@ -33,7 +33,7 @@ Save this in `kubejs/server_scripts/progressivestages_check-whether-an-item-rule
 // Check the bow restriction for the joining player.
 PlayerEvents.loggedIn(event => {
 	// Supply the player, target category, action and item ID.
-	const decision = ProgressiveStages.explain(event.player, 'item', 'use', 'minecraft:bow')
+	let decision = ProgressiveStages.explain(event.player, 'item', 'use', 'minecraft:bow')
 	console.info('Bow rule matched: ' + decision.get('matched'))
 })
 ```

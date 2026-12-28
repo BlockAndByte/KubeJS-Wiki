@@ -31,11 +31,11 @@ Pass the Overworld and the position where the rocket is created. Read its NBT to
 // Adjust firework settings before creating a rocket.
 ServerEvents.loaded(event => {
 	// Build the default firework settings.
-	const fire = Item.fireworks({})
+	let fire = Item.fireworks({})
 	// Select the first explosion.
-	const e = fire.explosions.get(0)
+	let e = fire.explosions.get(0)
 	// Record the original settings.
-	const defaults = [
+	let defaults = [
 		fire.flight,
 		fire.lifetime,
 		fire.explosions.size(),
@@ -50,9 +50,9 @@ ServerEvents.loaded(event => {
 	e.flicker = true
 	e.trail = true
 	// Adjust firework settings before creating a rocket.
-	const entity = fire.createFireworkRocket(event.server.overworld(), 4, 80, 4)
+	let entity = fire.createFireworkRocket(event.server.overworld(), 4, 80, 4)
 	// Read the stored firework data.
-	const data = entity.nbt.FireworksItem.tag.Fireworks
+	let data = entity.nbt.FireworksItem.tag.Fireworks
 	console.info('defaults ' + [defaults].join('/'))
 	console.info(
 		'modified ' +

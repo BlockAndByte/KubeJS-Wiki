@@ -40,12 +40,12 @@ The script replaces the Overworld block at (0, 80, 0) with stone. Reserve this p
 // Read mining speed.
 ServerEvents.loaded(event => {
 	// Select a stick for comparison.
-	const s = Item.of('minecraft:stick')
+	let s = Item.of('minecraft:stick')
 	// Read mining speed.
-	const stone = event.server.overworld().getBlock(0, 80, 0)
+	let stone = event.server.overworld().getBlock(0, 80, 0)
 	stone.set('minecraft:stone')
 	// Prepare the diamond pickaxe.
-	const pick = Item.of('minecraft:diamond_pickaxe')
+	let pick = Item.of('minecraft:diamond_pickaxe')
 	console.info(
 		'harvest-speed speed ' +
 			[

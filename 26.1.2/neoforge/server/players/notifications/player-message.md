@@ -37,7 +37,7 @@ The hand check skips offhand clicks.
 BlockEvents.rightClicked('minecraft:yellow_wool', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
-	const player = event.player
+	let player = event.player
 	player.statusMessage = Text.of('Ready')
 	console.info('player-message ' + player.username)
 })

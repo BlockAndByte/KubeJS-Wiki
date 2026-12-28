@@ -35,7 +35,7 @@ Read `stack.get('minecraft:food')` first. Call `saturation()` for the configured
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
-	const food = Item.of('minecraft:apple').get('minecraft:food')
+	let food = Item.of('minecraft:apple').get('minecraft:food')
 	console.info('entity-consume-saturation ' + food.saturation())
 })
 ```

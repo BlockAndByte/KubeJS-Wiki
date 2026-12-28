@@ -65,7 +65,7 @@ Create the diamond stack inside `ServerEvents.recipes`. On Minecraft 26.1.2, cal
 // Wait until item components are available.
 ServerEvents.recipes(event => {
 	// Prepare a stack of two diamonds.
-	const diamonds = SummoningItem.of('minecraft:diamond', 2)
+	let diamonds = SummoningItem.of('minecraft:diamond', 2)
 	// Place the stack two blocks above the altar.
 	diamonds.offset([0, 2, 0])
 	// Use flint to start the ritual and an iron ingot as input.

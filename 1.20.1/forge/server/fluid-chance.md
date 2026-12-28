@@ -28,9 +28,9 @@ Save this in `kubejs/server_scripts/fluid-chance.js`. Start the server.
 // Set a fluid chance.
 ServerEvents.loaded(event => {
 	// Start with a quarter bucket.
-	const small = Fluid.water(250)
+	let small = Fluid.water(250)
 	// Set a one-in-four chance on the returned stack.
-	const c = small.withChance(0.25)
+	let c = small.withChance(0.25)
 	console.info(
 		'fluid-chance chance ' +
 			[small.hasChance(), c.hasChance(), c.chance, c.amount].join('/')

@@ -35,7 +35,7 @@ Load this server script before opening the test world.
 // Roll a chest table from a script.
 ServerEvents.loaded(event => {
 	// Create an unspawned pig for the second roll.
-	const pig = event.server.overworld().createEntity('minecraft:pig')
+	let pig = event.server.overworld().createEntity('minecraft:pig')
 	function report(key, list) {
 		var tally = {}
 		list.forEach(stack => (tally[stack.id] = (tally[stack.id] || 0) + stack.count))

@@ -30,7 +30,7 @@ Pass the `neovitae:orb_tier` ingredient type and `tier: 2` to `Ingredient.of`. C
 // Check two orbs after a player joins.
 PlayerEvents.loggedIn(event => {
 	// Require tier two or higher.
-	const orb = Ingredient.of({ 'neoforge:ingredient_type': 'neovitae:orb_tier', tier: 2 })
+	let orb = Ingredient.of({ 'neoforge:ingredient_type': 'neovitae:orb_tier', tier: 2 })
 	console.info('Apprentice matches ' + orb.test(Item.of('neovitae:blood_orb_apprentice')))
 	console.info('Magician matches ' + orb.test(Item.of('neovitae:blood_orb_magician')))
 })

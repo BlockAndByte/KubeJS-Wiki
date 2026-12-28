@@ -43,12 +43,12 @@ PlayerEvents.tick(event => {
 	if (gatewayReady) return
 	gatewayReady = true
 	// Keep the identifier separate from the built-in gateways.
-	const id = 'kubejs:bogged_patrol'
+	let id = 'kubejs:bogged_patrol'
 	if (Gateway.exists(id)) return
 	// Prepare the gateway and a single timed wave.
-	const gateway = Gateway.customBuilder(id)
+	let gateway = Gateway.customBuilder(id)
 	// Allow 600 ticks for the wave after 40 ticks of setup.
-	const wave = gateway.addWave().maxTime(600).setupTime(40)
+	let wave = gateway.addWave().maxTime(600).setupTime(40)
 	// Invader ID, count, description.
 	wave.addApotheosisInvader('apotheosis:overworld/bogged', 2, 'Bogged patrol')
 	wave.addApotheosisGemReward('perfect')

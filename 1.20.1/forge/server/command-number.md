@@ -35,9 +35,9 @@ One script registers three commands. Use `/testbasic` for numbers and text, `/te
 // Read numeric command arguments.
 ServerEvents.commandRegistry(event => {
 	// Get the command builders.
-	const C = event.commands
+	let C = event.commands
 	// Access argument types.
-	const A = event.arguments
+	let A = event.arguments
 	console.info(
 		'side ' +
 			[
@@ -50,14 +50,14 @@ ServerEvents.commandRegistry(event => {
 	)
 	function add(id, types) {
 		// Split the ordered argument types.
-		const keys = types.split(' ')
+		let keys = types.split(' ')
 		function branch(i) {
 			// Read numeric command arguments.
-			const arg = C.argument('a' + i, A[keys[i]].create(event))
+			let arg = C.argument('a' + i, A[keys[i]].create(event))
 			if (i + 1 < keys.length) return arg.then(branch(i + 1))
 			return arg.executes(ctx => {
 				// Resolve each named argument.
-				const values = keys.map((k, j) => {
+				let values = keys.map((k, j) => {
 					try {
 						// Read numeric command arguments.
 						return A[k].getResult(ctx, 'a' + j)

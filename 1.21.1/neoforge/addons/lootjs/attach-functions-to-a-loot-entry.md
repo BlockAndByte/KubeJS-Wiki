@@ -37,7 +37,7 @@ Save this in `kubejs/server_scripts/lootjs_attach-functions-to-a-loot-entry.js`.
 // Check the function list on a new entry.
 ServerEvents.loaded(event => {
 	// Create a diamond entry.
-	const entry = LootEntry.of('minecraft:diamond')
+	let entry = LootEntry.of('minecraft:diamond')
 	// Set the stack size before capping it.
 	entry.setCount(3)
 	// Limit the count to a minimum of one and a maximum of two.

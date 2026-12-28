@@ -27,9 +27,9 @@ Save this in `kubejs/server_scripts/ingredient-helper-subtract.js` and start the
 // Exclude an ingredient.
 ServerEvents.loaded(event => {
 	// Start with all logs.
-	const wood = IngredientHelper.tag('minecraft:logs')
+	let wood = IngredientHelper.tag('minecraft:logs')
 	// Start with the log tag and exclude birch logs.
-	const filter = IngredientHelper.subtract(wood, Ingredient.of('minecraft:birch_log'))
+	let filter = IngredientHelper.subtract(wood, Ingredient.of('minecraft:birch_log'))
 	console.info('subtract oak_log: ' + filter.test(Item.of('minecraft:oak_log')))
 	console.info('subtract birch_log: ' + filter.test(Item.of('minecraft:birch_log')))
 	console.info('subtract apple: ' + filter.test(Item.of('minecraft:apple')))

@@ -38,9 +38,9 @@ Runs when the server finishes loading.
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the entity used by this example.
-	const mob = event.server.overworld().createEntity('minecraft:chicken')
+	let mob = event.server.overworld().createEntity('minecraft:chicken')
 	// Create the entity used by this example.
-	const cow = event.server.overworld().createEntity('minecraft:cow')
+	let cow = event.server.overworld().createEntity('minecraft:cow')
 	// X, y, z.
 	mob.setPos(0, 64, 0)
 	// X, y, z.

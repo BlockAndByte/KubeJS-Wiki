@@ -33,7 +33,7 @@ Choose whether a loot edit reaches entries inside nested groups.
 LootJS.modifiers(event => {
 	// Place one emerald directly in the group and another inside a subgroup.
 	// Entry, second entry.
-	const group = LootEntry.group('minecraft:emerald', LootEntry.group('minecraft:emerald'))
+	let group = LootEntry.group('minecraft:emerald', LootEntry.group('minecraft:emerald'))
 	// Replace only the outer emerald with a diamond hoe.
 	// Filter, item, deep replace.
 	group.replaceItem('minecraft:emerald', 'minecraft:diamond_hoe', false)

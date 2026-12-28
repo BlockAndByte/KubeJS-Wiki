@@ -48,7 +48,7 @@ This runs on each login. The last command releases the forced chunks. If the scr
 // Start the demonstration on login
 PlayerEvents.loggedIn(event => {
 	// Get the server for the UUID lookup
-	const server = event.server
+	let server = event.server
 	// Keep the destination active during the transfer
 	server.runCommandSilent('execute in minecraft:the_nether run forceload add -32 -32 47 47')
 	// Allow time for the world to load
@@ -65,11 +65,11 @@ PlayerEvents.loggedIn(event => {
 			mob.noAi = true
 		})
 		// Save the identity before moving the chicken
-		const uuid = bird.uuid
+		let uuid = bird.uuid
 		// Dimension, x, y, z, yaw, pitch.
 		bird.teleportTo('minecraft:the_nether', 2, 80, 4, 45, 20)
 		// Locate the current entity, even if its runtime ID changed
-		const arrived = server.getEntityByUUID(uuid)
+		let arrived = server.getEntityByUUID(uuid)
 		if (arrived) {
 			console.info(arrived.level === server.getLevel('minecraft:the_nether'))
 			arrived.discard()

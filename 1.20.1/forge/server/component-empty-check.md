@@ -46,13 +46,13 @@ ServerEvents.recipes(event => {
 	event.forEachRecipe({ id: 'minecraft:diamond_hoe' }, r => {
 		function test(name, empty, valid) {
 			// Look up the component selected by the test.
-			const part = global.parts[name]
+			let part = global.parts[name]
 			// Create a key for the sample value.
-			const key = part.key('sample')
+			let key = part.key('sample')
 			// Check a recipe component for empty values.
-			const msg = part.checkEmpty(key, part.read(r, empty))
+			let msg = part.checkEmpty(key, part.read(r, empty))
 			// Check a recipe component for empty values.
-			const ok = part.checkEmpty(key, part.read(r, valid))
+			let ok = part.checkEmpty(key, part.read(r, valid))
 			return [msg.includes("can't be empty"), ok === ''].join('/')
 		}
 		console.info(

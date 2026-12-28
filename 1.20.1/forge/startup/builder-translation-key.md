@@ -29,11 +29,11 @@ Save the following script before starting Minecraft. Restart after changing star
 // The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('item', event => {
 	// Register a lamp with a styled name.
-	const lamp = event.create('lamp').formattedDisplayName(Text.gold('Brass Lamp'))
+	let lamp = event.create('lamp').formattedDisplayName(Text.gold('Brass Lamp'))
 	// Set a separate name on the lantern.
 	event.create('lantern').formattedDisplayName().displayName('Old Lantern')
 	// Override the translation key of the gem.
-	const gem = event.create('gem').translationKey('custom.audit.gem')
+	let gem = event.create('gem').translationKey('custom.audit.gem')
 	console.info(
 		'keys ' +
 			[

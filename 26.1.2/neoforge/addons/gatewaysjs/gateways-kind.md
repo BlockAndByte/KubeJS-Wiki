@@ -30,7 +30,7 @@ Pass a registered gateway ID to `Gateway.getGatewayType(id)`. The example select
 // Wait until a player has entered the world.
 PlayerEvents.loggedIn(event => {
 	// Read the available normal gateway IDs.
-	const normalIds = Gateway.normalGatewayIds
+	let normalIds = Gateway.normalGatewayIds
 	if (!normalIds.empty) {
 		console.info('First gateway type ' + Gateway.getGatewayType(normalIds.get(0)))
 	}

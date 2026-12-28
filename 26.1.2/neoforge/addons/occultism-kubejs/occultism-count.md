@@ -32,7 +32,7 @@ Choose an explicit stack size for an Occultism result.
 PlayerEvents.loggedIn(event => {
 	// Build a result containing five sticks.
 	// Item, count.
-	const sticks = RecipeResult.of('minecraft:stick', 5)
+	let sticks = RecipeResult.of('minecraft:stick', 5)
 	console.info('Ritual result size ' + sticks.stack.getCount())
 })
 ```

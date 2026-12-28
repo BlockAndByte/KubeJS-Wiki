@@ -36,11 +36,11 @@ Receives the login event for the player who joined.
 // Check who is near a block when a player joins.
 PlayerEvents.loggedIn(event => {
 	// Move eight blocks east, keeping the same height and north-south position.
-	const target = event.player.block.offset(8, 0, 0)
+	let target = event.player.block.offset(8, 0, 0)
 	// Count players in the default search box.
-	const nearby = target.getPlayersInRadius()
+	let nearby = target.getPlayersInRadius()
 	// Narrow the search to a four-block margin.
-	const close = target.getPlayersInRadius(4)
+	let close = target.getPlayersInRadius(4)
 	console.info('nearby ' + nearby.size() + '/' + close.size())
 })
 ```

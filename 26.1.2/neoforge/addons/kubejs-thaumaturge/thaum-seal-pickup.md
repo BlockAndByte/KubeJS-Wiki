@@ -37,7 +37,7 @@ PlayerEvents.tick(event => {
 	if (sealpickupChecked) return
 	sealpickupChecked = true
 	// Get a stack of the pickup seal.
-	const seal = Golems.getSealStack('thaumaturge:pickup')
+	let seal = Golems.getSealStack('thaumaturge:pickup')
 	console.info('Pickup seal ' + seal.id + '/' + seal.getCount())
 })
 ```

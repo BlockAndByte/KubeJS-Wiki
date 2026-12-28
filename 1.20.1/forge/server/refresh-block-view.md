@@ -48,16 +48,16 @@ ServerEvents.recipes(event => {
 // Compare block views after loading.
 ServerEvents.loaded(event => {
 	// Select the Overworld.
-	const level = event.server.overworld()
+	let level = event.server.overworld()
 	// Read a block after it changes.
-	const b = level.getBlock(0, 80, 0)
+	let b = level.getBlock(0, 80, 0)
 	b.set('minecraft:chest')
 	// Read a block after it changes.
-	const view = level.getBlock(0, 80, 0)
+	let view = level.getBlock(0, 80, 0)
 	// Cache the original ID.
-	const id = view.id
+	let id = view.id
 	// Cache the original chest entity.
-	const chest = view.entity
+	let chest = view.entity
 	b.set('minecraft:stone')
 	console.info(
 		'stale ' +

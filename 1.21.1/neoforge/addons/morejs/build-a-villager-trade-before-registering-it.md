@@ -32,11 +32,11 @@ Save this in `kubejs/server_scripts/morejs_build-a-villager-trade-before-registe
 // Inspect a trade without editing the profession’s trade pool.
 ServerEvents.loaded(event => {
 	// Define one emerald as the cost.
-	const cost = TradeItem.of('minecraft:emerald')
+	let cost = TradeItem.of('minecraft:emerald')
 	// Define the item the villager sells.
-	const result = TradeItem.of('minecraft:diamond_hoe')
+	let result = TradeItem.of('minecraft:diamond_hoe')
 	// Supply the input list and the output item.
-	const trade = VillagerUtils.createSimpleTrade([cost], result).maxUses(8)
+	let trade = VillagerUtils.createSimpleTrade([cost], result).maxUses(8)
 	console.info('Trade output: ' + trade.getOutput().itemStack.id)
 })
 ```

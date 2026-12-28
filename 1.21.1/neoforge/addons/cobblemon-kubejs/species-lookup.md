@@ -30,7 +30,7 @@ Save this in `kubejs/server_scripts/cobblemon-kubejs_species-lookup.js`. Restart
 // Check the species registry after the server loads.
 ServerEvents.loaded(event => {
 	// Look up Charizard by its fully qualified species ID.
-	const found = CobblemonJS.species.exists('cobblemon:charizard')
+	let found = CobblemonJS.species.exists('cobblemon:charizard')
 	console.info('Charizard registered: ' + found)
 })
 ```

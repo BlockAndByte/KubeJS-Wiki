@@ -29,7 +29,7 @@ ClientEvents.tick(event => {
 	if (loggedIds || !Client.player) return
 	loggedIds = true
 	// Read the name from each mapping.
-	const ids = Array.from(KeyBindUtil.allKeyMappings).map(mapping => String(mapping.name))
+	let ids = Array.from(KeyBindUtil.allKeyMappings).map(mapping => String(mapping.name))
 	console.info('Mapping IDs ' + ids.join(', '))
 	console.info('Has jump ID ' + ids.includes('key.jump'))
 })

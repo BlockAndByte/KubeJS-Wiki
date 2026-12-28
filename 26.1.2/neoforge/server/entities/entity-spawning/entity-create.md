@@ -50,14 +50,14 @@ Right-click an oak log with your main hand. The example uses an unspawned entity
 BlockEvents.rightClicked('minecraft:oak_log', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.
-	const block = event.block
+	let block = event.block
 	// Get the level containing the block.
-	const level = block.level
+	let level = block.level
 	// Create the entity used by this example.
-	const a = level.createEntity('minecraft:chicken')
+	let a = level.createEntity('minecraft:chicken')
 	// Create the entity used by this example.
 	// Type, spawn reason.
-	const b = level.createEntity('minecraft:cow', 'command')
+	let b = level.createEntity('minecraft:cow', 'command')
 	console.info('entity-create ' + (a.type + ' / ' + b.type))
 })
 ```

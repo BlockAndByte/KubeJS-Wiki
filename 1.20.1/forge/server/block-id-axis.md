@@ -37,19 +37,19 @@ Load this server script before opening the test world.
 // Filter a block by its axis.
 ServerEvents.loaded(event => {
 	// Select the Overworld.
-	const l = event.server.overworld()
+	let l = event.server.overworld()
 	// Filter a block by its axis.
-	const b = l.getBlock(0, 80, 0)
+	let b = l.getBlock(0, 80, 0)
 	// Filter a block by its axis.
 	b.set('minecraft:oak_log', { axis: 'x' })
 	// Match the log regardless of axis.
-	const plain = Block.id('minecraft:oak_log')
+	let plain = Block.id('minecraft:oak_log')
 	// Filter a block by its axis.
-	const x = Block.id('minecraft:oak_log', { axis: 'x' })
+	let x = Block.id('minecraft:oak_log', { axis: 'x' })
 	// Filter a block by its axis.
-	const y = Block.id('minecraft:oak_log', { axis: 'y' })
+	let y = Block.id('minecraft:oak_log', { axis: 'y' })
 	// Require the expected block and orientation.
-	const custom = Block.custom(
+	let custom = Block.custom(
 		block => block.id === 'minecraft:oak_log' && block.properties.axis === 'x'
 	)
 	console.info(

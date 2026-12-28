@@ -59,20 +59,20 @@ In Survival, leave the helmet slot empty. `player.damageEquipment(slot, amount)`
 BlockEvents.rightClicked('minecraft:yellow_concrete', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
-	const player = event.player
+	let player = event.player
 	if (!player.headArmorItem.empty) return
 	player.headArmorItem = Item.of('minecraft:iron_helmet')
 	player.damageEquipment('head')
 	// Store the damage value result in one.
-	const one = player.headArmorItem.damageValue
+	let one = player.headArmorItem.damageValue
 	// Slot, damage.
 	player.damageEquipment('head', 2)
 	// Store the damage value result in three.
-	const three = player.headArmorItem.damageValue
+	let three = player.headArmorItem.damageValue
 	// Slot, damage, break callback.
 	player.damageEquipment('head', 1, stack => console.info('Item broke'))
 	// Store the damage value result in four.
-	const four = player.headArmorItem.damageValue
+	let four = player.headArmorItem.damageValue
 	player.headArmorItem = Item.empty
 	console.info('player-wear-equip ' + [one, three, four].join(' / '))
 })

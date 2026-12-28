@@ -46,8 +46,8 @@ Save this in `kubejs/server_scripts/morejs_add-a-novice-farmer-trade.js`. Restar
 // Add a trade to the novice farmer list.
 MoreJS.villagerTrades(event => {
 	// Read the novice farmer offers at level one.
-	const offers = event.getTrades('minecraft:farmer', 1)
-	const before = offers.size()
+	let offers = event.getTrades('minecraft:farmer', 1)
+	let before = offers.size()
 	// Pass the farmer profession, level one, the payment list and the result.
 	event.addTrade('minecraft:farmer', 1, [TradeItem.of('minecraft:emerald')], TradeItem.of('minecraft:bread', 6))
 	console.info('Offers added: ' + (offers.size() - before))

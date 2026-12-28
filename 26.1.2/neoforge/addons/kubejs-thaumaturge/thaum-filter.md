@@ -32,10 +32,10 @@ Read the aspect on each copy of a tube filter.
 PlayerEvents.loggedIn(event => {
 	// Start with a filter for Aer.
 	// Stack, aspect.
-	const air = Essentia.withAspectFilter(Item.of('thaumaturge:tube_filter'), 'thaumaturge:aer')
+	let air = Essentia.withAspectFilter(Item.of('thaumaturge:tube_filter'), 'thaumaturge:aer')
 	// Select Ignis on a second copy.
 	// Stack, aspect.
-	const fire = Essentia.withAspectFilter(air, 'thaumaturge:ignis')
+	let fire = Essentia.withAspectFilter(air, 'thaumaturge:ignis')
 	console.info('Tube selections ' + Essentia.aspectFilter(air) + '/' + Essentia.aspectFilter(fire))
 })
 ```

@@ -36,7 +36,7 @@ Right-click a pink terracotta with your main hand. Read the result in the server
 BlockEvents.rightClicked('minecraft:pink_terracotta', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
-	const player = event.player
+	let player = event.player
 	// Title, rows, menu callback.
 	player.openChestGUI(Text.of('Garden'), 1, menu => {
 		// Index, amount, simulate only.

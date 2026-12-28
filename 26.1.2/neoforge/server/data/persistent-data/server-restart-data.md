@@ -42,10 +42,10 @@ Receives the login event for the player who joined.
 // Read the saved marker before changing it
 PlayerEvents.loggedIn(event => {
 	// Get the data shared by this server
-	const data = event.server.persistentData
+	let data = event.server.persistentData
 	// Use a fallback when the key is absent
 	// Key, fallback.
-	const prior = data.getStringOr('session_probe_server', 'absent')
+	let prior = data.getStringOr('session_probe_server', 'absent')
 	console.info(prior)
 	// Key, value.
 	if (prior === 'absent') data.putString('session_probe_server', 'saved_726')

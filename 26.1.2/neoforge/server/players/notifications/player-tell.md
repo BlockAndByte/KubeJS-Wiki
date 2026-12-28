@@ -43,7 +43,7 @@ The hand check skips offhand clicks.
 BlockEvents.rightClicked('minecraft:green_wool', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
-	const player = event.player
+	let player = event.player
 	player.tell(Text.of('Garden ready'))
 	console.info('player-tell ' + player.username)
 })

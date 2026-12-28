@@ -30,7 +30,7 @@ Requires [KubeJS CSV 1.0.0](https://www.curseforge.com/minecraft/mc-mods/kubejs-
 // Print CSV text when the server loads.
 ServerEvents.loaded(event => {
 	// Format two rows under the same column heading.
-	const text = CsvIO.toString([{ item: 'apple' }, { item: 'pear' }])
+	let text = CsvIO.toString([{ item: 'apple' }, { item: 'pear' }])
 	console.info(text.trim().split('\n').join('/'))
 })
 ```

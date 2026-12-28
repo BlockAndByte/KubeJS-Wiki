@@ -29,10 +29,10 @@ Save this in `kubejs/client_scripts/cobblemon-kubejs_track-owned-species-on-the-
 let lastOwned = -1
 ClientEvents.tick(event => {
 	// Wait for the Pokédex to finish loading.
-	const dex = CobblemonClientJS.pokedex
+	let dex = CobblemonClientJS.pokedex
 	if (!Client.player || !dex.isReady()) return
 	// Only log when the number of species changes.
-	const owned = dex.countOwned()
+	let owned = dex.countOwned()
 	if (owned === lastOwned) return
 	lastOwned = owned
 	console.info('Owned species: ' + owned)

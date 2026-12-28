@@ -47,19 +47,19 @@ Right-click a diorite with your main hand. Read the result in the server log.
 BlockEvents.rightClicked('minecraft:diorite', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
-	const player = event.player
+	let player = event.player
 	// Get level from this event.
-	const level = event.level
+	let level = event.level
 	// Choose the space above the clicked block.
-	const pos = event.block.pos.above()
+	let pos = event.block.pos.above()
 	// Center the X coordinate within the block.
-	const x = pos.x + 0.5
+	let x = pos.x + 0.5
 	// Use the height of the space above the block.
-	const y = pos.y
+	let y = pos.y
 	// Center the Z coordinate within the block.
-	const z = pos.z + 0.5
+	let z = pos.z + 0.5
 	// Build firework data with a flight duration and no explosions.
-	const data = Item.fireworks({ flight_duration: 1, explosions: [] })
+	let data = Item.fireworks({ flight_duration: 1, explosions: [] })
 	// X, y, z, firework data, lifetime.
 	level.spawnFireworks(x, y, z, data, 20)
 	console.info('level-rocket ' + 'rocket')

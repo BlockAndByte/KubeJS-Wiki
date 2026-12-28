@@ -39,11 +39,11 @@ Save this in `kubejs/server_scripts/output-chance-overload.js` and start the ser
 // Set an output chance.
 ServerEvents.loaded(event => {
 	// Choose the output stack.
-	const hoe = Item.of('minecraft:diamond_hoe')
+	let hoe = Item.of('minecraft:diamond_hoe')
 	// Keep the default output.
-	const basic = OutputItem.of(hoe)
+	let basic = OutputItem.of(hoe)
 	// Pass the output stack and a 50% chance.
-	const bonus = OutputItem.of(hoe, 0.5)
+	let bonus = OutputItem.of(hoe, 0.5)
 	console.info('Output: ' + basic.item.id)
 	console.info('Chance: ' + bonus.chance)
 })

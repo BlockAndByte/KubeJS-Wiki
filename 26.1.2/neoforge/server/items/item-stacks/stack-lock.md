@@ -26,7 +26,7 @@ Supply the `lock` component with an `items` predicate inside the chest stack str
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
-	const stack = Item.of('minecraft:chest[lock={ items: "minecraft:diamond_hoe" }]')
+	let stack = Item.of('minecraft:chest[lock={ items: "minecraft:diamond_hoe" }]')
 	console.info('stack-lock ' + stack.toItemString())
 })
 ```

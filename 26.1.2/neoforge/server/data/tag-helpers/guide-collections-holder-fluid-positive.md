@@ -32,7 +32,7 @@ Read the result in the server log.
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Get the fluid type from a water stack.
-	const obj = Fluid.water(500).fluid
+	let obj = Fluid.water(500).fluid
 	console.info(
 		'Check tag membership for water (holder fluid positive) = ' + obj.hasTag('minecraft:water')
 	)
@@ -41,7 +41,7 @@ ServerEvents.loaded(event => {
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Get the fluid type from a water stack.
-	const obj = Fluid.water(500).fluid
+	let obj = Fluid.water(500).fluid
 	console.info(
 		'Check tag membership for water (holder fluid negative) = ' +
 			obj.hasTag('minecraft:missing_example')

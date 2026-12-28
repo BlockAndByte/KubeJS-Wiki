@@ -43,7 +43,7 @@ Save this in `kubejs/startup_scripts/kubejs-tfc_register-a-glassworking-powder.j
 // Register a powder operation for glassworking.
 StartupEvents.registry('tfc:glass_operation', event => {
 	// Create the operation and specify its powder texture.
-	const finish = event.create('kubejs:flint_finish')
+	let finish = event.create('kubejs:flint_finish')
 	finish.powder('minecraft:item/flint')
 	// Accept flint or quartz as the powder input.
 	finish.items('minecraft:flint', 'minecraft:quartz')

@@ -31,7 +31,7 @@ Save this in `kubejs/client_scripts/modifyjs_look-up-an-inventory-model-with-mod
 // Inspect the inventory model after the player joins.
 ClientEvents.loggedIn(event => {
 	// Supply the item ID and its inventory variant.
-	const model = MJSRenderUtils.getModel('minecraft:diamond', 'inventory')
+	let model = MJSRenderUtils.getModel('minecraft:diamond', 'inventory')
 	console.info('Diamond model found: ' + (model != Client.modelManager.missingModel))
 })
 ```

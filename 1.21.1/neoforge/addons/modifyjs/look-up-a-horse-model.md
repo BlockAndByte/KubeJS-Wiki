@@ -30,7 +30,7 @@ Save this in `kubejs/client_scripts/modifyjs_look-up-a-horse-model.js`. Restart 
 // Check whether the client can resolve the horse model.
 ClientEvents.loggedIn(event => {
 	// Create an unspawned horse for the model lookup.
-	const horse = Client.level.createEntity('minecraft:horse')
+	let horse = Client.level.createEntity('minecraft:horse')
 	console.info('Horse model: ' + MJSRenderUtils.getHorseModel(horse).isPresent())
 })
 ```

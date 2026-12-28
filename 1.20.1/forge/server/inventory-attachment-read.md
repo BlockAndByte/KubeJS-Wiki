@@ -50,22 +50,22 @@ EntityEvents.spawned('minecraft:item', event => {
 // Test restoration after the world loads.
 ServerEvents.loaded(event => {
 	// Use the Overworld.
-	const l = event.server.overworld()
+	let l = event.server.overworld()
 	// Restore a block inventory from saved data.
-	const b = l.getBlock(0, 80, 0)
+	let b = l.getBlock(0, 80, 0)
 	b.set('kubejs:tool_case')
 	// Read the tool case block entity.
-	const tile = b.entity
+	let tile = b.entity
 	// Get its inventory attachment.
-	const inv = tile.attachments[0]
+	let inv = tile.attachments[0]
 	// Restore a block inventory from saved data.
 	inv.setItem(2, Item.of('minecraft:diamond_hoe'))
 	// Save the current slots.
-	const data = inv.writeAttachment()
+	let data = inv.writeAttachment()
 	// Restore a block inventory from saved data.
-	const items = data.getList('items', 10)
+	let items = data.getList('items', 10)
 	// Make a copy for the invalid slot check.
-	const err = items.getCompound(0).copy()
+	let err = items.getCompound(0).copy()
 	// Restore a block inventory from saved data.
 	err.putByte('Slot', 99)
 	items.add(err)

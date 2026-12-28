@@ -40,13 +40,13 @@ Use the `resultingStack()` from the first fill in `Essentia.fillItem(stack, aspe
 // Try adding Ignis to a jar containing Aer.
 PlayerEvents.loggedIn(event => {
 	// Use a fresh jar without changing the player's inventory.
-	const jar = Item.of('thaumaturge:jar_normal')
+	let jar = Item.of('thaumaturge:jar_normal')
 	// Fill the jar with twelve units of Aer.
 	// Stack, aspect, amount.
-	const filled = Essentia.fillItem(jar, 'thaumaturge:aer', 12).resultingStack()
+	let filled = Essentia.fillItem(jar, 'thaumaturge:aer', 12).resultingStack()
 	// Try a different aspect.
 	// Stack, aspect, amount.
-	const second = Essentia.fillItem(filled, 'thaumaturge:ignis', 2)
+	let second = Essentia.fillItem(filled, 'thaumaturge:ignis', 2)
 	console.info('Jar mixed ' + second.amountMoved())
 })
 ```

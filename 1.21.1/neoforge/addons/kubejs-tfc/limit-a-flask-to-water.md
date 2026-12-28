@@ -42,7 +42,7 @@ Save this in `kubejs/startup_scripts/kubejs-tfc_limit-a-flask-to-water.js`. Rest
 // Register a water flask and a smaller glass vial.
 StartupEvents.registry('item', event => {
 	// Set the item ID and use the TFC fluid container builder.
-	const flask = event.create('kubejs:water_flask', 'tfc:fluid_container')
+	let flask = event.create('kubejs:water_flask', 'tfc:fluid_container')
 	flask.capacity(750)
 	flask.allowedFluids('minecraft:water')
 	flask.placeInWorld(true)
@@ -51,7 +51,7 @@ StartupEvents.registry('item', event => {
 	// Use the bucket as the base and a second texture for the liquid.
 	flask.textures('minecraft:item/bucket', 'minecraft:item/water_bucket')
 	// Set the second item ID and use the TFC glass bottle builder.
-	const vial = event.create('kubejs:sample_vial', 'tfc:glass_bottle')
+	let vial = event.create('kubejs:sample_vial', 'tfc:glass_bottle')
 	vial.capacity(250)
 	vial.breakChanceSupplier(() => 0.1)
 	vial.texture('minecraft:item/glass_bottle')

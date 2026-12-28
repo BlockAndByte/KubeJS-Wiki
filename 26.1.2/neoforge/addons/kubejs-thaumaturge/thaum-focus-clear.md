@@ -44,10 +44,10 @@ PlayerEvents.tick(event => {
 	if (focusclearChecked) return
 	focusclearChecked = true
 	// Create a focus without putting it in the inventory.
-	const focus = Item.of('thaumaturge:focus_1')
+	let focus = Item.of('thaumaturge:focus_1')
 	// Build a Bolt followed by Fire.
 	// Style, parts.
-	const spell = Spells.chain('instant', ['thaumaturge:bolt', 'thaumaturge:fire'])
+	let spell = Spells.chain('instant', ['thaumaturge:bolt', 'thaumaturge:fire'])
 	// Focus, spell.
 	Spells.setSpell(focus, spell)
 	// Focus, spell.

@@ -34,7 +34,7 @@ ItemEvents.modification(event => {
 	// Supply the item ID and configuration callback.
 	event.modify('minecraft:emerald', item => {
 		// Return different bonuses depending on the equipped slot.
-		const rules = CurioCapability.create()
+		let rules = CurioCapability.create()
 			.modifyFortuneLevel(slot => slot.identifier() == 'ring' ? 2 : 0)
 			.modifyLootingLevel(slot => slot.identifier() == 'ring' ? 1 : 0)
 			.isEnderMask(slot => slot.identifier() == 'head')

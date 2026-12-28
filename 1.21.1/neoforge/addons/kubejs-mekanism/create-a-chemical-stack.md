@@ -37,9 +37,9 @@ Save this in `kubejs/server_scripts/kubejs-mekanism_create-a-chemical-stack.js`.
 // Read a chemical stack when the server loads.
 ServerEvents.loaded(event => {
 	// Look up hydrogen in the chemical registry.
-	const hydrogen = MekanismChemical.of('mekanism:hydrogen')
+	let hydrogen = MekanismChemical.of('mekanism:hydrogen')
 	// Use the hydrogen holder and an amount of 250.
-	const gas = MekanismChemical.stack(hydrogen, 250)
+	let gas = MekanismChemical.stack(hydrogen, 250)
 	console.info('Hydrogen amount: ' + gas.amount)
 })
 ```

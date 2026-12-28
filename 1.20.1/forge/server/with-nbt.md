@@ -35,11 +35,11 @@ Save this in `kubejs/server_scripts/with-nbt.js`. Start the server.
 // Merge stack NBT.
 ServerEvents.loaded(event => {
 	// Start with an untagged stick.
-	const s = Item.of('minecraft:stick')
+	let s = Item.of('minecraft:stick')
 	// Pass the item, count and NBT.
-	const stack = Item.of(s, 3, { test: 1 })
+	let stack = Item.of(s, 3, { test: 1 })
 	// Add a second field to the tagged stack.
-	const merged = stack.withNBT({ more: 2 })
+	let merged = stack.withNBT({ more: 2 })
 	console.info(
 		'with-nbt nbt ' +
 			[

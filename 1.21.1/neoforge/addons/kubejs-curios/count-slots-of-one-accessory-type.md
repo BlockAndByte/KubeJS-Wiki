@@ -30,7 +30,7 @@ Save this in `kubejs/server_scripts/kubejs-curios_count-slots-of-one-accessory-t
 // Check the ring slots available to a player at login.
 PlayerEvents.loggedIn(event => {
 	// Count only slots registered as rings.
-	const rings = event.player.getCuriosSlotCount('ring')
+	let rings = event.player.getCuriosSlotCount('ring')
 	console.info('Ring slots: ' + rings)
 })
 ```

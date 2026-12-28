@@ -37,9 +37,9 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Open the item registry.
-	const items = Registry.of('minecraft:item')
+	let items = Registry.of('minecraft:item')
 	// Look up minecraft:diamond_hoe in items.
-	const hoe = items.get('minecraft:diamond_hoe')
+	let hoe = items.get('minecraft:diamond_hoe')
 	console.info(
 		'reg-entry ' +
 			[

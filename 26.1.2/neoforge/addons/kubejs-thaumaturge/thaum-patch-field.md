@@ -27,7 +27,7 @@ ServerEvents.recipes(event => {
 	event.originalRecipes.forEach((id, recipe) => {
 		if (String(id) !== 'thaumaturge:infusion/verdant_charm_life') return
 		// Read the fields directly from the original JSON.
-		const data = recipe.json
+		let data = recipe.json
 		console.info('catalyst patch ' + (data.has('catalyst_patch') && !data.has('result')))
 	})
 })

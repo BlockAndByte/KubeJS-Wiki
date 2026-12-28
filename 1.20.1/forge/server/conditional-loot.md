@@ -27,7 +27,7 @@ ServerEvents.chestLootTables(event=>{
 	event.addChest('kubejs:pantry',table=>{
 		table.addPool(pool=>{
 			// Create the apple entry.
-			const a=pool.addItem('minecraft:apple')
+			let a=pool.addItem('minecraft:apple')
 			a.addConditionalFunction(fn=>{
 				fn.randomChance(1)
 				fn.count(4)

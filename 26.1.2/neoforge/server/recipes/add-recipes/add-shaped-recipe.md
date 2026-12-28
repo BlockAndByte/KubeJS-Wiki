@@ -50,7 +50,7 @@ Each call reuses the vanilla ID stored in `pickaxe` or `chestplate`.
 // Run these recipe changes when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
 	// Use the same ID when removing and recreating the pickaxe recipe.
-	const pickaxe = 'minecraft:diamond_pickaxe'
+	let pickaxe = 'minecraft:diamond_pickaxe'
 	// Remove the existing pickaxe recipe before reusing its ID.
 	event.remove({ id: pickaxe })
 	// Add the diamond pickaxe recipe with the pattern and ingredients below.
@@ -69,7 +69,7 @@ ServerEvents.recipes(event => {
 	).id(pickaxe)
 
 	// Use the same ID when removing and recreating the chestplate recipe.
-	const chestplate = 'minecraft:diamond_chestplate'
+	let chestplate = 'minecraft:diamond_chestplate'
 	// Remove the existing chestplate recipe before reusing its ID.
 	event.remove({ id: chestplate })
 	// Add the diamond chestplate recipe with the pattern and ingredients below.

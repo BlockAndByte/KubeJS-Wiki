@@ -40,9 +40,9 @@ Use a test player. Each matching click changes experience and the script leaves 
 BlockEvents.rightClicked('minecraft:bookshelf', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
-	const player = event.player
+	let player = event.player
 	// Store the xp level result in before.
-	const before = player.xpLevel
+	let before = player.xpLevel
 	player.addXPLevels(2)
 	console.info('player-levels ' + [before, player.xpLevel, player.xp].join(' / '))
 })

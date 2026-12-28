@@ -31,7 +31,7 @@ Save this in `kubejs/server_scripts/kubejs-oritech_build-a-fluid-input.js`. Rest
 // Inspect the result after the server loads.
 ServerEvents.loaded(event => {
 	// Specify water as the fluid and 250 as the amount.
-	const water = FluidInput.of('minecraft:water', 250)
+	let water = FluidInput.of('minecraft:water', 250)
 	console.info('Water amount: ' + water.amount)
 })
 ```

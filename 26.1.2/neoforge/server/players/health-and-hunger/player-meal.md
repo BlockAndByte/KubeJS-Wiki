@@ -44,17 +44,17 @@ Right-click a hay block with your main hand. Read the result in the server log.
 BlockEvents.rightClicked('minecraft:hay_block', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
-	const player = event.player
+	let player = event.player
 	// Store the food level result in food.
-	const food = player.foodLevel
+	let food = player.foodLevel
 	// Read the player’s food saturation.
-	const saturation = player.saturation
+	let saturation = player.saturation
 	player.foodLevel = 10
 	player.saturation = 1
 	// Nutrition, saturation.
 	player.addFood(3, 0.5)
 	// Set the initial result value.
-	const result = [player.foodLevel, player.saturation].join(' / ')
+	let result = [player.foodLevel, player.saturation].join(' / ')
 	player.foodLevel = food
 	player.saturation = saturation
 	console.info('player-meal ' + result)

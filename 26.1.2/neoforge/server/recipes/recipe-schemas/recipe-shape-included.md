@@ -28,9 +28,9 @@ The example takes the first match for `minecraft:glass` during `ServerEvents.rec
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
 	// Find the minecraft:glass recipe.
-	const recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
+	let recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
 	// Read the schema attached to the glass recipe.
-	const source = recipe.schema
+	let source = recipe.schema
 	console.info('recipe-shape-included ' + source.includedKeys.size())
 })
 ```

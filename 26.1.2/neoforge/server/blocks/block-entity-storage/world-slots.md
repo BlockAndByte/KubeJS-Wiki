@@ -42,7 +42,7 @@ Compare `block.inventory.slots` with the number of slots returned by `block.getI
 BlockEvents.rightClicked('minecraft:barrel', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.
-	const block = event.block
+	let block = event.block
 	console.info(
 		'world-slots ' +
 			(block.inventory.slots + ' / ' + block.getInventory('up').slots)

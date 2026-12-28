@@ -33,7 +33,7 @@ This example replaces all original bonus chest loot. Run it separately from othe
 // Edit the bonus chest with LootJS
 LootJS.lootTables(event => {
 	// Find the vanilla bonus chest
-	const table = event.getLootTable('minecraft:chests/spawn_bonus_chest')
+	let table = event.getLootTable('minecraft:chests/spawn_bonus_chest')
 	table.clear()
 	// Set remaining tool durability
 	table.createPool(pool => {

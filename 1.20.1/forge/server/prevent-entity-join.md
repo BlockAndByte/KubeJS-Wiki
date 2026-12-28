@@ -55,16 +55,16 @@ EntityEvents.drops('minecraft:pig', event => {
 // Run the controlled trials.
 ServerEvents.loaded(event => {
 	// Use the Overworld.
-	const l = event.server.overworld()
+	let l = event.server.overworld()
 	active = true
 	function spawn(stop) {
 		blocked = stop
 		// Create the test pig.
-		const pig = l.createEntity('minecraft:pig')
+		let pig = l.createEntity('minecraft:pig')
 		// Move to the given X, Y and Z coordinates. Y sets the height.
 		pig.setPosition(3, 80, 0)
 		// Record whether it joined.
-		const added = l.addFreshEntity(pig)
+		let added = l.addFreshEntity(pig)
 		console.info(
 			'join ' + [added, l.getEntity(pig.uuid) != null].join('/')
 		)
@@ -72,7 +72,7 @@ ServerEvents.loaded(event => {
 	}
 	spawn(true)
 	// Select the pig for the death check.
-	const pig = spawn(false)
+	let pig = spawn(false)
 	function hit(stop) {
 		blocked = stop
 		pig.invulnerableTime = 0

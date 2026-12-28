@@ -28,15 +28,15 @@ Save this in `kubejs/server_scripts/ignore-nbt.js`. Start the server.
 // Ignore stack tags.
 ServerEvents.loaded(event => {
 	// Prepare an unenchanted hoe.
-	const basic = Item.of('minecraft:diamond_hoe')
+	let basic = Item.of('minecraft:diamond_hoe')
 	// Pass the enchantment and level.
-	const tool = basic.enchant('minecraft:unbreaking', 2)
+	let tool = basic.enchant('minecraft:unbreaking', 2)
 	// Start with an untagged stick.
-	const plain = Item.of('minecraft:stick')
+	let plain = Item.of('minecraft:stick')
 	// Add the required grade.
-	const marked = plain.withNBT({ grade: 1 })
+	let marked = plain.withNBT({ grade: 1 })
 	// Add another field.
-	const extra = marked.withNBT({ counted: 2 })
+	let extra = marked.withNBT({ counted: 2 })
 	console.info(
 		'ignore-nbt ignore ' +
 			[

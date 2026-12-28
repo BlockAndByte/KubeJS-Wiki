@@ -24,7 +24,7 @@ Set `drop.ticksUntilDespawn` to the number of ticks remaining for this item enti
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the entity used by this example.
-	const drop = event.server.overworld().createEntity('minecraft:item')
+	let drop = event.server.overworld().createEntity('minecraft:item')
 	drop.item = Item.of('minecraft:diamond_hoe')
 	drop.ticksUntilDespawn = 250
 	console.info('entity-drop-remaining ' + drop.ticksUntilDespawn)

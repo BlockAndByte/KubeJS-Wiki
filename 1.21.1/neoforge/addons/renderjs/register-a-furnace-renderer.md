@@ -31,7 +31,7 @@ This client event requires a startup script. Supply the block entity type and a 
 // Register a renderer for the vanilla furnace block entity.
 ClientEvents.blockEntityRendererRegistry(event => {
 	// Create a renderer for the distance check.
-	const renderer = RenderJSBlockEntityRenderer.create()
+	let renderer = RenderJSBlockEntityRenderer.create()
 	// Leave the normal block model in place without adding a custom drawing.
 	renderer.setCustomRender((self, context) => {})
 	// Supply the block entity type and its renderer provider.

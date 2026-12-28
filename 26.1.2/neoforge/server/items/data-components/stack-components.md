@@ -35,7 +35,7 @@ Runs when the server finishes loading.
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
 	// Item, count, components.
-	const hoe = Item.of('minecraft:diamond_hoe', 1, { 'minecraft:damage': 8 })
+	let hoe = Item.of('minecraft:diamond_hoe', 1, { 'minecraft:damage': 8 })
 	console.info('damage_count ' + hoe.toItemString())
 })
 ```

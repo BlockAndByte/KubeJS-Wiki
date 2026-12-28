@@ -24,18 +24,18 @@ Compare the default, infinite and zero delays in `delays`. The example inspects 
 // Control pickup delay.
 ServerEvents.loaded(event => {
 	// Create an item entity without adding it to the world.
-	const drop = event.server.overworld().createEntity('minecraft:item')
+	let drop = event.server.overworld().createEntity('minecraft:item')
 	drop.setItem(Item.of('minecraft:stick'))
 	drop.setLifespan(900)
 	drop.setTicksUntilDespawn(150)
 	// Read the remaining time.
-	const left = drop.getTicksUntilDespawn()
+	let left = drop.getTicksUntilDespawn()
 	drop.setDefaultPickUpDelay()
 	// Record the default pickup delay.
-	const def = drop.nbt.PickupDelay
+	let def = drop.nbt.PickupDelay
 	drop.setInfinitePickUpDelay()
 	// Record the infinite pickup delay.
-	const inf = drop.nbt.PickupDelay
+	let inf = drop.nbt.PickupDelay
 	drop.setNoPickUpDelay()
 	drop.setNoDespawn()
 	console.info(

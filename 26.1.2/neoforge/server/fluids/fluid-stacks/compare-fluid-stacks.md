@@ -36,12 +36,12 @@ Right-click light blue concrete with your main hand. Check the three comparison 
 BlockEvents.rightClicked('minecraft:light_blue_concrete', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Compare water stacks with different amounts.
-	const cup = Fluid.water(250)
+	let cup = Fluid.water(250)
 	// Use a full bucket to test whether the amount affects equality.
-	const bucket = Fluid.water(1000)
+	let bucket = Fluid.water(1000)
 	// Give a third stack a custom name.
 	// Fluid ID, amount in mB, components.
-	const spring = Fluid.of('minecraft:water', 250, { 'minecraft:custom_name': 'Spring Water' })
+	let spring = Fluid.of('minecraft:water', 250, { 'minecraft:custom_name': 'Spring Water' })
 	console.info('RESULT fluidcompare.ids ' + [cup == 'water', spring == 'minecraft:water', cup == 'minecraft:lava'].join('/'))
 	console.info('RESULT fluidcompare.stacks ' + [cup == bucket, cup == spring, cup == Fluid.lava(250)].join('/'))
 	console.info('RESULT fluidcompare.amount ' + [cup.getAmount(), bucket.getAmount()].join('/'))

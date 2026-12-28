@@ -31,16 +31,16 @@ Save this in `kubejs/server_scripts/kubejs-curios_clear-curios-attribute-bonuses
 CuriosJSEvents.attributeModifier(event => {
 	if (event.stack.id != 'minecraft:amethyst_shard' || !event.player) return
 	// Read the current modifiers and select the first health bonus.
-	const list = event.modifiers
+	let list = event.modifiers
 	if (list.isEmpty()) return
 	// Read the attribute and its modifier together.
-	const entry = list.entries().iterator().next()
+	let entry = list.entries().iterator().next()
 	// Keep the attribute key.
-	const attribute = entry.key
+	let attribute = entry.key
 	// Keep the modifier value.
-	const bonus = entry.value
+	let bonus = entry.value
 	// Save the event context and initial size.
-	const stats = {
+	let stats = {
 		player: event.entity == event.player,
 		world: event.level != null && event.server != null && event.registries != null,
 		size: list.size()

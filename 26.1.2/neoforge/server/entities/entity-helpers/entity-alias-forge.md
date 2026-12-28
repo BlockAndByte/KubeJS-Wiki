@@ -33,9 +33,9 @@ Use `mob.forgePersistentData` to access the NeoForge compound. `getIntOr(key, fa
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the entity used by this example.
-	const mob = event.server.overworld().createEntity('minecraft:chicken')
+	let mob = event.server.overworld().createEntity('minecraft:chicken')
 	// Store the forge persistent data result in data.
-	const data = mob.forgePersistentData
+	let data = mob.forgePersistentData
 	// Key, value.
 	data.putInt('garden', 3)
 	// Key, fallback.

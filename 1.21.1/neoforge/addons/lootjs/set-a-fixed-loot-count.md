@@ -31,7 +31,7 @@ Save this in `kubejs/server_scripts/lootjs_set-a-fixed-loot-count.js`. Restart M
 // Add three amethyst shards to each simple dungeon chest roll.
 LootJS.modifiers(event => {
 	// Set a fixed reward count.
-	const count = 3
+	let count = 3
 	// Add the reward only to the simple dungeon loot table.
 	event.addTableModifier('minecraft:chests/simple_dungeon')
 		.addLoot(LootEntry.of('minecraft:amethyst_shard').setCount(count))

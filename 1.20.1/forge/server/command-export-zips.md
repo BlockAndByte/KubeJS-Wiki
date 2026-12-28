@@ -47,13 +47,13 @@ ServerEvents.highPriorityData(event => {
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('export', event => {
 	// Run a KubeJS command.
-	const run = cmd => event.server.runCommandSilent('kjs ' + cmd)
+	let run = cmd => event.server.runCommandSilent('kjs ' + cmd)
 	// Write event documentation.
-	const dump = run('dump_internals events')
+	let dump = run('dump_internals events')
 	// Export unpacked folders.
-	const folders = run('export pack_folders')
+	let folders = run('export pack_folders')
 	// Export archives.
-	const files = run('export pack_zips')
+	let files = run('export pack_zips')
 	console.info(
 		'export ' + [dump > 0, folders > 0, files === folders].join('/')
 	)

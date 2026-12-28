@@ -30,7 +30,7 @@ Save this in `kubejs/server_scripts/cobblemon-kubejs_read-a-player-s-party.js`. 
 // Check how many party members the player has at login.
 PlayerEvents.loggedIn(event => {
 	// Read the player's current party.
-	const party = CobblemonJS.pokemon.getParty(event.player)
+	let party = CobblemonJS.pokemon.getParty(event.player)
 	let count = 0
 	for (let entry of party) {
 		if (entry != null) count++

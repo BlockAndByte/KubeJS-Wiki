@@ -37,9 +37,9 @@ Runs when the server finishes loading.
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Store the raw identifier for use below.
-	const raw = '{"item":"minecraft:diamond_hoe","count":1}'
+	let raw = '{"item":"minecraft:diamond_hoe","count":1}'
 	// Parse the input as a JSON element.
-	const value = JsonIO.parseRaw(raw)
+	let value = JsonIO.parseRaw(raw)
 	console.info(
 		'json-hash ' +
 			[

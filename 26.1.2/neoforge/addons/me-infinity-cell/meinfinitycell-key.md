@@ -36,9 +36,9 @@ Use `AEKeyHelper.item(id)` for an item ID or `AEKeyHelper.ofItem(supplier)` for 
 // Compare two ways to identify an item when a player joins.
 PlayerEvents.loggedIn(event => {
 	// Resolve a key from the item ID.
-	const byId = AEKeyHelper.item('minecraft:stick').get()
+	let byId = AEKeyHelper.item('minecraft:stick').get()
 	// Resolve a key from a supplied stack.
-	const byStack = AEKeyHelper.ofItem(() => Item.of('minecraft:stick')).get()
+	let byStack = AEKeyHelper.ofItem(() => Item.of('minecraft:stick')).get()
 	console.info('Same stick key ' + byId.equals(byStack))
 })
 ```

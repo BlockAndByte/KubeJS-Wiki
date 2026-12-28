@@ -31,15 +31,15 @@ Use an isolated game. This temporarily edits the shared item definitions, affect
 ServerEvents.loaded(event => {
 	function check(id) {
 		// Select the underlying item definition.
-		const item = Item.of('minecraft:' + id).item
+		let item = Item.of('minecraft:' + id).item
 		// Save its original attribute map.
-		const original = item.kjs$getAttributeMap()
+		let original = item.kjs$getAttributeMap()
 		// Record the initial number of entries.
-		const count = original.size()
+		let count = original.size()
 		// Request the editable map.
-		const map = item.kjs$getMutableAttributeMap()
+		let map = item.kjs$getMutableAttributeMap()
 		// Choose one entry to remove.
-		const first = map.entries().iterator().next()
+		let first = map.entries().iterator().next()
 		try {
 			// Restore an item attribute map.
 			map.remove(first.getKey(), first.getValue())

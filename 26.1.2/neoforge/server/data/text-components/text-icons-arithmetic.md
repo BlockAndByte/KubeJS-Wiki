@@ -32,7 +32,7 @@ Read `.string` on the components returned by `TextIcons.plus()`, `TextIcons.minu
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Collect the icon components in log order.
-	const icons = [TextIcons.plus(), TextIcons.minus(), TextIcons.tilde()]
+	let icons = [TextIcons.plus(), TextIcons.minus(), TextIcons.tilde()]
 	console.info('text-icons-arithmetic ' + icons.map(icon => icon.string).join(' '))
 })
 ```

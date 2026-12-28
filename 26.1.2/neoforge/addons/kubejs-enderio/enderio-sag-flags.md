@@ -38,7 +38,7 @@ PlayerEvents.tick(event => {
 	sagflagsChecked = true
 	// Create an optional output with a one-in-four chance.
 	// SagMillOutput.of: output, chance, optional output. Item.of: item, count.
-	const output = SagMillOutput.of(Item.of('minecraft:bone_meal', 6), 0.25, true)
+	let output = SagMillOutput.of(Item.of('minecraft:bone_meal', 6), 0.25, true)
 	console.info('Mill options ' + output.chance() + '/' + output.optional)
 })
 ```

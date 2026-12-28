@@ -49,7 +49,7 @@ Change the recipe ending from `.id(id)` to `.category('misc').id(id)`. The recip
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
 	// Store the identifier for reuse below.
-	const id = 'minecraft:birch_planks'
+	let id = 'minecraft:birch_planks'
 	// Remove the entries matching this filter.
 	event.remove({ id })
 	// Craft four birch planks from one log in the birch logs tag.
@@ -77,7 +77,7 @@ Change the recipe ending from `.id(id)` to `.group('garden').category('misc').id
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
 	// Store the identifier for reuse below.
-	const id = 'minecraft:mushroom_stew'
+	let id = 'minecraft:mushroom_stew'
 	// Remove the entries matching this filter.
 	event.remove({ id })
 	// Craft one stew using both mushrooms and the bowl in any order.

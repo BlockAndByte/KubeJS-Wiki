@@ -32,7 +32,7 @@ Check base armor with Apothic Attributes installed.
 PlayerEvents.loggedIn(event => {
 	// Look up armor before modifiers.
 	// Entity, attribute ID.
-	const armor = ApothAttributes.getBaseValue(event.player, 'minecraft:armor')
+	let armor = ApothAttributes.getBaseValue(event.player, 'minecraft:armor')
 	console.info('Base armor ' + armor)
 })
 ```

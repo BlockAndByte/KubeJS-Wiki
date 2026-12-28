@@ -36,14 +36,14 @@ Pass a list of action IDs to `ItemFilter.toolAction` to require all of them. Use
 // Compare vanilla tools when LootJS loads the modifiers.
 LootJS.modifiers(event => {
 	// Require both stripping and scraping.
-	const both = ItemFilter.toolAction(['axe_strip', 'axe_scrape'])
+	let both = ItemFilter.toolAction(['axe_strip', 'axe_scrape'])
 	// Accept either stripping or digging with shears.
-	const either = ItemFilter.anyToolAction(['axe_strip', 'shears_dig'])
+	let either = ItemFilter.anyToolAction(['axe_strip', 'shears_dig'])
 
 	// Check the axe first, then the shears.
-	const axe = Item.of('minecraft:iron_axe')
+	let axe = Item.of('minecraft:iron_axe')
 	// Use shears to check the second alternative.
-	const shears = Item.of('minecraft:shears')
+	let shears = Item.of('minecraft:shears')
 	console.info('Axe: ' + both.test(axe) + '/' + either.test(axe))
 	console.info('Shears: ' + both.test(shears) + '/' + either.test(shears))
 })

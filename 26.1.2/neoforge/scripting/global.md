@@ -58,7 +58,7 @@ Save this file as `kubejs/server_scripts/stick-recipe.js`.
 // Narrow the vanilla stick recipe to birch planks.
 ServerEvents.recipes(event => {
 	// Build the ingredient from the item ID stored by the startup script.
-	const ingredient = Item.of(global.stickIngredient)
+	let ingredient = Item.of(global.stickIngredient)
 	// Replace the planks tag with the prepared birch planks ingredient.
 	// Filter, original, replacement.
 	event.replaceInput({ id: 'minecraft:stick' }, '#minecraft:planks', ingredient)

@@ -34,7 +34,7 @@ Save this in `kubejs/startup_scripts/formatted-item-name.js`. Restart the server
 // Register items at startup.
 StartupEvents.registry('item',event=>{
 	// Create a lamp with a formatted text component for its name.
-	const lamp=event.create('lamp').formattedDisplayName(Text.gold('Brass Lamp'))
+	let lamp=event.create('lamp').formattedDisplayName(Text.gold('Brass Lamp'))
 	// Enable the override first and then give the lantern a name.
 	event.create('lantern').formattedDisplayName().displayName('Old Lantern')
 })

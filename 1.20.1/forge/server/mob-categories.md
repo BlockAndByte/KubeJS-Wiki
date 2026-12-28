@@ -32,11 +32,11 @@ Read the last two entries in `types` for the squid and cod.
 // Check entity categories.
 ServerEvents.loaded(event => {
 	// Access the Overworld.
-	const l = event.server.overworld()
+	let l = event.server.overworld()
 	// Create the mount.
-	const pig = l.createEntity('minecraft:pig')
+	let pig = l.createEntity('minecraft:pig')
 	// Create the rider.
-	const z = l.createEntity('minecraft:zombie')
+	let z = l.createEntity('minecraft:zombie')
 	pig.x = 1.5
 	pig.y = 80
 	pig.z = 2.5
@@ -45,19 +45,19 @@ ServerEvents.loaded(event => {
 	z.setPosition(2, 80, 2)
 	z.spawn()
 	// Read the level scoreboard.
-	const board = l.scoreboard
+	let board = l.scoreboard
 	// Register the sample team.
-	const team = board.addPlayerTeam('sample')
+	let team = board.addPlayerTeam('sample')
 	// Read the original team ID.
-	const prior = pig.teamId
+	let prior = pig.teamId
 	// Check entity categories.
 	board.addPlayerToTeam(String(pig.uuid), team)
 	// Record the pig coordinates.
-	const location = [pig.x, pig.y, pig.z]
+	let location = [pig.x, pig.y, pig.z]
 	// Check entity categories.
-	const mounted = z.startRiding(pig, true)
+	let mounted = z.startRiding(pig, true)
 	// Count the passengers before dismounting.
-	const size = pig.passengers.size()
+	let size = pig.passengers.size()
 	z.stopRiding()
 	console.info('pos ' + [location.join('/')].join('/'))
 	console.info(

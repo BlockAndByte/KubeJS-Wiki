@@ -8876,5 +8876,2689 @@
     "mod": "Core",
     "issues": false,
     "examples": 1
+  },
+  "addon.kubethaum.kubethaum-infernal-bonus": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "// Apply the bonus after mod data loads.\nServerEvents.generateData"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.check-research-entry": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.research"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.aer-crystals": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.loaded"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.wand-vis": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.loaded"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.crucible-gravel": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.recipes"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.overview": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [],
+    "events": [],
+    "status": "Reference",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 0
+  },
+  "core.server.export-mod-recipes": {
+    "goal": "Craft and change recipes",
+    "topic": "Inspect recipes",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.recipes",
+      "ServerEvents.commandRegistry"
+    ],
+    "status": "Example",
+    "mod": "General",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.remove-infernal-bonus": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "// Remove the bonus after Thaumaturge supplies its data.\nServerEvents.generateData"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.replace-infernal-bonus": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "// Apply the replacement after Thaumaturge supplies its bonuses.\nServerEvents.generateData"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.wand-copy": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "PlayerEvents.loggedIn"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.tube-filter": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "PlayerEvents.loggedIn"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": true,
+    "examples": 1
+  },
+  "addon.kubethaum.jar-item": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "PlayerEvents.loggedIn"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.phial": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "PlayerEvents.loggedIn"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.scan-aspects": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "PlayerEvents.loggedIn"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.warp": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "PlayerEvents.loggedIn"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.aura": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "PlayerEvents.loggedIn"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.drain-vis": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "PlayerEvents.loggedIn"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.flux": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "PlayerEvents.loggedIn"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.pressure": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "PlayerEvents.loggedIn"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.aura-room": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "PlayerEvents.loggedIn"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.taint-check": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "PlayerEvents.loggedIn"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.jar-check": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.commandRegistry"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.jar-transfer": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.commandRegistry"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.field-notes": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.research"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.research-copy": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.research"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.addendum": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.research"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.category": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.research"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.stage-edit": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.research"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.stage-order": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.research"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.category-edit": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.research"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.research-links": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.research"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.construct": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.research"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.replace-entry": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.research"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.inspect-tree": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.research"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.advance-ready": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.commandRegistry"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.research-state": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "PlayerEvents.loggedIn"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.open-notes": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.commandRegistry"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.advance-notes": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.commandRegistry"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.skip-notes": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.commandRegistry"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.finish-notes": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.commandRegistry"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.forget-notes": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.commandRegistry"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.popup-notes": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.commandRegistry"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.prepare-alchemy": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.commandRegistry"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.grant-alchemy": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.commandRegistry"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.revoke-alchemy": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.commandRegistry"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.alchemy-points": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.commandRegistry"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.finish-alchemy": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.commandRegistry"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.all-research": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.commandRegistry"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.reset-research": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.commandRegistry"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.on-unlocked": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.researchUnlocked"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.on-advanced": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.researchStageAdvanced"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.on-completed": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.researchCompleted"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.on-knowledge": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.knowledgeGained"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.spell-cast": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellCast"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.spell-casted": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellCasted"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.spell-effect": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellEffect"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.spell-node": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellNode"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.spell-inscribe": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellInscribe"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.scripted-spell": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.scriptedSpell"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.infusion-result": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.infusionCrafted"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.crucible-result": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.crucibleCrafted"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.decompose": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.crucibleDecompose"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.arcane-cost": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.arcaneCraftCost"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.scan-stack": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "PlayerEvents.loggedIn"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": true,
+    "examples": 1
+  },
+  "addon.kubethaum.research-rule": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.research"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.filter-targets": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellNode"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.delay-spell": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.scriptedSpell"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.arcane-aura": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.arcaneCraftCost"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.base-aspects": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.generateData"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.replace-aspects": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.generateData"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.remove-aspects": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.generateData"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.registry-entry": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.generateData"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.require-entry": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.recipes"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.require-stage": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.recipes"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.aspect-cost": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.recipes"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.recipe-stage": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.recipes"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.gate-entry": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.recipes"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.gate-negative": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.recipes"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.gate-positive": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.recipes"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.spell-trace": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellEffect"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.spell-fx": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellEffect"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.arcane-crystals": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.arcaneCraftCost"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.arcane-wand": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.arcaneCraftCost"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.category-art": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.research"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.spell-vis-limit": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellCast"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.spell-complexity-limit": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellInscribe"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.spell-weak-effect": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellEffect"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.spell-empty-node": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellNode"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.spell-hit-face": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellNode"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.spell-first-hit": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellNode"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.spell-miss": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellNode"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.wand-style": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellCasted"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.wand-path": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellNode"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.wand-heal": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellEffect"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.wand-charged": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellCast"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.wand-stop": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellCast"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.wand-discount": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellCast"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": true,
+    "examples": 1
+  },
+  "addon.kubethaum.wand-boost": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellEffect"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.wand-pulses": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellCasted"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.wand-creature": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellEffect"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.wand-stone": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellEffect"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.wand-guard": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellEffect"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.wand-route": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellNode"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.wand-flight": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellCasted",
+      "ThaumaturgeEvents.spellEffect"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.wand-dry": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellCast"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.wand-sky": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellNode"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.wand-release": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellCast"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.wand-cutoff": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellCast"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.crucible-drop": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.crucibleDecompose"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.crucible-coal": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.recipes"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.crucible-output": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.crucibleCrafted"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.crucible-substitute": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.crucibleDecompose"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.crucible-access": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.recipes"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.crucible-early": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.recipes"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.crucible-stages": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.recipes"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.crucible-pair": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.recipes"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.wand-node": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ItemEvents.rightClicked"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.meter-block": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ItemEvents.rightClicked"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.meter-known": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ItemEvents.rightClicked"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.wand-guard-charge": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ItemEvents.rightClicked"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.bench-brick": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.recipes"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.bench-pass": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.arcaneCraftCost"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.bench-ignis": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.arcaneCraftCost"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.bench-no-aura": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.arcaneCraftCost"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.bench-waiver": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.arcaneCraftCost"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.bench-expensive": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.recipes"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.bench-crystals": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.recipes"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.focus-start": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellInscribe"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.focus-book": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellInscribe"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.focus-reserve": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellInscribe"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.focus-follow": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellInscribe",
+      "ThaumaturgeEvents.spellCasted"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.bench-discount": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.arcaneCraftCost"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.focus-style": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellInscribe"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.alembic-terra": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.commandRegistry"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.tube-monitor": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.commandRegistry"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.tube-terra": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.commandRegistry"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": true,
+    "examples": 1
+  },
+  "addon.kubethaum.jar-place": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.commandRegistry"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.jar-label": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.commandRegistry"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.jar-overflow": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.commandRegistry"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.jar-top-up": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.commandRegistry"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.phial-test": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.commandRegistry"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.phial-room": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.commandRegistry"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.jar-mark": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.commandRegistry"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.tube-phial": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ServerEvents.commandRegistry"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.book-sticks": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ItemEvents.rightClicked"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.research-cow": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ItemEvents.rightClicked"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.dirt-notes": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ItemEvents.rightClicked"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.notes-theory": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.researchUnlocked"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.wand-notes": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellCast"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.wand-theory": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellCast"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.wand-training": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellCasted"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.wand-practice": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellEffect"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.charge-notes": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellCast"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.channel-notes": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellCast"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.meter-knowledge": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.knowledgeGained"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.charge-warp": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellCasted"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.warp-limit": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellCast"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.soap-warp": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ItemEvents.rightClicked"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.soap-ward": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ItemEvents.rightClicked"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.wand-offhand-warp": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellCast"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.boots-warp": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ItemEvents.rightClicked"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.wand-flux": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellCast"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.wand-cleanup": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellCasted"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.wand-aura-check": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellCast"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.cast-style-value": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellCasted"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.heal-context": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellEffect"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.bench-read": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.arcaneCraftCost"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.focus-summary": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellInscribe"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.pot-source": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.crucibleDecompose"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.clay-source": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.crucibleCrafted"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.aura-cast-chunk": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellCasted"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": true,
+    "examples": 1
+  },
+  "addon.kubethaum.aura-cast-flux": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellCasted"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.stage-pay": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.researchStageAdvanced"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": true,
+    "examples": 1
+  },
+  "addon.kubethaum.award-reader": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.knowledgeGained"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.taint-origin": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellCast"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.scan-progress": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ItemEvents.rightClicked"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.coal-dropper": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.crucibleDecompose"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.clay-maker": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.crucibleCrafted"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
+  },
+  "addon.kubethaum.heal-setting": {
+    "goal": "Use addons",
+    "topic": "KubeThaum",
+    "also": [],
+    "sides": [
+      "server"
+    ],
+    "events": [
+      "ThaumaturgeEvents.spellEffect"
+    ],
+    "status": "Example",
+    "mod": "KubeThaum",
+    "issues": false,
+    "examples": 1
   }
 }

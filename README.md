@@ -46,7 +46,7 @@ If the label changes, edit the matching link in `26.1.2/neoforge/_navigation.md`
 
 Use actual tabs for indentation inside JavaScript code blocks. The website displays a tab at four spaces. Keep recipe spaces inside quoted pattern rows exactly as written.
 
-- Prefer `const`. Use `let` for reassigned variables. Preserve version-specific syntax when changing it would alter behavior.
+- Reserve `const` for fixed top-level bindings. Use `let` for reassignment and in all nested scopes, including callbacks and loops. Rhino can fail to redeclare a local `const` on repeated execution.
 - Use descriptive `camelCase` variable names. Use `SCREAMING_SNAKE_CASE` for named constants, while ordinary immutable local variables remain `camelCase`.
 - Name event callback parameters `event`. Prefer arrow functions and omit parentheses around one simple parameter. Preserve functions that depend on their own `this`, `arguments`, constructor behavior or generator semantics.
 - Use the `minecraft:` namespace for vanilla item IDs. Use single quotes unless double quotes avoid unnecessary escaping.

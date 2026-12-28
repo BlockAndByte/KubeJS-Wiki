@@ -33,7 +33,7 @@ Read the result in the server log.
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Look up the oak log block.
-	const obj = Block.getBlock('minecraft:oak_log')
+	let obj = Block.getBlock('minecraft:oak_log')
 	console.info(
 		'Check tag membership for an oak log (holder block positive) = ' +
 			obj.hasTag('minecraft:logs')
@@ -43,7 +43,7 @@ ServerEvents.loaded(event => {
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Look up the oak log block.
-	const obj = Block.getBlock('minecraft:oak_log')
+	let obj = Block.getBlock('minecraft:oak_log')
 	console.info(
 		'Check tag membership for an oak log (holder block negative) = ' +
 			obj.hasTag('minecraft:missing_example')

@@ -41,7 +41,7 @@ Files.fileWatchStopped(event => {
 // Demonstrate the relative path issue in an isolated world.
 ServerEvents.loaded(event => {
 	// Only create the example if the directory is new.
-	const dir = 'kubejs/watch-relative'
+	let dir = 'kubejs/watch-relative'
 	if (FilesJS.exists(dir)) return
 	FilesJS.createDirectory(dir)
 	// Write the initial item to a file in this directory.

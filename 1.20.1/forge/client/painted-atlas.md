@@ -29,9 +29,9 @@ ClientEvents.paintScreen(event => {
 	if (t < 36 || done || event.inventory) return
 	done = true
 	// Read the Painter for this frame.
-	const p = event.painter
+	let p = event.painter
 	// Find the tool sprite by ID.
-	const tool = Painter.getObject('tool')
+	let tool = Painter.getObject('tool')
 	console.info(
 		'units ' +
 			[

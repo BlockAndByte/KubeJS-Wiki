@@ -32,7 +32,7 @@ Use Applied Energistics 2 to inspect how the two input form assigns slots.
 PlayerEvents.loggedIn(event => {
 	// Put a stick in the middle and an apple in the bottom slot.
 	// Middle, bottom.
-	const pressSlots = InscriberRecipe.inputs('minecraft:stick', 'minecraft:apple')
+	let pressSlots = InscriberRecipe.inputs('minecraft:stick', 'minecraft:apple')
 	console.info('Inscriber slots ' + [pressSlots.top().present, pressSlots.middle().test(Item.of('minecraft:stick')), pressSlots.bottom().present].join('/'))
 })
 ```

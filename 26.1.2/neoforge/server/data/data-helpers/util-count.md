@@ -38,7 +38,7 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Store the new counting map result in counts.
-	const counts = Utils.newCountingMap()
+	let counts = Utils.newCountingMap()
 	// Entry, count.
 	counts.set('stick', 2)
 	// Entry, increment.

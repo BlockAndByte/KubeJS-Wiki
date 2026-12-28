@@ -35,7 +35,7 @@ Runs when the server finishes loading.
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
 	// Item ID, component values.
-	const stack = Item.of('minecraft:diamond_hoe', {
+	let stack = Item.of('minecraft:diamond_hoe', {
 		'minecraft:lore': [{ text: 'Garden' }]
 	})
 	console.info('stack-set-lore ' + stack.toItemString())

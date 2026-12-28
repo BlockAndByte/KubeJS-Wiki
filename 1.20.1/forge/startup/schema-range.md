@@ -24,14 +24,14 @@ The helper chooses a numeric range factory by name and supplies the lower and up
 // Limit a recipe number to a range.
 StartupEvents.recipeSchemaRegistry(event => {
 	// Access the recipe component factories.
-	const c = event.components
+	let c = event.components
 	function read(name, value) {
 		// Limit a recipe number to a range.
 		return Number(c[name]().read(null, value))
 	}
 	function range(name) {
 		// Build the requested component with bounds of 2 and 7.
-		const comp = c[name]({ min: 2, max: 7 })
+		let comp = c[name]({ min: 2, max: 7 })
 		// Limit a recipe number to a range.
 		return [1, 5, 9].map(x => Number(comp.read(null, x))).join(',')
 	}

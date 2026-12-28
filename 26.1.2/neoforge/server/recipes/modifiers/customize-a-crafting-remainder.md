@@ -60,7 +60,7 @@ ServerEvents.modifyRecipeIngredient('minecraft:return_bowl', event => {
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
 	// Store the identifier for reuse below.
-	const id = 'minecraft:mushroom_stew'
+	let id = 'minecraft:mushroom_stew'
 	// Remove the entries matching this filter.
 	event.remove({ id })
 	// Add a shapeless recipe using the output and ingredients below.

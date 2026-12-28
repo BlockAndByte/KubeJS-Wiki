@@ -36,7 +36,7 @@ Save this in `kubejs/server_scripts/lootjs_add-an-item-after-a-chest-rolls.js`. 
 // Add a hoe after the dungeon chest table rolls.
 LootJS.lootTables(event => {
 	// Select the vanilla dungeon chest table.
-	const dungeon = event.getLootTable('minecraft:chests/simple_dungeon')
+	let dungeon = event.getLootTable('minecraft:chests/simple_dungeon')
 	// Receive the loot context and the generated items.
 	dungeon.onDrop((context, bucket) => {
 		bucket.addItem(Item.of('minecraft:diamond_hoe'))

@@ -40,7 +40,7 @@ Receives the login event for the player who joined.
 // Give each player a first-visit reward when their flag is absent.
 PlayerEvents.loggedIn(event => {
 	// Read the persistent data attached to this player.
-	const data = event.player.persistentData
+	let data = event.player.persistentData
 	// Key, fallback.
 	if (!data.getBooleanOr('example_received_hoe', false)) {
 		// Record that this player has received the reward.

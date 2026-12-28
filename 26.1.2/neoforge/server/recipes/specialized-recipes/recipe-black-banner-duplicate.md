@@ -38,7 +38,7 @@ Recreate the vanilla `minecraft:crafting_special_bannerduplicate` recipe under i
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
 	// Store the identifier for reuse below.
-	const id = 'minecraft:black_banner_duplicate'
+	let id = 'minecraft:black_banner_duplicate'
 	// Remove the entries matching this filter.
 	event.remove({ id })
 	// Add the recipe described by the JSON object below.

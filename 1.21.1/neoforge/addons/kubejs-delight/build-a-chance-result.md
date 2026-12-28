@@ -31,7 +31,7 @@ Save this in `kubejs/server_scripts/kubejs-delight_build-a-chance-result.js`. Re
 // Inspect the result after the server loads.
 ServerEvents.loaded(event => {
 	// Give a melon slice a one-in-two chance as a result.
-	const result = ChanceResult.of(Item.of('minecraft:melon_slice'), 0.5)
+	let result = ChanceResult.of(Item.of('minecraft:melon_slice'), 0.5)
 	console.info('Slice chance: ' + result.chance())
 })
 ```

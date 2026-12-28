@@ -33,7 +33,7 @@ Read the result in the server log. Changes apply only to the temporary stack.
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
 	// Item ID, component values.
-	const stack = Item.of('minecraft:player_head', {
+	let stack = Item.of('minecraft:player_head', {
 		'minecraft:note_block_sound': 'minecraft:block.note_block.bell'
 	})
 	console.info(

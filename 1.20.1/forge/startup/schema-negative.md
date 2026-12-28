@@ -51,14 +51,14 @@ The local helper selects the component by name and reads the second argument wit
 // Read negative recipe values.
 StartupEvents.recipeSchemaRegistry(event => {
 	// Access the recipe component factories.
-	const c = event.components
+	let c = event.components
 	function read(name, value) {
 		// Read negative recipe values.
 		return Number(c[name]().read(null, value))
 	}
 	function range(name) {
 		// Build the requested component with bounds of 2 and 7.
-		const comp = c[name]({ min: 2, max: 7 })
+		let comp = c[name]({ min: 2, max: 7 })
 		// Read negative recipe values.
 		return [1, 5, 9].map(x => Number(comp.read(null, x))).join(',')
 	}

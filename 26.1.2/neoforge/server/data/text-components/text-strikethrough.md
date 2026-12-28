@@ -39,9 +39,9 @@ Call `.strikethrough()` to enable the style on a text component. Pass `false` to
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Build the text component used below.
-	const on = Text.of('Diamond').strikethrough()
+	let on = Text.of('Diamond').strikethrough()
 	// Build the text component used below.
-	const off = Text.of('Diamond').strikethrough(false)
+	let off = Text.of('Diamond').strikethrough(false)
 	console.info(
 		'text-strikethrough ' +
 			(on.style.strikethrough + ' / ' + off.style.strikethrough)

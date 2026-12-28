@@ -26,7 +26,7 @@ Assign `drop.lifespan` in ticks to set the total lifespan of the item entity.
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the entity used by this example.
-	const drop = event.server.overworld().createEntity('minecraft:item')
+	let drop = event.server.overworld().createEntity('minecraft:item')
 	drop.item = Item.of('minecraft:diamond_hoe')
 	drop.lifespan = 400
 	console.info('entity-drop-life ' + drop.lifespan)

@@ -29,7 +29,7 @@ Read `stack.attributeModifiers.modifiers().size()` to count the entries before c
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
-	const stack = Item.of('minecraft:diamond_hoe')
+	let stack = Item.of('minecraft:diamond_hoe')
 	console.info(
 		'Check for item attribute modifiers = ' +
 			(stack.attributeModifiers.modifiers().size() > 0)

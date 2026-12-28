@@ -38,9 +38,9 @@ Save this in `kubejs/server_scripts/entityjs_override-a-look-controller-s-turn-c
 // Test a custom turn calculation on a temporary pig.
 ServerEvents.loaded(event => {
 	// Create a pig without adding it to the world.
-	const pig = event.server.overworld().createEntity('minecraft:pig')
+	let pig = event.server.overworld().createEntity('minecraft:pig')
 	// Supply the pig and a callback that configures its look controller.
-	const look = EntityJSUtils.createLookControl(pig, builder => {
+	let look = EntityJSUtils.createLookControl(pig, builder => {
 		builder.setRotateTowards(context => 7)
 	})
 	// Pass the current angle, target angle and normal step limit.

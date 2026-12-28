@@ -22,10 +22,10 @@ Load this server script before opening the test world.
 // Pass the registry and tag callback.
 ServerEvents.tags('item', event => {
 	// Get the sticks tag.
-	const tag = event.get('kubejs:sticks')
+	let tag = event.get('kubejs:sticks')
 	if (event.actions != null) {
 		// Count queued actions before adding the stick.
-		const before = event.actions.size()
+		let before = event.actions.size()
 		tag.add('minecraft:stick')
 		console.info(
 			'queue ' +

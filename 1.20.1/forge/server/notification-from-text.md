@@ -29,11 +29,11 @@ Load this server script before opening the test world.
 // Create a notification builder from text.
 ServerEvents.loaded(event => {
 	// Create a notification builder from text.
-	const i = InputItem.of(Ingredient.of('minecraft:stick'), 2)
+	let i = InputItem.of(Ingredient.of('minecraft:stick'), 2)
 	// Create a notification builder from text.
-	const o = OutputItem.of(Item.of('minecraft:diamond_hoe'), 0.5)
+	let o = OutputItem.of(Item.of('minecraft:diamond_hoe'), 0.5)
 	// Convert the sample data to JSON.
-	const j = JsonIO.of({ a: 4, tag: 'birch' })
+	let j = JsonIO.of({ a: 4, tag: 'birch' })
 	console.info(
 		'pair ' +
 			[
@@ -52,9 +52,9 @@ ServerEvents.loaded(event => {
 			].join('/')
 	)
 	// Create a notification builder from text.
-	const a = Notification.of(null, 'Tools')
+	let a = Notification.of(null, 'Tools')
 	// Create a notification builder from text.
-	const b = Notification.of(null, { text: 'Garden' })
+	let b = Notification.of(null, { text: 'Garden' })
 	console.info(
 		'toast ' +
 			// Create a notification builder from text.

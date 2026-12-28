@@ -40,16 +40,16 @@ Read `block.entityData` before merging a name so the script can restore the orig
 BlockEvents.rightClicked('minecraft:barrel', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.
-	const block = event.block
+	let block = event.block
 	// Store the entity data result in tag.
-	const tag = block.entityData
+	let tag = block.entityData
 	// Store the string or result in before.
 	// Key, fallback.
-	const before = tag.getStringOr('CustomName', 'unnamed')
+	let before = tag.getStringOr('CustomName', 'unnamed')
 	block.mergeEntityData({ CustomName: 'Pantry' })
 	// Store the string or result in changed.
 	// Key, fallback.
-	const changed = block.entityData.getStringOr('CustomName', 'unnamed')
+	let changed = block.entityData.getStringOr('CustomName', 'unnamed')
 	block.entityData = tag
 	console.info(
 		'world-entity-data ' +

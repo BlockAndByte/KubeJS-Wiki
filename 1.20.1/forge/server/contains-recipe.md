@@ -28,7 +28,7 @@ Pass an ID filter to ask whether any recipe matches.
 // Check whether a recipe exists.
 ServerEvents.recipes(event => {
 	// Select only the vanilla diamond hoe.
-	const exact = { id: 'minecraft:diamond_hoe' }
+	let exact = { id: 'minecraft:diamond_hoe' }
 	console.info(
 		'contains-recipe contains ' +
 			// Look for the vanilla recipe.

@@ -32,7 +32,7 @@ related:
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
 	// Item ID, component values.
-	const stack = Item.of('minecraft:pig_spawn_egg', {
+	let stack = Item.of('minecraft:pig_spawn_egg', {
 		'minecraft:entity_data': { id: 'minecraft:pig', Age: -100 }
 	})
 	console.info('stack-entity-data ' + stack.toItemString())

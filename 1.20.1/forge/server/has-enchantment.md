@@ -36,9 +36,9 @@ Save this in `kubejs/server_scripts/has-enchantment.js`. Start the server.
 // Check an enchantment level.
 ServerEvents.loaded(event => {
 	// Start with an unenchanted hoe.
-	const basic = Item.of('minecraft:diamond_hoe')
+	let basic = Item.of('minecraft:diamond_hoe')
 	// Pass the enchantment and level.
-	const tool = basic.enchant('minecraft:unbreaking', 2)
+	let tool = basic.enchant('minecraft:unbreaking', 2)
 	console.info(
 		'has-enchantment enchant ' +
 			[

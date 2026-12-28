@@ -31,7 +31,7 @@ Use FilesJS to read the new text when a script writes to a specific file.
 Files.fileChanged(event => {
 	if (String(event.path) !== 'kubejs/fjs_payload_temp.txt') return
 	// Read the text supplied by FilesJS
-	const text = event.content
+	let text = event.content
 	console.info(text)
 })
 ```

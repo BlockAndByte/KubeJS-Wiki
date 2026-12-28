@@ -33,7 +33,7 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create a player head for Steve.
-	const head = Item.playerHead('Steve')
+	let head = Item.playerHead('Steve')
 	console.info('stack-head ' + (head.id + ' / ' + head.toItemString()))
 })
 ```

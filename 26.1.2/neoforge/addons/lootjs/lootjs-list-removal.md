@@ -29,9 +29,9 @@ Call `cursor.next()` to reach the target, then `cursor.remove()` to remove that 
 LootJS.modifiers(event => {
 	// Prepare three entries in a fixed order.
 	// Entry, second entry, third entry.
-	const group = LootEntry.group('minecraft:emerald', 'minecraft:gold_ingot', 'minecraft:diamond_hoe')
+	let group = LootEntry.group('minecraft:emerald', 'minecraft:gold_ingot', 'minecraft:diamond_hoe')
 	// Advance to the second entry and remove only that entry.
-	const cursor = group.getEntries().iterator()
+	let cursor = group.getEntries().iterator()
 	cursor.next()
 	cursor.next()
 	cursor.remove()

@@ -46,7 +46,7 @@ Right-click a diamond block with your main hand. Read the result in the server l
 BlockEvents.rightClicked('minecraft:diamond_block', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
-	const player = event.player
+	let player = event.player
 	if (!player.inventory.empty) return
 	player.give(Item.of('minecraft:diamond_hoe'))
 	console.info('player-give ' + player.inventory.count('minecraft:diamond_hoe'))

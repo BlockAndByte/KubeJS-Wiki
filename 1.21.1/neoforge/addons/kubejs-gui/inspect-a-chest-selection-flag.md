@@ -26,7 +26,7 @@ Save this in `kubejs/server_scripts/kubejs-gui_inspect-a-chest-selection-flag.js
 // Read the editor flag when a player uses a chest.
 BlockEvents.rightClicked('minecraft:chest', event => {
 	// Read the internal flag from this chest's block entity.
-	const tagged = event.block.entity.streetskubegui$isTagged()
+	let tagged = event.block.entity.streetskubegui$isTagged()
 	console.info('Chest selected: ' + tagged)
 })
 ```

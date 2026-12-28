@@ -40,10 +40,10 @@ The example sets `player.xp` first, then assigns `player.xpLevel`. The second as
 BlockEvents.rightClicked('minecraft:light_blue_wool', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
-	const player = event.player
+	let player = event.player
 	player.xp = 10
 	// Store the xp level result in before.
-	const before = player.xpLevel
+	let before = player.xpLevel
 	player.xpLevel = 3
 	console.info('player-xp-mix ' + [before, player.xpLevel, player.xp].join(' / '))
 })

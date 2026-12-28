@@ -37,7 +37,7 @@ Save this in `kubejs/startup_scripts/toolsjs_register-a-brush.js`. Restart Minec
 // Create a brush using the ToolsJS item builder.
 StartupEvents.registry('item', event => {
 	// Choose the item ID and brush type.
-	const brush = event.create('kubejs:field_brush', 'brush')
+	let brush = event.create('kubejs:field_brush', 'brush')
 	brush.maxDamage(96)
 	console.info('Brush ID: ' + brush.id)
 })

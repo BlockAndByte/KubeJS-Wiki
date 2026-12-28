@@ -36,7 +36,7 @@ Save this in `kubejs/server_scripts/rangedjs_identify-the-block-hit-by-a-crossbo
 // Report the block a crossbow arrow strikes.
 ServerEvents.loaded(event => {
 	// Select the vanilla crossbow.
-	const weapon = Item.of('minecraft:crossbow').item
+	let weapon = Item.of('minecraft:crossbow').item
 	weapon.crossbow(properties => {
 		properties.onArrowHit(hit => {
 			hit.hitBlock(event => {

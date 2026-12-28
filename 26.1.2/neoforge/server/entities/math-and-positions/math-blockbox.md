@@ -38,9 +38,9 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Supply the X, Y and Z coordinates in that order.
-	const origin = KMath.block(0, 0, 0)
+	let origin = KMath.block(0, 0, 0)
 	// Supply the X, Y and Z coordinates in that order.
-	const end = KMath.block(2, 3, 4)
+	let end = KMath.block(2, 3, 4)
 	// Corner, second corner.
 	console.info('math-blockbox ' + (AABB.ofBlock(origin) + ' ' + AABB.ofBlocks(origin, end)))
 })

@@ -59,11 +59,11 @@ StartupEvents.registry('block', event => {
 		.blockEntity(info => info.inventory('garden', ['up'], 3, 2, 'minecraft:stick'))
 		.rightClick(ctx => {
 			// Get the block entity used by this example.
-			const be = ctx.block.entity
+			let be = ctx.block.entity
 			// Look up garden in be.inventoryWrappers.
-			const inv = be.inventoryWrappers.get('garden')
+			let inv = be.inventoryWrappers.get('garden')
 			// Format the inventory width, height and slot count.
-			const result = String([inv.width, inv.height, inv.slots].join(' / '))
+			let result = String([inv.width, inv.height, inv.slots].join(' / '))
 			// Key, value.
 			be.data.putString('last_check', result)
 			console.info(result)

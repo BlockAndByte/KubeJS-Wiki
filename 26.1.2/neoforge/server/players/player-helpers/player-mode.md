@@ -39,7 +39,7 @@ Check the starting game mode before changing `player.creativeMode`. Setting it t
 BlockEvents.rightClicked('minecraft:red_concrete', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
-	const player = event.player
+	let player = event.player
 	if (player.gameMode().name() !== 'SURVIVAL') return
 	// Set the initial creative value.
 	let creative = false

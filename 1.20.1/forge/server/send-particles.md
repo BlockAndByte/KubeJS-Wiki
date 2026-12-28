@@ -41,7 +41,7 @@ After joining, send `Client.player.sendData('particle')` once from a client tick
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('particle', event => {
 	// Center the effect above the sender.
-	const p = event.player
+	let p = event.player
 
 	// Send particles from the server.
 	p.level.spawnParticles('minecraft:flame', true, p.x, p.y + 1, p.z, 0, 0, 0, 17, 0)

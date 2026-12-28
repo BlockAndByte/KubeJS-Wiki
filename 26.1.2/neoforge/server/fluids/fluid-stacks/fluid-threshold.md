@@ -41,7 +41,7 @@ Right-click tuff with your main hand and check the server log.
 BlockEvents.rightClicked('minecraft:tuff', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Require one quarter of a bucket of water.
-	const sized = Fluid.sizedIngredientOfString('1B/4x minecraft:water').orThrow
+	let sized = Fluid.sizedIngredientOfString('1B/4x minecraft:water').orThrow
 	console.info('RESULT fluidlimits.threshold ' + [Fluid.water(249),Fluid.water(250),Fluid.water(251),Fluid.lava(250)].map(s => sized.test(s)).join('/'))
 })
 ```

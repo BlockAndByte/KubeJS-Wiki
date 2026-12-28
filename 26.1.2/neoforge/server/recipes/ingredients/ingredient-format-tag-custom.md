@@ -26,7 +26,7 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Match any item in the planks tag.
-	const ingredient = Ingredient.of('#minecraft:planks')
+	let ingredient = Ingredient.of('#minecraft:planks')
 	console.info('ingredient-format-tag-custom ' + ingredient.custom)
 })
 ```

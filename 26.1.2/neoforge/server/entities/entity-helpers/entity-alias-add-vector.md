@@ -40,7 +40,7 @@ Runs when the server finishes loading.
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the entity used by this example.
-	const mob = event.server.overworld().createEntity('minecraft:chicken')
+	let mob = event.server.overworld().createEntity('minecraft:chicken')
 	// Supply the X, Y and Z velocity components in order.
 	mob.setMotion(0.25, 0.5, -1)
 	// Supply the X, Y and Z velocity components in order.

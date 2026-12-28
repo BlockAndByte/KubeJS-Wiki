@@ -36,11 +36,11 @@ Files.fileContentChangedSignificantly(event => {
 // Change a small file after registering a watcher.
 ServerEvents.loaded(event => {
 	// Use a new folder to isolate this watch.
-	const dir = 'kubejs/watch-fruit'
+	let dir = 'kubejs/watch-fruit'
 	if (FilesJS.exists(dir)) return
 	FilesJS.createDirectory(dir)
 	// Use one text file for both writes.
-	const path = dir + '/item.txt'
+	let path = dir + '/item.txt'
 	// Start the file with apple.
 	FilesJS.writeFile(path, 'apple')
 	// Monitor this path with a change threshold of 0.1.

@@ -30,11 +30,11 @@ Round each coordinate down to the block containing the point. This matters for n
 // Round coordinates to a block position.
 ServerEvents.loaded(event => {
 	// Use k as a short name for KMath.
-	const k = KMath
+	let k = KMath
 	// Round coordinates to a block position.
-	const point = k.block(-1.2, 1.8, 3)
+	let point = k.block(-1.2, 1.8, 3)
 	// Round coordinates to a block position.
-	const vec = k.v3(1, 2, 3)
+	let vec = k.v3(1, 2, 3)
 	console.info(
 		'block-coordinates vectors ' +
 			[

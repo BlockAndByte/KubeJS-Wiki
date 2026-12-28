@@ -38,14 +38,14 @@ ItemEvents.modification(event => {
 	// Select emeralds and use a boolean rule.
 	event.modify('minecraft:emerald', item => {
 		// The callback gets a slot, damage source and recent hit flag.
-		const rules = CurioCapability.create()
+		let rules = CurioCapability.create()
 			.canDrop((slot, source, recentlyHit) => recentlyHit)
 		item.setCurioCapability(rules)
 	})
 	// Select diamonds and return an explicit rule.
 	event.modify('minecraft:diamond', item => {
 		// The third argument tells us whether the wearer was recently hit.
-		const rules = CurioCapability.create()
+		let rules = CurioCapability.create()
 			.dropRule((slot, source, recentlyHit) => recentlyHit ? 'always_drop' : 'always_keep')
 		item.setCurioCapability(rules)
 	})

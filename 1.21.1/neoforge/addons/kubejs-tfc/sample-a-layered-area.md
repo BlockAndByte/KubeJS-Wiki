@@ -38,7 +38,7 @@ Save this in `kubejs/server_scripts/kubejs-tfc_sample-a-layered-area.js`. Restar
 // Sample a field without generating terrain.
 ServerEvents.loaded(event => {
 	// Supply the coordinate function and seed. The function receives the context, X and Z.
-	const field = TFC.worldgen.layeredArea((context, x, z) => x - z, 23)
+	let field = TFC.worldgen.layeredArea((context, x, z) => x - z, 23)
 	// Read X 9 and Z 4.
 	console.info('Field value: ' + field.getAt(9, 4))
 })

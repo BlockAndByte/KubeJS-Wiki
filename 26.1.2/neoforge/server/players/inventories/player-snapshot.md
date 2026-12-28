@@ -41,14 +41,14 @@ related:
 BlockEvents.rightClicked('minecraft:cyan_concrete', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
-	const player = event.player
+	let player = event.player
 	if (!player.inventory.empty) return
 	// Index, stack.
 	player.inventory.setItem(0, Item.of('minecraft:diamond_hoe'))
 	// Move the items to a temporary container without queuing restoration.
-	const contents = player.captureInventory(false)
+	let contents = player.captureInventory(false)
 	// Check whether capture emptied the inventory.
-	const cleared = player.inventory.empty
+	let cleared = player.inventory.empty
 	// Index, stack.
 	player.inventory.setItem(0, contents.removeItemNoUpdate(0))
 	console.info('player-snapshot ' + (cleared + ' / ' + player.inventory.getItem(0).id))

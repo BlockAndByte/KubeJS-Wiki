@@ -26,7 +26,7 @@ In `OritechEvents.particleCollided`, check `event.recipeId` before calling `even
 // Cancel only the installed diamond collision recipe.
 OritechEvents.particleCollided(event => {
 	// A collision can have no matching recipe.
-	const id = event.recipeId
+	let id = event.recipeId
 	if (id != null && String(id) === 'oritech:particle/diamond') {
 		// Prevent the recipe output.
 		event.cancel()

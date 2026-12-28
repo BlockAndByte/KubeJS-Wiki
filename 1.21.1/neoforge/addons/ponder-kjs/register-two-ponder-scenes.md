@@ -55,7 +55,7 @@ Ponder.tags(event => {
 // Attach two scenes to the diamond hoe.
 Ponder.registry(event => {
 	// Select the tool and the tag for its scenes.
-	const tools = event.create('minecraft:diamond_hoe').tag('kubejs:farm_tools')
+	let tools = event.create('minecraft:diamond_hoe').tag('kubejs:farm_tools')
 	// Supply the scene ID, title and scene callback.
 	tools.scene('soil', 'Prepare soil', scene => {
 		scene.showBasePlate()

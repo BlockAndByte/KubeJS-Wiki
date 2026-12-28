@@ -31,9 +31,9 @@ Compare two minimum tier requirements using the same Magician orb.
 // Check minimum tiers when a player joins.
 PlayerEvents.loggedIn(event => {
 	// Create one Magician orb for both checks.
-	const magician = Item.of('neovitae:blood_orb_magician')
+	let magician = Item.of('neovitae:blood_orb_magician')
 	// Build an ingredient for the requested minimum.
-	const minimum = tier => Ingredient.of({ 'neoforge:ingredient_type': 'neovitae:orb_tier', tier: tier })
+	let minimum = tier => Ingredient.of({ 'neoforge:ingredient_type': 'neovitae:orb_tier', tier: tier })
 	console.info('Orb thresholds ' + minimum(2).test(magician) + '/' + minimum(3).test(magician))
 })
 ```

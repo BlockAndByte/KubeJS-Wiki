@@ -33,7 +33,7 @@ ItemEvents.modification(event => {
 	// Select diamonds and configure their capability.
 	event.modify('minecraft:diamond', item => {
 		// Append text without removing existing lines.
-		const rules = CurioCapability.create()
+		let rules = CurioCapability.create()
 			.modifySlotsTooltip(lines => {
 				lines.add(Text.of('Ring gem'))
 				return lines

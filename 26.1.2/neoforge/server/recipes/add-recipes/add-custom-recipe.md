@@ -37,7 +37,7 @@ Pass the vanilla green dye recipe JSON to `event.custom`. The script removes the
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
 	// Store the identifier for reuse below.
-	const id = 'minecraft:green_dye'
+	let id = 'minecraft:green_dye'
 	// Remove the entries matching this filter.
 	event.remove({ id })
 	// Add the recipe described by the JSON object below.

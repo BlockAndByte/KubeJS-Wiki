@@ -29,11 +29,11 @@ Pass the required item and a function that tests its NBT. The function receives 
 // Filter an ingredient by NBT.
 ServerEvents.loaded(event => {
 	// Use a stick as the required item.
-	const stick = Item.of('minecraft:stick')
+	let stick = Item.of('minecraft:stick')
 	// Test another item with the same grade.
-	const coal = Item.of('minecraft:coal')
+	let coal = Item.of('minecraft:coal')
 	// Filter an ingredient by NBT.
-	const graded = Ingredient.customNBT('minecraft:stick', nbt => nbt.grade === 1)
+	let graded = Ingredient.customNBT('minecraft:stick', nbt => nbt.grade === 1)
 	console.info(
 		'custom-nbt tagged ' +
 			[

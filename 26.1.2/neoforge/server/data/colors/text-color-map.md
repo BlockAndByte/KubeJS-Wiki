@@ -43,7 +43,7 @@ Runs when the server finishes loading.
 ServerEvents.loaded(event => {
 	// Store the create mapped result in color.
 	// Default, first value, second value.
-	const color = Color.createMapped('red', 'red', 'blue')
+	let color = Color.createMapped('red', 'red', 'blue')
 	console.info('text-color-map ' + color.toHexString())
 })
 ```

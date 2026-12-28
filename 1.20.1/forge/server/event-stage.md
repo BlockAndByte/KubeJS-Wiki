@@ -34,11 +34,11 @@ Receives the login event for the player who joined.
 // Handle player login.
 PlayerEvents.loggedIn(event=>{
 	// Read the original stage membership.
-	const before=event.hasGameStage('harvest')
+	let before=event.hasGameStage('harvest')
 	// Grant the harvest stage.
 	event.addGameStage('harvest')
 	// Check membership after granting it.
-	const during=event.hasGameStage('harvest')
+	let during=event.hasGameStage('harvest')
 	// Remove the temporary stage.
 	event.removeGameStage('harvest')
 })

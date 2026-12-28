@@ -36,7 +36,7 @@ Also install the [matching climate script](set-the-climate-for-the-orchard-crop.
 // Give a pickable crop two different products.
 StartupEvents.registry('block', event => {
 	// Name the block and select the TFC pickable crop builder.
-	const crop = event.create('kubejs:orchard_crop', 'tfc:pickable_crop')
+	let crop = event.create('kubejs:orchard_crop', 'tfc:pickable_crop')
 	crop.fruit('minecraft:apple')
 	crop.matureFruit('minecraft:golden_apple')
 })

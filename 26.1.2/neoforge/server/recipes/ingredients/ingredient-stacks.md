@@ -31,7 +31,7 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Match a stick.
-	const stick = Ingredient.of('minecraft:stick')
+	let stick = Ingredient.of('minecraft:stick')
 	console.info(
 		'ingredient-stacks ' +
 			(stick.stackArray[0].id +

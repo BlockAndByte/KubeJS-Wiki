@@ -33,7 +33,7 @@ After joining, send `Client.player.sendData('request',{message:'ping'})` once fr
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('request', event => {
 	// Reply to the sender.
-	const p = event.player
+	let p = event.player
 	console.info('received ' + event.data.getString('message'))
 
 	// Pass the message channel and payload.

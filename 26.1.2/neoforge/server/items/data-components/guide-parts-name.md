@@ -34,7 +34,7 @@ Read the result in the server log. Changes apply only to the temporary stack.
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
 	// Item ID, component values.
-	const stack = Item.of('minecraft:stick', { 'minecraft:item_name': 'Garden marker' })
+	let stack = Item.of('minecraft:stick', { 'minecraft:item_name': 'Garden marker' })
 	console.info('Set an item name at creation = ' + stack.hoverName.string)
 })
 ```

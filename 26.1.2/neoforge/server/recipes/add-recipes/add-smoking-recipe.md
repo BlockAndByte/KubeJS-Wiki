@@ -40,7 +40,7 @@ Use `event.smoking` with the vanilla potato recipe. The script removes the exist
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
 	// Store the identifier for reuse below.
-	const id = 'minecraft:baked_potato_from_smoking'
+	let id = 'minecraft:baked_potato_from_smoking'
 	// Remove the entries matching this filter.
 	event.remove({ id })
 	// Add the smoker recipe configured below.

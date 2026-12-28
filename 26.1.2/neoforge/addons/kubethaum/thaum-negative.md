@@ -33,7 +33,7 @@ Build a negated condition for stage one.
 PlayerEvents.loggedIn(event => {
 	// Prepare the condition without changing a recipe.
 	// Entry, stage, negate.
-	const gate = Thaumaturge.gate('thaumaturge:alumentum', 1, true)
+	let gate = Thaumaturge.gate('thaumaturge:alumentum', 1, true)
 	console.info('Gate negative ' + String(gate))
 })
 ```

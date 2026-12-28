@@ -32,7 +32,7 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Store the compound tag result in tag.
-	const tag = NBT.compoundTag({ item: 'minecraft:diamond_hoe', damage: 4 })
+	let tag = NBT.compoundTag({ item: 'minecraft:diamond_hoe', damage: 4 })
 	console.info(
 		'nbt-compound ' +
 			(NBT.isTagCompound(tag) +

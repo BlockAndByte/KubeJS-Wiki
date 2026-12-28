@@ -34,7 +34,7 @@ JEIAddedEvents.registerCategories(event => {
 	// Give the category an ID and set up its appearance.
 	event.custom('kubejs:grain_info', builder => {
 		// Use JEI’s drawing helpers.
-		const gui = builder.getJeiHelpers().getGuiHelper()
+		let gui = builder.getJeiHelpers().getGuiHelper()
 		builder.title(Text.of('Grain'))
 		// Supply the background width and height.
 		builder.background(gui.createBlankDrawable(36, 18))

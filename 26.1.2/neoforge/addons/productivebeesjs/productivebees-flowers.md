@@ -37,7 +37,7 @@ In `ProductiveBeesEvents.registerCustomFlowers`, each helper takes the bee ID fi
 // Give diamond bees more flower choices.
 ProductiveBeesEvents.registerCustomFlowers(event => {
 	// Apply these rules only to the diamond bee.
-	const bee = 'productivebees:gems/diamond'
+	let bee = 'productivebees:gems/diamond'
 
 	// Accept wool blocks and apples.
 	// Bee ID, block or tag.

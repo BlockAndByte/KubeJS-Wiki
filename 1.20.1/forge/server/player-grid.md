@@ -28,18 +28,18 @@ Reserve (1, 80, 1) in the player’s dimension. The open handler places a chest 
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('open', event => {
 	// Identify the sender.
-	const p = event.player
+	let p = event.player
 
 	// Read the personal crafting grid.
-	const grid = p.craftingGrid
+	let grid = p.craftingGrid
 	console.info(
 		'grid ' + grid.width + '/' + grid.height + '/' + grid.slots
 	)
 	// Read the player's personal crafting grid.
-	const b = p.level.getBlock(1, 80, 1)
+	let b = p.level.getBlock(1, 80, 1)
 	b.set('minecraft:chest')
 	// Access the new chest inventory.
-	const inventory = b.inventory
+	let inventory = b.inventory
 	// Choose a slot, then build its stack from the item ID and count.
 	inventory.setStackInSlot(0, Item.of('minecraft:apple', 4))
 	// Read the player's personal crafting grid.
@@ -48,10 +48,10 @@ NetworkEvents.dataReceived('open', event => {
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('close', event => {
 	// Close the menu for the sender.
-	const p = event.player
+	let p = event.player
 	p.closeMenu()
 	// Read the player's personal crafting grid.
-	const b = p.level.getBlock(1, 80, 1)
+	let b = p.level.getBlock(1, 80, 1)
 	console.info('saved ' + b.inventory.getStackInSlot(0).count)
 	// Read the player's personal crafting grid.
 	b.inventory.setStackInSlot(0, Item.empty)

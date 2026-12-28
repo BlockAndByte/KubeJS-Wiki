@@ -52,9 +52,9 @@ EntityEvents.spawned('minecraft:item', event => {
 // Run the spawn check when the server loads.
 ServerEvents.loaded(event => {
 	// Select the Overworld.
-	const l = event.server.overworld()
+	let l = event.server.overworld()
 	// Choose X, Y and Z for the block.
-	const b = l.getBlock(0, 80, 0)
+	let b = l.getBlock(0, 80, 0)
 	checking = true
 	b.popItem(Item.of('minecraft:apple'))
 	// Drop a stick from the east face.

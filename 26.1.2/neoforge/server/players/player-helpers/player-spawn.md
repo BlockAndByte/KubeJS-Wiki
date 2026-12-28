@@ -38,9 +38,9 @@ Assign the block above the clicked block to `player.spawnLocation`. This replace
 BlockEvents.rightClicked('minecraft:green_concrete', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
-	const player = event.player
+	let player = event.player
 	// Select the block above the event block.
-	const target = event.block.up
+	let target = event.block.up
 	player.spawnLocation = target
 	console.info('player-spawn ' + player.spawnLocation.pos.equals(target.pos))
 })

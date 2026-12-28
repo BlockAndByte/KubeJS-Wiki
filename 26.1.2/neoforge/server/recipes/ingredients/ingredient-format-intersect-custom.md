@@ -26,7 +26,7 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Match oak planks within the planks tag.
-	const ingredient = Ingredient.of('#minecraft:planks').and('minecraft:oak_planks')
+	let ingredient = Ingredient.of('#minecraft:planks').and('minecraft:oak_planks')
 	console.info('ingredient-format-intersect-custom ' + ingredient.custom)
 })
 ```

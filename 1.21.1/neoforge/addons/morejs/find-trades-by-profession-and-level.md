@@ -31,9 +31,9 @@ Save this in `kubejs/server_scripts/morejs_find-trades-by-profession-and-level.j
 // Check the farmer's first trade level.
 ServerEvents.loaded(event => {
 	// Look up the farmer profession.
-	const farmer = VillagerUtils.getProfession('minecraft:farmer')
+	let farmer = VillagerUtils.getProfession('minecraft:farmer')
 	// Request the farmer's listings at level one.
-	const offers = VillagerUtils.getVillagerTrades(farmer, 1)
+	let offers = VillagerUtils.getVillagerTrades(farmer, 1)
 	console.info('Novice offers available: ' + (offers.size() > 0))
 })
 ```

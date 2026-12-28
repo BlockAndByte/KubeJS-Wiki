@@ -38,7 +38,7 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Store the int tag result in tag.
-	const tag = NBT.intTag(42)
+	let tag = NBT.intTag(42)
 	console.info(
 		'nbt-convert ' +
 			(NBT.fromTag(tag) + ' / ' + NBT.toJson(NBT.toTag(tag)) + ' / ' + NBT.stringTag('stone'))

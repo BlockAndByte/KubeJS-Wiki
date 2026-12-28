@@ -39,16 +39,16 @@ Use one test player. The script clears all stages on the nearest player and adds
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('start', event => {
 	// Read the sender.
-	const p = event.player
+	let p = event.player
 
 	// Run a stage command.
-	const run = cmd => event.server.runCommandSilent('kjs stages ' + cmd)
+	let run = cmd => event.server.runCommandSilent('kjs stages ' + cmd)
 	// Grant the gardener stage.
-	const add = run('add @p gardener')
+	let add = run('add @p gardener')
 	// Repeat the grant.
-	const duplicate = run('add @p gardener')
+	let duplicate = run('add @p gardener')
 	// List current stages.
-	const list = run('list @p')
+	let list = run('list @p')
 	console.info(
 		'add ' + [add, duplicate, list, p.stages.has('gardener')].join('/')
 	)
@@ -57,17 +57,17 @@ NetworkEvents.dataReceived('start', event => {
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('remove', event => {
 	// Access the active server.
-	const s = event.server
+	let s = event.server
 	// Read the sender again.
-	const p = event.player
+	let p = event.player
 	// Remove gardener.
-	const removed = s.runCommandSilent('kjs stages remove @p gardener')
+	let removed = s.runCommandSilent('kjs stages remove @p gardener')
 	// Check the stage is gone.
-	const first = !p.stages.has('gardener')
+	let first = !p.stages.has('gardener')
 	p.addTag('sample_tag')
 	p.stages.add('potter')
 	// Clear all stages on the nearest player.
-	const cleared = s.runCommandSilent('kjs stages clear @p')
+	let cleared = s.runCommandSilent('kjs stages clear @p')
 	console.info(
 		'clear ' +
 			[

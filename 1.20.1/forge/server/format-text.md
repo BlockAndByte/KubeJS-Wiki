@@ -38,25 +38,25 @@ Load this server script before opening the test world.
 // Toggle text styles.
 ServerEvents.loaded(event => {
 	// Enable the five styles.
-	const msg = Text.literal('Hello')
+	let msg = Text.literal('Hello')
 		.bold()
 		.italic()
 		.underlined()
 		.strikethrough()
 		.obfuscated()
 	// Save the enabled style for comparison.
-	const active = msg.style
+	let active = msg.style
 	// Disable each style.
-	const off = msg
+	let off = msg
 		.bold(false)
 		.italic(false)
 		.underlined(false)
 		.strikethrough(false)
 		.obfuscated(false).style
 	// Attach the font, insertion and hover text.
-	const label = Text.of('Hi').font('minecraft:uniform').insertion('insert').hover('note')
+	let label = Text.of('Hi').font('minecraft:uniform').insertion('insert').hover('note')
 	// List the named colors.
-	const colors = [
+	let colors = [
 		'black',
 		'darkBlue',
 		'darkGreen',
@@ -75,7 +75,7 @@ ServerEvents.loaded(event => {
 		'white'
 	]
 	// Compare the instance and static color helpers.
-	const same = colors.every(
+	let same = colors.every(
 		k =>
 			Text.of('name')[k]().style.color.serialize() ===
 			Text[k]('name').style.color.serialize()

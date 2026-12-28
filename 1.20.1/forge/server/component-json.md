@@ -24,19 +24,19 @@ Serializes the component tree. Convert the result to a string before parsing it.
 // Read the JSON of a component.
 ServerEvents.loaded(event => {
 	// Nest B and C under A.
-	const node = Text.of('A').append(Text.of('B').append(Text.of('C')))
+	let node = Text.of('A').append(Text.of('B').append(Text.of('C')))
 	// Collect the text from each component.
-	const found = []
+	let found = []
 	node.asIterable().forEach(x => found.push(x.string))
 	// Read the raw component.
-	const raw = node.rawComponent()
+	let raw = node.rawComponent()
 	// Compare the alternative accessor.
-	const other = node.component()
+	let other = node.component()
 	// Copy the component before appending D.
-	const copy = node.rawCopy()
+	let copy = node.rawCopy()
 	copy.append(Text.of('D'))
 	// Parse the serialized tree.
-	const parsed = JSON.parse(String(node.toJson()))
+	let parsed = JSON.parse(String(node.toJson()))
 	console.info(
 		'walk ' + [found.join(','), node.string, copy.string].join('/')
 	)

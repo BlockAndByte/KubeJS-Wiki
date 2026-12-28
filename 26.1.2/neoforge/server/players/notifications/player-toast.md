@@ -46,7 +46,7 @@ The hand check skips offhand clicks.
 BlockEvents.rightClicked('minecraft:orange_wool', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
-	const player = event.player
+	let player = event.player
 	// Title, message.
 	player.notify(Text.of('Garden'), Text.of('Ready'))
 	console.info('player-toast ' + player.username)
@@ -91,7 +91,7 @@ The hand check skips offhand clicks.
 BlockEvents.rightClicked('minecraft:red_wool', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
-	const player = event.player
+	let player = event.player
 	player.notify({ text: 'Ready', duration: 3000 })
 	console.info('player-toast-data ' + player.username)
 })

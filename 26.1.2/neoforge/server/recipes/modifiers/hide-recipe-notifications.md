@@ -37,7 +37,7 @@ Append `.noNotification()` or `.showNotification(false)` to a shaped recipe.
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
 	// Store the identifier for reuse below.
-	const id = 'minecraft:diamond_hoe'
+	let id = 'minecraft:diamond_hoe'
 	// Remove the entries matching this filter.
 	event.remove({ id })
 	// Add a shaped recipe using the output, pattern and ingredient mapping below.

@@ -31,7 +31,7 @@ Save this in `kubejs/server_scripts/morejs_build-a-fixed-trade-cost.js`. Restart
 // Inspect a trade cost when the server loads.
 ServerEvents.loaded(event => {
 	// Supply a stack of three emeralds and no random count range.
-	const cost = new TradeItem(Item.of('minecraft:emerald', 3), null)
+	let cost = new TradeItem(Item.of('minecraft:emerald', 3), null)
 	console.info('Emeralds: ' + cost.itemStack.count)
 })
 ```

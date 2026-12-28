@@ -36,7 +36,7 @@ Recreate the vanilla `minecraft:crafting_special_firework_star_fade` recipe unde
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
 	// Store the identifier for reuse below.
-	const id = 'minecraft:firework_star_fade'
+	let id = 'minecraft:firework_star_fade'
 	// Remove the entries matching this filter.
 	event.remove({ id })
 	// Add the recipe described by the JSON object below.

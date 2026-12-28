@@ -24,9 +24,9 @@ This script registers five commands. Use `/probevectors` for vectors, `/proberan
 // Read a text component argument.
 ServerEvents.commandRegistry(event => {
 	// Get the command builders.
-	const C = event.commands
+	let C = event.commands
 	// Get argument parsers.
-	const A = event.arguments
+	let A = event.arguments
 	// Compare vector arguments.
 	event.register(
 		C.literal('probevectors').then(
@@ -39,13 +39,13 @@ ServerEvents.commandRegistry(event => {
 						// Read a text component argument.
 						C.argument('val3', A.VEC2_CENTERED.create(event)).executes(ctx => {
 							// Read a text component argument.
-							const v0 = A.VEC3.getResult(ctx, 'val0')
+							let v0 = A.VEC3.getResult(ctx, 'val0')
 							// Read a text component argument.
-							const v1 = A.VEC3_CENTERED.getResult(ctx, 'val1')
+							let v1 = A.VEC3_CENTERED.getResult(ctx, 'val1')
 							// Read a text component argument.
-							const v2 = A.VEC2.getResult(ctx, 'val2')
+							let v2 = A.VEC2.getResult(ctx, 'val2')
 							// Read a text component argument.
-							const v3 = A.VEC2_CENTERED.getResult(ctx, 'val3')
+							let v3 = A.VEC2_CENTERED.getResult(ctx, 'val3')
 							console.info(
 								'vectors ' +
 									[
@@ -80,13 +80,13 @@ ServerEvents.commandRegistry(event => {
 						// Read a text component argument.
 						C.argument('val3', A.BLOCK_POS_LOADED.create(event)).executes(ctx => {
 							// Read a text component argument.
-							const v0 = A.INT_RANGE.getResult(ctx, 'val0')
+							let v0 = A.INT_RANGE.getResult(ctx, 'val0')
 							// Read a text component argument.
-							const v1 = A.FLOAT_RANGE.getResult(ctx, 'val1')
+							let v1 = A.FLOAT_RANGE.getResult(ctx, 'val1')
 							// Read a text component argument.
-							const v2 = A.DIMENSION.getResult(ctx, 'val2')
+							let v2 = A.DIMENSION.getResult(ctx, 'val2')
 							// Read a text component argument.
-							const v3 = A.BLOCK_POS_LOADED.getResult(ctx, 'val3')
+							let v3 = A.BLOCK_POS_LOADED.getResult(ctx, 'val3')
 							console.info(
 								'range ' +
 									[
@@ -115,11 +115,11 @@ ServerEvents.commandRegistry(event => {
 					// Read a text component argument.
 					C.argument('val2', A.NBT_PATH.create(event)).executes(ctx => {
 						// Read a text component argument.
-						const v0 = A.NBT_COMPOUND.getResult(ctx, 'val0')
+						let v0 = A.NBT_COMPOUND.getResult(ctx, 'val0')
 						// Read a text component argument.
-						const v1 = A.NBT_TAG.getResult(ctx, 'val1')
+						let v1 = A.NBT_TAG.getResult(ctx, 'val1')
 						// Read a text component argument.
-						const v2 = A.NBT_PATH.getResult(ctx, 'val2')
+						let v2 = A.NBT_PATH.getResult(ctx, 'val2')
 						console.info(
 							'data ' +
 								[v0.getInt('rank'), v1.asInt, v2.get(v0).get(0).asInt].join(

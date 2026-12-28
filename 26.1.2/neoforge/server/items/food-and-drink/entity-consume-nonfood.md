@@ -33,7 +33,7 @@ Read `stack.get('minecraft:food')` first. Check for `null` before reading any fi
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
-	const food = Item.of('minecraft:stick').get('minecraft:food')
+	let food = Item.of('minecraft:stick').get('minecraft:food')
 	console.info('entity-consume-nonfood ' + (food == null))
 })
 ```

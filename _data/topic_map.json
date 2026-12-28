@@ -774,10 +774,12 @@
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubethaum/kubethaum-gate.html"
   },
   "addon.kubethaum.kubethaum-infernal-bonus": {
-    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubethaum/kubethaum-infernal-bonus.html"
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubethaum/kubethaum-infernal-bonus.html",
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/kubethaum-infernal-bonus.html"
   },
   "addon.kubethaum.overview": {
-    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubethaum/overview.html"
+    "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubethaum/overview.html",
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/overview.html"
   },
   "addon.kubethaum.thaum-entry": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/addons/kubethaum/thaum-entry.html"
@@ -4798,6 +4800,9 @@
   "core.server.explosion-location": {
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/explosion-location.html"
   },
+  "core.server.export-mod-recipes": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/export-mod-recipes.html"
+  },
   "core.server.extra-entity-drop": {
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/server/extra-entity-drop.html"
   },
@@ -5893,6 +5898,534 @@
   },
   "addon.kubejs-tfc.temporarily-advance-the-calendar": {
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubejs-tfc/temporarily-advance-the-calendar.html"
+  },
+  "addon.kubethaum.addendum": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/addendum.html"
+  },
+  "addon.kubethaum.advance-notes": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/advance-notes.html"
+  },
+  "addon.kubethaum.advance-ready": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/advance-ready.html"
+  },
+  "addon.kubethaum.aer-crystals": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/aer-crystals.html"
+  },
+  "addon.kubethaum.alchemy-points": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/alchemy-points.html"
+  },
+  "addon.kubethaum.alembic-terra": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/alembic-terra.html"
+  },
+  "addon.kubethaum.all-research": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/all-research.html"
+  },
+  "addon.kubethaum.arcane-aura": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/arcane-aura.html"
+  },
+  "addon.kubethaum.arcane-cost": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/arcane-cost.html"
+  },
+  "addon.kubethaum.arcane-crystals": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/arcane-crystals.html"
+  },
+  "addon.kubethaum.arcane-wand": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/arcane-wand.html"
+  },
+  "addon.kubethaum.aspect-cost": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/aspect-cost.html"
+  },
+  "addon.kubethaum.aura-cast-chunk": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/aura-cast-chunk.html"
+  },
+  "addon.kubethaum.aura-cast-flux": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/aura-cast-flux.html"
+  },
+  "addon.kubethaum.aura-room": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/aura-room.html"
+  },
+  "addon.kubethaum.aura": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/aura.html"
+  },
+  "addon.kubethaum.award-reader": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/award-reader.html"
+  },
+  "addon.kubethaum.base-aspects": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/base-aspects.html"
+  },
+  "addon.kubethaum.bench-brick": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/bench-brick.html"
+  },
+  "addon.kubethaum.bench-crystals": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/bench-crystals.html"
+  },
+  "addon.kubethaum.bench-discount": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/bench-discount.html"
+  },
+  "addon.kubethaum.bench-expensive": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/bench-expensive.html"
+  },
+  "addon.kubethaum.bench-ignis": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/bench-ignis.html"
+  },
+  "addon.kubethaum.bench-no-aura": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/bench-no-aura.html"
+  },
+  "addon.kubethaum.bench-pass": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/bench-pass.html"
+  },
+  "addon.kubethaum.bench-read": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/bench-read.html"
+  },
+  "addon.kubethaum.bench-waiver": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/bench-waiver.html"
+  },
+  "addon.kubethaum.book-sticks": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/book-sticks.html"
+  },
+  "addon.kubethaum.boots-warp": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/boots-warp.html"
+  },
+  "addon.kubethaum.cast-style-value": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/cast-style-value.html"
+  },
+  "addon.kubethaum.category-art": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/category-art.html"
+  },
+  "addon.kubethaum.category-edit": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/category-edit.html"
+  },
+  "addon.kubethaum.category": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/category.html"
+  },
+  "addon.kubethaum.channel-notes": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/channel-notes.html"
+  },
+  "addon.kubethaum.charge-notes": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/charge-notes.html"
+  },
+  "addon.kubethaum.charge-warp": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/charge-warp.html"
+  },
+  "addon.kubethaum.check-research-entry": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/check-research-entry.html"
+  },
+  "addon.kubethaum.clay-maker": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/clay-maker.html"
+  },
+  "addon.kubethaum.clay-source": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/clay-source.html"
+  },
+  "addon.kubethaum.coal-dropper": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/coal-dropper.html"
+  },
+  "addon.kubethaum.construct": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/construct.html"
+  },
+  "addon.kubethaum.crucible-access": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/crucible-access.html"
+  },
+  "addon.kubethaum.crucible-coal": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/crucible-coal.html"
+  },
+  "addon.kubethaum.crucible-drop": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/crucible-drop.html"
+  },
+  "addon.kubethaum.crucible-early": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/crucible-early.html"
+  },
+  "addon.kubethaum.crucible-gravel": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/crucible-gravel.html"
+  },
+  "addon.kubethaum.crucible-output": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/crucible-output.html"
+  },
+  "addon.kubethaum.crucible-pair": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/crucible-pair.html"
+  },
+  "addon.kubethaum.crucible-result": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/crucible-result.html"
+  },
+  "addon.kubethaum.crucible-stages": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/crucible-stages.html"
+  },
+  "addon.kubethaum.crucible-substitute": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/crucible-substitute.html"
+  },
+  "addon.kubethaum.decompose": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/decompose.html"
+  },
+  "addon.kubethaum.delay-spell": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/delay-spell.html"
+  },
+  "addon.kubethaum.dirt-notes": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/dirt-notes.html"
+  },
+  "addon.kubethaum.drain-vis": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/drain-vis.html"
+  },
+  "addon.kubethaum.field-notes": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/field-notes.html"
+  },
+  "addon.kubethaum.filter-targets": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/filter-targets.html"
+  },
+  "addon.kubethaum.finish-alchemy": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/finish-alchemy.html"
+  },
+  "addon.kubethaum.finish-notes": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/finish-notes.html"
+  },
+  "addon.kubethaum.flux": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/flux.html"
+  },
+  "addon.kubethaum.focus-book": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/focus-book.html"
+  },
+  "addon.kubethaum.focus-follow": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/focus-follow.html"
+  },
+  "addon.kubethaum.focus-reserve": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/focus-reserve.html"
+  },
+  "addon.kubethaum.focus-start": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/focus-start.html"
+  },
+  "addon.kubethaum.focus-style": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/focus-style.html"
+  },
+  "addon.kubethaum.focus-summary": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/focus-summary.html"
+  },
+  "addon.kubethaum.forget-notes": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/forget-notes.html"
+  },
+  "addon.kubethaum.gate-entry": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/gate-entry.html"
+  },
+  "addon.kubethaum.gate-negative": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/gate-negative.html"
+  },
+  "addon.kubethaum.gate-positive": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/gate-positive.html"
+  },
+  "addon.kubethaum.grant-alchemy": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/grant-alchemy.html"
+  },
+  "addon.kubethaum.heal-context": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/heal-context.html"
+  },
+  "addon.kubethaum.heal-setting": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/heal-setting.html"
+  },
+  "addon.kubethaum.infusion-result": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/infusion-result.html"
+  },
+  "addon.kubethaum.inspect-tree": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/inspect-tree.html"
+  },
+  "addon.kubethaum.jar-check": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/jar-check.html"
+  },
+  "addon.kubethaum.jar-item": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/jar-item.html"
+  },
+  "addon.kubethaum.jar-label": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/jar-label.html"
+  },
+  "addon.kubethaum.jar-mark": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/jar-mark.html"
+  },
+  "addon.kubethaum.jar-overflow": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/jar-overflow.html"
+  },
+  "addon.kubethaum.jar-place": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/jar-place.html"
+  },
+  "addon.kubethaum.jar-top-up": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/jar-top-up.html"
+  },
+  "addon.kubethaum.jar-transfer": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/jar-transfer.html"
+  },
+  "addon.kubethaum.meter-block": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/meter-block.html"
+  },
+  "addon.kubethaum.meter-knowledge": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/meter-knowledge.html"
+  },
+  "addon.kubethaum.meter-known": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/meter-known.html"
+  },
+  "addon.kubethaum.notes-theory": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/notes-theory.html"
+  },
+  "addon.kubethaum.on-advanced": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/on-advanced.html"
+  },
+  "addon.kubethaum.on-completed": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/on-completed.html"
+  },
+  "addon.kubethaum.on-knowledge": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/on-knowledge.html"
+  },
+  "addon.kubethaum.on-unlocked": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/on-unlocked.html"
+  },
+  "addon.kubethaum.open-notes": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/open-notes.html"
+  },
+  "addon.kubethaum.phial-room": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/phial-room.html"
+  },
+  "addon.kubethaum.phial-test": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/phial-test.html"
+  },
+  "addon.kubethaum.phial": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/phial.html"
+  },
+  "addon.kubethaum.popup-notes": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/popup-notes.html"
+  },
+  "addon.kubethaum.pot-source": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/pot-source.html"
+  },
+  "addon.kubethaum.prepare-alchemy": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/prepare-alchemy.html"
+  },
+  "addon.kubethaum.pressure": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/pressure.html"
+  },
+  "addon.kubethaum.recipe-stage": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/recipe-stage.html"
+  },
+  "addon.kubethaum.registry-entry": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/registry-entry.html"
+  },
+  "addon.kubethaum.remove-aspects": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/remove-aspects.html"
+  },
+  "addon.kubethaum.remove-infernal-bonus": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/remove-infernal-bonus.html"
+  },
+  "addon.kubethaum.replace-aspects": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/replace-aspects.html"
+  },
+  "addon.kubethaum.replace-entry": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/replace-entry.html"
+  },
+  "addon.kubethaum.replace-infernal-bonus": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/replace-infernal-bonus.html"
+  },
+  "addon.kubethaum.require-entry": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/require-entry.html"
+  },
+  "addon.kubethaum.require-stage": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/require-stage.html"
+  },
+  "addon.kubethaum.research-copy": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/research-copy.html"
+  },
+  "addon.kubethaum.research-cow": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/research-cow.html"
+  },
+  "addon.kubethaum.research-links": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/research-links.html"
+  },
+  "addon.kubethaum.research-rule": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/research-rule.html"
+  },
+  "addon.kubethaum.research-state": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/research-state.html"
+  },
+  "addon.kubethaum.reset-research": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/reset-research.html"
+  },
+  "addon.kubethaum.revoke-alchemy": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/revoke-alchemy.html"
+  },
+  "addon.kubethaum.scan-aspects": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/scan-aspects.html"
+  },
+  "addon.kubethaum.scan-progress": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/scan-progress.html"
+  },
+  "addon.kubethaum.scan-stack": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/scan-stack.html"
+  },
+  "addon.kubethaum.scripted-spell": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/scripted-spell.html"
+  },
+  "addon.kubethaum.skip-notes": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/skip-notes.html"
+  },
+  "addon.kubethaum.soap-ward": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/soap-ward.html"
+  },
+  "addon.kubethaum.soap-warp": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/soap-warp.html"
+  },
+  "addon.kubethaum.spell-cast": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/spell-cast.html"
+  },
+  "addon.kubethaum.spell-casted": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/spell-casted.html"
+  },
+  "addon.kubethaum.spell-complexity-limit": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/spell-complexity-limit.html"
+  },
+  "addon.kubethaum.spell-effect": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/spell-effect.html"
+  },
+  "addon.kubethaum.spell-empty-node": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/spell-empty-node.html"
+  },
+  "addon.kubethaum.spell-first-hit": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/spell-first-hit.html"
+  },
+  "addon.kubethaum.spell-fx": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/spell-fx.html"
+  },
+  "addon.kubethaum.spell-hit-face": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/spell-hit-face.html"
+  },
+  "addon.kubethaum.spell-inscribe": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/spell-inscribe.html"
+  },
+  "addon.kubethaum.spell-miss": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/spell-miss.html"
+  },
+  "addon.kubethaum.spell-node": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/spell-node.html"
+  },
+  "addon.kubethaum.spell-trace": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/spell-trace.html"
+  },
+  "addon.kubethaum.spell-vis-limit": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/spell-vis-limit.html"
+  },
+  "addon.kubethaum.spell-weak-effect": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/spell-weak-effect.html"
+  },
+  "addon.kubethaum.stage-edit": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/stage-edit.html"
+  },
+  "addon.kubethaum.stage-order": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/stage-order.html"
+  },
+  "addon.kubethaum.stage-pay": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/stage-pay.html"
+  },
+  "addon.kubethaum.taint-check": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/taint-check.html"
+  },
+  "addon.kubethaum.taint-origin": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/taint-origin.html"
+  },
+  "addon.kubethaum.tube-filter": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/tube-filter.html"
+  },
+  "addon.kubethaum.tube-monitor": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/tube-monitor.html"
+  },
+  "addon.kubethaum.tube-phial": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/tube-phial.html"
+  },
+  "addon.kubethaum.tube-terra": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/tube-terra.html"
+  },
+  "addon.kubethaum.wand-aura-check": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/wand-aura-check.html"
+  },
+  "addon.kubethaum.wand-boost": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/wand-boost.html"
+  },
+  "addon.kubethaum.wand-charged": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/wand-charged.html"
+  },
+  "addon.kubethaum.wand-cleanup": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/wand-cleanup.html"
+  },
+  "addon.kubethaum.wand-copy": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/wand-copy.html"
+  },
+  "addon.kubethaum.wand-creature": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/wand-creature.html"
+  },
+  "addon.kubethaum.wand-cutoff": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/wand-cutoff.html"
+  },
+  "addon.kubethaum.wand-discount": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/wand-discount.html"
+  },
+  "addon.kubethaum.wand-dry": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/wand-dry.html"
+  },
+  "addon.kubethaum.wand-flight": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/wand-flight.html"
+  },
+  "addon.kubethaum.wand-flux": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/wand-flux.html"
+  },
+  "addon.kubethaum.wand-guard-charge": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/wand-guard-charge.html"
+  },
+  "addon.kubethaum.wand-guard": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/wand-guard.html"
+  },
+  "addon.kubethaum.wand-heal": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/wand-heal.html"
+  },
+  "addon.kubethaum.wand-node": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/wand-node.html"
+  },
+  "addon.kubethaum.wand-notes": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/wand-notes.html"
+  },
+  "addon.kubethaum.wand-offhand-warp": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/wand-offhand-warp.html"
+  },
+  "addon.kubethaum.wand-path": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/wand-path.html"
+  },
+  "addon.kubethaum.wand-practice": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/wand-practice.html"
+  },
+  "addon.kubethaum.wand-pulses": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/wand-pulses.html"
+  },
+  "addon.kubethaum.wand-release": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/wand-release.html"
+  },
+  "addon.kubethaum.wand-route": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/wand-route.html"
+  },
+  "addon.kubethaum.wand-sky": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/wand-sky.html"
+  },
+  "addon.kubethaum.wand-stone": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/wand-stone.html"
+  },
+  "addon.kubethaum.wand-stop": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/wand-stop.html"
+  },
+  "addon.kubethaum.wand-style": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/wand-style.html"
+  },
+  "addon.kubethaum.wand-theory": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/wand-theory.html"
+  },
+  "addon.kubethaum.wand-training": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/wand-training.html"
+  },
+  "addon.kubethaum.wand-vis": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/wand-vis.html"
+  },
+  "addon.kubethaum.warp-limit": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/warp-limit.html"
+  },
+  "addon.kubethaum.warp": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/kubethaum/warp.html"
   },
   "addon.lootjs.add-a-reward-only-when-missing": {
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/lootjs/add-a-reward-only-when-missing.html"

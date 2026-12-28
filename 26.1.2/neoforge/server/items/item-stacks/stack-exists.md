@@ -37,7 +37,7 @@ Runs when the server finishes loading.
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Store the identifier for reuse below.
-	const id = 'minecraft:diamond_hoe'
+	let id = 'minecraft:diamond_hoe'
 	console.info(
 		'exists ' +
 			Item.exists(id) +

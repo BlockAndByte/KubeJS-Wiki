@@ -37,7 +37,7 @@ Save this in `kubejs/server_scripts/morejs_inspect-updated-farmer-trades.js`. Re
 MoreJS.postUpdateOffers(event => {
 	if (event.isWanderer() || !event.isVillager()) return
 	// Select the farmer profession.
-	const farmer = VillagerUtils.getProfession('minecraft:farmer')
+	let farmer = VillagerUtils.getProfession('minecraft:farmer')
 	if (event.isProfession(farmer)) {
 		console.info('Farmer has offers: ' + (event.allOffers.size() > 0))
 	}

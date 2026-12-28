@@ -28,7 +28,7 @@ Combine conditions in one object to require all of them. Pass an array to accept
 // Combine recipe filters.
 ServerEvents.recipes(event => {
 	// Select only the vanilla diamond hoe.
-	const exact = { id: 'minecraft:diamond_hoe' }
+	let exact = { id: 'minecraft:diamond_hoe' }
 	console.info(
 		'combine-filters filter ' +
 			// Require both the hoe and diamond input.

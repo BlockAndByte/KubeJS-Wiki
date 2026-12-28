@@ -30,7 +30,7 @@ Use `block.mirrorState(callback)` for mirroring. `facing` is the horizontal dire
 // Register a block that faces north by default.
 StartupEvents.registry('block', event => {
 	// Reuse the horizontal facing property in both callbacks.
-	const facing = BlockProperties.HORIZONTAL_FACING
+	let facing = BlockProperties.HORIZONTAL_FACING
 
 	// Set the starting direction and respond to rotations and mirrors.
 	event.create('compass_block')

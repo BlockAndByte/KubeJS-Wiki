@@ -26,7 +26,7 @@ Save this in `kubejs/server_scripts/notify-list.js` and join the world after the
 // Announce a player joining to everyone online.
 PlayerEvents.loggedIn(event => {
 	// Select the connected players.
-	const players = event.server.players
+	let players = event.server.players
 	players.tell('Group welcome!')
 })
 ```

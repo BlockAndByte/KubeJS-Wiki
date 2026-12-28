@@ -37,7 +37,7 @@ Read the signed shortest turn in degrees. `approachDegrees(start, end, step)` li
 // Find the shortest angular difference.
 ServerEvents.loaded(event => {
 	// Use k as a short name for KMath.
-	const k = KMath
+	let k = KMath
 	console.info(
 		'angle-difference degrees ' +
 			[

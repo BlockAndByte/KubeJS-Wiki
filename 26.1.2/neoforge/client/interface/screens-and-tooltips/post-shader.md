@@ -31,7 +31,7 @@ ClientEvents.tick(event => {
 	if (!event.player) return
 	ticks++
 	// Get the running client
-	const game = event.client
+	let game = event.client
 	// Invert the scene
 	if (ticks === 25) game.activePostShader = 'minecraft:invert'
 	// Switch to blur

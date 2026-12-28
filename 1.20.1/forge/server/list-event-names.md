@@ -29,7 +29,7 @@ Load this server script before opening the test world.
 // List event names in a group.
 ServerEvents.loaded(event => {
 	// Sort the available event names.
-	const names = x => Object.keys(x).sort().join(',')
+	let names = x => Object.keys(x).sort().join(',')
 	console.info('BlockEvents ' + [names(BlockEvents)].join('/'))
 	console.info('EntityEvents ' + [names(EntityEvents)].join('/'))
 	console.info('ItemEvents ' + [names(ItemEvents)].join('/'))

@@ -38,7 +38,7 @@ On a dedicated server, this command requires gamemaster permission. Run `/reload
 // Name, command handler.
 ServerEvents.basicCommand('example_hoe', event => {
 	// Get player from this event.
-	const player = event.player
+	let player = event.player
 	if (player == null) {
 		// Respond using the values below.
 		event.respond(Text.of('Run this command as a player.'))

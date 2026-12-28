@@ -30,7 +30,7 @@ Requires [MoreEventsJS 1.1.0](https://www.curseforge.com/minecraft/mc-mods/moree
 // Give dropped apples a name once they have been on the ground for ten ticks.
 ItemEntityEvents.tick(event => {
 	// Read the dropped entity before checking its item.
-	const drop = event.itemEntity
+	let drop = event.itemEntity
 	if (event.age === 10 && drop.item.id === 'minecraft:apple') {
 		drop.customName = Text.of('Orchard')
 	}

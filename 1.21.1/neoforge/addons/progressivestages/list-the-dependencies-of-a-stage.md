@@ -30,7 +30,7 @@ Save this in `kubejs/server_scripts/progressivestages_list-the-dependencies-of-a
 // Count the stages listed as direct dependencies for Grandmaster.
 ServerEvents.loaded(event => {
 	// Look up the built-in showcase stage by its ID.
-	const paths = ProgressiveStages.dependencies('showcase:grandmaster')
+	let paths = ProgressiveStages.dependencies('showcase:grandmaster')
 	console.info('Listed paths: ' + paths.size())
 })
 ```

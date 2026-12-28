@@ -39,11 +39,11 @@ Load this server script before opening the test world.
 // Damage a held item.
 ServerEvents.loaded(event => {
 	// Prepare a zombie.
-	const z = event.server.overworld().createEntity('minecraft:zombie')
+	let z = event.server.overworld().createEntity('minecraft:zombie')
 	z.mainHandItem = 'minecraft:diamond_hoe'
 	z.headArmorItem = 'minecraft:iron_helmet'
 	// Check for the equipped hoe.
-	const held = z.isHoldingInAnyHand('minecraft:diamond_hoe')
+	let held = z.isHoldingInAnyHand('minecraft:diamond_hoe')
 	z.damageHeldItem()
 	// Damage a held item.
 	z.damageHeldItem('main_hand', 3)
@@ -51,20 +51,20 @@ ServerEvents.loaded(event => {
 	// Damage a held item.
 	z.damageEquipment('head', 2)
 	// Read tool damage.
-	const hand = z.mainHandItem.damageValue
+	let hand = z.mainHandItem.damageValue
 	// Read helmet damage.
-	const head = z.headArmorItem.damageValue
+	let head = z.headArmorItem.damageValue
 	let broken = 0
 	// Damage a held item.
 	z.damageEquipment('head', 2000, stack => broken++)
 	// Damage a held item.
 	z.damageHeldItem('main_hand', 2000, stack => broken++)
 	// Save the starting health limit.
-	const before = z.maxHealth
+	let before = z.maxHealth
 	// Damage a held item.
 	z.modifyAttribute('minecraft:generic.max_health', 'kubejs:bonus', 5, 'addition')
 	// Read the modified limit.
-	const added = z.maxHealth
+	let added = z.maxHealth
 	// Damage a held item.
 	z.removeAttribute('minecraft:generic.max_health', 'kubejs:bonus')
 	console.info('wear ' + [held, hand, head].join('/'))

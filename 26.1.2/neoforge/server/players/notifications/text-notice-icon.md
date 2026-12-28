@@ -34,7 +34,7 @@ Runs when the server finishes loading.
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Build a notification to inspect without sending it.
-	const note = Notification.ofText(Text.of('Ready'))
+	let note = Notification.ofText(Text.of('Ready'))
 	console.info('text-notice-icon ' + (note.icon().present + ' / ' + note.iconSize()))
 })
 ```

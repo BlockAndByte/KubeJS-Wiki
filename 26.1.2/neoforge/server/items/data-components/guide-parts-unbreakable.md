@@ -33,7 +33,7 @@ Read the result in the server log. Changes apply only to the temporary stack.
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
 	// Item ID, component values.
-	const stack = Item.of('minecraft:diamond_hoe', { 'minecraft:unbreakable': {} })
+	let stack = Item.of('minecraft:diamond_hoe', { 'minecraft:unbreakable': {} })
 	console.info(
 		'Create a stack with the unbreakable component = ' +
 			(stack.get('minecraft:unbreakable') != null)

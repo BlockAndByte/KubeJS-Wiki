@@ -39,7 +39,7 @@ Assign `player.xpLevel` to set an absolute level. This clears stored points and 
 BlockEvents.rightClicked('minecraft:cyan_wool', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
-	const player = event.player
+	let player = event.player
 	player.xpLevel = 4
 	console.info('player-set-level ' + [player.xpLevel, player.xp].join(' / '))
 })

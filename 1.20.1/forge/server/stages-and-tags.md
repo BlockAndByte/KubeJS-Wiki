@@ -34,10 +34,10 @@ Use a disposable player. This example clears existing stages and does not restor
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('prepare', event => {
 	// Select the sender.
-	const p = event.player
+	let p = event.player
 
 	// Access their current stages.
-	const stages = p.stages
+	let stages = p.stages
 	p.addTag('vanilla_marker')
 	stages.addNoUpdate('trial')
 	console.info(
@@ -53,14 +53,14 @@ NetworkEvents.dataReceived('prepare', event => {
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('finish', event => {
 	// Recheck the sender.
-	const p = event.player
+	let p = event.player
 	// Read the stage set for cleanup.
-	const stages = p.stages
+	let stages = p.stages
 	// Remove the trial stage without updating.
-	const removed = stages.removeNoUpdate('trial')
+	let removed = stages.removeNoUpdate('trial')
 	stages.replace(['first'])
 	// Check the original scoreboard tag.
-	const old = p.getTags().contains('vanilla_marker')
+	let old = p.getTags().contains('vanilla_marker')
 	p.addTag('another_marker')
 	stages.clear()
 	console.info(

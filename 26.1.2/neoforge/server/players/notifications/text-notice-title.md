@@ -39,7 +39,7 @@ Runs when the server finishes loading.
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Title, text.
-	const note = Notification.ofTitle(Text.of('Garden'), Text.of('Ready'))
+	let note = Notification.ofTitle(Text.of('Garden'), Text.of('Ready'))
 	console.info('text-notice-title ' + note.text().string.split('\n').join(' / '))
 })
 ```

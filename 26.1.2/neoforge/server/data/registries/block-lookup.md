@@ -30,7 +30,7 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Look up the ID of the stone block.
-	const id = Block.getId(Block.getBlock('minecraft:stone'))
+	let id = Block.getId(Block.getBlock('minecraft:stone'))
 	console.info(
 		'block-lookup ' +
 			(id +

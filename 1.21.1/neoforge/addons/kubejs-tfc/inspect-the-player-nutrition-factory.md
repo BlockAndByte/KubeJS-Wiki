@@ -32,10 +32,10 @@ global.nutrition = {}
 // Keep the current nutrition factory and record which player received it.
 TFCEvents.customNutrition(event => {
 	// Read the factory before assigning it back to the event.
-	const factory = event.factory
+	let factory = event.factory
 	event.setFactory(factory)
 	// Record the result by player UUID.
-	const player = event.player
+	let player = event.player
 	global.nutrition[String(player.uuid)] = {
 		factory: factory != null,
 		same: event.factory == factory

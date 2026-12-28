@@ -35,7 +35,7 @@ Files.fileBackupCreated(event => {
 // Create a sample file and request an immediate backup.
 ServerEvents.loaded(event => {
 	// Keep existing files intact.
-	const path = 'kubejs/fruit-backup.txt'
+	let path = 'kubejs/fruit-backup.txt'
 	if (FilesJS.exists(path)) return
 	// Write the word apple to the sample file.
 	FilesJS.writeFile(path, 'apple')

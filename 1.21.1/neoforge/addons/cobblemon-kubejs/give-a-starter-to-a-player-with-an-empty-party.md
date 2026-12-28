@@ -31,12 +31,12 @@ Save this in `kubejs/server_scripts/cobblemon-kubejs_give-a-starter-to-a-player-
 // Give a starter only when the player has an empty party.
 PlayerEvents.loggedIn(event => {
 	// Read the party slots before granting a starter.
-	const party = CobblemonJS.pokemon.getParty(event.player)
+	let party = CobblemonJS.pokemon.getParty(event.player)
 	for (let member of party) {
 		if (member != null) return
 	}
 	// Supply the player and the species, level and shiny setting.
-	const starter = CobblemonJS.admin.givePokemon(event.player, 'pikachu level=12 shiny=false')
+	let starter = CobblemonJS.admin.givePokemon(event.player, 'pikachu level=12 shiny=false')
 	console.info('Starter: ' + starter.species)
 })
 ```

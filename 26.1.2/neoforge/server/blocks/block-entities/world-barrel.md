@@ -39,7 +39,7 @@ Use a spare, empty barrel and right-click it with your main hand. Read the resul
 BlockEvents.rightClicked('minecraft:barrel', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.
-	const block = event.block
+	let block = event.block
 	console.info(
 		'world-barrel ' +
 			(block.entityId +

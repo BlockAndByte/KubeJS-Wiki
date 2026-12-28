@@ -30,13 +30,13 @@ Create a Minecraft vector from three coordinates. The example compares the compo
 // Create a vector.
 ServerEvents.loaded(event => {
 	// Use k as a short name for KMath.
-	const k = KMath
+	let k = KMath
 	// Create a vector.
-	const point = k.block(-1.2, 1.8, 3)
+	let point = k.block(-1.2, 1.8, 3)
 	// Create a vector.
-	const vec = k.v3(1, 2, 3)
+	let vec = k.v3(1, 2, 3)
 	// Create a vector.
-	const q = k.quaternion(0, 0, 0, 1)
+	let q = k.quaternion(0, 0, 0, 1)
 	console.info(
 		'vector vectors ' +
 			[

@@ -25,7 +25,7 @@ List `minecraft:attribute_modifiers` in `tooltip_display.hidden_components` to h
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
-	const stack = Item.of(
+	let stack = Item.of(
 		'minecraft:diamond_hoe[tooltip_display={ hidden_components: ["minecraft:attribute_modifiers"] }]'
 	)
 	console.info('stack-hide-additional ' + stack.toItemString())

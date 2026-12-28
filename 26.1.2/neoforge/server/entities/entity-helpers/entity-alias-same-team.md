@@ -32,9 +32,9 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the entity used by this example.
-	const mob = event.server.overworld().createEntity('minecraft:chicken')
+	let mob = event.server.overworld().createEntity('minecraft:chicken')
 	// Create the entity used by this example.
-	const other = event.server.overworld().createEntity('minecraft:cow')
+	let other = event.server.overworld().createEntity('minecraft:cow')
 	console.info('entity-alias-same-team ' + mob.isOnSameTeam(other))
 })
 ```

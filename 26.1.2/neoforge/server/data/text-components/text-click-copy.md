@@ -33,7 +33,7 @@ Call `.clickCopy(text)` on a text label. Read `style.clickEvent` to inspect the 
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Build the text component used below.
-	const line = Text.of('Details').clickCopy('Diamond')
+	let line = Text.of('Details').clickCopy('Diamond')
 	console.info('text-click-copy ' + line.style.clickEvent)
 })
 ```

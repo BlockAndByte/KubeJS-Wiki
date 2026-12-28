@@ -30,7 +30,7 @@ Save this in `kubejs/server_scripts/networkjs-reloaded_health-check.js`. Restart
 // Check a local HTTP endpoint when a player joins.
 PlayerEvents.loggedIn(event => {
 	// Send a GET request to the local health check.
-	const response = fetch('http://127.0.0.1:18761/health')
+	let response = fetch('http://127.0.0.1:18761/health')
 	console.info('Health status: ' + response.status)
 })
 ```

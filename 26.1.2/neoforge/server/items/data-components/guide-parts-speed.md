@@ -39,7 +39,7 @@ Read the result in the server log. Changes apply only to the temporary stack. Ch
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
-	const stack = Item.of('minecraft:diamond_hoe')
+	let stack = Item.of('minecraft:diamond_hoe')
 	console.info('Compare hoe speed modifiers (speed) = ' + stack.attackSpeed)
 })
 
@@ -47,7 +47,7 @@ ServerEvents.loaded(event => {
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
 	// Item ID, component values.
-	const stack = Item.of('minecraft:wooden_hoe', { 'minecraft:damage': 1 })
+	let stack = Item.of('minecraft:wooden_hoe', { 'minecraft:damage': 1 })
 	console.info('Compare hoe speed modifiers (speed control) = ' + stack.attackSpeed)
 })
 ```

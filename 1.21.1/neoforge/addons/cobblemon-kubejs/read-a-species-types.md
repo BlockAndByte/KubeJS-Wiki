@@ -30,7 +30,7 @@ Save this in `kubejs/server_scripts/cobblemon-kubejs_read-a-species-types.js`. R
 // Inspect Charizard after the species registry loads.
 ServerEvents.loaded(event => {
 	// Read the types assigned to this species.
-	const types = CobblemonJS.species.getTypes('charizard')
+	let types = CobblemonJS.species.getTypes('charizard')
 	console.info('Charizard types: ' + types.size())
 })
 ```

@@ -31,10 +31,10 @@ Inspect a navigation object for a pig without spawning the animal.
 // Prepare a navigation object when a player joins.
 PlayerEvents.loggedIn(event => {
 	// Create a pig without adding it to the world.
-	const pig = event.player.level.createEntity('minecraft:pig')
+	let pig = event.player.level.createEntity('minecraft:pig')
 	// Construct ground navigation without requesting a route.
 	// Mob, level.
-	const navigation = EntityJSUtils.createGroundPathNavigation(pig, event.player.level)
+	let navigation = EntityJSUtils.createGroundPathNavigation(pig, event.player.level)
 	console.info('Ground navigation idle ' + navigation.done)
 })
 ```

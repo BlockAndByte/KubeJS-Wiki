@@ -27,7 +27,7 @@ Read the second field for the number of actions. The comparison recipes each had
 ServerEvents.loaded(event => {
 	function check(name) {
 		// Find the loaded recipe using its original Minecraft ID.
-		const r = event.server.recipeManager.byKey(Utils.id('minecraft:' + name)).get()
+		let r = event.server.recipeManager.byKey(Utils.id('minecraft:' + name)).get()
 		console.info(
 			'' +
 				name +

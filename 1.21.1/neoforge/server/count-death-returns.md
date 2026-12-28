@@ -28,7 +28,7 @@ PlayerEvents.cloned(event => {
 	if (event.keepData) return
 
 	// Read the new player's saved data.
-	const data = event.player.persistentData
+	let data = event.player.persistentData
 	// Store the counter under deathReturns and increase it by one.
 	data.putInt('deathReturns', data.getInt('deathReturns') + 1)
 })

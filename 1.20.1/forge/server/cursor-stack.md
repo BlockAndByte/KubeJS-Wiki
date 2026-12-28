@@ -28,17 +28,17 @@ Use a test player. The script changes game mode and spawn location and replaces 
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('start', event => {
 	// Identify the sender.
-	const p = event.player
+	let p = event.player
 
 	p.creativeMode = true
 	// Check Creative mode before switching back.
-	const c = p.isCreative()
+	let c = p.isCreative()
 	p.creativeMode = false
 	console.info('mode ' + c + '/' + p.isCreative())
 	// Set the item on the cursor.
 	p.spawnLocation = p.level.getBlock(2, 80, 3)
 	// Read the new spawn block.
-	const b = p.spawnLocation
+	let b = p.spawnLocation
 	console.info(
 		'respawn ' + [b.x, b.y, b.z, p.isRespawnForced()].join('/')
 	)
@@ -57,7 +57,7 @@ NetworkEvents.dataReceived('start', event => {
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('finish', event => {
 	// Clear the cursor for the sender.
-	const p = event.player
+	let p = event.player
 	p.mouseItem = Item.empty
 
 	console.info(

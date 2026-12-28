@@ -37,9 +37,9 @@ BlockEvents.rightClicked('minecraft:orange_concrete', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Make a test stack with a custom name and damage.
 	// Item ID, component values.
-	const hoe = Item.of('minecraft:diamond_hoe', { 'minecraft:custom_name': { text: 'Garden' }, 'minecraft:damage': 7 })
+	let hoe = Item.of('minecraft:diamond_hoe', { 'minecraft:custom_name': { text: 'Garden' }, 'minecraft:damage': 7 })
 	// Keep a separate copy to compare after the reset.
-	const copy = hoe.copy()
+	let copy = hoe.copy()
 	console.info('RESULT stackreset.before ' + [hoe.hoverName.string, hoe.damageValue].join('/'))
 	hoe.resetComponents()
 	console.info('RESULT stackreset.after ' + [hoe.damageValue, hoe.equalsIgnoringCount(Item.of('minecraft:diamond_hoe'))].join('/'))

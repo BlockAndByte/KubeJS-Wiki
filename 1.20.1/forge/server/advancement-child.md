@@ -28,18 +28,18 @@ Load this server script before opening the test world.
 // Add an advancement to a child list.
 ServerEvents.loaded(event => {
 	// Read the server advancement tree.
-	const s = event.server
+	let s = event.server
 	// Choose the story root.
-	const root = s.getAdvancement('minecraft:story/root')
+	let root = s.getAdvancement('minecraft:story/root')
 	// Select a second root.
-	const other = s.getAdvancement('minecraft:adventure/root')
+	let other = s.getAdvancement('minecraft:adventure/root')
 	// Count the original children.
-	const before = root.children.size()
+	let before = root.children.size()
 	// Check the second root is absent.
-	const absent = !root.children.contains(other)
+	let absent = !root.children.contains(other)
 	root.addChild(other)
 	// Count after the first addition.
-	const after = root.children.size()
+	let after = root.children.size()
 	root.addChild(other)
 	console.info(
 		'tree ' +

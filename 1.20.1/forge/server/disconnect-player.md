@@ -34,10 +34,10 @@ The test used the player name `ForgeAudit`.
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('disconnect', event => {
 	// Identify the sender.
-	const p = event.player
+	let p = event.player
 
 	// Check the target profile before disconnecting.
-	const profile = p.gameProfile
+	let profile = p.gameProfile
 	if (String(profile.name) !== 'ForgeAudit') return
 	console.info('selected ' + profile.name)
 	p.kick(Text.of('Session finished'))

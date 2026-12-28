@@ -33,9 +33,9 @@ RenderJSClientEvents.registerItemDecorationsEvent(event => {
 	// Supply the item ID and a callback for its drawing context.
 	event.register('minecraft:apple', context => {
 		// Mark the first four pixels at the top of the icon.
-		const x = context.xOffset
+		let x = context.xOffset
 		// Read the top edge of the slot.
-		const y = context.yOffset
+		let y = context.yOffset
 		// Supply left X, right X, Y and opaque white.
 		context.guiRenderHelper.hLine(x, x + 3, y, -1)
 	})

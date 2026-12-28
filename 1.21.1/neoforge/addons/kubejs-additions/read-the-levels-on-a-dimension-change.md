@@ -24,13 +24,13 @@ Save this in `kubejs/server_scripts/kubejs-additions_read-the-levels-on-a-dimens
 // Compare the dimension keys with the actual levels on each trip.
 CommonAddedEvents.playerChangeDimension(event => {
 	// Check the previous level against its registry key.
-	const origin = String(event.oldLevel.dimension) == String(event.oldWorldKey.location())
+	let origin = String(event.oldLevel.dimension) == String(event.oldWorldKey.location())
 	// Check the destination level against its registry key.
-	const target = String(event.newLevel.dimension) == String(event.newWorldKey.location())
+	let target = String(event.newLevel.dimension) == String(event.newWorldKey.location())
 	// Confirm that this player is the travelling entity.
-	const player = event.entity == event.player
+	let player = event.entity == event.player
 	// Check the current level and the server registry access.
-	const current = event.level == event.newLevel && event.registries == event.server.registryAccess()
+	let current = event.level == event.newLevel && event.registries == event.server.registryAccess()
 	console.info('Arrival in ' + event.newWorldKey.location() + ' confirmed: ' + (origin && target && player && current))
 })
 ```

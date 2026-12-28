@@ -36,7 +36,7 @@ KeyBindJSEvents.register(event => {
 // Update the mapping after registration
 KeyBindJSEvents.modify(event => {
 	// Find the action by its name
-	const key = KeyBindUtil.ToKeyMapping('key.audit.a')
+	let key = KeyBindUtil.ToKeyMapping('key.audit.a')
 	// Set both the current and default key
 	// Key mapping, key code.
 	event.modifyKey(key, 298)

@@ -46,7 +46,7 @@ RenderJSClientEvents.renderGuiEvent(event => {
 	event.post(frame => {
 		if (!event.client.player) return
 		// Use the current frame’s drawing helper.
-		const painter = event.guiRenderHelper
+		let painter = event.guiRenderHelper
 		// Set the item, left edge and top edge.
 		painter.renderItem(Item.of('minecraft:apple'), 8, 8)
 		// Set the font, label, X, Y, color and shadow.

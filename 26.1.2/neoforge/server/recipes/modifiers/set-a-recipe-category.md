@@ -50,7 +50,7 @@ Shaped and shapeless recipes accept `.buildingCategory()`, `.equipmentCategory()
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
 	// Store the identifier for reuse below.
-	const id = 'minecraft:diamond_hoe'
+	let id = 'minecraft:diamond_hoe'
 	// Remove the entries matching this filter.
 	event.remove({ id })
 	// Add a shaped recipe using the output, pattern and ingredient mapping below.
@@ -91,7 +91,7 @@ Cooking uses a separate category list. This furnace example selects Food.
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
 	// Store the identifier for reuse below.
-	const id = 'minecraft:baked_potato'
+	let id = 'minecraft:baked_potato'
 	// Remove the entries matching this filter.
 	event.remove({ id })
 	// Add the furnace smelting recipe configured below.

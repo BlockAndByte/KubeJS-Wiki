@@ -30,15 +30,15 @@ Load this server script before opening the test world.
 ServerEvents.command('time', event => {
 	if (event.input !== 'time set day') return
 	// Save the original parse.
-	const result = event.parseResults
+	let result = event.parseResults
 	// Preserve the command source.
-	const source = result.context.source
+	let source = result.context.source
 	// Access the command dispatcher.
-	const dispatcher = source.server.commands.dispatcher
+	let dispatcher = source.server.commands.dispatcher
 	// Replace a parsed command.
-	const replacement = dispatcher.parse('time set noon', source)
+	let replacement = dispatcher.parse('time set noon', source)
 	// Check for a previous exception.
-	const initial = event.exception
+	let initial = event.exception
 	// Clear the exception.
 	event.setException(null)
 	// Install the replacement parse.

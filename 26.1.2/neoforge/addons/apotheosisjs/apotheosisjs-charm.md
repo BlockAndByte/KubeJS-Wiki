@@ -31,7 +31,7 @@ Pass the potion ID to `ApothAffix.createPotionCharm`, then call `ApothAffix.setC
 // Run after the player enters the world.
 PlayerEvents.loggedIn(event => {
 	// Create the charm and enable its effect.
-	const swiftCharm = ApothAffix.createPotionCharm('minecraft:swiftness')
+	let swiftCharm = ApothAffix.createPotionCharm('minecraft:swiftness')
 	// Stack, enabled.
 	ApothAffix.setCharmEnabled(swiftCharm, true)
 	console.info('Swiftness enabled ' + ApothAffix.isCharmEnabled(swiftCharm))

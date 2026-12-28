@@ -26,7 +26,7 @@ In `OritechEvents.soulCollection`, inspect `event.entity` before assigning a new
 // Choose a soul count by entity type.
 OritechEvents.soulCollection(event => {
 	// A source entity is not guaranteed.
-	const entity = event.entity
+	let entity = event.entity
 	if (!entity) return
 	if (entity.type === 'minecraft:cow') {
 		// Cancel before assigning any extra souls.

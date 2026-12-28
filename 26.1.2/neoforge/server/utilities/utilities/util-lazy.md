@@ -33,7 +33,7 @@ ServerEvents.loaded(event => {
 	// Set the initial calls value.
 	let calls = 0
 	// Defer the counter increment until the value is requested.
-	const value = Utils.lazy(() => ++calls)
+	let value = Utils.lazy(() => ++calls)
 	console.info('util-lazy ' + (value.get() + ' / ' + value.get() + ' / ' + calls))
 })
 ```

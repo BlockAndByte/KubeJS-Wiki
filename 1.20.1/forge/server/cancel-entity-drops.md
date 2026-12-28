@@ -34,9 +34,9 @@ EntityEvents.spawned('minecraft:item', event => {
 EntityEvents.drops('minecraft:pig', event => {
 	if (!testStage) return
 	// Check whether the drop list is still uncached.
-	const untouched = event.eventDrops == null
+	let untouched = event.eventDrops == null
 	// Access the drops.
-	const list = event.drops
+	let list = event.drops
 	list.clear()
 	// Add a hoe before deciding whether to cancel.
 	event.addDrop('minecraft:diamond_hoe')

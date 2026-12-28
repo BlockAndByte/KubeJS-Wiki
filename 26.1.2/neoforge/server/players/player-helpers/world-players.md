@@ -42,7 +42,7 @@ Compare `block.playersInRadius` with `block.getPlayersInRadius(4)` for a four-bl
 BlockEvents.rightClicked('minecraft:oak_log', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.
-	const block = event.block
+	let block = event.block
 	console.info(
 		'world-players ' +
 			(block.playersInRadius.size() + ' / ' + block.getPlayersInRadius(4).size())

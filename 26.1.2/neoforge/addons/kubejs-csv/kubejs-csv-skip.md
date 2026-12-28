@@ -35,7 +35,7 @@ PlayerEvents.tick(event => {
 	if (skipChecked) return
 	skipChecked = true
 	// Include a number and a boolean alongside a record.
-	const text = String(CsvIO.toString([3, { item: 'minecraft:stick' }, true]))
+	let text = String(CsvIO.toString([3, { item: 'minecraft:stick' }, true]))
 	console.info('Object rows ' + text.trim().split('\n').join('/'))
 })
 ```

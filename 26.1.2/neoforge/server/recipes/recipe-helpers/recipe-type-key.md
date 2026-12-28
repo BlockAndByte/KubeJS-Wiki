@@ -32,7 +32,7 @@ This handler takes the first match for `minecraft:glass` during `ServerEvents.re
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
 	// Find the minecraft:glass recipe.
-	const recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
+	let recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
 	console.info('recipe-type-key ' + recipe.typeKey)
 })
 ```

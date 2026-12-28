@@ -34,7 +34,7 @@ Read the result in the server log. Changes apply only to the temporary stack.
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
 	// Item ID, component values.
-	const stack = Item.of('minecraft:stick', { 'minecraft:max_stack_size': 16 })
+	let stack = Item.of('minecraft:stick', { 'minecraft:max_stack_size': 16 })
 	console.info('Set a stack limit at creation = ' + stack.maxStackSize)
 })
 ```

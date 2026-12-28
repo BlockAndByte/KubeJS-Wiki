@@ -33,7 +33,7 @@ StartupEvents.registry('block', event => {
 		.transparent(true)
 		.steppedOn(ctx => {
 			// Read persistent data for the stepping entity.
-			const tag = ctx.entity.persistentData
+			let tag = ctx.entity.persistentData
 			// Store the integer under the specified key.
 			tag.putInt('steps', tag.getInt('steps') + (ctx.isSuppressingBounce() ? 2 : 1))
 		})

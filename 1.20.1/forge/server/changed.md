@@ -24,9 +24,9 @@ ServerEvents.recipes(event => {
 	// Select the diamond pickaxe recipe and supply the callback.
 	event.forEachRecipe({id:'minecraft:diamond_pickaxe'},r=>{
 		// Replace diamonds with iron ingots.
-		const input=r.replaceInput('minecraft:diamond','minecraft:iron_ingot')
+		let input=r.replaceInput('minecraft:diamond','minecraft:iron_ingot')
 		// Replace the diamond pickaxe result with an iron pickaxe.
-		const output=r.replaceOutput('minecraft:diamond_pickaxe','minecraft:iron_pickaxe')
+		let output=r.replaceOutput('minecraft:diamond_pickaxe','minecraft:iron_pickaxe')
 	})
 })
 ```

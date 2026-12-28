@@ -41,7 +41,7 @@ Marks the click as processed. Compare this with the menu-wide fallback.
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('menu', event => {
 	// Open the menu for the sender.
-	const p = event.player
+	let p = event.player
 
 	// Stop fallback click handling.
 	p.openChestGUI('Clicks', 1, gui => {

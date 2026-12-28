@@ -40,7 +40,7 @@ Runs when the server finishes loading.
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
-	const stack = Item.of('minecraft:diamond_hoe')
+	let stack = Item.of('minecraft:diamond_hoe')
 	console.info('Read a tools base speed modifier = ' + stack.baseAttackSpeed)
 })
 ```

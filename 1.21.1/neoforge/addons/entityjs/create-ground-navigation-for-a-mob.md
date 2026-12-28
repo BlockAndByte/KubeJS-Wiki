@@ -31,11 +31,11 @@ Save this in `kubejs/server_scripts/entityjs_create-ground-navigation-for-a-mob.
 // Create a ground navigation helper without spawning the pig.
 ServerEvents.loaded(event => {
 	// Use the server's overworld for the test entity.
-	const level = event.server.overworld()
+	let level = event.server.overworld()
 	// Create a pig in memory.
-	const pig = level.createEntity('minecraft:pig')
+	let pig = level.createEntity('minecraft:pig')
 	// Supply the mob and the level where it would navigate.
-	const path = EntityJSUtils.createGroundPathNavigation(pig, level)
+	let path = EntityJSUtils.createGroundPathNavigation(pig, level)
 	console.info('Ground path ready: ' + (path != null))
 })
 ```

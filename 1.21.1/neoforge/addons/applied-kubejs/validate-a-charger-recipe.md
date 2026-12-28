@@ -37,7 +37,7 @@ Save this in `kubejs/server_scripts/applied-kubejs_validate-a-charger-recipe.js`
 // Validate a charger recipe without registering a duplicate.
 ServerEvents.loaded(event => {
 	// Supply the input crystal and the charged output.
-	const recipe = AE2Recipes.charger('ae2:certus_quartz_crystal', 'ae2:charged_certus_quartz_crystal')
+	let recipe = AE2Recipes.charger('ae2:certus_quartz_crystal', 'ae2:charged_certus_quartz_crystal')
 	console.info('Valid charger: ' + AE2Recipes.isValid(recipe))
 })
 ```

@@ -36,12 +36,12 @@ PlayerEvents.tick(event => {
 	if (tierChecked) return
 	tierChecked = true
 	// Choose an unused gateway identifier.
-	const id = 'kubejs:frontier_trial'
+	let id = 'kubejs:frontier_trial'
 	if (Gateway.exists(id)) return
 	// Select the world tier.
-	const builder = Gateway.customBuilder(id).asApotheosisTieredGateway('frontier')
+	let builder = Gateway.customBuilder(id).asApotheosisTieredGateway('frontier')
 	// Keep the wave reference while adding its entity.
-	const wave = builder.addWave()
+	let wave = builder.addWave()
 	// Type, count.
 	wave.addEntity('minecraft:pig', 1)
 	wave.buildWave().register()

@@ -30,7 +30,7 @@ Read `.string` on the components returned by `TextIcons.prototypeComponent()`, `
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Collect the icon components in log order.
-	const icons = [TextIcons.prototypeComponent(), TextIcons.patchedComponent()]
+	let icons = [TextIcons.prototypeComponent(), TextIcons.patchedComponent()]
 	console.info('text-icons-components ' + icons.map(icon => icon.string).join(' '))
 })
 ```

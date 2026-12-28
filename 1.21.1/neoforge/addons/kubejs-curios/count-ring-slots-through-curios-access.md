@@ -34,7 +34,7 @@ Save this in `kubejs/server_scripts/kubejs-curios_count-ring-slots-through-curio
 // Count ring slots on login.
 PlayerEvents.loggedIn(event => {
 	// Get the player's Curios access object.
-	const slots = event.player.curios()
+	let slots = event.player.curios()
 	if (slots.hasInventory()) {
 		console.info('Ring count: ' + slots.getSlotCount('ring'))
 	}

@@ -28,9 +28,9 @@ Load this server script before opening the test world.
 // Look up an item by ID.
 ServerEvents.loaded(event => {
 	// Prepare a vanilla stick.
-	const stick = Item.of('minecraft:stick')
+	let stick = Item.of('minecraft:stick')
 	// Prepare a second item to compare.
-	const diamond = Item.of('minecraft:diamond')
+	let diamond = Item.of('minecraft:diamond')
 	function present(fn) {
 		try {
 			return typeof fn() === 'function'

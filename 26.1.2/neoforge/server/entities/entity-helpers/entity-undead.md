@@ -38,7 +38,7 @@ Runs when the server finishes loading.
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// List the entity types in the undead tag.
-	const undead = Registry.of('minecraft:entity_type').getValues('#minecraft:undead')
+	let undead = Registry.of('minecraft:entity_type').getValues('#minecraft:undead')
 	console.info(
 		'entity-undead ' +
 			(undead.contains('minecraft:chicken') + ' / ' + undead.contains('minecraft:zombie'))

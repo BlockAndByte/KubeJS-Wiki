@@ -26,10 +26,10 @@ Set `baseValue` on the maximum health attribute and read `mob.maxHealth` to chec
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Choose the overworld.
-	const level = event.server.overworld()
+	let level = event.server.overworld()
 	// Create the entity used by this example.
 	// X, y, z.
-	const mob = level.getBlock(0, 0, 0).createEntity('minecraft:chicken')
+	let mob = level.getBlock(0, 0, 0).createEntity('minecraft:chicken')
 	mob.getAttribute('minecraft:max_health').baseValue = 12
 	console.info('entity-health-limit ' + mob.maxHealth)
 })

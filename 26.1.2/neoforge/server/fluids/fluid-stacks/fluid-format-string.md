@@ -40,7 +40,7 @@ Runs when the server finishes loading.
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Store the ingredient of string result in parsed.
-	const parsed = Fluid.ingredientOfString('minecraft:water')
+	let parsed = Fluid.ingredientOfString('minecraft:water')
 	console.info('fluid-format-string ' + parsed.success)
 })
 ```

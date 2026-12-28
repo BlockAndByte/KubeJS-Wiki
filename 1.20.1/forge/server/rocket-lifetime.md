@@ -28,7 +28,7 @@ Set the lifetime on the constructed rocket and compare `LifeTime` before and aft
 // Set a firework rocket's lifetime.
 ServerEvents.loaded(event => {
 	// Configure the shapes and initial lifetime.
-	const options = Item.fireworks({
+	let options = Item.fireworks({
 		flight: 3,
 		lifetime: 40,
 		explosions: [
@@ -46,14 +46,14 @@ ServerEvents.loaded(event => {
 		]
 	})
 	// Set a firework rocket's lifetime.
-	const rocket = options.createFireworkRocket(event.server.overworld(), 2, 85, 3)
+	let rocket = options.createFireworkRocket(event.server.overworld(), 2, 85, 3)
 	// Read the lifetime before changing it.
-	const first = rocket.nbt.LifeTime
+	let first = rocket.nbt.LifeTime
 	rocket.setLifetimeKJS(70)
 	// Inspect the explosions stored in the rocket.
-	const list = rocket.nbt.FireworksItem.tag.Fireworks.Explosions
+	let list = rocket.nbt.FireworksItem.tag.Fireworks.Explosions
 	// Select the first explosion for its flags and colors.
-	const star = list[0]
+	let star = list[0]
 	console.info(
 		'rocket ' +
 			[

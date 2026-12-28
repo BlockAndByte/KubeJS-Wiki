@@ -32,16 +32,16 @@ Save this in `kubejs/server_scripts/morejs_choose-a-potion-for-a-villager-trade.
 // Build a trade for a splash potion of healing.
 ServerEvents.loaded(event => {
 	// Set the price to one emerald.
-	const payment = TradeItem.of('minecraft:emerald')
+	let payment = TradeItem.of('minecraft:emerald')
 	// Choose a splash bottle and limit it to healing.
-	const trade = VillagerUtils.createPotionTrade([payment])
+	let trade = VillagerUtils.createPotionTrade([payment])
 		.item('minecraft:splash_potion')
 		.potions('minecraft:healing')
 		.onlyBrewablePotion()
 	// Use an unspawned villager to inspect the offer.
-	const level = event.server.overworld()
+	let level = event.server.overworld()
 	// Supply the villager and the level’s random source.
-	const offer = trade.getOffer(level.createEntity('minecraft:villager'), level.random)
+	let offer = trade.getOffer(level.createEntity('minecraft:villager'), level.random)
 	console.info('Bottle: ' + offer.getResult().id)
 })
 ```

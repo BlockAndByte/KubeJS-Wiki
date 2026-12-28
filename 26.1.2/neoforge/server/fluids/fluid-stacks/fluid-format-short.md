@@ -30,7 +30,7 @@ Call `parsed.orThrow.test(stack)` with water stacks just below and exactly at th
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Store the sized ingredient of string result in parsed.
-	const parsed = Fluid.sizedIngredientOfString('500x minecraft:water')
+	let parsed = Fluid.sizedIngredientOfString('500x minecraft:water')
 	console.info(
 		'fluid-format-short ' +
 			(parsed.orThrow.test(Fluid.water(499)) +

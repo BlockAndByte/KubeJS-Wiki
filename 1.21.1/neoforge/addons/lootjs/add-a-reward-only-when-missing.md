@@ -45,7 +45,7 @@ LootJS.modifiers(event => {
 	// Select the simple dungeon table and inspect its generated items.
 	event.addTableModifier('minecraft:chests/simple_dungeon').customAction((context, bucket) => {
 		// Match a diamond hoe without requiring matching components.
-		const hoe = ItemFilter.item('minecraft:diamond_hoe', false)
+		let hoe = ItemFilter.item('minecraft:diamond_hoe', false)
 		if (!bucket.hasItem(hoe)) bucket.addItem(Item.of('minecraft:diamond_hoe'))
 	})
 })

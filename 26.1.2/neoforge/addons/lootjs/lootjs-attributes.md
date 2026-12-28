@@ -33,7 +33,7 @@ Apply `.jsonFunction` to the stick entry with `minecraft:set_attributes`. The mo
 // Edit the bonus chest with LootJS
 LootJS.lootTables(event => {
 	// Find the vanilla bonus chest
-	const table = event.getLootTable('minecraft:chests/spawn_bonus_chest')
+	let table = event.getLootTable('minecraft:chests/spawn_bonus_chest')
 	table.clear()
 	// Add a Luck modifier to a drop
 	table.createPool(pool => {

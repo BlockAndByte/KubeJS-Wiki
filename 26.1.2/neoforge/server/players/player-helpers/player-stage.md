@@ -46,11 +46,11 @@ Right-click an emerald block with your main hand. Read the result in the server 
 BlockEvents.rightClicked('minecraft:emerald_block', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.
-	const block = event.block
+	let block = event.block
 	// Get player from this event.
-	const player = event.player
+	let player = event.player
 	// Access the player’s stages.
-	const stages = player.stages
+	let stages = player.stages
 	console.info(
 		'player-stage ' +
 			[stages.all.size(), stages.has('example_stage'), stages.getPlayer() == null].join(

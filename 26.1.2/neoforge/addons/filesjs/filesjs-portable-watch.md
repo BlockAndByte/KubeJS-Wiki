@@ -42,10 +42,10 @@ PlayerEvents.tick(event => {
 	if (watching) return
 	watching = true
 	// Create a folder for the files you want to monitor.
-	const folder = 'kubejs/watch_example'
+	let folder = 'kubejs/watch_example'
 	if (!FilesJS.exists(folder)) FilesJS.createDirectory(folder)
 	// Keep the native path so the stop request matches the watcher.
-	const path = FilesJS.listDirectories('kubejs').toArray().find(dir => /[\\/]watch_example$/.test(String(dir)))
+	let path = FilesJS.listDirectories('kubejs').toArray().find(dir => /[\\/]watch_example$/.test(String(dir)))
 	if (!path) return
 	// Path, change callback.
 	FilesJS.watchDirectory(String(path), changed => console.info('Watched file changed'))

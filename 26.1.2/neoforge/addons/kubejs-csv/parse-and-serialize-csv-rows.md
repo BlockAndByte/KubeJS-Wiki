@@ -34,7 +34,7 @@ section: Addons
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Read the item and count columns from the CSV string.
-	const rows = CsvIO.parse('item,count\nminecraft:torch,4\n')
+	let rows = CsvIO.parse('item,count\nminecraft:torch,4\n')
 	console.info(rows.get(0).get('item'))
 	console.info(CsvIO.toString([{ item: 'minecraft:torch', count: 4 }]))
 })

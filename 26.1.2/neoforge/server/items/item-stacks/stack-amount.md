@@ -35,7 +35,7 @@ related:
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
 	// Item, count.
-	const sticks = Item.of('minecraft:stick', 2)
+	let sticks = Item.of('minecraft:stick', 2)
 	console.info('amount ' + sticks.id + ' ' + sticks.getCount())
 })
 ```

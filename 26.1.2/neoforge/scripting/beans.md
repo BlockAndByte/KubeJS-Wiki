@@ -38,9 +38,9 @@ Save this example as `kubejs/server_scripts/birch-beans.js`, then run `/reload`.
 ServerEvents.recipes(event => {
 	// Prepare the recipe output of four birch planks.
 	// Item, count.
-	const output = Item.of('minecraft:birch_planks', 4)
+	let output = Item.of('minecraft:birch_planks', 4)
 	// Read the output item ID through the bean property.
-	const recipeId = output.id
+	let recipeId = output.id
 	// Remove the existing recipe before reusing its ID.
 	event.remove({ id: recipeId })
 	// Add the vanilla recipe using the prepared output stack.
@@ -62,9 +62,9 @@ Use this example instead, saved as `kubejs/server_scripts/birch-methods.js`, the
 ServerEvents.recipes(event => {
 	// Prepare the recipe output of four birch planks.
 	// Item, count.
-	const output = Item.of('minecraft:birch_planks', 4)
+	let output = Item.of('minecraft:birch_planks', 4)
 	// Read the output item ID through the explicit getter.
-	const recipeId = output.getId()
+	let recipeId = output.getId()
 	// Remove the existing recipe before reusing its ID.
 	event.remove({ id: recipeId })
 	// Add the vanilla recipe using the prepared output stack.

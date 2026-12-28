@@ -32,7 +32,7 @@ related:
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
 	// Item ID, component values.
-	const stack = Item.of('minecraft:diamond_hoe', {
+	let stack = Item.of('minecraft:diamond_hoe', {
 		'minecraft:custom_data': { harvests: 3 }
 	})
 	console.info('stack-custom-data ' + stack.toItemString())

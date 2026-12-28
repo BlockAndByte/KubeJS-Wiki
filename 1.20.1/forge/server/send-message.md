@@ -26,7 +26,7 @@ Save this in `kubejs/server_scripts/send-message.js` and join the world after th
 // Greet a player in chat.
 PlayerEvents.loggedIn(event => {
 	// Use the player who joined.
-	const player = event.player
+	let player = event.player
 	player.tell('Welcome to the world!')
 })
 ```

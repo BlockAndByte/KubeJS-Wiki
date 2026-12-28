@@ -26,9 +26,9 @@ Pass `minecraft:crafting_shaped` to obtain the function stored in `make`. Call i
 // Handle recipe loading.
 ServerEvents.recipes(event => {
 	// Identify the vanilla chestplate recipe.
-	const exact={id:'minecraft:diamond_chestplate'}
+	let exact={id:'minecraft:diamond_chestplate'}
 	// Find the function for shaped crafting.
-	const make=event.getRecipeFunction('minecraft:crafting_shaped')
+	let make=event.getRecipeFunction('minecraft:crafting_shaped')
 	// Remove just the original chestplate recipe.
 	event.remove(exact)
 	// Supply the output, three rows and the key mapping D to diamonds.

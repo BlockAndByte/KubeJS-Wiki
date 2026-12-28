@@ -43,7 +43,7 @@ ItemEvents.modification(event => {
 	// Select the emerald and configure its equipment behavior.
 	event.modify('minecraft:emerald', item => {
 		// Start with callbacks that will be cleared before registration.
-		const rules = CuriosJSCapabilityBuilder.create()
+		let rules = CuriosJSCapabilityBuilder.create()
 			.curioTick(() => global.wearLog.removed++)
 			.onEquip(() => global.wearLog.removed++)
 			.onUnequip(() => global.wearLog.removed++)

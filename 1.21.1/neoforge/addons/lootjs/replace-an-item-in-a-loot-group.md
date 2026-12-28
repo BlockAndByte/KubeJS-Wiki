@@ -37,9 +37,9 @@ Save this in `kubejs/server_scripts/lootjs_replace-an-item-in-a-loot-group.js`. 
 // Replace one entry in a temporary loot group.
 ServerEvents.loaded(event => {
 	// Start with a single diamond.
-	const group = LootEntry.group(LootEntry.of('minecraft:diamond'))
+	let group = LootEntry.group(LootEntry.of('minecraft:diamond'))
 	// Match a diamond without requiring the same components.
-	const filter = ItemFilter.item('minecraft:diamond', false)
+	let filter = ItemFilter.item('minecraft:diamond', false)
 	// Supply the filter and the replacement item.
 	group.replaceItem(filter, Item.of('minecraft:stick').item)
 	console.info('Still contains a diamond: ' + group.hasItem(filter))

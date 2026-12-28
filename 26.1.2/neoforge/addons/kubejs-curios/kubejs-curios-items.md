@@ -46,7 +46,7 @@ ItemEvents.modification(event => {
 	// Select the emerald and configure its item properties.
 	event.modify('minecraft:emerald', item => {
 		// Set the attribute, unique modifier ID, amount and operation.
-		const bonus = CurioCapability.create().addAttribute('minecraft:armor', 'example:gem_armor', 4, 'add_value')
+		let bonus = CurioCapability.create().addAttribute('minecraft:armor', 'example:gem_armor', 4, 'add_value')
 		item.setCurioCapability(bonus)
 	})
 })

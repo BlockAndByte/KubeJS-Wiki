@@ -30,7 +30,7 @@ Print the recipe ID when an altar ritual starts.
 // Log the recipe ID at the start of the ritual.
 SummoningRituals.start(event => {
 	// Read the recipe information for this altar.
-	const info = event.recipeInfo
+	let info = event.recipeInfo
 	console.info('Ritual start ' + info.recipeId)
 })
 ```

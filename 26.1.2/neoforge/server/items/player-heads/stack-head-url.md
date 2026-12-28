@@ -31,7 +31,7 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Build a player head using a placeholder texture reference.
-	const head = Item.playerHeadFromUrl('https://textures.minecraft.net/texture/' + '0'.repeat(64))
+	let head = Item.playerHeadFromUrl('https://textures.minecraft.net/texture/' + '0'.repeat(64))
 	console.info(
 		'stack-head-url ' +
 			(head.id +

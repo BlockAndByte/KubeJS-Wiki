@@ -32,9 +32,9 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create a water stack with an amount of 250.
-	const water = Fluid.water(250)
+	let water = Fluid.water(250)
 	// Copy the water stack with an amount of 500.
-	const copy = water.copy(500)
+	let copy = water.copy(500)
 	console.info('fluid-copy ' + (water.getAmount() + ' ' + copy.getAmount() + ' ' + copy.id))
 })
 ```

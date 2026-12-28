@@ -28,9 +28,9 @@ Load this server script before opening the test world.
 // Format NBT as text.
 ServerEvents.loaded(event => {
 	// Start with the first component.
-	const a = Text.literal('One')
+	let a = Text.literal('One')
 	// Provide another component to join.
-	const b = Text.literal('Two')
+	let b = Text.literal('Two')
 	var ambiguous = false
 	try {
 		// Format NBT as text.
@@ -39,7 +39,7 @@ ServerEvents.loaded(event => {
 		ambiguous = String(e).includes('ambiguous')
 	}
 	// The first argument identifies the item. The second supplies its NBT.
-	const nbt = Item.of('minecraft:stick', { rank: 3 }).nbt
+	let nbt = Item.of('minecraft:stick', { rank: 3 }).nbt
 	console.info('ambiguity ' + ambiguous)
 	console.info(
 		'formatted ' +

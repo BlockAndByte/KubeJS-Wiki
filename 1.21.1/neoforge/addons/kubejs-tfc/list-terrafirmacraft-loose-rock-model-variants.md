@@ -39,13 +39,13 @@ global.looserockModels = {}
 // Register the sample block and configure its model callback.
 StartupEvents.registry('block', event => {
 	// Supply the block ID and TerraFirmaCraft builder type.
-	const block = event.create('kubejs:sample_loose_rock', 'tfc:loose_rock')
+	let block = event.create('kubejs:sample_loose_rock', 'tfc:loose_rock')
 	// Configure the block before model generation.
 	block.rockCategory('igneous_extrusive').collision()
 	// Receive the model variant and its model generator.
 	block.models((part, model) => {
 		// Read the generated model ID for this variant.
-		const id = String(part.model(block))
+		let id = String(part.model(block))
 		global.looserockModels[part.str()] = id
 		model.parent('minecraft:block/stone')
 	})

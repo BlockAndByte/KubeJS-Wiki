@@ -28,7 +28,7 @@ Set `remainingFireTicks` to start a timer, then call `extinguish()` to clear it.
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the entity used by this example.
-	const mob = event.server.overworld().createEntity('minecraft:chicken')
+	let mob = event.server.overworld().createEntity('minecraft:chicken')
 	mob.remainingFireTicks = 80
 	mob.extinguish()
 	console.info('entity-alias-clear-fire ' + mob.remainingFireTicks)

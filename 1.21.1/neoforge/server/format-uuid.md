@@ -26,7 +26,7 @@ A UUID object. The example parses a fixed identifier with a hyphen between each 
 // Compare the two text formats for a UUID when a player joins.
 PlayerEvents.loggedIn(event => {
 	// Read the same example identifier on every server.
-	const id = UUID.fromString('12345678-1234-5678-1234-567812345678')
+	let id = UUID.fromString('12345678-1234-5678-1234-567812345678')
 	console.info(String(id))
 	console.info(UUID.toString(id))
 })

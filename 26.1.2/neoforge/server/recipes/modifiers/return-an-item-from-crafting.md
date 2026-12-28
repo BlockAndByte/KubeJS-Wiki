@@ -39,7 +39,7 @@ Call `.replaceIngredient(slotFilter, replacement)` on a crafting recipe to leave
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
 	// Store the identifier for reuse below.
-	const id = 'minecraft:cake'
+	let id = 'minecraft:cake'
 	// Remove the entries matching this filter.
 	event.remove({ id })
 	// Add a shaped recipe using the output, pattern and ingredient mapping below.

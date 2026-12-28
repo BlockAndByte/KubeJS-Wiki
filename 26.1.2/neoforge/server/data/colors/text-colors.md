@@ -32,7 +32,7 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Set the initial labels value.
-	const labels = [
+	let labels = [
 		Text.black('black'),
 		Text.darkBlue('darkBlue'),
 		Text.darkGreen('darkGreen'),

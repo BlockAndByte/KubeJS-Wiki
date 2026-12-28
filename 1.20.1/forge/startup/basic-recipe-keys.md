@@ -28,7 +28,7 @@ The namespace is `audit`. Register `pair` with the output named `product` and th
 // Register a recipe schema during startup.
 StartupEvents.recipeSchemaRegistry(event=>{
 	// Choose the audit namespace for this example.
-	const n=event.namespace('audit')
+	let n=event.namespace('audit')
 	// Give the schema a name followed by its output key and input key.
 	n.registerBasic('pair',event.components.outputItem().key('product'),event.components.inputItem().key('material'))
 })

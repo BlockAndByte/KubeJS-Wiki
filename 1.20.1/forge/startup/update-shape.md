@@ -37,7 +37,7 @@ StartupEvents.registry('block', event => {
 	// Register the supporting pad.
 	event.create('pad').canBeReplaced(ctx => {
 		// Read its normal replacement decision.
-		const replace = ctx.canBeReplaced()
+		let replace = ctx.canBeReplaced()
 		if (first) {
 			first = false
 			console.info('replace ' + replace)
@@ -49,9 +49,9 @@ StartupEvents.registry('block', event => {
 		.waterlogged()
 		.placementState(ctx => {
 			// Identify the placement destination.
-			const pos = ctx.clickedPos
+			let pos = ctx.clickedPos
 			// Read the support below it.
-			const base = ctx.clickedBlock.down
+			let base = ctx.clickedBlock.down
 			ctx.waterlogged(true)
 			// Update a block shape during placement.
 			ctx.updateShape('down', base.blockState, ctx.level, pos, base.pos)

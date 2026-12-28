@@ -32,7 +32,7 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Match a diamond.
-	const ingredient = Ingredient.of('minecraft:diamond')
+	let ingredient = Ingredient.of('minecraft:diamond')
 	console.info(
 		'ingredient-like ' +
 			[ingredient, 'minecraft:diamond', 3, null]

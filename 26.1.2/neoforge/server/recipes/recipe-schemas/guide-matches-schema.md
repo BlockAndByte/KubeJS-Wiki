@@ -32,14 +32,14 @@ The example takes the first match for `minecraft:glass` during `ServerEvents.rec
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
 	// Find the minecraft:glass recipe.
-	const recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
+	let recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
 	console.info('Check that a recipe schema has keys (schema) = ' + (recipe.schema != null))
 })
 
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
 	// Find the minecraft:glass recipe.
-	const recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
+	let recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
 	console.info(
 		'Check that a recipe schema has keys (keys) = ' + (recipe.schema.keys.size() > 0)
 	)

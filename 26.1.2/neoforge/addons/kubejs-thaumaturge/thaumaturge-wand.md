@@ -49,9 +49,9 @@ Make a charged copy without changing the original wand. Create the stacks inside
 // Wait for the server to finish loading before creating the wand.
 ServerEvents.loaded(event => {
 	// Start with an uncharged wand.
-	const wand = Item.of('thaumaturge:wand')
+	let wand = Item.of('thaumaturge:wand')
 	// Put 100 centivis of air on a copy of the wand.
-	const charged = WandVis.withVis(wand, 'thaumaturge:aer', 100)
+	let charged = WandVis.withVis(wand, 'thaumaturge:aer', 100)
 	// Read the air charge on the copy.
 	console.info('Air charge ' + WandVis.getVis(charged, 'thaumaturge:aer'))
 	// Compare the air charge on the original wand.

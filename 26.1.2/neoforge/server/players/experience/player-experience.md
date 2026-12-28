@@ -41,9 +41,9 @@ Use a test player. Each matching click changes experience and the script leaves 
 BlockEvents.rightClicked('minecraft:lapis_block', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
-	const player = event.player
+	let player = event.player
 	// Record the current experience value.
-	const before = player.xp
+	let before = player.xp
 	player.addXP(5)
 	console.info('player-experience ' + [before, player.xp, player.xpLevel].join(' / '))
 })

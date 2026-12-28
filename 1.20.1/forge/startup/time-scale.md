@@ -29,9 +29,9 @@ The scale is two ticks per unit. The second argument supplies the tick count to 
 // Write a scaled recipe duration.
 StartupEvents.recipeSchemaRegistry(event => {
 	// Access the recipe component factories.
-	const c = event.components
+	let c = event.components
 	// Define a pair as two ticks.
-	const unit = c.time({ name: 'pair', scale: 2 })
+	let unit = c.time({ name: 'pair', scale: 2 })
 	console.info(
 		'time-scale scale ' +
 			[

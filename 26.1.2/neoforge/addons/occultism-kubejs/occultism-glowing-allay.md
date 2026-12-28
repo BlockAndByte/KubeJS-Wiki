@@ -32,12 +32,12 @@ Set `data.entity_nbt.Glowing` to true on the copied ritual data and use `event.c
 // Give the allay a visible outline when the ritual summons it.
 ServerEvents.recipes(event => {
 	// Select the existing allay resurrection ritual.
-	const id = 'occultism:ritual/resurrect_allay'
+	let id = 'occultism:ritual/resurrect_allay'
 	// Copy the ritual before replacing it.
 	// Filter, recipe callback.
 	event.forEachRecipe({ id: id }, recipe => {
 		// Preserve the original ingredients and ritual settings.
-		const data = JSON.parse(String(recipe.json))
+		let data = JSON.parse(String(recipe.json))
 		data.entity_nbt = data.entity_nbt || {}
 		data.entity_nbt.Glowing = true
 		// Remove the original definition.

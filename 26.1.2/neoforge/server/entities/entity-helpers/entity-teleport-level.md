@@ -37,10 +37,10 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Choose the overworld.
-	const level = event.server.overworld()
+	let level = event.server.overworld()
 	// Create the entity used by this example.
 	// X, y, z.
-	const mob = level.getBlock(0, 0, 0).createEntity('minecraft:chicken')
+	let mob = level.getBlock(0, 0, 0).createEntity('minecraft:chicken')
 	// Level, x, y, z, yaw, pitch.
 	mob.teleportToLevel(level, 1, 60, 2, 0, 0)
 	console.info('entity-teleport-level ' + (mob.x + ' / ' + mob.y + ' / ' + mob.z))

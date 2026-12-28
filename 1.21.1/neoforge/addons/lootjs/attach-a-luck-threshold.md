@@ -31,7 +31,7 @@ Save this in `kubejs/server_scripts/lootjs_attach-a-luck-threshold.js`. Restart 
 // Set a minimum luck requirement for a diamond hoe.
 ServerEvents.loaded(event => {
 	// Add a luck condition with a minimum of one.
-	const reward = LootEntry.of('minecraft:diamond_hoe').luck({ min: 1 })
+	let reward = LootEntry.of('minecraft:diamond_hoe').luck({ min: 1 })
 	console.info('Conditions: ' + reward.conditions.size())
 })
 ```

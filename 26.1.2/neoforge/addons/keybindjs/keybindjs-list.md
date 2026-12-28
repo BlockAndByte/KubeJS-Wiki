@@ -29,7 +29,7 @@ ClientEvents.tick(event => {
 	if (listedKeys || !Client.player) return
 	listedKeys = true
 	// Read the names registered in this client.
-	const names = KeyBindUtil.allKeyName
+	let names = KeyBindUtil.allKeyName
 	console.info('Key names ' + Array.from(names).join(', '))
 	console.info('Includes jump ' + Array.from(names).includes('key.jump'))
 })

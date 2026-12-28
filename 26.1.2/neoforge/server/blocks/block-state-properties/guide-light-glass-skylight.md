@@ -34,7 +34,7 @@ Runs when the server finishes loading.
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Store the default block state result in state.
-	const state = Block.getBlock('minecraft:glass').defaultBlockState()
+	let state = Block.getBlock('minecraft:glass').defaultBlockState()
 	console.info('Check skylight propagation = ' + state.propagatesSkylightDown())
 })
 ```

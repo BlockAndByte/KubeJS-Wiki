@@ -36,7 +36,7 @@ Save this in `kubejs/startup_scripts/kubejs-tfc_configure-a-thin-spike.js`. Rest
 // Configure the particle and tip model of a thin spike.
 StartupEvents.registry('block', event => {
 	// Supply a new block ID and the TFC thin spike builder.
-	const spike = event.create('kubejs:mist_spike', 'tfc:thin_spike')
+	let spike = event.create('kubejs:mist_spike', 'tfc:thin_spike')
 	spike.dripChance(0.25)
 	spike.dripTemperature(5)
 	spike.dripParticle('minecraft:dripping_water')

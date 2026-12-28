@@ -31,15 +31,15 @@ Load this server script before opening the test world.
 // Compare a block with an identifier.
 ServerEvents.loaded(event => {
 	// Select the Overworld.
-	const l = event.server.overworld()
+	let l = event.server.overworld()
 	// Compare a block with an identifier.
-	const b = l.getBlock(0, 95, 0)
+	let b = l.getBlock(0, 95, 0)
 	b.set('minecraft:glowstone')
 	// Compare a block with an identifier.
-	const other = l.getBlock(1, 95, 0)
+	let other = l.getBlock(1, 95, 0)
 	other.set('minecraft:stone')
 	// Build the glowstone identifier.
-	const id = Utils.id('minecraft:glowstone')
+	let id = Utils.id('minecraft:glowstone')
 	console.info(
 		'eq ' +
 			[

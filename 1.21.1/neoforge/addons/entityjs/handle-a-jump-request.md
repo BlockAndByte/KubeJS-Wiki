@@ -39,9 +39,9 @@ Save this in `kubejs/server_scripts/entityjs_handle-a-jump-request.js`. Restart 
 // Check how a jump controller receives a jump request.
 ServerEvents.loaded(event => {
 	// Create a pig without spawning it.
-	const pig = event.server.overworld().createEntity('minecraft:pig')
+	let pig = event.server.overworld().createEntity('minecraft:pig')
 	// Supply the pig and a callback that configures its jump controller.
-	const control = EntityJSUtils.createJumpControl(pig, builder => {
+	let control = EntityJSUtils.createJumpControl(pig, builder => {
 		builder.jump(mob => console.info('Jump requested for ' + mob.type))
 	})
 	control.jump()

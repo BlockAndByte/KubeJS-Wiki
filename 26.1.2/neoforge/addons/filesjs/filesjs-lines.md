@@ -32,7 +32,7 @@ Use a dedicated test file. Running this example again replaces that file.
 // Write two lines after the server loads.
 ServerEvents.loaded(event => {
 	// Keep the example file outside the script folders.
-	const file = 'kubejs/pa_lines_58/in/lines.txt'
+	let file = 'kubejs/pa_lines_58/in/lines.txt'
 	FilesJS.ensureDirectoryExists('kubejs/pa_lines_58/in')
 	// Path, lines.
 	FilesJS.writeLines(file, ['one', 'two'])

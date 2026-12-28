@@ -26,7 +26,7 @@ Save this in `kubejs/startup_scripts/fluid-textures.js`. Restart Minecraft and o
 // Register a fluid at startup.
 StartupEvents.registry('fluid', event => {
 	// Start a new fluid named blue_stream.
-	const stream = event.create('blue_stream')
+	let stream = event.create('blue_stream')
 	// Use vanilla water sprites and tint them blue.
 	stream.stillTexture('minecraft:block/water_still')
 		.flowingTexture('minecraft:block/water_flow')

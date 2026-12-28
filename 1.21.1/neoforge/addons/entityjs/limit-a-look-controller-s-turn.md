@@ -32,9 +32,9 @@ Save this in `kubejs/server_scripts/entityjs_limit-a-look-controller-s-turn.js`.
 // Limit one step of a turn.
 ServerEvents.loaded(event => {
 	// Create a pig in memory.
-	const pig = event.server.overworld().createEntity('minecraft:pig')
+	let pig = event.server.overworld().createEntity('minecraft:pig')
 	// Supply the mob and an empty configuration callback.
-	const look = EntityJSUtils.createLookControl(pig, builder => {})
+	let look = EntityJSUtils.createLookControl(pig, builder => {})
 	// Supply the current angle, target angle and maximum step in degrees.
 	console.info('Next angle: ' + look.rotateTowards(0, 40, 5))
 })

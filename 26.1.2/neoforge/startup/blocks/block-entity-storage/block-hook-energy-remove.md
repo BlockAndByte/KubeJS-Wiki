@@ -56,15 +56,15 @@ StartupEvents.registry('block', event => {
 		.blockEntity(info => info.energyStorage('battery', ['east'], 1000, 100, 80, 0))
 		.rightClick(ctx => {
 			// Get the block entity used by this example.
-			const be = ctx.block.entity
+			let be = ctx.block.entity
 			// Look up battery in be.energyWrappers.
-			const battery = be.energyWrappers.get('battery')
+			let battery = be.energyWrappers.get('battery')
 			battery.energyStored = 250
 			// Store the remove energy result in removed.
 			// Amount, simulate only.
-			const removed = battery.removeEnergy(150, false)
+			let removed = battery.removeEnergy(150, false)
 			// Store the energy stored result in result.
-			const result = String(removed + ' / ' + battery.energyStored)
+			let result = String(removed + ' / ' + battery.energyStored)
 			// Key, value.
 			be.data.putString('last_check', result)
 			console.info(result)

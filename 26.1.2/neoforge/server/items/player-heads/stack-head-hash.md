@@ -31,7 +31,7 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Build a player head using a placeholder texture reference.
-	const head = Item.playerHeadFromSkinHash('0'.repeat(64))
+	let head = Item.playerHeadFromSkinHash('0'.repeat(64))
 	console.info(
 		'stack-head-hash ' +
 			(head.id +

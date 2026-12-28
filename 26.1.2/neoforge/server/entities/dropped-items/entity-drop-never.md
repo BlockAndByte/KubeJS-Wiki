@@ -29,7 +29,7 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the entity used by this example.
-	const drop = event.server.overworld().createEntity('minecraft:item')
+	let drop = event.server.overworld().createEntity('minecraft:item')
 	drop.item = Item.of('minecraft:diamond_hoe')
 	drop.setInfinitePickUpDelay()
 	console.info('entity-drop-never ' + drop.hasPickUpDelay())

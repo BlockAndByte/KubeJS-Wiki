@@ -33,11 +33,11 @@ Save this in `kubejs/server_scripts/morejs_look-up-a-nearby-biome-with-morejs.js
 // Look up a nearby position in the player's current biome.
 PlayerEvents.loggedIn(event => {
 	// Start at the player's block.
-	const origin = event.player.blockPosition()
+	let origin = event.player.blockPosition()
 	// Read the current biome ID.
-	const biome = event.level.getBiome(origin).getRegisteredName()
+	let biome = event.level.getBiome(origin).getRegisteredName()
 	// Supply the start, server level, biome IDs and search radius.
-	const found = MoreUtils.findBiome(origin, event.level, [biome], 32)
+	let found = MoreUtils.findBiome(origin, event.level, [biome], 32)
 	console.info('Nearby biome found: ' + (found != null))
 })
 ```

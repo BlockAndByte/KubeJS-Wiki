@@ -28,7 +28,7 @@ Save this in `kubejs/server_scripts/applied-kubejs_count-tracked-storage-network
 // Print the number of storage networks known to Applied KubeJS on login.
 PlayerEvents.loggedIn(event => {
 	// Read the currently tracked grids.
-	const grids = AE2Network.grids()
+	let grids = AE2Network.grids()
 	console.info('Tracked grids: ' + grids.size())
 })
 ```

@@ -71,7 +71,7 @@ let n = 0
 ServerEvents.tick(event => {
 	n++
 	// Select the Overworld.
-	const level = event.server.overworld()
+	let level = event.server.overworld()
 	if (n === 1) event.server.runCommandSilent('forceload add 3 1')
 	if (n === 12) {
 		// Check a queued block entity event.

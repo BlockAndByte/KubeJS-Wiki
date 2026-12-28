@@ -31,7 +31,7 @@ Create Aer crystals and identify their aspect.
 PlayerEvents.loggedIn(event => {
 	// Build three crystals of the same aspect.
 	// Aspect, count.
-	const airCrystals = Essentia.crystal('thaumaturge:aer', 3)
+	let airCrystals = Essentia.crystal('thaumaturge:aer', 3)
 	console.info('Crystal aspect ' + Essentia.crystalAspect(airCrystals))
 })
 ```

@@ -33,7 +33,7 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Keep planks other than oak.
-	const other = Ingredient.of('#minecraft:planks').except('minecraft:oak_planks')
+	let other = Ingredient.of('#minecraft:planks').except('minecraft:oak_planks')
 	console.info(
 		'ingredient-except ' +
 			(Ingredient.of('#minecraft:planks').test(Item.of('minecraft:spruce_planks')) +

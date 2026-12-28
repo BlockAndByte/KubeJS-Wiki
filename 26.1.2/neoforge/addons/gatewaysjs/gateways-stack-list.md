@@ -47,9 +47,9 @@ Prepare a completion reward for a gateway without registering the draft. Create 
 // Wait until the server has loaded the item components.
 ServerEvents.loaded(event => {
 	// Keep this draft separate from registered gateways.
-	const draft = Gateway.customBuilder('kubejs:reward_preview')
+	let draft = Gateway.customBuilder('kubejs:reward_preview')
 	// Include a diamond hoe and two apples in one reward.
-	const items = [Item.of('minecraft:diamond_hoe'), Item.of('minecraft:apple', 2)]
+	let items = [Item.of('minecraft:diamond_hoe'), Item.of('minecraft:apple', 2)]
 	// Check whether the reward builder returns the original draft.
 	console.info('Completion reward accepted ' + (draft.addStackListReward(items) === draft))
 })

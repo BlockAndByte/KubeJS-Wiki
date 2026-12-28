@@ -32,7 +32,7 @@ Inspect a sample ring without giving it to the player.
 PlayerEvents.loggedIn(event => {
 	// Build a ring from the installed pattern.
 	// Access provider, pattern ID.
-	const ring = IronsJewelry.createExample(event.server, 'irons_jewelry:gemset_ring')
+	let ring = IronsJewelry.createExample(event.server, 'irons_jewelry:gemset_ring')
 	console.info('Ring pattern ' + IronsJewelry.getPatternId(ring))
 })
 ```

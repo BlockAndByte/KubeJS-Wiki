@@ -72,7 +72,7 @@ The constructors `byteTag`, `shortTag`, `intTag` and `longTag` have the aliases 
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Store each integer type beside its short form.
-	const tag = NBT.compoundTag({
+	let tag = NBT.compoundTag({
 		byte: NBT.byteTag(7),
 		b: NBT.b(7),
 		short: NBT.shortTag(7),

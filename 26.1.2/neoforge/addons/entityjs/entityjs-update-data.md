@@ -47,7 +47,7 @@ function addMobPoint(mob) {
 	// Type, key, initial value.
 	mob.addSyncedData('int', 'example_points', 0)
 	// Read the current score before changing it.
-	const points = mob.getSyncedData('example_points')
+	let points = mob.getSyncedData('example_points')
 	// Key, value.
 	mob.setSyncedData('example_points', points + 1)
 	return mob.getSyncedData('example_points')

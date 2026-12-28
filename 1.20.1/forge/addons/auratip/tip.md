@@ -42,11 +42,11 @@ Use `tip.build()` to inspect the result. Building the tip alone does not display
 // Create a one-page tip during client registration.
 TipEvents.register(event => {
 	// Set the ID and add the first page with a title.
-	const tip = event.create('example:harvest')
+	let tip = event.create('example:harvest')
 	// Select page zero and supply the title in a callback.
 	tip.page(0, page => page.title(Text.of('Harvest')))
 	// Inspect the built tip.
-	const data = tip.build()
+	let data = tip.build()
 	console.info('Tip ' + data.id() + '/' + data.pages().size())
 })
 ```

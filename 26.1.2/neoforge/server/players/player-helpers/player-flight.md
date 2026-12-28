@@ -38,10 +38,10 @@ Check `player.fallFlying` before calling `player.boostElytraFlight()`. Compare t
 BlockEvents.rightClicked('minecraft:magenta_wool', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
-	const player = event.player
+	let player = event.player
 	if (!player.fallFlying) return
 	// Store the delta movement result in before.
-	const before = player.deltaMovement
+	let before = player.deltaMovement
 	player.boostElytraFlight()
 	console.info('player-flight ' + before.equals(player.deltaMovement))
 })

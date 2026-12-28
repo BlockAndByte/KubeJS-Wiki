@@ -26,13 +26,13 @@ Save this in `kubejs/server_scripts/click-event.js`. Start the server.
 // Prepare text when the server loads.
 ServerEvents.loaded(event => {
 	// Suggest the help command on click.
-	const a=Text.clickEventOf({action:'suggest_command',value:'/help'})
+	let a=Text.clickEventOf({action:'suggest_command',value:'/help'})
 	// Create an action to copy the diamond ID.
-	const b=Text.clickEventOf('copy_to_clipboard:minecraft:diamond')
+	let b=Text.clickEventOf('copy_to_clipboard:minecraft:diamond')
 	// Create an action to open the Minecraft website.
-	const c=Text.clickEventOf('https://minecraft.net/')
+	let c=Text.clickEventOf('https://minecraft.net/')
 	// Attach the suggestion to Help and append punctuation.
-	const d=Text.of({text:'Help',click:a,extra:['!']})
+	let d=Text.of({text:'Help',click:a,extra:['!']})
 })
 ```
 

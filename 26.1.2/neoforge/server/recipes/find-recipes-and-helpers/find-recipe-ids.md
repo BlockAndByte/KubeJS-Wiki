@@ -44,7 +44,7 @@ Runs while recipes are being built.
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
 	// Store the find recipe ids result in ids.
-	const ids = event.findRecipeIds({ id: 'minecraft:glass' })
+	let ids = event.findRecipeIds({ id: 'minecraft:glass' })
 	if (!ids.empty) console.info(String(ids.iterator().next()))
 })
 ```

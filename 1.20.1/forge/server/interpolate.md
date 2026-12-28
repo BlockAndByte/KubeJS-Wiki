@@ -30,7 +30,7 @@ The fraction comes first. `clampedLerp` limits it to the range from zero through
 // Interpolate between numbers.
 ServerEvents.loaded(event => {
 	// Use k as a short name for KMath.
-	const k = KMath
+	let k = KMath
 	console.info(
 		'interpolate linear ' +
 			[

@@ -32,7 +32,7 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Require oak planks that also belong to the planks tag.
-	const both = Ingredient.of('#minecraft:planks').and('minecraft:oak_planks')
+	let both = Ingredient.of('#minecraft:planks').and('minecraft:oak_planks')
 	console.info(
 		'ingredient-and ' +
 			(Ingredient.of('#minecraft:planks').test(Item.of('minecraft:spruce_planks')) +

@@ -28,7 +28,7 @@ Save this in `kubejs/server_scripts/item-exists.js`. Start the server.
 // Check whether an item exists.
 ServerEvents.loaded(event => {
 	// Start with one plain stick.
-	const s = Item.of('minecraft:stick')
+	let s = Item.of('minecraft:stick')
 	console.info(
 		'item-exists exists ' +
 			[

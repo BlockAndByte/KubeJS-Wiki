@@ -41,7 +41,7 @@ First [create the gem slot](kubejs-curios-slots.md) with KubeJSCurios 2.0.0. Equ
 ServerEvents.basicCommand('checkgem', event => {
 	if (!event.player) return
 	// Read the gem slot at index zero.
-	const gem = event.player.curios().getEquippedStack('gem', 0)
+	let gem = event.player.curios().getEquippedStack('gem', 0)
 	// Write the equipped item ID to the server log.
 	console.info('Gem slot: ' + gem.id)
 })

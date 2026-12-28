@@ -28,7 +28,7 @@ Set the message in `error` and supply a function in `filter`. The last two value
 // Apply a custom string rule.
 StartupEvents.recipeSchemaRegistry(event => {
 	// Access the recipe component factories.
-	const c = event.components
+	let c = event.components
 	function accepts(comp, value) {
 		try {
 			// Apply a custom string rule.
@@ -38,7 +38,7 @@ StartupEvents.recipeSchemaRegistry(event => {
 		}
 	}
 	// Accept only the exact string yes.
-	const custom = c.filteredString({
+	let custom = c.filteredString({
 		error: 'expected yes',
 		filter: s => String(s) === 'yes'
 	})

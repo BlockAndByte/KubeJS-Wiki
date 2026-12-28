@@ -26,7 +26,7 @@ Save this in `kubejs/server_scripts/ingredient-helper-tag.js` and start the serv
 // Match items in a tag.
 ServerEvents.loaded(event => {
 	// Match any log.
-	const wood = IngredientHelper.tag('minecraft:logs')
+	let wood = IngredientHelper.tag('minecraft:logs')
 	console.info('Oak log: ' + wood.test(Item.of('minecraft:oak_log')))
 	console.info('Stick: ' + wood.test(Item.of('minecraft:stick')))
 })

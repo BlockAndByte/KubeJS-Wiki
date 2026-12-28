@@ -31,7 +31,7 @@ related:
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
 	// Item ID, component values.
-	const stack = Item.of('minecraft:leather_chestplate', {
+	let stack = Item.of('minecraft:leather_chestplate', {
 		'minecraft:dyed_color': 0x12ab34
 	})
 	console.info('stack-dye ' + stack.toItemString())

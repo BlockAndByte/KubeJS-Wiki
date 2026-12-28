@@ -43,7 +43,7 @@ ServerEvents.basicPublicCommand('garden_status', event => {})
 // Command name, listener for that command.
 ServerEvents.command('garden_status', event => {
 	// Get original from this event.
-	const original = event.parseResults
+	let original = event.parseResults
 	// Set parse results using the values below.
 	event.parseResults = original
 	console.info('Restore a commands parse results = ' + (event.parseResults == original))

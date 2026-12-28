@@ -39,13 +39,13 @@ global.lampModels = {}
 // Register the sample block and configure its model callback.
 StartupEvents.registry('block', event => {
 	// Supply the block ID and TerraFirmaCraft builder type.
-	const block = event.create('kubejs:sample_lamp', 'tfc:lamp')
+	let block = event.create('kubejs:sample_lamp', 'tfc:lamp')
 	// Select the integer overload to supply a light level from 0 to 15.
 	block['lightLevel(int)'](12)
 	// Receive the model variant and its model generator.
 	block.models((part, model) => {
 		// Read the generated model ID for this variant.
-		const id = String(part.model(block))
+		let id = String(part.model(block))
 		global.lampModels[part.str()] = id
 		model.parent('minecraft:block/stone')
 	})

@@ -42,13 +42,13 @@ RenderJSClientEvents.renderLevelStageEvent(event => {
 	if (submitted || !event.client.player) return
 	submitted = true
 	// Get the drawing helper for this world.
-	const helper = event.levelRenderHelper
+	let helper = event.levelRenderHelper
 	// Combine full block light and sky light.
-	const light = helper.packLight(15, 15)
+	let light = helper.packLight(15, 15)
 	// Use the client’s active buffer source.
-	const buffers = event.client.renderBuffers().bufferSource()
+	let buffers = event.client.renderBuffers().bufferSource()
 	// Use the current pose without changing later draws.
-	const pose = event.poseStack
+	let pose = event.poseStack
 	pose.pushPose()
 	try {
 		// Supply the item, display mode, light, overlay, pose, buffers, level and model seed.

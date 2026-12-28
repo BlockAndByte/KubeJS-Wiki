@@ -44,7 +44,7 @@ const showcaseId = 'kubejs:hoe_showcase'
 // Handle KubeJEIEvents.registerCategories with the callback below.
 KubeJEIEvents.registerCategories(event => {
 	// Keep the category for the display setup.
-	const category =
+	let category =
 		// Create the display category with the shared showcase ID.
 		event.custom(
 			showcaseId

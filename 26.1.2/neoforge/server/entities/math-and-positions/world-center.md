@@ -37,7 +37,7 @@ Subtract `x`, `y` and `z` from the corresponding `centerX`, `centerY` and `cente
 BlockEvents.rightClicked('minecraft:oak_log', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.
-	const block = event.block
+	let block = event.block
 	console.info(
 		'world-center ' +
 			(block.centerX -

@@ -37,11 +37,11 @@ PlayerEvents.chat(event => {
 // Edit during chat decoration.
 PlayerEvents.decorateChat(event => {
 	// Read the original component.
-	const orig = event.component.string
+	let orig = event.component.string
 	// Apply the first edit.
 	event.setMessage(Text.of('First edit'))
 	// Read the intermediate message.
-	const now = event.message
+	let now = event.message
 	// Supply the final component.
 	event.setComponent(Text.of('Second edit'))
 	console.info('message ' + [orig, now, event.component.string].join('/'))

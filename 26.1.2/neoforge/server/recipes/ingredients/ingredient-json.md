@@ -31,7 +31,7 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Store the or throw result in match.
-	const match = Ingredient.parseJson('minecraft:stick').orThrow
+	let match = Ingredient.parseJson('minecraft:stick').orThrow
 	console.info(
 		'ingredient-json ' +
 			(match.test(Item.of('minecraft:stick')) +

@@ -37,7 +37,7 @@ PlayerEvents.tick(event => {
 	if (weightdefaultChecked) return
 	weightdefaultChecked = true
 	// Create a weighted result without a weight argument.
-	const output = WeightedRecipeResult.ofString('minecraft:iron_ingot')
+	let output = WeightedRecipeResult.ofString('minecraft:iron_ingot')
 	console.info('Default weight ' + output.weight())
 })
 ```

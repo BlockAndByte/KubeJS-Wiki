@@ -40,7 +40,7 @@ Ponder.tags(event => {
 	// Set the tag ID, icon, title, description and starting item.
 	event.createTag('field_kit', 'minecraft:diamond_hoe', 'Field kit', 'Tools for farming', 'minecraft:iron_hoe')
 	// Use the full tag ID for both edits.
-	const kit = 'kubejs:field_kit'
+	let kit = 'kubejs:field_kit'
 	// Supply the tag and the tool to add.
 	event.add(kit, 'minecraft:stone_hoe')
 	// Supply the tag and the tool to remove.

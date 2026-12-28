@@ -35,7 +35,7 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create an ingredient that matches sticks.
-	const sticks = Ingredient.of('minecraft:stick')
+	let sticks = Ingredient.of('minecraft:stick')
 	console.info(
 		'first ' +
 			Ingredient.isIngredient(sticks) +

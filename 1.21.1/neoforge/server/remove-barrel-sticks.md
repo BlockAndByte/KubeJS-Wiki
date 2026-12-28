@@ -29,7 +29,7 @@ BlockEvents.rightClicked('minecraft:barrel', event => {
 	if (event.item.id != 'minecraft:diamond_hoe') return
 
 	// Read the barrel inventory and visit only valid slot numbers.
-	const inventory = event.block.inventory
+	let inventory = event.block.inventory
 	for (let slot = 0; slot < inventory.slots; slot++) {
 		if (inventory.getStackInSlot(slot).id == 'minecraft:stick') {
 			// Replace this slot’s stack with an empty stack.

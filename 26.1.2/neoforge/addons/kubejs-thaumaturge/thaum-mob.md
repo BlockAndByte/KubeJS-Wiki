@@ -42,7 +42,7 @@ Pass the unspawned zombie to `MobTraits.isChampion`, `MobTraits.isTainted` and `
 // Inspect a zombie before spawning it.
 PlayerEvents.loggedIn(event => {
 	// Create a zombie in memory.
-	const mob = event.player.level.createEntity('minecraft:zombie')
+	let mob = event.player.level.createEntity('minecraft:zombie')
 	console.info('Zombie traits ' + MobTraits.isChampion(mob) + '/' + MobTraits.isTainted(mob) + '/' + MobTraits.traits(mob).empty)
 })
 ```

@@ -60,12 +60,12 @@ EntityEvents.spawned('minecraft:item', event => {
 // Run the spawn check when the server loads.
 ServerEvents.loaded(event => {
 	// Select the Overworld.
-	const l = event.server.overworld()
+	let l = event.server.overworld()
 	// Choose X, Y and Z for the block.
-	const b = l.getBlock(0, 80, 0)
+	let b = l.getBlock(0, 80, 0)
 	checking = true
 	// Use flight 1 and a lifetime of 37.
-	const rockets = Item.fireworks({ flight: 1, lifetime: 37 })
+	let rockets = Item.fireworks({ flight: 1, lifetime: 37 })
 	b.spawnFireworks(rockets)
 	// Supply X, Y, Z and the firework settings.
 	l.spawnFireworks(0, 82, 0, rockets)

@@ -54,11 +54,11 @@ let replies = 0
 NetworkEvents.dataReceived('ready', event => {
 	if (++ready !== 2) return
 	// Access the shared server.
-	const s = event.server
+	let s = event.server
 	// Select the intended recipient.
-	const first = s.getPlayer('ForgeAudit')
+	let first = s.getPlayer('ForgeAudit')
 	// Select the comparison account.
-	const other = s.getPlayer('ForgeGuest')
+	let other = s.getPlayer('ForgeGuest')
 	console.info(
 		'pair ' +
 			[s.players.size(), first !== other, first.username, other.username].join('/')

@@ -70,18 +70,18 @@ related:
 BlockEvents.rightClicked('minecraft:gold_block', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.
-	const block = event.block
+	let block = event.block
 	// Read the block position.
-	const pos = block.pos
+	let pos = block.pos
 	// Get the level containing the block.
-	const level = block.level
+	let level = block.level
 	block.set('minecraft:stone')
 	// Read the block ID after placing stone.
-	const first = level.getBlock(pos).id
+	let first = level.getBlock(pos).id
 	// Block, properties, update flags.
 	block.set('minecraft:oak_log', { axis: 'x' }, 3)
 	// Read the axis before changing it again.
-	const second = level.getBlock(pos).properties.get('axis')
+	let second = level.getBlock(pos).properties.get('axis')
 	// Block ID, state properties.
 	block.set('minecraft:oak_log', { axis: 'z' })
 	console.info(

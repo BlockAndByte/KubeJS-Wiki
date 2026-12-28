@@ -48,17 +48,17 @@ Right-click an andesite with your main hand. Read the result in the server log.
 BlockEvents.rightClicked('minecraft:andesite', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
-	const player = event.player
+	let player = event.player
 	// Get level from this event.
-	const level = event.level
+	let level = event.level
 	// Choose the space above the clicked block.
-	const pos = event.block.pos.above()
+	let pos = event.block.pos.above()
 	// Center the X coordinate within the block.
-	const x = pos.x + 0.5
+	let x = pos.x + 0.5
 	// Use the height of the space above the block.
-	const y = pos.y
+	let y = pos.y
 	// Center the Z coordinate within the block.
-	const z = pos.z + 0.5
+	let z = pos.z + 0.5
 	// X, y, z, visual only.
 	level.spawnLightning(x, y, z, true)
 	console.info('level-flash ' + 'lightning')
@@ -105,17 +105,17 @@ Right-click a polished andesite with your main hand. Read the result in the serv
 BlockEvents.rightClicked('minecraft:polished_andesite', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
-	const player = event.player
+	let player = event.player
 	// Get level from this event.
-	const level = event.level
+	let level = event.level
 	// Choose the space above the clicked block.
-	const pos = event.block.pos.above()
+	let pos = event.block.pos.above()
 	// Center the X coordinate within the block.
-	const x = pos.x + 0.5
+	let x = pos.x + 0.5
 	// Use the height of the space above the block.
-	const y = pos.y
+	let y = pos.y
 	// Center the Z coordinate within the block.
-	const z = pos.z + 0.5
+	let z = pos.z + 0.5
 	// X, y, z, visual only, responsible player.
 	level.spawnLightning(x, y, z, true, player)
 	console.info('level-flash-player ' + 'player bolt')

@@ -32,7 +32,7 @@ Save this in `kubejs/server_scripts/kubejs-enderio_build-a-sag-mill-output-from-
 // Inspect a tag-based SAG Mill output.
 ServerEvents.loaded(event => {
 	// Use the logs tag, a count of two and a 50% output chance.
-	const result = SagMillOutput.ofTag('minecraft:logs', 2, 0.5)
+	let result = SagMillOutput.ofTag('minecraft:logs', 2, 0.5)
 	console.info('Log count: ' + result.itemStack.count)
 })
 ```

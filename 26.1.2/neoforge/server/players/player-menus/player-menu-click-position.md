@@ -44,7 +44,7 @@ BlockEvents.rightClicked('minecraft:blue_concrete', event => {
 			// Read the clicked slot and change its display item.
 			slot.rightClicked = click => {
 				// Get the slot that received the right click.
-				const target = click.slot
+				let target = click.slot
 				console.info('RESULT slotcoords.position ' + [target.x, target.y, target.index].join('/'))
 				console.info('RESULT slotcoords.before ' + target.item.id)
 				target.item = Item.of('minecraft:iron_hoe')

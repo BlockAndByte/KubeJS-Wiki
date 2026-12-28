@@ -42,7 +42,7 @@ StartupEvents.registry('irons_spellbooks:spells', event => {
 		.setCastType('instant')
 		.onCast(context => {
 			// Read the caster before applying the effect.
-			const caster = context.entity
+			let caster = context.entity
 			if (caster.level == context.level && context.playerMagicData && context.castSource) {
 				caster.addTag('marker_' + context.spellLevel)
 			}

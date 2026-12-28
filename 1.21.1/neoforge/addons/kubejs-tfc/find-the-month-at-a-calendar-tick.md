@@ -31,7 +31,7 @@ Save this in `kubejs/server_scripts/kubejs-tfc_find-the-month-at-a-calendar-tick
 // Read the first month boundary in an eight-day calendar.
 ServerEvents.loaded(event => {
 	// Supply elapsed calendar ticks and days per month.
-	const month = TFC.calendar.getMonthOfYear(192000, 8)
+	let month = TFC.calendar.getMonthOfYear(192000, 8)
 	console.info('Month: ' + month.name())
 })
 ```

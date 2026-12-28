@@ -30,15 +30,15 @@ Inspect the processing time on a copy of the bone recipe.
 // Read the installed pulverizer recipe when recipes load.
 ServerEvents.recipes(event => {
 	// Look up the pulverizer schema.
-	const schema = event.recipeSchemaStorage.namespaces.get('oritech').get('pulverizer').schema
+	let schema = event.recipeSchemaStorage.namespaces.get('oritech').get('pulverizer').schema
 	// Get the matching recipe function.
-	const type = event.getRecipeFunction('oritech:pulverizer')
+	let type = event.getRecipeFunction('oritech:pulverizer')
 	// Select the recipe that turns bone into bone meal.
 	event.originalRecipes.forEach((id, recipe) => {
 		if (String(id) !== 'oritech:pulverizer/bone') return
 		// Change a separate copy so the original stays intact.
 		// Source line, type, ID, json.
-		const copy = schema.deserialize(recipe.sourceLine, type, String(id), recipe.json.deepCopy())
+		let copy = schema.deserialize(recipe.sourceLine, type, String(id), recipe.json.deepCopy())
 		copy.timeInSeconds(6)
 		copy.serialize()
 		console.info('Pulverizer timeInSeconds ' + copy.json.get('time').asInt)

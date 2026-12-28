@@ -68,7 +68,7 @@ ClientEvents.generateAssets('after_mods', event => {
 	// Default handheld item model using the values below.
 	event.defaultHandheldItemModel('example:wand')
 	// Read the diamond texture once for both copies.
-	const source = event.loadTexture('minecraft:item/diamond')
+	let source = event.loadTexture('minecraft:item/diamond')
 	console.info('ASSET_SOURCE ' + source)
 	// Texture using the values below.
 	// Texture ID, image.

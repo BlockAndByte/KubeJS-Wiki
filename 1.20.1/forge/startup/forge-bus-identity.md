@@ -26,9 +26,9 @@ Save the following script before starting Minecraft. Restart after changing star
 // The ID selects the registry. The function adds entries to it.
 StartupEvents.registry('item', event => {
 	// Read the runtime event bus.
-	const regular = ForgeEvents.eventBus()
+	let regular = ForgeEvents.eventBus()
 	// Compare the mod lifecycle bus.
-	const lifecycle = ForgeModEvents.eventBus()
+	let lifecycle = ForgeModEvents.eventBus()
 	console.info(
 		'buses ' +
 			[regular != null, lifecycle != null, regular !== lifecycle].join('/')

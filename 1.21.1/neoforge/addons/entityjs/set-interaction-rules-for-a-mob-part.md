@@ -33,7 +33,7 @@ Save this in `kubejs/startup_scripts/entityjs_set-interaction-rules-for-a-mob-pa
 // Register a mob with a selectable nose.
 StartupEvents.registry('entity_type', event => {
 	// Name the mob and choose the EntityJS mob builder.
-	const mob = event.create('kubejs:part_host', 'entityjs:mob')
+	let mob = event.create('kubejs:part_host', 'entityjs:mob')
 	// Set the part name, width, height and setup callback.
 	mob.addPartEntity('nose', 0.5, 0.5, part => {
 		part.isPickable(true)

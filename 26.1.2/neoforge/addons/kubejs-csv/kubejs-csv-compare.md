@@ -42,9 +42,9 @@ PlayerEvents.tick(event => {
 	if (compareChecked) return
 	compareChecked = true
 	// Read the first row after the header.
-	const row = CsvIO.parse('quantity\n34').get(0)
+	let row = CsvIO.parse('quantity\n34').get(0)
 	// Convert the value returned by the Java map.
-	const quantity = Number(row.get('quantity'))
+	let quantity = Number(row.get('quantity'))
 	console.info('Quantity matches ' + (quantity === 34 && row.quantity === 34))
 })
 ```

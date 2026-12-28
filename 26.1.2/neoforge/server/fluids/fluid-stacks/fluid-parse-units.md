@@ -36,7 +36,7 @@ Right-click tuff with your main hand and check the server log.
 BlockEvents.rightClicked('minecraft:tuff', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Read the stack described by a string.
-	const parse = s => Fluid.parseString(s).orThrow
+	let parse = s => Fluid.parseString(s).orThrow
 	console.info('RESULT fluidread.units ' + ['250x ','0.25Bx ','0.25bx '].map(prefix => parse(prefix+'minecraft:water').getAmount()).join('/'))
 	console.info('RESULT fluidread.empty ' + ['-','empty','minecraft:empty'].map(s => parse(s).empty).join('/'))
 	console.info('RESULT fluidread.separator ' + Fluid.parseString('0.25B minecraft:water').success)

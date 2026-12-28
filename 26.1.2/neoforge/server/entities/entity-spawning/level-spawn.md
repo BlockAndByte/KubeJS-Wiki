@@ -43,17 +43,17 @@ The example reads `event.hand` from the callback parameter.
 BlockEvents.rightClicked('minecraft:granite', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
-	const player = event.player
+	let player = event.player
 	// Get level from this event.
-	const level = event.level
+	let level = event.level
 	// Choose the space above the clicked block.
-	const pos = event.block.pos.above()
+	let pos = event.block.pos.above()
 	// Center the X coordinate within the block.
-	const x = pos.x + 0.5
+	let x = pos.x + 0.5
 	// Use the height of the space above the block.
-	const y = pos.y
+	let y = pos.y
 	// Center the Z coordinate within the block.
-	const z = pos.z + 0.5
+	let z = pos.z + 0.5
 	// Choose a chicken and configure it in the callback.
 	level.spawnEntity('minecraft:chicken', mob => {
 		// X, y, z.

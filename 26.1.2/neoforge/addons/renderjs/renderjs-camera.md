@@ -35,7 +35,7 @@ RenderJSEvents.onLevelRender(event => {
 	if (cameraChecked || !Client.player) return
 	cameraChecked = true
 	// Read the position and compare it with the camera state.
-	const position = event.cameraPosition
+	let position = event.cameraPosition
 	console.info('Camera position matches ' + position.equals(event.camera.pos))
 })
 ```

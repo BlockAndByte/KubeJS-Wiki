@@ -37,7 +37,7 @@ Also install the [matching climate script](set-the-climate-for-the-sweet-bush.md
 // Set a product and seasonal states for a stationary berry bush.
 StartupEvents.registry('block', event => {
 	// Name the bush and choose the stationary TFC builder.
-	const bush = event.create('kubejs:sweet_bush', 'tfc:stationary_berry_bush')
+	let bush = event.create('kubejs:sweet_bush', 'tfc:stationary_berry_bush')
 	bush.withProduct('minecraft:sweet_berries')
 	// Set the month and the expected flowering state.
 	bush.lifecycle('may', 'flowering')

@@ -30,7 +30,7 @@ First [register the furnace renderer](register-a-furnace-renderer.md) in startup
 // Set the distance when the client reloads block entity renderers.
 RenderJSClientEvents.blockEntityRenderReloadEvent(event => {
 	// Look up the RenderJS renderer registered for the furnace.
-	const furnace = event.getRenderJSBlockEntityRender('minecraft:furnace')
+	let furnace = event.getRenderJSBlockEntityRender('minecraft:furnace')
 	if (furnace) furnace.setViewDistance(52)
 })
 ```

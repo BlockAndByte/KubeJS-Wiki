@@ -42,10 +42,10 @@ NetworkEvents.dataReceived('try', e => {
 	block = e.data.getBoolean('cancel')
 	events.push('packet')
 	// Identify the sender.
-	const p = e.player
+	let p = e.player
 
 	// Read the server receiving the packet.
-	const s = e.server
+	let s = e.server
 
 	if (block) e.cancel()
 })

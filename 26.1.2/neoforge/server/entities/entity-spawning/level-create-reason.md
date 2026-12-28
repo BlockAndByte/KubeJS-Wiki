@@ -44,10 +44,10 @@ Right-click a bricks with your main hand. Read the result in the server log.
 BlockEvents.rightClicked('minecraft:bricks', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
-	const player = event.player
+	let player = event.player
 	// Create the entity used by this example.
 	// Type, spawn reason.
-	const mob = event.level.createEntity('minecraft:chicken', 'command')
+	let mob = event.level.createEntity('minecraft:chicken', 'command')
 	console.info('level-create-reason ' + (mob.type + ' / ' + mob.addedToLevel))
 })
 ```

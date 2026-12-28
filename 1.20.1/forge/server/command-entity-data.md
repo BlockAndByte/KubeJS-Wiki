@@ -39,26 +39,26 @@ The wildcard commands remove all persistent keys from entities tagged `harvest_t
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('start', event => {
 	// Read the active server.
-	const s = event.server
+	let s = event.server
 	// Locate the sender.
-	const p = event.player
+	let p = event.player
 
 	// Run a persistent data subcommand.
-	const run = x => s.runCommandSilent('kjs persistent_data ' + x)
+	let run = x => s.runCommandSilent('kjs persistent_data ' + x)
 	// Prepare the test armor stand.
-	const entity = p.level.createEntity('minecraft:armor_stand')
+	let entity = p.level.createEntity('minecraft:armor_stand')
 	// Move to the given X, Y and Z coordinates. Y sets the height.
 	entity.setPosition(p.x + 1, p.y, p.z)
 	entity.addTag('harvest_target')
 	entity.spawn()
 	// Select entities with the test tag.
-	const prefix = 'entity @e[tag=harvest_target] '
+	let prefix = 'entity @e[tag=harvest_target] '
 	// Merge both values.
-	const count = run(prefix + 'merge {fruit:3,grain:8}')
+	let count = run(prefix + 'merge {fruit:3,grain:8}')
 	// Read the fruit value.
-	const read = run(prefix + 'get fruit')
+	let read = run(prefix + 'get fruit')
 	// Remove just fruit.
-	const remove = run(prefix + 'remove fruit')
+	let remove = run(prefix + 'remove fruit')
 	console.info(
 		'stand ' +
 			[
@@ -71,21 +71,21 @@ NetworkEvents.dataReceived('start', event => {
 			].join('/')
 	)
 	// Remove every key from matched entities.
-	const wipe = run(prefix + 'remove *')
+	let wipe = run(prefix + 'remove *')
 	console.info(
 		'wipe ' + [wipe, entity.persistentData.isEmpty()].join('/')
 	)
 	entity.discard()
 	// Set orchard in all dimensions.
-	const worlds = run('dimension * merge {orchard:7}')
+	let worlds = run('dimension * merge {orchard:7}')
 	// Get the loaded levels.
-	const levels = s.getAllLevels()
+	let levels = s.getAllLevels()
 	let n = 0
 	levels.forEach(l => {
 		if (l.persistentData.getInt('orchard') === 7) n++
 	})
 	// Remove orchard from every dimension.
-	const clear = run('dimension * remove orchard')
+	let clear = run('dimension * remove orchard')
 	console.info(
 		'cross ' +
 			[worlds, n, clear, p.level.persistentData.contains('orchard')].join('/')

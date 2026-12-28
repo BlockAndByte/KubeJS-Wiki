@@ -39,9 +39,9 @@ Call `.italic()` to enable the style on a text component. Pass `false` to disabl
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Build the text component used below.
-	const on = Text.of('Diamond').italic()
+	let on = Text.of('Diamond').italic()
 	// Build the text component used below.
-	const off = Text.of('Diamond').italic(false)
+	let off = Text.of('Diamond').italic(false)
 	console.info('text-italic ' + (on.style.italic + ' / ' + off.style.italic))
 })
 ```

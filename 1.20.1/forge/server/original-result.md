@@ -26,7 +26,7 @@ ServerEvents.recipes(event => {
 	// Read the original recipe result.
 	event.forEachRecipe({ id: 'minecraft:diamond_pickaxe' }, r => {
 		// Read the change flag before editing.
-		const before = r.hasChanged()
+		let before = r.hasChanged()
 		console.info(
 			'match ' +
 				[
@@ -41,9 +41,9 @@ ServerEvents.recipes(event => {
 				[r.inputValues().length > 0, r.outputValues().length > 0].join('/')
 		)
 		// Supply the input to match and its replacement.
-		const input = r.replaceInput('minecraft:diamond', 'minecraft:iron_ingot')
+		let input = r.replaceInput('minecraft:diamond', 'minecraft:iron_ingot')
 		// Supply the output to match and its replacement.
-		const output = r.replaceOutput('minecraft:diamond_pickaxe', 'minecraft:iron_pickaxe')
+		let output = r.replaceOutput('minecraft:diamond_pickaxe', 'minecraft:iron_pickaxe')
 		console.info(
 			'changed ' + [before, input, output, r.hasChanged()].join('/')
 		)

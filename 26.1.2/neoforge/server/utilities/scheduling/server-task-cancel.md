@@ -29,7 +29,7 @@ ServerEvents.loaded(event => {
 	let fired = false
 	// Schedule the callback and keep its task handle.
 	// Ticks, callback.
-	const pending = event.server.scheduleInTicks(2, () => {
+	let pending = event.server.scheduleInTicks(2, () => {
 		fired = true
 	})
 	pending.clear()

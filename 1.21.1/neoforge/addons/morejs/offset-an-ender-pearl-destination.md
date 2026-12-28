@@ -25,11 +25,11 @@ Save this in `kubejs/server_scripts/morejs_offset-an-ender-pearl-destination.js`
 MoreJS.teleport(event => {
 	if (String(event.type).toLowerCase() != 'ender_pearl') return
 	// Check the player and the destination level.
-	const player = event.player
+	let player = event.player
 	if (!player || player != event.entity || event.level != player.level) return
 	if (!event.registries || !event.server) return
 	// Read the destination before applying an offset.
-	const target = [event.x, event.y, event.z]
+	let target = [event.x, event.y, event.z]
 	event.x = target[0] + 1
 	event.y = target[1] + 1
 	event.z = target[2] + 2

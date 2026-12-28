@@ -38,7 +38,7 @@ Assign `player.xp` to replace the player’s current experience with a point tot
 BlockEvents.rightClicked('minecraft:blue_wool', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
-	const player = event.player
+	let player = event.player
 	player.xp = 10
 	console.info('player-set-points ' + [player.xp, player.xpLevel].join(' / '))
 })

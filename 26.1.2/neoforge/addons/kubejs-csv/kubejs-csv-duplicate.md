@@ -30,7 +30,7 @@ Check which value survives when two columns share a name.
 // Run after the player enters the world.
 PlayerEvents.loggedIn(event => {
 	// Parse a row with two columns called material.
-	const materials = CsvIO.parse('material,material\noak,spruce')
+	let materials = CsvIO.parse('material,material\noak,spruce')
 	console.info('Duplicate material ' + materials[0].material)
 })
 ```

@@ -36,9 +36,9 @@ Save this in `kubejs/server_scripts/kubejs-tfc_add-heat-to-a-stack-provider.js`.
 // Inspect a provider for a heated output.
 ServerEvents.loaded(event => {
 	// Create the output stack provider.
-	const output = TFC.isp.of(Item.of('minecraft:iron_ingot'))
+	let output = TFC.isp.of(Item.of('minecraft:iron_ingot'))
 	// Add one heat modifier to the provider.
-	const heated = output.addHeat(400)
+	let heated = output.addHeat(400)
 	console.info('Output modifiers: ' + heated.modifiers().size())
 })
 ```

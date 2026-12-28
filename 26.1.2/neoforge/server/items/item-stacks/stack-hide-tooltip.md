@@ -25,7 +25,7 @@ Set `hide_tooltip` in the stack’s `tooltip_display` component to hide the whol
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
-	const stack = Item.of('minecraft:diamond_hoe[tooltip_display={ hide_tooltip: true }]')
+	let stack = Item.of('minecraft:diamond_hoe[tooltip_display={ hide_tooltip: true }]')
 	console.info('stack-hide-tooltip ' + stack.toItemString())
 })
 ```

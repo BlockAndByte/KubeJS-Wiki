@@ -33,9 +33,9 @@ Use a disposable world. The example spawns a zombie and replaces blocks in its p
 // Read the point hit by a ray.
 ServerEvents.loaded(event => {
 	// Select the Overworld.
-	const l = event.server.overworld()
+	let l = event.server.overworld()
 	// Set up the observer.
-	const viewer = l.createEntity('minecraft:zombie')
+	let viewer = l.createEntity('minecraft:zombie')
 	// Read the point hit by a ray.
 	viewer.setPositionAndRotation(0.5, 80, 0.5, 0, 0)
 	viewer.spawn()
@@ -45,16 +45,16 @@ ServerEvents.loaded(event => {
 	// Read the point hit by a ray.
 	l.getBlock(0, 81, 4).set('minecraft:stone')
 	// Read the point hit by a ray.
-	const miss = viewer.rayTrace(1, false)
+	let miss = viewer.rayTrace(1, false)
 	// Read the point hit by a ray.
-	const block = viewer.rayTrace(6, false)
+	let block = viewer.rayTrace(6, false)
 	// Prepare the entity in front of the block.
-	const target = l.createEntity('minecraft:zombie')
+	let target = l.createEntity('minecraft:zombie')
 	// Read the point hit by a ray.
 	target.setPositionAndRotation(0.5, 80, 2.5, 0, 0)
 	target.spawn()
 	// Read the point hit by a ray.
-	const entity = viewer.rayTrace(6, false)
+	let entity = viewer.rayTrace(6, false)
 	console.info(
 		'absent ' +
 			[

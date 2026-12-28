@@ -47,16 +47,16 @@ Use a spare, empty barrel and right-click it with your main hand. Read the resul
 BlockEvents.rightClicked('minecraft:barrel', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.
-	const block = event.block
+	let block = event.block
 	// Read the clicked block inventory.
-	const inv = block.inventory
+	let inv = block.inventory
 	if (!inv.empty) return
 	// inv.insertItem: index, stack, simulate only. Item.of: item, count.
 	inv.insertItem(2, Item.of('minecraft:stick', 3), false)
 	// Index, stack, simulate only.
 	inv.insertItem(4, Item.of('minecraft:diamond_hoe'), false)
 	// Compare slot indices, item counts and occupied slots before cleanup.
-	const counts = [
+	let counts = [
 		inv.find(),
 		inv.find('minecraft:diamond_hoe'),
 		inv.count(),

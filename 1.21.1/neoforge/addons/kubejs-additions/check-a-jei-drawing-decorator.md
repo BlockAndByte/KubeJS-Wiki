@@ -33,7 +33,7 @@ Install JEI on the client before starting Minecraft. Without JEI, the script fai
 JEIAddedEvents.registerAdvanced(event => {
 	let drew = false
 	// Receive the recipe, category, slots, graphics and mouse coordinates.
-	const decorator = event.categoryDecorator((recipe, category, slots, graphics, x, y) => {
+	let decorator = event.categoryDecorator((recipe, category, slots, graphics, x, y) => {
 		drew = x == 4 && y == 8
 	})
 	// Pass empty recipe and drawing inputs with test coordinates for this callback.

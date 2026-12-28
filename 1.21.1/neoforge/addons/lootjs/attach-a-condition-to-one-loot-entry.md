@@ -30,7 +30,7 @@ Save this in `kubejs/server_scripts/lootjs_attach-a-condition-to-one-loot-entry.
 // Add two entries to the dungeon chest table.
 LootJS.modifiers(event => {
 	// Require a player kill for the hoe.
-	const hoe = LootEntry.of('minecraft:diamond_hoe')
+	let hoe = LootEntry.of('minecraft:diamond_hoe')
 	hoe.addCondition(LootCondition.killedByPlayer())
 	// Leave the pickaxe unconditional.
 	event.addTableModifier('minecraft:chests/simple_dungeon')

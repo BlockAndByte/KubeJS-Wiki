@@ -37,14 +37,14 @@ Right-click an emerald block with your main hand. Read the result in the server 
 BlockEvents.rightClicked('minecraft:emerald_block', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.
-	const block = event.block
+	let block = event.block
 	// Get player from this event.
-	const player = event.player
+	let player = event.player
 	// Store the selected slot result in selected.
-	const selected = player.selectedSlot
+	let selected = player.selectedSlot
 	player.selectedSlot = 2
 	// Store the selected slot result in changed.
-	const changed = player.selectedSlot
+	let changed = player.selectedSlot
 	player.selectedSlot = selected
 	console.info('player-slot ' + [selected, changed, player.selectedSlot].join(' / '))
 })

@@ -32,7 +32,7 @@ Rebuild the AE2 matter ball recipe using its original ID and weight.
 // Recreate the existing ammunition recipe.
 ServerEvents.recipes(event => {
 	// Keep the original recipe ID.
-	const id = 'ae2:matter_cannon/matter_ball'
+	let id = 'ae2:matter_cannon/matter_ball'
 
 	// Remove the original entry before adding its replacement.
 	event.remove({ id: id })

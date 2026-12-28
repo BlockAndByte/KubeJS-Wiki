@@ -25,7 +25,7 @@ Counts entries. Compare it with the counts of keys and values.
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Open the item registry.
-	const items = Registry.of('minecraft:item')
+	let items = Registry.of('minecraft:item')
 	console.info(
 		'reg-size ' +
 			[

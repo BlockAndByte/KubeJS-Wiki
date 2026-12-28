@@ -30,7 +30,7 @@ Print the recipe ID when an altar ritual finishes.
 // Log the recipe ID at completion.
 SummoningRituals.complete(event => {
 	// Read the recipe information for this altar.
-	const info = event.recipeInfo
+	let info = event.recipeInfo
 	console.info('Ritual complete ' + info.recipeId)
 })
 ```

@@ -44,15 +44,15 @@ Choose the form that fits your script. Run the examples separately.
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
 	// Item ID, component values.
-	const hoe = Item.of('minecraft:diamond_hoe', { 'minecraft:damage': 7 })
+	let hoe = Item.of('minecraft:diamond_hoe', { 'minecraft:damage': 7 })
 	// Set the initial damage value.
-	const damage = { 'minecraft:damage': 7 }
+	let damage = { 'minecraft:damage': 7 }
 	// Check the requested component without strict matching.
 	// Ingredients, component requirements.
-	const a = Ingredient.withData(['minecraft:diamond_hoe'], damage)
+	let a = Ingredient.withData(['minecraft:diamond_hoe'], damage)
 	// Repeat with strict matching enabled.
 	// Ingredients, component requirements, strict matching.
-	const b = Ingredient.withData(['minecraft:diamond_hoe'], damage, true)
+	let b = Ingredient.withData(['minecraft:diamond_hoe'], damage, true)
 	console.info(
 		'ingredient-data ' +
 			(a.test(hoe) +
@@ -92,16 +92,16 @@ The two-argument filter matched a hoe with seven damage points and rejected a fr
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Set the initial data value.
-	const data = { 'minecraft:custom_name': 'Garden Hoe' }
+	let data = { 'minecraft:custom_name': 'Garden Hoe' }
 	// Create the item stack used below.
 	// Item ID, component values.
-	const hoe = Item.of('minecraft:diamond_hoe', data)
+	let hoe = Item.of('minecraft:diamond_hoe', data)
 	// Check the requested component without strict matching.
 	// Ingredients, component requirements, strict matching.
-	const a = Ingredient.withData(['minecraft:diamond_hoe'], data, false)
+	let a = Ingredient.withData(['minecraft:diamond_hoe'], data, false)
 	// Repeat with strict matching enabled.
 	// Ingredients, component requirements, strict matching.
-	const b = Ingredient.withData(['minecraft:diamond_hoe'], data, true)
+	let b = Ingredient.withData(['minecraft:diamond_hoe'], data, true)
 	console.info(
 		'ingredient-strict ' +
 			(a.test(hoe) + ' ' + b.test(hoe) + ' ' + a.test(Item.of('minecraft:diamond_hoe')))

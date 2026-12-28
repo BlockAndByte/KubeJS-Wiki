@@ -36,9 +36,9 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Match a stick.
-	const stick = Ingredient.of('minecraft:stick')
+	let stick = Ingredient.of('minecraft:stick')
 	// Allow either sticks or diamonds.
-	const either = stick.or('minecraft:diamond')
+	let either = stick.or('minecraft:diamond')
 	console.info(
 		'ingredient-or ' +
 			['stick', 'diamond', 'coal']

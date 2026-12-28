@@ -57,13 +57,13 @@ Use `block.offset(direction)` for one step, `block.offset(direction, distance)` 
 BlockEvents.rightClicked('minecraft:oak_log', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.
-	const block = event.block
+	let block = event.block
 	// Move one block up.
-	const a = block.offset('up')
+	let a = block.offset('up')
 	// Direction, distance.
-	const b = block.offset('up', 3)
+	let b = block.offset('up', 3)
 	// Offset, Y offset, Z offset.
-	const c = block.offset(4, 0, 0)
+	let c = block.offset(4, 0, 0)
 	console.info(
 		'world-offset ' +
 			(a.y - block.y + ' / ' + (b.y - block.y) + ' / ' + (c.x - block.x))

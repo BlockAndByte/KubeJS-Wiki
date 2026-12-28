@@ -31,7 +31,7 @@ Save this in `kubejs/server_scripts/progressivestages_check-a-player-s-stage.js`
 // Report whether the player already has the Ranger stage.
 PlayerEvents.loggedIn(event => {
 	// Pass the joining player and the Ranger stage ID.
-	const ranger = ProgressiveStages.has(event.player, 'showcase:ranger')
+	let ranger = ProgressiveStages.has(event.player, 'showcase:ranger')
 	console.info('Has Ranger: ' + ranger)
 })
 ```

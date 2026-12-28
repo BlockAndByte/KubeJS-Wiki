@@ -27,10 +27,10 @@ Save this in `kubejs/server_scripts/morejs_double-an-experience-award.js`. Resta
 MoreJS.playerXpChange(event => {
 	if (event.amount <= 0) return
 	// Confirm that the award belongs to this player.
-	const player = event.player
+	let player = event.player
 	if (event.entity != player || event.level != player.level || !event.registries || !event.server) return
 	// Record the player's level and progress before applying the award.
-	const before = [event.experienceLevel, event.totalExperience, event.experienceProgress]
+	let before = [event.experienceLevel, event.totalExperience, event.experienceProgress]
 	console.info('Before award: ' + before.join('/'))
 	console.info('Needed: ' + event.xpNeededForNextLevel + '/' + event.remainingExperience)
 	event.amount *= 2

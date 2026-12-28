@@ -33,7 +33,7 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the entity used by this example.
-	const mob = event.server.overworld().createEntity('minecraft:chicken')
+	let mob = event.server.overworld().createEntity('minecraft:chicken')
 	console.info(
 		'entity-alias-registry-type ' +
 			Registry.of('minecraft:entity_type').getId(mob.entityType)

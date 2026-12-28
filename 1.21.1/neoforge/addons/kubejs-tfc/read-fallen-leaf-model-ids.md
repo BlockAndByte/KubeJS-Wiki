@@ -41,7 +41,7 @@ global.surfaceParts = {}
 // Register the parent block for the fallen leaves.
 StartupEvents.registry('block', event => {
 	// Supply the parent ID and its TFC block type.
-	const block = event.create('kubejs:grove_leaves', 'tfc:leaves')
+	let block = event.create('kubejs:grove_leaves', 'tfc:leaves')
 	block.fallenLeaves(surface => {
 		// Read the variant and its model generator.
 		surface.models((part, model) => {

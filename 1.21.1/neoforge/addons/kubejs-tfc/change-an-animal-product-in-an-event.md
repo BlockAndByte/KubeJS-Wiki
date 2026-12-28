@@ -39,7 +39,7 @@ Use a familiar adult TFC cow that is ready to give milk. Right-click it with an 
 // Replace the milk fluid before it enters the player's container.
 TFCEvents.animalProduct(event => {
 	if (event.animal.type != 'tfc:cow' || event.isItemProduct()) return
-	const milk = event.fluidProduct
+	let milk = event.fluidProduct
 	if (milk.id !== 'minecraft:milk') return
 	// Keep the product amount and change the fluid to water.
 	event.fluidProduct = Fluid.of('minecraft:water', milk.amount)

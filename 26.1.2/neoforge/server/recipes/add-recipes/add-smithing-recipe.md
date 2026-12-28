@@ -38,7 +38,7 @@ Use `event.smithing` with the vanilla netherite hoe upgrade. The script removes 
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
 	// Store the identifier for reuse below.
-	const id = 'minecraft:netherite_hoe_smithing'
+	let id = 'minecraft:netherite_hoe_smithing'
 	// Remove the entries matching this filter.
 	event.remove({ id })
 	// Add the smithing recipe configured below.

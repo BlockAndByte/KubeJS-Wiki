@@ -30,27 +30,27 @@ Reserve `kubejs/audit-compound.dat` for this script. It writes to that file on s
 // Choose an NBT array type.
 ServerEvents.loaded(event => {
 	// Prepare the named compound.
-	const data = NBT.compoundTag({ name: 'Oak' })
+	let data = NBT.compoundTag({ name: 'Oak' })
 	// Select the sample file.
-	const path = 'kubejs/audit-compound.dat'
+	let path = 'kubejs/audit-compound.dat'
 	// Check whether data already exists.
-	const missing = NBTIO.read(path) == null
+	let missing = NBTIO.read(path) == null
 	// Store the integer under the specified key.
 	data.putInt('value', 42)
 	// Choose an NBT array type.
 	NBTIO.write(path, data)
 	// Read back the saved compound.
-	const copy = NBTIO.read(path)
+	let copy = NBTIO.read(path)
 	// Create a list of two strings.
-	const list = NBT.listTag(['stick', 'coal'])
+	let list = NBT.listTag(['stick', 'coal'])
 	// Create an empty compound.
-	const blank = NBT.compoundTag()
+	let blank = NBT.compoundTag()
 	// Build an integer array.
-	const a = NBT.intArrayTag([2, 4])
+	let a = NBT.intArrayTag([2, 4])
 	// Build a long array.
-	const b = NBT.longArrayTag([6, 8])
+	let b = NBT.longArrayTag([6, 8])
 	// Build a byte array.
-	const d = NBT.byteArrayTag([10, 12])
+	let d = NBT.byteArrayTag([10, 12])
 	console.info(
 		'file ' +
 			[missing, copy.getString('name'), copy.getInt('value'), blank.isEmpty()].join(

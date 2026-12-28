@@ -30,7 +30,7 @@ Save this in `kubejs/server_scripts/kubejs-tfc_look-up-the-server-calendar.js`. 
 // Check the player's calendar when they join.
 PlayerEvents.loggedIn(event => {
 	// Resolve the calendar for the joining player.
-	const calendar = TFC.calendar.getCalendar(event.player)
+	let calendar = TFC.calendar.getCalendar(event.player)
 	console.info('Calendar ready: ' + (calendar != null))
 })
 ```

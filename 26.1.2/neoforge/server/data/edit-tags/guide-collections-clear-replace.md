@@ -36,7 +36,7 @@ Read the result in the server log.
 // Registry, tag callback.
 ServerEvents.tags('item', event => {
 	// Tag ID, entries to add.
-	const tag = event.add('kubejs:example_tag_replace', 'minecraft:stick')
+	let tag = event.add('kubejs:example_tag_replace', 'minecraft:stick')
 	tag.replace()
 	tag.add('minecraft:diamond')
 	console.info('Replace a tag after adding an entry (clear replace) = ' + tag.id().toString())
@@ -45,9 +45,9 @@ ServerEvents.tags('item', event => {
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
-	const stick = Item.of('minecraft:stick')
+	let stick = Item.of('minecraft:stick')
 	// Create the item stack used below.
-	const diamond = Item.of('minecraft:diamond')
+	let diamond = Item.of('minecraft:diamond')
 	console.info(
 		'Replace a tag after adding an entry (retained replace) = ' +
 			(stick.hasTag('kubejs:example_tag_replace') +

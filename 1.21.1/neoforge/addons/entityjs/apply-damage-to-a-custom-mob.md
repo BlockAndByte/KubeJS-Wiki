@@ -31,9 +31,9 @@ Save this in `kubejs/server_scripts/entityjs_apply-damage-to-a-custom-mob.js`. R
 // Check damage on a separate EntityJS mob without spawning it.
 PlayerEvents.loggedIn(event => {
 	// Create a test cow using the registered custom entity type.
-	const cow = event.level.createEntity('kubejs:sample_cow')
+	let cow = event.level.createEntity('kubejs:sample_cow')
 	// Save its original health.
-	const before = cow.health
+	let before = cow.health
 	// Supply a generic damage source and two points of damage.
 	cow.attack(cow.damageSources().generic(), 2)
 	console.info('Health lost: ' + (before - cow.health))

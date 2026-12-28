@@ -35,7 +35,7 @@ Check `player.statsCounter` for a statistics counter before reading any individu
 BlockEvents.rightClicked('minecraft:smooth_stone', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
-	const player = event.player
+	let player = event.player
 	console.info('player-counter-read ' + (player.statsCounter != null))
 })
 ```

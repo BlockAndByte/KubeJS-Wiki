@@ -33,7 +33,7 @@ ServerEvents.recipes(event => {
 	event.originalRecipes.forEach((id, recipe) => {
 		if (String(id) !== 'ae2:transform/fluix_crystal') return
 		// Read the fields directly from the original JSON.
-		const data = recipe.json
+		let data = recipe.json
 		console.info('a circumstance ' + (data.has('circumstance')))
 	})
 })

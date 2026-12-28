@@ -32,7 +32,7 @@ related:
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
 	// Item ID, component values.
-	const stack = Item.of('minecraft:potion', {
+	let stack = Item.of('minecraft:potion', {
 		'minecraft:potion_contents': { potion: 'minecraft:swiftness' }
 	})
 	console.info('stack-potion ' + stack.toItemString())

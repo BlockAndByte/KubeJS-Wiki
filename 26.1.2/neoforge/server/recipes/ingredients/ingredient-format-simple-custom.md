@@ -26,7 +26,7 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Match a stick.
-	const ingredient = Ingredient.of('minecraft:stick')
+	let ingredient = Ingredient.of('minecraft:stick')
 	console.info('ingredient-format-simple-custom ' + ingredient.custom)
 })
 ```

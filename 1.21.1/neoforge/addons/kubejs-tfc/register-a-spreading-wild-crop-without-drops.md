@@ -39,7 +39,7 @@ global.vineParts = {}
 // Create a vine without automatic drops.
 StartupEvents.registry('block', event => {
 	// Supply a new ID and the spreading wild crop builder.
-	const vine = event.create('kubejs:wild_vine', 'tfc:spreading_wild_crop')
+	let vine = event.create('kubejs:wild_vine', 'tfc:spreading_wild_crop')
 	vine.noDrops()
 	vine.food('minecraft:melon_slice')
 	vine.seeds('minecraft:melon_seeds')

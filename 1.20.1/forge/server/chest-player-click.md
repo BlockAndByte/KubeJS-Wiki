@@ -26,9 +26,9 @@ After joining, send `Client.player.sendData('open')` once from a client tick han
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('open', event => {
 	// Use the player who opened the menu.
-	const p = event.player
+	let p = event.player
 	// Read the inventory before opening.
-	const inv = p.getInventory()
+	let inv = p.getInventory()
 
 	// Choose a slot, then build its stack from the item ID and count.
 	inv.setItem(4, Item.of('minecraft:stick', 2))
@@ -54,7 +54,7 @@ NetworkEvents.dataReceived('close', event => event.player.closeMenu())
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('clear', event => {
 	// Inspect the inventory after closing.
-	const inv = event.player.getInventory()
+	let inv = event.player.getInventory()
 	console.info(
 		'restored ' +
 			[

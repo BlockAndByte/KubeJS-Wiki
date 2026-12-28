@@ -30,7 +30,7 @@ Save this in `kubejs/startup_scripts/kubejs-tfc_choose-the-placed-state-of-a-chi
 // Use the recipe output as the placed block state.
 StartupEvents.registry('tfc:chisel_mode', event => {
 	// Register a new chisel mode.
-	const mode = event.create('kubejs:plain_cut')
+	let mode = event.create('kubejs:plain_cut')
 	mode.priority(12)
 	// Supply the texture, X, Y, width and height for the recipe icon.
 	mode.recipeIcon('minecraft:block/stone', 0, 0, 16, 16)

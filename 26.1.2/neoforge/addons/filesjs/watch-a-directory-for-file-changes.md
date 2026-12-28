@@ -29,9 +29,9 @@ section: Addons
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Store the dir text for use below.
-	const dir = 'kubejs/filesjs-watch-example'
+	let dir = 'kubejs/filesjs-watch-example'
 	// Get server from this event.
-	const server = event.server
+	let server = event.server
 	FilesJS.ensureDirectoryExists(dir)
 	// Path, change callback.
 	FilesJS.watchDirectory(dir, path => {

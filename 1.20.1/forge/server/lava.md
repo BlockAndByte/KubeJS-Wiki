@@ -30,16 +30,16 @@ Save this in `kubejs/server_scripts/lava.js`. Start the server.
 // Create a lava stack.
 ServerEvents.loaded(event => {
 	// Start with one bucket of water.
-	const water = Fluid.water()
+	let water = Fluid.water()
 	// Prepare 250 mB of water.
-	const small = Fluid.water(250)
+	let small = Fluid.water(250)
 	// Pass the fluid and amount in millibuckets.
-	const tagged = Fluid.of('minecraft:water', 500, { test: 7 })
+	let tagged = Fluid.of('minecraft:water', 500, { test: 7 })
 	// Copy the stack before changing its volume.
-	const clone = water.copy()
+	let clone = water.copy()
 	clone.amount = 125
 	// Pass the fluid and amount in millibuckets.
-	const named = Fluid.of('minecraft:lava', { hot: 1 })
+	let named = Fluid.of('minecraft:lava', { hot: 1 })
 	console.info(
 		'lava amount ' +
 			[

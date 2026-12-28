@@ -33,7 +33,7 @@ Read the result in the server log.
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
-	const obj = Item.of('minecraft:oak_planks').item
+	let obj = Item.of('minecraft:oak_planks').item
 	console.info(
 		'Check tag membership for oak planks (holder item positive) = ' +
 			obj.hasTag('minecraft:planks')
@@ -43,7 +43,7 @@ ServerEvents.loaded(event => {
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
-	const obj = Item.of('minecraft:oak_planks').item
+	let obj = Item.of('minecraft:oak_planks').item
 	console.info(
 		'Check tag membership for oak planks (holder item negative) = ' +
 			obj.hasTag('minecraft:missing_example')

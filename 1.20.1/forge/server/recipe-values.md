@@ -26,15 +26,15 @@ ServerEvents.recipes(event => {
 	// Remove the original flint and steel recipe.
 	event.remove({ id: 'minecraft:flint_and_steel' })
 	// Rebuild it with flint and iron.
-	const recipe = event
+	let recipe = event
 		// Pass the result and ingredient list.
 		.shapeless('minecraft:flint_and_steel', ['minecraft:iron_ingot', 'minecraft:flint'])
 		.id('minecraft:flint_and_steel')
 	recipe.setGroup('tools')
 	// Read all component entries.
-	const data = recipe.getAllValueMap()
+	let data = recipe.getAllValueMap()
 	// Get the input and output description.
-	const view = recipe.getFromToString()
+	let view = recipe.getFromToString()
 	console.info(
 		'meta ' +
 			[

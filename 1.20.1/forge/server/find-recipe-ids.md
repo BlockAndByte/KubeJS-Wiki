@@ -28,7 +28,7 @@ Pass a filter to collect the matching identifiers.
 // Find matching IDs.
 ServerEvents.recipes(event => {
 	// Select only the vanilla diamond hoe.
-	const exact = { id: 'minecraft:diamond_hoe' }
+	let exact = { id: 'minecraft:diamond_hoe' }
 	console.info(
 		'find-recipe-ids ids ' + event.findRecipeIds(exact).toString()
 	)

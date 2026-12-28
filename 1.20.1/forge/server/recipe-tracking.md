@@ -24,11 +24,11 @@ Compare the additions before and after replacing birch planks. Check `event.orig
 // Compare original and newly added recipes.
 ServerEvents.recipes(event => {
 	// Resolve the original hoe ID.
-	const key = Utils.id('minecraft:diamond_hoe')
+	let key = Utils.id('minecraft:diamond_hoe')
 	// Look up the original recipe.
-	const orig = event.originalRecipes.get(key)
+	let orig = event.originalRecipes.get(key)
 	// Record the queue size.
-	const start = event.addedRecipes.size()
+	let start = event.addedRecipes.size()
 	console.info(
 		'original ' +
 			[
@@ -47,7 +47,7 @@ ServerEvents.recipes(event => {
 	// Remove the vanilla planks recipe.
 	event.remove({ id: 'minecraft:birch_planks' })
 	// Add a replacement with the same ID.
-	const added = event
+	let added = event
 		// Pass the result and ingredient list.
 		.shapeless('4x minecraft:birch_planks', ['#minecraft:birch_logs'])
 		.id('minecraft:birch_planks')
@@ -64,7 +64,7 @@ ServerEvents.recipes(event => {
 // Check both recipes after loading.
 ServerEvents.loaded(event => {
 	// Access the final recipe manager.
-	const recipes = event.server.recipeManager
+	let recipes = event.server.recipeManager
 	console.info(
 		'read ' +
 			[

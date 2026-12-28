@@ -30,7 +30,7 @@ Read `event.runtime.configManager` in `KubeJEIEvents.onRuntimeAvailable`. The lo
 // Wait for JEI to supply its runtime
 KubeJEIEvents.onRuntimeAvailable(event => {
 	// Get the active configuration manager
-	const manager = event.runtime.configManager
+	let manager = event.runtime.configManager
 	console.info(manager != null)
 })
 ```

@@ -32,7 +32,7 @@ Look up Sharpness with Apothic Enchanting installed.
 PlayerEvents.loggedIn(event => {
 	// Read the settings for Sharpness in this world.
 	// Level, enchantment ID.
-	const limits = ApothEnchant.getEnchantmentInfo(event.player.level, 'minecraft:sharpness')
+	let limits = ApothEnchant.getEnchantmentInfo(event.player.level, 'minecraft:sharpness')
 	console.info('Sharpness level limit ' + limits.get('maxLevel'))
 })
 ```

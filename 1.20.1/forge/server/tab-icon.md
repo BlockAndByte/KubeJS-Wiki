@@ -30,25 +30,25 @@ Load this server script before opening the test world.
 // Change a creative tab icon in memory.
 ServerEvents.loaded(event => {
 	// Find the Combat tab.
-	const tab = Utils.findCreativeTab('minecraft:combat')
+	let tab = Utils.findCreativeTab('minecraft:combat')
 	// Save its title.
-	const prev = tab.displayName
+	let prev = tab.displayName
 	// Save its icon.
-	const icon = tab.iconItem
+	let icon = tab.iconItem
 	tab.kjs$setDisplayName(Text.of('Equipment'))
 	tab.kjs$setIcon(Item.of('minecraft:diamond_hoe'))
 	// Read the temporary title.
-	const title = tab.displayName.string
+	let title = tab.displayName.string
 	// Read the temporary icon.
-	const item = tab.iconItem.id
+	let item = tab.iconItem.id
 	tab.kjs$setDisplayName(prev)
 	tab.kjs$setIcon(icon)
 	// Use the Overworld for the separate entity check.
-	const l = event.server.overworld()
+	let l = event.server.overworld()
 	// Prepare the pig.
-	const a = l.createEntity('minecraft:pig')
+	let a = l.createEntity('minecraft:pig')
 	// Prepare the cow.
-	const b = l.createEntity('minecraft:cow')
+	let b = l.createEntity('minecraft:cow')
 	// Move to the given X, Y and Z coordinates. Y sets the height.
 	a.setPosition(0, 80, 0)
 	// Move to the given X, Y and Z coordinates. Y sets the height.

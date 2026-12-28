@@ -30,7 +30,7 @@ Save this in `kubejs/server_scripts/occultism-kubejs_construct-an-occultism-resu
 // Inspect an Occultism result without registering a recipe.
 ServerEvents.loaded(event => {
 	// Resolve the diamond item by its ID.
-	const result = RecipeResult.ofString('minecraft:diamond')
+	let result = RecipeResult.ofString('minecraft:diamond')
 	console.info('Result item: ' + result.stack.id)
 })
 ```

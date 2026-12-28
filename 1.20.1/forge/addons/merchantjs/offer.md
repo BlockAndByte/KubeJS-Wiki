@@ -30,7 +30,7 @@ Requires [MerchantJS 1.0.0](https://modrinth.com/mod/merchantjs/version/BMGVgRXu
 // Construct an offer and print the item the player would receive.
 ServerEvents.loaded(event => {
 	// Set the purchase cost, output and maximum number of trades.
-	const offer = MerchantJSUtils.createMerchantOffer({
+	let offer = MerchantJSUtils.createMerchantOffer({
 		buy: Item.of('minecraft:emerald').toNBT(),
 		sell: Item.of('minecraft:diamond_hoe').toNBT(),
 		maxUses: 5

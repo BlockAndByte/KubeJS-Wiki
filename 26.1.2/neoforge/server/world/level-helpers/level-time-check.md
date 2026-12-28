@@ -36,15 +36,15 @@ Assign `level.time` to change the game counter. The example saves the old value 
 BlockEvents.rightClicked('minecraft:mossy_cobblestone', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
-	const player = event.player
+	let player = event.player
 	// Get level from this event.
-	const level = event.level
+	let level = event.level
 	// Store the level data result in data.
-	const data = level.levelData
+	let data = level.levelData
 	// Store the game time result in before.
-	const before = data.gameTime
+	let before = data.gameTime
 	// Store the overworld clock time result in daylight.
-	const daylight = level.overworldClockTime
+	let daylight = level.overworldClockTime
 	// Declare result for use below.
 	let result
 	try {

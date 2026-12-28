@@ -47,11 +47,11 @@ Use `server.getEntityByUUID(uuid)` for a UUID or `server.getEntityByNetworkID(id
 BlockEvents.rightClicked('minecraft:emerald_block', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.
-	const block = event.block
+	let block = event.block
 	// Get the server from the player.
-	const server = event.player.server
+	let server = event.player.server
 	// Store the from string result in missing.
-	const missing = UUID.fromString('00000000-0000-0000-0000-000000000000')
+	let missing = UUID.fromString('00000000-0000-0000-0000-000000000000')
 	console.info(
 		'server-entity ' +
 			[server.getEntityByUUID(missing) == null, server.getEntityByNetworkID(-1) == null].join(

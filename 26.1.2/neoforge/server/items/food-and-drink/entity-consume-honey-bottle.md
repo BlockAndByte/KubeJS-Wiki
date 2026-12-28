@@ -32,11 +32,11 @@ related:
 ServerEvents.loaded(event => {
 	// Create the entity used by this example.
 	// X, y, z.
-	const mob = event.server.overworld().getBlock(0, 0, 0).createEntity('minecraft:chicken')
+	let mob = event.server.overworld().getBlock(0, 0, 0).createEntity('minecraft:chicken')
 	// Create the item stack used below.
-	const stack = Item.of('minecraft:honey_bottle')
+	let stack = Item.of('minecraft:honey_bottle')
 	// Finish using the stack in the Overworld with the chicken as the consumer.
-	const left = stack.finishUsingItem(event.server.overworld(), mob)
+	let left = stack.finishUsingItem(event.server.overworld(), mob)
 	console.info('entity-consume-honey-bottle ' + (left.empty ? 'empty' : left.id))
 })
 ```

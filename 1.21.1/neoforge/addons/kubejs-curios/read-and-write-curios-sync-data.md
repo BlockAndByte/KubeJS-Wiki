@@ -36,7 +36,7 @@ ItemEvents.modification(event => {
 	// Select the item and supply its behavior.
 	event.modify('minecraft:diamond', item => {
 		// Record the slot and item whenever Curios requests a sync.
-		const rules = CurioCapability.create()
+		let rules = CurioCapability.create()
 			.canSync(() => true)
 			// Read the slot and equipped item to build a tag.
 			.writeSyncData((slot, stack) => NBT.compoundTag({item: stack.id}))

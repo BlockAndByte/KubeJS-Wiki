@@ -31,7 +31,7 @@ Use `parsed.orThrow.test(stack)` to compare water and lava stacks of the same si
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Store the ingredient of string result in parsed.
-	const parsed = Fluid.ingredientOfString('minecraft:water')
+	let parsed = Fluid.ingredientOfString('minecraft:water')
 	console.info(
 		'fluid-format-water-test ' +
 			(parsed.orThrow.test(Fluid.water(500)) +

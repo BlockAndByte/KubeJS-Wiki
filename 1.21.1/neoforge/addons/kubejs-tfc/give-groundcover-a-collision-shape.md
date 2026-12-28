@@ -32,7 +32,7 @@ Save this in `kubejs/startup_scripts/kubejs-tfc_give-groundcover-a-collision-sha
 // Make a piece of ore without registering a separate block item.
 StartupEvents.registry('block', event => {
 	// Supply the block ID and the TFC groundcover builder.
-	const chip = event.create('kubejs:iron_chip', 'tfc:groundcover')
+	let chip = event.create('kubejs:iron_chip', 'tfc:groundcover')
 	chip.ore()
 	chip.withPreexistingItem('minecraft:raw_iron')
 	chip.collision()

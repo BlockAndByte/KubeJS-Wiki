@@ -28,9 +28,9 @@ Select the array key that supplies the output names. The script configures the n
 // Combine output names in a recipe ID.
 StartupEvents.recipeSchemaRegistry(event => {
 	// Use the products array as the source of output IDs.
-	const key = event.components.outputItemArray().key('products')
+	let key = event.components.outputItemArray().key('products')
 	// Select the namespace for the multiple-output schema.
-	const n = event.namespace('audit')
+	let n = event.namespace('audit')
 	// Combine output names in a recipe ID.
 	n.registerBasic('multiple', key)
 	global.multiple = n.get('multiple').schema.uniqueOutputArrayId(key)

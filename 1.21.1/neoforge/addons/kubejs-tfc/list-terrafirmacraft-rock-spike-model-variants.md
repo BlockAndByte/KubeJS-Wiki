@@ -39,13 +39,13 @@ global.rockspikeModels = {}
 // Register the sample block and configure its model callback.
 StartupEvents.registry('block', event => {
 	// Supply the block ID and TerraFirmaCraft builder type.
-	const block = event.create('kubejs:sample_rock_spike', 'tfc:rock_spike')
+	let block = event.create('kubejs:sample_rock_spike', 'tfc:rock_spike')
 	// Supply the related block ID and its configuration callback.
 	block.anchor('kubejs:cliff_anchor', anchor => {})
 	// Receive the model variant and its model generator.
 	block.models((part, model) => {
 		// Read the generated model ID for this variant.
-		const id = String(part.model(block))
+		let id = String(part.model(block))
 		global.rockspikeModels[part.str()] = id
 		model.parent('minecraft:block/stone')
 	})

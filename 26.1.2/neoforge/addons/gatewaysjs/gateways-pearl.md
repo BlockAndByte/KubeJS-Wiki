@@ -35,11 +35,11 @@ PlayerEvents.tick(event => {
 	pearlChecked = true
 
 	// Get the registered normal gateways.
-	const ids = Gateway.normalGatewayIds
+	let ids = Gateway.normalGatewayIds
 	if (ids.empty) return
 
 	// Create the pearl for the first gateway in the list.
-	const pearl = Gateway.createPearlItem(ids.get(0))
+	let pearl = Gateway.createPearlItem(ids.get(0))
 	console.info('Gateway pearl available ' + !pearl.empty)
 })
 ```

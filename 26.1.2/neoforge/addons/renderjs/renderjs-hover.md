@@ -29,7 +29,7 @@ RenderJSEvents.onGuiPostRender(event => {
 	if (hoverChecked || !Client.player || Client.screen) return
 	hoverChecked = true
 	// Read the current hover result.
-	const stack = RenderJSUtil.hoveredItemStack
+	let stack = RenderJSUtil.hoveredItemStack
 	console.info('Empty hover ' + stack.empty)
 })
 ```

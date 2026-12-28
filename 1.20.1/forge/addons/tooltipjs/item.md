@@ -33,7 +33,7 @@ Create a tooltip component for a diamond hoe and log its height.
 // Prepare an item icon for a tooltip.
 ClientEvents.loggedIn(event => {
 	// Choose the diamond hoe and an icon size of 24 pixels.
-	const icon = tjs$TooltipUtil.itemTooltip(Item.of('minecraft:diamond_hoe'), 24)
+	let icon = tjs$TooltipUtil.itemTooltip(Item.of('minecraft:diamond_hoe'), 24)
 	console.info(icon.height)
 })
 ```

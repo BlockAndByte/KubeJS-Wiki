@@ -38,7 +38,7 @@ Save this in `kubejs/server_scripts/kubejs-tfc_define-the-blocks-in-a-rock-type.
 // Register a rock definition for TerraFirmaCraft.
 ServerEvents.registry('tfc:worldgen/rock_settings', event => {
 	// Choose an ID for this group of blocks.
-	const rock = event.create('kubejs:field_stone')
+	let rock = event.create('kubejs:field_stone')
 	// Choose which blocks represent each form of the rock.
 	rock.raw('minecraft:stone')
 	rock.hardened('minecraft:andesite')

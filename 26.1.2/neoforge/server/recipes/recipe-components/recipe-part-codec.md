@@ -32,9 +32,9 @@ This handler takes the first match for `minecraft:glass` during `ServerEvents.re
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
 	// Find the minecraft:glass recipe.
-	const glass = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
+	let glass = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
 	// Read the component for the smelting ingredient.
-	const ingredient = glass.schema.getKey('ingredient').component
+	let ingredient = glass.schema.getKey('ingredient').component
 	console.info(
 		'recipe-part-codec ' + ingredient.withCodec(ingredient.codec()).typeInfo().toString()
 	)

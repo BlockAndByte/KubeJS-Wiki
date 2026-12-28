@@ -30,7 +30,7 @@ Save this in `kubejs/server_scripts/applied-kubejs_identify-an-ae2-item.js`. Res
 // Identify an Applied Energistics item after loading.
 ServerEvents.loaded(event => {
 	// Check the registry ID for a logic processor.
-	const matches = AE2Utils.isAe2Item('ae2:logic_processor')
+	let matches = AE2Utils.isAe2Item('ae2:logic_processor')
 	console.info('AE2 processor: ' + matches)
 })
 ```

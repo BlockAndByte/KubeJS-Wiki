@@ -43,7 +43,7 @@ ServerEvents.basicCommand('coins', event => {
 	// Register a currency for this example.
 	KubeUIActions.registerCurrency('example_coins')
 	// Read this player's balance for the named currency.
-	const amount = KubeUIActions.balance(event.player, 'example_coins')
+	let amount = KubeUIActions.balance(event.player, 'example_coins')
 	console.info('Coins: ' + amount)
 })
 ```

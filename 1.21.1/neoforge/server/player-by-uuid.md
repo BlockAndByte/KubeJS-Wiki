@@ -26,9 +26,9 @@ Pass a UUID object or UUID text with or without hyphens. The example uses `event
 // Look up the player who just joined.
 PlayerEvents.loggedIn(event => {
 	// Use the joining player's unique identifier.
-	const id = event.player.uuid
+	let id = event.player.uuid
 	// Look for a connected player with that identifier.
-	const player = event.server.getPlayer(id)
+	let player = event.server.getPlayer(id)
 	if (player != null) {
 		// Log the name only if the lookup succeeded.
 		console.info('Online player ' + player.username)

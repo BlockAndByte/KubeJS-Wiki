@@ -44,7 +44,7 @@ Also install the [matching climate script](set-the-climate-for-the-garden-crop.m
 // Define a crop using an existing product and named seed item.
 StartupEvents.registry('block', event => {
 	// Supply a new crop ID and the TerraFirmaCraft crop builder.
-	const crop = event.create('kubejs:garden_crop', 'tfc:crop')
+	let crop = event.create('kubejs:garden_crop', 'tfc:crop')
 	crop.stages(6)
 	crop.existingProductItem('minecraft:wheat')
 	// Supply the seed item ID and its callback.

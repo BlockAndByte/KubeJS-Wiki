@@ -30,11 +30,11 @@ Runs when the server finishes loading.
 // Keep a list of items and a separate map of stack sizes.
 ServerEvents.loaded(event => {
 	// Create a writable list of item IDs.
-	const items = Utils.newList()
+	let items = Utils.newList()
 	items.add('minecraft:oak_log')
 	items.add('minecraft:birch_log')
 	// Associate the first item ID with a stack size of four.
-	const counts = Utils.newMap()
+	let counts = Utils.newMap()
 	// Use the first item ID as the map key and four as its count.
 	counts.put(items.get(0), 4)
 	console.info(items.get(0) + ' x ' + counts.get(items.get(0)))

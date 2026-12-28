@@ -39,12 +39,12 @@ Use a rare chestplate for the Adamantine affix with Apotheosis installed.
 // Run after the player enters the world.
 PlayerEvents.loggedIn(event => {
 	// Prepare rare armor for the affix.
-	const plate = Item.of('minecraft:diamond_chestplate')
+	let plate = Item.of('minecraft:diamond_chestplate')
 	// Stack, rarity ID.
 	ApothAffix.setRarity(plate, 'apotheosis:rare')
 
 	// Apply Adamantine and read the stored level.
-	const affixId = 'apotheosis:armor/attribute/adamantine'
+	let affixId = 'apotheosis:armor/attribute/adamantine'
 	// Stack, affix ID, level.
 	ApothAffix.applyAffix(plate, affixId, 0.5)
 	// Stack, affix ID.

@@ -26,7 +26,7 @@ Set `loot_table` inside `container_loot` on the chest item. The example omits th
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
-	const stack = Item.of(
+	let stack = Item.of(
 		'minecraft:chest[container_loot={ loot_table: "minecraft:chests/simple_dungeon" }]'
 	)
 	console.info('stack-loot-table ' + stack.toItemString())

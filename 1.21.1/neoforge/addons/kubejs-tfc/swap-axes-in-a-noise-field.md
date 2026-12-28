@@ -31,7 +31,7 @@ Save this in `kubejs/server_scripts/kubejs-tfc_swap-axes-in-a-noise-field.js`. R
 // Compare a field with its axes swapped.
 ServerEvents.loaded(event => {
 	// Weight the X coordinate ten times as heavily as Z.
-	const field = TFC.noise.customNoise2D((x, z) => 10 * x + z)
+	let field = TFC.noise.customNoise2D((x, z) => 10 * x + z)
 	// Sample at X 1 and Z 2 after swapping the axes.
 	console.info('Transposed: ' + field.transpose().noise(1, 2))
 })

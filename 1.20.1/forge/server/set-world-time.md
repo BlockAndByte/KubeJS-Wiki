@@ -34,12 +34,12 @@ let checking = false
 // Run the time and spawn checks on server load.
 ServerEvents.loaded(event => {
 	// Select the Overworld.
-	const l = event.server.overworld()
+	let l = event.server.overworld()
 	// Set elapsed game time.
-	const b = l.getBlock(0, 80, 0)
+	let b = l.getBlock(0, 80, 0)
 	event.server.runCommandSilent('time set 1000')
 	// Capture daytime before setting elapsed time.
-	const day = event.server.runCommandSilent('time query daytime')
+	let day = event.server.runCommandSilent('time query daytime')
 	l.setTime(7000)
 	console.info(
 		'time ' +
@@ -59,7 +59,7 @@ ServerEvents.loaded(event => {
 	// Set elapsed game time.
 	l.spawnLightning(0, 82, 0, true, null)
 	// Prepare two rockets for a separate check.
-	const rockets = Item.fireworks({ flight: 1, lifetime: 37 })
+	let rockets = Item.fireworks({ flight: 1, lifetime: 37 })
 	b.spawnFireworks(rockets)
 	// Set elapsed game time.
 	l.spawnFireworks(0, 82, 0, rockets)

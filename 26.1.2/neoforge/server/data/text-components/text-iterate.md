@@ -30,9 +30,9 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Build the text component used below.
-	const line = Text.of('A').append(Text.of('B'))
+	let line = Text.of('A').append(Text.of('B'))
 	// Set the initial parts value.
-	const parts = []
+	let parts = []
 	line.forEach(part => parts.push(part.string))
 	console.info('text-iterate ' + parts.join(', '))
 })

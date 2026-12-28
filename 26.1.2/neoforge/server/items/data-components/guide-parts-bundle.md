@@ -36,7 +36,7 @@ Compare the count in the first stack with the size of the bundle’s stack list.
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
 	// Item ID, component values.
-	const stack = Item.of('minecraft:bundle', {
+	let stack = Item.of('minecraft:bundle', {
 		'minecraft:bundle_contents': [{ id: 'minecraft:stick', count: 2 }]
 	})
 	console.info(
@@ -49,7 +49,7 @@ ServerEvents.loaded(event => {
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
 	// Item ID, component values.
-	const stack = Item.of('minecraft:bundle', {
+	let stack = Item.of('minecraft:bundle', {
 		'minecraft:bundle_contents': [{ id: 'minecraft:stick', count: 2 }]
 	})
 	console.info(

@@ -33,7 +33,7 @@ Save this in `kubejs/server_scripts/applied-kubejs_register-a-charger-recipe.js`
 // Rebuild the original charged Certus Quartz recipe.
 ServerEvents.recipes(event => {
 	// Use the existing recipe ID to keep a single entry.
-	const id = 'ae2:charger/charged_certus_quartz_crystal'
+	let id = 'ae2:charger/charged_certus_quartz_crystal'
 	// Remove the existing charger recipe.
 	event.remove({ id: id })
 	// Supply the recipe event, input, charged result and recipe ID.

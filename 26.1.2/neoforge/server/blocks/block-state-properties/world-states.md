@@ -42,17 +42,17 @@ Save `block.blockState` before assigning the changed state. `block.setBlockState
 BlockEvents.rightClicked('minecraft:oak_log', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.
-	const block = event.block
+	let block = event.block
 	// Read the block position.
-	const pos = block.pos
+	let pos = block.pos
 	// Get the level containing the block.
-	const level = block.level
+	let level = block.level
 	// Save the original log state for restoration.
-	const state = block.blockState
+	let state = block.blockState
 	// State, properties.
 	block.blockState = Block.withProperties(state, { axis: 'x' })
 	// Read the axis after changing the log.
-	const axis = level.getBlock(pos).properties.get('axis')
+	let axis = level.getBlock(pos).properties.get('axis')
 	// State, flags.
 	block.setBlockState(state, 3)
 	console.info('world-states ' + (axis + ' / ' + level.getBlock(pos).properties.get('axis')))

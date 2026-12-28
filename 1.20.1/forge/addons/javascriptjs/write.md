@@ -40,7 +40,7 @@ Use a fresh path if the output file already exists.
 // Store a script as text outside the active script folders.
 ServerEvents.loaded(event => {
 	// Keep this file in the export directory.
-	const file = 'kubejs/export/orchard/example.js'
+	let file = 'kubejs/export/orchard/example.js'
 	// Give the destination path and the two source lines to write.
 	JSIO.write(file, ['// Fruit', 'console.info("apple")'])
 	console.info(JSIO.read(file).get(1))

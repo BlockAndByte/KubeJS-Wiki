@@ -32,7 +32,7 @@ related:
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
 	// Item ID, component values.
-	const stack = Item.of('minecraft:oak_stairs', {
+	let stack = Item.of('minecraft:oak_stairs', {
 		'minecraft:block_state': { facing: 'east' }
 	})
 	console.info('stack-state ' + stack.toItemString())

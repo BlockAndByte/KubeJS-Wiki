@@ -47,7 +47,7 @@ Runs while recipes are being built.
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
 	// Find the minecraft:glass recipe.
-	const recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
+	let recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
 	console.info(
 		'Filter a recipe by input and output (input sand) = ' +
 			// Count glass recipes that accept sand.
@@ -58,7 +58,7 @@ ServerEvents.recipes(event => {
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
 	// Find the minecraft:glass recipe.
-	const recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
+	let recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
 	console.info(
 		'Filter a recipe by input and output (output sand) = ' +
 			// Count glass recipes that produce sand.

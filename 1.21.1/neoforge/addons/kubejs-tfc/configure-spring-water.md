@@ -42,7 +42,7 @@ Save this in `kubejs/startup_scripts/kubejs-tfc_configure-spring-water.js`. Rest
 // Register spring water with two particle settings.
 StartupEvents.registry('fluid', event => {
 	// Supply the fluid ID and spring builder.
-	const pool = event.create('kubejs:warm_pool', 'tfc:spring')
+	let pool = event.create('kubejs:warm_pool', 'tfc:spring')
 	pool.healingAmount(2)
 	pool.bubbleParticle('minecraft:bubble')
 	pool.steamParticle('minecraft:cloud')

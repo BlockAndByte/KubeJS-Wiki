@@ -42,9 +42,9 @@ related:
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
 	// Enchantment, level.
-	const hoe = Item.of('minecraft:diamond_hoe').enchant('minecraft:unbreaking', 2)
+	let hoe = Item.of('minecraft:diamond_hoe').enchant('minecraft:unbreaking', 2)
 	// Create the item stack used below.
-	const copy = Item.of('minecraft:iron_hoe').enchant(hoe.enchantments)
+	let copy = Item.of('minecraft:iron_hoe').enchant(hoe.enchantments)
 	console.info('copy ' + copy.toItemString())
 })
 ```

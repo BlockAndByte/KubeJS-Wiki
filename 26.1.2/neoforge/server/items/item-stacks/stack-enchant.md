@@ -41,7 +41,7 @@ Runs when the server finishes loading.
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
 	// Enchantment, level.
-	const hoe = Item.of('minecraft:diamond_hoe').enchant('minecraft:unbreaking', 2)
+	let hoe = Item.of('minecraft:diamond_hoe').enchant('minecraft:unbreaking', 2)
 	console.info(
 		'enchant ' +
 			// Enchantment, level.

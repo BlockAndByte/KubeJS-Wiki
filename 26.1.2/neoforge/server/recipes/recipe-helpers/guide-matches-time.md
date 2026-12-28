@@ -45,7 +45,7 @@ Read the result in the server log. The example assumes the vanilla recipe is pre
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
 	// Find the minecraft:glass recipe.
-	const recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
+	let recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
 	console.info(
 		'Read a recipes cooking time in ticks (time) = ' + recipe.get('cookingtime').intTicks()
 	)
@@ -54,7 +54,7 @@ ServerEvents.recipes(event => {
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
 	// Find the minecraft:glass recipe.
-	const recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
+	let recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
 	console.info(
 		'Read a recipes cooking time in ticks (long) = ' + recipe.get('cookingtime').ticks()
 	)
@@ -63,7 +63,7 @@ ServerEvents.recipes(event => {
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
 	// Find the minecraft:glass recipe.
-	const recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
+	let recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
 	console.info(
 		'Read a recipes cooking time in ticks (units) = ' +
 			(recipe.get('cookingtime').units.size() > 0)

@@ -24,10 +24,10 @@ Write `mob.glowing` twice and store the first result before turning the flag off
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the entity used by this example.
-	const mob = event.server.overworld().createEntity('minecraft:chicken')
+	let mob = event.server.overworld().createEntity('minecraft:chicken')
 	mob.glowing = true
 	// Store the is glowing result in on.
-	const on = mob.glowing
+	let on = mob.glowing
 	mob.glowing = false
 	console.info('entity-alias-glow ' + (on + ' / ' + mob.glowing))
 })

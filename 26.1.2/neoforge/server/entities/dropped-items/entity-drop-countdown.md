@@ -26,7 +26,7 @@ Read `drop.ticksUntilDespawn` after setting `drop.lifespan`. The item starts at 
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the entity used by this example.
-	const drop = event.server.overworld().createEntity('minecraft:item')
+	let drop = event.server.overworld().createEntity('minecraft:item')
 	drop.item = Item.of('minecraft:diamond_hoe')
 	drop.lifespan = 825
 	console.info('entity-drop-countdown ' + drop.ticksUntilDespawn)

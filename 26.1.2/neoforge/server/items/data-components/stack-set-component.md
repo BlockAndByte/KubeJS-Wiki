@@ -29,7 +29,7 @@ related:
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
 	// Item ID, component values.
-	const stack = Item.of('minecraft:diamond_hoe', {
+	let stack = Item.of('minecraft:diamond_hoe', {
 		'minecraft:damage': 9
 	})
 	console.info('stack-set-component ' + stack.toItemString())

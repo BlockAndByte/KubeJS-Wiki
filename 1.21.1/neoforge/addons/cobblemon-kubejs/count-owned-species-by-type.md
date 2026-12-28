@@ -31,7 +31,7 @@ Save this in `kubejs/server_scripts/cobblemon-kubejs_count-owned-species-by-type
 // Count the Electric-type species a player owns when they join.
 PlayerEvents.loggedIn(event => {
 	// Pass the player and the Electric type name.
-	const count = CobblemonJS.pokedex.countOwnedByType(event.player, 'electric')
+	let count = CobblemonJS.pokedex.countOwnedByType(event.player, 'electric')
 	console.info('Electric species: ' + count)
 })
 ```

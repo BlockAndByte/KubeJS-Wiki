@@ -47,33 +47,33 @@ StartupEvents.registry('item', event => {
 // Check an item builder reference.
 ServerEvents.loaded(event => {
 	// Get the overworld.
-	const l = event.server.overworld()
+	let l = event.server.overworld()
 	// Read the first tile builder.
-	const a = global.firstTile
+	let a = global.firstTile
 	// Keep the second builder for the swap.
-	const b = global.secondTile
+	let b = global.secondTile
 	// Create properties for the first tile.
-	const prop = a.createProperties()
+	let prop = a.createProperties()
 	// Check an item builder reference.
-	const pos = l.getBlock(1, 80, 1)
+	let pos = l.getBlock(1, 80, 1)
 	pos.set('kubejs:first_tile')
 	// Read the placed block.
-	const block = pos.blockState.block
+	let block = pos.blockState.block
 	// Look up the custom tool.
-	const tool = Item.of('kubejs:first_tool').item
+	let tool = Item.of('kubejs:first_tool').item
 	// Check an item builder reference.
-	const plain = l.getBlock(0, 80, 0)
+	let plain = l.getBlock(0, 80, 0)
 	plain.set('minecraft:stone')
 	// Read the stone block.
-	const stone = plain.blockState.block
+	let stone = plain.blockState.block
 	// Look up the stick.
-	const stick = Item.of('minecraft:stick').item
+	let stick = Item.of('minecraft:stick').item
 	// Save the stone builder for restoration.
-	const originalBlock = stone.getBlockBuilder()
+	let originalBlock = stone.getBlockBuilder()
 	// Save the stick builder for restoration.
-	const originalItem = stick.getItemBuilder()
+	let originalItem = stick.getItemBuilder()
 	// Compare the original builder references.
-	const before = [
+	let before = [
 		prop.blockBuilder === a,
 		block.getBlockBuilder() === a,
 		tool.getItemBuilder() === global.firstTool

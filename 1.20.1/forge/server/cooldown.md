@@ -27,7 +27,7 @@ Save this in `kubejs/server_scripts/cooldown.js` and join the world after the se
 // Apply an item cooldown.
 PlayerEvents.loggedIn(event => {
 	// Use the player who joined.
-	const player = event.player
+	let player = event.player
 	// Delay stick use for 20 ticks.
 	player.addItemCooldown('minecraft:stick', 20)
 	console.info('Stick cooldown: ' + player.cooldowns.isOnCooldown(Item.of('minecraft:stick').item))

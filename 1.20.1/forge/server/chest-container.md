@@ -30,25 +30,25 @@ Reserve (0, 80, 0) in the Overworld. This script replaces the block there on ser
 // Access a chest as a vanilla container.
 ServerEvents.loaded(event => {
 	// Select the Overworld.
-	const l = event.server.overworld()
+	let l = event.server.overworld()
 	// Access a chest as a vanilla container.
-	const b = l.getBlock(0, 80, 0)
+	let b = l.getBlock(0, 80, 0)
 	b.set('minecraft:chest')
 	// Read the chest inventory.
-	const inv = b.inventory
+	let inv = b.inventory
 	// Match the chest type.
-	const type = Block.entity('minecraft:chest')
+	let type = Block.entity('minecraft:chest')
 	// Require one saved entry.
-	const check = Block.entity('minecraft:chest').data(n => n.Items.size() === 1)
+	let check = Block.entity('minecraft:chest').data(n => n.Items.size() === 1)
 	// Test the empty chest.
-	const empty = check.check(b)
+	let empty = check.check(b)
 	// Access a chest as a vanilla container.
 	inv.setStackInSlot(0, Item.of('minecraft:apple'))
 	inv.setChanged()
 	// Try the Forge container accessor.
-	const c = inv.asContainer()
+	let c = inv.asContainer()
 	// Repeat after adding the apple.
-	const full = check.check(b)
+	let full = check.check(b)
 	console.info(
 		'tile ' + [type.check(b), type.check(b.up), empty, full].join('/')
 	)

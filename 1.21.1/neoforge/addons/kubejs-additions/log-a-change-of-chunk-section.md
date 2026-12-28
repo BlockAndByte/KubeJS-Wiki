@@ -26,9 +26,9 @@ CommonAddedEvents.entityEnterChunk(event => {
 	if (!event.entity.isPlayer() || event.player != event.entity) return
 	if (event.level != event.player.level || !event.server || !event.registries) return
 	// Collect the previous section coordinates.
-	const previous = [event.prevX, event.prevY, event.prevZ]
+	let previous = [event.prevX, event.prevY, event.prevZ]
 	// Collect the new section coordinates.
-	const current = [event.chunkX, event.chunkY, event.chunkZ]
+	let current = [event.chunkX, event.chunkY, event.chunkZ]
 	console.info('Section: ' + previous.join('/') + ' to ' + current.join('/'))
 })
 ```

@@ -31,7 +31,7 @@ Save this in `kubejs/server_scripts/lootjs_attach-a-fortune-ore-bonus.js`. Resta
 // Attach an ore bonus to a diamond entry.
 ServerEvents.loaded(event => {
 	// Use Fortune as the enchantment for the bonus.
-	const reward = LootEntry.of('minecraft:diamond').applyOreBonus('minecraft:fortune')
+	let reward = LootEntry.of('minecraft:diamond').applyOreBonus('minecraft:fortune')
 	console.info('Attached: ' + reward.functions.size())
 })
 ```

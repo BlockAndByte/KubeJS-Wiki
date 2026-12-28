@@ -35,7 +35,7 @@ Runs when the server finishes loading.
 // Build a count table when the server starts.
 ServerEvents.loaded(event => {
 	// Create an empty counting map.
-	const map=Utils.newCountingMap()
+	let map=Utils.newCountingMap()
 	// Set the stick key to three.
 	map.set('stick',3)
 	// Add four to the stick key.
@@ -43,11 +43,11 @@ ServerEvents.loaded(event => {
 	// Add two to the apple key.
 	map.add('apple',2)
 	// Read the sum of the counts.
-	const total=map.totalCount
+	let total=map.totalCount
 	// Read the stick count.
-	const qty=map.get('stick')
+	let qty=map.get('stick')
 	// Count distinct keys.
-	const keys=map.keys.size()
+	let keys=map.keys.size()
 	// Remove all entries.
 	map.clear()
 })

@@ -35,7 +35,7 @@ ClientEvents.tick(event => {
 	if (checkedJump || !Client.player) return
 	checkedJump = true
 	// Look up the action by its exact name.
-	const jump = KeyBindUtil.getKeyMapping('key.jump')
+	let jump = KeyBindUtil.getKeyMapping('key.jump')
 	if (jump) console.info('Jump category ' + jump.category.id())
 })
 ```

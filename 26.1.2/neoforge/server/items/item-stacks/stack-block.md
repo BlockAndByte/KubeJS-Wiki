@@ -38,7 +38,7 @@ Runs when the server finishes loading.
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
-	const stone = Item.of('minecraft:stone')
+	let stone = Item.of('minecraft:stone')
 	console.info(
 		'registry ' +
 			stone.registry.getKey(stone.item) +

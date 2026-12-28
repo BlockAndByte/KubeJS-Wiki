@@ -26,7 +26,7 @@ Save this in `kubejs/server_scripts/kubejs-additions_identify-a-respawn-after-de
 // Compare the original player and the replacement after a death.
 CommonAddedEvents.playerClone(event => {
 	// Compare the flags with the subsequent respawn.
-	const flags = [event.causedByDeath(), event.causedByPortal(), event.leavingEnd(), event.returningFromEnd()]
+	let flags = [event.causedByDeath(), event.causedByPortal(), event.leavingEnd(), event.returningFromEnd()]
 	if (event.player == event.entity && event.server && event.registries && event.level) {
 		console.info('Clone flags: ' + flags.join('/'))
 		console.info('Same UUID: ' + event.oldPlayer.uuid.equals(event.newPlayer.uuid))

@@ -35,7 +35,7 @@ Choose the form that fits your script. Run the examples separately.
 ServerEvents.loaded(event => {
 	// Store the ingredient of result in sized.
 	// Ingredient, amount.
-	const sized = Fluid.sizedIngredientOf(Fluid.ingredientOf('minecraft:water'), 500)
+	let sized = Fluid.sizedIngredientOf(Fluid.ingredientOf('minecraft:water'), 500)
 	console.info('ingredient-format-water-flat ' + sized.toFlatJson().toString())
 })
 ```
@@ -68,7 +68,7 @@ Serializes 500 mB of water as `{"ingredient":"minecraft:water","amount":500}`. T
 ServerEvents.loaded(event => {
 	// Store the ingredient of result in sized.
 	// Ingredient, amount.
-	const sized = Fluid.sizedIngredientOf(Fluid.ingredientOf('minecraft:water'), 500)
+	let sized = Fluid.sizedIngredientOf(Fluid.ingredientOf('minecraft:water'), 500)
 	console.info('ingredient-format-water-nested ' + sized.toNestedJson().toString())
 })
 ```
@@ -101,7 +101,7 @@ Serializes 500 mB of water as `{"ingredient":"minecraft:water","amount":500}`. T
 ServerEvents.loaded(event => {
 	// Store the ingredient of result in sized.
 	// Ingredient, amount.
-	const sized = Fluid.sizedIngredientOf(Fluid.ingredientOf('minecraft:lava'), 1000)
+	let sized = Fluid.sizedIngredientOf(Fluid.ingredientOf('minecraft:lava'), 1000)
 	console.info('ingredient-format-lava-flat ' + sized.toFlatJson().toString())
 })
 ```
@@ -134,7 +134,7 @@ Serializes 1000 mB of lava as `{"ingredient":"minecraft:lava","amount":1000}`. T
 ServerEvents.loaded(event => {
 	// Store the ingredient of result in sized.
 	// Ingredient, amount.
-	const sized = Fluid.sizedIngredientOf(Fluid.ingredientOf('minecraft:lava'), 1000)
+	let sized = Fluid.sizedIngredientOf(Fluid.ingredientOf('minecraft:lava'), 1000)
 	console.info('ingredient-format-lava-nested ' + sized.toNestedJson().toString())
 })
 ```

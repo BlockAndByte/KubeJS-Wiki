@@ -25,14 +25,14 @@ Save this in `kubejs/server_scripts/double-number.js`. Restart Minecraft and ope
 // Register /double when the server builds its command list.
 ServerEvents.commandRegistry(event => {
 	// Use the command builder to create the literal and its argument.
-	const commands = event.commands
+	let commands = event.commands
 	// Read a whole number from the command.
-	const integer = event.arguments.INTEGER
+	let integer = event.arguments.INTEGER
 	// Name the argument number and use the integer parser.
-	const number = commands.argument('number', integer.create(event))
+	let number = commands.argument('number', integer.create(event))
 	number.executes(context => {
 		// Read number from this command's execution context.
-		const value = integer.getResult(context, 'number')
+		let value = integer.getResult(context, 'number')
 		// Show the doubled value to the caller and skip the operator broadcast.
 		context.source.sendSuccess(() => Text.of(String(value * 2)), false)
 		return value * 2

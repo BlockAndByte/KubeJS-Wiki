@@ -32,7 +32,7 @@ Save this in `kubejs/startup_scripts/kubejs-tfc_allow-a-sapling-on-sand.js`. Res
 // Allow an oak sapling to grow on sand.
 StartupEvents.registry('block', event => {
 	// Supply the block ID and TFC sapling builder.
-	const sapling = event.create('kubejs:sand_oak', 'tfc:sapling')
+	let sapling = event.create('kubejs:sand_oak', 'tfc:sapling')
 	sapling.tree('minecraft:oak')
 	sapling.growthDays(5)
 	sapling.placeableOnSand()

@@ -39,7 +39,7 @@ RenderJSEvents.onGuiPreRender(event => {
 	colorChecked = true
 	// Supply alpha last and check its position in the packed value.
 	// Red, green, blue, alpha.
-	const color = event.argb(1, 2, 3, 4)
+	let color = event.argb(1, 2, 3, 4)
 	console.info('Alpha first in result ' + (color === 0x04010203))
 })
 ```

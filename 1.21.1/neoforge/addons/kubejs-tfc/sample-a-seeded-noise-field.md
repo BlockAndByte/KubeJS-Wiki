@@ -45,11 +45,11 @@ Save this in `kubejs/server_scripts/kubejs-tfc_sample-a-seeded-noise-field.js`. 
 // Sample the same field twice after login.
 PlayerEvents.loggedIn(event => {
 	// Choose a seed for the two-dimensional field.
-	const field = TFC.noise.openSimplex2D(12345)
+	let field = TFC.noise.openSimplex2D(12345)
 	// Sample the field at X 1.25 and Z 4.25.
-	const value = field.noise(1.25, 4.25)
+	let value = field.noise(1.25, 4.25)
 	// Compare the sample with a new field at the same X and Z.
-	const repeat = TFC.noise.openSimplex2D(12345).noise(1.25, 4.25)
+	let repeat = TFC.noise.openSimplex2D(12345).noise(1.25, 4.25)
 	console.info('Same sample: ' + (value == repeat))
 })
 ```

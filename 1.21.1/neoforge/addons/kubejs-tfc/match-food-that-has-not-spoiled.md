@@ -30,9 +30,9 @@ Save this in `kubejs/server_scripts/kubejs-tfc_match-food-that-has-not-spoiled.j
 // Match fresh food at login.
 PlayerEvents.loggedIn(event => {
 	// Use a freshly created green apple.
-	const apple = Item.of('tfc:food/green_apple')
+	let apple = Item.of('tfc:food/green_apple')
 	// Check the stack against the freshness requirement.
-	const matches = TFC.ingredient.notRotten().test(apple)
+	let matches = TFC.ingredient.notRotten().test(apple)
 	console.info('Fresh apple: ' + matches)
 })
 ```

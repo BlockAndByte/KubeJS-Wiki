@@ -32,9 +32,9 @@ Listen for the scripted action `kubejs:example`. The handler runs when that acti
 // ID, action handler.
 IronsJewelryEvents.action('kubejs:example', event => {
 	// Compare the chosen target with the other entity.
-	const other = event.other
+	let other = event.other
 	// Read the value after the addon applies jewelry quality.
-	const value = event.value
+	let value = event.value
 	console.info('Other target ' + (other != null && event.target === other) + ', value ' + value)
 })
 ```

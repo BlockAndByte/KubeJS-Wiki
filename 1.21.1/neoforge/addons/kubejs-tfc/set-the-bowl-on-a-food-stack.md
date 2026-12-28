@@ -31,7 +31,7 @@ Save this in `kubejs/server_scripts/kubejs-tfc_set-the-bowl-on-a-food-stack.js`.
 // Attach a bowl to a stack of mushroom stew.
 ServerEvents.loaded(event => {
 	// Create the stack to change.
-	const soup = Item.of('minecraft:mushroom_stew')
+	let soup = Item.of('minecraft:mushroom_stew')
 	// Supply the food stack and the container stack.
 	TFC.data.food.setBowl(soup, Item.of('minecraft:bowl'))
 	console.info('Stored bowl: ' + soup.get('tfc:bowl').stack().id)

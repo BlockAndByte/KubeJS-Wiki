@@ -31,7 +31,7 @@ Save this in `kubejs/server_scripts/lootjs_set-loot-weight-and-quality.js`. Rest
 // Set the weight and quality on a loot entry.
 ServerEvents.loaded(event => {
 	// Prepare one diamond hoe as the potential reward.
-	const reward = LootEntry.of('minecraft:diamond_hoe')
+	let reward = LootEntry.of('minecraft:diamond_hoe')
 	reward.withWeight(9).withQuality(4)
 	console.info('Weight and quality: ' + reward.weight + '/' + reward.quality)
 })

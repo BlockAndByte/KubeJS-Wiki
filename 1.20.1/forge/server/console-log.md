@@ -29,9 +29,9 @@ Load this server script before opening the test world.
 // Log multiple messages.
 ServerEvents.loaded(event => {
 	// Save the current debug flag.
-	const before = console.debugEnabled
+	let before = console.debugEnabled
 	// Record the script line.
-	const line = console.getScriptLine()
+	let line = console.getScriptLine()
 	// Log multiple messages.
 	console.log('first', 'second')
 	// Log multiple messages.
@@ -40,16 +40,16 @@ ServerEvents.loaded(event => {
 	console.warnf('%s %s', 'warn', 'birch')
 	console.group()
 	// Read an indented entry.
-	const grouped = console.info('nested')
+	let grouped = console.info('nested')
 	console.groupEnd()
 	// Compare normal indentation.
-	const normal = console.info('normal')
+	let normal = console.info('normal')
 	console.debugEnabled = false
 	// Check the disabled debug result.
-	const off = console.debug('not logged')
+	let off = console.debug('not logged')
 	console.debugEnabled = true
 	// Log multiple messages.
-	const on = console.debugf('value %s', 'spruce')
+	let on = console.debugf('value %s', 'spruce')
 	console.debugEnabled = before
 	console.info(
 		'group ' +

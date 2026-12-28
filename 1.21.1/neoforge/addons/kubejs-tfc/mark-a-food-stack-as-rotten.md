@@ -36,9 +36,9 @@ Save this in `kubejs/server_scripts/kubejs-tfc_mark-a-food-stack-as-rotten.js`. 
 // Check spoilage on an example apple at login.
 PlayerEvents.loggedIn(event => {
 	// Make a fresh apple for this check.
-	const apple = Item.of('tfc:food/green_apple')
+	let apple = Item.of('tfc:food/green_apple')
 	// Spoil the example stack.
-	const spoiled = TFC.data.food.setRotten(apple)
+	let spoiled = TFC.data.food.setRotten(apple)
 	console.info('Spoiled: ' + TFC.data.food.isRotten(spoiled))
 })
 ```

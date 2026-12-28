@@ -22,7 +22,7 @@ Save the following script before starting Minecraft. Restart after changing star
 // Resolve a world generation height.
 WorldgenEvents.add(event => {
 	// Read the height anchor helpers.
-	const a = event.anchors
+	let a = event.anchors
 	global.anchors = [a.bottom(), a.aboveBottom(5), a.absolute(17), a.belowTop(7), a.top()]
 })
 ```

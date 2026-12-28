@@ -31,9 +31,9 @@ EntityEvents.drops('minecraft:pig',event=>{
 	// Clear the original drops.
 	event.drops.clear()
 	// Add an apple and keep the resulting item entity.
-	const a=event.addDrop('minecraft:apple')
+	let a=event.addDrop('minecraft:apple')
 	// Supply the diamond hoe and a probability of one for a guaranteed drop.
-	const b=event.addDrop('minecraft:diamond_hoe',1)
+	let b=event.addDrop('minecraft:diamond_hoe',1)
 })
 ```
 

@@ -37,7 +37,7 @@ After joining, send `Client.player.sendData('paint')` once from a client tick ha
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('paint', event => {
 	// Display the text overlay.
-	const add = event.server.runCommandSilent(
+	let add = event.server.runCommandSilent(
 		'kjs painter @p {orchard:{type:"text",text:"Harvest",x:11,y:17}}'
 	)
 	console.info('add ' + add)
@@ -45,7 +45,7 @@ NetworkEvents.dataReceived('paint', event => {
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('erase', event => {
 	// Remove the overlay.
-	const remove = event.server.runCommandSilent('kjs painter @p {orchard:{remove:1b}}')
+	let remove = event.server.runCommandSilent('kjs painter @p {orchard:{remove:1b}}')
 	console.info('remove ' + remove)
 })
 ```

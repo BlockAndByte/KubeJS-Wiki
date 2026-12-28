@@ -44,11 +44,11 @@ Runs while recipes are being built.
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
 	// Store the identifier for reuse below.
-	const id = 'minecraft:stone'
+	let id = 'minecraft:stone'
 	// Remove the entries matching this filter.
 	event.remove({ id })
 	// Store the recipe function result in smelt.
-	const smelt = event.getRecipeFunction('minecraft:smelting')
+	let smelt = event.getRecipeFunction('minecraft:smelting')
 	// Output, input.
 	smelt('minecraft:stone', 'minecraft:cobblestone').xp(0.1).cookingTime(200).id(id)
 })

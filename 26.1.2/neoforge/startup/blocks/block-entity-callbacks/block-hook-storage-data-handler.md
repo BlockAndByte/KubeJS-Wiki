@@ -58,10 +58,10 @@ StartupEvents.registry('block', event => {
 		})
 		.rightClick(ctx => {
 			// Get the block entity used by this example.
-			const be = ctx.block.entity
+			let be = ctx.block.entity
 			// Store the int or result in result.
 			// be.triggerEvent: event ID, data. getIntOr: key, fallback.
-			const result = String(be.triggerEvent(11, 7) + ' / ' + be.data.getIntOr('visits', 0))
+			let result = String(be.triggerEvent(11, 7) + ' / ' + be.data.getIntOr('visits', 0))
 			// Key, value.
 			be.data.putString('last_check', result)
 			console.info(result)

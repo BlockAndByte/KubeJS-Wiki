@@ -40,7 +40,7 @@ Save this in `kubejs/server_scripts/kubejs-natures-aura_store-aura-in-a-cache.js
 // Charge a temporary aura cache.
 ServerEvents.loaded(event => {
 	// Create an empty cache.
-	const cache = Item.of('naturesaura:aura_cache')
+	let cache = Item.of('naturesaura:aura_cache')
 	// Add 500 aura to the cache with simulation disabled.
 	AuraItem.storeAura(cache, 500, false)
 	// Drain 200 aura from the same cache with simulation disabled.

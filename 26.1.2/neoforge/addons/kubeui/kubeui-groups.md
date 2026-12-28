@@ -40,7 +40,7 @@ With KubeUI 0.4.0 installed, run `/myclaims` as a player and check the server lo
 ServerEvents.basicCommand('myclaims', event => {
 	if (!event.player) return
 	// Count the land claims owned by this player.
-	const claims = KubeUIActions.claimsOf(event.player)
+	let claims = KubeUIActions.claimsOf(event.player)
 	console.info('Claims: ' + claims.size())
 })
 ```

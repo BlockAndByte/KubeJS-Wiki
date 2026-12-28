@@ -26,10 +26,10 @@ The example uses the block position one block below the player.
 // Identify the block supporting the player when they join.
 PlayerEvents.loggedIn(event => {
 	// Find the block position one block below the player.
-	const pos = event.player.blockPosition().below()
+	let pos = event.player.blockPosition().below()
 
 	// Read that position in the player's current level.
-	const block = event.player.level.getBlock(pos)
+	let block = event.player.level.getBlock(pos)
 
 	console.info('Block underfoot ' + block.id)
 	console.info('Position matches ' + block.pos.equals(pos))

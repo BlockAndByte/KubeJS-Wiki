@@ -45,12 +45,12 @@ The example reads `event.hand` from the callback parameter.
 BlockEvents.rightClicked('minecraft:lime_concrete', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Keep the player for the next two clicks.
-	const player = event.player
+	let player = event.player
 	// Choose the icon for each page.
-	const icons = ['minecraft:wheat', 'minecraft:apple', 'minecraft:carrot']
+	let icons = ['minecraft:wheat', 'minecraft:apple', 'minecraft:carrot']
 	function show(page) {
 		// Keep the title for the first refresh and change it for the last page.
-		const title = page === 2 ? 'Harvest' : 'Garden'
+		let title = page === 2 ? 'Harvest' : 'Garden'
 		// Title, rows, menu callback.
 		player.openChestGUI(Text.of(title), 1, menu => {
 			// Index, amount, simulate only.

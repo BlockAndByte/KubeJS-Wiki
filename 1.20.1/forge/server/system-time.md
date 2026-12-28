@@ -30,11 +30,11 @@ Runs when the server finishes loading.
 // Read the server and compare two clocks at startup.
 ServerEvents.loaded(event => {
 	// Sample JavaScript time before reading the KubeJS clock.
-	const start = Date.now()
+	let start = Date.now()
 	// Read the current time in milliseconds.
-	const stamp = Utils.getSystemTime()
+	let stamp = Utils.getSystemTime()
 	// Sample JavaScript time again to bound the reading.
-	const end = Date.now()
+	let end = Date.now()
 	console.info(start <= stamp && stamp <= end)
 	console.info(Utils.getServer() === event.server)
 })

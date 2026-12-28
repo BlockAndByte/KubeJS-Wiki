@@ -40,16 +40,16 @@ Chain `Essentia.fillItem`, `Essentia.drainItem` and another fill. Use `resulting
 // Switch a normal jar from Aer to Ignis after emptying it.
 PlayerEvents.loggedIn(event => {
 	// Use a fresh jar without changing the player's inventory.
-	const jar = Item.of('thaumaturge:jar_normal')
+	let jar = Item.of('thaumaturge:jar_normal')
 	// Fill the jar with twelve units of Aer.
 	// Stack, aspect, amount.
-	const filled = Essentia.fillItem(jar, 'thaumaturge:aer', 12).resultingStack()
+	let filled = Essentia.fillItem(jar, 'thaumaturge:aer', 12).resultingStack()
 	// Keep the stack returned by the drain.
 	// Stack, aspect, amount.
-	const empty = Essentia.drainItem(filled, 'thaumaturge:aer', 12).resultingStack()
+	let empty = Essentia.drainItem(filled, 'thaumaturge:aer', 12).resultingStack()
 	// Add Ignis to the empty jar.
 	// Stack, aspect, amount.
-	const next = Essentia.fillItem(empty, 'thaumaturge:ignis', 6)
+	let next = Essentia.fillItem(empty, 'thaumaturge:ignis', 6)
 	console.info('Reused jar ' + next.amountMoved())
 })
 ```

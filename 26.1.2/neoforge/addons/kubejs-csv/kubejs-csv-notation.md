@@ -36,7 +36,7 @@ PlayerEvents.tick(event => {
 	if (notationChecked) return
 	notationChecked = true
 	// Read both values as properties.
-	const row = CsvIO.parse('fraction,scale\n.25,2E-3').get(0)
+	let row = CsvIO.parse('fraction,scale\n.25,2E-3').get(0)
 	console.info('Decimal values ' + row.fraction + '/' + row.scale)
 })
 ```

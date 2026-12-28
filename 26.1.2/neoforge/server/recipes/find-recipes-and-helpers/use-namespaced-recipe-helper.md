@@ -46,7 +46,7 @@ Runs while recipes are being built.
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
 	// Store the identifier for reuse below.
-	const id = 'minecraft:smooth_stone'
+	let id = 'minecraft:smooth_stone'
 	// Remove the entries matching this filter.
 	event.remove({ id })
 	// Recipes using the values below.

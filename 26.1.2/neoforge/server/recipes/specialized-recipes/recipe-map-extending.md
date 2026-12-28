@@ -37,7 +37,7 @@ Recreate the vanilla `minecraft:crafting_special_mapextending` recipe under its 
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
 	// Store the identifier for reuse below.
-	const id = 'minecraft:map_extending'
+	let id = 'minecraft:map_extending'
 	// Remove the entries matching this filter.
 	event.remove({ id })
 	// Add the recipe described by the JSON object below.

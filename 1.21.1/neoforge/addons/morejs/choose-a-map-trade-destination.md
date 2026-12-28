@@ -39,9 +39,9 @@ Save this in `kubejs/server_scripts/morejs_choose-a-map-trade-destination.js`. R
 // Build a map trade with a fixed destination.
 ServerEvents.loaded(event => {
 	// Use one emerald as payment.
-	const cost = TradeItem.of('minecraft:emerald')
+	let cost = TradeItem.of('minecraft:emerald')
 	// Supply the payment list and a destination callback that receives the level and merchant.
-	const trade = VillagerUtils.createCustomMapTrade([cost], (level, merchant) => {
+	let trade = VillagerUtils.createCustomMapTrade([cost], (level, merchant) => {
 		// Set the destination’s X, Y and Z coordinates.
 		return BlockPos(128, 64, 256)
 	})

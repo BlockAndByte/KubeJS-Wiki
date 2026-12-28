@@ -39,12 +39,12 @@ Use `setInterval(callback, delay)` for repeated callbacks and `clearInterval(han
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Access the persistent data used by this example.
-	const data = event.server.persistentData
+	let data = event.server.persistentData
 	// Set the initial pulses value.
 	let pulses = 0
 	// Define the handle helper.
 	// Callback, interval.
-	const handle = setInterval(() => {
+	let handle = setInterval(() => {
 		pulses++
 		// Key, value.
 		data.putInt('torch_pulses', pulses)

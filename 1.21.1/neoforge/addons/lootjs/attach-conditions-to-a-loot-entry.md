@@ -33,7 +33,7 @@ Save this in `kubejs/server_scripts/lootjs_attach-conditions-to-a-loot-entry.js`
 // Inspect conditions before using the entry in a loot table.
 ServerEvents.loaded(event => {
 	// Create an entry for a diamond hoe.
-	const entry = LootEntry.of('minecraft:diamond_hoe')
+	let entry = LootEntry.of('minecraft:diamond_hoe')
 	// Require a player kill.
 	entry.killedByPlayer()
 	// Set the minimum and maximum light levels.

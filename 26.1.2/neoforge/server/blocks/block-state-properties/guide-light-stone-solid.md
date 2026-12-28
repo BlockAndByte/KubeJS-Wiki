@@ -40,7 +40,7 @@ Runs when the server finishes loading.
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Store the default block state result in state.
-	const state = Block.getBlock('minecraft:stone').defaultBlockState()
+	let state = Block.getBlock('minecraft:stone').defaultBlockState()
 	console.info('Check the solid rendering flag = ' + state.solidRender)
 })
 ```

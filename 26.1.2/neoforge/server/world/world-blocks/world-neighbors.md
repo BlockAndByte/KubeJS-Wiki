@@ -36,7 +36,7 @@ Read the six directional properties on `block` and subtract the original coordin
 BlockEvents.rightClicked('minecraft:oak_log', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.
-	const block = event.block
+	let block = event.block
 	console.info(
 		'world-neighbors ' +
 			[

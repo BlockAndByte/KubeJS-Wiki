@@ -26,7 +26,7 @@ Gives the wrapper’s fallback key. Read the registry identifier separately.
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Open the item registry.
-	const items = Registry.of('minecraft:item')
+	let items = Registry.of('minecraft:item')
 	console.info('reg-key ' + [items.registry().key().identifier(), items.unknownKey()].join(' / '))
 })
 ```

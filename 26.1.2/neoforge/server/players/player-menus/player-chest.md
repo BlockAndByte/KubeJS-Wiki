@@ -43,7 +43,7 @@ The example reads `event.hand` from the callback parameter.
 BlockEvents.rightClicked('minecraft:magenta_concrete', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
-	const player = event.player
+	let player = event.player
 	// Title, rows, menu callback.
 	player.openChestGUI(Text.of('Garden'), 1, menu => {})
 	console.info('player-chest ' + player.containerMenu.slots.size())

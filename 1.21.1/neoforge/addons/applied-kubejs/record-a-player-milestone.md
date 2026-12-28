@@ -32,7 +32,7 @@ Save this in `kubejs/server_scripts/applied-kubejs_record-a-player-milestone.js`
 // Record the first time a player joins.
 PlayerEvents.loggedIn(event => {
 	// Give the milestone to this player using an ID and a short description.
-	const granted = AE2Progression.grantMilestone(event.player, 'example:first_login', 'Joined the world')
+	let granted = AE2Progression.grantMilestone(event.player, 'example:first_login', 'Joined the world')
 	console.info('First login recorded: ' + granted)
 })
 ```

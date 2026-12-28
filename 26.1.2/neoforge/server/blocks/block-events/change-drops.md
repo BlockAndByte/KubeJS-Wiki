@@ -44,9 +44,9 @@ BlockEvents.drops('minecraft:coal_ore', event => {
 	if (event.tool.id !== 'minecraft:iron_pickaxe') return
 	if (!event.containsItem('minecraft:coal')) return
 	// Save the original XP reward.
-	const oldXp = event.xp
+	let oldXp = event.xp
 	// Count the drops before changing them.
-	const count = event.items.size()
+	let count = event.items.size()
 	// Remove the coal from the drops.
 	event.removeItem('minecraft:coal')
 	// Drop a diamond hoe in its place.

@@ -31,15 +31,15 @@ Read the research condition from a copy of the Alumentum recipe.
 // Read the research condition from a copy of the Alumentum recipe.
 ServerEvents.recipes(event => {
 	// Read the schema for a Thaumaturge crucible.
-	const schema = event.recipeSchemaStorage.namespaces.get('thaumaturge').get('crucible').schema
+	let schema = event.recipeSchemaStorage.namespaces.get('thaumaturge').get('crucible').schema
 	// Get the matching recipe function.
-	const type = event.getRecipeFunction('thaumaturge:crucible')
+	let type = event.getRecipeFunction('thaumaturge:crucible')
 	// Find the original Alumentum recipe.
 	event.originalRecipes.forEach((id, recipe) => {
 		if (String(id) !== 'thaumaturge:crucible/alumentum') return
 		// Make a separate copy for the research condition.
 		// Source line, type, ID, json.
-		const copy = schema.deserialize(recipe.sourceLine, type, String(id), recipe.json.deepCopy())
+		let copy = schema.deserialize(recipe.sourceLine, type, String(id), recipe.json.deepCopy())
 		// Recipe, entry.
 		Thaumaturge.requireResearch(copy, 'thaumaturge:alumentum')
 		copy.serialize()

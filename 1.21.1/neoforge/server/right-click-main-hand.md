@@ -27,7 +27,7 @@ ItemEvents.firstRightClicked('minecraft:stick', event => {
 	if (event.hand != 'main_hand') return
 
 	// Read the player's saved data.
-	const data = event.player.persistentData
+	let data = event.player.persistentData
 	// Save the updated count under stickUses.
 	data.putInt('stickUses', data.getInt('stickUses') + 1)
 })

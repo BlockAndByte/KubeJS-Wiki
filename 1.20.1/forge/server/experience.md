@@ -26,9 +26,9 @@ Save this in `kubejs/server_scripts/experience.js` and join the world after the 
 // Give experience levels.
 PlayerEvents.loggedIn(event => {
 	// Use the player who joined.
-	const player = event.player
+	let player = event.player
 	// Remember the level before giving the reward.
-	const before = player.experienceLevel
+	let before = player.experienceLevel
 	player.addXPLevels(2)
 	console.info('Levels gained: ' + (player.experienceLevel - before))
 })

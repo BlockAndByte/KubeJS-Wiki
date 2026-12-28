@@ -33,7 +33,7 @@ Read the result in the server log. Changes apply only to the temporary stack.
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
 	// Item ID, component values.
-	const stack = Item.of('minecraft:stick', {
+	let stack = Item.of('minecraft:stick', {
 		'minecraft:food': { nutrition: 3, saturation: 0.5 }
 	})
 	console.info('Set nutrition on a stack = ' + stack.get('minecraft:food').nutrition())

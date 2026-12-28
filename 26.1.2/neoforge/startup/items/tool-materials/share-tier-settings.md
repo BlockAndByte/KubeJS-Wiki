@@ -49,7 +49,7 @@ Save this in `kubejs/startup_scripts/share-tier-settings.js`. Restart Minecraft 
 ```javascript
 // Choose the registry and supply the creation callback.
 StartupEvents.registry('item', event => {
-  const orchard = tier => tier.setUses(1234)
+  let orchard = tier => tier.setUses(1234)
   // Select the new tool ID and builder, then reuse the durability callback.
   event.create('orchard_hoe', 'hoe').modifyTier(orchard)
   // Select the new tool ID and builder, then reuse the durability callback.

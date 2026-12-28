@@ -32,9 +32,9 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
-	const single = Item.of('minecraft:stick')
+	let single = Item.of('minecraft:stick')
 	// Copy the stack with a count of two.
-	const pair = single.withCount(2)
+	let pair = single.withCount(2)
 	console.info(
 		'counts ' +
 			single.getCount() +

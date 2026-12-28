@@ -52,19 +52,19 @@ ItemEvents.modification(event => {
 // Read an item stack as JSON.
 ServerEvents.loaded(event => {
 	// Build a stack from the item and the requested count.
-	const a = Item.of('minecraft:stick', 4)
+	let a = Item.of('minecraft:stick', 4)
 	// Build a stack from the item and the requested count.
-	const b = Item.of('minecraft:stick', 2)
+	let b = Item.of('minecraft:stick', 2)
 	// The first argument identifies the item. The second supplies its NBT.
-	const c = Item.of('minecraft:stick', { rank: 1 })
+	let c = Item.of('minecraft:stick', { rank: 1 })
 	// Inspect the custom item.
-	const own = Item.of('kubejs:bead').item
+	let own = Item.of('kubejs:bead').item
 	// Read the vanilla hoe item.
-	const hoe = Item.of('minecraft:diamond_hoe').item
+	let hoe = Item.of('minecraft:diamond_hoe').item
 	// Inspect the modified tier.
-	const t = hoe.getTier()
+	let t = hoe.getTier()
 	// Parse the tagged stick data.
-	const json = JSON.parse(String(c.toJson()))
+	let json = JSON.parse(String(c.toJson()))
 	console.info(
 		'identity ' +
 			[

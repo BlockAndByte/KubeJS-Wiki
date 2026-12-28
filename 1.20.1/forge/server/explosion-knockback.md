@@ -29,7 +29,7 @@ let target
 LevelEvents.afterExplosion(event => {
 	if (!target) return
 	// Check whether the selected player is in the list.
-	const hit = event.affectedEntities.contains(target)
+	let hit = event.affectedEntities.contains(target)
 	// Try to suppress knockback.
 	event.removeKnockback()
 	console.info(
@@ -41,7 +41,7 @@ LevelEvents.afterExplosion(event => {
 // Listen for the timing packet and remember the sending player.
 NetworkEvents.dataReceived('timing', event => {
 	// Identify the sender.
-	const p = event.player
+	let p = event.player
 	target = p
 })
 ```

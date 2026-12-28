@@ -26,15 +26,15 @@ Load this server script before opening the test world.
 // Check for an advancement display.
 ServerEvents.loaded(event => {
 	// Access server advancements.
-	const s = event.server
+	let s = event.server
 	// Look up the story root.
-	const root = s.getAdvancement('minecraft:story/root')
+	let root = s.getAdvancement('minecraft:story/root')
 	// Read Stone Age.
-	const child = s.getAdvancement('minecraft:story/mine_stone')
+	let child = s.getAdvancement('minecraft:story/mine_stone')
 	// Check a missing ID.
-	const missing = s.getAdvancement('kubejs:no_such_goal')
+	let missing = s.getAdvancement('kubejs:no_such_goal')
 	// Compare a recipe advancement.
-	const hidden = s.getAdvancement('minecraft:recipes/tools/diamond_hoe')
+	let hidden = s.getAdvancement('minecraft:recipes/tools/diamond_hoe')
 	console.info(
 		'tree ' +
 			[

@@ -39,7 +39,7 @@ ServerEvents.recipes(event=>{
 	// Map D to diamonds and S to sticks, then inspect the grid and proposed output.
 	],{D:'minecraft:diamond',S:'minecraft:stick'}).modifyResult((grid,result)=>{
 		// Collect both stick stacks.
-		const sticks=grid.findAll('minecraft:stick')
+		let sticks=grid.findAll('minecraft:stick')
 		return sticks.length===2&&sticks.every(stack=>stack.count>1)?result:Item.empty
 	}).id('minecraft:diamond_hoe')
 })

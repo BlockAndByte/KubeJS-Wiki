@@ -34,17 +34,17 @@ Runs when the server finishes loading.
 // List block IDs in a tag.
 ServerEvents.loaded(event => {
 	// Create a diamond hoe stack.
-	const item = Item.of('minecraft:diamond_hoe')
+	let item = Item.of('minecraft:diamond_hoe')
 	// Build its resource ID.
-	const id = Utils.id('minecraft:diamond_hoe')
+	let id = Utils.id('minecraft:diamond_hoe')
 	// Get the item to stack mapping.
-	const map = Item.getTypeToStackMap()
+	let map = Item.getTypeToStackMap()
 	// List the hoe variants.
-	const list = Item.getVariants(item)
+	let list = Item.getVariants(item)
 	// List block IDs in the logs tag.
-	const logs = Block.getTaggedIds('minecraft:logs')
+	let logs = Block.getTaggedIds('minecraft:logs')
 	// Look up the oak log block.
-	const block = Block.getBlock('minecraft:oak_log')
+	let block = Block.getBlock('minecraft:oak_log')
 	console.info(
 		'types ' +
 			[

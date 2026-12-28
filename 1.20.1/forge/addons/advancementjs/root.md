@@ -30,7 +30,7 @@ Use `AdvJSEvents.advancement` to define the dirt trigger and register it as `dig
 // Add an advancement for breaking dirt.
 AdvJSEvents.advancement(event => {
 	// Select dirt for the block destruction trigger.
-	const dirt = event.TRIGGER.blockDestroyed(trigger => trigger.setBlock('minecraft:dirt'))
+	let dirt = event.TRIGGER.blockDestroyed(trigger => trigger.setBlock('minecraft:dirt'))
 	// Create the advancement and set its title, description and icon.
 	event.create('example:first_dig')
 		.display(display => {

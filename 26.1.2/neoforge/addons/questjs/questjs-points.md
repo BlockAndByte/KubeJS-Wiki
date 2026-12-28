@@ -33,7 +33,7 @@ ServerEvents.commandRegistry(event => {
 	// Give the command a name and attach its action.
 	event.register(event.commands.literal('samplepoints').executes(context => {
 		// Store the number on the player who ran the command.
-		const player = context.source.playerOrException
+		let player = context.source.playerOrException
 		// Key, value.
 		player.persistentData.putInt('sample_quest_points', 5)
 		console.info('Sample quest points set to 5')

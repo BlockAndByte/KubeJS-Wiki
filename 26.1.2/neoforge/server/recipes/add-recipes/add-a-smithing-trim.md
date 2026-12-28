@@ -49,7 +49,7 @@ In the second example, apply `.merge(fields)` before `.set(name, value)` so the 
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
 	// Store the identifier for reuse below.
-	const id = 'minecraft:sentry_armor_trim_smithing_template_smithing_trim'
+	let id = 'minecraft:sentry_armor_trim_smithing_template_smithing_trim'
 	// Remove the entries matching this filter.
 	event.remove({ id })
 	// Add the recipe described by the JSON object below.
@@ -93,7 +93,7 @@ Use this alternative on its own. It starts with an iron chestplate and iron ingo
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
 	// Store the identifier for reuse below.
-	const id = 'minecraft:sentry_armor_trim_smithing_template_smithing_trim'
+	let id = 'minecraft:sentry_armor_trim_smithing_template_smithing_trim'
 	// Remove the entries matching this filter.
 	event.remove({ id })
 	// Add the recipe described by the JSON object below.

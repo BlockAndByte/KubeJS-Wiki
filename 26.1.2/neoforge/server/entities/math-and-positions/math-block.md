@@ -29,7 +29,7 @@ section: Server scripts
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Supply the X, Y and Z coordinates in that order.
-	const pos = KMath.block(1.9, -2.1, 3.5)
+	let pos = KMath.block(1.9, -2.1, 3.5)
 	console.info('math-block ' + (pos.x + ' ' + pos.y + ' ' + pos.z))
 })
 ```

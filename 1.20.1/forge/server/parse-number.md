@@ -29,18 +29,18 @@ Load this server script before opening the test world.
 // Read a number with a fallback.
 ServerEvents.loaded(event => {
 	// Create a list for sampling.
-	const list = Utils.newList()
+	let list = Utils.newList()
 	list.add('one')
 	// Prepare a key-value lookup.
-	const map = Utils.newMap()
+	let map = Utils.newMap()
 	// Read a number with a fallback.
 	map.put('key', 'value')
 	// Seed the first generator.
-	const seed = Utils.newRandom(42)
+	let seed = Utils.newRandom(42)
 	// Repeat the seed for comparison.
-	const other = Utils.newRandom(42)
+	let other = Utils.newRandom(42)
 	// Read a number with a fallback.
-	const id = Utils.id('minecraft', 'diamond_hoe')
+	let id = Utils.id('minecraft', 'diamond_hoe')
 	console.info(
 		'collections ' +
 			[

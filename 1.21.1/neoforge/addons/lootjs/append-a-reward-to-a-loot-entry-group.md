@@ -37,7 +37,7 @@ Save this in `kubejs/server_scripts/lootjs_append-a-reward-to-a-loot-entry-group
 // Add a group of rewards to the simple dungeon chest.
 LootJS.modifiers(event => {
 	// Start the group with one diamond hoe.
-	const rewards = LootEntry.group(LootEntry.of('minecraft:diamond_hoe'))
+	let rewards = LootEntry.group(LootEntry.of('minecraft:diamond_hoe'))
 	rewards.addEntry(LootEntry.of('minecraft:stick'))
 	// Attach the group to the dungeon chest table.
 	event.addTableModifier('minecraft:chests/simple_dungeon').addLoot(rewards)

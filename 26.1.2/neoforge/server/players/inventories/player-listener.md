@@ -36,7 +36,7 @@ Right-click a gray wool with your main hand. Read the result in the server log.
 BlockEvents.rightClicked('minecraft:gray_wool', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
-	const player = event.player
+	let player = event.player
 	console.info('player-listener ' + (player.inventoryChangeListener != null))
 })
 ```

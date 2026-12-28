@@ -30,11 +30,11 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Wrap the number 3 as a JSON primitive.
-	const n = JsonUtils.primitiveOf(3)
+	let n = JsonUtils.primitiveOf(3)
 	// Build an array with two item names.
-	const a = JsonUtils.arrayOf(['stick', 'diamond'])
+	let a = JsonUtils.arrayOf(['stick', 'diamond'])
 	// Build an object with a count field.
-	const obj = JsonUtils.objectOf({ count: 1 })
+	let obj = JsonUtils.objectOf({ count: 1 })
 	console.info(
 		'json-build ' +
 			[

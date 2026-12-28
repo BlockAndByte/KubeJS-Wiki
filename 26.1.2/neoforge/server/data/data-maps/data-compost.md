@@ -37,9 +37,9 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Open the item registry.
-	const items = Registry.of('minecraft:item')
+	let items = Registry.of('minecraft:item')
 	// Store the data map result in compost.
-	const compost = items.getDataMap('neoforge:compostables')
+	let compost = items.getDataMap('neoforge:compostables')
 	console.info(
 		'data-compost ' +
 			[

@@ -36,9 +36,9 @@ section: Addons
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Store the dir text for use below.
-	const dir = 'kubejs/addon_example'
+	let dir = 'kubejs/addon_example'
 	// Read path for use below.
-	const path = dir + '/materials.txt'
+	let path = dir + '/materials.txt'
 	FilesJS.ensureDirectoryExists(dir)
 	// Path, lines.
 	FilesJS.writeLines(path, ['minecraft:torch', 'minecraft:stick'])

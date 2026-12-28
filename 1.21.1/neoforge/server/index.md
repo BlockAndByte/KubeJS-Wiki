@@ -109,6 +109,7 @@ Folder: `kubejs/server_scripts/`
 ### Inspect recipes
 
 - [Count recipes after loading](count-recipes.md)
+- [Export recipes from any mod as JSON](export-mod-recipes.md)
 - [List available recipe types](all-recipe-types.md)
 - [List recipe types in use](list-recipe-types.md)
 - [Print sample recipes](print-recipe-samples.md)

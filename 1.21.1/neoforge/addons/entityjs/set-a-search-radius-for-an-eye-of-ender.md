@@ -31,7 +31,7 @@ Save this in `kubejs/startup_scripts/entityjs_set-a-search-radius-for-an-eye-of-
 // Set a structure search target for a custom eye.
 StartupEvents.registry('entity_type', event => {
 	// Give the eye an ID and select the Eye of Ender builder.
-	const eye = event.create('kubejs:fortress_eye', 'minecraft:eye_of_ender')
+	let eye = event.create('kubejs:fortress_eye', 'minecraft:eye_of_ender')
 	eye.item(item => {
 		// Set the structure ID and the search radius in chunks.
 		item.signalToStructure('minecraft:fortress', 24)

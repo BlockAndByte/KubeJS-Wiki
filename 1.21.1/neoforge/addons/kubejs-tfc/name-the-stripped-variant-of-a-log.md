@@ -31,7 +31,7 @@ Save this in `kubejs/startup_scripts/kubejs-tfc_name-the-stripped-variant-of-a-l
 // Give a log a custom ID for its stripped variant.
 StartupEvents.registry('block', event => {
 	// Supply the log ID and TFC log builder.
-	const log = event.create('kubejs:grove_log', 'tfc:log')
+	let log = event.create('kubejs:grove_log', 'tfc:log')
 	// Name the stripped variant and set its hardness.
 	log.stripped('kubejs:bare_grove_log', stripped => stripped.hardness(3))
 })

@@ -46,7 +46,7 @@ ServerEvents.basicCommand('warmup', event => {
 	// Apply the named status to this player for 100 ticks.
 	KubeUIActions.applyStatus(event.player, 'example:warm', 100)
 	// Check this player for the same status immediately.
-	const active = KubeUIActions.hasStatus(event.player, 'example:warm')
+	let active = KubeUIActions.hasStatus(event.player, 'example:warm')
 	console.info('Warm: ' + active)
 })
 ```

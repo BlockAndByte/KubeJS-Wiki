@@ -30,7 +30,7 @@ Save this in `kubejs/server_scripts/modifyjs_check-an-item-s-energy-capacity.js`
 // Check the capacity of a fresh MekaSuit helmet.
 ServerEvents.loaded(event => {
 	// Create a helmet stack without equipping a player.
-	const helmet = Item.of('mekanism:mekasuit_helmet')
+	let helmet = Item.of('mekanism:mekasuit_helmet')
 	console.info('Has energy capacity: ' + (KJSModuleUtils.getMaxEnergy(helmet) > 0))
 })
 ```

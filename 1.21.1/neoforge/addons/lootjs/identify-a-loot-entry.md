@@ -35,7 +35,7 @@ Save this in `kubejs/server_scripts/lootjs_identify-a-loot-entry.js`. Restart Mi
 // Inspect a group without editing a loot table.
 ServerEvents.loaded(event => {
 	// Group a diamond and a stick as two separate entries.
-	const group = LootEntry.group(LootEntry.of('minecraft:diamond'), LootEntry.of('minecraft:stick'))
+	let group = LootEntry.group(LootEntry.of('minecraft:diamond'), LootEntry.of('minecraft:stick'))
 	console.info('Group: ' + group.isGroup())
 	console.info('Single item: ' + group.isItem())
 })

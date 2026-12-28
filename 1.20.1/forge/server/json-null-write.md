@@ -38,9 +38,9 @@ Pass the file path and `null` to remove a file. The script also checks the corre
 // Remove a JSON file.
 ServerEvents.loaded(event => {
 	// Choose a temporary JSON file.
-	const json = 'kubejs/temp-nullwrites.json'
+	let json = 'kubejs/temp-nullwrites.json'
 	// Use a separate path for NBT.
-	const nbt = 'kubejs/temp-nullwrites.dat'
+	let nbt = 'kubejs/temp-nullwrites.dat'
 	if (JsonIO.readJson(json) != null || NBTIO.read(nbt) != null)
 		throw Error('Unexpected existing data')
 	// Remove a JSON file.
@@ -54,7 +54,7 @@ ServerEvents.loaded(event => {
 	// Remove a JSON file.
 	JsonIO.write(json, null)
 	// Check the NBT value after deleting the JSON file.
-	const other = NBTIO.read(nbt).getInt('n')
+	let other = NBTIO.read(nbt).getInt('n')
 	// Remove a JSON file.
 	NBTIO.write(nbt, null)
 	// Remove a JSON file.

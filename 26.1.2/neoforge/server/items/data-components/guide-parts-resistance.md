@@ -35,7 +35,7 @@ Read the result in the server log. Changes apply only to the temporary stack. Ch
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
 	// Item ID, component values.
-	const stack = Item.of('minecraft:stick', {
+	let stack = Item.of('minecraft:stick', {
 		'minecraft:damage_resistant': { types: '#minecraft:is_fire' }
 	})
 	console.info(
@@ -47,7 +47,7 @@ ServerEvents.loaded(event => {
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
-	const stack = Item.of('minecraft:stick')
+	let stack = Item.of('minecraft:stick')
 	console.info(
 		'Add fire resistance to a stack (empty control) = ' +
 			(stack.get('minecraft:damage_resistant') == null)

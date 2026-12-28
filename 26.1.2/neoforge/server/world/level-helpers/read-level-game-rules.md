@@ -37,11 +37,11 @@ Right-click yellow concrete with your main hand and check the server log. The sc
 BlockEvents.rightClicked('minecraft:yellow_concrete', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get the rules for the level where the click happened.
-	const rules = event.level.gameRules
+	let rules = event.level.gameRules
 	// Resolve both a short ID and a full ID.
-	const keep = rules.getRule('keep_inventory')
+	let keep = rules.getRule('keep_inventory')
 	// Look up the random tick speed using its full ID.
-	const speed = rules.getRule('minecraft:random_tick_speed')
+	let speed = rules.getRule('minecraft:random_tick_speed')
 	console.info('RESULT rulelookup.keys ' + [keep != null, speed != null, rules.getRule('not_a_rule') == null].join('/'))
 	console.info('RESULT rulelookup.values ' + [rules.get(keep), rules.get(speed)].join('/'))
 	console.info('RESULT rulelookup.bindings ' + [typeof rules.getBoolean, typeof rules.getInt].join('/'))

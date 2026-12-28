@@ -27,7 +27,7 @@ ServerEvents.recipes(event => {
 	event.originalRecipes.forEach((id, recipe) => {
 		if (String(id) !== 'neovitae:alchemytable/reagent_air') return
 		// Read the fields directly from the original JSON.
-		const data = recipe.json
+		let data = recipe.json
 		console.info('table recipe ' + (data.get('input').jsonArray))
 	})
 })

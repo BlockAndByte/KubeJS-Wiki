@@ -52,9 +52,9 @@ StartupEvents.registry('block', event => {
 		})
 		.rightClick(ctx => {
 			// Get the block entity used by this example.
-			const be = ctx.block.entity
+			let be = ctx.block.entity
 			// Store the update packet result in result.
-			const result = String(be.updatePacket != null)
+			let result = String(be.updatePacket != null)
 			// Key, value.
 			be.data.putString('last_check', result)
 			console.info(result)

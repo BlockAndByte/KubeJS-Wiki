@@ -31,7 +31,7 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Get registry access.
-	const access = Registry.access()
+	let access = Registry.access()
 	console.info(
 		'reg-access ' +
 			[

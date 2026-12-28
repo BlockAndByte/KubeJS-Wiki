@@ -39,7 +39,7 @@ Read the result in the server log. The example assumes the vanilla recipe is pre
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
 	// Find the minecraft:glass recipe.
-	const recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
+	let recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
 	console.info(
 		'Read a recipe value with a schema key (key) = ' +
 			recipe.getValue(recipe.schema.getKey('cookingtime'))
@@ -49,7 +49,7 @@ ServerEvents.recipes(event => {
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
 	// Find the minecraft:glass recipe.
-	const recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
+	let recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
 	console.info('Read a recipe value with a schema key (raw) = ' + recipe.get('cookingtime'))
 })
 ```

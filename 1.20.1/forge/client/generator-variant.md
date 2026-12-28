@@ -29,7 +29,7 @@ Load this client script before joining the test world.
 // Write a blockstate variant.
 ClientEvents.highPriorityAssets(event => {
 	// Get the resource generator for this event.
-	const g = event.generator
+	let g = event.generator
 	// Write a blockstate variant.
 	g.blockModel('kubejs:tile', m => m.parent('minecraft:block/stone'))
 	// Write a blockstate variant.

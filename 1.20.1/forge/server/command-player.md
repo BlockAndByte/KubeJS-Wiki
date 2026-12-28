@@ -24,9 +24,9 @@ With permission to use selectors, run `/testplayers ForgeAudit @a ForgeAudit` us
 // Resolve player arguments.
 ServerEvents.commandRegistry(event => {
 	// Get command builders.
-	const C = event.commands
+	let C = event.commands
 	// Get player argument types.
-	const A = event.arguments
+	let A = event.arguments
 	// Register the player selection command.
 	event.register(
 		C.literal('testplayers').then(
@@ -37,11 +37,11 @@ ServerEvents.commandRegistry(event => {
 					// Resolve player arguments.
 					C.argument('profiles', A.GAME_PROFILE.create(event)).executes(ctx => {
 						// Resolve player arguments.
-						const first = A.PLAYER.getResult(ctx, 'one')
+						let first = A.PLAYER.getResult(ctx, 'one')
 						// Resolve player arguments.
-						const many = A.PLAYERS.getResult(ctx, 'many')
+						let many = A.PLAYERS.getResult(ctx, 'many')
 						// Resolve player arguments.
-						const profiles = A.GAME_PROFILE.getResult(ctx, 'profiles')
+						let profiles = A.GAME_PROFILE.getResult(ctx, 'profiles')
 						console.info(
 							'selected ' +
 								[

@@ -30,7 +30,7 @@ Save this in `kubejs/startup_scripts/kubejs-tfc_copy-the-input-count-to-a-stack.
 // Copy the input quantity to the output stack.
 StartupEvents.registry('tfc:item_stack_modifiers', event => {
 	// Register a modifier that depends on the input.
-	const amount = event.create('kubejs:copy_amount')
+	let amount = event.create('kubejs:copy_amount')
 	// Receive the output stack, input stack and crafting context.
 	amount.applicatorWithInput((output, input, context) => output.withCount(input.count))
 	global.inputMod = amount

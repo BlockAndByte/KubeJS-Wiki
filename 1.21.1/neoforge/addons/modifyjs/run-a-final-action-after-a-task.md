@@ -34,7 +34,7 @@ Save this in `kubejs/server_scripts/modifyjs_run-a-final-action-after-a-task.js`
 // Log when a task runs and when it finishes.
 ServerEvents.loaded(event => {
 	// Supply the task, its error handler and its final action.
-	const task = TryCatchPipe.pipeWithVoidAndFinally(
+	let task = TryCatchPipe.pipeWithVoidAndFinally(
 		() => console.info('Task started'),
 		error => console.error(error),
 		() => console.info('Task finished')

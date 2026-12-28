@@ -25,7 +25,7 @@ The `container_loot` component holds a `loot_table` ID and a numeric `seed`. Bot
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
-	const stack = Item.of(
+	let stack = Item.of(
 		'minecraft:chest[container_loot={ loot_table: "minecraft:chests/simple_dungeon", seed: 123 }]'
 	)
 	console.info('stack-loot-seed ' + stack.toItemString())

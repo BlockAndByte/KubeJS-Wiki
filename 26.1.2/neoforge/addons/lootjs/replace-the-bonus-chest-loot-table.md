@@ -29,7 +29,7 @@ Use `table.clear()` to remove the original pools. `table.createPool(callback)` b
 ```javascript
 LootJS.lootTables(event => {
 	// Store the loot table result in table.
-	const table = event.getLootTable('minecraft:chests/spawn_bonus_chest')
+	let table = event.getLootTable('minecraft:chests/spawn_bonus_chest')
 	table.clear()
 	table.createPool(pool => {
 		pool.rolls(1)

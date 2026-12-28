@@ -45,23 +45,23 @@ Load this server script before opening the test world.
 // Find a neighboring block.
 ServerEvents.loaded(event => {
 	// Select the Overworld.
-	const level = event.server.overworld()
+	let level = event.server.overworld()
 	// Find a neighboring block.
-	const b = level.getBlock(2, 80, 3)
+	let b = level.getBlock(2, 80, 3)
 	// Find a neighboring block.
 	b.set('minecraft:oak_log', { axis: 'x' })
 	// Get a second wrapper for the position.
-	const copy = level.getBlock(b.pos)
+	let copy = level.getBlock(b.pos)
 	// Find a neighboring block.
-	const pair = b.offset('east', 2)
+	let pair = b.offset('east', 2)
 	// Find a neighboring block.
-	const other = b.offset(1, 2, 3)
+	let other = b.offset(1, 2, 3)
 	// Read the ID before replacement.
-	const prior = copy.id
+	let prior = copy.id
 	// Find a neighboring block.
 	b.set('minecraft:birch_log', { axis: 'z' }, 3)
 	// Read the cached ID before clearing.
-	const cached = copy.id
+	let cached = copy.id
 	copy.clearCache()
 	console.info(
 		'pos ' + [b.x, b.y, b.z, b.pos.x, b.dimension, b.biomeId].join('/')

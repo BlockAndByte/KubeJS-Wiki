@@ -30,7 +30,7 @@ Save this in `kubejs/server_scripts/kubejs-curios_look-up-player-ring-slots.js`.
 // Check whether the player has access to ring slots.
 PlayerEvents.loggedIn(event => {
 	// Look up the ring slot definition for this player.
-	const rings = event.player.getEntityCuriosRegistrySlots().containsKey('ring')
+	let rings = event.player.getEntityCuriosRegistrySlots().containsKey('ring')
 	console.info('Ring slots registered: ' + rings)
 })
 ```

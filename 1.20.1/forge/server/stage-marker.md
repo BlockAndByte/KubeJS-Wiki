@@ -27,7 +27,7 @@ Select the recipe by ID and assign the stage name. Inspect the resulting JSON fo
 // Handle recipes while loading.
 ServerEvents.recipes(event=>{
 	// Select the vanilla diamond hoe by recipe ID.
-	const filter={id:'minecraft:diamond_hoe'}
+	let filter={id:'minecraft:diamond_hoe'}
 	// Pass the filter and the stage name to store.
 	event.stage(filter,'gardener')
 })

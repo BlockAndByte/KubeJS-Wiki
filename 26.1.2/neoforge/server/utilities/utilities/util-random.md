@@ -54,9 +54,9 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Store the new random result in a.
-	const a = Utils.newRandom(42)
+	let a = Utils.newRandom(42)
 	// Store the new random result in b.
-	const b = Utils.newRandom(42)
+	let b = Utils.newRandom(42)
 	console.info(
 		'util-random ' +
 			(a.nextInt(100) +

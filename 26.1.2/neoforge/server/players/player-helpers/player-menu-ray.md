@@ -45,7 +45,7 @@ Right-click a light gray concrete with your main hand. Read the result in the se
 BlockEvents.rightClicked('minecraft:light_gray_concrete', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
-	const player = event.player
+	let player = event.player
 	console.info(
 		'player-menu-ray ' +
 			// Reach, entity filter.

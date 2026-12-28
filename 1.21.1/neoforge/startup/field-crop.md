@@ -31,7 +31,7 @@ StartupEvents.registry('block', event => {
 		// Read the crop state, world and position to check the soil below.
 		.survive((state, level, pos) => {
 			// Look up the block supporting this crop.
-			const soil = level.getBlockState(pos.below()).block
+			let soil = level.getBlockState(pos.below()).block
 			return soil == Block.getBlock('minecraft:farmland')
 		})
 })

@@ -26,9 +26,9 @@ Save this in `kubejs/server_scripts/ingredient-helper-or.js` and start the serve
 // Accept either ingredient.
 ServerEvents.loaded(event => {
 	// Start with all logs.
-	const wood = IngredientHelper.tag('minecraft:logs')
+	let wood = IngredientHelper.tag('minecraft:logs')
 	// Allow apples as well as logs.
-	const filter = IngredientHelper.or([Ingredient.of('minecraft:apple'), wood])
+	let filter = IngredientHelper.or([Ingredient.of('minecraft:apple'), wood])
 	console.info('or oak_log: ' + filter.test(Item.of('minecraft:oak_log')))
 	console.info('or birch_log: ' + filter.test(Item.of('minecraft:birch_log')))
 	console.info('or apple: ' + filter.test(Item.of('minecraft:apple')))

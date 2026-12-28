@@ -39,7 +39,7 @@ PlayerEvents.tick(event => {
 	aspectbalanceChecked = true
 	// Read this player's current Aer pool.
 	// Player, aspect.
-	const balance = AspectPools.amount(event.player, 'thaumaturge:aer')
+	let balance = AspectPools.amount(event.player, 'thaumaturge:aer')
 	event.player.tell('Aer balance ' + balance)
 	console.info('Balance read ' + Number.isInteger(balance))
 })

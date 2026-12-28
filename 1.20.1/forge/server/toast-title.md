@@ -41,7 +41,7 @@ Supply the title first and the body second.
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('title', event => {
 	// Read the player who sent the title request.
-	const p = event.player
+	let p = event.player
 
 	// Send a two-line notification.
 	p.notify('Welcome', 'Look here')

@@ -35,12 +35,12 @@ global.driveModels = {}
 // Register an axle with a clutch.
 StartupEvents.registry('block', event => {
 	// Supply the axle ID and builder type.
-	const axle = event.create('kubejs:mill_axle', 'tfc:axle')
+	let axle = event.create('kubejs:mill_axle', 'tfc:axle')
 	axle.clutch(clutch => {
 		// Read the model variant and configure its generated model.
 		clutch.models((part, model) => {
 			// Pick a parent block model for the current power state.
-			const powered = part.powered()
+			let powered = part.powered()
 			global.driveModels[powered ? 'on' : 'off'] = true
 			model.parent(powered ? 'minecraft:block/gold_block' : 'minecraft:block/iron_block')
 		})

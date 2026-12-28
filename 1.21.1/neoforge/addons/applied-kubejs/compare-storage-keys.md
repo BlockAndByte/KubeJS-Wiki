@@ -36,9 +36,9 @@ Save this in `kubejs/server_scripts/applied-kubejs_compare-storage-keys.js`. Res
 // Compare a storage key with a diamond item.
 ServerEvents.loaded(event => {
 	// Include the item prefix when reading a key from text.
-	const key = AE2Keys.fromString('item:minecraft:diamond')
+	let key = AE2Keys.fromString('item:minecraft:diamond')
 	// Convert a diamond stack to its storage key.
-	const diamond = AE2Keys.wrapItem(Item.of('minecraft:diamond'))
+	let diamond = AE2Keys.wrapItem(Item.of('minecraft:diamond'))
 	console.info('Same diamond key: ' + key.same(diamond))
 })
 ```

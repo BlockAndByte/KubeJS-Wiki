@@ -34,7 +34,7 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Build firework data with a flight duration and no explosions.
-	const rocket = Item.fireworks({ flight_duration: 2, explosions: [] })
+	let rocket = Item.fireworks({ flight_duration: 2, explosions: [] })
 	console.info('stack-rocket ' + rocket.flightDuration())
 })
 ```

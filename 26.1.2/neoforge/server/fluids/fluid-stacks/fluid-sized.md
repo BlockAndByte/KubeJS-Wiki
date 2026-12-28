@@ -44,14 +44,14 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Store the ingredient of result in water.
-	const water = Fluid.ingredientOf('minecraft:water')
+	let water = Fluid.ingredientOf('minecraft:water')
 	// Store the with amount result in a.
-	const a = water.withAmount(500)
+	let a = water.withAmount(500)
 	// Store the sized ingredient of result in b.
 	// Ingredient, amount.
-	const b = Fluid.sizedIngredientOf(water, 500)
+	let b = Fluid.sizedIngredientOf(water, 500)
 	// Store the sized ingredient of result in c.
-	const c = Fluid.sizedIngredientOf(b)
+	let c = Fluid.sizedIngredientOf(b)
 	console.info(
 		'fluid-sized ' +
 			(a.amount() + ' ' + b.test(Fluid.water(499)) + ' ' + c.test(Fluid.water(500)))

@@ -58,18 +58,18 @@ Use a spare, empty barrel and right-click it with your main hand. Read the resul
 BlockEvents.rightClicked('minecraft:barrel', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.
-	const block = event.block
+	let block = event.block
 	// Read the clicked block inventory.
-	const inv = block.inventory
+	let inv = block.inventory
 	if (!inv.empty) return
 	// inv.insertItem: index, stack, simulate only. Item.of: item, count.
-	const rest = inv.insertItem(0, Item.of('minecraft:stick', 3), true)
+	let rest = inv.insertItem(0, Item.of('minecraft:stick', 3), true)
 	// Store the is empty result in empty.
-	const empty = inv.empty
+	let empty = inv.empty
 	// inv.insertItem: stack, simulate only. Item.of: item, count.
-	const left = inv.insertItem(Item.of('minecraft:stick', 3), false)
+	let left = inv.insertItem(Item.of('minecraft:stick', 3), false)
 	// Count the items in the first slot.
-	const count = inv.getStackInSlot(0).getCount()
+	let count = inv.getStackInSlot(0).getCount()
 	// Index, amount, simulate only.
 	inv.extractItem(0, 3, false)
 	console.info(

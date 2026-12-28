@@ -32,6 +32,7 @@ directory: true
 ## Inspect recipes
 
 - [Count recipes after loading](../server/count-recipes.md)
+- [Export recipes from any mod as JSON](../server/export-mod-recipes.md)
 - [List available recipe types](../server/all-recipe-types.md)
 - [List recipe types in use](../server/list-recipe-types.md)
 - [Print sample recipes](../server/print-recipe-samples.md)

@@ -43,12 +43,12 @@ Reserve `kubejs/fruit-example.csv` for this check. On login, `CsvIO.read(path)` 
 // Try a temporary CSV file when a player joins.
 PlayerEvents.loggedIn(event => {
 	// Leave an existing file alone.
-	const path = 'kubejs/fruit-example.csv'
+	let path = 'kubejs/fruit-example.csv'
 	if (CsvIO.read(path) != null) return
 	// Write two records to the new file at this path.
 	CsvIO.write(path, [{ item: 'apple', count: 3 }, { item: 'pear', count: 2 }])
 	// Read the saved rows and add their counts.
-	const rows = CsvIO.read(path)
+	let rows = CsvIO.read(path)
 	console.info(rows[0].item + '/' + rows[1].item + '/' + (rows[0].count + rows[1].count))
 	// Delete the temporary file and check that it is gone.
 	CsvIO.delete(path)

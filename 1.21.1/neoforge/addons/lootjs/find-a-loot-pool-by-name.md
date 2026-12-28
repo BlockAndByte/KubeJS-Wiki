@@ -36,10 +36,10 @@ Save this in `kubejs/server_scripts/lootjs_find-a-loot-pool-by-name.js`. Restart
 // Look up a named pool in a dungeon chest table.
 LootJS.lootTables(event => {
 	// Choose the vanilla simple dungeon table.
-	const table = event.getLootTable('minecraft:chests/simple_dungeon')
+	let table = event.getLootTable('minecraft:chests/simple_dungeon')
 	table.createPool().name('tools')
 	// Read the pool using the name assigned above.
-	const pool = table.getPoolByName('tools')
+	let pool = table.getPoolByName('tools')
 	console.info('Loot pool: ' + pool.getName())
 })
 ```

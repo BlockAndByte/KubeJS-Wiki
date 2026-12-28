@@ -29,7 +29,7 @@ Gives the recipe type ID, shared by recipes of the same type.
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
 	// Find the minecraft:glass recipe.
-	const recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
+	let recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
 	console.info('Read a recipes type ID = ' + recipe.getType().toString())
 })
 ```

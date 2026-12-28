@@ -36,7 +36,7 @@ Save this in `kubejs/server_scripts/worldjs_use-a-fluid-state-for-a-lava-spring.
 // Configure a spring using a fluid state directly.
 ServerEvents.registry('worldgen/configured_feature', event => {
 	// Read the fluid state from the vanilla lava block.
-	const lava = Blocks.LAVA.defaultBlockState().fluidState
+	let lava = Blocks.LAVA.defaultBlockState().fluidState
 	// Supply the feature ID and spring type.
 	event.create('kubejs:lava_vent', 'minecraft:spring')
 		.rawFluidState(lava)

@@ -34,24 +34,24 @@ Reserve (0, 80, 0) in the Overworld. This script replaces the block there on ser
 // Find a slot.
 ServerEvents.loaded(event => {
 	// Find a slot.
-	const b = event.server.overworld().getBlock(0, 80, 0)
+	let b = event.server.overworld().getBlock(0, 80, 0)
 	b.set('minecraft:chest')
 	// Read the new chest inventory.
-	const inv = b.inventory
+	let inv = b.inventory
 	// Simulate inserting the stack in slot 1 using the item ID and count. The final flag controls simulation.
-	const sim = inv.insertItem(1, Item.of('minecraft:stick', 12), true)
+	let sim = inv.insertItem(1, Item.of('minecraft:stick', 12), true)
 	// Check the simulation left it empty.
-	const empty = inv.isEmpty()
+	let empty = inv.isEmpty()
 	// Insert the stack in slot 1 using the item ID and count. The final flag controls simulation.
-	const remain = inv.insertItem(1, Item.of('minecraft:stick', 12), false)
+	let remain = inv.insertItem(1, Item.of('minecraft:stick', 12), false)
 	// Insert the stack using the item ID and count. The final flag controls simulation.
 	inv.insertItem(Item.of('minecraft:flint', 3), false)
 	// Find a slot.
-	const sample = inv.extractItem(1, 4, true)
+	let sample = inv.extractItem(1, 4, true)
 	// Read the count before actual removal.
-	const before = inv.getStackInSlot(1).count
+	let before = inv.getStackInSlot(1).count
 	// Find a slot.
-	const taken = inv.extractItem(1, 4, false)
+	let taken = inv.extractItem(1, 4, false)
 	function attempt(fn) {
 		try {
 			fn()
@@ -61,21 +61,21 @@ ServerEvents.loaded(event => {
 		}
 	}
 	// Catch the unfiltered clear error.
-	const plain = attempt(() => inv.clear())
+	let plain = attempt(() => inv.clear())
 	// Repeat with a flint filter.
-	const filtered = attempt(() => inv.clear('minecraft:flint'))
+	let filtered = attempt(() => inv.clear('minecraft:flint'))
 	// Count all items.
-	const count = inv.count()
+	let count = inv.count()
 	// Locate the sticks.
-	const found = inv.find('minecraft:stick')
+	let found = inv.find('minecraft:stick')
 	// Count individual sticks.
-	const amount = inv.count('minecraft:stick')
+	let amount = inv.count('minecraft:stick')
 	// Count occupied slots.
-	const used = inv.countNonEmpty()
+	let used = inv.countNonEmpty()
 	// Count returned stacks.
-	const stacks = inv.getAllItems().size()
+	let stacks = inv.getAllItems().size()
 	// Count slots containing sticks.
-	const matched = inv.countNonEmpty('minecraft:stick')
+	let matched = inv.countNonEmpty('minecraft:stick')
 	// Find a slot.
 	for (let i = inv.slots - 1; i >= 0; i--) inv.setStackInSlot(i, Item.empty)
 	console.info(

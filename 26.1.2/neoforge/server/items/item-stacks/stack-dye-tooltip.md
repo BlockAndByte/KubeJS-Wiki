@@ -26,7 +26,7 @@ Use `tooltip_display.hidden_components` to hide the dye information while keepin
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
-	const stack = Item.of(
+	let stack = Item.of(
 		'minecraft:leather_chestplate[dyed_color=0x12AB34, tooltip_display={ hidden_components: ["minecraft:dyed_color"] }]'
 	)
 	console.info('stack-dye-tooltip ' + stack.toItemString())

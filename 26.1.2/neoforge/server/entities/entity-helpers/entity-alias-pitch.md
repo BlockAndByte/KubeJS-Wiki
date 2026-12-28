@@ -26,7 +26,7 @@ Assign the angle in degrees to `mob.pitch` and read the same property back.
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the entity used by this example.
-	const mob = event.server.overworld().createEntity('minecraft:chicken')
+	let mob = event.server.overworld().createEntity('minecraft:chicken')
 	mob.pitch = 30
 	console.info('entity-alias-pitch ' + mob.pitch)
 })

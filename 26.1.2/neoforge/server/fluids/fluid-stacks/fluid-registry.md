@@ -25,7 +25,7 @@ Read `mod` for the namespace, `idLocation` for the fluid ID, `key` for the entry
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create a water stack with an amount of 250.
-	const water = Fluid.water(250)
+	let water = Fluid.water(250)
 	console.info(
 		'fluid-registry ' +
 			(water.mod +

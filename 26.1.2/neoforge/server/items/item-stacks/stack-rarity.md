@@ -34,7 +34,7 @@ Set `minecraft:rarity` in the second argument of `Item.of(id, components)`.
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
 	// Item ID, component values.
-	const stack = Item.of('minecraft:diamond_hoe', {
+	let stack = Item.of('minecraft:diamond_hoe', {
 		'minecraft:rarity': 'epic'
 	})
 	console.info('stack-rarity ' + stack.toItemString())

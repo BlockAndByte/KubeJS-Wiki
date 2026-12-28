@@ -31,9 +31,9 @@ Save this in `kubejs/server_scripts/kubejs-tfc_read-the-local-temperature.js`. R
 // Report the current temperature when a player joins.
 PlayerEvents.loggedIn(event => {
 	// Locate the joining player.
-	const player = event.player
+	let player = event.player
 	// Supply the player's level and block position.
-	const temperature = TFC.climate.getCurrentTemperature(player.level, player.blockPosition())
+	let temperature = TFC.climate.getCurrentTemperature(player.level, player.blockPosition())
 	console.info('Temperature available: ' + isFinite(temperature))
 	player.tell('Local temperature: ' + temperature)
 })

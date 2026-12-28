@@ -28,11 +28,11 @@ Counts riders. The example mounts a zombie and dismounts it again.
 // Count passengers.
 ServerEvents.loaded(event => {
 	// Select the Overworld.
-	const l = event.server.overworld()
+	let l = event.server.overworld()
 	// Prepare a mount.
-	const pig = l.createEntity('minecraft:pig')
+	let pig = l.createEntity('minecraft:pig')
 	// Create the rider.
-	const z = l.createEntity('minecraft:zombie')
+	let z = l.createEntity('minecraft:zombie')
 	pig.x = 1.5
 	pig.y = 80
 	pig.z = 2.5
@@ -41,19 +41,19 @@ ServerEvents.loaded(event => {
 	z.setPosition(2, 80, 2)
 	z.spawn()
 	// Access the scoreboard.
-	const board = l.scoreboard
+	let board = l.scoreboard
 	// Register the sample team.
-	const team = board.addPlayerTeam('sample')
+	let team = board.addPlayerTeam('sample')
 	// Read the original membership.
-	const prior = pig.teamId
+	let prior = pig.teamId
 	// Count passengers.
 	board.addPlayerToTeam(String(pig.uuid), team)
 	// Record the spawn position.
-	const location = [pig.x, pig.y, pig.z]
+	let location = [pig.x, pig.y, pig.z]
 	// Count passengers.
-	const mounted = z.startRiding(pig, true)
+	let mounted = z.startRiding(pig, true)
 	// Count riders before dismount.
-	const size = pig.passengers.size()
+	let size = pig.passengers.size()
 	z.stopRiding()
 	console.info('pos ' + [location.join('/')].join('/'))
 	console.info(

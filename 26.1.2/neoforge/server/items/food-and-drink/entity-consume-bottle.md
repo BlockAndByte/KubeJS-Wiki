@@ -26,9 +26,9 @@ Read `stack.useAnimation` for the animation type without playing the animation.
 ServerEvents.loaded(event => {
 	// Create the entity used by this example.
 	// X, y, z.
-	const mob = event.server.overworld().getBlock(0, 0, 0).createEntity('minecraft:chicken')
+	let mob = event.server.overworld().getBlock(0, 0, 0).createEntity('minecraft:chicken')
 	// Create the item stack used below.
-	const stack = Item.of('minecraft:honey_bottle')
+	let stack = Item.of('minecraft:honey_bottle')
 	console.info('entity-consume-bottle ' + stack.useAnimation.toString())
 })
 ```

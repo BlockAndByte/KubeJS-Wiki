@@ -30,7 +30,7 @@ Save this in `kubejs/server_scripts/lootjs_change-the-item-in-a-loot-entry.js`. 
 // Change a loot entry before adding it to a pool.
 ServerEvents.loaded(event => {
 	// Start with a diamond.
-	const entry = LootEntry.of('minecraft:diamond')
+	let entry = LootEntry.of('minecraft:diamond')
 	entry.setItem(Items.STICK)
 	console.info('Changed to stick: ' + (entry.item == Items.STICK))
 })

@@ -32,10 +32,10 @@ Pass a submerged mob and destination coordinates to this helper to check whether
 function canSwimTo(mob, x, y, z) {
 	// Build a separate water navigator for this mob.
 	// Mob, level.
-	const navigator = EntityJSUtils.createWaterBoundPathNavigation(mob, mob.level)
+	let navigator = EntityJSUtils.createWaterBoundPathNavigation(mob, mob.level)
 	// Request a route to the exact target block.
 	// X, target Y, target Z, accuracy.
-	const route = navigator.createPath(x, y, z, 0)
+	let route = navigator.createPath(x, y, z, 0)
 	return route != null && route.canReach()
 }
 ```

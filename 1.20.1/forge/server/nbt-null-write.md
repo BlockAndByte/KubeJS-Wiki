@@ -38,9 +38,9 @@ Use unused paths. The script creates and deletes `kubejs/temp-nullwrites.json` a
 // Remove an NBT file.
 ServerEvents.loaded(event => {
 	// Select the temporary JSON path.
-	const json = 'kubejs/temp-nullwrites.json'
+	let json = 'kubejs/temp-nullwrites.json'
 	// Choose a separate NBT path.
-	const nbt = 'kubejs/temp-nullwrites.dat'
+	let nbt = 'kubejs/temp-nullwrites.dat'
 	if (JsonIO.readJson(json) != null || NBTIO.read(nbt) != null)
 		throw Error('Unexpected existing data')
 	// Remove an NBT file.
@@ -54,7 +54,7 @@ ServerEvents.loaded(event => {
 	// Remove an NBT file.
 	JsonIO.write(json, null)
 	// Verify that deleting the JSON file left the NBT value intact.
-	const other = NBTIO.read(nbt).getInt('n')
+	let other = NBTIO.read(nbt).getInt('n')
 	// Remove an NBT file.
 	NBTIO.write(nbt, null)
 	// Remove an NBT file.

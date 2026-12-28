@@ -39,7 +39,7 @@ Save this in `kubejs/server_scripts/entityjs_change-a-synced-value-on-an-entity.
 // Check a text value on a temporary pig when the server loads.
 ServerEvents.loaded(event => {
 	// Create a pig without spawning it in the world.
-	const pig = event.server.overworld().createEntity('minecraft:pig')
+	let pig = event.server.overworld().createEntity('minecraft:pig')
 	// Supply the serializer, data key and initial value.
 	pig.addSyncedData('string', 'stage', 'ready')
 	// Replace the value stored under this key.

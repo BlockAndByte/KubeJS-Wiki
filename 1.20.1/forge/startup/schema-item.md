@@ -25,7 +25,7 @@ The script creates the components by name and saves them in `global.parts`. Insp
 StartupEvents.recipeSchemaRegistry(event => {
 	global.parts = {}
 	// List the factories to call and store under their own names.
-	const names =
+	let names =
 		'inputItem outputItem inputItemArray outputItemArray unwrappedInputItemArray outputItemIdWithCount inputFluid outputFluid inputFluidArray outputFluidArray inputFluidOrItem outputFluidOrItem inputFluidOrItemArray outputFluidOrItemArray'
 	names.split(' ').forEach(name => (global.parts[name] = event.components[name]()))
 })

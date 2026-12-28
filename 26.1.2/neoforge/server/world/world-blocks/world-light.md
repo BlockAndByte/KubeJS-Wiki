@@ -38,7 +38,7 @@ Compare `skyLight` and `blockLight` at the clicked position. The two sky checks 
 BlockEvents.rightClicked('minecraft:oak_log', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.
-	const block = event.block
+	let block = event.block
 	console.info(
 		'world-light ' +
 			(block.light +

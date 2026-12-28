@@ -31,7 +31,7 @@ Save this in `kubejs/startup_scripts/kubejs-delight_register-a-knife.js`. Restar
 // Register a knife with Farmer's Delight.
 StartupEvents.registry('item', event => {
 	// Choose the registry ID and knife builder type.
-	const knife = event.create('kubejs:field_knife', 'farmersdelight:knife')
+	let knife = event.create('kubejs:field_knife', 'farmersdelight:knife')
 	knife.tier('diamond')
 	console.info('Knife ID: ' + knife.id)
 })

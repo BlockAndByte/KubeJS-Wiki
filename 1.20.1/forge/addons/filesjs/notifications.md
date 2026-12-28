@@ -95,7 +95,7 @@ Files.directoryDeleted(event => {
 // Work only in a new demonstration folder.
 ServerEvents.loaded(event => {
 	// Leave any existing data alone.
-	const dir = 'kubejs/fruit-events/'
+	let dir = 'kubejs/fruit-events/'
 	if (FilesJS.exists(dir)) return
 	FilesJS.createDirectory(dir)
 	// Write apple into a new file.

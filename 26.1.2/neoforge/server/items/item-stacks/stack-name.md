@@ -37,10 +37,10 @@ Compare `areItemsEqual(other)` for the item type and `areComponentsEqual(other)`
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
-	const hoe = Item.of('minecraft:diamond_hoe')
+	let hoe = Item.of('minecraft:diamond_hoe')
 	// Create the item stack used below.
 	// Item ID, component values.
-	const named = Item.of('minecraft:diamond_hoe', { 'minecraft:custom_name': 'Garden Hoe' })
+	let named = Item.of('minecraft:diamond_hoe', { 'minecraft:custom_name': 'Garden Hoe' })
 	console.info(
 		'compare ' +
 			hoe.areItemsEqual(named) +

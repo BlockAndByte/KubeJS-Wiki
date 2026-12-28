@@ -30,21 +30,21 @@ ServerEvents.recipes(event => {
 	// Serialize an input fluid.
 	event.forEachRecipe({ id: 'minecraft:diamond_hoe' }, r => {
 		// Use a diamond as the input.
-		const input = 'minecraft:diamond'
+		let input = 'minecraft:diamond'
 		// Create the hoe output stack.
-		const output = Item.of('minecraft:diamond_hoe')
+		let output = Item.of('minecraft:diamond_hoe')
 		// Prepare 250 mB of water for the input.
-		const water = Fluid.water(250)
+		let water = Fluid.water(250)
 		// Prepare 500 mB of lava for the output.
-		const lava = Fluid.lava(500)
+		let lava = Fluid.lava(500)
 		// Serialize the diamond ingredient.
-		const a = r.writeInputItem(r.readInputItem(input))
+		let a = r.writeInputItem(r.readInputItem(input))
 		// Serialize the hoe result.
-		const b = r.writeOutputItem(r.readOutputItem(output))
+		let b = r.writeOutputItem(r.readOutputItem(output))
 		// Serialize the water input.
-		const c = r.writeInputFluid(r.readInputFluid(water))
+		let c = r.writeInputFluid(r.readInputFluid(water))
 		// Serialize the lava output.
-		const d = r.writeOutputFluid(r.readOutputFluid(lava))
+		let d = r.writeOutputFluid(r.readOutputFluid(lava))
 		console.info(
 			'item ' +
 				[

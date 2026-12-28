@@ -20,7 +20,7 @@ Save this in `kubejs/startup_scripts/template-styled-labels.js`. Restart the ser
 // Register a template during item startup.
 StartupEvents.registry('item',event=>{
 	// Use orchard_pattern as the item ID and smithing_template as the builder type.
-	const pattern=event.create('orchard_pattern','smithing_template')
+	let pattern=event.create('orchard_pattern','smithing_template')
 	pattern.appliesToText=Text.of('Garden tools').bold()
 	pattern.ingredientsText=Text.of('Gems').italic()
 	pattern.appliesToSlotDescriptionText=Text.of('Place a hoe')

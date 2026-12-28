@@ -42,7 +42,7 @@ Look up a fluid type by ID with `Fluid.getType(id)`. `Fluid.getId(type)` returns
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Look up the ID of water.
-	const id = Fluid.getId(Fluid.getType('minecraft:water'))
+	let id = Fluid.getId(Fluid.getType('minecraft:water'))
 	console.info(
 		'fluid-types ' +
 			(id +

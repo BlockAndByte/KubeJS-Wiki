@@ -37,7 +37,7 @@ Offer the nonempty main hand stack as an additional charging source.
 // Add the stack only when the player holds an item.
 PowahEvents.chargeableItems(event => {
 	// Read the current main hand.
-	const stack = event.player.mainHandItem
+	let stack = event.player.mainHandItem
 	if (stack.empty) return
 	// Offer the held item to the charging queue.
 	event.addStack(stack)

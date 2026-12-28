@@ -30,7 +30,7 @@ Save this in `kubejs/server_scripts/entityjs_set-a-tamable-mob-s-anger-timer.js`
 // Set an anger timer on a mob in memory.
 PlayerEvents.loggedIn(event => {
 	// Create a test entity without adding it to the world.
-	const pet = event.level.createEntity('kubejs:watch_pet')
+	let pet = event.level.createEntity('kubejs:watch_pet')
 	pet.setRemainingPersistentAngerTime(100)
 	console.info('Anger ticks: ' + pet.remainingPersistentAngerTime)
 })

@@ -31,7 +31,7 @@ Save this in `kubejs/server_scripts/morejs_set-a-trade-item-count.js`. Restart M
 // Inspect a trade item when the server starts.
 ServerEvents.loaded(event => {
 	// Use emeralds and set the fixed trade count to four.
-	const payment = TradeItem.of('minecraft:emerald', 4)
+	let payment = TradeItem.of('minecraft:emerald', 4)
 	console.info('Payment: ' + payment.itemStack.id)
 })
 ```

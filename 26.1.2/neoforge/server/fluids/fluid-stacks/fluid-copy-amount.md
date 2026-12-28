@@ -50,11 +50,11 @@ Right-click tuff with your main hand and check the server log.
 BlockEvents.rightClicked('minecraft:tuff', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Start with 375 units of water.
-	const stack = Fluid.water(375)
+	let stack = Fluid.water(375)
 	// Get the underlying fluid type.
-	const raw = stack.fluid
+	let raw = stack.fluid
 	// Copy 50 units into a separate stack.
-	const sized = stack.copy(50)
+	let sized = stack.copy(50)
 	console.info('RESULT fluidraw.copy ' + [sized.getAmount(),sized === stack,stack.getAmount(),sized.fluid === raw].join('/'))
 	console.info('RESULT fluidraw.rawcopy ' + [raw.copy(50) === raw,raw.amount].join('/'))
 	sized.setAmount(23)

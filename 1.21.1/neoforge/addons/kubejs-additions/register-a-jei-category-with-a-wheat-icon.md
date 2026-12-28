@@ -53,7 +53,7 @@ JEIAddedEvents.registerCategories(event => {
 	// Supply the category ID and a callback that sets its appearance.
 	event.custom('kubejs:crops', builder => {
 		// Get the drawing helpers provided by JEI.
-		const gui = builder.getJeiHelpers().getGuiHelper()
+		let gui = builder.getJeiHelpers().getGuiHelper()
 		builder.title(Text.of('Crops'))
 		builder.setWidth(92)
 		builder.setHeight(38)

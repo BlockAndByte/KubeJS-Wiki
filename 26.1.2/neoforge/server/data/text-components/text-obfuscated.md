@@ -39,9 +39,9 @@ Call `.obfuscated()` to enable the style on a text component. Pass `false` to di
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Build the text component used below.
-	const on = Text.of('Diamond').obfuscated()
+	let on = Text.of('Diamond').obfuscated()
 	// Build the text component used below.
-	const off = Text.of('Diamond').obfuscated(false)
+	let off = Text.of('Diamond').obfuscated(false)
 	console.info(
 		'text-obfuscated ' + (on.style.obfuscated + ' / ' + off.style.obfuscated)
 	)

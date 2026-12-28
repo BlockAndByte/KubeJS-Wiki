@@ -35,7 +35,7 @@ Right-click an oak log with your main hand. Read the result in the server log.
 BlockEvents.rightClicked('minecraft:oak_log', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.
-	const block = event.block
+	let block = event.block
 	console.info(
 		'world-state ' +
 			(block.blockState +

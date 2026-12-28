@@ -35,9 +35,9 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Match a stick.
-	const stick = Ingredient.of('minecraft:stick')
+	let stick = Ingredient.of('minecraft:stick')
 	// Store the with count result in three.
-	const three = stick.withCount(3)
+	let three = stick.withCount(3)
 	console.info(
 		'ingredient-count ' +
 			(stick.asStack().count() +

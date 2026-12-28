@@ -32,7 +32,7 @@ Save this in `kubejs/server_scripts/add-stage.js` and join the world after the s
 // Grant a player a stage.
 PlayerEvents.loggedIn(event => {
 	// Use the player who joined.
-	const player = event.player
+	let player = event.player
 	player.stages.add('mining')
 	console.info('Mining stage: ' + player.stages.has('mining'))
 })

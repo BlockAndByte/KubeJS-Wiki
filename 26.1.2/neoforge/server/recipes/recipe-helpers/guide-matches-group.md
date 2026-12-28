@@ -28,7 +28,7 @@ Returns a string. Compare it with `''` to test for an empty group.
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
 	// Find the minecraft:glass recipe.
-	const recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
+	let recipe = event.findRecipes({ id: 'minecraft:glass' }).iterator().next()
 	console.info('Check for an empty recipe group = ' + (recipe.getGroup() === ''))
 })
 ```

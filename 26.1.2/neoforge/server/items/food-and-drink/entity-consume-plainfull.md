@@ -34,7 +34,7 @@ Read `stack.get('minecraft:food')` first. Call `canAlwaysEat()` to check whether
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
-	const food = Item.of('minecraft:apple').get('minecraft:food')
+	let food = Item.of('minecraft:apple').get('minecraft:food')
 	console.info('entity-consume-plainfull ' + food.canAlwaysEat())
 })
 ```

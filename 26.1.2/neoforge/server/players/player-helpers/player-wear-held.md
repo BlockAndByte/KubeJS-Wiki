@@ -52,20 +52,20 @@ In Survival, leave the main hand empty. `player.damageHeldItem(hand, amount)` ap
 BlockEvents.rightClicked('minecraft:blue_concrete', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
-	const player = event.player
+	let player = event.player
 	if (!player.mainHandItem.empty) return
 	player.mainHandItem = Item.of('minecraft:diamond_hoe')
 	player.damageHeldItem()
 	// Store the damage value result in one.
-	const one = player.mainHandItem.damageValue
+	let one = player.mainHandItem.damageValue
 	// Hand, damage.
 	player.damageHeldItem('main_hand', 2)
 	// Store the damage value result in three.
-	const three = player.mainHandItem.damageValue
+	let three = player.mainHandItem.damageValue
 	// Hand, damage, break callback.
 	player.damageHeldItem('main_hand', 1, stack => console.info('Item broke'))
 	// Store the damage value result in four.
-	const four = player.mainHandItem.damageValue
+	let four = player.mainHandItem.damageValue
 	player.mainHandItem = Item.empty
 	console.info('player-wear-held ' + [one, three, four].join(' / '))
 })

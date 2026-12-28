@@ -43,9 +43,9 @@ Call `hasPermission(level)` for each level from 0 through 4. Each digit is 1 for
 BlockEvents.rightClicked('minecraft:tuff', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Select the player who clicked.
-	const p = event.player
+	let p = event.player
 	// Use one for an allowed level and zero for a denied level.
-	const has = i => p.hasPermission(i) ? 1 : 0
+	let has = i => p.hasPermission(i) ? 1 : 0
 	console.info('RESULT playerperms.levels ' + [0,1,2,3,4].map(has).join(''))
 	console.info('RESULT playerperms.op ' + p.op)
 })

@@ -30,7 +30,7 @@ Read `event.modifyLootTables(LootType.CHEST).tables` to inspect the selected tab
 // Inspect the loot tables when the server loads them.
 LootJS.lootTables(event => {
 	// Select tables that use the chest loot context.
-	const chests = event.modifyLootTables(LootType.CHEST).tables
+	let chests = event.modifyLootTables(LootType.CHEST).tables
 	console.info('Chest tables found: ' + chests.size())
 })
 ```

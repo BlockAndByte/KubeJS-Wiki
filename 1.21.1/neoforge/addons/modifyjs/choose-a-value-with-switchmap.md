@@ -37,9 +37,9 @@ Save this in `kubejs/server_scripts/modifyjs_choose-a-value-with-switchmap.js`. 
 // Map a label to an item name.
 ServerEvents.loaded(event => {
 	// Supply the label and its value.
-	const gem = SwitchMap.caseOf('gem', 'diamond')
+	let gem = SwitchMap.caseOf('gem', 'diamond')
 	// Supply a fallback case followed by the matching case.
-	const items = SwitchMap.of(SwitchMap.defOf(() => 'stone'), gem)
+	let items = SwitchMap.of(SwitchMap.defOf(() => 'stone'), gem)
 	console.info('Gem: ' + items.get('gem'))
 })
 ```

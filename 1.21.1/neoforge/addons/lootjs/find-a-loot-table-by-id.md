@@ -36,7 +36,7 @@ Save this in `kubejs/server_scripts/lootjs_find-a-loot-table-by-id.js`. Restart 
 // Check for a loot table before changing it.
 LootJS.lootTables(event => {
 	// Select the vanilla dungeon chest table.
-	const id = 'minecraft:chests/simple_dungeon'
+	let id = 'minecraft:chests/simple_dungeon'
 	if (event.hasLootTable(id)) {
 		console.info('Found table: ' + event.getLootTable(id).location)
 	}

@@ -28,7 +28,7 @@ Save this in `kubejs/server_scripts/fluid-check.js`. Start the server.
 // Look up a fluid.
 ServerEvents.loaded(event => {
 	// Prepare a known fluid for the ID checks.
-	const water = Fluid.water()
+	let water = Fluid.water()
 	console.info(
 		'fluid-check id ' +
 			[

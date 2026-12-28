@@ -40,13 +40,13 @@ Runs when the server finishes loading.
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// X, y, z.
-	const point = KMath.v3(1, 2, 3)
+	let point = KMath.v3(1, 2, 3)
 	// X, y, z.
-	const precise = KMath.v3d(4, 5, 6)
+	let precise = KMath.v3d(4, 5, 6)
 	// X, y, z.
-	const small = KMath.v3f(7, 8, 9)
+	let small = KMath.v3f(7, 8, 9)
 	// X, y, z, w.
-	const four = KMath.v4f(10, 11, 12, 13)
+	let four = KMath.v4f(10, 11, 12, 13)
 	console.info('math-vectors ' + (point.x + ' ' + precise.y + ' ' + small.z + ' ' + four.w))
 })
 ```

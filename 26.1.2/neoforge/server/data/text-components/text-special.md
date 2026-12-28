@@ -52,7 +52,7 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Set the initial parts value.
-	const parts = [
+	let parts = [
 		Text.keybind('key.jump'),
 		// Selector, objective.
 		Text.score('Alex', 'points'),

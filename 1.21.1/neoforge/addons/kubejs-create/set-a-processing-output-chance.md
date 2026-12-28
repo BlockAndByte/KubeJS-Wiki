@@ -30,7 +30,7 @@ Save this in `kubejs/server_scripts/kubejs-create_set-a-processing-output-chance
 // Inspect the result after the server loads.
 ServerEvents.loaded(event => {
 	// Wrap an iron sheet as a guaranteed processing result.
-	const output = CreateProcessingOutput.of(Item.of('create:iron_sheet'))
+	let output = CreateProcessingOutput.of(Item.of('create:iron_sheet'))
 	console.info('Sheet chance: ' + output.chance)
 })
 ```

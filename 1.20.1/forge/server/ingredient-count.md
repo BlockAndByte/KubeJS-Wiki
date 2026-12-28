@@ -41,7 +41,7 @@ Set the requested count on a counted ingredient. Compare this with `Ingredient.o
 // Set the ingredient count.
 ServerEvents.loaded(event => {
 	// Start with an uncounted stick ingredient.
-	const simple = Ingredient.of('minecraft:stick')
+	let simple = Ingredient.of('minecraft:stick')
 	console.info(
 		'ingredient-count count ' +
 			[

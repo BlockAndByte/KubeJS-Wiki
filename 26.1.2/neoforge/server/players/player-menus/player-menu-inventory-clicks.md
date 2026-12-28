@@ -44,7 +44,7 @@ BlockEvents.rightClicked('minecraft:lime_concrete', event => {
 		// Log the inventory slot, item and stack size for each click.
 		menu.inventoryClicked = click => {
 			// Read the stack without replacing it.
-			const stack = click.item
+			let stack = click.item
 			clicks++
 			console.info('RESULT menuread.slot ' + [click.index, stack.id, stack.getCount()].join('/'))
 		}

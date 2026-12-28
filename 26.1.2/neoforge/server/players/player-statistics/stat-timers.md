@@ -37,11 +37,11 @@ Use `player.stats` to compare total play time with the time since death or rest 
 BlockEvents.rightClicked('minecraft:emerald_block', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.
-	const block = event.block
+	let block = event.block
 	// Get player from this event.
-	const player = event.player
+	let player = event.player
 	// Access the player’s statistics.
-	const stats = player.stats
+	let stats = player.stats
 	console.info(
 		'stat-timers ' +
 			[

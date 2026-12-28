@@ -41,7 +41,7 @@ ServerEvents.registry('minecraft:painting_variant', event => {
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Look up the registered painting variant.
-	const value = Registry.of('minecraft:painting_variant').get('kubejs:painting_size')
+	let value = Registry.of('minecraft:painting_variant').get('kubejs:painting_size')
 	console.info('reg-painting-size ' + (value.width() + ' / ' + value.height()))
 })
 ```

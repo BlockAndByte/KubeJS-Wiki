@@ -26,7 +26,7 @@ Set `mob.yaw` in degrees. Read the name of `mob.horizontalFacing` to check the d
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the entity used by this example.
-	const mob = event.server.overworld().createEntity('minecraft:chicken')
+	let mob = event.server.overworld().createEntity('minecraft:chicken')
 	mob.yaw = 90
 	console.info('entity-alias-face ' + mob.horizontalFacing.name())
 })

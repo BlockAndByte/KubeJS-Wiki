@@ -28,11 +28,11 @@ Load this server script before opening the test world.
 // Look up a rotation axis by name.
 ServerEvents.loaded(event => {
 	// Look up a rotation axis by name.
-	const i = InputItem.of(Ingredient.of('minecraft:stick'), 2)
+	let i = InputItem.of(Ingredient.of('minecraft:stick'), 2)
 	// Look up a rotation axis by name.
-	const o = OutputItem.of(Item.of('minecraft:diamond_hoe'), 0.5)
+	let o = OutputItem.of(Item.of('minecraft:diamond_hoe'), 0.5)
 	// Convert the sample data to JSON.
-	const j = JsonIO.of({ a: 4, tag: 'birch' })
+	let j = JsonIO.of({ a: 4, tag: 'birch' })
 	console.info(
 		'pair ' +
 			[
@@ -51,9 +51,9 @@ ServerEvents.loaded(event => {
 			].join('/')
 	)
 	// Look up a rotation axis by name.
-	const a = Notification.of(null, 'Tools')
+	let a = Notification.of(null, 'Tools')
 	// Look up a rotation axis by name.
-	const b = Notification.of(null, { text: 'Garden' })
+	let b = Notification.of(null, { text: 'Garden' })
 	console.info(
 		'toast ' +
 			// Look up a rotation axis by name.

@@ -28,7 +28,7 @@ Counts the tag keys on the fluid. The example checks only whether the count is p
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Get the fluid type from a water stack.
-	const obj = Fluid.water(500).fluid
+	let obj = Fluid.water(500).fluid
 	console.info('Read tag keys for water = ' + (obj.tagKeys.size() > 0))
 })
 ```

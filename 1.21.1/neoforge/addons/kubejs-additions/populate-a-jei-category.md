@@ -53,7 +53,7 @@ JEIAddedEvents.registerCategories(event => {
 	// Supply the category ID and its configuration callback.
 	event.custom('kubejs:produce', builder => {
 		// Use JEI’s drawing helpers.
-		const gui = builder.getJeiHelpers().getGuiHelper()
+		let gui = builder.getJeiHelpers().getGuiHelper()
 		builder.title(Text.of('Produce'))
 		// Set the background width and height in pixels.
 		builder.background(gui.createBlankDrawable(36, 18))
@@ -66,7 +66,7 @@ JEIAddedEvents.registerCategories(event => {
 // Populate the client display list.
 JEIAddedEvents.registerRecipes(event => {
 	// Use the ID from the category above.
-	const entries = event.custom('kubejs:produce')
+	let entries = event.custom('kubejs:produce')
 	entries.add('minecraft:wheat')
 	entries.addAll(['minecraft:carrot', 'minecraft:potato'])
 	console.info('Produce entries: ' + entries.getRecipes().size())

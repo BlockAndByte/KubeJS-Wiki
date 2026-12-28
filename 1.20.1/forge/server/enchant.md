@@ -35,11 +35,11 @@ Save this in `kubejs/server_scripts/enchant.js`. Start the server.
 // Enchant a stack.
 ServerEvents.loaded(event => {
 	// Start with an unenchanted hoe.
-	const basic = Item.of('minecraft:diamond_hoe')
+	let basic = Item.of('minecraft:diamond_hoe')
 	// Pass the enchantment and level.
-	const tool = basic.enchant('minecraft:unbreaking', 2)
+	let tool = basic.enchant('minecraft:unbreaking', 2)
 	// Apply Efficiency III using a map.
-	const other = basic.enchant({ 'minecraft:efficiency': 3 })
+	let other = basic.enchant({ 'minecraft:efficiency': 3 })
 	console.info(
 		'enchant enchant ' +
 			[

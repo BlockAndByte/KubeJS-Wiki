@@ -28,11 +28,11 @@ Save this in `kubejs/server_scripts/strong-nbt.js`. Start the server.
 // Match an exact stack tag.
 ServerEvents.loaded(event => {
 	// Start with an untagged stick.
-	const plain = Item.of('minecraft:stick')
+	let plain = Item.of('minecraft:stick')
 	// Add a grade.
-	const marked = plain.withNBT({ grade: 1 })
+	let marked = plain.withNBT({ grade: 1 })
 	// Add a second field.
-	const extra = marked.withNBT({ counted: 2 })
+	let extra = marked.withNBT({ counted: 2 })
 	console.info(
 		'strong-nbt strong ' +
 			[

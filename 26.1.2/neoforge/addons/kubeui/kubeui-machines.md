@@ -53,7 +53,7 @@ ServerEvents.basicCommand('previewloot', event => {
 	// Name the table and give its only entry an item, count and selection weight.
 	KubeUIActions.defineLootTable('example_sticks', [{ item: 'minecraft:stick', count: 3, weight: 1 }])
 	// Roll the named table once.
-	const stack = KubeUIActions.rollLoot('example_sticks', 1)
+	let stack = KubeUIActions.rollLoot('example_sticks', 1)
 	console.info('Preview: ' + stack.getCount() + ' ' + stack.id)
 })
 ```

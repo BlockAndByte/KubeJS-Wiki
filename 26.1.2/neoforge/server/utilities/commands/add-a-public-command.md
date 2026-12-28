@@ -39,7 +39,7 @@ Choose `basicPublicCommand` when ordinary players should be able to run the comm
 // Name, command handler.
 ServerEvents.basicPublicCommand('audit_public_hoe', event => {
 	// Get player from this event.
-	const player = event.player
+	let player = event.player
 	if (player != null) player.inventory.add(Item.of('minecraft:diamond_hoe'))
 })
 ```

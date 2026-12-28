@@ -30,7 +30,7 @@ Save this in `kubejs/server_scripts/isskjs_check-whether-a-spell-is-enabled.js`.
 // Check a spell before using it.
 ServerEvents.loaded(event => {
 	// Use the registered Fireball ID.
-	const id = 'irons_spellbooks:fireball'
+	let id = 'irons_spellbooks:fireball'
 	console.info('Fireball status: ' + Spell.checkStatus(id).name())
 })
 ```

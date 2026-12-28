@@ -30,14 +30,14 @@ Runs when the server finishes loading.
 // Find the KubeJS commands.
 ServerEvents.loaded(event => {
 	// Get the server.
-	const s = event.server
+	let s = event.server
 	// Read the command root.
-	const root = s.getCommands().dispatcher.root
+	let root = s.getCommands().dispatcher.root
 	// Locate the KubeJS command.
-	const main = root.getChild('kubejs')
+	let main = root.getChild('kubejs')
 	function children(node) {
 		// Collect subcommand names.
-		const list = []
+		let list = []
 		node.children.forEach(n => list.push(n.name))
 		return list.sort().join(',')
 	}

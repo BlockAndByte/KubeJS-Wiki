@@ -38,7 +38,7 @@ Save this in `kubejs/startup_scripts/entityjs_select-a-walking-animation-for-a-l
 // Register a controller that selects a walking loop while moving.
 StartupEvents.registry('entity_type', event => {
 	// Supply the ID and builder type.
-	const mob = event.create('kubejs:moveanim', 'entityjs:living')
+	let mob = event.create('kubejs:moveanim', 'entityjs:living')
 	// Supply the controller name, transition ticks and animation predicate.
 	mob.addAnimationController('pace', 0, state => {
 		if (!state.isMoving()) return false

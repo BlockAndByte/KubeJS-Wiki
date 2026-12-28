@@ -38,7 +38,7 @@ Runs while recipe schemas are registered.
 // Handle ServerEvents.recipeSchemaRegistry with the callback below.
 ServerEvents.recipeSchemaRegistry(event => {
 	// Look up the registered vanilla smelting schema.
-	const furnace = event.namespace('minecraft').getRegisteredOrThrow('smelting')
+	let furnace = event.namespace('minecraft').getRegisteredOrThrow('smelting')
 	// Register using the values below.
 	// Recipe type ID, schema.
 	event.register('minecraft:smelting', furnace.schema)

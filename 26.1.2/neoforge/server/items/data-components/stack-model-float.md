@@ -31,7 +31,7 @@ related:
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
 	// Item ID, component values.
-	const stack = Item.of('minecraft:diamond_hoe', {
+	let stack = Item.of('minecraft:diamond_hoe', {
 		'minecraft:custom_model_data': { floats: [1.5] }
 	})
 	console.info('stack-model-float ' + stack.toItemString())

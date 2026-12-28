@@ -38,10 +38,10 @@ PlayerEvents.tick(event => {
 	if (aspectdiscoveredChecked) return
 	aspectdiscoveredChecked = true
 	// List the six primal aspects.
-	const names = ['aer', 'ignis', 'aqua', 'terra', 'ordo', 'perditio']
+	let names = ['aer', 'ignis', 'aqua', 'terra', 'ordo', 'perditio']
 	// Keep only the aspects known to this player.
 	// Player, aspect.
-	const known = names.filter(name => AspectPools.isDiscovered(event.player, 'thaumaturge:' + name))
+	let known = names.filter(name => AspectPools.isDiscovered(event.player, 'thaumaturge:' + name))
 	event.player.tell('Primal aspects discovered ' + known.length)
 	console.info('Known aspects ' + known.length)
 })

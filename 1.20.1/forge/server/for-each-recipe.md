@@ -29,7 +29,7 @@ Select recipes with the ID pattern and collect each matching ID in the callback.
 // Visit each matching recipe.
 ServerEvents.recipes(event => {
 	// Select the vanilla iron and diamond pickaxes.
-	const picks = { id: /^minecraft:(diamond|iron)_pickaxe$/ }
+	let picks = { id: /^minecraft:(diamond|iron)_pickaxe$/ }
 	let ids = []
 	// Visit each matching recipe.
 	event.forEachRecipe(picks, r => ids.push(String(r.id)))

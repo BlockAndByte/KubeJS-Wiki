@@ -31,7 +31,7 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Read the JSON number 42.
-	const number = JsonIO.parseRaw('42')
+	let number = JsonIO.parseRaw('42')
 	console.info(
 		'json-number ' + [JsonIO.toPrimitive(number), JsonIO.toArray(number).size()].join(' / ')
 	)

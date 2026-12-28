@@ -28,7 +28,7 @@ Inside `ServerEvents.afterRecipes`, the `id` field selects a recipe and `output`
 // Count recipes that match both the ID and the output after loading.
 ServerEvents.afterRecipes(event => {
 	// Match the vanilla diamond hoe recipe.
-	const count = event.countRecipes({
+	let count = event.countRecipes({
 		id: 'minecraft:diamond_hoe',
 		output: 'minecraft:diamond_hoe'
 	})

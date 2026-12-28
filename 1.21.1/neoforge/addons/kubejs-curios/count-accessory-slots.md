@@ -24,7 +24,7 @@ Save this in `kubejs/server_scripts/kubejs-curios_count-accessory-slots.js`. Res
 // Read the player's Curios inventory when they join.
 PlayerEvents.loggedIn(event => {
 	// Count all available accessory slots, including empty ones.
-	const slots = event.player.curiosSlotCount
+	let slots = event.player.curiosSlotCount
 	console.info('Accessory slots: ' + slots)
 })
 ```

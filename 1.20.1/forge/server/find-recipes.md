@@ -28,7 +28,7 @@ Count the returned recipe objects with `.size()`.
 // Find recipe objects.
 ServerEvents.recipes(event => {
 	// Select the vanilla iron and diamond pickaxes.
-	const picks = { id: /^minecraft:(diamond|iron)_pickaxe$/ }
+	let picks = { id: /^minecraft:(diamond|iron)_pickaxe$/ }
 	console.info(
 		'find-recipes find ' +
 			// Read the collection size.

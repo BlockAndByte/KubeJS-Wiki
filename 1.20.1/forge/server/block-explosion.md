@@ -61,7 +61,7 @@ StartupEvents.registry('block', event => {
 // Create an explosion at a block.
 LevelEvents.beforeExplosion(event => {
 	// Read the center reported before the explosion.
-	const v = event.position
+	let v = event.position
 	console.info(
 		'center ' + [v.x(), v.y(), v.z(), event.exploder.type].join('/')
 	)
@@ -69,16 +69,16 @@ LevelEvents.beforeExplosion(event => {
 // Create the test blast on server load.
 ServerEvents.loaded(event => {
 	// Select the Overworld.
-	const l = event.server.overworld()
+	let l = event.server.overworld()
 	// Create an explosion at a block.
-	const b = l.getBlock(0, 80, 0)
+	let b = l.getBlock(0, 80, 0)
 	b.set('kubejs:fragile')
 	// Create a pig to identify the explosion source.
-	const pig = l.createEntity('minecraft:pig')
+	let pig = l.createEntity('minecraft:pig')
 	// Move to the given X, Y and Z coordinates. Y sets the height.
 	pig.setPosition(6, 80, 0)
 	// Start a blast centered on the block.
-	const blast = b.createExplosion()
+	let blast = b.createExplosion()
 	blast.exploder(pig).strength(2).causesFire(false).explosionMode('block').explode()
 	// Create an explosion at a block.
 	console.info('gone ' + l.getBlock(0, 80, 0).id)

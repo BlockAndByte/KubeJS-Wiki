@@ -39,7 +39,7 @@ Assign `mob.customName` to change the displayed name. Assign `null` to clear it.
 BlockEvents.rightClicked('minecraft:tuff', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Create a cow without adding it to the world.
-	const mob = event.level.createEntity('minecraft:cow')
+	let mob = event.level.createEntity('minecraft:cow')
 	try {
 		mob.customName = Text.of('Meadow')
 		console.info('RESULT mobnames.custom ' + [mob.username,mob.name.string,mob.displayName.string,mob.type].join('/'))

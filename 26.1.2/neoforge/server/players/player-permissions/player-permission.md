@@ -40,7 +40,7 @@ Right-click a lime concrete with your main hand. Read the result in the server l
 BlockEvents.rightClicked('minecraft:lime_concrete', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
-	const player = event.player
+	let player = event.player
 	console.info('player-permission ' + (player.hasPermission(0) + ' / ' + player.hasPermission(2)))
 })
 ```

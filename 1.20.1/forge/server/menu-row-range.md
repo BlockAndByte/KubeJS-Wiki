@@ -36,7 +36,7 @@ let seen = []
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('open', event => {
 	// Use the player requesting the menu.
-	const p = event.player
+	let p = event.player
 
 	function show(label, n, item) {
 		// Choose a chest menu row count.
@@ -48,15 +48,15 @@ NetworkEvents.dataReceived('open', event => {
 		return p.containerMenu
 	}
 	// Choose a chest menu row count.
-	const a = show('Tools', 0, 'minecraft:stick')
+	let a = show('Tools', 0, 'minecraft:stick')
 	// Count slots after the zero-row request.
-	const first = a.slots.size()
+	let first = a.slots.size()
 	// Choose a chest menu row count.
-	const b = show('Tools', 1, 'minecraft:apple')
+	let b = show('Tools', 1, 'minecraft:apple')
 	// Check which icon the next call installed.
-	const active = b.getSlot(0).getItem().id
+	let active = b.getSlot(0).getItem().id
 	// Choose a chest menu row count.
-	const c = show('Tools', 9, 'minecraft:diamond_hoe')
+	let c = show('Tools', 9, 'minecraft:diamond_hoe')
 	console.info(
 		'identity ' +
 			[first, a === b, active, b === c, c.slots.size()].join('/')

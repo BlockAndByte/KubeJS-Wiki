@@ -37,7 +37,7 @@ section: Addons
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Store the path text for use below.
-	const path = 'kubejs/addon-example.csv'
+	let path = 'kubejs/addon-example.csv'
 	// Path, data.
 	CsvIO.write(path, [{ item: 'minecraft:torch', count: 4 }])
 	console.info(CsvIO.read(path).get(0).get('item'))

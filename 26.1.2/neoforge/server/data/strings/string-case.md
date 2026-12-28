@@ -35,7 +35,7 @@ Runs when the server finishes loading.
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Store the name text for use below.
-	const name = 'diamond_hoe'
+	let name = 'diamond_hoe'
 	console.info(
 		'string-case ' +
 			(StringUtils.snakeCaseToCamelCase(name) +

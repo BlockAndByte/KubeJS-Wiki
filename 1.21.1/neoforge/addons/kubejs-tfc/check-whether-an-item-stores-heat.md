@@ -30,7 +30,7 @@ Save this in `kubejs/server_scripts/kubejs-tfc_check-whether-an-item-stores-heat
 // Check the properties of copper when a player joins.
 PlayerEvents.loggedIn(event => {
 	// Create an ingot without changing the inventory.
-	const ingot = Item.of('tfc:metal/ingot/copper')
+	let ingot = Item.of('tfc:metal/ingot/copper')
 	console.info('Can hold heat: ' + TFC.data.hasHeat(ingot))
 })
 ```

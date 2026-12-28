@@ -43,7 +43,7 @@ Runs when the server finishes loading.
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Red, green, blue, alpha.
-	const tint = Color.rgba(12, 34, 56, 128)
+	let tint = Color.rgba(12, 34, 56, 128)
 	console.info('text-format-get-argb ' + tint.argb)
 })
 ```

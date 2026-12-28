@@ -26,7 +26,7 @@ Pass the object you want to inspect. The example creates one diamond hoe in memo
 // Inspect a diamond hoe stack when a player joins.
 PlayerEvents.loggedIn(event => {
 	// Build a stack in memory without giving the player an item.
-	const stack = Item.of('minecraft:diamond_hoe')
+	let stack = Item.of('minecraft:diamond_hoe')
 	console.printObject(stack)
 })
 ```

@@ -31,7 +31,7 @@ Save this in `kubejs/server_scripts/modifyjs_read-a-player-s-view-direction.js`.
 // Measure the line extending from the joining player's view.
 PlayerEvents.loggedIn(event => {
 	// Use the player and a distance of five blocks.
-	const ray = MJSRenderUtils.getPlayerRayTrace(event.player, 5)
+	let ray = MJSRenderUtils.getPlayerRayTrace(event.player, 5)
 	console.info('Ray length: ' + Math.round(ray.end().distanceTo(ray.start())))
 })
 ```

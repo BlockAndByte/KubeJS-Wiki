@@ -29,7 +29,7 @@ Counts the tag keys on the block. The example checks only whether the count is p
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Look up the oak log block.
-	const obj = Block.getBlock('minecraft:oak_log')
+	let obj = Block.getBlock('minecraft:oak_log')
 	console.info('Read tag keys for an oak log = ' + (obj.tagKeys.size() > 0))
 })
 ```

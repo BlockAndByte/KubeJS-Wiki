@@ -51,7 +51,7 @@ Right-click black wool with your main hand. Read the result in the server log.
 BlockEvents.rightClicked('minecraft:black_wool', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
-	const player = event.player
+	let player = event.player
 	player.runCommandSilent('garden_check_quiet')
 	console.info('player-cmd-silent ' + player.entityTags().contains('garden_check_quiet'))
 })
@@ -70,7 +70,7 @@ Include this second listener in the same file.
 // Name, command handler.
 ServerEvents.basicPublicCommand('garden_check_quiet', event => {
 	// Get sender from this event.
-	const sender = event.player
+	let sender = event.player
 	if (sender) sender.addTag('garden_check_quiet')
 })
 ```

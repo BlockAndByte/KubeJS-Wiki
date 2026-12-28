@@ -36,9 +36,9 @@ Check `Golems.sealType(id).present` and `Golems.getSealStack(id).empty` before u
 // Check what happens when the requested seal does not exist.
 PlayerEvents.loggedIn(event => {
 	// Test an identifier outside the seal registry.
-	const type = Golems.sealType('minecraft:stone')
+	let type = Golems.sealType('minecraft:stone')
 	// Check whether the returned stack is empty.
-	const stack = Golems.getSealStack('minecraft:stone')
+	let stack = Golems.getSealStack('minecraft:stone')
 	console.info('Missing seal ' + type.present + '/' + stack.empty)
 })
 ```

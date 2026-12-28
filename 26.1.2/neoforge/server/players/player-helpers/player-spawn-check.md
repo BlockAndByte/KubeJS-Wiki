@@ -38,9 +38,9 @@ Compare `player.id` before and after `player.spawn()` on a player already in the
 BlockEvents.rightClicked('minecraft:purple_wool', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
-	const player = event.player
+	let player = event.player
 	// Read the player entity ID.
-	const before = player.id
+	let before = player.id
 	player.spawn()
 	console.info('player-spawn-check ' + (before === player.id))
 })

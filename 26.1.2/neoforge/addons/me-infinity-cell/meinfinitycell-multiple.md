@@ -35,7 +35,7 @@ Pass a `KeyList` of item and fluid keys to `.setKeys(keys)` on the `meinfinityce
 // Target the item registry and use the callback to register entries.
 StartupEvents.registry('item', event => {
 	// Add an item key and a fluid key.
-	const keys = KeyList.create()
+	let keys = KeyList.create()
 		.add(AEKeyHelper.item('minecraft:stick'))
 		.add(AEKeyHelper.fluid('minecraft:water'))
 	// Assign both keys to the cell.

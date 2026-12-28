@@ -36,7 +36,7 @@ RenderJSClientEvents.renderLevelStageEvent(event => {
 	if (loggedLight || !event.client.player) return
 	loggedLight = true
 	// Supply block light first and sky light second.
-	const light = event.levelRenderHelper.packLight(15, 15)
+	let light = event.levelRenderHelper.packLight(15, 15)
 	console.info('Full light: ' + light)
 })
 ```

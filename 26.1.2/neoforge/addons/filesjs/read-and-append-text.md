@@ -36,7 +36,7 @@ section: Addons
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Store the path text for use below.
-	const path = 'kubejs/addon-example.txt'
+	let path = 'kubejs/addon-example.txt'
 	// Path, content.
 	FilesJS.writeFile(path, 'torch')
 	// Path, content.

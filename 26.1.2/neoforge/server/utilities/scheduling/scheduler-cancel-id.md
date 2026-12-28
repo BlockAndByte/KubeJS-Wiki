@@ -47,10 +47,10 @@ Check `queue.futureEvents.contains(task)` before calling `queue.clear(task.id)`.
 BlockEvents.rightClicked('minecraft:bricks', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get the server scheduler.
-	const queue = event.server.scheduledEvents
+	let queue = event.server.scheduledEvents
 	// Create a delayed task to cancel.
 	// Ticks, callback.
-	const task = event.server.scheduleInTicks(200, () => {})
+	let task = event.server.scheduleInTicks(200, () => {})
 	console.info('RESULT taskowner.identity ' + [queue === task.scheduledEvents,queue === event.server.scheduledEvents].join('/'))
 	console.info('RESULT taskowner.pending ' + queue.futureEvents.contains(task))
 	queue.clear(task.id)

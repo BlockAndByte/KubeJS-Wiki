@@ -49,7 +49,7 @@ Compare `NBT.floatTag(value)` with `NBT.f(value)` and `NBT.doubleTag(value)` wit
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Compare float and double tags with their short forms.
-	const tag = NBT.compoundTag({
+	let tag = NBT.compoundTag({
 		float: NBT.floatTag(1.5),
 		f: NBT.f(1.5),
 		double: NBT.doubleTag(1.5),

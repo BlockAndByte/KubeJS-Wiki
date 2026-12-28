@@ -38,7 +38,7 @@ Check the count and aspect of a crystal stack.
 PlayerEvents.loggedIn(event => {
 	// Make seven Ignis crystals in memory.
 	// Aspect, count.
-	const crystals = Essentia.crystal('thaumaturge:ignis', 7)
+	let crystals = Essentia.crystal('thaumaturge:ignis', 7)
 	console.info('Fire crystals ' + crystals.getCount() + '/' + Essentia.crystalAspect(crystals))
 })
 ```

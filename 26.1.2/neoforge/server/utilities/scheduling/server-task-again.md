@@ -30,7 +30,7 @@ Recalculates the deadline using the delay already on the task.
 ServerEvents.loaded(event => {
 	// Schedule the callback and keep its task handle.
 	// Ticks, callback.
-	const pending = event.server.scheduleInTicks(2, task => {
+	let pending = event.server.scheduleInTicks(2, task => {
 		console.info('server-task-again ' + (task.timer + ' / ' + task.ofTicks))
 	})
 	pending.reschedule()
@@ -62,7 +62,7 @@ Recalculates the deadline of a pending task while keeping its two-tick timer. Th
 ServerEvents.loaded(event => {
 	// Schedule the callback and keep its task handle.
 	// Ticks, callback.
-	const pending = event.server.scheduleInTicks(2, task => {
+	let pending = event.server.scheduleInTicks(2, task => {
 		console.info('server-task-delay ' + (task.timer + ' / ' + task.ofTicks))
 	})
 	pending.reschedule(3)

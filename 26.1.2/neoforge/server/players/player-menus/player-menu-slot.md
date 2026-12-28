@@ -49,7 +49,7 @@ The example reads `event.hand` from the callback parameter.
 BlockEvents.rightClicked('minecraft:brown_concrete', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
-	const player = event.player
+	let player = event.player
 	// Title, rows, menu callback.
 	player.openChestGUI(Text.of('Garden'), 1, menu => {
 		// Index, amount, simulate only.
@@ -105,7 +105,7 @@ The example reads `event.hand` from the callback parameter.
 BlockEvents.rightClicked('minecraft:orange_concrete', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
-	const player = event.player
+	let player = event.player
 	// Title, rows, menu callback.
 	player.openChestGUI(Text.of('Garden'), 1, menu => {
 		// Column, first row, last column, last row, slot callback.

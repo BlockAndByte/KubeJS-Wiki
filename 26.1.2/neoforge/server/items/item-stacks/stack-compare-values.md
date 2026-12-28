@@ -36,12 +36,12 @@ Right-click white concrete with an empty main hand. Read the comparisons in the 
 BlockEvents.rightClicked('minecraft:white_concrete', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Make two stacks of the same item with different counts.
-	const one = Item.of('minecraft:stick')
+	let one = Item.of('minecraft:stick')
 	// Compare a stack of three sticks with a single stick.
-	const three = Item.of('3x minecraft:stick')
+	let three = Item.of('3x minecraft:stick')
 	// Give a separate stick a custom name.
 	// Item ID, component values.
-	const named = Item.of('minecraft:stick', { 'minecraft:custom_name': { text: 'Twig' } })
+	let named = Item.of('minecraft:stick', { 'minecraft:custom_name': { text: 'Twig' } })
 	console.info('RESULT stackcompare.ids ' + [three == 'stick', named == 'minecraft:stick', one == 'minecraft:apple'].join('/'))
 	console.info('RESULT stackcompare.stacks ' + [one == three, one == named, one == one.idLocation].join('/'))
 	console.info('RESULT stackcompare.empty ' + [Item.empty == 'minecraft:air', one == Item.empty].join('/'))

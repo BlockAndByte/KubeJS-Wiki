@@ -32,7 +32,7 @@ Inspect the values LootJS stores on a diamond entry without changing a loot tabl
 // Inspect the minimum weight and quality when modifiers load.
 LootJS.modifiers(event => {
 	// Request a zero weight and a negative quality.
-	const entry = LootEntry.of('minecraft:diamond').withWeight(0).withQuality(-2)
+	let entry = LootEntry.of('minecraft:diamond').withWeight(0).withQuality(-2)
 	console.info('Weight ' + entry.weight + ', quality ' + entry.quality)
 })
 ```

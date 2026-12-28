@@ -36,7 +36,7 @@ Right-click tuff with your main hand and check the server log.
 BlockEvents.rightClicked('minecraft:tuff', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Compare a temporary map with its registry after removing one entry.
-	const check = (registry, name) => {
+	let check = (registry, name) => {
 		let r = Registry.of('minecraft:'+registry)
 		// Resource name, default to kubejs (true) or minecraft (false).
 		let id = ID.of('minecraft:'+name,false)

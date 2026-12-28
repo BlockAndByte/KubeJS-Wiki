@@ -28,7 +28,7 @@ Checks whether this ingredient supports matching.
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Accept either a stick or a diamond.
-	const ingredient = Ingredient.of('minecraft:stick').or('minecraft:diamond')
+	let ingredient = Ingredient.of('minecraft:stick').or('minecraft:diamond')
 	console.info('ingredient-format-union ' + ingredient.canBeUsedForMatching())
 })
 ```

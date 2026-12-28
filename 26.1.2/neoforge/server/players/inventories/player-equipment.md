@@ -37,16 +37,16 @@ Right-click an emerald block with your main hand. Start with an empty inventory.
 BlockEvents.rightClicked('minecraft:emerald_block', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.
-	const block = event.block
+	let block = event.block
 	// Get player from this event.
-	const player = event.player
+	let player = event.player
 	if (!player.inventory.empty) return
 	player.headArmorItem = 'minecraft:iron_helmet'
 	player.chestArmorItem = 'minecraft:iron_chestplate'
 	player.legsArmorItem = 'minecraft:iron_leggings'
 	player.feetArmorItem = 'minecraft:iron_boots'
 	// Set the initial result value.
-	const result = [
+	let result = [
 		player.headArmorItem.id,
 		player.chestArmorItem.id,
 		player.legsArmorItem.id,

@@ -38,11 +38,11 @@ Right-click a cobblestone with your main hand. Read the result in the server log
 BlockEvents.rightClicked('minecraft:cobblestone', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
-	const player = event.player
+	let player = event.player
 	// Title, rows, menu callback.
 	player.openChestGUI(Text.of('Garden'), 1, menu => {})
 	// Read opened for use below.
-	const opened = player.containerMenu !== player.inventoryMenu
+	let opened = player.containerMenu !== player.inventoryMenu
 	player.closeMenu()
 	console.info(
 		'player-menu-dismiss ' + (opened + ' / ' + (player.containerMenu === player.inventoryMenu))

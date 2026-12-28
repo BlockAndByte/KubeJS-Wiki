@@ -38,18 +38,18 @@ Use an unbanned disposable account on an isolated server only. This writes to th
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('disconnect', event => {
 	// Select the sender.
-	const p = event.player
+	let p = event.player
 
 	// Check the test profile.
-	const profile = p.gameProfile
+	let profile = p.gameProfile
 	if (String(profile.name) !== 'ForgeAudit') return
 	console.info('selected ' + profile.name)
 	// Read the server ban list.
-	const bans = p.server.playerList.bans
+	let bans = p.server.playerList.bans
 	// Pass the issuer, reason and duration in milliseconds.
 	p.ban('Local audit', 'Temporary test', 10000)
 	// Inspect the temporary entry before removal.
-	const entry = bans.get(profile)
+	let entry = bans.get(profile)
 	console.info(
 		'entry ' +
 			[entry.source, entry.reason, entry.expires.time - entry.created.time].join('/')

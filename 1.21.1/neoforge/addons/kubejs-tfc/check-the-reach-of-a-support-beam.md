@@ -26,7 +26,7 @@ Reads the maximum support distances.
 // Read the maximum reach of the loaded support definitions.
 ServerEvents.loaded(event => {
 	// Look up the support search range.
-	const range = TFC.data.support.getCheckRange()
+	let range = TFC.data.support.getCheckRange()
 	console.info('Horizontal reach: ' + range.horizontal())
 })
 ```

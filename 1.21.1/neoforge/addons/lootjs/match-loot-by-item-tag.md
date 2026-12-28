@@ -36,7 +36,7 @@ Save this in `kubejs/server_scripts/lootjs_match-loot-by-item-tag.js`. Restart M
 // Check a loot filter once the server is ready.
 ServerEvents.loaded(event => {
 	// Match items in the vanilla hoes tag.
-	const hoes = ItemFilter.tag('minecraft:hoes')
+	let hoes = ItemFilter.tag('minecraft:hoes')
 	console.info('Matches hoes: ' + hoes.test(Item.of('minecraft:diamond_hoe')))
 })
 ```

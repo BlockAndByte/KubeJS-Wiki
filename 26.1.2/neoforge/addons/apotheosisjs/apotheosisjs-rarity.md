@@ -30,7 +30,7 @@ Use the material item to look up a rarity with Apotheosis installed.
 // Read the conversion in both directions when a player joins.
 PlayerEvents.loggedIn(event => {
 	// Get the material corresponding to rare equipment.
-	const material = ApothAffix.getRarityMaterial('apotheosis:rare')
+	let material = ApothAffix.getRarityMaterial('apotheosis:rare')
 	console.info('Material rarity ' + ApothAffix.getMaterialRarity(material.defaultInstance))
 })
 ```

@@ -51,14 +51,14 @@ The helper selects a time component by name. Read the `time` line for tick, seco
 // Convert recipe time to ticks.
 StartupEvents.recipeSchemaRegistry(event => {
 	// Access the recipe component factories.
-	const c = event.components
+	let c = event.components
 	function read(name, value) {
 		// Convert recipe time to ticks.
 		return Number(c[name]().read(null, value))
 	}
 	function range(name) {
 		// Build the requested component with bounds of 2 and 7.
-		const comp = c[name]({ min: 2, max: 7 })
+		let comp = c[name]({ min: 2, max: 7 })
 		// Convert recipe time to ticks.
 		return [1, 5, 9].map(x => Number(comp.read(null, x))).join(',')
 	}

@@ -38,7 +38,7 @@ ItemEvents.modification(event => {
 	// Supply the item ID and a callback that changes its behavior.
 	event.modify('minecraft:diamond', item => {
 		// Define the item's equipment rules.
-		const rules = CurioCapability.create()
+		let rules = CurioCapability.create()
 			.hasCurioCapability(stack => stack.id == 'minecraft:diamond')
 			// Supply a slot context and the stack being checked.
 			.canEquip((slot, stack) => slot.identifier() == 'ring')

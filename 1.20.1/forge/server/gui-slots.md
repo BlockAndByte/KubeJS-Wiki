@@ -46,14 +46,14 @@ Use a fresh test player with an empty inventory. This overwrites slot 4, capture
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('open', event => {
 	// Identify the sender.
-	const p = event.player
+	let p = event.player
 	// Use the player inventory.
-	const inv = p.getInventory()
+	let inv = p.getInventory()
 
 	// Choose a slot, then build its stack from the item ID and count.
 	inv.setItem(4, Item.of('minecraft:diamond', 3))
 	// Capture the inventory without automatic restoration.
-	const captured = p.captureInventory(false)
+	let captured = p.captureInventory(false)
 	console.info(
 		'capture ' + captured.getItem(4).count + '/' + inv.isEmpty()
 	)
@@ -75,7 +75,7 @@ NetworkEvents.dataReceived('close', event => event.player.closeMenu())
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('done', event => {
 	// Recheck the player after closing.
-	const p = event.player
+	let p = event.player
 	console.info(
 		'restored ' +
 			p.getInventory().getItem(4).id +
@@ -84,10 +84,10 @@ NetworkEvents.dataReceived('done', event => {
 	)
 
 	// Select the story root.
-	const id = 'minecraft:story/root'
+	let id = 'minecraft:story/root'
 	p.unlockAdvancement(id)
 	// Check completion before revoking.
-	const granted = p.isAdvancementDone(id)
+	let granted = p.isAdvancementDone(id)
 	p.revokeAdvancement(id)
 	console.info('progress ' + granted + '/' + p.isAdvancementDone(id))
 })

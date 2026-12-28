@@ -41,11 +41,11 @@ Start with no `kubejs/fruit-catalog` directory.
 // Create a small folder of examples when the server loads.
 ServerEvents.loaded(event => {
 	// Keep the sample files outside the active script folders.
-	const dir = 'kubejs/fruit-catalog/'
+	let dir = 'kubejs/fruit-catalog/'
 	if (FilesJS.exists(dir)) return
 	FilesJS.createDirectory(dir)
 	// Use a separate directory for the source files.
-	const source = dir + 'source/'
+	let source = dir + 'source/'
 	FilesJS.createDirectory(source)
 	// Save a JSON string at the specified path.
 	FilesJS.saveJson(source + 'fruit.json', '{"count":3}')

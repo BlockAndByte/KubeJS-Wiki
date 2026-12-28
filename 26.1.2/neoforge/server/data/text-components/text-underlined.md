@@ -38,9 +38,9 @@ Call `.underlined()` to enable the style on a text component. Pass `false` to di
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Build the text component used below.
-	const on = Text.of('Diamond').underlined()
+	let on = Text.of('Diamond').underlined()
 	// Build the text component used below.
-	const off = Text.of('Diamond').underlined(false)
+	let off = Text.of('Diamond').underlined(false)
 	console.info(
 		'text-underlined ' + (on.style.underlined + ' / ' + off.style.underlined)
 	)

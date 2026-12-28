@@ -24,7 +24,7 @@ Load this server script before opening the test world.
 // Pass the registry and tag callback.
 ServerEvents.tags('item', event => {
 	// Request the food entries before checking the phase.
-	const before = event.get('forge:sample_food').getObjectIds()
+	let before = event.get('forge:sample_food').getObjectIds()
 	if (event.vanillaRegistry == null) {
 		console.info(
 			'pre ' +
@@ -33,11 +33,11 @@ ServerEvents.tags('item', event => {
 		return
 	}
 	// Record the initial addition count.
-	const start = event.totalAdded
+	let start = event.totalAdded
 	// Record the initial removal count.
-	const removed = event.totalRemoved
+	let removed = event.totalRemoved
 	// Select the food tag to edit.
-	const tag = event.get('forge:sample_food')
+	let tag = event.get('forge:sample_food')
 	tag.add(['minecraft:apple', 'minecraft:carrot', 'minecraft:stick'])
 	tag.remove('minecraft:stick')
 	tag.remove('minecraft:coal')

@@ -33,11 +33,11 @@ Save this in `kubejs/server_scripts/input-count-overload.js` and start the serve
 // Set an ingredient count.
 ServerEvents.loaded(event => {
 	// Match sticks.
-	const ingredient = Ingredient.of('minecraft:stick')
+	let ingredient = Ingredient.of('minecraft:stick')
 	// Compare the default count with an explicit count of two.
-	const one = InputItem.of(ingredient)
+	let one = InputItem.of(ingredient)
 	// Pass the stick ingredient and the required item count.
-	const pair = InputItem.of(ingredient, 2)
+	let pair = InputItem.of(ingredient, 2)
 	console.info('Input counts: ' + one.count + ', ' + pair.count)
 })
 ```

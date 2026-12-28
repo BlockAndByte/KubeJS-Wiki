@@ -45,8 +45,8 @@ Save this in `kubejs/server_scripts/morejs_add-a-wandering-trader-trade.js`. Res
 // Add a trade to the wandering trader list.
 MoreJS.wandererTrades(event => {
 	// Read the wandering trader offers at level one.
-	const offers = event.getTrades(1)
-	const before = offers.size()
+	let offers = event.getTrades(1)
+	let before = offers.size()
 	// Pass level one, the payment list and the result.
 	event.addTrade(1, [TradeItem.of('minecraft:emerald')], TradeItem.of('minecraft:bread', 6))
 	console.info('Offers added: ' + (offers.size() - before))

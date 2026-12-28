@@ -36,7 +36,7 @@ ServerEvents.chestLootTables(event => {
 		table.clearFunctions()
 		table.clearConditions()
 		// Inspect the cleared table.
-		const clean = table.toJson()
+		let clean = table.toJson()
 		console.info(
 			'clean ' +
 				[clean.has('pools'), clean.has('functions'), clean.has('conditions')].join(
@@ -58,7 +58,7 @@ ServerEvents.chestLootTables(event => {
 		)
 		table.addFunction({ function: 'minecraft:set_count', count: 4, add: true })
 		// Inspect the rebuilt table.
-		const data = JSON.parse(String(table.toJson())).pools[0].entries[0]
+		let data = JSON.parse(String(table.toJson())).pools[0].entries[0]
 		console.info(
 			'entry ' +
 				[

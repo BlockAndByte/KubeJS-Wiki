@@ -39,7 +39,7 @@ ItemEvents.modification(event => {
 	// Select the amethyst shard and supply its configuration callback.
 	event.modify('minecraft:amethyst_shard', item => {
 		// Add two health points and then change that modifier to four.
-		const rules = CurioCapability.create()
+		let rules = CurioCapability.create()
 			// Supply the attribute, modifier ID, amount and operation.
 			.addAttribute('minecraft:generic.max_health', 'kubejs:heart', 2, 'add_value')
 			.modifyAttribute(context => {

@@ -40,7 +40,7 @@ PlayerEvents.loggedIn(event => {
 	// Reset the named counter for this player only.
 	ProgressiveStages.resetCounter(event.player, 'session_points')
 	// Read this player's counter after the reset.
-	const points = ProgressiveStages.counter(event.player, 'session_points')
+	let points = ProgressiveStages.counter(event.player, 'session_points')
 	console.info('Session points: ' + points)
 })
 ```

@@ -32,7 +32,7 @@ This example needs a trusted HTTP service running on this computer at port 18761
 // Read the local status service when a player joins.
 PlayerEvents.loggedIn(event => {
 	// Request the JSON document from the loopback service.
-	const response = FetchBinding.fetch('http://127.0.0.1:18761/status')
+	let response = FetchBinding.fetch('http://127.0.0.1:18761/status')
 	if (response.isOk()) console.info('Local service: ' + response.text())
 })
 ```

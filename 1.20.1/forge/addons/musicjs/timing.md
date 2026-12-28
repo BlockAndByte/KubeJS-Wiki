@@ -33,7 +33,7 @@ Requires [MusicJS 1.0.0](https://www.curseforge.com/minecraft/mc-mods/musicjs/fi
 // Define music timing when the player joins a world.
 ClientEvents.loggedIn(event => {
 	// Use the menu sound, minimum and maximum delays in ticks, and a replacement flag.
-	const music = Music.of('minecraft:music.menu', 40, 80, true)
+	let music = Music.of('minecraft:music.menu', 40, 80, true)
 	console.info(music.minDelay)
 })
 ```

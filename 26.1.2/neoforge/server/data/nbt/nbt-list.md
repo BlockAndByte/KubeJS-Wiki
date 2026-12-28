@@ -33,7 +33,7 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Store the list tag result in list.
-	const list = NBT.listTag(['diamond', 'stick'])
+	let list = NBT.listTag(['diamond', 'stick'])
 	console.info(
 		'nbt-list ' +
 			(NBT.isTagCollection(list) +

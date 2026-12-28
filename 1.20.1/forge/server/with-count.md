@@ -34,13 +34,13 @@ Save this in `kubejs/server_scripts/with-count.js`. Start the server.
 // Copy a stack with a different count.
 ServerEvents.loaded(event => {
 	// Start with one plain stick.
-	const s = Item.of('minecraft:stick')
+	let s = Item.of('minecraft:stick')
 	// Build a stack from the item and the requested count.
-	const pair = Item.of(s, 2)
+	let pair = Item.of(s, 2)
 	// The first argument identifies the item. The second supplies its NBT.
-	const tagged = Item.of(s, { test: 1 })
+	let tagged = Item.of(s, { test: 1 })
 	// Pass the item, count and NBT.
-	const stack = Item.of(s, 3, { test: 1 })
+	let stack = Item.of(s, 3, { test: 1 })
 	console.info(
 		'with-count count ' +
 			[

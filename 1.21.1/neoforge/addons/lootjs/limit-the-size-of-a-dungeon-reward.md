@@ -33,7 +33,7 @@ Save this in `kubejs/server_scripts/lootjs_limit-the-size-of-a-dungeon-reward.js
 // Apply count functions to one new dungeon chest entry.
 LootJS.modifiers(event => {
 	// Set a count of five and cap the stack between two and three.
-	const stack = LootEntry.of('minecraft:amethyst_shard').setCount(5).limitCount(2, 3)
+	let stack = LootEntry.of('minecraft:amethyst_shard').setCount(5).limitCount(2, 3)
 	// Add the stack to simple dungeon chests.
 	event.addTableModifier('minecraft:chests/simple_dungeon').addLoot(stack)
 })

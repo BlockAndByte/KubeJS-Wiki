@@ -26,7 +26,7 @@ Save this in `kubejs/server_scripts/status-message.js` and join the world after 
 // Show a message above the hotbar.
 PlayerEvents.loggedIn(event => {
 	// Use the player who joined.
-	const player = event.player
+	let player = event.player
 	player.setStatusMessage('Ready to explore!')
 })
 ```

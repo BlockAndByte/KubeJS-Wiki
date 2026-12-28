@@ -33,7 +33,7 @@ Save this in `kubejs/server_scripts/morejs_roll-a-weighted-list.js`. Restart Min
 // Roll a list with one possible result.
 ServerEvents.loaded(event => {
 	// Create an empty weighted list builder.
-	const builder = MoreUtils.weightedList()
+	let builder = MoreUtils.weightedList()
 	// Supply the weight and the item ID.
 	builder.add(2, 'minecraft:diamond_hoe')
 	console.info('Selected: ' + builder.build().roll())

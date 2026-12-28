@@ -101,7 +101,7 @@ Replace the rows and symbol map together. The final recipe crafts a chestplate. 
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
 	// Store the identifier for reuse below.
-	const id = 'minecraft:diamond_chestplate'
+	let id = 'minecraft:diamond_chestplate'
 	// Remove the entries matching this filter.
 	event.remove({ id })
 	// Add a shaped recipe using the output, pattern and ingredient mapping below.
@@ -136,7 +136,7 @@ Replace the entire ingredient list and include the count in the result.
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
 	// Store the identifier for reuse below.
-	const id = 'minecraft:birch_planks'
+	let id = 'minecraft:birch_planks'
 	// Remove the entries matching this filter.
 	event.remove({ id })
 	// Add a shapeless recipe using the output and ingredients below.
@@ -165,7 +165,7 @@ Set one ingredient and one output. This furnace recipe takes a potato and produc
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
 	// Store the identifier for reuse below.
-	const id = 'minecraft:baked_potato'
+	let id = 'minecraft:baked_potato'
 	// Remove the entries matching this filter.
 	event.remove({ id })
 	// Add the furnace smelting recipe configured below.
@@ -190,7 +190,7 @@ Replace the input and output before registration. The finished recipe cuts stone
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
 	// Store the identifier for reuse below.
-	const id = 'minecraft:stone_bricks_from_stone_stonecutting'
+	let id = 'minecraft:stone_bricks_from_stone_stonecutting'
 	// Remove the entries matching this filter.
 	event.remove({ id })
 	// Add the stonecutter recipe configured below.
@@ -215,7 +215,7 @@ The template selects the upgrade, the base is the diamond hoe and the addition s
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
 	// Store the identifier for reuse below.
-	const id = 'minecraft:netherite_hoe_smithing'
+	let id = 'minecraft:netherite_hoe_smithing'
 	// Remove the entries matching this filter.
 	event.remove({ id })
 	// Add the smithing recipe configured below.
@@ -242,7 +242,7 @@ Keep the pattern in the recipe JSON. Set the template, armor and material on the
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
 	// Store the identifier for reuse below.
-	const id = 'minecraft:sentry_armor_trim_smithing_template_smithing_trim'
+	let id = 'minecraft:sentry_armor_trim_smithing_template_smithing_trim'
 	// Remove the entries matching this filter.
 	event.remove({ id })
 	// Add the recipe described by the JSON object below.

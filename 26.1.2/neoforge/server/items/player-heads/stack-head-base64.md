@@ -33,7 +33,7 @@ related:
 ServerEvents.loaded(event => {
 	// Store the player head from base64 result in head.
 	// Supply the profile UUID followed by the Base64 texture data.
-	const head = Item.playerHeadFromBase64(
+	let head = Item.playerHeadFromBase64(
 		'00000000-0000-4000-8000-000000000001',
 		'eyJ0ZXh0dXJlcyI6e319'
 	)

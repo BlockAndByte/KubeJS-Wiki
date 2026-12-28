@@ -37,20 +37,20 @@ ServerEvents.recipes(event => {
 	// Access a result by schema key.
 	event.forEachRecipe({ id: 'minecraft:flint_and_steel' }, r => {
 		// Read the component key for the result.
-		const key = r.getAllValueMap().get('result').key
+		let key = r.getAllValueMap().get('result').key
 		// Save the current output.
-		const saved = r.getValue(key)
+		let saved = r.getValue(key)
 		// Serialize the original output.
-		const a = r.writeOutputItem(saved)
+		let a = r.writeOutputItem(saved)
 		// Access a result by schema key.
 		r.setValue(key, saved)
 		r.serialize()
 		r.deserialize(false)
 		// Read the output after deserialization.
-		const b = r.writeOutputItem(r.get('result'))
+		let b = r.writeOutputItem(r.get('result'))
 		r.deserialize(true)
 		// Build the flint and steel recipe again.
-		const rebuilt = r.createRecipe()
+		let rebuilt = r.createRecipe()
 		console.info(
 			'recipe ' +
 				[
@@ -65,7 +65,7 @@ ServerEvents.recipes(event => {
 // Check the recipe after loading.
 ServerEvents.loaded(event => {
 	// Find the loaded flint and steel recipe.
-	const loaded = event.server.recipeManager
+	let loaded = event.server.recipeManager
 		.byKey(Utils.id('minecraft:flint_and_steel'))
 		.get()
 	console.info(

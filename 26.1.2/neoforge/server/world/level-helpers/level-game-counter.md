@@ -26,7 +26,7 @@ Compare `level.time` with `level.levelData.gameTime` to read the game counter.
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Choose the overworld.
-	const level = event.server.overworld()
+	let level = event.server.overworld()
 	console.info('level-game-counter ' + (level.time === level.levelData.gameTime))
 })
 ```

@@ -38,15 +38,15 @@ ServerEvents.blockLootTables(event => event.addBlock('minecraft:dirt', rename('k
 // Check the new tables on startup.
 ServerEvents.loaded(event => {
 	// Get the server.
-	const s = event.server
+	let s = event.server
 	// Keep a block's original loot table.
-	const b = s.overworld().getBlock(0, 80, 0)
+	let b = s.overworld().getBlock(0, 80, 0)
 	b.set('minecraft:chest')
 	// Read the temporary chest inventory.
-	const inv = b.inventory
+	let inv = b.inventory
 	function check(id) {
 		// Run the loot command and record its result.
-		const n = s.runCommandSilent('loot replace block 0 80 0 container.0 loot ' + id)
+		let n = s.runCommandSilent('loot replace block 0 80 0 container.0 loot ' + id)
 		console.info(
 			'' + id + ' ' + [n, inv.getStackInSlot(0).id].join('/')
 		)

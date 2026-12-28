@@ -38,7 +38,7 @@ Right-click a pink concrete with your main hand. Read the result in the server l
 BlockEvents.rightClicked('minecraft:pink_concrete', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
-	const player = event.player
+	let player = event.player
 	player.heal()
 	console.info('player-heal ' + (player.health === player.maxHealth))
 })

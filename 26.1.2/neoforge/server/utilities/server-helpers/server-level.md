@@ -42,11 +42,11 @@ Compare `server.getOverworld()` with `server.getLevel(id)` using the Overworld d
 BlockEvents.rightClicked('minecraft:emerald_block', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.
-	const block = event.block
+	let block = event.block
 	// Get player from this event.
-	const player = event.player
+	let player = event.player
 	// Get the server from the player.
-	const server = player.server
+	let server = player.server
 	console.info(
 		'server-level ' +
 			[

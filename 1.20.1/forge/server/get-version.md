@@ -28,19 +28,19 @@ Load this server script before opening the test world.
 // Read the installed mod version.
 ServerEvents.loaded(event => {
 	// Read KubeJS metadata.
-	const info = Platform.getInfo('kubejs')
+	let info = Platform.getInfo('kubejs')
 	// Select a missing mod ID.
-	const id = 'audit_missing_mod'
+	let id = 'audit_missing_mod'
 	// Check before lookup.
-	const absent = Platform.isLoaded(id)
+	let absent = Platform.isLoaded(id)
 	// Request metadata for the missing ID.
-	const unknown = Platform.getInfo(id)
+	let unknown = Platform.getInfo(id)
 	// Check again after lookup.
-	const changed = Platform.isLoaded(id)
+	let changed = Platform.isLoaded(id)
 	// Read the installed mod version.
 	Platform.setModName(id, 'Sample')
 	// Read the custom display name.
-	const custom = unknown.customName
+	let custom = unknown.customName
 	Platform.getMods().remove(id)
 	console.info(
 		'loader ' +

@@ -33,7 +33,7 @@ Save this in `kubejs/server_scripts/kubejs-enderio_set-a-fire-crafting-result-ra
 // Inspect the result after the server loads.
 ServerEvents.loaded(event => {
 	// Use flint, a minimum of two, a maximum of four and a one-in-two chance.
-	const result = FireCraftingResult.of(Item.of('minecraft:flint'), 2, 4, 0.5)
+	let result = FireCraftingResult.of(Item.of('minecraft:flint'), 2, 4, 0.5)
 	console.info('Flint range: ' + result.minCount() + '-' + result.maxCount())
 })
 ```

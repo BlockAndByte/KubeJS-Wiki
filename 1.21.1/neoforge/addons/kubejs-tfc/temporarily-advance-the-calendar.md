@@ -36,9 +36,9 @@ Save this in `kubejs/server_scripts/kubejs-tfc_temporarily-advance-the-calendar.
 // Check a temporary change to the server calendar.
 PlayerEvents.loggedIn(event => {
 	// Read the calendar for the player’s level.
-	const calendar = TFC.calendar.getCalendar(event.player.level)
+	let calendar = TFC.calendar.getCalendar(event.player.level)
 	// Save the current tick before the transaction.
-	const start = calendar.getTicks()
+	let start = calendar.getTicks()
 	calendar.transaction(step => {
 		step.add(125)
 		console.info('Temporary change: ' + (calendar.getTicks() - start))

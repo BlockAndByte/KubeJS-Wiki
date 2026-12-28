@@ -32,9 +32,9 @@ Save this in `kubejs/server_scripts/kubejs-natures-aura_estimate-aura-near-a-pla
 // Inspect the aura near the joining player.
 PlayerEvents.loggedIn(event => {
 	// Get the current player for the level and position.
-	const player = event.player
+	let player = event.player
 	// Supply the level, block position and scan radius.
-	const amount = AuraChunk.triangulateAuraInArea(player.level, player.blockPosition(), 16)
+	let amount = AuraChunk.triangulateAuraInArea(player.level, player.blockPosition(), 16)
 	console.info('Numeric aura reading: ' + isFinite(amount))
 })
 ```

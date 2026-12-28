@@ -46,9 +46,9 @@ ItemEvents.foodEaten('minecraft:bread', event => {
 // Trigger the apple event after loading.
 ServerEvents.loaded(event => {
 	// Prepare a pig without spawning it.
-	const pig = event.server.overworld().createEntity('minecraft:pig')
+	let pig = event.server.overworld().createEntity('minecraft:pig')
 	// Build a stack from the item and the requested count.
-	const apples = Item.of('minecraft:apple', 3)
+	let apples = Item.of('minecraft:apple', 3)
 	pig.foodEaten(apples)
 	console.info('after ' + apples.count)
 })

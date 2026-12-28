@@ -53,7 +53,7 @@ Add the command to `kubejs/server_scripts/`.
 // Name, command handler.
 ServerEvents.basicPublicCommand('audit_curio_skill_effect', event => {
 	// Access the persistent data used by this example.
-	const data = event.server.persistentData
+	let data = event.server.persistentData
 	// data.putInt: key, value. data.getIntOr: key, fallback.
 	data.putInt('audit_curio_skill_count', data.getIntOr('audit_curio_skill_count', 0) + 1)
 })

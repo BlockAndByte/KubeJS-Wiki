@@ -38,9 +38,9 @@ Call `player.boostElytraFlight()` while standing on the ground. The first log va
 BlockEvents.rightClicked('minecraft:lime_wool', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
-	const player = event.player
+	let player = event.player
 	// Store the delta movement result in before.
-	const before = player.deltaMovement
+	let before = player.deltaMovement
 	player.boostElytraFlight()
 	console.info(
 		'player-glide ' +

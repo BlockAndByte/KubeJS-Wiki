@@ -27,9 +27,9 @@ Save this in `kubejs/server_scripts/add-food.js` and join the world after the se
 // Restore three hunger points.
 PlayerEvents.loggedIn(event => {
 	// Use the player who joined.
-	const player = event.player
+	let player = event.player
 	// Start from the current hunger value.
-	const before = player.foodLevel
+	let before = player.foodLevel
 	// Restore three hunger points with a saturation modifier of 0.5.
 	player.addFood(3, 0.5)
 	console.info('Hunger restored: ' + (player.foodLevel - before))

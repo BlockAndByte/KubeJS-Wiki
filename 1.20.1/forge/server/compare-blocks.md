@@ -36,23 +36,23 @@ Load this server script before opening the test world.
 // Compare block positions.
 ServerEvents.loaded(event => {
 	// Select the Overworld.
-	const level = event.server.overworld()
+	let level = event.server.overworld()
 	// Compare block positions.
-	const b = level.getBlock(2, 80, 3)
+	let b = level.getBlock(2, 80, 3)
 	// Compare block positions.
 	b.set('minecraft:oak_log', { axis: 'x' })
 	// Get a second wrapper for the position.
-	const copy = level.getBlock(b.pos)
+	let copy = level.getBlock(b.pos)
 	// Compare block positions.
-	const pair = b.offset('east', 2)
+	let pair = b.offset('east', 2)
 	// Compare block positions.
-	const other = b.offset(1, 2, 3)
+	let other = b.offset(1, 2, 3)
 	// Read the ID before replacement.
-	const prior = copy.id
+	let prior = copy.id
 	// Compare block positions.
 	b.set('minecraft:birch_log', { axis: 'z' }, 3)
 	// Read the cached ID before clearing.
-	const cached = copy.id
+	let cached = copy.id
 	copy.clearCache()
 	console.info(
 		'pos ' + [b.x, b.y, b.z, b.pos.x, b.dimension, b.biomeId].join('/')

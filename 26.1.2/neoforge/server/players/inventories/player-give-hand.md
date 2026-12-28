@@ -46,7 +46,7 @@ Right-click an iron block with an empty main hand to receive a diamond hoe. If y
 BlockEvents.rightClicked('minecraft:iron_block', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
-	const player = event.player
+	let player = event.player
 	if (!player.mainHandItem.empty) return
 	player.giveInHand(Item.of('minecraft:diamond_hoe'))
 	console.info('player-give-hand ' + player.mainHandItem.id)

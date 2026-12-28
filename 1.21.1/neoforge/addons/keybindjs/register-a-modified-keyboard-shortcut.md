@@ -39,7 +39,7 @@ Save this in `kubejs/client_scripts/keybindjs_register-a-modified-keyboard-short
 // Register a new action for the controls menu.
 KeyBindJSEvents.register(event => {
 	// Pass the lookup name, translation key, keyboard key and controls category.
-	const binding = event.create('sample', 'key.example.sample', GLFW.GLFW_KEY_K, 'key.categories.misc')
+	let binding = event.create('sample', 'key.example.sample', GLFW.GLFW_KEY_K, 'key.categories.misc')
 	binding.addModifier(KeyModifier.SHIFT)
 	console.info('Mapping ready: ' + (binding.buildKeyMapping != null))
 })

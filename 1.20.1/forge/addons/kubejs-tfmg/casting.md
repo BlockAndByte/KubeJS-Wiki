@@ -35,7 +35,7 @@ ServerEvents.recipes(event => {
 	// Remove the original casting recipe.
 	event.remove({ id: 'tfmg:casting/cinderblock' })
 	// Use liquid concrete as the fluid and 144 millibuckets as the amount.
-	const concrete = Fluid.of('tfmg:liquid_concrete', 144)
+	let concrete = Fluid.of('tfmg:liquid_concrete', 144)
 	// Set the liquid concrete input, cinderblock output and processing time of 50 ticks.
 	event.recipes.tfmg.casting([concrete], ['tfmg:cinderblock'], 50).id('kubejs:cinderblock')
 })

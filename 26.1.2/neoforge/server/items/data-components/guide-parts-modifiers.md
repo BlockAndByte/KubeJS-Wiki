@@ -35,7 +35,7 @@ Runs when the server finishes loading.
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
 	// Item ID, component values.
-	const stack = Item.of('minecraft:diamond_hoe', { 'minecraft:attribute_modifiers': [] })
+	let stack = Item.of('minecraft:diamond_hoe', { 'minecraft:attribute_modifiers': [] })
 	console.info(
 		'Create a stack without attribute modifiers = ' +
 			stack.attributeModifiers.modifiers().size()

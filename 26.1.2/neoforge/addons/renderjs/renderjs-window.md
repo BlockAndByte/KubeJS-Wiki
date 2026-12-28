@@ -29,7 +29,7 @@ RenderJSEvents.onGuiPreRender(event => {
 	if (windowChecked || !Client.player) return
 	windowChecked = true
 	// Use GUI units for both measurements.
-	const window = event.window
+	let window = event.window
 	console.info('Positive GUI size ' + (window.guiScaledWidth > 0 && window.guiScaledHeight > 0))
 })
 ```

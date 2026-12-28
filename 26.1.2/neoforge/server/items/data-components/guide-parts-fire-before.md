@@ -38,11 +38,11 @@ The first check asks whether resistance exists. The second asks whether it is ab
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
 	// Item ID, component values.
-	const stack = Item.of('minecraft:stick', {
+	let stack = Item.of('minecraft:stick', {
 		'minecraft:damage_resistant': { types: '#minecraft:is_fire' }
 	})
 	// Look up minecraft:damage_resistant in stack.
-	const before = stack.get('minecraft:damage_resistant') != null
+	let before = stack.get('minecraft:damage_resistant') != null
 	stack.fireResistant = false
 	console.info(
 		'Check the old fire resistance switch = ' +

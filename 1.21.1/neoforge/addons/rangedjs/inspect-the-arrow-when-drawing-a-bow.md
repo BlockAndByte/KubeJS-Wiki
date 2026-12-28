@@ -36,7 +36,7 @@ Save this in `kubejs/server_scripts/rangedjs_inspect-the-arrow-when-drawing-a-bo
 // Check the ammunition when the player starts drawing a bow.
 ServerEvents.loaded(event => {
 	// Get the existing vanilla bow.
-	const bow = Item.of('minecraft:bow').item
+	let bow = Item.of('minecraft:bow').item
 	bow.bow(properties => {
 		properties.onUse(behavior => {
 			behavior.pull(context => {

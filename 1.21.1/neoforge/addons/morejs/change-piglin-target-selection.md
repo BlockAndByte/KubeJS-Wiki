@@ -28,7 +28,7 @@ MoreJS.piglinPlayerBehavior(event => {
 	event.behavior = 'ignore'
 	event.ignoreHoldingCheck()
 	// Save the first decision on the player for inspection.
-	const data = event.player.persistentData
+	let data = event.player.persistentData
 	if (!data.policy) data.policy = {
 		player: event.player == event.entity,
 		id: event.piglin.type,

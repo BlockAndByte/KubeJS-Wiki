@@ -34,11 +34,11 @@ Pass the block position or supply X, Y and Z separately. Compare the positions a
 // Compare two ways of looking up the player's block when joining a world.
 ClientEvents.loggedIn(event => {
 	// Read the block position at the player's feet.
-	const pos = Client.player.block.pos
+	let pos = Client.player.block.pos
 	// Pass the position as one argument.
-	const block = Client.level.getBlock(pos)
+	let block = Client.level.getBlock(pos)
 	// Pass the east-west coordinate, height and north-south coordinate separately.
-	const other = Client.level.getBlock(pos.x, pos.y, pos.z)
+	let other = Client.level.getBlock(pos.x, pos.y, pos.z)
 	console.info('same ' + block.pos.equals(other.pos))
 })
 ```

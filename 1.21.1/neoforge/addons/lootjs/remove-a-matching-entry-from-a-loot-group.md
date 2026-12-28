@@ -32,9 +32,9 @@ Save this in `kubejs/server_scripts/lootjs_remove-a-matching-entry-from-a-loot-g
 // Remove only the diamond from a temporary loot group.
 ServerEvents.loaded(event => {
 	// Start with a flint entry and a diamond entry.
-	const group = LootEntry.group(LootEntry.of('minecraft:flint'), LootEntry.of('minecraft:diamond'))
+	let group = LootEntry.group(LootEntry.of('minecraft:flint'), LootEntry.of('minecraft:diamond'))
 	// Match diamonds regardless of components.
-	const diamonds = ItemFilter.item('minecraft:diamond', false)
+	let diamonds = ItemFilter.item('minecraft:diamond', false)
 	group.removeItem(diamonds)
 	console.info('Remaining entries: ' + group.getEntries().size())
 })

@@ -28,10 +28,10 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Store the new list result in list.
-	const list = Utils.newList()
+	let list = Utils.newList()
 	list.add('minecraft:diamond_hoe')
 	// Store the new map result in map.
-	const map = Utils.newMap()
+	let map = Utils.newMap()
 	// Key, value.
 	map.put('hoe', list.get(0))
 	console.info(

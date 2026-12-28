@@ -32,9 +32,9 @@ Check whether the function exposes a callable `createRecipe` member before tryin
 // Check a recipe function for createRecipe.
 ServerEvents.recipes(event => {
 	// Look up the shapeless crafting function.
-	const f = event.getRecipeFunction('minecraft:crafting_shapeless')
+	let f = event.getRecipeFunction('minecraft:crafting_shapeless')
 	// Check for the Java creation method.
-	const create = typeof f.createRecipe === 'function'
+	let create = typeof f.createRecipe === 'function'
 	console.info('api ' + create)
 	if (create) {
 		// Remove the original recipe only if the method exists.
@@ -47,11 +47,11 @@ ServerEvents.recipes(event => {
 // Inspect the planks after loading.
 ServerEvents.loaded(event => {
 	// Read the running server.
-	const s = event.server
+	let s = event.server
 	// Look up the birch planks recipe.
-	const r = s.recipeManager.byKey(Utils.id('minecraft:birch_planks')).get()
+	let r = s.recipeManager.byKey(Utils.id('minecraft:birch_planks')).get()
 	// Read its output stack.
-	const result = r.getResultItem(s.registryAccess())
+	let result = r.getResultItem(s.registryAccess())
 	console.info(
 		'boards ' +
 			[

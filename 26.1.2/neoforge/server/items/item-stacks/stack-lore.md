@@ -31,7 +31,7 @@ Pass one array of strings to `.withLore(lines)`. Each entry becomes a separate l
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
-	const hoe = Item.of('minecraft:diamond_hoe').withLore(['Line one', 'Line two'])
+	let hoe = Item.of('minecraft:diamond_hoe').withLore(['Line one', 'Line two'])
 	console.info('lore ' + hoe.toItemString())
 })
 ```

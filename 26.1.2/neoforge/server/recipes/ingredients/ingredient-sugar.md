@@ -31,7 +31,7 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Ingredient, required count.
-	const sized = Ingredient.of('minecraft:sugar', 3)
+	let sized = Ingredient.of('minecraft:sugar', 3)
 	console.info(
 		'ingredient-sugar ' +
 			// Item, count.

@@ -34,7 +34,7 @@ Save this in `kubejs/server_scripts/lootjs_match-an-applied-enchantment.js`. Res
 // Check whether the held item has Fortune.
 PlayerEvents.loggedIn(event => {
 	// Match an applied enchantment at any level.
-	const fortune = ItemFilter.hasEnchantment('minecraft:fortune')
+	let fortune = ItemFilter.hasEnchantment('minecraft:fortune')
 	console.info('Holding Fortune: ' + fortune.test(event.player.mainHandItem))
 })
 ```
@@ -72,7 +72,7 @@ Save this in `kubejs/server_scripts/lootjs_check-a-tool-for-fortune-ii.js`. Rest
 // Check a tool for Fortune II when a player logs in.
 PlayerEvents.loggedIn(event => {
 	// Supply the enchantment ID and required level.
-	const fortune = ItemFilter.hasEnchantment('minecraft:fortune', 2)
+	let fortune = ItemFilter.hasEnchantment('minecraft:fortune', 2)
 	console.info('Fortune II equipped: ' + fortune.test(event.player.mainHandItem))
 })
 ```

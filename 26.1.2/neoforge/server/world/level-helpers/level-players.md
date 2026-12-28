@@ -42,9 +42,9 @@ Compare `level.mcPlayers.size()` and `level.players.size()` in the clicked block
 BlockEvents.rightClicked('minecraft:stone_bricks', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
-	const player = event.player
+	let player = event.player
 	// Get level from this event.
-	const level = event.level
+	let level = event.level
 	console.info(
 		'level-players ' + (level.mcPlayers.size() + ' / ' + level.players.size())
 	)

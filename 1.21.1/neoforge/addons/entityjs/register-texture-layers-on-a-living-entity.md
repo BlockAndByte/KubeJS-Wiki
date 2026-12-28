@@ -39,7 +39,7 @@ global.layerInfo = { normal: 0, glowing: 0 }
 // Set up two texture layers on a living entity.
 StartupEvents.registry('entity_type', event => {
 	// Supply the entity ID and living builder type.
-	const mob = event.create('kubejs:layered_mob', 'entityjs:living')
+	let mob = event.create('kubejs:layered_mob', 'entityjs:living')
 	mob.setRenderType('cutout')
 	mob.defaultDeathPose(false)
 	mob.newGeoLayer(layer => {

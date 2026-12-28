@@ -60,9 +60,9 @@ EntityEvents.spawned('minecraft:item', event => {
 // Run the spawn check when the server loads.
 ServerEvents.loaded(event => {
 	// Select the Overworld.
-	const l = event.server.overworld()
+	let l = event.server.overworld()
 	// Choose X, Y and Z for the block.
-	const b = l.getBlock(0, 80, 0)
+	let b = l.getBlock(0, 80, 0)
 	checking = true
 	b.spawnLightning(true)
 	// Supply X, Y, Z and the visual-only flag.

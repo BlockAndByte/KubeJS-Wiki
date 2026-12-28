@@ -37,7 +37,7 @@ Right-click a black concrete with your main hand. Read the result in the server 
 BlockEvents.rightClicked('minecraft:black_concrete', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
-	const player = event.player
+	let player = event.player
 	console.info('player-advancement ' + player.isAdvancementDone('minecraft:story/mine_stone'))
 })
 ```

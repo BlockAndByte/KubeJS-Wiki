@@ -29,7 +29,7 @@ Counts the tag keys on the item. The example checks only whether the count is po
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
-	const obj = Item.of('minecraft:oak_planks').item
+	let obj = Item.of('minecraft:oak_planks').item
 	console.info('Read tag keys for oak planks = ' + (obj.tagKeys.size() > 0))
 })
 ```

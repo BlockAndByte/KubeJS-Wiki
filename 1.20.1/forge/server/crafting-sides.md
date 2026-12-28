@@ -42,7 +42,7 @@ ItemEvents.smelted('minecraft:iron_ingot', event => smelted++)
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('craft', event => {
 	// Access the player who sent the craft message.
-	const p = event.player
+	let p = event.player
 
 	p.inventoryMenu.getSlot(1).set(Item.of('minecraft:flint'))
 	p.inventoryMenu.getSlot(2).set(Item.of('minecraft:iron_ingot'))
@@ -51,18 +51,18 @@ NetworkEvents.dataReceived('craft', event => {
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('cook', event => {
 	// Use the player who requested the furnace.
-	const p = event.player
+	let p = event.player
 	console.info(
 		'tools ' +
 			p.getInventory().countItem(Item.of('minecraft:flint_and_steel').item)
 	)
 
 	// Choose the block two blocks east of the player.
-	const pos = p.blockPosition().east(2)
+	let pos = p.blockPosition().east(2)
 	// Choose where to handle a crafted result.
 	p.level.getBlock(pos.x, pos.y, pos.z).set('minecraft:furnace')
 	// Read the new furnace block entity.
-	const be = p.level.getBlockEntity(pos)
+	let be = p.level.getBlockEntity(pos)
 	// Choose where to handle a crafted result.
 	be.setItem(0, Item.of('minecraft:raw_iron'))
 	// Choose where to handle a crafted result.
@@ -72,7 +72,7 @@ NetworkEvents.dataReceived('cook', event => {
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('end', event => {
 	// Report the final inventory of the player who sent the end message.
-	const p = event.player
+	let p = event.player
 	console.info(
 		'server ' +
 			[

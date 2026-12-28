@@ -30,7 +30,7 @@ Pass the joining player to `ApothGem.createRandomGem(player)` and check the retu
 // Generate a gem for the current player without changing the inventory.
 PlayerEvents.loggedIn(event => {
 	// Create a random stack using the player context.
-	const gem = ApothGem.createRandomGem(event.player)
+	let gem = ApothGem.createRandomGem(event.player)
 	console.info('Random gem valid ' + ApothGem.isValidGem(gem))
 })
 ```

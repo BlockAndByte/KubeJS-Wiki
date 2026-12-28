@@ -36,7 +36,7 @@ Save this in `kubejs/server_scripts/rangedjs_change-vanilla-crossbow-charge-sett
 // Change the charge settings of the existing crossbow.
 ServerEvents.loaded(event => {
 	// Get the vanilla item shared by crossbow stacks.
-	const crossbow = Item.of('minecraft:crossbow').item
+	let crossbow = Item.of('minecraft:crossbow').item
 	crossbow.crossbow(properties => {
 		properties.modifyCrossbow(settings => {
 			// Set the base charge time in ticks.

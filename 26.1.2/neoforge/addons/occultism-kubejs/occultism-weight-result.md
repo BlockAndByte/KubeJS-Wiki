@@ -38,7 +38,7 @@ PlayerEvents.tick(event => {
 	weightresultChecked = true
 	// Create a result containing two sticks with weight five.
 	// Item, count, selection weight.
-	const output = WeightedRecipeResult.of('minecraft:stick', 2, 5)
+	let output = WeightedRecipeResult.of('minecraft:stick', 2, 5)
 	console.info('Output weight ' + output.stack.getCount() + '/' + output.weight())
 })
 ```

@@ -5599,6 +5599,10 @@
         "topic_id": "core.server.dungeon-weight",
         "blocks": 1
       },
+      "core.server.export-mod-recipes.example1": {
+        "topic_id": "core.server.export-mod-recipes",
+        "blocks": 1
+      },
       "core.server.filter-planks.example1": {
         "topic_id": "core.server.filter-planks",
         "blocks": 1
@@ -6765,6 +6769,714 @@
       },
       "addon.kubejs-tfc.temporarily-advance-the-calendar.example1": {
         "topic_id": "addon.kubejs-tfc.temporarily-advance-the-calendar",
+        "blocks": 1
+      },
+      "addon.kubethaum.addendum.example1": {
+        "topic_id": "addon.kubethaum.addendum",
+        "blocks": 1
+      },
+      "addon.kubethaum.advance-notes.example1": {
+        "topic_id": "addon.kubethaum.advance-notes",
+        "blocks": 1
+      },
+      "addon.kubethaum.advance-ready.example1": {
+        "topic_id": "addon.kubethaum.advance-ready",
+        "blocks": 1
+      },
+      "addon.kubethaum.aer-crystals.example1": {
+        "topic_id": "addon.kubethaum.aer-crystals",
+        "blocks": 1
+      },
+      "addon.kubethaum.alchemy-points.example1": {
+        "topic_id": "addon.kubethaum.alchemy-points",
+        "blocks": 1
+      },
+      "addon.kubethaum.alembic-terra.example1": {
+        "topic_id": "addon.kubethaum.alembic-terra",
+        "blocks": 1
+      },
+      "addon.kubethaum.all-research.example1": {
+        "topic_id": "addon.kubethaum.all-research",
+        "blocks": 1
+      },
+      "addon.kubethaum.arcane-aura.example1": {
+        "topic_id": "addon.kubethaum.arcane-aura",
+        "blocks": 1
+      },
+      "addon.kubethaum.arcane-cost.example1": {
+        "topic_id": "addon.kubethaum.arcane-cost",
+        "blocks": 1
+      },
+      "addon.kubethaum.arcane-crystals.example1": {
+        "topic_id": "addon.kubethaum.arcane-crystals",
+        "blocks": 1
+      },
+      "addon.kubethaum.arcane-wand.example1": {
+        "topic_id": "addon.kubethaum.arcane-wand",
+        "blocks": 1
+      },
+      "addon.kubethaum.aspect-cost.example1": {
+        "topic_id": "addon.kubethaum.aspect-cost",
+        "blocks": 1
+      },
+      "addon.kubethaum.aura-cast-chunk.example1": {
+        "topic_id": "addon.kubethaum.aura-cast-chunk",
+        "blocks": 1
+      },
+      "addon.kubethaum.aura-cast-flux.example1": {
+        "topic_id": "addon.kubethaum.aura-cast-flux",
+        "blocks": 1
+      },
+      "addon.kubethaum.aura-room.example1": {
+        "topic_id": "addon.kubethaum.aura-room",
+        "blocks": 1
+      },
+      "addon.kubethaum.aura.example1": {
+        "topic_id": "addon.kubethaum.aura",
+        "blocks": 1
+      },
+      "addon.kubethaum.award-reader.example1": {
+        "topic_id": "addon.kubethaum.award-reader",
+        "blocks": 1
+      },
+      "addon.kubethaum.base-aspects.example1": {
+        "topic_id": "addon.kubethaum.base-aspects",
+        "blocks": 1
+      },
+      "addon.kubethaum.bench-brick.example1": {
+        "topic_id": "addon.kubethaum.bench-brick",
+        "blocks": 1
+      },
+      "addon.kubethaum.bench-crystals.example1": {
+        "topic_id": "addon.kubethaum.bench-crystals",
+        "blocks": 1
+      },
+      "addon.kubethaum.bench-discount.example1": {
+        "topic_id": "addon.kubethaum.bench-discount",
+        "blocks": 1
+      },
+      "addon.kubethaum.bench-expensive.example1": {
+        "topic_id": "addon.kubethaum.bench-expensive",
+        "blocks": 1
+      },
+      "addon.kubethaum.bench-ignis.example1": {
+        "topic_id": "addon.kubethaum.bench-ignis",
+        "blocks": 1
+      },
+      "addon.kubethaum.bench-no-aura.example1": {
+        "topic_id": "addon.kubethaum.bench-no-aura",
+        "blocks": 1
+      },
+      "addon.kubethaum.bench-pass.example1": {
+        "topic_id": "addon.kubethaum.bench-pass",
+        "blocks": 1
+      },
+      "addon.kubethaum.bench-read.example1": {
+        "topic_id": "addon.kubethaum.bench-read",
+        "blocks": 1
+      },
+      "addon.kubethaum.bench-waiver.example1": {
+        "topic_id": "addon.kubethaum.bench-waiver",
+        "blocks": 1
+      },
+      "addon.kubethaum.book-sticks.example1": {
+        "topic_id": "addon.kubethaum.book-sticks",
+        "blocks": 1
+      },
+      "addon.kubethaum.boots-warp.example1": {
+        "topic_id": "addon.kubethaum.boots-warp",
+        "blocks": 1
+      },
+      "addon.kubethaum.cast-style-value.example1": {
+        "topic_id": "addon.kubethaum.cast-style-value",
+        "blocks": 1
+      },
+      "addon.kubethaum.category-art.example1": {
+        "topic_id": "addon.kubethaum.category-art",
+        "blocks": 1
+      },
+      "addon.kubethaum.category-edit.example1": {
+        "topic_id": "addon.kubethaum.category-edit",
+        "blocks": 1
+      },
+      "addon.kubethaum.category.example1": {
+        "topic_id": "addon.kubethaum.category",
+        "blocks": 1
+      },
+      "addon.kubethaum.channel-notes.example1": {
+        "topic_id": "addon.kubethaum.channel-notes",
+        "blocks": 1
+      },
+      "addon.kubethaum.charge-notes.example1": {
+        "topic_id": "addon.kubethaum.charge-notes",
+        "blocks": 1
+      },
+      "addon.kubethaum.charge-warp.example1": {
+        "topic_id": "addon.kubethaum.charge-warp",
+        "blocks": 1
+      },
+      "addon.kubethaum.check-research-entry.example1": {
+        "topic_id": "addon.kubethaum.check-research-entry",
+        "blocks": 1
+      },
+      "addon.kubethaum.clay-maker.example1": {
+        "topic_id": "addon.kubethaum.clay-maker",
+        "blocks": 1
+      },
+      "addon.kubethaum.clay-source.example1": {
+        "topic_id": "addon.kubethaum.clay-source",
+        "blocks": 1
+      },
+      "addon.kubethaum.coal-dropper.example1": {
+        "topic_id": "addon.kubethaum.coal-dropper",
+        "blocks": 1
+      },
+      "addon.kubethaum.construct.example1": {
+        "topic_id": "addon.kubethaum.construct",
+        "blocks": 1
+      },
+      "addon.kubethaum.crucible-access.example1": {
+        "topic_id": "addon.kubethaum.crucible-access",
+        "blocks": 1
+      },
+      "addon.kubethaum.crucible-coal.example1": {
+        "topic_id": "addon.kubethaum.crucible-coal",
+        "blocks": 1
+      },
+      "addon.kubethaum.crucible-drop.example1": {
+        "topic_id": "addon.kubethaum.crucible-drop",
+        "blocks": 1
+      },
+      "addon.kubethaum.crucible-early.example1": {
+        "topic_id": "addon.kubethaum.crucible-early",
+        "blocks": 1
+      },
+      "addon.kubethaum.crucible-gravel.example1": {
+        "topic_id": "addon.kubethaum.crucible-gravel",
+        "blocks": 1
+      },
+      "addon.kubethaum.crucible-output.example1": {
+        "topic_id": "addon.kubethaum.crucible-output",
+        "blocks": 1
+      },
+      "addon.kubethaum.crucible-pair.example1": {
+        "topic_id": "addon.kubethaum.crucible-pair",
+        "blocks": 1
+      },
+      "addon.kubethaum.crucible-result.example1": {
+        "topic_id": "addon.kubethaum.crucible-result",
+        "blocks": 1
+      },
+      "addon.kubethaum.crucible-stages.example1": {
+        "topic_id": "addon.kubethaum.crucible-stages",
+        "blocks": 1
+      },
+      "addon.kubethaum.crucible-substitute.example1": {
+        "topic_id": "addon.kubethaum.crucible-substitute",
+        "blocks": 1
+      },
+      "addon.kubethaum.decompose.example1": {
+        "topic_id": "addon.kubethaum.decompose",
+        "blocks": 1
+      },
+      "addon.kubethaum.delay-spell.example1": {
+        "topic_id": "addon.kubethaum.delay-spell",
+        "blocks": 1
+      },
+      "addon.kubethaum.dirt-notes.example1": {
+        "topic_id": "addon.kubethaum.dirt-notes",
+        "blocks": 1
+      },
+      "addon.kubethaum.drain-vis.example1": {
+        "topic_id": "addon.kubethaum.drain-vis",
+        "blocks": 1
+      },
+      "addon.kubethaum.field-notes.example1": {
+        "topic_id": "addon.kubethaum.field-notes",
+        "blocks": 1
+      },
+      "addon.kubethaum.filter-targets.example1": {
+        "topic_id": "addon.kubethaum.filter-targets",
+        "blocks": 1
+      },
+      "addon.kubethaum.finish-alchemy.example1": {
+        "topic_id": "addon.kubethaum.finish-alchemy",
+        "blocks": 1
+      },
+      "addon.kubethaum.finish-notes.example1": {
+        "topic_id": "addon.kubethaum.finish-notes",
+        "blocks": 1
+      },
+      "addon.kubethaum.flux.example1": {
+        "topic_id": "addon.kubethaum.flux",
+        "blocks": 1
+      },
+      "addon.kubethaum.focus-book.example1": {
+        "topic_id": "addon.kubethaum.focus-book",
+        "blocks": 1
+      },
+      "addon.kubethaum.focus-follow.example1": {
+        "topic_id": "addon.kubethaum.focus-follow",
+        "blocks": 1
+      },
+      "addon.kubethaum.focus-reserve.example1": {
+        "topic_id": "addon.kubethaum.focus-reserve",
+        "blocks": 1
+      },
+      "addon.kubethaum.focus-start.example1": {
+        "topic_id": "addon.kubethaum.focus-start",
+        "blocks": 1
+      },
+      "addon.kubethaum.focus-style.example1": {
+        "topic_id": "addon.kubethaum.focus-style",
+        "blocks": 1
+      },
+      "addon.kubethaum.focus-summary.example1": {
+        "topic_id": "addon.kubethaum.focus-summary",
+        "blocks": 1
+      },
+      "addon.kubethaum.forget-notes.example1": {
+        "topic_id": "addon.kubethaum.forget-notes",
+        "blocks": 1
+      },
+      "addon.kubethaum.gate-entry.example1": {
+        "topic_id": "addon.kubethaum.gate-entry",
+        "blocks": 1
+      },
+      "addon.kubethaum.gate-negative.example1": {
+        "topic_id": "addon.kubethaum.gate-negative",
+        "blocks": 1
+      },
+      "addon.kubethaum.gate-positive.example1": {
+        "topic_id": "addon.kubethaum.gate-positive",
+        "blocks": 1
+      },
+      "addon.kubethaum.grant-alchemy.example1": {
+        "topic_id": "addon.kubethaum.grant-alchemy",
+        "blocks": 1
+      },
+      "addon.kubethaum.heal-context.example1": {
+        "topic_id": "addon.kubethaum.heal-context",
+        "blocks": 1
+      },
+      "addon.kubethaum.heal-setting.example1": {
+        "topic_id": "addon.kubethaum.heal-setting",
+        "blocks": 1
+      },
+      "addon.kubethaum.infusion-result.example1": {
+        "topic_id": "addon.kubethaum.infusion-result",
+        "blocks": 1
+      },
+      "addon.kubethaum.inspect-tree.example1": {
+        "topic_id": "addon.kubethaum.inspect-tree",
+        "blocks": 1
+      },
+      "addon.kubethaum.jar-check.example1": {
+        "topic_id": "addon.kubethaum.jar-check",
+        "blocks": 1
+      },
+      "addon.kubethaum.jar-item.example1": {
+        "topic_id": "addon.kubethaum.jar-item",
+        "blocks": 1
+      },
+      "addon.kubethaum.jar-label.example1": {
+        "topic_id": "addon.kubethaum.jar-label",
+        "blocks": 1
+      },
+      "addon.kubethaum.jar-mark.example1": {
+        "topic_id": "addon.kubethaum.jar-mark",
+        "blocks": 1
+      },
+      "addon.kubethaum.jar-overflow.example1": {
+        "topic_id": "addon.kubethaum.jar-overflow",
+        "blocks": 1
+      },
+      "addon.kubethaum.jar-place.example1": {
+        "topic_id": "addon.kubethaum.jar-place",
+        "blocks": 1
+      },
+      "addon.kubethaum.jar-top-up.example1": {
+        "topic_id": "addon.kubethaum.jar-top-up",
+        "blocks": 1
+      },
+      "addon.kubethaum.jar-transfer.example1": {
+        "topic_id": "addon.kubethaum.jar-transfer",
+        "blocks": 1
+      },
+      "addon.kubethaum.kubethaum-infernal-bonus.example1": {
+        "topic_id": "addon.kubethaum.kubethaum-infernal-bonus",
+        "blocks": 1
+      },
+      "addon.kubethaum.meter-block.example1": {
+        "topic_id": "addon.kubethaum.meter-block",
+        "blocks": 1
+      },
+      "addon.kubethaum.meter-knowledge.example1": {
+        "topic_id": "addon.kubethaum.meter-knowledge",
+        "blocks": 1
+      },
+      "addon.kubethaum.meter-known.example1": {
+        "topic_id": "addon.kubethaum.meter-known",
+        "blocks": 1
+      },
+      "addon.kubethaum.notes-theory.example1": {
+        "topic_id": "addon.kubethaum.notes-theory",
+        "blocks": 1
+      },
+      "addon.kubethaum.on-advanced.example1": {
+        "topic_id": "addon.kubethaum.on-advanced",
+        "blocks": 1
+      },
+      "addon.kubethaum.on-completed.example1": {
+        "topic_id": "addon.kubethaum.on-completed",
+        "blocks": 1
+      },
+      "addon.kubethaum.on-knowledge.example1": {
+        "topic_id": "addon.kubethaum.on-knowledge",
+        "blocks": 1
+      },
+      "addon.kubethaum.on-unlocked.example1": {
+        "topic_id": "addon.kubethaum.on-unlocked",
+        "blocks": 1
+      },
+      "addon.kubethaum.open-notes.example1": {
+        "topic_id": "addon.kubethaum.open-notes",
+        "blocks": 1
+      },
+      "addon.kubethaum.phial-room.example1": {
+        "topic_id": "addon.kubethaum.phial-room",
+        "blocks": 1
+      },
+      "addon.kubethaum.phial-test.example1": {
+        "topic_id": "addon.kubethaum.phial-test",
+        "blocks": 1
+      },
+      "addon.kubethaum.phial.example1": {
+        "topic_id": "addon.kubethaum.phial",
+        "blocks": 1
+      },
+      "addon.kubethaum.popup-notes.example1": {
+        "topic_id": "addon.kubethaum.popup-notes",
+        "blocks": 1
+      },
+      "addon.kubethaum.pot-source.example1": {
+        "topic_id": "addon.kubethaum.pot-source",
+        "blocks": 1
+      },
+      "addon.kubethaum.prepare-alchemy.example1": {
+        "topic_id": "addon.kubethaum.prepare-alchemy",
+        "blocks": 1
+      },
+      "addon.kubethaum.pressure.example1": {
+        "topic_id": "addon.kubethaum.pressure",
+        "blocks": 1
+      },
+      "addon.kubethaum.recipe-stage.example1": {
+        "topic_id": "addon.kubethaum.recipe-stage",
+        "blocks": 1
+      },
+      "addon.kubethaum.registry-entry.example1": {
+        "topic_id": "addon.kubethaum.registry-entry",
+        "blocks": 1
+      },
+      "addon.kubethaum.remove-aspects.example1": {
+        "topic_id": "addon.kubethaum.remove-aspects",
+        "blocks": 1
+      },
+      "addon.kubethaum.remove-infernal-bonus.example1": {
+        "topic_id": "addon.kubethaum.remove-infernal-bonus",
+        "blocks": 1
+      },
+      "addon.kubethaum.replace-aspects.example1": {
+        "topic_id": "addon.kubethaum.replace-aspects",
+        "blocks": 1
+      },
+      "addon.kubethaum.replace-entry.example1": {
+        "topic_id": "addon.kubethaum.replace-entry",
+        "blocks": 1
+      },
+      "addon.kubethaum.replace-infernal-bonus.example1": {
+        "topic_id": "addon.kubethaum.replace-infernal-bonus",
+        "blocks": 1
+      },
+      "addon.kubethaum.require-entry.example1": {
+        "topic_id": "addon.kubethaum.require-entry",
+        "blocks": 1
+      },
+      "addon.kubethaum.require-stage.example1": {
+        "topic_id": "addon.kubethaum.require-stage",
+        "blocks": 1
+      },
+      "addon.kubethaum.research-copy.example1": {
+        "topic_id": "addon.kubethaum.research-copy",
+        "blocks": 1
+      },
+      "addon.kubethaum.research-cow.example1": {
+        "topic_id": "addon.kubethaum.research-cow",
+        "blocks": 1
+      },
+      "addon.kubethaum.research-links.example1": {
+        "topic_id": "addon.kubethaum.research-links",
+        "blocks": 1
+      },
+      "addon.kubethaum.research-rule.example1": {
+        "topic_id": "addon.kubethaum.research-rule",
+        "blocks": 1
+      },
+      "addon.kubethaum.research-state.example1": {
+        "topic_id": "addon.kubethaum.research-state",
+        "blocks": 1
+      },
+      "addon.kubethaum.reset-research.example1": {
+        "topic_id": "addon.kubethaum.reset-research",
+        "blocks": 1
+      },
+      "addon.kubethaum.revoke-alchemy.example1": {
+        "topic_id": "addon.kubethaum.revoke-alchemy",
+        "blocks": 1
+      },
+      "addon.kubethaum.scan-aspects.example1": {
+        "topic_id": "addon.kubethaum.scan-aspects",
+        "blocks": 1
+      },
+      "addon.kubethaum.scan-progress.example1": {
+        "topic_id": "addon.kubethaum.scan-progress",
+        "blocks": 1
+      },
+      "addon.kubethaum.scan-stack.example1": {
+        "topic_id": "addon.kubethaum.scan-stack",
+        "blocks": 1
+      },
+      "addon.kubethaum.scripted-spell.example1": {
+        "topic_id": "addon.kubethaum.scripted-spell",
+        "blocks": 1
+      },
+      "addon.kubethaum.skip-notes.example1": {
+        "topic_id": "addon.kubethaum.skip-notes",
+        "blocks": 1
+      },
+      "addon.kubethaum.soap-ward.example1": {
+        "topic_id": "addon.kubethaum.soap-ward",
+        "blocks": 1
+      },
+      "addon.kubethaum.soap-warp.example1": {
+        "topic_id": "addon.kubethaum.soap-warp",
+        "blocks": 1
+      },
+      "addon.kubethaum.spell-cast.example1": {
+        "topic_id": "addon.kubethaum.spell-cast",
+        "blocks": 1
+      },
+      "addon.kubethaum.spell-casted.example1": {
+        "topic_id": "addon.kubethaum.spell-casted",
+        "blocks": 1
+      },
+      "addon.kubethaum.spell-complexity-limit.example1": {
+        "topic_id": "addon.kubethaum.spell-complexity-limit",
+        "blocks": 1
+      },
+      "addon.kubethaum.spell-effect.example1": {
+        "topic_id": "addon.kubethaum.spell-effect",
+        "blocks": 1
+      },
+      "addon.kubethaum.spell-empty-node.example1": {
+        "topic_id": "addon.kubethaum.spell-empty-node",
+        "blocks": 1
+      },
+      "addon.kubethaum.spell-first-hit.example1": {
+        "topic_id": "addon.kubethaum.spell-first-hit",
+        "blocks": 1
+      },
+      "addon.kubethaum.spell-fx.example1": {
+        "topic_id": "addon.kubethaum.spell-fx",
+        "blocks": 1
+      },
+      "addon.kubethaum.spell-hit-face.example1": {
+        "topic_id": "addon.kubethaum.spell-hit-face",
+        "blocks": 1
+      },
+      "addon.kubethaum.spell-inscribe.example1": {
+        "topic_id": "addon.kubethaum.spell-inscribe",
+        "blocks": 1
+      },
+      "addon.kubethaum.spell-miss.example1": {
+        "topic_id": "addon.kubethaum.spell-miss",
+        "blocks": 1
+      },
+      "addon.kubethaum.spell-node.example1": {
+        "topic_id": "addon.kubethaum.spell-node",
+        "blocks": 1
+      },
+      "addon.kubethaum.spell-trace.example1": {
+        "topic_id": "addon.kubethaum.spell-trace",
+        "blocks": 1
+      },
+      "addon.kubethaum.spell-vis-limit.example1": {
+        "topic_id": "addon.kubethaum.spell-vis-limit",
+        "blocks": 1
+      },
+      "addon.kubethaum.spell-weak-effect.example1": {
+        "topic_id": "addon.kubethaum.spell-weak-effect",
+        "blocks": 1
+      },
+      "addon.kubethaum.stage-edit.example1": {
+        "topic_id": "addon.kubethaum.stage-edit",
+        "blocks": 1
+      },
+      "addon.kubethaum.stage-order.example1": {
+        "topic_id": "addon.kubethaum.stage-order",
+        "blocks": 1
+      },
+      "addon.kubethaum.stage-pay.example1": {
+        "topic_id": "addon.kubethaum.stage-pay",
+        "blocks": 1
+      },
+      "addon.kubethaum.taint-check.example1": {
+        "topic_id": "addon.kubethaum.taint-check",
+        "blocks": 1
+      },
+      "addon.kubethaum.taint-origin.example1": {
+        "topic_id": "addon.kubethaum.taint-origin",
+        "blocks": 1
+      },
+      "addon.kubethaum.tube-filter.example1": {
+        "topic_id": "addon.kubethaum.tube-filter",
+        "blocks": 1
+      },
+      "addon.kubethaum.tube-monitor.example1": {
+        "topic_id": "addon.kubethaum.tube-monitor",
+        "blocks": 1
+      },
+      "addon.kubethaum.tube-phial.example1": {
+        "topic_id": "addon.kubethaum.tube-phial",
+        "blocks": 1
+      },
+      "addon.kubethaum.tube-terra.example1": {
+        "topic_id": "addon.kubethaum.tube-terra",
+        "blocks": 1
+      },
+      "addon.kubethaum.wand-aura-check.example1": {
+        "topic_id": "addon.kubethaum.wand-aura-check",
+        "blocks": 1
+      },
+      "addon.kubethaum.wand-boost.example1": {
+        "topic_id": "addon.kubethaum.wand-boost",
+        "blocks": 1
+      },
+      "addon.kubethaum.wand-charged.example1": {
+        "topic_id": "addon.kubethaum.wand-charged",
+        "blocks": 1
+      },
+      "addon.kubethaum.wand-cleanup.example1": {
+        "topic_id": "addon.kubethaum.wand-cleanup",
+        "blocks": 1
+      },
+      "addon.kubethaum.wand-copy.example1": {
+        "topic_id": "addon.kubethaum.wand-copy",
+        "blocks": 1
+      },
+      "addon.kubethaum.wand-creature.example1": {
+        "topic_id": "addon.kubethaum.wand-creature",
+        "blocks": 1
+      },
+      "addon.kubethaum.wand-cutoff.example1": {
+        "topic_id": "addon.kubethaum.wand-cutoff",
+        "blocks": 1
+      },
+      "addon.kubethaum.wand-discount.example1": {
+        "topic_id": "addon.kubethaum.wand-discount",
+        "blocks": 1
+      },
+      "addon.kubethaum.wand-dry.example1": {
+        "topic_id": "addon.kubethaum.wand-dry",
+        "blocks": 1
+      },
+      "addon.kubethaum.wand-flight.example1": {
+        "topic_id": "addon.kubethaum.wand-flight",
+        "blocks": 1
+      },
+      "addon.kubethaum.wand-flux.example1": {
+        "topic_id": "addon.kubethaum.wand-flux",
+        "blocks": 1
+      },
+      "addon.kubethaum.wand-guard-charge.example1": {
+        "topic_id": "addon.kubethaum.wand-guard-charge",
+        "blocks": 1
+      },
+      "addon.kubethaum.wand-guard.example1": {
+        "topic_id": "addon.kubethaum.wand-guard",
+        "blocks": 1
+      },
+      "addon.kubethaum.wand-heal.example1": {
+        "topic_id": "addon.kubethaum.wand-heal",
+        "blocks": 1
+      },
+      "addon.kubethaum.wand-node.example1": {
+        "topic_id": "addon.kubethaum.wand-node",
+        "blocks": 1
+      },
+      "addon.kubethaum.wand-notes.example1": {
+        "topic_id": "addon.kubethaum.wand-notes",
+        "blocks": 1
+      },
+      "addon.kubethaum.wand-offhand-warp.example1": {
+        "topic_id": "addon.kubethaum.wand-offhand-warp",
+        "blocks": 1
+      },
+      "addon.kubethaum.wand-path.example1": {
+        "topic_id": "addon.kubethaum.wand-path",
+        "blocks": 1
+      },
+      "addon.kubethaum.wand-practice.example1": {
+        "topic_id": "addon.kubethaum.wand-practice",
+        "blocks": 1
+      },
+      "addon.kubethaum.wand-pulses.example1": {
+        "topic_id": "addon.kubethaum.wand-pulses",
+        "blocks": 1
+      },
+      "addon.kubethaum.wand-release.example1": {
+        "topic_id": "addon.kubethaum.wand-release",
+        "blocks": 1
+      },
+      "addon.kubethaum.wand-route.example1": {
+        "topic_id": "addon.kubethaum.wand-route",
+        "blocks": 1
+      },
+      "addon.kubethaum.wand-sky.example1": {
+        "topic_id": "addon.kubethaum.wand-sky",
+        "blocks": 1
+      },
+      "addon.kubethaum.wand-stone.example1": {
+        "topic_id": "addon.kubethaum.wand-stone",
+        "blocks": 1
+      },
+      "addon.kubethaum.wand-stop.example1": {
+        "topic_id": "addon.kubethaum.wand-stop",
+        "blocks": 1
+      },
+      "addon.kubethaum.wand-style.example1": {
+        "topic_id": "addon.kubethaum.wand-style",
+        "blocks": 1
+      },
+      "addon.kubethaum.wand-theory.example1": {
+        "topic_id": "addon.kubethaum.wand-theory",
+        "blocks": 1
+      },
+      "addon.kubethaum.wand-training.example1": {
+        "topic_id": "addon.kubethaum.wand-training",
+        "blocks": 1
+      },
+      "addon.kubethaum.wand-vis.example1": {
+        "topic_id": "addon.kubethaum.wand-vis",
+        "blocks": 1
+      },
+      "addon.kubethaum.warp-limit.example1": {
+        "topic_id": "addon.kubethaum.warp-limit",
+        "blocks": 1
+      },
+      "addon.kubethaum.warp.example1": {
+        "topic_id": "addon.kubethaum.warp",
         "blocks": 1
       },
       "addon.lootjs.add-a-reward-only-when-missing.example1": {

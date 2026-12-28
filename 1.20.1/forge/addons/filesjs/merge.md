@@ -38,7 +38,7 @@ Requires [FilesJS 1.3](https://modrinth.com/mod/filesjs/version/E3cCzPpn).
 // Combine two lists of fruit when the server loads.
 ServerEvents.loaded(event => {
 	// Skip the example if its folder is already present.
-	const dir = 'kubejs/fruit-lists/'
+	let dir = 'kubejs/fruit-lists/'
 	if (FilesJS.exists(dir)) return
 	FilesJS.createDirectory(dir)
 	// Start with an empty text file.
@@ -53,7 +53,7 @@ ServerEvents.loaded(event => {
 	// Rename the output using its old and new paths.
 	FilesJS.renameFile(dir + 'both.txt', dir + 'fruit.txt')
 	// Collect nonempty lines in the order the callback receives them.
-	const names = []
+	let names = []
 	// Read fruit.txt and pass each line to the callback.
 	FilesJS.processLargeFile(dir + 'fruit.txt', line => {
 		if (String(line).length > 0) names.push(line)

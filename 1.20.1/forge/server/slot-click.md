@@ -50,7 +50,7 @@ The last argument to `slot.clicked` controls whether the slot handles the click 
 // The channel selects which messages reach this function.
 NetworkEvents.dataReceived('menu', event => {
 	// Open the menu for the sender.
-	const p = event.player
+	let p = event.player
 
 	// Handle chest slot clicks.
 	p.openChestGUI('Clicks', 1, gui => {

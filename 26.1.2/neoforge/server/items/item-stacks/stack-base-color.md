@@ -32,7 +32,7 @@ related:
 ServerEvents.loaded(event => {
 	// Create the item stack used below.
 	// Item ID, component values.
-	const stack = Item.of('minecraft:shield', {
+	let stack = Item.of('minecraft:shield', {
 		'minecraft:base_color': 'blue'
 	})
 	console.info('stack-base-color ' + stack.toItemString())

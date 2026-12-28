@@ -37,7 +37,7 @@ section: Addons
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Store the path text for use below.
-	const path = 'kubejs/filesjs-example.txt'
+	let path = 'kubejs/filesjs-example.txt'
 	// Path, lines.
 	FilesJS.writeLines(path, ['oak log', 'oak planks', 'birch log'])
 	// Path, search term.

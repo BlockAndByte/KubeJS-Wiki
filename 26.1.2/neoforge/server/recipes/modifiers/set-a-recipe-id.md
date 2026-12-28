@@ -36,7 +36,7 @@ Use `.id()` to give a recipe a stable name. The output item and recipe ID can di
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
 	// Store the identifier for reuse below.
-	const id = 'minecraft:stone_bricks_from_stone_stonecutting'
+	let id = 'minecraft:stone_bricks_from_stone_stonecutting'
 	// Remove the entries matching this filter.
 	event.remove({ id })
 	// Add the stonecutter recipe configured below.

@@ -52,11 +52,11 @@ related:
 ServerEvents.loaded(event => {
 	// Store the of tag result in two.
 	// ID, count.
-	const two = SizedIngredient.ofTag('minecraft:planks', 2)
+	let two = SizedIngredient.ofTag('minecraft:planks', 2)
 	// Ingredient, required count.
-	const other = SizedIngredient.of(Ingredient.of('minecraft:stick'), 2)
+	let other = SizedIngredient.of(Ingredient.of('minecraft:stick'), 2)
 	// Build a sized ingredient from the existing one.
-	const copy = SizedIngredient.of(other)
+	let copy = SizedIngredient.of(other)
 	console.info(
 		'ingredient-sized-tag ' +
 			// Item, count.

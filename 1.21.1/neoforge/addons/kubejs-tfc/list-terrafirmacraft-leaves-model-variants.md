@@ -39,13 +39,13 @@ global.leavesModels = {}
 // Register the sample block and configure its model callback.
 StartupEvents.registry('block', event => {
 	// Supply the block ID and TerraFirmaCraft builder type.
-	const block = event.create('kubejs:sample_leaves', 'tfc:leaves')
+	let block = event.create('kubejs:sample_leaves', 'tfc:leaves')
 	// Supply the related block ID and its configuration callback.
 	block.flowerOffset(2).fallenLeaves('kubejs:fallen', leaves => {})
 	// Receive the model variant and its model generator.
 	block.dynamicModel((part, model) => {
 		// Read the generated model ID for this variant.
-		const id = String(part.model(block))
+		let id = String(part.model(block))
 		global.leavesModels[part.str()] = id
 		model.parent('minecraft:block/stone')
 	})

@@ -36,7 +36,7 @@ Read `.string` on the components returned by `TextIcons.yes()`, `TextIcons.no()`
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Collect the icon components in log order.
-	const icons = [
+	let icons = [
 		TextIcons.yes(),
 		TextIcons.no(),
 		TextIcons.warn(),

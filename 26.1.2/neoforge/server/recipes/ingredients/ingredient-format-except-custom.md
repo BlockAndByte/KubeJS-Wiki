@@ -26,7 +26,7 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Match planks other than oak.
-	const ingredient = Ingredient.of('#minecraft:planks').except('minecraft:oak_planks')
+	let ingredient = Ingredient.of('#minecraft:planks').except('minecraft:oak_planks')
 	console.info('ingredient-format-except-custom ' + ingredient.custom)
 })
 ```

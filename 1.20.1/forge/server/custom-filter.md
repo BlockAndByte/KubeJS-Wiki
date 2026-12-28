@@ -28,13 +28,13 @@ Compare the count against the wildcard before trusting a filter. The script remo
 // Check a filter before removing recipes.
 ServerEvents.recipes(event => {
 	// Select the diamond chestplate by ID.
-	const exact = { id: 'minecraft:diamond_chestplate' }
+	let exact = { id: 'minecraft:diamond_chestplate' }
 	// Create a predicate that refuses every recipe.
-	const reject = event.customFilter(r => false)
+	let reject = event.customFilter(r => false)
 	// Try selecting only the chestplate.
-	const single = event.customFilter(r => String(r.id) === 'minecraft:diamond_chestplate')
+	let single = event.customFilter(r => String(r.id) === 'minecraft:diamond_chestplate')
 	// Count all recipes for comparison.
-	const all = event.countRecipes('*')
+	let all = event.countRecipes('*')
 	console.info(
 		'filters ' +
 			[
@@ -48,9 +48,9 @@ ServerEvents.recipes(event => {
 			].join('/')
 	)
 	// Get the shaped recipe constructor.
-	const make = event.getRecipeFunction('minecraft:crafting_shaped')
+	let make = event.getRecipeFunction('minecraft:crafting_shaped')
 	// Request an unknown recipe type.
-	const missing = event.getRecipeFunction('kubejs:no_such_type')
+	let missing = event.getRecipeFunction('kubejs:no_such_type')
 	console.info(
 		'lookup ' +
 			// Check the exact ID and both lookups.

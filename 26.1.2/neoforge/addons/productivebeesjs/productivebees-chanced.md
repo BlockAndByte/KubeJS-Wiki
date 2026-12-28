@@ -47,11 +47,11 @@ Create the stack inside `ServerEvents.loaded`. At the top level, the stack can f
 // Wait until the server has loaded the item components.
 ServerEvents.loaded(event => {
 	// Build a possible output for a diamond bee comb.
-	const diamondComb = ProductiveBees.comb('productivebees:gems/diamond')
+	let diamondComb = ProductiveBees.comb('productivebees:gems/diamond')
 
 	// Set a range of one to three combs at a 25% chance.
 	// Output, min count, max count, chance.
-	const output = ProductiveBees.chancedOutput(diamondComb, 1, 3, 0.25)
+	let output = ProductiveBees.chancedOutput(diamondComb, 1, 3, 0.25)
 
 	// Print the quantity limits and the chance as a fraction.
 	console.info('Comb output ' + [output.min(), output.max(), output.chance()].join('/'))

@@ -36,11 +36,11 @@ Right-click a pink wool with your main hand. Read the result in the server log.
 BlockEvents.rightClicked('minecraft:pink_wool', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
-	const player = event.player
+	let player = event.player
 	// Read the clicked block inventory.
-	const inv = player.inventory
+	let inv = player.inventory
 	// Store the times changed result in before.
-	const before = inv.timesChanged
+	let before = inv.timesChanged
 	player.sendInventoryUpdate()
 	console.info('player-update ' + (inv.timesChanged - before))
 })

@@ -43,13 +43,13 @@ section: Server scripts
 BlockEvents.rightClicked('minecraft:purple_concrete', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
-	const player = event.player
+	let player = event.player
 	// Store the identifier for reuse below.
-	const id = 'minecraft:story/mine_stone'
+	let id = 'minecraft:story/mine_stone'
 	if (player.isAdvancementDone(id)) return
 	player.unlockAdvancement(id)
 	// Check completion before revoking Stone Age.
-	const granted = player.isAdvancementDone(id)
+	let granted = player.isAdvancementDone(id)
 	player.revokeAdvancement(id)
 	console.info('player-advancement-cycle ' + (granted + ' / ' + player.isAdvancementDone(id)))
 })

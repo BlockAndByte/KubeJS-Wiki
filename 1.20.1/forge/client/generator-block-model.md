@@ -29,7 +29,7 @@ Load this client script before joining the test world.
 // Generate a block model.
 ClientEvents.highPriorityAssets(event => {
 	// Get the resource generator for this event.
-	const g = event.generator
+	let g = event.generator
 	// Generate a block model.
 	g.blockModel('kubejs:tile', m => m.parent('minecraft:block/stone'))
 	// Generate a block model.

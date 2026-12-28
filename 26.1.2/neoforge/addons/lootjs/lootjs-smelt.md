@@ -32,7 +32,7 @@ Use `.smelt()` on the iron ore entry to return the smelting result.
 // Edit the bonus chest with LootJS
 LootJS.lootTables(event => {
 	// Find the vanilla bonus chest
-	const table = event.getLootTable('minecraft:chests/spawn_bonus_chest')
+	let table = event.getLootTable('minecraft:chests/spawn_bonus_chest')
 	table.clear()
 	// Smelt iron ore in a loot pool
 	table.createPool(pool => {

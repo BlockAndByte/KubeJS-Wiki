@@ -33,7 +33,7 @@ Call `.clickRunCommand(command)` on a text label. Read `style.clickEvent` to ins
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Build the text component used below.
-	const line = Text.of('Details').clickRunCommand('/help')
+	let line = Text.of('Details').clickRunCommand('/help')
 	console.info('text-click-run ' + line.style.clickEvent)
 })
 ```

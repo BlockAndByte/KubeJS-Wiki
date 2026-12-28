@@ -36,9 +36,9 @@ Read `player.openInventory.containerId` for the current menu ID.
 BlockEvents.rightClicked('minecraft:gray_concrete', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get player from this event.
-	const player = event.player
+	let player = event.player
 	// Store the open inventory result in menu.
-	const menu = player.openInventory
+	let menu = player.openInventory
 	console.info('player-menu ' + menu.containerId)
 })
 ```

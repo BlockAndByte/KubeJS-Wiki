@@ -50,14 +50,14 @@ Save `mob.nbt` before calling `mob.mergeNbt(changes)`. Assign the saved data bac
 BlockEvents.rightClicked('minecraft:oak_log', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Get block from this event.
-	const block = event.block
+	let block = event.block
 	// Create the entity used by this example.
-	const mob = block.createEntity('minecraft:chicken')
+	let mob = block.createEntity('minecraft:chicken')
 	// Read the mob’s NBT.
-	const data = mob.nbt
+	let data = mob.nbt
 	mob.mergeNbt({ Silent: true })
 	// Store the is silent result in quiet.
-	const quiet = mob.silent
+	let quiet = mob.silent
 	mob.nbt = data
 	console.info('entity-nbt ' + [quiet, mob.silent].join(' / '))
 })

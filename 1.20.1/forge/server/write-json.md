@@ -29,9 +29,9 @@ Supply a path relative to the game directory and the JSON element to save.
 // Run when the server loads.
 ServerEvents.loaded(event => {
 	// Choose a file inside the KubeJS directory.
-	const path='kubejs/fruit.json'
+	let path='kubejs/fruit.json'
 	// Parse the fruit name, count and stock list.
-	const raw=JsonIO.parseRaw('{"fruit":"apple","count":3,"stock":[1,2]}')
+	let raw=JsonIO.parseRaw('{"fruit":"apple","count":3,"stock":[1,2]}')
 	// Write the parsed object to the chosen path.
 	JsonIO.write(path,raw)
 })

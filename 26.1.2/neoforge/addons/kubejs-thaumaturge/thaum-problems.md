@@ -47,13 +47,13 @@ PlayerEvents.tick(event => {
 	if (problemsChecked) return
 	problemsChecked = true
 	// Create a focus without putting it in the inventory.
-	const focus = Item.of('thaumaturge:focus_1')
+	let focus = Item.of('thaumaturge:focus_1')
 	// Build a Bolt followed by Fire.
 	// Style, parts.
-	const spell = Spells.chain('instant', ['thaumaturge:bolt', 'thaumaturge:fire'])
+	let spell = Spells.chain('instant', ['thaumaturge:bolt', 'thaumaturge:fire'])
 	// Analyze the spell for this player.
 	// Player, focus, spell.
-	const report = Spells.analyze(event.player, focus, spell)
+	let report = Spells.analyze(event.player, focus, spell)
 	report.problems().forEach(problem => event.player.tell(problem.message()))
 	console.info('Spell problems ' + report.problems().size())
 })

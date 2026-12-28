@@ -34,7 +34,7 @@ Convert degrees to radians. Use `KMath.deg(radians)` for the reverse conversion.
 // Convert degrees and radians.
 ServerEvents.loaded(event => {
 	// Use k as a short name for KMath.
-	const k = KMath
+	let k = KMath
 	console.info(
 		'convert-angles degrees ' +
 			[

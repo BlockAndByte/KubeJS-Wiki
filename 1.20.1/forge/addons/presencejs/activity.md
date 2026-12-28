@@ -28,7 +28,7 @@ Requires [PresenceJS 0.1.0](https://www.curseforge.com/minecraft/mc-mods/presenc
 // Build activity data locally without connecting to Discord.
 ClientEvents.loggedIn(event => {
 	// Fill a new activity with two text fields.
-	const activity = PresenceJS.activity()
+	let activity = PresenceJS.activity()
 	activity.details = 'Harvest'
 	activity.state = 'In the orchard'
 	console.info(activity.toDiscordJson().toString())

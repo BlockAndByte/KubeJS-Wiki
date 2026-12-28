@@ -57,7 +57,7 @@ ToolsJS 0.1.1 accepted `changeFovWhileAiming(false)` on its bow builder. With Ra
 // Register a bow with the ToolsJS builder.
 StartupEvents.registry('item', event => {
 	// Give the item a registry name and choose the bow type.
-	const bow = event.create('kubejs:hunting_bow', 'bow')
+	let bow = event.create('kubejs:hunting_bow', 'bow')
 	// Use the vanilla bow model for the inventory and held item.
 	bow.parentModel('minecraft:item/bow')
 	bow.texture('minecraft:item/bow')

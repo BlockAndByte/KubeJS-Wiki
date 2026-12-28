@@ -26,9 +26,9 @@ Save this in `kubejs/server_scripts/player-lookup.js` and join the world after t
 // Find an online player.
 PlayerEvents.loggedIn(event => {
 	// Use the player who joined.
-	const player = event.player
+	let player = event.player
 	// Look up the player by username.
-	const found = player.server.getPlayer(player.username)
+	let found = player.server.getPlayer(player.username)
 	console.info('Same player: ' + (found != null && found.uuid.equals(player.uuid)))
 })
 ```

@@ -55,7 +55,7 @@ ServerEvents.registry('minecraft:jukebox_song', event => {
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Look up the registered jukebox song.
-	const value = Registry.of('minecraft:jukebox_song').get('kubejs:song_sound')
+	let value = Registry.of('minecraft:jukebox_song').get('kubejs:song_sound')
 	console.info('reg-song-sound ' + value.soundEvent().value().location())
 })
 ```

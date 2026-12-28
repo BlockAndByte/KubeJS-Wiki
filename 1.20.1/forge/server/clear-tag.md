@@ -22,7 +22,7 @@ Clears the stack’s NBT. This concerns stack data, separate from registry tag m
 // Handle the server load event.
 ServerEvents.loaded(event => {
 	// Create a stick with a grade of five.
-	const mark=Item.of('minecraft:stick',{grade:5})
+	let mark=Item.of('minecraft:stick',{grade:5})
 	mark.removeTag()
 })
 ```

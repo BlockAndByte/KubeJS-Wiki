@@ -50,15 +50,15 @@ ServerEvents.loaded(event => {
 	// Wait 25 ticks before running the file operations.
 	event.server.scheduleInTicks(25, () => {
 		// Send each result to the log.
-		const log = value => console.info(value)
+		let log = value => console.info(value)
 		// Keep the files together in the export folder.
-		const dir = 'kubejs/export/fruit/'
+		let dir = 'kubejs/export/fruit/'
 		// Name the original list.
-		const path = dir + 'items.txt'
+		let path = dir + 'items.txt'
 		// Name the temporary copy.
-		const copy = dir + 'copy.txt'
+		let copy = dir + 'copy.txt'
 		// Choose where to move the copy.
-		const moved = dir + 'moved.txt'
+		let moved = dir + 'moved.txt'
 		FilesJS.ensureDirectoryExists(dir)
 		// Write apple to the target file.
 		FilesJS.writeFile(path, 'apple')

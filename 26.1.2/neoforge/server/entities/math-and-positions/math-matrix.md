@@ -30,11 +30,11 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create a 3 by 3 identity matrix.
-	const a = KMath.m3f()
+	let a = KMath.m3f()
 	// Create a 4 by 4 identity matrix.
-	const b = KMath.m4f()
+	let b = KMath.m4f()
 	// X, y, z, w.
-	const q = KMath.quaternion(0, 0, 0, 1)
+	let q = KMath.quaternion(0, 0, 0, 1)
 	console.info('math-matrix ' + (a.m00() + ' ' + a.m01() + ' ' + b.m33() + ' ' + q.w))
 })
 ```

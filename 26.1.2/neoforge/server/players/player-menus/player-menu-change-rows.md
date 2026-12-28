@@ -46,7 +46,7 @@ The example reads `event.hand` from the callback parameter.
 BlockEvents.rightClicked('minecraft:green_concrete', event => {
 	if (event.hand.name() !== 'MAIN_HAND') return
 	// Keep the same player and title when changing the row count.
-	const player = event.player
+	let player = event.player
 	function show(rows) {
 		// Title, rows, menu callback.
 		player.openChestGUI(Text.of('Garden'), rows, menu => {

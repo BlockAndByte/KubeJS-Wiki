@@ -41,7 +41,7 @@ Use `.xp(0.7)` to set the vanilla raw iron furnace recipe’s experience value. 
 // Run this handler when the server loads or reloads recipes.
 ServerEvents.recipes(event => {
 	// Store the identifier for reuse below.
-	const id = 'minecraft:iron_ingot_from_smelting_raw_iron'
+	let id = 'minecraft:iron_ingot_from_smelting_raw_iron'
 	// Remove the entries matching this filter.
 	event.remove({ id })
 	// Add the furnace smelting recipe configured below.

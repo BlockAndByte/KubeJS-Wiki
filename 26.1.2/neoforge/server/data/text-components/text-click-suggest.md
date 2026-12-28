@@ -33,7 +33,7 @@ Call `.clickSuggestCommand(command)` on a text label. Read `style.clickEvent` to
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Build the text component used below.
-	const line = Text.of('Details').clickSuggestCommand('/help')
+	let line = Text.of('Details').clickSuggestCommand('/help')
 	console.info('text-click-suggest ' + line.style.clickEvent)
 })
 ```

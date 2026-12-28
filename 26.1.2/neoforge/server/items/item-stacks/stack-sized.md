@@ -39,7 +39,7 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Ingredient, required count.
-	const sticks = Ingredient.of('minecraft:stick', 3)
+	let sticks = Ingredient.of('minecraft:stick', 3)
 	console.info(
 		'sized ' + sticks.count() + ' ' + sticks.ingredient().test(Item.of('minecraft:stick'))
 	)

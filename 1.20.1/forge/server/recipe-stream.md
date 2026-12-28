@@ -28,7 +28,7 @@ Count the matching stream entries with `.count()`.
 // Stream matching recipes.
 ServerEvents.recipes(event => {
 	// Select the vanilla iron and diamond pickaxes.
-	const picks = { id: /^minecraft:(diamond|iron)_pickaxe$/ }
+	let picks = { id: /^minecraft:(diamond|iron)_pickaxe$/ }
 	console.info(
 		'recipe-stream find ' +
 			// Read the collection size.

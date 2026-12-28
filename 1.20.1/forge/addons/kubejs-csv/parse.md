@@ -30,7 +30,7 @@ Requires [KubeJS CSV 1.0.0](https://www.curseforge.com/minecraft/mc-mods/kubejs-
 // Read item names, counts and availability when the server starts.
 ServerEvents.loaded(event => {
 	// Use the first line for column names.
-	const rows = CsvIO.parse('item,count,enabled\napple,3,true\npear,2,false')
+	let rows = CsvIO.parse('item,count,enabled\napple,3,true\npear,2,false')
 	console.info(rows[0].item + '/' + (rows[0].count + 1) + '/' + typeof rows[0].enabled + '/' + rows[1].enabled)
 })
 ```

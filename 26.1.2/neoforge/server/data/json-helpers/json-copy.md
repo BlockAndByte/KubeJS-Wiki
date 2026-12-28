@@ -32,11 +32,11 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Store the raw identifier for use below.
-	const raw = '{"item":"minecraft:diamond_hoe","count":1}'
+	let raw = '{"item":"minecraft:diamond_hoe","count":1}'
 	// Store the from string result in original.
-	const original = JsonUtils.fromString(raw)
+	let original = JsonUtils.fromString(raw)
 	// Copy the object before editing the count.
-	const copy = JsonUtils.copy(original)
+	let copy = JsonUtils.copy(original)
 	// Property, value.
 	copy.addProperty('count', 2)
 	console.info(

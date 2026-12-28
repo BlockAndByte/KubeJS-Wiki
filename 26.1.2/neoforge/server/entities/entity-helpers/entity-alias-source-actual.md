@@ -32,9 +32,9 @@ related:
 // Run this example after the server loads.
 ServerEvents.loaded(event => {
 	// Create the entity used by this example.
-	const mob = event.server.overworld().createEntity('minecraft:chicken')
+	let mob = event.server.overworld().createEntity('minecraft:chicken')
 	// Store the mob attack result in source.
-	const source = mob.damageSources().mobAttack(mob)
+	let source = mob.damageSources().mobAttack(mob)
 	console.info('entity-alias-source-actual ' + (source.actual === mob))
 })
 ```

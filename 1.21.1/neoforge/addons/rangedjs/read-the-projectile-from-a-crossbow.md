@@ -30,7 +30,7 @@ Save this in `kubejs/server_scripts/rangedjs_read-the-projectile-from-a-crossbow
 // Listen for a projectile fired by the vanilla crossbow.
 ServerEvents.loaded(event => {
 	// Select the vanilla weapon.
-	const weapon = Item.of('minecraft:crossbow').item
+	let weapon = Item.of('minecraft:crossbow').item
 	weapon.crossbow(properties => {
 		properties.onUse(behavior => {
 			behavior.shoot(context => {

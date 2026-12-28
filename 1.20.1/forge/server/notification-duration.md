@@ -26,7 +26,7 @@ Runs when the server finishes loading.
 // Build a notification on server startup.
 ServerEvents.loaded(event => {
 	// Set the notification text to Oak and its duration to two seconds.
-	const note=Notification.make(n=>{n.text=Component.of('Oak');n.duration=Duration.ofSeconds(2)})
+	let note=Notification.make(n=>{n.text=Component.of('Oak');n.duration=Duration.ofSeconds(2)})
 })
 ```
 
