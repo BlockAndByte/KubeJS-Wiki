@@ -135,7 +135,9 @@ for p in sorted(actual):
 need(advanced <= set(pages),'Missing Advanced Hackery guide')
 for p in pages:
     if p in hubs:
-        need(advanced <= graph[p],'Incomplete Advanced Hackery directory '+p)
+        edition=p.removesuffix('tasks/advanced-hackery.html')
+        expected={q for q in advanced if q.startswith(edition)}
+        need(graph[p]&advanced == expected,'Incorrect Advanced Hackery directory '+p)
     elif p not in advanced:
         need(not graph[p]&advanced,'Outside link to Advanced Hackery article '+p+' '+str(graph[p]&advanced))
 for p,q,key in refs:

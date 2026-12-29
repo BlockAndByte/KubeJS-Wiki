@@ -79360,7 +79360,7 @@
         "status": "Reference",
         "examples": 0
       },
-      "source_hash": "969707cd84ff2e4543a80ecd8a7e0b25e75c67857c5599e33771d329a8cc83b7",
+      "source_hash": "1ef08946e3fc18a27360d4b4696a616cd9f5e3b591c2b2571d05b5136ed52cf0",
       "code_hashes": [],
       "menu": "advanced",
       "marker": "href=\"/KubeJS-Wiki/26.1.2/neoforge/tasks/advanced-hackery.html\"",
@@ -79380,7 +79380,7 @@
       },
       "overview": null,
       "style": "",
-      "outline": "<a href=\"#2612-neoforge\">26.1.2 NeoForge</a><a href=\"#1211-neoforge\">1.21.1 NeoForge</a><a href=\"#1201-forge\">1.20.1 Forge</a>",
+      "outline": "<a href=\"#2612-neoforge\">26.1.2 NeoForge</a>",
       "show_run": true,
       "related": [],
       "source": "26.1.2/neoforge/tasks/advanced-hackery.md"
@@ -111151,7 +111151,7 @@
         "status": "Reference",
         "examples": 0
       },
-      "source_hash": "1b6592a782c75900e9d0271ed80e00a716240ae228f6f3e071f3655fdb73bc9e",
+      "source_hash": "0c2eb42881619f31a1bb9f1d1af9e5c47c384e0e1d44f06fb67cec793bee1cdc",
       "code_hashes": [],
       "menu": "advanced",
       "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/tasks/advanced-hackery.html\"",
@@ -111167,7 +111167,7 @@
       },
       "overview": null,
       "style": "",
-      "outline": "<a href=\"#1211-neoforge\">1.21.1 NeoForge</a><a href=\"#2612-neoforge\">26.1.2 NeoForge</a><a href=\"#1201-forge\">1.20.1 Forge</a>",
+      "outline": "<a href=\"#1211-neoforge\">1.21.1 NeoForge</a>",
       "show_run": true,
       "related": [],
       "source": "1.21.1/neoforge/tasks/advanced-hackery.md"
@@ -150634,7 +150634,7 @@
         "status": "Reference",
         "examples": 0
       },
-      "source_hash": "c4900267942d602a8c0bce073b6bbb28276125d37ec555035cccaa63dfd7d2cd",
+      "source_hash": "cd163b849428ea33baeb273193ebd50aa65ac0f39fb783f190cee4eb1c483750",
       "code_hashes": [],
       "menu": "advanced",
       "marker": "href=\"/KubeJS-Wiki/1.20.1/forge/tasks/advanced-hackery.html\"",
@@ -150652,7 +150652,7 @@
       },
       "overview": null,
       "style": "",
-      "outline": "<a href=\"#1201-forge\">1.20.1 Forge</a><a href=\"#2612-neoforge\">26.1.2 NeoForge</a><a href=\"#1211-neoforge\">1.21.1 NeoForge</a>",
+      "outline": "<a href=\"#1201-forge\">1.20.1 Forge</a>",
       "show_run": true,
       "related": [],
       "source": "1.20.1/forge/tasks/advanced-hackery.md"
