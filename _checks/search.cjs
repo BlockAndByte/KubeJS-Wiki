@@ -10,7 +10,7 @@ const pages=require(dir+'search-index.json').map(e=>prepareSearch({...e,...catal
 const find=(q,filters={})=>rankPages(pages,queryTerms(q),filters,catalog)
 assert.equal(pages.length,Object.keys(catalog.pages).length)
 assert(!find('').some(p=>p.advanced),'Advanced Hackery articles must stay out of global results')
-assert(find('Advanced Hackery').some(p=>p.path==='tasks/advanced-hackery.html'))
+assert.equal(find('Advanced Hackery').some(p=>p.path==='tasks/advanced-hackery.html'),pages.some(p=>p.advanced))
 for(const mod of new Set(pages.filter(p=>p.path.startsWith('addons/')&&p.mod!=='General').map(p=>p.mod))){
  const hits=find('',{mod,goal:'Use addons'})
  assert(hits.length&&hits.every(p=>p.mod===mod),env+' '+mod)

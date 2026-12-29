@@ -17,7 +17,7 @@ Find a working script for your Minecraft version and mod loader. Each edition li
 
 Bookmark this page to find the latest releases, or bookmark an article to keep its Minecraft version.
 
-[Advanced Hackery]({{ '/26.1.2/neoforge/tasks/advanced-hackery.html' | relative_url }}) · [All current pages]({{ '/all-pages.txt' | relative_url }})
+{% for hub in site.data.topic_map['tasks.advanced-hackery'] %}[Advanced Hackery for {{ site.data.releases[hub[0]].label }}]({{ hub[1] | relative_url }}) · {% endfor %}[All current pages]({{ '/all-pages.txt' | relative_url }})
 
 ## How we check examples
 

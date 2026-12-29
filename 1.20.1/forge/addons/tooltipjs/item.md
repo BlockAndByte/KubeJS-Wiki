@@ -3,7 +3,7 @@ title: "Build an item tooltip"
 topic_id: addon.tooltipjs.item
 kind: guide
 addon_id: tooltipjs
-section: Advanced Hackery
+section: Addons
 folders:
   - client_scripts
 examples:
@@ -43,3 +43,5 @@ ClientEvents.loggedIn(event => {
 The client reported 24 pixels.
 
 TooltipJS registers `tjs$TooltipUtil` as its script binding. Calling `tjs$TooltipUtil.itemTooltip(stack)` uses a height of 10 pixels. Pass `24` as the second argument for the larger icon shown here.
+
+To display the icon on an item, follow [Add a crafting hint and an icon](stick.md).

@@ -4564,11 +4564,6 @@
   "core.startup.run-a-startup-lifecycle-script": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/startup/utilities/script-lifecycle/run-a-startup-lifecycle-script.html"
   },
-  "tasks.advanced-hackery": {
-    "mc_26_1_2_neoforge": "/26.1.2/neoforge/tasks/advanced-hackery.html",
-    "mc_1_21_1_neoforge": "/1.21.1/neoforge/tasks/advanced-hackery.html",
-    "mc_1_20_1_forge": "/1.20.1/forge/tasks/advanced-hackery.html"
-  },
   "tasks.get-started": {
     "mc_26_1_2_neoforge": "/26.1.2/neoforge/tasks/get-started.html",
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/tasks/get-started.html",
@@ -6915,6 +6910,10 @@
   },
   "addon.worldjs.weight-two-placed-tree-features": {
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/addons/worldjs/weight-two-placed-tree-features.html"
+  },
+  "tasks.advanced-hackery": {
+    "mc_1_21_1_neoforge": "/1.21.1/neoforge/tasks/advanced-hackery.html",
+    "mc_1_20_1_forge": "/1.20.1/forge/tasks/advanced-hackery.html"
   },
   "tasks.change-items-and-blocks": {
     "mc_1_21_1_neoforge": "/1.21.1/neoforge/tasks/change-items-and-blocks.html",
@@ -9544,11 +9543,38 @@
   "addon.theurgy-kubejs.sulfur": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/theurgy-kubejs/sulfur.html"
   },
+  "addon.tooltipjs.apple": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/tooltipjs/apple.html"
+  },
+  "addon.tooltipjs.bar": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/tooltipjs/bar.html"
+  },
+  "addon.tooltipjs.book": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/tooltipjs/book.html"
+  },
+  "addon.tooltipjs.coal": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/tooltipjs/coal.html"
+  },
+  "addon.tooltipjs.heads": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/tooltipjs/heads.html"
+  },
+  "addon.tooltipjs.inspect": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/tooltipjs/inspect.html"
+  },
   "addon.tooltipjs.item": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/tooltipjs/item.html"
   },
+  "addon.tooltipjs.keys": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/tooltipjs/keys.html"
+  },
   "addon.tooltipjs.overview": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/tooltipjs/overview.html"
+  },
+  "addon.tooltipjs.paper": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/tooltipjs/paper.html"
+  },
+  "addon.tooltipjs.stick": {
+    "mc_1_20_1_forge": "/1.20.1/forge/addons/tooltipjs/stick.html"
   },
   "addon.vintage-kubejs.overview": {
     "mc_1_20_1_forge": "/1.20.1/forge/addons/vintage-kubejs/overview.html"

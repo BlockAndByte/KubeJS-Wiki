@@ -11428,8 +11428,44 @@
         "topic_id": "addon.theurgy-kubejs.sulfur",
         "blocks": 1
       },
+      "addon.tooltipjs.apple.example1": {
+        "topic_id": "addon.tooltipjs.apple",
+        "blocks": 1
+      },
+      "addon.tooltipjs.bar.example1": {
+        "topic_id": "addon.tooltipjs.bar",
+        "blocks": 1
+      },
+      "addon.tooltipjs.book.example1": {
+        "topic_id": "addon.tooltipjs.book",
+        "blocks": 1
+      },
+      "addon.tooltipjs.coal.example1": {
+        "topic_id": "addon.tooltipjs.coal",
+        "blocks": 1
+      },
+      "addon.tooltipjs.heads.example1": {
+        "topic_id": "addon.tooltipjs.heads",
+        "blocks": 1
+      },
+      "addon.tooltipjs.inspect.example1": {
+        "topic_id": "addon.tooltipjs.inspect",
+        "blocks": 1
+      },
       "addon.tooltipjs.item.example1": {
         "topic_id": "addon.tooltipjs.item",
+        "blocks": 1
+      },
+      "addon.tooltipjs.keys.example1": {
+        "topic_id": "addon.tooltipjs.keys",
+        "blocks": 1
+      },
+      "addon.tooltipjs.paper.example1": {
+        "topic_id": "addon.tooltipjs.paper",
+        "blocks": 1
+      },
+      "addon.tooltipjs.stick.example1": {
+        "topic_id": "addon.tooltipjs.stick",
         "blocks": 1
       },
       "addon.vintage-kubejs.spring.example1": {

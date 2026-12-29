@@ -4,8 +4,7 @@
     </button>{% endif %}
     <a class="brand" href="{{ '/' | relative_url }}"><img src="{{ '/favicon.svg' | relative_url }}" width="34" height="34" alt="">KubeJS Wiki</a>
     {% include versions.html %}
-    {% unless release %}<a class="section-link" href="{{ '/26.1.2/neoforge/tasks/advanced-hackery.html' | relative_url }}">Advanced Hackery</a>{% endunless %}
-    {% if release %}<a class="section-link" href="{{ release.path | relative_url }}">Core</a><a class="section-link" href="{{ release.path | append: 'addons/' | relative_url }}">Addons</a><a class="section-link" href="{{ release.path | append: 'tasks/advanced-hackery.html' | relative_url }}">Advanced Hackery</a>
+    {% if release %}<a class="section-link" href="{{ release.path | relative_url }}">Core</a><a class="section-link" href="{{ release.path | append: 'addons/' | relative_url }}">Addons</a>{% if hackery %}<a class="section-link" href="{{ hackery | relative_url }}">Advanced Hackery</a>{% endif %}
     <form id="search-form" role="search">
       <svg viewBox="0 0 20 20"><circle cx="8" cy="8" r="5.5"/><path d="m12 12 5 5"/></svg>
       <input id="search" type="search" placeholder="Search the wiki" aria-label="Search the wiki" aria-controls="results" autocomplete="off"><kbd>/</kbd>

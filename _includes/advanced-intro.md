@@ -3,5 +3,3 @@
 Test each script in a copy of your pack first. Check the logs and confirm the result in game. If you play on a dedicated server, test there too. Singleplayer can behave differently.
 
 Please don’t complain to the mod authors or wiki maintainers if a hack stops working. These examples come with no promise of support. Be prepared to troubleshoot them yourself or remove them.
-
-Use the version menu to find examples for another Minecraft version or loader.

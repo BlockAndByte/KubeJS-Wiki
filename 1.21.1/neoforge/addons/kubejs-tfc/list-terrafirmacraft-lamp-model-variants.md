@@ -3,7 +3,7 @@ title: "List TerraFirmaCraft lamp model variants"
 topic_id: addon.kubejs-tfc.list-terrafirmacraft-lamp-model-variants
 kind: guide
 addon_id: kubejs-tfc
-section: Advanced Hackery
+section: Addons
 folders:
   - startup_scripts
 examples:

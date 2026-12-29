@@ -7,7 +7,7 @@ folders:
   - server_scripts
 examples:
   - addon.lootjs.lootjs-index.example
-section: Advanced Hackery
+section: Addons
 ---
 
 **Folder** [`kubejs/server_scripts/`](../../server/index.md)

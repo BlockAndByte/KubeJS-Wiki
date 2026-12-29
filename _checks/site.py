@@ -30,8 +30,9 @@ def check_list(label, urls, expected):
 
 topics,records = load('topic_map'),load('records')
 advanced=set(load('advanced'))
-hubs={url.lstrip('/') for url in topics['tasks.advanced-hackery'].values()}
-need(len(advanced)==9 and len(hubs)==len(records),'Check Advanced Hackery membership')
+hubs={url.lstrip('/') for url in topics.get('tasks.advanced-hackery',{}).values()}
+need(hubs=={'/'.join(p.split('/')[:2])+'/tasks/advanced-hackery.html' for p in advanced},
+     'Missing or empty Advanced Hackery directory')
 pages={'index.html':None}
 by_env=defaultdict(set)
 for topic,versions in topics.items():
@@ -103,6 +104,9 @@ for p in sorted(actual):
     need('noindex' not in body and 'Liquid error' not in body,'Non-indexable '+p)
     if pages[p]:
         env,key=pages[p]
+        edition_root=topics['wiki.home'][env].lstrip('/').removesuffix('index.html')
+        need(re.findall(r'<body\b[^>]*\bdata-release="([^"]+)"',body)==[base+edition_root],
+             'Wrong search and catalog root '+p)
         picker=body.partition('class="version-picker"')[2].partition('</details>')[0]
         if env in current_versions:
             need('Latest for ' in picker,'Missing current version label '+p)
@@ -123,13 +127,17 @@ for p in sorted(actual):
     ids=re.findall(r'\sid="([^"]+)"',body)
     need(len(set(ids))==len(ids),'Duplicate fragment '+p)
     anchors[p]=set(ids)
-    for link in re.findall(r'\s(?:href|src)="([^"]+)"',body):
+    for match in re.finditer(r'\s(?:href|src)="([^"]+)"',body):
+        link=match.group(1)
         u=urlsplit(urljoin(origin+base+p,html.unescape(link)))
         if u.netloc!='blockandbyte.github.io':continue
         q=local(u.path)
         if q not in pages:
             need((site/q).is_file(),'Missing asset or page '+p+' → '+q)
             continue
+        if pages[p] and pages[q] and pages[p][0]!=pages[q][0]:
+            need(body.index(picker) <= match.start() < body.index(picker)+len(picker)
+                 and pages[q][1]=='wiki.home', 'Cross-edition link '+p+' → '+q)
         graph[p].add(q)
         if u.fragment:refs.append((p,q,unquote(u.fragment)))
 need(advanced <= set(pages),'Missing Advanced Hackery guide')

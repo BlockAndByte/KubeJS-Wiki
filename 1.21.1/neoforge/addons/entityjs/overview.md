@@ -47,6 +47,7 @@ In `EntityJSEvents.createAttributes`, adding `minecraft:generic.attack_damage` w
 - [Register a dolphin animation trigger](register-a-dolphin-animation-trigger.md)
 - [Register a living entity](register-a-living-entity.md)
 - [Register a mob for brain events](register-a-mob-for-brain-events.md)
+- [Register a nonliving entity](register-a-nonliving-entity.md)
 - [Register a projectile without an item](register-a-projectile-without-an-item.md)
 - [Register a tamable mob](register-a-tamable-mob.md)
 - [Register a triggerable animation](register-a-triggerable-animation.md)

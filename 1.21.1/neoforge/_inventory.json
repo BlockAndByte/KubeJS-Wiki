@@ -4103,7 +4103,7 @@
     "examples": 1
   },
   "addon.entityjs.register-a-nonliving-entity": {
-    "goal": "Advanced Hackery",
+    "goal": "Use addons",
     "topic": "EntityJS",
     "also": [],
     "sides": [
@@ -7236,7 +7236,7 @@
     "examples": 1
   },
   "addon.kubejs-tfc.list-terrafirmacraft-lamp-model-variants": {
-    "goal": "Advanced Hackery",
+    "goal": "Use addons",
     "topic": "KubeJS TFC",
     "also": [],
     "sides": [

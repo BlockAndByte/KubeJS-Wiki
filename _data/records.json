@@ -90,7 +90,7 @@
         "issues": false,
         "examples": 0
       },
-      "source_hash": "0a206289873f234d8ed2221b3c55371e2932625ae9386bed17bbb72862891622",
+      "source_hash": "578a3c84b056ecbff3b5ccd62e6df78d50e8350a01409ff2d7c4867627da1f1b",
       "code_hashes": [],
       "menu": "addons",
       "marker": "href=\"/KubeJS-Wiki/26.1.2/neoforge/addons/index.html\"",
@@ -13212,7 +13212,7 @@
     },
     "addon.lootjs.lootjs-index": {
       "guide": {
-        "goal": "Advanced Hackery",
+        "goal": "Use addons",
         "topic": "LootJS",
         "also": [],
         "sides": [
@@ -13224,15 +13224,15 @@
         "issues": false,
         "examples": 1
       },
-      "source_hash": "72f994b6c5d6a70f0eae00d798aea5729e67cc9111df93e4eaab17f7a60684a9",
+      "source_hash": "d42f64bbfe59a2512fb82515e27bb5df4350c6cbc1561f30e81ed932a9084bfd",
       "code_hashes": [
         "f92e612b3bf82604814c642f5ae41f25f95dffb1d48c5953da3fbc2355fdece7"
       ],
       "addon_scope": "Loot tables and drop modifiers",
-      "menu": "advanced",
+      "menu": "lootjs",
       "marker": "href=\"/KubeJS-Wiki/26.1.2/neoforge/addons/lootjs/lootjs-index.html\"",
       "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/26.1.2/neoforge/addons/lootjs/lootjs-index.html\"",
-      "task": "tasks/advanced-hackery.html",
+      "task": "addons/index.html",
       "also": {
         "Get started": "tasks/get-started.html",
         "Craft and change recipes": "tasks/craft-and-change-recipes.html",
@@ -13245,7 +13245,7 @@
         "Customize the client": "tasks/customize-the-client.html",
         "Test and troubleshoot": "tasks/test-and-troubleshoot.html"
       },
-      "overview": null,
+      "overview": "addons/lootjs/lootjs.html",
       "style": "",
       "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a>",
       "show_run": true,
@@ -13558,7 +13558,7 @@
         "issues": true,
         "examples": 0
       },
-      "source_hash": "3b071e6f79b9eb1bb1048fbe32a685d6c705e227c7c2102e66ca4dcc235877fc",
+      "source_hash": "feaf432a3915de45d1ac218d45221074c80330d6ee95ac9aa7620a63afbb1e18",
       "code_hashes": [],
       "addon_scope": "Loot tables and drop modifiers",
       "menu": "lootjs",
@@ -79349,42 +79349,6 @@
       "related": [],
       "source": "26.1.2/neoforge/startup/utilities/script-lifecycle/run-a-startup-lifecycle-script.md"
     },
-    "tasks.advanced-hackery": {
-      "guide": {
-        "goal": "Directory",
-        "topic": "Directory",
-        "sides": [],
-        "also": [],
-        "events": [],
-        "mod": "Core",
-        "status": "Reference",
-        "examples": 0
-      },
-      "source_hash": "1ef08946e3fc18a27360d4b4696a616cd9f5e3b591c2b2571d05b5136ed52cf0",
-      "code_hashes": [],
-      "menu": "advanced",
-      "marker": "href=\"/KubeJS-Wiki/26.1.2/neoforge/tasks/advanced-hackery.html\"",
-      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/26.1.2/neoforge/tasks/advanced-hackery.html\"",
-      "task": null,
-      "also": {
-        "Get started": "tasks/get-started.html",
-        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
-        "Create and modify items": "tasks/create-and-modify-items.html",
-        "Build blocks and fluids": "tasks/build-blocks-and-fluids.html",
-        "Manage players and inventories": "tasks/manage-players-and-inventories.html",
-        "Work with entities and worlds": "tasks/work-with-entities-and-worlds.html",
-        "Organize data and tags": "tasks/organize-data-and-tags.html",
-        "Run commands and automate tasks": "tasks/run-commands-and-automate-tasks.html",
-        "Customize the client": "tasks/customize-the-client.html",
-        "Test and troubleshoot": "tasks/test-and-troubleshoot.html"
-      },
-      "overview": null,
-      "style": "",
-      "outline": "<a href=\"#2612-neoforge\">26.1.2 NeoForge</a>",
-      "show_run": true,
-      "related": [],
-      "source": "26.1.2/neoforge/tasks/advanced-hackery.md"
-    },
     "tasks.get-started": {
       "guide": {
         "goal": "Directory",
@@ -79825,7 +79789,7 @@
         "issues": false,
         "examples": 0
       },
-      "source_hash": "c9f18dd98abac2e4782e129506733d6786a520ee4bfa1f52756fea100db083b5",
+      "source_hash": "3b102a53282f7d687d8e5f0f713ae68c5b50e1fd980a49dceab4686c1f0aa196",
       "code_hashes": [],
       "menu": "addons",
       "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/index.html\"",
@@ -90193,7 +90157,7 @@
         "issues": false,
         "examples": 0
       },
-      "source_hash": "9c99d7aea2a647b5461cfee4245a9020c3892d2ef61fcefef5bcf9bc714acfd3",
+      "source_hash": "0993f3a7b32cca9db44177aa8bc20ec764225e28fb93d55c81b040240b57db51",
       "code_hashes": [],
       "addon_scope": "Mob attributes",
       "menu": "entityjs",
@@ -90377,7 +90341,7 @@
     },
     "addon.entityjs.register-a-nonliving-entity": {
       "guide": {
-        "goal": "Advanced Hackery",
+        "goal": "Use addons",
         "topic": "EntityJS",
         "also": [],
         "sides": [
@@ -90391,15 +90355,15 @@
         "issues": true,
         "examples": 1
       },
-      "source_hash": "46c5ec70f4ef59ab65c947cf8b94f82459e0b202ed144486a1bebde669bd7079",
+      "source_hash": "350aec2e70399ba514e5e4551c28d836b10d0c168eabe1754cde17099a52784b",
       "code_hashes": [
         "1d08bae648989929840ae17903102ad3b8e7dd21d9bfb2b595d5f5c6fce99688"
       ],
       "addon_scope": "Mob attributes",
-      "menu": "advanced",
+      "menu": "entityjs",
       "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/entityjs/register-a-nonliving-entity.html\"",
       "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/entityjs/register-a-nonliving-entity.html\"",
-      "task": "tasks/advanced-hackery.html",
+      "task": "addons/index.html",
       "also": {
         "Get started": "tasks/get-started.html",
         "Change items and blocks": "tasks/change-items-and-blocks.html",
@@ -90408,7 +90372,7 @@
         "Manage loot and data": "tasks/manage-loot-and-data.html",
         "Manage world events": "tasks/manage-world-events.html"
       },
-      "overview": null,
+      "overview": "addons/entityjs/overview.html",
       "style": "",
       "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a><a href=\"#issues\">Issues</a>",
       "show_run": false,
@@ -95865,7 +95829,7 @@
     },
     "addon.kubejs-tfc.list-terrafirmacraft-lamp-model-variants": {
       "guide": {
-        "goal": "Advanced Hackery",
+        "goal": "Use addons",
         "topic": "KubeJS TFC",
         "also": [],
         "sides": [
@@ -95879,15 +95843,15 @@
         "issues": false,
         "examples": 1
       },
-      "source_hash": "ce09ee2b8596601b09493db1b74479cc8e9201589028ff391fffc66f29999401",
+      "source_hash": "080724a2f8e560596fdbca3facdcc1bb619db0a1be89fabdb3de607e796b05b1",
       "code_hashes": [
         "cc259137e210b514749ca71e1938c1f4b46d808115050e5166e07e7999bb8882"
       ],
       "addon_scope": "Quern",
-      "menu": "advanced",
+      "menu": "kubejs-tfc",
       "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubejs-tfc/list-terrafirmacraft-lamp-model-variants.html\"",
       "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.21.1/neoforge/addons/kubejs-tfc/list-terrafirmacraft-lamp-model-variants.html\"",
-      "task": "tasks/advanced-hackery.html",
+      "task": "addons/index.html",
       "also": {
         "Get started": "tasks/get-started.html",
         "Change items and blocks": "tasks/change-items-and-blocks.html",
@@ -95896,7 +95860,7 @@
         "Manage loot and data": "tasks/manage-loot-and-data.html",
         "Manage world events": "tasks/manage-world-events.html"
       },
-      "overview": null,
+      "overview": "addons/kubejs-tfc/overview.html",
       "style": "",
       "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a>",
       "show_run": false,
@@ -96315,7 +96279,7 @@
         "issues": false,
         "examples": 0
       },
-      "source_hash": "109b43d6c3bde86c6a64d2d2be9b386ee67d48d32fe710e08be18175e171ea0b",
+      "source_hash": "0241ea5fd4c5735b54d47b0773f7c9834df3551ac88ce2bb95399d9073acbdfc",
       "code_hashes": [],
       "addon_scope": "Quern",
       "menu": "kubejs-tfc",
@@ -111151,7 +111115,7 @@
         "status": "Reference",
         "examples": 0
       },
-      "source_hash": "0c2eb42881619f31a1bb9f1d1af9e5c47c384e0e1d44f06fb67cec793bee1cdc",
+      "source_hash": "8042ecdf50340c5150142a01deb0cc0ccdea9c28620342cdb48d63fa2251d8c3",
       "code_hashes": [],
       "menu": "advanced",
       "marker": "href=\"/KubeJS-Wiki/1.21.1/neoforge/tasks/advanced-hackery.html\"",
@@ -111448,7 +111412,7 @@
         "issues": false,
         "examples": 0
       },
-      "source_hash": "0e665337c272b987e3a00c0635fc04099f1e9fea1a786841ca552df8603dbff0",
+      "source_hash": "8649cca11abeff0cd6521d4039783c2f732c7348a3b95dec14cf99a139c6203a",
       "code_hashes": [],
       "menu": "addons",
       "marker": "href=\"/KubeJS-Wiki/1.20.1/forge/addons/index.html\"",
@@ -150251,9 +150215,265 @@
       "related": [],
       "source": "1.20.1/forge/addons/theurgy-kubejs/sulfur.md"
     },
+    "addon.tooltipjs.apple": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "TooltipJS",
+        "also": [],
+        "sides": [
+          "client"
+        ],
+        "events": [
+          "TooltipJSEvents.gatherComponents"
+        ],
+        "status": "Example",
+        "mod": "TooltipJS",
+        "issues": false,
+        "examples": 1
+      },
+      "source_hash": "0ee069f725aae4e3198ab4f3abe3435505ad59902cc2c399c7614aaf95fbfe41",
+      "code_hashes": [
+        "37beca5bdb427cda22c369f6f18d99480f5d50d5db32c7c898f78c2c55f29964"
+      ],
+      "addon_scope": "Item tooltips",
+      "menu": "tooltipjs",
+      "marker": "href=\"/KubeJS-Wiki/1.20.1/forge/addons/tooltipjs/apple.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.20.1/forge/addons/tooltipjs/apple.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Get started": "tasks/get-started.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Manage world events": "tasks/manage-world-events.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Work with data": "tasks/work-with-data.html",
+        "Use mod integrations": "tasks/use-mod-integrations.html"
+      },
+      "overview": "addons/tooltipjs/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a>",
+      "show_run": true,
+      "related": [],
+      "source": "1.20.1/forge/addons/tooltipjs/apple.md"
+    },
+    "addon.tooltipjs.bar": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "TooltipJS",
+        "also": [],
+        "sides": [
+          "client"
+        ],
+        "events": [
+          "TooltipJSEvents.gatherComponents"
+        ],
+        "status": "Example",
+        "mod": "TooltipJS",
+        "issues": false,
+        "examples": 1
+      },
+      "source_hash": "89ba11d460a984d88a7ae22b6181ee1976d936c153645446f1ea433ea37b45a4",
+      "code_hashes": [
+        "f00f3872cd1d23d58afac3822446b650bbb6b65cd424495b6342fe96b21d6964"
+      ],
+      "addon_scope": "Item tooltips",
+      "menu": "tooltipjs",
+      "marker": "href=\"/KubeJS-Wiki/1.20.1/forge/addons/tooltipjs/bar.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.20.1/forge/addons/tooltipjs/bar.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Get started": "tasks/get-started.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Manage world events": "tasks/manage-world-events.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Work with data": "tasks/work-with-data.html",
+        "Use mod integrations": "tasks/use-mod-integrations.html"
+      },
+      "overview": "addons/tooltipjs/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a>",
+      "show_run": true,
+      "related": [],
+      "source": "1.20.1/forge/addons/tooltipjs/bar.md"
+    },
+    "addon.tooltipjs.book": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "TooltipJS",
+        "also": [],
+        "sides": [
+          "client"
+        ],
+        "events": [
+          "TooltipJSEvents.gatherComponents"
+        ],
+        "status": "Example",
+        "mod": "TooltipJS",
+        "issues": false,
+        "examples": 1
+      },
+      "source_hash": "51d0ef19796b888c0cee51d57491bb15ca9f45cc7c80aae176a2c3f9cae94d7c",
+      "code_hashes": [
+        "e0be220a90eaabcdd572f1ec0a68d7553803c0ae89ce0b1caa454d765efdd24a"
+      ],
+      "addon_scope": "Item tooltips",
+      "menu": "tooltipjs",
+      "marker": "href=\"/KubeJS-Wiki/1.20.1/forge/addons/tooltipjs/book.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.20.1/forge/addons/tooltipjs/book.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Get started": "tasks/get-started.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Manage world events": "tasks/manage-world-events.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Work with data": "tasks/work-with-data.html",
+        "Use mod integrations": "tasks/use-mod-integrations.html"
+      },
+      "overview": "addons/tooltipjs/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a>",
+      "show_run": true,
+      "related": [],
+      "source": "1.20.1/forge/addons/tooltipjs/book.md"
+    },
+    "addon.tooltipjs.coal": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "TooltipJS",
+        "also": [],
+        "sides": [
+          "client"
+        ],
+        "events": [
+          "TooltipJSEvents.itemToolTip",
+          "TooltipJSEvents.gatherComponents",
+          "TooltipJSEvents.renderToolTip"
+        ],
+        "status": "Example",
+        "mod": "TooltipJS",
+        "issues": false,
+        "examples": 1
+      },
+      "source_hash": "72292d2f087175cf9e1acbdd00a2eafe34f571102108745a2a08586608b37428",
+      "code_hashes": [
+        "094223c4576677b6d808b56a9dda8bae8db26b18437ac9ee605700a84c4715bc"
+      ],
+      "addon_scope": "Item tooltips",
+      "menu": "tooltipjs",
+      "marker": "href=\"/KubeJS-Wiki/1.20.1/forge/addons/tooltipjs/coal.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.20.1/forge/addons/tooltipjs/coal.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Get started": "tasks/get-started.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Manage world events": "tasks/manage-world-events.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Work with data": "tasks/work-with-data.html",
+        "Use mod integrations": "tasks/use-mod-integrations.html"
+      },
+      "overview": "addons/tooltipjs/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a>",
+      "show_run": true,
+      "related": [],
+      "source": "1.20.1/forge/addons/tooltipjs/coal.md"
+    },
+    "addon.tooltipjs.heads": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "TooltipJS",
+        "also": [],
+        "sides": [
+          "client"
+        ],
+        "events": [
+          "TooltipJSEvents.gatherComponents"
+        ],
+        "status": "Example",
+        "mod": "TooltipJS",
+        "issues": false,
+        "examples": 1
+      },
+      "source_hash": "f6a9d09c34b1411e698ce0942134becf02e8663b50f82db5c662ebd7c766e5c6",
+      "code_hashes": [
+        "8ee6f7db1e062b2542f0732376a74dc2a8365b5bebf6425cf5c0cf31ef33cf15"
+      ],
+      "addon_scope": "Item tooltips",
+      "menu": "tooltipjs",
+      "marker": "href=\"/KubeJS-Wiki/1.20.1/forge/addons/tooltipjs/heads.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.20.1/forge/addons/tooltipjs/heads.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Get started": "tasks/get-started.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Manage world events": "tasks/manage-world-events.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Work with data": "tasks/work-with-data.html",
+        "Use mod integrations": "tasks/use-mod-integrations.html"
+      },
+      "overview": "addons/tooltipjs/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a>",
+      "show_run": true,
+      "related": [],
+      "source": "1.20.1/forge/addons/tooltipjs/heads.md"
+    },
+    "addon.tooltipjs.inspect": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "TooltipJS",
+        "also": [],
+        "sides": [
+          "client"
+        ],
+        "events": [
+          "TooltipJSEvents.itemToolTip",
+          "TooltipJSEvents.gatherComponents",
+          "TooltipJSEvents.renderToolTip"
+        ],
+        "status": "Example",
+        "mod": "TooltipJS",
+        "issues": false,
+        "examples": 1
+      },
+      "source_hash": "cd15ba6b3760c7ca7adb040e766a7e0ad45df64eded172a3f3051c79b063d1cc",
+      "code_hashes": [
+        "373548cfdcc6e89bf819cb332771e6301a97526775bbf036e241ea1c78a96769"
+      ],
+      "addon_scope": "Item tooltips",
+      "menu": "tooltipjs",
+      "marker": "href=\"/KubeJS-Wiki/1.20.1/forge/addons/tooltipjs/inspect.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.20.1/forge/addons/tooltipjs/inspect.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Get started": "tasks/get-started.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Manage world events": "tasks/manage-world-events.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Work with data": "tasks/work-with-data.html",
+        "Use mod integrations": "tasks/use-mod-integrations.html"
+      },
+      "overview": "addons/tooltipjs/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a>",
+      "show_run": true,
+      "related": [],
+      "source": "1.20.1/forge/addons/tooltipjs/inspect.md"
+    },
     "addon.tooltipjs.item": {
       "guide": {
-        "goal": "Advanced Hackery",
+        "goal": "Use addons",
         "topic": "TooltipJS",
         "also": [],
         "sides": [
@@ -150265,15 +150485,15 @@
         "issues": false,
         "examples": 1
       },
-      "source_hash": "ceba6b69270534fe867b1b21070355ea32777abefd9ee9988e14636d3249dfec",
+      "source_hash": "0b69aab7b4722eec1742a160c931fba5e8ea277d22a63ed494b8c5353400c7a9",
       "code_hashes": [
         "d273d6a955400dfb43c1eacba9bb7d1d6fc07c1a682748a74577dee236d95fd4"
       ],
       "addon_scope": "Item tooltips",
-      "menu": "advanced",
+      "menu": "tooltipjs",
       "marker": "href=\"/KubeJS-Wiki/1.20.1/forge/addons/tooltipjs/item.html\"",
       "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.20.1/forge/addons/tooltipjs/item.html\"",
-      "task": "tasks/advanced-hackery.html",
+      "task": "addons/index.html",
       "also": {
         "Get started": "tasks/get-started.html",
         "Craft and change recipes": "tasks/craft-and-change-recipes.html",
@@ -150284,12 +150504,54 @@
         "Work with data": "tasks/work-with-data.html",
         "Use mod integrations": "tasks/use-mod-integrations.html"
       },
-      "overview": null,
+      "overview": "addons/tooltipjs/overview.html",
       "style": "",
       "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a>",
       "show_run": true,
       "related": [],
       "source": "1.20.1/forge/addons/tooltipjs/item.md"
+    },
+    "addon.tooltipjs.keys": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "TooltipJS",
+        "also": [],
+        "sides": [
+          "client"
+        ],
+        "events": [
+          "TooltipJSEvents.itemToolTip"
+        ],
+        "status": "Example",
+        "mod": "TooltipJS",
+        "issues": false,
+        "examples": 1
+      },
+      "source_hash": "34e9c058e31bf94f5e5311f1a131e62225f72b482d7e816ba0e364c9bef48c18",
+      "code_hashes": [
+        "4720cc398c6ee00e0ad43d9d16f8d0cc862e97c39c09e1935394e5d7c808e775"
+      ],
+      "addon_scope": "Item tooltips",
+      "menu": "tooltipjs",
+      "marker": "href=\"/KubeJS-Wiki/1.20.1/forge/addons/tooltipjs/keys.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.20.1/forge/addons/tooltipjs/keys.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Get started": "tasks/get-started.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Manage world events": "tasks/manage-world-events.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Work with data": "tasks/work-with-data.html",
+        "Use mod integrations": "tasks/use-mod-integrations.html"
+      },
+      "overview": "addons/tooltipjs/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a>",
+      "show_run": true,
+      "related": [],
+      "source": "1.20.1/forge/addons/tooltipjs/keys.md"
     },
     "addon.tooltipjs.overview": {
       "guide": {
@@ -150303,7 +150565,7 @@
         "issues": false,
         "examples": 0
       },
-      "source_hash": "e0889e0c7cc7ea53083c8612347f4cddaabe156d77ed3ffd832ecd7465dbe6d5",
+      "source_hash": "91ba212956a4edf203232600b95bc396c188cdb6f896a623a78765e87faa3609",
       "code_hashes": [],
       "addon_scope": "Item tooltips",
       "menu": "tooltipjs",
@@ -150322,10 +150584,95 @@
       },
       "overview": null,
       "style": "",
-      "outline": "",
+      "outline": "<a href=\"#choose-an-event\">Choose an event</a><a href=\"#examples\">Examples</a>",
       "show_run": true,
       "related": [],
       "source": "1.20.1/forge/addons/tooltipjs/overview.md"
+    },
+    "addon.tooltipjs.paper": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "TooltipJS",
+        "also": [],
+        "sides": [
+          "client"
+        ],
+        "events": [
+          "TooltipJSEvents.itemToolTip"
+        ],
+        "status": "Example",
+        "mod": "TooltipJS",
+        "issues": false,
+        "examples": 1
+      },
+      "source_hash": "0225a5f5761673dd37ed3b94125225f584039c83b60cde1d11cd741affa300bb",
+      "code_hashes": [
+        "ee46b2cfe5b9b598ea67b45d3bd73545f56f6ea5eeebcf8ad399000f0c349b4e"
+      ],
+      "addon_scope": "Item tooltips",
+      "menu": "tooltipjs",
+      "marker": "href=\"/KubeJS-Wiki/1.20.1/forge/addons/tooltipjs/paper.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.20.1/forge/addons/tooltipjs/paper.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Get started": "tasks/get-started.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Manage world events": "tasks/manage-world-events.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Work with data": "tasks/work-with-data.html",
+        "Use mod integrations": "tasks/use-mod-integrations.html"
+      },
+      "overview": "addons/tooltipjs/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a>",
+      "show_run": true,
+      "related": [],
+      "source": "1.20.1/forge/addons/tooltipjs/paper.md"
+    },
+    "addon.tooltipjs.stick": {
+      "guide": {
+        "goal": "Use addons",
+        "topic": "TooltipJS",
+        "also": [],
+        "sides": [
+          "client"
+        ],
+        "events": [
+          "TooltipJSEvents.itemToolTip",
+          "TooltipJSEvents.gatherComponents"
+        ],
+        "status": "Example",
+        "mod": "TooltipJS",
+        "issues": false,
+        "examples": 1
+      },
+      "source_hash": "addbfcb80148e21bc3b8e77315a6f4ada9b34780f98d240f0abba2ab5ba4c0c1",
+      "code_hashes": [
+        "613c75182bb64a3e128262612a4c33a24b497a8ea04ed7988003a7780bb6a5d1"
+      ],
+      "addon_scope": "Item tooltips",
+      "menu": "tooltipjs",
+      "marker": "href=\"/KubeJS-Wiki/1.20.1/forge/addons/tooltipjs/stick.html\"",
+      "current": "aria-current=\"page\" href=\"/KubeJS-Wiki/1.20.1/forge/addons/tooltipjs/stick.html\"",
+      "task": "addons/index.html",
+      "also": {
+        "Get started": "tasks/get-started.html",
+        "Craft and change recipes": "tasks/craft-and-change-recipes.html",
+        "Change items and blocks": "tasks/change-items-and-blocks.html",
+        "Manage world events": "tasks/manage-world-events.html",
+        "Manage loot and data": "tasks/manage-loot-and-data.html",
+        "Customize the client": "tasks/customize-the-client.html",
+        "Work with data": "tasks/work-with-data.html",
+        "Use mod integrations": "tasks/use-mod-integrations.html"
+      },
+      "overview": "addons/tooltipjs/overview.html",
+      "style": "",
+      "outline": "<a href=\"#syntax\">Syntax</a><a href=\"#example\">Example</a><a href=\"#what-it-does\">What it does</a>",
+      "show_run": true,
+      "related": [],
+      "source": "1.20.1/forge/addons/tooltipjs/stick.md"
     },
     "addon.vintage-kubejs.overview": {
       "guide": {
@@ -150634,7 +150981,7 @@
         "status": "Reference",
         "examples": 0
       },
-      "source_hash": "cd163b849428ea33baeb273193ebd50aa65ac0f39fb783f190cee4eb1c483750",
+      "source_hash": "e3f859bda4d5dfbe0024705f9622b2d22ff130989cc8ee47d2553bca716a6976",
       "code_hashes": [],
       "menu": "advanced",
       "marker": "href=\"/KubeJS-Wiki/1.20.1/forge/tasks/advanced-hackery.html\"",

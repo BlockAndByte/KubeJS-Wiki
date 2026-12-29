@@ -3,9 +3,5 @@
   "1.20.1/forge/server/read-ingredient-actions.html",
   "1.20.1/forge/server/read-recipe-stage.html",
   "1.20.1/forge/server/read-result-callback.html",
-  "1.20.1/forge/addons/tooltipjs/item.html",
-  "1.21.1/neoforge/addons/kubejs-gui/inspect-a-chest-selection-flag.html",
-  "1.21.1/neoforge/addons/entityjs/register-a-nonliving-entity.html",
-  "1.21.1/neoforge/addons/kubejs-tfc/list-terrafirmacraft-lamp-model-variants.html",
-  "26.1.2/neoforge/addons/lootjs/lootjs-index.html"
+  "1.21.1/neoforge/addons/kubejs-gui/inspect-a-chest-selection-flag.html"
 ]

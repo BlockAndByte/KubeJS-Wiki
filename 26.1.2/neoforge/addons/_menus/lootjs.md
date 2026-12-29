@@ -14,6 +14,7 @@
 - [Limit a stack of sticks](../lootjs/lootjs-limit.md)
 - [Match all or any tool actions](../lootjs/lootjs-tool-actions.md)
 - [Modify a rolled stack](../lootjs/modify-a-rolled-stack.md)
+- [Remove loot by index](../lootjs/lootjs-index.md)
 - [Remove one loot entry by position](../lootjs/lootjs-list-removal.md)
 - [Remove or replace rolled loot](../lootjs/remove-or-replace-rolled-loot.md)
 - [Repeat a loot action when food is present](../lootjs/lootjs-group-food.md)

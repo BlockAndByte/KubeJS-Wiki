@@ -14574,14 +14574,123 @@
       "issues": false,
       "examples": 1
     },
+    "addons/tooltipjs/apple.html": {
+      "goal": "Use addons",
+      "topic": "TooltipJS",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [
+        "TooltipJSEvents.gatherComponents"
+      ],
+      "status": "Example",
+      "mod": "TooltipJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/tooltipjs/bar.html": {
+      "goal": "Use addons",
+      "topic": "TooltipJS",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [
+        "TooltipJSEvents.gatherComponents"
+      ],
+      "status": "Example",
+      "mod": "TooltipJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/tooltipjs/book.html": {
+      "goal": "Use addons",
+      "topic": "TooltipJS",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [
+        "TooltipJSEvents.gatherComponents"
+      ],
+      "status": "Example",
+      "mod": "TooltipJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/tooltipjs/coal.html": {
+      "goal": "Use addons",
+      "topic": "TooltipJS",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [
+        "TooltipJSEvents.itemToolTip",
+        "TooltipJSEvents.gatherComponents",
+        "TooltipJSEvents.renderToolTip"
+      ],
+      "status": "Example",
+      "mod": "TooltipJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/tooltipjs/heads.html": {
+      "goal": "Use addons",
+      "topic": "TooltipJS",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [
+        "TooltipJSEvents.gatherComponents"
+      ],
+      "status": "Example",
+      "mod": "TooltipJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/tooltipjs/inspect.html": {
+      "goal": "Use addons",
+      "topic": "TooltipJS",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [
+        "TooltipJSEvents.itemToolTip",
+        "TooltipJSEvents.gatherComponents",
+        "TooltipJSEvents.renderToolTip"
+      ],
+      "status": "Example",
+      "mod": "TooltipJS",
+      "issues": false,
+      "examples": 1
+    },
     "addons/tooltipjs/item.html": {
-      "goal": "Advanced Hackery",
+      "goal": "Use addons",
       "topic": "TooltipJS",
       "also": [],
       "sides": [
         "client"
       ],
       "events": [],
+      "status": "Example",
+      "mod": "TooltipJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/tooltipjs/keys.html": {
+      "goal": "Use addons",
+      "topic": "TooltipJS",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [
+        "TooltipJSEvents.itemToolTip"
+      ],
       "status": "Example",
       "mod": "TooltipJS",
       "issues": false,
@@ -14597,6 +14706,37 @@
       "mod": "TooltipJS",
       "issues": false,
       "examples": 0
+    },
+    "addons/tooltipjs/paper.html": {
+      "goal": "Use addons",
+      "topic": "TooltipJS",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [
+        "TooltipJSEvents.itemToolTip"
+      ],
+      "status": "Example",
+      "mod": "TooltipJS",
+      "issues": false,
+      "examples": 1
+    },
+    "addons/tooltipjs/stick.html": {
+      "goal": "Use addons",
+      "topic": "TooltipJS",
+      "also": [],
+      "sides": [
+        "client"
+      ],
+      "events": [
+        "TooltipJSEvents.itemToolTip",
+        "TooltipJSEvents.gatherComponents"
+      ],
+      "status": "Example",
+      "mod": "TooltipJS",
+      "issues": false,
+      "examples": 1
     },
     "addons/vintage-kubejs/overview.html": {
       "goal": "Use addons",
